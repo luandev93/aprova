@@ -1,0 +1,1689 @@
+{
+  "reviewed_at": "2026-10-01",
+  "snapshot_commit": "18687ca70fbfcf7ef97623977266fdca4d3ad4ce",
+  "scope": "44 pares Jaccard >=0,55 sobre 15 IDs; leitura de alternativas e comentários dos blobs integrais, além dos enunciados",
+  "baseline_mode": "Acervo versionado, sem equivalência declarada ao PostgreSQL de produção",
+  "decisions": {
+    "pairs": 44,
+    "maintained_different_operation": 42,
+    "reauthored_pairs": 2,
+    "reauthored_question": "APROVA-AUX-POR-CV-012"
+  },
+  "additional_cross_topic": {
+    "pair": [
+      "APROVA-AUX-POR-COER-022",
+      "APROVA-AUX-POR-INTERP-034"
+    ],
+    "decision": "COER-022 reautorado para hierarquia de dois critérios no texto; INTERP-034 preservado para contagem/proporção/causalidade"
+  },
+  "limitations": [
+    "Não certifica ausência de reuso semântico fora dos pares sinalizados.",
+    "Não promove review_status a VALIDADA.",
+    "Calibração mantém inspiração histórica não revalidada pelo PDF nesta passagem.",
+    "O gate automático permanece REVIEW com 42 pares mantidos; não foi alterado para ignorá-los."
+  ],
+  "sources": [
+    {
+      "file": "acs-trindade-pe-2026-v3.json",
+      "blob_sha": "f3cca76d57101538c3cddadd265656e9454e54be"
+    },
+    {
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "blob_sha": "dd35f41b03d3db5d8fed4c8304a640cbe2a8a58a"
+    },
+    {
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "blob_sha": "271d6bf4aa5c32af41461fb522b066e6b2d44d42"
+    },
+    {
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "blob_sha": "ebc52888a1f6ab0c6defce96914895a96c3b5d17"
+    },
+    {
+      "file": "professor-ensino-infantil-trindade-pe-2026-v3.json",
+      "blob_sha": "7da160ff7f56d785a74345802af9ae245f49d3f6"
+    },
+    {
+      "file": "professor-i-anos-iniciais-trindade-pe-2026-v3.json",
+      "blob_sha": "1742def6c18b565d01ef7b9054990efecefda674"
+    },
+    {
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "blob_sha": "247ac610c89b1a759677d0761a7e8cf58bc9b048"
+    },
+    {
+      "file": "farmaceutico-trindade-pe-2026-v3.json",
+      "blob_sha": "aded21e4bb2e5ebede5466efe0263cf4770e2d90"
+    }
+  ],
+  "pairs": [
+    {
+      "current": "APROVA-AUX-DA-AG-015",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 648,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Cargo em comissão e função de confiança versus longitudinalidade/coordenação em atenção primária. Coincidência exclusiva de comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-DA-AG-015",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 634,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Cargo em comissão e função de confiança versus longitudinalidade/coordenação em atenção primária. Coincidência exclusiva de comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-DA-AG-015",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 595,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Cargo em comissão e função de confiança versus longitudinalidade/coordenação em atenção primária. Coincidência exclusiva de comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-DA-AG-015",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 574,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Cargo em comissão e função de confiança versus longitudinalidade/coordenação em atenção primária. Coincidência exclusiva de comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 80,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 54,
+      "score": 0.6,
+      "old_statement": "Assinale a alternativa em que a concordância de \"anexo\" está correta:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"Envio a cópia anexo do relatório de visita\", sem concordância de gênero",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "\"Envio as cópias anexo do relatório\", sem concordância de número",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "\"Anexo\" nunca varia, mesmo funcionando como adjetivo",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "\"Envio a cópia anexos do relatório\", com plural indevido",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "\"Envio a cópia anexa do relatório de visita.\"",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "\"Anexo\", funcionando como adjetivo, concorda com o substantivo: \"cópia anexa\" (feminino singular).",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 119,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "farmaceutico-trindade-pe-2026-v3.json",
+      "ordinal": 155,
+      "score": 0.6,
+      "old_statement": "Assinale a alternativa em que a concordância verbal está correta:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"Fazem-se dois anos que o posto de saúde foi reformado.\"",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "\"Houveram dois anos desde a reforma do posto de saúde.\"",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "\"Faz dois anos que o posto de saúde foi reformado.\"",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "\"Faziam dois anos que o posto de saúde foi reformado.\"",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "\"Fazem dois anos que o posto de saúde foi reformado.\"",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "O verbo \"fazer\" indicando tempo decorrido é impessoal, ficando sempre na terceira pessoa do singular: \"faz dois anos\".",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "farmaceutico-trindade-pe-2026-v3.json",
+      "ordinal": 162,
+      "score": 0.6,
+      "old_statement": "Assinale a alternativa em que a concordância nominal está correta:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"São proibido a entrada de pessoas não autorizadas.\", com verbo no plural e adjetivo invariável",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "\"É proibido a entrada de pessoas não autorizadas.\", com \"proibido\" mantido invariável antes de artigo indeterminado",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "\"É proibida a entrada de pessoas não autorizadas.\"",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "\"É proibidas a entrada de pessoas não autorizadas.\", concordando no feminino plural",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "\"É proibidos a entrada de pessoas não autorizadas.\", concordando no plural",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "\"É proibido\" fica invariável apenas quando não há artigo definido antes do substantivo seguinte; havendo artigo definido feminino (\"a entrada\"), a concordância deve ser feita: \"é proibida a entrada\".",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "ordinal": 154,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-007",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 57,
+      "score": 0.6,
+      "old_statement": "Assinale a alternativa em que a concordância de \"anexo\" está correta:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"Envio a cópia anexa do relatório de visita.\"",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "\"Envio a cópia anexo do relatório de visita\", sem concordância de gênero",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "\"Envio as cópias anexo do relatório\", sem concordância de número",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "\"Anexo\" nunca varia, mesmo funcionando como adjetivo",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "\"Envio a cópia anexos do relatório\", com plural indevido",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "\"Anexo\", funcionando como adjetivo, concorda com o substantivo: \"cópia anexa\" (feminino singular).",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Existir com sujeito plural versus concordância partitiva, anexo, fazer temporal ou é proibido. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-009",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 80,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Pronome relativo que e antecedente versus expressão partitiva a maioria. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-009",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 119,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Pronome relativo que e antecedente versus expressão partitiva a maioria. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-009",
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "ordinal": 154,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Pronome relativo que e antecedente versus expressão partitiva a maioria. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-012",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 68,
+      "score": 0.615,
+      "old_statement": "Assinale a alternativa correta quanto ao uso do verbo \"fazer\" indicando tempo decorrido:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"Faziam dois anos que a campanha começou\", forma incorreta para esse uso",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "\"Faz dois anos que a campanha contra o Aedes aegypti começou.\"",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "\"Fazem dois anos que a campanha começou\", concordando indevidamente no plural",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "\"Fizeram dois anos que a campanha começou\", forma incorreta",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "O verbo \"fazer\", indicando tempo, sempre concorda com o período mencionado",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "\"Fazer\" indicando tempo decorrido é impessoal, permanecendo na terceira pessoa do singular: \"faz\".",
+      "decision": "REAUTORADO",
+      "reason": "Regra temporal compartilhada: reautorado para escolha de intervenção mínima na locução e preservação da concordância na segunda oração; não basta escolher frase equivalente com outro prazo."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-012",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 73,
+      "score": 0.615,
+      "old_statement": "Assinale a alternativa correta quanto ao uso do verbo \"fazer\" indicando tempo decorrido:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"Faziam dois anos que a campanha começou\", forma incorreta para esse uso",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "\"Faz dois anos que a campanha contra o Aedes aegypti começou.\"",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "\"Fazem dois anos que a campanha começou\", concordando indevidamente no plural",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "\"Fizeram dois anos que a campanha começou\", forma incorreta",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "O verbo \"fazer\", indicando tempo, sempre concorda com o período mencionado",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "\"Fazer\" indicando tempo decorrido é impessoal, permanecendo na terceira pessoa do singular: \"faz\".",
+      "decision": "REAUTORADO",
+      "reason": "Regra temporal compartilhada: reautorado para escolha de intervenção mínima na locução e preservação da concordância na segunda oração; não basta escolher frase equivalente com outro prazo."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-018",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 648,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Nenhum como núcleo singular versus longitudinalidade. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-018",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 634,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Nenhum como núcleo singular versus longitudinalidade. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-018",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 595,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Nenhum como núcleo singular versus longitudinalidade. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CV-018",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 574,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Nenhum como núcleo singular versus longitudinalidade. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-CP-CAD-002",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 397,
+      "score": 0.667,
+      "old_statement": "Qual conduta melhora a qualidade do cadastro?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "manter duplicidades por segurança.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "copiar dados de outra família.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "distinguir informação ausente, negativa e desconhecida.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "omitir mudanças recentes.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "inventar resposta para campo desconhecido.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Estados informacionais diferentes não podem ser tratados como equivalentes.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Validação de campos/formatos antes de salvar versus distinção entre informação ausente, negativa e desconhecida. Operações diferentes, embora ambas tratem qualidade cadastral."
+    },
+    {
+      "current": "APROVA-AUX-POR-ORT-001",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 113,
+      "score": 1,
+      "old_statement": "Assinale a palavra corretamente grafada.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "Reivindicar.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "Reinvindicar.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Reinvindicar-se.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Reenvindicar.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Reinvindicação.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "A forma correta é reivindicar.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Sequência lexical de exceção versus reivindicar. Mesma tarefa geral de reconhecimento, palavras e confusões ortográficas distintas; mantido como cobertura lexical, sem certificar unicidade semântica global."
+    },
+    {
+      "current": "APROVA-AUX-POR-ORT-001",
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "ordinal": 216,
+      "score": 1,
+      "old_statement": "Assinale a palavra corretamente grafada.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "Reinvindicar.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Reivindicar.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "Reinvindicar-se.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Reenvindicar.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Reinvindicação.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "A forma correta é reivindicar.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Sequência lexical de exceção versus reivindicar. Mesma tarefa geral de reconhecimento, palavras e confusões ortográficas distintas; mantido como cobertura lexical, sem certificar unicidade semântica global."
+    },
+    {
+      "current": "APROVA-AUX-POR-ORT-015",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 115,
+      "score": 0.75,
+      "old_statement": "Assinale a forma correta.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "Anti higiênico.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Antihigiênico.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Anti-higênico.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Ant-higiênico.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Anti-higiênico.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Usa-se hífen diante de palavra iniciada por h.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Formação com recém e acento do prefixo versus anti diante de h ou ênclise de fazer. Regras diferentes."
+    },
+    {
+      "current": "APROVA-AUX-POR-ORT-015",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 179,
+      "score": 0.75,
+      "old_statement": "Assinale a forma correta.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "É necessário fazer-o.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "É necessário fazer-lo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "É necessário fazê-lhe.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "É necessário fazê-lo.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "body": "É necessário fazer ele, na norma formal.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Após infinitivo terminado em r, usa-se lo e retira-se o r: fazê-lo.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Formação com recém e acento do prefixo versus anti diante de h ou ênclise de fazer. Regras diferentes."
+    },
+    {
+      "current": "APROVA-AUX-POR-ORT-015",
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "ordinal": 218,
+      "score": 0.75,
+      "old_statement": "Assinale a forma correta.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "Anti-higênico.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Ant-higiênico.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Anti higiênico.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Antihigiênico.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Anti-higiênico.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Usa-se hífen diante de palavra iniciada por h.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Formação com recém e acento do prefixo versus anti diante de h ou ênclise de fazer. Regras diferentes."
+    },
+    {
+      "current": "APROVA-AUX-POR-CR-001",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 94,
+      "score": 0.8,
+      "old_statement": "Assinale a alternativa em que o acento indicativo de crase está corretamente empregado.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "O relatório foi entregue àquela profissional responsável pelo setor.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "A equipe começou à revisar o protocolo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "O atendimento ocorreu de segunda à sexta.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "O técnico ficou frente à frente com o usuário.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A orientação foi dada à todos os presentes.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Em 'àquela' ocorre fusão da preposição a exigida pelo termo anterior com o a inicial do demonstrativo. Não há crase antes de verbo, em 'de segunda a sexta', na expressão 'frente a frente' nem antes de 'todos'.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Preposição com artigo de recepção versus fusão com demonstrativo aquela. Aplicações distintas da crase."
+    },
+    {
+      "current": "APROVA-AUX-POR-CR-002",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 94,
+      "score": 0.625,
+      "old_statement": "Assinale a frase em que não deve ocorrer crase:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "O usuário retornou à unidade.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A ação ocorreu à medida que chegaram os moradores.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "O agente começou a registrar as visitas.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A reunião ocorreu às nove horas.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A equipe saiu à tarde.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Não se usa crase antes de verbo; em 'a registrar', há apenas preposição.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Ausência de artigo antes de pronome pessoal versus ausência de crase antes de infinitivo. Restrições distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CR-002",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 128,
+      "score": 0.625,
+      "old_statement": "Assinale a frase em que não deve ocorrer crase:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "O usuário retornou à unidade.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A ação ocorreu à medida que chegaram os moradores.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A reunião ocorreu às nove horas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "A equipe saiu à tarde.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "O agente começou a registrar as visitas.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Não se usa crase antes de verbo; em 'a registrar', há apenas preposição.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Ausência de artigo antes de pronome pessoal versus ausência de crase antes de infinitivo. Restrições distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CR-002",
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "ordinal": 183,
+      "score": 0.625,
+      "old_statement": "Assinale a frase em que não deve ocorrer crase:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A ação ocorreu à medida que chegaram os moradores.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A equipe saiu à tarde.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "O agente começou a registrar as visitas.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "O usuário retornou à unidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A reunião ocorreu às nove horas.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Não se usa crase antes de verbo; em 'a registrar', há apenas preposição.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Ausência de artigo antes de pronome pessoal versus ausência de crase antes de infinitivo. Restrições distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CR-008",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 95,
+      "score": 0.75,
+      "old_statement": "Em qual alternativa a locução foi grafada corretamente com crase?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A medida quê a demanda aumentava, a equipe reorganizava a escala.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A medida que a demanda aumentava, a equipe reorganizava a escala.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "À medida quê a demanda aumentava, a equipe reorganizava a escala.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "À medida de que a demanda aumentava, a equipe reorganizava a escala.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "À medida que a demanda aumentava, a equipe reorganizava a escala.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "A locução conjuntiva proporcional consagrada é 'à medida que', com crase.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Locução prepositiva à espera de versus locução conjuntiva proporcional à medida que. Construções e relações diferentes."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-014",
+      "file": "professor-ensino-infantil-trindade-pe-2026-v3.json",
+      "ordinal": 41,
+      "score": 0.667,
+      "old_statement": "Considerando Concordância nominal, especialmente adjetivo, assinale a alternativa CORRETA.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "Em regra, adjetivos, artigos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "A palavra menos deve variar para menas diante de substantivo feminino.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A palavra obrigado é sempre invariável independentemente de quem fala.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Adjetivos nunca podem concordar com mais de um substantivo.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "As palavras anexo e incluso são sempre invariáveis em qualquer emprego.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "A alternativa correta corresponde ao conteúdo desenvolvido na aula: Em regra, adjetivos, artigos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Aplicação concreta da flexão de incluso e do verbo versus reconhecimento declarativo da regra geral de concordância nominal. Conteúdo curricular relacionado, sem repetição da mesma solução; reavaliação independente permanece necessária."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-014",
+      "file": "professor-i-anos-iniciais-trindade-pe-2026-v3.json",
+      "ordinal": 56,
+      "score": 0.667,
+      "old_statement": "Em Concordância nominal, considerando especificamente adjetivo, assinale a alternativa CORRETA.",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A palavra obrigado é sempre invariável independentemente de quem fala.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "As palavras anexo e incluso são sempre invariáveis em qualquer emprego.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Em regra, adjetivos, artigos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "Adjetivos nunca podem concordar com mais de um substantivo.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A palavra menos deve variar para menas diante de substantivo feminino.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "No eixo adjetivo, a afirmação correta é: Em regra, adjetivos, artigos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem. As demais alternativas contrariam conceitos ou regras delimitados nesta aula.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Aplicação concreta da flexão de incluso e do verbo versus reconhecimento declarativo da regra geral de concordância nominal. Conteúdo curricular relacionado, sem repetição da mesma solução; reavaliação independente permanece necessária."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-015",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 648,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância do particípio em construção reduzida versus longitudinalidade em atenção primária. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-015",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 634,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância do particípio em construção reduzida versus longitudinalidade em atenção primária. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-015",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 595,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância do particípio em construção reduzida versus longitudinalidade em atenção primária. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-015",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 574,
+      "score": 0.6,
+      "old_statement": "Qual associação está correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "coordenação—atendimento único.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "integralidade—somente prevenção.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "primeiro contato—alta complexidade.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "território—ausência de responsabilidade.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "longitudinalidade—relação contínua.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Relação contínua define longitudinalidade.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância do particípio em construção reduzida versus longitudinalidade em atenção primária. Comando genérico."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-016",
+      "file": "acs-trindade-pe-2026-v3.json",
+      "ordinal": 80,
+      "score": 0.571,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância de possível na estrutura o mais ... possível versus concordância partitiva ou hífen diante de vogais iguais. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-016",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 92,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa com grafia correta quanto ao uso do hífen:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"microorganismo\", sem hífen mesmo havendo mesma vogal em contato",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "\"micro organismo\", separado sem hífen nem junção",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "\"micro-organismo\"",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "\"micro-organismo\" está sempre incorreto na norma vigente",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "\"micrôorganismo\", com acentuação indevida",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "\"Micro-organismo\" mantém o hífen porque a vogal final do prefixo (o) é igual à vogal inicial da palavra seguinte (o).",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância de possível na estrutura o mais ... possível versus concordância partitiva ou hífen diante de vogais iguais. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-016",
+      "file": "enfermeiro-trindade-pe-2026-v3.json",
+      "ordinal": 119,
+      "score": 0.571,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância de possível na estrutura o mais ... possível versus concordância partitiva ou hífen diante de vogais iguais. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-016",
+      "file": "guarda-civil-municipal-trindade-pe-2026-v3.json",
+      "ordinal": 154,
+      "score": 0.571,
+      "old_statement": "Assinale a alternativa correta quanto à concordância:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "A maioria dos moradores participarão ontem da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A maioria dos moradores participastes da reunião.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A maioria dos moradores participou da reunião.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A maioria dos moradores participaram da reunião, sem qualquer possibilidade de outra construção.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A maioria dos moradores participamos da reunião.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Na construção apresentada, o núcleo 'maioria' está no singular e a concordância no singular é adequada.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância de possível na estrutura o mais ... possível versus concordância partitiva ou hífen diante de vogais iguais. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-016",
+      "file": "tecnico-enfermagem-trindade-pe-2026-v3.json",
+      "ordinal": 99,
+      "score": 0.556,
+      "old_statement": "Assinale a alternativa com grafia correta quanto ao uso do hífen:",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "\"micro-organismo\"",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "\"microorganismo\", sem hífen mesmo havendo mesma vogal em contato",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "\"micro organismo\", separado sem hífen nem junção",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "\"micro-organismo\" está sempre incorreto na norma vigente",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "\"micrôorganismo\", com acentuação indevida",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "\"Micro-organismo\" mantém o hífen porque a vogal final do prefixo (o) é igual à vogal inicial da palavra seguinte (o).",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Concordância de possível na estrutura o mais ... possível versus concordância partitiva ou hífen diante de vogais iguais. Regras distintas."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-017",
+      "file": "agente-endemias-trindade-pe-2026-v3.json",
+      "ordinal": 65,
+      "score": 0.6,
+      "old_statement": "Qual frase apresenta concordância nominal adequada em uma construção com \"é necessário\"?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "É necessária a conferência dos equipamentos antes da atividade.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "São necessário cautela e registro.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "É necessário as medidas de segurança.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "É necessários os cuidados previstos.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "É necessária cuidado durante a aplicação.",
+          "is_correct": false
+        }
+      ],
+      "old_explanation": "Com substantivo determinado por artigo, o predicativo concorda com ele: é necessária a conferência. Nas demais opções há incompatibilidade de gênero ou número.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Predicativo de sujeito composto com gêneros diferentes versus é necessário com substantivo determinado ou anexo com cópias. Regras e referentes distintos."
+    },
+    {
+      "current": "APROVA-AUX-POR-CN-017",
+      "file": "farmaceutico-trindade-pe-2026-v3.json",
+      "ordinal": 167,
+      "score": 0.714,
+      "old_statement": "Qual frase apresenta concordância nominal correta?",
+      "old_options": [
+        {
+          "position": 1,
+          "body": "Seguem anexo as cópias das prescrições conferidas.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Segue anexo as cópias das prescrições conferidas.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Segue anexos as cópias das prescrições conferidas.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Seguem anexa os documentos conferidos.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Seguem anexas as cópias das prescrições conferidas.",
+          "is_correct": true
+        }
+      ],
+      "old_explanation": "Anexo funciona como adjetivo e concorda com 'cópias': feminino plural, 'anexas'. O verbo 'seguem' também concorda com o sujeito plural.",
+      "decision": "MANTIDO_OPERACAO_DISTINTA",
+      "reason": "Predicativo de sujeito composto com gêneros diferentes versus é necessário com substantivo determinado ou anexo com cópias. Regras e referentes distintos."
+    }
+  ]
+}

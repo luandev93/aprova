@@ -525,40 +525,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Quanto ao verbo “fazer” indicando tempo decorrido em locução verbal, assinale a frase correta.",
+        "statement": "Revise: “Podem fazer dez dias que os arquivos aguardam conferência.” A intenção é expressar uma estimativa de tempo decorrido e manter “os arquivos” como sujeito de “aguardar”. Qual intervenção mínima corrige a concordância sem alterar essas relações?",
         "options": [
           {
             "position": 1,
-            "body": "Fizeram dez dias que o atendimento mudou de sala.",
+            "body": "Trocar apenas “aguardam” por “aguarda”, fazendo esse verbo concordar com o período de dez dias.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "Fazem dez dias que o atendimento mudou de sala.",
+            "body": "Trocar “podem fazer” por “podem fazerem”, para pôr os dois verbos da locução no plural.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "Faziam dez dias que o atendimento mudou de sala.",
+            "body": "Trocar “podem” por “pode” e “aguardam” por “aguarda”, deixando os dois verbos no singular.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "Deve fazer dez dias que o atendimento mudou de sala.",
+            "body": "Trocar apenas “podem” por “pode”, conservando “fazer” e o plural de “aguardam” na oração seguinte.",
             "is_correct": true,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "Devem fazer dez dias que o atendimento mudou de sala.",
+            "body": "Manter as formas verbais, porque o número de dias determina o plural também na locução temporal.",
             "is_correct": false,
             "label": "E"
           }
         ],
-        "explanation": "“Fazer” indicando tempo é impessoal; em locução verbal, o auxiliar também fica no singular: “deve fazer”.",
+        "explanation": "“Fazer” indicando tempo decorrido é impessoal, e a impessoalidade passa ao auxiliar: “pode fazer dez dias”. Isso não se estende à oração seguinte, cujo sujeito plural “os arquivos” exige “aguardam”. A intervenção mínima corrige somente “podem”; mudar o segundo verbo criaria outro desvio.",
         "topic_tags": [
           "Concordância verbal"
         ],

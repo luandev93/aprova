@@ -1,7 +1,7 @@
 {
-  "snapshot_commit": "4236e7198d326baf9d6103fb1caec2a6d98370c7",
-  "changes": "Primeira passagem 1200 tópicas e revisão das 50 calibração; 38 calibração ajustadas",
-  "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; não é baseline PostgreSQL",
+  "snapshot_commit": "18687ca70fbfcf7ef97623977266fdca4d3ad4ce",
+  "changes": "Calibração revisada e 44 pares triados; CV-012 e COER-022 reautorados",
+  "baseline_mode": "Projeção fiel de IDs/enunciados dos 14 blobs versionados; alternativas/comentários de oito blobs integrais conferidos na triagem; não é baseline PostgreSQL",
   "calibration_review": [
     {
       "path": "content/auxiliar-administrativo-trindade-2026/calibracao-lote-001-conhecimentos-profissionais.json",
@@ -64,6 +64,7 @@
       }
     }
   ],
+  "lexical_review_evidence": "docs/auxiliar-administrativo-trindade-2026-retificacao-triagem-2026-10-01.json",
   "status": "REVIEW",
   "topic_files": 59,
   "topical_questions": 1200,
@@ -226,7 +227,7 @@
   "baseline_questions": 8869,
   "exact_collisions_with_versioned_baseline": 0,
   "exact_collisions": [],
-  "lexical_candidates_ge_055": 44,
+  "lexical_candidates_ge_055": 42,
   "lexical_candidates": [
     {
       "current": "APROVA-AUX-CP-CAD-002",
@@ -395,18 +396,6 @@
       "source": "guarda-civil-municipal-trindade-pe-2026-v3.json",
       "source_id": null,
       "score": 0.556
-    },
-    {
-      "current": "APROVA-AUX-POR-CV-012",
-      "source": "agente-endemias-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.615
-    },
-    {
-      "current": "APROVA-AUX-POR-CV-012",
-      "source": "tecnico-enfermagem-trindade-pe-2026-v3.json",
-      "source_id": null,
-      "score": 0.615
     },
     {
       "current": "APROVA-AUX-POR-CV-018",

@@ -970,40 +970,40 @@
         "source_type": "INEDITA_APROVA_VALIDADA",
         "review_status": "PENDENTE",
         "difficulty": "MEDIO",
-        "statement": "Leia: “A unidade recebeu menos reclamações neste mês, mas também atendeu menos usuários. O relatório recomenda analisar a taxa de reclamações por atendimento antes de concluir que houve melhora.” A recomendação é coerente porque:",
+        "statement": "Leia: “O manual recomenda agrupar os documentos por interessado, em ordem alfabética dos nomes. Dentro de cada grupo, os documentos devem seguir a data de recebimento.” O relatório conclui: “Assim, ordenar todos os documentos somente por data atende integralmente à orientação.” Por que essa conclusão não é coerente com a orientação apresentada?",
         "options": [
           {
             "position": 1,
-            "body": "a redução absoluta demonstra melhora proporcional, mesmo sem considerar a demanda.",
+            "body": "Porque ordenar os nomes alfabeticamente impede qualquer organização por data dentro dos grupos.",
             "is_correct": false,
             "label": "A"
           },
           {
             "position": 2,
-            "body": "a menor quantidade de atendimentos demonstra piora, independentemente das reclamações.",
+            "body": "Porque a orientação prevê duas ordens equivalentes, e qualquer uma delas pode ser escolhida isoladamente.",
             "is_correct": false,
             "label": "B"
           },
           {
             "position": 3,
-            "body": "a variação de demanda permite comparar somente as contagens absolutas de reclamações.",
+            "body": "Porque o recebimento posterior torna os documentos de um interessado independentes do grupo alfabético.",
             "is_correct": false,
             "label": "C"
           },
           {
             "position": 4,
-            "body": "o volume menor de usuários elimina a utilidade de calcular reclamações por atendimento.",
+            "body": "Porque a orientação estabelece a data como primeiro critério e o nome como segundo, invertidos na conclusão.",
             "is_correct": false,
             "label": "D"
           },
           {
             "position": 5,
-            "body": "a redução de atendimentos pode explicar menos reclamações sem queda da taxa correspondente.",
+            "body": "Porque a conclusão conserva o critério de data, mas elimina o agrupamento por interessado que o precede.",
             "is_correct": true,
             "label": "E"
           }
         ],
-        "explanation": "Se o número de atendimentos cai, a contagem de reclamações pode cair mesmo com taxa estável ou maior. A recomendação de analisar a taxa controla essa diferença de base; não despreza a contagem nem demonstra previamente melhora ou piora.",
+        "explanation": "A orientação estabelece critérios hierarquizados: primeiro o agrupamento por interessado em ordem alfabética; depois a data dentro de cada grupo. Uma ordenação global apenas por data não preserva necessariamente os grupos e, portanto, não atende integralmente ao texto. A conclusão apaga uma condição organizadora, em vez de apenas reformular a orientação.",
         "topic_tags": [
           "Coerência textual"
         ],
