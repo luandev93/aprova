@@ -359,3 +359,26 @@ O release só está concluído quando:
 10. smoke test passou.
 
 Nunca usar `--replace` como atalho neste release.
+
+---
+
+## RESULTADO REAL DO RELEASE — 03/10/2026
+
+Todos os gates da seção "Regra final" foram cumpridos.
+
+- auditoria editorial/local: PASS;
+- baseline real de produção: PASS (9.696 capturadas; 1.200 tópicas; zero colisões exatas; zero candidatos >=0,55);
+- manifesto final SHA256: `50f27f5dbba942cb120dc5305cf7be2c1b530710d86150342fa09085cea1dd8b`;
+- backup pré-write: `pre-auxiliar-20261003T180721Z.dump`, SHA256 `82b4ef6368dfd6e8b0dc8c9655d0de313a9b0f5b772c85097ee87f91d6adfea1`;
+- migration pré-release: `27|false`;
+- migration Auxiliar aplicada: `000028_auxiliar_administrativo_module`;
+- schema pós-release: `28|false`;
+- importação aditiva: 4 disciplinas / 59 aulas / 59 tópicos / 1.200 questões / 6.000 alternativas;
+- pesos: 20 / 20 / 30 / 30;
+- questões: 1.200 `VALIDADA`, ativas;
+- publicação: `is_published=true`;
+- confirmação final: `published=true|questions=1200`;
+- smoke API: `{"status":"ok"}`;
+- smoke Web: `HTTP/2 200`.
+
+**Resultado: RELEASE CONCLUÍDO EM PRODUÇÃO.**

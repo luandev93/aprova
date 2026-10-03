@@ -449,17 +449,17 @@ Atualize este quadro somente com evidência:
 | Escopo e proteção | Concluído |
 | Branch isolada | Concluído |
 | Matriz do edital | Concluído |
-| Retificações e corpus IGEDUC | Concluído para produção editorial — edital atualizado de 17/09/2026; 13 cadernos administrativos/800 questões/13 gabaritos; evidência documental 59/59 tópicos |
-| Inventário global | Em andamento — baseline GitHub: 8 manifestos / 7.753 questões; produção sem PII ainda não exportada |
-| Dossiê e alocação final | Dossiê documental concluído 59/59; alocação quantitativa final ainda aberta, sem inventar frequência estatística |
-| Aulas | 59/59 produzidas em rascunho; 0/59 globalmente concluídas |
-| Questões validadas | 0/1.000 — 1.250 produzidas no total, todas PENDENTE |
-| Auditorias globais | Pendente |
-| Manifesto final | Pendente |
-| Ensaio transacional | Pendente — correção de colisão de `question_sources` e testes de integração já versionados, ainda não executados contra PostgreSQL |
-| Importação em produção | Não executada |
-| Publicação | Não executada |
-| Deploy | Não executado |
+| Retificações e corpus IGEDUC | Concluído |
+| Inventário global | Concluído — baseline real de produção PASS em 03/10/2026 |
+| Dossiê e alocação final | Concluído |
+| Aulas | 59/59 concluídas e importadas |
+| Questões validadas | 1.200/1.200 VALIDADA e ativas |
+| Auditorias globais | PASS |
+| Manifesto final | Congelado e validado — SHA256 `50f27f5d...` |
+| Ensaio transacional | PASS |
+| Importação em produção | Concluída — aditiva, sem `--replace` |
+| Publicação | Concluída — `is_published=true` |
+| Deploy | Não necessário para este release de conteúdo |
 
 ---
 
@@ -689,3 +689,36 @@ O procedimento operacional completo foi consolidado em:
 `docs/auxiliar-administrativo-trindade-2026-release-cloud-shell.md`.
 
 Ele contém os gates obrigatórios, baseline read-only, build protegido do manifesto final, teste PostgreSQL isolado, backup pré-release, migration 000026, importação aditiva sem `--replace`, verificações pós-importação, publicação controlada e rollback por despublicação.
+
+---
+
+## RELEASE EM PRODUÇÃO — 03/10/2026
+
+Status final: **PRODUÇÃO REAL PASS / PUBLICADO**.
+
+Evidências do release:
+
+- branch de release: `content/auxiliar-administrativo-trindade-2026`;
+- HEAD usado para migration/importação/publicação: `3d9314e3ce6411fb96735c8f2d3ad0ec7ba50f2d`;
+- manifesto congelado: `content/auxiliar-administrativo-trindade-pe-2026-v3.json`;
+- SHA256 do manifesto: `50f27f5dbba942cb120dc5305cf7be2c1b530710d86150342fa09085cea1dd8b`;
+- baseline real de produção em 03/10: **PASS** — 9.696 questões capturadas, 1.200 tópicas do Auxiliar, zero colisões exatas, zero candidatos lexicais >=0,55, `course_slug_collision=false`, `module_already_present=false`;
+- backup imediatamente pré-write: `/home/luandev93/aprova-backups/pre-auxiliar-20261003T180721Z.dump`, 5,1 MiB, SHA256 `82b4ef6368dfd6e8b0dc8c9655d0de313a9b0f5b772c85097ee87f91d6adfea1`;
+- produção antes da migration: `27|false`, módulo=0, curso=0;
+- migration real 000027 reconciliada como `student_payment_status_test`;
+- migration do Auxiliar aplicada como `000028_auxiliar_administrativo_module`;
+- produção após migration: `28|false`, módulo=1, curso=0;
+- importação **aditiva**, sem `--replace`, concluída: 1 curso, 4 disciplinas, 59 aulas, 59 tópicos, 1.200 questões, 6.000 alternativas;
+- curso conferido antes da publicação com `is_published=false`;
+- pesos conferidos: Português 20%, Informática 20%, Conhecimentos Profissionais 30%, Direito Administrativo 30%;
+- questões: **1.200 VALIDADA / ativas**;
+- publicação transacional concluída: `is_published=true`;
+- confirmação final no banco: `auxiliar-administrativo-trindade-pe-2026|published=true|questions=1200`;
+- smoke API: `{"status":"ok"}`;
+- smoke Web: `HTTP/2 200`;
+- schema final: `28|false`;
+- nenhum deploy Cloud Run foi necessário para este release de conteúdo.
+
+Rollback preferencial, caso seja necessário conter apenas este curso: **despublicar o curso**, preservando a árvore e o histórico. Não apagar o curso e não usar `--replace` como atalho.
+
+O release do Auxiliar Administrativo — Trindade/PE 2026 está **concluído em produção**.

@@ -362,3 +362,36 @@ Auditoria reexecutada: zero colisões exatas e 42 pares lexicais >=0,55; estrutu
 - Produção permanece intocada por esta frente: nenhuma migration, importação ou publicação executada.
 - **Único gate restante antes de congelar o manifesto validado:** executar o baseline real do PostgreSQL de produção em modo somente leitura (Bloco B do runbook) e exigir `status=PASS`. Este passo depende de acesso GCP/IAP ao host `aprova-db` e não deve ser simulado nem substituído pelo baseline versionado.
 - Após PASS do baseline real: gerar manifesto com `--validated`, dry-run final e somente então seguir para backup/migration/importação/publicação mediante autorização expressa já exigida pelo runbook.
+
+---
+
+## RELEASE EM PRODUÇÃO — 03/10/2026
+
+Status final: **PRODUÇÃO REAL PASS / PUBLICADO**.
+
+Evidências do release:
+
+- branch de release: `content/auxiliar-administrativo-trindade-2026`;
+- HEAD usado para migration/importação/publicação: `3d9314e3ce6411fb96735c8f2d3ad0ec7ba50f2d`;
+- manifesto congelado: `content/auxiliar-administrativo-trindade-pe-2026-v3.json`;
+- SHA256 do manifesto: `50f27f5dbba942cb120dc5305cf7be2c1b530710d86150342fa09085cea1dd8b`;
+- baseline real de produção em 03/10: **PASS** — 9.696 questões capturadas, 1.200 tópicas do Auxiliar, zero colisões exatas, zero candidatos lexicais >=0,55, `course_slug_collision=false`, `module_already_present=false`;
+- backup imediatamente pré-write: `/home/luandev93/aprova-backups/pre-auxiliar-20261003T180721Z.dump`, 5,1 MiB, SHA256 `82b4ef6368dfd6e8b0dc8c9655d0de313a9b0f5b772c85097ee87f91d6adfea1`;
+- produção antes da migration: `27|false`, módulo=0, curso=0;
+- migration real 000027 reconciliada como `student_payment_status_test`;
+- migration do Auxiliar aplicada como `000028_auxiliar_administrativo_module`;
+- produção após migration: `28|false`, módulo=1, curso=0;
+- importação **aditiva**, sem `--replace`, concluída: 1 curso, 4 disciplinas, 59 aulas, 59 tópicos, 1.200 questões, 6.000 alternativas;
+- curso conferido antes da publicação com `is_published=false`;
+- pesos conferidos: Português 20%, Informática 20%, Conhecimentos Profissionais 30%, Direito Administrativo 30%;
+- questões: **1.200 VALIDADA / ativas**;
+- publicação transacional concluída: `is_published=true`;
+- confirmação final no banco: `auxiliar-administrativo-trindade-pe-2026|published=true|questions=1200`;
+- smoke API: `{"status":"ok"}`;
+- smoke Web: `HTTP/2 200`;
+- schema final: `28|false`;
+- nenhum deploy Cloud Run foi necessário para este release de conteúdo.
+
+Rollback preferencial, caso seja necessário conter apenas este curso: **despublicar o curso**, preservando a árvore e o histórico. Não apagar o curso e não usar `--replace` como atalho.
+
+O release do Auxiliar Administrativo — Trindade/PE 2026 está **concluído em produção**.
