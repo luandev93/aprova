@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 018, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 019, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
 
@@ -35,7 +35,7 @@ python3 scripts/pmpe_corpus_test.py
 python3 scripts/pmpe_coverage.py --check
 ```
 
-30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 017 success: 37211929572. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 018 success: 37212289985. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -47,7 +47,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 017 — success](https://github.com/luandev93/aprova/actions/runs/37211929572).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 018 — success](https://github.com/luandev93/aprova/actions/runs/37212289985).
 
 ## Aderência à matriz — lote 013
 
@@ -76,3 +76,7 @@ Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; 
 ## Cópia do edital — lote 018
 
 [Auditoria](EDITAL_COPY_AUDIT.md) e [manifesto](edital-copy-audit.json) identificam SRC-001 por hash. Tabela p.5 e QOM p.14 visualmente conferidos; 62/62 textos da matriz encontrados sob normalização. Português bloqueado, GS-11 ausente, retificações incompletas. Sem bytes/assinatura oficiais: esta é cópia PCI, não nova fonte independente. Se matriz mudar, refazer comparação antes de citar 62/62. Não trocar p.14 da cópia pelo locator p.26 do visualizador primário.
+
+## Consolidação 019
+
+Totais atuais: 173 referências, GS 36, SP 8; 41/62 tópicos com candidatas e 21 lacunas, zero publicáveis. Corrigido trecho antigo do painel de capacidade; snapshots dos lotes descrevem seus estados históricos. CI lote 018 confirmado, 30 testes. Próxima ação registrada em status.json continua primárias/gabaritos SES-SC 671, Português/retificações 714 e coleta das lacunas.
