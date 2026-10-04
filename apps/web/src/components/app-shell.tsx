@@ -49,21 +49,43 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const isAdmin = (user.email ?? "").toLowerCase() === adminEmail.toLowerCase();
 
-  // The sidebar chip only shows initials by default — fetch the student's
-  // uploaded photo (if any) so it actually reflects what they set on
-  // /perfil, same as the picture shown there. A 404 (no photo uploaded)
-  // is expected and just keeps the initials fallback.
+  // The sidebar mirrors the profile photo/avatar. It listens for the local
+  // update event emitted by /perfil so a newly selected fox avatar appears
+  // immediately without forcing navigation or a page reload.
   useEffect(() => {
     let objectUrl: string | null = null;
-    apiFetch("/api/student/avatar")
-      .then((res) => (res.ok ? res.blob() : null))
-      .then((blob) => {
-        if (!blob) return;
-        objectUrl = URL.createObjectURL(blob);
-        setAvatarUrl(objectUrl);
-      })
-      .catch(() => undefined);
+    let active = true;
+
+    async function loadAvatar() {
+      try {
+        const res = await apiFetch("/api/student/avatar");
+        if (!active) return;
+        if (!res.ok) {
+          if (objectUrl) URL.revokeObjectURL(objectUrl);
+          objectUrl = null;
+          setAvatarUrl(null);
+          return;
+        }
+        const blob = await res.blob();
+        if (!active) return;
+        const nextUrl = URL.createObjectURL(blob);
+        if (objectUrl) URL.revokeObjectURL(objectUrl);
+        objectUrl = nextUrl;
+        setAvatarUrl(nextUrl);
+      } catch {
+        // Avatar is optional; keep initials if the request fails.
+      }
+    }
+
+    const reloadAvatar = () => {
+      void loadAvatar();
+    };
+
+    void loadAvatar();
+    window.addEventListener("aprova-avatar-updated", reloadAvatar);
     return () => {
+      active = false;
+      window.removeEventListener("aprova-avatar-updated", reloadAvatar);
       if (objectUrl) URL.revokeObjectURL(objectUrl);
     };
   }, []);
