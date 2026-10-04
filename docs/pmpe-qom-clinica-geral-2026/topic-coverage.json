@@ -3,12 +3,11 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 53,
+  "topics_with_candidates": 54,
   "topics_without_candidates": [
     "HP-08",
     "GS-19",
     "GS-20",
-    "GS-22",
     "SP-08",
     "SP-09",
     "SP-10",
@@ -455,16 +454,18 @@
     {
       "topic_id": "GS-13",
       "text": "Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
-      "references_found": 4,
+      "references_found": 6,
       "annulled_references": 0,
-      "non_annulled_candidates": 4,
+      "non_annulled_candidates": 6,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMDF-2023-ADMIN-T02-Q018",
         "PMDF-2023-ADMIN-T02-Q019",
         "PMDF-2023-ADMIN-T02-Q020",
-        "PMDF-2023-ADMIN-T02-Q021"
+        "PMDF-2023-ADMIN-T02-Q021",
+        "UFPA-2016-ADMIN-HOSP-Q037",
+        "UFPA-2016-ADMIN-HOSP-Q050"
       ]
     },
     {
@@ -526,15 +527,23 @@
     {
       "topic_id": "GS-18",
       "text": "Gestão de materiais, suprimentos, estoques e logística aplicada aos serviços de saúde",
-      "references_found": 3,
+      "references_found": 11,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 11,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMDF-2023-ADMIN-T02-Q022",
         "PMDF-2023-ADMIN-T02-Q025",
-        "PMDF-2023-ADMIN-T02-Q026"
+        "PMDF-2023-ADMIN-T02-Q026",
+        "UFPA-2016-ADMIN-HOSP-Q026",
+        "UFPA-2016-ADMIN-HOSP-Q028",
+        "UFPA-2016-ADMIN-HOSP-Q032",
+        "UFPA-2016-ADMIN-HOSP-Q036",
+        "UFPA-2016-ADMIN-HOSP-Q040",
+        "UFPA-2016-ADMIN-HOSP-Q041",
+        "UFPA-2016-ADMIN-HOSP-Q043",
+        "UFPA-2016-ADMIN-HOSP-Q048"
       ]
     },
     {
@@ -560,24 +569,31 @@
     {
       "topic_id": "GS-21",
       "text": "Gestão de custos em saúde",
-      "references_found": 1,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 1,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMDF-2023-ADMIN-T02-Q024"
+        "PMDF-2023-ADMIN-T02-Q024",
+        "UFPA-2016-ADMIN-HOSP-Q034",
+        "UFPA-2016-ADMIN-HOSP-Q047"
       ]
     },
     {
       "topic_id": "GS-22",
       "text": "Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
-      "references_found": 0,
+      "references_found": 4,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 4,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "UFPA-2016-ADMIN-HOSP-Q035",
+        "UFPA-2016-ADMIN-HOSP-Q038",
+        "UFPA-2016-ADMIN-HOSP-Q039",
+        "UFPA-2016-ADMIN-HOSP-Q049"
+      ]
     },
     {
       "topic_id": "SP-01",

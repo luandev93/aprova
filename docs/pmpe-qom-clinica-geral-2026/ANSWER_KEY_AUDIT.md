@@ -61,3 +61,9 @@ Auditoria de versões [ENARE_RESEARCH.md](ENARE_RESEARCH.md): SRC-042/043 têm g
 O validador rejeita final_answer preenchida sem answer_key_version FINAL, sem answer_pairing_status HISTORICAL_FINAL_KEY_PAIRED ou sem final_key_paired true no registro da prova. Três regressões cobrem versão UNKNOWN, marcação FINAL sem pareamento registrado e linha não pareada mesmo com key final registrado. São fixtures temporárias; nenhum registro real foi aprovado. Suíte com 43 testes.
 
 SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contraste com SRC-044 2026. Lista nomes de caderno e key, mas exige verificação de segurança; PDFs não lidos. Não confirmar identidade, data, respostas ou primária pelo nome de arquivo. Coleta permanece 222 referências, 53/62 tópicos e nove lacunas; zero aprovadas.
+
+## Administração Hospitalar UFPA — lote 027
+
+Dezesseis referências específicas AOCP adicionadas: 238 totais, 227 AOCP + 11 IAUPE; Gestão 68. GS-22 recebe candidatas; coleta em 54/62 tópicos (87,1%), oito lacunas, zero aprovadas. [Auditoria](UFPA_ADMIN_RESEARCH.md).
+
+SRC-046 é caderno espelhado do edital administrativo 04/2016; tipo e data efetiva não identificados. SRC-047 é catálogo, sem documento de gabarito. Respostas null, anulação desconhecida; todos os gates pendentes. Não reutilizar o gabarito médico SRC-016, nem recontar o bloco comum entre cargos. Primária, definitivo próprio, direitos, revisão e deduplicação textual pendentes.

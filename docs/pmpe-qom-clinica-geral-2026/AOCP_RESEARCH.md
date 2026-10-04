@@ -60,3 +60,9 @@ Respostas null; primária, definitivo, anulações, direitos e revisão clínica
 Doze referências adicionais (sete CE, três SP, duas GS): 222 totais, 211 AOCP + 11 IAUPE; CE 88 (85 médicas/três legais), SP 18, GS 52. Coleta em 53/62 tópicos (85,5%), nove lacunas; zero aprovadas. CE-15 recebe candidata ampla, sem comprovar suficiência.
 
 Auditoria de versões [ENARE_RESEARCH.md](ENARE_RESEARCH.md): SRC-042/043 têm gabaritos sem versão oficial certificada e divergências. Nenhuma resposta promovida, anulação PENDING. SRC-044 é lead Médico Auditor SES-SC, sem posição/tipo, excluído das quantidades. Quarenta testes permanecem.
+
+## Administração Hospitalar UFPA — lote 027
+
+Dezesseis referências específicas AOCP adicionadas: 238 totais, 227 AOCP + 11 IAUPE; Gestão 68. GS-22 recebe candidatas; coleta em 54/62 tópicos (87,1%), oito lacunas, zero aprovadas. [Auditoria](UFPA_ADMIN_RESEARCH.md).
+
+SRC-046 é caderno espelhado do edital administrativo 04/2016; tipo e data efetiva não identificados. SRC-047 é catálogo, sem documento de gabarito. Respostas null, anulação desconhecida; todos os gates pendentes. Não reutilizar o gabarito médico SRC-016, nem recontar o bloco comum entre cargos. Primária, definitivo próprio, direitos, revisão e deduplicação textual pendentes.

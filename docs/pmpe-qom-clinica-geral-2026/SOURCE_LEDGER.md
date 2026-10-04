@@ -168,3 +168,10 @@ SRC-042 ampliada em doze posições. Sua última página tem GABARITO sem identi
 | ID | URL | Estado |
 |---|---|---|
 | SRC-045 | https://www.pciconcursos.com.br/provas/download/medico-auditor-ses-sc-instituto-aocp-2025 | Catálogo secundário: ano 2025; nomes medico-auditor.pdf e gabarito-definitivo.pdf. Verificação de segurança/JavaScript impede acesso aos arquivos nesta extração. Nenhum PDF, tipo, posição ou resposta lido; divergência de ano com SRC-044 não resolvida. Não gera referência. |
+
+## Lote 027 — Administração Hospitalar UFPA
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-046 | https://www.estudegratis.com.br/images/provas/39000-instituto-aocp-2016-ebserh-analista-administrativo-administracao-hospitalar-ch-ufpa-prova.pdf | MIRROR_PDF_TEXT_READ; capa e 16 posições específicas lidas em 04/10/2026; 13 páginas; edital administrativo 04; tipo/data efetiva não identificados. Primária e licença pendentes. |
+| SRC-047 | https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2016-ebserh-analista-administrativo-administracao-hospitalar-ch-ufpa | SECONDARY_CATALOG_NO_KEY_DOCUMENT; cargo/edição corroborados em 04/10/2026; sem documento de resposta recuperado. |

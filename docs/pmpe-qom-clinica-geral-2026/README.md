@@ -45,7 +45,7 @@ Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica
 
 [Capacidade e cobertura atual](CAPACITY_REPORT.md): diagnóstico do corpus para o marco 1.
 
-[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 222 referências totais, sem aprovações.
+[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 238 referências totais, sem aprovações.
 
 [Descoberta ENARE](ENARE_RESEARCH.md): 12 candidatas GS/SP, preliminar isolado; coleta em 44/62 tópicos.
 
@@ -56,3 +56,5 @@ Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica
 Lote 025: coleta em 53/62 tópicos; versões ENARE auditadas, respostas finais pendentes.
 
 Lote 026: resposta final exige versão FINAL e pareamento no registro da prova; 43 testes.
+
+[Administração Hospitalar UFPA](UFPA_ADMIN_RESEARCH.md): 16 referências; coleta em 54/62 tópicos, oito lacunas.
