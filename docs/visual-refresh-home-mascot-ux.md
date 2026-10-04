@@ -74,6 +74,35 @@ Comportamento futuro:
 - sem animação contínua;
 - nunca reduzir a área útil de progresso e módulos.
 
+### Progressão por níveis — decisão atual
+
+A progressão do estudante foi simplificada para **5 níveis**, exatamente uma faixa por bloco de **20% do progresso do módulo**:
+
+| Nível | Faixa de progresso |
+| --- | --- |
+| 1 | 0%–19% |
+| 2 | 20%–39% |
+| 3 | 40%–59% |
+| 4 | 60%–79% |
+| 5 | 80%–100% |
+
+Regras:
+
+- não existe um sexto nível ao chegar a 100%; o Nível 5 cobre toda a faixa final;
+- o percentual que determina o nível deve ser **o mesmo percentual ponderado por matéria mostrado em “Progresso do módulo”**;
+- não manter duas fórmulas de progresso concorrentes;
+- a evolução deve ser recalculada automaticamente a partir do progresso real do aluno;
+- a interface deve mostrar os cinco marcos `20 / 40 / 60 / 80 / 100%` e quanto falta para o próximo nível;
+- enquanto os assets 3D finais não estiverem versionados, o card usa um marcador visual leve (`AwardIcon`) em vez de depender de imagem externa ou asset provisório pesado;
+- quando as cinco variações finais da raposa forem adicionadas, cada faixa poderá trocar somente a apresentação visual, mantendo a mesma regra de cálculo.
+
+Implementação atual:
+
+- helper compartilhado em `apps/web/src/lib/module-progress.ts`;
+- `ModuleProgressBar` e `StudyLevelCard` usam a mesma função `moduleLessonProgress`;
+- card “Prova” do topo do dashboard foi substituído por `StudyLevelCard`;
+- data da prova, dias restantes e ritmo diário continuam disponíveis no bloco “Hoje” e em `ExamCountdown`, portanto nenhuma informação operacional foi removida do dashboard.
+
 ### 3. Página do módulo/curso — prioridade alta
 
 A tela atual possui muito espaço livre. Usar uma skin da profissão no cabeçalho é uma boa oportunidade de reforçar contexto sem poluir o restante da página.
@@ -193,6 +222,8 @@ Antes de promoção:
 - `/login` continua autenticando e retornando para `/`;
 - troca entre upload de foto e avatar de raposa;
 - avatar atualizado sem reload;
+- níveis 1–5 mudam exatamente nos marcos 20/40/60/80%;
+- percentual de `StudyLevelCard` coincide com `ModuleProgressBar`;
 - teste mobile/PWA;
 - teste dark mode na área autenticada;
 - nenhum asset remoto de perfil;
@@ -209,6 +240,8 @@ Antes de promoção:
 - [x] Avatar de raposa reutiliza endpoint atual, sem migration
 - [x] Atualização imediata do avatar da sidebar
 - [x] Mapa de uso do mascote por tela definido
+- [x] Progressão definida em 5 níveis, uma faixa a cada 20%
+- [x] Card de níveis integrado ao dashboard com cálculo compartilhado
 - [ ] Adicionar imagens 3D finais do mascote ao repositório
 - [ ] Integrar skin profissional ao banner do dashboard
 - [ ] Integrar skin profissional aos cabeçalhos de módulo
