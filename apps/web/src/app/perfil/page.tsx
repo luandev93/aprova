@@ -7,6 +7,7 @@ import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { TopicPieChart } from "@/components/topic-pie-chart";
 import { LoadingScreen } from "@/components/loading-screen";
+import { FoxAvatarPicker } from "@/components/fox-avatar-picker";
 import { ImageIcon, SunIcon, MoonIcon, MonitorIcon, LockIcon } from "@/components/icons";
 import { apiFetch } from "@/lib/api";
 import { getFirebaseAuth } from "@/lib/firebase";
@@ -128,6 +129,7 @@ export default function ProfilePage() {
       const blob = await apiFetch("/api/student/avatar").then((r) => r.blob());
       const url = URL.createObjectURL(blob);
       setFileUrl(url);
+      window.dispatchEvent(new Event("aprova-avatar-updated"));
       setMessage("Foto atualizada.");
     } catch (error) {
       setMessage(toUserMessage(error));
@@ -175,9 +177,6 @@ export default function ProfilePage() {
     try {
       const currentUser = getFirebaseAuth().currentUser;
       if (!currentUser?.email) throw new Error("no authenticated user");
-      // Firebase requires a recent sign-in to change the password — the
-      // current password re-proves identity instead of forcing a full
-      // sign-out/sign-in round trip.
       await reauthenticateWithCredential(currentUser, EmailAuthProvider.credential(currentUser.email, currentPassword));
       await updatePassword(currentUser, newPassword);
       setCurrentPassword("");
@@ -261,18 +260,18 @@ export default function ProfilePage() {
 
       <div className="dashboard-grid" style={{ marginTop: 20 }}>
         <section className="panel">
-          <div className="panel-title"><h2>Foto de perfil</h2><span>máx. 2 MB</span></div>
-          <div style={{ display: "flex", alignItems: "center", gap: 18 }}>
-            <div className="avatar" style={{ width: 82, height: 82, fontSize: 24 }}>
+          <div className="panel-title"><h2>Foto de perfil</h2><span>privacidade primeiro</span></div>
+          <div style={{ display: "flex", alignItems: "flex-start", gap: 18 }}>
+            <div className="avatar" style={{ width: 82, height: 82, fontSize: 24, flex: "none" }}>
               {fileUrl
                 ? <img src={fileUrl} alt="Foto de perfil" style={{ width: "100%", height: "100%", objectFit: "cover" }} />
                 : (user.email?.[0] ?? "A").toUpperCase()}
             </div>
-            <div>
+            <div style={{ flex: 1, minWidth: 0 }}>
               <p style={{ margin: 0, fontWeight: 700 }}>{user.displayName || "Aluno"}</p>
-              <p style={{ margin: "4px 0 12px", fontSize: 12, color: "var(--muted)" }}>{user.email}</p>
+              <p style={{ margin: "4px 0 12px", fontSize: 12, color: "var(--muted)", overflowWrap: "anywhere" }}>{user.email}</p>
               <button type="button" className="btn-secondary" onClick={() => inputRef.current?.click()} disabled={uploading}>
-                <ImageIcon size={17} />{uploading ? "Enviando..." : "Escolher foto"}
+                <ImageIcon size={17} />{uploading ? "Enviando..." : "Enviar minha foto"}
               </button>
               <input
                 ref={inputRef}
@@ -284,6 +283,10 @@ export default function ProfilePage() {
                   if (file) upload(file);
                 }}
               />
+              <FoxAvatarPicker onPick={upload} disabled={uploading} />
+              <p style={{ margin: "10px 0 0", fontSize: 11.5, lineHeight: 1.5, color: "var(--muted)" }}>
+                Você não precisa usar uma foto pessoal. Os avatares de raposa são uma alternativa rápida e preservam sua privacidade.
+              </p>
             </div>
           </div>
         </section>
