@@ -45,8 +45,10 @@ Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica
 
 [Capacidade e cobertura atual](CAPACITY_REPORT.md): diagnóstico do corpus para o marco 1.
 
-[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 197 referências totais, sem aprovações.
+[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 210 referências totais, sem aprovações.
 
 [Descoberta ENARE](ENARE_RESEARCH.md): 12 candidatas GS/SP, preliminar isolado; coleta em 44/62 tópicos.
 
 [Descoberta PMDF](PMDF_RESEARCH.md): 12 candidatas de gestão/legislação; coleta em 49/62 tópicos.
+
+[ENARE médico](ENARE_RESEARCH.md): treze candidatas adicionais; coleta em 52/62 tópicos.

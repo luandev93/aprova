@@ -3,7 +3,7 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 49,
+  "topics_with_candidates": 52,
   "topics_without_candidates": [
     "HP-08",
     "GS-19",
@@ -13,11 +13,8 @@
     "SP-09",
     "SP-10",
     "SP-11",
-    "CE-12",
     "CE-14",
-    "CE-15",
-    "CE-18",
-    "CE-19"
+    "CE-15"
   ],
   "topics_with_publishable_references": 0,
   "unmapped_references": [
@@ -750,9 +747,9 @@
     {
       "topic_id": "CE-02",
       "text": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
-      "references_found": 12,
+      "references_found": 14,
       "annulled_references": 1,
-      "non_annulled_candidates": 11,
+      "non_annulled_candidates": 13,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -767,7 +764,9 @@
         "EBSERH-UFPA-2016-CM-M02780-Q028",
         "EBSERH-UFPA-2016-CM-M02780-Q029",
         "EBSERH-UFPA-2016-CM-M02780-Q030",
-        "EBSERH-UFPA-2016-CM-M02780-Q032"
+        "EBSERH-UFPA-2016-CM-M02780-Q032",
+        "ENARE-2023-AD-T04-Q008",
+        "ENARE-2023-AD-T04-Q012"
       ]
     },
     {
@@ -791,9 +790,9 @@
     {
       "topic_id": "CE-04",
       "text": "Doenças gastrointestinais e hepáticas: úlcera péptica; doenças intestinais infl amatórias e parasitárias; diarréia; colelitíase e colecistite; pancreatite; hepatopatias tóxicas; insufi ciência hepática crônica",
-      "references_found": 11,
+      "references_found": 12,
       "annulled_references": 0,
-      "non_annulled_candidates": 11,
+      "non_annulled_candidates": 12,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -807,15 +806,16 @@
         "EBSERH-UFPA-2016-CM-M02780-Q038",
         "EBSERH-UFPA-2016-CM-M02780-Q039",
         "EBSERH-UFPA-2016-CM-M02780-Q040",
-        "EBSERH-UFPA-2016-CM-M02780-Q041"
+        "EBSERH-UFPA-2016-CM-M02780-Q041",
+        "ENARE-2023-AD-T04-Q013"
       ]
     },
     {
       "topic_id": "CE-05",
       "text": "Doenças renais: insufi ciência renal aguda e crônica; glomerulonefrites; síndrome nefrótica; litíase renal",
-      "references_found": 5,
+      "references_found": 6,
       "annulled_references": 0,
-      "non_annulled_candidates": 5,
+      "non_annulled_candidates": 6,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -823,7 +823,8 @@
         "PMGO-2022-CG-T01-Q019",
         "EBSERH-UFPA-2016-CM-M02780-Q042",
         "EBSERH-UFPA-2016-CM-M02780-Q043",
-        "EBSERH-UFPA-2016-CM-M02780-Q049"
+        "EBSERH-UFPA-2016-CM-M02780-Q049",
+        "ENARE-2023-AD-T04-Q016"
       ]
     },
     {
@@ -848,22 +849,23 @@
     {
       "topic_id": "CE-07",
       "text": "Doenças reumáticas: artrite reumatóide; espondiloartropatias; colagenoses; gota",
-      "references_found": 2,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 2,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q013",
-        "PMGO-2022-CG-T01-Q048"
+        "PMGO-2022-CG-T01-Q048",
+        "ENARE-2023-AD-T04-Q005"
       ]
     },
     {
       "topic_id": "CE-08",
       "text": "Doenças infecciosas e terapia antibiótica",
-      "references_found": 7,
+      "references_found": 9,
       "annulled_references": 0,
-      "non_annulled_candidates": 7,
+      "non_annulled_candidates": 9,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -873,33 +875,37 @@
         "PMGO-2022-CG-T01-Q039",
         "PMGO-2022-CG-T01-Q041",
         "PMGO-2022-CG-T01-Q044",
-        "PMGO-2022-CG-T01-Q046"
+        "PMGO-2022-CG-T01-Q046",
+        "ENARE-2023-AD-T04-Q002",
+        "ENARE-2023-AD-T04-Q006"
       ]
     },
     {
       "topic_id": "CE-09",
       "text": "Distúrbios hidroeletrolíticos e acido-básicos",
-      "references_found": 3,
+      "references_found": 4,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 4,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q042",
         "EBSERH-UFPA-2016-CM-M02780-Q044",
-        "EBSERH-UFPA-2016-CM-M02780-Q050"
+        "EBSERH-UFPA-2016-CM-M02780-Q050",
+        "ENARE-2023-AD-T04-Q007"
       ]
     },
     {
       "topic_id": "CE-10",
       "text": "Exames complementares invasivos e não invasivos de uso corriqueiro na prática clínica diária",
-      "references_found": 1,
+      "references_found": 2,
       "annulled_references": 0,
-      "non_annulled_candidates": 1,
+      "non_annulled_candidates": 2,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q038"
+        "PMGO-2022-CG-T01-Q038",
+        "ENARE-2023-AD-T04-Q010"
       ]
     },
     {
@@ -917,24 +923,27 @@
     {
       "topic_id": "CE-12",
       "text": "Psicologia médica",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "ENARE-2023-AD-T04-Q003"
+      ]
     },
     {
       "topic_id": "CE-13",
       "text": "Farmacologia",
-      "references_found": 2,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 2,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "EBSERH-UFPA-2016-CM-M02780-Q026",
-        "EBSERH-UFPA-2016-CM-M02780-Q031"
+        "EBSERH-UFPA-2016-CM-M02780-Q031",
+        "ENARE-2023-AD-T04-Q019"
       ]
     },
     {
@@ -987,22 +996,26 @@
     {
       "topic_id": "CE-18",
       "text": "Doenças degenerativas e infecciosas do SNC",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "ENARE-2023-AD-T04-Q017"
+      ]
     },
     {
       "topic_id": "CE-19",
       "text": "Emergências psiquiátricas",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "ENARE-2023-AD-T04-Q014"
+      ]
     },
     {
       "topic_id": "CE-20",

@@ -1,6 +1,6 @@
-# Capacidade e cobertura — checkpoint 023
+# Capacidade e cobertura — checkpoint 024
 
-EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–041. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
+EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–042. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
 | Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
 |---|---:|---:|---:|
@@ -8,12 +8,12 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–041.
 | História PE | 21 | 0 | 215 |
 | Gestão de Saúde | 50 | 0 | 645 |
 | Saúde Pública | 15 | 0 | 215 |
-| Clínica Geral, incluindo legislação CE-20 | 68 | 0 | 1.285 |
+| Clínica Geral, incluindo legislação CE-20 | 81 | 0 | 1.285 |
 | Fora do escopo | 15 | 0 | — |
 | Não classificados | 0 | 0 | — |
-| Total de referências | 197 | 0 | 3.000 |
+| Total de referências | 210 | 0 | 3.000 |
 
-197 referências; zero verificadas/publicáveis. CE 68 (três legais), LP 28, GS 50, HP 21, SP 15 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 40 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+210 referências; zero verificadas/publicáveis. CE 81 (três legais), LP 28, GS 50, HP 21, SP 15 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 40 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
 **Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 15 candidatas; Gestão tem 50 (25 SES-PE, quatro UFPA, sete SES-SC, cinco ENARE e nove PMDF) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
@@ -43,7 +43,7 @@ Lote 017: sete GS e cinco SP da SES-SC 2026; gestão deixa de depender só de um
 
 173 referências, 41/62 tópicos com candidatas não marcadas como anuladas, 21 sem, zero publicáveis. [Mapa atual](TOPIC_COVERAGE.md) deriva do corpus; snapshots anteriores preservam o histórico de coleta. Conferência do edital no lote 018 não altera capacidade.
 
-[Progresso horizontal](progress.svg): 0% da meta mínima de aprovação; 79,0% dos tópicos com candidatas para pesquisa. Nenhuma dessas candidatas foi aprovada.
+[Progresso horizontal](progress.svg): 0% da meta mínima de aprovação; 83,9% dos tópicos com candidatas para pesquisa. Nenhuma dessas candidatas foi aprovada.
 
 ## Coleta ENARE — lote 022
 
@@ -56,3 +56,9 @@ Gabarito preliminar espelhado SRC-036 transcrito em preliminary_answer; final_an
 Doze referências AOCP Administrativo tipo 02 (nove GS/três CE-20 legais): 197 totais, 186 AOCP + 11 IAUPE; GS 50, CE 68 (65 médicas + três legais). GS-13/17/18/21 e CE-20 recebem candidatas: 49/62 tópicos com candidatas (79,0%), 13 lacunas. Zero aprovadas. [Auditoria](PMDF_RESEARCH.md).
 
 GS é match amplo sem contexto hospitalar; ECA/Maria da Penha não cobrem Estatuto da Juventude nem atualização completa. Respostas null, key/anulação/primária/direitos pendentes. CE-20 requer revisão normativa CURRENT para VERIFIED e admite NOT_APPLICABLE clínico; demais CE continuam exigindo clínica CURRENT. Duas regressões adicionais, 40 testes. SRC-041 é lead oficial ENARE, sem PDFs extraídos; não libera primária nem capacidade.
+
+## Coleta médica ENARE — lote 024
+
+Treze candidatas AOCP acesso direto tipo 04, SRC-042; 210 referências totais, 199 AOCP + 11 IAUPE. CE 81 (78 médicas/três legais). CE-12/18/19 recebem candidatas: 52/62 tópicos (83,9%), dez lacunas. Zero aprovadas.
+
+Respostas null; primária, definitivo, anulações, direitos e revisão clínica independente pendentes. Não transferir o preliminar de Odontologia para este caderno, nem multiplicar tipos/programas. Caso clínico é somente uma característica candidata do texto, sem validação médica. [Auditoria](ENARE_RESEARCH.md).

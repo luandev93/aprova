@@ -296,6 +296,50 @@
       "full_booklet_catalogued": false,
       "answer_source_status": "OFFICIAL_PORTAL_LEAD_NO_KEY_DOCUMENT",
       "date_note": "SRC-039 reports 16/04/2023; primary application evidence unresolved. Internal administrative selection, not QOPMS medical selection."
+    },
+    {
+      "id": "EXAM-ENARE-2023-ACESSO-DIRETO",
+      "board": "Instituto AOCP",
+      "institution": "EBSERH / ENARE",
+      "year": 2023,
+      "contest": "Edital 03/2023 — 4ª edição ENARE 2023/2024",
+      "exam": "Tipo 04",
+      "specialty": "Residência médica — acesso direto",
+      "question_count": 100,
+      "catalogued_question_numbers": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        19
+      ],
+      "exam_date": null,
+      "exam_date_evidence": "SRC-042",
+      "booklet_source_id": "SRC-042",
+      "answer_source_id": "SRC-041",
+      "booklet_source_url": "https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2023/10/30124003/Prova-Enare-R1.pdf",
+      "answer_source_url": "https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas",
+      "booklet_description": "Espelho Medway PDF T4361001N; acesso direto tipo 04; 27 páginas",
+      "booklet_primary_verified": false,
+      "answer_key_primary_verified": false,
+      "final_key_paired": false,
+      "anchor_status": "MIRROR_RESEARCH_ONLY_NOT_CALIBRATED",
+      "duplicate_types_excluded": [
+        "01",
+        "02",
+        "03"
+      ],
+      "full_booklet_catalogued": false,
+      "answer_source_status": "OFFICIAL_PORTAL_LEAD_NO_KEY_DOCUMENT",
+      "date_note": "SRC-042 cover identifies the 2023/2024 edition only, not the actual application date; exam_date remains null. Separate from multiprofessional edital 04/2023."
     }
   ]
 }

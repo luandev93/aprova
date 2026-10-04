@@ -210,11 +210,13 @@ class CorpusIntegrityTest(unittest.TestCase):
         self.assertTrue(any('source provenance answer_key_primary_verified' in e for e in self.errors()))
 
     def test_clinical_case_metadata_cannot_leak_into_history(self):
-        self.data['references'][-1]['case_based_candidate'] = True
+        row = next(r for r in self.data['references'] if r.get('subject_candidate') == 'HP')
+        row['case_based_candidate'] = True
         self.assertTrue(any('clinical case coding requires CE' in e for e in self.errors()))
 
     def test_topic_must_belong_to_candidate_subject(self):
-        self.data['references'][-1]['topic'] = 'CE-01'
+        row = next(r for r in self.data['references'] if r.get('subject_candidate') == 'HP')
+        row['topic'] = 'CE-01'
         self.assertTrue(any('topic and subject disagree' in e for e in self.errors()))
 
     def test_duplicate_reference_is_rejected_even_with_unique_id(self):

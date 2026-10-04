@@ -145,3 +145,11 @@ Tipos e bloco comum de outras profissões não multiplicados. Definitivo, parece
 | SRC-041 | https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas | Lead de arquivo oficial ENARE 2023/2024. Busca indexada lista PDFs médicos; leitura direta só navegação, sem links de anexos extraídos. URL legada gov.br/ebserh redireciona para esta. Nenhum PDF/key primário lido ou autenticado por essa página. |
 
 PMDF 66/2022 é seleção interna administrativa; não confundir com saúde/QOPMS nem com o QOM alvo. Doze respostas null; anulações desconhecidas; direitos pendentes. SRC-041 não gera referência nem prova de capacidade.
+
+## Lote 024 — acesso direto ENARE
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-042 | https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2023/10/30124003/Prova-Enare-R1.pdf | Espelho Medway, T4361001N, tipo 04, 27 páginas, cem objetivas declaradas. Capa identifica edital médico 03/2023, quarta edição 2023/2024; cabeçalhos AOCP. Apenas treze posições médicas selecionadas; texto e páginas impressas lidos, visual independente pendente. Sem gabarito lido ou licença. |
+
+SRC-041 permanece lead oficial sem documento de resposta. Data efetiva null; ano da edição não prova aplicação.
