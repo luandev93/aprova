@@ -62,3 +62,5 @@ Conteúdo novo precisa de edital confirmado, fonte rastreável, direito de uso, 
 ## Documentação anterior
 
 O [README anterior preservado](docs/APROVA_LEGACY_README.md) reúne histórico das demais frentes, decisões de custos e operação. A referência médica de Exu está na [branch integrada de conteúdo](https://github.com/luandev93/aprova/tree/codex/integracao-medico-exu-final); orienta qualidade sem autorizar cópia ou integração automática.
+
+[Mapa de lacunas por tópico](docs/pmpe-qom-clinica-geral-2026/TOPIC_COVERAGE.md): pesquisa provisória derivada do corpus; 26 dos 62 tópicos sem candidatas e nenhum com itens publicáveis.

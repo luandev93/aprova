@@ -1,4 +1,4 @@
-# Capacidade e cobertura — checkpoint 015
+# Capacidade e cobertura — checkpoint 016
 
 EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–029. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
@@ -13,7 +13,7 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–029.
 | Não classificados | 0 | 0 | — |
 | Total de referências | 161 | 0 | 3.000 |
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 27 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
 **Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem três candidatas; Gestão concentra 25 candidatas em um único caderno secundário. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
@@ -30,3 +30,7 @@ Lote 013 corrige aderência à matriz alvo: SES Q13/18/26 em SP-03/05/06; Q20 fo
 Lote 014: dez candidatas HP AOCP com posições conhecidas, sem key/primária; estas não demonstram capacidade nem calibração.
 
 Lote 015 endurece a exigência de evidências, sem alterar quantidades ou demonstrar capacidade. SRC-029 é lead documental do edital, não fonte de novas questões.
+
+## Cobertura detalhada — lote 016
+
+[TOPIC_COVERAGE.md](TOPIC_COVERAGE.md) mostra 26/62 tópicos sem candidatas; 36 têm ao menos uma não marcada como anulada. Zero tópicos com referências publicáveis. O relatório separa anuladas, anulação desconhecida, sem tópico e itens fora; estes números descrevem pesquisa, não cobertura suficiente, prioridade estatística ou capacidade demonstrada. Regerar após mudar a matriz/corpus; CI confere igualdade com as entradas.

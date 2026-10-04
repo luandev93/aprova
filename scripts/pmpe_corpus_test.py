@@ -5,6 +5,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from pmpe_corpus import DOC_PATH, ROOT, validate_corpus
+from pmpe_coverage import build_coverage, coverage_errors, expected_files
 
 
 class CorpusIntegrityTest(unittest.TestCase):
@@ -84,6 +85,31 @@ class CorpusIntegrityTest(unittest.TestCase):
             with self.subTest(value=value):
                 row['permission_evidence'] = value
                 self.assertTrue(any('publication rights' in e for e in self.errors()))
+
+    def test_annulled_only_topic_is_a_collection_gap(self):
+        matrix = {'document_status': 'NOT_FROZEN', 'portuguese_status': 'BLOCKED',
+                  'topics': [{'topic_id': 'HP-01', 'text': 'Fixture'}]}
+        rows = [{'id': 'fixture', 'topic': 'HP-01', 'annulled': True}]
+        report = build_coverage(matrix, rows)
+        self.assertEqual(report['topics_without_candidates'], ['HP-01'])
+        self.assertEqual(report['topics'][0]['references_found'], 1)
+        self.assertEqual(report['topics'][0]['non_annulled_candidates'], 0)
+
+    def test_unmapped_references_do_not_cover_topics(self):
+        matrix = {'document_status': 'NOT_FROZEN', 'portuguese_status': 'BLOCKED',
+                  'topics': [{'topic_id': 'HP-01', 'text': 'Fixture'}]}
+        rows = [{'id': 'fixture', 'topic': None, 'subject_candidate': 'LP'}]
+        report = build_coverage(matrix, rows)
+        self.assertEqual(report['topics_with_candidates'], 0)
+        self.assertEqual(len(report['unmapped_references']), 1)
+
+    def test_stale_topic_coverage_is_rejected(self):
+        for name, text in expected_files(self.root).items():
+            (self.doc / name).write_text(text)
+        self.assertEqual(coverage_errors(self.root), [])
+        path = self.doc / 'TOPIC_COVERAGE.md'
+        path.write_text(path.read_text() + 'stale')
+        self.assertTrue(any('Stale/missing' in e for e in coverage_errors(self.root)))
 
     def test_final_mirror_cannot_be_verified(self):
         row = next(r for r in self.data['references'] if r.get('answer_key_primary_verified') is False)

@@ -33,3 +33,7 @@ O validador compara status.json com contagens calculadas por disciplina candidat
 ## Evidência não pode ser marcador pendente — lote 015
 
 O controle automatizado exige texto não vazio em gate_evidence P1–P13 quando VERIFIED, e em permission_evidence quando publicável. Rejeita PENDING, NOT_RUN, TODO, TBD, UNKNOWN, booleanos e espaços. Vinte e sete testes incluem fixtures temporárias com evidência aceita e tentativas de promoção sem evidência. Isto valida estrutura e marcadores, não a veracidade ou suficiência médica/jurídica do texto. Registros reais continuam zero verificados/publicáveis.
+
+## Consistência do mapa de coleta — lote 016
+
+O checkpoint deriva topic-coverage.json e TOPIC_COVERAGE.md das duas entradas versionadas e rejeita diferenças. Anuladas não contam como candidatas; sem tópico e fora do escopo não cobrem tópicos. Unknown de anulação continua candidato pendente, não aprovação. Trinta testes cobrem esses limites e relatório desatualizado. Mapa não certifica cobertura pedagógica, medicina, direitos ou marco 1.

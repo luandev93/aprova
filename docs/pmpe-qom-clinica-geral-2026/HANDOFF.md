@@ -2,9 +2,9 @@
 
 ## Ponto de retomada
 
-Checkpoint 015, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 016, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 27 testes.
+161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
@@ -32,9 +32,10 @@ Schema v3 mantido; metadados ricos em sidecars. Não copiar Exu. Builder/auditor
 python3 scripts/pmpe_checkpoint.py --check
 python3 scripts/pmpe_corpus.py
 python3 scripts/pmpe_corpus_test.py
+python3 scripts/pmpe_coverage.py --check
 ```
 
-27 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 014 success: 37209653762. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 015 success: 37210144064. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -61,3 +62,9 @@ Dez referências HP da PMPE AOCP 2024, tipo 02 (Q11–20), recuperadas de SRC-02
 VERIFIED exige evidência textual não vazia para cada P1–P13. Publicável exige evidência de permissão sob o mesmo controle. PENDING, NOT_RUN, TODO, TBD, UNKNOWN, valores booleanos e espaços não bastam. Fixtures temporárias testam os caminhos positivos e negativos; nenhum registro real foi aprovado. Os testes não autenticam evidências nem executam revisão médica/jurídica.
 
 SRC-029: https://www.institutoaocp.org.br/concursos/714 . Busca indexada associa o endereço ao PMPE 001/2026; leitura direta retorna estrutura comum do site, sem documentos. É lead no domínio oficial, não confirmação integral do edital/retificações. Obter documentos publicados e reconciliar com SRC-015 antes de resolver Português. Não usar 588 (2024) ou 589 (outro certame).
+
+## Cobertura por tópico — lote 016
+
+[Mapa de lacunas](TOPIC_COVERAGE.md) e [dados vinculados às referências](topic-coverage.json): 36/62 tópicos com candidatas não marcadas como anuladas, 26 sem, zero com itens publicáveis. 43 referências sem tópico desta matriz (28 LP pendentes + 15 fora) não cobrem tópicos. Anulação desconhecida não é anulação resolvida; candidata não comprova cobertura dos subtemas. Relatório de coleta, sem frequência preditiva ou autorização de inéditas.
+
+Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; checkpoint/CI rejeitam relatório desatualizado. Trinta testes incluem anulação, referências sem tópico e detecção de relatório alterado. Priorizar as lacunas no próximo ciclo de descoberta, mantendo a confirmação documental e o marco 1 pendentes.

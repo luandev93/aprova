@@ -14,7 +14,7 @@ Frente editorial de pesquisa e construção do curso PMPE 2026/2027. Este é o p
 | Fase | edital, retificações e descoberta do corpus |
 | Publicação | bloqueada; somente com ordem expressa |
 
-[**Status atual**](STATUS.md) · [**Continuar o trabalho**](HANDOFF.md) · [**Especificação**](SPEC.md) · [**Matriz do edital**](EDITAL_MATRIX.md)
+[**Status atual**](STATUS.md) · [**Continuar o trabalho**](HANDOFF.md) · [**Especificação**](SPEC.md) · [**Matriz do edital**](EDITAL_MATRIX.md) · [**Lacunas por tópico**](TOPIC_COVERAGE.md)
 
 ## O que já existe
 
