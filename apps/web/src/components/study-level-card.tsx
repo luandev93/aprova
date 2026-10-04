@@ -3,8 +3,8 @@ import { FoxLevelMark } from "@/components/fox-level-mark";
 import { moduleLessonProgress } from "@/lib/module-progress";
 import type { SubjectProgress } from "@/lib/student-api";
 
-const LEVEL_COUNT = 5;
 const LEVEL_STEP = 20;
+const RANKS = ["Explorador", "Aprendiz", "Estrategista", "Especialista", "Elite"] as const;
 
 function clampProgress(value: number) {
   return Math.min(100, Math.max(0, value));
@@ -12,23 +12,21 @@ function clampProgress(value: number) {
 
 function levelFromProgress(progress: number) {
   const clamped = clampProgress(progress);
-  if (clamped >= 100) return LEVEL_COUNT;
-  return Math.min(LEVEL_COUNT, Math.floor(clamped / LEVEL_STEP) + 1);
+  if (clamped >= 100) return RANKS.length;
+  return Math.min(RANKS.length, Math.floor(clamped / LEVEL_STEP) + 1);
 }
 
 export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
   // Dashboard clears subjects while a different module is loading. Hiding
-  // the card in that brief state avoids flashing a false "Nível 1 / 0%"
-  // for the newly selected module before its real progress arrives.
+  // the card in that brief state avoids flashing a false first rank.
   if (subjects.length === 0) return null;
 
   const rawProgress = moduleLessonProgress(subjects);
-  const progress = Math.floor(rawProgress);
   const level = levelFromProgress(rawProgress);
-  const nextThreshold = Math.min(level * LEVEL_STEP, 100);
-  const pointsToNext = Math.max(0, Math.ceil(nextThreshold - rawProgress));
+  const currentRank = RANKS[level - 1];
+  const nextRank = level < RANKS.length ? RANKS[level] : null;
   const isComplete = rawProgress >= 100;
-  const isMaxLevel = level === LEVEL_COUNT;
+  const isMaxRank = level === RANKS.length;
 
   return (
     <section className="panel" aria-labelledby="study-level-title">
@@ -36,15 +34,23 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
           <AwardIcon size={18} style={{ color: "var(--primary)" }} />
           <div>
-            <h2 id="study-level-title" style={{ margin: 0 }}>Evolução</h2>
+            <h2 id="study-level-title" style={{ margin: 0 }}>Patente de estudo</h2>
             <span style={{ fontWeight: 400, fontSize: 11, color: "var(--muted)" }}>
-              5 níveis · um novo nível a cada 20%
+              Sua raposa evolui conforme você avança no módulo
             </span>
           </div>
         </div>
-        <span style={{ textAlign: "right" }}>
-          <strong style={{ display: "block", fontSize: 16 }}>Nível {level}</strong>
-          <span style={{ fontSize: 10 }}>de {LEVEL_COUNT}</span>
+        <span
+          style={{
+            padding: "5px 9px",
+            borderRadius: 999,
+            background: "var(--primary-soft)",
+            color: "var(--primary)",
+            fontSize: 11,
+            fontWeight: 800,
+          }}
+        >
+          {currentRank}
         </span>
       </div>
 
@@ -54,76 +60,85 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
         <div style={{ minWidth: 0 }}>
           <div
             role="progressbar"
-            aria-label={`Nível ${level} de ${LEVEL_COUNT}, ${progress}% do módulo concluído`}
+            aria-label={`Patente atual: ${currentRank}`}
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={rawProgress}
-            style={{ display: "grid", gridTemplateColumns: `repeat(${LEVEL_COUNT}, minmax(0, 1fr))`, gap: 6 }}
+            style={{ position: "relative", paddingTop: 4 }}
           >
-            {Array.from({ length: LEVEL_COUNT }, (_, index) => {
-              const segmentStart = index * LEVEL_STEP;
-              const segmentFill = clampProgress(((rawProgress - segmentStart) / LEVEL_STEP) * 100);
-              const segmentLevel = index + 1;
-              const unlocked = level >= segmentLevel;
-              const current = level === segmentLevel;
+            <div
+              aria-hidden="true"
+              style={{
+                position: "absolute",
+                left: "8%",
+                right: "8%",
+                top: 20,
+                height: 3,
+                borderRadius: 999,
+                background: "var(--line)",
+              }}
+            />
 
-              return (
-                <div key={segmentLevel}>
-                  <div
-                    title={`Nível ${segmentLevel}: ${segmentStart}%–${Math.min(segmentStart + LEVEL_STEP, 100)}%`}
-                    style={{
-                      height: 12,
-                      borderRadius: 999,
-                      background: "var(--primary-soft)",
-                      overflow: "hidden",
-                      outline: current ? "2px solid color-mix(in srgb, var(--primary) 30%, transparent)" : "none",
-                      outlineOffset: 2,
-                      opacity: unlocked ? 1 : 0.7,
-                    }}
-                  >
+            <div style={{ display: "grid", gridTemplateColumns: `repeat(${RANKS.length}, minmax(0,1fr))`, gap: 4, position: "relative" }}>
+              {RANKS.map((rank, index) => {
+                const rankLevel = index + 1;
+                const unlocked = level >= rankLevel;
+                const current = level === rankLevel;
+
+                return (
+                  <div key={rank} style={{ textAlign: "center", opacity: unlocked ? 1 : 0.38 }}>
                     <div
+                      aria-hidden="true"
                       style={{
-                        width: `${segmentFill}%`,
-                        height: "100%",
-                        borderRadius: 999,
-                        background: "var(--primary)",
-                        transition: "width 220ms ease",
+                        width: current ? 34 : 28,
+                        height: current ? 34 : 28,
+                        margin: "0 auto",
+                        borderRadius: "50%",
+                        display: "grid",
+                        placeItems: "center",
+                        color: unlocked ? "#fff" : "var(--muted)",
+                        background: unlocked ? "var(--primary)" : "var(--surface)",
+                        border: current ? "3px solid color-mix(in srgb,var(--primary) 28%,white)" : "2px solid var(--line)",
+                        boxShadow: current ? "0 0 0 4px color-mix(in srgb,var(--primary) 12%,transparent)" : "none",
+                        transition: "transform 180ms ease,opacity 180ms ease,box-shadow 180ms ease",
+                        transform: current ? "scale(1.06)" : "none",
                       }}
-                    />
-                  </div>
-                  <div style={{ marginTop: 7, textAlign: "center" }}>
-                    <strong style={{ display: "block", fontSize: 11, color: current ? "var(--primary)" : "var(--foreground)" }}>
-                      {segmentLevel}
+                    >
+                      <AwardIcon size={current ? 17 : 14} />
+                    </div>
+                    <strong
+                      style={{
+                        display: "block",
+                        marginTop: 8,
+                        fontSize: 9.5,
+                        lineHeight: 1.15,
+                        color: current ? "var(--primary)" : "var(--foreground)",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      {rank}
                     </strong>
-                    <span style={{ display: "block", marginTop: 1, fontSize: 9.5, color: "var(--muted)" }}>
-                      {Math.min(segmentLevel * LEVEL_STEP, 100)}%
-                    </span>
                   </div>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
 
           <div className="notice" style={{ marginTop: 14 }}>
-            <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 12 }}>
-              <div>
-                <div className="stat-label">Progresso atual</div>
-                <strong style={{ fontSize: 22 }}>{progress}%</strong>
-              </div>
-              <div style={{ textAlign: "right", fontSize: 11.5, lineHeight: 1.45, color: "var(--muted)" }}>
-                {isComplete
-                  ? "Módulo concluído."
-                  : isMaxLevel
-                    ? `${Math.ceil(100 - rawProgress)} p.p. para concluir o módulo.`
-                    : `${pointsToNext} p.p. para o Nível ${level + 1}.`}
-              </div>
+            <strong style={{ display: "block", fontSize: 13 }}>{currentRank}</strong>
+            <div style={{ marginTop: 3, fontSize: 11.5, lineHeight: 1.45, color: "var(--muted)" }}>
+              {isComplete
+                ? "Jornada concluída. Você fechou este módulo com a patente máxima."
+                : isMaxRank
+                  ? "Patente máxima desbloqueada. Agora conclua o restante da jornada."
+                  : `Continue avançando para desbloquear ${nextRank}.`}
             </div>
           </div>
         </div>
       </div>
 
       <p className="stat-help" style={{ margin: "10px 0 0" }}>
-        A raposa evolui junto com o mesmo progresso ponderado por matéria exibido ao lado, sem criar uma segunda regra de avanço.
+        A patente acompanha o progresso real do módulo, mas a interface mostra conquistas em vez de números para manter a experiência mais leve.
       </p>
     </section>
   );
