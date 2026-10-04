@@ -87,7 +87,7 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
                     />
                   </div>
                   <div style={{ marginTop: 7, textAlign: "center" }}>
-                    <strong style={{ display: "block", fontSize: 11, color: current ? "var(--primary)" : "var(--text)" }}>
+                    <strong style={{ display: "block", fontSize: 11, color: current ? "var(--primary)" : "var(--foreground)" }}>
                       {segmentLevel}
                     </strong>
                     <span style={{ display: "block", marginTop: 1, fontSize: 9.5, color: "var(--muted)" }}>
