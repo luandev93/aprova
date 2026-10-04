@@ -32,6 +32,25 @@ O feedback deve aumentar a sensação de resposta imediata sem criar atrito. Som
 
 O usuário pode avançar, responder novamente, trocar de questão ou sair da tela a qualquer momento. Caso isso ocorra, a transição visual deve ser interrompida/encerrada de forma limpa e o áudio não pode continuar acumulando em segundo plano.
 
+## Preferência de som do usuário
+
+A página inicial autenticada possui um controle compacto **Sons ativados / Sons desativados** no banner principal.
+
+Implementação:
+
+- preferência persistida em `localStorage` com a chave `aprova-sound-effects`;
+- padrão inicial: sons ativados;
+- desligar o som não interfere em correção, navegação, smiles ou qualquer função do estudo;
+- alteração propaga imediatamente na aba atual e também entre abas pelo evento `storage`;
+- se armazenamento local estiver indisponível, a interface continua funcionando normalmente;
+- os futuros helpers de reprodução devem consultar `soundEffectsEnabled()` antes de tocar qualquer asset;
+- não usar a preferência do navegador como substituto da escolha explícita do aluno.
+
+Arquivos:
+
+- `apps/web/src/lib/sound-preference.ts`;
+- `apps/web/src/components/sound-preference-toggle.tsx`.
+
 ## Sincronização entre som e smile
 
 ### Acerto de questão
@@ -99,7 +118,7 @@ usuário confirma resposta
 resultado disponível
         ↓
 renderiza estado correto/incorreto imediatamente
-        ├── dispara áudio de feedback sem await
+        ├── se sons ativados: dispara áudio sem await
         └── exibe smile da raposa sem bloquear UI
         ↓
 usuário pode continuar a qualquer momento
@@ -118,12 +137,12 @@ O som e a animação devem ser efeitos colaterais do estado da resposta, nunca p
 ## Regras de UX resumidas
 
 - Efeitos curtos e não bloqueantes.
-- O feedback visual da raposa e o som devem disparar juntos.
+- O feedback visual da raposa e o som devem disparar juntos quando sons estiverem habilitados.
 - Acerto: smile positivo + `correct.mp3`.
 - Erro: smile de erro + `wrong.mp3`.
 - Conclusão de aula: smile de celebração + `lesson-complete.mp3`.
 - Evitar sobreposição de sons quando o usuário responde rapidamente.
-- Respeitar preferência do usuário para efeitos sonoros e o estado de áudio do navegador.
+- Respeitar preferência persistente do usuário para efeitos sonoros e o estado de áudio do navegador.
 - Não usar o som de conclusão de aula como som de acerto comum, para preservar a sensação de recompensa especial.
 
 ## Licenciamento e rastreabilidade
@@ -137,10 +156,11 @@ Antes do merge/release, manter junto aos assets um registro de origem/licença c
 - [x] Som de conclusão de aula selecionado
 - [x] Timing e política não bloqueante definidos
 - [x] Política anti-frustração definida
+- [x] Preferência persistente de som implementada
+- [x] Controle ativar/desativar disponível na página inicial autenticada
 - [ ] Baixar e adicionar os binários de áudio ao repositório
-- [ ] Implementar helper/hook central de efeitos sonoros no frontend
+- [ ] Implementar helper central de reprodução dos efeitos sonoros
 - [ ] Integrar com resposta correta/incorreta
 - [ ] Integrar com conclusão de aula
-- [ ] Adicionar controle para ativar/desativar efeitos sonoros
 - [ ] Testar sessões longas para fadiga sonora
 - [ ] Testar em desktop, Android/PWA e navegadores com políticas de autoplay
