@@ -2,7 +2,7 @@
 
 Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN; Português bloqueado. Contagens descrevem a coleta e não medem frequência AOCP, prioridade de prova, qualidade ou disponibilidade comercial.
 
-54 de 62 tópicos têm candidatas não marcadas como anuladas; 8 não têm. 0 têm referências publicáveis.
+55 de 62 tópicos têm candidatas não marcadas como anuladas; 7 não têm. 0 têm referências publicáveis.
 
 “Candidata” inclui anulação ainda desconhecida e match/revisões pendentes. Anulada não compõe esse subtotal. Uma candidata não demonstra cobertura suficiente de todos os subtemas de um tópico.
 
@@ -21,25 +21,25 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | GS-03 | 3 | 0 | 3 | 0 | 0 |
 | GS-04 | 1 | 0 | 1 | 0 | 0 |
 | GS-05 | 4 | 0 | 4 | 0 | 0 |
-| GS-06 | 2 | 0 | 2 | 0 | 0 |
+| GS-06 | 3 | 0 | 3 | 0 | 0 |
 | GS-07 | 3 | 0 | 3 | 0 | 0 |
 | GS-08 | 5 | 0 | 5 | 0 | 0 |
 | GS-09 | 3 | 0 | 3 | 0 | 0 |
 | GS-10 | 3 | 1 | 2 | 0 | 0 |
-| GS-12 | 2 | 0 | 2 | 0 | 0 |
+| GS-12 | 3 | 0 | 3 | 0 | 0 |
 | GS-13 | 6 | 0 | 6 | 0 | 0 |
-| GS-14 | 4 | 0 | 4 | 0 | 0 |
+| GS-14 | 5 | 0 | 5 | 0 | 0 |
 | GS-15 | 2 | 0 | 2 | 0 | 0 |
-| GS-16 | 5 | 0 | 5 | 0 | 0 |
+| GS-16 | 6 | 0 | 6 | 0 | 0 |
 | GS-17 | 1 | 0 | 1 | 0 | 0 |
 | GS-18 | 11 | 0 | 11 | 0 | 0 |
-| GS-19 | 0 | 0 | 0 | 0 | 0 |
+| GS-19 | 1 | 0 | 1 | 0 | 0 |
 | GS-20 | 0 | 0 | 0 | 0 | 0 |
 | GS-21 | 3 | 0 | 3 | 0 | 0 |
 | GS-22 | 4 | 0 | 4 | 0 | 0 |
 | SP-01 | 2 | 0 | 2 | 0 | 0 |
 | SP-02 | 1 | 0 | 1 | 0 | 0 |
-| SP-03 | 2 | 0 | 2 | 0 | 0 |
+| SP-03 | 3 | 0 | 3 | 0 | 0 |
 | SP-04 | 2 | 0 | 2 | 0 | 0 |
 | SP-05 | 3 | 0 | 3 | 0 | 0 |
 | SP-06 | 3 | 0 | 3 | 0 | 0 |
@@ -73,7 +73,7 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 
 ## Lacunas de coleta
 
-HP-08, GS-19, GS-20, SP-08, SP-09, SP-10, SP-11, CE-14.
+HP-08, GS-20, SP-08, SP-09, SP-10, SP-11, CE-14.
 
 43 referências sem tópico desta matriz ficam fora dos subtotais: Português aguarda programa confirmado; itens fora do escopo não cobrem o edital. IDs e títulos dos tópicos estão no [relatório estruturado](topic-coverage.json), com vínculo às referências.
 

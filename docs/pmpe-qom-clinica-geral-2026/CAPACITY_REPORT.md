@@ -1,21 +1,21 @@
-# Capacidade e cobertura — checkpoint 027
+# Capacidade e cobertura — checkpoint 028
 
-EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–047. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
+EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–051. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
 | Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
 |---|---:|---:|---:|
 | Português | 28 | 0 | 640 |
 | História PE | 21 | 0 | 215 |
-| Gestão de Saúde | 68 | 0 | 645 |
-| Saúde Pública | 18 | 0 | 215 |
+| Gestão de Saúde | 73 | 0 | 645 |
+| Saúde Pública | 19 | 0 | 215 |
 | Clínica Geral, incluindo legislação CE-20 | 88 | 0 | 1.285 |
 | Fora do escopo | 15 | 0 | — |
 | Não classificados | 0 | 0 | — |
-| Total de referências | 238 | 0 | 3.000 |
+| Total de referências | 244 | 0 | 3.000 |
 
-238 referências; zero verificadas/publicáveis. CE 88 (três legais), LP 28, GS 68, HP 21, SP 18 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+244 referências; zero verificadas/publicáveis. CE 88 (três legais), LP 28, GS 73, HP 21, SP 19 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
-**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 18 candidatas; Gestão tem 68 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE e nove PMDF) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
+**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 19 candidatas; Gestão tem 73 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF e cinco IFPB) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
 INFERENCE: coletar primeiro HP, SP e gestão aplicada reduz lacunas que a coleta apenas médica não resolve. O CFO PMPE 2018 oficial consultado não contém História PE; não incluí-lo como fonte de HP nem confundir CFO com Soldado. Soldado PMPE 2024 é lead AOCP, sem caderno primário pareado nesta frente.
 
@@ -43,7 +43,7 @@ Lote 017: sete GS e cinco SP da SES-SC 2026; gestão deixa de depender só de um
 
 173 referências, 41/62 tópicos com candidatas não marcadas como anuladas, 21 sem, zero publicáveis. [Mapa atual](TOPIC_COVERAGE.md) deriva do corpus; snapshots anteriores preservam o histórico de coleta. Conferência do edital no lote 018 não altera capacidade.
 
-[Progresso horizontal](progress.svg): 0% da meta mínima de aprovação; 87,1% dos tópicos com candidatas para pesquisa. Nenhuma dessas candidatas foi aprovada.
+[Progresso horizontal](progress.svg): 0% da meta mínima de aprovação; 88,7% dos tópicos com candidatas para pesquisa. Nenhuma dessas candidatas foi aprovada.
 
 ## Coleta ENARE — lote 022
 
@@ -80,3 +80,9 @@ SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contrast
 Dezesseis referências específicas AOCP adicionadas: 238 totais, 227 AOCP + 11 IAUPE; Gestão 68. GS-22 recebe candidatas; coleta em 54/62 tópicos (87,1%), oito lacunas, zero aprovadas. [Auditoria](UFPA_ADMIN_RESEARCH.md).
 
 SRC-046 é caderno espelhado do edital administrativo 04/2016; tipo e data efetiva não identificados. SRC-047 é catálogo, sem documento de gabarito. Respostas null, anulação desconhecida; todos os gates pendentes. Não reutilizar o gabarito médico SRC-016, nem recontar o bloco comum entre cargos. Primária, definitivo próprio, direitos, revisão e deduplicação textual pendentes.
+
+## Pareamento UFPA e coleta IFPB — lote 028
+
+Dezesseis posições UFPA Administração Hospitalar pareadas com definitivo espelhado SRC-048, página 2, seção do cargo; 127 pareamentos históricos (61 primários, 66 espelhados). Sem X nessa seção, primária/pareceres pendentes; tipo não presumido. SRC-049 aponta rota AOCP legada id=104, que retornou 404; isso não comprova inexistência de arquivo.
+
+Seis candidatas IFPB Enfermeiro tipo 01: cinco GS, uma SP. 244 referências totais, 233 AOCP + 11 IAUPE; GS 73/SP 19. GS-19 recebe candidata ampla de tecnologia aplicada ao trabalho em saúde, sem cobrir todos os subtemas. Coleta em 55/62 tópicos (88,7%), sete lacunas; zero aprovadas. SRC-051 não confirma versão/cargo/tipo, respostas finais null. [Auditoria](IFPB_RESEARCH.md).
