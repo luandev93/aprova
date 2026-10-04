@@ -25,7 +25,9 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
   const progress = subjects.map((subject) =>
     subject.total_lessons > 0 ? Math.min(100, (subject.completed_lessons / subject.total_lessons) * 100) : 0,
   );
-  const overall = Math.round(moduleLessonProgress(subjects));
+  // Floor avoids showing 100% before every weighted lesson is actually
+  // complete; the raw value remains available to the level thresholds.
+  const overall = Math.floor(moduleLessonProgress(subjects));
 
   return (
     <section className="panel" aria-labelledby="module-progress-title">
