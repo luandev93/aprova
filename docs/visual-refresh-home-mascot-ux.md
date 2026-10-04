@@ -219,6 +219,18 @@ apps/web/public/mascot/
 
 Preferir WebP/AVIF, dimensões adequadas ao uso e versões pequenas para reações. Evitar carregar assets de corpo inteiro em telas onde apenas a face será exibida.
 
+## Validação automatizada
+
+Foi adicionada a workflow `.github/workflows/validate-web.yml`, executada em pushes desta branch e em pull requests que alterem `apps/web/**`.
+
+Gate executado em `04/10/2026`, run `37232522728`:
+
+- `npm ci` — PASS;
+- `npm run lint` — PASS;
+- `npm run build` — PASS.
+
+Essa workflow permanece como regressão automática para as próximas alterações visuais desta branch.
+
 ## Gate de produção
 
 Antes de promoção:
@@ -254,13 +266,15 @@ Antes de promoção:
 - [x] Card de níveis integrado ao dashboard com cálculo compartilhado
 - [x] Raposa vetorial leve conectada aos níveis 1–5 enquanto assets finais não chegam
 - [x] Trocas de nível usam percentual bruto e não arredondamento visual
+- [x] Workflow de validação web criada
+- [x] Lint PASS
+- [x] Build Next.js PASS
 - [ ] Adicionar imagens 3D finais do mascote ao repositório
 - [ ] Integrar skin profissional ao banner do dashboard
 - [ ] Integrar skin profissional aos cabeçalhos de módulo
 - [ ] Integrar smiles às respostas
 - [ ] Integrar smile de conclusão de aula
 - [ ] Adicionar binários de áudio
-- [ ] Executar lint/build
 - [ ] Testes responsivos
 - [ ] Canário Cloud Run
 - [ ] Promoção de tráfego somente após smoke test
