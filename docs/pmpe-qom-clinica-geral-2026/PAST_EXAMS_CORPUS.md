@@ -45,3 +45,9 @@ Encontradas permanecem 50; verificadas/publicáveis 0. Os 50 gabaritos históric
 ## Checkpoint 007 — pareamento UFPA
 
 100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.
+
+## Checkpoint 008 — estado atual
+
+140 referências de pesquisa; 0 verificadas/publicáveis/inéditas. Distribuição candidata: CE 65, LP 28, GS 27, SP 1, HP 0; fora 14, desconhecidas 5. Cem posições pareadas com definitivo (50 primárias + 50 espelhadas). Novo caderno SES-PE Sanitarista 2018: 40 referências, 25 examinadas individualmente; gabarito desconhecido. Onze testes. Capacidade de 2.000 anteriores ainda NOT_DEMONSTRATED.
+
+[Capacidade e cobertura](CAPACITY_REPORT.md). Blocos anteriores são histórico dos lotes.

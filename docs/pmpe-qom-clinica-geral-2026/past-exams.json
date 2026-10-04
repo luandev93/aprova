@@ -45,6 +45,30 @@
       "answer_key_primary_verified": false,
       "preliminary_source_id": "SRC-013",
       "final_key_provenance": "FINAL_MIRROR_PRIMARY_PENDING"
+    },
+    {
+      "id": "EXAM-SESPE-2018-SANITARISTA",
+      "board": "Instituto AOCP",
+      "institution": "SES-PE",
+      "year": 2018,
+      "contest": "001/2018",
+      "exam": "Prova 01",
+      "specialty": "Sanitarista Diarista",
+      "question_count": 40,
+      "exam_date": null,
+      "exam_date_evidence": "SRC-018",
+      "booklet_source_id": "SRC-017",
+      "answer_source_id": "SRC-019",
+      "booklet_primary_verified": false,
+      "answer_key_primary_verified": false,
+      "final_key_paired": false,
+      "anchor_status": "SECONDARY_RESEARCH_ONLY",
+      "duplicate_types_excluded": [
+        "02",
+        "03",
+        "04"
+      ],
+      "date_note": "Secondary reports 2018-10-21; primary pending. Other types not examined or counted."
     }
   ]
 }

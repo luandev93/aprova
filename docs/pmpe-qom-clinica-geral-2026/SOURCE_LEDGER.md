@@ -53,3 +53,13 @@ A consulta pública é distinta do login para enviar publicação; corrige a lim
 ## Lote 007 — definitivo UFPA em espelho
 
 SRC-016 · Gabarito Definitivo, EBSERH CH-UFPA 01/2016, edital 02 Área Médica · [PDF](https://arquivos.qconcursos.com/prova/arquivo_gabarito/50872/instituto-aocp-2016-ebserh-medico-urologia-ch-ufpa-gabarito.pdf) · 15 páginas, Clínica Médica página 5 · conferido visualmente em 04/10/2026 · FINAL_MIRROR_ACCESSED_PRIMARY_PENDING. O nome do arquivo cita Urologia, mas o documento cobre a área médica e contém Clínica Médica. Data de publicação/vigência desconhecida. Não substitui o preliminar SRC-013; não confirma primária, pareceres completos ou direitos.
+
+## Lote 008 — SES-PE Sanitarista 2018
+
+| ID | Documento | URL | Estado / alcance em 04/10/2026 |
+|---|---|---|---|
+| SRC-017 | Caderno Sanitarista Diarista prova 01, 13 páginas | https://www.eticaconcursos.com.br/provas/arquivos/prova/instituto-aocp-2018-ses-pe-analista-em-saude-sanitarista-prova.pdf | MIRROR_ACCESSED; capa e itens 16–40 lidos; 11–15 não examinados individualmente |
+| SRC-018 | Catálogo secundário Sanitarista | https://www.eticaconcursos.com.br/provas/instituto-aocp-2018-ses-pe-analista-em-saude-sanitarista | SECONDARY; anuncia data 21/10/2018, primária pendente |
+| SRC-019 | Link de gabarito exposto no catálogo | https://www.eticaconcursos.com.br/provas/arquivos/gabarito/instituto-aocp-2018-ses-pe-analista-em-saude-sanitarista-gabarito.pdf | LINK_IDENTIFIED_CONTENT_NOT_ACCESSED; resposta 429; versão/respostas/anulações desconhecidas |
+
+Catalogadas 40 referências por caderno/tipo/posição; não equivalem a 40 questões integralmente examinadas. Capa: 10 Português, 10 SUS, 20 específicos. A classificação de 16–40 é candidata; questão 17 depende de plano estadual histórico fora do PMPE. Cabeçalhos não substituem aderência individual. Nenhum enunciado/alternativa republicado.

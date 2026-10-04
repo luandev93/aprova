@@ -38,3 +38,5 @@ Ler README → STATUS → HANDOFF → SPEC. Executar o próximo item pendente, r
 ## Integração com APROVA
 
 Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica Exu orienta qualidade e organização; não autoriza copiar banco nem transportar o estilo IGEDUC para AOCP. Produção permanece protegida por gates de candidate, dry-run, backup, import unpublished e smoke; `-replace` não faz parte desta frente.
+
+[Capacidade e cobertura atual](CAPACITY_REPORT.md): diagnóstico do corpus para o marco 1.
