@@ -1,0 +1,40 @@
+# APROVA · PMPE QOM
+### Clínica Geral · 2º Tenente · Instituto AOCP
+
+**Estudar com direção. Produzir com evidência. Publicar com segurança.**
+
+Frente editorial de pesquisa e construção do curso PMPE 2026/2027. Este é o painel de entrada da branch; o andamento real vive no status e cada decisão tem trilha documental.
+
+| Meta | Planejamento |
+|---|---|
+| Prova | 70 questões + redação de 30 pontos |
+| Data prevista | 21/02/2027 |
+| Percurso | aproximadamente 140h |
+| Banco líquido | ≥3.000, com ≥2.000 anteriores + ≥1.000 inéditas |
+| Fase | edital, retificações e descoberta do corpus |
+| Publicação | bloqueada; somente com ordem expressa |
+
+[**Status atual**](STATUS.md) · [**Continuar o trabalho**](HANDOFF.md) · [**Especificação**](SPEC.md) · [**Matriz do edital**](EDITAL_MATRIX.md)
+
+## O que já existe
+
+Auditoria do repo, documentação SDD, matriz de 62 unidades explicitamente enumeradas, primeiro candidato a âncora e plano de pesquisa. Questões aprovadas: **0**. Português aguarda confirmação oficial; o edital ainda não está congelado. Não apresentar pesquisa como curso pronto.
+
+## Mapa da frente
+
+| Evidência e planejamento | Autoria e auditoria | Operação |
+|---|---|---|
+| [Edital](EDITAL_AUDIT.md) | [Padrão editorial](EDITORIAL_STANDARD.md) | [Gates](QUALITY_GATES.md) |
+| [Retificações](RETIFICATION_LOG.md) | [Padrão médico](MEDICAL_STANDARD.md) | [Red team](RED_TEAM_REPORT.md) |
+| [Pesquisa AOCP](AOCP_RESEARCH.md) | [Anteriores](PAST_QUESTIONS_LEDGER.md) | [Release](RELEASE_REPORT.md) |
+| [Corpus](PAST_EXAMS_CORPUS.md) | [Inéditas](ORIGINAL_QUESTIONS_LEDGER.md) | [Auditoria repo](REPOSITORY_AUDIT.md) |
+| [Blueprint](PREDICTIVE_BLUEPRINT.md) | [Gabaritos](ANSWER_KEY_AUDIT.md) | [Estado JSON](status.json) |
+| [Currículo](CURRICULUM_MAP.md) | [Anti-reuso](ANTI_REUSE_REPORT.md) | [Fontes](SOURCE_LEDGER.md) |
+
+## Rotina de continuidade
+
+Ler README → STATUS → HANDOFF → SPEC. Executar o próximo item pendente, registrar evidências e atualizar STATUS/HANDOFF no mesmo commit de toda alteração significativa. Rodar `python3 scripts/pmpe_checkpoint.py --check`; CI verifica a disciplina documental. Pesquisa sem prova/gabarito/direitos não conta para o banco.
+
+## Integração com APROVA
+
+Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica Exu orienta qualidade e organização; não autoriza copiar banco nem transportar o estilo IGEDUC para AOCP. Produção permanece protegida por gates de candidate, dry-run, backup, import unpublished e smoke; `-replace` não faz parte desta frente.

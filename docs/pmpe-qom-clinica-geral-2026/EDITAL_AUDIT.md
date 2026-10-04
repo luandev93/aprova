@@ -1,0 +1,24 @@
+# Auditoria do edital
+
+## Fonte e alcance
+
+EVIDENCE: cópia enviada de `edital_de_abertura_001_2026_1705642(1).pdf` (565.203 bytes, 15 páginas), edição extra DOE PE de 29/09/2026. Documento obtido pelo usuário via PCI; texto preserva marca do espelho. Ainda falta confrontar os bytes/assinatura com AOCP/CEPE. `SOURCE_LEDGER` SRC-001. Anexo II para QOM nas páginas 14–15; tabela 10.3 na página 5; redação páginas 6–7; cronograma páginas 12–13. O PDF inclui início do edital 002/2026 para bombeiros após anexos PMPE; esse trecho foi excluído da matriz.
+
+## Achados abertos
+
+| ID | Gravidade | Evidência | Decisão |
+|---|---|---|---|
+| ED-001 | HIGH | Tabela 10.3 prevê Português, mas seção comum QOM/QOD inicia em História PE | BLOCKED_PENDING_OFFICIAL_CONFIRMATION; não transportar programa QOPM |
+| ED-002 | MEDIUM | Gestão enumera 1–10 e 12–22; item 11 ausente | Preservar ordinal; não inventar GS-11; comparar PDF original/retificação |
+| ED-003 | HIGH | Espelho do DOE ainda sem confronto direto com publicação oficial e retificações | Matriz extraída, não congelada |
+| ED-004 | MEDIUM | Item 10.1.3 menciona língua estrangeira, mas tabela QOM não a contém | Não acrescentar idioma ao curso; pedir confirmação documental se persistir |
+
+## Regras extraídas
+
+Tabela 10.3: 15 LP + 5 História; 15 Gestão + 5 Saúde Pública; 30 CE. Cada questão 1 ponto, objetiva 70 e redação 30. Item 10.1.4: 30% por bloco (6/20, 6/20, 9/30), nenhuma área zerada e ≥21/70 no total. Passar mínimos não garante classificação ou correção da redação.
+
+Item 11.20: objetiva e redação juntas em 5h. Redação: dissertação (12.2), mínimo 9/30 (12.3.b), 15–20 linhas (12.6), rubrica 8/8/7/7 (tabela 12.2). Para cargo 402, tabela 12.1 limita correção a posições 60 AC, 6 PcD, 24 pretos/pardos, 6 indígenas, 6 quilombolas, respeitando regras de empate e ausência de remanejamento; valores de correção não são vagas do cargo.
+
+Item 1.4.2: legislação vigente em 29/09/2026. Anexo I: prova prevista em 21/02/2027; horário/local em 02/02/2027 e cartão em 15/02/2027. Turno tarde para cargo 402 (tabela 2.1); não inventar hora exata.
+
+Status: PARTIAL_VERIFICATION. Não há validação oficial do programa de Português nem declaração de ausência de retificações.

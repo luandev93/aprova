@@ -1,0 +1,19 @@
+# Quality gates
+
+Estados: PENDING, PASS, FAIL, BLOCKED, NOT_RUN. PASS exige evidence_path, timestamp, escopo e revisor/executor identificável; null não é zero verificado.
+
+## Inéditas
+
+G1 schema; G2 edital; G3 tópico; G4 cinco opções; G5 única correta; G6 plausibilidade; G7 sem ambiguidade; G8 fonte; G9 currency; G10 dificuldade; G11 explicação; G12 originalidade; G13 anti-reuso; G14 médica; G15 editorial; G16 anti-padrão; G17 gabarito consistente. Qualquer falha impede VALIDATED.
+
+## Anteriores
+
+P1 prova; P2 banca; P3 ano; P4 cargo; P5 item; P6 gabarito oficial; P7 definitivo; P8 anulação; P9 match; P10 clínica; P11 duplicata; P12 direitos; P13 tema. Somente após isso VERIFIED e, com permissão comprovada, publicável.
+
+## Banco e release
+
+≥3.000 líquido E ≥2.000 anteriores verificadas/publicáveis E ≥1.000 originais validadas; matriz 100% e Português resolvido; retificações reconciliadas; currículo 140h testável; zero duplicata exata/crítica; zero erro médico/legal conhecido; zero fonte inválida; anti-padrão, médica, editorial, normativa e red team PASS; CRITICAL/HIGH=0 após auditoria efetiva; MEDIUM resolvido ou formalmente justificado. Schema/build/tests PASS no commit do candidate. Hash candidate/release. Dry-run real. Backup e restauração verificados. Import unpublished. Recontagem/relacionamentos e smoke de persistência/progresso/simulados. Ordem expressa antes de publicar.
+
+## Gate documental por commit
+
+Executar `python3 scripts/pmpe_checkpoint.py --check`. CI impede alteração no escopo PMPE sem STATUS/HANDOFF no mesmo commit. Esse gate checa completude documental/estado, **não valida medicina, direitos ou banco**. Relatórios que ainda não executaram a auditoria permanecem NOT_RUN.
