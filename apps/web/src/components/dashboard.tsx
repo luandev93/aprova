@@ -8,6 +8,7 @@ import { ModuleSelector } from "@/components/module-selector";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
+import { StudyLevelCard } from "@/components/study-level-card";
 import { AnswerBalanceBar } from "@/components/answer-balance-bar";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 import { useSelectedModule } from "@/lib/use-selected-module";
@@ -89,17 +90,7 @@ export function Dashboard({ user }: { user: User }) {
 
     <section className="dashboard-grid">
       <ModuleProgressBar subjects={subjects} />
-      <div className="panel">
-        <div className="panel-title"><h2>Prova</h2><span>{stats?.exam_date ? stats.exam_date.split("-").reverse().join("/") : "sem data"}</span></div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 10 }}>
-          <div className="notice"><div className="stat-label">Faltam</div><strong style={{ fontSize: 20 }}>{stats?.days_until_exam == null ? "—" : `${stats.days_until_exam}d`}</strong></div>
-          <div className="notice"><div className="stat-label">Aulas/dia</div><strong style={{ fontSize: 20 }}>{dailyLessonGoal}</strong></div>
-          <div className="notice"><div className="stat-label">Questões/dia</div><strong style={{ fontSize: 20 }}>{dailyQuestionGoal}</strong></div>
-        </div>
-        <div className="stat-help" style={{ marginTop: 10 }}>
-          Ritmo necessário para concluir {remainingLessons} aula(s) e {remainingQuestions} questão(ões) restantes até a prova.
-        </div>
-      </div>
+      <StudyLevelCard subjects={subjects} />
     </section>
 
     <section className="grid-stats">
