@@ -17,8 +17,6 @@ function levelFromProgress(progress: number) {
 }
 
 export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
-  // Dashboard clears subjects while a different module is loading. Hiding
-  // the card in that brief state avoids flashing a false first rank.
   if (subjects.length === 0) return null;
 
   const rawProgress = moduleLessonProgress(subjects);
@@ -48,6 +46,7 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
             color: "var(--primary)",
             fontSize: 11,
             fontWeight: 800,
+            whiteSpace: "nowrap",
           }}
         >
           {currentRank}
@@ -86,7 +85,7 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
                 const current = level === rankLevel;
 
                 return (
-                  <div key={rank} style={{ textAlign: "center", opacity: unlocked ? 1 : 0.38 }}>
+                  <div key={rank} style={{ textAlign: "center", opacity: unlocked ? 1 : 0.38, minWidth: 0 }}>
                     <div
                       aria-hidden="true"
                       style={{
@@ -111,9 +110,9 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
                         display: "block",
                         marginTop: 8,
                         fontSize: 9.5,
-                        lineHeight: 1.15,
+                        lineHeight: 1.12,
                         color: current ? "var(--primary)" : "var(--foreground)",
-                        whiteSpace: "nowrap",
+                        overflowWrap: "anywhere",
                       }}
                     >
                       {rank}
