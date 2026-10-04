@@ -41,3 +41,11 @@ Não confundir documentos PMGO com retificações PMPE. Página CEPE encaminhou 
 | SRC-014 | Edital 02 Área Médica, 15 páginas | https://www.estudegratis.com.br/images/provas/edital-ebserh-2016-area-medica-ch-ufpa.pdf | MIRROR_ACCESSED; ainda não auditado integralmente |
 
 Link primário legado `https://www.institutoaocp.org.br/concurso.jsp?id=102` retornou 404 na extração. Isso não demonstra inexistência de arquivo em outra rota nem autoriza tratar espelho como primária.
+
+## Lote 006 — primária PMPE acessada
+
+SRC-015 · CEPE / DOE PE · Portaria conjunta SAD/SDS 299, edital 001/2026 · edição extra de 29/09/2026 · conferida em 04/10/2026 · PRIMARY_TEXT_ACCESSED.
+
+[Catálogo oficial](https://diariooficial.cepe.com.br/diariooficialweb/#/visualizar-diario?dataPublicacao=29-09-2026&diario=MQ%3D%3D): selecionar EXTRA → Administração → Portaria 299. Visualizador da matéria: 29 páginas; identificação/cargo 402 na página 1, programa comum QOM/QOD e Clínica Geral na página 26. Comparação textual confirma as 62 unidades da matriz, início em História e salto Gestão 10→12. Português permanece sem programa confirmado.
+
+A consulta pública é distinta do login para enviar publicação; corrige a limitação descrita no lote 003. Download não recebido, bytes/hash não confrontados e assinatura digital não validada. Não armazenar URL blob temporária como fonte. A fonte comprova o texto consultado, não ausência de retificações nem direito de republicação de provas.

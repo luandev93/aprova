@@ -1,5 +1,11 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## Estado atual — checkpoint 006
+
+100 referências de pesquisa; 0 verificadas/publicáveis; 0 inéditas. 65 CE/4 GS com temas candidatos. PMGO: 50 posições de definitivo; UFPA: preliminar isolado, final/anulações pendentes. Dez testes de integridade. CI lote 005 success (37202525340).
+
+Primária PMPE obtida por consulta pública CEPE (SRC-015): anexo comparado; Português e GS-11 continuam questões oficiais abertas. Busca posterior limitada, retificações INCOMPLETE. Ler atualizações 006 em EDITAL_AUDIT, RETIFICATION_LOG e SOURCE_LEDGER antes dos blocos históricos abaixo. O próximo passo está no status.json; não iniciar autoria.
+
 ## Começar aqui
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md (incluindo SPEC_SOURCE.txt). Depois REPOSITORY_AUDIT, EDITAL_AUDIT/MATRIX, RETIFICATION_LOG e PAST_EXAMS_CORPUS. Não reiniciar planejamento nem escrever questões antes do marco 1.
@@ -66,3 +72,7 @@ Scripts novos pmpe_corpus.py/pmpe_corpus_test.py; pmpe_checkpoint importa o vali
 ## Checkpoint 005 — situação mais recente
 
 Commit anterior 192536fd58101efe13e73e1ce8256d16a223c5aa. Corpus agora 100 referências; zero aprovações. Novo exame EXAM-EBSERH-UFPA-2016-CM, caderno M02780 espelhado; SRC-011–014. Gabarito SRC-013 explícito PRELIMINAR p.5: não migrar preliminary_answer para final. Annex/parecer/definitivo primários pendentes; annulled null significa desconhecido, nunca não anulado. Item 23, apesar do cabeçalho SUS, trata estrutura EBSERH, classificado fora do PMPE. 10 LP/25 CE/4 GS/11 fora. Temas adicionais uma passagem, não clinical/current. Novos testes (10 total) cobrem preliminar e anulação desconhecida. Próximo: definitivo primário UFPA/PMGO; corpus HP/GS/SP e Português PMPE. Sem inéditas antes de marco 1.
+
+## Checkpoint 006 — continuidade
+
+Confronto textual primário salva 62 tópicos com fonte/página explícitas. Não houve download confirmado nem validação criptográfica da assinatura. Mantidos NOT_FROZEN, gates clínicos/jurídicos pendentes, marco 1 bloqueado e nenhuma alteração de aplicação/banco/deploy. Histórico acima é preservado como registro dos lotes; contadores atuais estão no início e em status.json.

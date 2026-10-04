@@ -22,3 +22,7 @@ Item 11.20: objetiva e redação juntas em 5h. Redação: dissertação (12.2), 
 Item 1.4.2: legislação vigente em 29/09/2026. Anexo I: prova prevista em 21/02/2027; horário/local em 02/02/2027 e cartão em 15/02/2027. Turno tarde para cargo 402 (tabela 2.1); não inventar hora exata.
 
 Status: PARTIAL_VERIFICATION. Não há validação oficial do programa de Português nem declaração de ausência de retificações.
+
+## Atualização 006 — confronto textual primário
+
+EVIDENCE: SRC-015, matéria oficial CEPE, páginas 1 e 26. ED-001 e ED-002 também ocorrem no texto primário; continuam abertos. ED-003 passa de comparação primária pendente para PRIMARY_ANNEX_TEXT_COMPARED_RETIFICATIONS_INCOMPLETE: os 62 tópicos explícitos conferidos, matriz ainda NOT_FROZEN. Comparação de bytes/assinatura e auditoria integral das regras continuam pendentes. ED-004 não foi resolvido nesta leitura. O programa QOPM não substitui o QOM.

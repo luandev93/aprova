@@ -18,3 +18,9 @@ Repetir antes de currículo, fechamento do banco, candidate e release. Mudança 
 ## Lote 003 — acesso primário ainda incompleto
 
 04/10/2026: CEPE → Diário Oficial direcionou para login de publicação; não houve consulta à edição extra alvo. Link secundário Yatta anunciado como PDF é página genérica. Busca oficial AOCP/SAD/SDS não trouxe documento suficiente para resolver ED-001/002/003/004. Não interpretar resultados negativos como inexistência de documento ou retificação. As fontes PMGO 2022 apenas reforçam a prova histórica.
+
+## Lote 006 — consulta pública corrigida
+
+04/10/2026: matéria original acessada no catálogo público CEPE, SRC-015; a descrição anterior de acesso apenas por login está superada. Anexo comparado textualmente; nenhuma retificação reconciliada.
+
+[Busca PMPE, todas as categorias, 30/09–04/10/2026](https://diariooficial.cepe.com.br/diariooficialweb/#/busca-avancada?diario=MQ%3D%3D&inicio=30~2F09~2F2026&fim=04~2F10~2F2026&palavra=PMPE&consultar=true): nove resultados apresentados, sem retificação identificável nos títulos/trechos exibidos. Não foram auditadas todas as matérias integrais, variantes de busca nem a página definitiva AOCP. Resultado LIMITED_SEARCH_NOT_EXHAUSTIVE; retification_status=INCOMPLETE. Não declarar ausência de retificações.

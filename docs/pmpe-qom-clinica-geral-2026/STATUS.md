@@ -3,6 +3,10 @@
 Atualizado: 04/10/2026 · phase `2_EDITAL_AUDIT_AND_5_CORPUS_DISCOVERY` · branch `content/pmpe-qom-clinica-geral-2026` · base `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 latest_commit: commit que contém este checkpoint; resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`. Não gravar SHA autorreferencial impossível. Estado estruturado em [status.json](status.json).
 
+## Situação atual — checkpoint 006
+
+100 referências, 65 CE e 4 GS com temas candidatos; 50 posições do definitivo PMGO pareadas. UFPA tem apenas preliminar. Zero verificadas/publicáveis/inéditas. Matriz de 62 tópicos comparada com primária CEPE, ainda não congelada. Os blocos históricos abaixo descrevem seus respectivos lotes.
+
 ## Entregue
 
 - Branch isolada criada, auditoria de arquitetura/importador/migrations/histórico.
@@ -15,7 +19,7 @@ latest_commit: commit que contém este checkpoint; resolver `git log -1 --format
 
 | Métrica | Resultado |
 |---|---:|
-| past_questions_found (itens individuais) | 0 |
+| past_questions_found (referências de pesquisa) | 100 |
 | past_questions_verified | 0 |
 | past_questions_publishable | 0 |
 | original_questions_drafted / validated | 0 / 0 |
@@ -28,7 +32,7 @@ medical_review, editorial_review, legal_review, answer_key_review, anti_reuse_re
 
 Português: BLOCKED_PENDING_OFFICIAL_CONFIRMATION. Retificações: INCOMPLETE. Capacity ≥2.000 anteriores: NOT_DEMONSTRATED. Autoria inédita bloqueada; corpus/pesquisa podem avançar.
 
-Identificar página AOCP do PMPE 001/2026, confrontar PDF oficial/retificações para ED-001/002; parear caderno PMGO 2022 CG com definitivo e cadastrar primeiros itens.
+Resolver ED-001 por retificação/esclarecimento oficial e concluir auditoria de retificações/regras PMPE. Obter definitivo primário UFPA e caderno primário PMGO; expandir HP/GS/SP e demonstrar capacidade antes do marco 1/inéditas.
 
 ## Histórico significativo
 
@@ -59,3 +63,7 @@ Validador do corpus integrado ao checkpoint/CI. 8 testes de regressão PASS loca
 ## Checkpoint 005 — situação mais recente
 
 Encontradas=100 referências; verified=0/publicáveis=0/inéditas=0. 65 CE/18 LP/4 GS candidatas, 13 fora do escopo. PMGO tem 50 posições de definitivo pareadas; UFPA tem somente preliminar, final/anulação pendentes. 10 testes de integridade PASS local. CI lote 004 success: https://github.com/luandev93/aprova/actions/runs/37202320090 . Fontes primárias, direitos, clínica e Português continuam impedindo marco 1. Próximo: definitivo/pareceres UFPA, primária PMGO/PMPE e expansão HP/GS/SP.
+
+## Checkpoint 006 — primária PMPE
+
+SRC-015 e confronto textual do anexo registrados; ED-001/002 confirmados na primária, ainda abertos. Busca posterior CEPE limitada documentada, sem atestar inexistência de retificação. CI lote 005 success: https://github.com/luandev93/aprova/actions/runs/37202525340 . Contagens permanecem 100/0/0; marco 1 e release BLOCKED.
