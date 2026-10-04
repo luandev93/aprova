@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 014, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 015, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Vinte e um testes.
+161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 27 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Confirmar PDF/primária e pareceres SES-PE (texto espelhado indica Q9/Q35 anuladas); revisar codificação por número e aderência ampla. Ampliar HP AOCP/SP, resolver Português/retificações PMPE e confirmar primárias PMGO/UFPA antes do marco 1.
+Obter documentos do certame AOCP 714 e reconciliar Português/retificações; página localizada, conteúdo dinâmico ainda indisponível. Confirmar primárias/PDF e pareceres SES-PE, PMPE 2024, PMGO e UFPA; ampliar HP/SP antes do marco 1.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -34,7 +34,7 @@ python3 scripts/pmpe_corpus.py
 python3 scripts/pmpe_corpus_test.py
 ```
 
-Vinte e um testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 012 success: 37205702023. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+27 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 014 success: 37209653762. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -55,3 +55,9 @@ SES-PE Q13/18/26 correspondem a Redes de Atenção, Segurança do Paciente e Qua
 ## História AOCP — lote 014
 
 Dez referências HP da PMPE AOCP 2024, tipo 02 (Q11–20), recuperadas de SRC-027. 161 referências totais: 150 AOCP + 11 IAUPE; HP 21, das quais 10 AOCP. Primária, data, anulações, direitos e revisão independente pendentes; respostas null. SRC-028 corrobora temas, sem tomar sua numeração ou comentário por gabarito. Não contar outros tipos nem usar essas dez como âncora calibrada. CI lote 013 success: https://github.com/luandev93/aprova/actions/runs/37205820088 .
+
+## Evidência de revisão e publicação — lote 015
+
+VERIFIED exige evidência textual não vazia para cada P1–P13. Publicável exige evidência de permissão sob o mesmo controle. PENDING, NOT_RUN, TODO, TBD, UNKNOWN, valores booleanos e espaços não bastam. Fixtures temporárias testam os caminhos positivos e negativos; nenhum registro real foi aprovado. Os testes não autenticam evidências nem executam revisão médica/jurídica.
+
+SRC-029: https://www.institutoaocp.org.br/concursos/714 . Busca indexada associa o endereço ao PMPE 001/2026; leitura direta retorna estrutura comum do site, sem documentos. É lead no domínio oficial, não confirmação integral do edital/retificações. Obter documentos publicados e reconciliar com SRC-015 antes de resolver Português. Não usar 588 (2024) ou 589 (outro certame).

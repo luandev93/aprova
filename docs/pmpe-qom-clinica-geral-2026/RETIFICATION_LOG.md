@@ -7,7 +7,7 @@
 | 2026-10-04 | Busca SDS/PE e SAD/PE | Não identificou documento primário específico suficiente | INCOMPLETE |
 | 2026-10-04 | DOE/CEPE | Cópia do DOE enviada lida; versão hospedada oficial ainda não confrontada | PENDING_PRIMARY_COMPARISON |
 
-**Não foi comprovada ausência de retificações.** Nenhuma foi reconciliada. Página definitiva do certame 001/2026 ainda deve ser identificada por título/portaria/data; certame antigo não resolve ED-001.
+**Não foi comprovada ausência de retificações.** Nenhuma foi reconciliada. A identificação por título/portaria/data permanecia pendente nesta consulta inicial; o lote 015 registra um endereço candidato específico, ainda sem documentos extraídos. Certame antigo não resolve ED-001.
 
 Repetir antes de currículo, fechamento do banco, candidate e release. Mudança afeta apenas escopo correspondente, que pausa e é reauditado. Não há monitoramento automático configurado nesta frente; estas são checagens pontuais.
 
@@ -24,3 +24,7 @@ Repetir antes de currículo, fechamento do banco, candidate e release. Mudança 
 04/10/2026: matéria original acessada no catálogo público CEPE, SRC-015; a descrição anterior de acesso apenas por login está superada. Anexo comparado textualmente; nenhuma retificação reconciliada.
 
 [Busca PMPE, todas as categorias, 30/09–04/10/2026](https://diariooficial.cepe.com.br/diariooficialweb/#/busca-avancada?diario=MQ%3D%3D&inicio=30~2F09~2F2026&fim=04~2F10~2F2026&palavra=PMPE&consultar=true): nove resultados apresentados, sem retificação identificável nos títulos/trechos exibidos. Não foram auditadas todas as matérias integrais, variantes de busca nem a página definitiva AOCP. Resultado LIMITED_SEARCH_NOT_EXHAUSTIVE; retification_status=INCOMPLETE. Não declarar ausência de retificações.
+
+## Lote 015 — endereço específico localizado, auditoria ainda incompleta
+
+04/10/2026: SRC-029, https://www.institutoaocp.org.br/concursos/714 , localizado em busca indexada associada ao PMPE 001/2026. Reabertura direta retorna apenas navegação comum. Não foram extraídos título completo, PDFs ou lista de retificações. Estado DISCOVERY_ONLY_DYNAMIC_CONTENT_UNAVAILABLE; retification_status permanece INCOMPLETE. Não concluir inexistência de retificação, inclusão/ausência definitiva de Português ou confirmação integral pelo trecho indexado. Próxima checagem deve confrontar documentos desse endereço com SRC-015 e registrar título, portaria, data e alcance.

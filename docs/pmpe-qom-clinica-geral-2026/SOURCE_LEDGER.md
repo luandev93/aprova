@@ -100,3 +100,11 @@ SRC-026 não é o concurso PMPE QOM 001/2026. Não inferir conteúdo por ID nem 
 | SRC-028 | https://concursos.estrategia.com/portal/pm-pe-2024-prova-de-historia-comentada-gabarito-preliminar/ | Comentário secundário de 29/01/2024 corroborando dez temas; numeração editorial não é número oficial da questão. Respostas do comentário não transpostas. |
 
 SRC-026 é apenas lead da página do concurso, sem key: os dez registros mantêm answer_source_status=CONTEST_LANDING_PAGE_ONLY_NO_KEY_DOCUMENT, versão UNKNOWN e respostas null. Tipos 01/03/04 não contados. Nenhuma calibração ou autenticidade certificada.
+
+## Lote 015 — localização da página AOCP alvo
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-029 | https://www.institutoaocp.org.br/concursos/714 | DISCOVERY_ONLY_DYNAMIC_CONTENT_UNAVAILABLE. Endereço no domínio oficial localizado por resultado indexado associado ao PMPE 001/2026, QOPM/QOM/QOD. Leitura direta em 04/10/2026 expõe só estrutura comum, sem título completo, PDF ou lista de publicações do certame. |
+
+A associação indexada é pista de descoberta; não autentica o conteúdo integral nem demonstra ausência de retificações. Não substituir SRC-015, congelar a matriz ou resolver Português com esta pista.

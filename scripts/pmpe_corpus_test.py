@@ -25,6 +25,66 @@ class CorpusIntegrityTest(unittest.TestCase):
         (self.doc / 'past-question-references.json').write_text(json.dumps(self.data))
         return validate_corpus(self.root)[0]
 
+    def synthetic_verified_record(self):
+        """A temporary fixture, never an approval of the real corpus."""
+        path = self.doc / 'past-exams.json'
+        data = json.loads(path.read_text())
+        data['exams'][0]['booklet_primary_verified'] = True
+        path.write_text(json.dumps(data))
+        for row in self.data['references']:
+            if row['exam_id'] == data['exams'][0]['id']:
+                row['booklet_primary_verified'] = True
+        row = self.data['references'][10]
+        row.update(verified=True, verified_at='2026-10-04', verification_reviewer='synthetic fixture reviewer',
+                   pmpe_match='CONFIRMED', clinical_currency='CURRENT')
+        row['verification_gates'] = {f'P{i}': 'PASS' for i in range(1, 14)}
+        row['gate_evidence'] = {f'P{i}': f'Synthetic fixture evidence P{i}' for i in range(1, 14)}
+        path = self.doc / 'status.json'
+        state = json.loads(path.read_text())
+        state['past_questions_verified'] = 1
+        path.write_text(json.dumps(state))
+        return row
+
+    def test_complete_synthetic_verification_is_accepted(self):
+        self.synthetic_verified_record()
+        self.assertEqual(self.errors(), [])
+
+    def test_pass_gates_with_pending_evidence_are_rejected(self):
+        row = self.synthetic_verified_record()
+        row['gate_evidence']['P10'] = 'PENDING'
+        self.assertTrue(any('requires evidence for each gate' in e for e in self.errors()))
+
+    def test_truthy_nontext_evidence_is_rejected(self):
+        row = self.synthetic_verified_record()
+        row['gate_evidence']['P10'] = True
+        self.assertTrue(any('requires evidence for each gate' in e for e in self.errors()))
+
+    def test_whitespace_evidence_is_rejected(self):
+        row = self.synthetic_verified_record()
+        row['gate_evidence']['P10'] = '  '
+        self.assertTrue(any('requires evidence for each gate' in e for e in self.errors()))
+
+    def synthetic_publishable_record(self):
+        row = self.synthetic_verified_record()
+        row.update(publishable=True, countable=True, publication_permission_status='APPROVED',
+                   permission_evidence='Synthetic fixture permission record')
+        path = self.doc / 'status.json'
+        state = json.loads(path.read_text())
+        state.update(past_questions_publishable=1, total_validated=1)
+        path.write_text(json.dumps(state))
+        return row
+
+    def test_complete_synthetic_publication_permission_is_accepted(self):
+        self.synthetic_publishable_record()
+        self.assertEqual(self.errors(), [])
+
+    def test_placeholder_publication_permission_is_rejected(self):
+        row = self.synthetic_publishable_record()
+        for value in ('PENDING', 'NOT_RUN', 'TODO', 'TBD', 'UNKNOWN', True, '  '):
+            with self.subTest(value=value):
+                row['permission_evidence'] = value
+                self.assertTrue(any('publication rights' in e for e in self.errors()))
+
     def test_final_mirror_cannot_be_verified(self):
         row = next(r for r in self.data['references'] if r.get('answer_key_primary_verified') is False)
         row['verified'] = True

@@ -1,6 +1,6 @@
-# Capacidade e cobertura — checkpoint 014
+# Capacidade e cobertura — checkpoint 015
 
-EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–028. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
+EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–029. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
 | Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
 |---|---:|---:|---:|
@@ -13,7 +13,7 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–028.
 | Não classificados | 0 | 0 | — |
 | Total de referências | 161 | 0 | 3.000 |
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Dezenove testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 27 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
 **Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem três candidatas; Gestão concentra 25 candidatas em um único caderno secundário. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
@@ -28,3 +28,5 @@ Onze itens IAUPE têm caderno/definitivo primários; fonte oficial não libera d
 Lote 013 corrige aderência à matriz alvo: SES Q13/18/26 em SP-03/05/06; Q20 fora. Não contar legislação genérica dos servidores como Saúde Pública.
 
 Lote 014: dez candidatas HP AOCP com posições conhecidas, sem key/primária; estas não demonstram capacidade nem calibração.
+
+Lote 015 endurece a exigência de evidências, sem alterar quantidades ou demonstrar capacidade. SRC-029 é lead documental do edital, não fonte de novas questões.

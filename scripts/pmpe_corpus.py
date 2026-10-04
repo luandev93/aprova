@@ -11,6 +11,13 @@ GATES = {f'P{i}' for i in range(1, 14)}
 GATE_STATES = {'PENDING', 'BLOCKED', 'FAIL', 'PASS_DOCUMENTARY', 'PASS'}
 
 
+def has_review_evidence(value):
+    """Require an actual evidence description, not a truthy placeholder."""
+    if not isinstance(value, str) or not value.strip():
+        return False
+    return not re.search(r'\b(PENDING|NOT_RUN|TODO|TBD|UNKNOWN)\b', value, re.I)
+
+
 def validate_corpus(root=ROOT):
     doc = root / DOC_PATH
     errors = []
@@ -122,7 +129,7 @@ def validate_corpus(root=ROOT):
             evidence = row.get('gate_evidence', {})
             if any(gates.get(g) != 'PASS' for g in GATES):
                 errors.append(f'{label}: verified requires all P1-P13 PASS')
-            if not isinstance(evidence, dict) or any(not evidence.get(g) for g in GATES):
+            if not isinstance(evidence, dict) or any(not has_review_evidence(evidence.get(g)) for g in GATES):
                 errors.append(f'{label}: verified requires evidence for each gate')
             if not row.get('booklet_primary_verified') or not row.get('verified_at') or not row.get('verification_reviewer'):
                 errors.append(f'{label}: verified requires primary booklet and review provenance')
@@ -131,7 +138,7 @@ def validate_corpus(root=ROOT):
             if row.get('clinical_currency') not in ('CURRENT', 'NOT_APPLICABLE'):
                 errors.append(f'{label}: clinical review is unresolved')
         if row.get('publishable'):
-            if not row.get('verified') or row.get('publication_permission_status') != 'APPROVED' or not row.get('permission_evidence'):
+            if not row.get('verified') or row.get('publication_permission_status') != 'APPROVED' or not has_review_evidence(row.get('permission_evidence')):
                 errors.append(f'{label}: publishable requires verification and publication rights')
         if row.get('countable') != row.get('publishable'):
             errors.append(f'{label}: countable must reflect publishable state')

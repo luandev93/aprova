@@ -29,3 +29,7 @@ Transcrições de HTML em `transcribed_post_resource_*` não preenchem `final_an
 ## Contagens derivadas — lote 012
 
 O validador compara status.json com contagens calculadas por disciplina candidata, banca e proveniência do gabarito: pareamentos históricos, primária, espelho documental e transcrição textual separada. Não são frequências de incidência no edital nem quantidades aprovadas. Datas previstas ficam em campos scheduled_*; não preencher exam_date só a partir de um calendário.
+
+## Evidência não pode ser marcador pendente — lote 015
+
+O controle automatizado exige texto não vazio em gate_evidence P1–P13 quando VERIFIED, e em permission_evidence quando publicável. Rejeita PENDING, NOT_RUN, TODO, TBD, UNKNOWN, booleanos e espaços. Vinte e sete testes incluem fixtures temporárias com evidência aceita e tentativas de promoção sem evidência. Isto valida estrutura e marcadores, não a veracidade ou suficiência médica/jurídica do texto. Registros reais continuam zero verificados/publicáveis.

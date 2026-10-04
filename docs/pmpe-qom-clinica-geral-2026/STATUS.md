@@ -1,14 +1,14 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 014 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 015 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Vinte e um testes.
+161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 27 testes.
 
 | Métrica | Estado |
 |---|---|
 | Matriz | 62 tópicos comparados com texto primário CEPE; NOT_FROZEN |
 | Português | BLOCKED_PENDING_OFFICIAL_CONFIRMATION |
-| Retificações | INCOMPLETE; consulta CEPE limitada |
+| Retificações | INCOMPLETE; consulta CEPE limitada e AOCP 714 sem documentos extraídos |
 | Âncoras verificadas | 0 |
 | Aulas / disciplinas concluídas | 0 / 0 |
 | Revisões médica, editorial, jurídica, gabarito e anti-reuso | NOT_RUN |
@@ -19,7 +19,7 @@ Atualizado em 04/10/2026 · checkpoint 014 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Confirmar PDF/primária e pareceres SES-PE (texto espelhado indica Q9/Q35 anuladas); revisar codificação por número e aderência ampla. Ampliar HP AOCP/SP, resolver Português/retificações PMPE e confirmar primárias PMGO/UFPA antes do marco 1.
+Obter documentos do certame AOCP 714 e reconciliar Português/retificações; página localizada, conteúdo dinâmico ainda indisponível. Confirmar primárias/PDF e pareceres SES-PE, PMPE 2024, PMGO e UFPA; ampliar HP/SP antes do marco 1.
 
 ## Histórico significativo
 
@@ -39,12 +39,13 @@ Confirmar PDF/primária e pareceres SES-PE (texto espelhado indica Q9/Q35 anulad
 | 012 | Contagens do painel derivadas do corpus; 21 testes e cronologia primária IAUPE |
 | 013 | Aderência SES-PE corrigida contra matriz SP; estatuto fora do escopo |
 | 014 | Dez referências História PE da AOCP 2024, tipo 02; primária/key pendentes |
+| 015 | Evidências pendentes impedem verificação/publicação; 27 testes e lead AOCP 714 |
 
 ## Integridade e validação
 
-21 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
+27 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 012 — success](https://github.com/luandev93/aprova/actions/runs/37205702023). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 014 — success](https://github.com/luandev93/aprova/actions/runs/37209653762). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -55,3 +56,9 @@ SES-PE Q13/18/26 correspondem a Redes de Atenção, Segurança do Paciente e Qua
 ## História AOCP — lote 014
 
 Dez referências HP da PMPE AOCP 2024, tipo 02 (Q11–20), recuperadas de SRC-027. 161 referências totais: 150 AOCP + 11 IAUPE; HP 21, das quais 10 AOCP. Primária, data, anulações, direitos e revisão independente pendentes; respostas null. SRC-028 corrobora temas, sem tomar sua numeração ou comentário por gabarito. Não contar outros tipos nem usar essas dez como âncora calibrada. CI lote 013 success: https://github.com/luandev93/aprova/actions/runs/37205820088 .
+
+## Evidência de revisão e publicação — lote 015
+
+VERIFIED exige evidência textual não vazia para cada P1–P13. Publicável exige evidência de permissão sob o mesmo controle. PENDING, NOT_RUN, TODO, TBD, UNKNOWN, valores booleanos e espaços não bastam. Fixtures temporárias testam os caminhos positivos e negativos; nenhum registro real foi aprovado. Os testes não autenticam evidências nem executam revisão médica/jurídica.
+
+SRC-029: https://www.institutoaocp.org.br/concursos/714 . Busca indexada associa o endereço ao PMPE 001/2026; leitura direta retorna estrutura comum do site, sem documentos. É lead no domínio oficial, não confirmação integral do edital/retificações. Obter documentos publicados e reconciliar com SRC-015 antes de resolver Português. Não usar 588 (2024) ou 589 (outro certame).
