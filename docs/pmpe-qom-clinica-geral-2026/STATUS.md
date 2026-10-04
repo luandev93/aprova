@@ -1,13 +1,13 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 024 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 025 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-210 referências; zero verificadas/publicáveis. CE 81 (três legais), LP 28, GS 50, HP 21, SP 15 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 40 testes.
+222 referências; zero verificadas/publicáveis. CE 88 (três legais), LP 28, GS 52, HP 21, SP 18 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 40 testes.
 
 | Métrica | Estado |
 |---|---|
 | Matriz | 62 tópicos comparados com texto primário CEPE; NOT_FROZEN |
-| Coleta por tópico | 52/62 com candidatas, 10 lacunas; zero com publicáveis |
+| Coleta por tópico | 53/62 com candidatas, 9 lacunas; zero com publicáveis |
 | Português | BLOCKED_PENDING_OFFICIAL_CONFIRMATION |
 | Retificações | INCOMPLETE; consulta CEPE limitada e AOCP 714 sem documentos extraídos |
 | Âncoras verificadas | 0 |
@@ -20,7 +20,7 @@ Atualizado em 04/10/2026 · checkpoint 024 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF Administrativo tipo 02. Rever aderência hospitalar de GS-13/17/18/21 e atualização CE-20. Resolver Português/retificações PMPE 714/CEPE. Ampliar 10 lacunas, sobretudo gestão de projetos/informação/investimentos e clínica, confirmar direitos antes do marco 1. Priorizar CE-14/15, HP-08, GS-19/20/22 e SP-08/09/10/11; parear acesso direto ENARE tipo 04 com definitivo próprio.
+Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF Administrativo tipo 02. Rever aderência hospitalar de GS-13/17/18/21 e atualização CE-20. Resolver Português/retificações PMPE 714/CEPE. Ampliar 9 lacunas, sobretudo gestão de projetos/informação/investimentos e clínica, confirmar direitos antes do marco 1. Priorizar CE-14, HP-08, GS-19/20/22 e SP-08/09/10/11; parear acesso direto ENARE tipo 04 com definitivo próprio. Resolver divergências SRC-042/043 sem certificar definitivo por título secundário; obter caderno Médico Auditor SES-SC SRC-044 para GS-20/SP-08.
 
 ## Histórico significativo
 
@@ -52,11 +52,13 @@ Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF 
 
 | 024 | Treze candidatas médicas ENARE; três lacunas recebem referências; 40 testes |
 
+| 025 | Doze referências ENARE e auditoria de versões; CE-15 com candidata ampla |
+
 ## Integridade e validação
 
 40 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 023 — success](https://github.com/luandev93/aprova/actions/runs/37225540786). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 024 — success](https://github.com/luandev93/aprova/actions/runs/37226322718). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -123,3 +125,9 @@ Treze candidatas AOCP acesso direto tipo 04, SRC-042; 210 referências totais, 1
 Respostas null; primária, definitivo, anulações, direitos e revisão clínica independente pendentes. Não transferir o preliminar de Odontologia para este caderno, nem multiplicar tipos/programas. Caso clínico é somente uma característica candidata do texto, sem validação médica. [Auditoria](ENARE_RESEARCH.md).
 
 Lote 024: duas regressões de História agora selecionam subject_candidate HP explicitamente, sem depender da última linha do corpus. Quarenta testes mantidos; nenhuma regra de aprovação relaxada.
+
+## Ampliação e versões ENARE — lote 025
+
+Doze referências adicionais (sete CE, três SP, duas GS): 222 totais, 211 AOCP + 11 IAUPE; CE 88 (85 médicas/três legais), SP 18, GS 52. Coleta em 53/62 tópicos (85,5%), nove lacunas; zero aprovadas. CE-15 recebe candidata ampla, sem comprovar suficiência.
+
+Auditoria de versões [ENARE_RESEARCH.md](ENARE_RESEARCH.md): SRC-042/043 têm gabaritos sem versão oficial certificada e divergências. Nenhuma resposta promovida, anulação PENDING. SRC-044 é lead Médico Auditor SES-SC, sem posição/tipo, excluído das quantidades. Quarenta testes permanecem.

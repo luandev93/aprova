@@ -153,3 +153,12 @@ PMDF 66/2022 é seleção interna administrativa; não confundir com saúde/QOPM
 | SRC-042 | https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2023/10/30124003/Prova-Enare-R1.pdf | Espelho Medway, T4361001N, tipo 04, 27 páginas, cem objetivas declaradas. Capa identifica edital médico 03/2023, quarta edição 2023/2024; cabeçalhos AOCP. Apenas treze posições médicas selecionadas; texto e páginas impressas lidos, visual independente pendente. Sem gabarito lido ou licença. |
 
 SRC-041 permanece lead oficial sem documento de resposta. Data efetiva null; ano da edição não prova aplicação.
+
+## Lote 025 — leitura ampliada e versões não confirmadas
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-043 | https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2023/12/22111553/ENARE-2024-Objetiva-R1.pdf | Reprodução didática Medway, 54 páginas; não documento oficial definitivo. Respostas na página PDF 46, sem versão oficial confirmada. Q5 sem letra no texto; marcadores ANULADA destacados sem vínculo visual confirmado. Nenhuma resposta promovida. |
+| SRC-044 | https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2026-ses-sc-medico-auditor | Catálogo SES-SC Médico Auditor, sessenta questões declaradas, data secundária 10/01/2026. Links de questões e categorias são leads; nenhum caderno/tipo/posição confirmado. Não gera referências. |
+
+SRC-042 ampliada em doze posições. Sua última página tem GABARITO sem identificação preliminar/definitiva; permanece UNKNOWN. SRC-043 diverge em Q23 e tem entradas sem letra: não certificar anulações pelo alinhamento da extração.

@@ -44,3 +44,28 @@ SRC-042, espelho distinto do caderno multiprofissional SRC-035. T4361001N, tipo 
 | Q19 | 6 | CE-13: Farmacologia da osteoporose |
 
 Q3 é candidata ampla a psicologia médica, por comunicação com o paciente; não representa todo CE-12. Q14 e Q17 abordam partes de CE-19/18. Q8 contém ECG: a imagem não foi validada, nem diagnóstico/resposta inferidos. Nenhum texto integral ou alternativa reproduzido. Gabarito Odontologia não corresponde a este edital/tipo. Outros tipos e programas não acrescentam cópias ao corpus. Data efetiva, primária, definitivo, pareceres, deduplicação textual, direitos e revisão independente pendentes.
+
+## Bloco preventivo/social — lote 025
+
+Doze posições adicionais SRC-042, total vinte e cinco catalogadas deste tipo.
+
+| Posição | Página | Tema candidato |
+|---|---:|---|
+| Q81 | 20 | CE-01: Avaliação multidimensional |
+| Q83 | 21 | CE-12: Empatia no atendimento |
+| Q85 | 22 | CE-12: Sofrimento e relação terapêutica |
+| Q86 | 22 | SP-05: Segurança diagnóstica |
+| Q87 | 22 | CE-15: Decisão compartilhada e riscos do rastreamento |
+| Q89 | 23 | SP-04: Promoção da atividade física |
+| Q90 | 23 | CE-12: Comunicação na hesitação vacinal |
+| Q91 | 23 | CE-08: Infecção respiratória em HIV |
+| Q92 | 24 | SP-01: Cuidado interdisciplinar |
+| Q94 | 25 | GS-07: Desenho de investigação epidemiológica |
+| Q95 | 25 | CE-06: Diabetes tipo 2 |
+| Q98 | 26 | GS-08: Notificação de agravo |
+
+Q87 é match amplo CE-15, por decisão compartilhada e avaliação de riscos/benefícios; não cobre hierarquia de evidências nem todo o tópico. Q86/89/92 são match amplo aos programas SP, sem confirmar instrumentos normativos. Casos em SP/GS não recebem classificação clínica CE.
+
+### Gabaritos encontrados, versão pendente
+
+SRC-042 termina em GABARITO sem versão. SRC-043 é material didático e não comprova definitivo; em Q23 suas letras divergem. Q5 aparece com letra em SRC-042 e sem letra no texto de SRC-043; marcadores de anulação têm alinhamento não confirmado. Investigar antes de resolver a candidata Q5. Mantidos final_answer/official_answer null, key UNKNOWN, annulled null/PENDING; zero novas respostas pareadas.

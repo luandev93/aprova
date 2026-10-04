@@ -3,7 +3,7 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 52,
+  "topics_with_candidates": 53,
   "topics_without_candidates": [
     "HP-08",
     "GS-19",
@@ -13,8 +13,7 @@
     "SP-09",
     "SP-10",
     "SP-11",
-    "CE-14",
-    "CE-15"
+    "CE-14"
   ],
   "topics_with_publishable_references": 0,
   "unmapped_references": [
@@ -385,29 +384,31 @@
     {
       "topic_id": "GS-07",
       "text": "Epidemiologia, conceitos fundamentais; medidas de frequência, associação e impacto; principais desenhos de estudos epidemiológicos",
-      "references_found": 2,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 2,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q022",
-        "ENARE-2023-ODONTO-T01-Q001"
+        "ENARE-2023-ODONTO-T01-Q001",
+        "ENARE-2023-AD-T04-Q094"
       ]
     },
     {
       "topic_id": "GS-08",
       "text": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
-      "references_found": 4,
+      "references_found": 5,
       "annulled_references": 0,
-      "non_annulled_candidates": 4,
+      "non_annulled_candidates": 5,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q012",
         "SESPE-2018-SANITARISTA-01-Q027",
         "SESPE-2018-SANITARISTA-01-Q028",
-        "SESPE-2018-SANITARISTA-01-Q029"
+        "SESPE-2018-SANITARISTA-01-Q029",
+        "ENARE-2023-AD-T04-Q098"
       ]
     },
     {
@@ -581,13 +582,14 @@
     {
       "topic_id": "SP-01",
       "text": "Abordagem Multidisciplinar para a Atenção Psicossocial e Saúde Mental (Guia de Primeiros Cuidados Psicológicos para Trabalhadores de Campo, OMS, 2011 e Proteção da Saúde Mental em Situações de Epidemias, OPAS/OMS, 2006, abordagem multiprofi ssional e interdisciplinar do cuidado e colaboração interprofi ssional em saúde) e Marco para Ação e Educação Interprofi ssional em Saúde (OMS, 2010)",
-      "references_found": 1,
+      "references_found": 2,
       "annulled_references": 0,
-      "non_annulled_candidates": 1,
+      "non_annulled_candidates": 2,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "ENARE-2023-ODONTO-T01-Q016"
+        "ENARE-2023-ODONTO-T01-Q016",
+        "ENARE-2023-AD-T04-Q092"
       ]
     },
     {
@@ -618,26 +620,28 @@
     {
       "topic_id": "SP-04",
       "text": "Política Nacional de Promoção à Saúde Portaria nº 2.446, de 11 de novembro de 2014, consolidada na Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017, e alterações posteriores), Política Nacional de Práticas Integrativas e Complementares em Saúde (Portaria nº 971 de 2006, Portaria nº 849 de 2017, Portaria nº 702 de 2018 do Ministério da Saúde, e alterações posteriores)",
-      "references_found": 1,
-      "annulled_references": 0,
-      "non_annulled_candidates": 1,
-      "verified_references": 0,
-      "publishable_references": 0,
-      "reference_ids": [
-        "ENARE-2023-ODONTO-T01-Q019"
-      ]
-    },
-    {
-      "topic_id": "SP-05",
-      "text": "Programa Nacional de Segurança do Paciente (Portaria no 529, de 1o de abril de 2013)",
       "references_found": 2,
       "annulled_references": 0,
       "non_annulled_candidates": 2,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
+        "ENARE-2023-ODONTO-T01-Q019",
+        "ENARE-2023-AD-T04-Q089"
+      ]
+    },
+    {
+      "topic_id": "SP-05",
+      "text": "Programa Nacional de Segurança do Paciente (Portaria no 529, de 1o de abril de 2013)",
+      "references_found": 3,
+      "annulled_references": 0,
+      "non_annulled_candidates": 3,
+      "verified_references": 0,
+      "publishable_references": 0,
+      "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q018",
-        "ENARE-2023-ODONTO-T01-Q003"
+        "ENARE-2023-ODONTO-T01-Q003",
+        "ENARE-2023-AD-T04-Q086"
       ]
     },
     {
@@ -735,13 +739,14 @@
     {
       "topic_id": "CE-01",
       "text": "Cuidados gerais com o paciente em medicina interna",
-      "references_found": 1,
+      "references_found": 2,
       "annulled_references": 0,
-      "non_annulled_candidates": 1,
+      "non_annulled_candidates": 2,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q018"
+        "PMGO-2022-CG-T01-Q018",
+        "ENARE-2023-AD-T04-Q081"
       ]
     },
     {
@@ -830,9 +835,9 @@
     {
       "topic_id": "CE-06",
       "text": "Doenças endócrinas: diabetes mellitus; hipotireoidismo e hipertireoidismo; tireoidite e nódulos tireoidianos; distúrbios das glândulas suprarenais; distúrbios das glândulas paratireóides",
-      "references_found": 8,
+      "references_found": 9,
       "annulled_references": 0,
-      "non_annulled_candidates": 8,
+      "non_annulled_candidates": 9,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -843,7 +848,8 @@
         "EBSERH-UFPA-2016-CM-M02780-Q045",
         "EBSERH-UFPA-2016-CM-M02780-Q046",
         "EBSERH-UFPA-2016-CM-M02780-Q047",
-        "EBSERH-UFPA-2016-CM-M02780-Q048"
+        "EBSERH-UFPA-2016-CM-M02780-Q048",
+        "ENARE-2023-AD-T04-Q095"
       ]
     },
     {
@@ -863,9 +869,9 @@
     {
       "topic_id": "CE-08",
       "text": "Doenças infecciosas e terapia antibiótica",
-      "references_found": 9,
+      "references_found": 10,
       "annulled_references": 0,
-      "non_annulled_candidates": 9,
+      "non_annulled_candidates": 10,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -877,7 +883,8 @@
         "PMGO-2022-CG-T01-Q044",
         "PMGO-2022-CG-T01-Q046",
         "ENARE-2023-AD-T04-Q002",
-        "ENARE-2023-AD-T04-Q006"
+        "ENARE-2023-AD-T04-Q006",
+        "ENARE-2023-AD-T04-Q091"
       ]
     },
     {
@@ -923,13 +930,16 @@
     {
       "topic_id": "CE-12",
       "text": "Psicologia médica",
-      "references_found": 1,
+      "references_found": 4,
       "annulled_references": 0,
-      "non_annulled_candidates": 1,
+      "non_annulled_candidates": 4,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "ENARE-2023-AD-T04-Q003"
+        "ENARE-2023-AD-T04-Q003",
+        "ENARE-2023-AD-T04-Q083",
+        "ENARE-2023-AD-T04-Q085",
+        "ENARE-2023-AD-T04-Q090"
       ]
     },
     {
@@ -959,12 +969,14 @@
     {
       "topic_id": "CE-15",
       "text": "Medicina baseada em evidências",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "ENARE-2023-AD-T04-Q087"
+      ]
     },
     {
       "topic_id": "CE-16",
