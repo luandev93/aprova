@@ -29,11 +29,13 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Conferir corpus estruturado e impedir contagens sem gates; obter caderno primário PMGO, resolver fonte oficial/Português PMPE e expandir corpus estratificado GS/SP/HP. Não iniciar inéditas.",
-  "checkpoint_batch": "003",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_002",
-  "previous_checkpoint_commit": "d4e5340e7e4238d4a83bb55b99197c5188016286",
+  "next_action": "Expandir o lead EBSERH CH-UFPA 2016 com referências individuais e documentos pareados; continuar busca primária PMPE/Português e caderno PMGO. Não iniciar inéditas.",
+  "checkpoint_batch": "004",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_003",
+  "previous_checkpoint_commit": "e0099d3331f8a37daac61a2f28f94c21d0cbedeb",
   "historical_key_entries_paired": 50,
   "clinical_references_thematically_coded": 40,
-  "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED"
+  "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
+  "corpus_consistency_check": "PASS_LOCAL",
+  "corpus_regression_tests": 8
 }

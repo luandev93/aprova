@@ -31,7 +31,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 3. Atualizar STATUS, status.json e HANDOFF no mesmo commit de toda alteração significativa.
 4. Executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
 
-A validação documental no GitHub verifica essa rotina. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
+A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
 
 ## Estrutura da plataforma
 

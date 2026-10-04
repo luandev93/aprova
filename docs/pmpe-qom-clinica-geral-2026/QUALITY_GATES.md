@@ -17,3 +17,5 @@ P1 prova; P2 banca; P3 ano; P4 cargo; P5 item; P6 gabarito oficial; P7 definitiv
 ## Gate documental por commit
 
 Executar `python3 scripts/pmpe_checkpoint.py --check`. CI impede alteração no escopo PMPE sem STATUS/HANDOFF no mesmo commit. Esse gate checa completude documental/estado, **não valida medicina, direitos ou banco**. Relatórios que ainda não executaram a auditoria permanecem NOT_RUN.
+
+Corpus estruturado: `scripts/pmpe_corpus.py` rejeita IDs/posições duplicadas, divergência de chave histórica, anulações aprovadas, temas/tipos inválidos e contagens não derivadas do ledger. VERIFIED requer 13 PASS e proveniência de revisão; publicável requer direitos. `scripts/pmpe_corpus_test.py` protege contra regressão. PASS automatizado significa consistência de registros, não autenticidade da evidência ou certificação médica/jurídica.

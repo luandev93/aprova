@@ -51,3 +51,7 @@ Lote 002: catálogo de 50 IDs sem republicar stems, definitivo/pareceres primár
 ## Checkpoint 003 — situação mais recente
 
 50 referências, 50 posições de key histórico pareadas, 40 temas CE candidatos; verified=0/publishable=0/originals=0. Codificação de estilo/tema é preliminar. CI lote 002 success: https://github.com/luandev93/aprova/actions/runs/37201593705 . Caderno primário PMGO e Português PMPE continuam pendentes. Próximo: conferir corpus estruturado e impedir contagem sem gates; expandir fontes GS/SP/HP; nenhuma inédita antes do marco 1.
+
+## Checkpoint 004 — controle de integridade
+
+Validador do corpus integrado ao checkpoint/CI. 8 testes de regressão PASS local: duplicata por prova/tipo/número, anulações, gates, direitos, contagens, tema/tipo e chave histórica. CI lote 003 success: https://github.com/luandev93/aprova/actions/runs/37202121625 . Encontradas=50/verificadas=0/publicáveis=0. Próximo: expandir lead EBSERH CH-UFPA e obter primárias PMPE/PMGO. Validador garante consistência, não aprovação editorial/médica/jurídica.

@@ -1,0 +1,70 @@
+"""Regression checks for inflated corpus counts and silent approval."""
+import copy
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from pmpe_corpus import DOC_PATH, ROOT, validate_corpus
+
+
+class CorpusIntegrityTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.doc = self.root / DOC_PATH
+        self.doc.mkdir(parents=True)
+        for name in ('past-question-references.json', 'past-exams.json',
+                     'edital-topics.json', 'status.json', 'SOURCE_LEDGER.md'):
+            (self.doc / name).write_bytes((ROOT / DOC_PATH / name).read_bytes())
+        self.data = json.loads((self.doc / 'past-question-references.json').read_text())
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def errors(self):
+        (self.doc / 'past-question-references.json').write_text(json.dumps(self.data))
+        return validate_corpus(self.root)[0]
+
+    def test_current_ledger_is_consistent(self):
+        self.assertEqual(self.errors(), [])
+
+    def test_duplicate_reference_is_rejected_even_with_unique_id(self):
+        duplicate = copy.deepcopy(self.data['references'][0])
+        duplicate['id'] += '-duplicate'
+        self.data['references'].append(duplicate)
+        self.assertTrue(any('duplicate exam/type/number' in e for e in self.errors()))
+
+    def test_annulled_cannot_count(self):
+        row = next(r for r in self.data['references'] if r['annulled'])
+        row.update(countable=True, publishable=True)
+        self.assertTrue(any('annulled item cannot enter' in e for e in self.errors()))
+
+    def test_verified_without_all_gates_is_rejected(self):
+        self.data['references'][10]['verified'] = True
+        self.assertTrue(any('all P1-P13 PASS' in e for e in self.errors()))
+
+    def test_publishable_without_rights_is_rejected(self):
+        self.data['references'][10].update(publishable=True, countable=True)
+        self.assertTrue(any('publication rights' in e for e in self.errors()))
+
+    def test_inflated_status_is_rejected(self):
+        path = self.doc / 'status.json'
+        state = json.loads(path.read_text())
+        state['past_questions_verified'] = 50
+        path.write_text(json.dumps(state))
+        self.assertTrue(any('status=50 ledger=0' in e for e in self.errors()))
+
+    def test_unknown_topic_and_wrong_type_are_rejected(self):
+        self.data['references'][10].update(topic='CE-99', exam='Tipo 02')
+        errors = self.errors()
+        self.assertTrue(any('unknown topic' in e for e in errors))
+        self.assertTrue(any('inconsistent exam' in e for e in errors))
+
+    def test_key_cannot_be_assigned_to_annulled_question(self):
+        row = next(r for r in self.data['references'] if r['annulled'])
+        row.update(official_answer='A', final_answer='A', answer_key_symbol='A')
+        self.assertTrue(any('null answer and X' in e for e in self.errors()))
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -30,6 +30,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 scripts/pmpe_checkpoint.py --check
+          python3 scripts/pmpe_corpus_test.py
           if [[ "$EVENT_NAME" == "pull_request" ]]; then
             base="$PR_BASE_SHA"
           else

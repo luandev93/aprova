@@ -5,6 +5,7 @@ import json
 import re
 import subprocess
 from pathlib import Path
+from pmpe_corpus import validate_corpus
 
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / 'docs/pmpe-qom-clinica-geral-2026'
@@ -41,6 +42,8 @@ def validate(root=ROOT):
     for field in ('phase', 'branch', 'base_commit', 'latest_commit', 'updated_at', 'next_action'):
         if not state.get(field):
             errors.append(f'Missing continuity field: {field}')
+    corpus_errors, _ = validate_corpus(root)
+    errors.extend(corpus_errors)
     if state.get('release_status') == 'READY_FOR_PUBLICATION':
         # This is a documentary consistency check, not a release certification.
         if state['total_validated'] < 3000 or state['past_questions_publishable'] < 2000 or state['original_questions_validated'] < 1000:
