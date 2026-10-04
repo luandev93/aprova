@@ -25,7 +25,7 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
   const progress = subjects.map((subject) =>
     subject.total_lessons > 0 ? Math.min(100, (subject.completed_lessons / subject.total_lessons) * 100) : 0,
   );
-  const overall = moduleLessonProgress(subjects);
+  const overall = Math.round(moduleLessonProgress(subjects));
 
   return (
     <section className="panel" aria-labelledby="module-progress-title">
