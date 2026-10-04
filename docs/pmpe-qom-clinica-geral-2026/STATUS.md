@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 012 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 013 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-151 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 32, HP 11, SP 1 e 14 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Vinte e um testes.
+151 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 11, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Vinte e um testes.
 
 | Métrica | Estado |
 |---|---|
@@ -37,11 +37,16 @@ Confirmar PDF/primária e pareceres SES-PE (texto espelhado indica Q9/Q35 anulad
 | 010 | Corrigida herança de metadados HP; proveniência vinculada à prova e 17 testes |
 | 011 | SES-PE reconferida por número; cinco temas recuperados e transcrição pós-recursos isolada |
 | 012 | Contagens do painel derivadas do corpus; 21 testes e cronologia primária IAUPE |
+| 013 | Aderência SES-PE corrigida contra matriz SP; estatuto fora do escopo |
 
 ## Integridade e validação
 
 21 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 011 — success](https://github.com/luandev93/aprova/actions/runs/37205511827). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 012 — success](https://github.com/luandev93/aprova/actions/runs/37205702023). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
+
+## Aderência à matriz — lote 013
+
+SES-PE Q13/18/26 correspondem a Redes de Atenção, Segurança do Paciente e Qualidade, tópicos SP-03/05/06 do edital alvo. Q20 trata do estatuto dos servidores estaduais e fica fora do escopo. Distribuição corrigida: GS 29, SP 3, fora 15. Temas candidatos, sem confirmação independente ou aprovação. CI lote 012 success: https://github.com/luandev93/aprova/actions/runs/37205702023 .

@@ -8575,13 +8575,13 @@
       "answer_document_page": null,
       "annulled": null,
       "annulation_review_status": "PENDING",
-      "topic": "GS-03",
+      "topic": "SP-03",
       "subtopic": null,
       "difficulty": null,
       "verified_at": null,
       "located_at": "2026-10-04",
       "pmpe_match": "PENDING",
-      "subject_candidate": "GS",
+      "subject_candidate": "SP",
       "clinical_currency": "NOT_APPLICABLE",
       "normative_currency": "PENDING",
       "publication_permission_status": "REVIEW_REQUIRED",
@@ -8619,7 +8619,7 @@
         "P10": "PENDING",
         "P11": "PENDING",
         "P12": "PENDING",
-        "P13": "GS-03 candidate; independent review pending"
+        "P13": "SP-03 candidate; independent review pending"
       },
       "coding_status": "SINGLE_PASS_RESEARCH_CODING_PENDING_INDEPENDENT_REVIEW",
       "answer_key_symbol": null,
@@ -8635,7 +8635,7 @@
       "match_review_status": "SINGLE_PASS_PENDING_INDEPENDENT_REVIEW",
       "content_review_source_id": "SRC-023",
       "content_comparison_source_id": "SRC-024",
-      "scope_fit_candidate": "BROAD_CONTEXT_REVIEW_REQUIRED"
+      "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
     },
     {
       "id": "SESPE-2018-SANITARISTA-01-Q014",
@@ -8990,13 +8990,13 @@
       "answer_document_page": null,
       "annulled": null,
       "annulation_review_status": "PENDING",
-      "topic": "GS-17",
+      "topic": "SP-05",
       "subtopic": null,
       "difficulty": null,
       "verified_at": null,
       "located_at": "2026-10-04",
       "pmpe_match": "PENDING",
-      "subject_candidate": "GS",
+      "subject_candidate": "SP",
       "clinical_currency": "NOT_APPLICABLE",
       "normative_currency": "PENDING",
       "publication_permission_status": "REVIEW_REQUIRED",
@@ -9034,7 +9034,7 @@
         "P10": "PENDING",
         "P11": "PENDING",
         "P12": "PENDING",
-        "P13": "GS-17 candidate; independent review pending"
+        "P13": "SP-05 candidate; independent review pending"
       },
       "coding_status": "SINGLE_PASS_RESEARCH_CODING_PENDING_INDEPENDENT_REVIEW",
       "answer_key_symbol": null,
@@ -9049,7 +9049,7 @@
       "answer_source_locator": "HTML seção Sanitarista (Diarista) Prova 1; linhas 2305–2310 da extração consultada",
       "match_review_status": "SINGLE_PASS_PENDING_INDEPENDENT_REVIEW",
       "content_review_source_id": "SRC-017",
-      "scope_fit_candidate": "BROAD_CONTEXT_REVIEW_REQUIRED"
+      "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
     },
     {
       "id": "SESPE-2018-SANITARISTA-01-Q019",
@@ -9155,13 +9155,13 @@
       "answer_document_page": null,
       "annulled": null,
       "annulation_review_status": "PENDING",
-      "topic": "SP-03",
+      "topic": null,
       "subtopic": null,
       "difficulty": null,
       "verified_at": null,
       "located_at": "2026-10-04",
-      "pmpe_match": "PENDING",
-      "subject_candidate": "SP",
+      "pmpe_match": "OUTSIDE_PMPE",
+      "subject_candidate": "OUTSIDE_PMPE",
       "clinical_currency": "NOT_APPLICABLE",
       "normative_currency": "PENDING",
       "publication_permission_status": "REVIEW_REQUIRED",
@@ -9199,7 +9199,7 @@
         "P10": "PENDING",
         "P11": "PENDING",
         "P12": "PENDING",
-        "P13": "SP-03 candidate; independent review pending"
+        "P13": "State civil-servant statute; outside target syllabus"
       },
       "coding_status": "SINGLE_PASS_RESEARCH_CODING_PENDING_INDEPENDENT_REVIEW",
       "answer_key_symbol": null,
@@ -9213,7 +9213,8 @@
       "transcribed_post_resource_answer": "A",
       "answer_source_locator": "HTML seção Sanitarista (Diarista) Prova 1; linhas 2305–2310 da extração consultada",
       "match_review_status": "SINGLE_PASS_PENDING_INDEPENDENT_REVIEW",
-      "content_review_source_id": "SRC-017"
+      "content_review_source_id": "SRC-017",
+      "scope_fit_candidate": "OUTSIDE_EXPLICIT_TARGET_SYLLABUS"
     },
     {
       "id": "SESPE-2018-SANITARISTA-01-Q021",
@@ -9647,13 +9648,13 @@
       "answer_document_page": null,
       "annulled": null,
       "annulation_review_status": "PENDING",
-      "topic": "GS-14",
+      "topic": "SP-06",
       "subtopic": null,
       "difficulty": null,
       "verified_at": null,
       "located_at": "2026-10-04",
       "pmpe_match": "PENDING",
-      "subject_candidate": "GS",
+      "subject_candidate": "SP",
       "clinical_currency": "NOT_APPLICABLE",
       "normative_currency": "PENDING",
       "publication_permission_status": "REVIEW_REQUIRED",
@@ -9691,7 +9692,7 @@
         "P10": "PENDING",
         "P11": "PENDING",
         "P12": "PENDING",
-        "P13": "GS-14 candidate; independent review pending"
+        "P13": "SP-06 candidate; independent review pending"
       },
       "coding_status": "SINGLE_PASS_RESEARCH_CODING_PENDING_INDEPENDENT_REVIEW",
       "answer_key_symbol": null,
@@ -9706,7 +9707,7 @@
       "answer_source_locator": "HTML seção Sanitarista (Diarista) Prova 1; linhas 2305–2310 da extração consultada",
       "match_review_status": "SINGLE_PASS_PENDING_INDEPENDENT_REVIEW",
       "content_review_source_id": "SRC-017",
-      "scope_fit_candidate": "BROAD_CONTEXT_REVIEW_REQUIRED"
+      "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
     },
     {
       "id": "SESPE-2018-SANITARISTA-01-Q027",

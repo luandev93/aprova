@@ -105,7 +105,7 @@ class CorpusIntegrityTest(unittest.TestCase):
         state = json.loads(path.read_text())
         state['management_references_thematically_coded'] = 27
         path.write_text(json.dumps(state))
-        self.assertTrue(any('management_references_thematically_coded: status=27 ledger=32' in e for e in self.errors()))
+        self.assertTrue(any('management_references_thematically_coded: status=27 ledger=29' in e for e in self.errors()))
 
     def test_unknown_topic_and_wrong_type_are_rejected(self):
         self.data['references'][10].update(topic='CE-99', exam='Tipo 02')
