@@ -28,6 +28,8 @@ export const ImageIcon = (props: IconProps) => <Base {...props}><rect x="3" y="4
 export const PlayIcon = (props: IconProps) => <Base {...props}><path d="m8 5 11 7-11 7z"/></Base>;
 export const PauseIcon = (props: IconProps) => <Base {...props}><path d="M8 5v14M16 5v14"/></Base>;
 export const RotateIcon = (props: IconProps) => <Base {...props}><path d="M20 11a8 8 0 1 0 2 5"/><path d="M20 5v6h-6"/></Base>;
+export const VolumeIcon = (props: IconProps) => <Base {...props}><path d="M11 5 6.5 9H3v6h3.5L11 19Z"/><path d="M15 9.5a4 4 0 0 1 0 5M17.8 6.8a7.5 7.5 0 0 1 0 10.4"/></Base>;
+export const VolumeOffIcon = (props: IconProps) => <Base {...props}><path d="M11 5 6.5 9H3v6h3.5L11 19Z"/><path d="m16 10 5 5M21 10l-5 5"/></Base>;
 export const UserPlusIcon = (props: IconProps) => <Base {...props}><circle cx="9" cy="8" r="3"/><path d="M3 21a6 6 0 0 1 12 0"/><path d="M19 8v6M16 11h6"/></Base>;
 export const MailIcon = (props: IconProps) => <Base {...props}><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></Base>;
 export const EyeIcon = (props: IconProps) => <Base {...props}><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></Base>;
