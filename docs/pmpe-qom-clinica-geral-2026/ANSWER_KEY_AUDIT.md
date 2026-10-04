@@ -19,3 +19,9 @@ Lote 005: gabarito CH-UFPA p.5 é PRELIMINAR; 50 letras guardadas somente em pre
 ## Checkpoint 007 — pareamento UFPA
 
 100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.
+
+## Checkpoint 009 — História PE
+
+151 referências: 140 AOCP e 11 IAUPE para lacuna de HP. Todas permanecem sem aprovação. HP tem 11 candidatas, uma anulada; Q33 cultura classificada por conteúdo, e Q36/42/44 requerem revisão de aderência ampla. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas); quatro anuladas no corpus. Onze testes.
+
+SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada não conta; todos os direitos e revisão histórica/aderência pendentes. O símbolo primário NULA de Q36 é preservado em source_answer_key_symbol e normalizado para X no ledger.

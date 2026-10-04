@@ -51,3 +51,9 @@ Encontradas permanecem 50; verificadas/publicáveis 0. Os 50 gabaritos históric
 140 referências de pesquisa; 0 verificadas/publicáveis/inéditas. Distribuição candidata: CE 65, LP 28, GS 27, SP 1, HP 0; fora 14, desconhecidas 5. Cem posições pareadas com definitivo (50 primárias + 50 espelhadas). Novo caderno SES-PE Sanitarista 2018: 40 referências, 25 examinadas individualmente; gabarito desconhecido. Onze testes. Capacidade de 2.000 anteriores ainda NOT_DEMONSTRATED.
 
 [Capacidade e cobertura](CAPACITY_REPORT.md). Blocos anteriores são histórico dos lotes.
+
+## Checkpoint 009 — História PE
+
+151 referências: 140 AOCP e 11 IAUPE para lacuna de HP. Todas permanecem sem aprovação. HP tem 11 candidatas, uma anulada; Q33 cultura classificada por conteúdo, e Q36/42/44 requerem revisão de aderência ampla. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas); quatro anuladas no corpus. Onze testes.
+
+SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada não conta; todos os direitos e revisão histórica/aderência pendentes. O símbolo primário NULA de Q36 é preservado em source_answer_key_symbol e normalizado para X no ledger.

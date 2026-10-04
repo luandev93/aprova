@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 008 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 009 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-140 referências de pesquisa; 0 verificadas/publicáveis/inéditas. Distribuição candidata: CE 65, LP 28, GS 27, SP 1, HP 0; fora 14, desconhecidas 5. Cem posições pareadas com definitivo (50 primárias + 50 espelhadas). Novo caderno SES-PE Sanitarista 2018: 40 referências, 25 examinadas individualmente; gabarito desconhecido. Onze testes. Capacidade de 2.000 anteriores ainda NOT_DEMONSTRATED.
+151 referências: 140 AOCP e 11 IAUPE para lacuna de HP. Todas permanecem sem aprovação. HP tem 11 candidatas, uma anulada; Q33 cultura classificada por conteúdo, e Q36/42/44 requerem revisão de aderência ampla. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas); quatro anuladas no corpus. Onze testes.
 
 | Métrica | Estado |
 |---|---|
@@ -19,7 +19,7 @@ Atualizado em 04/10/2026 · checkpoint 008 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter fonte primária/gabarito SES-PE Sanitarista 2018 e examinar itens 11–15; captar corpus HP/SP e gestão aplicada sem multiplicar tipos/cargos. Resolver Português/retificações PMPE e confirmar primárias PMGO/UFPA antes do marco 1.
+Confirmar primária/gabarito SES-PE e ler itens 11–15; ampliar HP AOCP e SP/gestão aplicada, revisar aderência IAUPE Q36/42/44 e deduplicar. Resolver Português/retificações PMPE; confirmar primárias PMGO/UFPA antes do marco 1.
 
 ## Histórico significativo
 
@@ -33,7 +33,12 @@ Obter fonte primária/gabarito SES-PE Sanitarista 2018 e examinar itens 11–15;
 | 006 | Anexo PMPE confrontado com CEPE; ED-001/002 também na primária |
 | 007 | Definitivo UFPA espelhado pareado; guard de primária; onze testes |
 | 008 | SES-PE Sanitarista, cobertura/capacidade e painel atual consolidado |
+| 009 | Onze referências HP/cultura IAUPE com caderno/definitivo primários |
 
 CI do lote 007: https://github.com/luandev93/aprova/actions/runs/37203825098 . CI deste lote deve ser consultado pelo SHA do checkpoint. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. PASS documental não é aprovação do curso. Aplicação, produção, banco, importação e publicação não alterados.
+
+Checkpoint 009: corpus de outra banca marcado explicitamente, sem participação na calibração AOCP; distribuição atual em CAPACITY_REPORT.
+
+CI lote 008 confirmado success: https://github.com/luandev93/aprova/actions/runs/37204182196 .

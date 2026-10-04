@@ -63,3 +63,13 @@ SRC-016 · Gabarito Definitivo, EBSERH CH-UFPA 01/2016, edital 02 Área Médica 
 | SRC-019 | Link de gabarito exposto no catálogo | https://www.eticaconcursos.com.br/provas/arquivos/gabarito/instituto-aocp-2018-ses-pe-analista-em-saude-sanitarista-gabarito.pdf | LINK_IDENTIFIED_CONTENT_NOT_ACCESSED; resposta 429; versão/respostas/anulações desconhecidas |
 
 Catalogadas 40 referências por caderno/tipo/posição; não equivalem a 40 questões integralmente examinadas. Capa: 10 Português, 10 SUS, 20 específicos. A classificação de 16–40 é candidata; questão 17 depende de plano estadual histórico fora do PMPE. Cabeçalhos não substituem aderência individual. Nenhum enunciado/alternativa republicado.
+
+## Lote 009 — História PE, outra banca
+
+| ID | Documento | URL | Estado / alcance em 04/10/2026 |
+|---|---|---|---|
+| SRC-020 | IAUPE Praças PMPE 2018, caderno 01, 24 páginas | https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/PROVA%20%20CADERNO%2001.pdf | PRIMARY_ACCESSED; somente Q33 e Q36–45 catalogadas/lidas, páginas 12–17 |
+| SRC-021 | IAUPE gabaritos definitivos Praças PMPE 2018, 4 páginas | https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/110918_GABARITOS%20DEFINITIVOS.pdf | PRIMARY_ACCESSED; caderno 01 p.1, Q36 NULA |
+| SRC-022 | Página oficial do certame Praças 2018 | https://www.upenet.com.br/concluido/2018/18_pm/PM_18.html | PRIMARY_ACCESSED; banca IAUPE e Portaria SAD/SDS 083 de 07/06/2018; data de aplicação ainda não pareada |
+
+IAUPE é outra banca, não AOCP. Estes itens preenchem pesquisa de lacuna de HP, excluídos da calibração/predição de estilo AOCP. Q33 trata cultura apesar do bloco Geografia. Q36 arqueologia pré-colonial anulada; Q42/44 têm aderência ampla/contextual a revisar. Não catalogar 60 posições nem multiplicar tipos sem necessidade. Fonte oficial não equivale a permissão comercial.

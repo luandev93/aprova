@@ -18,3 +18,9 @@ Identidade do candidato PMGO 2022 reforçada por edital, página primária e def
 ## Lote 003 — descrição da prova candidata
 
 Leitura visual concluída dos itens médicos 11–50 do tipo 01 espelhado. Codificação preliminar: 37/40 apresentam cenário de paciente; inclui anuladas. O denominador e método constam em [anchor-descriptive-audit.json](anchor-descriptive-audit.json). Uma prova não estima estilo global nem probabilidade PMPE; dupla codificação ainda pendente. Temas amplos/contextos de 13 itens exigem avaliação adicional de escopo. Não atribuir dificuldade, currency ou score preditivo por impressão. O anexo PMGO inclui tópicos adicionais e tem divergência de rodapé; não transportar o programa ao PMPE.
+
+## Checkpoint 009 — História PE
+
+151 referências: 140 AOCP e 11 IAUPE para lacuna de HP. Todas permanecem sem aprovação. HP tem 11 candidatas, uma anulada; Q33 cultura classificada por conteúdo, e Q36/42/44 requerem revisão de aderência ampla. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas); quatro anuladas no corpus. Onze testes.
+
+SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada não conta; todos os direitos e revisão histórica/aderência pendentes. O símbolo primário NULA de Q36 é preservado em source_answer_key_symbol e normalizado para X no ledger.
