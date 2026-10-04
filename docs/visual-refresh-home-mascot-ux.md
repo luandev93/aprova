@@ -4,37 +4,41 @@ Branch: `feat/mascote-raposa-visual-refresh`
 
 ## Objetivo
 
-Evoluir o visual do APROVA sem alterar o fluxo de estudo já em produção. A raposa deve aumentar identidade, clareza e recompensa, mas nunca competir com aula, questão, alternativa ou navegação.
+Evoluir o visual do APROVA sem alterar o fluxo de estudo já em produção. A raposa reforça identidade e recompensa, mas não pode competir com aula, questão, alternativa ou navegação.
 
 ## Estratégia de rota segura
 
 - usuário autenticado em `/`: continua vendo o Dashboard;
 - visitante não autenticado em `/`: vê a home pública;
-- `/login`: permanece acessível e continua retornando o aluno autenticado para `/`;
+- `/login`: permanece acessível e retorna o aluno autenticado para `/`;
 - nenhuma mudança de rota interna do aluno é necessária.
 
-## Home pública
+## Login
 
-A primeira versão comunica marca APROVA, anúncio da futura preparação PMPE, números objetivos do Edital 001/2026, trilhas futuras marcadas como **em preparação**, proposta do produto e acesso direto ao login.
+O fluxo funcional permanece o mesmo. A atualização visual agora usa:
 
-Claims ainda proibidos enquanto não existirem no produto:
+- marca-d'água de raposa em desenho linear azul no fundo;
+- suporte por e-mail em `contato@oaprovado.com.br` via `mailto:`;
+- ícone pequeno de suporte com silhueta de raposa + olho + headset, usando o mesmo tom visual do ambiente;
+- nenhuma dependência externa para esses desenhos, que são SVG inline.
 
-- plano de TAF incluso;
-- correção individual de redação;
-- preparação psicológica completa;
-- preparação para todas as fases;
-- promessa de aprovação ou contratação.
+A área de suporte não altera autenticação, recuperação de senha ou persistência de sessão.
 
 ## Dashboard autenticado
 
+### Identidade da raposa no hero
+
+O banner `Escolha o que estudar` recebe uma raposa linear em movimento à direita. Não há balão de fala nem animação contínua. O desenho é SVG leve e usa branco/transparência para se integrar ao fundo azul.
+
 ### Controle de som
 
-O banner principal da página inicial passa a ter um controle compacto:
+A página inicial possui controle compacto de som em superfície neutra:
 
-- `Sons ativados`;
-- `Sons desativados`.
-
-A preferência é persistente em `localStorage`, não bloqueia nenhuma função e será consultada pelos futuros efeitos de acerto, erro e conclusão de aula.
+- `Sons` quando habilitado;
+- `Sons desligados` quando desabilitado;
+- toggle visual;
+- preferência persistida em `localStorage`;
+- nenhuma função de estudo depende do estado do som.
 
 Arquivos:
 
@@ -43,129 +47,102 @@ Arquivos:
 
 ### Ícones lineares por profissão
 
-Os cards de **Módulos disponíveis** deixam de repetir o livro genérico quando o cargo é reconhecido e passam a exibir um desenho linear específico, mantendo o mesmo bloco azul-claro e a mesma densidade visual da interface.
+Os cards de módulos usam símbolos específicos quando o cargo é reconhecido. A identificação considera `slug`, nome do módulo e títulos dos cursos.
 
-Ícones implementados:
+Cobertura atual:
 
-- Auxiliar Administrativo → checklist e lápis;
-- Médico Plantonista → estetoscópio e cruz médica;
-- Farmacêutico → almofariz/pistilo e cruz médica;
-- Guarda Civil Municipal → guarda uniformizado;
-- Professor do Ensino Infantil → educador, crianças e blocos;
-- Técnico de Enfermagem → profissional de enfermagem e símbolo médico;
-- Professor I dos Anos Iniciais → professor, livro e ponteiro;
-- Enfermeiro → profissional de enfermagem e estetoscópio;
-- Agente de Combate às Endemias → mosquito com sinal de combate/proibição;
-- ACS → casa, saúde e comunidade.
+- Auxiliar Administrativo;
+- Médico Plantonista;
+- Farmacêutico;
+- Guarda Civil Municipal;
+- Professor do Ensino Infantil;
+- Técnico de Enfermagem;
+- Professor I dos Anos Iniciais;
+- Enfermeiro;
+- Agente de Combate às Endemias;
+- ACS.
 
-A identificação usa `slug`, nome do módulo e títulos dos cursos. Cargos ainda não mapeados continuam usando `BookIcon`, evitando ícone incorreto. Os desenhos são SVG inline com `currentColor`, portanto permanecem nítidos em tamanho pequeno e acompanham automaticamente tema claro/escuro.
+Cargos ainda não mapeados usam `BookIcon`, evitando símbolo incorreto.
 
-Arquivo:
+Arquivo: `apps/web/src/components/profession-icon.tsx`.
 
-- `apps/web/src/components/profession-icon.tsx`.
+### Página do módulo
 
-### Progressão gamificada
+O cabeçalho do módulo agora reutiliza o mesmo símbolo profissional em tamanho maior e os cards dos cursos repetem a identidade do cargo. Isso ocupa o espaço visual antes vazio sem introduzir um asset pesado ou uma skin incorreta.
 
-A lógica interna continua usando **5 faixas iguais**, uma a cada **20%** do progresso ponderado do módulo. Esses números são regra técnica e **não devem aparecer no card de progressão para o aluno**.
+A skin 3D profissional continua prevista para substituir ou complementar esse marcador quando os binários finais forem versionados.
 
-Faixas internas:
+## Progressão gamificada
+
+A regra interna permanece em cinco faixas iguais de 20%, mas esses números não aparecem no card de jornada.
 
 | Faixa técnica | Patente exibida |
 | --- | --- |
-| 0%–19,999...% | Explorador |
+| 0%–19,999...% | Iniciante |
 | 20%–39,999...% | Aprendiz |
-| 40%–59,999...% | Estrategista |
+| 40%–59,999...% | Operacional |
 | 60%–79,999...% | Especialista |
-| 80%–100% | Elite |
+| 80%–100% | Mestre |
 
-### Regra de UX
+O aluno vê:
 
-O aluno vê uma experiência semelhante a progressão de jogos:
-
-- nome da patente atual em destaque;
-- raposa vinculada à patente atual;
-- patentes já conquistadas em cor;
-- patente atual com destaque maior;
+- nome da patente atual;
+- raposa vinculada ao estágio atual;
+- patentes conquistadas em cor;
+- patente atual destacada;
 - patentes futuras desbotadas;
-- texto `Continue avançando para desbloquear ...`;
-- nenhuma porcentagem, número de nível ou `p.p.` no card;
-- o último estágio exibe `Elite` sem criar um sexto nível ao concluir 100%;
-- em 100%, a mensagem muda para jornada concluída.
+- mensagem amigável para desbloquear a próxima patente;
+- nenhuma porcentagem, número de nível ou `p.p.` no card gamificado.
 
-A lógica permanece exata nos bastidores. A troca de patente ocorre sobre o valor bruto real nos limites 20/40/60/80%, sem arredondamento antecipado.
+A troca de patente continua usando o valor bruto real nos limites 20/40/60/80%, sem arredondamento antecipado. `ModuleProgressBar` e `StudyLevelCard` compartilham `moduleLessonProgress`.
 
-`ModuleProgressBar` e `StudyLevelCard` compartilham `moduleLessonProgress`, evitando duas fórmulas de avanço.
+## Feedback nas questões
 
-Arquivos:
+O `QuestionCarousel` já possui feedback visual não bloqueante com **somente a face da raposa**:
 
-- `apps/web/src/lib/module-progress.ts`;
-- `apps/web/src/components/study-level-card.tsx`;
-- `apps/web/src/components/fox-level-mark.tsx`.
+- acerto → smile positivo por aproximadamente 850 ms;
+- erro → smile negativo mais discreto por aproximadamente 750 ms;
+- questão pulada → pequena face pensativa;
+- nenhuma reação bloqueia leitura, correção, próxima questão ou navegação;
+- trocar de questão encerra imediatamente a reação atual.
 
-O antigo card `Prova` do topo foi substituído pela progressão. Data da prova e ritmo necessário continuam no bloco `Hoje` e na contagem regressiva, portanto nenhuma informação operacional foi perdida.
+Arquivo: `apps/web/src/components/fox-reaction.tsx`.
 
-## Onde usar a raposa
+## Áudio
 
-### Home pública
+Sons aprovados:
 
-Personagem maior no hero e em seções de orientação. É um ativo de marca e pode ter mais presença.
+- acerto: `Correct` — DRAGON-STUDIO / Pixabay;
+- erro: `Wrong electricity buzz` — Mixkit;
+- conclusão de aula: `Mission Complete Chime` — SoundShelfStudio / Pixabay.
 
-### Dashboard
+O helper central não bloqueante já foi criado em `apps/web/src/lib/audio-feedback.ts` com dois canais lógicos (`question` e `special`), volumes definidos e respeito à preferência do usuário.
 
-Skin/busto do cargo e card de patente. Sem animação contínua.
+Os binários ainda precisam ser adicionados antes de ligar a reprodução em produção:
 
-### Página do módulo/curso
+```text
+apps/web/public/audio/feedback/correct.mp3
+apps/web/public/audio/feedback/wrong.mp3
+apps/web/public/audio/feedback/lesson-complete.mp3
+```
 
-Skin profissional no cabeçalho, aproximadamente 120–180 px no desktop:
-
-- Farmacêutico → skin farmacêutico;
-- ACS → skin ACS;
-- Guarda Civil Municipal → skin GCM;
-- Auxiliar Administrativo → skin administrativa;
-- cargos médicos → skin médica.
-
-### Questões
-
-Somente faces/smiles:
-
-- correta: face feliz + `Correct`;
-- incorreta: face de erro + `Wrong electricity buzz`;
-- tentar novamente: face pensativa;
-- conquista/perfeito: face celebrando.
-
-Sempre rápido e não bloqueante.
-
-### Conclusão de aula
-
-Face celebrando ou busto pequeno + `Mission Complete Chime`.
-
-### Login
-
-Manter limpo. Futuramente, pequena face da raposa no desktop; reduzir ou ocultar no mobile.
-
-### Sidebar
-
-Não usar a raposa como decoração fixa. O espaço continua sendo o avatar escolhido pelo usuário.
+A ausência dos binários bloqueia o gate de release sonoro, não o restante do visual refresh.
 
 ## Banco privado de avatares de raposa
 
-Implementado em `FoxAvatarPicker`.
+`FoxAvatarPicker` mantém:
 
-Princípios:
-
-- foto pessoal não é obrigatória;
-- nenhum avatar remoto de Google/Gravatar/serviço externo;
-- presets gerados localmente;
-- SVG interno rasterizado para PNG;
-- reutiliza `/api/student/avatar`;
+- foto pessoal opcional;
+- presets locais de raposa;
+- nenhuma dependência de Gravatar/Google/serviço externo;
+- SVG rasterizado localmente para PNG;
+- reutilização de `/api/student/avatar`;
 - sem migration;
-- atualização imediata da sidebar pelo evento `aprova-avatar-updated`.
+- atualização imediata da sidebar.
 
-Presets atuais: Clássica, Oceano, Dourada, Floresta, Aurora, Noturna, Cobalto e Menta.
+Presets: Clássica, Oceano, Dourada, Floresta, Aurora, Noturna, Cobalto e Menta.
 
-## Assets finais do mascote
-
-As imagens 3D finais aprovadas ainda precisam ser adicionadas como binários antes do release final.
+## Assets finais 3D
 
 Estrutura prevista:
 
@@ -198,56 +175,55 @@ Preferir WebP/AVIF e dimensões específicas ao uso.
 
 Workflow: `.github/workflows/validate-web.yml`.
 
-Ela executa:
+Executa:
 
 - `npm ci`;
 - `npm run lint`;
 - `npm run build`.
 
-Deve continuar rodando a cada alteração web nesta branch.
-
 ## Gate de produção
 
-Antes de promoção:
+Antes de promover tráfego:
 
 - lint PASS;
 - Next.js build PASS;
-- login/logout;
+- login/logout e recuperação de senha;
+- suporte abre `contato@oaprovado.com.br`;
 - `/` autenticado continua mostrando Dashboard;
 - `/` anônimo mostra landing;
-- `/login` continua autenticando e retornando para `/`;
 - avatares funcionam sem reload;
-- controle de som persiste após recarregar;
-- ícones de profissão aparecem nos módulos mapeados e o fallback permanece para cargos desconhecidos;
-- progressão troca de patente exatamente nos limites internos;
-- nenhum número técnico de progressão aparece no card gamificado;
-- patentes futuras ficam visualmente desbotadas;
-- teste mobile/PWA;
-- teste dark mode;
-- nenhum deploy direto: canário antes de tráfego de produção.
+- preferência de som persiste após recarregar;
+- ícones profissionais e fallback validados;
+- cabeçalhos de módulos validados em desktop/mobile;
+- progressão muda exatamente nos limites internos;
+- nenhum número técnico aparece no card gamificado;
+- smiles não bloqueiam navegação;
+- dark mode e PWA;
+- binários de áudio adicionados e testados antes de habilitar áudio no canário;
+- canário Cloud Run antes de qualquer promoção para produção.
 
 ## Status
 
 - [x] Branch visual isolada
-- [x] Home pública inicial implementada
-- [x] Login preservado
+- [x] Home pública inicial
+- [x] Login preservado e suporte migrado para e-mail
+- [x] Marca-d'água linear de raposa no login
 - [x] Dashboard autenticado preservado
+- [x] Raposa linear no hero do Dashboard
 - [x] Banco inicial de avatares de raposa
-- [x] Mapa de uso do mascote por tela
 - [x] Ícones lineares por profissão nos cards de módulos
+- [x] Identidade profissional no cabeçalho de módulo
 - [x] Progressão interna em cinco faixas
-- [x] Patentes amigáveis: Explorador → Aprendiz → Estrategista → Especialista → Elite
+- [x] Patentes: Iniciante → Aprendiz → Operacional → Especialista → Mestre
 - [x] Números técnicos removidos da progressão visível
-- [x] Raposa vetorial leve conectada à patente atual
-- [x] Controle persistente de som na página inicial autenticada
+- [x] Controle persistente de som
+- [x] Smile de acerto/erro/pular integrado ao carrossel sem bloqueio
+- [x] Helper central de áudio implementado
 - [x] Workflow automática de lint/build
 - [ ] Adicionar imagens 3D finais do mascote
-- [ ] Integrar skin profissional ao banner do dashboard
-- [ ] Integrar skin profissional aos cabeçalhos de módulo
-- [ ] Integrar smiles às respostas
-- [ ] Integrar smile de conclusão de aula
 - [ ] Adicionar binários de áudio
-- [ ] Implementar helper central de reprodução de áudio
+- [ ] Conectar reprodução de áudio após os binários entrarem
+- [ ] Integrar celebração de conclusão de aula
 - [ ] Testes responsivos finais
 - [ ] Canário Cloud Run
 - [ ] Promoção de tráfego somente após smoke test
