@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 import { FoxReaction } from "@/components/fox-reaction";
+import { playFeedbackSound } from "@/lib/audio-feedback";
 import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
@@ -112,6 +113,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
       }));
       setAnnouncement(result.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
 
+      playFeedbackSound(result.correct ? "correct" : "wrong");
       if (reactionTimer.current) clearTimeout(reactionTimer.current);
       setReaction(result.correct ? "correct" : "wrong");
       reactionTimer.current = setTimeout(() => setReaction(null), result.correct ? 850 : 750);
