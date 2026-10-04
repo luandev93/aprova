@@ -45,3 +45,7 @@ Matriz alvo prevalece sobre categorias genéricas de catálogo: SES Q13/18/26 �
 ## Ampliação 014
 
 161 referências; HP 21 (10 AOCP 2024 tipo 02 Q11–20 e 11 IAUPE 2018). SRC-027 espelho textual com páginas/posições conhecidas; SRC-028 comentário preliminar só corrobora temas. Dez respostas null, anulações desconhecidas, todos os gates pendentes. Não duplicar tipos/cargos nem declarar calibração.
+
+## Ampliação 017
+
+173 referências, 162 AOCP + 11 IAUPE. Doze posições SES-SC Sanitarista tipo 01 adicionadas como candidatas GS/SP, sem key/primária. Dados e limites em [SES_SC_RESEARCH.md](SES_SC_RESEARCH.md). Não constituem calibração ou quantidade aprovada.

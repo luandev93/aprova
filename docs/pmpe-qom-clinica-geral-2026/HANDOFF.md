@@ -2,9 +2,9 @@
 
 ## Ponto de retomada
 
-Checkpoint 016, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 017, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
+173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
@@ -35,7 +35,7 @@ python3 scripts/pmpe_corpus_test.py
 python3 scripts/pmpe_coverage.py --check
 ```
 
-30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 015 success: 37210144064. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 016 success: 37210338400. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -47,7 +47,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 012 — success](https://github.com/luandev93/aprova/actions/runs/37205702023).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 016 — success](https://github.com/luandev93/aprova/actions/runs/37210338400).
 
 ## Aderência à matriz — lote 013
 
@@ -68,3 +68,7 @@ SRC-029: https://www.institutoaocp.org.br/concursos/714 . Busca indexada associa
 [Mapa de lacunas](TOPIC_COVERAGE.md) e [dados vinculados às referências](topic-coverage.json): 36/62 tópicos com candidatas não marcadas como anuladas, 26 sem, zero com itens publicáveis. 43 referências sem tópico desta matriz (28 LP pendentes + 15 fora) não cobrem tópicos. Anulação desconhecida não é anulação resolvida; candidata não comprova cobertura dos subtemas. Relatório de coleta, sem frequência preditiva ou autorização de inéditas.
 
 Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; checkpoint/CI rejeitam relatório desatualizado. Trinta testes incluem anulação, referências sem tópico e detecção de relatório alterado. Priorizar as lacunas no próximo ciclo de descoberta, mantendo a confirmação documental e o marco 1 pendentes.
+
+## Coleta SES-SC — lote 017
+
+[Auditoria da descoberta](SES_SC_RESEARCH.md): doze candidatas tipo 01 (sete GS, cinco SP), sem respostas ou aprovação. SRC-030 PDF espelhado, SRC-033→034 confirma vínculo oficial SES-SC/671, sem caderno/key primários. Divergência 10/11 de janeiro mantém data null. Cinco tópicos antes vazios recebem candidatas: GS-02/09, SP-07/12/13; 41/62 agora têm candidatas, 21 lacunas, zero com itens publicáveis. Q15 permanece GS-03 e não resolve SP-02; Q32/41 são match amplo. Após corpus/matriz, regerar mapa antes do checkpoint.

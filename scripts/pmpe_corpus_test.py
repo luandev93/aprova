@@ -189,9 +189,12 @@ class CorpusIntegrityTest(unittest.TestCase):
     def test_stale_subject_coverage_count_is_rejected(self):
         path = self.doc / 'status.json'
         state = json.loads(path.read_text())
-        state['management_references_thematically_coded'] = 27
+        actual = sum(r.get('subject_candidate') == 'GS' and r.get('topic') is not None
+                     for r in self.data['references'])
+        state['management_references_thematically_coded'] = actual - 2
         path.write_text(json.dumps(state))
-        self.assertTrue(any('management_references_thematically_coded: status=27 ledger=29' in e for e in self.errors()))
+        expected = f'management_references_thematically_coded: status={actual - 2} ledger={actual}'
+        self.assertTrue(any(expected in e for e in self.errors()))
 
     def test_unknown_topic_and_wrong_type_are_rejected(self):
         self.data['references'][10].update(topic='CE-99', exam='Tipo 02')

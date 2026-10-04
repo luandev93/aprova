@@ -108,3 +108,15 @@ SRC-026 é apenas lead da página do concurso, sem key: os dez registros mantêm
 | SRC-029 | https://www.institutoaocp.org.br/concursos/714 | DISCOVERY_ONLY_DYNAMIC_CONTENT_UNAVAILABLE. Endereço no domínio oficial localizado por resultado indexado associado ao PMPE 001/2026, QOPM/QOM/QOD. Leitura direta em 04/10/2026 expõe só estrutura comum, sem título completo, PDF ou lista de publicações do certame. |
 
 A associação indexada é pista de descoberta; não autentica o conteúdo integral nem demonstra ausência de retificações. Não substituir SRC-015, congelar a matriz ou resolver Português com esta pista.
+
+## Lote 017 — SES-SC Sanitarista 2026
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-030 | https://arquivos.qconcursos.com/prova/arquivo_prova/147963/instituto-aocp-2026-ses-sc-sanitarista-prova.pdf | Espelho PDF T0594028N, Sanitarista tipo 01, edital 001/2025; 19 páginas, 60 questões. Texto extraído de posições selecionadas, confirmação primária/visual independente pendente. Só 12 referências catalogadas. |
+| SRC-031 | https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2026-ses-sc-sanitarista | Catálogo secundário: 2026, 60 questões, data 10/01/2026; diverge de SRC-032. Classificações/frequências do site não transferidas ao blueprint. |
+| SRC-032 | https://www.acheconcursos.com.br/noticias/gabarito-concurso-resultado-provas-ses-sc-2026-86935 | Notícia secundária datada 13/01/2026 informa aplicação 11/01/2026 e link AOCP 671. Calendário não comprova publicação efetiva do definitivo. Link de consulta redirecionou para início AOCP, sem caderno/key. |
+| SRC-033 | https://saude.sc.gov.br/index.php/pt/servicos/concursos-e-selecoes | Portal primário SES-SC: seção concurso SES 2025, link MAIS INFORMAÇÕES aponta para SRC-034; vínculo primário do certame confirmado, caderno/key não. |
+| SRC-034 | https://www.institutoaocp.org.br/concursos/671 | Página do concurso vinculada pelo portal SES-SC; extração só navegação. CONTEST_LANDING_PAGE_ONLY_NO_KEY_DOCUMENT. Não é fonte de resposta lida. |
+
+Doze respostas null, anulações desconhecidas e todos os gates PENDING. Não transformar data de cronograma em exam_date, não multiplicar tipos/cargos, não tratar espelho como primária ou prova calibrada.

@@ -1,19 +1,19 @@
-# Capacidade e cobertura — checkpoint 016
+# Capacidade e cobertura — checkpoint 017
 
-EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–029. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
+EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–034. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
 | Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
 |---|---:|---:|---:|
 | Português | 28 | 0 | 640 |
 | História PE | 21 | 0 | 215 |
-| Gestão de Saúde | 29 | 0 | 645 |
-| Saúde Pública | 3 | 0 | 215 |
+| Gestão de Saúde | 36 | 0 | 645 |
+| Saúde Pública | 8 | 0 | 215 |
 | Clínica Geral | 65 | 0 | 1.285 |
 | Fora do escopo | 15 | 0 | — |
 | Não classificados | 0 | 0 | — |
-| Total de referências | 161 | 0 | 3.000 |
+| Total de referências | 173 | 0 | 3.000 |
 
-161 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 29, HP 21, SP 3 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
 **Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem três candidatas; Gestão concentra 25 candidatas em um único caderno secundário. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
@@ -34,3 +34,5 @@ Lote 015 endurece a exigência de evidências, sem alterar quantidades ou demons
 ## Cobertura detalhada — lote 016
 
 [TOPIC_COVERAGE.md](TOPIC_COVERAGE.md) mostra 26/62 tópicos sem candidatas; 36 têm ao menos uma não marcada como anulada. Zero tópicos com referências publicáveis. O relatório separa anuladas, anulação desconhecida, sem tópico e itens fora; estes números descrevem pesquisa, não cobertura suficiente, prioridade estatística ou capacidade demonstrada. Regerar após mudar a matriz/corpus; CI confere igualdade com as entradas.
+
+Lote 017: sete GS e cinco SP da SES-SC 2026; gestão deixa de depender só de um caderno secundário na descoberta. Mapa atual 41/62 tópicos com candidatas, 21 sem. Todos os direitos e primárias desta prova pendentes; déficit continua 2.000 anteriores aprovadas. [Auditoria](SES_SC_RESEARCH.md).
