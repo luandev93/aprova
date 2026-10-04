@@ -1,13 +1,12 @@
 "use client";
 
-import { useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
+import { FoxReaction } from "@/components/fox-reaction";
 import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
-// A origem detalhada continua preservada nos metadados para auditoria,
-// mas a interface do aluno mostra apenas se a questão já caiu em prova.
 function describeSource(source: QuestionSource | null): { label: string; official: boolean } {
   if (!source) return { label: "Questão inédita APROVA", official: false };
   switch (source.type) {
@@ -21,17 +20,10 @@ function describeSource(source: QuestionSource | null): { label: string; officia
   }
 }
 
-/**
- * PULAR ≠ ERRAR: skipping is a distinct, explicit action from getting a
- * question wrong, and a question the student never touched stays
- * NAO_RESPONDIDA rather than being folded into either bucket.
- */
 type AnswerState = "CORRETA" | "ERRADA" | "PULADA" | "NAO_RESPONDIDA";
-
 type Outcome = { state: AnswerState; selectedPosition: number | null; result: StudyAnswer | null };
+type ReactionState = "correct" | "wrong" | null;
 
-// Skips are never persisted server-side (there's nothing to grade), so a
-// reload always forgets them — only confirmed answers rehydrate.
 function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAnswer[]): Record<string, Outcome> {
   const out: Record<string, Outcome> = {};
   for (const question of questions) {
@@ -55,29 +47,12 @@ function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAn
 
 export type QuestionCarouselProps = {
   questions: StudyQuestion[];
-  /** Grades one answer server-side — the carousel never decides correctness itself. */
   onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer>;
-  /** Panel heading — "Questões da aula" by default, override for other contexts (e.g. a simulado). */
   title?: string;
-  /**
-   * Called when the student clicks "Concluir revisão" on the last
-   * question, instead of showing the built-in local summary. Use this
-   * when the caller has its own (e.g. server-computed) results view —
-   * a mock exam submits and shows a per-subject breakdown, which the
-   * generic local tally here can't reflect.
-   */
   onComplete?: () => void;
-  /** Already-recorded answers to rehydrate on mount — resumes an in-progress mock exam after a reload. */
   initialAnswers?: MockExamAnswer[];
 };
 
-/**
- * One question at a time instead of a stacked list — the discipline/topic
- * doesn't page students through a wall of questions. Grading is delegated
- * to the caller via onAnswer (lesson study and mock exams grade through
- * different endpoints), and a confirmed answer locks: it can't be silently
- * changed after correction.
- */
 export function QuestionCarousel({ questions, onAnswer, title = "Questões da aula", onComplete, initialAnswers }: QuestionCarouselProps) {
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions, initialAnswers));
@@ -86,11 +61,13 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
   const [error, setError] = useState("");
   const [announcement, setAnnouncement] = useState("");
   const [finished, setFinished] = useState(false);
+  const [reaction, setReaction] = useState<ReactionState>(null);
+  const reactionTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Reset the uncommitted selection when moving to a different question,
-  // adjusted during render (React's documented pattern) instead of an
-  // effect, so it lands in the same commit as the navigation. The same
-  // diff also picks which way the next question should slide in from.
+  useEffect(() => () => {
+    if (reactionTimer.current) clearTimeout(reactionTimer.current);
+  }, []);
+
   const [renderedIndex, setRenderedIndex] = useState(index);
   const [slideDir, setSlideDir] = useState(1);
   if (index !== renderedIndex) {
@@ -98,6 +75,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
     setRenderedIndex(index);
     setPending(null);
     setError("");
+    setReaction(null);
   }
 
   if (questions.length === 0) return null;
@@ -133,6 +111,10 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
         [question.id]: { state: result.correct ? "CORRETA" : "ERRADA", selectedPosition: pending, result },
       }));
       setAnnouncement(result.correct ? "Resposta correta." : "Resposta incorreta. Veja a explicação abaixo.");
+
+      if (reactionTimer.current) clearTimeout(reactionTimer.current);
+      setReaction(result.correct ? "correct" : "wrong");
+      reactionTimer.current = setTimeout(() => setReaction(null), result.correct ? 850 : 750);
     } catch (e) {
       setError(toUserMessage(e));
     } finally {
@@ -236,9 +218,12 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
       )}
 
       {outcome.state === "PULADA" && (
-        <p className="stat-help" style={{ marginTop: 10 }}>
-          Você pulou esta questão. Pode respondê-la a qualquer momento.
-        </p>
+        <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 10 }}>
+          <FoxReaction reaction="retry" size={42} />
+          <p className="stat-help" style={{ margin: 0 }}>
+            Você pulou esta questão. Pode respondê-la a qualquer momento.
+          </p>
+        </div>
       )}
 
       {isLocked && outcome.result && (
@@ -248,10 +233,21 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
             padding: 14,
             borderRadius: 12,
             border: `1px solid ${outcome.result.correct ? "var(--success)" : "var(--danger)"}`,
+            display: "grid",
+            gridTemplateColumns: reaction ? "minmax(0,1fr) auto" : "1fr",
+            alignItems: "center",
+            gap: 12,
           }}
         >
-          <strong>{outcome.result.correct ? "Você acertou." : "Você errou."}</strong>
-          <p style={{ margin: "6px 0 0", fontSize: 13, lineHeight: 1.6 }}>{outcome.result.explanation}</p>
+          <div>
+            <strong>{outcome.result.correct ? "Você acertou." : "Você errou."}</strong>
+            <p style={{ margin: "6px 0 0", fontSize: 13, lineHeight: 1.6 }}>{outcome.result.explanation}</p>
+          </div>
+          {reaction && (
+            <div style={{ animation: "rise .16s ease both" }}>
+              <FoxReaction reaction={reaction} size={76} />
+            </div>
+          )}
         </div>
       )}
 
