@@ -2,9 +2,9 @@
 
 ## Ponto de retomada
 
-Checkpoint 019, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 020, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
+173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 34 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
@@ -35,7 +35,7 @@ python3 scripts/pmpe_corpus_test.py
 python3 scripts/pmpe_coverage.py --check
 ```
 
-30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 018 success: 37212289985. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+34 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 019 success: 37212399376. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -47,7 +47,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 018 — success](https://github.com/luandev93/aprova/actions/runs/37212289985).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 019 — success](https://github.com/luandev93/aprova/actions/runs/37212399376).
 
 ## Aderência à matriz — lote 013
 
@@ -80,3 +80,9 @@ Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; 
 ## Consolidação 019
 
 Totais atuais: 173 referências, GS 36, SP 8; 41/62 tópicos com candidatas e 21 lacunas, zero publicáveis. Corrigido trecho antigo do painel de capacidade; snapshots dos lotes descrevem seus estados históricos. CI lote 018 confirmado, 30 testes. Próxima ação registrada em status.json continua primárias/gabaritos SES-SC 671, Português/retificações 714 e coleta das lacunas.
+
+## Proveniência da revisão — lote 020
+
+Corrigidos dois caminhos de aprovação indevida no validador: VERIFIED agora exige verification_reviewer textual sem marcador pendente e verified_at como data de calendário válida YYYY-MM-DD; CE exige clinical_currency CURRENT, rejeitando NOT_APPLICABLE. As quatro novas regressões cobrem revisor inválido, data inválida, dispensa clínica em CE e aceitação de NOT_APPLICABLE fora de CE. Fixtures sintéticas não aprovam registros reais. Total: 34 testes, 173 referências, zero verificadas/publicáveis.
+
+A pesquisa de gabarito SES-SC continua sem documento final verificável. AOCP 671/714 não expôs os documentos na extração; o catálogo TEC exigiu login nos links de arquivos, e os links de download do Gran não foram expostos. Isso descreve limites de acesso, não ausência de gabarito ou retificação. Preservar respostas/data pendentes e continuar a coleta de primárias antes do marco 1.

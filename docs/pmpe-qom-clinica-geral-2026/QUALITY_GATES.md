@@ -37,3 +37,7 @@ O controle automatizado exige texto não vazio em gate_evidence P1–P13 quando 
 ## Consistência do mapa de coleta — lote 016
 
 O checkpoint deriva topic-coverage.json e TOPIC_COVERAGE.md das duas entradas versionadas e rejeita diferenças. Anuladas não contam como candidatas; sem tópico e fora do escopo não cobrem tópicos. Unknown de anulação continua candidato pendente, não aprovação. Trinta testes cobrem esses limites e relatório desatualizado. Mapa não certifica cobertura pedagógica, medicina, direitos ou marco 1.
+
+## Identificação e atualização clínica — lote 020
+
+VERIFIED exige verification_reviewer como texto sem os marcadores pendentes do controle de evidência, e verified_at como data válida YYYY-MM-DD (sem timestamp ou formato compacto). Campo booleano, espaços e data inexistente bloqueiam a promoção. CE exige clinical_currency CURRENT; NOT_APPLICABLE é reservado às disciplinas não clínicas. Trinta e quatro testes incluem os caminhos negativos e a aceitação de uma fixture não clínica. A estrutura não autentica identidade, data efetiva da revisão ou atualização médica; P10 e evidências continuam necessários.

@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 019 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 020 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
+173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 34 testes.
 
 | Métrica | Estado |
 |---|---|
@@ -45,12 +45,13 @@ Obter caderno, definitivo e pareceres primários SES-SC AOCP 671; conferir data 
 | 017 | Doze referências SES-SC GS/SP; cinco lacunas de coleta recebem candidatas |
 | 018 | Hash da cópia edital, tabela/anexo visualmente conferidos e 62 textos comparados |
 | 019 | Painel de capacidade consolidado; snapshots históricos identificados |
+| 020 | Revisor/data de revisão validados; CE exige atualização clínica; 34 testes |
 
 ## Integridade e validação
 
-30 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
+34 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 018 — success](https://github.com/luandev93/aprova/actions/runs/37212289985). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 019 — success](https://github.com/luandev93/aprova/actions/runs/37212399376). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -85,3 +86,9 @@ Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; 
 ## Consolidação 019
 
 Totais atuais: 173 referências, GS 36, SP 8; 41/62 tópicos com candidatas e 21 lacunas, zero publicáveis. Corrigido trecho antigo do painel de capacidade; snapshots dos lotes descrevem seus estados históricos. CI lote 018 confirmado, 30 testes. Próxima ação registrada em status.json continua primárias/gabaritos SES-SC 671, Português/retificações 714 e coleta das lacunas.
+
+## Proveniência da revisão — lote 020
+
+Corrigidos dois caminhos de aprovação indevida no validador: VERIFIED agora exige verification_reviewer textual sem marcador pendente e verified_at como data de calendário válida YYYY-MM-DD; CE exige clinical_currency CURRENT, rejeitando NOT_APPLICABLE. As quatro novas regressões cobrem revisor inválido, data inválida, dispensa clínica em CE e aceitação de NOT_APPLICABLE fora de CE. Fixtures sintéticas não aprovam registros reais. Total: 34 testes, 173 referências, zero verificadas/publicáveis.
+
+A pesquisa de gabarito SES-SC continua sem documento final verificável. AOCP 671/714 não expôs os documentos na extração; o catálogo TEC exigiu login nos links de arquivos, e os links de download do Gran não foram expostos. Isso descreve limites de acesso, não ausência de gabarito ou retificação. Preservar respostas/data pendentes e continuar a coleta de primárias antes do marco 1.

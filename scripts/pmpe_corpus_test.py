@@ -50,6 +50,36 @@ class CorpusIntegrityTest(unittest.TestCase):
         self.synthetic_verified_record()
         self.assertEqual(self.errors(), [])
 
+    def test_placeholder_reviewer_is_rejected(self):
+        row = self.synthetic_verified_record()
+        for value in (True, '  ', 'PENDING', 'reviewer TODO'):
+            with self.subTest(value=value):
+                row['verification_reviewer'] = value
+                self.assertTrue(any('review provenance' in e for e in self.errors()))
+
+    def test_invalid_review_date_is_rejected(self):
+        row = self.synthetic_verified_record()
+        for value in (True, 'PENDING', '2026-02-30', '20261004', '2026-10-04T12:00:00Z'):
+            with self.subTest(value=value):
+                row['verified_at'] = value
+                self.assertTrue(any('review provenance' in e for e in self.errors()))
+
+    def test_clinical_review_cannot_be_not_applicable_for_ce(self):
+        row = self.synthetic_verified_record()
+        row['clinical_currency'] = 'NOT_APPLICABLE'
+        self.assertTrue(any('CE verification requires current clinical review' in e for e in self.errors()))
+
+    def test_nonclinical_verification_accepts_not_applicable(self):
+        row = self.synthetic_verified_record()
+        row.update(subject_candidate='GS', topic='GS-01', case_based_candidate=None,
+                   clinical_currency='NOT_APPLICABLE')
+        path = self.doc / 'status.json'
+        state = json.loads(path.read_text())
+        state['clinical_references_thematically_coded'] -= 1
+        state['management_references_thematically_coded'] += 1
+        path.write_text(json.dumps(state))
+        self.assertEqual(self.errors(), [])
+
     def test_pass_gates_with_pending_evidence_are_rejected(self):
         row = self.synthetic_verified_record()
         row['gate_evidence']['P10'] = 'PENDING'

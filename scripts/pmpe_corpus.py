@@ -3,6 +3,7 @@
 import json
 import re
 from collections import Counter
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,6 +17,17 @@ def has_review_evidence(value):
     if not isinstance(value, str) or not value.strip():
         return False
     return not re.search(r'\b(PENDING|NOT_RUN|TODO|TBD|UNKNOWN)\b', value, re.I)
+
+
+def has_review_date(value):
+    """Accept a calendar date in the documented YYYY-MM-DD format."""
+    if not isinstance(value, str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}', value):
+        return False
+    try:
+        date.fromisoformat(value)
+    except ValueError:
+        return False
+    return True
 
 
 def validate_corpus(root=ROOT):
@@ -131,12 +143,14 @@ def validate_corpus(root=ROOT):
                 errors.append(f'{label}: verified requires all P1-P13 PASS')
             if not isinstance(evidence, dict) or any(not has_review_evidence(evidence.get(g)) for g in GATES):
                 errors.append(f'{label}: verified requires evidence for each gate')
-            if not row.get('booklet_primary_verified') or not row.get('verified_at') or not row.get('verification_reviewer'):
+            if not row.get('booklet_primary_verified') or not has_review_date(row.get('verified_at')) or not has_review_evidence(row.get('verification_reviewer')):
                 errors.append(f'{label}: verified requires primary booklet and review provenance')
             if row.get('pmpe_match') != 'CONFIRMED' or row.get('topic') is None:
                 errors.append(f'{label}: verified requires confirmed syllabus/topic')
             if row.get('clinical_currency') not in ('CURRENT', 'NOT_APPLICABLE'):
                 errors.append(f'{label}: clinical review is unresolved')
+            elif row.get('subject_candidate') == 'CE' and row.get('clinical_currency') != 'CURRENT':
+                errors.append(f'{label}: CE verification requires current clinical review')
         if row.get('publishable'):
             if not row.get('verified') or row.get('publication_permission_status') != 'APPROVED' or not has_review_evidence(row.get('permission_evidence')):
                 errors.append(f'{label}: publishable requires verification and publication rights')
