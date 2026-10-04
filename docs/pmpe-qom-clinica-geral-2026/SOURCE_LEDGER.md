@@ -21,3 +21,12 @@ Fontes clínicas e normativas ainda não cadastradas para autoria. Não há ques
 | SRC-008 | Pesquisa | PMGO 003/2022 · espelho Qconcursos | Caderno tipos 01–04, 69 páginas | null / null | https://arquivos.qconcursos.com/prova/arquivo_prova/88968/instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf | 2026-10-04 | MIRROR_ACCESSED; capa/numeração compatíveis; fonte primária ainda necessária |
 
 Datas de publicação SRC-006/007 vêm da página oficial, não do timestamp de indexação. SRC-003 continua key histórico separado: não foi usado para parear 2022.
+
+## Lote 003 — documentos históricos adicionais
+
+| ID | Documento | URL | Conferência / alcance |
+|---|---|---|---|
+| SRC-009 | Anexo II PMGO retificado, ligado pela página oficial 003/2022 | https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/120522-AnexoIIRetificado-88e.pdf | 2026-10-04; PRIMARY_ACCESSED; Clínica Geral p.3; rodapé registra 01/2022, divergência preservada |
+| SRC-010 | Comunicado de recursos PMGO 003/2022 | https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/250722-Comunicado-be4.pdf | 2026-10-04; PRIMARY_ACCESSED; informa aplicação em 24/07/2022 |
+
+Não confundir documentos PMGO com retificações PMPE. Página CEPE encaminhou para login de publicação; a edição alvo não foi obtida. O link secundário anunciado como PDF no Yatta aponta para página genérica CEPE, sem documento individual. Conteúdo comercial secundário não resolve Português.

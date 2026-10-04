@@ -14,3 +14,7 @@ Repetir antes de currículo, fechamento do banco, candidate e release. Mudança 
 ## Checagem adicional lote 002
 
 04/10/2026: interação direta na página AOCP em-andamento com busca PMPE e na página oficial PMGO 419; conteúdo do certame não foi exposto, apenas estrutura da página. Não houve CAPTCHA nem confirmação de bloqueio de automação; tratar como falha/incompletude de acesso ao conteúdo dinâmico. Não confundir retificações PMGO 003/2022 com PMPE 001/2026. Português/retificações PMPE continuam sem resolução.
+
+## Lote 003 — acesso primário ainda incompleto
+
+04/10/2026: CEPE → Diário Oficial direcionou para login de publicação; não houve consulta à edição extra alvo. Link secundário Yatta anunciado como PDF é página genérica. Busca oficial AOCP/SAD/SDS não trouxe documento suficiente para resolver ED-001/002/003/004. Não interpretar resultados negativos como inexistência de documento ou retificação. As fontes PMGO 2022 apenas reforçam a prova histórica.

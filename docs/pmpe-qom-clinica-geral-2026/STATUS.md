@@ -47,3 +47,7 @@ Commit anterior 02c8fc60bfcc1a896f3e48d871e1ecae0c373caf; CI documental PASS: ht
 Obter caderno primário AOCP 419 PMGO 2022 e concluir pareamento/revisão dos 50 IDs; em paralelo documental resolver página PMPE 001/2026/Português e retificações. Não iniciar inéditas.
 
 Lote 002: catálogo de 50 IDs sem republicar stems, definitivo/pareceres primários, fontes e rastreabilidade ampliados. Gates médicos/editoriais/direitos/anti-reuso continuam NOT_RUN/PENDING; Português BLOCKED.
+
+## Checkpoint 003 — situação mais recente
+
+50 referências, 50 posições de key histórico pareadas, 40 temas CE candidatos; verified=0/publishable=0/originals=0. Codificação de estilo/tema é preliminar. CI lote 002 success: https://github.com/luandev93/aprova/actions/runs/37201593705 . Caderno primário PMGO e Português PMPE continuam pendentes. Próximo: conferir corpus estruturado e impedir contagem sem gates; expandir fontes GS/SP/HP; nenhuma inédita antes do marco 1.

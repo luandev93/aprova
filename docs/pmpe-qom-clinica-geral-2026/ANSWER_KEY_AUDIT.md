@@ -9,3 +9,7 @@ Classificador sem conteúdo: avaliação fora da amostra, separar por prova/lote
 ## Evidência histórica lote 002
 
 Definitivo PMGO 2022 tipo 01 localizado, 3 anuladas (24/25/28). É conferência documental histórica parcial, não ANSWER_KEY_UNPREDICTABILITY PASS do banco APROVA. Auditar tipos sem duplicar itens e preservar gabarito oficial separado da revisão médica vigente.
+
+## Lote 003 — conferência completa do key histórico
+
+[Auditoria estruturada](anchor-descriptive-audit.json), SRC-006 p.5 tipo 01: 50 posições, 47 letras válidas, 3 anuladas. Distribuição {'A': 10, 'B': 6, 'C': 11, 'D': 11, 'E': 9}; maior sequência natural 3, com X interrompendo sequência. Não reordenar gabarito oficial. Nenhum PASS de imprevisibilidade do futuro banco foi concedido.

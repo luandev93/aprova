@@ -1,0 +1,27 @@
+{
+  "catalog_status": "RESEARCH_ONLY",
+  "exams": [
+    {
+      "id": "EXAM-PMGO-2022-CG",
+      "board": "Instituto AOCP",
+      "institution": "PMGO",
+      "year": 2022,
+      "contest": "003/2022",
+      "exam": "Tipo 01",
+      "specialty": "Clínica Geral",
+      "question_count": 50,
+      "exam_date": "2022-07-24",
+      "exam_date_evidence": "SRC-010",
+      "booklet_source_id": "SRC-008",
+      "answer_source_id": "SRC-006",
+      "booklet_primary_verified": false,
+      "final_key_paired": true,
+      "anchor_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
+      "duplicate_types_excluded": [
+        "02",
+        "03",
+        "04"
+      ]
+    }
+  ]
+}

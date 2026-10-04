@@ -54,3 +54,7 @@ A página AOCP dinâmica não expôs os concursos nem no navegador; não houve e
 Próximo: Obter caderno primário AOCP 419 PMGO 2022 e concluir pareamento/revisão dos 50 IDs; em paralelo documental resolver página PMPE 001/2026/Português e retificações. Não iniciar inéditas.
 
 Arquivos lote 002: SOURCE_LEDGER, PAST_EXAMS_CORPUS, PAST_QUESTIONS_LEDGER, past-question-references.json, AOCP_RESEARCH, ANSWER_KEY_AUDIT, RETIFICATION_LOG, STATUS, HANDOFF, status.json e README raiz atualizado.
+
+## Checkpoint 003 — situação mais recente
+
+Commit anterior d4e5340e7e4238d4a83bb55b99197c5188016286, CI success. Respostas individuais agora pareadas para 50 posições; 3 X/null. Temas de 40 CE codificados em uma passagem; 13 broad/context precisam revisão do match. Case flags 37/40 incluem anuladas e não representam padrão global. Clinical/independent review NOT_RUN; copyright PENDING. Nenhuma questão conta. Arquivos novos past-exams.json e anchor-descriptive-audit.json; ambos pesquisa, não importáveis. SRC-009 anexo oficial ligado pelo certame PMGO 003/2022 tem rodapé 01/2022; preservar divergência. SRC-010 confirma dia histórico. CEPE conduziu a login de publicação, não ao DOE alvo. Português permanece BLOCKED. Próximo: checagem automatizada de ledger e ampliação estratificada de corpus sem falsa aprovação.

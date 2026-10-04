@@ -11,3 +11,5 @@ OFFICIAL_PAST_EXAM_VERIFIED somente com P1–P13 comprovados. Valores de licenç
 50 referências individuais em [past-question-references.json](past-question-references.json); nenhuma contém texto integral de questão e nenhuma é countable. O contador found significa referência identificada por caderno/tipo/número, não item validado ou importável. 3 anuladas, 2 fora do edital e 8 Português pendentes. Verified/publishable continuam 0.
 
 Respostas 11–13 foram confrontadas com definitivo apenas como gabarito histórico; isso não aprova condutas atuais. Os demais final_answer permanecem null até conferência individual. Clinical currency PENDING ainda não pertence aos quatro estados finais: é estado de revisão, exportação bloqueada.
+
+Lote 003: 50 posições do gabarito histórico pareadas; 47 respostas A–E e 3 null/X. 40 temas CE candidatos. Estados de gates documentais são separados de VERIFIED/publicável; nenhum item aprovado. Sem stems/opções no repositório.
