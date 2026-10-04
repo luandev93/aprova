@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import { AppShell } from "@/components/app-shell";
 import { ModuleSelector } from "@/components/module-selector";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
+import { ProfessionIcon } from "@/components/profession-icon";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
 import { StudyLevelCard } from "@/components/study-level-card";
@@ -71,7 +72,7 @@ export function Dashboard({ user }: { user: User }) {
 
     <section style={{ marginTop: 20 }}>
       <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
-      {!modulesLoading && modules.length === 0 ? <div className="panel">Nenhum módulo liberado para sua conta.</div> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
+      {!modulesLoading && modules.length === 0 ? <div className="panel">Nenhum módulo liberado para sua conta.</div> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={module.slug} name={module.name} courseTitle={module.courses.map((course) => course.title).join(" ")} size={24}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
     </section>
 
     {modules.length > 1 && (
