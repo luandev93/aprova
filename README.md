@@ -7,6 +7,10 @@ Plataforma de preparação para concursos, com aulas, questões comentadas, simu
 
 ## Frente ativa · PMPE QOM — Clínica Geral
 
+![Progresso: banco aprovado e coleta por tópico](docs/pmpe-qom-clinica-geral-2026/progress.svg)
+
+A barra de coleta mede pesquisa provisória; a barra de aprovação mede a meta mínima de 3.000 questões.
+
 Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta branch organiza pesquisa e produção editorial com evidência, revisão e continuidade entre sessões.
 
 | Objetivo | Estado |
@@ -29,9 +33,9 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 1. Ler este README, STATUS, HANDOFF e SPEC.
 2. Seguir o primeiro item pendente e registrar evidências no documento correspondente.
 3. Atualizar STATUS, status.json e HANDOFF no mesmo commit de toda alteração significativa.
-4. Executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
+4. Regerar os indicadores com `python3 scripts/pmpe_progress.py --write` e executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
 
-A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 34 testes; aprovação de Clínica Geral exige revisão clínica atual e proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
+A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 37 testes; aprovação de Clínica Geral exige revisão clínica atual e proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
 
 ## Estrutura da plataforma
 

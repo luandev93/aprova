@@ -41,3 +41,7 @@ O checkpoint deriva topic-coverage.json e TOPIC_COVERAGE.md das duas entradas ve
 ## Identificação e atualização clínica — lote 020
 
 VERIFIED exige verification_reviewer como texto sem os marcadores pendentes do controle de evidência, e verified_at como data válida YYYY-MM-DD (sem timestamp ou formato compacto). Campo booleano, espaços e data inexistente bloqueiam a promoção. CE exige clinical_currency CURRENT; NOT_APPLICABLE é reservado às disciplinas não clínicas. Trinta e quatro testes incluem os caminhos negativos e a aceitação de uma fixture não clínica. A estrutura não autentica identidade, data efetiva da revisão ou atualização médica; P10 e evidências continuam necessários.
+
+## Progresso derivado — lote 021
+
+O checkpoint deriva progress.json/progress.svg de status.json, edital-topics.json e past-question-references.json e bloqueia divergências. Meta de aprovação 3.000, anteriores 2.000 e inéditas 1.000 são mínimos cumulativos; pesquisa por tópico tem denominador próprio. A imagem não comprova conclusão de aulas, suficiência temática ou autorização de publicação. Após cada alteração das entradas, regerar com `python3 scripts/pmpe_progress.py --write`. Suíte atual: 37 testes.

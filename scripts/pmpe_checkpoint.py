@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 from pmpe_corpus import validate_corpus
 from pmpe_coverage import coverage_errors
+from pmpe_progress import progress_errors
 
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / 'docs/pmpe-qom-clinica-geral-2026'
@@ -46,6 +47,7 @@ def validate(root=ROOT):
     corpus_errors, _ = validate_corpus(root)
     errors.extend(corpus_errors)
     errors.extend(coverage_errors(root))
+    errors.extend(progress_errors(root))
     if state.get('release_status') == 'READY_FOR_PUBLICATION':
         # This is a documentary consistency check, not a release certification.
         if state['total_validated'] < 3000 or state['past_questions_publishable'] < 2000 or state['original_questions_validated'] < 1000:

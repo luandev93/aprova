@@ -18,6 +18,10 @@ Frente editorial de pesquisa e construção do curso PMPE 2026/2027. Este é o p
 
 ## O que já existe
 
+![Progresso: banco aprovado e coleta por tópico](progress.svg)
+
+A barra de coleta mede pesquisa provisória; a barra de aprovação mede a meta mínima de 3.000 questões.
+
 Auditoria do repo, documentação SDD, matriz de 62 unidades explicitamente enumeradas, primeiro candidato a âncora e plano de pesquisa. Questões aprovadas: **0**. Português aguarda confirmação oficial; o edital ainda não está congelado. Não apresentar pesquisa como curso pronto.
 
 ## Mapa da frente
@@ -33,7 +37,7 @@ Auditoria do repo, documentação SDD, matriz de 62 unidades explicitamente enum
 
 ## Rotina de continuidade
 
-Ler README → STATUS → HANDOFF → SPEC. Executar o próximo item pendente, registrar evidências e atualizar STATUS/HANDOFF no mesmo commit de toda alteração significativa. Rodar `python3 scripts/pmpe_checkpoint.py --check`; CI verifica a disciplina documental. Pesquisa sem prova/gabarito/direitos não conta para o banco.
+Ler README → STATUS → HANDOFF → SPEC. Executar o próximo item pendente, registrar evidências e atualizar STATUS/HANDOFF no mesmo commit de toda alteração significativa. Regerar `python3 scripts/pmpe_progress.py --write` e rodar `python3 scripts/pmpe_checkpoint.py --check`; CI verifica a disciplina documental. Pesquisa sem prova/gabarito/direitos não conta para o banco.
 
 ## Integração com APROVA
 

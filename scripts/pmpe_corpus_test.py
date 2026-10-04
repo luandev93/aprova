@@ -6,6 +6,7 @@ import unittest
 from pathlib import Path
 from pmpe_corpus import DOC_PATH, ROOT, validate_corpus
 from pmpe_coverage import build_coverage, coverage_errors, expected_files
+from pmpe_progress import build_progress, metric, progress_errors, expected_files as expected_progress
 
 
 class CorpusIntegrityTest(unittest.TestCase):
@@ -140,6 +141,27 @@ class CorpusIntegrityTest(unittest.TestCase):
         path = self.doc / 'TOPIC_COVERAGE.md'
         path.write_text(path.read_text() + 'stale')
         self.assertTrue(any('Stale/missing' in e for e in coverage_errors(self.root)))
+
+    def test_research_does_not_inflate_bank_progress(self):
+        state = json.loads((self.doc / 'status.json').read_text())
+        report = build_progress(state, {'topics_with_candidates': 41, 'topics_total': 62})
+        self.assertEqual(report['bank']['percent'], 0)
+        self.assertEqual(report['collection']['percent'], 66.1)
+
+    def test_empty_matrix_does_not_divide_by_zero(self):
+        self.assertEqual(metric('fixture', 0, 0)['percent'], 0)
+
+    def test_stale_progress_is_rejected(self):
+        for name, text in expected_progress(self.root).items():
+            (self.doc / name).write_text(text)
+        self.assertEqual(progress_errors(self.root), [])
+        path = self.doc / 'status.json'
+        state = json.loads(path.read_text())
+        state['checkpoint_batch'] = 'fixture-next'
+        path.write_text(json.dumps(state))
+        errors = progress_errors(self.root)
+        self.assertTrue(any('progress.json' in e for e in errors))
+        self.assertTrue(any('progress.svg' in e for e in errors))
 
     def test_final_mirror_cannot_be_verified(self):
         row = next(r for r in self.data['references'] if r.get('answer_key_primary_verified') is False)
