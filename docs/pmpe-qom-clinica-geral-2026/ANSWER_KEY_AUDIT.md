@@ -25,3 +25,9 @@ Lote 005: gabarito CH-UFPA p.5 é PRELIMINAR; 50 letras guardadas somente em pre
 151 referências: 140 AOCP e 11 IAUPE para lacuna de HP. Todas permanecem sem aprovação. HP tem 11 candidatas, uma anulada; Q33 cultura classificada por conteúdo, e Q36/42/44 requerem revisão de aderência ampla. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas); quatro anuladas no corpus. Onze testes.
 
 SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada não conta; todos os direitos e revisão histórica/aderência pendentes. O símbolo primário NULA de Q36 é preservado em source_answer_key_symbol e normalizado para X no ledger.
+
+## Estado atual — lote 011
+
+151 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 32, HP 11, SP 1 e 14 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Dezenove testes.
+
+Este checkpoint substitui a codificação SES-PE do lote 008: a ordem das colunas havia trocado vários temas entre números. Q19 é o plano estadual excluído. Q11–15 obtidas apenas em espelhos HTML; outras 25 posições reconferidas por número no PDF espelhado. Transcrição textual de key não integra os 111 pareamentos definitivos. Não duplicar comuns por cargo ou tipos.

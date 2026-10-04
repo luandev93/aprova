@@ -73,3 +73,12 @@ Catalogadas 40 referências por caderno/tipo/posição; não equivalem a 40 ques
 | SRC-022 | Página oficial do certame Praças 2018 | https://www.upenet.com.br/concluido/2018/18_pm/PM_18.html | PRIMARY_ACCESSED; banca IAUPE e Portaria SAD/SDS 083 de 07/06/2018; data de aplicação ainda não pareada |
 
 IAUPE é outra banca, não AOCP. Estes itens preenchem pesquisa de lacuna de HP, excluídos da calibração/predição de estilo AOCP. Q33 trata cultura apesar do bloco Geografia. Q36 arqueologia pré-colonial anulada; Q42/44 têm aderência ampla/contextual a revisar. Não catalogar 60 posições nem multiplicar tipos sem necessidade. Fonte oficial não equivale a permissão comercial.
+
+## Lote 011 — espelhos textuais SES-PE
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-023 | https://www.passeidireto.com/arquivo/117624305/prova-secretaria-de-estado-da-saude-pernambuco-instituto-aocp-2018-para-sanitari | HTML público: caderno e tabela intitulada pós-recursos. Quarenta símbolos transcritos em campos próprios; Q9/Q35 X. PDF/primária/pareceres pendentes. Não é pareamento definitivo aprovado. |
+| SRC-024 | https://www.passeidireto.com/arquivo/154598548/instituto-aocp-2018-ses-pe-analista-em-saude-sanitarista-prova | Segundo espelho textual do caderno; Q11–15 comparadas. Mesma origem provável, sem independência documental comprovada. |
+
+SRC-019 permanece link não lido; candidato PDF Qconcursos 65876 respondeu DisabledError. Não contornar limites ou interpretar falha como prova de autenticidade.

@@ -88,6 +88,14 @@ def validate_corpus(root=ROOT):
             errors.append(f'{label}: topic and subject disagree')
         if row.get('official_answer') != row.get('final_answer'):
             errors.append(f'{label}: historical answers disagree')
+        if row.get('answer_pairing_status') == 'TEXT_MIRROR_POST_RESOURCE_TRANSCRIBED':
+            symbol = row.get('transcribed_post_resource_symbol')
+            if symbol not in ('A', 'B', 'C', 'D', 'E', 'X') or row.get('transcribed_post_resource_answer') != (None if symbol == 'X' else symbol):
+                errors.append(f'{label}: invalid text mirror transcription')
+            if row.get('final_answer') is not None or row.get('answer_key_version') != 'UNKNOWN' or row.get('answer_key_primary_verified'):
+                errors.append(f'{label}: text mirror cannot certify final answer')
+            if symbol == 'X' and row.get('annulled') is not True:
+                errors.append(f'{label}: text mirror X must be quarantined as annulled')
         if row.get('annulled'):
             if row.get('final_answer') is not None or row.get('answer_key_symbol') != 'X':
                 errors.append(f'{label}: annulled item must have null answer and X')

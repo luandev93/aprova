@@ -33,6 +33,16 @@ class CorpusIntegrityTest(unittest.TestCase):
     def test_current_ledger_is_consistent(self):
         self.assertEqual(self.errors(), [])
 
+    def test_text_mirror_cannot_be_promoted_to_final_key(self):
+        row = next(r for r in self.data['references'] if r.get('transcribed_post_resource_symbol') == 'D')
+        row.update(final_answer='D', official_answer='D', answer_key_version='FINAL')
+        self.assertTrue(any('text mirror cannot certify final answer' in e for e in self.errors()))
+
+    def test_annulment_in_text_mirror_cannot_be_ignored(self):
+        row = next(r for r in self.data['references'] if r.get('transcribed_post_resource_symbol') == 'X')
+        row.update(annulled=False, answer_key_symbol=None)
+        self.assertTrue(any('text mirror X must be quarantined' in e for e in self.errors()))
+
     def test_answer_from_another_exam_is_rejected(self):
         self.data['references'][10]['answer_source_id'] = 'SRC-021'
         self.assertTrue(any('source provenance answer_source_id' in e for e in self.errors()))

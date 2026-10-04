@@ -23,3 +23,5 @@ Corpus estruturado: `scripts/pmpe_corpus.py` rejeita IDs/posições duplicadas, 
 ## Integridade da proveniência
 
 Cada referência aponta para os IDs/URLs e descrição registrados em `past-exams.json`. Divergência de caderno, gabarito ou flag primária bloqueia o checkpoint, mesmo antes de VERIFIED. Tema deve pertencer à disciplina candidata; codificação de caso clínico é reservada a CE. Esses controles detectam inconsistências estruturais; não comprovam autenticidade, atualização ou licença.
+
+Transcrições de HTML em `transcribed_post_resource_*` não preenchem `final_answer` nem a versão FINAL. X textual põe a referência em quarentena; ausência de X não resolve anulação. Obter PDF/primária/pareceres antes do pareamento documental.
