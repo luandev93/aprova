@@ -24,3 +24,7 @@ Leitura visual concluída dos itens médicos 11–50 do tipo 01 espelhado. Codif
 151 referências: 140 AOCP e 11 IAUPE para lacuna de HP. Todas permanecem sem aprovação. HP tem 11 candidatas, uma anulada; Q33 cultura classificada por conteúdo, e Q36/42/44 requerem revisão de aderência ampla. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas); quatro anuladas no corpus. Onze testes.
 
 SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada não conta; todos os direitos e revisão histórica/aderência pendentes. O símbolo primário NULA de Q36 é preservado em source_answer_key_symbol e normalizado para X no ledger.
+
+## Descoberta 012
+
+Lead Soldado 2024: link público de notícia de 29/01/2024 aponta para SRC-026 (concurso 588). Extração não apresenta documentos. Não houve contagem, leitura de História ou calibração adicional. Divergência de data entre catálogo Qconcursos (27/01/2024) e notícias (28/01/2024) segue sem resolução primária. A página não substitui PMPE QOM 2026.

@@ -140,6 +140,19 @@ def validate_corpus(root=ROOT):
     counts = {'past_questions_found': len(rows),
               'past_questions_verified': sum(r.get('verified') is True for r in rows),
               'past_questions_publishable': sum(r.get('publishable') is True for r in rows)}
+    for subject, field in (
+            ('CE', 'clinical_references_thematically_coded'),
+            ('GS', 'management_references_thematically_coded'),
+            ('SP', 'public_health_references_thematically_coded'),
+            ('HP', 'history_references_thematically_coded')):
+        counts[field] = sum(r.get('subject_candidate') == subject and r.get('topic') in topic_ids for r in rows)
+    paired = [r for r in rows if r.get('answer_pairing_status') == 'HISTORICAL_FINAL_KEY_PAIRED']
+    counts['historical_key_entries_paired'] = len(paired)
+    counts['primary_final_key_entries_paired'] = sum(r.get('answer_key_primary_verified') is True for r in paired)
+    counts['mirror_final_key_entries_paired'] = sum(r.get('answer_key_primary_verified') is False for r in paired)
+    counts['text_mirror_post_resource_entries_transcribed'] = sum(r.get('answer_pairing_status') == 'TEXT_MIRROR_POST_RESOURCE_TRANSCRIBED' for r in rows)
+    counts['aocp_references_found'] = sum(r.get('board') == 'Instituto AOCP' for r in rows)
+    counts['other_board_references_found'] = len(rows) - counts['aocp_references_found']
     for field, value in counts.items():
         if state.get(field) != value:
             errors.append(f'{field}: status={state.get(field)} ledger={value}')

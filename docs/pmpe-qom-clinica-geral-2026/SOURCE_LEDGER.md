@@ -82,3 +82,12 @@ IAUPE é outra banca, não AOCP. Estes itens preenchem pesquisa de lacuna de HP,
 | SRC-024 | https://www.passeidireto.com/arquivo/154598548/instituto-aocp-2018-ses-pe-analista-em-saude-sanitarista-prova | Segundo espelho textual do caderno; Q11–15 comparadas. Mesma origem provável, sem independência documental comprovada. |
 
 SRC-019 permanece link não lido; candidato PDF Qconcursos 65876 respondeu DisabledError. Não contornar limites ou interpretar falha como prova de autenticidade.
+
+## Lote 012 — cronologia e descoberta
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-025 | https://www.upenet.com.br/concluido/2018/18_pm/Arquivos/Anexo%20II.pdf | Calendário primário, 4 páginas incluindo Anexo III. Prova agendada 26/08/2018 (p.1), definitivo agendado 11/09/2018 (p.2). Não comprova execução/publicação efetiva; exam_date permanece null. |
+| SRC-026 | https://institutoaocp.org.br/concursos/588 | Link observado em notícia sobre PMPE 2024; extração retorna somente estrutura comum do site. Caderno, cargo e gabarito não confirmados nesta página; lead, sem novas questões. |
+
+SRC-026 não é o concurso PMPE QOM 001/2026. Não inferir conteúdo por ID nem misturar retificações dos certames.
