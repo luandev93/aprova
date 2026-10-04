@@ -53,3 +53,9 @@ answer_key_version PRELIMINARY exige final_answer/official_answer null, independ
 ## CE-20 é legislação — lote 023
 
 CE-20 reúne ECA/Estatuto da Juventude/Maria da Penha na matriz. VERIFIED exige normative_currency CURRENT; permite clinical_currency NOT_APPLICABLE nesse tópico legal. Demais tópicos CE exigem clínica CURRENT. Exceção explícita pelo tópico, sem dispensa dos 13 gates, evidências, direitos ou revisão independente. Suíte: 40 testes, incluindo aprovação normativa sintética e rejeição quando pendente. Nenhum registro real foi promovido.
+
+## Resposta final exige versão e pareamento — lote 026
+
+O validador rejeita final_answer preenchida sem answer_key_version FINAL, sem answer_pairing_status HISTORICAL_FINAL_KEY_PAIRED ou sem final_key_paired true no registro da prova. Três regressões cobrem versão UNKNOWN, marcação FINAL sem pareamento registrado e linha não pareada mesmo com key final registrado. São fixtures temporárias; nenhum registro real foi aprovado. Suíte com 43 testes.
+
+SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contraste com SRC-044 2026. Lista nomes de caderno e key, mas exige verificação de segurança; PDFs não lidos. Não confirmar identidade, data, respostas ou primária pelo nome de arquivo. Coleta permanece 222 referências, 53/62 tópicos e nove lacunas; zero aprovadas.

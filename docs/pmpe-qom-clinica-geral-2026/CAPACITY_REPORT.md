@@ -1,6 +1,6 @@
-# Capacidade e cobertura — checkpoint 025
+# Capacidade e cobertura — checkpoint 026
 
-EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–044. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
+EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–045. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
 | Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
 |---|---:|---:|---:|
@@ -13,7 +13,7 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–044.
 | Não classificados | 0 | 0 | — |
 | Total de referências | 222 | 0 | 3.000 |
 
-222 referências; zero verificadas/publicáveis. CE 88 (três legais), LP 28, GS 52, HP 21, SP 18 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 40 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+222 referências; zero verificadas/publicáveis. CE 88 (três legais), LP 28, GS 52, HP 21, SP 18 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
 **Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 18 candidatas; Gestão tem 52 (25 SES-PE, quatro UFPA, sete SES-SC, sete ENARE e nove PMDF) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
@@ -68,3 +68,9 @@ Respostas null; primária, definitivo, anulações, direitos e revisão clínica
 Doze referências adicionais (sete CE, três SP, duas GS): 222 totais, 211 AOCP + 11 IAUPE; CE 88 (85 médicas/três legais), SP 18, GS 52. Coleta em 53/62 tópicos (85,5%), nove lacunas; zero aprovadas. CE-15 recebe candidata ampla, sem comprovar suficiência.
 
 Auditoria de versões [ENARE_RESEARCH.md](ENARE_RESEARCH.md): SRC-042/043 têm gabaritos sem versão oficial certificada e divergências. Nenhuma resposta promovida, anulação PENDING. SRC-044 é lead Médico Auditor SES-SC, sem posição/tipo, excluído das quantidades. Quarenta testes permanecem.
+
+## Resposta final exige versão e pareamento — lote 026
+
+O validador rejeita final_answer preenchida sem answer_key_version FINAL, sem answer_pairing_status HISTORICAL_FINAL_KEY_PAIRED ou sem final_key_paired true no registro da prova. Três regressões cobrem versão UNKNOWN, marcação FINAL sem pareamento registrado e linha não pareada mesmo com key final registrado. São fixtures temporárias; nenhum registro real foi aprovado. Suíte com 43 testes.
+
+SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contraste com SRC-044 2026. Lista nomes de caderno e key, mas exige verificação de segurança; PDFs não lidos. Não confirmar identidade, data, respostas ou primária pelo nome de arquivo. Coleta permanece 222 referências, 53/62 tópicos e nove lacunas; zero aprovadas.

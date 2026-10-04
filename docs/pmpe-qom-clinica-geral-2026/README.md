@@ -54,3 +54,5 @@ Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica
 [ENARE médico](ENARE_RESEARCH.md): treze candidatas adicionais; coleta em 52/62 tópicos.
 
 Lote 025: coleta em 53/62 tópicos; versões ENARE auditadas, respostas finais pendentes.
+
+Lote 026: resposta final exige versão FINAL e pareamento no registro da prova; 43 testes.

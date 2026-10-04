@@ -162,3 +162,9 @@ SRC-041 permanece lead oficial sem documento de resposta. Data efetiva null; ano
 | SRC-044 | https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2026-ses-sc-medico-auditor | Catálogo SES-SC Médico Auditor, sessenta questões declaradas, data secundária 10/01/2026. Links de questões e categorias são leads; nenhum caderno/tipo/posição confirmado. Não gera referências. |
 
 SRC-042 ampliada em doze posições. Sua última página tem GABARITO sem identificação preliminar/definitiva; permanece UNKNOWN. SRC-043 diverge em Q23 e tem entradas sem letra: não certificar anulações pelo alinhamento da extração.
+
+## Lote 026 — acesso documental pendente
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-045 | https://www.pciconcursos.com.br/provas/download/medico-auditor-ses-sc-instituto-aocp-2025 | Catálogo secundário: ano 2025; nomes medico-auditor.pdf e gabarito-definitivo.pdf. Verificação de segurança/JavaScript impede acesso aos arquivos nesta extração. Nenhum PDF, tipo, posição ou resposta lido; divergência de ano com SRC-044 não resolvida. Não gera referência. |

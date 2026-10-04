@@ -109,6 +109,11 @@ def validate_corpus(root=ROOT):
             errors.append(f'{label}: historical answers disagree')
         if row.get('answer_key_version') == 'PRELIMINARY' and (row.get('final_answer') is not None or row.get('official_answer') is not None):
             errors.append(f'{label}: preliminary answer must remain separate from final answer')
+        if row.get('final_answer') is not None:
+            if row.get('answer_key_version') != 'FINAL':
+                errors.append(f'{label}: final answer requires confirmed FINAL version')
+            if row.get('answer_pairing_status') != 'HISTORICAL_FINAL_KEY_PAIRED' or exam.get('final_key_paired') is not True:
+                errors.append(f'{label}: final answer requires registered final-key pairing')
         if row.get('answer_pairing_status') == 'TEXT_MIRROR_POST_RESOURCE_TRANSCRIBED':
             symbol = row.get('transcribed_post_resource_symbol')
             if symbol not in ('A', 'B', 'C', 'D', 'E', 'X') or row.get('transcribed_post_resource_answer') != (None if symbol == 'X' else symbol):

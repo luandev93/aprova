@@ -183,6 +183,21 @@ class CorpusIntegrityTest(unittest.TestCase):
     def test_current_ledger_is_consistent(self):
         self.assertEqual(self.errors(), [])
 
+    def test_unknown_key_version_cannot_fill_final_answer(self):
+        row = next(r for r in self.data['references'] if r.get('exam_id') == 'EXAM-ENARE-2023-ACESSO-DIRETO')
+        row.update(final_answer='B', official_answer='B')
+        self.assertTrue(any('final answer requires confirmed FINAL version' in e for e in self.errors()))
+
+    def test_final_label_without_registered_pairing_is_rejected(self):
+        row = next(r for r in self.data['references'] if r.get('exam_id') == 'EXAM-ENARE-2023-ACESSO-DIRETO')
+        row.update(final_answer='B', official_answer='B', answer_key_version='FINAL', answer_pairing_status='HISTORICAL_FINAL_KEY_PAIRED', answer_key_symbol='B')
+        self.assertTrue(any('final answer requires registered final-key pairing' in e for e in self.errors()))
+
+    def test_unpaired_row_cannot_use_registered_final_key(self):
+        row = next(r for r in self.data['references'] if r.get('answer_pairing_status') == 'HISTORICAL_FINAL_KEY_PAIRED' and r.get('final_answer') is not None)
+        row['answer_pairing_status'] = 'NOT_PAIRED_CONTENT_UNAVAILABLE'
+        self.assertTrue(any('final answer requires registered final-key pairing' in e for e in self.errors()))
+
     def test_text_mirror_cannot_be_promoted_to_final_key(self):
         row = next(r for r in self.data['references'] if r.get('transcribed_post_resource_symbol') == 'D')
         row.update(final_answer='D', official_answer='D', answer_key_version='FINAL')

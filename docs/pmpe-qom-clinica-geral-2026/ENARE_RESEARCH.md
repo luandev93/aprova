@@ -69,3 +69,9 @@ Q87 é match amplo CE-15, por decisão compartilhada e avaliação de riscos/ben
 ### Gabaritos encontrados, versão pendente
 
 SRC-042 termina em GABARITO sem versão. SRC-043 é material didático e não comprova definitivo; em Q23 suas letras divergem. Q5 aparece com letra em SRC-042 e sem letra no texto de SRC-043; marcadores de anulação têm alinhamento não confirmado. Investigar antes de resolver a candidata Q5. Mantidos final_answer/official_answer null, key UNKNOWN, annulled null/PENDING; zero novas respostas pareadas.
+
+## Resposta final exige versão e pareamento — lote 026
+
+O validador rejeita final_answer preenchida sem answer_key_version FINAL, sem answer_pairing_status HISTORICAL_FINAL_KEY_PAIRED ou sem final_key_paired true no registro da prova. Três regressões cobrem versão UNKNOWN, marcação FINAL sem pareamento registrado e linha não pareada mesmo com key final registrado. São fixtures temporárias; nenhum registro real foi aprovado. Suíte com 43 testes.
+
+SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contraste com SRC-044 2026. Lista nomes de caderno e key, mas exige verificação de segurança; PDFs não lidos. Não confirmar identidade, data, respostas ou primária pelo nome de arquivo. Coleta permanece 222 referências, 53/62 tópicos e nove lacunas; zero aprovadas.

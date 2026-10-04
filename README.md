@@ -35,7 +35,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 3. Atualizar STATUS, status.json e HANDOFF no mesmo commit de toda alteração significativa.
 4. Regerar os indicadores com `python3 scripts/pmpe_progress.py --write` e executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
 
-A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 40 testes; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
+A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 43 testes; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
 
 ## Estrutura da plataforma
 
