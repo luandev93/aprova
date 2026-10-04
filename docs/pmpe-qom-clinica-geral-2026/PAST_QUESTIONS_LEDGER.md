@@ -41,3 +41,7 @@ Este checkpoint substitui a codificação SES-PE do lote 008: a ordem das coluna
 ## Correção de aderência — lote 013
 
 Matriz alvo prevalece sobre categorias genéricas de catálogo: SES Q13/18/26 → SP-03/05/06; Q20 estatuto fora. Estado atual: GS 29, SP 3, fora 15; 151 referências e zero aprovadas. Os totais do lote 011 eram provisórios e ficam substituídos.
+
+## Ampliação 014
+
+161 referências; HP 21 (10 AOCP 2024 tipo 02 Q11–20 e 11 IAUPE 2018). SRC-027 espelho textual com páginas/posições conhecidas; SRC-028 comentário preliminar só corrobora temas. Dez respostas null, anulações desconhecidas, todos os gates pendentes. Não duplicar tipos/cargos nem declarar calibração.

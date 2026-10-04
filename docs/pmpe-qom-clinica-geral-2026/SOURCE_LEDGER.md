@@ -91,3 +91,12 @@ SRC-019 permanece link não lido; candidato PDF Qconcursos 65876 respondeu Disab
 | SRC-026 | https://institutoaocp.org.br/concursos/588 | Link observado em notícia sobre PMPE 2024; extração retorna somente estrutura comum do site. Caderno, cargo e gabarito não confirmados nesta página; lead, sem novas questões. |
 
 SRC-026 não é o concurso PMPE QOM 001/2026. Não inferir conteúdo por ID nem misturar retificações dos certames.
+
+## Lote 014 — História AOCP PMPE 2024
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-027 | https://pt.scribd.com/document/990594925/prova-PMPE-2024-co-pia | Espelho textual M2397001N, tipo 02, capa 60 objetivas + redação. Só Q11–20 catalogadas; páginas impressas 5–7. PDF/primária/anulações pendentes. |
+| SRC-028 | https://concursos.estrategia.com/portal/pm-pe-2024-prova-de-historia-comentada-gabarito-preliminar/ | Comentário secundário de 29/01/2024 corroborando dez temas; numeração editorial não é número oficial da questão. Respostas do comentário não transpostas. |
+
+SRC-026 é apenas lead da página do concurso, sem key: os dez registros mantêm answer_source_status=CONTEST_LANDING_PAGE_ONLY_NO_KEY_DOCUMENT, versão UNKNOWN e respostas null. Tipos 01/03/04 não contados. Nenhuma calibração ou autenticidade certificada.

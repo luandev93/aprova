@@ -28,3 +28,7 @@ SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada
 ## Descoberta 012
 
 Lead Soldado 2024: link público de notícia de 29/01/2024 aponta para SRC-026 (concurso 588). Extração não apresenta documentos. Não houve contagem, leitura de História ou calibração adicional. Divergência de data entre catálogo Qconcursos (27/01/2024) e notícias (28/01/2024) segue sem resolução primária. A página não substitui PMPE QOM 2026.
+
+## Ampliação 014
+
+161 referências; HP 21 (10 AOCP 2024 tipo 02 Q11–20 e 11 IAUPE 2018). SRC-027 espelho textual com páginas/posições conhecidas; SRC-028 comentário preliminar só corrobora temas. Dez respostas null, anulações desconhecidas, todos os gates pendentes. Não duplicar tipos/cargos nem declarar calibração.
