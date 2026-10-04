@@ -33,6 +33,30 @@ class CorpusIntegrityTest(unittest.TestCase):
     def test_current_ledger_is_consistent(self):
         self.assertEqual(self.errors(), [])
 
+    def test_answer_from_another_exam_is_rejected(self):
+        self.data['references'][10]['answer_source_id'] = 'SRC-021'
+        self.assertTrue(any('source provenance answer_source_id' in e for e in self.errors()))
+
+    def test_booklet_url_from_another_exam_is_rejected(self):
+        self.data['references'][10]['source_url'] = self.data['references'][-1]['source_url']
+        self.assertTrue(any('source provenance source_url' in e for e in self.errors()))
+
+    def test_copied_document_description_is_rejected(self):
+        self.data['references'][-1]['source_document'] = self.data['references'][10]['source_document']
+        self.assertTrue(any('source provenance source_document' in e for e in self.errors()))
+
+    def test_primary_flag_cannot_override_exam_provenance(self):
+        self.data['references'][50]['answer_key_primary_verified'] = True
+        self.assertTrue(any('source provenance answer_key_primary_verified' in e for e in self.errors()))
+
+    def test_clinical_case_metadata_cannot_leak_into_history(self):
+        self.data['references'][-1]['case_based_candidate'] = True
+        self.assertTrue(any('clinical case coding requires CE' in e for e in self.errors()))
+
+    def test_topic_must_belong_to_candidate_subject(self):
+        self.data['references'][-1]['topic'] = 'CE-01'
+        self.assertTrue(any('topic and subject disagree' in e for e in self.errors()))
+
     def test_duplicate_reference_is_rejected_even_with_unique_id(self):
         duplicate = copy.deepcopy(self.data['references'][0])
         duplicate['id'] += '-duplicate'

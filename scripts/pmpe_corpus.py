@@ -36,6 +36,9 @@ def validate_corpus(root=ROOT):
         for field in ('booklet_source_id', 'answer_source_id', 'exam_date_evidence'):
             if exam.get(field) not in source_ids:
                 errors.append(f"{exam['id']}: unknown source {field}")
+        for field in ('booklet_source_url', 'answer_source_url'):
+            if not isinstance(exam.get(field), str) or not exam[field].startswith('https://'):
+                errors.append(f"{exam['id']}: missing registered HTTPS {field}")
     for index, row in enumerate(rows):
         rid = row.get('id')
         label = rid if isinstance(rid, str) and rid else f'row {index}'
@@ -58,6 +61,16 @@ def validate_corpus(root=ROOT):
         for field in ('board', 'institution', 'year', 'contest', 'exam', 'specialty'):
             if row.get(field) != exam.get(field):
                 errors.append(f'{label}: inconsistent {field}')
+        for row_field, exam_field in (
+                ('source_id', 'booklet_source_id'), ('answer_source_id', 'answer_source_id'),
+                ('source_url', 'booklet_source_url'), ('answer_source_url', 'answer_source_url'),
+                ('source_document', 'booklet_description'),
+                ('booklet_primary_verified', 'booklet_primary_verified'),
+                ('answer_key_primary_verified', 'answer_key_primary_verified')):
+            if row.get(row_field) != exam.get(exam_field):
+                errors.append(f'{label}: inconsistent source provenance {row_field}')
+        if row.get('subject_candidate') != 'CE' and row.get('case_based_candidate') is not None:
+            errors.append(f'{label}: clinical case coding requires CE subject')
         for field in ('countable', 'verified', 'publishable', 'booklet_primary_verified', 'answer_key_primary_verified'):
             if type(row.get(field)) is not bool:
                 errors.append(f'{label}: {field} must be boolean')
@@ -71,6 +84,8 @@ def validate_corpus(root=ROOT):
                 errors.append(f'{label}: missing HTTPS {field}')
         if row.get('topic') is not None and row['topic'] not in topic_ids:
             errors.append(f'{label}: unknown topic')
+        elif row.get('topic') is not None and row['topic'].split('-')[0] != row.get('subject_candidate'):
+            errors.append(f'{label}: topic and subject disagree')
         if row.get('official_answer') != row.get('final_answer'):
             errors.append(f'{label}: historical answers disagree')
         if row.get('annulled'):
