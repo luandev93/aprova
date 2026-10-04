@@ -28,3 +28,7 @@ Repetir antes de currículo, fechamento do banco, candidate e release. Mudança 
 ## Lote 015 — endereço específico localizado, auditoria ainda incompleta
 
 04/10/2026: SRC-029, https://www.institutoaocp.org.br/concursos/714 , localizado em busca indexada associada ao PMPE 001/2026. Reabertura direta retorna apenas navegação comum. Não foram extraídos título completo, PDFs ou lista de retificações. Estado DISCOVERY_ONLY_DYNAMIC_CONTENT_UNAVAILABLE; retification_status permanece INCOMPLETE. Não concluir inexistência de retificação, inclusão/ausência definitiva de Português ou confirmação integral pelo trecho indexado. Próxima checagem deve confrontar documentos desse endereço com SRC-015 e registrar título, portaria, data e alcance.
+
+## Lote 018 — conferência da cópia não é retificação
+
+SRC-001 reconferida e identificada por hash; repete Português ausente no programa comum QOM/QOD e GS sem ordinal 11. Não é publicação posterior nem documento independente. Nenhuma retificação autenticada/reconciliada nesta etapa; estado INCOMPLETE. Ver [EDITAL_COPY_AUDIT.md](EDITAL_COPY_AUDIT.md).

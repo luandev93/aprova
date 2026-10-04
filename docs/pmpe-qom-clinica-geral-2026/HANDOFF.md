@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 017, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 018, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
 
@@ -10,7 +10,7 @@ Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE
 
 ## Próxima execução
 
-Obter documentos do certame AOCP 714 e reconciliar Português/retificações; página localizada, conteúdo dinâmico ainda indisponível. Confirmar primárias/PDF e pareceres SES-PE, PMPE 2024, PMGO e UFPA; ampliar HP/SP antes do marco 1.
+Obter caderno, definitivo e pareceres primários SES-SC AOCP 671; conferir data e aderência ampla Q15/32/41. Resolver Português/retificações com publicações AOCP 714 e CEPE. Ampliar 21 lacunas de coleta, confirmar primárias históricas e direitos antes do marco 1.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -35,7 +35,7 @@ python3 scripts/pmpe_corpus_test.py
 python3 scripts/pmpe_coverage.py --check
 ```
 
-30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 016 success: 37210338400. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+30 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 017 success: 37211929572. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -47,7 +47,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 016 — success](https://github.com/luandev93/aprova/actions/runs/37210338400).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 017 — success](https://github.com/luandev93/aprova/actions/runs/37211929572).
 
 ## Aderência à matriz — lote 013
 
@@ -72,3 +72,7 @@ Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; 
 ## Coleta SES-SC — lote 017
 
 [Auditoria da descoberta](SES_SC_RESEARCH.md): doze candidatas tipo 01 (sete GS, cinco SP), sem respostas ou aprovação. SRC-030 PDF espelhado, SRC-033→034 confirma vínculo oficial SES-SC/671, sem caderno/key primários. Divergência 10/11 de janeiro mantém data null. Cinco tópicos antes vazios recebem candidatas: GS-02/09, SP-07/12/13; 41/62 agora têm candidatas, 21 lacunas, zero com itens publicáveis. Q15 permanece GS-03 e não resolve SP-02; Q32/41 são match amplo. Após corpus/matriz, regerar mapa antes do checkpoint.
+
+## Cópia do edital — lote 018
+
+[Auditoria](EDITAL_COPY_AUDIT.md) e [manifesto](edital-copy-audit.json) identificam SRC-001 por hash. Tabela p.5 e QOM p.14 visualmente conferidos; 62/62 textos da matriz encontrados sob normalização. Português bloqueado, GS-11 ausente, retificações incompletas. Sem bytes/assinatura oficiais: esta é cópia PCI, não nova fonte independente. Se matriz mudar, refazer comparação antes de citar 62/62. Não trocar p.14 da cópia pelo locator p.26 do visualizador primário.

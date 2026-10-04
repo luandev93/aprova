@@ -69,3 +69,5 @@ Fontes SRC-001 e SRC-015 (comparação textual primária, página 26); íntegra 
 | CE-20 | Legislação: 20.1. Lei Federal nº 8.069/1990 - Estatuto da Criança e do Adolescente (Acrescido pelo art. 1° da Lei n° 18.926, de 8 de outubro de 2025.). 20.2. Lei Federal nº 12.852/2013 - Estatuto da Juventude (Acrescido pelo art. 1° da Lei n° 18.926, de 8 de outubro de 2025.). 20.3. Lei Federal nº 11.340/2006 - Lei Maria da Penha (Acrescido pelo art. 1° da Lei n° 18.926, de 8 de outubro de 2025.) | PRIMARY_TEXT_COMPARED |
 
 Não preencher GS-11 nem migrar conteúdo de outro cargo. Toda unidade exige aula, fonte e cobertura após congelamento; predição modifica profundidade, nunca remove cobertura.
+
+Lote 018: os 62 textos desta matriz foram encontrados na p.14 de SRC-001 após normalização. [Manifesto](edital-copy-audit.json) fixa hash do arquivo de matriz/cópia e limites; conferência visual do cabeçalho QOM não resolveu Português ou retificações.

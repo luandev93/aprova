@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 017 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 018 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 30 testes.
 
@@ -19,7 +19,7 @@ Atualizado em 04/10/2026 · checkpoint 017 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter documentos do certame AOCP 714 e reconciliar Português/retificações; página localizada, conteúdo dinâmico ainda indisponível. Confirmar primárias/PDF e pareceres SES-PE, PMPE 2024, PMGO e UFPA; ampliar HP/SP antes do marco 1.
+Obter caderno, definitivo e pareceres primários SES-SC AOCP 671; conferir data e aderência ampla Q15/32/41. Resolver Português/retificações com publicações AOCP 714 e CEPE. Ampliar 21 lacunas de coleta, confirmar primárias históricas e direitos antes do marco 1.
 
 ## Histórico significativo
 
@@ -42,12 +42,13 @@ Obter documentos do certame AOCP 714 e reconciliar Português/retificações; p�
 | 015 | Evidências pendentes impedem verificação/publicação; 27 testes e lead AOCP 714 |
 | 016 | Cobertura derivada por tópico: 26 lacunas; relatório protegido no CI e 30 testes |
 | 017 | Doze referências SES-SC GS/SP; cinco lacunas de coleta recebem candidatas |
+| 018 | Hash da cópia edital, tabela/anexo visualmente conferidos e 62 textos comparados |
 
 ## Integridade e validação
 
 30 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 016 — success](https://github.com/luandev93/aprova/actions/runs/37210338400). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 017 — success](https://github.com/luandev93/aprova/actions/runs/37211929572). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -74,3 +75,7 @@ Após mudar matriz/corpus, executar `python3 scripts/pmpe_coverage.py --write`; 
 ## Coleta SES-SC — lote 017
 
 [Auditoria da descoberta](SES_SC_RESEARCH.md): doze candidatas tipo 01 (sete GS, cinco SP), sem respostas ou aprovação. SRC-030 PDF espelhado, SRC-033→034 confirma vínculo oficial SES-SC/671, sem caderno/key primários. Divergência 10/11 de janeiro mantém data null. Cinco tópicos antes vazios recebem candidatas: GS-02/09, SP-07/12/13; 41/62 agora têm candidatas, 21 lacunas, zero com itens publicáveis. Q15 permanece GS-03 e não resolve SP-02; Q32/41 são match amplo. Após corpus/matriz, regerar mapa antes do checkpoint.
+
+## Cópia do edital — lote 018
+
+[Auditoria](EDITAL_COPY_AUDIT.md) e [manifesto](edital-copy-audit.json) identificam SRC-001 por hash. Tabela p.5 e QOM p.14 visualmente conferidos; 62/62 textos da matriz encontrados sob normalização. Português bloqueado, GS-11 ausente, retificações incompletas. Sem bytes/assinatura oficiais: esta é cópia PCI, não nova fonte independente. Se matriz mudar, refazer comparação antes de citar 62/62. Não trocar p.14 da cópia pelo locator p.26 do visualizador primário.

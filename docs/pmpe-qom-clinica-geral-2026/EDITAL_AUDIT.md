@@ -2,7 +2,7 @@
 
 ## Fonte e alcance
 
-EVIDENCE: cópia enviada de `edital_de_abertura_001_2026_1705642(1).pdf` (565.203 bytes, 15 páginas), edição extra DOE PE de 29/09/2026. Documento obtido pelo usuário via PCI; texto preserva marca do espelho. Ainda falta confrontar os bytes/assinatura com AOCP/CEPE. `SOURCE_LEDGER` SRC-001. Anexo II para QOM nas páginas 14–15; tabela 10.3 na página 5; redação páginas 6–7; cronograma páginas 12–13. O PDF inclui início do edital 002/2026 para bombeiros após anexos PMPE; esse trecho foi excluído da matriz.
+EVIDENCE: cópia enviada de `edital_de_abertura_001_2026_1705642(1).pdf` (565.203 bytes, 15 páginas), edição extra DOE PE de 29/09/2026. Documento obtido pelo usuário via PCI; texto preserva marca do espelho. Ainda falta confrontar os bytes/assinatura com AOCP/CEPE. `SOURCE_LEDGER` SRC-001; identidade/limites no [manifesto da cópia](EDITAL_COPY_AUDIT.md). Anexo II QOM/Clínica Geral na página 14 (CE-20 continua na coluna direita); tabela 10.3 na página 5; redação páginas 6–7; cronograma páginas 12–13. O PDF inclui início do edital 002/2026 para bombeiros após anexos PMPE; esse trecho foi excluído da matriz.
 
 ## Achados abertos
 
@@ -26,3 +26,7 @@ Status: PARTIAL_VERIFICATION. Não há validação oficial do programa de Portug
 ## Atualização 006 — confronto textual primário
 
 EVIDENCE: SRC-015, matéria oficial CEPE, páginas 1 e 26. ED-001 e ED-002 também ocorrem no texto primário; continuam abertos. ED-003 passa de comparação primária pendente para PRIMARY_ANNEX_TEXT_COMPARED_RETIFICATIONS_INCOMPLETE: os 62 tópicos explícitos conferidos, matriz ainda NOT_FROZEN. Comparação de bytes/assinatura e auditoria integral das regras continuam pendentes. ED-004 não foi resolvido nesta leitura. O programa QOPM não substitui o QOM.
+
+## Atualização 018 — cópia e matriz rastreáveis
+
+Reaberta a mesma cópia SRC-001: tabela/anexo visualmente conferidos, 62/62 textos normalizados coincidem, hash registrado. Isso reforça a extração anterior sem resolver ED-001–004. O PDF contém marca PCI e nenhum campo de assinatura foi detectado pelo parser; validação criptográfica continua NOT_RUN. Não promover esta cópia a bytes oficiais. [Relatório](EDITAL_COPY_AUDIT.md).
