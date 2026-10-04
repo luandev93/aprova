@@ -1,6 +1,7 @@
 import { ChartIcon } from "@/components/icons";
 import { SubjectIcon } from "@/components/subject-icon";
 import type { SubjectProgress } from "@/lib/student-api";
+import { moduleLessonProgress, subjectWeights } from "@/lib/module-progress";
 
 function shortTitle(title: string) {
   const normalized = title.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -14,15 +15,6 @@ function shortTitle(title: string) {
   return title;
 }
 
-function subjectWeights(subjects: SubjectProgress[]) {
-  const explicitTotal = subjects.reduce((sum, subject) => sum + (subject.exam_weight_percent ?? 0), 0);
-  const missing = subjects.filter((subject) => subject.exam_weight_percent == null).length;
-  const fallback = missing > 0 ? Math.max(0, 100 - explicitTotal) / missing : 0;
-  const raw = subjects.map((subject) => subject.exam_weight_percent ?? fallback);
-  const total = raw.reduce((sum, value) => sum + value, 0);
-  return total > 0 ? raw.map((value) => (value / total) * 100) : subjects.map(() => 100 / subjects.length);
-}
-
 // One color per subject row — cycles if there are more than four.
 const BAR_COLORS = ["#2f7fe0", "#14b8a6", "#f0506e", "#f59e0b", "#8b5cf6", "#22c55e"];
 
@@ -33,7 +25,7 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
   const progress = subjects.map((subject) =>
     subject.total_lessons > 0 ? Math.min(100, (subject.completed_lessons / subject.total_lessons) * 100) : 0,
   );
-  const overall = Math.round(progress.reduce((sum, value, index) => sum + value * weights[index] / 100, 0));
+  const overall = moduleLessonProgress(subjects);
 
   return (
     <section className="panel" aria-labelledby="module-progress-title">
