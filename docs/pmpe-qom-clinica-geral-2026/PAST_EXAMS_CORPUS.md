@@ -21,3 +21,15 @@ Questões individuais capturadas: **0**. Verificadas: **0**. Publicáveis: **0**
 Capacidade de atingir 2.000: **NOT_DEMONSTRATED**. Planejar 2.300–2.500 brutas; 2.500 exigem aproveitamento de 80%, 2.300 exigem 87%. Exemplos exclusivamente aritméticos: 50 cadernos com 50 itens aderentes = 2.500; 84 com 30 = 2.520. Isso não prova existência/disponibilidade/licença. Gestão e História PE podem ser gargalos; quantitativo real por disciplina deve substituir a hipótese.
 
 Coleta: AOCP militar clínica → especialidades compatíveis → médico geral → SUS/gestão → Português → História PE → outras militares → outras bancas para lacunas. Questões de Português podem integrar pesquisa, mas edital_match/publicação aguardam resolução ED-001.
+
+## Checkpoint 002 — 04/10/2026 (substitui contagens iniciais)
+
+Página oficial Goiás encontrada: SRC-005. Gabarito **definitivo de 19/08/2022**, SRC-006; pareceres de 09/08, SRC-007. Espelho SRC-008 contém 4 tipos no mesmo PDF; catalogar apenas tipo 01, **50 referências**, nunca 200 questões. Primeiras questões de Português usam texto compartilhado, não stems independentes do texto-base.
+
+Tipo 01: 8 Português, 2 realidade de Goiás (fora do PMPE), 40 específicas médicas. Anuladas: 24/25/28, confirmadas no definitivo e pareceres; razões editoriais: dupla resposta, inexistência de correta, cenário incompleto. Essas três servem ao corpus analítico, não ao banco do aluno.
+
+Contagens atuais: referências individuais localizadas **50**; transcrições integrais **0**; verificadas pelos 13 gates **0**; publicáveis **0**. Distribuição candidata: LP=8, HP=0, GS=0, SP=0, CE=40, fora do escopo=2. Após 3 anuladas e 2 de Goiás, teto preliminar de 45 itens, ainda antes de clínica/licença/match; 8 desses dependem de Português. Não presumir aprovação das 37 específicas restantes.
+
+[Ledger estruturado](past-question-references.json): 50 IDs únicos; apenas respostas individuais 11–13 pareadas inicialmente, tópicos candidatos CE-05/04/07; não revisão médica atual. Questões não foram transcritas/republicadas. Caderno primário AOCP 419 ainda não acessível pelo conteúdo dinâmico; âncora permanece **ANCHOR_CANDIDATE_PARTIALLY_PAIRED**.
+
+Capacidade ≥2.000 permanece NOT_DEMONSTRATED. Extrapolação aritmética, não estimativa empírica: se todos cadernos rendessem teto 45, pelo menos 45 seriam necessários para 2.000, antes de perdas adicionais. Não multiplicar especialidades pelo bloco geral repetido. Próximo passo: obter caderno primário, completar pareamento individual e revisões; expandir fontes para Gestão/História PE.

@@ -40,3 +40,17 @@ git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md
 Nesta sessão clone/fetch não disponíveis por credenciais no shell; refs/árvore/conteúdo lidos via acesso autenticado GitHub. Não declarar fetch executado. Não importado, publicado ou consultado banco; nenhuma migration nova.
 
 Arquivos modificados no lote 001: README.md; docs/APROVA_LEGACY_README.md; docs/STATUS.md; docs/HANDOFF.md; docs/pmpe-qom-clinica-geral-2026/*; scripts/pmpe_checkpoint.py; .github/workflows/validate-pmpe-qom.yml. Commit deve atualizar STATUS/HANDOFF sempre que evidência/conteúdo/fase mudar.
+
+## Checkpoint 002 — ler antes de seguir
+
+Lote 001 salvo em 02c8fc60bfcc1a896f3e48d871e1ecae0c373caf, CI documental success. Novo lote cataloga 50 referências tipo 01 PMGO 2022; arquivo past-question-references.json é ledger de pesquisa, **não schema v3/importável**. Não há transcrição integral/questão aprovada. Tipo 01 e demais tipos são mesma prova; não multiplicar por quatro.
+
+SRC-005 página oficial, SRC-006 definitivo 19/08/2022 (CG tipo 1 p.5), SRC-007 pareceres 09/08/2022 (CG p.3), SRC-008 caderno espelhado 69 páginas. 24/25/28 anuladas; 9/10 Goiás fora do edital; 1–8 LP aguardam programa QOM. CE 11–50 têm 40 referências, três anuladas: no máximo 37 específicas antes de todos demais filtros.
+
+Item 11/12/13 pareados apenas com key histórico e tema candidato (CE-05/04/07), sem revisão clínica; outros final_answer null. NÃO preencher currency CURRENT por gabarito antigo. Médica independente/direitos/primária caderno ainda impedem VERIFIED/publicação.
+
+A página AOCP dinâmica não expôs os concursos nem no navegador; não houve evidência de CAPTCHA/bot block. A investigação pode continuar em outras primárias, sem declarar inexistência de retificações.
+
+Próximo: Obter caderno primário AOCP 419 PMGO 2022 e concluir pareamento/revisão dos 50 IDs; em paralelo documental resolver página PMPE 001/2026/Português e retificações. Não iniciar inéditas.
+
+Arquivos lote 002: SOURCE_LEDGER, PAST_EXAMS_CORPUS, PAST_QUESTIONS_LEDGER, past-question-references.json, AOCP_RESEARCH, ANSWER_KEY_AUDIT, RETIFICATION_LOG, STATUS, HANDOFF, status.json e README raiz atualizado.

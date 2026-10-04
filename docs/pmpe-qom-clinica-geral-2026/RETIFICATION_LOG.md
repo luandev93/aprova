@@ -10,3 +10,7 @@
 **Não foi comprovada ausência de retificações.** Nenhuma foi reconciliada. Página definitiva do certame 001/2026 ainda deve ser identificada por título/portaria/data; certame antigo não resolve ED-001.
 
 Repetir antes de currículo, fechamento do banco, candidate e release. Mudança afeta apenas escopo correspondente, que pausa e é reauditado. Não há monitoramento automático configurado nesta frente; estas são checagens pontuais.
+
+## Checagem adicional lote 002
+
+04/10/2026: interação direta na página AOCP em-andamento com busca PMPE e na página oficial PMGO 419; conteúdo do certame não foi exposto, apenas estrutura da página. Não houve CAPTCHA nem confirmação de bloqueio de automação; tratar como falha/incompletude de acesso ao conteúdo dinâmico. Não confundir retificações PMGO 003/2022 com PMPE 001/2026. Português/retificações PMPE continuam sem resolução.

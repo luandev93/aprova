@@ -37,3 +37,13 @@ Identificar página AOCP do PMPE 001/2026, confrontar PDF oficial/retificações
 | 001 · 04/10 | Auditoria, SDD, matriz e descoberta inicial | Checkpoint documental; marco 1 não aprovado |
 
 Atualizar esta página e HANDOFF em toda mudança significativa; JSON é fonte dos contadores. Passar no controle de checkpoint não equivale a release PASS.
+
+## Checkpoint 002 — situação mais recente
+
+Commit anterior 02c8fc60bfcc1a896f3e48d871e1ecae0c373caf; CI documental PASS: https://github.com/luandev93/aprova/actions/runs/37201161276 . As contagens deste bloco substituem o quadro inicial do lote 001.
+
+**past_questions_found=50 referências; verified=0; publishable=0; originais=0; total_validated=0.** Sem transcrição integral. 8 LP, 40 CE, 2 Goiás fora do escopo; 3 anuladas já excluídas de qualquer contagem líquida futura. Gabarito definitivo primário e pareceres encontrados; caderno ainda espelhado; âncora não totalmente verificada.
+
+Obter caderno primário AOCP 419 PMGO 2022 e concluir pareamento/revisão dos 50 IDs; em paralelo documental resolver página PMPE 001/2026/Português e retificações. Não iniciar inéditas.
+
+Lote 002: catálogo de 50 IDs sem republicar stems, definitivo/pareceres primários, fontes e rastreabilidade ampliados. Gates médicos/editoriais/direitos/anti-reuso continuam NOT_RUN/PENDING; Português BLOCKED.

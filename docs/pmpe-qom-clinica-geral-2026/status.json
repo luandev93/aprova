@@ -4,7 +4,7 @@
   "base_commit": "5f2e24a433a014fe30b86ebb00a7071363b424c1",
   "latest_commit": "SELF: git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md",
   "updated_at": "2026-10-04",
-  "past_questions_found": 0,
+  "past_questions_found": 50,
   "past_questions_verified": 0,
   "past_questions_publishable": 0,
   "original_questions_drafted": 0,
@@ -29,5 +29,8 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Identificar página AOCP do PMPE 001/2026, confrontar PDF oficial/retificações para ED-001/002; parear caderno PMGO 2022 CG com definitivo e cadastrar primeiros itens."
+  "next_action": "Obter caderno primário AOCP 419 PMGO 2022 e concluir pareamento/revisão dos 50 IDs; em paralelo documental resolver página PMPE 001/2026/Português e retificações. Não iniciar inéditas.",
+  "checkpoint_batch": "002",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_001",
+  "previous_checkpoint_commit": "02c8fc60bfcc1a896f3e48d871e1ecae0c373caf"
 }

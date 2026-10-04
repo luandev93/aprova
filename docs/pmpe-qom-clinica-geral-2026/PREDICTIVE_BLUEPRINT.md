@@ -9,3 +9,5 @@ Sem corpus, não preencher frequência com zero nem fabricar score: usar null e 
 ## Marco 1
 
 Matriz extraída (62 unidades, LP bloqueado); retificações incompletas; âncora candidata PMGO 2022; questões capturadas/verificadas 0/0; distribuição 0 em todas disciplinas; blueprint metodológico; currículo provisório; capacidade 2.000 não demonstrada. **Marco 1 não aprovado; autoria inédita bloqueada.**
+
+Lote 002: 50 referências identificadas, 0 pelos gates; distribuição candidata LP=8/CE=40, fora=2. Aumento de descoberta não aprova marco 1 nem corpus calibrador. Frequências/scores continuam null.
