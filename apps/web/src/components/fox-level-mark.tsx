@@ -15,7 +15,7 @@ export function FoxLevelMark({ level, size = 96 }: Props) {
       height={size}
       viewBox="0 0 120 120"
       role="img"
-      aria-label={`Raposa do Nível ${safeLevel}`}
+      aria-label="Raposa da patente atual"
       style={{ display: "block", flex: "0 0 auto" }}
     >
       <circle cx="60" cy="60" r="56" fill="var(--primary-soft)" stroke="var(--line)" strokeWidth="2" />
@@ -58,10 +58,7 @@ export function FoxLevelMark({ level, size = 96 }: Props) {
       <path d="M52 81c3 3 5 4 8 4s5-1 8-4" fill="none" stroke="#6f341f" strokeWidth="2.5" strokeLinecap="round" />
 
       <path d="M38 95c7-8 14-12 22-12s15 4 22 12v18H38Z" fill={accent} />
-      <circle cx="60" cy="99" r="9" fill="#fff" stroke={accent} strokeWidth="2" />
-      <text x="60" y="103" textAnchor="middle" fontSize="11" fontWeight="800" fill={accent}>
-        {safeLevel}
-      </text>
+      <path d="M60 89l3 6 7 .9-5 4.9 1.3 7-6.3-3.3-6.3 3.3 1.3-7-5-4.9 7-.9Z" fill="#fff" stroke={accent} strokeWidth="1.5" strokeLinejoin="round" />
     </svg>
   );
 }
