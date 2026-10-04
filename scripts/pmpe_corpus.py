@@ -151,8 +151,10 @@ def validate_corpus(root=ROOT):
                 errors.append(f'{label}: verified requires confirmed syllabus/topic')
             if row.get('clinical_currency') not in ('CURRENT', 'NOT_APPLICABLE'):
                 errors.append(f'{label}: clinical review is unresolved')
-            elif row.get('subject_candidate') == 'CE' and row.get('clinical_currency') != 'CURRENT':
+            elif row.get('subject_candidate') == 'CE' and row.get('topic') != 'CE-20' and row.get('clinical_currency') != 'CURRENT':
                 errors.append(f'{label}: CE verification requires current clinical review')
+            if row.get('topic') == 'CE-20' and row.get('normative_currency') != 'CURRENT':
+                errors.append(f'{label}: CE-20 verification requires current normative review')
         if row.get('publishable'):
             if not row.get('verified') or row.get('publication_permission_status') != 'APPROVED' or not has_review_evidence(row.get('permission_evidence')):
                 errors.append(f'{label}: publishable requires verification and publication rights')

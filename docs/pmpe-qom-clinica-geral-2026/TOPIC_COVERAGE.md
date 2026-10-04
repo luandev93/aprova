@@ -2,7 +2,7 @@
 
 Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN; Português bloqueado. Contagens descrevem a coleta e não medem frequência AOCP, prioridade de prova, qualidade ou disponibilidade comercial.
 
-44 de 62 tópicos têm candidatas não marcadas como anuladas; 18 não têm. 0 têm referências publicáveis.
+49 de 62 tópicos têm candidatas não marcadas como anuladas; 13 não têm. 0 têm referências publicáveis.
 
 “Candidata” inclui anulação ainda desconhecida e match/revisões pendentes. Anulada não compõe esse subtotal. Uma candidata não demonstra cobertura suficiente de todos os subtemas de um tópico.
 
@@ -27,15 +27,15 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | GS-09 | 3 | 0 | 3 | 0 | 0 |
 | GS-10 | 3 | 1 | 2 | 0 | 0 |
 | GS-12 | 2 | 0 | 2 | 0 | 0 |
-| GS-13 | 0 | 0 | 0 | 0 | 0 |
+| GS-13 | 4 | 0 | 4 | 0 | 0 |
 | GS-14 | 4 | 0 | 4 | 0 | 0 |
 | GS-15 | 2 | 0 | 2 | 0 | 0 |
 | GS-16 | 5 | 0 | 5 | 0 | 0 |
-| GS-17 | 0 | 0 | 0 | 0 | 0 |
-| GS-18 | 0 | 0 | 0 | 0 | 0 |
+| GS-17 | 1 | 0 | 1 | 0 | 0 |
+| GS-18 | 3 | 0 | 3 | 0 | 0 |
 | GS-19 | 0 | 0 | 0 | 0 | 0 |
 | GS-20 | 0 | 0 | 0 | 0 | 0 |
-| GS-21 | 0 | 0 | 0 | 0 | 0 |
+| GS-21 | 1 | 0 | 1 | 0 | 0 |
 | GS-22 | 0 | 0 | 0 | 0 | 0 |
 | SP-01 | 1 | 0 | 1 | 0 | 0 |
 | SP-02 | 1 | 0 | 1 | 0 | 0 |
@@ -69,11 +69,11 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | CE-17 | 3 | 0 | 3 | 0 | 0 |
 | CE-18 | 0 | 0 | 0 | 0 | 0 |
 | CE-19 | 0 | 0 | 0 | 0 | 0 |
-| CE-20 | 0 | 0 | 0 | 0 | 0 |
+| CE-20 | 3 | 0 | 3 | 0 | 0 |
 
 ## Lacunas de coleta
 
-HP-08, GS-13, GS-17, GS-18, GS-19, GS-20, GS-21, GS-22, SP-08, SP-09, SP-10, SP-11, CE-12, CE-14, CE-15, CE-18, CE-19, CE-20.
+HP-08, GS-19, GS-20, GS-22, SP-08, SP-09, SP-10, SP-11, CE-12, CE-14, CE-15, CE-18, CE-19.
 
 43 referências sem tópico desta matriz ficam fora dos subtotais: Português aguarda programa confirmado; itens fora do escopo não cobrem o edital. IDs e títulos dos tópicos estão no [relatório estruturado](topic-coverage.json), com vínculo às referências.
 

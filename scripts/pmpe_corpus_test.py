@@ -70,6 +70,18 @@ class CorpusIntegrityTest(unittest.TestCase):
         row['clinical_currency'] = 'NOT_APPLICABLE'
         self.assertTrue(any('CE verification requires current clinical review' in e for e in self.errors()))
 
+    def test_legislation_topic_accepts_current_normative_review(self):
+        row = self.synthetic_verified_record()
+        row.update(topic='CE-20', case_based_candidate=None,
+                   clinical_currency='NOT_APPLICABLE', normative_currency='CURRENT')
+        self.assertEqual(self.errors(), [])
+
+    def test_legislation_topic_cannot_skip_normative_review(self):
+        row = self.synthetic_verified_record()
+        row.update(topic='CE-20', case_based_candidate=None,
+                   clinical_currency='NOT_APPLICABLE', normative_currency='PENDING')
+        self.assertTrue(any('CE-20 verification requires current normative review' in e for e in self.errors()))
+
     def test_nonclinical_verification_accepts_not_applicable(self):
         row = self.synthetic_verified_record()
         row.update(subject_candidate='GS', topic='GS-01', case_based_candidate=None,

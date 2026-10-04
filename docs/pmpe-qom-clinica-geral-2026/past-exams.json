@@ -253,6 +253,49 @@
       "full_booklet_catalogued": false,
       "answer_source_status": "PRELIMINARY_MIRROR_DOCUMENT_READ",
       "date_note": "SRC-037 announces planned application on 29 October 2023; actual application not independently confirmed. Common block catalogued once, not once per profession."
+    },
+    {
+      "id": "EXAM-PMDF-2023-ADMINISTRATIVO",
+      "board": "Instituto AOCP",
+      "institution": "PMDF",
+      "year": 2023,
+      "contest": "66/2022-DGP/PMDF",
+      "exam": "Tipo 02",
+      "specialty": "2º Tenente Administrativo",
+      "question_count": 80,
+      "catalogued_question_numbers": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        24,
+        25,
+        26,
+        60,
+        61,
+        62,
+        63
+      ],
+      "exam_date": null,
+      "exam_date_evidence": "SRC-039",
+      "booklet_source_id": "SRC-038",
+      "answer_source_id": "SRC-040",
+      "booklet_source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/95968/instituto-aocp-2023-pm-df-2-tenente-administrativo-prova.pdf",
+      "answer_source_url": "https://portal.pm.df.gov.br/concursos/",
+      "booklet_description": "Espelho PDF T2275001N; 2º Tenente Administrativo tipo 02; 26 páginas",
+      "booklet_primary_verified": false,
+      "answer_key_primary_verified": false,
+      "final_key_paired": false,
+      "anchor_status": "MIRROR_RESEARCH_ONLY_NOT_CALIBRATED",
+      "duplicate_types_excluded": [
+        "01",
+        "03",
+        "04"
+      ],
+      "full_booklet_catalogued": false,
+      "answer_source_status": "OFFICIAL_PORTAL_LEAD_NO_KEY_DOCUMENT",
+      "date_note": "SRC-039 reports 16/04/2023; primary application evidence unresolved. Internal administrative selection, not QOPMS medical selection."
     }
   ]
 }

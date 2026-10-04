@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 022, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 023, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-185 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 41, HP 21, SP 15 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 38 testes.
+197 referências; zero verificadas/publicáveis. CE 68 (três legais), LP 28, GS 50, HP 21, SP 15 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 40 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Obter cadernos, definitivos e pareceres primários SES-SC 671 e ENARE 2023/2024; manter preliminar separado. Resolver Português/retificações PMPE 714 e CEPE. Ampliar 18 lacunas de coleta, especialmente gestão aplicada e Clínica Geral, confirmar direitos antes do marco 1.
+Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF Administrativo tipo 02. Rever aderência hospitalar de GS-13/17/18/21 e atualização CE-20. Resolver Português/retificações PMPE 714/CEPE. Ampliar 13 lacunas, sobretudo gestão de projetos/informação/investimentos e clínica, confirmar direitos antes do marco 1.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -36,7 +36,7 @@ python3 scripts/pmpe_corpus_test.py
 python3 scripts/pmpe_coverage.py --check
 ```
 
-38 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 021 success: 37223711413. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+40 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 022 success: 37224658237. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -48,7 +48,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 021 — success](https://github.com/luandev93/aprova/actions/runs/37223711413).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 022 — success](https://github.com/luandev93/aprova/actions/runs/37224658237).
 
 ## Aderência à matriz — lote 013
 
@@ -99,3 +99,9 @@ Após alterar status, matriz ou corpus, executar `python3 scripts/pmpe_progress.
 Doze referências comuns AOCP Odontologia ENARE 2023/2024 (cinco GS/sete SP): 185 totais, 174 AOCP + 11 IAUPE; GS 41/SP 15. SP-01/02/04 recebem candidatas: 44/62 tópicos com candidatas (71,0%), 18 lacunas. Zero verificadas/publicáveis. [Auditoria](ENARE_RESEARCH.md).
 
 Gabarito preliminar espelhado SRC-036 transcrito em preliminary_answer; final_answer/official_answer null, anulação PENDING. Guard novo impede qualquer preliminar de preencher campos finais, mesmo fora do estado de pareamento histórico. 38 testes. Não duplicar o bloco comum por profissão/tipo; não usar como calibração QOM. Caderno/key primários, definitivo, pareceres, direitos e atualização pendentes.
+
+## Coleta PMDF — lote 023
+
+Doze referências AOCP Administrativo tipo 02 (nove GS/três CE-20 legais): 197 totais, 186 AOCP + 11 IAUPE; GS 50, CE 68 (65 médicas + três legais). GS-13/17/18/21 e CE-20 recebem candidatas: 49/62 tópicos com candidatas (79,0%), 13 lacunas. Zero aprovadas. [Auditoria](PMDF_RESEARCH.md).
+
+GS é match amplo sem contexto hospitalar; ECA/Maria da Penha não cobrem Estatuto da Juventude nem atualização completa. Respostas null, key/anulação/primária/direitos pendentes. CE-20 requer revisão normativa CURRENT para VERIFIED e admite NOT_APPLICABLE clínico; demais CE continuam exigindo clínica CURRENT. Duas regressões adicionais, 40 testes. SRC-041 é lead oficial ENARE, sem PDFs extraídos; não libera primária nem capacidade.

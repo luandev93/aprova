@@ -17,7 +17,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 |---|---|
 | Percurso de aproximadamente 140h | Proposta pedagógica provisória |
 | ≥3.000 questões líquidas | 0 aprovadas |
-| ≥2.000 questões anteriores verificadas/publicáveis | 185 referências localizadas; 0 aprovadas |
+| ≥2.000 questões anteriores verificadas/publicáveis | 197 referências localizadas; 0 aprovadas |
 | ≥1.000 inéditas aprovadas | Autoria aguarda marco 1 |
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |
@@ -35,7 +35,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 3. Atualizar STATUS, status.json e HANDOFF no mesmo commit de toda alteração significativa.
 4. Regerar os indicadores com `python3 scripts/pmpe_progress.py --write` e executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
 
-A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 38 testes; aprovação de Clínica Geral exige revisão clínica atual e proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
+A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 40 testes; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
 
 ## Estrutura da plataforma
 
@@ -67,4 +67,4 @@ Conteúdo novo precisa de edital confirmado, fonte rastreável, direito de uso, 
 
 O [README anterior preservado](docs/APROVA_LEGACY_README.md) reúne histórico das demais frentes, decisões de custos e operação. A referência médica de Exu está na [branch integrada de conteúdo](https://github.com/luandev93/aprova/tree/codex/integracao-medico-exu-final); orienta qualidade sem autorizar cópia ou integração automática.
 
-[Mapa de lacunas por tópico](docs/pmpe-qom-clinica-geral-2026/TOPIC_COVERAGE.md): pesquisa provisória derivada do corpus; 18 dos 62 tópicos sem candidatas e nenhum com itens publicáveis.
+[Mapa de lacunas por tópico](docs/pmpe-qom-clinica-geral-2026/TOPIC_COVERAGE.md): pesquisa provisória derivada do corpus; 13 dos 62 tópicos sem candidatas e nenhum com itens publicáveis.

@@ -134,3 +134,14 @@ A mesma cópia enviada foi reconferida, sem novo ID. Hash 402c3f9349a42a262e6a04
 | SRC-037 | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-norte/hdt-ufnt/comunicacao/noticias/ebserh-abre-as-inscricoes-para-residencias-medica-e-multiprofisional-com-67-vagas-em-tocantins | Notícia primária publicada 22/08/2023, página atualizada 27/07/2026. Identifica AOCP/quarta edição e anuncia aplicação em 29/10; previsão registrada em scheduled_exam_date, ocorrência efetiva não confirmada. |
 
 Tipos e bloco comum de outras profissões não multiplicados. Definitivo, pareceres, direitos e atualização normativa pendentes. Todos os gates permanecem PENDING.
+
+## Lote 023 — PMDF Administrativo e lead oficial ENARE
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-038 | https://arquivos.qconcursos.com/prova/arquivo_prova/95968/instituto-aocp-2023-pm-df-2-tenente-administrativo-prova.pdf | Espelho PDF T2275001N, tipo 02, 26 páginas, edital 66/2022-DGP/PMDF. Doze posições selecionadas de oitenta. Texto/rótulos lidos; primária e visual independente pendentes. |
+| SRC-039 | https://www.qconcursos.com/questoes-militares/provas/instituto-aocp-2023-pm-df-2-tenente-administrativo | Catálogo secundário informa 16/04/2023, 80 questões, AOCP. Data efetiva primária não confirmada; exam_date null. Frequências/categorias não usadas como blueprint. |
+| SRC-040 | https://portal.pm.df.gov.br/concursos/ | Endereço oficial PMDF; resultado indexado identifica seleção interna 66/2022. Leitura direta expõe estrutura geral, sem caderno/key. OFFICIAL_PORTAL_LEAD_NO_KEY_DOCUMENT; não é fonte de resposta. |
+| SRC-041 | https://www.gov.br/hubrasil/pt-br/ensino-e-pesquisa/exame-nacional-de-residencia-enare/edicoes-anteriores/2023-2024/provas | Lead de arquivo oficial ENARE 2023/2024. Busca indexada lista PDFs médicos; leitura direta só navegação, sem links de anexos extraídos. URL legada gov.br/ebserh redireciona para esta. Nenhum PDF/key primário lido ou autenticado por essa página. |
+
+PMDF 66/2022 é seleção interna administrativa; não confundir com saúde/QOPMS nem com o QOM alvo. Doze respostas null; anulações desconhecidas; direitos pendentes. SRC-041 não gera referência nem prova de capacidade.

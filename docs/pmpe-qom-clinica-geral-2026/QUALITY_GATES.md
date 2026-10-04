@@ -49,3 +49,7 @@ O checkpoint deriva progress.json/progress.svg de status.json, edital-topics.jso
 ## Separação do preliminar — lote 022
 
 answer_key_version PRELIMINARY exige final_answer/official_answer null, independentemente de answer_pairing_status. Valores lidos ficam em preliminary_answer; não comprovam anulação resolvida ou definitivo. 38 testes incluem tentativa de transferir preliminar a campos finais em estado não histórico.
+
+## CE-20 é legislação — lote 023
+
+CE-20 reúne ECA/Estatuto da Juventude/Maria da Penha na matriz. VERIFIED exige normative_currency CURRENT; permite clinical_currency NOT_APPLICABLE nesse tópico legal. Demais tópicos CE exigem clínica CURRENT. Exceção explícita pelo tópico, sem dispensa dos 13 gates, evidências, direitos ou revisão independente. Suíte: 40 testes, incluindo aprovação normativa sintética e rejeição quando pendente. Nenhum registro real foi promovido.
