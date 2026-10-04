@@ -75,3 +75,9 @@ Matriz alvo prevalece sobre categorias genéricas de catálogo: SES Q13/18/26 �
 ## Ampliação 017
 
 173 referências, 162 AOCP + 11 IAUPE. Doze posições SES-SC Sanitarista tipo 01 adicionadas como candidatas GS/SP, sem key/primária. Dados e limites em [SES_SC_RESEARCH.md](SES_SC_RESEARCH.md). Não constituem calibração ou quantidade aprovada.
+
+## Coleta ENARE — lote 022
+
+Doze referências comuns AOCP Odontologia ENARE 2023/2024 (cinco GS/sete SP): 185 totais, 174 AOCP + 11 IAUPE; GS 41/SP 15. SP-01/02/04 recebem candidatas: 44/62 tópicos com candidatas (71,0%), 18 lacunas. Zero verificadas/publicáveis. [Auditoria](ENARE_RESEARCH.md).
+
+Gabarito preliminar espelhado SRC-036 transcrito em preliminary_answer; final_answer/official_answer null, anulação PENDING. Guard novo impede qualquer preliminar de preencher campos finais, mesmo fora do estado de pareamento histórico. 38 testes. Não duplicar o bloco comum por profissão/tipo; não usar como calibração QOM. Caderno/key primários, definitivo, pareceres, direitos e atualização pendentes.

@@ -124,3 +124,13 @@ Doze respostas null, anulações desconhecidas e todos os gates PENDING. Não tr
 ## Lote 018 — identidade de SRC-001
 
 A mesma cópia enviada foi reconferida, sem novo ID. Hash 402c3f9349a42a262e6a04b27620b2ef3865197a40d4985203a4273a4050f6a1, 565.203 bytes, 15 páginas. Tabela p.5 e anexo QOM p.14 visualmente conferidos; 62/62 textos da matriz encontrados sob normalização. [Auditoria e limites](EDITAL_COPY_AUDIT.md); assinatura e bytes primários não validados. Não confundir marca/declaração impressa de certificação com validação criptográfica.
+
+## Lote 022 — ENARE 2023/2024, bloco comum Odontologia
+
+| ID | URL | Estado |
+|---|---|---|
+| SRC-035 | https://arquivos.qconcursos.com/prova/arquivo_prova/146534/instituto-aocp-2023-ebserh-residencia-multiprofisisonal-e-em-area-profissional-da-saude-odontologia-prova.pdf | Espelho PDF T1048011N, 18 páginas, tipo 01, edital 04/2023; 12 posições selecionadas do bloco comum. Primária/visual independente pendentes. |
+| SRC-036 | https://arquivos.qconcursos.com/prova/arquivo_gabarito/146533/instituto-aocp-2023-ebserh-residencia-multiprofisisonal-e-em-area-profissional-da-saude-nutricao-gabarito.pdf | PDF espelhado de 30 páginas, explicitamente PRELIMINAR. Odontologia Prova 1 na p.21; o nome do arquivo Nutrição não define a seção. Respostas só em preliminary_answer. |
+| SRC-037 | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-norte/hdt-ufnt/comunicacao/noticias/ebserh-abre-as-inscricoes-para-residencias-medica-e-multiprofisional-com-67-vagas-em-tocantins | Notícia primária publicada 22/08/2023, página atualizada 27/07/2026. Identifica AOCP/quarta edição e anuncia aplicação em 29/10; previsão registrada em scheduled_exam_date, ocorrência efetiva não confirmada. |
+
+Tipos e bloco comum de outras profissões não multiplicados. Definitivo, pareceres, direitos e atualização normativa pendentes. Todos os gates permanecem PENDING.

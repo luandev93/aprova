@@ -263,6 +263,12 @@ class CorpusIntegrityTest(unittest.TestCase):
         self.data['references'][10]['answer_key_version'] = 'PRELIMINARY'
         self.assertTrue(any('preliminary key cannot' in e for e in self.errors()))
 
+    def test_preliminary_answer_cannot_populate_final_fields(self):
+        self.data['references'][10].update(answer_key_version='PRELIMINARY',
+                                          answer_pairing_status='PRELIMINARY_KEY_TRANSCRIBED',
+                                          official_answer='A', final_answer='A')
+        self.assertTrue(any('preliminary answer must remain separate' in e for e in self.errors()))
+
     def test_unknown_annulment_cannot_be_verified(self):
         self.data['references'][10].update(annulled=None, annulation_review_status='PENDING', verified=True)
         self.assertTrue(any('resolved annulment' in e for e in self.errors()))

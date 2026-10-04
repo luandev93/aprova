@@ -45,3 +45,7 @@ VERIFIED exige verification_reviewer como texto sem os marcadores pendentes do c
 ## Progresso derivado — lote 021
 
 O checkpoint deriva progress.json/progress.svg de status.json, edital-topics.json e past-question-references.json e bloqueia divergências. Meta de aprovação 3.000, anteriores 2.000 e inéditas 1.000 são mínimos cumulativos; pesquisa por tópico tem denominador próprio. A imagem não comprova conclusão de aulas, suficiência temática ou autorização de publicação. Após cada alteração das entradas, regerar com `python3 scripts/pmpe_progress.py --write`. Suíte atual: 37 testes.
+
+## Separação do preliminar — lote 022
+
+answer_key_version PRELIMINARY exige final_answer/official_answer null, independentemente de answer_pairing_status. Valores lidos ficam em preliminary_answer; não comprovam anulação resolvida ou definitivo. 38 testes incluem tentativa de transferir preliminar a campos finais em estado não histórico.

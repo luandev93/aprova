@@ -1,13 +1,13 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 021 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 022 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-173 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 36, HP 21, SP 8 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 37 testes.
+185 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 41, HP 21, SP 15 e 15 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 38 testes.
 
 | Métrica | Estado |
 |---|---|
 | Matriz | 62 tópicos comparados com texto primário CEPE; NOT_FROZEN |
-| Coleta por tópico | 41/62 com candidatas, 21 lacunas; zero com publicáveis |
+| Coleta por tópico | 44/62 com candidatas, 18 lacunas; zero com publicáveis |
 | Português | BLOCKED_PENDING_OFFICIAL_CONFIRMATION |
 | Retificações | INCOMPLETE; consulta CEPE limitada e AOCP 714 sem documentos extraídos |
 | Âncoras verificadas | 0 |
@@ -20,7 +20,7 @@ Atualizado em 04/10/2026 · checkpoint 021 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter caderno, definitivo e pareceres primários SES-SC AOCP 671; conferir data e aderência ampla Q15/32/41. Resolver Português/retificações com publicações AOCP 714 e CEPE. Ampliar 21 lacunas de coleta, confirmar primárias históricas e direitos antes do marco 1.
+Obter cadernos, definitivos e pareceres primários SES-SC 671 e ENARE 2023/2024; manter preliminar separado. Resolver Português/retificações PMPE 714 e CEPE. Ampliar 18 lacunas de coleta, especialmente gestão aplicada e Clínica Geral, confirmar direitos antes do marco 1.
 
 ## Histórico significativo
 
@@ -47,12 +47,13 @@ Obter caderno, definitivo e pareceres primários SES-SC AOCP 671; conferir data 
 | 019 | Painel de capacidade consolidado; snapshots históricos identificados |
 | 020 | Revisor/data de revisão validados; CE exige atualização clínica; 34 testes |
 | 021 | Barras derivadas de aprovação e coleta; guard de desatualização no CI; 37 testes |
+| 022 | Doze candidatas ENARE; três lacunas recebem referências; 38 testes |
 
 ## Integridade e validação
 
-37 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
+38 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 020 — success](https://github.com/luandev93/aprova/actions/runs/37222017769). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 021 — success](https://github.com/luandev93/aprova/actions/runs/37223711413). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -99,3 +100,9 @@ A pesquisa de gabarito SES-SC continua sem documento final verificável. AOCP 67
 [Indicador](progress.svg) e [dados](progress.json) derivados por scripts/pmpe_progress.py: banco aprovado 0/3.000 (0%), anteriores publicáveis 0/2.000, inéditas validadas 0/1.000; coleta provisória 41/62 tópicos (66,1%). A coleta não indica conclusão do curso; uma candidata pode ter anulação, revisão e direitos pendentes. Não há percentual global confiável para planejamento, aulas e release.
 
 Após alterar status, matriz ou corpus, executar `python3 scripts/pmpe_progress.py --write` antes do checkpoint. CI rejeita dados ou imagem desatualizados; README raiz e painel mostram o mesmo SVG. Três novas regressões protegem a separação coleta/aprovação, matriz vazia e detecção de progresso obsoleto. Total 37 testes; aprovações e bloqueios permanecem inalterados. Próxima ação mantém documentos primários, Português/retificações e as 21 lacunas.
+
+## Coleta ENARE — lote 022
+
+Doze referências comuns AOCP Odontologia ENARE 2023/2024 (cinco GS/sete SP): 185 totais, 174 AOCP + 11 IAUPE; GS 41/SP 15. SP-01/02/04 recebem candidatas: 44/62 tópicos com candidatas (71,0%), 18 lacunas. Zero verificadas/publicáveis. [Auditoria](ENARE_RESEARCH.md).
+
+Gabarito preliminar espelhado SRC-036 transcrito em preliminary_answer; final_answer/official_answer null, anulação PENDING. Guard novo impede qualquer preliminar de preencher campos finais, mesmo fora do estado de pareamento histórico. 38 testes. Não duplicar o bloco comum por profissão/tipo; não usar como calibração QOM. Caderno/key primários, definitivo, pareceres, direitos e atualização pendentes.

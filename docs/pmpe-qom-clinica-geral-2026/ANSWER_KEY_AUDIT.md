@@ -31,3 +31,9 @@ SRC-020–022; IAUPE excluída da calibração/predição AOCP. Questão anulada
 151 referências; zero verificadas/publicáveis. CE 65, LP 28, GS 32, HP 11, SP 1 e 14 fora do escopo. 111 posições com definitivo pareadas (61 primárias, 50 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. Dezenove testes.
 
 Este checkpoint substitui a codificação SES-PE do lote 008: a ordem das colunas havia trocado vários temas entre números. Q19 é o plano estadual excluído. Q11–15 obtidas apenas em espelhos HTML; outras 25 posições reconferidas por número no PDF espelhado. Transcrição textual de key não integra os 111 pareamentos definitivos. Não duplicar comuns por cargo ou tipos.
+
+## Coleta ENARE — lote 022
+
+Doze referências comuns AOCP Odontologia ENARE 2023/2024 (cinco GS/sete SP): 185 totais, 174 AOCP + 11 IAUPE; GS 41/SP 15. SP-01/02/04 recebem candidatas: 44/62 tópicos com candidatas (71,0%), 18 lacunas. Zero verificadas/publicáveis. [Auditoria](ENARE_RESEARCH.md).
+
+Gabarito preliminar espelhado SRC-036 transcrito em preliminary_answer; final_answer/official_answer null, anulação PENDING. Guard novo impede qualquer preliminar de preencher campos finais, mesmo fora do estado de pareamento histórico. 38 testes. Não duplicar o bloco comum por profissão/tipo; não usar como calibração QOM. Caderno/key primários, definitivo, pareceres, direitos e atualização pendentes.
