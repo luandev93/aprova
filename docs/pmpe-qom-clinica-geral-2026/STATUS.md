@@ -55,3 +55,7 @@ Lote 002: catálogo de 50 IDs sem republicar stems, definitivo/pareceres primár
 ## Checkpoint 004 — controle de integridade
 
 Validador do corpus integrado ao checkpoint/CI. 8 testes de regressão PASS local: duplicata por prova/tipo/número, anulações, gates, direitos, contagens, tema/tipo e chave histórica. CI lote 003 success: https://github.com/luandev93/aprova/actions/runs/37202121625 . Encontradas=50/verificadas=0/publicáveis=0. Próximo: expandir lead EBSERH CH-UFPA e obter primárias PMPE/PMGO. Validador garante consistência, não aprovação editorial/médica/jurídica.
+
+## Checkpoint 005 — situação mais recente
+
+Encontradas=100 referências; verified=0/publicáveis=0/inéditas=0. 65 CE/18 LP/4 GS candidatas, 13 fora do escopo. PMGO tem 50 posições de definitivo pareadas; UFPA tem somente preliminar, final/anulação pendentes. 10 testes de integridade PASS local. CI lote 004 success: https://github.com/luandev93/aprova/actions/runs/37202320090 . Fontes primárias, direitos, clínica e Português continuam impedindo marco 1. Próximo: definitivo/pareceres UFPA, primária PMGO/PMPE e expansão HP/GS/SP.

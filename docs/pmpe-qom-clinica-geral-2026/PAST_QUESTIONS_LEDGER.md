@@ -13,3 +13,5 @@ OFFICIAL_PAST_EXAM_VERIFIED somente com P1–P13 comprovados. Valores de licenç
 Respostas 11–13 foram confrontadas com definitivo apenas como gabarito histórico; isso não aprova condutas atuais. Os demais final_answer permanecem null até conferência individual. Clinical currency PENDING ainda não pertence aos quatro estados finais: é estado de revisão, exportação bloqueada.
 
 Lote 003: 50 posições do gabarito histórico pareadas; 47 respostas A–E e 3 null/X. 40 temas CE candidatos. Estados de gates documentais são separados de VERIFIED/publicável; nenhum item aprovado. Sem stems/opções no repositório.
+
+Lote 005: ledger soma 100 referências. UFPA usa gabarito PRELIMINAR, nunca final; anulações desconhecidas ficam null com revisão PENDING. 29 temas candidatos adicionais (25 CE/4 GS), sem current/match/rights aprovados. Todos countable=false.

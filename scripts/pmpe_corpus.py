@@ -58,9 +58,14 @@ def validate_corpus(root=ROOT):
         for field in ('board', 'institution', 'year', 'contest', 'exam', 'specialty'):
             if row.get(field) != exam.get(field):
                 errors.append(f'{label}: inconsistent {field}')
-        for field in ('countable', 'verified', 'publishable', 'annulled', 'booklet_primary_verified'):
+        for field in ('countable', 'verified', 'publishable', 'booklet_primary_verified'):
             if type(row.get(field)) is not bool:
                 errors.append(f'{label}: {field} must be boolean')
+        if row.get('annulled') is None:
+            if row.get('annulation_review_status') != 'PENDING':
+                errors.append(f'{label}: unknown annulment requires pending review')
+        elif type(row.get('annulled')) is not bool:
+            errors.append(f'{label}: annulled must be boolean or unknown')
         for field in ('source_url', 'answer_source_url'):
             if not isinstance(row.get(field), str) or not row[field].startswith('https://'):
                 errors.append(f'{label}: missing HTTPS {field}')
@@ -76,6 +81,8 @@ def validate_corpus(root=ROOT):
         elif row.get('final_answer') not in ('A', 'B', 'C', 'D', 'E', None):
             errors.append(f'{label}: invalid final answer')
         if row.get('answer_pairing_status') == 'HISTORICAL_FINAL_KEY_PAIRED':
+            if row.get('answer_key_version') != 'FINAL':
+                errors.append(f'{label}: preliminary key cannot be treated as final')
             if not row.get('annulled') and row.get('final_answer') is None:
                 errors.append(f'{label}: paired answer missing')
             if row.get('answer_key_symbol') != (row.get('final_answer') or 'X'):
@@ -85,6 +92,8 @@ def validate_corpus(root=ROOT):
             errors.append(f'{label}: incomplete or invalid P1-P13 states')
             gates = {}
         if row.get('verified'):
+            if row.get('annulled') is not False or row.get('answer_key_version') != 'FINAL' or not exam.get('final_key_paired'):
+                errors.append(f'{label}: verified requires final key and resolved annulment')
             evidence = row.get('gate_evidence', {})
             if any(gates.get(g) != 'PASS' for g in GATES):
                 errors.append(f'{label}: verified requires all P1-P13 PASS')

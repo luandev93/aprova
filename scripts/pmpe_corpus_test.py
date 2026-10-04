@@ -65,6 +65,14 @@ class CorpusIntegrityTest(unittest.TestCase):
         row.update(official_answer='A', final_answer='A', answer_key_symbol='A')
         self.assertTrue(any('null answer and X' in e for e in self.errors()))
 
+    def test_preliminary_key_cannot_be_called_final(self):
+        self.data['references'][10]['answer_key_version'] = 'PRELIMINARY'
+        self.assertTrue(any('preliminary key cannot' in e for e in self.errors()))
+
+    def test_unknown_annulment_cannot_be_verified(self):
+        self.data['references'][10].update(annulled=None, annulation_review_status='PENDING', verified=True)
+        self.assertTrue(any('resolved annulment' in e for e in self.errors()))
+
 
 if __name__ == '__main__':
     unittest.main()

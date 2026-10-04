@@ -30,3 +30,14 @@ Datas de publicação SRC-006/007 vêm da página oficial, não do timestamp de 
 | SRC-010 | Comunicado de recursos PMGO 003/2022 | https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/250722-Comunicado-be4.pdf | 2026-10-04; PRIMARY_ACCESSED; informa aplicação em 24/07/2022 |
 
 Não confundir documentos PMGO com retificações PMPE. Página CEPE encaminhou para login de publicação; a edição alvo não foi obtida. O link secundário anunciado como PDF no Yatta aponta para página genérica CEPE, sem documento individual. Conteúdo comercial secundário não resolve Português.
+
+## Lote 005 — EBSERH/CH-UFPA 2016
+
+| ID | Documento | URL | Estado |
+|---|---|---|---|
+| SRC-011 | Catálogo secundário CH-UFPA Clínica Médica | https://www.estudegratis.com.br/provas/instituto-aocp-2016-ebserh-medico-clinica-medica-ch-ufpa | 2026-10-04; SECONDARY; data anunciada não confirmada por primária |
+| SRC-012 | Caderno M02780, 11 páginas | https://www.estudegratis.com.br/images/provas/38954-instituto-aocp-2016-ebserh-medico-clinica-medica-ch-ufpa-prova.pdf | MIRROR_ACCESSED; 50 itens, conteúdo médico/SUS examinado visualmente |
+| SRC-013 | Gabarito Área Médica, 15 páginas | https://www.estudegratis.com.br/images/provas/38954-instituto-aocp-2016-ebserh-medico-clinica-medica-ch-ufpa-gabarito.pdf | MIRROR_ACCESSED; explicitamente PRELIMINAR; Clínica Médica p.5 |
+| SRC-014 | Edital 02 Área Médica, 15 páginas | https://www.estudegratis.com.br/images/provas/edital-ebserh-2016-area-medica-ch-ufpa.pdf | MIRROR_ACCESSED; ainda não auditado integralmente |
+
+Link primário legado `https://www.institutoaocp.org.br/concurso.jsp?id=102` retornou 404 na extração. Isso não demonstra inexistência de arquivo em outra rota nem autoriza tratar espelho como primária.

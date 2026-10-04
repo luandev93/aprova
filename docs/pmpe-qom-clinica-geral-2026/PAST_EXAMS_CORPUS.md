@@ -37,3 +37,7 @@ Capacidade ≥2.000 permanece NOT_DEMONSTRATED. Extrapolação aritmética, não
 ## Lote 003 — avanço qualitativo
 
 Encontradas permanecem 50; verificadas/publicáveis 0. Os 50 gabaritos históricos agora estão pareados com SRC-006; anuladas têm símbolo X e resposta null. Os 40 itens CE receberam tema candidato após leitura visual; 13 são de aderência ampla/contextual. Caderno primário, revisão independente, clínica e direitos continuam pendentes. O teto 45 é somente teto de exclusões conhecidas, não expectativa de rendimento. Âncora documental parcial, ainda não calibrador aprovado. Registro de prova: [past-exams.json](past-exams.json).
+
+## Lote 005 — contagens atuais
+
+100 referências de duas provas; verified=0/publicáveis=0. EBSERH CH-UFPA 2016 deixa DISCOVERY_ONLY e passa a SECONDARY_RESEARCH_ONLY. Os 50 novos IDs registram 10 LP, 25 CE, 4 GS/SUS candidatos e 11 fora do escopo (5 RLM, 6 estrutura EBSERH). O bloco da capa 21–25 é chamado SUS, mas item 23 versa estrutura EBSERH e foi excluído; avaliar tema por item, não somente cabeçalho. Gabarito disponível é PRELIMINAR: preliminary_answer separado, final_answer null, annulled null/PENDING. Teto de 39 desse caderno antes de qualquer filtro adicional; não estimativa de aprovação. Totais candidatos LP18/CE65/GS4/fóra13; SP/HP0. Não multiplicar os blocos comuns pelas especialidades.

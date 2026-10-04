@@ -62,3 +62,7 @@ Commit anterior d4e5340e7e4238d4a83bb55b99197c5188016286, CI success. Respostas 
 ## Checkpoint 004 — ferramentas de continuidade
 
 Scripts novos pmpe_corpus.py/pmpe_corpus_test.py; pmpe_checkpoint importa o validador e CI executa 8 testes. Comandos: `python3 scripts/pmpe_checkpoint.py --check`, `python3 scripts/pmpe_corpus.py`, `python3 scripts/pmpe_corpus_test.py`. Fonte de found/verified/publishable passa a ser ledger individual; status deve coincidir. Não preencher flags de aprovação sem os 13 gates PASS, evidências, caderno primário, revisor, data, match e direitos. Controles automatizados não certificam essas evidências. Commit anterior e0099d3331f8a37daac61a2f28f94c21d0cbedeb. Próximo: expandir EBSERH CH-UFPA 2016; obter fontes primárias; sem inéditas antes do marco 1.
+
+## Checkpoint 005 — situação mais recente
+
+Commit anterior 192536fd58101efe13e73e1ce8256d16a223c5aa. Corpus agora 100 referências; zero aprovações. Novo exame EXAM-EBSERH-UFPA-2016-CM, caderno M02780 espelhado; SRC-011–014. Gabarito SRC-013 explícito PRELIMINAR p.5: não migrar preliminary_answer para final. Annex/parecer/definitivo primários pendentes; annulled null significa desconhecido, nunca não anulado. Item 23, apesar do cabeçalho SUS, trata estrutura EBSERH, classificado fora do PMPE. 10 LP/25 CE/4 GS/11 fora. Temas adicionais uma passagem, não clinical/current. Novos testes (10 total) cobrem preliminar e anulação desconhecida. Próximo: definitivo primário UFPA/PMGO; corpus HP/GS/SP e Português PMPE. Sem inéditas antes de marco 1.
