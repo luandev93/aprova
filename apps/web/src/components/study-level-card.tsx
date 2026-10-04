@@ -4,7 +4,7 @@ import { moduleLessonProgress } from "@/lib/module-progress";
 import type { SubjectProgress } from "@/lib/student-api";
 
 const LEVEL_STEP = 20;
-const RANKS = ["Explorador", "Aprendiz", "Estrategista", "Especialista", "Elite"] as const;
+const RANKS = ["Iniciante", "Aprendiz", "Operacional", "Especialista", "Mestre"] as const;
 
 function clampProgress(value: number) {
   return Math.min(100, Math.max(0, value));
@@ -32,9 +32,9 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
           <AwardIcon size={18} style={{ color: "var(--primary)" }} />
           <div>
-            <h2 id="study-level-title" style={{ margin: 0 }}>Patente de estudo</h2>
+            <h2 id="study-level-title" style={{ margin: 0 }}>Sua jornada neste módulo</h2>
             <span style={{ fontWeight: 400, fontSize: 11, color: "var(--muted)" }}>
-              Sua raposa evolui conforme você avança no módulo
+              Sua raposa evolui junto com sua jornada
             </span>
           </div>
         </div>
@@ -85,7 +85,7 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
                 const current = level === rankLevel;
 
                 return (
-                  <div key={rank} style={{ textAlign: "center", opacity: unlocked ? 1 : 0.38, minWidth: 0 }}>
+                  <div key={rank} style={{ textAlign: "center", opacity: unlocked ? 1 : 0.36, minWidth: 0 }}>
                     <div
                       aria-hidden="true"
                       style={{
@@ -127,17 +127,17 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
             <strong style={{ display: "block", fontSize: 13 }}>{currentRank}</strong>
             <div style={{ marginTop: 3, fontSize: 11.5, lineHeight: 1.45, color: "var(--muted)" }}>
               {isComplete
-                ? "Jornada concluída. Você fechou este módulo com a patente máxima."
+                ? "Jornada concluída. Você alcançou a patente máxima deste módulo."
                 : isMaxRank
                   ? "Patente máxima desbloqueada. Agora conclua o restante da jornada."
-                  : `Continue avançando para desbloquear ${nextRank}.`}
+                  : `Continue estudando para desbloquear ${nextRank}.`}
             </div>
           </div>
         </div>
       </div>
 
       <p className="stat-help" style={{ margin: "10px 0 0" }}>
-        A patente acompanha o progresso real do módulo, mas a interface mostra conquistas em vez de números para manter a experiência mais leve.
+        As faixas são calculadas internamente pelo progresso do módulo, sem exibir percentuais ou números de nível na experiência gamificada.
       </p>
     </section>
   );
