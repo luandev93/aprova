@@ -12,29 +12,26 @@ import { useState } from "react";
 
 import { getFirebaseAuth } from "@/lib/firebase";
 import { Logo } from "@/components/logo";
-import { AlertCircleIcon, EyeIcon, EyeOffIcon, LockIcon, MailIcon, MessageCircleIcon, ShareIcon } from "@/components/icons";
+import { AlertCircleIcon, EyeIcon, EyeOffIcon, LockIcon, MailIcon, ShareIcon } from "@/components/icons";
+import { FoxLoginWatermark, FoxSupportMark } from "@/components/fox-line-art";
 import { toUserMessage } from "@/lib/errors";
 
-const SUPPORT_WHATSAPP =
-  "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Preciso de ajuda com o APROVA.");
+const SUPPORT_EMAIL = "contato@oaprovado.com.br";
+const SUPPORT_EMAIL_HREF = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Suporte APROVA")}`;
 
-/** Large translucent "A" behind the card — decorative only. */
 function Watermark() {
   return (
-    <svg
-      viewBox="0 0 192 192"
-      aria-hidden="true"
-      style={{ position: "absolute", width: 720, height: 720, right: -160, top: -120, opacity: 0.5, transform: "rotate(8deg)" }}
-    >
-      <path
-        d="M96 40 44 152M96 40 148 152"
-        fill="none"
-        stroke="#ffffff"
-        strokeWidth="16"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <FoxLoginWatermark
+      style={{
+        position: "absolute",
+        width: 660,
+        height: 660,
+        right: -70,
+        top: 20,
+        color: "#8bbbf6",
+        opacity: 0.52,
+      }}
+    />
   );
 }
 
@@ -212,16 +209,32 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <div style={{ borderTop: "1px solid var(--line)", marginTop: 22, paddingTop: 16, textAlign: "center" }}>
-          <p style={{ margin: 0, fontSize: 12.5, color: "var(--muted)" }}>Ainda não recebeu seu acesso?</p>
+        <div style={{ borderTop: "1px solid var(--line)", marginTop: 22, paddingTop: 12 }}>
+          <p style={{ margin: "0 0 8px", fontSize: 12.5, color: "var(--muted)", textAlign: "center" }}>Ainda não recebeu seu acesso?</p>
           <a
-            href={SUPPORT_WHATSAPP}
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ display: "inline-flex", alignItems: "center", gap: 6, marginTop: 6, fontSize: 13, fontWeight: 700, color: "var(--primary)", textDecoration: "none" }}
+            href={SUPPORT_EMAIL_HREF}
+            style={{
+              display: "grid",
+              gridTemplateColumns: "48px 1px minmax(0,1fr)",
+              alignItems: "center",
+              gap: 10,
+              minHeight: 58,
+              padding: "8px 12px",
+              border: "1px solid var(--line)",
+              borderRadius: 10,
+              background: "color-mix(in srgb, var(--primary-soft) 72%, var(--surface))",
+              color: "var(--primary)",
+              textDecoration: "none",
+            }}
           >
-            <MessageCircleIcon size={16} />
-            Fale com o suporte
+            <span style={{ display: "grid", placeItems: "center", color: "var(--primary)" }}>
+              <FoxSupportMark size={40} />
+            </span>
+            <span aria-hidden="true" style={{ width: 1, height: 34, background: "var(--line)" }} />
+            <span style={{ minWidth: 0, textAlign: "left" }}>
+              <span style={{ display: "block", fontSize: 10.5, fontWeight: 500, color: "var(--muted)" }}>Fale com o suporte</span>
+              <span style={{ display: "block", marginTop: 2, fontSize: 12.5, fontWeight: 800, overflowWrap: "anywhere" }}>{SUPPORT_EMAIL}</span>
+            </span>
           </a>
         </div>
       </div>
