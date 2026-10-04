@@ -9,6 +9,7 @@ import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
 import { StudyLevelCard } from "@/components/study-level-card";
+import { SoundPreferenceToggle } from "@/components/sound-preference-toggle";
 import { AnswerBalanceBar } from "@/components/answer-balance-bar";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 import { useSelectedModule } from "@/lib/use-selected-module";
@@ -26,10 +27,6 @@ export function Dashboard({ user }: { user: User }) {
   const [subjects, setSubjects] = useState<SubjectProgress[]>([]);
   const [error, setError] = useState<string | null>(null);
 
-  // Clears the previous module's stats the instant the selection changes,
-  // adjusted during render (React's documented pattern, same as
-  // app-shell.tsx's sidebar reset) instead of an effect, so stale data
-  // never flashes while the new module's fetch is in flight.
   const [renderedSelectedId, setRenderedSelectedId] = useState(selectedId);
   if (selectedId !== renderedSelectedId) {
     setRenderedSelectedId(selectedId);
@@ -37,8 +34,6 @@ export function Dashboard({ user }: { user: User }) {
     setSubjects([]);
   }
 
-  // Dashboard/progress are module-scoped — wait for a module to be
-  // selected instead of fetching an unscoped (all-modules-mixed) fallback.
   useEffect(() => {
     if (!selectedId) return;
     Promise.all([getDashboard(selectedId), getSubjectProgress(selectedId)])
@@ -46,13 +41,6 @@ export function Dashboard({ user }: { user: User }) {
       .catch((err) => setError(toUserMessage(err)));
   }, [selectedId]);
 
-  // The subject-progress endpoint is the authoritative inventory shown to
-  // the student: it counts every active question in each subject, including
-  // questions that are not attached to a lesson_questions row. The legacy
-  // dashboard aggregate can undercount those questions and, consequently,
-  // suggest a daily target that would leave part of the bank unfinished.
-  // Derive the visible study pace from the same subject inventory so the
-  // goal always means "finish what is left by exam day" for this student.
   const hasSubjectInventory = subjects.length > 0;
   const subjectQuestionTotal = subjects.reduce((sum, subject) => sum + subject.total_questions, 0);
   const subjectAnsweredQuestions = subjects.reduce((sum, subject) => sum + subject.correct_answers + subject.wrong_answers, 0);
@@ -69,9 +57,14 @@ export function Dashboard({ user }: { user: User }) {
 
   return <AppShell user={user}>
     <section className="hero">
-      <div className="eyebrow">Página inicial</div>
-      <h1>Escolha o que estudar.</h1>
-      <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 14, flexWrap: "wrap", position: "relative", zIndex: 1 }}>
+        <div style={{ minWidth: 0 }}>
+          <div className="eyebrow">Página inicial</div>
+          <h1>Escolha o que estudar.</h1>
+          <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
+        </div>
+        <SoundPreferenceToggle />
+      </div>
     </section>
 
     {(error || Boolean(modulesError)) && <div className="notice" style={{ marginTop: 16 }}>{modulesError ? toUserMessage(modulesError) : error}</div>}
