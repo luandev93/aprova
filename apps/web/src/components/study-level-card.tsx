@@ -16,11 +16,12 @@ function levelFromProgress(progress: number) {
 }
 
 export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
-  const progress = moduleLessonProgress(subjects);
-  const level = levelFromProgress(progress);
+  const rawProgress = moduleLessonProgress(subjects);
+  const progress = Math.floor(rawProgress);
+  const level = levelFromProgress(rawProgress);
   const nextThreshold = Math.min(level * LEVEL_STEP, 100);
-  const pointsToNext = Math.max(0, nextThreshold - progress);
-  const isComplete = progress >= 100;
+  const pointsToNext = Math.max(0, Math.ceil(nextThreshold - rawProgress));
+  const isComplete = rawProgress >= 100;
   const isMaxLevel = level === LEVEL_COUNT;
 
   return (
@@ -46,12 +47,12 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
         aria-label={`Nível ${level} de ${LEVEL_COUNT}, ${progress}% do módulo concluído`}
         aria-valuemin={0}
         aria-valuemax={100}
-        aria-valuenow={progress}
+        aria-valuenow={rawProgress}
         style={{ display: "grid", gridTemplateColumns: `repeat(${LEVEL_COUNT}, minmax(0, 1fr))`, gap: 6, marginTop: 14 }}
       >
         {Array.from({ length: LEVEL_COUNT }, (_, index) => {
           const segmentStart = index * LEVEL_STEP;
-          const segmentFill = clampProgress(((progress - segmentStart) / LEVEL_STEP) * 100);
+          const segmentFill = clampProgress(((rawProgress - segmentStart) / LEVEL_STEP) * 100);
           const segmentLevel = index + 1;
           const unlocked = level >= segmentLevel;
           const current = level === segmentLevel;
@@ -103,7 +104,7 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
             {isComplete
               ? "Módulo concluído."
               : isMaxLevel
-                ? `${100 - progress} p.p. para concluir o módulo.`
+                ? `${Math.ceil(100 - rawProgress)} p.p. para concluir o módulo.`
                 : `${pointsToNext} p.p. para o Nível ${level + 1}.`}
           </div>
         </div>
