@@ -7,6 +7,7 @@ import { AppShell } from "@/components/app-shell";
 import { ModuleSelector } from "@/components/module-selector";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
 import { ProfessionIcon } from "@/components/profession-icon";
+import { FoxRunningMark } from "@/components/fox-line-art";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
 import { StudyLevelCard } from "@/components/study-level-card";
@@ -57,15 +58,23 @@ export function Dashboard({ user }: { user: User }) {
   const dailyQuestionGoal = ceilDailyGoal(remainingQuestions, stats?.days_until_exam, stats?.daily_question_goal ?? 0);
 
   return <AppShell user={user}>
-    <section className="hero">
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 14, flexWrap: "wrap", position: "relative", zIndex: 1 }}>
-        <div style={{ minWidth: 0 }}>
-          <div className="eyebrow">Página inicial</div>
-          <h1>Escolha o que estudar.</h1>
-          <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
-        </div>
-        <SoundPreferenceToggle />
+    <section className="hero" style={{ minHeight: 128 }}>
+      <div style={{ position: "relative", zIndex: 2, paddingRight: "clamp(78px,23vw,300px)" }}>
+        <div className="eyebrow">Página inicial</div>
+        <h1>Escolha o que estudar.</h1>
+        <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
       </div>
+      <FoxRunningMark
+        style={{
+          position: "absolute",
+          right: 16,
+          bottom: -5,
+          width: "clamp(145px,24vw,280px)",
+          height: "auto",
+          color: "rgba(255,255,255,.94)",
+          zIndex: 1,
+        }}
+      />
     </section>
 
     {(error || Boolean(modulesError)) && <div className="notice" style={{ marginTop: 16 }}>{modulesError ? toUserMessage(modulesError) : error}</div>}
@@ -86,6 +95,10 @@ export function Dashboard({ user }: { user: User }) {
       <ModuleProgressBar subjects={subjects} />
       <StudyLevelCard subjects={subjects} />
     </section>
+
+    <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 10 }}>
+      <SoundPreferenceToggle variant="surface" />
+    </div>
 
     <section className="grid-stats">
       <article className="stat-card"><span className="stat-label">Aulas</span><div className="stat-value">{stats?.completed_lessons ?? "—"}</div><div className="stat-help">concluídas</div></article>
