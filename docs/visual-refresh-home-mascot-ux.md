@@ -41,6 +41,29 @@ Arquivos:
 - `apps/web/src/lib/sound-preference.ts`;
 - `apps/web/src/components/sound-preference-toggle.tsx`.
 
+### Ícones lineares por profissão
+
+Os cards de **Módulos disponíveis** deixam de repetir o livro genérico quando o cargo é reconhecido e passam a exibir um desenho linear específico, mantendo o mesmo bloco azul-claro e a mesma densidade visual da interface.
+
+Ícones implementados:
+
+- Auxiliar Administrativo → checklist e lápis;
+- Médico Plantonista → estetoscópio e cruz médica;
+- Farmacêutico → almofariz/pistilo e cruz médica;
+- Guarda Civil Municipal → guarda uniformizado;
+- Professor do Ensino Infantil → educador, crianças e blocos;
+- Técnico de Enfermagem → profissional de enfermagem e símbolo médico;
+- Professor I dos Anos Iniciais → professor, livro e ponteiro;
+- Enfermeiro → profissional de enfermagem e estetoscópio;
+- Agente de Combate às Endemias → mosquito com sinal de combate/proibição;
+- ACS → casa, saúde e comunidade.
+
+A identificação usa `slug`, nome do módulo e títulos dos cursos. Cargos ainda não mapeados continuam usando `BookIcon`, evitando ícone incorreto. Os desenhos são SVG inline com `currentColor`, portanto permanecem nítidos em tamanho pequeno e acompanham automaticamente tema claro/escuro.
+
+Arquivo:
+
+- `apps/web/src/components/profession-icon.tsx`.
+
 ### Progressão gamificada
 
 A lógica interna continua usando **5 faixas iguais**, uma a cada **20%** do progresso ponderado do módulo. Esses números são regra técnica e **não devem aparecer no card de progressão para o aluno**.
@@ -195,6 +218,7 @@ Antes de promoção:
 - `/login` continua autenticando e retornando para `/`;
 - avatares funcionam sem reload;
 - controle de som persiste após recarregar;
+- ícones de profissão aparecem nos módulos mapeados e o fallback permanece para cargos desconhecidos;
 - progressão troca de patente exatamente nos limites internos;
 - nenhum número técnico de progressão aparece no card gamificado;
 - patentes futuras ficam visualmente desbotadas;
@@ -210,6 +234,7 @@ Antes de promoção:
 - [x] Dashboard autenticado preservado
 - [x] Banco inicial de avatares de raposa
 - [x] Mapa de uso do mascote por tela
+- [x] Ícones lineares por profissão nos cards de módulos
 - [x] Progressão interna em cinco faixas
 - [x] Patentes amigáveis: Explorador → Aprendiz → Estrategista → Especialista → Elite
 - [x] Números técnicos removidos da progressão visível
