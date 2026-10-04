@@ -17,6 +17,11 @@ function levelFromProgress(progress: number) {
 }
 
 export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
+  // Dashboard clears subjects while a different module is loading. Hiding
+  // the card in that brief state avoids flashing a false "Nível 1 / 0%"
+  // for the newly selected module before its real progress arrives.
+  if (subjects.length === 0) return null;
+
   const rawProgress = moduleLessonProgress(subjects);
   const progress = Math.floor(rawProgress);
   const level = levelFromProgress(rawProgress);
@@ -46,7 +51,7 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
       <div style={{ display: "grid", gridTemplateColumns: "96px minmax(0,1fr)", gap: 16, alignItems: "center", marginTop: 12 }}>
         <FoxLevelMark level={level} size={96} />
 
-        <div>
+        <div style={{ minWidth: 0 }}>
           <div
             role="progressbar"
             aria-label={`Nível ${level} de ${LEVEL_COUNT}, ${progress}% do módulo concluído`}
