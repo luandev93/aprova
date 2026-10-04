@@ -80,26 +80,29 @@ A progressão do estudante foi simplificada para **5 níveis**, exatamente uma f
 
 | Nível | Faixa de progresso |
 | --- | --- |
-| 1 | 0%–19% |
-| 2 | 20%–39% |
-| 3 | 40%–59% |
-| 4 | 60%–79% |
+| 1 | 0%–19,999...% |
+| 2 | 20%–39,999...% |
+| 3 | 40%–59,999...% |
+| 4 | 60%–79,999...% |
 | 5 | 80%–100% |
 
 Regras:
 
 - não existe um sexto nível ao chegar a 100%; o Nível 5 cobre toda a faixa final;
+- as trocas ocorrem no valor bruto real: `20`, `40`, `60` e `80%`; arredondamento visual nunca pode promover um nível antes da hora;
 - o percentual que determina o nível deve ser **o mesmo percentual ponderado por matéria mostrado em “Progresso do módulo”**;
+- o percentual inteiro exibido usa piso (`Math.floor`) para não mostrar `100%` antes da conclusão efetiva;
 - não manter duas fórmulas de progresso concorrentes;
 - a evolução deve ser recalculada automaticamente a partir do progresso real do aluno;
 - a interface deve mostrar os cinco marcos `20 / 40 / 60 / 80 / 100%` e quanto falta para o próximo nível;
-- enquanto os assets 3D finais não estiverem versionados, o card usa um marcador visual leve (`AwardIcon`) em vez de depender de imagem externa ou asset provisório pesado;
+- enquanto os assets 3D finais não estiverem versionados, `FoxLevelMark` fornece uma raposa vetorial leve, sem dependência externa, com marcador visual do nível atual;
 - quando as cinco variações finais da raposa forem adicionadas, cada faixa poderá trocar somente a apresentação visual, mantendo a mesma regra de cálculo.
 
 Implementação atual:
 
 - helper compartilhado em `apps/web/src/lib/module-progress.ts`;
 - `ModuleProgressBar` e `StudyLevelCard` usam a mesma função `moduleLessonProgress`;
+- `FoxLevelMark` representa visualmente os níveis 1–5 sem asset remoto;
 - card “Prova” do topo do dashboard foi substituído por `StudyLevelCard`;
 - data da prova, dias restantes e ritmo diário continuam disponíveis no bloco “Hoje” e em `ExamCountdown`, portanto nenhuma informação operacional foi removida do dashboard.
 
@@ -187,13 +190,19 @@ O upload de foto pessoal continua disponível como alternativa.
 
 ## Assets finais do mascote
 
-As imagens 3D finais aprovadas nesta conversa ainda precisam ser adicionadas ao repositório como assets binários antes do release visual final. Até isso acontecer, a home usa uma ilustração vetorial leve de fallback, sem dependência externa.
+As imagens 3D finais aprovadas nesta conversa ainda precisam ser adicionadas ao repositório como assets binários antes do release visual final. Até isso acontecer, a home e a progressão usam ilustrações vetoriais leves de fallback, sem dependência externa.
 
 Estrutura recomendada quando os binários forem adicionados:
 
 ```text
 apps/web/public/mascot/
 ├── fox-default.webp
+├── levels/
+│   ├── level-1.webp
+│   ├── level-2.webp
+│   ├── level-3.webp
+│   ├── level-4.webp
+│   └── level-5.webp
 ├── professions/
 │   ├── auxiliar-administrativo.webp
 │   ├── farmaceutico.webp
@@ -224,6 +233,7 @@ Antes de promoção:
 - avatar atualizado sem reload;
 - níveis 1–5 mudam exatamente nos marcos 20/40/60/80%;
 - percentual de `StudyLevelCard` coincide com `ModuleProgressBar`;
+- 99,x% nunca aparece como módulo concluído;
 - teste mobile/PWA;
 - teste dark mode na área autenticada;
 - nenhum asset remoto de perfil;
@@ -242,6 +252,8 @@ Antes de promoção:
 - [x] Mapa de uso do mascote por tela definido
 - [x] Progressão definida em 5 níveis, uma faixa a cada 20%
 - [x] Card de níveis integrado ao dashboard com cálculo compartilhado
+- [x] Raposa vetorial leve conectada aos níveis 1–5 enquanto assets finais não chegam
+- [x] Trocas de nível usam percentual bruto e não arredondamento visual
 - [ ] Adicionar imagens 3D finais do mascote ao repositório
 - [ ] Integrar skin profissional ao banner do dashboard
 - [ ] Integrar skin profissional aos cabeçalhos de módulo
