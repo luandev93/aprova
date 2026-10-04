@@ -15,3 +15,7 @@ Definitivo PMGO 2022 tipo 01 localizado, 3 anuladas (24/25/28). É conferência 
 [Auditoria estruturada](anchor-descriptive-audit.json), SRC-006 p.5 tipo 01: 50 posições, 47 letras válidas, 3 anuladas. Distribuição {'A': 10, 'B': 6, 'C': 11, 'D': 11, 'E': 9}; maior sequência natural 3, com X interrompendo sequência. Não reordenar gabarito oficial. Nenhum PASS de imprevisibilidade do futuro banco foi concedido.
 
 Lote 005: gabarito CH-UFPA p.5 é PRELIMINAR; 50 letras guardadas somente em preliminary_answer. Não compõe auditoria de gabaritos definitivos nem permite inferir ausência de anulações. Validator bloqueia promoção de preliminar para final e VERIFIED com anulação desconhecida.
+
+## Checkpoint 007 — pareamento UFPA
+
+100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.

@@ -1,5 +1,12 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## Checkpoint atual 007
+
+100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.
+
+CI lote 006: https://github.com/luandev93/aprova/actions/runs/37203103914 . Próximo: corpus HP/GS/SP, confirmação primária UFPA e pendências PMPE; nenhuma autoria inédita antes do marco 1. Os blocos abaixo preservam estados históricos.
+
+
 ## Estado atual — checkpoint 006
 
 100 referências de pesquisa; 0 verificadas/publicáveis; 0 inéditas. 65 CE/4 GS com temas candidatos. PMGO: 50 posições de definitivo; UFPA: preliminar isolado, final/anulações pendentes. Dez testes de integridade. CI lote 005 success (37202525340).

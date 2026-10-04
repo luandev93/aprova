@@ -49,3 +49,7 @@ SRC-015 · CEPE / DOE PE · Portaria conjunta SAD/SDS 299, edital 001/2026 · ed
 [Catálogo oficial](https://diariooficial.cepe.com.br/diariooficialweb/#/visualizar-diario?dataPublicacao=29-09-2026&diario=MQ%3D%3D): selecionar EXTRA → Administração → Portaria 299. Visualizador da matéria: 29 páginas; identificação/cargo 402 na página 1, programa comum QOM/QOD e Clínica Geral na página 26. Comparação textual confirma as 62 unidades da matriz, início em História e salto Gestão 10→12. Português permanece sem programa confirmado.
 
 A consulta pública é distinta do login para enviar publicação; corrige a limitação descrita no lote 003. Download não recebido, bytes/hash não confrontados e assinatura digital não validada. Não armazenar URL blob temporária como fonte. A fonte comprova o texto consultado, não ausência de retificações nem direito de republicação de provas.
+
+## Lote 007 — definitivo UFPA em espelho
+
+SRC-016 · Gabarito Definitivo, EBSERH CH-UFPA 01/2016, edital 02 Área Médica · [PDF](https://arquivos.qconcursos.com/prova/arquivo_gabarito/50872/instituto-aocp-2016-ebserh-medico-urologia-ch-ufpa-gabarito.pdf) · 15 páginas, Clínica Médica página 5 · conferido visualmente em 04/10/2026 · FINAL_MIRROR_ACCESSED_PRIMARY_PENDING. O nome do arquivo cita Urologia, mas o documento cobre a área médica e contém Clínica Médica. Data de publicação/vigência desconhecida. Não substitui o preliminar SRC-013; não confirma primária, pareceres completos ou direitos.

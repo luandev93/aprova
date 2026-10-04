@@ -58,7 +58,7 @@ def validate_corpus(root=ROOT):
         for field in ('board', 'institution', 'year', 'contest', 'exam', 'specialty'):
             if row.get(field) != exam.get(field):
                 errors.append(f'{label}: inconsistent {field}')
-        for field in ('countable', 'verified', 'publishable', 'booklet_primary_verified'):
+        for field in ('countable', 'verified', 'publishable', 'booklet_primary_verified', 'answer_key_primary_verified'):
             if type(row.get(field)) is not bool:
                 errors.append(f'{label}: {field} must be boolean')
         if row.get('annulled') is None:
@@ -92,6 +92,8 @@ def validate_corpus(root=ROOT):
             errors.append(f'{label}: incomplete or invalid P1-P13 states')
             gates = {}
         if row.get('verified'):
+            if not row.get('answer_key_primary_verified') or not exam.get('answer_key_primary_verified'):
+                errors.append(f'{label}: verified requires primary final key')
             if row.get('annulled') is not False or row.get('answer_key_version') != 'FINAL' or not exam.get('final_key_paired'):
                 errors.append(f'{label}: verified requires final key and resolved annulment')
             evidence = row.get('gate_evidence', {})

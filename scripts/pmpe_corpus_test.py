@@ -25,6 +25,11 @@ class CorpusIntegrityTest(unittest.TestCase):
         (self.doc / 'past-question-references.json').write_text(json.dumps(self.data))
         return validate_corpus(self.root)[0]
 
+    def test_final_mirror_cannot_be_verified(self):
+        row = next(r for r in self.data['references'] if r.get('answer_key_primary_verified') is False)
+        row['verified'] = True
+        self.assertTrue(any('primary final key' in e for e in self.errors()))
+
     def test_current_ledger_is_consistent(self):
         self.assertEqual(self.errors(), [])
 

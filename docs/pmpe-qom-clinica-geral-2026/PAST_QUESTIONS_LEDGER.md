@@ -15,3 +15,7 @@ Respostas 11–13 foram confrontadas com definitivo apenas como gabarito histór
 Lote 003: 50 posições do gabarito histórico pareadas; 47 respostas A–E e 3 null/X. 40 temas CE candidatos. Estados de gates documentais são separados de VERIFIED/publicável; nenhum item aprovado. Sem stems/opções no repositório.
 
 Lote 005: ledger soma 100 referências. UFPA usa gabarito PRELIMINAR, nunca final; anulações desconhecidas ficam null com revisão PENDING. 29 temas candidatos adicionais (25 CE/4 GS), sem current/match/rights aprovados. Todos countable=false.
+
+## Checkpoint 007 — pareamento UFPA
+
+100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.

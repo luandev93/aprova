@@ -1,5 +1,12 @@
 # Status — PMPE QOM · Clínica Geral
 
+## Checkpoint atual 007
+
+100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.
+
+CI lote 006: https://github.com/luandev93/aprova/actions/runs/37203103914 . Próximo: corpus HP/GS/SP, confirmação primária UFPA e pendências PMPE; nenhuma autoria inédita antes do marco 1. Os blocos abaixo preservam estados históricos.
+
+
 Atualizado: 04/10/2026 · phase `2_EDITAL_AUDIT_AND_5_CORPUS_DISCOVERY` · branch `content/pmpe-qom-clinica-geral-2026` · base `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 latest_commit: commit que contém este checkpoint; resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`. Não gravar SHA autorreferencial impossível. Estado estruturado em [status.json](status.json).
 

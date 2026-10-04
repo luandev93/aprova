@@ -41,3 +41,7 @@ Encontradas permanecem 50; verificadas/publicáveis 0. Os 50 gabaritos históric
 ## Lote 005 — contagens atuais
 
 100 referências de duas provas; verified=0/publicáveis=0. EBSERH CH-UFPA 2016 deixa DISCOVERY_ONLY e passa a SECONDARY_RESEARCH_ONLY. Os 50 novos IDs registram 10 LP, 25 CE, 4 GS/SUS candidatos e 11 fora do escopo (5 RLM, 6 estrutura EBSERH). O bloco da capa 21–25 é chamado SUS, mas item 23 versa estrutura EBSERH e foi excluído; avaliar tema por item, não somente cabeçalho. Gabarito disponível é PRELIMINAR: preliminary_answer separado, final_answer null, annulled null/PENDING. Teto de 39 desse caderno antes de qualquer filtro adicional; não estimativa de aprovação. Totais candidatos LP18/CE65/GS4/fóra13; SP/HP0. Não multiplicar os blocos comuns pelas especialidades.
+
+## Checkpoint 007 — pareamento UFPA
+
+100 referências permanecem sem aprovação. UFPA: 50 posições pareadas com definitivo espelhado, todas iguais ao preliminar, sem X na seção; confirmação primária/pareceres ainda pendentes. PMGO: 50 posições com definitivo primário. O corpus não ganhou questões novas neste lote. Onze testes de integridade; nova regra impede VERIFIED com gabarito final sem primária.
