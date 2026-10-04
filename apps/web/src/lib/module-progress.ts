@@ -24,7 +24,8 @@ export function moduleLessonProgress(subjects: SubjectProgress[]) {
       : 0,
   );
 
-  return Math.round(
-    progress.reduce((sum, value, index) => sum + value * weights[index] / 100, 0),
+  return Math.min(
+    100,
+    Math.max(0, progress.reduce((sum, value, index) => sum + value * weights[index] / 100, 0)),
   );
 }
