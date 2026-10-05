@@ -21,6 +21,23 @@ Este arquivo é o quadro curto de continuidade desta frente. Atualizar quando um
 - [x] Soldado PMPE usa símbolo próprio, sem reaproveitar identidade de GCM.
 - [x] Ações oficiais usam nomenclatura honesta enquanto não existir URL específica estável para inscrição/PDF.
 
+### Suporte rápido por e-mail
+
+- [x] Ícone de suporte trocado pela linguagem universal de headset, sem alterar o logo nem o restante da identidade do login.
+- [x] Caixa curta de mensagem adicionada abaixo do acesso.
+- [x] Mensagem limitada a 500 caracteres.
+- [x] O e-mail já digitado no login é reutilizado como contato/`Reply-To`.
+- [x] Endpoint público `POST /api/support` criado para funcionar antes da autenticação.
+- [x] Honeypot e limite de 3 mensagens por IP a cada 10 minutos.
+- [x] SMTP fica exclusivamente na API; nenhuma credencial chega ao navegador.
+- [x] Testes automatizados cobrem envio válido, validação, honeypot, rate limit e indisponibilidade do SMTP.
+- [x] Workflow `Validate Support API` criado com testes e build da API.
+- [ ] Configurar credenciais SMTP na revisão canário da API.
+- [ ] Fazer envio real e confirmar recebimento em `contato@oaprovado.com.br`.
+- [ ] Confirmar que a resposta usa corretamente o `Reply-To` do usuário.
+
+Configuração operacional documentada em `docs/support-email.md`.
+
 ### Quiz rápido de Português
 
 Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e ocupar o espaço com um quiz de Português em formato Certo/Errado, inspirado no estilo CEBRASPE/CESPE.
@@ -64,19 +81,20 @@ Meta editorial: **1.000 questões únicas**, sem limite diário, priorizando peg
 
 ### CI / segurança de release
 
-- [x] `npm run lint` no workflow.
-- [x] `npm run build` no workflow.
-- [x] `npm run validate:assets` no workflow.
-- [x] `npm run validate:quiz` no workflow.
+- [x] `npm run lint` no workflow web.
+- [x] `npm run build` no workflow web.
+- [x] `npm run validate:assets` no workflow web.
+- [x] `npm run validate:quiz` no workflow web.
+- [x] Workflow específico testa e compila a API de suporte.
 - [x] Guard impede ativar áudio/skin sem binário correspondente.
 - [x] Guard exige exatamente 3 slots de áudio e 10 slots de profissões.
 - [x] Guard rejeita referência a Agente de Trânsito no manifesto de skins.
 - [x] Guard específico do banco do Quiz de Português ativo.
 - [ ] Smoke test manual em mobile e desktop.
 - [ ] Deploy canário Cloud Run.
-- [ ] Smoke test no canário.
+- [ ] Smoke test no canário, incluindo envio real de suporte.
 - [ ] Promoção de tráfego somente depois de todos os gates críticos em PASS.
 
 ## Regra de produção
 
-Nenhuma alteração desta branch deve ser enviada diretamente para 100% do tráfego. Preservar a revisão web atual, criar canário, validar login, home pública, Dashboard autenticado, quiz, estudo, perfil/avatar e responsividade, e só depois promover gradualmente.
+Nenhuma alteração desta branch deve ser enviada diretamente para 100% do tráfego. Preservar a revisão web atual, criar canário, validar login, suporte, home pública, Dashboard autenticado, quiz, estudo, perfil/avatar e responsividade, e só depois promover gradualmente.
