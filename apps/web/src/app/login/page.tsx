@@ -7,15 +7,15 @@ import {
   setPersistence,
   signInWithEmailAndPassword,
 } from "firebase/auth";
-import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 import { getFirebaseAuth } from "@/lib/firebase";
 import { Logo } from "@/components/logo";
-import { AlertCircleIcon, EyeIcon, EyeOffIcon, LockIcon, MailIcon, ShareIcon } from "@/components/icons";
+import { AlertCircleIcon, EyeIcon, EyeOffIcon, HeadsetSupportIcon, LockIcon, MailIcon, ShareIcon } from "@/components/icons";
 import { FoxLoginWatermark } from "@/components/fox-line-art";
 import { toUserMessage } from "@/lib/errors";
+import { sendSupportMessage } from "@/lib/public-api";
 
 const SUPPORT_EMAIL = "contato@oaprovado.com.br";
 const SUPPORT_EMAIL_HREF = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Suporte APROVA")}`;
@@ -46,6 +46,10 @@ export default function LoginPage() {
   const [info, setInfo] = useState<string | null>(null);
   const [submitting, setSubmitting] = useState(false);
   const [shareLabel, setShareLabel] = useState("Compartilhar");
+  const [supportMessage, setSupportMessage] = useState("");
+  const [supportSending, setSupportSending] = useState(false);
+  const [supportError, setSupportError] = useState<string | null>(null);
+  const [supportStatus, setSupportStatus] = useState<string | null>(null);
 
   async function handleSubmit(event: React.FormEvent) {
     event.preventDefault();
@@ -81,6 +85,36 @@ export default function LoginPage() {
     }
   }
 
+  async function handleSupportSubmit(event: React.FormEvent) {
+    event.preventDefault();
+    if (supportSending) return;
+
+    const contactEmail = email.trim();
+    const message = supportMessage.trim();
+    setSupportError(null);
+    setSupportStatus(null);
+
+    if (!contactEmail) {
+      setSupportError("Digite seu e-mail no campo acima para podermos responder.");
+      return;
+    }
+    if (message.length < 10) {
+      setSupportError("Escreva uma mensagem com pelo menos 10 caracteres.");
+      return;
+    }
+
+    setSupportSending(true);
+    try {
+      await sendSupportMessage({ email: contactEmail, message });
+      setSupportMessage("");
+      setSupportStatus("Mensagem enviada. O suporte responderá pelo e-mail informado.");
+    } catch (e) {
+      setSupportError(e instanceof Error ? e.message : "Não foi possível enviar a mensagem agora.");
+    } finally {
+      setSupportSending(false);
+    }
+  }
+
   async function handleShare() {
     const url = window.location.origin;
     const shareData = { title: "APROVA", text: "Estude para concursos com o APROVA.", url };
@@ -111,7 +145,8 @@ export default function LoginPage() {
         justifyContent: "center",
         padding: 24,
         position: "relative",
-        overflow: "hidden",
+        overflowX: "hidden",
+        overflowY: "auto",
         minHeight: "100dvh",
         background: "radial-gradient(circle at 80% 0%, #dbe9fb, #eef4fc 55%, #e3edfa)",
       }}
@@ -128,7 +163,7 @@ export default function LoginPage() {
         <span>{shareLabel}</span>
       </button>
 
-      <div className="panel" style={{ width: "100%", maxWidth: 400, padding: 28, position: "relative" }}>
+      <div className="panel" style={{ width: "100%", maxWidth: 400, padding: 28, position: "relative", marginBlock: 18 }}>
         <Logo size={34} />
 
         <h1 style={{ fontSize: 24, fontWeight: 800, margin: "22px 0 4px" }}>Bem-vindo de volta</h1>
@@ -210,40 +245,66 @@ export default function LoginPage() {
           </button>
         </form>
 
-        <div style={{ borderTop: "1px solid var(--line)", marginTop: 22, paddingTop: 12 }}>
-          <p style={{ margin: "0 0 8px", fontSize: 12.5, color: "var(--muted)", textAlign: "center" }}>Ainda não recebeu seu acesso?</p>
-          <a
-            href={SUPPORT_EMAIL_HREF}
+        <div style={{ borderTop: "1px solid var(--line)", marginTop: 22, paddingTop: 14 }}>
+          <div
             style={{
               display: "grid",
-              gridTemplateColumns: "48px 1px minmax(0,1fr)",
+              gridTemplateColumns: "48px minmax(0,1fr)",
               alignItems: "center",
               gap: 10,
-              minHeight: 58,
-              padding: "8px 12px",
+              padding: "8px 10px",
               border: "1px solid var(--line)",
               borderRadius: 10,
               background: "color-mix(in srgb, var(--primary-soft) 72%, var(--surface))",
-              color: "var(--primary)",
-              textDecoration: "none",
             }}
           >
-            <span style={{ display: "grid", placeItems: "center", width: 48, height: 48, overflow: "hidden" }}>
-              <Image
-                src="/mascot/support/support-fox-official-192.png"
-                alt=""
-                width={44}
-                height={44}
-                priority
-                style={{ width: 44, height: 44, objectFit: "contain" }}
-              />
+            <span style={{ display: "grid", placeItems: "center", width: 48, height: 48, color: "var(--primary)" }}>
+              <HeadsetSupportIcon size={39} />
             </span>
-            <span aria-hidden="true" style={{ width: 1, height: 34, background: "var(--line)" }} />
             <span style={{ minWidth: 0, textAlign: "left" }}>
-              <span style={{ display: "block", fontSize: 10.5, fontWeight: 500, color: "var(--muted)" }}>Fale com o suporte</span>
-              <span style={{ display: "block", marginTop: 2, fontSize: 12.5, fontWeight: 800, overflowWrap: "anywhere" }}>{SUPPORT_EMAIL}</span>
+              <span style={{ display: "block", fontSize: 10.5, fontWeight: 600, color: "var(--muted)" }}>Fale com o suporte</span>
+              <a href={SUPPORT_EMAIL_HREF} style={{ display: "block", marginTop: 2, fontSize: 12.5, fontWeight: 800, color: "var(--primary)", textDecoration: "none", overflowWrap: "anywhere" }}>
+                {SUPPORT_EMAIL}
+              </a>
             </span>
-          </a>
+          </div>
+
+          <form onSubmit={handleSupportSubmit} aria-busy={supportSending} style={{ display: "grid", gap: 8, marginTop: 10 }}>
+            <label style={{ display: "grid", gap: 5, fontSize: 11.5, fontWeight: 700 }}>
+              Mensagem rápida
+              <textarea
+                value={supportMessage}
+                onChange={(event) => setSupportMessage(event.target.value)}
+                maxLength={500}
+                rows={3}
+                placeholder="Como podemos ajudar?"
+                style={{
+                  width: "100%",
+                  resize: "vertical",
+                  minHeight: 76,
+                  padding: "10px 11px",
+                  borderRadius: 10,
+                  border: "1px solid var(--line)",
+                  background: "var(--surface)",
+                  color: "var(--text)",
+                  font: "inherit",
+                  fontSize: 12.5,
+                  lineHeight: 1.45,
+                }}
+              />
+            </label>
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
+              <span style={{ fontSize: 10.5, color: "var(--muted)" }}>{supportMessage.length}/500</span>
+              <button type="submit" className="btn-secondary" disabled={supportSending || supportMessage.trim().length < 10} style={{ minHeight: 36, paddingInline: 14 }}>
+                {supportSending ? "Enviando..." : "Enviar ao suporte"}
+              </button>
+            </div>
+            {supportError && <div role="alert" className="notice" style={{ borderColor: "var(--danger)", fontSize: 11.5 }}>{supportError}</div>}
+            {supportStatus && <div role="status" className="notice" style={{ fontSize: 11.5 }}>{supportStatus}</div>}
+            <p style={{ margin: 0, fontSize: 10.5, lineHeight: 1.45, color: "var(--muted)" }}>
+              Usaremos o e-mail digitado acima apenas para responder ao seu atendimento.
+            </p>
+          </form>
         </div>
       </div>
     </main>
