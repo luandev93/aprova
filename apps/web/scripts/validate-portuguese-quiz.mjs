@@ -26,8 +26,28 @@ function fail(message) {
   throw new Error(`Quiz de Português: ${message}`);
 }
 
+function duplicateEntries(values) {
+  const firstIndex = new Map();
+  const duplicates = [];
+  values.forEach((value, index) => {
+    if (firstIndex.has(value)) {
+      duplicates.push({ value, first: firstIndex.get(value), second: index });
+    } else {
+      firstIndex.set(value, index);
+    }
+  });
+  return duplicates;
+}
+
 if (ids.length === 0) fail("nenhum item encontrado");
-if (ids.length !== new Set(ids).size) fail("IDs duplicados detectados");
+const duplicateIds = duplicateEntries(ids);
+if (duplicateIds.length > 0) {
+  const sample = duplicateIds
+    .slice(0, 5)
+    .map(({ value, first, second }) => `${value} (${first + 1} e ${second + 1})`)
+    .join(", ");
+  fail(`IDs duplicados detectados: ${sample}`);
+}
 if (statements.length !== ids.length) fail("todo item deve possuir enunciado");
 if (explanations.length !== ids.length) fail("todo item deve possuir explicação");
 if (answers.length !== ids.length) fail("todo item deve possuir gabarito booleano");
@@ -41,8 +61,13 @@ const normalizedStatements = statements.map((text) =>
     .toLowerCase(),
 );
 
-if (normalizedStatements.length !== new Set(normalizedStatements).size) {
-  fail("enunciados duplicados detectados");
+const duplicateStatements = duplicateEntries(normalizedStatements);
+if (duplicateStatements.length > 0) {
+  const sample = duplicateStatements
+    .slice(0, 5)
+    .map(({ first, second }) => `${ids[first]} = ${ids[second]}: “${statements[second]}”`)
+    .join(" | ");
+  fail(`enunciados duplicados detectados: ${sample}`);
 }
 
 for (let i = 0; i < statements.length; i += 1) {
