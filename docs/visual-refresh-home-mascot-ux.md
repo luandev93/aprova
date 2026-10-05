@@ -91,13 +91,14 @@ O aluno vê:
 
 - nome da patente atual;
 - raposa vinculada ao estágio atual;
+- identidade do cargo selecionado junto à raposa;
 - patentes conquistadas em cor;
 - patente atual destacada;
 - patentes futuras desbotadas;
 - mensagem amigável para desbloquear a próxima patente;
 - nenhuma porcentagem, número de nível ou `p.p.` no card gamificado.
 
-A troca de patente continua usando o valor bruto real nos limites 20/40/60/80%, sem arredondamento antecipado. `ModuleProgressBar` e `StudyLevelCard` compartilham `moduleLessonProgress`.
+A troca de patente continua usando o valor bruto real nos limites 20/40/60/80%, sem arredondamento antecipado. `ModuleProgressBar` e `StudyLevelCard` compartilham `moduleLessonProgress`. O `StudyLevelCard` recebe a identidade do módulo selecionado e usa o catálogo canônico de profissões, evitando mostrar uma profissão diferente do curso ativo.
 
 ## Feedback nas questões
 
@@ -110,6 +111,18 @@ O `QuestionCarousel` já possui feedback visual não bloqueante com **somente a 
 - trocar de questão encerra imediatamente a reação atual.
 
 Arquivo: `apps/web/src/components/fox-reaction.tsx`.
+
+## Conclusão de aula
+
+Ao marcar uma aula como concluída, a interface mostra uma celebração compacta e temporária:
+
+- face da raposa em estado `celebration`;
+- mensagem `Aula concluída!`;
+- duração aproximada de 1,2 s;
+- não bloqueia scroll, navegação, abertura de outra aula ou qualquer botão;
+- desmarcar a aula como concluída não reproduz comemoração.
+
+O som de conclusão só será conectado quando o binário aprovado estiver versionado.
 
 ## Áudio
 
@@ -205,10 +218,12 @@ Antes de promover tráfego:
 - preferência de som persiste após recarregar;
 - ícones profissionais e fallback validados;
 - nenhum cargo inexistente recebe skin por engano;
+- jornada mostra identidade coerente com o módulo selecionado;
 - cabeçalhos de módulos validados em desktop/mobile;
 - progressão muda exatamente nos limites internos;
 - nenhum número técnico aparece no card gamificado;
 - smiles não bloqueiam navegação;
+- celebração de aula não bloqueia navegação;
 - dark mode e PWA;
 - binários de áudio adicionados e testados antes do canário;
 - canário Cloud Run antes de qualquer promoção para produção.
@@ -227,16 +242,18 @@ Antes de promover tráfego:
 - [x] Catálogo de profissões retificado conforme cursos publicados
 - [x] Agente de Trânsito removido do planejamento de skins desta frente
 - [x] Identidade profissional no cabeçalho de módulo
+- [x] Jornada gamificada vinculada ao cargo selecionado
 - [x] Progressão interna em cinco faixas
 - [x] Patentes: Iniciante → Aprendiz → Operacional → Especialista → Mestre
 - [x] Números técnicos removidos da progressão visível
 - [x] Controle persistente de som
 - [x] Smile de acerto/erro/pular integrado ao carrossel sem bloqueio
+- [x] Celebração visual de conclusão de aula integrada
 - [x] Helper central de áudio implementado
 - [x] Workflow automática de lint/build
 - [ ] Adicionar imagens 3D finais das 10 profissões atuais
 - [ ] Adicionar binários de áudio
-- [ ] Integrar celebração de conclusão de aula
+- [ ] Conectar som de conclusão de aula após binário entrar
 - [ ] Testes responsivos finais
 - [ ] Canário Cloud Run
 - [ ] Promoção de tráfego somente após smoke test
