@@ -7,9 +7,15 @@ import { FoxRunningMark } from "@/components/fox-line-art";
 import { PORTUGUESE_QUIZ_ITEMS, type PortugueseQuizItem } from "@/data/portuguese-quiz";
 import { PORTUGUESE_QUIZ_BATCH_02 } from "@/data/portuguese-quiz-batch-02";
 import { PORTUGUESE_QUIZ_BATCH_03 } from "@/data/portuguese-quiz-batch-03";
+import { PORTUGUESE_QUIZ_BATCH_04 } from "@/data/portuguese-quiz-batch-04";
 
 const STORAGE_KEY = "aprova:portuguese-quiz:v1";
-const ALL_ITEMS = [...PORTUGUESE_QUIZ_ITEMS, ...PORTUGUESE_QUIZ_BATCH_02, ...PORTUGUESE_QUIZ_BATCH_03];
+const ALL_ITEMS = [
+  ...PORTUGUESE_QUIZ_ITEMS,
+  ...PORTUGUESE_QUIZ_BATCH_02,
+  ...PORTUGUESE_QUIZ_BATCH_03,
+  ...PORTUGUESE_QUIZ_BATCH_04,
+];
 
 type SavedState = {
   seen: string[];
