@@ -5,8 +5,10 @@ import { useEffect, useMemo, useState } from "react";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { FoxRunningMark } from "@/components/fox-line-art";
 import { PORTUGUESE_QUIZ_ITEMS, type PortugueseQuizItem } from "@/data/portuguese-quiz";
+import { PORTUGUESE_QUIZ_BATCH_02 } from "@/data/portuguese-quiz-batch-02";
 
 const STORAGE_KEY = "aprova:portuguese-quiz:v1";
+const ALL_ITEMS = [...PORTUGUESE_QUIZ_ITEMS, ...PORTUGUESE_QUIZ_BATCH_02];
 
 type SavedState = {
   seen: string[];
@@ -44,14 +46,14 @@ function kindLabel(kind: PortugueseQuizItem["kind"]) {
 
 export function PortugueseQuizCard() {
   const [saved, setSaved] = useState<SavedState>({ seen: [], correct: 0, wrong: 0 });
-  const [current, setCurrent] = useState<PortugueseQuizItem>(() => PORTUGUESE_QUIZ_ITEMS[0]);
+  const [current, setCurrent] = useState<PortugueseQuizItem>(() => ALL_ITEMS[0]);
   const [answer, setAnswer] = useState<boolean | null>(null);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
     const initial = loadState();
     setSaved(initial);
-    setCurrent(pickNext(PORTUGUESE_QUIZ_ITEMS, new Set(initial.seen)));
+    setCurrent(pickNext(ALL_ITEMS, new Set(initial.seen)));
     setReady(true);
   }, []);
 
@@ -63,9 +65,9 @@ export function PortugueseQuizCard() {
   const totalAnswered = saved.correct + saved.wrong;
   const accuracy = totalAnswered > 0 ? Math.round((saved.correct / totalAnswered) * 100) : null;
   const remainingInCycle = useMemo(() => {
-    const valid = new Set(PORTUGUESE_QUIZ_ITEMS.map((item) => item.id));
+    const valid = new Set(ALL_ITEMS.map((item) => item.id));
     const seenValid = new Set(saved.seen.filter((id) => valid.has(id)));
-    return Math.max(PORTUGUESE_QUIZ_ITEMS.length - seenValid.size, 0);
+    return Math.max(ALL_ITEMS.length - seenValid.size, 0);
   }, [saved.seen]);
 
   function choose(value: boolean) {
@@ -81,14 +83,14 @@ export function PortugueseQuizCard() {
 
   function next() {
     const seen = new Set(saved.seen);
-    const nextItem = pickNext(PORTUGUESE_QUIZ_ITEMS, seen, current.id);
+    const nextItem = pickNext(ALL_ITEMS, seen, current.id);
     setCurrent(nextItem);
     setAnswer(null);
   }
 
   function resetCycle() {
     setSaved((prev) => ({ ...prev, seen: [] }));
-    setCurrent(pickNext(PORTUGUESE_QUIZ_ITEMS, new Set(), current.id));
+    setCurrent(pickNext(ALL_ITEMS, new Set(), current.id));
     setAnswer(null);
   }
 
@@ -151,7 +153,7 @@ export function PortugueseQuizCard() {
 
       <div style={{ display: "flex", justifyContent: "space-between", gap: 12, alignItems: "center", marginTop: 16, paddingTop: 14, borderTop: "1px solid var(--line)" }}>
         <div className="stat-help">
-          <strong style={{ color: "var(--text)" }}>{PORTUGUESE_QUIZ_ITEMS.length}</strong> no lote atual · {remainingInCycle} sem ver neste ciclo
+          <strong style={{ color: "var(--text)" }}>{ALL_ITEMS.length}</strong> no banco atual · {remainingInCycle} sem ver neste ciclo
           {accuracy !== null && <> · {accuracy}% de acerto</>}
         </div>
         {remainingInCycle === 0 && (
