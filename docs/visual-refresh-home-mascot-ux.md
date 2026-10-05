@@ -1,140 +1,139 @@
-# APROVA — Home pública, mascote e avatares
+# APROVA — Home pública, mascote e UX
 
 Branch: `feat/mascote-raposa-visual-refresh`
 
 ## Objetivo
 
-Evoluir o visual do APROVA sem alterar o fluxo de estudo já em produção. A raposa reforça identidade e recompensa, mas não pode competir com aula, questão, alternativa ou navegação.
+Evoluir o visual do APROVA sem alterar o fluxo de estudo já em produção. A raposa reforça identidade e progressão, mas não deve competir com aula, questão, alternativa ou navegação.
 
-## Estratégia de rota segura
+## Rotas preservadas
 
-- usuário autenticado em `/`: continua vendo o Dashboard;
-- visitante não autenticado em `/`: vê a home pública;
-- `/login`: permanece acessível e retorna o aluno autenticado para `/`;
-- nenhuma mudança de rota interna do aluno é necessária.
+- usuário autenticado em `/`: Dashboard;
+- visitante não autenticado em `/`: home pública;
+- `/login`: login preservado;
+- nenhuma rota interna do aluno foi removida.
+
+## Home pública PMPE
+
+A landing pública agora usa somente ações funcionais.
+
+### Cabeçalho
+
+- logo oficial do componente `Logo`, sem redesenho do monograma;
+- `PMPE` → âncora funcional para a área das trilhas;
+- `Cargos` → âncora funcional para detalhes por cargo;
+- `A plataforma` → âncora funcional para diferenciais;
+- `Entrar` → `/login`.
+
+### Hero
+
+- anúncio PMPE 001/2026;
+- 1.320 vagas;
+- soldo de até R$ 12.937,33;
+- prova em 21/02/2027;
+- inscrições 05/10 a 05/11;
+- raposa linear reutilizando `FoxRunningMark`;
+- fundo abstrato/desbotado para não competir com conteúdo;
+- nenhum menu decorativo sem destino.
+
+CTAs:
+
+- `Quero ser avisado` → WhatsApp configurado no projeto;
+- `Já sou aluno` → `/login`;
+- `Página oficial do concurso` → Instituto AOCP.
+
+Página oficial utilizada:
+
+`https://www.institutoaocp.org.br/concursos/714`
+
+### Cards dos cargos
+
+Os cards `Soldado QPMG` e `Oficial Médico · Clínica Geral` agora são links reais para suas áreas de detalhe na própria landing.
+
+Cada detalhe mostra:
+
+- resumo do cargo;
+- informações essenciais da preparação;
+- raposa linear discreta;
+- símbolo profissional/carreira;
+- `Inscrição oficial / AOCP`;
+- `Ver edital oficial`;
+- aviso explícito de que o APROVA não realiza inscrições e que a banca prevalece em caso de divergência.
+
+Enquanto o Instituto AOCP centralizar edital, publicações e formulário na mesma página do concurso, ambos os acessos oficiais apontam para o hub oficial do certame.
+
+Arquivo principal: `apps/web/src/components/public-home.tsx`.
 
 ## Login
 
-O fluxo funcional permanece o mesmo. A atualização visual agora usa:
-
-- marca-d'água de raposa em desenho linear azul no fundo;
-- suporte por e-mail em `contato@oaprovado.com.br` via `mailto:`;
-- ícone oficial de suporte enviado pelo projeto, exibido apenas ao lado do e-mail;
-- asset local em `apps/web/public/mascot/support/support-fox-official-192.png`;
-- nenhuma dependência externa para o ícone de suporte.
-
-A área de suporte não altera autenticação, recuperação de senha ou persistência de sessão.
+- fluxo funcional preservado;
+- marca-d'água linear azul;
+- suporte por `mailto:contato@oaprovado.com.br`;
+- ícone oficial de suporte apenas ao lado do e-mail;
+- sem dependência externa para o ícone.
 
 ## Dashboard autenticado
 
-### Identidade da raposa no hero
+- hero com raposa linear discreta;
+- cards de módulos com símbolos profissionais;
+- catálogo canônico restrito aos cursos reais publicados;
+- `Agente de Trânsito` removido desta frente;
+- controle persistente de sons.
 
-O banner `Escolha o que estudar` recebe uma raposa linear em movimento à direita. Não há balão de fala nem animação contínua. O desenho é SVG leve e usa branco/transparência para se integrar ao fundo azul.
-
-### Controle de som
-
-A página inicial possui controle compacto de som em superfície neutra:
-
-- `Sons` quando habilitado;
-- `Sons desligados` quando desabilitado;
-- toggle visual;
-- preferência persistida em `localStorage`;
-- nenhuma função de estudo depende do estado do som.
-
-Arquivos:
-
-- `apps/web/src/lib/sound-preference.ts`;
-- `apps/web/src/components/sound-preference-toggle.tsx`.
-
-### Ícones lineares por profissão
-
-Os cards de módulos usam símbolos específicos quando o cargo é reconhecido. A identificação considera `slug`, nome do módulo e títulos dos cursos.
-
-Cobertura canônica atual, baseada nos cursos publicados mostrados no Admin:
+Profissões/cargos canônicos atuais:
 
 - Auxiliar Administrativo;
 - Médico Plantonista;
 - Farmacêutico;
 - Guarda Civil Municipal;
-- Professor do Ensino Infantil (Creche e Educação Infantil);
+- Professor do Ensino Infantil;
 - Técnico de Enfermagem;
-- Professor I dos Anos Iniciais (1º ao 5º Ano);
+- Professor I dos Anos Iniciais;
 - Enfermeiro;
 - Agente de Combate às Endemias;
 - ACS.
 
-`Agente de Trânsito` não faz parte deste lote e não deve receber skin nem asset nesta frente.
-
-Cargos ainda não mapeados usam `BookIcon`, evitando símbolo incorreto.
-
-Arquivo: `apps/web/src/components/profession-icon.tsx`.
-
-### Página do módulo
-
-O cabeçalho do módulo reutiliza o mesmo símbolo profissional em tamanho maior e os cards dos cursos repetem a identidade do cargo. Isso ocupa o espaço visual antes vazio sem introduzir um asset pesado ou uma skin incorreta.
-
-A skin 3D profissional continua prevista para substituir ou complementar esse marcador quando os binários finais forem versionados.
-
 ## Progressão gamificada
 
-A regra interna permanece em cinco faixas iguais de 20%, mas esses números não aparecem no card de jornada.
+Cinco patentes internas, em faixas de 20%, sem mostrar os percentuais técnicos ao usuário:
 
-| Faixa técnica | Patente exibida |
-| --- | --- |
-| 0%–19,999...% | Iniciante |
-| 20%–39,999...% | Aprendiz |
-| 40%–59,999...% | Operacional |
-| 60%–79,999...% | Especialista |
-| 80%–100% | Mestre |
+1. Iniciante — raposa simples, sem veste;
+2. Aprendiz — lenço azul;
+3. Operacional — colete/mochila;
+4. Especialista — óculos + tablet;
+5. Mestre — traje azul solene + medalha.
 
-O aluno vê:
+Patentes exibidas:
 
-- nome da patente atual;
-- raposa vinculada ao estágio atual;
-- identidade do cargo selecionado junto à raposa;
-- patentes conquistadas em cor;
-- patente atual destacada;
-- patentes futuras desbotadas;
-- mensagem amigável para desbloquear a próxima patente;
-- nenhuma porcentagem, número de nível ou `p.p.` no card gamificado.
+`Iniciante → Aprendiz → Operacional → Especialista → Mestre`
 
-A troca de patente continua usando o valor bruto real nos limites 20/40/60/80%, sem arredondamento antecipado. `ModuleProgressBar` e `StudyLevelCard` compartilham `moduleLessonProgress`. O `StudyLevelCard` recebe a identidade do módulo selecionado e usa o catálogo canônico de profissões, evitando mostrar uma profissão diferente do curso ativo.
+O card mostra apenas a patente, evolução visual e próxima conquista.
 
-## Feedback nas questões
+## Feedback de questões
 
-O `QuestionCarousel` já possui feedback visual não bloqueante com **somente a face da raposa**:
+Smiles de raposa foram removidos das interações repetitivas.
 
-- acerto → smile positivo por aproximadamente 850 ms;
-- erro → smile negativo mais discreto por aproximadamente 750 ms;
-- questão pulada → pequena face pensativa;
-- nenhuma reação bloqueia leitura, correção, próxima questão ou navegação;
-- trocar de questão encerra imediatamente a reação atual.
+Padrão atual:
 
-Arquivo: `apps/web/src/components/fox-reaction.tsx`.
+- correta → check clássico verde;
+- incorreta → X clássico vermelho;
+- adiada/pulada → marca neutra;
+- conclusão de aula → selo/medalha;
+- microanimações curtas e não bloqueantes.
 
-## Conclusão de aula
-
-Ao marcar uma aula como concluída, a interface mostra uma celebração compacta e temporária:
-
-- face da raposa em estado `celebration`;
-- mensagem `Aula concluída!`;
-- duração aproximada de 1,2 s;
-- não bloqueia scroll, navegação, abertura de outra aula ou qualquer botão;
-- desmarcar a aula como concluída não reproduz comemoração.
-
-O som de conclusão só será conectado quando o binário aprovado estiver versionado.
+A raposa fica reservada para identidade, avatar e progressão.
 
 ## Áudio
 
 Sons aprovados:
 
-- acerto: `Correct` — DRAGON-STUDIO / Pixabay;
-- erro: `Wrong electricity buzz` — Mixkit;
+- correta: `Correct` — DRAGON-STUDIO / Pixabay;
+- incorreta: `Wrong electricity buzz` — Mixkit;
 - conclusão de aula: `Mission Complete Chime` — SoundShelfStudio / Pixabay.
 
-O helper central não bloqueante já foi criado em `apps/web/src/lib/audio-feedback.ts` com dois canais lógicos (`question` e `special`), volumes definidos e respeito à preferência do usuário.
+A preferência de som é persistente e o áudio nunca pode bloquear navegação.
 
-Os binários ainda precisam ser adicionados antes do release sonoro:
+Binários ainda pendentes:
 
 ```text
 apps/web/public/audio/feedback/correct.mp3
@@ -142,29 +141,16 @@ apps/web/public/audio/feedback/wrong.mp3
 apps/web/public/audio/feedback/lesson-complete.mp3
 ```
 
-A ausência dos binários bloqueia o gate de release sonoro, não o restante do visual refresh.
+## Avatares
 
-## Banco privado de avatares de raposa
+`FoxAvatarPicker` mantém presets locais, foto pessoal opcional e nenhuma dependência de Gravatar/Google.
 
-`FoxAvatarPicker` mantém:
+## Assets 3D finais
 
-- foto pessoal opcional;
-- presets locais de raposa;
-- nenhuma dependência de Gravatar/Google/serviço externo;
-- SVG rasterizado localmente para PNG;
-- reutilização de `/api/student/avatar`;
-- sem migration;
-- atualização imediata da sidebar.
-
-Presets: Clássica, Oceano, Dourada, Floresta, Aurora, Noturna, Cobalto e Menta.
-
-## Assets finais 3D
-
-Estrutura prevista, restrita aos cargos atuais:
+Estrutura alvo:
 
 ```text
 apps/web/public/mascot/
-├── fox-default.webp
 ├── support/
 │   └── support-fox-official-192.png
 ├── levels/
@@ -173,35 +159,18 @@ apps/web/public/mascot/
 │   ├── level-3.webp
 │   ├── level-4.webp
 │   └── level-5.webp
-├── professions/
-│   ├── auxiliar-administrativo.webp
-│   ├── medico-plantonista.webp
-│   ├── farmaceutico.webp
-│   ├── guarda-civil-municipal.webp
-│   ├── professor-ensino-infantil.webp
-│   ├── tecnico-enfermagem.webp
-│   ├── professor-anos-iniciais.webp
-│   ├── enfermeiro.webp
-│   ├── agente-endemias.webp
-│   └── acs.webp
-└── reactions/
-    ├── correct.webp
-    ├── wrong.webp
-    ├── retry.webp
-    └── celebration.webp
+└── professions/
+    ├── auxiliar-administrativo.webp
+    ├── medico-plantonista.webp
+    ├── farmaceutico.webp
+    ├── guarda-civil-municipal.webp
+    ├── professor-ensino-infantil.webp
+    ├── tecnico-enfermagem.webp
+    ├── professor-anos-iniciais.webp
+    ├── enfermeiro.webp
+    ├── agente-endemias.webp
+    └── acs.webp
 ```
-
-Preferir WebP/AVIF e dimensões específicas ao uso.
-
-## Validação automatizada
-
-Workflow: `.github/workflows/validate-web.yml`.
-
-Executa:
-
-- `npm ci`;
-- `npm run lint`;
-- `npm run build`.
 
 ## Gate de produção
 
@@ -210,50 +179,41 @@ Antes de promover tráfego:
 - lint PASS;
 - Next.js build PASS;
 - login/logout e recuperação de senha;
-- suporte abre `contato@oaprovado.com.br`;
-- ícone oficial de suporte aparece apenas ao lado do e-mail;
-- `/` autenticado continua mostrando Dashboard;
 - `/` anônimo mostra landing;
-- avatares funcionam sem reload;
-- preferência de som persiste após recarregar;
-- ícones profissionais e fallback validados;
-- nenhum cargo inexistente recebe skin por engano;
-- jornada mostra identidade coerente com o módulo selecionado;
-- cabeçalhos de módulos validados em desktop/mobile;
-- progressão muda exatamente nos limites internos;
-- nenhum número técnico aparece no card gamificado;
-- smiles não bloqueiam navegação;
-- celebração de aula não bloqueia navegação;
+- `/` autenticado mostra Dashboard;
+- todos os menus e CTAs da landing têm destino funcional;
+- links oficiais PMPE abrem o Instituto AOCP em nova aba;
+- suporte abre `contato@oaprovado.com.br`;
+- nenhum cargo inexistente recebe skin;
+- responsividade desktop/mobile;
 - dark mode e PWA;
-- binários de áudio adicionados e testados antes do canário;
-- canário Cloud Run antes de qualquer promoção para produção.
+- binários de áudio adicionados e testados;
+- canário Cloud Run;
+- smoke test antes de qualquer promoção para produção.
 
 ## Status
 
 - [x] Branch visual isolada
-- [x] Home pública inicial
-- [x] Login preservado e suporte migrado para e-mail
-- [x] Marca-d'água linear de raposa no login
-- [x] Ícone oficial de suporte versionado e ligado ao e-mail
-- [x] Dashboard autenticado preservado
-- [x] Raposa linear no hero do Dashboard
-- [x] Banco inicial de avatares de raposa
-- [x] Ícones lineares por profissão nos cards de módulos
-- [x] Catálogo de profissões retificado conforme cursos publicados
-- [x] Agente de Trânsito removido do planejamento de skins desta frente
-- [x] Identidade profissional no cabeçalho de módulo
-- [x] Jornada gamificada vinculada ao cargo selecionado
-- [x] Progressão interna em cinco faixas
-- [x] Patentes: Iniciante → Aprendiz → Operacional → Especialista → Mestre
-- [x] Números técnicos removidos da progressão visível
+- [x] Home pública separada do login
+- [x] Logo oficial reutilizado na home
+- [x] Menus públicos restritos a destinos funcionais
+- [x] CTAs do hero funcionais
+- [x] Cards Soldado/Médico funcionais
+- [x] Detalhes por cargo na landing
+- [x] Links oficiais Instituto AOCP adicionados
+- [x] Raposa linear no hero público
+- [x] Login preservado
+- [x] Suporte por e-mail
+- [x] Banco inicial de avatares
+- [x] Catálogo de profissões retificado
+- [x] Progressão em cinco patentes
+- [x] Feedback clássico em questões no lugar de smiles
 - [x] Controle persistente de som
-- [x] Smile de acerto/erro/pular integrado ao carrossel sem bloqueio
-- [x] Celebração visual de conclusão de aula integrada
-- [x] Helper central de áudio implementado
-- [x] Workflow automática de lint/build
-- [ ] Adicionar imagens 3D finais das 10 profissões atuais
-- [ ] Adicionar binários de áudio
-- [ ] Conectar som de conclusão de aula após binário entrar
+- [x] Workflow de lint/build
+- [ ] Versionar assets 3D finais das 5 patentes
+- [ ] Versionar assets 3D finais das 10 profissões
+- [ ] Adicionar os 3 binários de áudio
 - [ ] Testes responsivos finais
 - [ ] Canário Cloud Run
-- [ ] Promoção de tráfego somente após smoke test
+- [ ] Smoke test
+- [ ] Promoção para produção
