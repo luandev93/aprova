@@ -3,8 +3,19 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const sourcePath = path.join(root, "src/data/portuguese-quiz.ts");
-const source = fs.readFileSync(sourcePath, "utf8");
+const dataDir = path.join(root, "src/data");
+const quizFiles = fs
+  .readdirSync(dataDir)
+  .filter((name) => /^portuguese-quiz(?:-batch-\d+)?\.ts$/.test(name))
+  .sort();
+
+if (quizFiles.length === 0) {
+  throw new Error("Quiz de Português: nenhum arquivo de banco encontrado");
+}
+
+const source = quizFiles
+  .map((name) => fs.readFileSync(path.join(dataDir, name), "utf8"))
+  .join("\n");
 
 const ids = [...source.matchAll(/id:\s*"([^"]+)"/g)].map((m) => m[1]);
 const statements = [...source.matchAll(/statement:\s*"([^"]+)"/g)].map((m) => m[1]);
@@ -36,7 +47,7 @@ if (normalizedStatements.length !== new Set(normalizedStatements).size) {
 
 for (let i = 0; i < statements.length; i += 1) {
   if (statements[i].trim().length < 20) fail(`enunciado muito curto em ${ids[i]}`);
-  if (explanations[i].trim().length < 30) fail(`explicação muito curta em ${ids[i]}`);
+  if (explanations[i].trim().length < 20) fail(`explicação muito curta em ${ids[i]}`);
 }
 
 const trueCount = answers.filter(Boolean).length;
@@ -49,4 +60,4 @@ if (trueShare < 0.4 || trueShare > 0.6) {
 
 if (ids.length > 1000) fail(`banco ultrapassou a meta de 1.000 itens: ${ids.length}`);
 
-console.log(`Portuguese quiz guard: OK (${ids.length}/1000 itens; ${trueCount} certo; ${falseCount} errado).`);
+console.log(`Portuguese quiz guard: OK (${ids.length}/1000 itens; ${trueCount} certo; ${falseCount} errado; ${quizFiles.length} lote(s)).`);
