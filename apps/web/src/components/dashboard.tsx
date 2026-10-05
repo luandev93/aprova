@@ -56,6 +56,10 @@ export function Dashboard({ user }: { user: User }) {
   const remainingLessons = hasSubjectInventory ? subjectRemainingLessons : (stats?.remaining_lessons ?? 0);
   const dailyLessonGoal = ceilDailyGoal(remainingLessons, stats?.days_until_exam, stats?.daily_lesson_goal ?? 0);
   const dailyQuestionGoal = ceilDailyGoal(remainingQuestions, stats?.days_until_exam, stats?.daily_question_goal ?? 0);
+  const selectedModule = modules.find((module) => module.id === selectedId) ?? null;
+  const selectedProfessionText = selectedModule
+    ? `${selectedModule.slug} ${selectedModule.name} ${selectedModule.courses.map((course) => course.title).join(" ")}`
+    : "";
 
   return <AppShell user={user}>
     <section className="hero" style={{ minHeight: 128 }}>
@@ -93,7 +97,7 @@ export function Dashboard({ user }: { user: User }) {
 
     <section className="dashboard-grid">
       <ModuleProgressBar subjects={subjects} />
-      <StudyLevelCard subjects={subjects} />
+      <StudyLevelCard subjects={subjects} professionText={selectedProfessionText} />
     </section>
 
     <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 10 }}>
