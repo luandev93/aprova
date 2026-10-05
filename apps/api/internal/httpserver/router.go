@@ -21,14 +21,21 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	r.Use(cors.Handler(cors.Options{AllowedOrigins: allowedOrigins, AllowedMethods: []string{"GET","POST","PUT","PATCH","DELETE","OPTIONS"}, AllowedHeaders: []string{"Authorization","Content-Type"}, AllowCredentials: true}))
 	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
-		r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
-		r.Get("/student/modules", studentModulesHandler(pool))
-		r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
-		// courseStudyRouter owns both course listing (GET /) and a single
-		// course's content (GET /{courseID}); this used to also be registered
-		// inline here, which duplicated the same route.
-		r.Mount("/courses",courseStudyRouter(pool)); r.Mount("/student",studentExperienceRouter(pool)); r.Mount("/student/mock-exams",mockExamsRouter(pool))
-		r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/",adminRouter(pool,q,verifier))})
+		// The support form lives on the login screen, so this endpoint must be
+		// available before authentication. It still has strict validation,
+		// honeypot filtering and per-IP throttling in supportHandler.
+		r.Post("/support", supportHandler(sendSupportEmail))
+
+		r.Group(func(r chi.Router) {
+			r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
+			r.Get("/student/modules", studentModulesHandler(pool))
+			r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
+			// courseStudyRouter owns both course listing (GET /) and a single
+			// course's content (GET /{courseID}); this used to also be registered
+			// inline here, which duplicated the same route.
+			r.Mount("/courses",courseStudyRouter(pool)); r.Mount("/student",studentExperienceRouter(pool)); r.Mount("/student/mock-exams",mockExamsRouter(pool))
+			r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/",adminRouter(pool,q,verifier))})
+		})
 	})
 	return r
 }
