@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { use, useEffect, useState } from "react";
+import { use, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { LoadingScreen } from "@/components/loading-screen";
 import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components/icons";
+import { FoxReaction } from "@/components/fox-reaction";
 import { QuestionCarousel } from "@/components/question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
@@ -39,6 +40,12 @@ function LessonCard({
   onRequestReset: () => void;
 }) {
   const [saving, setSaving] = useState(false);
+  const [celebrating, setCelebrating] = useState(false);
+  const celebrationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => () => {
+    if (celebrationTimer.current) clearTimeout(celebrationTimer.current);
+  }, []);
 
   async function toggleDone(event: React.MouseEvent) {
     event.stopPropagation();
@@ -46,10 +53,14 @@ function LessonCard({
     try {
       if (completed) {
         await uncompleteLesson(lesson.id);
+        setCelebrating(false);
         onComplete(false);
       } else {
         await completeLesson(lesson.id);
         onComplete(true);
+        if (celebrationTimer.current) clearTimeout(celebrationTimer.current);
+        setCelebrating(true);
+        celebrationTimer.current = setTimeout(() => setCelebrating(false), 1200);
       }
     } finally {
       setSaving(false);
@@ -62,7 +73,31 @@ function LessonCard({
     .map((q) => ({ question_id: q.id, ...(q.answer as NonNullable<typeof q.answer>) }));
 
   return (
-    <article className="panel" style={{ padding: 0, overflow: "hidden" }}>
+    <article className="panel" style={{ padding: 0, overflow: "hidden", position: "relative" }}>
+      {celebrating && (
+        <div
+          aria-live="polite"
+          style={{
+            position: "absolute",
+            top: 54,
+            right: 18,
+            zIndex: 4,
+            display: "flex",
+            alignItems: "center",
+            gap: 9,
+            padding: "7px 10px 7px 7px",
+            borderRadius: 999,
+            background: "var(--surface)",
+            border: "1px solid color-mix(in srgb,var(--success) 30%,var(--line))",
+            boxShadow: "0 8px 24px rgba(15,35,65,.12)",
+            pointerEvents: "none",
+          }}
+        >
+          <FoxReaction reaction="celebration" size={46} />
+          <span style={{ fontSize: 11.5, fontWeight: 800, color: "var(--success)" }}>Aula concluída!</span>
+        </div>
+      )}
+
       <button
         type="button"
         onClick={onToggle}
@@ -157,12 +192,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [openLessonId, setOpenLessonId] = useState("");
   const [hideCompleted, setHideCompleted] = useState(true);
   const [hideAnswered, setHideAnswered] = useState(true);
-  // Completion starts from what the server persisted, then updates locally
-  // the instant a lesson is marked done — so the "ocultar concluídas"
-  // filter reacts immediately instead of waiting for a reload.
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
-  // Bumped per lesson on reset so QuestionCarousel's key changes and it
-  // remounts with a clean slate instead of keeping stale local state.
   const [resetVersions, setResetVersions] = useState<Record<string, number>>({});
   const [resetTarget, setResetTarget] = useState<{ id: string; title: string } | null>(null);
   const [resetting, setResetting] = useState(false);
