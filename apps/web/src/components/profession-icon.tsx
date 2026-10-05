@@ -1,5 +1,6 @@
 import type { SVGProps } from "react";
 import { BookIcon } from "@/components/icons";
+import { detectProfession } from "@/lib/profession-catalog";
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 type ProfessionIconProps = {
@@ -8,18 +9,6 @@ type ProfessionIconProps = {
   courseTitle?: string;
   size?: number;
 };
-
-type Profession =
-  | "administrative"
-  | "doctor"
-  | "pharmacist"
-  | "guard"
-  | "early-childhood"
-  | "nursing-tech"
-  | "teacher"
-  | "nurse"
-  | "endemics"
-  | "acs";
 
 function Base({ children, size = 24, ...props }: IconProps & { children: React.ReactNode }) {
   return (
@@ -140,30 +129,8 @@ const AcsIcon = (props: IconProps) => (
   </Base>
 );
 
-function normalize(value: string) {
-  return value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[-_]+/g, " ")
-    .toLowerCase();
-}
-
-function detectProfession(key: string): Profession | null {
-  if (key.includes("agente comunitario") || /(^|\s)acs(\s|$)/.test(key)) return "acs";
-  if (key.includes("endemi")) return "endemics";
-  if (key.includes("tecnico") && key.includes("enferm")) return "nursing-tech";
-  if (key.includes("enfermeir")) return "nurse";
-  if (key.includes("farmaceut")) return "pharmacist";
-  if (key.includes("medico") || key.includes("plantonista")) return "doctor";
-  if (key.includes("guarda civil") || /(^|\s)gcm(\s|$)/.test(key)) return "guard";
-  if (key.includes("auxiliar") && key.includes("administrativo")) return "administrative";
-  if (key.includes("professor") && (key.includes("infantil") || key.includes("creche"))) return "early-childhood";
-  if (key.includes("professor") && key.includes("anos iniciais")) return "teacher";
-  return null;
-}
-
 export function ProfessionIcon({ slug = "", name = "", courseTitle = "", size = 24 }: ProfessionIconProps) {
-  const profession = detectProfession(normalize(`${slug} ${name} ${courseTitle}`));
+  const profession = detectProfession(`${slug} ${name} ${courseTitle}`);
 
   switch (profession) {
     case "administrative": return <AdministrativeIcon size={size} />;
