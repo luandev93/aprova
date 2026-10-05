@@ -72,3 +72,9 @@ SRC-046 é caderno espelhado do edital administrativo 04/2016; tipo e data efeti
 Dezesseis posições UFPA Administração Hospitalar pareadas com definitivo espelhado SRC-048, página 2, seção do cargo; 127 pareamentos históricos (61 primários, 66 espelhados). Sem X nessa seção, primária/pareceres pendentes; tipo não presumido. SRC-049 aponta rota AOCP legada id=104, que retornou 404; isso não comprova inexistência de arquivo.
 
 Seis candidatas IFPB Enfermeiro tipo 01: cinco GS, uma SP. 244 referências totais, 233 AOCP + 11 IAUPE; GS 73/SP 19. GS-19 recebe candidata ampla de tecnologia aplicada ao trabalho em saúde, sem cobrir todos os subtemas. Coleta em 55/62 tópicos (88,7%), sete lacunas; zero aprovadas. SRC-051 não confirma versão/cargo/tipo, respostas finais null. [Auditoria](IFPB_RESEARCH.md).
+
+## Infectologia SES-SC — lote 029
+
+Nove candidatas específicas tipo 01: sete CE-14 e duas SP-05. 253 referências totais, 242 AOCP + 11 IAUPE; CE 95 (92 médicas/três legais), SP 21. CE-14 recebe candidatas: coleta em 56/62 tópicos (90,3%), seis lacunas. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](SES_SC_RESEARCH.md).
+
+SRC-052 é espelho T0558058N, edital 001/2025; SRC-053 catálogo secundário 2026. Data efetiva null, respostas null, versão UNKNOWN e anulação PENDING. Não transferir key Sanitarista, Auditor ou outros tipos. Primária, definitivo próprio, direitos e revisão médica/normativa independente pendentes.

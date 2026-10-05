@@ -45,7 +45,7 @@ Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica
 
 [Capacidade e cobertura atual](CAPACITY_REPORT.md): diagnóstico do corpus para o marco 1.
 
-[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 244 referências totais, sem aprovações.
+[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 253 referências totais, sem aprovações.
 
 [Descoberta ENARE](ENARE_RESEARCH.md): 12 candidatas GS/SP, preliminar isolado; coleta em 44/62 tópicos.
 
@@ -60,3 +60,5 @@ Lote 026: resposta final exige versão FINAL e pareamento no registro da prova; 
 [Administração Hospitalar UFPA](UFPA_ADMIN_RESEARCH.md): 16 referências; coleta em 54/62 tópicos, oito lacunas.
 
 Lote 028: 16 posições UFPA pareadas e [seis candidatas IFPB](IFPB_RESEARCH.md); coleta em 55/62 tópicos.
+
+Lote 029: [Infectologia SES-SC](SES_SC_RESEARCH.md), nove candidatas; coleta em 56/62 tópicos.

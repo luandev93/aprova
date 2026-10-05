@@ -184,3 +184,12 @@ SRC-042 ampliada em doze posições. Sua última página tem GABARITO sem identi
 | SRC-049 | https://www.estudegratis.com.br/provas/instituto-aocp-2016-ebserh-analista-administrativo-administracao-hospitalar-ch-ufpa | SECONDARY_CATALOG; link observado para http://www.institutoaocp.org.br/concurso.jsp?id=104 retornou 404; data secundária não promovida. |
 | SRC-050 | https://arquivos.qconcursos.com/prova/arquivo_prova/149430/instituto-aocp-2025-if-pb-enfermeiro-prova.pdf | MIRROR_PDF_TEXT_READ; 20 páginas; T1559017N, Enfermeiro tipo 01, edital 2/2025, tarde; seis posições selecionadas. |
 | SRC-051 | https://arquivos.qconcursos.com/prova/arquivo_gabarito/149430/instituto-aocp-2025-if-pb-enfermeiro-gabarito.pdf | MIRROR_KEY_VERSION_AND_IDENTITY_UNCONFIRMED; duas páginas impressas da página AOCP, timestamp 16/02/2026; sem identificação inequívoca de versão/cargo/tipo. Nenhuma resposta promovida. |
+
+## Lote 029 — Infectologia SES-SC
+
+| ID | URL | Estado em 04/10/2026 |
+|---|---|---|
+| SRC-052 | https://arquivos.qconcursos.com/prova/arquivo_prova/147937/instituto-aocp-2026-ses-sc-medico-infectologia-prova.pdf | MIRROR_PDF_TEXT_READ; 17 páginas, T0558058N, Médico Infectologia tipo 01, edital 001/2025, tarde; nove posições específicas lidas. Caderno primário e direitos pendentes. |
+| SRC-053 | https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2026-ses-sc-medico-infectologia | SECONDARY_CATALOG; identifica cargo, ano 2026 e data 10/01/2026; data efetiva não confirmada por primária. Sem key recuperado. |
+
+SRC-034 segue lead oficial do certame, não documento de resposta deste cargo/tipo.

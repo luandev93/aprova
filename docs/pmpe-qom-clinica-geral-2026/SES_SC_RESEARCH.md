@@ -24,3 +24,23 @@ As posições 19–21 apoiam coleta de GS-02; 27/36/40 de GS-09; 24/25 de SP-12.
 PDF espelhado lido textualmente com rótulos impressos; confirmação visual independente e caderno primário pendentes. Gabarito definitivo e pareceres não lidos: respostas null, versão UNKNOWN, anulação PENDING. SRC-033 confirma somente o vínculo do portal oficial com o concurso 671; não autentica o espelho. SRC-031 informa data 10/01/2026 e SRC-032 11/01/2026: exam_date permanece null. Calendário divulgado é previsão. Nenhuma frequência do catálogo foi usada como incidência AOCP/PMPE; todos os gates e direitos seguem pendentes.
 
 Primeiro obter caderno/key/pareceres do certame 671 e confirmar tipo/cargo/data; depois revisar match, atualização normativa e direitos. Não usar outros tipos como questões adicionais nem generalizar achados de Sanitarista para dificuldade/estilo QOM.
+
+## Médico Infectologista — lote 029
+
+SRC-052: T0558058N, Médico Infectologia tipo 01, edital 001/2025, tarde. Sessenta objetivas declaradas; nove selecionadas, não caderno integral.
+
+| Posição | Página impressa | Tópico candidato |
+|---|---:|---|
+| Q33 | 9 | SP-05: Programa de segurança do paciente |
+| Q34 | 10 | SP-05: Definições da RDC 36/2013 |
+| Q35 | 10 | CE-14: Classificação de infecção cirúrgica |
+| Q36 | 10 | CE-14: Prevenção de infecção cirúrgica |
+| Q37 | 11 | CE-14: Infecção urinária associada à assistência |
+| Q38 | 11 | CE-14: Higiene das mãos |
+| Q56 | 15 | CE-14: Pneumonia relacionada à assistência |
+| Q59 | 16 | CE-14: Critérios de infecção incisional superficial |
+| Q60 | 16 | CE-14: Prevenção de infecção associada a dispositivos |
+
+Q33 versa sobre segurança do paciente: a alternativa que menciona controle de infecção não a transforma em CE-14. Q34 é candidata ampla SP-05 por segurança/qualidade, sem equivaler a todo o programa. As sete CE-14 têm tema explícito e permanecem pendentes de atualização clínica, critérios diagnósticos vigentes e revisão independente. Nenhuma resposta inferida ou recomendação clínica certificada.
+
+SRC-053 indica 10/01/2026 em catálogo secundário, sem comprovar ocorrência por primária. Não transferir respostas ou data de outros cargos; bloco comum não recatalogado. Nenhum enunciado integral ou alternativa reproduzido. Key, anulações, primária, direitos e deduplicação textual pendentes.

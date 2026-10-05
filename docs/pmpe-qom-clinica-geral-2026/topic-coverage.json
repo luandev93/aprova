@@ -3,15 +3,14 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 55,
+  "topics_with_candidates": 56,
   "topics_without_candidates": [
     "HP-08",
     "GS-20",
     "SP-08",
     "SP-09",
     "SP-10",
-    "SP-11",
-    "CE-14"
+    "SP-11"
   ],
   "topics_with_publishable_references": 0,
   "unmapped_references": [
@@ -655,15 +654,17 @@
     {
       "topic_id": "SP-05",
       "text": "Programa Nacional de Segurança do Paciente (Portaria no 529, de 1o de abril de 2013)",
-      "references_found": 3,
+      "references_found": 5,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 5,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q018",
         "ENARE-2023-ODONTO-T01-Q003",
-        "ENARE-2023-AD-T04-Q086"
+        "ENARE-2023-AD-T04-Q086",
+        "SES-SC-2026-INF-T01-Q033",
+        "SES-SC-2026-INF-T01-Q034"
       ]
     },
     {
@@ -981,12 +982,20 @@
     {
       "topic_id": "CE-14",
       "text": "Controle de infecções hospitalares",
-      "references_found": 0,
+      "references_found": 7,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 7,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "SES-SC-2026-INF-T01-Q035",
+        "SES-SC-2026-INF-T01-Q036",
+        "SES-SC-2026-INF-T01-Q037",
+        "SES-SC-2026-INF-T01-Q038",
+        "SES-SC-2026-INF-T01-Q056",
+        "SES-SC-2026-INF-T01-Q059",
+        "SES-SC-2026-INF-T01-Q060"
+      ]
     },
     {
       "topic_id": "CE-15",

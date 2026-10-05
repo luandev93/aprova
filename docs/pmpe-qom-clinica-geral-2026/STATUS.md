@@ -1,13 +1,13 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 04/10/2026 · checkpoint 028 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 04/10/2026 · checkpoint 029 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-244 referências; zero verificadas/publicáveis. CE 88 (três legais), LP 28, GS 73, HP 21, SP 19 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
+253 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 73, HP 21, SP 21 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
 
 | Métrica | Estado |
 |---|---|
 | Matriz | 62 tópicos comparados com texto primário CEPE; NOT_FROZEN |
-| Coleta por tópico | 55/62 com candidatas, 7 lacunas; zero com publicáveis |
+| Coleta por tópico | 56/62 com candidatas, 6 lacunas; zero com publicáveis |
 | Português | BLOCKED_PENDING_OFFICIAL_CONFIRMATION |
 | Retificações | INCOMPLETE; consulta CEPE limitada e AOCP 714 sem documentos extraídos |
 | Âncoras verificadas | 0 |
@@ -20,7 +20,7 @@ Atualizado em 04/10/2026 · checkpoint 028 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF Administrativo tipo 02. Rever aderência hospitalar de GS-13/17/18/21 e atualização CE-20. Resolver Português/retificações PMPE 714/CEPE. Ampliar 7 lacunas, sobretudo gestão de projetos/informação/investimentos e clínica, confirmar direitos antes do marco 1. Priorizar CE-14, HP-08, GS-20 e SP-08/09/10/11; parear acesso direto ENARE tipo 04 com definitivo próprio. Resolver divergências SRC-042/043 sem certificar definitivo por título secundário; obter caderno Médico Auditor SES-SC SRC-044 para GS-20/SP-08. Obter primária/pareceres do definitivo administrativo UFPA SRC-048; confirmar tipo/data SRC-046. Identificar versão/cargo/tipo do key IFPB SRC-051 antes de parear.
+Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF Administrativo tipo 02. Rever aderência hospitalar de GS-13/17/18/21 e atualização CE-20. Resolver Português/retificações PMPE 714/CEPE. Ampliar 6 lacunas, sobretudo gestão de projetos/informação/investimentos e clínica, confirmar direitos antes do marco 1. Priorizar HP-08, GS-20 e SP-08/09/10/11; parear acesso direto ENARE tipo 04 com definitivo próprio. Resolver divergências SRC-042/043 sem certificar definitivo por título secundário; obter caderno Médico Auditor SES-SC SRC-044 para GS-20/SP-08. Obter primária/pareceres do definitivo administrativo UFPA SRC-048; confirmar tipo/data SRC-046. Identificar versão/cargo/tipo do key IFPB SRC-051 antes de parear. Obter caderno primário/definitivo de Infectologia SES-SC SRC-052 e revisar as sete CE-14 sem promover respostas por inferência.
 
 ## Histórico significativo
 
@@ -49,22 +49,18 @@ Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF 
 | 021 | Barras derivadas de aprovação e coleta; guard de desatualização no CI; 37 testes |
 | 022 | Doze candidatas ENARE; três lacunas recebem referências; 38 testes |
 | 023 | Doze candidatas PMDF; cinco lacunas recebem referências; CE-20 requer revisão normativa; 40 testes |
-
 | 024 | Treze candidatas médicas ENARE; três lacunas recebem referências; 40 testes |
-
 | 025 | Doze referências ENARE e auditoria de versões; CE-15 com candidata ampla |
-
 | 026 | Resposta final exige versão FINAL e pareamento registrado; três regressões; 43 testes |
-
 | 027 | Dezesseis referências de Administração Hospitalar; GS-22 com candidatas; oito lacunas de coleta |
-
 | 028 | Definitivo administrativo UFPA pareado em 16 posições; seis candidatas IFPB; GS-19 com candidata |
+| 029 | Nove referências SES-SC Infectologia; CE-14 com candidatas; seis lacunas de coleta |
 
 ## Integridade e validação
 
 43 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 027 — success](https://github.com/luandev93/aprova/actions/runs/37228389566). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 028 — success](https://github.com/luandev93/aprova/actions/runs/37229269487). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -155,3 +151,9 @@ SRC-046 é caderno espelhado do edital administrativo 04/2016; tipo e data efeti
 Dezesseis posições UFPA Administração Hospitalar pareadas com definitivo espelhado SRC-048, página 2, seção do cargo; 127 pareamentos históricos (61 primários, 66 espelhados). Sem X nessa seção, primária/pareceres pendentes; tipo não presumido. SRC-049 aponta rota AOCP legada id=104, que retornou 404; isso não comprova inexistência de arquivo.
 
 Seis candidatas IFPB Enfermeiro tipo 01: cinco GS, uma SP. 244 referências totais, 233 AOCP + 11 IAUPE; GS 73/SP 19. GS-19 recebe candidata ampla de tecnologia aplicada ao trabalho em saúde, sem cobrir todos os subtemas. Coleta em 55/62 tópicos (88,7%), sete lacunas; zero aprovadas. SRC-051 não confirma versão/cargo/tipo, respostas finais null. [Auditoria](IFPB_RESEARCH.md).
+
+## Infectologia SES-SC — lote 029
+
+Nove candidatas específicas tipo 01: sete CE-14 e duas SP-05. 253 referências totais, 242 AOCP + 11 IAUPE; CE 95 (92 médicas/três legais), SP 21. CE-14 recebe candidatas: coleta em 56/62 tópicos (90,3%), seis lacunas. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](SES_SC_RESEARCH.md).
+
+SRC-052 é espelho T0558058N, edital 001/2025; SRC-053 catálogo secundário 2026. Data efetiva null, respostas null, versão UNKNOWN e anulação PENDING. Não transferir key Sanitarista, Auditor ou outros tipos. Primária, definitivo próprio, direitos e revisão médica/normativa independente pendentes.
