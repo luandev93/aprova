@@ -45,6 +45,9 @@ jobs:
       - name: Validate visual assets
         run: npm run validate:assets
 
+      - name: Validate Portuguese quiz
+        run: npm run validate:quiz
+
       - name: Lint
         run: npm run lint
 
