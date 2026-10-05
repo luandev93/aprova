@@ -1,0 +1,39 @@
+name: Validate Support API
+
+on:
+  push:
+    branches:
+      - feat/mascote-raposa-visual-refresh
+    paths:
+      - "apps/api/**"
+      - ".github/workflows/validate-support-api.yml"
+  pull_request:
+    paths:
+      - "apps/api/**"
+      - ".github/workflows/validate-support-api.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  support-api:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.25.x"
+          cache-dependency-path: apps/api/go.sum
+
+      - name: Test support endpoint
+        run: go test ./internal/httpserver -run 'TestSupportHandler' -count=1
+
+      - name: Build API
+        run: go build ./cmd/api
