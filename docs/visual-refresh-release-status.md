@@ -29,14 +29,15 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Quiz Certo/Errado inserido no mesmo espaço.
 - [x] Sem limite diário de respostas.
 - [x] Feedback imediato com gabarito e explicação.
-- [x] Ordem aleatória sem repetir item dentro do ciclo enquanto houver questão inédita no lote.
+- [x] Ordem aleatória sem repetir item dentro do ciclo enquanto houver questão inédita no banco.
 - [x] Progresso do ciclo e aproveitamento persistidos em `localStorage`.
 - [x] Novo ciclo não apaga histórico agregado de acertos/erros.
 - [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
-- [x] Lote inicial: 60 itens revisáveis em `apps/web/src/data/portuguese-quiz.ts`.
-- [ ] Expandir para 1.000 itens únicos.
+- [x] Banco atual: **200/1.000 itens** distribuídos em três lotes.
+- [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
+- [x] CI executa `npm run validate:quiz` antes de lint/build.
+- [ ] Expandir de 200 para 1.000 itens únicos.
 - [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
-- [ ] Adicionar validação editorial automática: IDs únicos, enunciados não duplicados, equilíbrio Certo/Errado e explicação obrigatória.
 - [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
 
 Meta editorial: **1.000 questões únicas**, sem limite diário, priorizando pegadinhas clássicas, cobranças recorrentes e questões inspiradas em provas reais sem cópia literal.
@@ -66,10 +67,11 @@ Meta editorial: **1.000 questões únicas**, sem limite diário, priorizando peg
 - [x] `npm run lint` no workflow.
 - [x] `npm run build` no workflow.
 - [x] `npm run validate:assets` no workflow.
+- [x] `npm run validate:quiz` no workflow.
 - [x] Guard impede ativar áudio/skin sem binário correspondente.
 - [x] Guard exige exatamente 3 slots de áudio e 10 slots de profissões.
 - [x] Guard rejeita referência a Agente de Trânsito no manifesto de skins.
-- [ ] Adicionar guard específico do banco do Quiz de Português.
+- [x] Guard específico do banco do Quiz de Português ativo.
 - [ ] Smoke test manual em mobile e desktop.
 - [ ] Deploy canário Cloud Run.
 - [ ] Smoke test no canário.
