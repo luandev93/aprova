@@ -1,5 +1,5 @@
 import { AwardIcon } from "@/components/icons";
-import { FoxLevelMark } from "@/components/fox-level-mark";
+import { ProfessionFox } from "@/components/profession-fox";
 import { ProfessionIcon } from "@/components/profession-icon";
 import { detectProfession, PROFESSION_LABELS } from "@/lib/profession-catalog";
 import { moduleLessonProgress } from "@/lib/module-progress";
@@ -59,7 +59,7 @@ export function StudyLevelCard({ subjects, professionText = "" }: { subjects: Su
 
       <div style={{ display: "grid", gridTemplateColumns: "96px minmax(0,1fr)", gap: 16, alignItems: "center", marginTop: 12 }}>
         <div style={{ position: "relative", width: 96, height: 96 }}>
-          <FoxLevelMark level={level} size={96} />
+          <ProfessionFox professionText={professionText} level={level} size={96} />
           {profession && (
             <span
               aria-label={`Cargo: ${professionLabel}`}
