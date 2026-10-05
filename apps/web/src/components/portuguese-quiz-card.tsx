@@ -9,6 +9,7 @@ import { PORTUGUESE_QUIZ_BATCH_02 } from "@/data/portuguese-quiz-batch-02";
 import { PORTUGUESE_QUIZ_BATCH_03 } from "@/data/portuguese-quiz-batch-03";
 import { PORTUGUESE_QUIZ_BATCH_04 } from "@/data/portuguese-quiz-batch-04";
 import { PORTUGUESE_QUIZ_BATCH_05 } from "@/data/portuguese-quiz-batch-05";
+import { PORTUGUESE_QUIZ_BATCH_06 } from "@/data/portuguese-quiz-batch-06";
 
 const STORAGE_KEY = "aprova:portuguese-quiz:v1";
 const ALL_ITEMS = [
@@ -17,6 +18,7 @@ const ALL_ITEMS = [
   ...PORTUGUESE_QUIZ_BATCH_03,
   ...PORTUGUESE_QUIZ_BATCH_04,
   ...PORTUGUESE_QUIZ_BATCH_05,
+  ...PORTUGUESE_QUIZ_BATCH_06,
 ];
 
 type SavedState = {
