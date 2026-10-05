@@ -51,10 +51,13 @@ export function PortugueseQuizCard() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const initial = loadState();
-    setSaved(initial);
-    setCurrent(pickNext(ALL_ITEMS, new Set(initial.seen)));
-    setReady(true);
+    const frame = window.requestAnimationFrame(() => {
+      const initial = loadState();
+      setSaved(initial);
+      setCurrent(pickNext(ALL_ITEMS, new Set(initial.seen)));
+      setReady(true);
+    });
+    return () => window.cancelAnimationFrame(frame);
   }, []);
 
   useEffect(() => {
