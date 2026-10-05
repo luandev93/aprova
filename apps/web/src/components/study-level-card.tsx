@@ -1,5 +1,7 @@
 import { AwardIcon } from "@/components/icons";
 import { FoxLevelMark } from "@/components/fox-level-mark";
+import { ProfessionIcon } from "@/components/profession-icon";
+import { detectProfession, PROFESSION_LABELS } from "@/lib/profession-catalog";
 import { moduleLessonProgress } from "@/lib/module-progress";
 import type { SubjectProgress } from "@/lib/student-api";
 
@@ -16,7 +18,7 @@ function levelFromProgress(progress: number) {
   return Math.min(RANKS.length, Math.floor(clamped / LEVEL_STEP) + 1);
 }
 
-export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
+export function StudyLevelCard({ subjects, professionText = "" }: { subjects: SubjectProgress[]; professionText?: string }) {
   if (subjects.length === 0) return null;
 
   const rawProgress = moduleLessonProgress(subjects);
@@ -25,6 +27,8 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
   const nextRank = level < RANKS.length ? RANKS[level] : null;
   const isComplete = rawProgress >= 100;
   const isMaxRank = level === RANKS.length;
+  const profession = detectProfession(professionText);
+  const professionLabel = profession ? PROFESSION_LABELS[profession] : null;
 
   return (
     <section className="panel" aria-labelledby="study-level-title">
@@ -54,9 +58,38 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
       </div>
 
       <div style={{ display: "grid", gridTemplateColumns: "96px minmax(0,1fr)", gap: 16, alignItems: "center", marginTop: 12 }}>
-        <FoxLevelMark level={level} size={96} />
+        <div style={{ position: "relative", width: 96, height: 96 }}>
+          <FoxLevelMark level={level} size={96} />
+          {profession && (
+            <span
+              aria-label={`Cargo: ${professionLabel}`}
+              title={professionLabel ?? undefined}
+              style={{
+                position: "absolute",
+                right: -2,
+                bottom: -2,
+                width: 34,
+                height: 34,
+                display: "grid",
+                placeItems: "center",
+                borderRadius: "50%",
+                color: "var(--primary)",
+                background: "var(--surface)",
+                border: "2px solid var(--line)",
+                boxShadow: "0 4px 12px rgba(15,35,65,.10)",
+              }}
+            >
+              <ProfessionIcon name={professionText} size={19} />
+            </span>
+          )}
+        </div>
 
         <div style={{ minWidth: 0 }}>
+          {professionLabel && (
+            <div style={{ marginBottom: 9, fontSize: 10.5, fontWeight: 700, color: "var(--muted)" }}>
+              Jornada de {professionLabel}
+            </div>
+          )}
           <div
             role="progressbar"
             aria-label={`Patente atual: ${currentRank}`}
@@ -135,10 +168,6 @@ export function StudyLevelCard({ subjects }: { subjects: SubjectProgress[] }) {
           </div>
         </div>
       </div>
-
-      <p className="stat-help" style={{ margin: "10px 0 0" }}>
-        As faixas são calculadas internamente pelo progresso do módulo, sem exibir percentuais ou números de nível na experiência gamificada.
-      </p>
     </section>
   );
 }
