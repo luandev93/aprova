@@ -7,13 +7,14 @@ import {
   setPersistence,
   signInWithEmailAndPassword,
 } from "firebase/auth";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 import { getFirebaseAuth } from "@/lib/firebase";
 import { Logo } from "@/components/logo";
 import { AlertCircleIcon, EyeIcon, EyeOffIcon, LockIcon, MailIcon, ShareIcon } from "@/components/icons";
-import { FoxLoginWatermark, FoxSupportMark } from "@/components/fox-line-art";
+import { FoxLoginWatermark } from "@/components/fox-line-art";
 import { toUserMessage } from "@/lib/errors";
 
 const SUPPORT_EMAIL = "contato@oaprovado.com.br";
@@ -227,8 +228,15 @@ export default function LoginPage() {
               textDecoration: "none",
             }}
           >
-            <span style={{ display: "grid", placeItems: "center", color: "var(--primary)" }}>
-              <FoxSupportMark size={40} />
+            <span style={{ display: "grid", placeItems: "center", width: 48, height: 48, overflow: "hidden" }}>
+              <Image
+                src="/mascot/support/support-fox-official-192.png"
+                alt=""
+                width={44}
+                height={44}
+                priority
+                style={{ width: 44, height: 44, objectFit: "contain" }}
+              />
             </span>
             <span aria-hidden="true" style={{ width: 1, height: 34, background: "var(--line)" }} />
             <span style={{ minWidth: 0, textAlign: "left" }}>
