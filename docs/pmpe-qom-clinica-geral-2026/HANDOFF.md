@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 029, 04/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 030, 05/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-253 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 73, HP 21, SP 21 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
+261 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 73, HP 21, SP 29 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Obter primárias/definitivos/pareceres SES-SC 671, ENARE arquivo SRC-041 e PMDF Administrativo tipo 02. Rever aderência hospitalar de GS-13/17/18/21 e atualização CE-20. Resolver Português/retificações PMPE 714/CEPE. Ampliar 6 lacunas, sobretudo gestão de projetos/informação/investimentos e clínica, confirmar direitos antes do marco 1. Priorizar HP-08, GS-20 e SP-08/09/10/11; parear acesso direto ENARE tipo 04 com definitivo próprio. Resolver divergências SRC-042/043 sem certificar definitivo por título secundário; obter caderno Médico Auditor SES-SC SRC-044 para GS-20/SP-08. Obter primária/pareceres do definitivo administrativo UFPA SRC-048; confirmar tipo/data SRC-046. Identificar versão/cargo/tipo do key IFPB SRC-051 antes de parear. Obter caderno primário/definitivo de Infectologia SES-SC SRC-052 e revisar as sete CE-14 sem promover respostas por inferência.
+Priorizar HP-08 e GS-20, últimas duas lacunas de coleta. Obter primárias/definitivos/pareceres SES-SC 671, ENARE SRC-041 e PMDF Administrativo tipo 02; não transferir keys entre cargos/tipos. Resolver Português/retificações PMPE 714/CEPE. Rever aderência hospitalar PMDF e atualização CE-20/CE-14. Obter primária/pareceres UFPA SRC-048 e confirmar tipo/data. Identificar versão/cargo/tipo IFPB SRC-051 antes de parear. Para Saúde Coletiva SRC-054, confirmar SP-08 e confrontar Q56/SP-10 com Portaria 3005/2024 e alterações posteriores. Confirmar direitos, corpus publicável e marco 1 antes de inéditas.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -48,7 +48,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 028 — success](https://github.com/luandev93/aprova/actions/runs/37229269487).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 029 — success](https://github.com/luandev93/aprova/actions/runs/37251216343).
 
 ## Aderência à matriz — lote 013
 
@@ -143,3 +143,9 @@ Seis candidatas IFPB Enfermeiro tipo 01: cinco GS, uma SP. 244 referências tota
 Nove candidatas específicas tipo 01: sete CE-14 e duas SP-05. 253 referências totais, 242 AOCP + 11 IAUPE; CE 95 (92 médicas/três legais), SP 21. CE-14 recebe candidatas: coleta em 56/62 tópicos (90,3%), seis lacunas. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](SES_SC_RESEARCH.md).
 
 SRC-052 é espelho T0558058N, edital 001/2025; SRC-053 catálogo secundário 2026. Data efetiva null, respostas null, versão UNKNOWN e anulação PENDING. Não transferir key Sanitarista, Auditor ou outros tipos. Primária, definitivo próprio, direitos e revisão médica/normativa independente pendentes.
+
+## Saúde Coletiva ENARE — lote 030
+
+Oito candidatas SP específicas tipo 01 adicionadas: 261 referências totais, 250 AOCP + 11 IAUPE; SP 29. SP-08/09/10/11 recebem candidatas: coleta em 60/62 tópicos (96,8%), duas lacunas — HP-08 e GS-20. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](ENARE_RESEARCH.md).
+
+SRC-054 espelhado, T1050013N, edital 04/2023, Saúde Coletiva; bloco comum Q1–20 não recatalogado. Q30/SP-08 e Q56/SP-10 são match amplo. Q56 precede a Portaria 3.005/2024: não comprova domínio da norma atual. Respostas null; primárias, definitivo próprio, anulações, direitos e revisão normativa independente pendentes.

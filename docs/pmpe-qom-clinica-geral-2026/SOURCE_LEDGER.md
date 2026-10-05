@@ -193,3 +193,11 @@ SRC-042 ampliada em doze posições. Sua última página tem GABARITO sem identi
 | SRC-053 | https://www.qconcursos.com/questoes-de-concursos/provas/instituto-aocp-2026-ses-sc-medico-infectologia | SECONDARY_CATALOG; identifica cargo, ano 2026 e data 10/01/2026; data efetiva não confirmada por primária. Sem key recuperado. |
 
 SRC-034 segue lead oficial do certame, não documento de resposta deste cargo/tipo.
+
+## Lote 030 — Saúde Coletiva ENARE
+
+| ID | URL | Estado em 05/10/2026 |
+|---|---|---|
+| SRC-054 | https://arquivos.qconcursos.com/prova/arquivo_prova/146536/instituto-aocp-2023-ebserh-residencia-multiprofisisonal-e-em-area-profissional-da-saude-saude-coletiva-prova.pdf | MIRROR_PDF_TEXT_READ; 17 páginas, T1050013N, Saúde Coletiva tipo 01, edital 04/2023, tarde; oito posições específicas lidas. Data efetiva não identificada. Primária/key/direitos pendentes. |
+
+SRC-041 continua lead oficial sem gabarito desta área/tipo recuperado.

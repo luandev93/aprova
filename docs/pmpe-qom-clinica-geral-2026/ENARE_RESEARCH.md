@@ -75,3 +75,22 @@ SRC-042 termina em GABARITO sem versão. SRC-043 é material didático e não co
 O validador rejeita final_answer preenchida sem answer_key_version FINAL, sem answer_pairing_status HISTORICAL_FINAL_KEY_PAIRED ou sem final_key_paired true no registro da prova. Três regressões cobrem versão UNKNOWN, marcação FINAL sem pareamento registrado e linha não pareada mesmo com key final registrado. São fixtures temporárias; nenhum registro real foi aprovado. Suíte com 43 testes.
 
 SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contraste com SRC-044 2026. Lista nomes de caderno e key, mas exige verificação de segurança; PDFs não lidos. Não confirmar identidade, data, respostas ou primária pelo nome de arquivo. Coleta permanece 222 referências, 53/62 tópicos e nove lacunas; zero aprovadas.
+
+## Saúde Coletiva — lote 030
+
+SRC-054: caderno T1050013N, tipo 01, edital 04/2023, quarta edição ENARE 2023/2024; 60 objetivas declaradas, oito específicas selecionadas.
+
+| Posição | Página impressa | Tópico candidato |
+|---|---:|---|
+| Q29 | 8 | SP-09: Indicadores da contratualização hospitalar |
+| Q30 | 9 | SP-08: Organização da assistência hospitalar |
+| Q31 | 9 | SP-11: Centrais de regulação |
+| Q32 | 9 | SP-11: Regulação do acesso |
+| Q34 | 10 | SP-03: Linhas de cuidado |
+| Q54 | 15 | SP-01: Comunicação de óbito em epidemia |
+| Q55 | 15 | SP-05: Evento adverso assistencial |
+| Q56 | 15 | SP-10: Modalidades de atenção domiciliar |
+
+Q29 cita Portaria 3410/2013 e Q31/32 citam Portaria 1559/2008, oferecendo candidatas explícitas SP-09/11. Q30 trata organização hospitalar sem citar 3390/2013: match amplo SP-08, sujeito a confirmação. Q54 trata comunicação de óbito em epidemia, candidata ampla SP-01; não cobre toda atenção psicossocial. Q55 é segurança do paciente, não nova CE-14 por mencionar infecção no cenário.
+
+Q56 aborda modalidade domiciliar em prova de 2023, anterior à Portaria 3005/2024 exigida no alvo. É candidata histórica ampla SP-10; exige confrontar regras atuais e alterações posteriores. Não inferir resposta nem atualizar o enunciado histórico sem registro. Todos os campos de resposta ficam null, versão UNKNOWN, anulação PENDING. Não transferir preliminar de Odontologia ou key médico; obter seção Saúde Coletiva/tipo 01 específica. Bloco comum Q1–20 não recatalogado; deduplicação textual entre provas pendente. Nenhum enunciado integral/alternativa reproduzido.

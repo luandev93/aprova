@@ -2,7 +2,7 @@
 
 Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN; Português bloqueado. Contagens descrevem a coleta e não medem frequência AOCP, prioridade de prova, qualidade ou disponibilidade comercial.
 
-56 de 62 tópicos têm candidatas não marcadas como anuladas; 6 não têm. 0 têm referências publicáveis.
+60 de 62 tópicos têm candidatas não marcadas como anuladas; 2 não têm. 0 têm referências publicáveis.
 
 “Candidata” inclui anulação ainda desconhecida e match/revisões pendentes. Anulada não compõe esse subtotal. Uma candidata não demonstra cobertura suficiente de todos os subtemas de um tópico.
 
@@ -37,17 +37,17 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | GS-20 | 0 | 0 | 0 | 0 | 0 |
 | GS-21 | 3 | 0 | 3 | 0 | 0 |
 | GS-22 | 4 | 0 | 4 | 0 | 0 |
-| SP-01 | 2 | 0 | 2 | 0 | 0 |
+| SP-01 | 3 | 0 | 3 | 0 | 0 |
 | SP-02 | 1 | 0 | 1 | 0 | 0 |
-| SP-03 | 3 | 0 | 3 | 0 | 0 |
+| SP-03 | 4 | 0 | 4 | 0 | 0 |
 | SP-04 | 2 | 0 | 2 | 0 | 0 |
-| SP-05 | 5 | 0 | 5 | 0 | 0 |
+| SP-05 | 6 | 0 | 6 | 0 | 0 |
 | SP-06 | 3 | 0 | 3 | 0 | 0 |
 | SP-07 | 2 | 0 | 2 | 0 | 0 |
-| SP-08 | 0 | 0 | 0 | 0 | 0 |
-| SP-09 | 0 | 0 | 0 | 0 | 0 |
-| SP-10 | 0 | 0 | 0 | 0 | 0 |
-| SP-11 | 0 | 0 | 0 | 0 | 0 |
+| SP-08 | 1 | 0 | 1 | 0 | 0 |
+| SP-09 | 1 | 0 | 1 | 0 | 0 |
+| SP-10 | 1 | 0 | 1 | 0 | 0 |
+| SP-11 | 2 | 0 | 2 | 0 | 0 |
 | SP-12 | 2 | 0 | 2 | 0 | 0 |
 | SP-13 | 1 | 0 | 1 | 0 | 0 |
 | CE-01 | 2 | 0 | 2 | 0 | 0 |
@@ -73,7 +73,7 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 
 ## Lacunas de coleta
 
-HP-08, GS-20, SP-08, SP-09, SP-10, SP-11.
+HP-08, GS-20.
 
 43 referências sem tópico desta matriz ficam fora dos subtotais: Português aguarda programa confirmado; itens fora do escopo não cobrem o edital. IDs e títulos dos tópicos estão no [relatório estruturado](topic-coverage.json), com vínculo às referências.
 
