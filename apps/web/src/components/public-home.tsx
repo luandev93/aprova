@@ -93,6 +93,7 @@ export function PublicHome() {
         .public-home__secondary{background:#fff;color:#163d6b;border:1px solid #c8d7e9}
         .public-home__official{background:#edf5ff;color:#0d58b0;border:1px solid #bdd4ef}
         .public-home__primary:hover,.public-home__secondary:hover,.public-home__official:hover{transform:translateY(-1px)}
+        .public-home a:focus-visible{outline:3px solid rgba(20,95,180,.34);outline-offset:3px}
         .public-home__stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:34px}
         .public-home__stat{background:rgba(255,255,255,.82);border:1px solid #d8e3f0;border-radius:14px;padding:14px 15px}
         .public-home__stat strong{display:block;font-size:18px;color:#102b50}.public-home__stat span{display:block;margin-top:4px;color:#6b7f97;font-size:11px}
@@ -101,20 +102,22 @@ export function PublicHome() {
         .public-home__hero-art:before{width:520px;height:2px;transform:rotate(-12deg);left:-30px;bottom:120px}.public-home__hero-art:after{width:420px;height:2px;transform:rotate(9deg);right:-30px;bottom:90px}
         .public-home__hero-fox{position:relative;color:#2f7fd6;opacity:.82;transform:scale(1.65);z-index:1}
         .public-home__hero-watermark{position:absolute;inset:0;background:radial-gradient(circle at 70% 28%,rgba(73,137,207,.17),transparent 42%),linear-gradient(180deg,transparent 60%,rgba(77,131,190,.08));z-index:0}
-        .public-home__section{padding:68px 0}
+        .public-home__section{padding:68px 0;scroll-margin-top:18px}
         .public-home__section-head{display:flex;justify-content:space-between;gap:28px;align-items:flex-end;margin-bottom:28px}
         .public-home__section h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.035em;margin:0;max-width:720px}.public-home__section-head p{max-width:520px;color:#60758f;line-height:1.65;margin:0}
         .public-home__grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.public-home__card{background:#fff;border:1px solid #d8e3f0;border-radius:18px;padding:24px;box-shadow:0 16px 40px rgba(34,69,110,.06)}
         .public-home__card h3{margin:0 0 10px;font-size:18px}.public-home__card p{margin:0;color:#61748c;line-height:1.65;font-size:14px}
         .public-home__tracks{display:grid;grid-template-columns:1fr 1fr;gap:16px}.public-home__track{position:relative;padding:26px;border-radius:22px;color:#fff;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#0e4b91,#1672cf);overflow:hidden;text-decoration:none}
         .public-home__track:nth-child(2){background:linear-gradient(135deg,#143150,#315f8d)}.public-home__track:after{content:"";position:absolute;width:230px;height:230px;border:1px solid rgba(255,255,255,.18);border-radius:50%;right:-70px;top:-90px}.public-home__track small{font-weight:800;opacity:.8;text-transform:uppercase;letter-spacing:.08em}.public-home__track h3{font-size:28px;margin:12px 0 8px}.public-home__track p{max-width:500px;margin:0;color:#e6f0fb;line-height:1.55}.public-home__track-cta{margin-top:22px;font-weight:800;font-size:13px}
-        .public-home__career-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.public-home__career{background:#fff;border:1px solid #d8e3f0;border-radius:24px;padding:26px;box-shadow:0 18px 45px rgba(34,69,110,.07)}
+        .public-home__career-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.public-home__career{background:#fff;border:1px solid #d8e3f0;border-radius:24px;padding:26px;box-shadow:0 18px 45px rgba(34,69,110,.07);scroll-margin-top:22px}
         .public-home__career-top{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:center}.public-home__career-fox{position:relative;min-height:130px;display:grid;place-items:center;color:#1f6ab8;background:linear-gradient(145deg,#f4f9ff,#e7f1fd);border:1px solid #d8e7f7;border-radius:20px}.public-home__career-badge{position:absolute;right:12px;bottom:12px;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#fff;border:1px solid #c9dced;color:#0d58b0;box-shadow:0 5px 14px rgba(15,77,158,.12)}
         .public-home__career small{font-size:11px;color:#0d58b0;font-weight:850;text-transform:uppercase;letter-spacing:.08em}.public-home__career h3{font-size:24px;line-height:1.1;margin:6px 0 8px}.public-home__career-summary{margin:0;color:#536a83;line-height:1.5;font-size:14px}.public-home__career ul{margin:20px 0 0;padding-left:19px;color:#52677f;font-size:13px;line-height:1.6}.public-home__career-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.public-home__career-note{font-size:11px;line-height:1.5;color:#74879c;margin-top:12px}
         .public-home__notice{margin-top:16px;padding:14px 16px;border-radius:14px;background:#fff8df;border:1px solid #f0dea2;color:#725b16;font-size:13px;line-height:1.55}
         .public-home__footer{border-top:1px solid #d9e4f1;padding:28px 0 44px;color:#697d94;font-size:12px}.public-home__footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}
         @media(max-width:900px){.public-home__hero{grid-template-columns:1fr;padding-top:36px}.public-home__hero-art{min-height:360px}.public-home__stats{grid-template-columns:repeat(2,1fr)}.public-home__grid3,.public-home__tracks,.public-home__career-grid{grid-template-columns:1fr}.public-home__section-head{align-items:flex-start;flex-direction:column}.public-home__link{display:none}}
-        @media(max-width:560px){.public-home__container{width:min(100% - 24px,1180px)}.public-home__header{height:68px}.public-home h1{font-size:42px}.public-home__lead{font-size:16px}.public-home__stats{grid-template-columns:1fr 1fr}.public-home__hero-art{min-height:300px;border-radius:24px}.public-home__hero-fox{transform:scale(1.25)}.public-home__section{padding:52px 0}.public-home__career-top{grid-template-columns:1fr}.public-home__footer-row{flex-direction:column;align-items:flex-start}}
+        @media(max-width:560px){.public-home__container{width:min(100% - 24px,1180px)}.public-home__header{height:68px}.public-home h1{font-size:42px}.public-home__lead{font-size:16px}.public-home__actions,.public-home__career-actions{display:grid;grid-template-columns:1fr}.public-home__primary,.public-home__secondary,.public-home__official{width:100%;text-align:center}.public-home__stats{grid-template-columns:1fr 1fr}.public-home__hero-art{min-height:300px;border-radius:24px}.public-home__hero-fox{transform:scale(1.25)}.public-home__section{padding:52px 0}.public-home__career{padding:20px}.public-home__career-top{grid-template-columns:1fr}.public-home__footer-row{flex-direction:column;align-items:flex-start}}
+        @media(max-width:380px){.public-home h1{font-size:36px}.public-home__stats{grid-template-columns:1fr}.public-home__badge{font-size:10px}.public-home__hero-art{min-height:260px}.public-home__hero-fox{transform:scale(1.05)}}
+        @media(prefers-reduced-motion:reduce){.public-home__primary,.public-home__secondary,.public-home__official{transition:none}.public-home__primary:hover,.public-home__secondary:hover,.public-home__official:hover{transform:none}}
       `}</style>
 
       <div className="public-home__container">
@@ -165,7 +168,7 @@ export function PublicHome() {
             <p>Os cards agora são funcionais: cada um leva aos detalhes do cargo e aos acessos oficiais do concurso.</p>
           </div>
           <div className="public-home__tracks">
-            <a href="#soldado" className="public-home__track">
+            <a href="#soldado" className="public-home__track" aria-label="Ver detalhes de Soldado QPMG">
               <div>
                 <small>Trilha em preparação</small>
                 <h3>Soldado QPMG</h3>
@@ -173,7 +176,7 @@ export function PublicHome() {
               </div>
               <span className="public-home__track-cta">Ver detalhes do cargo →</span>
             </a>
-            <a href="#medico" className="public-home__track">
+            <a href="#medico" className="public-home__track" aria-label="Ver detalhes de Oficial Médico Clínica Geral">
               <div>
                 <small>Trilha em preparação</small>
                 <h3>Oficial Médico · Clínica Geral</h3>
@@ -206,8 +209,8 @@ export function PublicHome() {
                   {career.details.map((detail) => <li key={detail}>{detail}</li>)}
                 </ul>
                 <div className="public-home__career-actions">
-                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__primary">Inscrição oficial / AOCP</a>
-                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__secondary">Ver edital oficial</a>
+                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__primary" aria-label={`Abrir inscrição oficial no Instituto AOCP para ${career.eyebrow}`}>Inscrição oficial / AOCP</a>
+                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__secondary" aria-label={`Abrir edital e publicações oficiais de ${career.eyebrow}`}>Ver edital oficial</a>
                 </div>
                 <p className="public-home__career-note">
                   O Instituto AOCP centraliza o concurso, publicações do edital e o fluxo oficial de inscrição. Em caso de divergência, prevalece a banca.
