@@ -38,7 +38,7 @@ const careers = [
     id: "soldado",
     eyebrow: "Soldado QPMG",
     title: "Soldado da Polícia Militar",
-    profession: "Guarda Civil Municipal",
+    profession: "PMPE",
     summary: "1.250 vagas · nível médio · soldo de R$ 5.617,92",
     details: [
       "Prova objetiva e redação em 21/02/2027.",
@@ -60,12 +60,21 @@ const careers = [
   },
 ];
 
+function PmpeCareerIcon({ size = 24 }: { size?: number }) {
+  return (
+    <svg viewBox="0 0 48 48" width={size} height={size} fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M24 5 38 10v10c0 10-5.6 17.5-14 23-8.4-5.5-14-13-14-23V10Z" />
+      <path d="m24 13 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-2.9-5.6 2.9 1.1-6.2-4.5-4.4 6.2-.9Z" />
+    </svg>
+  );
+}
+
 function CareerFox({ profession }: { profession: string }) {
   return (
     <div className="public-home__career-fox" aria-hidden="true">
       <FoxRunningMark size={150} />
       <span className="public-home__career-badge">
-        <ProfessionIcon name={profession} size={24} />
+        {profession === "PMPE" ? <PmpeCareerIcon size={24} /> : <ProfessionIcon name={profession} size={24} />}
       </span>
     </div>
   );
@@ -88,10 +97,11 @@ export function PublicHome() {
         .public-home h1{font-size:clamp(42px,6vw,70px);line-height:.99;letter-spacing:-.045em;margin:20px 0;max-width:820px}
         .public-home__lead{font-size:18px;line-height:1.65;color:#50657f;max-width:760px;margin:0}
         .public-home__actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-        .public-home__primary,.public-home__secondary,.public-home__official{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;font-size:14px;font-weight:850;text-decoration:none;transition:transform 150ms ease,box-shadow 150ms ease,border-color 150ms ease}
+        .public-home__primary,.public-home__secondary,.public-home__official,.public-home__pending{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;font-size:14px;font-weight:850;text-decoration:none;transition:transform 150ms ease,box-shadow 150ms ease,border-color 150ms ease}
         .public-home__primary{background:#145fb4;color:#fff;box-shadow:0 12px 28px rgba(20,95,180,.22)}
         .public-home__secondary{background:#fff;color:#163d6b;border:1px solid #c8d7e9}
         .public-home__official{background:#edf5ff;color:#0d58b0;border:1px solid #bdd4ef}
+        .public-home__pending{background:#f5f7fa;color:#718096;border:1px solid #d9e2ec;cursor:not-allowed}
         .public-home__primary:hover,.public-home__secondary:hover,.public-home__official:hover{transform:translateY(-1px)}
         .public-home a:focus-visible{outline:3px solid rgba(20,95,180,.34);outline-offset:3px}
         .public-home__stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:34px}
@@ -115,7 +125,7 @@ export function PublicHome() {
         .public-home__notice{margin-top:16px;padding:14px 16px;border-radius:14px;background:#fff8df;border:1px solid #f0dea2;color:#725b16;font-size:13px;line-height:1.55}
         .public-home__footer{border-top:1px solid #d9e4f1;padding:28px 0 44px;color:#697d94;font-size:12px}.public-home__footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}
         @media(max-width:900px){.public-home__hero{grid-template-columns:1fr;padding-top:36px}.public-home__hero-art{min-height:360px}.public-home__stats{grid-template-columns:repeat(2,1fr)}.public-home__grid3,.public-home__tracks,.public-home__career-grid{grid-template-columns:1fr}.public-home__section-head{align-items:flex-start;flex-direction:column}.public-home__link{display:none}}
-        @media(max-width:560px){.public-home__container{width:min(100% - 24px,1180px)}.public-home__header{height:68px}.public-home h1{font-size:42px}.public-home__lead{font-size:16px}.public-home__actions,.public-home__career-actions{display:grid;grid-template-columns:1fr}.public-home__primary,.public-home__secondary,.public-home__official{width:100%;text-align:center}.public-home__stats{grid-template-columns:1fr 1fr}.public-home__hero-art{min-height:300px;border-radius:24px}.public-home__hero-fox{transform:scale(1.25)}.public-home__section{padding:52px 0}.public-home__career{padding:20px}.public-home__career-top{grid-template-columns:1fr}.public-home__footer-row{flex-direction:column;align-items:flex-start}}
+        @media(max-width:560px){.public-home__container{width:min(100% - 24px,1180px)}.public-home__header{height:68px}.public-home h1{font-size:42px}.public-home__lead{font-size:16px}.public-home__actions,.public-home__career-actions{display:grid;grid-template-columns:1fr}.public-home__primary,.public-home__secondary,.public-home__official,.public-home__pending{width:100%;text-align:center}.public-home__stats{grid-template-columns:1fr 1fr}.public-home__hero-art{min-height:300px;border-radius:24px}.public-home__hero-fox{transform:scale(1.25)}.public-home__section{padding:52px 0}.public-home__career{padding:20px}.public-home__career-top{grid-template-columns:1fr}.public-home__footer-row{flex-direction:column;align-items:flex-start}}
         @media(max-width:380px){.public-home h1{font-size:36px}.public-home__stats{grid-template-columns:1fr}.public-home__badge{font-size:10px}.public-home__hero-art{min-height:260px}.public-home__hero-fox{transform:scale(1.05)}}
         @media(prefers-reduced-motion:reduce){.public-home__primary,.public-home__secondary,.public-home__official{transition:none}.public-home__primary:hover,.public-home__secondary:hover,.public-home__official:hover{transform:none}}
       `}</style>
@@ -209,17 +219,17 @@ export function PublicHome() {
                   {career.details.map((detail) => <li key={detail}>{detail}</li>)}
                 </ul>
                 <div className="public-home__career-actions">
-                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__primary" aria-label={`Abrir inscrição oficial no Instituto AOCP para ${career.eyebrow}`}>Inscrição oficial / AOCP</a>
-                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__secondary" aria-label={`Abrir edital e publicações oficiais de ${career.eyebrow}`}>Ver edital oficial</a>
+                  <span className="public-home__pending" aria-label={`Inscrição oficial de ${career.eyebrow} ainda não liberada pela banca`}>Inscrição oficial · aguardando AOCP</span>
+                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__secondary" aria-label={`Abrir editais e publicações oficiais de ${career.eyebrow}`}>Editais e publicações oficiais</a>
                 </div>
                 <p className="public-home__career-note">
-                  O Instituto AOCP centraliza o concurso, publicações do edital e o fluxo oficial de inscrição. Em caso de divergência, prevalece a banca.
+                  O portal oficial do Instituto AOCP ainda não apresenta link específico de inscrição para este concurso. O APROVA não intermedeia inscrições; quando a banca liberar o acesso, o CTA poderá apontar diretamente para o fluxo oficial.
                 </p>
               </article>
             ))}
           </div>
           <div className="public-home__notice">
-            O APROVA não realiza a inscrição no concurso. Os botões oficiais abrem o portal do Instituto AOCP em nova aba.
+            O APROVA não realiza a inscrição no concurso. Consulte sempre o portal oficial do Instituto AOCP para editais, comunicados e liberação do formulário de inscrição.
           </div>
         </div>
       </section>
