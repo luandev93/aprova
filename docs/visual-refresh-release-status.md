@@ -18,8 +18,28 @@ Este arquivo é o quadro curto de continuidade desta frente. Atualizar quando um
 - [x] Portal oficial do Instituto AOCP está ligado à landing.
 - [x] Layout responsivo e navegação por teclado revisados.
 - [x] `prefers-reduced-motion` respeitado.
-- [ ] Substituir o atalho visual de Soldado que reutiliza identidade de GCM por símbolo próprio da PMPE antes do release.
-- [ ] Se a banca expuser URL estável específica para o PDF do edital ou formulário de inscrição, separar os dois destinos; enquanto isso, ambos devem ser apresentados honestamente como acessos ao portal oficial/publicações da banca.
+- [x] Soldado PMPE usa símbolo próprio, sem reaproveitar identidade de GCM.
+- [x] Ações oficiais usam nomenclatura honesta enquanto não existir URL específica estável para inscrição/PDF.
+
+### Quiz rápido de Português
+
+Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e ocupar o espaço com um quiz de Português em formato Certo/Errado, inspirado no estilo CEBRASPE/CESPE.
+
+- [x] Card de patentes removido do Dashboard.
+- [x] Quiz Certo/Errado inserido no mesmo espaço.
+- [x] Sem limite diário de respostas.
+- [x] Feedback imediato com gabarito e explicação.
+- [x] Ordem aleatória sem repetir item dentro do ciclo enquanto houver questão inédita no lote.
+- [x] Progresso do ciclo e aproveitamento persistidos em `localStorage`.
+- [x] Novo ciclo não apaga histórico agregado de acertos/erros.
+- [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
+- [x] Lote inicial: 60 itens revisáveis em `apps/web/src/data/portuguese-quiz.ts`.
+- [ ] Expandir para 1.000 itens únicos.
+- [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
+- [ ] Adicionar validação editorial automática: IDs únicos, enunciados não duplicados, equilíbrio Certo/Errado e explicação obrigatória.
+- [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
+
+Meta editorial: **1.000 questões únicas**, sem limite diário, priorizando pegadinhas clássicas, cobranças recorrentes e questões inspiradas em provas reais sem cópia literal.
 
 ### Feedback de estudo
 
@@ -32,15 +52,6 @@ Este arquivo é o quadro curto de continuidade desta frente. Atualizar quando um
 - [ ] Versionar os 3 binários de áudio aprovados.
 - [ ] Habilitar áudio somente no mesmo commit que adiciona cada binário.
 - [ ] Conectar `lesson-complete` ao sucesso real de conclusão da aula após o binário existir.
-
-### Progressão / patente
-
-- [x] Cinco patentes internas em faixas de 20%.
-- [x] Nenhum percentual técnico aparece no card gamificado.
-- [x] Iniciante → Aprendiz → Operacional → Especialista → Mestre.
-- [x] Raposa vetorial evolui visualmente nas cinco patentes.
-- [x] Iniciante sem veste; evolução adiciona lenço, equipamento, óculos/tablet e traje de Mestre.
-- [ ] Versionar os cinco assets finais ilustrados, caso substituam os vetores atuais.
 
 ### Profissões
 
@@ -58,6 +69,7 @@ Este arquivo é o quadro curto de continuidade desta frente. Atualizar quando um
 - [x] Guard impede ativar áudio/skin sem binário correspondente.
 - [x] Guard exige exatamente 3 slots de áudio e 10 slots de profissões.
 - [x] Guard rejeita referência a Agente de Trânsito no manifesto de skins.
+- [ ] Adicionar guard específico do banco do Quiz de Português.
 - [ ] Smoke test manual em mobile e desktop.
 - [ ] Deploy canário Cloud Run.
 - [ ] Smoke test no canário.
@@ -65,4 +77,4 @@ Este arquivo é o quadro curto de continuidade desta frente. Atualizar quando um
 
 ## Regra de produção
 
-Nenhuma alteração desta branch deve ser enviada diretamente para 100% do tráfego. Preservar a revisão web atual, criar canário, validar login, home pública, Dashboard autenticado, estudo, perfil/avatar e responsividade, e só depois promover gradualmente.
+Nenhuma alteração desta branch deve ser enviada diretamente para 100% do tráfego. Preservar a revisão web atual, criar canário, validar login, home pública, Dashboard autenticado, quiz, estudo, perfil/avatar e responsividade, e só depois promover gradualmente.
