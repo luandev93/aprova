@@ -50,10 +50,10 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Progresso do ciclo e aproveitamento persistidos em `localStorage`.
 - [x] Novo ciclo não apaga histórico agregado de acertos/erros.
 - [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
-- [x] Banco atual: **200/1.000 itens** distribuídos em três lotes.
+- [x] Banco atual: **250/1.000 itens** distribuídos em quatro lotes.
 - [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
 - [x] CI executa `npm run validate:quiz` antes de lint/build.
-- [ ] Expandir de 200 para 1.000 itens únicos.
+- [ ] Expandir de 250 para 1.000 itens únicos.
 - [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
 - [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
 
