@@ -114,24 +114,27 @@ CREATE TABLE payment_webhook_events (
     UNIQUE (provider, provider_event_id)
 );
 
-ALTER TABLE user_modules
+-- Preserve the original entitlement rows as the writable storage table, then
+-- expose the historical name as a read-only authorization view. Existing
+-- student-facing SELECTs keep using user_modules and automatically stop seeing
+-- expired paid access; writes are intentionally redirected to the base table.
+ALTER TABLE user_modules RENAME TO user_module_access;
+
+ALTER TABLE user_module_access
     ADD COLUMN access_expires_at TIMESTAMPTZ,
     ADD COLUMN source_order_id UUID REFERENCES purchase_orders (id) ON DELETE SET NULL;
 
-CREATE INDEX user_modules_access_expires_at_idx ON user_modules (access_expires_at);
+CREATE INDEX user_modules_access_expires_at_idx ON user_module_access (access_expires_at);
 
--- Single source of truth for student-facing authorization. NULL keeps
--- legacy/manual grants unlimited; paid rows disappear from this view exactly
--- when their exclusive expiration boundary is reached.
-CREATE VIEW active_user_modules AS
+CREATE VIEW user_modules AS
 SELECT user_id, module_id, created_at, access_expires_at, source_order_id
-FROM user_modules
+FROM user_module_access
 WHERE access_expires_at IS NULL OR access_expires_at > now();
 
-COMMENT ON COLUMN user_modules.access_expires_at IS
+COMMENT ON COLUMN user_module_access.access_expires_at IS
     'NULL preserves legacy/manual access. Paid access expires at the purchase order access_expires_at, normally exam_date + 30 days.';
 
-COMMENT ON VIEW active_user_modules IS
+COMMENT ON VIEW user_modules IS
     'Student-facing authorization view. Includes legacy/manual unlimited access and paid access whose exclusive expiry is still in the future.';
 
 COMMENT ON COLUMN purchase_orders.checkout_state IS
