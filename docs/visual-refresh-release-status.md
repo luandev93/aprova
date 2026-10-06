@@ -54,12 +54,12 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Barra vertical de desempenho exibe acertos em verde e erros em vermelho com totais acumulados.
 - [x] Migração do `localStorage` v1 preserva totais e itens já vistos ao adotar o histórico v2.
 - [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
-- [x] Banco atual: **500/1.000 itens** distribuídos em nove lotes.
+- [x] Banco atual: **600/1.000 itens** distribuídos em onze lotes.
 - [x] Banco agregado centralizado em `portuguese-quiz-bank.ts`, reduzindo alterações no componente a cada novo lote.
 - [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
 - [x] Diagnóstico do guard informa os IDs conflitantes quando encontra enunciado duplicado.
 - [x] CI executa `npm run validate:quiz` antes de lint/build.
-- [ ] Expandir de 500 para 1.000 itens únicos.
+- [ ] Expandir de 600 para 1.000 itens únicos.
 - [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
 - [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
 
