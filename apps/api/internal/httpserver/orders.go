@@ -18,7 +18,7 @@ import (
 const purchaseCurrency = "BRL"
 
 type createOrderRequest struct {
-	ModuleID   uuid.UUID `json:"module_id"`
+	ModuleID    uuid.UUID `json:"module_id"`
 	AcceptLegal bool      `json:"accept_legal"`
 }
 
@@ -105,7 +105,7 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			writeError(w, http.StatusInternalServerError, "load canonical price")
 			return
 		}
-		if activePlanCount != 1 || amountCents < 0 {
+		if activePlanCount != 1 || amountCents <= 0 {
 			writeError(w, http.StatusConflict, "purchase offer is not configured")
 			return
 		}
@@ -150,7 +150,14 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			writeError(w, http.StatusInternalServerError, "load business timezone")
 			return
 		}
-		accessExpiresAt, err := billing.CalculateAccessExpiry(examDate, location)
+		// PostgreSQL DATE is a calendar value, not an instant. Rebuild it in the
+		// business timezone before applying the 30-day access rule so a UTC scan
+		// cannot shift the official exam to the previous local day.
+		examCalendarDate := time.Date(
+			examDate.Year(), examDate.Month(), examDate.Day(),
+			0, 0, 0, 0, location,
+		)
+		accessExpiresAt, err := billing.CalculateAccessExpiry(examCalendarDate, location)
 		if err != nil {
 			writeError(w, http.StatusUnprocessableEntity, "invalid exam date")
 			return
