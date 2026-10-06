@@ -38,5 +38,8 @@ jobs:
       - name: Test billing rules
         run: go test ./internal/billing -count=1
 
+      - name: Test runtime config
+        run: go test ./internal/config -count=1
+
       - name: Build API
         run: go build ./cmd/api
