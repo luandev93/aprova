@@ -1,29 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192"><rect width="192" height="192" fill="#ffffff"/><svg x="19.19999999999999" y="32.44755244755244" width="153.60000000000002" height="127.10489510489512" viewBox="0 0 858 710">
   <defs>
-
-    <linearGradient id="bg2" x1="14" y1="6" x2="176" y2="188">
-      <stop offset="0" stop-color="#2f7fe0"/>
-      <stop offset="0.45" stop-color="#0f4fb0"/>
-      <stop offset="1" stop-color="#041d42"/>
-    </linearGradient>
-    <radialGradient id="sheen" cx="0.30" cy="0.14" r="0.6">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="aLeg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#dcecfb"/>
-    </linearGradient>
-    <linearGradient id="check" x1="54" y1="132" x2="160" y2="70">
-      <stop offset="0" stop-color="#d3f3ff"/>
-      <stop offset="0.5" stop-color="#4db2f0"/>
-      <stop offset="1" stop-color="#1568c4"/>
-    </linearGradient>
-    
-    <filter id="shadowA" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#03162f" flood-opacity="0.4"/></filter>
-    <filter id="shadowCheck" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#03162f" flood-opacity="0.4"/></filter>
+    <linearGradient id="right" x1="438" y1="0" x2="645" y2="568" gradientUnits="userSpaceOnUse"><stop stop-color="#00b5f4"/><stop offset=".38" stop-color="#0058fa"/><stop offset="1" stop-color="#060c63"/></linearGradient>
+    <linearGradient id="left" x1="428" y1="273" x2="0" y2="710" gradientUnits="userSpaceOnUse"><stop stop-color="#0098ff"/><stop offset=".48" stop-color="#0047e8"/><stop offset="1" stop-color="#060a51"/></linearGradient>
+    <linearGradient id="base" x1="257" y1="640" x2="858" y2="640" gradientUnits="userSpaceOnUse"><stop stop-color="#070e61"/><stop offset=".52" stop-color="#0046df"/><stop offset="1" stop-color="#009eff"/></linearGradient>
   </defs>
-  <rect width="192" height="192" fill="url(#bg2)"/><rect width="192" height="192" fill="url(#sheen)"/>
-  <path d="M96 40 44 152M96 40 148 152" fill="none" stroke="url(#aLeg)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadowA)"/>
-  <path d="M58 114 88 138 158 72" fill="none" stroke="url(#check)" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadowCheck)"/>
-</svg>
+  <path d="M438 0 347 147 590 568H645L716 451Z" fill="url(#right)"/>
+  <path d="M266 273H428L171 710H0Z" fill="url(#left)"/>
+  <path d="M257 571 770 568 858 710H339Z" fill="url(#base)"/>
+</svg></svg>

@@ -43,6 +43,25 @@ assertFile(
   "Ícone oficial de suporte",
 );
 
+// Published icons must match manifest dimensions and survive removal of old assets.
+const brandIcons = [
+  ["public/brand/icon-v2-192.png", 192],
+  ["public/brand/icon-v2-512.png", 512],
+  ["public/brand/icon-v2-maskable-512.png", 512],
+  ["src/app/apple-icon.png", 180],
+];
+for (const [relativePath, size] of brandIcons) {
+  assertFile(relativePath, "Ícone da marca");
+  const bytes = fs.readFileSync(path.join(root, relativePath));
+  assert(bytes.subarray(0, 8).equals(Buffer.from([137,80,78,71,13,10,26,10])), `PNG inválido: ${relativePath}`);
+  assert(bytes.readUInt32BE(16) === size && bytes.readUInt32BE(20) === size, `Dimensões incorretas: ${relativePath}`);
+}
+for (const asset of ["src/app/favicon.ico", "src/app/icon.svg", "public/brand/aprova-mark.svg"]) assertFile(asset, "Marca oficial");
+const manifestSource = read("src/app/manifest.ts");
+for (const [asset] of brandIcons.filter(([asset]) => asset.startsWith("public/"))) {
+  assert(manifestSource.includes(asset.slice(6)), `Ícone ausente no manifest: ${asset}`);
+}
+
 const audio = configuredAssets("src/lib/audio-feedback.ts");
 assert(audio.assets.length === 3, `Esperados 3 efeitos sonoros; encontrados ${audio.assets.length}.`);
 assert(

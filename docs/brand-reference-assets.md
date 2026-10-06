@@ -16,7 +16,7 @@ Fontes públicas: `apps/web/public/mascot/reference/fox-running-original.png` e 
 
 `PublicBrand` reproduz as três faixas do A de `image(20261006-183603).png` em vetor, com degradês azul forte. Substitui o monograma público reconstruído na etapa anterior. PublicBrand agora é compartilhado por home, demonstração e ajuda. O esboço é referência de trabalho; não há arquivo vetorial oficial fornecido.
 
-A nova geometria não foi aplicada aos ícones PWA nem ao monograma antigo do aplicativo autenticado nesta etapa. Adoção global e exportações finais devem acompanhar a definição final da marca.
+A mesma geometria agora está preparada no favicon ICO/SVG e nos ícones Apple/PWA. Fonte: public/brand/aprova-mark.svg; geração: npm run generate:brand-icons. O monograma antigo do aplicativo autenticado permanece. Ver docs/brand-icons-release.md para publicação e conferência em dispositivos.
 
 ## Verificação
 
