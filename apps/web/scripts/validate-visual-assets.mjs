@@ -63,6 +63,7 @@ for (const [asset] of brandIcons.filter(([asset]) => asset.startsWith("public/")
 }
 
 const audio = configuredAssets("src/lib/audio-feedback.ts");
+assertFile("public/home/trilha-hu-brasil.webp", "Banner HU Brasil com jaleco branco");
 assert(audio.assets.length === 3, `Esperados 3 efeitos sonoros; encontrados ${audio.assets.length}.`);
 assert(
   new Set(audio.assets.map((item) => item.src)).size === audio.assets.length,

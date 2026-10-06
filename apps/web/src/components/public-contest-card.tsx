@@ -3,7 +3,7 @@ import { ChevronRightIcon } from "@/components/icons";
 
 /** PMPE and upcoming contests share one photographic banner and interaction. */
 export function PublicContestCard({ href, title, description, image, eyebrow, note, actionLabel }: {
-  href: string; title: string; description: string; image: "soldado" | "medico";
+  href: string; title: string; description: string; image: "soldado" | "medico" | "hu-brasil";
   eyebrow?: string; note?: string; actionLabel?: string;
 }) {
   return <Link href={href} className={`public-home__track public-home__track--${image}`}>

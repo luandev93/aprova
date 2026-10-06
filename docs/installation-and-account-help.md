@@ -22,7 +22,7 @@ Esta branch contém autenticação Firebase sem implementação evidente de Sing
 
 ## Card EBSERH/HU Brasil
 
-`PublicContestCard` é compartilhado por PMPE Soldado, PMPE Oficial Médico e HU Brasil. Mesmos estilos `public-home__track`, banner fotográfico azul, título branco, raio, seta circular, hover e foco. Usa o asset médico ilustrativo já entregue; não é foto oficial da instituição. HU Brasil continua identificado como prévia em planejamento, sem vagas/datas definitivas ou compra de conteúdo indisponível.
+`PublicContestCard` é compartilhado por PMPE Soldado, PMPE Oficial Médico e HU Brasil. Mesmos estilos `public-home__track`, banner fotográfico azul, título branco, raio, seta circular, hover e foco. Usa asset próprio com outra profissional de jaleco branco, preservando a composição e cor dos banners PMPE; não é foto oficial da instituição. Ver docs/hu-brasil-card-image.md. HU Brasil continua identificado como prévia em planejamento, sem vagas/datas definitivas ou compra de conteúdo indisponível.
 
 ## Verificação
 

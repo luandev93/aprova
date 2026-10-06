@@ -43,3 +43,5 @@
 @media(max-width:650px){.public-home__catalog-callout{flex-wrap:wrap;padding:20px;gap:14px}.public-home__catalog-callout .public-home__button{width:100%}.public-home__catalog-callout>.public-home__icon{display:none}}
 
 .public-home__track-eyebrow{display:block;font-size:11px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;color:#cce6ff;margin-bottom:7px}.public-home__track-note{display:block;font-size:12px;line-height:1.5;color:#e4efff;margin-top:10px}.public-home__track-action{display:block;font-size:13px;font-weight:800;color:#fff;margin-top:10px}.public-home__track:active{box-shadow:inset 0 0 0 2px #b9dcff}.public-home__track:focus-visible{outline:3px solid var(--home-blue);outline-offset:5px;box-shadow:inset 0 0 0 2px #fff}
+
+.public-home__track--hu-brasil{background-image:linear-gradient(90deg,transparent 20%,#072c5c60 42%,#082e5b95 100%),url('/home/trilha-hu-brasil.webp')}
