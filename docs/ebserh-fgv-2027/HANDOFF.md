@@ -7,49 +7,47 @@ Construir a frente pré-edital do próximo Concurso Nacional EBSERH/HU Brasil co
 - branch: `content/ebserh-fgv-nacional-2027`
 - base: `content/pmpe-qom-clinica-geral-2026`
 - commit-base: `6bd03c8c4cc2575fdf7a83f564fcf4fc23bc3d88`
-- motivo: é a frente SDD mais recente e contém controles de corpus, proveniência, gates e bloqueio de autoria antes do marco inicial.
+- base escolhida por conter o SDD recente, proveniência, gates e bloqueio de autoria antes do marco inicial.
 
 ## Fase
-`BOOTSTRAP + OFFICIAL_STATUS + CORPUS_DISCOVERY`
+`OFFICIAL_STATUS + CORPUS_INVENTORY`
 
-## Concluído no checkpoint 001
+## Concluído
 - branch isolada criada;
-- SPEC inicial criado;
-- OFFICIAL_STATUS criado com separação entre histórico, inferência e confirmação pendente;
-- STATUS e HANDOFF estruturados;
-- inventário inicial de superfícies oficiais FGV/EBSERH iniciado;
-- autoria massiva mantida bloqueada.
+- SPEC, OFFICIAL_STATUS, STATUS e SOURCE_LEDGER criados;
+- inventário inicial EBSERH+FGV em `PAST_EXAMS_CORPUS.md`;
+- protocolo `EDITAL_WATCH.md` criado com hard stop pós-edital;
+- metodologia mensurável da banca criada em `FGV_RESEARCH.md`;
+- autoria massiva permanece bloqueada.
 
-## Evidência já localizada
-### Primária/histórica
-- FGV Conhecimento: concurso EBSERH 2026 — Área Médica, com prova de 30/03/2026 e gabaritos subsequentes;
-- HU Brasil/EBSERH: Edital nº 02 — Área Médica, Concurso Público 01/2026;
-- FGV Conhecimento: concurso EBSERH 2024/2025, áreas Médica, Assistencial e Administrativa.
+## Evidência primária/histórica localizada
+- FGV Conhecimento: EBSERH Área Médica 2026, com provas objetivas de 30/03/2026, gabaritos e recursos;
+- HU Brasil/EBSERH: Edital nº 02/2026 Área Médica;
+- FGV Conhecimento: EBSERH 2024/2025 áreas Médica, Assistencial e Administrativa.
 
-### Secundária recente sobre 2027
-- imprensa especializada de 27/08/2026 relata comissão instituída para Concurso Nacional 2027;
-- imprensa especializada de 02/09/2026 relata estudos de cargos, especialidades, localidades e vagas;
-- imprensa especializada de 06/10/2026 relata FGV vinculada ao próximo concurso a partir de informação da 6ª MNNP de 30/09/2026.
+## Preparação 2027 — estado cauteloso
+Fontes secundárias recentes relatam: comissão para Concurso Nacional 2027; estudos de cargos/especialidades/localidades/vagas; continuidade da FGV informada em reunião de 30/09/2026. Esses pontos continuam `PENDING_OFFICIAL_CONFIRMATION` até entrada das fontes primárias no ledger.
 
-Esses pontos permanecem `PENDING_OFFICIAL_CONFIRMATION` até a fonte primária correspondente entrar no ledger.
+## Contagens atuais
+- exam surfaces discovered: 4
+- exam instances verified: 0
+- past questions discovered/extracted/verified/publishable: 0/0/0/0
+- original questions drafted/reviewed/validated: 0/0/0
+- topics mapped/authored/validated: 0/0/0
 
 ## Pendências
-1. localizar ato oficial da comissão 2027;
-2. localizar documento primário que sustente a continuidade da FGV/contratação 2024–2029;
-3. construir catálogo completo de editais, provas e gabaritos 2024/2025 e 2026;
-4. separar `DISCOVERED`, `EXTRACTED`, `VERIFIED`, `REVIEWED`, `PUBLISHABLE`;
-5. medir empiricamente padrão FGV antes de criar blueprint;
-6. preparar watch do edital e hard stop automático/documental.
+1. ato oficial da comissão 2027;
+2. documento primário do vínculo/contratação FGV;
+3. decomposição individual de cadernos e tipos do EBSERH 2026;
+4. pareamento com gabarito definitivo e recursos;
+5. repetição do inventário 2024/2025 por área/cargo/tipo;
+6. primeira amostra estatística somente após pareamento confiável.
 
 ## Decisões
-- ano da branch: 2027, pois a preparação pública é descrita como Concurso Nacional 2027; se fonte oficial futura corrigir a cronologia, renomear/documentar sem preservar suposição errada;
-- nenhuma disciplina, cargo, especialidade, vaga, peso ou quantidade de questões do histórico será projetada como definitiva;
-- provas anteriores servem para corpus e calibração, não como edital futuro;
-- nenhum conteúdo será publicado nesta frente sem ordem expressa.
-
-## Erros/ambiguidades
-- a página default do repositório aponta para uma branch antiga e não deve ser usada como base atual;
-- resultados de busca recentes oferecem confirmação secundária forte da preparação 2027, mas ainda falta a documentação primária da comissão e do vínculo FGV.
+- cronologia de branch 2027, sujeita a correção se fonte oficial futura divergir;
+- histórico serve para corpus/calibração, não para declarar edital futuro;
+- nenhuma disciplina, cargo, vaga, peso ou número de questões será inventado;
+- sem migration/import/publicação/alteração de produção nesta frente.
 
 ## Próximo passo exato
-Completar o `SOURCE_LEDGER.md` e `PAST_EXAMS_CORPUS.md` com IDs estáveis para EBSERH 2024/2025 e 2026; registrar links oficiais de edital, prova e gabarito; em seguida iniciar `FGV_RESEARCH.md` com métricas mensuráveis, sem frases genéricas sobre a banca.
+Abrir a página oficial FGV `ebserh26`, catalogar todos os grupos/tipos de caderno e os artefatos de gabarito preliminar/definitivo, gerar IDs por caderno e só então iniciar extração controlada de questões para métricas da banca.

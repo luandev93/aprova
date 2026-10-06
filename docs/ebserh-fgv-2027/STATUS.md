@@ -1,14 +1,14 @@
 # STATUS — EBSERH / HU Brasil — FGV 2027
 
-Atualizado em 2026-10-06 UTC · checkpoint 001.
+Atualizado em 2026-10-06 UTC · checkpoint 002.
 
-- phase: `BOOTSTRAP + OFFICIAL_STATUS + CORPUS_DISCOVERY`
+- phase: `OFFICIAL_STATUS + CORPUS_INVENTORY`
 - branch: `content/ebserh-fgv-nacional-2027`
 - base_branch: `content/pmpe-qom-clinica-geral-2026`
 - base_commit: `6bd03c8c4cc2575fdf7a83f564fcf4fc23bc3d88`
-- head_commit: `PENDING_THIS_CHECKPOINT`
+- head_commit: `RESOLVE_FROM_GIT_HISTORY`
 - official_exam_status: `PRE_EDITAL / PENDING_OFFICIAL_CONFIRMATION`
-- historical_exams_discovered: 4 initial area/exam surfaces
+- historical_exams_discovered: 4 area/exam surfaces
 - historical_exams_verified: 0
 - past_questions_discovered: 0
 - past_questions_extracted: 0
@@ -28,32 +28,32 @@ Atualizado em 2026-10-06 UTC · checkpoint 001.
 - release_status: `BLOCKED_PRE_EDITAL`
 
 ## Progresso por fase
-
 ```text
 Estado oficial     ███░░░░░░░ 30%
 Corpus FGV/EBSERH  ██░░░░░░░░ 20%
 Matriz edital      ░░░░░░░░░░ 0%
-Blueprint FGV      ░░░░░░░░░░ 0%
+Blueprint FGV      █░░░░░░░░░ 10%
 Currículo          ░░░░░░░░░░ 0%
 Autoria            ░░░░░░░░░░ 0%
 Revisão            ░░░░░░░░░░ 0%
 Release            ░░░░░░░░░░ 0%
 ```
+Percentuais refletem avanço documental da fase, não percentual do curso pronto.
 
-Os percentuais são avanço documental da fase, não percentual do curso pronto.
-
-## Fontes oficiais/históricas já localizadas
-1. FGV — EBSERH Área Médica 2026 (`ebserh26`), incluindo prova objetiva e gabaritos.
-2. HU Brasil/EBSERH — edital oficial nº 02/2026 Área Médica.
-3. FGV — EBSERH 2024/2025 Área Médica.
-4. FGV — EBSERH 2024/2025 Área Assistencial.
-5. FGV — EBSERH 2024/2025 Área Administrativa.
+## Entregas
+- `SPEC.md` — regras controladoras;
+- `OFFICIAL_STATUS.md` — estado pré-edital sem invenção;
+- `SOURCE_LEDGER.md` — fontes e leads;
+- `PAST_EXAMS_CORPUS.md` — inventário com estados separados;
+- `EDITAL_WATCH.md` — protocolo de hard stop;
+- `FGV_RESEARCH.md` — método empírico, sem estatísticas inventadas;
+- `HANDOFF.md` — continuidade operacional.
 
 ## Blockers
-- fonte primária da comissão 2027 ainda não arquivada;
-- fonte primária da confirmação/contrato continuado da FGV ainda não arquivada;
-- edital 2027 ainda não publicado/localizado;
-- sem matriz oficial, currículo definitivo ou autorização para autoria massiva.
+- ato primário da comissão 2027 ainda não arquivado;
+- fonte primária da continuidade/contratação FGV ainda não arquivada;
+- edital 2027 não publicado/localizado;
+- cadernos/gabaritos históricos ainda precisam decomposição individual e pareamento.
 
 ## Próxima ação
-Completar `SOURCE_LEDGER` com documentos primários da preparação 2027; inventariar editais/provas/gabaritos FGV-EBSERH 2024/2025 e 2026; criar `PAST_EXAMS_CORPUS.md`, `FGV_RESEARCH.md`, `CORPUS_COVERAGE.md` e `EDITAL_WATCH.md` com contadores separados por estado.
+Decompor a página oficial EBSERH Área Médica 2026 em cadernos por grupo/tipo e artefatos de gabarito; registrar cada unidade no corpus e iniciar pareamento documental antes de extrair questões.
