@@ -23,7 +23,7 @@ export function PublicGuideShell({
     <main className="public-guide" id="main-content" tabIndex={-1}>
       <style>{`
         .public-guide{min-height:100dvh;background:linear-gradient(180deg,#f7faff 0%,#eef5fd 48%,#f9fbfe 100%);color:#112643;font-family:inherit}
-        .public-guide *{box-sizing:border-box}
+        .public-guide *{box-sizing:border-box}.public-guide h1,.public-guide h2,.public-guide h3{color:#112643}
         .public-guide__container{width:min(1120px,calc(100% - 40px));margin:0 auto}
         .public-guide__header{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
         .public-guide__nav{display:flex;align-items:center;gap:8px}.public-guide__nav a{font-size:13px;font-weight:800;color:#3f5774;text-decoration:none;padding:9px 11px;border-radius:10px}.public-guide__nav a:hover{background:#edf4fc;color:#0f5cab}.public-guide__nav .primary{background:#145fb4;color:white;padding-inline:16px}

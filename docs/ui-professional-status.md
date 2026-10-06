@@ -42,3 +42,5 @@ Browser local indisponível (Chromium ausente). Não declarar responsividade, fo
 Home pública atualizada conforme imagem enviada: composição compacta, lockup público reconstruído, fundo e banners ilustrativos, benefícios e rodapé com rotas existentes. Ver docs/home-reference-refresh.md.
 
 Identidade: primeira raposa original na home/demo/locais que usam FoxRunningMark, terceira pose na ajuda; novo esboço de A no PublicBrand compartilhado. Arquivos originais preservados. Ver docs/brand-reference-assets.md.
+
+Catálogo público: entrada única na home, 10 cards e 10 páginas de detalhe, conforme cursos publicados no print de Admin. Consulta via atendimento; compra automática ainda depende da frente billing. Contraste de títulos e marca fixado explicitamente. Ver docs/public-preparations.md.

@@ -72,3 +72,7 @@ Ledger: `docs/ui-professional-status.md`. Primeiro lote: home pública e do alun
 ## Verification
 
 Lint, Next typegen, TypeScript, build e scripts de assets/quiz. Auditoria estática premium e verificação browser de desktop/celular, foco, disclosure e demo. Dados do dashboard e admin só em fixture local quando não há conta de teste; autenticação e backend reais continuam exigindo canário. Não publicar produção neste lote.
+
+## Catálogo público
+
+Home → preparatórios → detalhe → consulta ao atendimento. public-catalog.ts possui os 10 metadados fornecidos pelo proprietário, sem preços ou autorização. Lista estática: revisar quando publicação mudar. Compra posterior deve usar oferta e preço do backend, aceite versionado e checkout; a consulta atual abre WhatsApp e não cria pedido.

@@ -8,6 +8,7 @@ export function PublicNavigation({ home = false }: { home?: boolean }) {
   const disclosure = useRef<HTMLDetailsElement>(null);
   const links = [
     ...(home ? [{ href: "#pmpe", label: "PMPE" }, { href: "#cargos", label: "Cargos" }, { href: "#plataforma", label: "A plataforma" }] : []),
+    { href: "/preparatorios", label: "Preparatórios" },
     { href: "/demonstracao", label: "Demonstração" },
     { href: "/ajuda", label: "Ajuda" },
   ];

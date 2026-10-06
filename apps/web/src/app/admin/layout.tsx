@@ -34,7 +34,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     <AppShell user={user}>
       <div className="flex flex-1 flex-col">
         <header className="border-b border-black/10 px-2 py-4 dark:border-white/20">
-          <h1 className="text-lg font-semibold">Admin</h1>
+          <h1 className="text-lg font-semibold" style={{ color: "var(--foreground)" }}>Admin</h1>
         </header>
         <div className="flex-1 py-4">{children}</div>
       </div>
