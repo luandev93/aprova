@@ -2,6 +2,8 @@
 
 Branch: `feat/mascote-raposa-visual-refresh`. Atualização: 2026-10-06.
 
+Ponto de retomada: docs/visual-refresh-handoff.md. Pedidos: docs/visual-refresh-tasks.md. Último commit funcional: 88506dd; CI web #118 SUCCESS.
+
 Preservar visual azul e raposa. O usuário pediu esboço antes/depois da home pública; seções comerciais propostas não equivalem a checkout implementado.
 
 ## Primeiro lote
@@ -35,7 +37,7 @@ Preservar visual azul e raposa. O usuário pediu esboço antes/depois da home p�
 
 ## Verificação
 
-Premium strict: 0 findings. Lint: 0 erros, 1 warning legado de imagem no perfil. TypeScript PASS. Quiz PASS (1000/1000). Build local PASS. Validação de assets local bloqueada porque os binários públicos não foram materializados neste checkout parcial; isso não prova ausência na branch. CI deve conferir os arquivos completos.
+Premium strict: 0 findings. Lint: 0 erros, 1 warning legado de imagem no perfil. TypeScript PASS. Quiz PASS (1000/1000). Build local PASS. Validação de assets local PASS após materializar o ícone de suporte; CI #118 também PASS. O checkout desta sessão continua parcial; confirmar o repositório completo ao retomar.
 
 Browser local indisponível (Chromium ausente). Não declarar responsividade, foco ou fluxos autenticados como validados em runtime. CI e canário continuam obrigatórios. Nenhuma migration ou mudança de tráfego em produção. Revisão integral de todas as páginas ainda em andamento.
 

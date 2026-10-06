@@ -2,6 +2,20 @@
 
 Plataforma SaaS de preparação para concursos. Monorepo com backend Go, frontend Next.js e infraestrutura Google Cloud, com foco em desenvolvimento enxuto, controle de custos e deploy de produção deliberado.
 
+## Continuidade da frente ativa — 06/10/2026
+
+**Branch:** `feat/mascote-raposa-visual-refresh`. **Último commit funcional:** `88506ddada0f9b380d3618b1f8996f178c9dcca0`, com [CI web #118 SUCCESS](https://github.com/luandev93/aprova/actions/runs/37521917864). Commits apenas de documentação podem ser posteriores; confira o HEAD remoto.
+
+Para continuar sem reiniciar trabalho, leia [AGENTS.md](AGENTS.md), o [handoff completo](docs/visual-refresh-handoff.md), o [quadro de tarefas](docs/visual-refresh-tasks.md) e o [status de release](docs/visual-refresh-release-status.md). Para pagamentos/aceites, consulte [billing/legal](docs/billing-legal-status.md).
+
+Entregue nesta branch: home com marca/raposas da referência, catálogo de 10 preparatórios e detalhes, demonstração, ajuda, tutorial de instalação, favicon/atalhos novos e prévia EBSERH/HU Brasil. O card HU mantém a identidade PMPE e usa outra profissional de jaleco branco, conforme aprovação do proprietário. A minuta dos termos contém conta pessoal e uma sessão de login ativa por vez.
+
+Pendentes: integração Asaas/pedido/webhook/liberação, termos completos e aceites versionados, capturas reais do tutorial, testes browser/aparelhos e canário. Parceiros fora do escopo. **Este lote não foi publicado em produção e nenhuma migration foi aplicada.** Antes de integrar, reconciliar migrations e controle de sessões com a linha atual de produção.
+
+Orientação do proprietário: atualizar a mesma branch, o quadro/status e o handoff a cada alteração significativa ou tarefa. Não depender do histórico do chat para retomar.
+
+Os registros das demais frentes abaixo foram preservados; não representam, por si só, uma consulta atual ao banco ou ao tráfego de produção.
+
 ## Conteúdo
 
 - [`apps/api/`](apps/api/) — backend Go (`chi`, `pgx`/`sqlc`, `golang-migrate`, verificação de Firebase ID token). API pública e operações administrativas no mesmo serviço.

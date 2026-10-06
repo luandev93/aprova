@@ -4,22 +4,46 @@ Branch: `feat/mascote-raposa-visual-refresh`
 
 Este arquivo é o quadro curto de continuidade desta frente. Atualizar quando um gate mudar de estado.
 
+Atualizado em 06/10/2026. Retomada detalhada: docs/visual-refresh-handoff.md; pedidos: docs/visual-refresh-tasks.md. Último commit funcional 88506ddada0f9b380d3618b1f8996f178c9dcca0, CI web #118 SUCCESS. Nenhum deploy/migration desta frente executado.
+
 ## Estado atual
 
 ### Home pública
 
 - [x] `/` separa visitante e aluno autenticado sem alterar a rota do Dashboard.
 - [x] `/login` permanece independente e funcional.
-- [x] Logo usa o componente oficial do APROVA.
-- [x] Hero usa raposa em desenho linear.
+- [x] Marca pública usa PublicBrand, fiel ao esboço de três faixas enviado; partes autenticadas ainda preservam o monograma antigo.
+- [x] Hero usa a primeira raposa original recebida, com cor de apresentação azul e PNG preservado.
 - [x] Fundo visual é discreto/desbotado.
 - [x] Menus visíveis apontam somente para destinos funcionais.
 - [x] Cards Soldado QPMG e Oficial Médico levam aos detalhes do cargo.
 - [x] Portal oficial do Instituto AOCP está ligado à landing.
-- [x] Layout responsivo e navegação por teclado revisados.
+- [x] Regras responsivas, semântica e foco implementados.
+- [ ] Conferência de layout, foco e navegação por teclado em browser real/mobile.
 - [x] `prefers-reduced-motion` respeitado.
 - [x] Soldado PMPE usa símbolo próprio, sem reaproveitar identidade de GCM.
 - [x] Ações oficiais usam nomenclatura honesta enquanto não existir URL específica estável para inscrição/PDF.
+
+### Páginas públicas, identidade e instalação
+
+- [x] Home baseada na imagem do usuário, rodapé e links funcionais.
+- [x] Contraste explícito da marca/títulos nas páginas públicas claras.
+- [x] Catálogo com 10 preparatórios e páginas de detalhes; entrada única na home.
+- [x] Demonstração interativa ilustrativa e central de ajuda por área/controle.
+- [x] Tutorial `/ajuda/instalacao` para Android, iPhone/iPad e computador, ligado à ajuda e rodapés.
+- [x] Favicon/Apple/PWA com novo A, PNG próprios, maskable na área segura e cache versionado.
+- [x] Prévia `/concursos/hu-brasil`, fontes, demonstração e contato de interesse, sem compra fictícia.
+- [x] Cards PMPE/HU Brasil compartilham PublicContestCard e identidade fotográfica azul.
+- [x] HU Brasil tem outra profissional com jaleco branco e pose diferente; demais características aprovadas preservadas.
+- [x] Minuta `/termos-de-uso`: conta pessoal e somente uma sessão ativa por vez; sem gate fictício de aceite.
+- [ ] Capturas reais das telas/campos do tutorial.
+- [ ] Revisão integral das áreas restantes e fluxos autenticados.
+- [ ] Termos completos, Política de Privacidade e aceites versionados.
+- [ ] Pedido/checkout Asaas, webhook e concessão automática/expiração de acesso.
+- [ ] Verificação em Android/iPhone e atualizações de atalhos existentes.
+- [ ] Reconciliação com migrations/Single Active Login da produção antes de integrar/deploy.
+
+Ver docs/ui-professional-status.md, docs/billing-legal-status.md e docs/installation-and-account-help.md. Parceiros/afiliados fora do escopo.
 
 ### Suporte rápido por e-mail
 

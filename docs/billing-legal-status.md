@@ -4,6 +4,8 @@ Branch: `feat/mascote-raposa-visual-refresh`
 
 Última atualização: 2026-10-06.
 
+Continuidade geral: docs/visual-refresh-handoff.md. Próximo passo de billing permanece o endpoint autenticado de pedido; antes de migration/deploy, reconciliar numeração de migrations e controle de sessão com a linha atual de produção. A branch modela billing na migration 000022, mas o histórico de produção registra outras migrations com numeração posterior/conflitante; não aplicar cegamente.
+
 ## Escopo
 
 Compra direta de acesso ao APROVA, integração Asaas, liberação automática, vencimento temporário e aceite legal versionado.
