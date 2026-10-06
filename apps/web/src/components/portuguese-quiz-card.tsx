@@ -4,27 +4,12 @@ import { useEffect, useMemo, useState } from "react";
 
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { FoxRunningMark } from "@/components/fox-line-art";
-import { PORTUGUESE_QUIZ_ITEMS, type PortugueseQuizItem } from "@/data/portuguese-quiz";
-import { PORTUGUESE_QUIZ_BATCH_02 } from "@/data/portuguese-quiz-batch-02";
-import { PORTUGUESE_QUIZ_BATCH_03 } from "@/data/portuguese-quiz-batch-03";
-import { PORTUGUESE_QUIZ_BATCH_04 } from "@/data/portuguese-quiz-batch-04";
-import { PORTUGUESE_QUIZ_BATCH_05 } from "@/data/portuguese-quiz-batch-05";
-import { PORTUGUESE_QUIZ_BATCH_06 } from "@/data/portuguese-quiz-batch-06";
-import { PORTUGUESE_QUIZ_BATCH_07 } from "@/data/portuguese-quiz-batch-07";
-import { PORTUGUESE_QUIZ_BATCH_08 } from "@/data/portuguese-quiz-batch-08";
+import { PORTUGUESE_QUIZ_BANK } from "@/data/portuguese-quiz-bank";
+import type { PortugueseQuizItem } from "@/data/portuguese-quiz";
 
 const STORAGE_KEY = "aprova:portuguese-quiz:v2";
 const LEGACY_STORAGE_KEY = "aprova:portuguese-quiz:v1";
-const ALL_ITEMS = [
-  ...PORTUGUESE_QUIZ_ITEMS,
-  ...PORTUGUESE_QUIZ_BATCH_02,
-  ...PORTUGUESE_QUIZ_BATCH_03,
-  ...PORTUGUESE_QUIZ_BATCH_04,
-  ...PORTUGUESE_QUIZ_BATCH_05,
-  ...PORTUGUESE_QUIZ_BATCH_06,
-  ...PORTUGUESE_QUIZ_BATCH_07,
-  ...PORTUGUESE_QUIZ_BATCH_08,
-];
+const ALL_ITEMS = PORTUGUESE_QUIZ_BANK;
 const ITEM_BY_ID = new Map(ALL_ITEMS.map((item) => [item.id, item]));
 
 type AnswerRecord = {
