@@ -2,6 +2,7 @@ package httpserver
 
 import (
 	"errors"
+	"fmt"
 	"net"
 	"net/http"
 	"time"
@@ -32,9 +33,17 @@ type createOrderResponse struct {
 	AccessEndDate   string    `json:"access_end_date"`
 }
 
-func ordersRouter(pool *pgxpool.Pool) chi.Router {
+type checkoutResponse struct {
+	OrderID     uuid.UUID `json:"order_id"`
+	CheckoutID  string    `json:"checkout_id"`
+	CheckoutURL string    `json:"checkout_url"`
+	State       string    `json:"state"`
+}
+
+func ordersRouter(pool *pgxpool.Pool, checkout *checkoutRuntime) chi.Router {
 	r := chi.NewRouter()
 	r.Post("/", createOrderHandler(pool))
+	r.Post("/{orderID}/checkout", createCheckoutHandler(pool, checkout))
 	return r
 }
 
@@ -93,8 +102,6 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 
 		// Pricing fails closed while the current schema has no module-to-plan
 		// relationship. The browser never supplies a price or plan identifier.
-		// Exactly one active plan is required until an explicit offer mapping is
-		// introduced in a reconciled migration.
 		var activePlanCount int
 		var amountCents int32
 		if err := tx.QueryRow(r.Context(), `
@@ -150,13 +157,7 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			writeError(w, http.StatusInternalServerError, "load business timezone")
 			return
 		}
-		// PostgreSQL DATE is a calendar value, not an instant. Rebuild it in the
-		// business timezone before applying the 30-day access rule so a UTC scan
-		// cannot shift the official exam to the previous local day.
-		examCalendarDate := time.Date(
-			examDate.Year(), examDate.Month(), examDate.Day(),
-			0, 0, 0, 0, location,
-		)
+		examCalendarDate := time.Date(examDate.Year(), examDate.Month(), examDate.Day(), 0, 0, 0, 0, location)
 		accessExpiresAt, err := billing.CalculateAccessExpiry(examCalendarDate, location)
 		if err != nil {
 			writeError(w, http.StatusUnprocessableEntity, "invalid exam date")
@@ -209,6 +210,148 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			AccessEndDate:   accessEndDate.Format("2006-01-02"),
 		})
 	}
+}
+
+func createCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.HandlerFunc {
+	return func(w http.ResponseWriter, r *http.Request) {
+		if checkout == nil || checkout.client == nil || checkout.callbackBaseURL == "" {
+			writeError(w, http.StatusServiceUnavailable, "checkout provider is not configured")
+			return
+		}
+		user, ok := auth.UserFromContext(r.Context())
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+		orderID, err := pathUUID(r, "orderID")
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid order id")
+			return
+		}
+
+		attemptID := uuid.New()
+		var externalReference, moduleName string
+		var amountCents int32
+		var accessExpiresAt time.Time
+		err = pool.QueryRow(r.Context(), `
+			UPDATE purchase_orders po
+			SET checkout_state = 'creating',
+			    checkout_attempt_id = $3,
+			    checkout_started_at = now(),
+			    checkout_last_error_at = NULL,
+			    updated_at = now()
+			FROM users u, modules m
+			WHERE po.id = $1
+			  AND po.user_id = u.id
+			  AND u.firebase_uid = $2
+			  AND po.module_id = m.id
+			  AND po.status = 'pending'
+			  AND po.provider = 'asaas'
+			  AND po.provider_checkout_id IS NULL
+			  AND po.checkout_state IN ('not_started', 'failed')
+			RETURNING po.external_reference, po.amount_cents, m.name, po.access_expires_at
+		`, orderID, user.UID, attemptID).Scan(&externalReference, &amountCents, &moduleName, &accessExpiresAt)
+		if errors.Is(err, pgx.ErrNoRows) {
+			var status, state string
+			var existingID *string
+			err = pool.QueryRow(r.Context(), `
+				SELECT po.status, po.checkout_state, po.provider_checkout_id
+				FROM purchase_orders po
+				JOIN users u ON u.id = po.user_id
+				WHERE po.id = $1 AND u.firebase_uid = $2
+			`, orderID, user.UID).Scan(&status, &state, &existingID)
+			if errors.Is(err, pgx.ErrNoRows) {
+				writeError(w, http.StatusNotFound, "order not found")
+				return
+			}
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "load order checkout state")
+				return
+			}
+			if state == "ready" && existingID != nil {
+				checkoutURL, urlErr := billing.CheckoutURL(*existingID)
+				if urlErr != nil {
+					writeError(w, http.StatusInternalServerError, "build checkout URL")
+					return
+				}
+				writeJSON(w, http.StatusOK, checkoutResponse{OrderID: orderID, CheckoutID: *existingID, CheckoutURL: checkoutURL, State: state})
+				return
+			}
+			if state == "creating" {
+				writeError(w, http.StatusConflict, "checkout creation is already in progress")
+				return
+			}
+			writeError(w, http.StatusConflict, fmt.Sprintf("checkout unavailable for order status %s", status))
+			return
+		}
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "claim checkout creation")
+			return
+		}
+
+		location, err := time.LoadLocation("America/Recife")
+		if err != nil {
+			markCheckoutFailed(r, pool, orderID, attemptID)
+			writeError(w, http.StatusInternalServerError, "load business timezone")
+			return
+		}
+		endDate, err := billing.AccessEndDate(accessExpiresAt, location)
+		if err != nil {
+			markCheckoutFailed(r, pool, orderID, attemptID)
+			writeError(w, http.StatusInternalServerError, "calculate checkout access end date")
+			return
+		}
+
+		providerCheckout, err := checkout.client.CreateCheckout(r.Context(), billing.AsaasCheckoutRequest{
+			ExternalReference: externalReference,
+			ItemName:           "Preparatório APROVA — " + moduleName,
+			ItemDescription:    "Acesso temporário até " + endDate.Format("02/01/2006"),
+			AmountCents:        amountCents,
+			MinutesToExpire:    60,
+			SuccessURL:         checkoutCallbackURL(checkout.callbackBaseURL, "success", orderID),
+			CancelURL:          checkoutCallbackURL(checkout.callbackBaseURL, "cancel", orderID),
+			ExpiredURL:         checkoutCallbackURL(checkout.callbackBaseURL, "expired", orderID),
+		})
+		if err != nil {
+			markCheckoutFailed(r, pool, orderID, attemptID)
+			writeError(w, http.StatusBadGateway, "checkout provider request failed")
+			return
+		}
+
+		var savedCheckoutID string
+		err = pool.QueryRow(r.Context(), `
+			UPDATE purchase_orders
+			SET checkout_state = 'ready', provider_checkout_id = $3, updated_at = now()
+			WHERE id = $1 AND checkout_attempt_id = $2 AND checkout_state = 'creating'
+			RETURNING provider_checkout_id
+		`, orderID, attemptID, providerCheckout.ID).Scan(&savedCheckoutID)
+		if err != nil {
+			// Do not reset to failed here: the provider already created a Checkout.
+			// Leaving state=creating prevents an automatic retry from creating a
+			// second external Checkout before manual reconciliation by externalReference.
+			writeError(w, http.StatusInternalServerError, "persist provider checkout id")
+			return
+		}
+
+		checkoutURL, err := billing.CheckoutURL(savedCheckoutID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "build checkout URL")
+			return
+		}
+		writeJSON(w, http.StatusCreated, checkoutResponse{OrderID: orderID, CheckoutID: savedCheckoutID, CheckoutURL: checkoutURL, State: "ready"})
+	}
+}
+
+func markCheckoutFailed(r *http.Request, pool *pgxpool.Pool, orderID, attemptID uuid.UUID) {
+	_, _ = pool.Exec(r.Context(), `
+		UPDATE purchase_orders
+		SET checkout_state = 'failed', checkout_last_error_at = now(), updated_at = now()
+		WHERE id = $1 AND checkout_attempt_id = $2 AND checkout_state = 'creating'
+	`, orderID, attemptID)
+}
+
+func checkoutCallbackURL(baseURL, result string, orderID uuid.UUID) string {
+	return fmt.Sprintf("%s/preparatorios?checkout=%s&order=%s", baseURL, result, orderID.String())
 }
 
 func clientIPAddress(r *http.Request) any {
