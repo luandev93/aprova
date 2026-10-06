@@ -27,6 +27,11 @@ CREATE TABLE purchase_orders (
         CHECK (status IN ('pending', 'paid', 'canceled', 'refunded', 'chargeback')),
     provider TEXT NOT NULL DEFAULT 'asaas',
     external_reference TEXT NOT NULL UNIQUE,
+    checkout_state TEXT NOT NULL DEFAULT 'not_started'
+        CHECK (checkout_state IN ('not_started', 'creating', 'ready', 'failed')),
+    checkout_attempt_id UUID,
+    checkout_started_at TIMESTAMPTZ,
+    checkout_last_error_at TIMESTAMPTZ,
     provider_checkout_id TEXT UNIQUE,
     provider_payment_id TEXT,
     access_expires_at TIMESTAMPTZ NOT NULL,
@@ -35,12 +40,18 @@ CREATE TABLE purchase_orders (
     refunded_at TIMESTAMPTZ,
     created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
     updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
-    CHECK (access_expires_at > created_at)
+    CHECK (access_expires_at > created_at),
+    CHECK ((checkout_state = 'ready') = (provider_checkout_id IS NOT NULL)),
+    CHECK (checkout_state <> 'creating' OR (checkout_attempt_id IS NOT NULL AND checkout_started_at IS NOT NULL))
 );
 
+CREATE UNIQUE INDEX purchase_orders_checkout_attempt_id_idx
+    ON purchase_orders (checkout_attempt_id)
+    WHERE checkout_attempt_id IS NOT NULL;
 CREATE INDEX purchase_orders_user_id_idx ON purchase_orders (user_id);
 CREATE INDEX purchase_orders_module_id_idx ON purchase_orders (module_id);
 CREATE INDEX purchase_orders_status_idx ON purchase_orders (status);
+CREATE INDEX purchase_orders_checkout_state_idx ON purchase_orders (checkout_state);
 
 CREATE TABLE legal_acceptances (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
@@ -79,3 +90,6 @@ CREATE INDEX user_modules_access_expires_at_idx ON user_modules (access_expires_
 
 COMMENT ON COLUMN user_modules.access_expires_at IS
     'NULL preserves legacy/manual access. Paid access expires at the purchase order access_expires_at, normally exam_date + 30 days.';
+
+COMMENT ON COLUMN purchase_orders.checkout_state IS
+    'Local checkout creation state. creating prevents concurrent duplicate provider checkout attempts without holding a database transaction open during network I/O.';
