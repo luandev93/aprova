@@ -56,17 +56,17 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
 - [x] Banco atual: **1.000/1.000 itens** distribuídos em dezenove lotes.
 - [x] Meta quantitativa de 1.000 itens concluída.
-- [x] A partir do item 601, padrão editorial elevado para maior fidelidade CEBRASPE/CESPE: mais reescrita, preservação de sentido, inferência, coesão, períodos contextualizados e interação entre regras.
+- [x] Padrão editorial elevado para maior fidelidade CEBRASPE/CESPE: reescrita, preservação de sentido, inferência, coesão, períodos contextualizados, modalização, pressuposição e interação entre regras.
+- [x] Auditoria CEBRASPE dos itens 1–600 concluída: **600/600 revisados (100%)**.
+- [x] IDs dos itens 1–600 preservados durante a auditoria para não quebrar o histórico salvo dos alunos.
 - [x] Banco agregado centralizado em `portuguese-quiz-bank.ts`, reduzindo alterações no componente a cada novo lote.
 - [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
 - [x] Diagnóstico do guard informa os IDs conflitantes quando encontra enunciado duplicado.
 - [x] CI executa `npm run validate:quiz` antes de lint/build.
-- [ ] Auditoria CEBRASPE dos itens 1–600: **60/600 revisados (10%)**. Itens 1–60 reescritos com maior densidade cognitiva, contexto, reescrita, inferência e interação entre regras.
-- [ ] Restam **540 itens** da faixa 1–600 para auditoria editorial.
 - [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
 - [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
 
-Meta editorial: **1.000 questões únicas**, sem limite diário. A partir do item 601, priorizar julgamento contextual, reescrita, efeitos de sentido, inferência, coesão, regência/concordância em contexto e pegadinhas que exijam combinação de regras, aproximando o banco do padrão CEBRASPE/CESPE sem copiar itens literalmente. A auditoria dos itens 1–600 aplica agora esse mesmo padrão ao banco antigo.
+Meta editorial atingida: **1.000 questões únicas**, sem limite diário. Todo o banco passou a seguir o padrão editorial mais denso adotado nesta frente, com julgamento contextual, reescrita, efeitos de sentido, inferência, coesão, regência/concordância em contexto e pegadinhas que exigem combinação de regras, aproximando o material do estilo CEBRASPE/CESPE sem copiar itens literalmente.
 
 ### Feedback de estudo
 
