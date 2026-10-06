@@ -61,11 +61,12 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
 - [x] Diagnóstico do guard informa os IDs conflitantes quando encontra enunciado duplicado.
 - [x] CI executa `npm run validate:quiz` antes de lint/build.
-- [ ] Auditar os 600 primeiros e substituir questões excessivamente diretas por itens de maior densidade cognitiva.
+- [ ] Auditoria CEBRASPE dos itens 1–600: **60/600 revisados (10%)**. Itens 1–60 reescritos com maior densidade cognitiva, contexto, reescrita, inferência e interação entre regras.
+- [ ] Restam **540 itens** da faixa 1–600 para auditoria editorial.
 - [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
 - [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
 
-Meta editorial: **1.000 questões únicas**, sem limite diário. A partir do item 601, priorizar julgamento contextual, reescrita, efeitos de sentido, inferência, coesão, regência/concordância em contexto e pegadinhas que exijam combinação de regras, aproximando o banco do padrão CEBRASPE/CESPE sem copiar itens literalmente. A próxima etapa editorial é auditar os itens 1–600 para elevar a densidade cognitiva do banco antigo.
+Meta editorial: **1.000 questões únicas**, sem limite diário. A partir do item 601, priorizar julgamento contextual, reescrita, efeitos de sentido, inferência, coesão, regência/concordância em contexto e pegadinhas que exijam combinação de regras, aproximando o banco do padrão CEBRASPE/CESPE sem copiar itens literalmente. A auditoria dos itens 1–600 aplica agora esse mesmo padrão ao banco antigo.
 
 ### Feedback de estudo
 
