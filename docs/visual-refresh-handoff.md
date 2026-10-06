@@ -6,11 +6,14 @@ Atualizado em **06/10/2026**, fuso America/Recife. Repositório privado: `luande
 
 **Não refazer a home, logo, raposa, cards, favicon, catálogo ou card HU Brasil.** O visual aprovado deve ser preservado. O card HU Brasil aprovado usa outra profissional com jaleco branco e a mesma identidade visual do card PMPE.
 
-A frente ativa agora é billing/legal. Nesta sessão foram implementados pedido autenticado, cliente Asaas sandbox, criação de Checkout por pedido com proteção contra duplicidade concorrente e webhook de Checkout autenticado/idempotente. **Não houve deploy, migration, chamada real ao Asaas nem alteração visual.**
+A frente ativa agora é billing/legal. Nesta sessão foram implementados pedido autenticado, oferta canônica por preparatório, cliente Asaas sandbox, criação de Checkout por pedido com proteção contra duplicidade concorrente, webhook de Checkout autenticado/idempotente e configuração da oferta no admin. **Não houve deploy, migration, chamada real ao Asaas nem alteração do visual público aprovado.**
 
-**Último commit visual funcional aprovado:** `88506ddada0f9b380d3618b1f8996f178c9dcca0` — HU Brasil com profissional diferente de jaleco branco. Validate Web #118: **SUCCESS**.
+**Último commit visual público aprovado:** `88506ddada0f9b380d3618b1f8996f178c9dcca0` — HU Brasil com profissional diferente de jaleco branco. Validate Web #118: **SUCCESS**.
 
-**Baseline API/billing atual:** Validate Support API #33: **SUCCESS**. O workflow passou testes de suporte/webhook, regras de billing, configuração e `go build ./cmd/api`.
+**Baselines funcionais atuais:**
+
+- API: Validate Support API **#38 SUCCESS** — webhook, billing, configuração, admin de ofertas e build;
+- Web: Validate Web **#120 SUCCESS** — associação preparatório→plano no admin, assets, quiz, lint e build Next.
 
 ## Visual e rotas públicas já aprovados
 
@@ -34,7 +37,7 @@ Catálogo atual: Auxiliar Administrativo, Médico Plantonista (Exu), Farmacêuti
 - Conta pessoal: apenas uma sessão ativa por vez. O texto legal existe, mas esta frente não deve inventar nem substituir o controle técnico de Single Active Login já relatado em produção; reconciliar antes do release.
 - Compra: acesso termina **30 dias corridos após a data oficial da prova**, com data concreta visível ao usuário e recálculo em remarcação oficial.
 - Aceite deve ser versionado/hashado na compra e no primeiro acesso; checkbox local sozinho não é evidência suficiente.
-- Navegador nunca define preço, moeda, status ou provedor.
+- Navegador nunca define preço, moeda, status, provedor ou plano comercial.
 - Callback/success URL do Asaas é apenas navegação e **nunca confirma pagamento**.
 - Segredos Asaas somente backend/ambiente/secret manager; nenhum segredo no repositório.
 - Programa de parceiros/afiliados permanece fora do escopo.
@@ -42,11 +45,22 @@ Catálogo atual: Auxiliar Administrativo, Médico Plantonista (Exu), Farmacêuti
 
 ## Billing — estado real da branch
 
-### 1. Pedido autenticado
+### 1. Oferta canônica e pedido autenticado
 
-`POST /api/orders`
+A migration de billing agora modela `module_offers`:
 
-Payload do cliente:
+- `module_id` é chave primária: um preparatório possui no máximo uma oferta canônica;
+- `plan_id` referencia `plans`;
+- `is_active` permite desligar a oferta sem remover histórico;
+- o frontend nunca envia `plan_id` ou `amount_cents` durante a compra.
+
+Admin:
+
+- `GET /api/admin/offers` lista módulos e oferta/preço atual;
+- `PUT /api/admin/offers/{moduleID}` vincula plano + status da oferta;
+- `/admin/plans` possui a seção **Oferta por preparatório**, com seleção do plano/preço e ativação da oferta.
+
+`POST /api/orders` recebe somente:
 
 ```json
 {
@@ -55,9 +69,7 @@ Payload do cliente:
 }
 ```
 
-Servidor resolve usuário, módulo, `exam_date`, preço, documentos legais e vencimento. Pedido nasce `pending`; `purchase_terms` e `privacy_policy` ativos são gravados em `legal_acceptances` na mesma transação.
-
-**Fail-closed de preço:** ainda não existe relação canônica módulo↔plano/oferta. Até reconciliar o schema, o endpoint exige exatamente um plano ativo e preço positivo. Não aceitar `plan_id` arbitrário do frontend.
+O servidor exige módulo ativo com `exam_date`, oferta ativa, plano ativo e preço positivo. Depois resolve documentos legais e vencimento. Pedido nasce `pending`; `purchase_terms` e `privacy_policy` ativos são gravados em `legal_acceptances` na mesma transação.
 
 ### 2. Checkout Asaas sandbox
 
@@ -111,28 +123,41 @@ Tratamento atual:
 - se o pedido ainda não puder ser reconciliado, a transação inteira é revertida para permitir retry do provedor;
 - acesso manual/legado e acesso pago com vencimento posterior são preservados pelo UPSERT.
 
-Ainda não implementado: eventos de reembolso/chargeback e revogação segura correspondente.
+**Reembolso/chargeback ainda não está ligado ao webhook.** A documentação do Asaas confirma eventos de pagamento como `PAYMENT_REFUNDED` e `PAYMENT_CHARGEBACK_REQUESTED`, mas o vínculo inequívoco entre a cobrança gerada pelo Checkout e o pedido local ainda deve ser validado em sandbox/API antes de automatizar revogação. Não inferir esse vínculo.
 
 ## Migration — bloqueio crítico
 
-A modelagem desta branch continua no arquivo `000022_billing_legal_access`, agora incluindo `checkout_state`, `checkout_attempt_id`, timestamps e índices para o fluxo de Checkout.
+A modelagem desta branch continua no arquivo `000022_billing_legal_access`, incluindo:
 
-**Não aplicar essa migration em produção.** O histórico real informado pelo proprietário já chegou a versões posteriores/conflitantes (produção já foi reportada como versão 28). A branch histórica `claude/aprova-app-structure-build-sjjy5p` está parada em setembro e não serve como fonte canônica. Antes de qualquer migration/deploy:
+- documentos/aceites;
+- `module_offers`;
+- pedidos;
+- estado/tentativa de Checkout;
+- eventos idempotentes;
+- expiração e `source_order_id` em `user_modules`.
+
+**Não aplicar essa migration em produção.** O histórico real informado pelo proprietário já chegou a versões posteriores/conflitantes (produção foi reportada como versão 28). A branch histórica `claude/aprova-app-structure-build-sjjy5p` está parada em setembro e não serve como fonte canônica.
+
+Antes de qualquer migration/deploy:
 
 1. consultar a sequência/schema vivo de produção;
 2. renumerar/reconciliar a migration sem colisão;
 3. reconciliar Single Active Login;
-4. definir relação módulo↔oferta/preço.
+4. validar dados iniciais de `module_offers` antes de habilitar compra.
 
 ## Verificações
 
-- Web: CI #118 SUCCESS para o último visual aprovado.
-- API/billing anteriores: #10–#13 SUCCESS.
-- Checkout/configuração: #24 SUCCESS.
-- Webhook + config + billing + build: **#33 SUCCESS**.
-- O run #31 falhou somente no commit intermediário em que o webhook token passou a ser obrigatório antes de os testes de config serem atualizados; commits posteriores corrigiram isso e #33 é o baseline válido.
+- Web #118: SUCCESS para o último visual público aprovado.
+- API #10–#13: SUCCESS para pedido + cliente sandbox inicial.
+- API #24: SUCCESS para Checkout/configuração.
+- API #33: SUCCESS para webhook + config + billing + build.
+- API #36: SUCCESS para preço derivado de `module_offers`.
+- API #38: **SUCCESS** para admin de ofertas e build.
+- Web #120: **SUCCESS** para UI de oferta por preparatório; assets, quiz, lint e build passaram.
 
-Limites dos testes atuais:
+O run API #31 foi falha intermediária durante a introdução do webhook token antes da atualização dos testes; commits posteriores corrigiram e os baselines válidos são #38/#120.
+
+Limites atuais:
 
 - sem PostgreSQL real para fluxo de billing;
 - sem chamada real ao Asaas sandbox;
@@ -142,11 +167,11 @@ Limites dos testes atuais:
 
 ## Próximos pendentes, em ordem
 
-1. **Reconciliar schema/migrations de produção e módulo↔oferta** sem aplicar nada ainda.
-2. **Testes de integração PostgreSQL**: pedido, claim concorrente de Checkout, persistência, webhook duplicado/fora de ordem e concessão de acesso.
-3. **Reembolso/chargeback**: eventos de pagamento e revogação apenas do acesso cujo `source_order_id` corresponde ao pedido afetado; preservar histórico e outras concessões.
+1. **Reconciliar schema/migrations de produção** sem aplicar nada antes de conhecer a sequência viva.
+2. **Testes de integração PostgreSQL**: `module_offers`, pedido, claim concorrente de Checkout, persistência, webhook duplicado/fora de ordem e concessão de acesso.
+3. **Validar payment↔order no Asaas sandbox/API** e então implementar reembolso/chargeback, revogando somente o acesso cujo `source_order_id` corresponde ao pedido afetado.
 4. **Documentos legais completos**: Termos de Compra, Termos de Uso e Política de Privacidade com versões/hash; gate de primeiro acesso.
-5. **Tela de compra** com data concreta de término e aceite obrigatório.
+5. **Tela pública de compra** com preço, data concreta de término e aceite obrigatório.
 6. **Smoke test Asaas sandbox real** com segredos fora do repo.
 7. Tutorial com capturas reais, browser/mobile e fluxo autenticado.
 8. Sons/skins já aprovados, após arquivo/licença/hash/testes.
@@ -155,11 +180,12 @@ Limites dos testes atuais:
 ## Operação no próximo chat
 
 1. Ler `AGENTS.md`, este handoff, `docs/billing-legal-status.md` e `docs/visual-refresh-tasks.md`.
-2. Conferir HEAD remoto e último CI antes de alterar arquivos.
+2. Conferir HEAD remoto e últimos CIs antes de alterar arquivos.
 3. Não refazer nenhum item visual aprovado.
 4. Não aplicar migration nem configurar credenciais reais sem reconciliar produção.
 5. Ao alterar billing, manter preço/status no servidor, não manter transação aberta em chamada externa e não liberar acesso por callback.
-6. Atualizar status/tarefas/handoff e commitar a cada alteração significativa.
+6. Não implementar reembolso/chargeback assumindo um vínculo payment↔Checkout que ainda não foi comprovado.
+7. Atualizar status/tarefas/handoff e commitar a cada alteração significativa.
 
 ## Documentos relacionados
 
