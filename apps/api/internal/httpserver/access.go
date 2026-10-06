@@ -104,10 +104,6 @@ func ensureUserExists(ctx context.Context, pool *pgxpool.Pool, userID uuid.UUID)
 func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 	r := chi.NewRouter()
 
-	// Creates the Firebase Auth account and the matching Postgres row in one
-	// step, so the student shows up in the picker below immediately instead
-	// of only after their first login (syncUserMiddleware normally creates
-	// that row lazily, on first authenticated request).
 	r.Post("/users", func(w http.ResponseWriter, r *http.Request) {
 		var input createUserInput
 		if err := decodeJSON(r, &input); err != nil {
@@ -134,12 +130,6 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 				writeError(w, http.StatusConflict, "email already registered")
 				return
 			}
-			// The Admin SDK error (permission, password policy, invalid
-			// email, quota...) was previously discarded here, leaving both
-			// the server logs and the admin UI with no way to tell why
-			// user creation failed. Logging it is safe (server-side only)
-			// and this whole route is already gated to the single admin
-			// email by adminOnly, so echoing it back is safe too.
 			log.Printf("access: create firebase user %q: %v", email, err)
 			writeError(w, http.StatusBadRequest, "create firebase user: "+err.Error())
 			return
@@ -313,15 +303,18 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 			return
 		}
 
-		if _, err := tx.Exec(r.Context(), "DELETE FROM user_modules WHERE user_id = $1", userID); err != nil {
+		// Administrative assignments are explicit/manual grants. They operate on
+		// the writable storage table and remain unlimited (access_expires_at NULL).
+		if _, err := tx.Exec(r.Context(), "DELETE FROM user_module_access WHERE user_id = $1", userID); err != nil {
 			writeError(w, http.StatusInternalServerError, "clear module access")
 			return
 		}
 		for _, moduleID := range moduleIDs {
 			if _, err := tx.Exec(r.Context(), `
-				INSERT INTO user_modules (user_id, module_id)
-				SELECT $1, id FROM modules WHERE id = $2 AND is_active = true
-				ON CONFLICT DO NOTHING
+				INSERT INTO user_module_access (user_id, module_id, access_expires_at, source_order_id)
+				SELECT $1, id, NULL, NULL FROM modules WHERE id = $2 AND is_active = true
+				ON CONFLICT (user_id, module_id) DO UPDATE
+				SET access_expires_at = NULL, source_order_id = NULL
 			`, userID, moduleID); err != nil {
 				writeError(w, http.StatusInternalServerError, "grant module access")
 				return
