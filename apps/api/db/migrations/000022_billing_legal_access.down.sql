@@ -1,3 +1,5 @@
+DROP VIEW IF EXISTS active_user_modules;
+
 ALTER TABLE user_modules
     DROP COLUMN IF EXISTS source_order_id,
     DROP COLUMN IF EXISTS access_expires_at;
