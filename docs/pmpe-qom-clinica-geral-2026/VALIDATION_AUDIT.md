@@ -1,4 +1,4 @@
-# Diagnóstico de validação — checkpoint 034
+# Diagnóstico de validação — checkpoint 035
 
 Snapshot em 06/10/2026, derivado do corpus: 269 referências, 128 pareamentos definitivos históricos, zero verificadas/publicáveis. 62/62 tópicos têm candidatas; não significa suficiência nem curso concluído. Revisões independentes continuam NOT_RUN; gravidades null.
 
@@ -53,3 +53,7 @@ AOCP 714/588/671 e ENARE SRC-041 não expuseram arquivos na leitura disponível 
 ## Avanço documental 034
 
 Onze referências IAUPE têm P4–P7 PASS_DOCUMENTARY após reconferência textual; uma é anulada. Dez candidatas continuam sem P1–P3/P8–P13 concluídos. As pendências e contagens de aprovação acima permanecem. Quatro mapeamentos corrigidos, incluindo errata AOCP Q13; ver IAUPE_REVIEW.md e GAP_REVIEW.md.
+
+## PMGO — reconciliação 035
+
+[Conferência](PMGO_DOCUMENTARY_REVIEW.md) e [comparação por posição](pmgo-documentary-audit.json): 50 símbolos iguais nos documentos 09/08 e 19/08. Pareceres posteriores SRC-059 reconfirmam três anuladas, sem novas questões; 47 P8 PASS_DOCUMENTARY e três P8 FAIL. Caderno primário, clínica, revisão independente e direitos continuam pendentes. A rota AOCP 419 não foi confirmada como certame PMGO; há conflito com indexação CBMGO. Errata 034: AOCP Q13 retorna HP-05; HP-08 usa candidatas IAUPE Q41/Q45.

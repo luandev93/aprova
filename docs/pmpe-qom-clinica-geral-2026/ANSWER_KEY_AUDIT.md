@@ -103,3 +103,7 @@ Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atual
 ## Reconferência 034
 
 [IAUPE_REVIEW.md](IAUPE_REVIEW.md): dez candidatas e uma anulada reconferidas textualmente; P4–P7 documentais. Quatro classificações corrigidas, sem novas referências ou aprovações. HP-08 agora usa Q41/Q45 regionais IAUPE; AOCP Q13 retorna a HP-05, que inclui quilombos. Revisão independente e direitos pendentes.
+
+## PMGO — reconciliação 035
+
+[Conferência](PMGO_DOCUMENTARY_REVIEW.md) e [comparação por posição](pmgo-documentary-audit.json): 50 símbolos iguais nos documentos 09/08 e 19/08. Pareceres posteriores SRC-059 reconfirmam três anuladas, sem novas questões; 47 P8 PASS_DOCUMENTARY e três P8 FAIL. Caderno primário, clínica, revisão independente e direitos continuam pendentes. A rota AOCP 419 não foi confirmada como certame PMGO; há conflito com indexação CBMGO. Errata 034: AOCP Q13 retorna HP-05; HP-08 usa candidatas IAUPE Q41/Q45.

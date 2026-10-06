@@ -20,7 +20,7 @@ Atualizado em 06/10/2026 · checkpoint 033 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Concluir data efetiva, pareceres, deduplicação textual, revisão independente e direitos das dez candidatas IAUPE reconferidas em IAUPE_REVIEW.md. P4–P7 têm conferência documental, sem aprovação. Obter caderno primário PMGO 2022; resolver Português/retificações PMPE 714/CEPE. HP-08 tem Q41/Q45 IAUPE regionais, mas exige revisão independente; GS-20 ainda tem contexto de saúde pendente. Demonstrar corpus publicável e marco 1 antes de inéditas.
+Obter caderno primário PMGO 2022 por vínculo documental inequívoco; não presumir AOCP 419, cuja identidade está em conflito. Cinquenta símbolos reconciliados e pareceres 19/08 registrados em PMGO_DOCUMENTARY_REVIEW.md. Concluir revisões clínica/independente, aderência, deduplicação e direitos; dez candidatas IAUPE ainda exigem data efetiva, pareceres, revisão e direitos. Resolver Português/retificações PMPE 714/CEPE e contexto de saúde GS-20. Demonstrar corpus publicável e marco 1 antes de inéditas.
 
 ## Histórico significativo
 
@@ -60,12 +60,13 @@ Concluir data efetiva, pareceres, deduplicação textual, revisão independente 
 | 032 | Corrigida HP Q13; GS-20 com candidata e definitivo espelhado; 62/62 tópicos provisórios |
 | 033 | Corrigido bypass de atualização normativa; diagnóstico documental; 48 testes |
 | 034 | Dez candidatas IAUPE reconferidas; quatro classificações corrigidas; P4–P7 documentais, zero aprovadas |
+| 035 | PMGO: 50 símbolos reconciliados; pareceres 19/08 registrados; P8 documental em 47 não anuladas |
 
 ## Integridade e validação
 
 48 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 033 — success](https://github.com/luandev93/aprova/actions/runs/37419167734). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 034 — success](https://github.com/luandev93/aprova/actions/runs/37505530180). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -196,3 +197,7 @@ AOCP 714/588/671, reabertos em 06/10/2026, continuam expondo só navegação; ar
 [Revisão por questão](IAUPE_REVIEW.md): dez candidatas e Q36 anulada reconferidas. Q41 → HP-08, Q42 → HP-05, Q45 → HP-08; Q44 tem contexto pernambucano explícito. P4–P7 PASS_DOCUMENTARY não equivalem a VERIFIED.
 
 Errata do lote 032: HP-05 inclui Formação de Quilombos; AOCP Q13 retorna a HP-05. HP-08 agora tem Q41/Q45 IAUPE como candidatas regionais; continuam 62/62 tópicos provisórios, zero aprovados. Não reutilizar a justificativa anterior que excluía quilombos de HP-05.
+
+## Reconciliação PMGO — lote 035
+
+[Auditoria documental](PMGO_DOCUMENTARY_REVIEW.md): SRC-059 pareceres 19/08 e SRC-060 key 09/08 registrados. Cinquenta símbolos iguais ao definitivo SRC-006; anuladas Q24/25/28 mantidas com P8 FAIL. Outras 47 têm P8 PASS_DOCUMENTARY, sem revisão médica atual ou aprovação. AOCP 419 tem conflito de identidade; caderno primário continua pendente. Contagens: 269 referências, 128 pareamentos, zero verificadas/publicáveis.

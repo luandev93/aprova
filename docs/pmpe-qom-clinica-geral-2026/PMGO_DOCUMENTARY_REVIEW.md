@@ -1,0 +1,21 @@
+# Reconciliação documental PMGO — checkpoint 035
+
+06/10/2026. Clínica Geral, edital 003/2022, tipo 01. As 50 posições do ledger coincidem com a seção do cargo, página 5, no definitivo de 19/08 (SRC-006). A seção do documento de 09/08 (SRC-060) apresenta os mesmos 50 símbolos. Comparação textual; não comparação de hashes ou revisão médica.
+
+O novo documento SRC-059, pareceres publicados em 19/08, mantém na página 3 as anulações Q24/Q25/Q28 já registradas em SRC-007, de 09/08. São os únicos pareceres nessa seção de Clínica Geral. Não transferir alterações da seção Cirurgia Geral imediatamente anterior.
+
+| Tipo 01 | Tipo 02 | Tipo 03 | Tipo 04 | Motivo resumido nos pareceres |
+|---:|---:|---:|---:|---|
+| 24 | 25 | 26 | 27 | Duas alternativas corretas |
+| 25 | 26 | 27 | 28 | Sem alternativa correta |
+| 28 | 29 | 30 | 31 | Informação insuficiente no enunciado |
+
+As três anuladas conservam P8 FAIL, símbolo X e resposta null. Nas outras 47 posições, P8 passa a PASS_DOCUMENTARY com definitivo e pareceres vinculados. Isso registra o resultado histórico desta conferência; não certifica validade clínica atual, todos os recursos possíveis ou revisão independente.
+
+## Busca do caderno primário
+
+SRC-005 e a página paralela da Escola de Governo foram consultadas. O link “2º Tenente” encaminha para AOCP /concursos/419, mas a leitura direta expõe apenas navegação. A indexação de 419 descreve CBMGO, gerando conflito de identidade. Não usar essa rota como prova de vínculo PMGO nem inferir arquivos por nome. O caderno SRC-008 permanece espelho; booklet_primary_verified=false nas 50 referências.
+
+Zero novas referências e zero aprovações. Caderno primário, revisão clínica e independente, deduplicação, aderência e direitos continuam pendentes. A investigação das versões fica em [pmgo-documentary-audit.json](pmgo-documentary-audit.json).
+
+[Pareceres 19/08](https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-PareceresTenente-910.pdf) · [Key 09/08](https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/090822-GabDef-Tenente-d5b.pdf) · [Key 19/08](https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-GabDefTenente-961.pdf).

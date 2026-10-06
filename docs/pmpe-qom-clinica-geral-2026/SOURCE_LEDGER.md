@@ -219,3 +219,12 @@ SRC-044 permanece catálogo secundário; SRC-034, lead oficial sem definitivo pr
 | SRC-058 | https://www.estudegratis.com.br/provas/instituto-aocp-2015-ebserh-analista-administrativo-administracao-he-ufscar | SECONDARY_CATALOG; informa 10/05/2015, não promovida a data primária; link legado AOCP id=66 retornou 404. |
 
 SRC-027 Q13 p.5 relida: quilombos, não revoltas. Correção HP-05→HP-08 sem nova fonte ou questão; revisão regional pendente.
+
+## Reconciliação PMGO — lote 035
+
+| ID | Documento | URL | Conferência / alcance |
+|---|---|---|---|
+| SRC-059 | PMGO 003/2022 · pareceres publicados 19/08/2022 · 11 páginas | https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-PareceresTenente-910.pdf | 2026-10-06; PRIMARY_ACCESSED; Clínica Geral p.3; anulações Q24/25/28 tipo 01, concordantes com SRC-007 |
+| SRC-060 | PMGO 003/2022 · key pós-recursos de 09/08/2022 · 25 páginas | https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/090822-GabDef-Tenente-d5b.pdf | 2026-10-06; PRIMARY_ACCESSED; Clínica Geral tipo 01 p.5; 50/50 símbolos concordam com SRC-006 |
+
+Datas de publicação vêm de SRC-005. Os documentos não são novos cadernos nem novas questões. [Reconciliação](PMGO_DOCUMENTARY_REVIEW.md). Link 2º Tenente em SRC-005 leva a /concursos/419; navegação direta não identifica cargo, enquanto indexação descreve CBMGO. Conflito preservado, sem promoção de caderno primário.
