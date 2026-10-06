@@ -17,6 +17,18 @@ CREATE UNIQUE INDEX legal_documents_one_active_per_type_idx
     ON legal_documents (document_type)
     WHERE is_active;
 
+-- Server-side commercial mapping. A module has at most one canonical offer;
+-- clients identify only the module and can never choose an arbitrary plan/price.
+CREATE TABLE module_offers (
+    module_id UUID PRIMARY KEY REFERENCES modules (id) ON DELETE CASCADE,
+    plan_id UUID NOT NULL REFERENCES plans (id) ON DELETE RESTRICT,
+    is_active BOOLEAN NOT NULL DEFAULT true,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
+CREATE INDEX module_offers_plan_id_idx ON module_offers (plan_id);
+
 CREATE TABLE purchase_orders (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     user_id UUID NOT NULL REFERENCES users (id) ON DELETE RESTRICT,
@@ -93,3 +105,6 @@ COMMENT ON COLUMN user_modules.access_expires_at IS
 
 COMMENT ON COLUMN purchase_orders.checkout_state IS
     'Local checkout creation state. creating prevents concurrent duplicate provider checkout attempts without holding a database transaction open during network I/O.';
+
+COMMENT ON TABLE module_offers IS
+    'Canonical server-side module-to-plan mapping used to derive purchase price. The frontend never selects plan_id or amount_cents.';
