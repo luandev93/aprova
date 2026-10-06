@@ -11,6 +11,7 @@ import (
 	"time"
 
 	"github.com/luandev93/aprova/apps/api/internal/auth"
+	"github.com/luandev93/aprova/apps/api/internal/billing"
 	"github.com/luandev93/aprova/apps/api/internal/config"
 	"github.com/luandev93/aprova/apps/api/internal/db"
 	"github.com/luandev93/aprova/apps/api/internal/httpserver"
@@ -42,7 +43,16 @@ func run() error {
 		return err
 	}
 
-	router := httpserver.NewRouter(pool, verifier, cfg.AllowedOrigins)
+	var router http.Handler
+	if cfg.AsaasAPIKey == "" {
+		router = httpserver.NewRouter(pool, verifier, cfg.AllowedOrigins)
+	} else {
+		asaasClient, err := billing.NewAsaasSandboxClient(cfg.AsaasAPIKey, nil)
+		if err != nil {
+			return err
+		}
+		router = httpserver.NewRouterWithAsaas(pool, verifier, cfg.AllowedOrigins, asaasClient, cfg.CheckoutCallbackBaseURL)
+	}
 
 	srv := &http.Server{
 		Addr:              ":" + cfg.Port,
