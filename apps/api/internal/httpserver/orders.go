@@ -100,20 +100,23 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			return
 		}
 
-		// Pricing fails closed while the current schema has no module-to-plan
-		// relationship. The browser never supplies a price or plan identifier.
-		var activePlanCount int
+		// Pricing is entirely server-side. The module determines the canonical
+		// active offer, which in turn determines the active plan and price.
 		var amountCents int32
 		if err := tx.QueryRow(r.Context(), `
-			SELECT COUNT(*), COALESCE(MIN(price_cents), 0)::integer
-			FROM plans
-			WHERE is_active = true
-		`).Scan(&activePlanCount, &amountCents); err != nil {
-			writeError(w, http.StatusInternalServerError, "load canonical price")
-			return
-		}
-		if activePlanCount != 1 || amountCents <= 0 {
-			writeError(w, http.StatusConflict, "purchase offer is not configured")
+			SELECT p.price_cents
+			FROM module_offers mo
+			JOIN plans p ON p.id = mo.plan_id
+			WHERE mo.module_id = $1
+			  AND mo.is_active = true
+			  AND p.is_active = true
+			  AND p.price_cents > 0
+		`, body.ModuleID).Scan(&amountCents); err != nil {
+			if errors.Is(err, pgx.ErrNoRows) {
+				writeError(w, http.StatusConflict, "purchase offer is not configured")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "load canonical offer")
 			return
 		}
 
