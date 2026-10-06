@@ -47,6 +47,18 @@ export type Plan = {
   updated_at: string;
 };
 
+export type ModuleOffer = {
+  module_id: string;
+  module_name: string;
+  module_slug: string;
+  module_active: boolean;
+  plan_id: string | null;
+  plan_name: string | null;
+  plan_slug: string | null;
+  price_cents: number | null;
+  offer_active: boolean | null;
+};
+
 export type AccessUser = {
   id: string;
   email: string;
@@ -156,7 +168,7 @@ export const updateQuestion = (
 export const deleteQuestion = (courseId: string, subjectId: string, questionId: string) =>
   request<void>(`${questionsBase(courseId, subjectId)}/${questionId}`, { method: "DELETE" });
 
-// Plans
+// Plans and canonical module offers
 
 export const listPlans = () => request<Plan[]>("/api/admin/plans");
 export const createPlan = (input: Omit<Plan, "id" | "created_at" | "updated_at">) =>
@@ -164,6 +176,12 @@ export const createPlan = (input: Omit<Plan, "id" | "created_at" | "updated_at">
 export const updatePlan = (id: string, input: Omit<Plan, "id" | "created_at" | "updated_at">) =>
   request<Plan>(`/api/admin/plans/${id}`, { ...json(input), method: "PUT" });
 export const deletePlan = (id: string) => request<void>(`/api/admin/plans/${id}`, { method: "DELETE" });
+export const listModuleOffers = () => request<ModuleOffer[]>("/api/admin/offers");
+export const setModuleOffer = (moduleId: string, input: { plan_id: string; is_active: boolean }) =>
+  request<{ module_id: string; plan_id: string; is_active: boolean }>(`/api/admin/offers/${moduleId}`, {
+    ...json(input),
+    method: "PUT",
+  });
 
 // User/module permissions
 
