@@ -2,7 +2,7 @@
 
 Atualizado em 06/10/2026 · checkpoint 033 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 48 testes.
+269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 06/10/2026 · checkpoint 033 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter caderno primário PMGO 2022 por vínculo documental inequívoco; não presumir AOCP 419, cuja identidade está em conflito. Cinquenta símbolos reconciliados e pareceres 19/08 registrados em PMGO_DOCUMENTARY_REVIEW.md. Concluir revisões clínica/independente, aderência, deduplicação e direitos; dez candidatas IAUPE ainda exigem data efetiva, pareceres, revisão e direitos. Resolver Português/retificações PMPE 714/CEPE e contexto de saúde GS-20. Demonstrar corpus publicável e marco 1 antes de inéditas.
+Priorizar resolução documental ED-001/002/004: obter programa Português QOM, esclarecer GS-11 e alcance de idioma; rascunho em CLARIFICATION_REQUEST.md não enviado. Retificações/primária integral continuam incompletas. Obter caderno primário PMGO com identidade inequívoca; concluir clínica, revisão independente, aderência, deduplicação e direitos. Marco 1 exige evidências antes de qualquer inédita; checkpoint agora aplica o bloqueio, sem alterar zero aprovações.
 
 ## Histórico significativo
 
@@ -61,12 +61,13 @@ Obter caderno primário PMGO 2022 por vínculo documental inequívoco; não pres
 | 033 | Corrigido bypass de atualização normativa; diagnóstico documental; 48 testes |
 | 034 | Dez candidatas IAUPE reconferidas; quatro classificações corrigidas; P4–P7 documentais, zero aprovadas |
 | 035 | PMGO: 50 símbolos reconciliados; pareceres 19/08 registrados; P8 documental em 47 não anuladas |
+| 036 | Bloqueio de autoria antes do marco 1 aplicado no checkpoint; rascunho de esclarecimento; 52 testes |
 
 ## Integridade e validação
 
-48 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
+52 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 034 — success](https://github.com/luandev93/aprova/actions/runs/37505530180). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 035 — success](https://github.com/luandev93/aprova/actions/runs/37507159666). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -186,7 +187,7 @@ Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atual
 
 ## Atualização normativa e diagnóstico — lote 033
 
-Reproduzido um caminho de aprovação indevida em fixture temporária: todos os gates PASS e clinical_currency CURRENT permitiam VERIFIED com normative_currency PENDING fora de CE-20. Corrigido: toda atualização normativa deve estar CURRENT ou NOT_APPLICABLE após revisão; tópicos explicitamente legais/políticas não aceitam dispensa. Cinco regressões adicionais; suíte com 48 testes. Nenhum registro real aprovado.
+Reproduzido um caminho de aprovação indevida em fixture temporária: todos os gates PASS e clinical_currency CURRENT permitiam VERIFIED com normative_currency PENDING fora de CE-20. Corrigido: toda atualização normativa deve estar CURRENT ou NOT_APPLICABLE após revisão; tópicos explicitamente legais/políticas não aceitam dispensa. Cinco regressões adicionais; suíte com 52 testes. Nenhum registro real aprovado.
 
 [Diagnóstico dos bloqueios](VALIDATION_AUDIT.md): 258 referências sem caderno primário, 208 sem key primário, 139 com anulação desconhecida, 92 com clínica PENDING, 122 com normativa PENDING e 269 com direitos REVIEW_REQUIRED. Contagens sobrepostas, não somar. Corpus permanece 269 referências, 128 pareamentos definitivos e 62/62 tópicos com candidatas; zero aprovadas. Priorizar dez candidatas IAUPE com documentos primários e caderno primário PMGO; revisões independentes e direitos ainda pendentes.
 
@@ -201,3 +202,9 @@ Errata do lote 032: HP-05 inclui Formação de Quilombos; AOCP Q13 retorna a HP-
 ## Reconciliação PMGO — lote 035
 
 [Auditoria documental](PMGO_DOCUMENTARY_REVIEW.md): SRC-059 pareceres 19/08 e SRC-060 key 09/08 registrados. Cinquenta símbolos iguais ao definitivo SRC-006; anuladas Q24/25/28 mantidas com P8 FAIL. Outras 47 têm P8 PASS_DOCUMENTARY, sem revisão médica atual ou aprovação. AOCP 419 tem conflito de identidade; caderno primário continua pendente. Contagens: 269 referências, 128 pareamentos, zero verificadas/publicáveis.
+
+## Marco 1 e esclarecimentos — lote 036
+
+[Pedido documental](CLARIFICATION_REQUEST.md) preparado, não enviado. Consulta AOCP 714 retornou navegação; CEPE retornou Checking language requirements. Busca não autenticou retificação; Português bloqueado e retificações INCOMPLETE.
+
+Checkpoint exige marco 1 APPROVED com oito gates PASS/evidências, revisor/data e estados coerentes antes de original_questions_drafted/validated > 0. Matriz FROZEN, Português CONFIRMED, retificações RECONCILED, capacidade DEMONSTRATED e âncoras verificadas são obrigatórios. Quatro regressões novas, 52 testes; fixtures não aprovam o projeto. Estado real permanece BLOCKED, oito gates PENDING e inéditas zero.

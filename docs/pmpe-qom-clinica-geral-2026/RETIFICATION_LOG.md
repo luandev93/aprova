@@ -38,3 +38,9 @@ SRC-001 reconferida e identificada por hash; repete Português ausente no progra
 AOCP SRC-029 (714), SRC-026 (588) e SRC-034 (671) reabertos: extração retorna navegação comum, sem arquivos do certame. Busca por PMPE 001/2026/Portaria 299/2026 e retificações não trouxe documento primário suficiente para resolver ED-001–004. Resultados de 2024 e de outros certames descartados; nenhuma ausência de retificação comprovada. Retification_status INCOMPLETE e Português bloqueado. Não substituir programa QOM pelo QOPM.
 
 Arquivo ENARE SRC-041 também relido: sem links de caderno/key recuperados. Rota legada ENARE id=604 observada em busca não foi acessível; não usada como prova ou resposta.
+
+## Consulta 036 — 06/10/2026
+
+AOCP SRC-029 /714: 56 linhas de navegação na extração, sem documentos. Consulta CEPE de 30/09 a 06/10, palavra PMPE, e visualização da edição 29/09 retornaram Checking language requirements, sem matérias. Não repetir o resultado antigo de nove títulos como se fosse resultado atual. Buscas PMPE 001/2026, SAD/SDS 299/2026 e retificação não autenticaram documento corretivo. Resultados de outros certames/cargos descartados.
+
+Estado INCOMPLETE; ausência de retificação não comprovada. [Rascunho de esclarecimento](CLARIFICATION_REQUEST.md) não enviado. Nenhum protocolo/resposta. ED-001/002/004 preservados; ED-003 continua com comparação textual anterior, sem bytes/assinatura e auditoria integral resolvidos. Próxima consulta precisa obter documento ou resposta inequívoca, não somente repetir navegação.

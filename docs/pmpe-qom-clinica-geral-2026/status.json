@@ -29,15 +29,15 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Obter caderno primário PMGO 2022 por vínculo documental inequívoco; não presumir AOCP 419, cuja identidade está em conflito. Cinquenta símbolos reconciliados e pareceres 19/08 registrados em PMGO_DOCUMENTARY_REVIEW.md. Concluir revisões clínica/independente, aderência, deduplicação e direitos; dez candidatas IAUPE ainda exigem data efetiva, pareceres, revisão e direitos. Resolver Português/retificações PMPE 714/CEPE e contexto de saúde GS-20. Demonstrar corpus publicável e marco 1 antes de inéditas.",
-  "checkpoint_batch": "035",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_034",
-  "previous_checkpoint_commit": "2a90406c04ac833de9692fc0f511e9b54ec6522e",
+  "next_action": "Priorizar resolução documental ED-001/002/004: obter programa Português QOM, esclarecer GS-11 e alcance de idioma; rascunho em CLARIFICATION_REQUEST.md não enviado. Retificações/primária integral continuam incompletas. Obter caderno primário PMGO com identidade inequívoca; concluir clínica, revisão independente, aderência, deduplicação e direitos. Marco 1 exige evidências antes de qualquer inédita; checkpoint agora aplica o bloqueio, sem alterar zero aprovações.",
+  "checkpoint_batch": "036",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_035",
+  "previous_checkpoint_commit": "b007f4e0598334ed4f6dcf8d69d1713400d08297",
   "historical_key_entries_paired": 128,
   "clinical_references_thematically_coded": 95,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
   "corpus_consistency_check": "PASS_LOCAL",
-  "corpus_regression_tests": 48,
+  "corpus_regression_tests": 52,
   "management_references_thematically_coded": 77,
   "primary_edital_status": "PRIMARY_ANNEX_TEXT_COMPARED_NOT_FROZEN",
   "primary_topics_compared": 62,
@@ -48,5 +48,45 @@
   "history_references_thematically_coded": 21,
   "aocp_references_found": 258,
   "other_board_references_found": 11,
-  "text_mirror_post_resource_entries_transcribed": 40
+  "text_mirror_post_resource_entries_transcribed": 40,
+  "edital_matrix_status": "NOT_FROZEN",
+  "milestone_1_review": {
+    "status": "BLOCKED",
+    "reviewer": null,
+    "reviewed_at": null,
+    "gates": {
+      "repository_audit": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "edital_matrix": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "retifications": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "portuguese": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "anchors": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "blueprint": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "curriculum": {
+        "status": "PENDING",
+        "evidence": null
+      },
+      "capacity": {
+        "status": "PENDING",
+        "evidence": null
+      }
+    }
+  }
 }

@@ -30,3 +30,7 @@ EVIDENCE: SRC-015, matéria oficial CEPE, páginas 1 e 26. ED-001 e ED-002 tamb�
 ## Atualização 018 — cópia e matriz rastreáveis
 
 Reaberta a mesma cópia SRC-001: tabela/anexo visualmente conferidos, 62/62 textos normalizados coincidem, hash registrado. Isso reforça a extração anterior sem resolver ED-001–004. O PDF contém marca PCI e nenhum campo de assinatura foi detectado pelo parser; validação criptográfica continua NOT_RUN. Não promover esta cópia a bytes oficiais. [Relatório](EDITAL_COPY_AUDIT.md).
+
+## Consulta e esclarecimento 036
+
+Nova consulta não resolveu ED-001/002/004 nem completou ED-003. [Rascunho](CLARIFICATION_REQUEST.md) reúne as três perguntas, sem envio ou protocolo. Retificações INCOMPLETE e matriz NOT_FROZEN preservadas; checkpoint aplica a proibição de autoria antes do marco 1. Não usar resumos comerciais para definir programa ausente.

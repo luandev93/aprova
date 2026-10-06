@@ -7,6 +7,47 @@ from pathlib import Path
 from pmpe_corpus import DOC_PATH, ROOT, validate_corpus
 from pmpe_coverage import build_coverage, coverage_errors, expected_files
 from pmpe_progress import build_progress, metric, progress_errors, expected_files as expected_progress
+from pmpe_checkpoint import original_authoring_errors, MILESTONE_1_GATES
+
+
+class OriginalAuthoringGateTest(unittest.TestCase):
+    def approved_fixture(self):
+        return dict(original_questions_drafted=1, original_questions_validated=0,
+                    portuguese_spec_status='CONFIRMED', retification_status='RECONCILED',
+                    edital_matrix_status='FROZEN', corpus_capacity_status='DEMONSTRATED',
+                    anchors_verified=1, milestone_1_review=dict(status='APPROVED',
+                    reviewer='Synthetic fixture reviewer', reviewed_at='2026-10-06',
+                    gates={name: dict(status='PASS', evidence=f'Synthetic evidence for {name}')
+                           for name in MILESTONE_1_GATES}))
+
+    def test_original_draft_requires_milestone_review(self):
+        self.assertTrue(original_authoring_errors({'original_questions_drafted': 1}))
+        self.assertTrue(original_authoring_errors({'original_questions_validated': 1}))
+        self.assertEqual(original_authoring_errors({'original_questions_drafted': 0}), [])
+
+    def test_claimed_approval_cannot_override_unresolved_requirements(self):
+        for field, value in [('portuguese_spec_status', 'BLOCKED_PENDING_OFFICIAL_CONFIRMATION'),
+                             ('retification_status', 'INCOMPLETE'), ('edital_matrix_status', 'NOT_FROZEN'),
+                             ('corpus_capacity_status', 'NOT_DEMONSTRATED'), ('anchors_verified', 0),
+                             ('anchors_verified', True)]:
+            with self.subTest(field=field, value=value):
+                state = self.approved_fixture(); state[field] = value
+                self.assertTrue(original_authoring_errors(state))
+
+    def test_each_milestone_gate_and_review_evidence_is_required(self):
+        for name in MILESTONE_1_GATES:
+            for value in [None, {'status': 'PENDING', 'evidence': 'Recorded evidence'},
+                          {'status': 'PASS', 'evidence': 'NOT_RUN'},
+                          {'status': 'PASS', 'evidence': True}]:
+                with self.subTest(gate=name, value=value):
+                    state = self.approved_fixture(); state['milestone_1_review']['gates'][name] = value
+                    self.assertTrue(original_authoring_errors(state))
+        for field, value in [('reviewer', 'PENDING'), ('reviewed_at', '2026-02-30'), ('status', 'BLOCKED')]:
+            state = self.approved_fixture(); state['milestone_1_review'][field] = value
+            self.assertTrue(original_authoring_errors(state))
+
+    def test_complete_synthetic_milestone_is_accepted(self):
+        self.assertEqual(original_authoring_errors(self.approved_fixture()), [])
 
 
 class CorpusIntegrityTest(unittest.TestCase):

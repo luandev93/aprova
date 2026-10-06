@@ -5,7 +5,7 @@ import json
 import re
 import subprocess
 from pathlib import Path
-from pmpe_corpus import validate_corpus
+from pmpe_corpus import validate_corpus, has_review_evidence, has_review_date
 from pmpe_coverage import coverage_errors
 from pmpe_progress import progress_errors
 
@@ -18,6 +18,39 @@ ANSWER_KEY_AUDIT ANTI_REUSE_REPORT QUALITY_GATES RED_TEAM_REPORT STATUS HANDOFF 
 COUNTS = '''past_questions_found past_questions_verified past_questions_publishable
 original_questions_drafted original_questions_validated total_validated
 subjects_complete lessons_complete'''.split()
+
+MILESTONE_1_GATES = ('repository_audit', 'edital_matrix', 'retifications',
+                     'portuguese', 'anchors', 'blueprint', 'curriculum', 'capacity')
+
+def original_authoring_errors(state):
+    """Require recorded milestone evidence before any original drafting."""
+    if not (state.get('original_questions_drafted', 0) or state.get('original_questions_validated', 0)):
+        return []
+    errors = []
+    review = state.get('milestone_1_review')
+    if not isinstance(review, dict):
+        return ['Original authoring requires milestone 1 review']
+    if review.get('status') != 'APPROVED':
+        errors.append('Original authoring requires approved milestone 1')
+    if not has_review_evidence(review.get('reviewer')) or not has_review_date(review.get('reviewed_at')):
+        errors.append('Milestone 1 requires reviewer and valid review date')
+    gates = review.get('gates')
+    if not isinstance(gates, dict):
+        gates = {}
+    for name in MILESTONE_1_GATES:
+        gate = gates.get(name)
+        if not isinstance(gate, dict) or gate.get('status') != 'PASS' or not has_review_evidence(gate.get('evidence')):
+            errors.append(f'Milestone 1 requires PASS with evidence: {name}')
+    for field, expected in (('portuguese_spec_status', 'CONFIRMED'),
+                            ('retification_status', 'RECONCILED'),
+                            ('edital_matrix_status', 'FROZEN'),
+                            ('corpus_capacity_status', 'DEMONSTRATED')):
+        if state.get(field) != expected:
+            errors.append(f'Milestone 1 unresolved: {field}')
+    anchors = state.get('anchors_verified')
+    if type(anchors) is not int or anchors < 1:
+        errors.append('Milestone 1 requires verified AOCP anchors')
+    return errors
 
 def validate(root=ROOT):
     doc = root / 'docs/pmpe-qom-clinica-geral-2026'
@@ -41,6 +74,7 @@ def validate(root=ROOT):
         errors.append('Validated originals exceed drafted originals')
     if state['total_validated'] != state['past_questions_publishable'] + state['original_questions_validated']:
         errors.append('Total must count publishable historical + validated originals only')
+    errors.extend(original_authoring_errors(state))
     for field in ('phase', 'branch', 'base_commit', 'latest_commit', 'updated_at', 'next_action'):
         if not state.get(field):
             errors.append(f'Missing continuity field: {field}')

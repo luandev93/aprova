@@ -65,3 +65,9 @@ SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contrast
 VERIFIED exige normative_currency CURRENT ou NOT_APPLICABLE; PENDING, UNKNOWN, NOT_RUN, null e booleanos não comprovam revisão concluída. CURRENT obrigatório em CE-20; GS-01/03/04/05/08/12/15/16/17/19; SP-02/03/04/05/07/08/09/10/11/12/13. Lista explícita vinculada à matriz atual, mantida em NORMATIVE_TOPICS; mudanças no edital exigem reconciliação dessa lista. Tópicos de teoria/história podem usar NOT_APPLICABLE após revisão e evidências dos gates, sem dispensa automática por disciplina.
 
 Fixtures temporárias reproduzem o bypass antigo e testam política de atenção domiciliar, licitação, aceitação de revisão normativa completa e teoria de projetos sem atualização legal aplicável. 48 testes; nenhum registro real aprovado. Essa proteção estrutura a revisão, não executa a análise normativa nem autentica o revisor.
+
+## Autoria condicionada ao marco 1 — lote 036
+
+O checkpoint antes só verificava a relação entre contagens de inéditas; agora recusa qualquer contagem positiva sem milestone_1_review aprovado, revisor, data válida e oito gates PASS com evidência: auditoria do repositório, matriz, retificações, Português, âncoras, blueprint, currículo e capacidade. Estados concretos são confrontados: matriz FROZEN, Português CONFIRMED, retificações RECONCILED, capacidade DEMONSTRATED e ao menos uma âncora verificada. PASS_DOCUMENTARY não libera autoria.
+
+Quatro regressões verificam ausência de revisão, aprovação alegada com requisitos bloqueados, cada gate/evidência/revisor/data e caminho positivo sintético. São 52 testes. O controle exige registro consistente, mas não autentica o parecer, autoria do revisor nem suficiência pedagógica. Estado real BLOCKED/PENDING, zero inéditas e zero aprovações.
