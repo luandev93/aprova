@@ -35,5 +35,8 @@ jobs:
       - name: Test support endpoint
         run: go test ./internal/httpserver -run 'TestSupportHandler' -count=1
 
+      - name: Test billing rules
+        run: go test ./internal/billing -count=1
+
       - name: Build API
         run: go build ./cmd/api

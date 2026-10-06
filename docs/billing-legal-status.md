@@ -21,6 +21,7 @@ Compra direta de acesso ao APROVA, integração Asaas, liberação automática, 
 - [x] Arquitetura de segurança e fluxo documentados em `docs/billing-legal-asaas.md`.
 - [x] Serviço puro de cálculo do vencimento implementado em `internal/billing`, com semântica de limite exclusivo após o 30º dia completo.
 - [x] Testes unitários do cálculo cobrem virada de ano, ano bissexto e entradas inválidas.
+- [x] Regras puras de transição de pagamento e validação constante do token do webhook, com testes de duplicidade, eventos fora de ordem, reembolso e chargeback.
 - [ ] Endpoint autenticado de criação de pedido.
 - [ ] Cliente Asaas sandbox.
 - [ ] Webhook Asaas autenticado e idempotente.
@@ -38,3 +39,9 @@ Compra direta de acesso ao APROVA, integração Asaas, liberação automática, 
 ## Estado de release
 
 Schema e cálculo de vencimento foram criados na branch, mas **nenhuma migration foi aplicada em produção**. Não há credenciais Asaas no repositório e nenhum checkout real foi ativado.
+
+## Continuidade — 2026-10-06
+
+Regras de pagamento em `internal/billing/payment.go`: cancelamento tardio não remove compra paga; confirmação repetida não concede acesso novamente; confirmação tardia não reativa reembolso/chargeback. Reversão de disputa exige reconciliação explícita. A revogação deve atingir somente acesso cuja `source_order_id` corresponde ao pedido, preservando histórico e concessões manuais/outras compras. O futuro handler deve autenticar, validar vínculo/valor/moeda e persistir evento, pedido e acesso em transação com bloqueio do pedido. Estas funções ainda não estão conectadas a rotas ou ao banco.
+
+CI agora executa `go test ./internal/billing -count=1`. Execução local indisponível (toolchain Go ausente); resultado remoto deve ser conferido antes de release. Próximo passo: endpoint autenticado de pedido com preço definido no servidor e aceite das versões legais vigentes; depois cliente Asaas sandbox e webhook transacional. Parceiros permanecem fora do escopo.
