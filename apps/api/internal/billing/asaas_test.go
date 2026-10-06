@@ -63,7 +63,9 @@ func TestAsaasCreateCheckout(t *testing.T) {
 		}
 
 		w.Header().Set("Content-Type", "application/json")
-		_, _ = w.Write([]byte(`{"id":"checkout-abc"}`))
+		if err := json.NewEncoder(w).Encode(map[string]string{"id": "checkout-abc"}); err != nil {
+			t.Fatalf("encode response: %v", err)
+		}
 	}))
 	defer server.Close()
 
@@ -127,7 +129,7 @@ func TestAsaasCreateCheckoutRejectsInvalidInputBeforeHTTP(t *testing.T) {
 func TestAsaasCreateCheckoutDoesNotExposeErrorBody(t *testing.T) {
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		w.WriteHeader(http.StatusUnauthorized)
-		_, _ = w.Write([]byte(`{"secret":"provider-sensitive-payload"}`))
+		_, _ = w.Write([]byte("provider-sensitive-payload"))
 	}))
 	defer server.Close()
 
