@@ -17,8 +17,6 @@ CREATE UNIQUE INDEX legal_documents_one_active_per_type_idx
     ON legal_documents (document_type)
     WHERE is_active;
 
--- Server-side commercial mapping. A module has at most one canonical offer;
--- clients identify only the module and can never choose an arbitrary plan/price.
 CREATE TABLE module_offers (
     module_id UUID PRIMARY KEY REFERENCES modules (id) ON DELETE CASCADE,
     plan_id UUID NOT NULL REFERENCES plans (id) ON DELETE RESTRICT,
@@ -65,9 +63,6 @@ CREATE INDEX purchase_orders_module_id_idx ON purchase_orders (module_id);
 CREATE INDEX purchase_orders_status_idx ON purchase_orders (status);
 CREATE INDEX purchase_orders_checkout_state_idx ON purchase_orders (checkout_state);
 
--- Immutable-per-order paid entitlement history. user_modules remains the
--- effective access row used by the application, while this table lets a future
--- refund/chargeback recompute an older still-valid paid entitlement safely.
 CREATE TABLE module_access_grants (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     user_id UUID NOT NULL REFERENCES users (id) ON DELETE RESTRICT,
@@ -125,8 +120,19 @@ ALTER TABLE user_modules
 
 CREATE INDEX user_modules_access_expires_at_idx ON user_modules (access_expires_at);
 
+-- Single source of truth for student-facing authorization. NULL keeps
+-- legacy/manual grants unlimited; paid rows disappear from this view exactly
+-- when their exclusive expiration boundary is reached.
+CREATE VIEW active_user_modules AS
+SELECT user_id, module_id, created_at, access_expires_at, source_order_id
+FROM user_modules
+WHERE access_expires_at IS NULL OR access_expires_at > now();
+
 COMMENT ON COLUMN user_modules.access_expires_at IS
     'NULL preserves legacy/manual access. Paid access expires at the purchase order access_expires_at, normally exam_date + 30 days.';
+
+COMMENT ON VIEW active_user_modules IS
+    'Student-facing authorization view. Includes legacy/manual unlimited access and paid access whose exclusive expiry is still in the future.';
 
 COMMENT ON COLUMN purchase_orders.checkout_state IS
     'Local checkout creation state. creating prevents concurrent duplicate provider checkout attempts without holding a database transaction open during network I/O.';
