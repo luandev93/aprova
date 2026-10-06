@@ -123,7 +123,7 @@ export function PublicHome() {
         .public-home__career-top{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:center}.public-home__career-fox{position:relative;min-height:130px;display:grid;place-items:center;color:#1f6ab8;background:linear-gradient(145deg,#f4f9ff,#e7f1fd);border:1px solid #d8e7f7;border-radius:20px}.public-home__career-badge{position:absolute;right:12px;bottom:12px;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:#fff;border:1px solid #c9dced;color:#0d58b0;box-shadow:0 5px 14px rgba(15,77,158,.12)}
         .public-home__career small{font-size:11px;color:#0d58b0;font-weight:850;text-transform:uppercase;letter-spacing:.08em}.public-home__career h3{font-size:24px;line-height:1.1;margin:6px 0 8px}.public-home__career-summary{margin:0;color:#536a83;line-height:1.5;font-size:14px}.public-home__career ul{margin:20px 0 0;padding-left:19px;color:#52677f;font-size:13px;line-height:1.6}.public-home__career-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.public-home__career-note{font-size:11px;line-height:1.5;color:#74879c;margin-top:12px}
         .public-home__notice{margin-top:16px;padding:14px 16px;border-radius:14px;background:#fff8df;border:1px solid #f0dea2;color:#725b16;font-size:13px;line-height:1.55}
-        .public-home__footer{border-top:1px solid #d9e4f1;padding:28px 0 44px;color:#697d94;font-size:12px}.public-home__footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}
+        .public-home__footer{border-top:1px solid #d9e4f1;padding:28px 0 44px;color:#697d94;font-size:12px}.public-home__footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.public-home__footer-links{display:flex;gap:12px}.public-home__footer-links a{color:#0f5cab;text-decoration:none;font-weight:800}
         @media(max-width:900px){.public-home__hero{grid-template-columns:1fr;padding-top:36px}.public-home__hero-art{min-height:360px}.public-home__stats{grid-template-columns:repeat(2,1fr)}.public-home__grid3,.public-home__tracks,.public-home__career-grid{grid-template-columns:1fr}.public-home__section-head{align-items:flex-start;flex-direction:column}.public-home__link{display:none}}
         @media(max-width:560px){.public-home__container{width:min(100% - 24px,1180px)}.public-home__header{height:68px}.public-home h1{font-size:42px}.public-home__lead{font-size:16px}.public-home__actions,.public-home__career-actions{display:grid;grid-template-columns:1fr}.public-home__primary,.public-home__secondary,.public-home__official,.public-home__pending{width:100%;text-align:center}.public-home__stats{grid-template-columns:1fr 1fr}.public-home__hero-art{min-height:300px;border-radius:24px}.public-home__hero-fox{transform:scale(1.25)}.public-home__section{padding:52px 0}.public-home__career{padding:20px}.public-home__career-top{grid-template-columns:1fr}.public-home__footer-row{flex-direction:column;align-items:flex-start}}
         @media(max-width:380px){.public-home h1{font-size:36px}.public-home__stats{grid-template-columns:1fr}.public-home__badge{font-size:10px}.public-home__hero-art{min-height:260px}.public-home__hero-fox{transform:scale(1.05)}}
@@ -137,6 +137,8 @@ export function PublicHome() {
             <a href="#pmpe" className="public-home__link">PMPE</a>
             <a href="#cargos" className="public-home__link">Cargos</a>
             <a href="#plataforma" className="public-home__link">A plataforma</a>
+            <Link href="/demonstracao" className="public-home__link">Demonstração</Link>
+            <Link href="/ajuda" className="public-home__link">Ajuda</Link>
             <Link href="/login" className="public-home__login">Entrar</Link>
           </nav>
         </header>
@@ -151,6 +153,7 @@ export function PublicHome() {
             </p>
             <div className="public-home__actions">
               <a href={INTEREST_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__primary">Quero ser avisado</a>
+              <Link href="/demonstracao" className="public-home__secondary">Ver como funciona</Link>
               <Link href="/login" className="public-home__secondary">Já sou aluno</Link>
               <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__official">Página oficial do concurso</a>
             </div>
@@ -179,19 +182,11 @@ export function PublicHome() {
           </div>
           <div className="public-home__tracks">
             <a href="#soldado" className="public-home__track" aria-label="Ver detalhes de Soldado QPMG">
-              <div>
-                <small>Trilha em preparação</small>
-                <h3>Soldado QPMG</h3>
-                <p>Preparação orientada à prova objetiva, redação e aos pontos de corte previstos no edital.</p>
-              </div>
+              <div><small>Trilha em preparação</small><h3>Soldado QPMG</h3><p>Preparação orientada à prova objetiva, redação e aos pontos de corte previstos no edital.</p></div>
               <span className="public-home__track-cta">Ver detalhes do cargo →</span>
             </a>
             <a href="#medico" className="public-home__track" aria-label="Ver detalhes de Oficial Médico Clínica Geral">
-              <div>
-                <small>Trilha em preparação</small>
-                <h3>Oficial Médico · Clínica Geral</h3>
-                <p>Foco no conteúdo específico, Saúde Pública e Gestão de Saúde, com leitura orientada pelo edital.</p>
-              </div>
+              <div><small>Trilha em preparação</small><h3>Oficial Médico · Clínica Geral</h3><p>Foco no conteúdo específico, Saúde Pública e Gestão de Saúde, com leitura orientada pelo edital.</p></div>
               <span className="public-home__track-cta">Ver detalhes do cargo →</span>
             </a>
           </div>
@@ -200,53 +195,32 @@ export function PublicHome() {
 
       <section className="public-home__section" id="cargos" style={{ paddingTop: 24 }}>
         <div className="public-home__container">
-          <div className="public-home__section-head">
-            <h2>Detalhes por cargo.</h2>
-            <p>A raposa permanece discreta e assume apenas a identidade visual da profissão, sem competir com a informação principal.</p>
-          </div>
+          <div className="public-home__section-head"><h2>Detalhes por cargo.</h2><p>A raposa permanece discreta e assume apenas a identidade visual da profissão, sem competir com a informação principal.</p></div>
           <div className="public-home__career-grid">
             {careers.map((career) => (
               <article className="public-home__career" id={career.id} key={career.id}>
                 <div className="public-home__career-top">
                   <CareerFox profession={career.profession} />
-                  <div>
-                    <small>{career.eyebrow}</small>
-                    <h3>{career.title}</h3>
-                    <p className="public-home__career-summary">{career.summary}</p>
-                  </div>
+                  <div><small>{career.eyebrow}</small><h3>{career.title}</h3><p className="public-home__career-summary">{career.summary}</p></div>
                 </div>
-                <ul>
-                  {career.details.map((detail) => <li key={detail}>{detail}</li>)}
-                </ul>
+                <ul>{career.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
                 <div className="public-home__career-actions">
                   <span className="public-home__pending" aria-label={`Inscrição oficial de ${career.eyebrow} ainda não liberada pela banca`}>Inscrição oficial · aguardando AOCP</span>
                   <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__secondary" aria-label={`Abrir editais e publicações oficiais de ${career.eyebrow}`}>Editais e publicações oficiais</a>
                 </div>
-                <p className="public-home__career-note">
-                  O portal oficial do Instituto AOCP ainda não apresenta link específico de inscrição para este concurso. O APROVA não intermedeia inscrições; quando a banca liberar o acesso, o CTA poderá apontar diretamente para o fluxo oficial.
-                </p>
+                <p className="public-home__career-note">O portal oficial do Instituto AOCP ainda não apresenta link específico de inscrição para este concurso. O APROVA não intermedeia inscrições; quando a banca liberar o acesso, o CTA poderá apontar diretamente para o fluxo oficial.</p>
               </article>
             ))}
           </div>
-          <div className="public-home__notice">
-            O APROVA não realiza a inscrição no concurso. Consulte sempre o portal oficial do Instituto AOCP para editais, comunicados e liberação do formulário de inscrição.
-          </div>
+          <div className="public-home__notice">O APROVA não realiza a inscrição no concurso. Consulte sempre o portal oficial do Instituto AOCP para editais, comunicados e liberação do formulário de inscrição.</div>
         </div>
       </section>
 
       <section className="public-home__section" id="plataforma" style={{ paddingTop: 26 }}>
         <div className="public-home__container">
-          <div className="public-home__section-head">
-            <h2>Uma plataforma feita para manter o aluno em movimento.</h2>
-            <p>Interface limpa, progresso objetivo e feedback rápido para o estudo continuar fluindo sem transformar animação ou som em barreira.</p>
-          </div>
+          <div className="public-home__section-head"><h2>Uma plataforma feita para manter o aluno em movimento.</h2><p>Interface limpa, progresso objetivo e feedback rápido para o estudo continuar fluindo sem transformar animação ou som em barreira.</p></div>
           <div className="public-home__grid3">
-            {differentiators.map((item) => (
-              <article className="public-home__card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </article>
-            ))}
+            {differentiators.map((item) => <article className="public-home__card" key={item.title}><h3>{item.title}</h3><p>{item.text}</p></article>)}
           </div>
         </div>
       </section>
@@ -255,6 +229,7 @@ export function PublicHome() {
         <div className="public-home__container public-home__footer-row">
           <Logo size={28} />
           <span>Dados de divulgação baseados no Edital de Abertura 001/2026. Banca: Instituto AOCP. Trilhas PMPE em preparação.</span>
+          <div className="public-home__footer-links"><Link href="/demonstracao">Demonstração</Link><Link href="/ajuda">Ajuda</Link></div>
         </div>
       </footer>
     </main>
