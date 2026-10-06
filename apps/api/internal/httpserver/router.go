@@ -71,6 +71,7 @@ func adminRouter(pool *pgxpool.Pool, q *sqlc.Queries, verifier *auth.Verifier) c
 	r := chi.NewRouter()
 	r.Mount("/courses", coursesRouter(pool, q))
 	r.Mount("/plans", plansRouter(q))
+	r.Mount("/offers", moduleOffersRouter(pool))
 	r.Mount("/subscriptions", subscriptionsRouter(q))
 	r.Mount("/users/{userID}/subscription", userSubscriptionRouter(q))
 	r.Mount("/access", accessRouter(pool, verifier))
