@@ -71,8 +71,6 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 			a := billing.PaymentCanceled
 			action = &a
 		default:
-			// Ignore unknown future Checkout events safely, but do not persist them
-			// as processed because they are outside the configured event contract.
 			writeJSON(w, http.StatusOK, map[string]string{"status": "ignored"})
 			return
 		}
@@ -163,24 +161,7 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 			}
 
 			if transition.GrantAccess {
-				_, err = tx.Exec(r.Context(), `
-					INSERT INTO user_modules (user_id, module_id, access_expires_at, source_order_id)
-					VALUES ($1, $2, $3, $4)
-					ON CONFLICT (user_id, module_id) DO UPDATE
-					SET access_expires_at = CASE
-					        WHEN user_modules.source_order_id IS NULL THEN user_modules.access_expires_at
-					        WHEN user_modules.access_expires_at IS NULL THEN NULL
-					        WHEN user_modules.access_expires_at >= EXCLUDED.access_expires_at THEN user_modules.access_expires_at
-					        ELSE EXCLUDED.access_expires_at
-					    END,
-					    source_order_id = CASE
-					        WHEN user_modules.source_order_id IS NULL THEN NULL
-					        WHEN user_modules.access_expires_at IS NULL THEN user_modules.source_order_id
-					        WHEN user_modules.access_expires_at >= EXCLUDED.access_expires_at THEN user_modules.source_order_id
-					        ELSE EXCLUDED.source_order_id
-					    END
-				`, userID, moduleID, accessExpiresAt, orderID)
-				if err != nil {
+				if err := recordPaidModuleAccess(r.Context(), tx, userID, moduleID, orderID, accessExpiresAt); err != nil {
 					writeError(w, http.StatusInternalServerError, "grant paid module access")
 					return
 				}
