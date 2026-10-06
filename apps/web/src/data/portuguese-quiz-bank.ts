@@ -12,6 +12,8 @@ import { PORTUGUESE_QUIZ_BATCH_11 } from "@/data/portuguese-quiz-batch-11";
 import { PORTUGUESE_QUIZ_BATCH_12 } from "@/data/portuguese-quiz-batch-12";
 import { PORTUGUESE_QUIZ_BATCH_13 } from "@/data/portuguese-quiz-batch-13";
 import { PORTUGUESE_QUIZ_BATCH_14 } from "@/data/portuguese-quiz-batch-14";
+import { PORTUGUESE_QUIZ_BATCH_15 } from "@/data/portuguese-quiz-batch-15";
+import { PORTUGUESE_QUIZ_BATCH_16 } from "@/data/portuguese-quiz-batch-16";
 
 export const PORTUGUESE_QUIZ_BANK = [
   ...PORTUGUESE_QUIZ_ITEMS,
@@ -28,4 +30,6 @@ export const PORTUGUESE_QUIZ_BANK = [
   ...PORTUGUESE_QUIZ_BATCH_12,
   ...PORTUGUESE_QUIZ_BATCH_13,
   ...PORTUGUESE_QUIZ_BATCH_14,
+  ...PORTUGUESE_QUIZ_BATCH_15,
+  ...PORTUGUESE_QUIZ_BATCH_16,
 ];
