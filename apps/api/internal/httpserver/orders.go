@@ -223,7 +223,7 @@ func createCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.H
 			writeError(w, http.StatusUnauthorized, "unauthenticated")
 			return
 		}
-		orderID, err := pathUUID(r, "orderID")
+		orderID, err := uuid.Parse(chi.URLParam(r, "orderID"))
 		if err != nil {
 			writeError(w, http.StatusBadRequest, "invalid order id")
 			return
