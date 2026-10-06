@@ -19,7 +19,8 @@ Compra direta de acesso ao APROVA, integração Asaas, liberação automática, 
 - [x] Modelagem de eventos idempotentes de webhook criada.
 - [x] `user_modules` preparado para `access_expires_at` e `source_order_id`.
 - [x] Arquitetura de segurança e fluxo documentados em `docs/billing-legal-asaas.md`.
-- [ ] Serviço de cálculo do vencimento.
+- [x] Serviço puro de cálculo do vencimento implementado em `internal/billing`, com semântica de limite exclusivo após o 30º dia completo.
+- [x] Testes unitários do cálculo cobrem virada de ano, ano bissexto e entradas inválidas.
 - [ ] Endpoint autenticado de criação de pedido.
 - [ ] Cliente Asaas sandbox.
 - [ ] Webhook Asaas autenticado e idempotente.
@@ -30,10 +31,10 @@ Compra direta de acesso ao APROVA, integração Asaas, liberação automática, 
 - [ ] Termos de Compra.
 - [ ] Termos de Uso.
 - [ ] Política de Privacidade.
-- [ ] Testes de API/banco.
+- [ ] Testes de integração de API/banco.
 - [ ] Smoke test sandbox.
 - [ ] Canário.
 
 ## Estado de release
 
-Schema criado na branch, mas **nenhuma migration foi aplicada em produção**. Não há credenciais Asaas no repositório e nenhum checkout real foi ativado.
+Schema e cálculo de vencimento foram criados na branch, mas **nenhuma migration foi aplicada em produção**. Não há credenciais Asaas no repositório e nenhum checkout real foi ativado.
