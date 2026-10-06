@@ -5,4 +5,5 @@ ALTER TABLE user_modules
 DROP TABLE IF EXISTS payment_webhook_events;
 DROP TABLE IF EXISTS legal_acceptances;
 DROP TABLE IF EXISTS purchase_orders;
+DROP TABLE IF EXISTS module_offers;
 DROP TABLE IF EXISTS legal_documents;
