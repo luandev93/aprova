@@ -6,36 +6,41 @@ Branch: `feat/mascote-raposa-visual-refresh`. Atualizado em 06/10/2026. Implemen
 
 | Pedido | Estado | Entrega / pendente |
 |---|---|---|
-| Configurar valores no admin | PARCIAL | Admin planos edita preços em BRL; pedido autenticado já usa preço somente do servidor e falha fechado com oferta ambígua; falta vínculo módulo↔oferta antes do checkout real |
-| Termos de aceite por etapa | PARCIAL | Pedido já exige/grava versões ativas de Termos de Compra + Privacidade; documentos completos, primeiro acesso e publicação das versões ainda pendentes |
+| Configurar valores no admin | PARCIAL | Admin planos edita preços em BRL; pedido autenticado usa preço somente do servidor e falha fechado com oferta ambígua; falta vínculo módulo↔oferta antes do release |
+| Termos de aceite por etapa | PARCIAL | Pedido exige/grava versões ativas de Termos de Compra + Privacidade; documentos completos, primeiro acesso e publicação das versões ainda pendentes |
 | Demonstração do produto | IMPLEMENTADO | `/demonstracao`, com sessão ilustrativa; ampliar simulados/diagnóstico depois |
 | Tutorial dos campos com imagens | PARCIAL | `/ajuda` explica áreas/controles; faltam capturas reais por tela/campo |
 | Expandir profissionalismo das páginas, especialmente home | PARCIAL | Primeiro lote de UI e home entregue; revisão integral/browser ainda pendentes |
 | Home fiel à referência, logo fiel, rodapé e menus funcionais | IMPLEMENTADO | Referência aplicada, PublicBrand/raposas originais e destinos funcionais |
 | Corrigir fontes ilegíveis | IMPLEMENTADO | Cores explícitas em marca/títulos de páginas públicas claras |
-| Cards dos cargos sem poluir a home e detalhes antes de compra | IMPLEMENTADO | Entrada única → 10 preparatórios → detalhes → consulta ao atendimento; compra real pendente |
+| Cards dos cargos sem poluir a home e detalhes antes de compra | IMPLEMENTADO | Entrada única → 10 preparatórios → detalhes → consulta ao atendimento; compra pública real ainda não liberada |
 | Favicon/atalhos com novo logo | IMPLEMENTADO | ICO/SVG/Apple/PWA, manifest/cache versionados; publicação e aparelhos pendentes |
 | Anunciar prévia EBSERH/HU Brasil | IMPLEMENTADO | Card → `/concursos/hu-brasil` → demonstração/WhatsApp/fontes |
 | Tutorial de instalação na página adequada | IMPLEMENTADO | `/ajuda/instalacao`, ligado à ajuda e rodapés |
 | Citar ausência de dois logins simultâneos nos termos | IMPLEMENTADO NA MINUTA | Conta pessoal e uma sessão ativa; cláusula compartilhada com tutorial; termos completos/aceites ainda pendentes |
 | Card HU com mesma identidade PMPE | IMPLEMENTADO | `PublicContestCard` único, fotos/azul/seta compartilhados |
 | Outra pessoa com jaleco branco; resto do card aprovado | IMPLEMENTADO E APROVADO | Imagem própria em `trilha-hu-brasil.webp`; commit `88506dd`, CI #118 SUCCESS |
-| Endpoint autenticado de pedido | IMPLEMENTADO NA BRANCH | `POST /api/orders`: módulo + aceite; preço/versões legais/vencimento definidos no servidor; sem Asaas real e sem deploy |
-| Cliente Asaas sandbox | IMPLEMENTADO ISOLADAMENTE | `internal/billing/asaas.go`, Checkout hospedado, PIX/cartão, testes HTTP; ainda não ligado à rota e sem credencial no repo |
-| Atualizar tudo para outro chat continuar sem retrabalho | IMPLEMENTADO | Handoff, quadro, status, README e AGENTS; checkpoints atualizados a cada grande alteração |
+| Endpoint autenticado de pedido | IMPLEMENTADO NA BRANCH | `POST /api/orders`: módulo + aceite; preço/versões legais/vencimento definidos no servidor; sem deploy |
+| Cliente Asaas sandbox | IMPLEMENTADO NA BRANCH | Checkout hospedado, PIX/cartão, `access_token`, URL segura e testes locais; nenhuma credencial no repo |
+| Checkout por pedido | IMPLEMENTADO NA BRANCH | `POST /api/orders/{orderID}/checkout`; claim atômico e estado `not_started/creating/ready/failed` evitam duplicidade concorrente; reutiliza Checkout pronto |
+| Webhook Asaas | IMPLEMENTADO NA BRANCH | `POST /api/webhooks/asaas`, `asaas-access-token`, idempotência por `event.id`, `CHECKOUT_PAID` concede acesso; CI #33 SUCCESS |
+| Atualizar tudo para outro chat continuar sem retrabalho | IMPLEMENTADO | Handoff/quadro/status/AGENTS mantidos; checkpoints registrados a cada grande alteração |
 | Manter branch atualizada a cada grande alteração/tarefa | ORIENTAÇÃO PERMANENTE | Registrar tarefa, implementar/verificar, atualizar docs e enviar checkpoint antes da entrega |
 
 ## Backlog ativo
 
-- Criar vínculo canônico módulo/preparatório↔oferta/preço após reconciliar a sequência real de migrations.
-- Ligar pedido ao cliente Asaas sandbox, persistir `provider_checkout_id`, depois webhook autenticado/idempotente, liberação automática, remarcação, reembolso/chargeback e testes de banco.
+- Reconciliar a sequência/schema real de produção antes de renumerar/aplicar a migration de billing; branch histórica não é fonte canônica suficiente.
+- Criar vínculo canônico módulo/preparatório↔oferta/preço sem aceitar `plan_id` arbitrário do navegador.
+- Implementar reembolso/chargeback e revogação somente do acesso cujo `source_order_id` pertence ao pedido afetado.
+- Adicionar testes de integração PostgreSQL para pedido, claim concorrente de checkout, idempotência do webhook e concessão/revogação de acesso.
 - Termos de Uso/Compra e Política de Privacidade completos; aceite versionado pré-compra, primeiro acesso e atualização aplicável.
-- Reconciliação com migrations e Single Active Login da produção antes de integração/deploy.
+- Reconciliação do Single Active Login da produção antes de integração/deploy.
+- Smoke test Asaas sandbox real com segredos em ambiente/secret manager; callback nunca confirma pagamento.
 - Capturas reais do tutorial, revisão das páginas restantes e teste com aluno/conta de teste.
 - Sons/skins finais com arquivos, licença e validação; sem habilitar caminhos ausentes.
-- Testes browser/mobile/instalação, SMTP real, sandbox Asaas real, canário e smoke test.
+- Testes browser/mobile/instalação, SMTP real, canário e smoke test.
 
-Parceiros/afiliados permanecem fora do escopo. Nenhum deploy/migration/importação desta sessão.
+Parceiros/afiliados permanecem fora do escopo. **Nenhum deploy, migration ou chamada real ao Asaas nesta sessão.**
 
 ## Como manter este quadro
 
