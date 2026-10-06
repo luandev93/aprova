@@ -87,7 +87,9 @@ export default function AjudaPage() {
       title="Entenda cada parte do APROVA."
       description="Consulte o que cada área faz, como usar seus controles e como continuar quando surgir uma dúvida."
     >
-      <nav className="guide-index" aria-label="Índice do tutorial"><strong>Encontre uma área</strong><div>{sections.map((item) => <a href={`#${item.id}`} key={item.id}>{item.title}</a>)}</div></nav>
+      <nav className="guide-index" aria-label="Índice do tutorial"><strong>Encontre uma área</strong><div><Link href="/ajuda/instalacao">Instalar no celular ou computador</Link>{sections.map((item) => <a href={`#${item.id}`} key={item.id}>{item.title}</a>)}</div></nav>
+      <section className="public-guide__section" aria-labelledby="help-install-title"><div className="public-guide__card"><h2 id="help-install-title">Instale o APROVA para abrir com um toque.</h2><p>Veja o passo a passo para Android, iPhone e computador, além das orientações para alternar dispositivos com uma sessão ativa por vez.</p><div className="public-guide__actions"><Link href="/ajuda/instalacao" className="public-guide__button primary">Abrir tutorial de instalação</Link></div></div></section>
+
       <section className="public-guide__section">
         <h2 className="public-guide__section-title">Como usar a plataforma.</h2>
         <p className="public-guide__section-copy">O fluxo recomendado é simples: escolha o módulo, entre no curso, avance pelas matérias e aulas, pratique questões e acompanhe seu desempenho no painel inicial.</p>

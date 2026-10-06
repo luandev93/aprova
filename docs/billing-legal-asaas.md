@@ -56,6 +56,14 @@ Texto-base:
 
 Ações: `Aceitar e continuar` e `Sair`.
 
+### Conta pessoal e sessão única — regra definida em 2026-10-06
+
+Cada conta é pessoal e intransferível e admite somente uma sessão de login ativa por vez. Dois logins simultâneos, inclusive em dispositivos ou navegadores diferentes, não são permitidos. Instalação PWA e atalhos não concedem outra sessão. O aluno pode alternar dispositivos encerrando a sessão anterior.
+
+A cláusula autorizada pelo proprietário está na minuta `apps/web/src/lib/platform-use-terms.ts`, versão `2026-10-06-draft.1`, disponível em `/termos-de-uso` e explicada em `/ajuda/instalacao#acesso`. A página identifica explicitamente a minuta; ela não constitui os Termos de Uso completos e não registra aceite.
+
+Na futura compra e no primeiro acesso, o documento completo deve conter a cláusula de sessão única, com versão e hash registrados no aceite. Mostrar também, junto à caixa de aceite: **Conta pessoal: apenas uma sessão de login ativa por vez.** Instalar ou abrir outro navegador não deve contornar o controle no servidor. Validar a integração com o controle já usado em produção antes do canário; esta alteração de texto não implementa nem testa o bloqueio técnico de sessões.
+
 ### Evidência do aceite
 
 Registrar no mínimo:

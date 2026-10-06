@@ -90,4 +90,4 @@ Animações existentes respeitam `prefers-reduced-motion`. Scrollbars são globa
 
 Referências recebidas de raposa são a fonte da geometria, sem redesenho. FoxArtwork mantém os PNG originais e altera apenas a cor de apresentação via filtro SVG; detalhes em docs/brand-reference-assets.md. PublicBrand usa degradês com IDs únicos por instância.
 
-O anúncio EBSERH/HU Brasil usa o azul escuro da home como contraste, texto branco e ciano claro, sem substituir o destaque PMPE. A prévia separa planejamento, fonte jornalística e publicação oficial; contato via WhatsApp não simula inscrição ou compra. Favicon e atalhos reutilizam a geometria do PublicBrand em public/brand/aprova-mark.svg.
+O anúncio EBSERH/HU Brasil usa o mesmo PublicContestCard da PMPE: banner fotográfico azul, título branco, recorte à esquerda e seta circular. O asset médico é ilustrativo e não representa vínculo com a instituição. A prévia separa planejamento, fonte jornalística e publicação oficial; contato via WhatsApp não simula inscrição ou compra. Favicon e atalhos reutilizam a geometria do PublicBrand em public/brand/aprova-mark.svg.

@@ -76,3 +76,7 @@ Lint, Next typegen, TypeScript, build e scripts de assets/quiz. Auditoria estát
 ## Catálogo público
 
 Home → preparatórios → detalhe → consulta ao atendimento. public-catalog.ts possui os 10 metadados fornecidos pelo proprietário, sem preços ou autorização. Lista estática: revisar quando publicação mudar. Compra posterior deve usar oferta e preço do backend, aceite versionado e checkout; a consulta atual abre WhatsApp e não cria pedido.
+
+## Instalação e condições da conta
+
+Ajuda → tutorial de instalação → instruções por dispositivo; rodapés oferecem o mesmo destino. A regra de sessão única é decisão expressa do proprietário em 06/10/2026, documentada em docs/installation-and-account-help.md e docs/billing-legal-asaas.md. platform-use-terms.ts é a fonte única da cláusula compartilhada com a minuta pública; não há aceite local ou publicação em legal_documents. A integração técnica de sessões deve ser reconciliada com a implementação de produção antes de release.

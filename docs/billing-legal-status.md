@@ -30,7 +30,8 @@ Compra direta de acesso ao APROVA, integração Asaas, liberação automática, 
 - [ ] Tela de compra e aceite pré-checkout.
 - [ ] Gate de aceite no primeiro acesso.
 - [ ] Termos de Compra.
-- [ ] Termos de Uso.
+- [x] Minuta da cláusula de conta pessoal e uma sessão ativa por vez, disponível para consulta em `/termos-de-uso` (2026-10-06-draft.1).
+- [ ] Termos de Uso completos e versão final para os aceites.
 - [ ] Política de Privacidade.
 - [ ] Testes de integração de API/banco.
 - [ ] Smoke test sandbox.

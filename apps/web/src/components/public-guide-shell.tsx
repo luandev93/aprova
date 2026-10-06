@@ -32,6 +32,7 @@ export function PublicGuideShell({
         .public-guide__step{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start}.public-guide__step-index{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#e8f2ff;color:#0f5cab;font-weight:900;border:1px solid #cfe0f2}.public-guide__step strong{display:block;margin:2px 0 5px}.public-guide__step span{display:block;color:#63778e;line-height:1.55;font-size:13px}
         .public-guide__actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.public-guide__button{display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:0 18px;border-radius:11px;font-size:13px;font-weight:850;text-decoration:none;border:1px solid #c5d6e8;color:#164b84;background:#fff}.public-guide__button.primary{background:#145fb4;color:#fff;border-color:#145fb4}.public-guide__note{margin-top:18px;padding:14px 16px;border:1px solid #d5e3f1;border-radius:14px;background:#f5f9fe;color:#536b84;font-size:13px;line-height:1.6}
         .public-guide__footer{border-top:1px solid #d9e4f1;padding:26px 0 38px;color:#6a7e94;font-size:12px}.public-guide__footer-row{display:flex;align-items:center;justify-content:space-between;gap:18px}
+        .public-guide__footer-links{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.public-guide__footer-links a{color:#0b4f9c;display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:750}.public-guide__footer-links a:hover{text-decoration:underline}
         @media(max-width:820px){.public-guide__hero{grid-template-columns:1fr;padding-top:34px}.public-guide__fox{min-height:220px}.public-guide__grid,.public-guide__grid.two{grid-template-columns:1fr}.public-guide__nav a:not(.primary){display:none}}
         @media(max-width:520px){.public-guide__container{width:min(100% - 24px,1120px)}.public-guide__hero{padding-bottom:36px}.public-guide h1{font-size:40px}.public-guide__lead{font-size:16px}.public-guide__actions{display:grid}.public-guide__button{width:100%}.public-guide__footer-row{align-items:flex-start;flex-direction:column}}
       `}</style>
@@ -57,7 +58,7 @@ export function PublicGuideShell({
       <footer className="public-guide__footer">
         <div className="public-guide__container public-guide__footer-row">
           <PublicBrand />
-          <span>APROVA · estudo orientado, prática e progresso em um só fluxo.</span>
+          <div className="public-guide__footer-links"><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso (minuta)</Link><span>APROVA · estudo orientado, prática e progresso em um só fluxo.</span></div>
         </div>
       </footer>
     </main>
