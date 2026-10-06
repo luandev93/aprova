@@ -14,7 +14,7 @@ A sessão de 06/10 retomou a frente billing/legal exatamente do pendente registr
 
 **Validação visual mais recente:** Validate Web #118, **SUCCESS**, para `88506dd`.
 
-**Validação API/billing desta sessão:** Validate Support API #10, #11 e #12 **SUCCESS**; #13 foi disparado para o ajuste final do mock do cliente Asaas e deve ser conferido pelo próximo chat antes de avançar. O workflow executa teste HTTP selecionado, `go test ./internal/billing -count=1` e `go build ./cmd/api`.
+**Validação API/billing desta sessão:** Validate Support API #10, #11, #12 e #13 **SUCCESS**. O baseline funcional mais recente é `6f21f7548c05109be03a2d46b51edf73e3442cb0`; o workflow executa teste HTTP selecionado, `go test ./internal/billing -count=1` e `go build ./cmd/api`.
 
 ### Histórico recente útil
 
@@ -27,7 +27,7 @@ A sessão de 06/10 retomou a frente billing/legal exatamente do pendente registr
 | `47dfbbe57c48eb6f7e3ce773703385249a8e5412` | Pedido autenticado com preço/aceites no servidor e correção de calendário da prova; API CI #10 SUCCESS |
 | `155359f5629091d4118402d610bd02d59b427b00` | Cliente Asaas sandbox para Checkout hospedado; API CI #11 SUCCESS |
 | `869981094f1044d6b526a1813fff33ec62db4d24` | Testes contratuais do cliente Asaas; API CI #12 SUCCESS |
-| `6f21f7548c05109be03a2d46b51edf73e3442cb0` | Mock de resposta do Checkout via encoder JSON; API CI #13 disparado |
+| `6f21f7548c05109be03a2d46b51edf73e3442cb0` | Mock de resposta do Checkout via encoder JSON; API CI #13 SUCCESS |
 
 ## O que está entregue na branch
 
@@ -74,7 +74,7 @@ Auxiliar Administrativo, Médico Plantonista (Exu), Farmacêutico, GCM, Professo
 
 | Ordem | Próximo trabalho | Critério de avanço |
 |---|---|---|
-| 1 | Conferir CI #13 e HEAD remoto; depois reconciliar a relação módulo/preparatório↔oferta/preço com a linha canônica de migrations | Não aplicar/renumerar migration sem conhecer a sequência real de produção; preservar o fail-closed atual |
+| 1 | Conferir HEAD remoto; reconciliar a relação módulo/preparatório↔oferta/preço com a linha canônica de migrations | Não aplicar/renumerar migration sem conhecer a sequência real de produção; preservar o fail-closed atual |
 | 2 | Ligar pedido persistido ao cliente Asaas sandbox, salvar `provider_checkout_id` e retornar o identificador/URL de Checkout | Chave/callbacks apenas por ambiente/secret; não manter transação DB aberta durante chamada externa; definir estratégia segura de retry/duplicidade |
 | 3 | Webhook Asaas autenticado/idempotente e transação de pagamento/acesso | Testar duplicidade, ordem de eventos, vínculo/valor/moeda, reembolso/chargeback; não liberar por callback/success URL |
 | 4 | Compra, liberação, vencimento, aceites pré-compra/primeiro acesso e termos/política completos | API/banco com evidência de versão/hash; smoke em sandbox real antes de qualquer canário |
@@ -109,7 +109,7 @@ O cliente `internal/billing/asaas.go` está implementado separadamente para sand
 - API CI #10 SUCCESS no endpoint de pedido + correção de data.
 - API CI #11 SUCCESS no cliente Asaas sandbox.
 - API CI #12 SUCCESS nos testes contratuais do cliente.
-- API CI #13 foi disparado para `6f21f754...`; conferir conclusão antes de usar como novo baseline funcional.
+- API CI #13 SUCCESS para `6f21f754...`; este é o baseline funcional mais recente da API/billing nesta sessão.
 - Nenhum teste desta sessão atingiu PostgreSQL de produção ou Asaas real. `httptest` valida contrato local do cliente, não credencial/sandbox externo.
 - Nenhuma migration foi aplicada e nenhum deploy/revisão Cloud Run foi criado nesta sessão.
 - Local/browser mobile não foi usado nesta sessão; não declarar instalação/login/end-to-end validados por estes commits.
@@ -129,7 +129,7 @@ Para API, o workflow atual executa teste HTTP selecionado, `go test ./internal/b
 
 ## Operação no próximo chat
 
-1. Ler `AGENTS.md`, este handoff e `docs/billing-legal-status.md`; conferir branch, HEAD e CI #13.
+1. Ler `AGENTS.md`, este handoff e `docs/billing-legal-status.md`; conferir branch e HEAD remoto.
 2. Não refazer itens visuais aprovados.
 3. Antes de migration ou oferta por módulo, obter a sequência canônica/schema real de produção. O repositório/branch base histórica não basta para inferir isso.
 4. Ao ligar Asaas, não colocar segredo no frontend/repo, não manter transação DB aberta durante rede externa e não usar callback como confirmação financeira.
