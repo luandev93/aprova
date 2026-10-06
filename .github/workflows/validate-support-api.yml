@@ -71,3 +71,8 @@ jobs:
         env:
           PGPASSWORD: postgres
         run: psql -h 127.0.0.1 -U postgres -d aprova_test -v ON_ERROR_STOP=1 -f db/tests/billing_access.sql
+
+      - name: Test paid grant fallback on PostgreSQL 16
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_test?sslmode=disable
+        run: go test ./internal/httpserver -run TestPaidAccessGrantFallbackIntegration -count=1
