@@ -1,0 +1,81 @@
+-- Billing, legal acceptance and time-limited access groundwork.
+-- This migration is intentionally provider-agnostic at the database layer.
+
+CREATE TABLE legal_documents (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    document_type TEXT NOT NULL CHECK (document_type IN ('purchase_terms', 'platform_terms', 'privacy_policy')),
+    version TEXT NOT NULL,
+    title TEXT NOT NULL,
+    content_sha256 TEXT NOT NULL CHECK (content_sha256 ~ '^[0-9a-f]{64}$'),
+    published_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    is_active BOOLEAN NOT NULL DEFAULT true,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    UNIQUE (document_type, version)
+);
+
+CREATE UNIQUE INDEX legal_documents_one_active_per_type_idx
+    ON legal_documents (document_type)
+    WHERE is_active;
+
+CREATE TABLE purchase_orders (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL REFERENCES users (id) ON DELETE RESTRICT,
+    module_id UUID NOT NULL REFERENCES modules (id) ON DELETE RESTRICT,
+    amount_cents INTEGER NOT NULL CHECK (amount_cents >= 0),
+    currency TEXT NOT NULL DEFAULT 'BRL' CHECK (currency = 'BRL'),
+    status TEXT NOT NULL DEFAULT 'pending'
+        CHECK (status IN ('pending', 'paid', 'canceled', 'refunded', 'chargeback')),
+    provider TEXT NOT NULL DEFAULT 'asaas',
+    external_reference TEXT NOT NULL UNIQUE,
+    provider_checkout_id TEXT UNIQUE,
+    provider_payment_id TEXT,
+    access_expires_at TIMESTAMPTZ NOT NULL,
+    paid_at TIMESTAMPTZ,
+    canceled_at TIMESTAMPTZ,
+    refunded_at TIMESTAMPTZ,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    CHECK (access_expires_at > created_at)
+);
+
+CREATE INDEX purchase_orders_user_id_idx ON purchase_orders (user_id);
+CREATE INDEX purchase_orders_module_id_idx ON purchase_orders (module_id);
+CREATE INDEX purchase_orders_status_idx ON purchase_orders (status);
+
+CREATE TABLE legal_acceptances (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL REFERENCES users (id) ON DELETE RESTRICT,
+    legal_document_id UUID NOT NULL REFERENCES legal_documents (id) ON DELETE RESTRICT,
+    order_id UUID REFERENCES purchase_orders (id) ON DELETE RESTRICT,
+    acceptance_context TEXT NOT NULL
+        CHECK (acceptance_context IN ('purchase', 'first_access', 'policy_update')),
+    accepted_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    ip_address INET,
+    user_agent TEXT,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    UNIQUE (user_id, legal_document_id, order_id, acceptance_context)
+);
+
+CREATE INDEX legal_acceptances_user_id_idx ON legal_acceptances (user_id);
+CREATE INDEX legal_acceptances_order_id_idx ON legal_acceptances (order_id);
+
+CREATE TABLE payment_webhook_events (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    provider TEXT NOT NULL DEFAULT 'asaas',
+    provider_event_id TEXT NOT NULL,
+    event_type TEXT NOT NULL,
+    payload_sha256 TEXT NOT NULL CHECK (payload_sha256 ~ '^[0-9a-f]{64}$'),
+    processed_at TIMESTAMPTZ,
+    processing_error TEXT,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    UNIQUE (provider, provider_event_id)
+);
+
+ALTER TABLE user_modules
+    ADD COLUMN access_expires_at TIMESTAMPTZ,
+    ADD COLUMN source_order_id UUID REFERENCES purchase_orders (id) ON DELETE SET NULL;
+
+CREATE INDEX user_modules_access_expires_at_idx ON user_modules (access_expires_at);
+
+COMMENT ON COLUMN user_modules.access_expires_at IS
+    'NULL preserves legacy/manual access. Paid access expires at the purchase order access_expires_at, normally exam_date + 30 days.';
