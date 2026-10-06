@@ -4,6 +4,7 @@ package httpserver
 import (
 	"encoding/json"
 	"net/http"
+	"strings"
 
 	"github.com/go-chi/chi/v5"
 	"github.com/go-chi/chi/v5/middleware"
@@ -11,10 +12,30 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 
 	"github.com/luandev93/aprova/apps/api/internal/auth"
+	"github.com/luandev93/aprova/apps/api/internal/billing"
 	"github.com/luandev93/aprova/apps/api/internal/db/sqlc"
 )
 
+type checkoutRuntime struct {
+	client          *billing.AsaasClient
+	callbackBaseURL string
+}
+
 func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string) http.Handler {
+	return newRouter(pool, verifier, allowedOrigins, nil)
+}
+
+// NewRouterWithAsaas enables only the hosted Checkout creation path. Payment
+// confirmation still depends on the authenticated/idempotent webhook path.
+func NewRouterWithAsaas(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string, client *billing.AsaasClient, callbackBaseURL string) http.Handler {
+	var checkout *checkoutRuntime
+	if client != nil {
+		checkout = &checkoutRuntime{client: client, callbackBaseURL: strings.TrimRight(callbackBaseURL, "/")}
+	}
+	return newRouter(pool, verifier, allowedOrigins, checkout)
+}
+
+func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string, checkout *checkoutRuntime) http.Handler {
 	q := sqlc.New(pool)
 	r := chi.NewRouter()
 	r.Use(middleware.RequestID); r.Use(middleware.RealIP); r.Use(middleware.Logger); r.Use(middleware.Recoverer)
@@ -31,8 +52,9 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 			r.Get("/student/modules", studentModulesHandler(pool))
 			r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
 			// Purchase orders are authenticated and derive price/legal versions on
-			// the server. Provider checkout remains a separate sandbox step.
-			r.Mount("/orders", ordersRouter(pool))
+			// the server. Checkout is optional and remains sandbox-configured until
+			// the release gates explicitly enable a provider credential.
+			r.Mount("/orders", ordersRouter(pool, checkout))
 			// courseStudyRouter owns both course listing (GET /) and a single
 			// course's content (GET /{courseID}); this used to also be registered
 			// inline here, which duplicated the same route.
