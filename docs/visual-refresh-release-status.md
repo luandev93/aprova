@@ -54,16 +54,18 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Barra vertical de desempenho exibe acertos em verde e erros em vermelho com totais acumulados.
 - [x] Migração do `localStorage` v1 preserva totais e itens já vistos ao adotar o histórico v2.
 - [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
-- [x] Banco atual: **600/1.000 itens** distribuídos em onze lotes.
+- [x] Banco atual: **650/1.000 itens** distribuídos em doze lotes.
+- [x] A partir do item 601, padrão editorial elevado para maior fidelidade CEBRASPE/CESPE: mais reescrita, preservação de sentido, inferência, coesão, períodos contextualizados e interação entre regras.
 - [x] Banco agregado centralizado em `portuguese-quiz-bank.ts`, reduzindo alterações no componente a cada novo lote.
 - [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
 - [x] Diagnóstico do guard informa os IDs conflitantes quando encontra enunciado duplicado.
 - [x] CI executa `npm run validate:quiz` antes de lint/build.
-- [ ] Expandir de 600 para 1.000 itens únicos.
+- [ ] Expandir de 650 para 1.000 itens únicos mantendo o padrão de alta fidelidade CEBRASPE/CESPE adotado a partir do item 601.
+- [ ] Após completar 1.000 itens, auditar os 600 primeiros e substituir questões excessivamente diretas por itens de maior densidade cognitiva.
 - [ ] Vincular itens de “já caiu” somente quando houver referência oficial verificável; não atribuir prova/banca por inferência.
 - [ ] Considerar persistência no backend em fase posterior para sincronização entre dispositivos.
 
-Meta editorial: **1.000 questões únicas**, sem limite diário, priorizando pegadinhas clássicas, cobranças recorrentes e questões inspiradas em provas reais sem cópia literal.
+Meta editorial: **1.000 questões únicas**, sem limite diário. A partir do item 601, priorizar julgamento contextual, reescrita, efeitos de sentido, inferência, coesão, regência/concordância em contexto e pegadinhas que exijam combinação de regras, aproximando o banco do padrão CEBRASPE/CESPE sem copiar itens literalmente.
 
 ### Feedback de estudo
 
