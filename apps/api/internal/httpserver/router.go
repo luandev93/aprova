@@ -19,18 +19,23 @@ import (
 type checkoutRuntime struct {
 	client          *billing.AsaasClient
 	callbackBaseURL string
+	webhookToken    string
 }
 
 func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string) http.Handler {
 	return newRouter(pool, verifier, allowedOrigins, nil)
 }
 
-// NewRouterWithAsaas enables only the hosted Checkout creation path. Payment
-// confirmation still depends on the authenticated/idempotent webhook path.
-func NewRouterWithAsaas(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string, client *billing.AsaasClient, callbackBaseURL string) http.Handler {
+// NewRouterWithAsaas enables hosted Checkout + authenticated webhook transport.
+// Financial confirmation still occurs only inside the webhook transaction.
+func NewRouterWithAsaas(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string, client *billing.AsaasClient, callbackBaseURL, webhookToken string) http.Handler {
 	var checkout *checkoutRuntime
 	if client != nil {
-		checkout = &checkoutRuntime{client: client, callbackBaseURL: strings.TrimRight(callbackBaseURL, "/")}
+		checkout = &checkoutRuntime{
+			client:          client,
+			callbackBaseURL: strings.TrimRight(callbackBaseURL, "/"),
+			webhookToken:    strings.TrimSpace(webhookToken),
+		}
 	}
 	return newRouter(pool, verifier, allowedOrigins, checkout)
 }
@@ -39,25 +44,20 @@ func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	q := sqlc.New(pool)
 	r := chi.NewRouter()
 	r.Use(middleware.RequestID); r.Use(middleware.RealIP); r.Use(middleware.Logger); r.Use(middleware.Recoverer)
-	r.Use(cors.Handler(cors.Options{AllowedOrigins: allowedOrigins, AllowedMethods: []string{"GET","POST","PUT","PATCH","DELETE","OPTIONS"}, AllowedHeaders: []string{"Authorization","Content-Type"}, AllowCredentials: true}))
+	r.Use(cors.Handler(cors.Options{AllowedOrigins: allowedOrigins, AllowedMethods: []string{"GET","POST","PUT","PATCH","DELETE","OPTIONS"}, AllowedHeaders: []string{"Authorization","Content-Type","asaas-access-token"}, AllowCredentials: true}))
 	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
-		// The support form lives on the login screen, so this endpoint must be
-		// available before authentication. It still has strict validation,
-		// honeypot filtering and per-IP throttling in supportHandler.
+		// Public transport endpoints still enforce their own authentication.
 		r.Post("/support", supportHandler(sendSupportEmail))
+		if checkout != nil && checkout.webhookToken != "" {
+			r.Post("/webhooks/asaas", asaasWebhookHandler(pool, checkout.webhookToken))
+		}
 
 		r.Group(func(r chi.Router) {
 			r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
 			r.Get("/student/modules", studentModulesHandler(pool))
 			r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
-			// Purchase orders are authenticated and derive price/legal versions on
-			// the server. Checkout is optional and remains sandbox-configured until
-			// the release gates explicitly enable a provider credential.
 			r.Mount("/orders", ordersRouter(pool, checkout))
-			// courseStudyRouter owns both course listing (GET /) and a single
-			// course's content (GET /{courseID}); this used to also be registered
-			// inline here, which duplicated the same route.
 			r.Mount("/courses",courseStudyRouter(pool)); r.Mount("/student",studentExperienceRouter(pool)); r.Mount("/student/mock-exams",mockExamsRouter(pool))
 			r.Route("/admin",func(r chi.Router){r.Use(adminOnly);r.Mount("/",adminRouter(pool,q,verifier))})
 		})
