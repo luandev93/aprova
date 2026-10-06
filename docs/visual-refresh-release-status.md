@@ -49,6 +49,10 @@ Decisão de produto em 05/10/2026: retirar o sistema de patentes do Dashboard e 
 - [x] Ordem aleatória sem repetir item dentro do ciclo enquanto houver questão inédita no banco.
 - [x] Progresso do ciclo e aproveitamento persistidos em `localStorage`.
 - [x] Novo ciclo não apaga histórico agregado de acertos/erros.
+- [x] Histórico estruturado por questão guarda resposta marcada e permite revisão navegável.
+- [x] Seta para trás consulta questões já respondidas; seta para frente percorre o histórico e só libera nova questão depois da resposta atual.
+- [x] Barra vertical de desempenho exibe acertos em verde e erros em vermelho com totais acumulados.
+- [x] Migração do `localStorage` v1 preserva totais e itens já vistos ao adotar o histórico v2.
 - [x] Tipos editoriais: pegadinha clássica, cobrança recorrente e inédita APROVA.
 - [x] Banco atual: **400/1.000 itens** distribuídos em sete lotes.
 - [x] Guard editorial automático valida IDs únicos, enunciados únicos, presença de gabarito e explicação, tamanho mínimo e equilíbrio Certo/Errado.
