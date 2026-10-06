@@ -30,6 +30,9 @@ func NewRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 			r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
 			r.Get("/student/modules", studentModulesHandler(pool))
 			r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
+			// Purchase orders are authenticated and derive price/legal versions on
+			// the server. Provider checkout remains a separate sandbox step.
+			r.Mount("/orders", ordersRouter(pool))
 			// courseStudyRouter owns both course listing (GET /) and a single
 			// course's content (GET /{courseID}); this used to also be registered
 			// inline here, which duplicated the same route.
