@@ -32,8 +32,8 @@ jobs:
           go-version: "1.25.x"
           cache-dependency-path: apps/api/go.sum
 
-      - name: Test support endpoint
-        run: go test ./internal/httpserver -run 'TestSupportHandler' -count=1
+      - name: Test support and webhook transport
+        run: go test ./internal/httpserver -run 'Test(SupportHandler|AsaasWebhook)' -count=1
 
       - name: Test billing rules
         run: go test ./internal/billing -count=1
