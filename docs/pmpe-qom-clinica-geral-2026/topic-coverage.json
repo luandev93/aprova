@@ -3,11 +3,8 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 60,
-  "topics_without_candidates": [
-    "HP-08",
-    "GS-20"
-  ],
+  "topics_with_candidates": 62,
+  "topics_without_candidates": [],
   "topics_with_publishable_references": 0,
   "unmapped_references": [
     {
@@ -237,15 +234,14 @@
     {
       "topic_id": "HP-05",
       "text": "Movimentos de resistência e emancipacionistas - Formação de Quilombos, Insurreição Pernambucana (1654), Guerra dos Mascates (1710), Revolução Pernambucana (1817), Confederação do Equador (1824), Guerra dos Cabanos (1835), Revolução Praieira (1848)",
-      "references_found": 8,
+      "references_found": 7,
       "annulled_references": 0,
-      "non_annulled_candidates": 8,
+      "non_annulled_candidates": 7,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMPE-IAUPE-2018-SOLDADO-01-Q039",
         "PMPE-IAUPE-2018-SOLDADO-01-Q041",
-        "PMPE-AOCP-2024-SOLDADO-T02-Q013",
         "PMPE-AOCP-2024-SOLDADO-T02-Q015",
         "PMPE-AOCP-2024-SOLDADO-T02-Q016",
         "PMPE-AOCP-2024-SOLDADO-T02-Q017",
@@ -285,12 +281,14 @@
     {
       "topic_id": "HP-08",
       "text": "Aspectos afro-brasileiros em Pernambuco",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "PMPE-AOCP-2024-SOLDADO-T02-Q013"
+      ]
     },
     {
       "topic_id": "GS-01",
@@ -562,12 +560,14 @@
     {
       "topic_id": "GS-20",
       "text": "Gestão de projetos em saúde",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "UFSCAR-2015-ADMIN-Q033"
+      ]
     },
     {
       "topic_id": "GS-21",

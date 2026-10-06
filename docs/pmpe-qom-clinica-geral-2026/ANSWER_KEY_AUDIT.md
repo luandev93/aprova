@@ -91,3 +91,11 @@ SRC-054 espelhado, T1050013N, edital 04/2023, Saúde Coletiva; bloco comum Q1–
 Sete candidatas específicas tipo 01: três GS e quatro SP. Corpus com 268 referências (257 AOCP + 11 IAUPE), zero aprovadas; 127 pareamentos definitivos. Coleta permanece 60/62 tópicos; HP-08 e GS-20 ainda sem candidatas. [Auditoria](SES_SC_RESEARCH.md).
 
 SRC-055 é espelho do caderno; respostas null, versão UNKNOWN, anulação PENDING. Caderno/key primários, pareceres, data, direitos e revisão independente pendentes. Q37 trata risco genérico e Q49 licitação: menções a projeto nas alternativas não comprovam gestão de projetos em saúde. Sem inéditas antes do marco 1. CI lote 030 confirmado success; 43 testes.
+
+## Lacunas e pareamento UFSCAR — lote 032
+
+Corrigida a classificação PMPE tipo 02 Q13, de HP-05 para HP-08 após releitura de SRC-027; mesma referência, sem duplicação. Adicionada uma candidata GS-20, UFSCAR Administração Q33/SRC-056, com definitivo espelhado SRC-057, resposta histórica B. São 269 referências (258 AOCP + 11 IAUPE), 128 pareamentos definitivos (61 primários/67 espelhados) e zero aprovadas.
+
+Coleta: 62/62 tópicos com candidatas, zero lacunas iniciais. Isso não demonstra suficiência, subtemas cobertos, frequência, capacidade ≥2.000 ou autorização de inéditas. HP-08 trata quilombos genéricos sob o bloco História PE; GS-20 trata PMBOK em concurso hospitalar, sem caso aplicado à saúde. Aderência regional/hospitalar e revisão independente pendentes. [Auditoria](GAP_REVIEW.md).
+
+Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atualização permanecem pendentes. CI lote 031 confirmado success; 43 testes. Próxima frente: validação documental e revisão de aderência, Português/retificações e capacidade, antes de ampliar volumes ou autorar inéditas.

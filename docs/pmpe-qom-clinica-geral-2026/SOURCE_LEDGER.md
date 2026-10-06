@@ -209,3 +209,13 @@ SRC-041 continua lead oficial sem gabarito desta área/tipo recuperado.
 | SRC-055 | https://arquivos.qconcursos.com/prova/arquivo_prova/147899/instituto-aocp-2026-ses-sc-medico-auditor-prova.pdf | MIRROR_PDF_TEXT_READ; 19 páginas, T0535081N, Médico Auditor tipo 01, edital 001/2025, tarde; sete posições específicas selecionadas. Data efetiva, primária/key/direitos pendentes. |
 
 SRC-044 permanece catálogo secundário; SRC-034, lead oficial sem definitivo próprio recuperado. SRC-045 não foi usado como PDF de gabarito.
+
+## Lote 032 — UFSCAR e correção de HP
+
+| ID | URL | Estado em 06/10/2026 |
+|---|---|---|
+| SRC-056 | https://www.estudegratis.com.br/images/provas/33538-instituto-aocp-2015-ebserh-analista-administrativo-administracao-he-ufscar-prova.pdf | MIRROR_PDF_TEXT_READ; 11 páginas, Administração, concurso 01/2015, edital 04, tarde; Q33 p.8 selecionada. Tipo/data/primária pendentes. |
+| SRC-057 | https://www.estudegratis.com.br/images/provas/33538-instituto-aocp-2015-ebserh-analista-administrativo-administracao-he-ufscar-gabarito.pdf | FINAL_MIRROR_ACCESSED_PRIMARY_PENDING; quatro páginas, Gabarito Definitivo, edital administrativo 04 retificado; seção Administração p.2 Q33=B; conferência textual, visual independente pendente. |
+| SRC-058 | https://www.estudegratis.com.br/provas/instituto-aocp-2015-ebserh-analista-administrativo-administracao-he-ufscar | SECONDARY_CATALOG; informa 10/05/2015, não promovida a data primária; link legado AOCP id=66 retornou 404. |
+
+SRC-027 Q13 p.5 relida: quilombos, não revoltas. Correção HP-05→HP-08 sem nova fonte ou questão; revisão regional pendente.

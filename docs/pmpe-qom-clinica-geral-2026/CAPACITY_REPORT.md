@@ -13,9 +13,9 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–054.
 | Não classificados | 0 | 0 | — |
 | Total de referências | 261 | 0 | 3.000 |
 
-268 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 76, HP 21, SP 33 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
-**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 33 candidatas; Gestão tem 76 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF cinco IFPB e três Médico Auditor SES-SC) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
+**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 33 candidatas; Gestão tem 77 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF cinco IFPB três Médico Auditor SES-SC e uma UFSCAR) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
 INFERENCE: coletar primeiro HP, SP e gestão aplicada reduz lacunas que a coleta apenas médica não resolve. O CFO PMPE 2018 oficial consultado não contém História PE; não incluí-lo como fonte de HP nem confundir CFO com Soldado. Soldado PMPE 2024 é lead AOCP, sem caderno primário pareado nesta frente.
 
@@ -43,7 +43,7 @@ Lote 017: sete GS e cinco SP da SES-SC 2026; gestão deixa de depender só de um
 
 173 referências, 41/62 tópicos com candidatas não marcadas como anuladas, 21 sem, zero publicáveis. [Mapa atual](TOPIC_COVERAGE.md) deriva do corpus; snapshots anteriores preservam o histórico de coleta. Conferência do edital no lote 018 não altera capacidade.
 
-[Progresso horizontal](progress.svg): 0% da meta mínima de aprovação; 96,8% dos tópicos com candidatas para pesquisa. Nenhuma dessas candidatas foi aprovada.
+[Progresso horizontal](progress.svg): 0% da meta mínima de aprovação; 100% dos tópicos com candidatas para pesquisa. Nenhuma dessas candidatas foi aprovada.
 
 ## Coleta ENARE — lote 022
 
@@ -104,3 +104,11 @@ SRC-054 espelhado, T1050013N, edital 04/2023, Saúde Coletiva; bloco comum Q1–
 Sete candidatas específicas tipo 01: três GS e quatro SP. Corpus com 268 referências (257 AOCP + 11 IAUPE), zero aprovadas; 127 pareamentos definitivos. Coleta permanece 60/62 tópicos; HP-08 e GS-20 ainda sem candidatas. [Auditoria](SES_SC_RESEARCH.md).
 
 SRC-055 é espelho do caderno; respostas null, versão UNKNOWN, anulação PENDING. Caderno/key primários, pareceres, data, direitos e revisão independente pendentes. Q37 trata risco genérico e Q49 licitação: menções a projeto nas alternativas não comprovam gestão de projetos em saúde. Sem inéditas antes do marco 1. CI lote 030 confirmado success; 43 testes.
+
+## Lacunas e pareamento UFSCAR — lote 032
+
+Corrigida a classificação PMPE tipo 02 Q13, de HP-05 para HP-08 após releitura de SRC-027; mesma referência, sem duplicação. Adicionada uma candidata GS-20, UFSCAR Administração Q33/SRC-056, com definitivo espelhado SRC-057, resposta histórica B. São 269 referências (258 AOCP + 11 IAUPE), 128 pareamentos definitivos (61 primários/67 espelhados) e zero aprovadas.
+
+Coleta: 62/62 tópicos com candidatas, zero lacunas iniciais. Isso não demonstra suficiência, subtemas cobertos, frequência, capacidade ≥2.000 ou autorização de inéditas. HP-08 trata quilombos genéricos sob o bloco História PE; GS-20 trata PMBOK em concurso hospitalar, sem caso aplicado à saúde. Aderência regional/hospitalar e revisão independente pendentes. [Auditoria](GAP_REVIEW.md).
+
+Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atualização permanecem pendentes. CI lote 031 confirmado success; 43 testes. Próxima frente: validação documental e revisão de aderência, Português/retificações e capacidade, antes de ampliar volumes ou autorar inéditas.
