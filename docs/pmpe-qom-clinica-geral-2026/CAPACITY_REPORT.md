@@ -120,3 +120,7 @@ Reproduzido um caminho de aprovação indevida em fixture temporária: todos os 
 [Diagnóstico dos bloqueios](VALIDATION_AUDIT.md): 258 referências sem caderno primário, 208 sem key primário, 139 com anulação desconhecida, 92 com clínica PENDING, 122 com normativa PENDING e 269 com direitos REVIEW_REQUIRED. Contagens sobrepostas, não somar. Corpus permanece 269 referências, 128 pareamentos definitivos e 62/62 tópicos com candidatas; zero aprovadas. Priorizar dez candidatas IAUPE com documentos primários e caderno primário PMGO; revisões independentes e direitos ainda pendentes.
 
 AOCP 714/588/671, reabertos em 06/10/2026, continuam expondo só navegação; arquivo ENARE SRC-041 sem links de caderno/key na leitura disponível. Isso não demonstra inexistência de documentos/retificações. CI lote 032 confirmado success.
+
+## Reconferência 034
+
+[IAUPE_REVIEW.md](IAUPE_REVIEW.md): dez candidatas e uma anulada reconferidas textualmente; P4–P7 documentais. Quatro classificações corrigidas, sem novas referências ou aprovações. HP-08 agora usa Q41/Q45 regionais IAUPE; AOCP Q13 retorna a HP-05, que inclui quilombos. Revisão independente e direitos pendentes.

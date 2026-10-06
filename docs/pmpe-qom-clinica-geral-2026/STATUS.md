@@ -20,7 +20,7 @@ Atualizado em 06/10/2026 · checkpoint 033 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Validar primeiro o lote com documentação mais completa: IAUPE 2018 (11 posições primárias, uma anulada; dez candidatas), sem usá-lo como calibração AOCP. Obter caderno primário PMGO 2022 (50 posições com key primário). Para todas, concluir aderência, duplicatas, revisões e direitos; diagnóstico em VALIDATION_AUDIT.md. Confirmar versão/pareceres e primárias nas demais provas. Resolver Português/retificações PMPE 714/CEPE. Conferir aderência regional HP-08 e aplicação em saúde GS-20. Atualização normativa precisa estar resolvida antes de VERIFIED; tópicos legais/políticas exigem CURRENT. Demonstrar corpus publicável e marco 1 antes de inéditas.
+Concluir data efetiva, pareceres, deduplicação textual, revisão independente e direitos das dez candidatas IAUPE reconferidas em IAUPE_REVIEW.md. P4–P7 têm conferência documental, sem aprovação. Obter caderno primário PMGO 2022; resolver Português/retificações PMPE 714/CEPE. HP-08 tem Q41/Q45 IAUPE regionais, mas exige revisão independente; GS-20 ainda tem contexto de saúde pendente. Demonstrar corpus publicável e marco 1 antes de inéditas.
 
 ## Histórico significativo
 
@@ -59,12 +59,13 @@ Validar primeiro o lote com documentação mais completa: IAUPE 2018 (11 posiç�
 | 031 | Sete candidatas Médico Auditor; mantidas as duas lacunas e respostas pendentes |
 | 032 | Corrigida HP Q13; GS-20 com candidata e definitivo espelhado; 62/62 tópicos provisórios |
 | 033 | Corrigido bypass de atualização normativa; diagnóstico documental; 48 testes |
+| 034 | Dez candidatas IAUPE reconferidas; quatro classificações corrigidas; P4–P7 documentais, zero aprovadas |
 
 ## Integridade e validação
 
-43 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
+48 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 032 — success](https://github.com/luandev93/aprova/actions/runs/37414668186). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 033 — success](https://github.com/luandev93/aprova/actions/runs/37419167734). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -189,3 +190,9 @@ Reproduzido um caminho de aprovação indevida em fixture temporária: todos os 
 [Diagnóstico dos bloqueios](VALIDATION_AUDIT.md): 258 referências sem caderno primário, 208 sem key primário, 139 com anulação desconhecida, 92 com clínica PENDING, 122 com normativa PENDING e 269 com direitos REVIEW_REQUIRED. Contagens sobrepostas, não somar. Corpus permanece 269 referências, 128 pareamentos definitivos e 62/62 tópicos com candidatas; zero aprovadas. Priorizar dez candidatas IAUPE com documentos primários e caderno primário PMGO; revisões independentes e direitos ainda pendentes.
 
 AOCP 714/588/671, reabertos em 06/10/2026, continuam expondo só navegação; arquivo ENARE SRC-041 sem links de caderno/key na leitura disponível. Isso não demonstra inexistência de documentos/retificações. CI lote 032 confirmado success.
+
+## Conferência IAUPE e errata — lote 034
+
+[Revisão por questão](IAUPE_REVIEW.md): dez candidatas e Q36 anulada reconferidas. Q41 → HP-08, Q42 → HP-05, Q45 → HP-08; Q44 tem contexto pernambucano explícito. P4–P7 PASS_DOCUMENTARY não equivalem a VERIFIED.
+
+Errata do lote 032: HP-05 inclui Formação de Quilombos; AOCP Q13 retorna a HP-05. HP-08 agora tem Q41/Q45 IAUPE como candidatas regionais; continuam 62/62 tópicos provisórios, zero aprovados. Não reutilizar a justificativa anterior que excluía quilombos de HP-05.

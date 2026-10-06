@@ -1,4 +1,4 @@
-# Diagnóstico de validação — checkpoint 033
+# Diagnóstico de validação — checkpoint 034
 
 Snapshot em 06/10/2026, derivado do corpus: 269 referências, 128 pareamentos definitivos históricos, zero verificadas/publicáveis. 62/62 tópicos têm candidatas; não significa suficiência nem curso concluído. Revisões independentes continuam NOT_RUN; gravidades null.
 
@@ -37,9 +37,9 @@ Contagens sobrepostas; não somar como total de itens. Anulação false em defin
 
 ## Ordem de trabalho
 
-1. IAUPE 2018: dez candidatas não anuladas com caderno/key primários; confirmar ocorrência/data, aderência, duplicação textual, revisão independente e direitos. Q36 anulada permanece excluída. É a fila documental mais completa, sem aprovação automática.
+1. IAUPE 2018: dez candidatas não anuladas com caderno/key primários; aderência reconferida em IAUPE_REVIEW.md; concluir ocorrência/data, duplicação textual, revisão independente e direitos. Q36 anulada permanece excluída. É a fila documental mais completa, sem aprovação automática.
 2. PMGO 2022: obter caderno primário; key e pareceres já localizados. Revisão médica atual, aderência e direitos obrigatórios. Não confundir pareamento histórico com resposta médica atual.
-3. Demais provas: recuperar documentos próprios, versão final, tipo/cargo, pareceres e data. Conferir HP-08 regional e GS-20 aplicado à saúde. Não transferir respostas entre tipos/cargos.
+3. Demais provas: recuperar documentos próprios, versão final, tipo/cargo, pareceres e data. Concluir revisão independente HP-08 e conferir GS-20 aplicado à saúde. Não transferir respostas entre tipos/cargos.
 4. Resolver programa de Português, retificações e capacidade ≥2.000 publicáveis antes do marco 1; não compensar a falta com autoria antecipada.
 
 ## Falha de controle corrigida
@@ -49,3 +49,7 @@ Fixture sintética foi aceita pelo validador anterior com normative_currency PEN
 ## Limites da consulta documental
 
 AOCP 714/588/671 e ENARE SRC-041 não expuseram arquivos na leitura disponível em 06/10/2026. Consulta negativa não comprova ausência de documentos ou retificações. Não houve autenticação nova, contato com banca ou mudança em produção.
+
+## Avanço documental 034
+
+Onze referências IAUPE têm P4–P7 PASS_DOCUMENTARY após reconferência textual; uma é anulada. Dez candidatas continuam sem P1–P3/P8–P13 concluídos. As pendências e contagens de aprovação acima permanecem. Quatro mapeamentos corrigidos, incluindo errata AOCP Q13; ver IAUPE_REVIEW.md e GAP_REVIEW.md.

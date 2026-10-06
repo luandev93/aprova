@@ -111,3 +111,7 @@ Corrigida a classificação PMPE tipo 02 Q13, de HP-05 para HP-08 após releitur
 Coleta: 62/62 tópicos com candidatas, zero lacunas iniciais. Isso não demonstra suficiência, subtemas cobertos, frequência, capacidade ≥2.000 ou autorização de inéditas. HP-08 trata quilombos genéricos sob o bloco História PE; GS-20 trata PMBOK em concurso hospitalar, sem caso aplicado à saúde. Aderência regional/hospitalar e revisão independente pendentes. [Auditoria](GAP_REVIEW.md).
 
 Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atualização permanecem pendentes. CI lote 031 confirmado success; 43 testes. Próxima frente: validação documental e revisão de aderência, Português/retificações e capacidade, antes de ampliar volumes ou autorar inéditas.
+
+## Reconferência 034
+
+[IAUPE_REVIEW.md](IAUPE_REVIEW.md): dez candidatas e uma anulada reconferidas textualmente; P4–P7 documentais. Quatro classificações corrigidas, sem novas referências ou aprovações. HP-08 agora usa Q41/Q45 regionais IAUPE; AOCP Q13 retorna a HP-05, que inclui quilombos. Revisão independente e direitos pendentes.

@@ -1,8 +1,10 @@
-# Revisão das últimas lacunas — checkpoint 032
+# Revisão das últimas lacunas — checkpoint 034
 
-## HP-08: correção de classificação
+## HP-08: errata e candidatas primárias
 
-PMPE Soldado 2024, tipo 02, Q13/SRC-027 p.5: releitura identifica quilombos coloniais e resistência cultural. Estava HP-05 (movimentos/revoltas); corrigida para HP-08 (aspectos afro-brasileiros). Não é nova questão nem nova evidência independente. Enunciado genérico colonial dentro do bloco História de Pernambuco: aderência regional precisa de revisão. Respostas null, anulação PENDING e todos os gates pendentes.
+O lote 032 classificou incorretamente AOCP Q13 como HP-08 por omitir Formação de Quilombos do texto integral de HP-05. Restaurado HP-05; resposta continua null. O snapshot anterior de 62/62 dependia desse erro.
+
+A reconferência IAUPE no lote 034 corrige Q41 (tráfico atlântico pernambucano) e Q45 (religiões afrodescendentes no Recife) para HP-08. Q42 (quilombos/resistência) sai de HP-06 para HP-05. [Revisão documental](IAUPE_REVIEW.md) registra páginas e símbolos. Agora HP-08 tem candidatas regionais primárias, sem aprovação independente ou permissão. Total continua 269; nenhum item novo.
 
 ## GS-20: candidata UFSCAR
 

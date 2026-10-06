@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 033, 06/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 034, 06/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 48 testes.
 
@@ -10,7 +10,7 @@ Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE
 
 ## Próxima execução
 
-Validar primeiro o lote com documentação mais completa: IAUPE 2018 (11 posições primárias, uma anulada; dez candidatas), sem usá-lo como calibração AOCP. Obter caderno primário PMGO 2022 (50 posições com key primário). Para todas, concluir aderência, duplicatas, revisões e direitos; diagnóstico em VALIDATION_AUDIT.md. Confirmar versão/pareceres e primárias nas demais provas. Resolver Português/retificações PMPE 714/CEPE. Conferir aderência regional HP-08 e aplicação em saúde GS-20. Atualização normativa precisa estar resolvida antes de VERIFIED; tópicos legais/políticas exigem CURRENT. Demonstrar corpus publicável e marco 1 antes de inéditas.
+Concluir data efetiva, pareceres, deduplicação textual, revisão independente e direitos das dez candidatas IAUPE reconferidas em IAUPE_REVIEW.md. P4–P7 têm conferência documental, sem aprovação. Obter caderno primário PMGO 2022; resolver Português/retificações PMPE 714/CEPE. HP-08 tem Q41/Q45 IAUPE regionais, mas exige revisão independente; GS-20 ainda tem contexto de saúde pendente. Demonstrar corpus publicável e marco 1 antes de inéditas.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -36,7 +36,7 @@ python3 scripts/pmpe_corpus_test.py
 python3 scripts/pmpe_coverage.py --check
 ```
 
-43 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 022 success: 37224658237. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
+48 testes de integridade; validador impede VERIFIED com definitivo sem primária. Não certifica autenticidade ou clínica de evidências. Atualizar STATUS, HANDOFF e status.json no mesmo commit significativo. CI lote 022 success: 37224658237. `latest_commit` é o commit contendo estes documentos, resolvido por git log após checkout autenticado.
 
 Nesta execução, acesso remoto GitHub autenticado por connector; não houve clone/fetch autenticado no shell. Pasta local de trabalho contém artefatos/fixtures e não deve ser enviada integralmente; versionar somente lista explícita. Nenhum import, deploy, publicação ou acesso ao banco. Retificações consultadas pontualmente; não existe monitoramento automático.
 
@@ -48,7 +48,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 032 — success](https://github.com/luandev93/aprova/actions/runs/37414668186).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 033 — success](https://github.com/luandev93/aprova/actions/runs/37419167734).
 
 ## Aderência à matriz — lote 013
 
@@ -171,3 +171,9 @@ Reproduzido um caminho de aprovação indevida em fixture temporária: todos os 
 [Diagnóstico dos bloqueios](VALIDATION_AUDIT.md): 258 referências sem caderno primário, 208 sem key primário, 139 com anulação desconhecida, 92 com clínica PENDING, 122 com normativa PENDING e 269 com direitos REVIEW_REQUIRED. Contagens sobrepostas, não somar. Corpus permanece 269 referências, 128 pareamentos definitivos e 62/62 tópicos com candidatas; zero aprovadas. Priorizar dez candidatas IAUPE com documentos primários e caderno primário PMGO; revisões independentes e direitos ainda pendentes.
 
 AOCP 714/588/671, reabertos em 06/10/2026, continuam expondo só navegação; arquivo ENARE SRC-041 sem links de caderno/key na leitura disponível. Isso não demonstra inexistência de documentos/retificações. CI lote 032 confirmado success.
+
+## Conferência IAUPE e errata — lote 034
+
+[Revisão por questão](IAUPE_REVIEW.md): dez candidatas e Q36 anulada reconferidas. Q41 → HP-08, Q42 → HP-05, Q45 → HP-08; Q44 tem contexto pernambucano explícito. P4–P7 PASS_DOCUMENTARY não equivalem a VERIFIED.
+
+Errata do lote 032: HP-05 inclui Formação de Quilombos; AOCP Q13 retorna a HP-05. HP-08 agora tem Q41/Q45 IAUPE como candidatas regionais; continuam 62/62 tópicos provisórios, zero aprovados. Não reutilizar a justificativa anterior que excluía quilombos de HP-05.
