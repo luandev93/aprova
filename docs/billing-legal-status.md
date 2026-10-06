@@ -4,7 +4,7 @@ Branch: `feat/mascote-raposa-visual-refresh`
 
 Última atualização: 2026-10-06.
 
-Continuidade geral: `docs/visual-refresh-handoff.md`. A frente billing agora possui pedido autenticado, cliente Asaas sandbox, criação de Checkout por pedido com proteção contra duplicidade concorrente e webhook de Checkout autenticado/idempotente. **Nada foi aplicado em produção**: a migration de billing continua apenas na branch e sua numeração precisa ser reconciliada com a linha real de produção antes de qualquer deploy.
+Continuidade geral: `docs/visual-refresh-handoff.md`. A frente billing agora possui pedido autenticado, preço canônico por preparatório, cliente Asaas sandbox, criação de Checkout por pedido com proteção contra duplicidade concorrente e webhook de Checkout autenticado/idempotente. **Nada foi aplicado em produção**: a migration de billing continua apenas na branch e sua numeração precisa ser reconciliada com a linha real de produção antes de qualquer deploy.
 
 ## Escopo
 
@@ -18,8 +18,9 @@ Compra direta de acesso ao APROVA, aceite legal, pagamento intermediado pelo Asa
 - [x] `user_modules` preparado para `access_expires_at` e `source_order_id`.
 - [x] Serviço/testes de cálculo de vencimento.
 - [x] Regras puras/testes de transição de pagamento e comparação constante do token de webhook.
-- [x] `POST /api/orders`: pedido autenticado, preço do servidor, `pending`, vencimento oficial e aceites de compra/privacidade na mesma transação.
-- [ ] Vínculo comercial explícito módulo/preparatório ↔ plano/oferta. Até existir, pedido falha fechado se houver zero ou mais de um plano ativo.
+- [x] `module_offers`: vínculo canônico módulo/preparatório → plano/preço definido no servidor.
+- [x] Admin `/api/admin/offers` e tela `Planos e preços` permitem configurar a oferta de cada preparatório sem SQL manual.
+- [x] `POST /api/orders`: pedido autenticado, preço do servidor via `module_offers`, `pending`, vencimento oficial e aceites de compra/privacidade na mesma transação.
 - [x] Cliente Asaas sandbox para Checkout hospedado (`POST /checkouts`), PIX/cartão, cobrança avulsa e `access_token`.
 - [x] `POST /api/orders/{orderID}/checkout`: cria/reutiliza Checkout apenas para pedido do usuário autenticado e persiste `provider_checkout_id`.
 - [x] Proteção local contra criação concorrente de dois checkouts (`checkout_state`, `checkout_attempt_id`, `checkout_started_at`).
@@ -27,9 +28,9 @@ Compra direta de acesso ao APROVA, aceite legal, pagamento intermediado pelo Asa
 - [x] `POST /api/webhooks/asaas`: transporte público autenticado pelo header `asaas-access-token`, limite de payload e idempotência por `event.id`.
 - [x] `CHECKOUT_PAID` marca pedido pago e concede/estende acesso em transação, preservando acesso manual/indefinido e acesso pago posterior.
 - [x] `CHECKOUT_CANCELED`/`CHECKOUT_EXPIRED` cancelam somente pedido ainda pendente; callback visual nunca libera acesso.
-- [ ] Reembolso/chargeback por eventos de pagamento e revogação segura vinculada ao `source_order_id`.
-- [ ] Testes de integração com PostgreSQL real para pedido/checkout/webhook/idempotência.
-- [ ] Tela de compra e aceite pré-checkout.
+- [ ] Reembolso/chargeback por eventos de pagamento e revogação segura vinculada ao `source_order_id`. A documentação consultada confirma os eventos de pagamento, mas o vínculo inequívoco entre a cobrança gerada por Checkout e o pedido local ainda precisa ser validado em sandbox/API antes de automatizar revogação.
+- [ ] Testes de integração com PostgreSQL real para pedido/oferta/checkout/webhook/idempotência.
+- [ ] Tela pública de compra e aceite pré-checkout.
 - [ ] Gate de aceite no primeiro acesso.
 - [ ] Termos de Compra completos.
 - [x] Minuta de conta pessoal e uma sessão ativa por vez em `/termos-de-uso` (`2026-10-06-draft.1`).
@@ -37,7 +38,7 @@ Compra direta de acesso ao APROVA, aceite legal, pagamento intermediado pelo Asa
 - [ ] Smoke test Asaas sandbox real.
 - [ ] Canário.
 
-## Pedido e preço
+## Pedido, oferta e preço
 
 `POST /api/orders` aceita somente:
 
@@ -48,7 +49,14 @@ Compra direta de acesso ao APROVA, aceite legal, pagamento intermediado pelo Asa
 }
 ```
 
-O cliente não envia valor, moeda, status, provedor, versão legal nem `plan_id`. Enquanto o schema não possui relação módulo↔oferta, a API exige exatamente um plano ativo e preço positivo. Isso é deliberadamente fail-closed.
+O cliente não envia valor, moeda, status, provedor, versão legal nem `plan_id`. A tabela `module_offers` possui uma linha canônica por módulo, apontando para `plans`. O pedido lê somente oferta ativa + plano ativo + preço positivo; ausência dessa combinação retorna conflito e bloqueia a compra.
+
+A associação pode ser administrada em `/admin/plans`, na seção **Oferta por preparatório**, ou pelos endpoints protegidos:
+
+- `GET /api/admin/offers`;
+- `PUT /api/admin/offers/{moduleID}` com `plan_id` e `is_active`.
+
+Isso elimina a limitação temporária de exigir um único plano ativo global sem transferir ao frontend o poder de selecionar preço.
 
 A API resolve usuário, módulo e `exam_date`; calcula a expiração em `America/Recife`; exige `purchase_terms` e `privacy_policy` ativos; cria o pedido `pending` e os aceites na mesma transação.
 
@@ -98,8 +106,11 @@ Nenhum segredo foi salvo no repositório.
 ## Verificação
 
 - Validate Support API #24: **SUCCESS** — checkout/configuração e build.
-- Validate Support API #33: **SUCCESS** — testes de suporte + transporte do webhook, regras de billing, config e `go build ./cmd/api`.
-- O run #31 falhou apenas no intervalo em que o novo token passou a ser obrigatório antes da atualização dos testes; os commits posteriores corrigiram isso e #33 é o baseline válido.
+- Validate Support API #33: **SUCCESS** — transporte do webhook, regras de billing, config e build.
+- Validate Support API #36: **SUCCESS** — preço derivado de `module_offers`.
+- Validate Support API #38: **SUCCESS** — API administrativa de ofertas montada, testes e build.
+- Validate Web #120: **SUCCESS** — tela de associação preparatório→plano, assets, quiz, lint e build Next.
+- O run #31 foi falha intermediária durante a introdução do webhook token; commits seguintes corrigiram a inconsistência e não é baseline atual.
 
 ## Estado de release e bloqueios
 
@@ -108,10 +119,10 @@ Nenhum segredo foi salvo no repositório.
 Bloqueios antes de ambiente real:
 
 1. obter a sequência/schema canônico da produção e renumerar/reconciliar a migration `000022_billing_legal_access`;
-2. criar relação canônica módulo/preparatório↔oferta/preço sem confiar em `plan_id` do cliente;
-3. executar testes de integração PostgreSQL para concorrência, duplicidade e acesso;
-4. completar Termos de Compra/Uso e Política de Privacidade e publicar versões/hash;
-5. implementar reembolso/chargeback;
+2. executar testes de integração PostgreSQL para oferta, concorrência, duplicidade e acesso;
+3. completar Termos de Compra/Uso e Política de Privacidade e publicar versões/hash;
+4. validar em sandbox a ligação entre pagamento gerado pelo Checkout e pedido local antes de implementar reembolso/chargeback automático;
+5. reconciliar o Single Active Login já relatado em produção;
 6. smoke test sandbox real antes de canário.
 
-Próximo passo técnico seguro: testes de integração e política transacional de reembolso/chargeback; em paralelo, reconciliar migrations/ofertas e finalizar documentos legais. Não publicar esta frente até esses gates estarem fechados.
+Próximo passo técnico seguro: testes de integração PostgreSQL e finalização dos documentos legais; reembolso/chargeback só após validar o vínculo payment↔order em sandbox/API. Não publicar esta frente até esses gates estarem fechados.
