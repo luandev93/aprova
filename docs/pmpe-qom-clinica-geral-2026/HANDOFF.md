@@ -187,3 +187,7 @@ Errata do lote 032: HP-05 inclui Formação de Quilombos; AOCP Q13 retorna a HP-
 [Pedido documental](CLARIFICATION_REQUEST.md) preparado, não enviado. Consulta AOCP 714 retornou navegação; CEPE retornou Checking language requirements. Busca não autenticou retificação; Português bloqueado e retificações INCOMPLETE.
 
 Checkpoint exige marco 1 APPROVED com oito gates PASS/evidências, revisor/data e estados coerentes antes de original_questions_drafted/validated > 0. Matriz FROZEN, Português CONFIRMED, retificações RECONCILED, capacidade DEMONSTRATED e âncoras verificadas são obrigatórios. Quatro regressões novas, 52 testes; fixtures não aprovam o projeto. Estado real permanece BLOCKED, oito gates PENDING e inéditas zero.
+
+## Triagem GS e retenção conceitual — lote 037
+
+Triagem de 25 candidatas GS (9 PMDF/16 UFPA): 9 com saúde explícita, 1 nas alternativas e 15 genéricas/policiais. Q39 UFPA retida por conflito conceitual missão/visão; gabarito histórico A preservado, sem inferir anulação. Revisão independente NOT_RUN; nenhuma aprovação. [Auditoria](GS_SCOPE_REVIEW.md). Corpus permanece 269 referências e 128 pareamentos; zero verificadas/publicáveis. CI lote 036 confirmado success; 52 testes.

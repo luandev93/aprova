@@ -30,3 +30,7 @@ Bloco comum Q1–25 não recatalogado; cargos/tipos não multiplicam quantidades
 SRC-048 foi aberto pelo link de gabarito do catálogo SRC-049. Página 1 identifica explicitamente definitivo, edital administrativo 04/2016, tarde. Página 2 contém a seção do cargo Hospitalar, alinhamento Q26–50 conferido visualmente. As 16 posições existentes foram pareadas, sem acrescentar referências. Nenhum X nessa seção; outros cargos têm X e não foram transferidos. Tipo continua não identificado. Fonte primária/pareceres pendentes; data secundária 28/08/2016 não promovida.
 
 Q39 tem letra A no documento, preservada como resposta histórica, sem certificar correção conceitual atual; revisão da formulação continua necessária. Gabarito médico SRC-016 não foi usado. Todos os gates continuam PENDING e direitos/revisões pendentes.
+
+## Aderência de Gestão de Saúde — lote 037
+
+Triagem de 25 candidatas GS (9 PMDF/16 UFPA): 9 com saúde explícita, 1 nas alternativas e 15 genéricas/policiais. Q39 UFPA retida por conflito conceitual missão/visão; gabarito histórico A preservado, sem inferir anulação. Revisão independente NOT_RUN; nenhuma aprovação. [Triagem e pendências](GS_SCOPE_REVIEW.md).

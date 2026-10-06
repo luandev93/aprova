@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Priorizar resolução documental ED-001/002/004: obter programa Português QOM, esclarecer GS-11 e alcance de idioma; rascunho em CLARIFICATION_REQUEST.md não enviado. Retificações/primária integral continuam incompletas. Obter caderno primário PMGO com identidade inequívoca; concluir clínica, revisão independente, aderência, deduplicação e direitos. Marco 1 exige evidências antes de qualquer inédita; checkpoint agora aplica o bloqueio, sem alterar zero aprovações.",
-  "checkpoint_batch": "036",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_035",
-  "previous_checkpoint_commit": "b007f4e0598334ed4f6dcf8d69d1713400d08297",
+  "next_action": "Resolver GS-CONTENT-001 (UFPA Q39) por revisão independente e documentos primários; conferir aderência das 25 candidatas GS em GS_SCOPE_REVIEW.md. Priorizar ED-001/002/004, Português QOM, GS-11 e idioma, retificações e caderno primário PMGO. Marco 1 permanece bloqueado; sem inéditas ou aprovações antes das evidências requeridas.",
+  "checkpoint_batch": "037",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_036",
+  "previous_checkpoint_commit": "d0f21ac821e386863aa11fe7b7fdddab80d8102e",
   "historical_key_entries_paired": 128,
   "clinical_references_thematically_coded": 95,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -88,5 +88,7 @@
         "evidence": null
       }
     }
-  }
+  },
+  "management_scope_review_count": 25,
+  "management_scope_conceptual_holds": 1
 }

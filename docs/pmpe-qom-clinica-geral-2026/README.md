@@ -70,3 +70,5 @@ Lote 031: [Médico Auditor SES-SC](SES_SC_RESEARCH.md), sete candidatas; duas la
 Lote 032: [Revisão das lacunas](GAP_REVIEW.md); 62/62 tópicos com candidatas provisórias e zero aprovadas. A coleta inicial por tópico não comprova capacidade nem libera autoria.
 
 Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o controle de atualização normativa. Suíte com 48 testes; aprovações continuam zero.
+
+[Triagem de Gestão de Saúde e conflito conceitual Q39](GS_SCOPE_REVIEW.md) — lote 037, 25 referências examinadas; zero aprovações.
