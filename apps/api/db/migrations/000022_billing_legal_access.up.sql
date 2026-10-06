@@ -65,6 +65,31 @@ CREATE INDEX purchase_orders_module_id_idx ON purchase_orders (module_id);
 CREATE INDEX purchase_orders_status_idx ON purchase_orders (status);
 CREATE INDEX purchase_orders_checkout_state_idx ON purchase_orders (checkout_state);
 
+-- Immutable-per-order paid entitlement history. user_modules remains the
+-- effective access row used by the application, while this table lets a future
+-- refund/chargeback recompute an older still-valid paid entitlement safely.
+CREATE TABLE module_access_grants (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    user_id UUID NOT NULL REFERENCES users (id) ON DELETE RESTRICT,
+    module_id UUID NOT NULL REFERENCES modules (id) ON DELETE RESTRICT,
+    source_order_id UUID NOT NULL UNIQUE REFERENCES purchase_orders (id) ON DELETE RESTRICT,
+    access_expires_at TIMESTAMPTZ NOT NULL,
+    status TEXT NOT NULL DEFAULT 'active'
+        CHECK (status IN ('active', 'revoked')),
+    granted_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    revoked_at TIMESTAMPTZ,
+    revocation_reason TEXT,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
+    CHECK (status = 'active' OR revoked_at IS NOT NULL)
+);
+
+CREATE INDEX module_access_grants_user_module_idx
+    ON module_access_grants (user_id, module_id);
+CREATE INDEX module_access_grants_active_expiry_idx
+    ON module_access_grants (user_id, module_id, access_expires_at DESC)
+    WHERE status = 'active';
+
 CREATE TABLE legal_acceptances (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     user_id UUID NOT NULL REFERENCES users (id) ON DELETE RESTRICT,
@@ -108,3 +133,6 @@ COMMENT ON COLUMN purchase_orders.checkout_state IS
 
 COMMENT ON TABLE module_offers IS
     'Canonical server-side module-to-plan mapping used to derive purchase price. The frontend never selects plan_id or amount_cents.';
+
+COMMENT ON TABLE module_access_grants IS
+    'Per-order paid entitlement history used to recompute effective access after a future refund/chargeback without losing another still-valid purchase.';
