@@ -15,6 +15,7 @@ type Config struct {
 	FirebaseCredentialsPath string
 	AllowedOrigins          []string
 	AsaasAPIKey             string
+	AsaasWebhookToken       string
 	CheckoutCallbackBaseURL string
 }
 
@@ -26,6 +27,7 @@ func Load() (Config, error) {
 		FirebaseCredentialsPath: os.Getenv("FIREBASE_CREDENTIALS_PATH"),
 		AllowedOrigins:          splitCSV(getEnv("ALLOWED_ORIGINS", "http://localhost:3000")),
 		AsaasAPIKey:             strings.TrimSpace(os.Getenv("ASAAS_API_KEY")),
+		AsaasWebhookToken:       strings.TrimSpace(os.Getenv("ASAAS_WEBHOOK_TOKEN")),
 		CheckoutCallbackBaseURL: strings.TrimRight(strings.TrimSpace(os.Getenv("CHECKOUT_CALLBACK_BASE_URL")), "/"),
 	}
 
@@ -42,6 +44,9 @@ func Load() (Config, error) {
 		parsed, err := url.Parse(cfg.CheckoutCallbackBaseURL)
 		if err != nil || (parsed.Scheme != "http" && parsed.Scheme != "https") || parsed.Host == "" {
 			return cfg, fmt.Errorf("CHECKOUT_CALLBACK_BASE_URL must be an absolute http(s) URL")
+		}
+		if len(cfg.AsaasWebhookToken) < 32 || len(cfg.AsaasWebhookToken) > 255 || strings.ContainsAny(cfg.AsaasWebhookToken, " \t\r\n") {
+			return cfg, fmt.Errorf("ASAAS_WEBHOOK_TOKEN must contain 32 to 255 non-whitespace characters when ASAAS_API_KEY is configured")
 		}
 	}
 
