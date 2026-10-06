@@ -15,6 +15,7 @@ import (
 
 const (
 	AsaasSandboxBaseURL = "https://api-sandbox.asaas.com/v3"
+	AsaasCheckoutPageURL = "https://asaas.com/checkoutSession/show"
 	defaultAsaasUserAgent = "APROVA/1.0 (billing sandbox)"
 	maxAsaasErrorBodyBytes = 4096
 )
@@ -65,6 +66,21 @@ type asaasCheckoutItem struct {
 
 func NewAsaasSandboxClient(apiKey string, httpClient *http.Client) (*AsaasClient, error) {
 	return newAsaasClient(AsaasSandboxBaseURL, apiKey, defaultAsaasUserAgent, httpClient)
+}
+
+func CheckoutURL(checkoutID string) (string, error) {
+	checkoutID = strings.TrimSpace(checkoutID)
+	if checkoutID == "" {
+		return "", errors.New("checkout id is required")
+	}
+	parsed, err := url.Parse(AsaasCheckoutPageURL)
+	if err != nil {
+		return "", fmt.Errorf("parse checkout page URL: %w", err)
+	}
+	query := parsed.Query()
+	query.Set("id", checkoutID)
+	parsed.RawQuery = query.Encode()
+	return parsed.String(), nil
 }
 
 func newAsaasClient(baseURL, apiKey, userAgent string, httpClient *http.Client) (*AsaasClient, error) {
@@ -141,8 +157,6 @@ func (c *AsaasClient) CreateCheckout(ctx context.Context, input AsaasCheckoutReq
 	defer resp.Body.Close()
 
 	if resp.StatusCode < http.StatusOK || resp.StatusCode >= http.StatusMultipleChoices {
-		// Consume only a bounded body so the connection can be reused without
-		// echoing provider payloads or credentials into application errors/logs.
 		_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, maxAsaasErrorBodyBytes))
 		return AsaasCheckout{}, fmt.Errorf("asaas checkout returned HTTP %d", resp.StatusCode)
 	}
