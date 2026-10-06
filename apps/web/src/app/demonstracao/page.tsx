@@ -14,6 +14,7 @@ const flow = [
 export default function DemonstracaoPage() {
   return (
     <PublicGuideShell
+      foxVariant="running"
       eyebrow="Demonstração pública"
       title="Veja como o APROVA organiza sua preparação."
       description="Esta página mostra o fluxo da plataforma sem exigir login e sem usar dados reais de alunos. É uma demonstração visual da experiência de estudo."

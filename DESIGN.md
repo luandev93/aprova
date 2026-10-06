@@ -50,7 +50,7 @@ Fonte canônica dos tokens: `apps/web/src/app/globals.css`. Este documento espel
 
 Azul indica ação e seleção; superfícies claras e bordas delimitam conteúdos. Verde, âmbar e vermelho mantêm sentido semântico e sempre recebem texto. No tema escuro, o CSS remapeia fundo, superfície, texto, linhas e azul preservando a hierarquia. As páginas públicas mantêm sua apresentação clara, mesmo quando a conta prefere tema escuro; isso é intencional e documentado.
 
-A home pública segue a referência enviada pelo usuário em 2026-10-06: azul #0055ed, texto #081c55, fundo fotográfico claro e lockup público facetado com subtítulo. O CSS da home vive em public-home.css. Ajuda e demonstração preservam azul #145fb4 e texto #112643 em seus shells. Novos blocos da demonstração seguem a mesma superfície clara e usam contraste de texto explícito.
+A home pública segue a referência enviada pelo usuário em 2026-10-06: azul #0055ed, texto #081c55, fundo fotográfico claro e lockup público de três faixas em degradê azul com subtítulo. O CSS da home vive em public-home.css. Ajuda e demonstração preservam azul #145fb4 e texto #112643 em seus shells. Novos blocos da demonstração seguem a mesma superfície clara e usam contraste de texto explícito.
 
 ## Typography
 
@@ -87,3 +87,5 @@ Animações existentes respeitam `prefers-reduced-motion`. Scrollbars são globa
 - Não usar respostas de outra conta/módulo em estados de transição.
 - Não mostrar promessas comerciais ou pagamentos concluídos sem confirmação do backend.
 - Não declarar uma tela profissionalmente validada apenas por leitura de código.
+
+Referências recebidas de raposa são a fonte da geometria, sem redesenho. FoxArtwork mantém os PNG originais e altera apenas a cor de apresentação via filtro SVG; detalhes em docs/brand-reference-assets.md. PublicBrand usa degradês com IDs únicos por instância.

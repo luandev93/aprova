@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { FoxArtwork } from "@/components/fox-artwork";
 import { PublicBrand } from "@/components/public-brand";
 import { BookIcon, ChartIcon, ChevronRightIcon, CommunityHealthIcon, HeadsetSupportIcon, ListIcon, MonitorIcon, TargetIcon, UserIcon, AlertCircleIcon } from "@/components/icons";
 import "./public-home.css";
@@ -29,18 +30,6 @@ function CalendarIcon({ size = 24 }: { size?: number }) {
 function BellIcon({ size = 22 }: { size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.3A6 6 0 0 0 6 10v5l-2 3h16l-2-3v-5a6 6 0 0 0-4-5.7V4a2 2 0 0 0-2-2Zm-2 18a2 2 0 0 0 4 0Z"/></svg>;
 }
-/** Line artwork derived in vector from the running pose of the reference. */
-function HomeFox() {
-  return <svg viewBox="0 0 560 330" fill="none" stroke="currentColor" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="M210 77C194 28 159 30 117 45 67 63 34 38 20 9c-8 35 0 67 33 81 38 17 65-7 97-21 24-10 39-4 52 8"/>
-    <path d="m21 17 5 28M70 49l19 6-12 4 17 4-15 5 13 4-13 4 11 4-16 3M61 94l-13-4"/>
-    <path d="M213 79c20-29 65-31 109-13l38 11 43 18 24-2-10-10 22 5-13-12 21 5c-18-23-16-46-13-61l24 35 5-31 31 44 19 29 29 16 14 10-12 10-39 5-27 11-17 15"/>
-    <path d="m443 36 2 24 15 15M443 69l20 15M498 94l9 4M531 113l15 3M477 126l-14 10 17-3-18 11 13-2-21 12"/>
-    <path d="M219 75c-34 14-44 49-30 77l-10-4 11 19-15-7 12 22 35 51 33 15 8 22-20 3-17-12-29-39-13-11M266 90c33 18 55 55 42 88-8 22-30 29-51 24M297 166l-3 24-14 13"/>
-    <path d="M334 110c28 10 56 9 81 2M463 153c-14 28-47 46-77 58l-35 20-14 26 17 31-8 15-18-2-26-41 13-39 25-35M369 232l24 19 25 4 34 35-25 1-25-25-28 3"/>
-    <path d="M262 203c26 12 54 5 71-14M186 117l14 6M288 210l-7 12"/>
-  </svg>;
-}
 export function PublicHome() {
   return <div className="public-home">
     <div className="public-home__masthead">
@@ -56,7 +45,7 @@ export function PublicHome() {
             <p className="public-home__lead">Trilhas em preparação para Soldado QPMG e Oficial Médico da PMPE. Estude com foco, tecnologia e uma rotina orientada pelo edital.</p>
             <div className="public-home__actions"><a href={INTEREST_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__button public-home__button--primary"><BellIcon/>Quero ser avisado<ChevronRightIcon/></a><Link href="/login" className="public-home__button public-home__button--secondary"><UserIcon/>Já sou aluno<ChevronRightIcon/></Link></div>
           </div>
-          <div className="public-home__hero-art"><HomeFox /></div>
+          <div className="public-home__hero-art"><FoxArtwork size={560} variant="running" /></div>
         </section>
         <div className="public-home__container public-home__stats" aria-label="Informações do edital de abertura">
           {stats.map(({ value, label, detail, Icon }) => <div className="public-home__stat" key={value}><span className="public-home__icon"><Icon size={30}/></span><div>{label === "Prova prevista em" && <span>{label}</span>}<strong>{value}</strong>{label !== "Prova prevista em" && <span>{label}</span>}<small>{detail}</small></div></div>)}

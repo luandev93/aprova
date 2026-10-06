@@ -1,26 +1,10 @@
 import type { SVGProps } from "react";
+import { FoxArtwork } from "@/components/fox-artwork";
 
 type Props = SVGProps<SVGSVGElement> & { size?: number };
 
 export function FoxRunningMark({ size = 210, ...props }: Props) {
-  return (
-    <svg
-      viewBox="0 0 240 120"
-      width={size}
-      height={size * 0.5}
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2.6"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-      {...props}
-    >
-      <path d="M25 33c18 2 31 9 43 20 11-17 32-25 57-25 20 0 35 5 48 15 8-8 15-11 24-11l-4 13 17 8-15 8c-3 7-9 11-18 12-9 1-17 0-25-3-10 6-18 13-24 22l-16-2 5-22c-16 7-30 19-41 35l-18-2 8-29C52 58 37 51 20 49l13-7-8-9Z" />
-      <path d="M74 55c10 5 18 10 24 16M121 31c-7 9-11 21-10 36M150 43l12 8M181 45l6 2" />
-      <path d="M54 77c-15 4-27 11-37 22 17-4 32-5 45-2" />
-    </svg>
-  );
+  return <FoxArtwork variant="running" size={size} {...props} />;
 }
 
 export function FoxSupportMark({ size = 42, ...props }: Props) {
@@ -57,3 +41,4 @@ export function FoxLoginWatermark({ ...props }: SVGProps<SVGSVGElement>) {
     </svg>
   );
 }
+

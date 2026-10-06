@@ -19,3 +19,5 @@ Geradas com a ferramenta integrada, usando a referência enviada como direção 
 ## Verificação
 
 Lint: 0 erros, 1 warning legado de imagem no perfil. TypeScript e build Next/webpack aprovados. Auditoria premium strict: 0 findings. Rotas internas conferidas no build; âncoras verificadas no HTML renderizado. Browser real/mobile ainda não validado neste ambiente. Nenhuma publicação em produção.
+
+Atualização posterior: raposa redesenhada substituída pelo arquivo original enviado e filtro de cor; PublicBrand atualizado para o novo esboço de três faixas. Ver docs/brand-reference-assets.md.

@@ -40,3 +40,5 @@ Premium strict: 0 findings. Lint: 0 erros, 1 warning legado de imagem no perfil.
 Browser local indisponível (Chromium ausente). Não declarar responsividade, foco ou fluxos autenticados como validados em runtime. CI e canário continuam obrigatórios. Nenhuma migration ou mudança de tráfego em produção. Revisão integral de todas as páginas ainda em andamento.
 
 Home pública atualizada conforme imagem enviada: composição compacta, lockup público reconstruído, fundo e banners ilustrativos, benefícios e rodapé com rotas existentes. Ver docs/home-reference-refresh.md.
+
+Identidade: primeira raposa original na home/demo/locais que usam FoxRunningMark, terceira pose na ajuda; novo esboço de A no PublicBrand compartilhado. Arquivos originais preservados. Ver docs/brand-reference-assets.md.
