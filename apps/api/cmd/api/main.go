@@ -51,7 +51,14 @@ func run() error {
 		if err != nil {
 			return err
 		}
-		router = httpserver.NewRouterWithAsaas(pool, verifier, cfg.AllowedOrigins, asaasClient, cfg.CheckoutCallbackBaseURL)
+		router = httpserver.NewRouterWithAsaas(
+			pool,
+			verifier,
+			cfg.AllowedOrigins,
+			asaasClient,
+			cfg.CheckoutCallbackBaseURL,
+			cfg.AsaasWebhookToken,
+		)
 	}
 
 	srv := &http.Server{
