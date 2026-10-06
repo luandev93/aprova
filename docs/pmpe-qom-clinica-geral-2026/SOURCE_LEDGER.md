@@ -201,3 +201,11 @@ SRC-034 segue lead oficial do certame, não documento de resposta deste cargo/ti
 | SRC-054 | https://arquivos.qconcursos.com/prova/arquivo_prova/146536/instituto-aocp-2023-ebserh-residencia-multiprofisisonal-e-em-area-profissional-da-saude-saude-coletiva-prova.pdf | MIRROR_PDF_TEXT_READ; 17 páginas, T1050013N, Saúde Coletiva tipo 01, edital 04/2023, tarde; oito posições específicas lidas. Data efetiva não identificada. Primária/key/direitos pendentes. |
 
 SRC-041 continua lead oficial sem gabarito desta área/tipo recuperado.
+
+## Lote 031 — Médico Auditor SES-SC
+
+| ID | URL | Estado em 06/10/2026 |
+|---|---|---|
+| SRC-055 | https://arquivos.qconcursos.com/prova/arquivo_prova/147899/instituto-aocp-2026-ses-sc-medico-auditor-prova.pdf | MIRROR_PDF_TEXT_READ; 19 páginas, T0535081N, Médico Auditor tipo 01, edital 001/2025, tarde; sete posições específicas selecionadas. Data efetiva, primária/key/direitos pendentes. |
+
+SRC-044 permanece catálogo secundário; SRC-034, lead oficial sem definitivo próprio recuperado. SRC-045 não foi usado como PDF de gabarito.

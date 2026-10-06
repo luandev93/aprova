@@ -45,7 +45,7 @@ Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica
 
 [Capacidade e cobertura atual](CAPACITY_REPORT.md): diagnóstico do corpus para o marco 1.
 
-[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 261 referências totais, sem aprovações.
+[Descoberta SES-SC](SES_SC_RESEARCH.md): 12 candidatas GS/SP; 268 referências totais, sem aprovações.
 
 [Descoberta ENARE](ENARE_RESEARCH.md): 12 candidatas GS/SP, preliminar isolado; coleta em 44/62 tópicos.
 
@@ -64,3 +64,5 @@ Lote 028: 16 posições UFPA pareadas e [seis candidatas IFPB](IFPB_RESEARCH.md)
 Lote 029: [Infectologia SES-SC](SES_SC_RESEARCH.md), nove candidatas; coleta em 56/62 tópicos.
 
 Lote 030: Saúde Coletiva ENARE, oito candidatas; coleta em 60/62 tópicos. Aprovações continuam zero.
+
+Lote 031: [Médico Auditor SES-SC](SES_SC_RESEARCH.md), sete candidatas; duas lacunas mantidas e nenhum novo gabarito pareado.

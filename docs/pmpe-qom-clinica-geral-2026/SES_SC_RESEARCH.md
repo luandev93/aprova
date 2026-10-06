@@ -44,3 +44,21 @@ SRC-052: T0558058N, Médico Infectologia tipo 01, edital 001/2025, tarde. Sessen
 Q33 versa sobre segurança do paciente: a alternativa que menciona controle de infecção não a transforma em CE-14. Q34 é candidata ampla SP-05 por segurança/qualidade, sem equivaler a todo o programa. As sete CE-14 têm tema explícito e permanecem pendentes de atualização clínica, critérios diagnósticos vigentes e revisão independente. Nenhuma resposta inferida ou recomendação clínica certificada.
 
 SRC-053 indica 10/01/2026 em catálogo secundário, sem comprovar ocorrência por primária. Não transferir respostas ou data de outros cargos; bloco comum não recatalogado. Nenhum enunciado integral ou alternativa reproduzido. Key, anulações, primária, direitos e deduplicação textual pendentes.
+
+## Médico Auditor — checkpoint 031
+
+SRC-055: caderno espelhado T0535081N, tipo 01, edital 001/2025. SRC-044 informa ano secundário 2026; data efetiva não confirmada. Registro separado de Sanitarista e Infectologia.
+
+| Questão | Página impressa | Tópico candidato |
+|---|---:|---|
+| 35 | 11 | SP-11 |
+| 49 | 15 | GS-17 |
+| 53 | 16 | GS-10 |
+| 54 | 16 | SP-11 |
+| 56 | 17 | GS-17 |
+| 59 | 18 | SP-05 |
+| 60 | 18 | SP-05 |
+
+Seleção textual de sete posições, sem reproduzir enunciados/opções. Q37 não foi catalogada: risco no serviço público e projeto somente em alternativa. Q49 pertence a licitações, não resolve GS-20. Q48, fundamentada na Lei 8.666/1993, ficou fora da seleção. Bloco comum não recontado.
+
+Respostas finais/preliminares null, versão UNKNOWN, anulação PENDING, gates P1–P13 pendentes, direitos REVIEW_REQUIRED. SRC-034 não é documento de resposta. Sem transferência de keys entre cargos/tipos; revisão normativa e aderência independente pendentes. Sete candidatas ampliam pesquisa em tópicos já representados; HP-08/GS-20 continuam vazios.

@@ -85,3 +85,9 @@ SRC-052 é espelho T0558058N, edital 001/2025; SRC-053 catálogo secundário 202
 Oito candidatas SP específicas tipo 01 adicionadas: 261 referências totais, 250 AOCP + 11 IAUPE; SP 29. SP-08/09/10/11 recebem candidatas: coleta em 60/62 tópicos (96,8%), duas lacunas — HP-08 e GS-20. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](ENARE_RESEARCH.md).
 
 SRC-054 espelhado, T1050013N, edital 04/2023, Saúde Coletiva; bloco comum Q1–20 não recatalogado. Q30/SP-08 e Q56/SP-10 são match amplo. Q56 precede a Portaria 3.005/2024: não comprova domínio da norma atual. Respostas null; primárias, definitivo próprio, anulações, direitos e revisão normativa independente pendentes.
+
+## Médico Auditor SES-SC — lote 031
+
+Sete candidatas específicas tipo 01: três GS e quatro SP. Corpus com 268 referências (257 AOCP + 11 IAUPE), zero aprovadas; 127 pareamentos definitivos. Coleta permanece 60/62 tópicos; HP-08 e GS-20 ainda sem candidatas. [Auditoria](SES_SC_RESEARCH.md).
+
+SRC-055 é espelho do caderno; respostas null, versão UNKNOWN, anulação PENDING. Caderno/key primários, pareceres, data, direitos e revisão independente pendentes. Q37 trata risco genérico e Q49 licitação: menções a projeto nas alternativas não comprovam gestão de projetos em saúde. Sem inéditas antes do marco 1. CI lote 030 confirmado success; 43 testes.

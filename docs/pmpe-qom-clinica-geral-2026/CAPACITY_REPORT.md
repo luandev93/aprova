@@ -13,9 +13,9 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–054.
 | Não classificados | 0 | 0 | — |
 | Total de referências | 261 | 0 | 3.000 |
 
-261 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 73, HP 21, SP 29 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+268 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 76, HP 21, SP 33 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
-**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 29 candidatas; Gestão tem 73 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF e cinco IFPB) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
+**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 33 candidatas; Gestão tem 76 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF cinco IFPB e três Médico Auditor SES-SC) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
 INFERENCE: coletar primeiro HP, SP e gestão aplicada reduz lacunas que a coleta apenas médica não resolve. O CFO PMPE 2018 oficial consultado não contém História PE; não incluí-lo como fonte de HP nem confundir CFO com Soldado. Soldado PMPE 2024 é lead AOCP, sem caderno primário pareado nesta frente.
 
@@ -98,3 +98,9 @@ SRC-052 é espelho T0558058N, edital 001/2025; SRC-053 catálogo secundário 202
 Oito candidatas SP específicas tipo 01 adicionadas: 261 referências totais, 250 AOCP + 11 IAUPE; SP 29. SP-08/09/10/11 recebem candidatas: coleta em 60/62 tópicos (96,8%), duas lacunas — HP-08 e GS-20. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](ENARE_RESEARCH.md).
 
 SRC-054 espelhado, T1050013N, edital 04/2023, Saúde Coletiva; bloco comum Q1–20 não recatalogado. Q30/SP-08 e Q56/SP-10 são match amplo. Q56 precede a Portaria 3.005/2024: não comprova domínio da norma atual. Respostas null; primárias, definitivo próprio, anulações, direitos e revisão normativa independente pendentes.
+
+## Médico Auditor SES-SC — lote 031
+
+Sete candidatas específicas tipo 01: três GS e quatro SP. Corpus com 268 referências (257 AOCP + 11 IAUPE), zero aprovadas; 127 pareamentos definitivos. Coleta permanece 60/62 tópicos; HP-08 e GS-20 ainda sem candidatas. [Auditoria](SES_SC_RESEARCH.md).
+
+SRC-055 é espelho do caderno; respostas null, versão UNKNOWN, anulação PENDING. Caderno/key primários, pareceres, data, direitos e revisão independente pendentes. Q37 trata risco genérico e Q49 licitação: menções a projeto nas alternativas não comprovam gestão de projetos em saúde. Sem inéditas antes do marco 1. CI lote 030 confirmado success; 43 testes.

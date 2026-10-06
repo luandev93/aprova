@@ -17,7 +17,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 |---|---|
 | Percurso de aproximadamente 140h | Proposta pedagógica provisória |
 | ≥3.000 questões líquidas | 0 aprovadas |
-| ≥2.000 questões anteriores verificadas/publicáveis | 261 referências localizadas; 0 aprovadas |
+| ≥2.000 questões anteriores verificadas/publicáveis | 268 referências localizadas; 0 aprovadas |
 | ≥1.000 inéditas aprovadas | Autoria aguarda marco 1 |
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |

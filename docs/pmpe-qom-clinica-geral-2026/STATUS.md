@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 05/10/2026 · checkpoint 030 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 06/10/2026 · checkpoint 031 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-261 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 73, HP 21, SP 29 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
+268 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 76, HP 21, SP 33 e 15 fora do escopo. 127 posições com definitivo pareadas (61 primárias, 66 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 05/10/2026 · checkpoint 030 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Priorizar HP-08 e GS-20, últimas duas lacunas de coleta. Obter primárias/definitivos/pareceres SES-SC 671, ENARE SRC-041 e PMDF Administrativo tipo 02; não transferir keys entre cargos/tipos. Resolver Português/retificações PMPE 714/CEPE. Rever aderência hospitalar PMDF e atualização CE-20/CE-14. Obter primária/pareceres UFPA SRC-048 e confirmar tipo/data. Identificar versão/cargo/tipo IFPB SRC-051 antes de parear. Para Saúde Coletiva SRC-054, confirmar SP-08 e confrontar Q56/SP-10 com Portaria 3005/2024 e alterações posteriores. Confirmar direitos, corpus publicável e marco 1 antes de inéditas.
+Priorizar HP-08 e GS-20, últimas duas lacunas de coleta. Obter primárias/definitivos/pareceres SES-SC 671, ENARE SRC-041 e PMDF Administrativo tipo 02; não transferir keys entre cargos/tipos. Resolver Português/retificações PMPE 714/CEPE. Rever aderência hospitalar PMDF e atualização CE-20/CE-14. Obter primária/pareceres UFPA SRC-048 e confirmar tipo/data. Identificar versão/cargo/tipo IFPB SRC-051 antes de parear. Para Saúde Coletiva SRC-054, confirmar SP-08 e confrontar Q56/SP-10 com Portaria 3005/2024 e alterações posteriores. Confirmar direitos, corpus publicável e marco 1 antes de inéditas. Para Médico Auditor SRC-055, obter definitivo próprio/pareceres e confirmar data; Q37 e Q49 não demonstram GS-20.
 
 ## Histórico significativo
 
@@ -56,12 +56,13 @@ Priorizar HP-08 e GS-20, últimas duas lacunas de coleta. Obter primárias/defin
 | 028 | Definitivo administrativo UFPA pareado em 16 posições; seis candidatas IFPB; GS-19 com candidata |
 | 029 | Nove referências SES-SC Infectologia; CE-14 com candidatas; seis lacunas de coleta |
 | 030 | Oito candidatas Saúde Coletiva; quatro lacunas recebem referências; HP-08/GS-20 ainda vazios |
+| 031 | Sete candidatas Médico Auditor; mantidas as duas lacunas e respostas pendentes |
 
 ## Integridade e validação
 
 43 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 029 — success](https://github.com/luandev93/aprova/actions/runs/37251216343). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 030 — success](https://github.com/luandev93/aprova/actions/runs/37287571600). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -164,3 +165,9 @@ SRC-052 é espelho T0558058N, edital 001/2025; SRC-053 catálogo secundário 202
 Oito candidatas SP específicas tipo 01 adicionadas: 261 referências totais, 250 AOCP + 11 IAUPE; SP 29. SP-08/09/10/11 recebem candidatas: coleta em 60/62 tópicos (96,8%), duas lacunas — HP-08 e GS-20. Zero aprovadas; pareamentos definitivos permanecem 127. [Auditoria](ENARE_RESEARCH.md).
 
 SRC-054 espelhado, T1050013N, edital 04/2023, Saúde Coletiva; bloco comum Q1–20 não recatalogado. Q30/SP-08 e Q56/SP-10 são match amplo. Q56 precede a Portaria 3.005/2024: não comprova domínio da norma atual. Respostas null; primárias, definitivo próprio, anulações, direitos e revisão normativa independente pendentes.
+
+## Médico Auditor SES-SC — lote 031
+
+Sete candidatas específicas tipo 01: três GS e quatro SP. Corpus com 268 referências (257 AOCP + 11 IAUPE), zero aprovadas; 127 pareamentos definitivos. Coleta permanece 60/62 tópicos; HP-08 e GS-20 ainda sem candidatas. [Auditoria](SES_SC_RESEARCH.md).
+
+SRC-055 é espelho do caderno; respostas null, versão UNKNOWN, anulação PENDING. Caderno/key primários, pareceres, data, direitos e revisão independente pendentes. Q37 trata risco genérico e Q49 licitação: menções a projeto nas alternativas não comprovam gestão de projetos em saúde. Sem inéditas antes do marco 1. CI lote 030 confirmado success; 43 testes.
