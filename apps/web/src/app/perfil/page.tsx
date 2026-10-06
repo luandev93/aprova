@@ -1,8 +1,10 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import { useEffect, useRef, useState } from "react";
 import { EmailAuthProvider, reauthenticateWithCredential, updatePassword } from "firebase/auth";
 import { useAuth } from "@/components/auth-provider";
+import { PageHeading } from "@/components/page-heading";
 import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { TopicPieChart } from "@/components/topic-pie-chart";
@@ -197,11 +199,7 @@ export default function ProfilePage() {
 
   return (
     <AppShell user={user}>
-      <div>
-        <p className="eyebrow" style={{ color: "var(--primary)" }}>Minha conta</p>
-        <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Meu Perfil</h1>
-        <p style={{ fontSize: 13, color: "var(--muted)" }}>Foto, tema e dados de estudo.</p>
-      </div>
+      <PageHeading title="Meu Perfil" description="Personalize sua conta e acompanhe o desempenho e o tempo de estudo." eyebrow="Minha conta" />
 
       {performanceLoading ? (
         <section className="panel" style={{ marginTop: 20 }} aria-live="polite">
@@ -318,7 +316,7 @@ export default function ProfilePage() {
 
         <section className="panel">
           <div className="panel-title"><h2>Senha</h2></div>
-          <form onSubmit={changePassword} style={{ display: "grid", gap: 8 }}>
+          <AppForm onSubmit={changePassword} style={{ display: "grid", gap: 8 }}>
             <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
               <span>Senha atual</span>
               <input
@@ -355,7 +353,7 @@ export default function ProfilePage() {
               <LockIcon size={17} />{changingPassword ? "Alterando..." : "Alterar senha"}
             </button>
             {passwordMessage && <div className="notice" style={{ marginTop: 4 }}>{passwordMessage}</div>}
-          </form>
+          </AppForm>
         </section>
 
         <section className="panel">
@@ -393,3 +391,4 @@ export default function ProfilePage() {
     </AppShell>
   );
 }
+

@@ -36,8 +36,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         <header className="border-b border-black/10 px-2 py-4 dark:border-white/20">
           <h1 className="text-lg font-semibold">Admin</h1>
         </header>
-        <main className="flex-1 py-4">{children}</main>
+        <div className="flex-1 py-4">{children}</div>
       </div>
     </AppShell>
   );
 }
+

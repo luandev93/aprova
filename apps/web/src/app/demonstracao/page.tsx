@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { StudyDemo } from "@/components/study-demo";
 import { PublicGuideShell } from "@/components/public-guide-shell";
 
 const flow = [
@@ -17,6 +18,7 @@ export default function DemonstracaoPage() {
       title="Veja como o APROVA organiza sua preparação."
       description="Esta página mostra o fluxo da plataforma sem exigir login e sem usar dados reais de alunos. É uma demonstração visual da experiência de estudo."
     >
+      <StudyDemo />
       <section className="public-guide__section">
         <h2 className="public-guide__section-title">Do edital ao acompanhamento diário.</h2>
         <p className="public-guide__section-copy">O APROVA transforma o conteúdo do concurso em uma jornada simples: escolher o cargo, estudar as aulas, praticar, revisar e acompanhar o progresso.</p>
@@ -63,8 +65,9 @@ export default function DemonstracaoPage() {
           <Link href="/login" className="public-guide__button primary">Entrar na plataforma</Link>
           <Link href="/ajuda" className="public-guide__button">Ver central de ajuda</Link>
         </div>
-        <div className="public-guide__note">A demonstração é apenas explicativa. Cursos, módulos e progresso exibidos para cada aluno dependem dos acessos liberados na conta.</div>
+        <div className="public-guide__note">A sessão interativa é ilustrativa e não salva respostas. Cursos, módulos e progresso exibidos para cada aluno dependem dos acessos liberados na conta.</div>
       </section>
     </PublicGuideShell>
   );
 }
+

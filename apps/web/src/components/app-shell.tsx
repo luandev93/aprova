@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { signOut, type User } from "firebase/auth";
 import { usePathname } from "next/navigation";
 import { getFirebaseAuth } from "@/lib/firebase";
@@ -18,6 +18,7 @@ const nav = [
   { href: "/courses", label: "Cursos", icon: BookIcon },
   { href: "/materias", label: "Matérias", icon: ListIcon },
   { href: "/simulados", label: "Simulados", icon: TargetIcon },
+  { href: "/ajuda", label: "Como usar", icon: BookIcon },
 ];
 
 function TopClock() {
@@ -44,6 +45,8 @@ function TopClock() {
 
 export function AppShell({ user, children }: { user: User; children: React.ReactNode }) {
   const pathname = usePathname();
+  const sidebarRef = useRef<HTMLElement>(null);
+  const menuRef = useRef<HTMLButtonElement>(null);
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
@@ -112,17 +115,38 @@ export function AppShell({ user, children }: { user: User; children: React.React
   useEffect(() => {
     if (!mobileOpen) return;
 
-    function closeOnEscape(event: KeyboardEvent) {
-      if (event.key === "Escape") setMobileOpen(false);
-    }
-
+    const sidebar = sidebarRef.current;
+    const main = document.querySelector<HTMLElement>(".main-column");
+    const topbar = document.querySelector<HTMLElement>(".topbar");
     const previousOverflow = document.body.style.overflow;
+    const wasMainInert = main?.inert ?? false;
+    const wasTopbarInert = topbar?.inert ?? false;
+    if (main) main.inert = true;
+    if (topbar) topbar.inert = true;
     document.body.style.overflow = "hidden";
-    window.addEventListener("keydown", closeOnEscape);
-
+    const focusable = () => Array.from(sidebar?.querySelectorAll<HTMLElement>('a[href],button:not(:disabled)') ?? []);
+    focusable()[0]?.focus();
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") { event.preventDefault(); setMobileOpen(false); }
+      if (event.key !== "Tab") return;
+      const items = focusable();
+      const first = items[0], last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+    }
+    function onResize() {
+      if (!window.matchMedia("(max-width: 650px)").matches) setMobileOpen(false);
+    }
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("resize", onResize);
+    const menuButton = menuRef.current;
     return () => {
       document.body.style.overflow = previousOverflow;
-      window.removeEventListener("keydown", closeOnEscape);
+      if (main) main.inert = wasMainInert;
+      if (topbar) topbar.inert = wasTopbarInert;
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", onResize);
+      menuButton?.focus();
     };
   }, [mobileOpen]);
 
@@ -143,7 +167,9 @@ export function AppShell({ user, children }: { user: User; children: React.React
       <header className="topbar">
         <div className="topbar-left">
           <button
+            ref={menuRef}
             type="button"
+            aria-expanded={mobileOpen || !collapsed}
             className="sidebar-toggle icon-action"
             onClick={toggleSidebar}
             aria-label="Abrir ou recolher menu de navegação"
@@ -161,13 +187,14 @@ export function AppShell({ user, children }: { user: User; children: React.React
 
         <div className="topbar-actions">
           <PWAInstall />
-          {isAdmin && <Link href="/admin" className="icon-action" title="Admin"><SettingsIcon size={18}/><span>Admin</span></Link>}
-          <button type="button" className="icon-action" title="Sair" onClick={() => signOut(getFirebaseAuth())}><LogOutIcon size={18}/><span>Sair</span></button>
+          {isAdmin && <Link href="/admin" className="icon-action" title="Admin" aria-label="Administração"><SettingsIcon size={18}/><span>Admin</span></Link>}
+          <button type="button" className="icon-action" title="Sair" aria-label="Sair da conta" onClick={() => signOut(getFirebaseAuth())}><LogOutIcon size={18}/><span>Sair</span></button>
         </div>
       </header>
 
       <div className="shell-body">
-        <aside id="app-sidebar" className={`sidebar${collapsed ? " collapsed" : ""}${mobileOpen ? " mobile-open" : ""}`}>
+        <aside ref={sidebarRef} role={mobileOpen ? "dialog" : undefined} aria-modal={mobileOpen || undefined} aria-label="Menu de navegação" id="app-sidebar" className={`sidebar${collapsed ? " collapsed" : ""}${mobileOpen ? " mobile-open" : ""}`}>
+          {mobileOpen && <button type="button" className="btn-secondary" onClick={() => setMobileOpen(false)}>Fechar menu</button>}
           <div className="sidebar-user">
             <div className="avatar avatar-small">
               {avatarUrl ? (
@@ -183,7 +210,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
           <nav className="side-nav" aria-label="Navegação principal">
             {nav.map(({ href, label, icon: Icon }) => {
               const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
-              return <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
+              return <Link key={href} href={href} onClick={() => setMobileOpen(false)} aria-current={active ? "page" : undefined} aria-label={label} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}
           </nav>
         </aside>
@@ -191,7 +218,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
         {mobileOpen && <button type="button" className="sidebar-overlay" aria-label="Fechar menu" onClick={() => setMobileOpen(false)} />}
 
         <div className="main-column">
-          <main className="page-content" key={pathname} style={{ animation: "rise .2s ease both" }}>
+          <main id="main-content" tabIndex={-1} className="page-content" key={pathname} style={{ animation: "rise .2s ease both" }}>
             {children}
           </main>
         </div>
@@ -199,3 +226,4 @@ export function AppShell({ user, children }: { user: User; children: React.React
     </div>
   );
 }
+

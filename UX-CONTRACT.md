@@ -1,0 +1,74 @@
+# APROVA — contrato de interface
+
+## Product context
+
+Alunos brasileiros estudando concursos, pt-BR, celular e desktop. Meta de acessibilidade: WCAG 2.2 AA. Interface utiliza calendário gregoriano; datas de prova são date-only, horários de estudo usam a configuração local já existente.
+
+## Business-context sources
+
+| Escopo | Fonte | Natureza | Revisão |
+|---|---|---|---|
+| Fluxo de estudo e marca | docs/visual-refresh-home-mascot-ux.md | Decisões de produto | 2026-10-06 |
+| Compra, prazo e aceite | docs/billing-legal-asaas.md | Regra comercial mantida | 2026-10-06 |
+| Acesso e módulos | apps/web/src/lib/student-api.ts; apps/api/internal/httpserver | Contrato de API e implementação | 2026-10-06 |
+| Admin temporário | apps/web/src/app/admin/layout.tsx | Implementação existente; não substitui autorização do servidor | 2026-10-06 |
+
+## Visual contract
+
+`DESIGN.md` documenta a identidade; `apps/web/src/app/globals.css` é a fonte dos tokens. Tema claro/escuro no app, apresentação clara nas rotas públicas. Não alterar regras de acesso por motivos visuais.
+
+## Canonical UI Map
+
+| Capability | Canonical owner | Source of truth | Allowed variants | Verification |
+|---|---|---|---|---|
+| Form | apps/web/src/components/app-form.tsx; planos com validação monetária explícita | Regras API existentes | create / edit | Validação browser e lint |
+| Scrollbar | apps/web/src/app/globals.css | DESIGN.md e CSS | global / cores forçadas | Estilo computado e browser |
+| CRUD | apps/web/src/lib/admin-api.ts | API do admin | Confirmação pessimista / permanecer na lista | Fluxo com API simulada; integração real pendente |
+| Select/Listbox | select nativo existente nas páginas de simulados | Campos e opções atuais da API | popup do sistema permitido | Teclado e mobile; revisão específica pendente |
+| Date | Datas ISO existentes na API; exibição pt-BR | modules.exam_date | date-only | Testes do cálculo em billing |
+
+Não há seleção em massa ou toast no lote. Mensagens usam `ResourceState` ou região inline acessível; não criar um provedor duplicado.
+
+## Component behavior
+
+- `PageHeading`: título único da página, descrição e link Como usar.
+- `PublicNavigation`: links visíveis no desktop; disclosure nativo com todos os destinos no celular.
+- `AppShell`: menu móvel com Escape, foco contido e restauração; página atual identificada.
+- `ModuleSelector`: grupo de botões com estado pressionado, não tablist sem navegação de setas.
+- `ResourceState`: consulta indeterminada, falha com nova tentativa, vazio com próximo passo.
+
+## Dataset navigation
+
+Cursos e matérias não possuem filtro novo neste lote. Seleção de módulo é uma preferência pessoal, persistida por UID em armazenamento local; não é um filtro público ou compartilhável de URL. Tabela de planos preserva a lista e oferece rolagem horizontal identificada.
+
+## Flow ledger
+
+| Ação | Pending | Sucesso | Falha | Foco | Fonte |
+|---|---|---|---|---|---|
+| Trocar módulo | Ocultar dados do contexto anterior | Mostrar somente resultado da chave atual | Tentar novamente | Preservar seleção | student-api.ts |
+| Criar/editar plano | Bloquear duplicidade | Anunciar e recarregar lista | Preservar campos | Primeiro campo inválido ou Nome após salvar | admin-api.ts |
+| Ativar/desativar | Esperar backend | Anunciar e recarregar | Erro inline | Preservar controle | admin-api.ts |
+| Excluir plano | ConfirmDialog | Anunciar após backend | Erro inline | Restauração do diálogo existente | admin-api.ts |
+| Navegar demo | Sem operação externa | Mostrar etapa e resultado fictício | Não aplicável | Preservar botão ativado | study-demo.tsx |
+
+## Async and resilience
+
+`useResource` é proprietário de consultas read-only; chave inclui conta/contexto, efeitos ignoram respostas obsoletas ou após desmontagem. Limite de espera de 25s exibe erro e permite nova tentativa. Não cancela necessariamente o transporte, mas invalida os resultados. Não usar para pagamentos/mutações. Sem fila offline de escritas.
+
+Backend continua responsável por acesso. Mudanças de preço são pessimistas. Checkout ainda não ligado a planos; interface não pode anunciar que uma edição já alterou uma cobrança real.
+
+## Validation
+
+Planos: `noValidate`, validação explícita, labels, texto de ajuda, aria-invalid e foco no campo com erro; valor monetário convertido em centavos. Formulários existentes usam AppForm, que mantém as restrições nativas e apresenta erros inline localizados, associa aria-describedby e foca o primeiro campo inválido, sem bubbles do navegador. Textareas têm altura mínima de 120px e rolagem própria.
+
+## Overlays and feedback
+
+Dialog nativo compartilhado; ação destrutiva separada e com nome do objeto. Drawer móvel do app é modal; cabeçalho e conteúdo ficam inert enquanto aberto. Menu público é disclosure não modal. Sem confirmação extra em alterações reversíveis de preço.
+
+## Migration status
+
+Ledger: `docs/ui-professional-status.md`. Primeiro lote: home pública e do aluno, navegação compartilhada, listas de cursos/matérias, cabeçalhos perfil/simulados, admin de planos, ajuda e demonstração. Revisão profunda de sala de estudo, simulados, perfil e demais admins é rastreada separadamente. Não declarar a migração integral concluída.
+
+## Verification
+
+Lint, Next typegen, TypeScript, build e scripts de assets/quiz. Auditoria estática premium e verificação browser de desktop/celular, foco, disclosure e demo. Dados do dashboard e admin só em fixture local quando não há conta de teste; autenticação e backend reais continuam exigindo canário. Não publicar produção neste lote.

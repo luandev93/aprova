@@ -1,5 +1,6 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { use, useEffect, useState } from "react";
@@ -107,7 +108,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
 
       {error && <p className="text-sm text-red-600">{error}</p>}
 
-      <form onSubmit={handleSave} className="max-w-md space-y-3">
+      <AppForm onSubmit={handleSave} className="max-w-md space-y-3">
         <h2 className="text-base font-semibold">Editar curso</h2>
         <input
           value={course.title}
@@ -124,7 +125,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
         <textarea
           value={course.description}
           onChange={(e) => setCourse({ ...course, description: e.target.value })}
-          className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
+          className="resize-none w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
           placeholder="Descrição"
         />
 
@@ -136,7 +137,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
             id="course-module"
             value={moduleId}
             onChange={(e) => setModuleId(e.target.value)}
-            className="w-full rounded border border-black/10 bg-transparent px-2 py-1 dark:border-white/20"
+            className="resize-none w-full rounded border border-black/10 bg-transparent px-2 py-1 dark:border-white/20"
           >
             <option value="">Selecione o módulo</option>
             {modules.map((module) => (
@@ -174,7 +175,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
             Excluir curso
           </button>
         </div>
-      </form>
+      </AppForm>
 
       <ConfirmDialog
         open={confirmingDelete}
@@ -191,7 +192,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
       <div className="space-y-3">
         <h2 className="text-base font-semibold">Disciplinas</h2>
 
-        <form onSubmit={handleAddSubject} className="flex items-end gap-2">
+        <AppForm onSubmit={handleAddSubject} className="flex items-end gap-2">
           <input
             required
             value={subjectTitle}
@@ -202,7 +203,7 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
           <button type="submit" className="rounded bg-foreground px-3 py-1 text-background">
             Adicionar
           </button>
-        </form>
+        </AppForm>
 
         <ul className="divide-y divide-black/10 dark:divide-white/20">
           {subjects?.map((subject) => (
@@ -220,3 +221,4 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
     </div>
   );
 }
+

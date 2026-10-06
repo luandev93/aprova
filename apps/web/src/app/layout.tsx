@@ -21,7 +21,8 @@ export const viewport: Viewport = { themeColor: "#0b4f9c", width: "device-width"
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
-      <body><ThemeProvider><AuthProvider><ServiceWorker /><StudyTimeTracker />{children}</AuthProvider></ThemeProvider></body>
+      <body><a href="#main-content" className="skip-link">Ir para o conteúdo</a><ThemeProvider><AuthProvider><ServiceWorker /><StudyTimeTracker />{children}</AuthProvider></ThemeProvider></body>
     </html>
   );
 }
+

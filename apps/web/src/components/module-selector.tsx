@@ -15,13 +15,12 @@ export function ModuleSelector({
   if (modules.length <= 1) return null;
 
   return (
-    <div className="subject-tabs" role="tablist" aria-label="Módulo">
+    <div className="subject-tabs" role="group" aria-label="Módulo">
       {modules.map((module) => (
         <button
           key={module.id}
           type="button"
-          role="tab"
-          aria-selected={module.id === selectedId}
+          aria-pressed={module.id === selectedId}
           className={module.id === selectedId ? "subject-tab active" : "subject-tab"}
           onClick={() => onSelect(module.id)}
         >
@@ -31,3 +30,4 @@ export function ModuleSelector({
     </div>
   );
 }
+

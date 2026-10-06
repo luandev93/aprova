@@ -1,5 +1,6 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import {
   browserLocalPersistence,
   browserSessionPersistence,
@@ -137,7 +138,7 @@ export default function LoginPage() {
   }
 
   return (
-    <main
+    <main id="main-content" tabIndex={-1}
       style={{
         flex: 1,
         display: "flex",
@@ -169,7 +170,7 @@ export default function LoginPage() {
         <h1 style={{ fontSize: 24, fontWeight: 800, margin: "22px 0 4px" }}>Bem-vindo de volta</h1>
         <p style={{ margin: 0, fontSize: 13, color: "var(--muted)" }}>Entre para continuar seus estudos.</p>
 
-        <form onSubmit={handleSubmit} aria-busy={submitting} style={{ display: "grid", gap: 14, marginTop: 22 }}>
+        <AppForm onSubmit={handleSubmit} aria-busy={submitting} style={{ display: "grid", gap: 14, marginTop: 22 }}>
           <label style={{ display: "grid", gap: 6, fontSize: 12, fontWeight: 700 }}>
             E-mail
             <div style={{ position: "relative", display: "flex", alignItems: "center" }}>
@@ -243,7 +244,7 @@ export default function LoginPage() {
           <button type="submit" className="btn-primary" disabled={submitting} style={{ justifyContent: "center", padding: "12px 14px" }}>
             {submitting ? "Entrando..." : "Entrar"}
           </button>
-        </form>
+        </AppForm>
 
         <div style={{ borderTop: "1px solid var(--line)", marginTop: 22, paddingTop: 14 }}>
           <div
@@ -269,10 +270,10 @@ export default function LoginPage() {
             </span>
           </div>
 
-          <form onSubmit={handleSupportSubmit} aria-busy={supportSending} style={{ display: "grid", gap: 8, marginTop: 10 }}>
+          <AppForm onSubmit={handleSupportSubmit} aria-busy={supportSending} style={{ display: "grid", gap: 8, marginTop: 10 }}>
             <label style={{ display: "grid", gap: 5, fontSize: 11.5, fontWeight: 700 }}>
               Mensagem rápida
-              <textarea
+              <textarea className="resize-none"
                 value={supportMessage}
                 onChange={(event) => setSupportMessage(event.target.value)}
                 maxLength={500}
@@ -304,9 +305,10 @@ export default function LoginPage() {
             <p style={{ margin: 0, fontSize: 10.5, lineHeight: 1.45, color: "var(--muted)" }}>
               Usaremos o e-mail digitado acima apenas para responder ao seu atendimento.
             </p>
-          </form>
+          </AppForm>
         </div>
       </div>
     </main>
   );
 }
+

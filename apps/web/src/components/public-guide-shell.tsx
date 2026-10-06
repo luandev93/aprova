@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 
 import { FoxRunningMark } from "@/components/fox-line-art";
+import { PublicNavigation } from "@/components/public-navigation";
 import { Logo } from "@/components/logo";
 
 export function PublicGuideShell({
@@ -16,7 +17,7 @@ export function PublicGuideShell({
   children: ReactNode;
 }) {
   return (
-    <main className="public-guide">
+    <main className="public-guide" id="main-content" tabIndex={-1}>
       <style>{`
         .public-guide{min-height:100dvh;background:linear-gradient(180deg,#f7faff 0%,#eef5fd 48%,#f9fbfe 100%);color:#112643;font-family:inherit}
         .public-guide *{box-sizing:border-box}
@@ -35,11 +36,7 @@ export function PublicGuideShell({
       <div className="public-guide__container">
         <header className="public-guide__header">
           <Link href="/" aria-label="APROVA início"><Logo size={32} /></Link>
-          <nav className="public-guide__nav" aria-label="Navegação pública">
-            <Link href="/demonstracao">Demonstração</Link>
-            <Link href="/ajuda">Ajuda</Link>
-            <Link href="/login" className="primary">Entrar</Link>
-          </nav>
+          <PublicNavigation />
         </header>
 
         <section className="public-guide__hero">
@@ -63,3 +60,4 @@ export function PublicGuideShell({
     </main>
   );
 }
+

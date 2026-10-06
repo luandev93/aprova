@@ -1,153 +1,79 @@
 "use client";
 
-import { useEffect, useState } from "react";
-
+import { useRef, useState } from "react";
 import { type Plan, createPlan, deletePlan, listPlans, updatePlan } from "@/lib/admin-api";
+import { useResource } from "@/lib/use-resource";
+import { ResourceState } from "@/components/resource-state";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { toUserMessage } from "@/lib/errors";
 
-function formatBRL(cents: number) {
-  return (cents / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-}
+const formatBRL = (cents: number) => (cents / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 
 export default function PlansPage() {
-  const [plans, setPlans] = useState<Plan[] | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const resource = useResource("admin-plans", listPlans);
+  const plans = resource.data ?? [];
+  const [editing, setEditing] = useState<Plan | null>(null);
   const [name, setName] = useState("");
   const [slug, setSlug] = useState("");
   const [price, setPrice] = useState("");
-  const [confirmingDeleteId, setConfirmingDeleteId] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [invalidField, setInvalidField] = useState("");
+  const [notice, setNotice] = useState("");
+  const [busy, setBusy] = useState(false);
+  const busyRef = useRef(false);
+  const formRef = useRef<HTMLFormElement>(null);
+  const [confirming, setConfirming] = useState<Plan | null>(null);
 
-  function reload() {
-    listPlans().then(setPlans).catch((err) => setError(toUserMessage(err)));
+  function clearForm() { setEditing(null); setName(""); setSlug(""); setPrice(""); setInvalidField(""); }
+  function edit(plan: Plan) {
+    setEditing(plan); setName(plan.name); setSlug(plan.slug); setPrice((plan.price_cents / 100).toFixed(2).replace(".", ","));
+    setError(null); setInvalidField(""); setNotice("");
+    document.getElementById("plan-name")?.focus();
+    formRef.current?.scrollIntoView({ block: "center", behavior: "instant" });
   }
-
-  useEffect(reload, []);
-
-  async function handleCreate(event: React.FormEvent) {
+  async function mutate(operation: () => Promise<unknown>, message: string) {
+    if (busyRef.current) return;
+    busyRef.current = true; setBusy(true); setError(null); setNotice("");
+    try { await operation(); setNotice(message); resource.retry(); }
+    catch (err) { setError(toUserMessage(err)); }
+    finally { busyRef.current = false; setBusy(false); }
+  }
+  async function handleSave(event: React.FormEvent) {
     event.preventDefault();
-    setError(null);
-    try {
-      await createPlan({
-        name,
-        slug,
-        price_cents: Math.round(Number(price) * 100),
-        is_active: true,
-      });
-      setName("");
-      setSlug("");
-      setPrice("");
-      reload();
-    } catch (err) {
-      setError(toUserMessage(err));
+    if (busyRef.current) return;
+    const normalized = price.trim().replace(",", ".");
+    const cents = Math.round(Number(normalized) * 100);
+    const field = !name.trim() ? "name" : !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) ? "slug" : !/^\d+(?:\.\d{1,2})?$/.test(normalized) || !Number.isSafeInteger(cents) || cents > 2147483647 ? "price" : "";
+    if (field) {
+      setInvalidField(field);
+      setError(field === "name" ? "Informe o nome do plano." : field === "slug" ? "Use letras minúsculas, números e hífens no identificador." : "Informe um preço válido, como 150,00, sem separador de milhares.");
+      document.getElementById(`plan-${field}`)?.focus(); return;
     }
+    setInvalidField("");
+    await mutate(async () => {
+      const body = { name: name.trim(), slug, price_cents: cents, is_active: editing?.is_active ?? true };
+      if (editing) await updatePlan(editing.id, body); else await createPlan(body);
+      clearForm();
+      document.getElementById("plan-name")?.focus();
+    }, editing ? "Plano atualizado." : "Plano criado.");
   }
-
-  async function toggleActive(plan: Plan) {
-    setError(null);
-    try {
-      await updatePlan(plan.id, {
-        name: plan.name,
-        slug: plan.slug,
-        price_cents: plan.price_cents,
-        is_active: !plan.is_active,
-      });
-      reload();
-    } catch (err) {
-      setError(toUserMessage(err));
-    }
-  }
-
-  return (
-    <div className="space-y-6">
-      <h2 className="text-base font-semibold">Planos</h2>
-
-      {error && <p className="text-sm text-red-600">{error}</p>}
-
-      <form onSubmit={handleCreate} className="flex flex-wrap items-end gap-2">
-        <div>
-          <label className="block text-xs opacity-70">Nome</label>
-          <input
-            required
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            className="rounded border border-black/10 px-2 py-1 dark:border-white/20"
-          />
-        </div>
-        <div>
-          <label className="block text-xs opacity-70">Slug</label>
-          <input
-            required
-            value={slug}
-            onChange={(e) => setSlug(e.target.value)}
-            className="rounded border border-black/10 px-2 py-1 dark:border-white/20"
-          />
-        </div>
-        <div>
-          <label className="block text-xs opacity-70">Preço (R$)</label>
-          <input
-            required
-            type="number"
-            step="0.01"
-            min="0"
-            value={price}
-            onChange={(e) => setPrice(e.target.value)}
-            className="w-24 rounded border border-black/10 px-2 py-1 dark:border-white/20"
-          />
-        </div>
-        <button type="submit" className="rounded bg-foreground px-3 py-1 text-background">
-          Criar plano
-        </button>
-      </form>
-
-      <table className="w-full text-sm">
-        <thead>
-          <tr className="text-left text-xs opacity-70">
-            <th className="py-1">Nome</th>
-            <th>Slug</th>
-            <th>Preço</th>
-            <th>Status</th>
-            <th>Ações</th>
-          </tr>
-        </thead>
-        <tbody className="divide-y divide-black/10 dark:divide-white/20">
-          {plans?.map((plan) => (
-            <tr key={plan.id}>
-              <td className="py-2">{plan.name}</td>
-              <td>{plan.slug}</td>
-              <td>{formatBRL(plan.price_cents)}</td>
-              <td>{plan.is_active ? "ativo" : "inativo"}</td>
-              <td className="space-x-2">
-                <button onClick={() => toggleActive(plan)} className="underline">
-                  {plan.is_active ? "desativar" : "ativar"}
-                </button>
-                <button
-                  onClick={() => setConfirmingDeleteId(plan.id)}
-                  className="text-red-600 underline"
-                >
-                  excluir
-                </button>
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      {plans?.length === 0 && <p className="text-sm opacity-70">Nenhum plano ainda.</p>}
-
-      <ConfirmDialog
-        open={confirmingDeleteId !== null}
-        title="Excluir plano"
-        description={`Tem certeza que deseja excluir o plano "${plans?.find((p) => p.id === confirmingDeleteId)?.name ?? ""}"? Essa ação não pode ser desfeita.`}
-        confirmLabel="Excluir plano"
-        onCancel={() => setConfirmingDeleteId(null)}
-        onConfirm={async () => {
-          const planId = confirmingDeleteId;
-          setConfirmingDeleteId(null);
-          if (!planId) return;
-          await deletePlan(planId);
-          reload();
-        }}
-      />
-    </div>
-  );
+  return <div className="admin-plans">
+    <div className="panel-title"><h2>Planos e preços</h2><span>{plans.length} cadastrados</span></div>
+    <p className="stat-help">Cadastre um plano ou selecione Editar para alterar seu preço. A ligação desses valores ao checkout Asaas ainda está em implementação.</p>
+    <form ref={formRef} onSubmit={handleSave} noValidate aria-busy={busy} className="panel admin-plan-form">
+      <h3>{editing ? `Editar ${editing.name}` : "Novo plano"}</h3>
+      <div className="admin-plan-fields">
+        <div><label htmlFor="plan-name">Nome</label><input id="plan-name" value={name} onChange={(e) => setName(e.target.value)} required disabled={busy} aria-invalid={invalidField === "name"} aria-describedby={invalidField === "name" ? "plan-error" : undefined} /></div>
+        <div><label htmlFor="plan-slug">Identificador</label><input id="plan-slug" value={slug} onChange={(e) => setSlug(e.target.value)} required disabled={busy} aria-invalid={invalidField === "slug"} aria-describedby={invalidField === "slug" ? "plan-error" : "plan-slug-help"} /><small id="plan-slug-help">Ex.: auxiliar-administrativo</small></div>
+        <div><label htmlFor="plan-price">Preço (R$)</label><input id="plan-price" inputMode="decimal" value={price} onChange={(e) => setPrice(e.target.value)} required disabled={busy} aria-invalid={invalidField === "price"} aria-describedby={invalidField === "price" ? "plan-error" : "plan-price-help"} /><small id="plan-price-help">Ex.: 150,00</small></div>
+      </div>
+      {error && <p id="plan-error" role="alert" className="form-error">{error}</p>}
+      <div className="page-heading__actions"><button type="submit" disabled={busy} className="btn-primary">{busy ? "Salvando…" : editing ? "Salvar alterações" : "Criar plano"}</button>{editing && <button type="button" disabled={busy} onClick={() => { clearForm(); setError(null); document.getElementById("plan-name")?.focus(); }} className="btn-secondary">Cancelar edição</button>}</div>
+    </form>
+    <p className="save-status" role="status">{notice}</p>
+    {resource.loading ? <ResourceState loading title="Carregando planos" /> : resource.error ? <ResourceState title="Não foi possível carregar os planos" description={toUserMessage(resource.error)} onRetry={resource.retry} /> : plans.length === 0 ? <ResourceState title="Nenhum plano cadastrado" description="Use o formulário acima para criar o primeiro." /> : <div className="table-scroll" tabIndex={0} role="region" aria-label="Planos e preços; role horizontalmente em telas pequenas">
+      <table className="admin-plan-table"><caption className="sr-only">Planos cadastrados, preços e ações</caption><thead><tr><th scope="col">Plano</th><th scope="col">Preço</th><th scope="col">Status</th><th scope="col">Ações</th></tr></thead><tbody>{plans.map((plan) => <tr key={plan.id}><th scope="row">{plan.name}<small>{plan.slug}</small></th><td>{formatBRL(plan.price_cents)}</td><td><span className="status-badge">{plan.is_active ? "Ativo" : "Inativo"}</span></td><td><div className="admin-plan-actions"><button type="button" disabled={busy || resource.loading} className="btn-secondary" onClick={() => edit(plan)} aria-label={`Editar ${plan.name}`}>Editar</button><button type="button" disabled={busy} className="btn-secondary" onClick={() => mutate(() => updatePlan(plan.id, { name: plan.name, slug: plan.slug, price_cents: plan.price_cents, is_active: !plan.is_active }), plan.is_active ? "Plano desativado." : "Plano ativado.")}>{plan.is_active ? "Desativar" : "Ativar"}</button><button type="button" disabled={busy} className="admin-plan-delete" onClick={() => setConfirming(plan)} aria-label={`Excluir ${plan.name}`}>Excluir</button></div></td></tr>)}</tbody></table>
+    </div>}
+    <ConfirmDialog open={confirming !== null} title="Excluir plano" description={`Excluir o plano “${confirming?.name ?? ""}”? Essa ação não pode ser desfeita.`} confirmLabel="Excluir plano" onCancel={() => setConfirming(null)} onConfirm={() => { const plan = confirming; setConfirming(null); if (plan) void mutate(() => deletePlan(plan.id), "Plano excluído."); }} />
+  </div>;
 }

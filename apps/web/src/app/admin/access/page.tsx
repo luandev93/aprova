@@ -1,5 +1,6 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { BookIcon, CheckIcon, ChevronRightIcon, LockIcon, UserPlusIcon } from "@/components/icons";
@@ -143,7 +144,7 @@ export default function AccessPage() {
         </button>
 
         {showNewUser && (
-          <form onSubmit={handleCreateUser} style={{ display: "grid", gap: 8, marginTop: 12 }}>
+          <AppForm onSubmit={handleCreateUser} style={{ display: "grid", gap: 8, marginTop: 12 }}>
             <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
               <span>E-mail</span>
               <input
@@ -185,7 +186,7 @@ export default function AccessPage() {
             <button type="submit" className="btn-primary" disabled={creating} style={{ fontSize: 13, padding: "9px 12px" }}>
               {creating ? "Criando..." : "Criar usuário"}
             </button>
-          </form>
+          </AppForm>
         )}
       </section>
 
@@ -280,3 +281,4 @@ export default function AccessPage() {
     </div>
   );
 }
+

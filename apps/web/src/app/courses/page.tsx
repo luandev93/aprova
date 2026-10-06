@@ -1,13 +1,24 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import type { User } from "firebase/auth";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
+import { PageHeading } from "@/components/page-heading";
+import { ResourceState } from "@/components/resource-state";
 import { BookIcon, ChevronRightIcon } from "@/components/icons";
-import { getCourses, type Course } from "@/lib/student-api";
+import { getCourses } from "@/lib/student-api";
+import { useResource } from "@/lib/use-resource";
 import { toUserMessage } from "@/lib/errors";
 
-export default function CoursesPage(){const {user,loading}=useAuth();const[courses,setCourses]=useState<Course[]>([]);const[error,setError]=useState("");useEffect(()=>{if(user)getCourses().then(c=>setCourses(c??[])).catch(e=>setError(toUserMessage(e)))},[user]);if(loading)return <LoadingScreen />;if(!user)return <p className="p-8">Entre para acessar seus cursos.</p>;return <AppShell user={user as User}><div><p className="eyebrow" style={{color:"var(--primary)"}}>Área de estudo</p><h1 style={{fontSize:28,fontWeight:800,margin:"6px 0"}}>Meus cursos</h1><p style={{fontSize:13,color:"var(--muted)"}}>Apenas módulos liberados para sua conta aparecem aqui.</p></div>{error&&<div className="notice" style={{marginTop:16}}>{error}</div>}{courses.length===0?<div className="panel" style={{marginTop:20}}>Nenhum curso liberado ainda.</div>:<div className="course-grid" style={{marginTop:20}}>{courses.map(c=><Link key={c.id} href={`/courses/${c.id}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{c.title}</h3><p>{c.description||"Teoria, questões e acompanhamento do progresso."}</p><div style={{display:"flex",alignItems:"center",gap:5,marginTop:14,fontSize:12,fontWeight:700,color:"var(--primary)"}}>Continuar estudando <ChevronRightIcon size={15}/></div></Link>)}</div>}</AppShell>}
+export default function CoursesPage() {
+  const { user, loading } = useAuth();
+  const resource = useResource(user ? `courses:${user.uid}` : null, getCourses);
+  if (loading) return <LoadingScreen />;
+  if (!user) return <main id="main-content" className="page-content"><ResourceState title="Entre para acessar seus cursos" href="/login" action="Entrar" /></main>;
+  const courses = resource.data ?? [];
+  return <AppShell user={user}>
+    <PageHeading title="Meus cursos" description="Escolha seu preparatório e avance pelas matérias, aulas e questões." />
+    {resource.loading ? <ResourceState loading title="Carregando seus cursos" /> : resource.error ? <ResourceState title="Não foi possível carregar os cursos" description={toUserMessage(resource.error)} onRetry={resource.retry} /> : courses.length === 0 ? <ResourceState title="Nenhum curso liberado ainda" description="Confira se está na conta da compra. A central de ajuda explica como verificar seu acesso." href="/ajuda" /> : <div className="course-grid">{courses.map((course) => <Link key={course.id} href={`/courses/${course.id}`} className="course-card"><div className="course-icon"><BookIcon size={22} /></div><h2 className="course-card-title">{course.title}</h2><p>{course.description || "Teoria, questões e acompanhamento do progresso."}</p><span className="course-card-action">Entrar no curso <ChevronRightIcon size={15} /></span></Link>)}</div>}
+  </AppShell>;
+}

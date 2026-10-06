@@ -3,6 +3,7 @@
 import Link from "next/link";
 
 import { FoxRunningMark } from "@/components/fox-line-art";
+import { PublicNavigation } from "@/components/public-navigation";
 import { Logo } from "@/components/logo";
 import { ProfessionIcon } from "@/components/profession-icon";
 
@@ -82,7 +83,7 @@ function CareerFox({ profession }: { profession: string }) {
 
 export function PublicHome() {
   return (
-    <main className="public-home">
+    <main className="public-home" id="main-content" tabIndex={-1}>
       <style>{`
         .public-home{min-height:100dvh;background:linear-gradient(180deg,#f7faff 0%,#edf4fc 55%,#f8fbff 100%);color:#112643;font-family:inherit}
         .public-home *{box-sizing:border-box}
@@ -133,14 +134,7 @@ export function PublicHome() {
       <div className="public-home__container">
         <header className="public-home__header">
           <Logo size={34} />
-          <nav className="public-home__nav" aria-label="Navegação pública">
-            <a href="#pmpe" className="public-home__link">PMPE</a>
-            <a href="#cargos" className="public-home__link">Cargos</a>
-            <a href="#plataforma" className="public-home__link">A plataforma</a>
-            <Link href="/demonstracao" className="public-home__link">Demonstração</Link>
-            <Link href="/ajuda" className="public-home__link">Ajuda</Link>
-            <Link href="/login" className="public-home__login">Entrar</Link>
-          </nav>
+          <PublicNavigation home />
         </header>
 
         <section className="public-home__hero">
@@ -178,7 +172,7 @@ export function PublicHome() {
         <div className="public-home__container">
           <div className="public-home__section-head">
             <h2>Escolha a trilha e veja o que importa para o cargo.</h2>
-            <p>Os cards agora são funcionais: cada um leva aos detalhes do cargo e aos acessos oficiais do concurso.</p>
+            <p>Veja a proposta de cada trilha e consulte as informações oficiais antes de escolher sua preparação.</p>
           </div>
           <div className="public-home__tracks">
             <a href="#soldado" className="public-home__track" aria-label="Ver detalhes de Soldado QPMG">
@@ -195,7 +189,7 @@ export function PublicHome() {
 
       <section className="public-home__section" id="cargos" style={{ paddingTop: 24 }}>
         <div className="public-home__container">
-          <div className="public-home__section-head"><h2>Detalhes por cargo.</h2><p>A raposa permanece discreta e assume apenas a identidade visual da profissão, sem competir com a informação principal.</p></div>
+          <div className="public-home__section-head"><h2>Detalhes por cargo.</h2><p>Compare a escolaridade, as vagas e as etapas previstas para cada cargo.</p></div>
           <div className="public-home__career-grid">
             {careers.map((career) => (
               <article className="public-home__career" id={career.id} key={career.id}>
@@ -205,10 +199,10 @@ export function PublicHome() {
                 </div>
                 <ul>{career.details.map((detail) => <li key={detail}>{detail}</li>)}</ul>
                 <div className="public-home__career-actions">
-                  <span className="public-home__pending" aria-label={`Inscrição oficial de ${career.eyebrow} ainda não liberada pela banca`}>Inscrição oficial · aguardando AOCP</span>
+                  <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__official">Consultar inscrições na AOCP</a>
                   <a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__secondary" aria-label={`Abrir editais e publicações oficiais de ${career.eyebrow}`}>Editais e publicações oficiais</a>
                 </div>
-                <p className="public-home__career-note">O portal oficial do Instituto AOCP ainda não apresenta link específico de inscrição para este concurso. O APROVA não intermedeia inscrições; quando a banca liberar o acesso, o CTA poderá apontar diretamente para o fluxo oficial.</p>
+                <p className="public-home__career-note">Faça sua inscrição e confira prazos e requisitos diretamente no portal da banca. O APROVA oferece preparação e não realiza inscrições no concurso.</p>
               </article>
             ))}
           </div>
@@ -218,13 +212,19 @@ export function PublicHome() {
 
       <section className="public-home__section" id="plataforma" style={{ paddingTop: 26 }}>
         <div className="public-home__container">
-          <div className="public-home__section-head"><h2>Uma plataforma feita para manter o aluno em movimento.</h2><p>Interface limpa, progresso objetivo e feedback rápido para o estudo continuar fluindo sem transformar animação ou som em barreira.</p></div>
+          <div className="public-home__section-head"><h2>Uma plataforma feita para manter o aluno em movimento.</h2><p>Estude por matéria, pratique com explicações e use seu desempenho para escolher o próximo assunto a revisar.</p></div>
           <div className="public-home__grid3">
             {differentiators.map((item) => <article className="public-home__card" key={item.title}><h3>{item.title}</h3><p>{item.text}</p></article>)}
           </div>
         </div>
       </section>
 
+      <section className="public-home__section" aria-labelledby="public-demo-title">
+        <div className="public-home__container public-home__demo-callout">
+          <div><span className="public-home__badge">Sem precisar de login</span><h2 id="public-demo-title">Conheça a experiência antes de escolher.</h2><p>Leia uma aula de exemplo, responda uma questão e veja como suas ações se refletem no progresso da demonstração.</p></div>
+          <Link href="/demonstracao" className="public-home__primary">Experimentar a demonstração →</Link>
+        </div>
+      </section>
       <footer className="public-home__footer">
         <div className="public-home__container public-home__footer-row">
           <Logo size={28} />
@@ -235,3 +235,4 @@ export function PublicHome() {
     </main>
   );
 }
+
