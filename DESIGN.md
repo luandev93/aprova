@@ -50,7 +50,7 @@ Fonte canônica dos tokens: `apps/web/src/app/globals.css`. Este documento espel
 
 Azul indica ação e seleção; superfícies claras e bordas delimitam conteúdos. Verde, âmbar e vermelho mantêm sentido semântico e sempre recebem texto. No tema escuro, o CSS remapeia fundo, superfície, texto, linhas e azul preservando a hierarquia. As páginas públicas mantêm sua apresentação clara, mesmo quando a conta prefere tema escuro; isso é intencional e documentado.
 
-Tokens públicos legados usam azul #145fb4 e texto #112643 em seus shells; não trocar isoladamente sua identidade por um tema novo. Novos blocos da demonstração seguem a mesma superfície clara e usam contraste de texto explícito.
+A home pública segue a referência enviada pelo usuário em 2026-10-06: azul #0055ed, texto #081c55, fundo fotográfico claro e lockup público facetado com subtítulo. O CSS da home vive em public-home.css. Ajuda e demonstração preservam azul #145fb4 e texto #112643 em seus shells. Novos blocos da demonstração seguem a mesma superfície clara e usam contraste de texto explícito.
 
 ## Typography
 

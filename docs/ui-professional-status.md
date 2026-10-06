@@ -22,7 +22,7 @@ Preservar visual azul e raposa. O usuário pediu esboço antes/depois da home p�
 | Área | Ainda necessário |
 |---|---|
 | Home do aluno | Browser com conta de teste, API e canário |
-| Home pública | Avaliar esboço; completar oferta, FAQ e rodapé legal |
+| Home pública | Referência visual aplicada, rodapé e links reais; revisão browser e páginas jurídicas pendentes |
 | Ajuda | Capturas de cada tela/campo; busca; revisão com aluno |
 | Demonstração | Ampliar exemplos de simulados e diagnóstico |
 | Cursos/matérias/módulos | Teste integrado de navegação e leitura |
@@ -38,3 +38,5 @@ Preservar visual azul e raposa. O usuário pediu esboço antes/depois da home p�
 Premium strict: 0 findings. Lint: 0 erros, 1 warning legado de imagem no perfil. TypeScript PASS. Quiz PASS (1000/1000). Build local PASS. Validação de assets local bloqueada porque os binários públicos não foram materializados neste checkout parcial; isso não prova ausência na branch. CI deve conferir os arquivos completos.
 
 Browser local indisponível (Chromium ausente). Não declarar responsividade, foco ou fluxos autenticados como validados em runtime. CI e canário continuam obrigatórios. Nenhuma migration ou mudança de tráfego em produção. Revisão integral de todas as páginas ainda em andamento.
+
+Home pública atualizada conforme imagem enviada: composição compacta, lockup público reconstruído, fundo e banners ilustrativos, benefícios e rodapé com rotas existentes. Ver docs/home-reference-refresh.md.
