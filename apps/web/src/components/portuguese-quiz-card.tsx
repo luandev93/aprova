@@ -11,6 +11,7 @@ import { PORTUGUESE_QUIZ_BATCH_04 } from "@/data/portuguese-quiz-batch-04";
 import { PORTUGUESE_QUIZ_BATCH_05 } from "@/data/portuguese-quiz-batch-05";
 import { PORTUGUESE_QUIZ_BATCH_06 } from "@/data/portuguese-quiz-batch-06";
 import { PORTUGUESE_QUIZ_BATCH_07 } from "@/data/portuguese-quiz-batch-07";
+import { PORTUGUESE_QUIZ_BATCH_08 } from "@/data/portuguese-quiz-batch-08";
 
 const STORAGE_KEY = "aprova:portuguese-quiz:v2";
 const LEGACY_STORAGE_KEY = "aprova:portuguese-quiz:v1";
@@ -22,6 +23,7 @@ const ALL_ITEMS = [
   ...PORTUGUESE_QUIZ_BATCH_05,
   ...PORTUGUESE_QUIZ_BATCH_06,
   ...PORTUGUESE_QUIZ_BATCH_07,
+  ...PORTUGUESE_QUIZ_BATCH_08,
 ];
 const ITEM_BY_ID = new Map(ALL_ITEMS.map((item) => [item.id, item]));
 
