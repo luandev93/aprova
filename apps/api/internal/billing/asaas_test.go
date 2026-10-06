@@ -91,6 +91,19 @@ func TestAsaasCreateCheckout(t *testing.T) {
 	}
 }
 
+func TestCheckoutURL(t *testing.T) {
+	got, err := CheckoutURL("checkout abc+123")
+	if err != nil {
+		t.Fatal(err)
+	}
+	if got != "https://asaas.com/checkoutSession/show?id=checkout+abc%2B123" {
+		t.Fatalf("checkout URL = %q", got)
+	}
+	if _, err := CheckoutURL("   "); err == nil {
+		t.Fatal("expected empty checkout id error")
+	}
+}
+
 func TestNewAsaasClientRequiresAPIKey(t *testing.T) {
 	if _, err := NewAsaasSandboxClient("", nil); err == nil {
 		t.Fatal("expected missing API key error")
