@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 032, 06/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 033, 06/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
+269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 48 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Priorizar validação documental e aderência, agora que 62/62 tópicos têm candidatas provisórias. HP-08 Q13/SRC-027 requer confirmação regional; GS-20 Q33/SRC-056 é teoria genérica de projetos em concurso hospitalar, sem comprovar aplicação em saúde. Obter primárias, definitivos próprios e pareceres SES-SC 671, PMPE 588 e ENARE SRC-041; não transferir keys entre cargos/tipos. Resolver Português/retificações PMPE 714/CEPE. Para UFSCAR SRC-056/057, confirmar tipo/data e primária. Identificar versão/cargo/tipo IFPB SRC-051. Rever atualizações CE-20/CE-14 e SP-10/Portaria 3005/2024, deduplicação e direitos. Demonstrar corpus publicável e marco 1 antes de inéditas.
+Validar primeiro o lote com documentação mais completa: IAUPE 2018 (11 posições primárias, uma anulada; dez candidatas), sem usá-lo como calibração AOCP. Obter caderno primário PMGO 2022 (50 posições com key primário). Para todas, concluir aderência, duplicatas, revisões e direitos; diagnóstico em VALIDATION_AUDIT.md. Confirmar versão/pareceres e primárias nas demais provas. Resolver Português/retificações PMPE 714/CEPE. Conferir aderência regional HP-08 e aplicação em saúde GS-20. Atualização normativa precisa estar resolvida antes de VERIFIED; tópicos legais/políticas exigem CURRENT. Demonstrar corpus publicável e marco 1 antes de inéditas.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -48,7 +48,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 031 — success](https://github.com/luandev93/aprova/actions/runs/37408679019).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 032 — success](https://github.com/luandev93/aprova/actions/runs/37414668186).
 
 ## Aderência à matriz — lote 013
 
@@ -163,3 +163,11 @@ Corrigida a classificação PMPE tipo 02 Q13, de HP-05 para HP-08 após releitur
 Coleta: 62/62 tópicos com candidatas, zero lacunas iniciais. Isso não demonstra suficiência, subtemas cobertos, frequência, capacidade ≥2.000 ou autorização de inéditas. HP-08 trata quilombos genéricos sob o bloco História PE; GS-20 trata PMBOK em concurso hospitalar, sem caso aplicado à saúde. Aderência regional/hospitalar e revisão independente pendentes. [Auditoria](GAP_REVIEW.md).
 
 Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atualização permanecem pendentes. CI lote 031 confirmado success; 43 testes. Próxima frente: validação documental e revisão de aderência, Português/retificações e capacidade, antes de ampliar volumes ou autorar inéditas.
+
+## Atualização normativa e diagnóstico — lote 033
+
+Reproduzido um caminho de aprovação indevida em fixture temporária: todos os gates PASS e clinical_currency CURRENT permitiam VERIFIED com normative_currency PENDING fora de CE-20. Corrigido: toda atualização normativa deve estar CURRENT ou NOT_APPLICABLE após revisão; tópicos explicitamente legais/políticas não aceitam dispensa. Cinco regressões adicionais; suíte com 48 testes. Nenhum registro real aprovado.
+
+[Diagnóstico dos bloqueios](VALIDATION_AUDIT.md): 258 referências sem caderno primário, 208 sem key primário, 139 com anulação desconhecida, 92 com clínica PENDING, 122 com normativa PENDING e 269 com direitos REVIEW_REQUIRED. Contagens sobrepostas, não somar. Corpus permanece 269 referências, 128 pareamentos definitivos e 62/62 tópicos com candidatas; zero aprovadas. Priorizar dez candidatas IAUPE com documentos primários e caderno primário PMGO; revisões independentes e direitos ainda pendentes.
+
+AOCP 714/588/671, reabertos em 06/10/2026, continuam expondo só navegação; arquivo ENARE SRC-041 sem links de caderno/key na leitura disponível. Isso não demonstra inexistência de documentos/retificações. CI lote 032 confirmado success.

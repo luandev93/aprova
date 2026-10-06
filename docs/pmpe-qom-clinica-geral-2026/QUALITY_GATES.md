@@ -59,3 +59,9 @@ CE-20 reúne ECA/Estatuto da Juventude/Maria da Penha na matriz. VERIFIED exige 
 O validador rejeita final_answer preenchida sem answer_key_version FINAL, sem answer_pairing_status HISTORICAL_FINAL_KEY_PAIRED ou sem final_key_paired true no registro da prova. Três regressões cobrem versão UNKNOWN, marcação FINAL sem pareamento registrado e linha não pareada mesmo com key final registrado. São fixtures temporárias; nenhum registro real foi aprovado. Suíte com 43 testes.
 
 SRC-045: catálogo PCI Médico Auditor SES-SC, ano 2025 no catálogo em contraste com SRC-044 2026. Lista nomes de caderno e key, mas exige verificação de segurança; PDFs não lidos. Não confirmar identidade, data, respostas ou primária pelo nome de arquivo. Coleta permanece 222 referências, 53/62 tópicos e nove lacunas; zero aprovadas.
+
+## Atualização normativa em todo item verificado — lote 033
+
+VERIFIED exige normative_currency CURRENT ou NOT_APPLICABLE; PENDING, UNKNOWN, NOT_RUN, null e booleanos não comprovam revisão concluída. CURRENT obrigatório em CE-20; GS-01/03/04/05/08/12/15/16/17/19; SP-02/03/04/05/07/08/09/10/11/12/13. Lista explícita vinculada à matriz atual, mantida em NORMATIVE_TOPICS; mudanças no edital exigem reconciliação dessa lista. Tópicos de teoria/história podem usar NOT_APPLICABLE após revisão e evidências dos gates, sem dispensa automática por disciplina.
+
+Fixtures temporárias reproduzem o bypass antigo e testam política de atenção domiciliar, licitação, aceitação de revisão normativa completa e teoria de projetos sem atualização legal aplicável. 48 testes; nenhum registro real aprovado. Essa proteção estrutura a revisão, não executa a análise normativa nem autentica o revisor.

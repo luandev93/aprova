@@ -10,6 +10,15 @@ ROOT = Path(__file__).resolve().parents[1]
 DOC_PATH = Path('docs/pmpe-qom-clinica-geral-2026')
 GATES = {f'P{i}' for i in range(1, 14)}
 GATE_STATES = {'PENDING', 'BLOCKED', 'FAIL', 'PASS_DOCUMENTARY', 'PASS'}
+# Topics explicitly about laws, regulated SUS structures or named policies in
+# the current PMPE matrix. General theory/history may use NOT_APPLICABLE only
+# after review; PENDING never represents a completed normative review.
+NORMATIVE_TOPICS = {
+    'CE-20', 'GS-01', 'GS-03', 'GS-04', 'GS-05', 'GS-08', 'GS-12',
+    'GS-15', 'GS-16', 'GS-17', 'GS-19',
+    'SP-02', 'SP-03', 'SP-04', 'SP-05', 'SP-07', 'SP-08', 'SP-09',
+    'SP-10', 'SP-11', 'SP-12', 'SP-13',
+}
 
 
 def has_review_evidence(value):
@@ -160,6 +169,10 @@ def validate_corpus(root=ROOT):
                 errors.append(f'{label}: CE verification requires current clinical review')
             if row.get('topic') == 'CE-20' and row.get('normative_currency') != 'CURRENT':
                 errors.append(f'{label}: CE-20 verification requires current normative review')
+            if row.get('normative_currency') not in ('CURRENT', 'NOT_APPLICABLE'):
+                errors.append(f'{label}: normative review is unresolved')
+            elif row.get('topic') in NORMATIVE_TOPICS and row.get('normative_currency') != 'CURRENT':
+                errors.append(f'{label}: normative topic requires current normative review')
         if row.get('publishable'):
             if not row.get('verified') or row.get('publication_permission_status') != 'APPROVED' or not has_review_evidence(row.get('permission_evidence')):
                 errors.append(f'{label}: publishable requires verification and publication rights')

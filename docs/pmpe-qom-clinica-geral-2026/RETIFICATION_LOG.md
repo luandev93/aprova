@@ -32,3 +32,9 @@ Repetir antes de currículo, fechamento do banco, candidate e release. Mudança 
 ## Lote 018 — conferência da cópia não é retificação
 
 SRC-001 reconferida e identificada por hash; repete Português ausente no programa comum QOM/QOD e GS sem ordinal 11. Não é publicação posterior nem documento independente. Nenhuma retificação autenticada/reconciliada nesta etapa; estado INCOMPLETE. Ver [EDITAL_COPY_AUDIT.md](EDITAL_COPY_AUDIT.md).
+
+## Lote 033 — nova consulta em 06/10/2026
+
+AOCP SRC-029 (714), SRC-026 (588) e SRC-034 (671) reabertos: extração retorna navegação comum, sem arquivos do certame. Busca por PMPE 001/2026/Portaria 299/2026 e retificações não trouxe documento primário suficiente para resolver ED-001–004. Resultados de 2024 e de outros certames descartados; nenhuma ausência de retificação comprovada. Retification_status INCOMPLETE e Português bloqueado. Não substituir programa QOM pelo QOPM.
+
+Arquivo ENARE SRC-041 também relido: sem links de caderno/key recuperados. Rota legada ENARE id=604 observada em busca não foi acessível; não usada como prova ou resposta.

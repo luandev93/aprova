@@ -68,3 +68,5 @@ Lote 030: Saúde Coletiva ENARE, oito candidatas; coleta em 60/62 tópicos. Apro
 Lote 031: [Médico Auditor SES-SC](SES_SC_RESEARCH.md), sete candidatas; duas lacunas mantidas e nenhum novo gabarito pareado.
 
 Lote 032: [Revisão das lacunas](GAP_REVIEW.md); 62/62 tópicos com candidatas provisórias e zero aprovadas. A coleta inicial por tópico não comprova capacidade nem libera autoria.
+
+Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o controle de atualização normativa. Suíte com 48 testes; aprovações continuam zero.

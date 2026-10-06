@@ -38,7 +38,7 @@ class CorpusIntegrityTest(unittest.TestCase):
                 row['booklet_primary_verified'] = True
         row = self.data['references'][10]
         row.update(verified=True, verified_at='2026-10-04', verification_reviewer='synthetic fixture reviewer',
-                   pmpe_match='CONFIRMED', clinical_currency='CURRENT')
+                   pmpe_match='CONFIRMED', clinical_currency='CURRENT', normative_currency='CURRENT')
         row['verification_gates'] = {f'P{i}': 'PASS' for i in range(1, 14)}
         row['gate_evidence'] = {f'P{i}': f'Synthetic fixture evidence P{i}' for i in range(1, 14)}
         path = self.doc / 'status.json'
@@ -91,6 +91,45 @@ class CorpusIntegrityTest(unittest.TestCase):
         state['clinical_references_thematically_coded'] -= 1
         state['management_references_thematically_coded'] += 1
         path.write_text(json.dumps(state))
+        self.assertEqual(self.errors(), [])
+
+    def synthetic_nonclinical_record(self, subject, topic):
+        row = self.synthetic_verified_record()
+        row.update(subject_candidate=subject, topic=topic, case_based_candidate=None,
+                   clinical_currency='NOT_APPLICABLE')
+        path = self.doc / 'status.json'
+        state = json.loads(path.read_text())
+        state['clinical_references_thematically_coded'] -= 1
+        field = {'GS': 'management_references_thematically_coded',
+                 'SP': 'public_health_references_thematically_coded'}[subject]
+        state[field] += 1
+        path.write_text(json.dumps(state))
+        return row
+
+    def test_verified_cannot_keep_unresolved_normative_review(self):
+        row = self.synthetic_verified_record()
+        for value in ('PENDING', 'UNKNOWN', 'NOT_RUN', None, True):
+            with self.subTest(value=value):
+                row['normative_currency'] = value
+                self.assertTrue(any('normative review is unresolved' in e for e in self.errors()))
+
+    def test_home_care_policy_cannot_skip_normative_review(self):
+        row = self.synthetic_nonclinical_record('SP', 'SP-10')
+        row['normative_currency'] = 'NOT_APPLICABLE'
+        self.assertTrue(any('normative topic requires current normative review' in e for e in self.errors()))
+
+    def test_procurement_law_cannot_skip_normative_review(self):
+        row = self.synthetic_nonclinical_record('GS', 'GS-17')
+        row['normative_currency'] = 'NOT_APPLICABLE'
+        self.assertTrue(any('normative topic requires current normative review' in e for e in self.errors()))
+
+    def test_policy_with_complete_synthetic_normative_review_is_accepted(self):
+        self.synthetic_nonclinical_record('SP', 'SP-10')
+        self.assertEqual(self.errors(), [])
+
+    def test_project_theory_can_use_reviewed_normative_not_applicable(self):
+        row = self.synthetic_nonclinical_record('GS', 'GS-20')
+        row['normative_currency'] = 'NOT_APPLICABLE'
         self.assertEqual(self.errors(), [])
 
     def test_pass_gates_with_pending_evidence_are_rejected(self):

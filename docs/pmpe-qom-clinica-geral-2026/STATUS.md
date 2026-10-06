@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 06/10/2026 · checkpoint 032 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 06/10/2026 · checkpoint 033 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 43 testes.
+269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 48 testes.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 06/10/2026 · checkpoint 032 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Priorizar validação documental e aderência, agora que 62/62 tópicos têm candidatas provisórias. HP-08 Q13/SRC-027 requer confirmação regional; GS-20 Q33/SRC-056 é teoria genérica de projetos em concurso hospitalar, sem comprovar aplicação em saúde. Obter primárias, definitivos próprios e pareceres SES-SC 671, PMPE 588 e ENARE SRC-041; não transferir keys entre cargos/tipos. Resolver Português/retificações PMPE 714/CEPE. Para UFSCAR SRC-056/057, confirmar tipo/data e primária. Identificar versão/cargo/tipo IFPB SRC-051. Rever atualizações CE-20/CE-14 e SP-10/Portaria 3005/2024, deduplicação e direitos. Demonstrar corpus publicável e marco 1 antes de inéditas.
+Validar primeiro o lote com documentação mais completa: IAUPE 2018 (11 posições primárias, uma anulada; dez candidatas), sem usá-lo como calibração AOCP. Obter caderno primário PMGO 2022 (50 posições com key primário). Para todas, concluir aderência, duplicatas, revisões e direitos; diagnóstico em VALIDATION_AUDIT.md. Confirmar versão/pareceres e primárias nas demais provas. Resolver Português/retificações PMPE 714/CEPE. Conferir aderência regional HP-08 e aplicação em saúde GS-20. Atualização normativa precisa estar resolvida antes de VERIFIED; tópicos legais/políticas exigem CURRENT. Demonstrar corpus publicável e marco 1 antes de inéditas.
 
 ## Histórico significativo
 
@@ -58,12 +58,13 @@ Priorizar validação documental e aderência, agora que 62/62 tópicos têm can
 | 030 | Oito candidatas Saúde Coletiva; quatro lacunas recebem referências; HP-08/GS-20 ainda vazios |
 | 031 | Sete candidatas Médico Auditor; mantidas as duas lacunas e respostas pendentes |
 | 032 | Corrigida HP Q13; GS-20 com candidata e definitivo espelhado; 62/62 tópicos provisórios |
+| 033 | Corrigido bypass de atualização normativa; diagnóstico documental; 48 testes |
 
 ## Integridade e validação
 
 43 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 031 — success](https://github.com/luandev93/aprova/actions/runs/37408679019). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 032 — success](https://github.com/luandev93/aprova/actions/runs/37414668186). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -180,3 +181,11 @@ Corrigida a classificação PMPE tipo 02 Q13, de HP-05 para HP-08 após releitur
 Coleta: 62/62 tópicos com candidatas, zero lacunas iniciais. Isso não demonstra suficiência, subtemas cobertos, frequência, capacidade ≥2.000 ou autorização de inéditas. HP-08 trata quilombos genéricos sob o bloco História PE; GS-20 trata PMBOK em concurso hospitalar, sem caso aplicado à saúde. Aderência regional/hospitalar e revisão independente pendentes. [Auditoria](GAP_REVIEW.md).
 
 Tipo/data UFSCAR não presumidos; gates, primárias, pareceres, direitos e atualização permanecem pendentes. CI lote 031 confirmado success; 43 testes. Próxima frente: validação documental e revisão de aderência, Português/retificações e capacidade, antes de ampliar volumes ou autorar inéditas.
+
+## Atualização normativa e diagnóstico — lote 033
+
+Reproduzido um caminho de aprovação indevida em fixture temporária: todos os gates PASS e clinical_currency CURRENT permitiam VERIFIED com normative_currency PENDING fora de CE-20. Corrigido: toda atualização normativa deve estar CURRENT ou NOT_APPLICABLE após revisão; tópicos explicitamente legais/políticas não aceitam dispensa. Cinco regressões adicionais; suíte com 48 testes. Nenhum registro real aprovado.
+
+[Diagnóstico dos bloqueios](VALIDATION_AUDIT.md): 258 referências sem caderno primário, 208 sem key primário, 139 com anulação desconhecida, 92 com clínica PENDING, 122 com normativa PENDING e 269 com direitos REVIEW_REQUIRED. Contagens sobrepostas, não somar. Corpus permanece 269 referências, 128 pareamentos definitivos e 62/62 tópicos com candidatas; zero aprovadas. Priorizar dez candidatas IAUPE com documentos primários e caderno primário PMGO; revisões independentes e direitos ainda pendentes.
+
+AOCP 714/588/671, reabertos em 06/10/2026, continuam expondo só navegação; arquivo ENARE SRC-041 sem links de caderno/key na leitura disponível. Isso não demonstra inexistência de documentos/retificações. CI lote 032 confirmado success.
