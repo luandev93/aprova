@@ -31,7 +31,11 @@ func purchaseOrdersRouter(pool *pgxpool.Pool, checkout *checkoutRuntime) chi.Rou
 func purchaseLegalVersionGuard(pool *pgxpool.Pool) func(http.Handler) http.Handler {
 	return func(next http.Handler) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-			if r.Method != http.MethodPost || r.URL.Path != "/" {
+			// chi keeps the original URL.Path when entering a mounted subrouter,
+			// so checking for "/" here would silently bypass the guard on
+			// /api/orders. Checkout retry endpoints must remain outside this gate.
+			orderPath := strings.TrimSuffix(r.URL.Path, "/") == "/api/orders"
+			if r.Method != http.MethodPost || !orderPath {
 				next.ServeHTTP(w, r)
 				return
 			}
@@ -58,8 +62,8 @@ func purchaseLegalVersionGuard(pool *pgxpool.Pool) func(http.Handler) http.Handl
 			var purchaseVersion, privacyVersion string
 			if err := pool.QueryRow(r.Context(), `
 				SELECT
-					MAX(version) FILTER (WHERE document_type = 'purchase_terms'),
-					MAX(version) FILTER (WHERE document_type = 'privacy_policy')
+					COALESCE(MAX(version) FILTER (WHERE document_type = 'purchase_terms'), ''),
+					COALESCE(MAX(version) FILTER (WHERE document_type = 'privacy_policy'), '')
 				FROM legal_documents
 				WHERE is_active = true
 				  AND document_type IN ('purchase_terms', 'privacy_policy')
@@ -67,7 +71,7 @@ func purchaseLegalVersionGuard(pool *pgxpool.Pool) func(http.Handler) http.Handl
 				writeError(w, http.StatusServiceUnavailable, "purchase legal documents unavailable")
 				return
 			}
-			if input.PurchaseTermsVersion != purchaseVersion || input.PrivacyPolicyVersion != privacyVersion {
+			if purchaseVersion == "" || privacyVersion == "" || input.PurchaseTermsVersion != purchaseVersion || input.PrivacyPolicyVersion != privacyVersion {
 				writeError(w, http.StatusConflict, "legal documents changed; refresh offer")
 				return
 			}
