@@ -1,11 +1,15 @@
 package httpserver
 
 import (
+	"bytes"
 	"crypto/sha256"
 	"encoding/hex"
 	"encoding/json"
 	"errors"
+	"fmt"
 	"io"
+	"math"
+	"math/big"
 	"net/http"
 	"strings"
 	"time"
@@ -19,7 +23,7 @@ import (
 
 const maxAsaasWebhookBodyBytes = 1 << 20
 
-type asaasCheckoutWebhook struct {
+type asaasWebhookEnvelope struct {
 	ID       string `json:"id"`
 	Event    string `json:"event"`
 	Checkout struct {
@@ -27,7 +31,21 @@ type asaasCheckoutWebhook struct {
 		ExternalReference string `json:"externalReference"`
 		Status            string `json:"status"`
 	} `json:"checkout"`
+	Payment struct {
+		ID                string      `json:"id"`
+		ExternalReference string      `json:"externalReference"`
+		Status            string      `json:"status"`
+		Value             json.Number `json:"value"`
+	} `json:"payment"`
 }
+
+type asaasWebhookKind int
+
+const (
+	asaasWebhookIgnored asaasWebhookKind = iota
+	asaasWebhookCheckout
+	asaasWebhookPayment
+)
 
 func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
@@ -46,8 +64,10 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 			return
 		}
 
-		var event asaasCheckoutWebhook
-		if err := json.Unmarshal(body, &event); err != nil {
+		var event asaasWebhookEnvelope
+		dec := json.NewDecoder(bytes.NewReader(body))
+		dec.UseNumber()
+		if err := dec.Decode(&event); err != nil {
 			writeError(w, http.StatusBadRequest, "invalid webhook json")
 			return
 		}
@@ -55,24 +75,27 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 		event.Event = strings.TrimSpace(event.Event)
 		event.Checkout.ID = strings.TrimSpace(event.Checkout.ID)
 		event.Checkout.ExternalReference = strings.TrimSpace(event.Checkout.ExternalReference)
-		if event.ID == "" || event.Event == "" || event.Checkout.ID == "" {
-			writeError(w, http.StatusBadRequest, "incomplete checkout webhook")
+		event.Payment.ID = strings.TrimSpace(event.Payment.ID)
+		event.Payment.ExternalReference = strings.TrimSpace(event.Payment.ExternalReference)
+		if event.ID == "" || event.Event == "" {
+			writeError(w, http.StatusBadRequest, "incomplete webhook")
 			return
 		}
 
-		var action *billing.PaymentAction
-		switch event.Event {
-		case "CHECKOUT_CREATED":
-			// Persist/audit only. Checkout creation never grants access.
-		case "CHECKOUT_PAID":
-			a := billing.PaymentConfirmed
-			action = &a
-		case "CHECKOUT_CANCELED", "CHECKOUT_EXPIRED":
-			a := billing.PaymentCanceled
-			action = &a
-		default:
+		kind, action := classifyAsaasWebhook(event.Event)
+		if kind == asaasWebhookIgnored {
 			writeJSON(w, http.StatusOK, map[string]string{"status": "ignored"})
 			return
+		}
+		if kind == asaasWebhookCheckout && event.Checkout.ID == "" {
+			writeError(w, http.StatusBadRequest, "incomplete checkout webhook")
+			return
+		}
+		if kind == asaasWebhookPayment {
+			if event.Payment.ID == "" || event.Payment.ExternalReference == "" || strings.TrimSpace(event.Payment.Value.String()) == "" {
+				writeError(w, http.StatusBadRequest, "incomplete payment webhook")
+				return
+			}
 		}
 
 		hash := sha256.Sum256(body)
@@ -107,30 +130,65 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 		}
 
 		var orderID, userID, moduleID uuid.UUID
-		var orderStatus string
-		var externalReference string
+		var orderStatus, externalReference string
+		var providerPaymentID *string
+		var amountCents int32
 		var accessExpiresAt time.Time
-		err = tx.QueryRow(r.Context(), `
-			SELECT po.id, po.user_id, po.module_id, po.status,
-			       po.external_reference, po.access_expires_at
-			FROM purchase_orders po
-			WHERE po.provider = 'asaas'
-			  AND po.provider_checkout_id = $1
-			FOR UPDATE
-		`, event.Checkout.ID).Scan(&orderID, &userID, &moduleID, &orderStatus, &externalReference, &accessExpiresAt)
+
+		if kind == asaasWebhookCheckout {
+			err = tx.QueryRow(r.Context(), `
+				SELECT po.id, po.user_id, po.module_id, po.status,
+				       po.external_reference, po.amount_cents, po.provider_payment_id,
+				       po.access_expires_at
+				FROM purchase_orders po
+				WHERE po.provider = 'asaas'
+				  AND po.provider_checkout_id = $1
+				FOR UPDATE
+			`, event.Checkout.ID).Scan(&orderID, &userID, &moduleID, &orderStatus, &externalReference, &amountCents, &providerPaymentID, &accessExpiresAt)
+			if event.Checkout.ExternalReference != "" && event.Checkout.ExternalReference != externalReference {
+				writeError(w, http.StatusConflict, "checkout reference mismatch")
+				return
+			}
+		} else {
+			err = tx.QueryRow(r.Context(), `
+				SELECT po.id, po.user_id, po.module_id, po.status,
+				       po.external_reference, po.amount_cents, po.provider_payment_id,
+				       po.access_expires_at
+				FROM purchase_orders po
+				WHERE po.provider = 'asaas'
+				  AND po.external_reference = $1
+				FOR UPDATE
+			`, event.Payment.ExternalReference).Scan(&orderID, &userID, &moduleID, &orderStatus, &externalReference, &amountCents, &providerPaymentID, &accessExpiresAt)
+		}
 		if errors.Is(err, pgx.ErrNoRows) {
-			// Roll back the event insert so an at-least-once retry can be processed
-			// after checkout/order reconciliation instead of becoming a false duplicate.
-			writeError(w, http.StatusServiceUnavailable, "checkout order not reconciled")
+			writeError(w, http.StatusServiceUnavailable, "payment order not reconciled")
 			return
 		}
 		if err != nil {
-			writeError(w, http.StatusInternalServerError, "load checkout order")
+			writeError(w, http.StatusInternalServerError, "load webhook order")
 			return
 		}
-		if event.Checkout.ExternalReference != "" && event.Checkout.ExternalReference != externalReference {
-			writeError(w, http.StatusConflict, "checkout reference mismatch")
-			return
+
+		if kind == asaasWebhookPayment {
+			incomingCents, err := asaasPaymentValueCents(event.Payment.Value)
+			if err != nil || incomingCents != amountCents {
+				writeError(w, http.StatusConflict, "payment amount mismatch")
+				return
+			}
+			if providerPaymentID != nil && *providerPaymentID != event.Payment.ID {
+				writeError(w, http.StatusConflict, "payment id mismatch")
+				return
+			}
+			if providerPaymentID == nil {
+				if _, err := tx.Exec(r.Context(), `
+					UPDATE purchase_orders
+					SET provider_payment_id = $2, updated_at = now()
+					WHERE id = $1 AND provider_payment_id IS NULL
+				`, orderID, event.Payment.ID); err != nil {
+					writeError(w, http.StatusConflict, "bind provider payment")
+					return
+				}
+			}
 		}
 
 		if action != nil {
@@ -142,17 +200,13 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 			if transition.Changed {
 				switch transition.Status {
 				case billing.OrderPaid:
-					_, err = tx.Exec(r.Context(), `
-						UPDATE purchase_orders
-						SET status = 'paid', paid_at = COALESCE(paid_at, now()), updated_at = now()
-						WHERE id = $1
-					`, orderID)
+					_, err = tx.Exec(r.Context(), `UPDATE purchase_orders SET status='paid', paid_at=COALESCE(paid_at, now()), updated_at=now() WHERE id=$1`, orderID)
 				case billing.OrderCanceled:
-					_, err = tx.Exec(r.Context(), `
-						UPDATE purchase_orders
-						SET status = 'canceled', canceled_at = COALESCE(canceled_at, now()), updated_at = now()
-						WHERE id = $1
-					`, orderID)
+					_, err = tx.Exec(r.Context(), `UPDATE purchase_orders SET status='canceled', canceled_at=COALESCE(canceled_at, now()), updated_at=now() WHERE id=$1`, orderID)
+				case billing.OrderRefunded:
+					_, err = tx.Exec(r.Context(), `UPDATE purchase_orders SET status='refunded', refunded_at=COALESCE(refunded_at, now()), updated_at=now() WHERE id=$1`, orderID)
+				case billing.OrderChargeback:
+					_, err = tx.Exec(r.Context(), `UPDATE purchase_orders SET status='chargeback', chargeback_at=COALESCE(chargeback_at, now()), updated_at=now() WHERE id=$1`, orderID)
 				}
 				if err != nil {
 					writeError(w, http.StatusInternalServerError, "update order from webhook")
@@ -163,6 +217,12 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 			if transition.GrantAccess {
 				if err := recordPaidModuleAccess(r.Context(), tx, userID, moduleID, orderID, accessExpiresAt); err != nil {
 					writeError(w, http.StatusInternalServerError, "grant paid module access")
+					return
+				}
+			}
+			if transition.RevokeAccess {
+				if err := revokePaidModuleAccess(r.Context(), tx, orderID, event.Event); err != nil {
+					writeError(w, http.StatusInternalServerError, "revoke paid module access")
 					return
 				}
 			}
@@ -182,4 +242,51 @@ func asaasWebhookHandler(pool *pgxpool.Pool, expectedToken string) http.HandlerF
 		}
 		writeJSON(w, http.StatusOK, map[string]string{"status": "processed"})
 	}
+}
+
+func classifyAsaasWebhook(event string) (asaasWebhookKind, *billing.PaymentAction) {
+	var action billing.PaymentAction
+	switch event {
+	case "CHECKOUT_CREATED":
+		return asaasWebhookCheckout, nil
+	case "CHECKOUT_PAID":
+		action = billing.PaymentConfirmed
+		return asaasWebhookCheckout, &action
+	case "CHECKOUT_CANCELED", "CHECKOUT_EXPIRED":
+		action = billing.PaymentCanceled
+		return asaasWebhookCheckout, &action
+	case "PAYMENT_CONFIRMED", "PAYMENT_RECEIVED":
+		action = billing.PaymentConfirmed
+		return asaasWebhookPayment, &action
+	case "PAYMENT_REFUNDED":
+		action = billing.PaymentRefunded
+		return asaasWebhookPayment, &action
+	case "PAYMENT_CHARGEBACK_REQUESTED":
+		action = billing.PaymentDisputed
+		return asaasWebhookPayment, &action
+	case "PAYMENT_PARTIALLY_REFUNDED", "PAYMENT_REFUND_IN_PROGRESS", "PAYMENT_REFUND_DENIED", "PAYMENT_CHARGEBACK_DISPUTE", "PAYMENT_AWAITING_CHARGEBACK_REVERSAL":
+		return asaasWebhookPayment, nil
+	default:
+		return asaasWebhookIgnored, nil
+	}
+}
+
+func asaasPaymentValueCents(value json.Number) (int32, error) {
+	raw := strings.TrimSpace(value.String())
+	if raw == "" {
+		return 0, errors.New("missing value")
+	}
+	r, ok := new(big.Rat).SetString(raw)
+	if !ok || r.Sign() < 0 {
+		return 0, fmt.Errorf("invalid value %q", raw)
+	}
+	r.Mul(r, big.NewRat(100, 1))
+	if r.Denom().Cmp(big.NewInt(1)) != 0 || !r.Num().IsInt64() {
+		return 0, fmt.Errorf("value has sub-cent precision")
+	}
+	cents := r.Num().Int64()
+	if cents > math.MaxInt32 {
+		return 0, fmt.Errorf("value out of range")
+	}
+	return int32(cents), nil
 }
