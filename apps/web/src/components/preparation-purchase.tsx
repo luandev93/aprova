@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { apiFetch } from "@/lib/api";
 import { getPublicOffer, type PublicOffer } from "@/lib/public-api";
@@ -13,14 +13,16 @@ export function PreparationPurchase({ courseSlug, contactURL }: { courseSlug: st
   const [accepted, setAccepted] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const requestIDRef = useRef<string | null>(null);
   useEffect(() => { let active = true; getPublicOffer(courseSlug).then((value) => { if (active) setOffer(value); }).catch(() => { if (active) setOffer(null); }); return () => { active = false; }; }, [courseSlug]);
 
   async function purchase() {
     if (!offer || !accepted || busy) return;
     if (!getFirebaseAuth().currentUser) { window.location.assign(`/login?next=${encodeURIComponent(window.location.pathname)}`); return; }
+    if (!requestIDRef.current) requestIDRef.current = crypto.randomUUID();
     setBusy(true); setError("");
     try {
-      const orderRes = await apiFetch("/api/orders", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ module_id: offer.module_id, accept_legal: true, purchase_terms_version: offer.purchase_terms_version, privacy_policy_version: offer.privacy_policy_version }) });
+      const orderRes = await apiFetch("/api/orders", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ request_id: requestIDRef.current, module_id: offer.module_id, accept_legal: true, purchase_terms_version: offer.purchase_terms_version, privacy_policy_version: offer.privacy_policy_version }) });
       const orderBody = await orderRes.json().catch(() => ({})) as { id?: string; error?: string };
       if (!orderRes.ok || !orderBody.id) {
         if (orderRes.status === 409) setAccepted(false);
@@ -40,7 +42,7 @@ export function PreparationPurchase({ courseSlug, contactURL }: { courseSlug: st
     <p style={{fontSize:28,fontWeight:800,margin:"6px 0"}}>{brl(offer.amount_cents)}</p>
     <p>Prova informada: <strong>{dateBR(offer.exam_date)}</strong><br/>Acesso até: <strong>{dateBR(offer.access_end_date)}</strong>.</p>
     <p style={{fontSize:12}}>Se a prova for oficialmente remarcada, a data final poderá ser recalculada pela regra de 30 dias corridos após a nova data oficial.</p>
-    <label style={{display:"flex",gap:9,alignItems:"flex-start",fontSize:13,lineHeight:1.45}}><input type="checkbox" checked={accepted} onChange={(e)=>setAccepted(e.target.checked)} style={{marginTop:3}}/><span>Li e aceito os <Link href="/termos-de-compra" target="_blank">Termos de Compra</Link> (v{offer.purchase_terms_version}) e a <Link href="/privacidade" target="_blank">Política de Privacidade</Link> (v{offer.privacy_policy_version}).</span></label>
+    <label style={{display:"flex",gap:9,alignItems:"flex-start",fontSize:13,lineHeight:1.45}}><input type="checkbox" checked={accepted} onChange={(e)=>setAccepted(e.target.checked)} style={{marginTop:3}}/><span>Li e aceito os <Link href="/termos-de-compra" target="_blank">Termos de Compra</Link> (v{offer.purchase_terms_version}) e declaro ciência da <Link href="/privacidade" target="_blank">Política de Privacidade</Link> (v{offer.privacy_policy_version}).</span></label>
     {error && <p role="alert" className="form-error">{error}</p>}
     <button type="button" disabled={!accepted || busy} onClick={purchase} className="preparation-public__button preparation-public__button--primary" style={{width:"100%"}}>{busy ? "Abrindo pagamento…" : "Comprar acesso"}</button>
     <p style={{fontSize:11}}>Pagamento processado pelo Asaas. O acesso só é liberado após confirmação do pagamento.</p>
