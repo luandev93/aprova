@@ -12,6 +12,8 @@ import (
 	"github.com/luandev93/aprova/apps/api/internal/auth"
 )
 
+var firstAccessLegalTypes = []string{"platform_terms", "privacy_policy"}
+
 type legalStatusItem struct {
 	DocumentType string `json:"document_type"`
 	Version      string `json:"version"`
@@ -20,8 +22,8 @@ type legalStatusItem struct {
 }
 
 type legalStatusResponse struct {
-	Documents []legalStatusItem `json:"documents"`
-	PlatformAccepted bool       `json:"platform_accepted"`
+	Documents        []legalStatusItem `json:"documents"`
+	PlatformAccepted bool              `json:"platform_accepted"`
 }
 
 func legalRouter(pool *pgxpool.Pool) chi.Router {
@@ -34,7 +36,10 @@ func legalRouter(pool *pgxpool.Pool) chi.Router {
 func legalStatusHandler(pool *pgxpool.Pool) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		user, ok := auth.UserFromContext(r.Context())
-		if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
 		rows, err := pool.Query(r.Context(), `
 			SELECT ld.document_type, ld.version, ld.title,
 			       EXISTS (
@@ -48,15 +53,34 @@ func legalStatusHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			WHERE ld.is_active = true
 			ORDER BY ld.document_type
 		`, user.UID)
-		if err != nil { writeError(w, http.StatusInternalServerError, "load legal status"); return }
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "load legal status")
+			return
+		}
 		defer rows.Close()
+
 		out := legalStatusResponse{Documents: make([]legalStatusItem, 0)}
+		requiredConfigured := 0
+		requiredAccepted := 0
 		for rows.Next() {
 			var item legalStatusItem
-			if err := rows.Scan(&item.DocumentType, &item.Version, &item.Title, &item.Accepted); err != nil { writeError(w, http.StatusInternalServerError, "decode legal status"); return }
-			if item.DocumentType == "platform_terms" { out.PlatformAccepted = item.Accepted }
+			if err := rows.Scan(&item.DocumentType, &item.Version, &item.Title, &item.Accepted); err != nil {
+				writeError(w, http.StatusInternalServerError, "decode legal status")
+				return
+			}
+			if item.DocumentType == "platform_terms" || item.DocumentType == "privacy_policy" {
+				requiredConfigured++
+				if item.Accepted {
+					requiredAccepted++
+				}
+			}
 			out.Documents = append(out.Documents, item)
 		}
+		if err := rows.Err(); err != nil {
+			writeError(w, http.StatusInternalServerError, "iterate legal status")
+			return
+		}
+		out.PlatformAccepted = requiredConfigured == len(firstAccessLegalTypes) && requiredAccepted == len(firstAccessLegalTypes)
 		writeJSON(w, http.StatusOK, out)
 	}
 }
@@ -64,25 +88,76 @@ func legalStatusHandler(pool *pgxpool.Pool) http.HandlerFunc {
 func acceptPlatformTermsHandler(pool *pgxpool.Pool) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		user, ok := auth.UserFromContext(r.Context())
-		if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
-		var userID, documentID uuid.UUID
-		err := pool.QueryRow(r.Context(), `
-			SELECT u.id, ld.id
-			FROM users u
-			CROSS JOIN legal_documents ld
-			WHERE u.firebase_uid = $1
-			  AND ld.document_type = 'platform_terms'
-			  AND ld.is_active = true
-		`, user.UID).Scan(&userID, &documentID)
-		if errors.Is(err, pgx.ErrNoRows) { writeError(w, http.StatusServiceUnavailable, "platform terms not configured"); return }
-		if err != nil { writeError(w, http.StatusInternalServerError, "load platform terms"); return }
-		if _, err := pool.Exec(r.Context(), `
-			INSERT INTO legal_acceptances (
-				user_id, legal_document_id, order_id, acceptance_context, ip_address, user_agent
-			) VALUES ($1, $2, NULL, 'first_access', $3, $4)
-			ON CONFLICT (user_id, legal_document_id, acceptance_context) WHERE order_id IS NULL DO NOTHING
-		`, userID, documentID, clientIPAddress(r), r.UserAgent()); err != nil {
-			writeError(w, http.StatusInternalServerError, "record platform terms acceptance")
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return
+		}
+
+		tx, err := pool.Begin(r.Context())
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "begin legal acceptance")
+			return
+		}
+		defer tx.Rollback(r.Context())
+
+		var userID uuid.UUID
+		if err := tx.QueryRow(r.Context(), `SELECT id FROM users WHERE firebase_uid = $1`, user.UID).Scan(&userID); err != nil {
+			if errors.Is(err, pgx.ErrNoRows) {
+				writeError(w, http.StatusUnauthorized, "user not synchronized")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "load legal user")
+			return
+		}
+
+		rows, err := tx.Query(r.Context(), `
+			SELECT id, document_type
+			FROM legal_documents
+			WHERE is_active = true
+			  AND document_type IN ('platform_terms', 'privacy_policy')
+			ORDER BY document_type
+		`)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "load first access documents")
+			return
+		}
+		documentIDs := make([]uuid.UUID, 0, len(firstAccessLegalTypes))
+		configured := make(map[string]bool, len(firstAccessLegalTypes))
+		for rows.Next() {
+			var id uuid.UUID
+			var documentType string
+			if err := rows.Scan(&id, &documentType); err != nil {
+				rows.Close()
+				writeError(w, http.StatusInternalServerError, "decode first access documents")
+				return
+			}
+			documentIDs = append(documentIDs, id)
+			configured[documentType] = true
+		}
+		if err := rows.Err(); err != nil {
+			rows.Close()
+			writeError(w, http.StatusInternalServerError, "iterate first access documents")
+			return
+		}
+		rows.Close()
+		if len(documentIDs) != len(firstAccessLegalTypes) || !configured["platform_terms"] || !configured["privacy_policy"] {
+			writeError(w, http.StatusServiceUnavailable, "first access legal documents not configured")
+			return
+		}
+
+		for _, documentID := range documentIDs {
+			if _, err := tx.Exec(r.Context(), `
+				INSERT INTO legal_acceptances (
+					user_id, legal_document_id, order_id, acceptance_context, ip_address, user_agent
+				) VALUES ($1, $2, NULL, 'first_access', $3, $4)
+				ON CONFLICT (user_id, legal_document_id, acceptance_context) WHERE order_id IS NULL DO NOTHING
+			`, userID, documentID, clientIPAddress(r), r.UserAgent()); err != nil {
+				writeError(w, http.StatusInternalServerError, "record first access legal acceptance")
+				return
+			}
+		}
+		if err := tx.Commit(r.Context()); err != nil {
+			writeError(w, http.StatusInternalServerError, "commit legal acceptance")
 			return
 		}
 		writeJSON(w, http.StatusOK, map[string]bool{"accepted": true})
@@ -93,22 +168,39 @@ func requirePlatformTerms(pool *pgxpool.Pool) func(http.Handler) http.Handler {
 	return func(next http.Handler) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 			user, ok := auth.UserFromContext(r.Context())
-			if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
-			var documentID uuid.UUID
-			if err := pool.QueryRow(r.Context(), `SELECT id FROM legal_documents WHERE document_type='platform_terms' AND is_active=true`).Scan(&documentID); err != nil {
-				if errors.Is(err, pgx.ErrNoRows) { writeError(w, http.StatusServiceUnavailable, "platform terms not configured"); return }
-				writeError(w, http.StatusInternalServerError, "load platform terms"); return
+			if !ok {
+				writeError(w, http.StatusUnauthorized, "unauthenticated")
+				return
 			}
-			var accepted bool
+
+			var configuredCount, acceptedCount int
 			if err := pool.QueryRow(r.Context(), `
-				SELECT EXISTS (
-					SELECT 1 FROM legal_acceptances la
+				WITH required AS (
+					SELECT id
+					FROM legal_documents
+					WHERE is_active = true
+					  AND document_type IN ('platform_terms', 'privacy_policy')
+				), accepted AS (
+					SELECT DISTINCT la.legal_document_id
+					FROM legal_acceptances la
 					JOIN users u ON u.id = la.user_id
-					WHERE u.firebase_uid = $1 AND la.legal_document_id = $2
-					  AND la.acceptance_context IN ('first_access','policy_update')
+					JOIN required rd ON rd.id = la.legal_document_id
+					WHERE u.firebase_uid = $1
+					  AND la.acceptance_context IN ('first_access', 'policy_update')
 				)
-			`, user.UID, documentID).Scan(&accepted); err != nil { writeError(w, http.StatusInternalServerError, "check platform terms"); return }
-			if !accepted { writeError(w, http.StatusPreconditionRequired, "legal acceptance required"); return }
+				SELECT (SELECT COUNT(*) FROM required), (SELECT COUNT(*) FROM accepted)
+			`, user.UID).Scan(&configuredCount, &acceptedCount); err != nil {
+				writeError(w, http.StatusInternalServerError, "check first access legal acceptance")
+				return
+			}
+			if configuredCount != len(firstAccessLegalTypes) {
+				writeError(w, http.StatusServiceUnavailable, "first access legal documents not configured")
+				return
+			}
+			if acceptedCount != configuredCount {
+				writeError(w, http.StatusPreconditionRequired, "legal acceptance required")
+				return
+			}
 			next.ServeHTTP(w, r)
 		})
 	}
