@@ -19,6 +19,7 @@ import (
 const purchaseCurrency = "BRL"
 
 type createOrderRequest struct {
+	RequestID   uuid.UUID `json:"request_id"`
 	ModuleID    uuid.UUID `json:"module_id"`
 	AcceptLegal bool      `json:"accept_legal"`
 }
@@ -56,7 +57,7 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 		}
 
 		var body createOrderRequest
-		if err := decodeJSON(r, &body); err != nil || body.ModuleID == uuid.Nil {
+		if err := decodeJSON(r, &body); err != nil || body.RequestID == uuid.Nil || body.ModuleID == uuid.Nil {
 			writeError(w, http.StatusBadRequest, "invalid body")
 			return
 		}
@@ -86,6 +87,49 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			return
 		}
 
+		// request_id is a client-generated random UUID used as the order ID.
+		// Re-sending the same request after a timeout returns the same order
+		// instead of creating a second pending purchase.
+		var existingUserID, existingModuleID uuid.UUID
+		var existingAmount int32
+		var existingCurrency, existingStatus string
+		var existingExpiresAt time.Time
+		err = tx.QueryRow(r.Context(), `
+			SELECT user_id, module_id, amount_cents, currency, status, access_expires_at
+			FROM purchase_orders
+			WHERE id = $1
+		`, body.RequestID).Scan(&existingUserID, &existingModuleID, &existingAmount, &existingCurrency, &existingStatus, &existingExpiresAt)
+		if err == nil {
+			if existingUserID != userID || existingModuleID != body.ModuleID {
+				writeError(w, http.StatusConflict, "order request id already used")
+				return
+			}
+			location, locErr := time.LoadLocation("America/Recife")
+			if locErr != nil {
+				writeError(w, http.StatusInternalServerError, "load business timezone")
+				return
+			}
+			endDate, dateErr := billing.AccessEndDate(existingExpiresAt, location)
+			if dateErr != nil {
+				writeError(w, http.StatusInternalServerError, "calculate access end date")
+				return
+			}
+			writeJSON(w, http.StatusOK, createOrderResponse{
+				ID:              body.RequestID,
+				ModuleID:        existingModuleID,
+				AmountCents:     existingAmount,
+				Currency:        existingCurrency,
+				Status:          existingStatus,
+				AccessExpiresAt: existingExpiresAt,
+				AccessEndDate:   endDate.Format("2006-01-02"),
+			})
+			return
+		}
+		if !errors.Is(err, pgx.ErrNoRows) {
+			writeError(w, http.StatusInternalServerError, "load existing order")
+			return
+		}
+
 		var examDate time.Time
 		if err := tx.QueryRow(r.Context(), `
 			SELECT exam_date
@@ -100,8 +144,6 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			return
 		}
 
-		// Pricing is entirely server-side. The module determines the canonical
-		// active offer, which in turn determines the active plan and price.
 		var amountCents int32
 		if err := tx.QueryRow(r.Context(), `
 			SELECT p.price_cents
@@ -172,14 +214,25 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			return
 		}
 
-		orderID := uuid.New()
+		orderID := body.RequestID
 		externalReference := orderID.String()
-		if _, err := tx.Exec(r.Context(), `
+		var persistedOrderID uuid.UUID
+		err = tx.QueryRow(r.Context(), `
 			INSERT INTO purchase_orders (
 				id, user_id, module_id, amount_cents, currency, status,
 				provider, external_reference, access_expires_at
 			) VALUES ($1, $2, $3, $4, $5, 'pending', 'asaas', $6, $7)
-		`, orderID, userID, body.ModuleID, amountCents, purchaseCurrency, externalReference, accessExpiresAt); err != nil {
+			ON CONFLICT (id) DO NOTHING
+			RETURNING id
+		`, orderID, userID, body.ModuleID, amountCents, purchaseCurrency, externalReference, accessExpiresAt).Scan(&persistedOrderID)
+		if errors.Is(err, pgx.ErrNoRows) {
+			// A concurrent identical request won the race. Roll back this
+			// transaction and let the client retry the same request_id; the
+			// early lookup above will return the persisted order deterministically.
+			writeError(w, http.StatusConflict, "order request already being processed")
+			return
+		}
+		if err != nil {
 			writeError(w, http.StatusInternalServerError, "create order")
 			return
 		}
@@ -204,7 +257,7 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 		}
 
 		writeJSON(w, http.StatusCreated, createOrderResponse{
-			ID:              orderID,
+			ID:              persistedOrderID,
 			ModuleID:        body.ModuleID,
 			AmountCents:     amountCents,
 			Currency:        purchaseCurrency,
