@@ -16,6 +16,11 @@ CREATE TABLE legal_documents (
 
 CREATE UNIQUE INDEX legal_documents_one_active_per_type_idx ON legal_documents (document_type) WHERE is_active;
 
+INSERT INTO legal_documents (document_type, version, title, content_sha256, is_active) VALUES
+    ('purchase_terms', '2026-10-08.1', 'Termos de Compra', '4c20f2e8ab2d10542ee1579e8c7675050254c469111ec0c8ab3bb6d7b9a3dcd1', true),
+    ('platform_terms', '2026-10-08.1', 'Termos de Uso', '9b474a2de070ac52cd5f904c35a0c0972a065eb4fd2c7592d3817c97b4e0c9c0', true),
+    ('privacy_policy', '2026-10-08.1', 'Política de Privacidade', '18b5b1b5f40216447b59c285a9ead31c92fb1f207a1a1690d80d5669f21ef49a', true);
+
 CREATE TABLE module_offers (
     module_id UUID PRIMARY KEY REFERENCES modules (id) ON DELETE CASCADE,
     plan_id UUID NOT NULL REFERENCES plans (id) ON DELETE RESTRICT,
@@ -89,6 +94,9 @@ CREATE TABLE legal_acceptances (
 );
 CREATE INDEX legal_acceptances_user_id_idx ON legal_acceptances (user_id);
 CREATE INDEX legal_acceptances_order_id_idx ON legal_acceptances (order_id);
+CREATE UNIQUE INDEX legal_acceptances_no_order_unique_idx
+    ON legal_acceptances (user_id, legal_document_id, acceptance_context)
+    WHERE order_id IS NULL;
 
 CREATE TABLE payment_webhook_events (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
