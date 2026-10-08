@@ -20,9 +20,12 @@ export function PreparationPurchase({ courseSlug, contactURL }: { courseSlug: st
     if (!getFirebaseAuth().currentUser) { window.location.assign(`/login?next=${encodeURIComponent(window.location.pathname)}`); return; }
     setBusy(true); setError("");
     try {
-      const orderRes = await apiFetch("/api/orders", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ module_id: offer.module_id, accept_legal: true }) });
+      const orderRes = await apiFetch("/api/orders", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ module_id: offer.module_id, accept_legal: true, purchase_terms_version: offer.purchase_terms_version, privacy_policy_version: offer.privacy_policy_version }) });
       const orderBody = await orderRes.json().catch(() => ({})) as { id?: string; error?: string };
-      if (!orderRes.ok || !orderBody.id) throw new Error(orderBody.error ?? "Não foi possível criar o pedido.");
+      if (!orderRes.ok || !orderBody.id) {
+        if (orderRes.status === 409) setAccepted(false);
+        throw new Error(orderBody.error ?? "Não foi possível criar o pedido.");
+      }
       const checkoutRes = await apiFetch(`/api/orders/${orderBody.id}/checkout`, { method: "POST" });
       const checkoutBody = await checkoutRes.json().catch(() => ({})) as { checkout_url?: string; error?: string };
       if (!checkoutRes.ok || !checkoutBody.checkout_url) throw new Error(checkoutBody.error ?? "Não foi possível abrir o pagamento.");

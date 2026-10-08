@@ -6,10 +6,12 @@ on:
       - feat/mascote-raposa-visual-refresh
     paths:
       - "apps/web/**"
+      - "apps/api/db/migrations/000022_billing_legal_access.up.sql"
       - ".github/workflows/validate-web.yml"
   pull_request:
     paths:
       - "apps/web/**"
+      - "apps/api/db/migrations/000022_billing_legal_access.up.sql"
       - ".github/workflows/validate-web.yml"
   workflow_dispatch:
 
@@ -31,25 +33,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: apps/web/package-lock.json
-
       - name: Install dependencies
         run: npm ci
-
+      - name: Validate legal documents and hashes
+        run: node scripts/validate-legal-documents.mjs
       - name: Validate visual assets
         run: npm run validate:assets
-
       - name: Validate Portuguese quiz
         run: npm run validate:quiz
-
       - name: Lint
         run: npm run lint
-
       - name: Build
         run: npm run build

@@ -37,7 +37,7 @@ func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 		r.Group(func(r chi.Router) {
 			r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Get("/me", meHandler)
 			r.Mount("/legal", legalRouter(pool))
-			r.Mount("/orders", ordersRouter(pool, checkout))
+			r.Mount("/orders", purchaseOrdersRouter(pool, checkout))
 			r.Route("/admin", func(r chi.Router) { r.Use(adminOnly); r.Mount("/", adminRouter(pool, q, verifier)) })
 			r.Group(func(r chi.Router) {
 				r.Use(requirePlatformTerms(pool))
