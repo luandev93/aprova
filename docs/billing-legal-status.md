@@ -1,128 +1,63 @@
 # APROVA — Billing / Legal — Status
 
-Branch: `feat/mascote-raposa-visual-refresh`
+Branch: `feat/mascote-raposa-visual-refresh`. Atualizado em 08/10/2026.
 
-Última atualização: 2026-10-06.
+## Estado
 
-Continuidade geral: `docs/visual-refresh-handoff.md`. A frente billing agora possui pedido autenticado, preço canônico por preparatório, cliente Asaas sandbox, criação de Checkout por pedido com proteção contra duplicidade concorrente e webhook de Checkout autenticado/idempotente. **Nada foi aplicado em produção**: a migration de billing continua apenas na branch e sua numeração precisa ser reconciliada com a linha real de produção antes de qualquer deploy.
+**RC técnico concluído na branch. Não publicado em produção.**
 
-## Escopo
+Baselines funcionais atuais:
 
-Compra direta de acesso ao APROVA, aceite legal, pagamento intermediado pelo Asaas, liberação automática e expiração do acesso. Programa de parceiros/afiliados permanece fora do escopo.
+- Validate Support API **#60 — SUCCESS**, SHA funcional `998ebf77dff339c3caaa058349980c21475addd4`;
+- Validate Web **#125 — SUCCESS**, cobrindo a UI mais recente de compra/idempotência;
+- API CI aplica todas as migrations da branch em PostgreSQL 16, executa assertions de expiração/recomposição de acesso, testes de webhook/guard legal/configuração e `go build`;
+- Web CI valida hashes/versões legais, assets, quiz, lint e build Next.
 
-## Progresso
+## Fluxo entregue
 
-- [x] Regra comercial: acesso termina 30 dias corridos após a data oficial da prova.
-- [x] Remarcação oficial deve recalcular o vencimento.
-- [x] Modelagem de `purchase_orders`, documentos/aceites legais e eventos idempotentes de webhook.
-- [x] `user_modules` preparado para `access_expires_at` e `source_order_id`.
-- [x] Serviço/testes de cálculo de vencimento.
-- [x] Regras puras/testes de transição de pagamento e comparação constante do token de webhook.
-- [x] `module_offers`: vínculo canônico módulo/preparatório → plano/preço definido no servidor.
-- [x] Admin `/api/admin/offers` e tela `Planos e preços` permitem configurar a oferta de cada preparatório sem SQL manual.
-- [x] `POST /api/orders`: pedido autenticado, preço do servidor via `module_offers`, `pending`, vencimento oficial e aceites de compra/privacidade na mesma transação.
-- [x] Cliente Asaas sandbox para Checkout hospedado (`POST /checkouts`), PIX/cartão, cobrança avulsa e `access_token`.
-- [x] `POST /api/orders/{orderID}/checkout`: cria/reutiliza Checkout apenas para pedido do usuário autenticado e persiste `provider_checkout_id`.
-- [x] Proteção local contra criação concorrente de dois checkouts (`checkout_state`, `checkout_attempt_id`, `checkout_started_at`).
-- [x] Configuração opcional por ambiente: `ASAAS_API_KEY`, `ASAAS_WEBHOOK_TOKEN` e `CHECKOUT_CALLBACK_BASE_URL`; Asaas fica desabilitado sem chave.
-- [x] `POST /api/webhooks/asaas`: transporte público autenticado pelo header `asaas-access-token`, limite de payload e idempotência por `event.id`.
-- [x] `CHECKOUT_PAID` marca pedido pago e concede/estende acesso em transação, preservando acesso manual/indefinido e acesso pago posterior.
-- [x] `CHECKOUT_CANCELED`/`CHECKOUT_EXPIRED` cancelam somente pedido ainda pendente; callback visual nunca libera acesso.
-- [ ] Reembolso/chargeback por eventos de pagamento e revogação segura vinculada ao `source_order_id`. A documentação consultada confirma os eventos de pagamento, mas o vínculo inequívoco entre a cobrança gerada por Checkout e o pedido local ainda precisa ser validado em sandbox/API antes de automatizar revogação.
-- [ ] Testes de integração com PostgreSQL real para pedido/oferta/checkout/webhook/idempotência.
-- [ ] Tela pública de compra e aceite pré-checkout.
-- [ ] Gate de aceite no primeiro acesso.
-- [ ] Termos de Compra completos.
-- [x] Minuta de conta pessoal e uma sessão ativa por vez em `/termos-de-uso` (`2026-10-06-draft.1`).
-- [ ] Termos de Uso completos/finais e Política de Privacidade.
-- [ ] Smoke test Asaas sandbox real.
-- [ ] Canário.
+- `module_offers` liga módulo → plano/preço exclusivamente no servidor; Admin > Planos e preços gerencia a associação.
+- `GET /api/public/offers/{courseSlug}` expõe somente oferta válida, preço, prova, data concreta de término e versões legais vigentes.
+- Página pública do preparatório mostra preço/prazo, Termos de Compra e Política de Privacidade antes da compra.
+- `POST /api/orders` é autenticado, idempotente por `request_id`, rejeita versão legal desatualizada e nunca aceita preço/plano/status/moeda do navegador.
+- `POST /api/orders/{orderID}/checkout` cria/reutiliza Checkout Asaas com proteção contra concorrência e sem manter transação de banco aberta durante rede externa.
+- `POST /api/webhooks/asaas` usa `asaas-access-token`, idempotência por `event.id`, vínculo por `externalReference`, validação de valor e `provider_payment_id` único.
+- Pagamento confirmado concede acesso; cancelamento tardio não revoga compra paga.
+- Refund integral e `PAYMENT_CHARGEBACK_REQUESTED` revogam somente a concessão daquela compra; compra anterior ainda válida é restaurada; acesso manual é preservado.
+- Refund parcial/intermediário é auditado sem revogação total automática.
+- `module_access_grants` mantém histórico pago por pedido.
+- `user_module_access` é o armazenamento bruto; `user_modules` é a view de autorização ativa, portanto acesso pago expirado deixa de autorizar estudo automaticamente.
+- Primeiro acesso exige versões vigentes de Termos de Uso + Política de Privacidade e grava os dois aceites em transação.
+- Documentos legais versão `2026-10-08.1` possuem hash SHA-256 verificado automaticamente no CI.
+- Login respeita `?next=` somente para caminho interno seguro e devolve o comprador à página solicitada.
+- Callback visual nunca libera acesso.
 
-## Pedido, oferta e preço
+## Asaas/configuração
 
-`POST /api/orders` aceita somente:
+Sem `ASAAS_API_KEY`, integração permanece fail-closed. Segredos obrigatórios ao habilitar:
 
-```json
-{
-  "module_id": "<uuid>",
-  "accept_legal": true
-}
-```
+- `ASAAS_API_KEY`;
+- `ASAAS_WEBHOOK_TOKEN` próprio, diferente da API key;
+- `CHECKOUT_CALLBACK_BASE_URL` absoluto.
 
-O cliente não envia valor, moeda, status, provedor, versão legal nem `plan_id`. A tabela `module_offers` possui uma linha canônica por módulo, apontando para `plans`. O pedido lê somente oferta ativa + plano ativo + preço positivo; ausência dessa combinação retorna conflito e bloqueia a compra.
+Nenhum segredo real foi salvo no repositório.
 
-A associação pode ser administrada em `/admin/plans`, na seção **Oferta por preparatório**, ou pelos endpoints protegidos:
+## Migration
 
-- `GET /api/admin/offers`;
-- `PUT /api/admin/offers/{moduleID}` com `plan_id` e `is_active`.
+A implementação candidata ainda está em `apps/api/db/migrations/000022_billing_legal_access.*` **somente para teste da branch**.
 
-Isso elimina a limitação temporária de exigir um único plano ativo global sem transferir ao frontend o poder de selecionar preço.
+**Não aplicar esse número em produção.** A produção foi anteriormente reportada como migration 28, mas o repositório acessível não reproduz com segurança essa linha viva. O arquivo `apps/api/db/production_billing_preflight.sql` consulta o estado real sem escrever nada. Após o preflight, copiar/reconciliar o conteúdo no próximo número canônico livre e validar em clone restaurado do backup.
 
-A API resolve usuário, módulo e `exam_date`; calcula a expiração em `America/Recife`; exige `purchase_terms` e `privacy_policy` ativos; cria o pedido `pending` e os aceites na mesma transação.
+## Bloqueios restantes para GO
 
-## Checkout Asaas sandbox
+São gates de ambiente/operação, não pendências conhecidas de código deste fluxo:
 
-`POST /api/orders/{orderID}/checkout`:
+1. backup verificado + preflight somente leitura na base viva; reconciliar número/schema e Single Active Login existentes;
+2. revisão jurídica/identificação do operador nos documentos legais, sem inventar razão social/CNPJ/endereço;
+3. configurar credenciais Asaas sandbox fora do repo e executar smoke real ponta a ponta, incluindo pagamento, duplicidade, ordem fora de sequência, refund, chargeback, refund parcial, expiração e callback sem webhook;
+4. revisar ofertas/preços/datas oficiais dos módulos que serão vendidos;
+5. capturar baseline de revisões/tráfego Cloud Run e rollback;
+6. criar revisões API/Web sem tráfego, smoke na tag e somente então iniciar canário gradual autorizado.
 
-1. exige usuário autenticado e pedido pertencente a ele;
-2. exige pedido `pending`, provedor `asaas` e ausência de checkout externo;
-3. faz claim atômico `not_started|failed → creating` com `checkout_attempt_id`;
-4. encerra a operação de banco antes da chamada HTTP ao Asaas;
-5. cria Checkout sandbox com valor/nome/vencimento derivados do servidor;
-6. em erro do provedor, marca `failed` e permite retry controlado;
-7. em sucesso, persiste `provider_checkout_id` e muda para `ready`;
-8. se o provedor tiver criado o Checkout mas a persistência local falhar, mantém `creating` para impedir retry automático que possa duplicar cobrança; exige reconciliação por `external_reference`.
+Runbook: `docs/production-billing-cutover.md`.
 
-Se o checkout já estiver `ready`, o endpoint retorna o mesmo ID/URL em vez de criar outro.
-
-## Webhook Asaas
-
-`POST /api/webhooks/asaas` fica fora do Firebase porque é chamado pelo provedor, mas exige `asaas-access-token` comparado em tempo constante. O payload é limitado a 1 MiB e recebe SHA-256 para auditoria.
-
-Eventos de Checkout tratados:
-
-- `CHECKOUT_CREATED`: auditado, sem liberar acesso;
-- `CHECKOUT_PAID`: `pending/canceled → paid` conforme regras puras e concede acesso;
-- `CHECKOUT_CANCELED` e `CHECKOUT_EXPIRED`: cancelam apenas pedido pendente;
-- evento desconhecido: `200 ignored`, sem mudar pedido/acesso.
-
-`payment_webhook_events` usa `(provider, provider_event_id)` único. Duplicatas retornam `200 duplicate`. Se o `provider_checkout_id` ainda não puder ser reconciliado com um pedido, a transação é revertida e a API retorna indisponibilidade para permitir nova tentativa do provedor, em vez de registrar um falso processamento.
-
-A concessão de acesso faz UPSERT em `user_modules` preservando:
-
-- acesso manual/legado (`source_order_id IS NULL`);
-- acesso sem expiração;
-- compra anterior com vencimento posterior.
-
-## Configuração
-
-Sem `ASAAS_API_KEY`, checkout/webhook Asaas não são montados. Ao habilitar a chave sandbox, também são obrigatórios:
-
-- `CHECKOUT_CALLBACK_BASE_URL` absoluto `http(s)`;
-- `ASAAS_WEBHOOK_TOKEN` distinto, 32–255 caracteres sem whitespace.
-
-Nenhum segredo foi salvo no repositório.
-
-## Verificação
-
-- Validate Support API #24: **SUCCESS** — checkout/configuração e build.
-- Validate Support API #33: **SUCCESS** — transporte do webhook, regras de billing, config e build.
-- Validate Support API #36: **SUCCESS** — preço derivado de `module_offers`.
-- Validate Support API #38: **SUCCESS** — API administrativa de ofertas montada, testes e build.
-- Validate Web #120: **SUCCESS** — tela de associação preparatório→plano, assets, quiz, lint e build Next.
-- O run #31 foi falha intermediária durante a introdução do webhook token; commits seguintes corrigiram a inconsistência e não é baseline atual.
-
-## Estado de release e bloqueios
-
-**Nenhuma migration foi aplicada em produção, nenhuma revisão Cloud Run foi criada e nenhuma credencial Asaas real/sandbox foi configurada externamente nesta sessão.** O código depende do schema de billing ainda não aplicado.
-
-Bloqueios antes de ambiente real:
-
-1. obter a sequência/schema canônico da produção e renumerar/reconciliar a migration `000022_billing_legal_access`;
-2. executar testes de integração PostgreSQL para oferta, concorrência, duplicidade e acesso;
-3. completar Termos de Compra/Uso e Política de Privacidade e publicar versões/hash;
-4. validar em sandbox a ligação entre pagamento gerado pelo Checkout e pedido local antes de implementar reembolso/chargeback automático;
-5. reconciliar o Single Active Login já relatado em produção;
-6. smoke test sandbox real antes de canário.
-
-Próximo passo técnico seguro: testes de integração PostgreSQL e finalização dos documentos legais; reembolso/chargeback só após validar o vínculo payment↔order em sandbox/API. Não publicar esta frente até esses gates estarem fechados.
+**Nenhuma migration, credencial real, chamada Asaas real ou deploy Cloud Run foi executado por esta branch.**
