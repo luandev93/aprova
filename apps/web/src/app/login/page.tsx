@@ -63,7 +63,9 @@ export default function LoginPage() {
       const auth = getFirebaseAuth();
       await setPersistence(auth, remember ? browserLocalPersistence : browserSessionPersistence);
       await signInWithEmailAndPassword(auth, email.trim(), password);
-      router.replace("/");
+      const requested = new URLSearchParams(window.location.search).get("next");
+      const destination = requested && requested.startsWith("/") && !requested.startsWith("//") ? requested : "/";
+      router.replace(destination);
     } catch {
       setError("E-mail ou senha incorretos. Tente novamente.");
     } finally {
@@ -311,4 +313,3 @@ export default function LoginPage() {
     </main>
   );
 }
-
