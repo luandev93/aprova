@@ -74,15 +74,23 @@ async function presetToPngFile(preset: Preset) {
 export function FoxAvatarPicker({ onPick, disabled = false }: Props) {
   const [open, setOpen] = useState(false);
   const [savingId, setSavingId] = useState<string | null>(null);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const [feedback, setFeedback] = useState("");
   const thumbnails = useMemo(() => presets.map((preset) => ({ preset, src: avatarUrl(preset) })), []);
 
   async function choose(preset: Preset) {
     if (disabled || savingId) return;
+    const previous = selectedId;
+    setSelectedId(preset.id);
     setSavingId(preset.id);
+    setFeedback("");
     try {
       const file = await presetToPngFile(preset);
       await onPick(file);
-      setOpen(false);
+      setFeedback(`Avatar ${preset.name} aplicado.`);
+    } catch {
+      setSelectedId(previous);
+      setFeedback("Não foi possível aplicar esse avatar.");
     } finally {
       setSavingId(null);
     }
@@ -106,41 +114,56 @@ export function FoxAvatarPicker({ onPick, disabled = false }: Props) {
             Escolha um avatar genérico sem enviar foto pessoal. A seleção é salva no mesmo perfil privado do APROVA.
           </p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(80px,1fr))", gap: 9 }}>
-            {thumbnails.map(({ preset, src }) => (
-              <button
-                key={preset.id}
-                type="button"
-                onClick={() => void choose(preset)}
-                disabled={disabled || savingId !== null}
-                aria-label={`Usar avatar ${preset.name}`}
-                title={preset.name}
-                style={{
-                  border: "1px solid var(--line)",
-                  background: "var(--surface)",
-                  borderRadius: 14,
-                  padding: 8,
-                  cursor: disabled ? "default" : "pointer",
-                  display: "grid",
-                  gap: 6,
-                  placeItems: "center",
-                  color: "var(--text)",
-                }}
-              >
-                {/* DiceBear serves deterministic SVG previews; next/image is not needed for these small remote thumbnails. */}
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={src}
-                  alt=""
-                  width={68}
-                  height={68}
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  style={{ width: 68, height: 68, borderRadius: "50%", display: "block" }}
-                />
-                <span style={{ fontSize: 10.5, fontWeight: 700 }}>{savingId === preset.id ? "Salvando..." : preset.name}</span>
-              </button>
-            ))}
+            {thumbnails.map(({ preset, src }) => {
+              const selected = selectedId === preset.id;
+              const saving = savingId === preset.id;
+              return (
+                <button
+                  key={preset.id}
+                  type="button"
+                  onClick={() => void choose(preset)}
+                  disabled={disabled || savingId !== null}
+                  aria-label={`Usar avatar ${preset.name}`}
+                  aria-pressed={selected}
+                  title={preset.name}
+                  style={{
+                    border: selected ? "2px solid var(--primary)" : "1px solid var(--line)",
+                    background: selected ? "var(--primary-soft)" : "var(--surface)",
+                    borderRadius: 14,
+                    padding: selected ? 7 : 8,
+                    cursor: disabled ? "default" : "pointer",
+                    display: "grid",
+                    gap: 6,
+                    placeItems: "center",
+                    color: "var(--text)",
+                    transform: selected ? "scale(1.04)" : "scale(1)",
+                    boxShadow: selected ? "0 0 0 3px color-mix(in srgb, var(--primary) 14%, transparent)" : "none",
+                    transition: "transform .16s ease, border-color .16s ease, background .16s ease, box-shadow .16s ease",
+                  }}
+                >
+                  {/* DiceBear serves deterministic SVG previews; next/image is not needed for these small remote thumbnails. */}
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={src}
+                    alt=""
+                    width={68}
+                    height={68}
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    style={{ width: 68, height: 68, borderRadius: "50%", display: "block" }}
+                  />
+                  <span style={{ fontSize: 10.5, fontWeight: 700 }}>
+                    {saving ? "Salvando..." : selected ? `${preset.name} ✓` : preset.name}
+                  </span>
+                </button>
+              );
+            })}
           </div>
+          {feedback && (
+            <p role="status" style={{ margin: "10px 0 0", fontSize: 11.5, fontWeight: 700, color: "var(--primary)" }}>
+              {feedback}
+            </p>
+          )}
           <p style={{ margin: "10px 0 0", fontSize: 10.5, lineHeight: 1.45, color: "var(--muted)" }}>
             Avatares gerados com DiceBear (Notionists Neutral).
           </p>
