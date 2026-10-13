@@ -76,6 +76,7 @@ jobs:
           psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 <<'SQL'
           CREATE TABLE schema_migrations (version bigint NOT NULL, dirty boolean NOT NULL);
           INSERT INTO schema_migrations(version, dirty) VALUES (28, false);
+          ALTER TABLE users ADD COLUMN IF NOT EXISTS active_auth_time BIGINT NOT NULL DEFAULT 0;
           SQL
           psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 -f db/production_billing_preflight.sql
 
@@ -110,3 +111,8 @@ jobs:
         env:
           TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_test?sslmode=disable
         run: go test ./internal/httpserver -run TestPaidAccessGrantFallbackIntegration -count=1
+
+      - name: Test single active login on PostgreSQL 16
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_test?sslmode=disable
+        run: go test ./internal/httpserver -run TestSingleActiveLoginMiddleware -count=1
