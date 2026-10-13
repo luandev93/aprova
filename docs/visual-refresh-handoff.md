@@ -1,6 +1,6 @@
 # APROVA — Handoff da frente visual/comercial
 
-Atualizado em **08/10/2026**, America/Recife. Repositório: `luandev93/aprova`. Branch: `feat/mascote-raposa-visual-refresh`.
+Atualizado em **13/10/2026**, America/Recife. Repositório: `luandev93/aprova`. Branch: `feat/mascote-raposa-visual-refresh`.
 
 ## Regra principal
 
@@ -8,11 +8,12 @@ Atualizado em **08/10/2026**, America/Recife. Repositório: `luandev93/aprova`. 
 
 A frente comercial/billing chegou a **RC técnico**. Nenhuma migration/deploy/credencial real foi aplicada em produção.
 
-Baselines funcionais:
+Baselines funcionais antes do novo preflight automatizado:
 
 - API: Validate Support API **#60 SUCCESS**, SHA `998ebf77dff339c3caaa058349980c21475addd4`;
-- Web: Validate Web **#125 SUCCESS**;
-- documentação posterior aos baselines é docs-only.
+- Web: Validate Web **#125 SUCCESS**.
+
+Em 13/10 foi adicionado um gate operacional novo: preflight PostgreSQL estritamente `READ ONLY` + gerador fail-closed de migration de produção. O CI dessa alteração deve estar verde antes do cutover.
 
 ## O que está pronto na branch
 
@@ -68,32 +69,39 @@ Os textos estão tecnicamente integrados, mas **revisão jurídica e identifica�
 - após autenticação, retorno somente para caminho interno seguro;
 - Single Active Login existente/relatado em produção não foi recriado nesta branch: deve ser preservado/reconciliado a partir do schema/runtime vivo.
 
-## Migration: não aplicar diretamente
+## Migration e preflight de produção
 
-A migration candidata continua nomeada `000022_billing_legal_access` apenas dentro desta branch. Produção foi anteriormente informada como versão 28, mas nenhuma branch acessível reproduz de forma confiável a sequência viva.
+A migration candidata continua nomeada `000022_billing_legal_access` apenas dentro desta branch. Esse número **não será aplicado** na base viva.
 
-Antes de qualquer escrita na base:
+Ferramentas preparadas:
 
-1. backup verificável;
-2. executar `apps/api/db/production_billing_preflight.sql` somente leitura;
-3. registrar `schema_migrations.version/dirty`, objetos/colunas e modelo de acesso/sessão vivo;
-4. reconciliar/renumerar no próximo número canônico livre;
-5. restaurar backup em clone/staging e validar migration + testes;
-6. só então considerar a base viva.
+- `apps/api/db/production_billing_preflight.sql`: roda em transação `READ ONLY`; falha se `schema_migrations` estiver dirty, se `user_modules` não for a tabela legada esperada, se faltarem colunas essenciais ou se objetos de billing já existirem;
+- `apps/api/scripts/prepare-production-billing-migration.sh`: exige `DATABASE_URL`, executa o preflight, lê a versão viva, calcula `version + 1` e gera a migration renumerada em `/tmp/aprova-billing-production-candidate`, com `STATE.txt` e `SHA256SUMS`; não aplica migration;
+- `.github/workflows/validate-support-api.yml`: valida sintaxe do preparador, simula estado limpo em versão 28 e exige geração determinística do candidato 29 no banco efêmero; isso testa o mecanismo, não afirma que produção continua em 28.
+
+Próximo comando real no Cloud Shell, depois de backup:
+
+```bash
+export DATABASE_URL='postgresql://...'
+bash apps/api/scripts/prepare-production-billing-migration.sh
+```
+
+A versão retornada pela base viva é a única fonte de verdade. Se ainda for 28/clean e o schema esperado estiver intacto, o candidato será 29. Se mudou, o script calcula o próximo número ou aborta diante de incompatibilidade.
 
 ## Próximo ponto exato
 
-O código da branch está no limite seguro sem acesso ao ambiente real. Próxima operação é o **cutover controlado**, documentado em `docs/production-billing-cutover.md`:
+O código da branch chegou ao limite seguro sem acesso autenticado ao ambiente GCP/PostgreSQL privado. Próxima operação é o **cutover controlado**, em `docs/production-billing-cutover.md`:
 
-1. preflight/backup/schema vivo + Single Active Login;
-2. migration canônica em clone e depois produção;
-3. segredos Asaas sandbox via ambiente/Secret Manager;
-4. smoke real de compra/webhook/refund/chargeback/expiração;
-5. revisar preços/ofertas/datas oficiais;
-6. baseline Cloud Run + revisões API/Web sem tráfego;
-7. smoke das tags;
-8. canário gradual quando autorizado;
-9. promoção somente após gates PASS.
+1. backup verificável;
+2. preflight vivo automatizado + geração do candidato canônico;
+3. inspecionar diferenças de schema/Single Active Login retornadas pelo preflight e reconciliar antes de copiar o candidato para a release;
+4. restaurar backup em clone/staging e validar migration + testes;
+5. configurar segredos Asaas sandbox fora do repo;
+6. smoke real de compra/webhook/refund/chargeback/expiração;
+7. revisar preços/ofertas/datas oficiais;
+8. baseline Cloud Run + revisões API/Web sem tráfego;
+9. smoke das tags e canário gradual quando autorizado;
+10. promoção somente após gates PASS.
 
 Não promover direto para 100%.
 
