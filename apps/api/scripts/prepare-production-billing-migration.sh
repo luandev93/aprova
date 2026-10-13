@@ -5,7 +5,7 @@ set -euo pipefail
 # passes the read-only preflight. It never applies a migration.
 #
 # Usage:
-#   DATABASE_URL='postgres://...' ./apps/api/scripts/prepare-production-billing-migration.sh
+#   DATABASE_URL='postgres://...' bash ./apps/api/scripts/prepare-production-billing-migration.sh
 #
 # Output is written under /tmp by default so an operator can inspect/diff it
 # before copying anything into the release branch.
@@ -24,10 +24,16 @@ printf '1/4 Running read-only preflight...\n'
 psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -X -f "$PREFLIGHT_SQL"
 
 printf '2/4 Reading live migration state...\n'
-read -r CURRENT_VERSION DIRTY < <(
-  psql "$DATABASE_URL" -X -At -v ON_ERROR_STOP=1 \
+STATE_LINE=$(
+  psql "$DATABASE_URL" -X -At -F ' ' -v ON_ERROR_STOP=1 \
     -c "SELECT version::text, dirty::text FROM schema_migrations LIMIT 1"
 )
+read -r CURRENT_VERSION DIRTY <<<"$STATE_LINE"
+
+if [[ -z "${CURRENT_VERSION:-}" || -z "${DIRTY:-}" ]]; then
+  echo "ERROR: could not parse schema_migrations state: '$STATE_LINE'" >&2
+  exit 2
+fi
 
 if [[ "$DIRTY" != "f" && "$DIRTY" != "false" ]]; then
   echo "ERROR: production migration state is dirty ($DIRTY); refusing to generate candidate." >&2
@@ -71,7 +77,8 @@ rm -rf "$OUTPUT_DIR"
 mkdir -p "$OUTPUT_DIR"
 cp "$SOURCE_UP" "$OUTPUT_DIR/${PADDED_VERSION}_billing_legal_access.up.sql"
 cp "$SOURCE_DOWN" "$OUTPUT_DIR/${PADDED_VERSION}_billing_legal_access.down.sql"
-sha256sum "$OUTPUT_DIR"/* > "$OUTPUT_DIR/SHA256SUMS"
+sha256sum "$OUTPUT_DIR/${PADDED_VERSION}_billing_legal_access.up.sql" \
+          "$OUTPUT_DIR/${PADDED_VERSION}_billing_legal_access.down.sql" > "$OUTPUT_DIR/SHA256SUMS"
 cat > "$OUTPUT_DIR/STATE.txt" <<EOF
 live_schema_version=$CURRENT_VERSION
 live_dirty=$DIRTY
