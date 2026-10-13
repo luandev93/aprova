@@ -71,6 +71,7 @@ for (const [label, configured] of [["áudio", audio], ["skin profissional", prof
   for (const asset of configured.assets) {
     if (!asset.enabled) continue;
     enabledCount += 1;
+    if (asset.src.startsWith("synth:")) continue;
     assertFile(publicFile(asset.src), `${label} habilitado`);
   }
 }
