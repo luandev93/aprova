@@ -1,5 +1,5 @@
-const CACHE = "aprova-shell-v2-brand";
-const SHELL = ["/", "/login", "/manifest.webmanifest", "/brand/icon-v2-192.png", "/brand/icon-v2-512.png", "/brand/icon-v2-maskable-512.png"];
+const CACHE = "aprova-shell-v3-brand";
+const SHELL = ["/", "/login", "/manifest.webmanifest", "/brand/aprova-mark.svg?v=3", "/icon.svg?v=3"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
