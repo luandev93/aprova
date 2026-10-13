@@ -14,6 +14,10 @@ export const metadata: Metadata = {
   title: "APROVA — Preparação para concursos",
   description: "Plataforma de preparação para concursos com módulos, aulas, questões e acompanhamento de progresso.",
   manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
+    shortcut: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#0055ed", width: "device-width", initialScale: 1, viewportFit: "cover" };
@@ -25,4 +29,3 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     </html>
   );
 }
-
