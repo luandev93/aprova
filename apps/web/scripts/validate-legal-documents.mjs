@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 
 const documentsPath = new URL("../src/content/legal-documents.json", import.meta.url);
-const migrationPath = new URL("../../api/db/migrations/000022_billing_legal_access.up.sql", import.meta.url);
+const migrationPath = new URL("../../api/db/migrations/000029_billing_legal_access.up.sql", import.meta.url);
 const documents = JSON.parse(await readFile(documentsPath, "utf8"));
 const migration = await readFile(migrationPath, "utf8");
 
