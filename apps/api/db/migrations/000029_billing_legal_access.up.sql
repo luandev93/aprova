@@ -1,5 +1,13 @@
 -- Billing, legal acceptance and time-limited access groundwork.
 -- Canonical production migration after live preflight confirmed schema_migrations=28, dirty=false.
+-- Production already carries users.active_auth_time from historical migration 25;
+-- IF NOT EXISTS keeps reconstructed environments compatible without altering live values.
+
+ALTER TABLE users
+    ADD COLUMN IF NOT EXISTS active_auth_time BIGINT NOT NULL DEFAULT 0;
+
+COMMENT ON COLUMN users.active_auth_time IS
+    'Newest Firebase auth_time accepted for the student account; older authenticated sessions are rejected.';
 
 CREATE TABLE legal_documents (
     id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
