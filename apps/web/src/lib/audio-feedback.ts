@@ -17,7 +17,7 @@ const SOUNDS: Record<FeedbackSound, SoundConfig> = {
 };
 
 let context: AudioContext | null = null;
-let activeNodes: Partial<Record<SoundConfig["channel"], OscillatorNode[]>> = {};
+const activeNodes: Partial<Record<SoundConfig["channel"], OscillatorNode[]>> = {};
 
 function audioContext() {
   if (typeof window === "undefined") return null;
