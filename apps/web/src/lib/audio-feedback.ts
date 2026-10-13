@@ -6,67 +6,84 @@ export type FeedbackSound = "correct" | "wrong" | "lesson-complete";
 
 type SoundConfig = {
   src: string;
-  volume: number;
   channel: "question" | "special";
   enabled: boolean;
 };
 
 const SOUNDS: Record<FeedbackSound, SoundConfig> = {
-  // Keep disabled until the approved binaries are committed at these exact
-  // paths. This avoids 404 requests while preserving the integration code.
-  correct: { src: "/audio/feedback/correct.mp3", volume: 0.38, channel: "question", enabled: false },
-  wrong: { src: "/audio/feedback/wrong.mp3", volume: 0.22, channel: "question", enabled: false },
-  "lesson-complete": { src: "/audio/feedback/lesson-complete.mp3", volume: 0.42, channel: "special", enabled: false },
+  correct: { src: "synth:correct", channel: "question", enabled: true },
+  wrong: { src: "synth:wrong", channel: "question", enabled: true },
+  "lesson-complete": { src: "synth:lesson-complete", channel: "special", enabled: true },
 };
 
-const channels: Partial<Record<SoundConfig["channel"], HTMLAudioElement>> = {};
-const cache: Partial<Record<FeedbackSound, HTMLAudioElement>> = {};
+let context: AudioContext | null = null;
+let activeNodes: Partial<Record<SoundConfig["channel"], OscillatorNode[]>> = {};
 
-function getAudio(kind: FeedbackSound) {
+function audioContext() {
   if (typeof window === "undefined") return null;
-  const config = SOUNDS[kind];
-  if (!config.enabled) return null;
-  if (cache[kind]) return cache[kind] ?? null;
+  const Ctor = window.AudioContext ?? (window as typeof window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!Ctor) return null;
+  context ??= new Ctor();
+  return context;
+}
 
-  const audio = new Audio(config.src);
-  audio.preload = "auto";
-  audio.volume = config.volume;
-  cache[kind] = audio;
-  return audio;
+function stopNodes(channel: SoundConfig["channel"]) {
+  for (const node of activeNodes[channel] ?? []) {
+    try { node.stop(); } catch { /* already stopped */ }
+  }
+  activeNodes[channel] = [];
+}
+
+function tone(ctx: AudioContext, channel: SoundConfig["channel"], frequency: number, start: number, duration: number, gainValue: number, type: OscillatorType = "sine", endFrequency?: number) {
+  const osc = ctx.createOscillator();
+  const gain = ctx.createGain();
+  osc.type = type;
+  osc.frequency.setValueAtTime(frequency, start);
+  if (endFrequency) osc.frequency.exponentialRampToValueAtTime(Math.max(20, endFrequency), start + duration);
+  gain.gain.setValueAtTime(0.0001, start);
+  gain.gain.exponentialRampToValueAtTime(gainValue, start + 0.012);
+  gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+  osc.connect(gain);
+  gain.connect(ctx.destination);
+  osc.start(start);
+  osc.stop(start + duration + 0.02);
+  activeNodes[channel] = [...(activeNodes[channel] ?? []), osc];
 }
 
 export function preloadFeedbackSounds() {
-  if (typeof window === "undefined") return;
-  (Object.keys(SOUNDS) as FeedbackSound[]).forEach((kind) => {
-    if (!SOUNDS[kind].enabled) return;
-    const audio = getAudio(kind);
-    audio?.load();
-  });
+  // Synthetic Web Audio tones need no network preload.
 }
 
 export function stopFeedbackChannel(channel: SoundConfig["channel"]) {
-  const current = channels[channel];
-  if (!current) return;
-  current.pause();
-  current.currentTime = 0;
-  channels[channel] = undefined;
+  stopNodes(channel);
 }
 
 export function playFeedbackSound(kind: FeedbackSound) {
   if (typeof window === "undefined" || !soundEffectsEnabled()) return;
-
   const config = SOUNDS[kind];
   if (!config.enabled) return;
-  const audio = getAudio(kind);
-  if (!audio) return;
+  const ctx = audioContext();
+  if (!ctx) return;
 
-  stopFeedbackChannel(config.channel);
-  audio.currentTime = 0;
-  audio.volume = config.volume;
-  channels[config.channel] = audio;
+  void ctx.resume().then(() => {
+    stopNodes(config.channel);
+    const now = ctx.currentTime + 0.005;
 
-  void audio.play().catch(() => {
-    // Browser autoplay policy or device audio failure must never block
-    // correction, navigation or completion flows.
+    if (kind === "correct") {
+      tone(ctx, config.channel, 659.25, now, 0.09, 0.055, "sine");
+      tone(ctx, config.channel, 783.99, now + 0.065, 0.12, 0.045, "sine");
+      return;
+    }
+
+    if (kind === "wrong") {
+      tone(ctx, config.channel, 185, now, 0.16, 0.035, "triangle", 125);
+      return;
+    }
+
+    tone(ctx, config.channel, 523.25, now, 0.12, 0.045, "sine");
+    tone(ctx, config.channel, 659.25, now + 0.085, 0.14, 0.05, "sine");
+    tone(ctx, config.channel, 783.99, now + 0.17, 0.18, 0.055, "sine");
+  }).catch(() => {
+    // Browser audio policy/device failure must never block study navigation.
   });
 }
