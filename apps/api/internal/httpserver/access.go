@@ -23,6 +23,7 @@ type accessUser struct {
 	Email       string    `json:"email"`
 	DisplayName string    `json:"display_name"`
 	Role        string    `json:"role"`
+	IsActive    bool      `json:"is_active"`
 }
 
 type accessCourse struct {
@@ -54,6 +55,22 @@ type createUserInput struct {
 	DisplayName string `json:"display_name"`
 }
 
+type updateUserInput struct {
+	Email       string `json:"email"`
+	DisplayName string `json:"display_name"`
+}
+
+type setUserStatusInput struct {
+	IsActive bool `json:"is_active"`
+}
+
+type accessUserManager interface {
+	CreateUser(context.Context, string, string) (string, error)
+	UpdateUser(context.Context, string, string, string) error
+	SetUserDisabled(context.Context, string, bool) error
+	DeleteUser(context.Context, string) error
+}
+
 func adminOnly(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		user, ok := auth.UserFromContext(r.Context())
@@ -74,14 +91,20 @@ func syncUserMiddleware(pool *pgxpool.Pool) func(http.Handler) http.Handler {
 				return
 			}
 
-			_, err := pool.Exec(r.Context(), `
+			var isActive bool
+			err := pool.QueryRow(r.Context(), `
 				INSERT INTO users (firebase_uid, email)
 				VALUES ($1, $2)
 				ON CONFLICT (firebase_uid) DO UPDATE
 				SET email = EXCLUDED.email, updated_at = now()
-			`, user.UID, strings.TrimSpace(user.Email))
+				RETURNING is_active
+			`, user.UID, strings.TrimSpace(user.Email)).Scan(&isActive)
 			if err != nil {
 				writeError(w, http.StatusInternalServerError, "sync user")
+				return
+			}
+			if !isActive {
+				writeError(w, http.StatusForbidden, "account disabled")
 				return
 			}
 
@@ -101,7 +124,7 @@ func ensureUserExists(ctx context.Context, pool *pgxpool.Pool, userID uuid.UUID)
 	return nil
 }
 
-func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
+func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 	r := chi.NewRouter()
 
 	r.Post("/users", func(w http.ResponseWriter, r *http.Request) {
@@ -139,9 +162,9 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 		if err := pool.QueryRow(r.Context(), `
 			INSERT INTO users (firebase_uid, email, display_name)
 			VALUES ($1, $2, $3)
-			RETURNING id, email, display_name, role
+			RETURNING id, email, display_name, role, is_active
 		`, firebaseUID, email, strings.TrimSpace(input.DisplayName)).Scan(
-			&user.ID, &user.Email, &user.DisplayName, &user.Role,
+			&user.ID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive,
 		); err != nil {
 			writeError(w, http.StatusInternalServerError, "save user")
 			return
@@ -151,7 +174,7 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 
 	r.Get("/users", func(w http.ResponseWriter, r *http.Request) {
 		rows, err := pool.Query(r.Context(), `
-			SELECT id, email, display_name, role
+			SELECT id, email, display_name, role, is_active
 			FROM users
 			ORDER BY LOWER(email) ASC
 		`)
@@ -164,7 +187,7 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 		users := make([]accessUser, 0)
 		for rows.Next() {
 			var user accessUser
-			if err := rows.Scan(&user.ID, &user.Email, &user.DisplayName, &user.Role); err != nil {
+			if err := rows.Scan(&user.ID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode users")
 				return
 			}
@@ -175,6 +198,186 @@ func accessRouter(pool *pgxpool.Pool, verifier *auth.Verifier) chi.Router {
 			return
 		}
 		writeJSON(w, http.StatusOK, users)
+	})
+
+	r.Put("/users/{userID}", func(w http.ResponseWriter, r *http.Request) {
+		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid user id")
+			return
+		}
+		var input updateUserInput
+		if err := decodeJSON(r, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		input.Email = strings.TrimSpace(input.Email)
+		input.DisplayName = strings.TrimSpace(input.DisplayName)
+		if input.Email == "" {
+			writeError(w, http.StatusBadRequest, "email is required")
+			return
+		}
+		if strings.EqualFold(input.Email, adminEmail) || verifier == nil {
+			writeError(w, http.StatusForbidden, "protected account")
+			return
+		}
+
+		tx, err := pool.Begin(r.Context())
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "begin user update")
+			return
+		}
+		defer tx.Rollback(r.Context())
+
+		var old accessUser
+		var firebaseUID string
+		err = tx.QueryRow(r.Context(), `
+			SELECT id, firebase_uid, email, display_name, role, is_active
+			FROM users
+			WHERE id = $1 AND LOWER(email) <> LOWER($2)
+			FOR UPDATE
+		`, userID, adminEmail).Scan(&old.ID, &firebaseUID, &old.Email, &old.DisplayName, &old.Role, &old.IsActive)
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "user not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+
+		if err := verifier.UpdateUser(r.Context(), firebaseUID, input.Email, input.DisplayName); err != nil {
+			if fbauth.IsEmailAlreadyExists(err) {
+				writeError(w, http.StatusConflict, "email already registered")
+				return
+			}
+			log.Printf("access: update firebase user %q: %v", old.Email, err)
+			writeError(w, http.StatusBadRequest, "update firebase user")
+			return
+		}
+
+		var updated accessUser
+		err = tx.QueryRow(r.Context(), `
+			UPDATE users
+			SET email = $2, display_name = $3, updated_at = now()
+			WHERE id = $1
+			RETURNING id, email, display_name, role, is_active
+		`, userID, input.Email, input.DisplayName).Scan(
+			&updated.ID, &updated.Email, &updated.DisplayName, &updated.Role, &updated.IsActive,
+		)
+		if err != nil {
+			_ = verifier.UpdateUser(r.Context(), firebaseUID, old.Email, old.DisplayName)
+			writeError(w, http.StatusConflict, "save user")
+			return
+		}
+		if err := tx.Commit(r.Context()); err != nil {
+			_ = verifier.UpdateUser(r.Context(), firebaseUID, old.Email, old.DisplayName)
+			writeError(w, http.StatusInternalServerError, "commit user update")
+			return
+		}
+		writeJSON(w, http.StatusOK, updated)
+	})
+
+	r.Put("/users/{userID}/status", func(w http.ResponseWriter, r *http.Request) {
+		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid user id")
+			return
+		}
+		var input setUserStatusInput
+		if err := decodeJSON(r, &input); err != nil {
+			writeError(w, http.StatusBadRequest, "invalid body")
+			return
+		}
+		if verifier == nil {
+			writeError(w, http.StatusInternalServerError, "user management unavailable")
+			return
+		}
+
+		tx, err := pool.Begin(r.Context())
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "begin status update")
+			return
+		}
+		defer tx.Rollback(r.Context())
+
+		var user accessUser
+		var firebaseUID string
+		err = tx.QueryRow(r.Context(), `
+			SELECT id, firebase_uid, email, display_name, role, is_active
+			FROM users
+			WHERE id = $1 AND LOWER(email) <> LOWER($2)
+			FOR UPDATE
+		`, userID, adminEmail).Scan(&user.ID, &firebaseUID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive)
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "user not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+
+		if err := verifier.SetUserDisabled(r.Context(), firebaseUID, !input.IsActive); err != nil {
+			log.Printf("access: set firebase status for %q: %v", user.Email, err)
+			writeError(w, http.StatusBadRequest, "update user access")
+			return
+		}
+		if _, err := tx.Exec(r.Context(), "UPDATE users SET is_active = $2, updated_at = now() WHERE id = $1", userID, input.IsActive); err != nil {
+			_ = verifier.SetUserDisabled(r.Context(), firebaseUID, user.IsActive)
+			writeError(w, http.StatusInternalServerError, "save user status")
+			return
+		}
+		if err := tx.Commit(r.Context()); err != nil {
+			_ = verifier.SetUserDisabled(r.Context(), firebaseUID, user.IsActive)
+			writeError(w, http.StatusInternalServerError, "commit user status")
+			return
+		}
+		user.IsActive = input.IsActive
+		writeJSON(w, http.StatusOK, user)
+	})
+
+	r.Delete("/users/{userID}", func(w http.ResponseWriter, r *http.Request) {
+		userID, err := uuid.Parse(chi.URLParam(r, "userID"))
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid user id")
+			return
+		}
+		if verifier == nil {
+			writeError(w, http.StatusInternalServerError, "user management unavailable")
+			return
+		}
+
+		var firebaseUID, email string
+		err = pool.QueryRow(r.Context(), `
+			SELECT firebase_uid, email FROM users
+			WHERE id = $1 AND LOWER(email) <> LOWER($2)
+		`, userID, adminEmail).Scan(&firebaseUID, &email)
+		if err != nil {
+			if err == pgx.ErrNoRows {
+				writeError(w, http.StatusNotFound, "user not found")
+				return
+			}
+			writeError(w, http.StatusInternalServerError, "get user")
+			return
+		}
+
+		if err := verifier.DeleteUser(r.Context(), firebaseUID); err != nil && !fbauth.IsUserNotFound(err) {
+			log.Printf("access: delete firebase user %q: %v", email, err)
+			writeError(w, http.StatusBadRequest, "delete firebase user")
+			return
+		}
+		tag, err := pool.Exec(r.Context(), "DELETE FROM users WHERE id = $1 AND LOWER(email) <> LOWER($2)", userID, adminEmail)
+		if err != nil {
+			log.Printf("access: firebase user %q deleted but database cleanup failed: %v", email, err)
+			writeError(w, http.StatusInternalServerError, "delete user data")
+			return
+		}
+		if tag.RowsAffected() == 0 {
+			writeError(w, http.StatusNotFound, "user not found")
+			return
+		}
+		w.WriteHeader(http.StatusNoContent)
 	})
 
 	r.Get("/users/{userID}/modules", func(w http.ResponseWriter, r *http.Request) {
