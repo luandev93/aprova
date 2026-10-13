@@ -11,10 +11,7 @@ import {
   EyeIcon,
   EyeOffIcon,
   LockIcon,
-  PencilIcon,
-  TrashIcon,
   UserPlusIcon,
-  UserXIcon,
 } from "@/components/icons";
 import {
   createAccessUser,
@@ -337,15 +334,11 @@ export default function AccessPage() {
               <div className="notice">Esta é a conta administrativa protegida. Seus dados e acesso não podem ser alterados nesta tela.</div>
             ) : (
               <div className="access-account-actions">
-                <button type="button" className="btn-secondary" onClick={beginEdit}>
-                  <PencilIcon size={15} /> Editar cadastro
-                </button>
+                <button type="button" className="btn-secondary" onClick={beginEdit}>Editar cadastro</button>
                 <button type="button" className={selectedUser.is_active ? "btn-warning" : "btn-secondary"} onClick={() => setStatusTarget(selectedUser)}>
-                  <UserXIcon size={15} /> {selectedUser.is_active ? "Desativar acesso" : "Reativar acesso"}
+                  {selectedUser.is_active ? "Desativar acesso" : "Reativar acesso"}
                 </button>
-                <button type="button" className="btn-danger-ghost" onClick={() => setDeleteTarget(selectedUser)}>
-                  <TrashIcon size={15} /> Excluir definitivamente
-                </button>
+                <button type="button" className="btn-danger-ghost" onClick={() => setDeleteTarget(selectedUser)}>Excluir definitivamente</button>
               </div>
             )}
 
