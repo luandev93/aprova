@@ -1,6 +1,5 @@
-import { useId, type SVGProps } from "react";
+import type { SVGProps } from "react";
 import { FoxArtwork } from "@/components/fox-artwork";
-import { FOX_LOGIN_DATA_URI } from "@/lib/fox-login-reference";
 
 type Props = SVGProps<SVGSVGElement> & { size?: number };
 
@@ -32,42 +31,9 @@ export function FoxSupportMark({ size = 42, ...props }: Props) {
 }
 
 /**
- * Exact user-approved fox silhouette. The source raster contains light paper/
- * compression residue, so use a hard luminance mask before recoloring. This
- * keeps only the dark ink and prevents horizontal scan-like artifacts.
+ * Login watermark reuses the validated original mascot asset already shipped in
+ * public/mascot/reference, instead of the corrupted embedded PNG previously used.
  */
 export function FoxLoginWatermark({ ...props }: SVGProps<SVGSVGElement>) {
-  const filterId = `aprova-login-fox-${useId().replaceAll(":", "")}`;
-
-  return (
-    <svg viewBox="0 0 309 284" aria-hidden="true" {...props}>
-      <defs>
-        <filter id={filterId} x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
-          <feColorMatrix
-            in="SourceGraphic"
-            type="matrix"
-            values="0 0 0 0 0
-                    0 0 0 0 0
-                    0 0 0 0 0
-                    -1.333 -1.333 -1.333 0 3.2"
-            result="ink-mask"
-          />
-          <feComponentTransfer in="ink-mask" result="ink-clean">
-            <feFuncA type="gamma" amplitude="1" exponent="1.6" offset="0" />
-          </feComponentTransfer>
-          <feFlood floodColor="currentColor" result="color" />
-          <feComposite in="color" in2="ink-clean" operator="in" />
-        </filter>
-      </defs>
-      <image
-        href={FOX_LOGIN_DATA_URI}
-        x="0"
-        y="0"
-        width="309"
-        height="284"
-        preserveAspectRatio="xMidYMid meet"
-        filter={`url(#${filterId})`}
-      />
-    </svg>
-  );
+  return <FoxArtwork variant="standing" size={660} {...props} />;
 }
