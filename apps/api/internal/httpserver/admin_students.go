@@ -78,7 +78,7 @@ func positiveInt(raw string, fallback, maximum int) int {
 
 func validPaymentStatus(status string) bool {
 	switch status {
-	case "pending", "partial", "paid": return true
+	case "pending", "partial", "paid", "test": return true
 	default: return false
 	}
 }
