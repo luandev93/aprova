@@ -3,9 +3,10 @@
 import { redirect } from "next/navigation";
 
 import { useAuth } from "@/components/auth-provider";
+import { AdminAccessStyles } from "@/components/admin-access-styles";
+import { AdminStudentMonitoringStyles } from "@/components/admin-student-monitoring-styles";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
-import { AdminStudentMonitoringStyles } from "@/components/admin-student-monitoring-styles";
 
 const ADMIN_EMAIL = "luandev93@gmail.com";
 
@@ -26,6 +27,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
   return (
     <>
+      <AdminAccessStyles />
       <AdminStudentMonitoringStyles />
       <AppShell user={user}>
         <div className="flex flex-1 flex-col">
