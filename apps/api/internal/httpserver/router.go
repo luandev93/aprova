@@ -46,6 +46,7 @@ func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 				r.Mount("/courses", courseStudyRouter(pool))
 				r.Mount("/student", studentExperienceRouter(pool))
 				r.Mount("/student/mock-exams", mockExamsRouter(pool))
+				r.Mount("/student/quick-quiz", quickQuizStateRouter(pool))
 			})
 		})
 	})
