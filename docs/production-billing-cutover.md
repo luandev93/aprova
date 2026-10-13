@@ -14,6 +14,30 @@ Este runbook leva a frente comercial até canário sem assumir que a migration `
 6. Reconciliar o controle Single Active Login existente em produção. A cláusula legal não substitui o controle técnico.
 7. Revisar juridicamente Termos de Compra, Termos de Uso e Política de Privacidade e preencher a identificação jurídica do operador (razão social/CNPJ/endereço, se aplicável). Não inventar esses dados.
 
+### Preflight automatizado
+
+O script abaixo **não aplica migration**. Ele roda o preflight em transação `READ ONLY`, aborta se a base estiver `dirty`, se `user_modules` não for a tabela legada esperada ou se objetos de billing já existirem; depois gera em `/tmp` a migration com o próximo número livre calculado a partir de `schema_migrations`.
+
+```bash
+cd ~/aprova
+
+git fetch origin
+git checkout feat/mascote-raposa-visual-refresh
+git pull --ff-only
+
+export DATABASE_URL='postgresql://...'
+bash apps/api/scripts/prepare-production-billing-migration.sh
+```
+
+Saída esperada: diretório `/tmp/aprova-billing-production-candidate/` contendo:
+
+- `<NEXT>_billing_legal_access.up.sql`;
+- `<NEXT>_billing_legal_access.down.sql`;
+- `STATE.txt` com versão viva, `dirty`, versão candidata e timestamp;
+- `SHA256SUMS`.
+
+Se a base viva ainda estiver limpa em 28, o nome gerado será `000029_billing_legal_access.*`. Isso é apenas uma consequência do estado vivo; o script não fixa 29 e recusará gerar candidato se o estado for inseguro.
+
 ## 2. Migration candidata
 
 A migration candidata deve manter estes invariantes:
