@@ -1,5 +1,6 @@
 import type { SVGProps } from "react";
 import { FoxArtwork } from "@/components/fox-artwork";
+import { FOX_LOGIN_DATA_URI } from "@/lib/fox-login-reference";
 
 type Props = SVGProps<SVGSVGElement> & { size?: number };
 
@@ -30,15 +31,22 @@ export function FoxSupportMark({ size = 42, ...props }: Props) {
   );
 }
 
+/** Exact user-approved fox silhouette, recolored through an SVG luminance filter. */
 export function FoxLoginWatermark({ ...props }: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 520 520" fill="none" stroke="currentColor" strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-      <path d="M117 298c48-24 77-62 89-116l16-83 56 74 72-62-5 93c33 26 52 59 58 99-26 39-72 61-128 64-46 2-91-12-126-39-20-15-31-25-32-30Z" />
-      <path d="M222 99c8 38 27 63 57 75M350 111c-8 37-23 65-45 84" />
-      <path d="M187 274c28-16 54-21 79-13M353 264c-21-9-43-10-65-2" />
-      <path d="M228 285c9-5 19-5 28 0" />
-      <path d="M122 298c6 29 25 47 57 55" />
+    <svg viewBox="0 0 309 284" aria-hidden="true" {...props}>
+      <defs>
+        <filter id="aprova-login-fox-color" colorInterpolationFilters="sRGB">
+          <feColorMatrix
+            type="matrix"
+            values="0 0 0 0 .545
+                    0 0 0 0 .733
+                    0 0 0 0 .965
+                    -.333 -.333 -.333 0 1"
+          />
+        </filter>
+      </defs>
+      <image href={FOX_LOGIN_DATA_URI} x="0" y="0" width="309" height="284" preserveAspectRatio="xMidYMid meet" filter="url(#aprova-login-fox-color)" />
     </svg>
   );
 }
-
