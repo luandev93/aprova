@@ -31,7 +31,11 @@ export function FoxSupportMark({ size = 42, ...props }: Props) {
   );
 }
 
-/** Exact user-approved fox silhouette with the source paper removed before recoloring. */
+/**
+ * Exact user-approved fox silhouette. The source raster contains light paper/
+ * compression residue, so use a hard luminance mask before recoloring. This
+ * keeps only the dark ink and prevents horizontal scan-like artifacts.
+ */
 export function FoxLoginWatermark({ ...props }: SVGProps<SVGSVGElement>) {
   const filterId = `aprova-login-fox-${useId().replaceAll(":", "")}`;
 
@@ -45,11 +49,11 @@ export function FoxLoginWatermark({ ...props }: SVGProps<SVGSVGElement>) {
             values="0 0 0 0 0
                     0 0 0 0 0
                     0 0 0 0 0
-                    -1.15 -1.15 -1.15 0 3.35"
-            result="ink"
+                    -1.333 -1.333 -1.333 0 3.2"
+            result="ink-mask"
           />
-          <feComponentTransfer in="ink" result="ink-clean">
-            <feFuncA type="linear" slope="1.35" intercept="-0.12" />
+          <feComponentTransfer in="ink-mask" result="ink-clean">
+            <feFuncA type="gamma" amplitude="1" exponent="1.6" offset="0" />
           </feComponentTransfer>
           <feFlood floodColor="currentColor" result="color" />
           <feComposite in="color" in2="ink-clean" operator="in" />
