@@ -88,7 +88,22 @@ export default function AccessPage() {
   }
 
   useEffect(() => {
-    void reloadUsers();
+    let active = true;
+    listAccessUsers()
+      .then((result) => {
+        if (!active) return;
+        setUsers(result);
+        setMessage("");
+      })
+      .catch((error) => {
+        if (active) setMessage(toUserMessage(error));
+      })
+      .finally(() => {
+        if (active) setLoadingUsers(false);
+      });
+    return () => {
+      active = false;
+    };
   }, []);
 
   useEffect(() => {
