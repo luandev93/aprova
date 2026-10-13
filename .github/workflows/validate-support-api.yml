@@ -58,6 +58,40 @@ jobs:
       - name: Build API
         run: go build ./cmd/api
 
+      - name: Validate production migration preparer syntax
+        run: bash -n scripts/prepare-production-billing-migration.sh
+
+      - name: Validate read-only production preflight on pre-billing schema
+        env:
+          PGPASSWORD: postgres
+        run: |
+          createdb -h 127.0.0.1 -U postgres aprova_preflight
+          for migration in db/migrations/*.up.sql; do
+            case "$(basename "$migration")" in
+              000022_billing_legal_access.up.sql) continue ;;
+            esac
+            echo "Applying pre-billing ${migration}"
+            psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 -f "${migration}"
+          done
+          psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE TABLE schema_migrations (version bigint NOT NULL, dirty boolean NOT NULL);
+          INSERT INTO schema_migrations(version, dirty) VALUES (28, false);
+          SQL
+          psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 -f db/production_billing_preflight.sql
+
+      - name: Validate production migration candidate generation
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_preflight?sslmode=disable
+          OUTPUT_DIR: /tmp/aprova-billing-production-candidate
+        run: |
+          ./scripts/prepare-production-billing-migration.sh
+          test -f /tmp/aprova-billing-production-candidate/000029_billing_legal_access.up.sql
+          test -f /tmp/aprova-billing-production-candidate/000029_billing_legal_access.down.sql
+          test -f /tmp/aprova-billing-production-candidate/SHA256SUMS
+          grep -q '^candidate_version=29$' /tmp/aprova-billing-production-candidate/STATE.txt
+          cmp db/migrations/000022_billing_legal_access.up.sql /tmp/aprova-billing-production-candidate/000029_billing_legal_access.up.sql
+          cmp db/migrations/000022_billing_legal_access.down.sql /tmp/aprova-billing-production-candidate/000029_billing_legal_access.down.sql
+
       - name: Apply migrations on PostgreSQL 16
         env:
           PGPASSWORD: postgres
