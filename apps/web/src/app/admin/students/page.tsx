@@ -18,6 +18,7 @@ const PAYMENT_OPTIONS: { value: PaymentStatus; label: string }[] = [
   { value: "paid", label: "Efetuado" },
   { value: "pending", label: "Pendente" },
   { value: "partial", label: "Parcial" },
+  { value: "test", label: "Teste" },
 ];
 
 function formatDuration(seconds: number) {
@@ -79,14 +80,18 @@ export default function AdminStudentsPage() {
     setPaymentError("");
     setData((current) => current ? {
       ...current,
-      students: current.students.map((student) => student.id === userId ? { ...student, payment_status: paymentStatus } : student),
+      students: current.students.map((student) =>
+        student.id === userId ? { ...student, payment_status: paymentStatus } : student
+      ),
     } : current);
     try {
       await setAdminStudentPaymentStatus(userId, paymentStatus);
     } catch (caught) {
       setData((current) => current ? {
         ...current,
-        students: current.students.map((student) => student.id === userId ? { ...student, payment_status: previous } : student),
+        students: current.students.map((student) =>
+          student.id === userId ? { ...student, payment_status: previous } : student
+        ),
       } : current);
       setPaymentError(toUserMessage(caught));
     } finally {
@@ -127,7 +132,13 @@ export default function AdminStudentsPage() {
 
       <form className="admin-student-search" onSubmit={submitSearch} noValidate role="search">
         <label htmlFor="student-search" className="sr-only">Buscar aluno</label>
-        <input id="student-search" type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Buscar por nome ou e-mail" />
+        <input
+          id="student-search"
+          type="search"
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          placeholder="Buscar por nome ou e-mail"
+        />
         {query && <button type="button" className="admin-search-clear" onClick={clearSearch} aria-label="Limpar busca">×</button>}
         <button type="submit" className="btn-primary">Buscar</button>
       </form>
@@ -151,16 +162,36 @@ export default function AdminStudentsPage() {
         <>
           <div className="admin-student-table-wrap panel">
             <table className="admin-student-table">
-              <thead><tr><th>Aluno</th><th>Pagamento</th><th>Módulos</th><th>Hoje</th><th>7 dias</th><th>Total</th><th>Última atividade</th><th><span className="sr-only">Abrir detalhes</span></th></tr></thead>
+              <thead>
+                <tr>
+                  <th>Aluno</th>
+                  <th>Pagamento</th>
+                  <th>Módulos</th>
+                  <th>Hoje</th>
+                  <th>7 dias</th>
+                  <th>Total</th>
+                  <th>Última atividade</th>
+                  <th><span className="sr-only">Abrir detalhes</span></th>
+                </tr>
+              </thead>
               <tbody>
                 {data?.students.map((student) => (
                   <tr key={student.id}>
-                    <td data-label="Aluno"><strong>{student.display_name || "Nome não informado"}</strong><span>{student.email}</span></td>
+                    <td data-label="Aluno">
+                      <strong>{student.display_name || "Nome não informado"}</strong>
+                      <span>{student.email}</span>
+                    </td>
                     <td data-label="Pagamento">
                       <fieldset className="admin-payment-status" disabled={paymentSaving === student.id} aria-label={`Pagamento de ${student.display_name || student.email}`}>
                         {PAYMENT_OPTIONS.map((option) => (
                           <label key={option.value} className={student.payment_status === option.value ? `is-${option.value}` : ""}>
-                            <input type="radio" name={`payment-${student.id}`} value={option.value} checked={student.payment_status === option.value} onChange={() => void updatePaymentStatus(student.id, option.value)} />
+                            <input
+                              type="radio"
+                              name={`payment-${student.id}`}
+                              value={option.value}
+                              checked={student.payment_status === option.value}
+                              onChange={() => void updatePaymentStatus(student.id, option.value)}
+                            />
                             <span>{option.label}</span>
                           </label>
                         ))}
@@ -171,7 +202,11 @@ export default function AdminStudentsPage() {
                     <td data-label="7 dias">{formatDuration(student.study_seconds_7_days)}</td>
                     <td data-label="Total"><strong>{formatDuration(student.study_seconds_total)}</strong></td>
                     <td data-label="Última atividade">{formatActivity(student.last_activity_at)}</td>
-                    <td><Link href={`/admin/students/${student.id}`} className="admin-student-open" aria-label={`Ver detalhes de ${student.display_name || student.email}`}>Ver detalhes <ChevronRightIcon size={15} /></Link></td>
+                    <td>
+                      <Link href={`/admin/students/${student.id}`} className="admin-student-open" aria-label={`Ver detalhes de ${student.display_name || student.email}`}>
+                        Ver detalhes <ChevronRightIcon size={15} />
+                      </Link>
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -181,8 +216,12 @@ export default function AdminStudentsPage() {
           <nav className="admin-pagination" aria-label="Paginação dos alunos">
             <span>Página {page} de {pageCount}</span>
             <div>
-              <button type="button" className="btn-secondary" disabled={page <= 1} onClick={() => setPage((value) => value - 1)}><ChevronLeftIcon size={15} /> Anterior</button>
-              <button type="button" className="btn-secondary" disabled={page >= pageCount} onClick={() => setPage((value) => value + 1)}>Próxima <ChevronRightIcon size={15} /></button>
+              <button type="button" className="btn-secondary" disabled={page <= 1} onClick={() => setPage((value) => value - 1)}>
+                <ChevronLeftIcon size={15} /> Anterior
+              </button>
+              <button type="button" className="btn-secondary" disabled={page >= pageCount} onClick={() => setPage((value) => value + 1)}>
+                Próxima <ChevronRightIcon size={15} />
+              </button>
             </div>
           </nav>
         </>
