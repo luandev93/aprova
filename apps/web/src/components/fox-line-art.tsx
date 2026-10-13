@@ -1,4 +1,4 @@
-import type { SVGProps } from "react";
+import { useId, type SVGProps } from "react";
 import { FoxArtwork } from "@/components/fox-artwork";
 import { FOX_LOGIN_DATA_URI } from "@/lib/fox-login-reference";
 
@@ -31,22 +31,39 @@ export function FoxSupportMark({ size = 42, ...props }: Props) {
   );
 }
 
-/** Exact user-approved fox silhouette, recolored through an SVG luminance filter. */
+/** Exact user-approved fox silhouette with the source paper removed before recoloring. */
 export function FoxLoginWatermark({ ...props }: SVGProps<SVGSVGElement>) {
+  const filterId = `aprova-login-fox-${useId().replaceAll(":", "")}`;
+
   return (
     <svg viewBox="0 0 309 284" aria-hidden="true" {...props}>
       <defs>
-        <filter id="aprova-login-fox-color" colorInterpolationFilters="sRGB">
+        <filter id={filterId} x="0" y="0" width="100%" height="100%" colorInterpolationFilters="sRGB">
           <feColorMatrix
+            in="SourceGraphic"
             type="matrix"
-            values="0 0 0 0 .545
-                    0 0 0 0 .733
-                    0 0 0 0 .965
-                    -.333 -.333 -.333 0 1"
+            values="0 0 0 0 0
+                    0 0 0 0 0
+                    0 0 0 0 0
+                    -1.15 -1.15 -1.15 0 3.35"
+            result="ink"
           />
+          <feComponentTransfer in="ink" result="ink-clean">
+            <feFuncA type="linear" slope="1.35" intercept="-0.12" />
+          </feComponentTransfer>
+          <feFlood floodColor="currentColor" result="color" />
+          <feComposite in="color" in2="ink-clean" operator="in" />
         </filter>
       </defs>
-      <image href={FOX_LOGIN_DATA_URI} x="0" y="0" width="309" height="284" preserveAspectRatio="xMidYMid meet" filter="url(#aprova-login-fox-color)" />
+      <image
+        href={FOX_LOGIN_DATA_URI}
+        x="0"
+        y="0"
+        width="309"
+        height="284"
+        preserveAspectRatio="xMidYMid meet"
+        filter={`url(#${filterId})`}
+      />
     </svg>
   );
 }
