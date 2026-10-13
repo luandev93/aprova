@@ -1,18 +1,35 @@
 "use client";
 
-import { AppForm } from "@/components/app-form";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { BookIcon, CheckIcon, ChevronRightIcon, LockIcon, UserPlusIcon } from "@/components/icons";
+
+import { ConfirmDialog } from "@/components/confirm-dialog";
+import {
+  BookIcon,
+  CheckIcon,
+  ChevronRightIcon,
+  EyeIcon,
+  EyeOffIcon,
+  LockIcon,
+  PencilIcon,
+  TrashIcon,
+  UserPlusIcon,
+  UserXIcon,
+} from "@/components/icons";
 import {
   createAccessUser,
+  deleteAccessUser,
   getUserModuleAccess,
   listAccessUsers,
+  setAccessUserStatus,
   setUserModuleAccess,
+  updateAccessUser,
   type AccessModule,
   type AccessUser,
 } from "@/lib/admin-api";
 import { ApiError, toUserMessage } from "@/lib/errors";
+
+const ADMIN_EMAIL = "luandev93@gmail.com";
 
 function randomPassword() {
   const chars = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789";
@@ -26,50 +43,79 @@ export default function AccessPage() {
   const [checked, setChecked] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState("");
+  const [loadingUsers, setLoadingUsers] = useState(true);
 
   const [creating, setCreating] = useState(false);
   const [newEmail, setNewEmail] = useState("");
   const [newName, setNewName] = useState("");
   const [newPassword, setNewPassword] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const [createError, setCreateError] = useState("");
   const [showNewUser, setShowNewUser] = useState(false);
 
-  // Clear the previous user's modules the instant the selection changes,
-  // adjusted during render (React's documented pattern) instead of an
-  // effect, so it lands in the same commit as the selection itself.
+  const [editing, setEditing] = useState(false);
+  const [editEmail, setEditEmail] = useState("");
+  const [editName, setEditName] = useState("");
+  const [editError, setEditError] = useState("");
+  const [updating, setUpdating] = useState(false);
+
+  const [statusTarget, setStatusTarget] = useState<AccessUser | null>(null);
+  const [statusBusy, setStatusBusy] = useState(false);
+  const [deleteTarget, setDeleteTarget] = useState<AccessUser | null>(null);
+  const [deleteBusy, setDeleteBusy] = useState(false);
+
   const [renderedSelected, setRenderedSelected] = useState(selected);
   if (selected !== renderedSelected) {
     setRenderedSelected(selected);
     setModules([]);
     setChecked([]);
+    setEditing(false);
+    setEditError("");
   }
 
-  function reloadUsers() {
-    return listAccessUsers().then(setUsers).catch((e) => setMessage(toUserMessage(e)));
+  async function reloadUsers() {
+    try {
+      const result = await listAccessUsers();
+      setUsers(result);
+      setMessage("");
+      return result;
+    } catch (error) {
+      setMessage(toUserMessage(error));
+      return [];
+    } finally {
+      setLoadingUsers(false);
+    }
   }
 
   useEffect(() => {
-    reloadUsers();
+    void reloadUsers();
   }, []);
 
   useEffect(() => {
     if (!selected) return;
+    let active = true;
     getUserModuleAccess(selected)
-      .then((mods) => {
-        setModules(mods);
-        setChecked(mods.filter((m) => m.enabled).map((m) => m.id));
+      .then((result) => {
+        if (!active) return;
+        setModules(result);
+        setChecked(result.filter((module) => module.enabled).map((module) => module.id));
       })
-      .catch((e) => setMessage(toUserMessage(e)));
+      .catch((error) => {
+        if (active) setMessage(toUserMessage(error));
+      });
+    return () => {
+      active = false;
+    };
   }, [selected]);
 
-  async function save() {
+  async function saveModules() {
     setSaving(true);
     setMessage("");
     try {
       await setUserModuleAccess(selected, checked);
       setMessage("Permissões salvas.");
-    } catch (e) {
-      setMessage(toUserMessage(e));
+    } catch (error) {
+      setMessage(toUserMessage(error));
     } finally {
       setSaving(false);
     }
@@ -78,6 +124,15 @@ export default function AccessPage() {
   async function handleCreateUser(event: React.FormEvent) {
     event.preventDefault();
     setCreateError("");
+    if (!newEmail.trim()) {
+      setCreateError("Informe o e-mail do aluno.");
+      return;
+    }
+    if (newPassword.length < 6) {
+      setCreateError("A senha temporária deve ter pelo menos 6 caracteres.");
+      return;
+    }
+
     setCreating(true);
     try {
       const user = await createAccessUser({
@@ -85,178 +140,246 @@ export default function AccessPage() {
         password: newPassword,
         display_name: newName.trim() || undefined,
       });
-      await reloadUsers();
-      setSelected(user.id);
+      const refreshed = await reloadUsers();
+      setSelected(refreshed.some((item) => item.id === user.id) ? user.id : "");
       setNewEmail("");
       setNewName("");
       setNewPassword("");
+      setShowPassword(false);
       setShowNewUser(false);
-    } catch (e) {
-      // This form is only reachable by the single hardcoded admin account
-      // (backend adminOnly check), not students — showing the backend's
-      // actual reason (Firebase permission/quota/password-policy error)
-      // beats the generic message toUserMessage gives everyone else, and
-      // saves a trip to Cloud Run logs to see why user creation failed.
-      setCreateError(e instanceof ApiError ? e.message : toUserMessage(e));
+      setMessage("Usuário criado com sucesso.");
+    } catch (error) {
+      setCreateError(error instanceof ApiError ? error.message : toUserMessage(error));
     } finally {
       setCreating(false);
     }
   }
 
-  const selectedUser = users.find((u) => u.id === selected);
+  const selectedUser = users.find((user) => user.id === selected);
+  const protectedAccount = selectedUser?.email.toLowerCase() === ADMIN_EMAIL;
+
+  function beginEdit() {
+    if (!selectedUser || protectedAccount) return;
+    setEditEmail(selectedUser.email);
+    setEditName(selectedUser.display_name);
+    setEditError("");
+    setEditing(true);
+  }
+
+  async function handleEdit(event: React.FormEvent) {
+    event.preventDefault();
+    if (!selectedUser || protectedAccount) return;
+    setEditError("");
+    if (!editEmail.trim()) {
+      setEditError("Informe o e-mail do aluno.");
+      return;
+    }
+
+    setUpdating(true);
+    try {
+      const updated = await updateAccessUser(selectedUser.id, {
+        email: editEmail.trim(),
+        display_name: editName.trim(),
+      });
+      setUsers((current) => current.map((user) => (user.id === updated.id ? updated : user)));
+      setEditing(false);
+      setMessage("Cadastro atualizado.");
+    } catch (error) {
+      setEditError(error instanceof ApiError ? error.message : toUserMessage(error));
+    } finally {
+      setUpdating(false);
+    }
+  }
+
+  async function confirmStatusChange() {
+    if (!statusTarget) return;
+    setStatusBusy(true);
+    setMessage("");
+    try {
+      const updated = await setAccessUserStatus(statusTarget.id, !statusTarget.is_active);
+      setUsers((current) => current.map((user) => (user.id === updated.id ? updated : user)));
+      setStatusTarget(null);
+      setMessage(updated.is_active ? "Acesso reativado." : "Acesso desativado. O histórico foi preservado.");
+    } catch (error) {
+      setMessage(toUserMessage(error));
+    } finally {
+      setStatusBusy(false);
+    }
+  }
+
+  async function confirmDelete() {
+    if (!deleteTarget) return;
+    setDeleteBusy(true);
+    setMessage("");
+    try {
+      await deleteAccessUser(deleteTarget.id);
+      setUsers((current) => current.filter((user) => user.id !== deleteTarget.id));
+      if (selected === deleteTarget.id) {
+        setSelected("");
+        setModules([]);
+        setChecked([]);
+      }
+      setDeleteTarget(null);
+      setMessage("Cadastro e histórico excluídos definitivamente.");
+    } catch (error) {
+      setMessage(toUserMessage(error));
+    } finally {
+      setDeleteBusy(false);
+    }
+  }
 
   return (
-    <div style={{ display: "grid", gap: 14, maxWidth: 640 }}>
-      <Link href="/admin" className="text-sm underline">
-        ← Admin
-      </Link>
+    <div className="access-page">
+      <Link href="/admin" className="admin-back-link">← Admin</Link>
 
-      <div>
-        <p className="eyebrow" style={{ color: "var(--primary)" }}>
-          Controle de acesso
-        </p>
-        <h1 style={{ fontSize: 22, fontWeight: 800, margin: "4px 0" }}>Liberação de módulos</h1>
-        <p style={{ color: "var(--muted)", fontSize: 12.5, margin: 0 }}>
-          Escolha o aluno e libere módulos. Cada módulo já carrega seus cursos automaticamente.
-        </p>
-      </div>
+      <header className="access-header">
+        <div>
+          <p className="eyebrow" style={{ color: "var(--primary)" }}>Controle de acesso</p>
+          <h1>Liberação de módulos</h1>
+          <p>Cadastre, edite e controle o acesso dos alunos sem perder o histórico.</p>
+        </div>
+        <span className="access-user-count">{users.length} usuário(s)</span>
+      </header>
 
-      <section className="panel" style={{ padding: 14 }}>
+      <section className="panel access-panel">
         <button
           type="button"
-          onClick={() => setShowNewUser((v) => !v)}
-          style={{
-            display: "flex",
-            alignItems: "center",
-            gap: 8,
-            width: "100%",
-            background: "none",
-            border: "none",
-            padding: 0,
-            fontSize: 13,
-            fontWeight: 700,
-            color: "var(--foreground)",
-          }}
+          className="access-disclosure"
+          aria-expanded={showNewUser}
+          onClick={() => setShowNewUser((value) => !value)}
         >
           <UserPlusIcon size={16} />
           Novo usuário
-          <span style={{ marginLeft: "auto", color: "var(--muted)" }}>{showNewUser ? "−" : "+"}</span>
+          <span aria-hidden="true">{showNewUser ? "−" : "+"}</span>
         </button>
 
         {showNewUser && (
-          <AppForm onSubmit={handleCreateUser} style={{ display: "grid", gap: 8, marginTop: 12 }}>
-            <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
+          <form className="access-form" onSubmit={handleCreateUser} noValidate>
+            <label>
               <span>E-mail</span>
-              <input
-                required
-                type="email"
-                autoComplete="email"
-                value={newEmail}
-                onChange={(e) => setNewEmail(e.target.value)}
-                style={{ padding: "8px 10px", border: "1px solid var(--line)", borderRadius: 8, background: "var(--surface)", color: "var(--foreground)", fontSize: 13 }}
-              />
+              <input type="email" autoComplete="email" value={newEmail} onChange={(event) => setNewEmail(event.target.value)} />
             </label>
-            <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
+            <label>
               <span>Nome (opcional)</span>
-              <input
-                value={newName}
-                onChange={(e) => setNewName(e.target.value)}
-                style={{ padding: "8px 10px", border: "1px solid var(--line)", borderRadius: 8, background: "var(--surface)", color: "var(--foreground)", fontSize: 13 }}
-              />
+              <input value={newName} onChange={(event) => setNewName(event.target.value)} />
             </label>
-            <label style={{ display: "grid", gap: 4, fontSize: 11 }}>
+            <label>
               <span>Senha temporária</span>
-              <div style={{ display: "flex", gap: 6 }}>
+              <div className="access-password-field">
                 <input
-                  required
-                  minLength={6}
+                  type={showPassword ? "text" : "password"}
+                  autoComplete="new-password"
                   value={newPassword}
-                  onChange={(e) => setNewPassword(e.target.value)}
-                  style={{ flex: 1, padding: "8px 10px", border: "1px solid var(--line)", borderRadius: 8, background: "var(--surface)", color: "var(--foreground)", fontSize: 13 }}
+                  onChange={(event) => setNewPassword(event.target.value)}
                 />
-                <button type="button" className="btn-secondary" style={{ padding: "8px 10px", fontSize: 12 }} onClick={() => setNewPassword(randomPassword())}>
-                  Gerar
+                <button
+                  type="button"
+                  className="access-password-toggle"
+                  onClick={() => setShowPassword((value) => !value)}
+                  aria-label={showPassword ? "Ocultar senha" : "Mostrar senha"}
+                  aria-pressed={showPassword}
+                >
+                  {showPassword ? <EyeOffIcon size={16} /> : <EyeIcon size={16} />}
                 </button>
+                <button type="button" className="btn-secondary" onClick={() => setNewPassword(randomPassword())}>Gerar</button>
               </div>
-              <span style={{ color: "var(--muted)", fontSize: 10.5 }}>
-                Copie e envie ao aluno — não fica visível de novo depois de criar.
-              </span>
+              <small>Copie e envie ao aluno. A senha não fica visível depois da criação.</small>
             </label>
-            {createError && <div className="notice" style={{ borderColor: "var(--danger)", fontSize: 12 }}>{createError}</div>}
-            <button type="submit" className="btn-primary" disabled={creating} style={{ fontSize: 13, padding: "9px 12px" }}>
+            {createError && <div className="notice access-error" role="alert">{createError}</div>}
+            <button type="submit" className="btn-primary" disabled={creating}>
               {creating ? "Criando..." : "Criar usuário"}
             </button>
-          </AppForm>
+          </form>
         )}
       </section>
 
-      <section className="panel" style={{ padding: 14 }}>
-        <label style={{ display: "block", fontSize: 11, fontWeight: 700, marginBottom: 6 }}>Aluno</label>
-        <select
-          value={selected}
-          onChange={(e) => setSelected(e.target.value)}
-          style={{ width: "100%", padding: "9px 10px", border: "1px solid var(--line)", borderRadius: 8, background: "var(--surface)", color: "var(--foreground)", fontSize: 13 }}
-        >
-          <option value="">Selecione um usuário...</option>
-          {users.map((u) => (
-            <option key={u.id} value={u.id}>
-              {u.email}
-              {u.display_name ? ` — ${u.display_name}` : ""}
-            </option>
-          ))}
-        </select>
+      <section className="panel access-panel">
+        <label className="access-user-picker">
+          <span>Aluno</span>
+          <select value={selected} onChange={(event) => setSelected(event.target.value)} disabled={loadingUsers}>
+            <option value="">{loadingUsers ? "Carregando usuários..." : "Selecione um usuário..."}</option>
+            {users.map((user) => (
+              <option key={user.id} value={user.id}>
+                {user.is_active ? "" : "[DESATIVADO] "}{user.email}{user.display_name ? ` — ${user.display_name}` : ""}
+              </option>
+            ))}
+          </select>
+        </label>
 
         {selectedUser && (
-          <div style={{ marginTop: 16 }}>
-            <div className="panel-title" style={{ marginBottom: 10 }}>
-              <h2 style={{ fontSize: 13 }}>Módulos disponíveis</h2>
-              <span style={{ fontSize: 11 }}>{checked.length} liberado(s)</span>
+          <div className="access-selected">
+            <div className="access-identity">
+              <div>
+                <strong>{selectedUser.display_name || "Nome não informado"}</strong>
+                <span>{selectedUser.email}</span>
+              </div>
+              <span className={selectedUser.is_active ? "access-status is-active" : "access-status is-disabled"}>
+                {selectedUser.is_active ? "Acesso ativo" : "Acesso desativado"}
+              </span>
             </div>
 
-            {modules.length === 0 && <p style={{ fontSize: 12, color: "var(--muted)" }}>Nenhum módulo cadastrado ainda.</p>}
+            {protectedAccount ? (
+              <div className="notice">Esta é a conta administrativa protegida. Seus dados e acesso não podem ser alterados nesta tela.</div>
+            ) : (
+              <div className="access-account-actions">
+                <button type="button" className="btn-secondary" onClick={beginEdit}>
+                  <PencilIcon size={15} /> Editar cadastro
+                </button>
+                <button type="button" className={selectedUser.is_active ? "btn-warning" : "btn-secondary"} onClick={() => setStatusTarget(selectedUser)}>
+                  <UserXIcon size={15} /> {selectedUser.is_active ? "Desativar acesso" : "Reativar acesso"}
+                </button>
+                <button type="button" className="btn-danger-ghost" onClick={() => setDeleteTarget(selectedUser)}>
+                  <TrashIcon size={15} /> Excluir definitivamente
+                </button>
+              </div>
+            )}
 
-            <div style={{ display: "grid", gap: 8 }}>
-              {modules.map((m) => {
-                const isChecked = checked.includes(m.id);
+            {editing && !protectedAccount && (
+              <form className="access-form access-edit-form" onSubmit={handleEdit} noValidate>
+                <h2>Editar cadastro</h2>
+                <label>
+                  <span>E-mail</span>
+                  <input type="email" autoComplete="email" value={editEmail} onChange={(event) => setEditEmail(event.target.value)} />
+                </label>
+                <label>
+                  <span>Nome</span>
+                  <input value={editName} onChange={(event) => setEditName(event.target.value)} />
+                </label>
+                {editError && <div className="notice access-error" role="alert">{editError}</div>}
+                <div className="access-form-actions">
+                  <button type="button" className="btn-secondary" onClick={() => setEditing(false)} disabled={updating}>Cancelar</button>
+                  <button type="submit" className="btn-primary" disabled={updating}>{updating ? "Salvando..." : "Salvar alterações"}</button>
+                </div>
+              </form>
+            )}
+
+            <div className="panel-title access-modules-title">
+              <h2>Módulos disponíveis</h2>
+              <span>{checked.length} liberado(s)</span>
+            </div>
+
+            {modules.length === 0 && <p className="access-empty">Nenhum módulo cadastrado ainda.</p>}
+
+            <div className="access-module-list">
+              {modules.map((module) => {
+                const isChecked = checked.includes(module.id);
                 return (
-                  <label
-                    key={m.id}
-                    style={{
-                      display: "flex",
-                      alignItems: "flex-start",
-                      gap: 10,
-                      padding: "10px 12px",
-                      border: "1px solid var(--line)",
-                      borderRadius: 10,
-                      cursor: "pointer",
-                      background: isChecked ? "var(--primary-soft)" : "var(--surface)",
-                    }}
-                  >
+                  <label key={module.id} className={isChecked ? "access-module is-checked" : "access-module"}>
                     <input
                       type="checkbox"
                       checked={isChecked}
-                      style={{ marginTop: 3 }}
-                      onChange={(e) =>
-                        setChecked((v) => (e.target.checked ? [...v, m.id] : v.filter((id) => id !== m.id)))
+                      disabled={!selectedUser.is_active}
+                      onChange={(event) =>
+                        setChecked((current) =>
+                          event.target.checked ? [...current, module.id] : current.filter((id) => id !== module.id),
+                        )
                       }
                     />
-                    <div style={{ flex: 1, minWidth: 0 }}>
-                      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, fontWeight: 600 }}>
-                        <BookIcon size={14} />
-                        {m.name}
-                      </div>
-                      <div style={{ fontSize: 10.5, color: "var(--muted)", marginTop: 3 }}>
-                        {m.courses.length} curso(s) vinculado(s)
-                      </div>
-                      {m.courses.map((c) => (
-                        <div
-                          key={c.id}
-                          style={{ fontSize: 11, color: "var(--muted)", marginTop: 4, display: "flex", alignItems: "center", gap: 4 }}
-                        >
-                          <ChevronRightIcon size={11} />
-                          {c.title}
-                          {!c.is_published && <span> · rascunho</span>}
-                        </div>
+                    <div>
+                      <strong><BookIcon size={14} /> {module.name}</strong>
+                      <span>{module.courses.length} curso(s) vinculado(s)</span>
+                      {module.courses.map((course) => (
+                        <small key={course.id}><ChevronRightIcon size={11} /> {course.title}{!course.is_published && " · rascunho"}</small>
                       ))}
                     </div>
                     {isChecked ? <CheckIcon size={19} /> : <LockIcon size={18} />}
@@ -268,17 +391,43 @@ export default function AccessPage() {
             <button
               type="button"
               className="btn-primary"
-              disabled={saving}
-              onClick={save}
-              style={{ marginTop: 16, fontSize: 13, padding: "9px 14px" }}
+              disabled={saving || !selectedUser.is_active}
+              onClick={() => void saveModules()}
             >
               {saving ? "Salvando..." : "Salvar permissões"}
             </button>
-            {message && <div className="notice" style={{ marginTop: 10, fontSize: 12 }}>{message}</div>}
           </div>
         )}
+
+        {message && <div className="notice access-message" role="status">{message}</div>}
       </section>
+
+      <ConfirmDialog
+        open={statusTarget !== null}
+        title={statusTarget?.is_active ? "Desativar acesso?" : "Reativar acesso?"}
+        description={
+          statusTarget?.is_active
+            ? `${statusTarget.email} não poderá entrar no APROVA. Cadastro, pagamento e histórico serão preservados.`
+            : `${statusTarget?.email ?? ""} poderá entrar novamente e continuará do ponto em que parou.`
+        }
+        confirmLabel={statusBusy ? "Salvando..." : statusTarget?.is_active ? "Desativar acesso" : "Reativar acesso"}
+        intent="warning"
+        busy={statusBusy}
+        onConfirm={() => void confirmStatusChange()}
+        onCancel={() => setStatusTarget(null)}
+      />
+
+      <ConfirmDialog
+        open={deleteTarget !== null}
+        title="Excluir cadastro definitivamente?"
+        description={`A conta de ${deleteTarget?.email ?? ""} será apagada do Firebase junto com módulos, respostas, progresso e histórico. Esta ação não pode ser desfeita.`}
+        confirmLabel={deleteBusy ? "Excluindo..." : "Excluir definitivamente"}
+        confirmationText={deleteTarget?.email}
+        confirmationLabel={deleteTarget ? `Digite o e-mail ${deleteTarget.email} para confirmar` : undefined}
+        busy={deleteBusy}
+        onConfirm={() => void confirmDelete()}
+        onCancel={() => setDeleteTarget(null)}
+      />
     </div>
   );
 }
-
