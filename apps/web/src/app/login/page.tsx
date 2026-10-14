@@ -11,6 +11,7 @@ import {
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
+import { apiFetch } from "@/lib/api";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { Logo } from "@/components/logo";
 import { AlertCircleIcon, EyeIcon, EyeOffIcon, HeadsetSupportIcon, LockIcon, MailIcon, ShareIcon } from "@/components/icons";
@@ -42,6 +43,7 @@ export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
+  const [legalAccepted, setLegalAccepted] = useState(false);
   const [remember, setRemember] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [info, setInfo] = useState<string | null>(null);
@@ -55,6 +57,10 @@ export default function LoginPage() {
   async function handleSubmit(event: React.FormEvent) {
     event.preventDefault();
     if (submitting) return;
+    if (!legalAccepted) {
+      setError("Aceite os Termos de Uso e a Política de Privacidade para entrar.");
+      return;
+    }
 
     setError(null);
     setInfo(null);
@@ -63,6 +69,16 @@ export default function LoginPage() {
       const auth = getFirebaseAuth();
       await setPersistence(auth, remember ? browserLocalPersistence : browserSessionPersistence);
       await signInWithEmailAndPassword(auth, email.trim(), password);
+
+      // O gate jurídico permanece temporariamente desativado. Registramos o
+      // aceite em melhor esforço, sem voltar a bloquear o login se o usuário
+      // ainda estiver sendo sincronizado no backend.
+      try {
+        await apiFetch("/api/legal/accept-platform", { method: "POST" });
+      } catch (acceptError) {
+        console.warn("Não foi possível registrar o aceite neste login:", acceptError);
+      }
+
       const requested = new URLSearchParams(window.location.search).get("next");
       const destination = requested && requested.startsWith("/") && !requested.startsWith("//") ? requested : "/";
       router.replace(destination);
@@ -229,6 +245,26 @@ export default function LoginPage() {
           )}
           {info && <div className="notice">{info}</div>}
 
+          <label style={{ display: "flex", alignItems: "flex-start", gap: 7, fontSize: 11.5, lineHeight: 1.4, color: "var(--muted)" }}>
+            <input
+              type="checkbox"
+              required
+              checked={legalAccepted}
+              onChange={(e) => setLegalAccepted(e.target.checked)}
+              style={{ marginTop: 2, flex: "none" }}
+            />
+            <span>
+              Li e aceito os{" "}
+              <a href="/termos-de-uso" target="_blank" rel="noreferrer" style={{ color: "var(--primary)", fontWeight: 700 }}>
+                Termos de Uso
+              </a>{" "}
+              e declaro ciência da{" "}
+              <a href="/privacidade" target="_blank" rel="noreferrer" style={{ color: "var(--primary)", fontWeight: 700 }}>
+                Política de Privacidade
+              </a>.
+            </span>
+          </label>
+
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: 12 }}>
             <label style={{ display: "flex", alignItems: "center", gap: 6, color: "var(--muted)" }}>
               <input type="checkbox" checked={remember} onChange={(e) => setRemember(e.target.checked)} />
@@ -243,7 +279,7 @@ export default function LoginPage() {
             </button>
           </div>
 
-          <button type="submit" className="btn-primary" disabled={submitting} style={{ justifyContent: "center", padding: "12px 14px" }}>
+          <button type="submit" className="btn-primary" disabled={submitting || !legalAccepted} style={{ justifyContent: "center", padding: "12px 14px" }}>
             {submitting ? "Entrando..." : "Entrar"}
           </button>
         </AppForm>
