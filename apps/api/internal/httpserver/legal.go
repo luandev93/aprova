@@ -46,6 +46,20 @@ func legalStatusHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			writeError(w, http.StatusUnauthorized, "unauthenticated")
 			return
 		}
+
+		// While the first-access legal gate is disabled, report the platform as
+		// accepted. Older already-loaded /aceite clients use this flag to leave
+		// the page automatically, so this also releases users who are currently
+		// stuck in the legacy acceptance loop without requiring cache clearing,
+		// private browsing, or any manual action.
+		if !enforcePlatformTerms {
+			writeJSON(w, http.StatusOK, legalStatusResponse{
+				Documents:        make([]legalStatusItem, 0),
+				PlatformAccepted: true,
+			})
+			return
+		}
+
 		rows, err := pool.Query(r.Context(), `
 			SELECT ld.document_type, ld.version, ld.title,
 			       EXISTS (
