@@ -14,6 +14,12 @@ import (
 
 var firstAccessLegalTypes = []string{"platform_terms", "privacy_policy"}
 
+// Temporarily disabled in production on 2026-10-14 because some users were
+// unable to proceed past the first-access legal acceptance screen. Keep the
+// legal endpoints and acceptance records intact so enforcement can be safely
+// re-enabled after the flow is investigated.
+const enforcePlatformTerms = false
+
 type legalStatusItem struct {
 	DocumentType string `json:"document_type"`
 	Version      string `json:"version"`
@@ -167,6 +173,11 @@ func acceptPlatformTermsHandler(pool *pgxpool.Pool) http.HandlerFunc {
 func requirePlatformTerms(pool *pgxpool.Pool) func(http.Handler) http.Handler {
 	return func(next http.Handler) http.Handler {
 		return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+			if !enforcePlatformTerms {
+				next.ServeHTTP(w, r)
+				return
+			}
+
 			user, ok := auth.UserFromContext(r.Context())
 			if !ok {
 				writeError(w, http.StatusUnauthorized, "unauthenticated")
