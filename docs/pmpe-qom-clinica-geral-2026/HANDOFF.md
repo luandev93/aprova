@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 045, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 046, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 270 referências; zero verificadas/publicáveis. CE 96 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -10,7 +10,7 @@ Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE
 
 ## Próxima execução
 
-Extração do PDF fornecido concluída e entregue:50 objetivas únicas e1 discursiva. Retomar comentários PMGO Q34–43, mantendo exclusão das anuladas no banco. Receber outros cadernos/definitivos quando fornecidos; resolver revisão clínica independente, direitos e bloqueios do edital antes do release.
+Completar os 17 comentários médicos PMGO Q34–50, com análise A–E e fontes atuais. Executar revisão clínica independente e de direitos; resolver matriz/retificações/Português antes de publicar. Lote editorial de 37 questões já preparado no schema real e protegido no CI; nenhuma gravação em produção.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -208,7 +208,7 @@ No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com c
 
 Q40 teve a fundamentação inicial completada com dissertação UNICAP SRC-077. Lote mantém 10 questões históricas e 10 comentários principais: 7 apoiados inicialmente, 1 parcial e 2 retidos. Redigidas 50 análises por alternativa, com corroboração, inferências e lacunas explícitas; zero revisões independentes ou aprovações. [Conteúdo](HISTORY_REVIEW_BATCH_001.md). Corpus sem alteração: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 039 confirmado success.
 
-## Primeiro lote médico — checkpoint 045
+## Primeiro lote médico — checkpoint 046
 
 [Cinco comentários de Clínica Geral e 25 análises A–E](CLINICAL_REVIEW_BATCH_001.md), PMGO Q11–15: síndrome nefrótica, doença péptica, gota, insuficiência cardíaca/choque e dengue. Corrigidas Q12 (intestinal → doença péptica; caso=true), Q14 (pé diabético/CE-06 → insuficiência cardíaca e choque/CE-02, aderência ampla) e Q15 (leptospirose → dengue; caso=true). As outras 35 referências médicas PMGO ainda exigem reconferência temática. Q11/Q12/Q13 retidas por contexto clínico/generalização/unicidade; Q14/Q15 exigem revisão de classificação e gravidade. Gabaritos históricos preservados.
 
@@ -237,3 +237,7 @@ Corpus permanece270 referências,128 pareamentos e zero verificadas/publicáveis
 [Extração concluída](PMGO_UPLOAD_EXTRACTION.md):69 páginas, quatro tipos,200 posições objetivas/1000 alternativas;50 objetivas únicas(40 específicas,8 Português,2 Goiás) e1 discursiva. Texto-base e destaques preservados; correspondências entre tipos no manifesto. Arquivos completos de leitura/JSON/ZIP preparados para o usuário. Sem gabarito nestePDF; respostasnull na extração.
 
 Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 achados,128 pareamentos históricos e zero aprovadas/publicáveis. Nenhuma importação/publicação. CI044 success: https://github.com/luandev93/aprova/actions/runs/39054644180 .
+
+## Integração do conteúdo e gabarito — checkpoint046
+
+[37 questões completas e 185 alternativas no schema v3](../../content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json), com 50/50 respostas da imagem conciliadas ao definitivo primário já catalogado. [Auditoria do lote](PMGO_STAGING.md): 28 vínculos temáticos explícitos e 9 complementares; 3 anuladas excluídas, 2 de Goiás fora e 8 de Português aguardam programa oficial. Reutilizados 20 comentários/100 análises em revisão; 17 comentários pendentes. Todas BLOQUEADA, curso não publicado, zero aprovadas. CLI real incluído em job dedicado de dry-run no CI; não requer banco. CI045 success: https://github.com/luandev93/aprova/actions/runs/39056106593 .

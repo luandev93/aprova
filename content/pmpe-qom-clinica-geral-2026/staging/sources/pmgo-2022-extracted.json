@@ -1,0 +1,4931 @@
+{
+  "metadata": {
+    "source_file": "instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf",
+    "source_sha256": "497bacad962784765e258d5683d17a4c9d01d56c71a56363f149183f5805b0a9",
+    "source_size_bytes": 1184395,
+    "pdf_pages": 69,
+    "contest": "003/2022",
+    "institution": "PMGO",
+    "board": "Instituto AOCP",
+    "position": "2º Tenente QOS - Oficial Médico Clínica Geral",
+    "uploaded_file_is_primary_publication_verified": false,
+    "extracted_at": "2026-10-17",
+    "method": "pdfplumber: font/coordinate question markers, column crops; native text, no OCR",
+    "normalization": "Whitespace only in extracted text; NFKC/casefold/line-break hyphen normalization for deduplication only; wording not medically corrected",
+    "underline_preservation": "Source underlined spans captured with coordinates; rendered as bold in Markdown/text",
+    "answers_in_source": false,
+    "editorial_validation": "NOT_RUN",
+    "import_ready": false
+  },
+  "summary": {
+    "booklet_types": [
+      "01",
+      "02",
+      "03",
+      "04"
+    ],
+    "objective_occurrences": 200,
+    "objective_unique": 50,
+    "alternative_occurrences": 1000,
+    "unique_alternatives": 250,
+    "discursive_occurrences": 4,
+    "discursive_unique": 1,
+    "unique_by_subject": {
+      "Língua Portuguesa": 8,
+      "Realidade do Estado de Goiás": 2,
+      "Conhecimentos Específicos": 40
+    },
+    "occurrences_per_unique": {
+      "4": 50
+    }
+  },
+  "shared_texts": [
+    {
+      "id": "TEXTO-PT-T01",
+      "question_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "text": "O texto a seguir refere-se às questões 1 a 7.\n“TUDO ERRADO, MAS TUDO BEM”\nEm 1977, um cientista da Exxon alertou os diretores\nda petroleira americana sobre a iminência do\naquecimento global. A reação da companhia? Criar o\nnegacionismo\nPor Salvador Nogueira\nÉ difícil precisar quando nasceu o\nnegacionismo sobre a mudança climática. Mas dá\npara dizer que ele surgiu de mãos dadas com a\nprópria constatação do aquecimento global.\nEra 1977. O tema era quase desconhecido do\npúblico, e os maiores interessados no fenômeno, as\ncompanhias de petróleo, queriam saber o quanto\ndeviam se preocupar com ele. James Black, cientista\nsênior da Exxon, trouxe uma mensagem reta aos\ndiretores da petroleira. Avisou que havia um\nconsenso científico de que a maneira mais provável\npela qual a humanidade está influenciando o clima é\npor meio da liberação de CO2 com a queima de\ncombustíveis fósseis.\nNo ano seguinte, 1978, ele já alertava que a\nduplicação da quantidade de CO2 na atmosfera\nelevaria as temperaturas médias globais em dois a\ntrês graus – número consistente com o consenso\natual.\nA Exxon ouviu o recado. E fingiu ter\nentendido o exato oposto. Quando, dez anos depois,\no cientista da Nasa James Hansen participou de uma\naudiência no Congresso americano para dizer que o\naquecimento produzido pelo homem era uma\nrealidade, a reação de um conglomerado de\nempresas de petróleo, gás e carvão foi fundar a\nCoalizão Global do Clima. A Exxon estava no meio. E\na missão inconfessa (mas documentada) do projeto\nera basicamente lançar dúvidas – sobre a realidade\ndas mudanças climáticas e sobre o papel humano no\nfenômeno.\nUm memorando trocado entre as companhias\ndiz: “A vitória virá quando o cidadão médio estiver\nincerto sobre a ciência do clima”, contou o cientista\nKenneth Kimmel, que expôs a manipulação, em 2015.\nFundada em 1989, a tal Coalizão Global do\nClima foi dissolvida em 2002. Mas os milhões de\ndólares promovendo o negacionismo foram\nsuficientes para fazer com que o então presidente\namericano George W. Bush, alegando prejuízos à\neconomia e incertezas científicas, retirasse, em 2001,\nos EUA do Protocolo de Kyoto, primeira tentativa de\npromover de forma multilateral a redução das\nemissões de gases-estufa por todos os países.\nE, claro, a história se repetiria mais de uma\ndécada depois, com o Acordo de Paris. Assinado em\n2015 por Barack Obama, ele foi rejeitado por Donald\nTrump. Agora, com Joe Biden, o país voltou, tentando\nrecuperar o tempo perdido.\nNo âmbito da ciência, a única coisa que\nmudou nos últimos 40 anos foi o grau de convicção\nde que as mudanças climáticas são uma realidade. E\nnem é mais questão de futuro. A Terra já aqueceu 1\n°C enquanto o pessoal semeava suas falsas\nincertezas.\nDisponível em: https://super.abril.com.br/ciencia/coluna-carbono-\nzero-tudo-errado-mas-tudo-bem. Acesso em 07 mar. 2022.",
+      "source_pdf_page": 2
+    }
+  ],
+  "objective_questions": [
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q001",
+      "subject": "Língua Portuguesa",
+      "statement": "Sobre o primeiro parágrafo do texto, assinale a\nalternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O primeiro período do parágrafo afirma que não\nse precisa saber exatamente quando o\nnegacionismo sobre a mudança climática surgiu."
+        },
+        {
+          "letter": "B",
+          "text": "As duas ocorrências do verbo “dar” (“dá” e\n“dadas”) apresentam o mesmo significado."
+        },
+        {
+          "letter": "C",
+          "text": "A expressão “do aquecimento global” atua como\num adjunto adnominal do substantivo\n“constatação”."
+        },
+        {
+          "letter": "D",
+          "text": "A expressão “de mãos dadas com a própria\nconstatação do aquecimento” indica o modo\ncomo o negacionismo surgiu."
+        },
+        {
+          "letter": "E",
+          "text": "A expressão “o negacionismo sobre a mudança\nclimática” é objeto direto do verbo “nasceu”."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U001",
+      "content_fingerprint_sha256": "ea6dcaceff29a3f9acecd834c155e91ecf23b8f0455c904c4af0784a51e76c1a",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q001",
+          "booklet_type": "01",
+          "question_number": 1,
+          "source_pdf_page": 2,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q002",
+          "booklet_type": "02",
+          "question_number": 2,
+          "source_pdf_page": 19,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q003",
+          "booklet_type": "03",
+          "question_number": 3,
+          "source_pdf_page": 37,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q004",
+          "booklet_type": "04",
+          "question_number": 4,
+          "source_pdf_page": 55,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q002",
+      "subject": "Língua Portuguesa",
+      "statement": "Qual é a relação sintático-semântica estabelecida\nentre as orações “A Terra já aqueceu 1 °C\nenquanto o pessoal semeava suas falsas\nincertezas.”?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tempo."
+        },
+        {
+          "letter": "B",
+          "text": "Contraste."
+        },
+        {
+          "letter": "C",
+          "text": "Adição."
+        },
+        {
+          "letter": "D",
+          "text": "Conclusão."
+        },
+        {
+          "letter": "E",
+          "text": "Condição."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U002",
+      "content_fingerprint_sha256": "44f4ae02f10b58d9b0e378aa75200251971a7be72f2bcf805b9010cff1e8c2b9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q002",
+          "booklet_type": "01",
+          "question_number": 2,
+          "source_pdf_page": 2,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q003",
+          "booklet_type": "02",
+          "question_number": 3,
+          "source_pdf_page": 20,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q004",
+          "booklet_type": "03",
+          "question_number": 4,
+          "source_pdf_page": 37,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q005",
+          "booklet_type": "04",
+          "question_number": 5,
+          "source_pdf_page": 55,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q003",
+      "subject": "Língua Portuguesa",
+      "statement": "Sobre o excerto “O tema era quase desconhecido\ndo público, e os maiores interessados no\nfenômeno [...] queriam saber o quanto deviam se\npreocupar com ele.”, assinale a alternativa\ncorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A vírgula é empregada porque o “e” que a\nsucede tem sentido adversativo."
+        },
+        {
+          "letter": "B",
+          "text": "A expressão “do público” é um adjunto\nadnominal, uma vez que “do” indica posse."
+        },
+        {
+          "letter": "C",
+          "text": "Em “deviam se preocupar”, o pronome está\nenclítico ao verbo “deviam”."
+        },
+        {
+          "letter": "D",
+          "text": "A expressão “o quanto” poderia ser substituída\npor “se” sem que isso modificasse o sentido do\nexcerto."
+        },
+        {
+          "letter": "E",
+          "text": "Tanto “queriam saber” quanto “deviam se\npreocupar” são locuções verbais constituídas por\nverbos auxiliares modais."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U003",
+      "content_fingerprint_sha256": "fa2673193e63b25248f1c0ab9c27432ceba73aeb5974acc88fce89b8ca05af29",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q003",
+          "booklet_type": "01",
+          "question_number": 3,
+          "source_pdf_page": 3,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q004",
+          "booklet_type": "02",
+          "question_number": 4,
+          "source_pdf_page": 20,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q005",
+          "booklet_type": "03",
+          "question_number": 5,
+          "source_pdf_page": 37,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q006",
+          "booklet_type": "04",
+          "question_number": 6,
+          "source_pdf_page": 55,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [
+        {
+          "text": "iminência",
+          "bbox": [
+            94.704,
+            393.2899999999999,
+            136.944,
+            394.00999999999993
+          ],
+          "field": "option",
+          "option_letter": "A",
+          "start": 7,
+          "end": 16
+        },
+        {
+          "text": "multilateral",
+          "bbox": [
+            62.4,
+            430.12999999999994,
+            110.664,
+            430.84999999999997
+          ],
+          "field": "option",
+          "option_letter": "B",
+          "start": 47,
+          "end": 59
+        },
+        {
+          "text": "sênior",
+          "bbox": [
+            178.22,
+            455.0899999999999,
+            205.484,
+            455.80999999999995
+          ],
+          "field": "option",
+          "option_letter": "C",
+          "start": 24,
+          "end": 30
+        },
+        {
+          "text": "audiência",
+          "bbox": [
+            225.29,
+            480.30999999999995,
+            268.13,
+            481.03
+          ],
+          "field": "option",
+          "option_letter": "D",
+          "start": 32,
+          "end": 41
+        },
+        {
+          "text": "consenso",
+          "bbox": [
+            170.9,
+            516.9099699999999,
+            213.764,
+            517.6299999999999
+          ],
+          "field": "option",
+          "option_letter": "E",
+          "start": 21,
+          "end": 29
+        }
+      ],
+      "id": "PMGO-2022-CG-T01-Q004",
+      "subject": "Língua Portuguesa",
+      "statement": "Assinale a alternativa em que a definição\napresentada para o termo em destaque está\ncorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "“[...] iminência do aquecimento global”.\n(Qualidade do que é eminente; supremacia)."
+        },
+        {
+          "letter": "B",
+          "text": "“[...] primeira tentativa de promover de forma\nmultilateral a redução [...]”. (Em que participam\nmais que dois países)."
+        },
+        {
+          "letter": "C",
+          "text": "“James Black, cientista sênior da Exxon [...]”.\n(Aquele que tem mais idade em relação a outro)."
+        },
+        {
+          "letter": "D",
+          "text": "“James Hansen participou de uma audiência no\nCongresso americano [...]”. (O mesmo que\n“público” ou “plateia”)."
+        },
+        {
+          "letter": "E",
+          "text": "“Avisou que havia um consenso científico [...]”.\n(Qualidade de sensato; o mesmo que “cautela”\nou “prudência”)."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U004",
+      "content_fingerprint_sha256": "1da3f1851be1e2cacf18df8042ca84e4a26ecf942567d0ddd31bf7338b0965c6",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q004",
+          "booklet_type": "01",
+          "question_number": 4,
+          "source_pdf_page": 3,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q005",
+          "booklet_type": "02",
+          "question_number": 5,
+          "source_pdf_page": 20,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q006",
+          "booklet_type": "03",
+          "question_number": 6,
+          "source_pdf_page": 37,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q007",
+          "booklet_type": "04",
+          "question_number": 7,
+          "source_pdf_page": 55,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q005",
+      "subject": "Língua Portuguesa",
+      "statement": "Assinale a alternativa em que o “que” é um\npronome relativo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "“[...] contou o cientista Kenneth Kimmel, que\nexpôs a manipulação [...]”."
+        },
+        {
+          "letter": "B",
+          "text": "“[...] dá para dizer que ele surgiu de mãos dadas\n[...]”."
+        },
+        {
+          "letter": "C",
+          "text": "“[...] ele já alertava que a duplicação da\nquantidade de CO2 na atmosfera [...]”."
+        },
+        {
+          "letter": "D",
+          "text": "“Avisou que havia um consenso científico [...]”."
+        },
+        {
+          "letter": "E",
+          "text": "“[...] para dizer que o aquecimento produzido pelo\nhomem era uma realidade [...]”."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U005",
+      "content_fingerprint_sha256": "5f53aa10860e8c2031a70f707dcc17ea9846f6299b9e3425c6dd86dd4a390998",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q005",
+          "booklet_type": "01",
+          "question_number": 5,
+          "source_pdf_page": 3,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q006",
+          "booklet_type": "02",
+          "question_number": 6,
+          "source_pdf_page": 20,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q007",
+          "booklet_type": "03",
+          "question_number": 7,
+          "source_pdf_page": 37,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q001",
+          "booklet_type": "04",
+          "question_number": 1,
+          "source_pdf_page": 54,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q006",
+      "subject": "Língua Portuguesa",
+      "statement": "Assinale a alternativa em que há entre parênteses\numa reescrita gramatical e semanticamente\nadequada para o excerto.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "“[...] um cientista da Exxon alertou os diretores da\npetroleira americana sobre a iminência do\naquecimento global”. (Um cientista de uma\npetroleira americana alertou os diretores da\nExxon sobre a ocorrência do aquecimento\nglobal)."
+        },
+        {
+          "letter": "B",
+          "text": "“E a missão inconfessa (mas documentada) do\nprojeto era basicamente lançar dúvidas [...]”.\n(Além disso, a missão do projeto, que foi\ndivulgada e documentada, era lançar dúvidas\nbásicas)."
+        },
+        {
+          "letter": "C",
+          "text": "“A vitória virá quando o cidadão médio estiver\nincerto sobre a ciência do clima”. (Quando o\ncidadão comum tiver dúvidas sobre a ciência\nclimática, a vitória vai ocorrer)."
+        },
+        {
+          "letter": "D",
+          "text": "“[...] a maneira mais provável pela qual a\nhumanidade está influenciando o clima é por\nmeio da liberação de CO2 [...]”. (A forma pela\nqual a humanidade está modificando o clima é\nliberando CO2)."
+        },
+        {
+          "letter": "E",
+          "text": "“A Exxon ouviu o recado. E fingiu ter entendido o\nexato oposto.” (A Exxon foi alertada, mas não foi\ncapaz de compreender a relevância do aviso)."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U006",
+      "content_fingerprint_sha256": "0c5dc7af9dd6b7422d6fe933531c45ca40f5f1a0a55f6701e0549443c843841e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q006",
+          "booklet_type": "01",
+          "question_number": 6,
+          "source_pdf_page": 3,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q007",
+          "booklet_type": "02",
+          "question_number": 7,
+          "source_pdf_page": 20,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q001",
+          "booklet_type": "03",
+          "question_number": 1,
+          "source_pdf_page": 36,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q002",
+          "booklet_type": "04",
+          "question_number": 2,
+          "source_pdf_page": 54,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [
+        {
+          "text": "No âmbito da ciência",
+          "bbox": [
+            355.39,
+            496.86999999999995,
+            457.63,
+            497.59
+          ],
+          "field": "option",
+          "option_letter": "A",
+          "start": 4,
+          "end": 24
+        },
+        {
+          "text": "a tal",
+          "bbox": [
+            378.07,
+            593.10997,
+            401.46999999999997,
+            593.8299999999999
+          ],
+          "field": "option",
+          "option_letter": "C",
+          "start": 10,
+          "end": 15
+        }
+      ],
+      "id": "PMGO-2022-CG-T01-Q007",
+      "subject": "Língua Portuguesa",
+      "statement": "Em relação aos mecanismos de coesão\nempregados no texto, assinale a alternativa\nINCORRETA.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Em “No âmbito da ciência, a única coisa que\nmudou nos últimos 40 anos [...]”, no último\nparágrafo, a expressão em destaque se\ncontrapõe ao âmbito da política estadunidense\nque consta no parágrafo anterior."
+        },
+        {
+          "letter": "B",
+          "text": "Em “[...] ele foi rejeitado por Donald Trump.”, no\nsétimo parágrafo, o pronome retoma a expressão\n“Acordo de Paris”."
+        },
+        {
+          "letter": "C",
+          "text": "Em “[...] a tal Coalizão Global do Clima foi\ndissolvida em 2002.”, no sexto parágrafo, a\nexpressão em destaque se refere a algo já dito\nanteriormente e poderia ser substituída por\n“essa”."
+        },
+        {
+          "letter": "D",
+          "text": "No segundo parágrafo do texto, a expressão “o\ntema” retoma o termo “negacionismo”."
+        },
+        {
+          "letter": "E",
+          "text": "No subtítulo do texto, o termo “companhia” se\nrefere à empresa Exxon."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U007",
+      "content_fingerprint_sha256": "d528eabf0c3f6f9993bf712f601c5acba96ac9073daf44ecf2cf315441ba3320",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q007",
+          "booklet_type": "01",
+          "question_number": 7,
+          "source_pdf_page": 3,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q001",
+          "booklet_type": "02",
+          "question_number": 1,
+          "source_pdf_page": 19,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q002",
+          "booklet_type": "03",
+          "question_number": 2,
+          "source_pdf_page": 37,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q003",
+          "booklet_type": "04",
+          "question_number": 3,
+          "source_pdf_page": 55,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q008",
+      "subject": "Língua Portuguesa",
+      "statement": "Sobre o padrão ofício, assinale a alternativa\ncorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quando o ofício for dirigido a uma autoridade\ntratada por “Vossa Senhoria”, a forma correta de\npreenchimento do endereçamento é “A Sua\nSenhoria o(a) Senhor(a)”."
+        },
+        {
+          "letter": "B",
+          "text": "No fecho do ofício, deve-se utilizar o termo\n“Atenciosamente” para autoridades de mesma\nhierarquia ou de hierarquia inferior."
+        },
+        {
+          "letter": "C",
+          "text": "Por se tratar de uma espécie de “título” do ofício,\no conteúdo do campo “Assunto” não é\nacompanhado de ponto."
+        },
+        {
+          "letter": "D",
+          "text": "Na identificação do signatário do ofício, devem\nconstar as seguintes informações: nome, cargo e\ntelefone ou e-mail para contato."
+        },
+        {
+          "letter": "E",
+          "text": "A numeração das páginas é obrigatória desde a\nprimeira página do documento."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U008",
+      "content_fingerprint_sha256": "a8ceec6a3bbab560d01fa3c60588810f00798b34f5164ccecc8d86acd569101b",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q008",
+          "booklet_type": "01",
+          "question_number": 8,
+          "source_pdf_page": 4,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q008",
+          "booklet_type": "02",
+          "question_number": 8,
+          "source_pdf_page": 21,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q008",
+          "booklet_type": "03",
+          "question_number": 8,
+          "source_pdf_page": 38,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q008",
+          "booklet_type": "04",
+          "question_number": 8,
+          "source_pdf_page": 56,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q009",
+      "subject": "Realidade do Estado de Goiás",
+      "statement": "Apesar do antecedente da pecuária, a mineração é\nconsiderada o marco fundante da colonização em\nGoiás. Sobre a colonização e o povoamento de\nGoiás, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "As primeiras expedições ao território goiano\ndatam do final do século XVIII. Até então, o\nterritório goiano era desconhecido, e os\nindígenas eram os únicos que usufruíam do\nmetal que posteriormente seria alvo de grandes\nconflitos."
+        },
+        {
+          "letter": "B",
+          "text": "O território goiano passou a ser conhecido, e\nconsequentemente povoado, a partir da criação\ndo que ficou conhecido como os Sete Povos das\nMissões."
+        },
+        {
+          "letter": "C",
+          "text": "A ocupação do solo goiano teve grande\nexpressividade a partir da volta de Bartolomeu\nBueno da Silva à região, para fundar o primeiro\narraial em solo goiano."
+        },
+        {
+          "letter": "D",
+          "text": "A primeira descoberta oficial de ouro no sertão foi\nregistrada por Antônio Rodrigues Arzão em um\nlugar chamado “Casa da Casca”, local que gerou\na expansão do povoamento em Goiás."
+        },
+        {
+          "letter": "E",
+          "text": "A colonização de Goiás ocorreu a partir da\nchegada de Dom Francisco de Assis\nMascarenhas a Goiás, o que motivou o\ndesbravamento de todo o território, organizando\nnovas bandeiras que partiam em busca de outros\nachados."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U009",
+      "content_fingerprint_sha256": "429b5bf6334871039053bc15302b0a943acbef53490500c980e1d4c672cca475",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q009",
+          "booklet_type": "01",
+          "question_number": 9,
+          "source_pdf_page": 4,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q010",
+          "booklet_type": "02",
+          "question_number": 10,
+          "source_pdf_page": 21,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q009",
+          "booklet_type": "03",
+          "question_number": 9,
+          "source_pdf_page": 38,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q010",
+          "booklet_type": "04",
+          "question_number": 10,
+          "source_pdf_page": 56,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q010",
+      "subject": "Realidade do Estado de Goiás",
+      "statement": "Na contemporaneidade, a cultura negra no estado\nde Goiás se faz presente de forma mais notável\npor meio das festividades e da religiosidade de\nmatrizes afro. A luta por respeito à identidade\nnegra e à cultura tem raízes no processo\nescravista que levou à criação de diversos\nquilombos no Estado. Dentre os principais\nquilombos e comunidades negras em Goiás,\npodem ser citados",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Quilombo do Rosário e Quilombo de Socorro."
+        },
+        {
+          "letter": "B",
+          "text": "Quilombo de Goiana e Quilombo de Iguaraçu."
+        },
+        {
+          "letter": "C",
+          "text": "Quilombo de São Cristóvão e Quilombo de\nMaroim."
+        },
+        {
+          "letter": "D",
+          "text": "Quilombo de Nossa Senhora dos Mares e\nQuilombo do Cabula."
+        },
+        {
+          "letter": "E",
+          "text": "Quilombo dos Kalungas e Quilombo do\nMesquita."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U010",
+      "content_fingerprint_sha256": "06e905246a2b35723bb61ded832e83f816effb834fbdfdeca4ae03d96b1997bf",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q010",
+          "booklet_type": "01",
+          "question_number": 10,
+          "source_pdf_page": 4,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q009",
+          "booklet_type": "02",
+          "question_number": 9,
+          "source_pdf_page": 21,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q010",
+          "booklet_type": "03",
+          "question_number": 10,
+          "source_pdf_page": 38,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q009",
+          "booklet_type": "04",
+          "question_number": 9,
+          "source_pdf_page": 56,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q011",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 38 anos dá entrada em pronto-\nsocorro por queixa de edema periorbitário e em\nmembros inferiores, aumento de volume\nabdominal, cansaço extremo e urina espumosa há\n30 dias. Refere fazer tratamento para hepatite B há\n10 anos. Nega comorbidades e alergias\nmedicamentosas. Ao exame físico, verificam-se:\nT: 36,6°C; PA: 120/80 mmHg; SpO2: 98%; FC:\n89bpm; FR: 12irpm. Paciente em bom estado\ngeral, corada, hidratada, comunicativa, Glasgow\n15. AC: BCRNF 2T sem sopro audível. AP:\nmurmúrio e vesículas presentes sem ruídos\nadventícios. ABD: RHA+, globos, indolor à\npalpação, sinal de Piparote positivo. Membros\ninferiores: edema 3+/4+; cacifo positivo. Exames\nlaboratoriais com presença de proteinúria maciça,\nhipoalbuminemia e hipercolesterolemia, sem\npresença de hematúria. Diante desse quadro\nclínico, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É um quadro de síndrome nefrótica e deve-se\nrealizar reposição de sódio para estabilizar o\nquadro da paciente."
+        },
+        {
+          "letter": "B",
+          "text": "É um quadro de síndrome nefrótica e deve-se\niniciar diurético, ieca, estatinas, prednisolona,\ncontrolar a ingestão hídrica e de sódio."
+        },
+        {
+          "letter": "C",
+          "text": "É um quadro de síndrome nefrítica e deve-se\niniciar diurético."
+        },
+        {
+          "letter": "D",
+          "text": "É um quadro de síndrome nefrítica e deve-se\nrealizar reposição de sódio e potássio para\nestabilizar o paciente."
+        },
+        {
+          "letter": "E",
+          "text": "É um quadro de síndrome nefrítica e deve-se\niniciar diurético, ieca, estatinas, prednisolona,\ncontrolar a ingestão hídrica e de sódio."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U011",
+      "content_fingerprint_sha256": "88871464468ddf6acbd5440a0a16085bcefcf3f4cdad64b44a917a348ba04580",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q011",
+          "booklet_type": "01",
+          "question_number": 11,
+          "source_pdf_page": 5,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q012",
+          "booklet_type": "02",
+          "question_number": 12,
+          "source_pdf_page": 22,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q013",
+          "booklet_type": "03",
+          "question_number": 13,
+          "source_pdf_page": 39,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q014",
+          "booklet_type": "04",
+          "question_number": 14,
+          "source_pdf_page": 57,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q012",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 69 anos procura ajuda em pronto-\nsocorro por epigastralgia intensa, tipo queimação,\nassociada a náuseas há três dias. Refere histórico\nde gastrite de longa data, porém não está fazendo\nuso adequado de medicamentos. Há duas\nsemanas, está fazendo tratamento para tendente,\ncom uso de grande quantidade de medicamentos.\nNo exame físico, verificam-se: T: 36,4°C; PA:\n140/90 mmHg; SpO2: 98%; FC: 93bpm; FR:12irpm.\nPaciente em bom estado geral, corado, hidratado,\ncomunicativo, Glasgow 15. AC: BCRNF 2T, sem\nsopro audível. AP: mv+, bilateralmente, sem\nruídos adventícios. ABD: globoso, rha+, dor à\npalpação de epigastro, sem sinais de peritonite.\nExames laboratoriais: hb:12,3; ht:38; leuco:7500;\nbast:0%; seg:54%; plaq: 200.000; amilase:30;\nTGO:20; TGP:24; GGT:32. Considerando o quadro\nclínico apresentado, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A causa mais comum é o uso de antibióticos."
+        },
+        {
+          "letter": "B",
+          "text": "O melhor tratamento para esse caso clínico é o\nuso de inibidor de bomba com AINES."
+        },
+        {
+          "letter": "C",
+          "text": "O tabagismo é um fator protetivo para\nepigastralgias."
+        },
+        {
+          "letter": "D",
+          "text": "Infecção por H. Pylori e o uso de AINES são as\nprincipais causas de epigastralgia."
+        },
+        {
+          "letter": "E",
+          "text": "A endoscopia não ajuda a realizar diagnósticos\ndiferenciais nesse quadro clínico."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U012",
+      "content_fingerprint_sha256": "438b49d00dcdaa804a46dc94cc72bcb7803778495a34f6e2d58f6ab1d0578580",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q012",
+          "booklet_type": "01",
+          "question_number": 12,
+          "source_pdf_page": 5,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q013",
+          "booklet_type": "02",
+          "question_number": 13,
+          "source_pdf_page": 22,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q014",
+          "booklet_type": "03",
+          "question_number": 14,
+          "source_pdf_page": 40,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q015",
+          "booklet_type": "04",
+          "question_number": 15,
+          "source_pdf_page": 58,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q013",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 32 anos apresenta queixa de dor em\nhálux direito, edema e hiperemia local há três dias\ncom aumento progressivo da dor. Nega febre,\ntrauma e outras queixas. Também nega\ncomorbidades. O exame físico indica: T:36,4°C;\nPA: 150/90 mmHg; SpO2: 98%; FC: 93bpm;\nFR:12irpm. Paciente em bom estado geral,\nhidratado, comunicativo, Glasgow 15. AC: BCRNF\n2T sem sopro audível. AP: MV+, bilateralmente,\nsem ruídos adventícios. Pé direito: dor à palpação\nde articulação metarsofalangiana, hiperemia e\nedema local. Exames laboratoriais: hb: 14,3; ht:\n39; leuco: 7300; bast: 0; seg: 57%; plaq: 210.000;\nácido úrico: 9,8. Considerando esse caso clínico,\nquais medicamentos devem ser administrados\npara a crise dessa doença?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Febuxostat e prednisolona."
+        },
+        {
+          "letter": "B",
+          "text": "Alopurinol e colchicina."
+        },
+        {
+          "letter": "C",
+          "text": "Colchicina e prednisolona."
+        },
+        {
+          "letter": "D",
+          "text": "Morfina e alopurinol."
+        },
+        {
+          "letter": "E",
+          "text": "Tramal e febuxostat."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U013",
+      "content_fingerprint_sha256": "9fa98c72e135553a15ee700da00513399799b807162cb93e55f9203505cb90fe",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q013",
+          "booklet_type": "01",
+          "question_number": 13,
+          "source_pdf_page": 5,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q014",
+          "booklet_type": "02",
+          "question_number": 14,
+          "source_pdf_page": 22,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q015",
+          "booklet_type": "03",
+          "question_number": 15,
+          "source_pdf_page": 40,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q016",
+          "booklet_type": "04",
+          "question_number": 16,
+          "source_pdf_page": 58,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q014",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 79 anos é encaminhada ao pronto-\nsocorro com quadro de sonolência, tosse de\nlonga data, dispneia aos pequenos esforços há 20\ndias, com piora progressiva. O exame físico\nindica: T: 36,7ºC; PA: 60x40mmHg; SpO2: 87%;\nFC: 98bpm; FR: 16irpm. REG, hipocorada ++/4,\nhidratada, comunicativa, sonolenta, Glasgow 14.\nPresença de turgência jugular. AC ausculta de B3.\nAP MV+ bilateralmente, com estertores\ncrepitantes difusos. Membros superiores com\nextremidades frias, edema +/4. Membros inferiores\ncom edema +++/4. TEC <3 segundos. Diante desse\nquadro clínico, classifique o perfil hemodinâmico\ndessa paciente e qual a melhor medicação para\ncompensá-la.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Perfil A. Dobutamina."
+        },
+        {
+          "letter": "B",
+          "text": "Perfil B. Soro fisiológico."
+        },
+        {
+          "letter": "C",
+          "text": "Perfil C. Noradrenalina."
+        },
+        {
+          "letter": "D",
+          "text": "Perfil D. Noradrenalina."
+        },
+        {
+          "letter": "E",
+          "text": "Perfil L. Soro fisiológico."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U014",
+      "content_fingerprint_sha256": "d5e72b988bee310fd38705fa54a229f67ae7053345028e2f8aa25a98d23e8dab",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q014",
+          "booklet_type": "01",
+          "question_number": 14,
+          "source_pdf_page": 6,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q015",
+          "booklet_type": "02",
+          "question_number": 15,
+          "source_pdf_page": 23,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q016",
+          "booklet_type": "03",
+          "question_number": 16,
+          "source_pdf_page": 40,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q017",
+          "booklet_type": "04",
+          "question_number": 17,
+          "source_pdf_page": 58,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q015",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 22 anos procura ajuda em pronto-\nsocorro por queixa de cefaleia, febre, mialgia, dor\nretrorbitária, máculas hiperemiadas difusas,\nprurido, fadiga intensa, náuseas, vômitos,\nsensação de desmaio e dor abdominal há 4 dias.\nNega comorbidades e refere que há 7 dias, sofreu\npicada de insetos em viagem.\nO exame físico indica: T: 39ºC, PA: 90x70mmhg;\nSpO2: 98%; FC: 93bpm; FR: 12irpm.\nBEG, corado, desidratado, comunicativo, Glasgow\n15. Presença de rash cutâneo, AC e AP sem\nalterações. Abdome globoso, RHA+, dor à\npalpação de hipocôndrio direito.\nExames laboratoriais: hb: 16; ht: 46; leuco: 2.300;\nplaquetas: 45.000; NS1 positivo; TGO: 103; TGP:\n127; GGT: 109; amilase: 70.\nDiante desse quadro clínico, assinale a alternativa\ncorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trata-se de um quadro de Covid-19. Deve-se\niniciar hidratação imediata, seguida de\ninternamento hospitalar."
+        },
+        {
+          "letter": "B",
+          "text": "Trata-se de um quadro de Malária. Deve-se\niniciar Sulfato de Quinina, não sendo necessário\ninternamento hospitalar."
+        },
+        {
+          "letter": "C",
+          "text": "Trata-se de um quadro de Dengue. Deve-se\niniciar hidratação, antitérmico e internamento\nhospitalar."
+        },
+        {
+          "letter": "D",
+          "text": "Trata-se de um quadro de Gastroenterocolite\naguda. Deve-se iniciar hidratação, antitérmico,\nrepositor de flora e internamento hospitalar."
+        },
+        {
+          "letter": "E",
+          "text": "Trata-se de um quadro de Pancreatite. Deve-se\nsuspender dieta, iniciar hidratação e\ninternamento hospitalar."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U015",
+      "content_fingerprint_sha256": "ff004bde5c168b4984788bcddf5cacccdc513028be8ff5835053bd5b5d602096",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q015",
+          "booklet_type": "01",
+          "question_number": 15,
+          "source_pdf_page": 6,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q016",
+          "booklet_type": "02",
+          "question_number": 16,
+          "source_pdf_page": 23,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q017",
+          "booklet_type": "03",
+          "question_number": 17,
+          "source_pdf_page": 40,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q018",
+          "booklet_type": "04",
+          "question_number": 18,
+          "source_pdf_page": 58,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q016",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A cirrose hepática é uma doença crônica. Ela\npode ser causada por hepatites virais, esteatose\nhepática, uso abusivo de medicamentos, etilismo,\ndentre outros. Para estimar o prognóstico do\npaciente com doença hepática crônica, utiliza-se a\nescala de Child-pugh. Assinale a alternativa que\napresenta os critérios de Child-pugh.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Bilirrubina, albumina, TGO, TGP, GGT."
+        },
+        {
+          "letter": "B",
+          "text": "TAP, KPTT, TGO, TGP, GGT."
+        },
+        {
+          "letter": "C",
+          "text": "Ascite, encefalopatia hepática, TGO, TGP,\nbilirrubinas."
+        },
+        {
+          "letter": "D",
+          "text": "Bilirrubinas, encefalopatia hepática, albumina,\nTAP/INR, ascite."
+        },
+        {
+          "letter": "E",
+          "text": "Encefalopatia hepática, TGO, TGP, TAP/INR,\nKPTT."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U016",
+      "content_fingerprint_sha256": "b8840c3bd82d2fd1e92f915f019115a1b2e12b9211d9169032f861d827d05607",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q016",
+          "booklet_type": "01",
+          "question_number": 16,
+          "source_pdf_page": 6,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q017",
+          "booklet_type": "02",
+          "question_number": 17,
+          "source_pdf_page": 23,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q018",
+          "booklet_type": "03",
+          "question_number": 18,
+          "source_pdf_page": 41,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q019",
+          "booklet_type": "04",
+          "question_number": 19,
+          "source_pdf_page": 59,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q017",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A escala de coma de Glasgow é amplamente\nutilizada para avaliar o nível de consciência de um\npaciente. Ela leva em consideração Abertura\nOcular, Resposta Motora e Resposta Verbal. Um\npaciente que não tem abertura ocular, nem\nresposta verbal, nem resposta motora a nenhum\nestímulo possui qual pontuação na Escala de\nGlasgow?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Glasgow 0."
+        },
+        {
+          "letter": "B",
+          "text": "Glasgow 1."
+        },
+        {
+          "letter": "C",
+          "text": "Glasgow 2."
+        },
+        {
+          "letter": "D",
+          "text": "Glasgow 3."
+        },
+        {
+          "letter": "E",
+          "text": "Glasgow 15."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U017",
+      "content_fingerprint_sha256": "db47f8617ba79000579b885a9531d280cdbd05e4021f59a375d1299c6b62bcf5",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q017",
+          "booklet_type": "01",
+          "question_number": 17,
+          "source_pdf_page": 6,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q018",
+          "booklet_type": "02",
+          "question_number": 18,
+          "source_pdf_page": 23,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q019",
+          "booklet_type": "03",
+          "question_number": 19,
+          "source_pdf_page": 41,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q020",
+          "booklet_type": "04",
+          "question_number": 20,
+          "source_pdf_page": 59,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q018",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Sepse é uma resposta inflamatória sistêmica\nassociada à disfunção orgânica. É uma das\nprincipais causas de morte em paciente crítico.\nPara avaliar a disfunção orgânica de um paciente,\nutiliza-se o score SOFA. Diante disso, assinale a\nalternativa que apresenta os critérios avaliados no\nscore SOFA.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Relação PaO2/FiO2, plaquetas, bilirrubinas,\nnecessidade de droga vasoativa, escala de coma\nde Glasgow e creatinina."
+        },
+        {
+          "letter": "B",
+          "text": "Febre, taquicardia, taquipneia, leucocitose e\naumento de bastões."
+        },
+        {
+          "letter": "C",
+          "text": "Febre, plaquetas, bilirrubina, necessidade de\ndroga vasoativa, escala de coma de Glasgow,\ncreatinina e leucocitose."
+        },
+        {
+          "letter": "D",
+          "text": "Febre, plaquetas, bilirrubina, taquicardia,\ntaquipneia, escala de coma de Glasgow,\ncreatinina."
+        },
+        {
+          "letter": "E",
+          "text": "Relação PaO2/FiO2, plaquetas, bilirrubinas,\nnecessidade de droga vasoativa, leucocitose e\ncreatinina."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U018",
+      "content_fingerprint_sha256": "fac6206be565bf124a5fa8b9d801ccb4086d23bd75f4853dafedeac4981dc838",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q018",
+          "booklet_type": "01",
+          "question_number": 18,
+          "source_pdf_page": 7,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q019",
+          "booklet_type": "02",
+          "question_number": 19,
+          "source_pdf_page": 24,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q020",
+          "booklet_type": "03",
+          "question_number": 20,
+          "source_pdf_page": 41,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q021",
+          "booklet_type": "04",
+          "question_number": 21,
+          "source_pdf_page": 59,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q019",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Uma das principais causas de morbimortalidade e\nhospitalização é a pneumonia comunitária. Para\navaliar a gravidade de uma pneumonia\ncomunitária, utiliza-se a escala CRB-65. Assinale a\nalternativa que apresenta os critérios dessa\nescala.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Creatinina, FR, aumento de bastões, idade >65\nanos."
+        },
+        {
+          "letter": "B",
+          "text": "Nível de consciência, RX de tórax alterado,\naumento de bastões, idade >65 anos."
+        },
+        {
+          "letter": "C",
+          "text": "Creatinina, FR, hipotensão, idade >65 anos."
+        },
+        {
+          "letter": "D",
+          "text": "Creatinina, RX de tórax alterado, aumento de\nbastões, idade >65 anos."
+        },
+        {
+          "letter": "E",
+          "text": "Nível de consciência, FR, hipotensão, idade >65\nanos."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U019",
+      "content_fingerprint_sha256": "3c2177b9c68aaaf42d77d33f069d411d83c43d8ae84ec086c31ffa7725a55717",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q019",
+          "booklet_type": "01",
+          "question_number": 19,
+          "source_pdf_page": 7,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q020",
+          "booklet_type": "02",
+          "question_number": 20,
+          "source_pdf_page": 24,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q021",
+          "booklet_type": "03",
+          "question_number": 21,
+          "source_pdf_page": 41,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q022",
+          "booklet_type": "04",
+          "question_number": 22,
+          "source_pdf_page": 59,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q020",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A pneumonia comunitária é definida como uma\ninfecção pulmonar adquirida fora do ambiente\nhospitalar. Ela pode ser causada por diversos\nmicrorganismos. Assinale a alternativa que\napresenta os agentes bacterianos mais comuns\nque causam a pneumonia comunitária.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stafilococcus aureus; Haemofilus influenzae;\nChlamídia pneumoniae; Mycoplasma\npneumoniae; Acinetobacter-baumanii."
+        },
+        {
+          "letter": "B",
+          "text": "Streptococcus pneumoniae; Haemofilus\ninfluenzae; Chlamídia pneumoniae; Mycoplasma\npneumoniae."
+        },
+        {
+          "letter": "C",
+          "text": "Stafilococcus aureus; Haemofilus influenzae;\nChlamídia psittaci; Mycoplasma pneumoniae."
+        },
+        {
+          "letter": "D",
+          "text": "Streptococcus pneumoniae; Acinetobacter-\nbaumanii; Chlamídia pneumoniae; Mycoplasma\npneumoniae."
+        },
+        {
+          "letter": "E",
+          "text": "Streptococcus pneumoniae; Acinetobacter-\nbaumanii; Chlamídia psittaci; Mycoplasma\npneumoniae."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U020",
+      "content_fingerprint_sha256": "239a5fc1cea72ca6fa36ab977255a08c1e468a0c09a624d7bccd9f901b11a29a",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q020",
+          "booklet_type": "01",
+          "question_number": 20,
+          "source_pdf_page": 7,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q021",
+          "booklet_type": "02",
+          "question_number": 21,
+          "source_pdf_page": 24,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q022",
+          "booklet_type": "03",
+          "question_number": 22,
+          "source_pdf_page": 42,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q023",
+          "booklet_type": "04",
+          "question_number": 23,
+          "source_pdf_page": 60,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q021",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Em relação aos agentes etiológicos e suas\nrespectivas pneumonias, relacione as colunas e\nassinale a alternativa com a sequência correta.\n1. Pneumonia comunitária.\n2. Pneumonia nosocomial e associada à\nventilação mecânica.\n3. Pneumonia em paciente imunocomprometido.\n( ) Pneumocystis jirovecii.\n( ) Streptococcus pneumoniae; Haemofilus\ninfluenzae; bactérias atípicas.\n( ) Pseudomonas aeruginosa; Stafilococcus\naureus resistente à meticilina; Acinetobacter\nbaumanii.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 – 3 – 1."
+        },
+        {
+          "letter": "B",
+          "text": "1 – 3 – 2."
+        },
+        {
+          "letter": "C",
+          "text": "3 – 1 – 2."
+        },
+        {
+          "letter": "D",
+          "text": "1 – 2 – 3."
+        },
+        {
+          "letter": "E",
+          "text": "3 – 2 – 1."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U021",
+      "content_fingerprint_sha256": "8b8d0fc7e9af12d2469e1314aa3fd148baf856615cfaa081489db97c6bd3224e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q021",
+          "booklet_type": "01",
+          "question_number": 21,
+          "source_pdf_page": 7,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q022",
+          "booklet_type": "02",
+          "question_number": 22,
+          "source_pdf_page": 24,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q023",
+          "booklet_type": "03",
+          "question_number": 23,
+          "source_pdf_page": 42,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q024",
+          "booklet_type": "04",
+          "question_number": 24,
+          "source_pdf_page": 60,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q022",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 24 anos, do sexo masculino, procura\npronto-socorro por queixa de edema em região de\nparótida direita, dor local, mal-estar, febre baixa\nhá 4 dias. Nega outras queixas. Nega\ncomorbidades. O exame físico indica BEG,\ncorado, hidratado, comunicativo, Glasgow 15,\nedema em região de parótida direita ++/4, dor\nlocal. Sem outros sinais flogísticos. Ao realizar\nUS, constata-se edema de parótida direita sem\npresença de cálculos. Exames laboratoriais:\nleucócitos: 5.000; bastões: zero; segmentados:\n55%; PCR: 13; Amilase: 324. Diante desse quadro\nclínico, que indica infecção por caxumba, assinale\na alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Essa doença pode trazer complicações como\nmeningite e pancreatite."
+        },
+        {
+          "letter": "B",
+          "text": "Não existe vacina para profilaxia."
+        },
+        {
+          "letter": "C",
+          "text": "Essa doença deve ser tratada com\nantimicrobiano de amplo espectro."
+        },
+        {
+          "letter": "D",
+          "text": "Paciente deve ser mantido em isolamento\nrespiratório por 60 dias."
+        },
+        {
+          "letter": "E",
+          "text": "É uma doença transmitida por picada de insetos."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U022",
+      "content_fingerprint_sha256": "f3b79563f83142f302d642a5d4915afeed8398ccc8b1464916618eda864e5181",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q022",
+          "booklet_type": "01",
+          "question_number": 22,
+          "source_pdf_page": 8,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q023",
+          "booklet_type": "02",
+          "question_number": 23,
+          "source_pdf_page": 25,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q024",
+          "booklet_type": "03",
+          "question_number": 24,
+          "source_pdf_page": 42,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q025",
+          "booklet_type": "04",
+          "question_number": 25,
+          "source_pdf_page": 60,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q023",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Um paciente procura atendimento, pois coletou\nexames para verificar se tem alguma Doença\nSexualmente Transmissível. Apresenta em\nconsultório os seguintes resultados laboratoriais:\nHBsAg negativo, HBeAg negativo, anti-HBsAg\npositivo, anti-HBeAg negativo, anti-HBcAg IgM\nnegativo, anti-HBcAg IgG negativo, VDRL\nnegativo. De acordo com os resultados\nlaboratoriais, qual é o diagnóstico?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hepatite B aguda."
+        },
+        {
+          "letter": "B",
+          "text": "Hepatite C crônica."
+        },
+        {
+          "letter": "C",
+          "text": "Imunidade vacinal ao HBV."
+        },
+        {
+          "letter": "D",
+          "text": "Hepatite B crônica."
+        },
+        {
+          "letter": "E",
+          "text": "Sífilis."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U023",
+      "content_fingerprint_sha256": "810aa1b7e51fc76a4eff6a8de2a3fe6c56b6a0c3ac63e2d1e7c1fdcd11449ecf",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q023",
+          "booklet_type": "01",
+          "question_number": 23,
+          "source_pdf_page": 8,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q024",
+          "booklet_type": "02",
+          "question_number": 24,
+          "source_pdf_page": 25,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q025",
+          "booklet_type": "03",
+          "question_number": 25,
+          "source_pdf_page": 42,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q026",
+          "booklet_type": "04",
+          "question_number": 26,
+          "source_pdf_page": 60,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q024",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A hipertensão arterial sistêmica é uma doença\ncrônica não transmissível, caracterizada por\npressão arterial elevada persistente. Ela é\nmultifatorial e dependente de fatores genéticos,\nepigenéticos, ambientais e sociais. Assinale a\nalternativa correta em relação à Hipertensão\nArterial Sistêmica.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Alta ingesta de potássio não é considerada fator\nde risco."
+        },
+        {
+          "letter": "B",
+          "text": "Para o diagnóstico, são necessárias 5 aferições,\nna técnica correta, em 5 ocasiões diferentes."
+        },
+        {
+          "letter": "C",
+          "text": "Associação de IECA e bloqueador do receptor de\nangiotensina é benéfica para pacientes com alto\nrisco cardiovascular."
+        },
+        {
+          "letter": "D",
+          "text": "A ingesta de sódio recomendada para indivíduos\nhipertensos é de 5g/dia."
+        },
+        {
+          "letter": "E",
+          "text": "A monoterapia é benéfica para pacientes com\nhipertensão arterial Estágio 1 com risco\ncardiovascular baixo."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U024",
+      "content_fingerprint_sha256": "93e44563b560a969f6e7bdbc1e96d55dffc5cae9692a619397d4f3ca36949628",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q024",
+          "booklet_type": "01",
+          "question_number": 24,
+          "source_pdf_page": 8,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q025",
+          "booklet_type": "02",
+          "question_number": 25,
+          "source_pdf_page": 25,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q026",
+          "booklet_type": "03",
+          "question_number": 26,
+          "source_pdf_page": 43,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q027",
+          "booklet_type": "04",
+          "question_number": 27,
+          "source_pdf_page": 61,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q025",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A pancreatite é uma infecção do pâncreas, que\npode ser aguda ou crônica, e possui diversas\netiologias. Assinale a alternativa correta em\nrelação à pancreatite.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O aumento da amilase é patognomônico."
+        },
+        {
+          "letter": "B",
+          "text": "Colelitíase, etilismo, hipercolesterolemia,\ncaxumba e tabagismo são causas de pancreatite."
+        },
+        {
+          "letter": "C",
+          "text": "O diagnóstico é clínico, não sendo necessária a\nrealização de exames complementares."
+        },
+        {
+          "letter": "D",
+          "text": "O exame padrão ouro para o diagnóstico é o US."
+        },
+        {
+          "letter": "E",
+          "text": "Traumas não causam pancreatite."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U025",
+      "content_fingerprint_sha256": "a8c203f2d819c921e1c48dc8b8806d33e8792619137f8f34f6fa6ce80b034827",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q025",
+          "booklet_type": "01",
+          "question_number": 25,
+          "source_pdf_page": 8,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q026",
+          "booklet_type": "02",
+          "question_number": 26,
+          "source_pdf_page": 25,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q027",
+          "booklet_type": "03",
+          "question_number": 27,
+          "source_pdf_page": 43,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q028",
+          "booklet_type": "04",
+          "question_number": 28,
+          "source_pdf_page": 61,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q026",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Acidente vascular cerebral é uma das principais\ncausas de incapacidade no mundo. Pode ser\nclassificado como isquêmico ou hemorrágico.\nPode ocorrer de causa súbita e se manifesta\natravés de déficits neurológicos. Assinale a\nalternativa correta em relação ao AVC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A trombólise é indicada para pacientes que\nchegam com até 6h do início dos sintomas, caso\nesses pacientes não possuam nenhuma\ncontraindicação."
+        },
+        {
+          "letter": "B",
+          "text": "Os antiagregantes plaquetários devem ser\niniciados antes da realização da tomografia."
+        },
+        {
+          "letter": "C",
+          "text": "Em pacientes com AVC hipertensos,\nconcomitantemente, é fundamental a redução da\npressão arterial sistêmica."
+        },
+        {
+          "letter": "D",
+          "text": "A artéria cerebral posterior é o vaso mais\ncomumente acometido em acidentes vasculares\nisquêmicos."
+        },
+        {
+          "letter": "E",
+          "text": "Os acidentes vasculares isquêmicos são mais\ncomuns do que os hemorrágicos."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U026",
+      "content_fingerprint_sha256": "df51b8c46a8591fe13ab8f479e4b143b5cf510a81d72be00699e4c8f719fe301",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q026",
+          "booklet_type": "01",
+          "question_number": 26,
+          "source_pdf_page": 9,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q027",
+          "booklet_type": "02",
+          "question_number": 27,
+          "source_pdf_page": 26,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q028",
+          "booklet_type": "03",
+          "question_number": 28,
+          "source_pdf_page": 43,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q029",
+          "booklet_type": "04",
+          "question_number": 29,
+          "source_pdf_page": 61,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q027",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A Doença de Parkinson é uma doença\nneurodegenerativa. Ela ocorre pelo depósito de\nsinucleína nos neurônios. Dentre as alternativas a\nseguir, qual medicação NÃO é utilizada no\ntratamento do Parkinson?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Amantadina."
+        },
+        {
+          "letter": "B",
+          "text": "Inibidores da MAO tipo B."
+        },
+        {
+          "letter": "C",
+          "text": "Antipsicóticos."
+        },
+        {
+          "letter": "D",
+          "text": "Agonistas dopaminérgicos."
+        },
+        {
+          "letter": "E",
+          "text": "Inibidores de catelol-O-metiltransferase."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U027",
+      "content_fingerprint_sha256": "1c587380364c533da5fcf9f8e2989e8657af1ddf596ea4eb0737a0377710cf6f",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q027",
+          "booklet_type": "01",
+          "question_number": 27,
+          "source_pdf_page": 9,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q028",
+          "booklet_type": "02",
+          "question_number": 28,
+          "source_pdf_page": 26,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q029",
+          "booklet_type": "03",
+          "question_number": 29,
+          "source_pdf_page": 43,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q030",
+          "booklet_type": "04",
+          "question_number": 30,
+          "source_pdf_page": 61,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q028",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 52 anos, do sexo masculino, dá\nentrada em pronto-socorro por queixa de\ntaquicardia e ansiedade intensa. Refere sensação\nde que seu coração “sairá pela boca”. Nega\noutras queixas. Histórico de HAS, em uso de\nlosartana. O exame físico indica: T: 36ºC;\nFR: 11irpm; FC: 150bpm; PA: 110x80mmhg. REG,\ncorado, hidratado, comunicativo, Glasgow 15. AC\nde difícil ausculta devido à taquicardia, AP sem\nalterações. ECG apresentando FC de 150bpm,\ncomplexo QRS estreito, sem onda T. É realizada\nmanobra vagal sem melhora do quadro. Qual\nmedicação deverá ser administrada conforme o\nprotocolo do ACLS?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Adenosina."
+        },
+        {
+          "letter": "B",
+          "text": "Adrenalina."
+        },
+        {
+          "letter": "C",
+          "text": "Propranolol."
+        },
+        {
+          "letter": "D",
+          "text": "Metoprolol."
+        },
+        {
+          "letter": "E",
+          "text": "Anlodipino."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U028",
+      "content_fingerprint_sha256": "026641002e912cbf7e75e64eda30dc47b73ccd84f76d0fc4d6c7661ce29f35c9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q028",
+          "booklet_type": "01",
+          "question_number": 28,
+          "source_pdf_page": 9,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q029",
+          "booklet_type": "02",
+          "question_number": 29,
+          "source_pdf_page": 26,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q030",
+          "booklet_type": "03",
+          "question_number": 30,
+          "source_pdf_page": 44,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q031",
+          "booklet_type": "04",
+          "question_number": 31,
+          "source_pdf_page": 62,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q029",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A artrite reumatoide é uma doença crônica\ncaracterizada por poliartrite simétrica periférica,\nque não tem causa definida. Acomete mais as\nmulheres e tem incidência entre 25-55 anos de\nidade. Assinale a alternativa correta em relação à\nartrite reumatoide.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É uma doença que é restrita às articulações."
+        },
+        {
+          "letter": "B",
+          "text": "É contraindicado o metotrexato para tratamento."
+        },
+        {
+          "letter": "C",
+          "text": "As articulações mais acometidas são as\ninterfalangianas proximais e as\nmetacarpofalangianas."
+        },
+        {
+          "letter": "D",
+          "text": "Os nódulos de Schomorl são achados comuns."
+        },
+        {
+          "letter": "E",
+          "text": "Para diagnóstico, é necessária a realização de\nRM articular."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U029",
+      "content_fingerprint_sha256": "b6e9d71b0ff32ff394dc8e57fdfa0daab3c1e1ffd7d05a70dc867fadbcc33a1e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q029",
+          "booklet_type": "01",
+          "question_number": 29,
+          "source_pdf_page": 9,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q030",
+          "booklet_type": "02",
+          "question_number": 30,
+          "source_pdf_page": 26,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q031",
+          "booklet_type": "03",
+          "question_number": 31,
+          "source_pdf_page": 44,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q032",
+          "booklet_type": "04",
+          "question_number": 32,
+          "source_pdf_page": 62,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q030",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A espondilite anquilosante é uma doença do\ngrupo das espondiloartrites. Tem maior\nprevalência em homens e ocorre geralmente entre\na segunda e a terceira década de vida. Assinale a\nalternativa correta em relação à espondilite\nanquilosante.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É uma doença que é restrita às articulações."
+        },
+        {
+          "letter": "B",
+          "text": "O teste de Schober modificado é uma ferramenta\nimportante para avaliação nessa doença."
+        },
+        {
+          "letter": "C",
+          "text": "Não tem associação com doenças inflamatórias\nintestinais."
+        },
+        {
+          "letter": "D",
+          "text": "Nódulos de Heberden e Bouchard são achados\nclínicos comuns."
+        },
+        {
+          "letter": "E",
+          "text": "Não tem correlação com o antígeno de\nhistocompatibilidade HLA-B27."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U030",
+      "content_fingerprint_sha256": "879cb904417b3724c99a4955e0ece8ee9c3c2b1f13bcc990bf80966482aeece0",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q030",
+          "booklet_type": "01",
+          "question_number": 30,
+          "source_pdf_page": 9,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q031",
+          "booklet_type": "02",
+          "question_number": 31,
+          "source_pdf_page": 26,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q032",
+          "booklet_type": "03",
+          "question_number": 32,
+          "source_pdf_page": 44,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q033",
+          "booklet_type": "04",
+          "question_number": 33,
+          "source_pdf_page": 62,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q031",
+      "subject": "Conhecimentos Específicos",
+      "statement": "As doenças inflamatórias intestinais pertencem\nao conjunto de doenças crônicas autoimunes. As\nduas principais são Doença de Chron e Retocolite\nUlcerativa. Em relação à Doença de Chron e à\nRCU, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É mais comum encontrar espondilite\nanquilosante em portadores de Retocolite\nUlcerativa."
+        },
+        {
+          "letter": "B",
+          "text": "Ulcerações aftoides e abscesso de criptas com\nagregados indefinidos de macrófagos, que\nformam granulomas não caseosos em todas as\ncamadas da parede intestinal, são achados\nmicroscópicos patognomônicos de Retocolite\nUlcerativa."
+        },
+        {
+          "letter": "C",
+          "text": "Ao contrário da Doença de Chron, a Retocolite\nUlcerativa é um processo inflamatório transmural."
+        },
+        {
+          "letter": "D",
+          "text": "O eritema nodoso é a manifestação\ndermatológica mais comum em pacientes com\nDoença Inflamatória Intestinal."
+        },
+        {
+          "letter": "E",
+          "text": "Não são observadas manifestações oculares em\npacientes com doença inflamatória intestinal."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U031",
+      "content_fingerprint_sha256": "241bf2c53d93dc4d4e316d11fad238ccffe5207bc554e6fd8ee12cb64f19a3e2",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q031",
+          "booklet_type": "01",
+          "question_number": 31,
+          "source_pdf_page": 10,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q032",
+          "booklet_type": "02",
+          "question_number": 32,
+          "source_pdf_page": 27,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q033",
+          "booklet_type": "03",
+          "question_number": 33,
+          "source_pdf_page": 44,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q034",
+          "booklet_type": "04",
+          "question_number": 34,
+          "source_pdf_page": 62,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q032",
+      "subject": "Conhecimentos Específicos",
+      "statement": "O delirium é um estado confusional agudo. Ele\nresulta de distúrbios difusos nas regiões corticais\ne subcorticais do cérebro. Em relação ao delirium,\nassinale a alternativa INCORRETA.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cateterismo vesical, contensão física, privação\nsensitiva e de sono, acréscimo de 3 ou mais\nmedicamentos novos são fatores de risco\nhospitalares."
+        },
+        {
+          "letter": "B",
+          "text": "Paciente com demência preexistente é\nsusceptível a episódio de delirium."
+        },
+        {
+          "letter": "C",
+          "text": "O diagnóstico é clínico. Uma ferramenta muito\nutilizada para o rastreamento é o CAM (método\nde avaliação de confusão)."
+        },
+        {
+          "letter": "D",
+          "text": "Hospitalização, distúrbio metabólico, intoxicação\ne infecção são causas comuns."
+        },
+        {
+          "letter": "E",
+          "text": "O tratamento farmacêutico é o único eficaz."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U032",
+      "content_fingerprint_sha256": "d2005a8fd5f628d56bdd1af55591bbe652c3c972f9a10d82755551b3082d27e1",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q032",
+          "booklet_type": "01",
+          "question_number": 32,
+          "source_pdf_page": 10,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q033",
+          "booklet_type": "02",
+          "question_number": 33,
+          "source_pdf_page": 27,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q034",
+          "booklet_type": "03",
+          "question_number": 34,
+          "source_pdf_page": 44,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q035",
+          "booklet_type": "04",
+          "question_number": 35,
+          "source_pdf_page": 62,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q033",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Hemorragia digestiva é um distúrbio\ngastrointestinal responsável por grande número\nde internações. Com o passar dos anos, a\nincidência dessa doença vem diminuindo devido\nao surgimento de novas drogas e exames\nlaboratoriais mais modernos. Em relação à\nhemorragia digestiva, assinale a alternativa\nINCORRETA.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Etilismo é fator de risco para lacerações mallory-\nweiss."
+        },
+        {
+          "letter": "B",
+          "text": "Úlceras pépticas são as principais causas de\nhemorragia digestiva alta."
+        },
+        {
+          "letter": "C",
+          "text": "Hemorragias, fissuras e doença diverticular são\nas causas mais comuns de hemorragia digestiva\nbaixa."
+        },
+        {
+          "letter": "D",
+          "text": "O tratamento mais eficaz de hemorragia digestiva\nsão inibidores de bomba de prótons via oral."
+        },
+        {
+          "letter": "E",
+          "text": "A combinação de tratamento endoscópico e\nclínico é mais eficaz para varizes esofágicas do\nque um deles isolado."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U033",
+      "content_fingerprint_sha256": "e372b6a8b41d326b96cde0fbc8b4e1b17a955d324f4665ceb465670b8ae49644",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q033",
+          "booklet_type": "01",
+          "question_number": 33,
+          "source_pdf_page": 10,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q034",
+          "booklet_type": "02",
+          "question_number": 34,
+          "source_pdf_page": 27,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q035",
+          "booklet_type": "03",
+          "question_number": 35,
+          "source_pdf_page": 45,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q036",
+          "booklet_type": "04",
+          "question_number": 36,
+          "source_pdf_page": 63,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q034",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A infecção do trato urinário é muito comum. Ela\npode ser dividida entre uretrite, cistite e\npielonefrite. O sintoma mais comum é a disúria,\npodendo ter outros sintomas associados\ndependendo do local de acometimento. Assinale a\nalternativa correta em relação às infecções de\ntrato urinário.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os bacilos gram-negativos são responsáveis pela\nmaior parte das infecções de urina."
+        },
+        {
+          "letter": "B",
+          "text": "Leveduras não causam infecções de urina\ncomplicadas."
+        },
+        {
+          "letter": "C",
+          "text": "Os antibióticos de primeira escolha para uretrites\nsão as quinolonas."
+        },
+        {
+          "letter": "D",
+          "text": "Os antibióticos beta-lactâmicos são\ncontraindicados para o tratamento de cistites."
+        },
+        {
+          "letter": "E",
+          "text": "É mais comum acometer homens do que\nmulheres."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U034",
+      "content_fingerprint_sha256": "5420e2dc3fc8b722edd742442236c62c593be1361f1dbac3510aa0332ae1579e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q034",
+          "booklet_type": "01",
+          "question_number": 34,
+          "source_pdf_page": 10,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q035",
+          "booklet_type": "02",
+          "question_number": 35,
+          "source_pdf_page": 27,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q036",
+          "booklet_type": "03",
+          "question_number": 36,
+          "source_pdf_page": 45,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q037",
+          "booklet_type": "04",
+          "question_number": 37,
+          "source_pdf_page": 63,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q035",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 78 anos procura ajuda em pronto-\nsocorro por taquicardia e mal-estar há 5 dias. O\nplantonista solicita um ECG de 12 derivações e\nsão visualizadas ondas de padrão serrilhado e FC\n155bpm. Diante desse quadro clínico, qual é o\nprovável diagnóstico e conduta?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Infarto agudo do miocárdio e angioplastia."
+        },
+        {
+          "letter": "B",
+          "text": "Fibrilação atrial e amiodarona."
+        },
+        {
+          "letter": "C",
+          "text": "Taquicardia supraventricular e adenosina."
+        },
+        {
+          "letter": "D",
+          "text": "Flutter atrial e amiodarona."
+        },
+        {
+          "letter": "E",
+          "text": "Miocardite e nitroprussiato."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U035",
+      "content_fingerprint_sha256": "c0d57a0e81c03ad0fdb8457cc31764bf7f79a1c56ba9486098b34b98cb9413b9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q035",
+          "booklet_type": "01",
+          "question_number": 35,
+          "source_pdf_page": 10,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q036",
+          "booklet_type": "02",
+          "question_number": 36,
+          "source_pdf_page": 27,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q037",
+          "booklet_type": "03",
+          "question_number": 37,
+          "source_pdf_page": 45,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q038",
+          "booklet_type": "04",
+          "question_number": 38,
+          "source_pdf_page": 63,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q036",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A fibrilação atrial é uma cardiopatia caracterizada\npor ativação atrial desorganizada, rápida e\nirregular, associada à perda de contração atrial e\nde frequência ventricular. Diabetes, hipertensão\narterial sistêmica e obesidade são fatores de\nrisco. Além disso, a chance de um acidente\nvascular cerebral aumenta em 5x quando o\npaciente é portador de FA. Com isso há indicação\nde anticoagulação para alguns pacientes. Para\navaliar o risco de eventos tromboembólicos, tem-\nse o escore CHA2DS2-VASc. Assinale a\nalternativa que apresenta os fatores que são\navaliados nesse escore.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Insuficiência cardíaca congestiva, hipertensão,\nidade maior que 75 anos, DM, AVC/AIT ou\ntromboembolismo e doença vascular, idade 65-\n74 anos e sexo feminino."
+        },
+        {
+          "letter": "B",
+          "text": "Insuficiência cardíaca congestiva, insuficiência\nhepática, albumina, DM, AVC/AIT ou\ntromboembolismo e doença vascular, idade 65-\n74 anos e sexo feminino."
+        },
+        {
+          "letter": "C",
+          "text": "Insuficiência cardíaca congestiva, hipertensão,\nalbumina, DM, IAM, idade 65-74 anos e sexo\nmasculino."
+        },
+        {
+          "letter": "D",
+          "text": "Insuficiência cardíaca congestiva, hipertensão,\nidade maior que 75 anos, DM, AVC/AIT ou\ntromboembolismo e doença vascular, idade 65-\n74 anos e sexo masculino."
+        },
+        {
+          "letter": "E",
+          "text": "Insuficiência cardíaca congestiva, hipertensão,\nIAM, DM, albumina, idade 65-74 anos e sexo\nfeminino."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U036",
+      "content_fingerprint_sha256": "18a2de4c6e836bbaa9b93b2b3b5e710d79d5dc140d205c3d4f7d3ca5f96296c9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q036",
+          "booklet_type": "01",
+          "question_number": 36,
+          "source_pdf_page": 11,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q037",
+          "booklet_type": "02",
+          "question_number": 37,
+          "source_pdf_page": 28,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q038",
+          "booklet_type": "03",
+          "question_number": 38,
+          "source_pdf_page": 45,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q039",
+          "booklet_type": "04",
+          "question_number": 39,
+          "source_pdf_page": 63,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q037",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 19 anos procura ajuda em pronto-\nsocorro por quadro de taquicardia, fadiga,\ndispneia aos moderados esforços e desconforto\ntorácico há 7 dias. Refere quadro de amigdalite há\n2 semanas. Nega comorbidades e outras queixas.\nFoi solicitado ECG que indicou\nsupradesnivelamento em derivação dIII e aVF,\ncom enzimas cardíacas elevadas. Diante do\nquadro clínico exposto, assinale a alternativa\ncorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trata-se de um caso de miocardite viral."
+        },
+        {
+          "letter": "B",
+          "text": "Trata-se de um caso de fibrilação atrial."
+        },
+        {
+          "letter": "C",
+          "text": "Trata-se de um caso de flutter atrial."
+        },
+        {
+          "letter": "D",
+          "text": "Trata-se de um caso de insuficiência aórtica."
+        },
+        {
+          "letter": "E",
+          "text": "Trata-se de um caso de hipertensão pulmonar."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U037",
+      "content_fingerprint_sha256": "074c9367b7d3d28026f8711c7ec06caae7c784362786dc3ae0a712ca8f0185f1",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q037",
+          "booklet_type": "01",
+          "question_number": 37,
+          "source_pdf_page": 11,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q038",
+          "booklet_type": "02",
+          "question_number": 38,
+          "source_pdf_page": 28,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q039",
+          "booklet_type": "03",
+          "question_number": 39,
+          "source_pdf_page": 45,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q040",
+          "booklet_type": "04",
+          "question_number": 40,
+          "source_pdf_page": 63,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q038",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A doença pulmonar obstrutiva crônica é\ncaracterizada por fluxo aéreo limitado não\ntotalmente reversível, associado a sintomas\nrespiratórios persistentes. Ela inclui a presença\nde enfisema, o qual é caracterizado por destruição\nde alvéolos e dilatação de espaços aéreos.\nAssinale a alternativa correta referente a essa\ndoença.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "É comum encontrar redução de VEF1 e aumento\nde VEF1/CVF na espirometria de um paciente\ncom DPOC."
+        },
+        {
+          "letter": "B",
+          "text": "Os antagonistas de receptores de leucotrienos\nsão medicações de primeira escolha para tratar\nas exacerbações."
+        },
+        {
+          "letter": "C",
+          "text": "O enfisema panlobular é o tipo mais frequente\nassociado ao tabagismo."
+        },
+        {
+          "letter": "D",
+          "text": "Pacientes classificados em GOLD 1 tem extenso\nenfisema pulmonar."
+        },
+        {
+          "letter": "E",
+          "text": "A deficiência de alfa1-antitripsina é um fator de\nrisco para a DPOC."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U038",
+      "content_fingerprint_sha256": "c0044de5067c8d87f2639214cfb2db711cdabbc7074fb0b3e0aa19ec9f3cc9e0",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q038",
+          "booklet_type": "01",
+          "question_number": 38,
+          "source_pdf_page": 11,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q039",
+          "booklet_type": "02",
+          "question_number": 39,
+          "source_pdf_page": 28,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q040",
+          "booklet_type": "03",
+          "question_number": 40,
+          "source_pdf_page": 46,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q041",
+          "booklet_type": "04",
+          "question_number": 41,
+          "source_pdf_page": 64,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q039",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A calculose renal, ou nefrolitíase, é uma condição\nmuito comum, caracterizada por intensa dor. É\nmais comum em homens brancos e está\namplamente ligada à dieta alimentar que o\npaciente adota. Em relação à calculose renal,\nassinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os cálculos de cistina somente ocorrem quando\no trato urinário superior está infectado por\nbactérias produtoras de urease."
+        },
+        {
+          "letter": "B",
+          "text": "Os cálculos de ácido úrico são mais comuns em\npacientes com hiperparatireoidismo."
+        },
+        {
+          "letter": "C",
+          "text": "O exame padrão ouro para o diagnóstico é a\nultrassonografia."
+        },
+        {
+          "letter": "D",
+          "text": "A prevenção de cálculos de cálcio pode ser feita\ncom uma dieta rica em frutas e legumes que\naumentam o citrato urinário."
+        },
+        {
+          "letter": "E",
+          "text": "A alteração mais comum no exame de urina em\nnefrolitíase é a leucocitúria."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U039",
+      "content_fingerprint_sha256": "1e04d60cff975d927551134f6e84f46b2b4f473d9fdfb1ff6b83a1caabc328a1",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q039",
+          "booklet_type": "01",
+          "question_number": 39,
+          "source_pdf_page": 11,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q040",
+          "booklet_type": "02",
+          "question_number": 40,
+          "source_pdf_page": 28,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q041",
+          "booklet_type": "03",
+          "question_number": 41,
+          "source_pdf_page": 46,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q042",
+          "booklet_type": "04",
+          "question_number": 42,
+          "source_pdf_page": 64,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q040",
+      "subject": "Conhecimentos Específicos",
+      "statement": "O pâncreas é um órgão responsável pela\nprodução de diversas enzimas incluindo as\nenzimas digestivas e a insulina. A inflamação do\npâncreas é conhecida como pancreatite. Assinale\na alternativa INCORRETA a respeito dessa\ninflamação.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A pancreatite aguda pode ser induzida por álcool,\nfármacos, cálculos biliares e fatores metabólicos."
+        },
+        {
+          "letter": "B",
+          "text": "Dor abdominal típica em epigástrio e elevação de\n3x ou mais do nível sérico de lipase e/ou amilase\nsão dados suficientes para fechar o diagnóstico\nde pancreatite."
+        },
+        {
+          "letter": "C",
+          "text": "Idade maior que 60 anos e obesidade são fatores\nde risco para pancreatite."
+        },
+        {
+          "letter": "D",
+          "text": "O tratamento é baseado em hidratação,\nantibioticoterapia e dieta rica em gorduras."
+        },
+        {
+          "letter": "E",
+          "text": "Paciente com pancreatite crônica pode\napresentar níveis séricos normais de amilase."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U040",
+      "content_fingerprint_sha256": "eb46ce2bc727c2d161ca1f88f144c67b96df7d61bac283b0355a9f8c0fffe162",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q040",
+          "booklet_type": "01",
+          "question_number": 40,
+          "source_pdf_page": 12,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q041",
+          "booklet_type": "02",
+          "question_number": 41,
+          "source_pdf_page": 29,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q042",
+          "booklet_type": "03",
+          "question_number": 42,
+          "source_pdf_page": 46,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q043",
+          "booklet_type": "04",
+          "question_number": 43,
+          "source_pdf_page": 64,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q041",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A tireoide é uma glândula que produz os\nhormônios tireoideanos, que ajudam a manter a\nhomeostase termogênica e metabólica no adulto.\nA deficiência na produção de hormônios da\ntireoide é definida como hipotireoidismo. A esse\nrespeito, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A deficiência de magnésio é a principal causa de\nhipotireoidismo no mundo."
+        },
+        {
+          "letter": "B",
+          "text": "Taquicardia, alopecia difusa e mixedema são\nsinais comuns de hipotireoidismo."
+        },
+        {
+          "letter": "C",
+          "text": "O metimazol é o fármaco de primeira escolha\npara o tratamento de hipotireoidismo."
+        },
+        {
+          "letter": "D",
+          "text": "O tratamento com iodo radioativo é mais eficaz\ndo que o medicamentoso."
+        },
+        {
+          "letter": "E",
+          "text": "A tireoidite de Hashimoto é uma doença\nautoimune, incomum em crianças."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U041",
+      "content_fingerprint_sha256": "7e46c3447daf8a337f50a2e8ced2ebad0eccf0ce78ebb35db7d6940ef3119446",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q041",
+          "booklet_type": "01",
+          "question_number": 41,
+          "source_pdf_page": 12,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q042",
+          "booklet_type": "02",
+          "question_number": 42,
+          "source_pdf_page": 29,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q043",
+          "booklet_type": "03",
+          "question_number": 43,
+          "source_pdf_page": 46,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q044",
+          "booklet_type": "04",
+          "question_number": 44,
+          "source_pdf_page": 64,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q042",
+      "subject": "Conhecimentos Específicos",
+      "statement": "O hipertireoidismo é a condição de função\ntireoidiana excessiva, podendo levar o paciente a\num estado de tireotoxicose. Em relação ao\nhipertireoidismo, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A deficiência de iodo é a principal causa de\nhipertireoidismo no mundo."
+        },
+        {
+          "letter": "B",
+          "text": "A levotiroxina é o tratamento de primeira escolha\npara o hipertireoidismo."
+        },
+        {
+          "letter": "C",
+          "text": "O metimazol é um fármaco antitireoidiano\nutilizado para o tratamento de hipertireoidismo.\nEle inibe a função da TPO, reduzindo a oxidação\ne a organificação do iodo."
+        },
+        {
+          "letter": "D",
+          "text": "Pacientes com doença de Graves não se\nbeneficiam com o tratamento de iodo radioativo."
+        },
+        {
+          "letter": "E",
+          "text": "Cansaço, queda de cabelo e constipação\nintestinal são sintomas clássicos de doença de\nGraves."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U042",
+      "content_fingerprint_sha256": "d21f24b63151c9c39ab913aabd28d912a1ec9e51db528c9019095cbf66de79ad",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q042",
+          "booklet_type": "01",
+          "question_number": 42,
+          "source_pdf_page": 12,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q043",
+          "booklet_type": "02",
+          "question_number": 43,
+          "source_pdf_page": 29,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q044",
+          "booklet_type": "03",
+          "question_number": 44,
+          "source_pdf_page": 47,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q045",
+          "booklet_type": "04",
+          "question_number": 45,
+          "source_pdf_page": 65,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q043",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A cetoacidose diabética é uma condição grave,\nque pode levar o paciente à morte. Nesse caso, o\npaciente apresenta náuseas, vômito, dor\nabdominal-taquipneia. Assinale a alternativa que\nNÃO apresenta um evento desencadeante de\ncetoacidose diabética.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Administração inadequada de insulina."
+        },
+        {
+          "letter": "B",
+          "text": "Quadros infecciosos."
+        },
+        {
+          "letter": "C",
+          "text": "Ingesta de drogas ilícitas."
+        },
+        {
+          "letter": "D",
+          "text": "Infarto agudo do miocárdio."
+        },
+        {
+          "letter": "E",
+          "text": "Alta ingesta de proteínas."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U043",
+      "content_fingerprint_sha256": "1eb07ab9736417d6c054f187cce413c8ddaecddc177f5dc8a97d6176c990c728",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q043",
+          "booklet_type": "01",
+          "question_number": 43,
+          "source_pdf_page": 12,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q044",
+          "booklet_type": "02",
+          "question_number": 44,
+          "source_pdf_page": 29,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q045",
+          "booklet_type": "03",
+          "question_number": 45,
+          "source_pdf_page": 47,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q046",
+          "booklet_type": "04",
+          "question_number": 46,
+          "source_pdf_page": 65,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q044",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente procura ajuda em pronto-socorro por\nqueixa de dor abdominal e vômito há 1 dia. Ele\nrefere que, há 1 dia, fez ingesta de 15\ncomprimidos de paracetamol de 750mg, pois\nestava com muita dor de cabeça. Qual medicação\nvocê deve administrar em seu paciente para\nreverter o quadro clínico?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "N-acetilcisteína."
+        },
+        {
+          "letter": "B",
+          "text": "Bicarbonato de sódio."
+        },
+        {
+          "letter": "C",
+          "text": "Nitroprussiato."
+        },
+        {
+          "letter": "D",
+          "text": "Benzodiazepénicos."
+        },
+        {
+          "letter": "E",
+          "text": "Anti-inflamatórios não esteroidais."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U044",
+      "content_fingerprint_sha256": "e1dc1044ff5273f4df4a74d7768b94b0263862436cdab0115c186f1a41864e7c",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q044",
+          "booklet_type": "01",
+          "question_number": 44,
+          "source_pdf_page": 12,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q045",
+          "booklet_type": "02",
+          "question_number": 45,
+          "source_pdf_page": 29,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q046",
+          "booklet_type": "03",
+          "question_number": 46,
+          "source_pdf_page": 47,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q047",
+          "booklet_type": "04",
+          "question_number": 47,
+          "source_pdf_page": 65,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q045",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 24 anos é levada ao pronto-socorro\npor tentativa de suicídio, fez uso de 2 frascos de\nclonazepam 2,5mg/ml há 1 hora. Ela se apresenta\nsonolenta e com confusão mental. Qual\nmedicação você deve administrar nessa paciente\npara reverter o quadro clínico?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Flumazenil."
+        },
+        {
+          "letter": "B",
+          "text": "Neostigmina."
+        },
+        {
+          "letter": "C",
+          "text": "N-acetilcisteína."
+        },
+        {
+          "letter": "D",
+          "text": "Atropina."
+        },
+        {
+          "letter": "E",
+          "text": "Naloxona."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U045",
+      "content_fingerprint_sha256": "e5a30b3a1568ac9f77f4b4ea071423dda3a4a105c61cb5e6faa9869bcb89f1ed",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q045",
+          "booklet_type": "01",
+          "question_number": 45,
+          "source_pdf_page": 13,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q046",
+          "booklet_type": "02",
+          "question_number": 46,
+          "source_pdf_page": 30,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q047",
+          "booklet_type": "03",
+          "question_number": 47,
+          "source_pdf_page": 47,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q048",
+          "booklet_type": "04",
+          "question_number": 48,
+          "source_pdf_page": 65,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q046",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Paciente de 32 anos é trazida ao pronto-socorro\npor familiares, por quadro de confusão mental,\ndispneia e sonolência, após ingestão de 3 frascos\nde xarope de codeína, que estava utilizando para\ntratamento de tosse. Qual medicação você deve\nadministrar nessa paciente para reverter o quadro\nclínico?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Neostigmina."
+        },
+        {
+          "letter": "B",
+          "text": "Naloxona."
+        },
+        {
+          "letter": "C",
+          "text": "Benzodiazepínicos."
+        },
+        {
+          "letter": "D",
+          "text": "Bicarbonato de sódio."
+        },
+        {
+          "letter": "E",
+          "text": "Anti-inflamatórios não esteroidais."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U046",
+      "content_fingerprint_sha256": "a81375babcda77d6e49574b8f40a6946da74b43235052acc6d93955a9d99cfd0",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q046",
+          "booklet_type": "01",
+          "question_number": 46,
+          "source_pdf_page": 13,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q047",
+          "booklet_type": "02",
+          "question_number": 47,
+          "source_pdf_page": 30,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q048",
+          "booklet_type": "03",
+          "question_number": 48,
+          "source_pdf_page": 47,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q049",
+          "booklet_type": "04",
+          "question_number": 49,
+          "source_pdf_page": 65,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q047",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A doença de Alzheimer acomete, principalmente,\npacientes com mais de 70 anos e com histórico\nfamiliar para a doença. A respeito da doença de\nAlzheimer, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O tratamento visa promover a cura do paciente."
+        },
+        {
+          "letter": "B",
+          "text": "Os primeiros sinais surgem com alterações\nmotoras significativas."
+        },
+        {
+          "letter": "C",
+          "text": "No estágio final, há perda de julgamento crítico,\nde raciocínio e alteração do sono e da vigília."
+        },
+        {
+          "letter": "D",
+          "text": "Na ressonância nuclear magnética de crânio,\npode-se observar a presença de corpos de Lewy\nna substância nigrans."
+        },
+        {
+          "letter": "E",
+          "text": "A medicação de primeira escolha para o\ntratamento é a levodopa."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U047",
+      "content_fingerprint_sha256": "ffb507d69cffb2b9825c412d39dd4ca503b63e327a6ac26de398deda44f3aa2d",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q047",
+          "booklet_type": "01",
+          "question_number": 47,
+          "source_pdf_page": 13,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q048",
+          "booklet_type": "02",
+          "question_number": 48,
+          "source_pdf_page": 30,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q049",
+          "booklet_type": "03",
+          "question_number": 49,
+          "source_pdf_page": 47,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q050",
+          "booklet_type": "04",
+          "question_number": 50,
+          "source_pdf_page": 65,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q048",
+      "subject": "Conhecimentos Específicos",
+      "statement": "Assinale a alternativa que apresenta\ncontraindicação para a trombólise de um paciente\ncom AVC.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Infarto agudo do miocárdio há 10 anos."
+        },
+        {
+          "letter": "B",
+          "text": "Ausência de hemorragia intracraniana."
+        },
+        {
+          "letter": "C",
+          "text": "Idade superior a 18 anos."
+        },
+        {
+          "letter": "D",
+          "text": "Cirurgia cardíaca há 5 dias."
+        },
+        {
+          "letter": "E",
+          "text": "Intervalo de tempo de até 4 horas e meia do\ninício dos sintomas até o momento da\nadministração do fármaco."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U048",
+      "content_fingerprint_sha256": "bc7bfec9a026b6a4e1035be4ac6eaf3244be496eff7ec5b3f50deec936f10716",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q048",
+          "booklet_type": "01",
+          "question_number": 48,
+          "source_pdf_page": 13,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q049",
+          "booklet_type": "02",
+          "question_number": 49,
+          "source_pdf_page": 30,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q050",
+          "booklet_type": "03",
+          "question_number": 50,
+          "source_pdf_page": 48,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q011",
+          "booklet_type": "04",
+          "question_number": 11,
+          "source_pdf_page": 57,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q049",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A cirrose hepática é uma doença caracterizada\npor fibrose do fígado, tem diversas manifestações\nclínicas e pode ser causada por etilismo crônico,\nhepatites virais, hepatites autoimunes, dentre\noutros. Assinale a alternativa que NÃO apresenta\numa complicação da cirrose hepática.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trombocitose."
+        },
+        {
+          "letter": "B",
+          "text": "Varizes esofágicas."
+        },
+        {
+          "letter": "C",
+          "text": "Anemia."
+        },
+        {
+          "letter": "D",
+          "text": "Osteopenia."
+        },
+        {
+          "letter": "E",
+          "text": "Desnutrição."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U049",
+      "content_fingerprint_sha256": "fbce0201de463e5c8ab736b18fcc847c30b3672fe011bb50861e9ee208575f9f",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q049",
+          "booklet_type": "01",
+          "question_number": 49,
+          "source_pdf_page": 13,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q050",
+          "booklet_type": "02",
+          "question_number": 50,
+          "source_pdf_page": 30,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q011",
+          "booklet_type": "03",
+          "question_number": 11,
+          "source_pdf_page": 39,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q012",
+          "booklet_type": "04",
+          "question_number": 12,
+          "source_pdf_page": 57,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    },
+    {
+      "underlined_spans": [],
+      "id": "PMGO-2022-CG-T01-Q050",
+      "subject": "Conhecimentos Específicos",
+      "statement": "A asma é uma síndrome respiratória caracterizada\npor obstrução de vias aéreas. Em relação ao\ntratamento da asma, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A asma leve intermitente é tratada com\nmonoterapia de corticoides inalatórios em altas\ndoses."
+        },
+        {
+          "letter": "B",
+          "text": "A asma leve persistente é tratada com\nmonoterapia de beta-agonistas de curta duração."
+        },
+        {
+          "letter": "C",
+          "text": "A asma moderada persistente é tratada com\ncorticoides inalatórios de altas doses, beta-\nagonista de longa duração e corticoide oral."
+        },
+        {
+          "letter": "D",
+          "text": "A asma grave persistente é tratada com\nmonoterapia de corticoides inalatórios."
+        },
+        {
+          "letter": "E",
+          "text": "A asma grave persistente é tratada com\ncorticoides inalatórios de altas doses, beta-\nagonistas de longa e de curta duração."
+        }
+      ],
+      "answer": null,
+      "answer_status": "NOT_IN_UPLOADED_PDF",
+      "extraction_status": "EXTRACTED_STRUCTURE_CHECKED_NOT_EDITORIALLY_VALIDATED",
+      "canonical_id": "PMGO-CG-2022-U050",
+      "content_fingerprint_sha256": "21043062631f3a9913800d07831d97dd7ff0597c7f3ce1148bdd850875e3c265",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q050",
+          "booklet_type": "01",
+          "question_number": 50,
+          "source_pdf_page": 13,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q011",
+          "booklet_type": "02",
+          "question_number": 11,
+          "source_pdf_page": 22,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q012",
+          "booklet_type": "03",
+          "question_number": 12,
+          "source_pdf_page": 39,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q013",
+          "booklet_type": "04",
+          "question_number": 13,
+          "source_pdf_page": 57,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ]
+    }
+  ],
+  "discursive_questions": [
+    {
+      "canonical_id": "PMGO-CG-2022-DISC-001",
+      "statement": "Pneumonia é definida como infecção dos pulmões. Ela ocorre pela penetração de agentes infecciosos ou\nirritantes nos alvéolos, onde ocorrem as trocas gasosas. Diante do exposto, defina pneumonia adquirida\nna comunidade, pneumonia nosocomial e pneumonia associada à ventilação mecânica. Indique os\nprincipais agentes etiológicos da pneumonia adquirida na comunidade, da pneumonia nosocomial, da\npneumonia associada à ventilação mecânica e como é determinado seu tratamento, dando exemplo de\numa medicação. Defina a CRB-65, aponte seus critérios e descreva como o seu escore é interpretado.",
+      "occurrences": [
+        {
+          "booklet_type": "01",
+          "source_pdf_page": 15,
+          "number": 1
+        },
+        {
+          "booklet_type": "02",
+          "source_pdf_page": 32,
+          "number": 1
+        },
+        {
+          "booklet_type": "03",
+          "source_pdf_page": 50,
+          "number": 1
+        },
+        {
+          "booklet_type": "04",
+          "source_pdf_page": 67,
+          "number": 1
+        }
+      ]
+    }
+  ]
+}

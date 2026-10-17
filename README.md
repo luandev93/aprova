@@ -22,6 +22,8 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |
 
+**Conteúdo já estruturado:** [37 questões médicas completas](content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json), com 185 alternativas e gabarito histórico conciliado. [Refinamento pelo edital e pendências](docs/pmpe-qom-clinica-geral-2026/PMGO_STAGING.md). Lote editorial em revisão, sem publicação.
+
 [**Abrir painel do curso →**](docs/pmpe-qom-clinica-geral-2026/README.md)
 
 [Status](docs/STATUS.md) · [Handoff](docs/HANDOFF.md) · [Especificação](docs/pmpe-qom-clinica-geral-2026/SPEC.md) · [Matriz do edital](docs/pmpe-qom-clinica-geral-2026/EDITAL_MATRIX.md)

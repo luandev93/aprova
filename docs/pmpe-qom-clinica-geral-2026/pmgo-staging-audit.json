@@ -1,0 +1,4320 @@
+{
+  "checkpoint": "046",
+  "status": "EDITORIAL_STAGING_NOT_RELEASE",
+  "manifest": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+  "uploaded_pdf_sha256": "497bacad962784765e258d5683d17a4c9d01d56c71a56363f149183f5805b0a9",
+  "extraction_sha256": "8de3ecead50fba6c6bfdd5087485ef574b2de15076340faa9fed96ec15c90909",
+  "uploaded_key_source_id": "SRC-105",
+  "uploaded_key_sha256": "26d0218ca5ad368c56bc9391e9b4c163b5ffae29e4c738a0b638b130cfc825af",
+  "uploaded_key_proves_final_version": false,
+  "historical_final_key_source_id": "SRC-006",
+  "key_comparison": "ALL_50_MATCH_CATALOGED_PRIMARY_FINAL_KEY",
+  "edital_source_ids": [
+    "SRC-001",
+    "SRC-015"
+  ],
+  "matrix_status": "NOT_FROZEN",
+  "independent_review": "NOT_RUN",
+  "clinical_currency": "PENDING",
+  "rights_status": "REVIEW_REQUIRED",
+  "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+  "database_import": "NOT_RUN",
+  "published": false,
+  "approved_count": 0,
+  "records": [
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q001",
+      "canonical_id": "PMGO-CG-2022-U001",
+      "question_number": 1,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "ea6dcaceff29a3f9acecd834c155e91ecf23b8f0455c904c4af0784a51e76c1a",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q001",
+          "booklet_type": "01",
+          "question_number": 1,
+          "source_pdf_page": 2,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q002",
+          "booklet_type": "02",
+          "question_number": 2,
+          "source_pdf_page": 19,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q003",
+          "booklet_type": "03",
+          "question_number": 3,
+          "source_pdf_page": 37,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q004",
+          "booklet_type": "04",
+          "question_number": 4,
+          "source_pdf_page": 55,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q002",
+      "canonical_id": "PMGO-CG-2022-U002",
+      "question_number": 2,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "44f4ae02f10b58d9b0e378aa75200251971a7be72f2bcf805b9010cff1e8c2b9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q002",
+          "booklet_type": "01",
+          "question_number": 2,
+          "source_pdf_page": 2,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q003",
+          "booklet_type": "02",
+          "question_number": 3,
+          "source_pdf_page": 20,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q004",
+          "booklet_type": "03",
+          "question_number": 4,
+          "source_pdf_page": 37,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q005",
+          "booklet_type": "04",
+          "question_number": 5,
+          "source_pdf_page": 55,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q003",
+      "canonical_id": "PMGO-CG-2022-U003",
+      "question_number": 3,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "fa2673193e63b25248f1c0ab9c27432ceba73aeb5974acc88fce89b8ca05af29",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q003",
+          "booklet_type": "01",
+          "question_number": 3,
+          "source_pdf_page": 3,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q004",
+          "booklet_type": "02",
+          "question_number": 4,
+          "source_pdf_page": 20,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q005",
+          "booklet_type": "03",
+          "question_number": 5,
+          "source_pdf_page": 37,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q006",
+          "booklet_type": "04",
+          "question_number": 6,
+          "source_pdf_page": 55,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q004",
+      "canonical_id": "PMGO-CG-2022-U004",
+      "question_number": 4,
+      "historical_answer": "B",
+      "uploaded_key_answer": "B",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "1da3f1851be1e2cacf18df8042ca84e4a26ecf942567d0ddd31bf7338b0965c6",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q004",
+          "booklet_type": "01",
+          "question_number": 4,
+          "source_pdf_page": 3,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q005",
+          "booklet_type": "02",
+          "question_number": 5,
+          "source_pdf_page": 20,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q006",
+          "booklet_type": "03",
+          "question_number": 6,
+          "source_pdf_page": 37,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q007",
+          "booklet_type": "04",
+          "question_number": 7,
+          "source_pdf_page": 55,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [
+        {
+          "text": "iminência",
+          "bbox": [
+            94.704,
+            393.2899999999999,
+            136.944,
+            394.00999999999993
+          ],
+          "field": "option",
+          "option_letter": "A",
+          "start": 7,
+          "end": 16
+        },
+        {
+          "text": "multilateral",
+          "bbox": [
+            62.4,
+            430.12999999999994,
+            110.664,
+            430.84999999999997
+          ],
+          "field": "option",
+          "option_letter": "B",
+          "start": 47,
+          "end": 59
+        },
+        {
+          "text": "sênior",
+          "bbox": [
+            178.22,
+            455.0899999999999,
+            205.484,
+            455.80999999999995
+          ],
+          "field": "option",
+          "option_letter": "C",
+          "start": 24,
+          "end": 30
+        },
+        {
+          "text": "audiência",
+          "bbox": [
+            225.29,
+            480.30999999999995,
+            268.13,
+            481.03
+          ],
+          "field": "option",
+          "option_letter": "D",
+          "start": 32,
+          "end": 41
+        },
+        {
+          "text": "consenso",
+          "bbox": [
+            170.9,
+            516.9099699999999,
+            213.764,
+            517.6299999999999
+          ],
+          "field": "option",
+          "option_letter": "E",
+          "start": 21,
+          "end": 29
+        }
+      ],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q005",
+      "canonical_id": "PMGO-CG-2022-U005",
+      "question_number": 5,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "5f53aa10860e8c2031a70f707dcc17ea9846f6299b9e3425c6dd86dd4a390998",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q005",
+          "booklet_type": "01",
+          "question_number": 5,
+          "source_pdf_page": 3,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q006",
+          "booklet_type": "02",
+          "question_number": 6,
+          "source_pdf_page": 20,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q007",
+          "booklet_type": "03",
+          "question_number": 7,
+          "source_pdf_page": 37,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q001",
+          "booklet_type": "04",
+          "question_number": 1,
+          "source_pdf_page": 54,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q006",
+      "canonical_id": "PMGO-CG-2022-U006",
+      "question_number": 6,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "0c5dc7af9dd6b7422d6fe933531c45ca40f5f1a0a55f6701e0549443c843841e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q006",
+          "booklet_type": "01",
+          "question_number": 6,
+          "source_pdf_page": 3,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q007",
+          "booklet_type": "02",
+          "question_number": 7,
+          "source_pdf_page": 20,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q001",
+          "booklet_type": "03",
+          "question_number": 1,
+          "source_pdf_page": 36,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q002",
+          "booklet_type": "04",
+          "question_number": 2,
+          "source_pdf_page": 54,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q007",
+      "canonical_id": "PMGO-CG-2022-U007",
+      "question_number": 7,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "d528eabf0c3f6f9993bf712f601c5acba96ac9073daf44ecf2cf315441ba3320",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q007",
+          "booklet_type": "01",
+          "question_number": 7,
+          "source_pdf_page": 3,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T01",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q001",
+          "booklet_type": "02",
+          "question_number": 1,
+          "source_pdf_page": 19,
+          "source_column": "direita",
+          "shared_text_id": "TEXTO-PT-T02",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q002",
+          "booklet_type": "03",
+          "question_number": 2,
+          "source_pdf_page": 37,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T03",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q003",
+          "booklet_type": "04",
+          "question_number": 3,
+          "source_pdf_page": 55,
+          "source_column": "esquerda",
+          "shared_text_id": "TEXTO-PT-T04",
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [
+        {
+          "text": "No âmbito da ciência",
+          "bbox": [
+            355.39,
+            496.86999999999995,
+            457.63,
+            497.59
+          ],
+          "field": "option",
+          "option_letter": "A",
+          "start": 4,
+          "end": 24
+        },
+        {
+          "text": "a tal",
+          "bbox": [
+            378.07,
+            593.10997,
+            401.46999999999997,
+            593.8299999999999
+          ],
+          "field": "option",
+          "option_letter": "C",
+          "start": 10,
+          "end": 15
+        }
+      ],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q008",
+      "canonical_id": "PMGO-CG-2022-U008",
+      "question_number": 8,
+      "historical_answer": "B",
+      "uploaded_key_answer": "B",
+      "key_matches": true,
+      "disposition": "PORTUGUESE_PENDING_OFFICIAL_SCOPE",
+      "content_fingerprint_sha256": "a8ceec6a3bbab560d01fa3c60588810f00798b34f5164ccecc8d86acd569101b",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q008",
+          "booklet_type": "01",
+          "question_number": 8,
+          "source_pdf_page": 4,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q008",
+          "booklet_type": "02",
+          "question_number": 8,
+          "source_pdf_page": 21,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q008",
+          "booklet_type": "03",
+          "question_number": 8,
+          "source_pdf_page": 38,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q008",
+          "booklet_type": "04",
+          "question_number": 8,
+          "source_pdf_page": 56,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q009",
+      "canonical_id": "PMGO-CG-2022-U009",
+      "question_number": 9,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "GOIAS_OUTSIDE_PMPE_SCOPE",
+      "content_fingerprint_sha256": "429b5bf6334871039053bc15302b0a943acbef53490500c980e1d4c672cca475",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q009",
+          "booklet_type": "01",
+          "question_number": 9,
+          "source_pdf_page": 4,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q010",
+          "booklet_type": "02",
+          "question_number": 10,
+          "source_pdf_page": 21,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q009",
+          "booklet_type": "03",
+          "question_number": 9,
+          "source_pdf_page": 38,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q010",
+          "booklet_type": "04",
+          "question_number": 10,
+          "source_pdf_page": 56,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q010",
+      "canonical_id": "PMGO-CG-2022-U010",
+      "question_number": 10,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "GOIAS_OUTSIDE_PMPE_SCOPE",
+      "content_fingerprint_sha256": "06e905246a2b35723bb61ded832e83f816effb834fbdfdeca4ae03d96b1997bf",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q010",
+          "booklet_type": "01",
+          "question_number": 10,
+          "source_pdf_page": 4,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q009",
+          "booklet_type": "02",
+          "question_number": 9,
+          "source_pdf_page": 21,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q010",
+          "booklet_type": "03",
+          "question_number": 10,
+          "source_pdf_page": 38,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q009",
+          "booklet_type": "04",
+          "question_number": 9,
+          "source_pdf_page": 56,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q011",
+      "canonical_id": "PMGO-CG-2022-U011",
+      "question_number": 11,
+      "historical_answer": "B",
+      "uploaded_key_answer": "B",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "88871464468ddf6acbd5440a0a16085bcefcf3f4cdad64b44a917a348ba04580",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q011",
+          "booklet_type": "01",
+          "question_number": 11,
+          "source_pdf_page": 5,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q012",
+          "booklet_type": "02",
+          "question_number": 12,
+          "source_pdf_page": 22,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q013",
+          "booklet_type": "03",
+          "question_number": 13,
+          "source_pdf_page": 39,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q014",
+          "booklet_type": "04",
+          "question_number": 14,
+          "source_pdf_page": 57,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-05",
+      "imported_topic_key": "CE-05",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "HOLD_CLINICAL_CONTEXT",
+      "open_issue": "Conferir orientação específica para glomerulopatia associada ao HBV e segurança da imunossupressão; revisão médica independente antes de qualquer uso didático clínico.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-080"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q012",
+      "canonical_id": "PMGO-CG-2022-U012",
+      "question_number": 12,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "438b49d00dcdaa804a46dc94cc72bcb7803778495a34f6e2d58f6ab1d0578580",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q012",
+          "booklet_type": "01",
+          "question_number": 12,
+          "source_pdf_page": 5,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q013",
+          "booklet_type": "02",
+          "question_number": 13,
+          "source_pdf_page": 22,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q014",
+          "booklet_type": "03",
+          "question_number": 14,
+          "source_pdf_page": 40,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q015",
+          "booklet_type": "04",
+          "question_number": 15,
+          "source_pdf_page": 58,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-04",
+      "imported_topic_key": "CE-04-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "HOLD_OVERGENERALIZATION",
+      "open_issue": "Obter referência específica para doença péptica/AINE/H. pylori e conferir diretriz e erratas vigentes. Não assumir que a duração aguda atende à definição de dispepsia da referência.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-081"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q013",
+      "canonical_id": "PMGO-CG-2022-U013",
+      "question_number": 13,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "9fa98c72e135553a15ee700da00513399799b807162cb93e55f9203505cb90fe",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q013",
+          "booklet_type": "01",
+          "question_number": 13,
+          "source_pdf_page": 5,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q014",
+          "booklet_type": "02",
+          "question_number": 14,
+          "source_pdf_page": 22,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q015",
+          "booklet_type": "03",
+          "question_number": 15,
+          "source_pdf_page": 40,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q016",
+          "booklet_type": "04",
+          "question_number": 16,
+          "source_pdf_page": 58,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-07",
+      "imported_topic_key": "CE-07",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "HOLD_UNIQUENESS_CLINICAL_CONTEXT",
+      "open_issue": "Revisar unicidade B/C e indicação de hipouricemiante no caso. Preservar C como resposta histórica sem declarar anulação ou resposta médica atual.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-082"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q014",
+      "canonical_id": "PMGO-CG-2022-U014",
+      "question_number": 14,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "d5e72b988bee310fd38705fa54a229f67ae7053345028e2f8aa25a98d23e8dab",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q014",
+          "booklet_type": "01",
+          "question_number": 14,
+          "source_pdf_page": 6,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q015",
+          "booklet_type": "02",
+          "question_number": 15,
+          "source_pdf_page": 23,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q016",
+          "booklet_type": "03",
+          "question_number": 16,
+          "source_pdf_page": 40,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q017",
+          "booklet_type": "04",
+          "question_number": 17,
+          "source_pdf_page": 58,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-02",
+      "imported_topic_key": "CE-02-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "open_issue": "Conferir classificação A/B/C/L em referência própria e o texto final publicado do consenso; dupla revisão clínica do item crítico.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-084",
+        "SRC-085"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q015",
+      "canonical_id": "PMGO-CG-2022-U015",
+      "question_number": 15,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "ff004bde5c168b4984788bcddf5cacccdc513028be8ff5835053bd5b5d602096",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q015",
+          "booklet_type": "01",
+          "question_number": 15,
+          "source_pdf_page": 6,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q016",
+          "booklet_type": "02",
+          "question_number": 16,
+          "source_pdf_page": 23,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q017",
+          "booklet_type": "03",
+          "question_number": 17,
+          "source_pdf_page": 40,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q018",
+          "booklet_type": "04",
+          "question_number": 18,
+          "source_pdf_page": 58,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SEVERITY_REVIEW_PENDING",
+      "open_issue": "Conferir classificação C/D e plano de manejo em revisão médica independente; não apresentar apenas antitérmico e hidratação inespecífica como conduta completa.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-083"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q016",
+      "canonical_id": "PMGO-CG-2022-U016",
+      "question_number": 16,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "b8840c3bd82d2fd1e92f915f019115a1b2e12b9211d9169032f861d827d05607",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q016",
+          "booklet_type": "01",
+          "question_number": 16,
+          "source_pdf_page": 6,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q017",
+          "booklet_type": "02",
+          "question_number": 17,
+          "source_pdf_page": 23,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q018",
+          "booklet_type": "03",
+          "question_number": 18,
+          "source_pdf_page": 41,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q019",
+          "booklet_type": "04",
+          "question_number": 19,
+          "source_pdf_page": 59,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-04",
+      "imported_topic_key": "CE-04",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "open_issue": "Conferência clínica independente e aderência da explicação final ainda pendentes.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-087"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q017",
+      "canonical_id": "PMGO-CG-2022-U017",
+      "question_number": 17,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "db47f8617ba79000579b885a9531d280cdbd05e4021f59a375d1299c6b62bcf5",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q017",
+          "booklet_type": "01",
+          "question_number": 17,
+          "source_pdf_page": 6,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q018",
+          "booklet_type": "02",
+          "question_number": 18,
+          "source_pdf_page": 23,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q019",
+          "booklet_type": "03",
+          "question_number": 19,
+          "source_pdf_page": 41,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q020",
+          "booklet_type": "04",
+          "question_number": 20,
+          "source_pdf_page": 59,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-01",
+      "imported_topic_key": "CE-01-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "open_issue": "Aderência ampla CE-01 e revisão independente pendentes; não apresentar Glasgow isolado como diagnóstico etiológico.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-088"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q018",
+      "canonical_id": "PMGO-CG-2022-U018",
+      "question_number": 18,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "fac6206be565bf124a5fa8b9d801ccb4086d23bd75f4853dafedeac4981dc838",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q018",
+          "booklet_type": "01",
+          "question_number": 18,
+          "source_pdf_page": 7,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q019",
+          "booklet_type": "02",
+          "question_number": 19,
+          "source_pdf_page": 24,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q020",
+          "booklet_type": "03",
+          "question_number": 20,
+          "source_pdf_page": 41,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q021",
+          "booklet_type": "04",
+          "question_number": 21,
+          "source_pdf_page": 59,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "HOLD_DEFINITION_AND_VERSION_REVIEW",
+      "open_issue": "Conferir versões posteriores do SOFA e a formulação clínica antes de atribuir CURRENT. Não confundir SOFA, qSOFA e critérios inflamatórios.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-089"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q019",
+      "canonical_id": "PMGO-CG-2022-U019",
+      "question_number": 19,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "3c2177b9c68aaaf42d77d33f069d411d83c43d8ae84ec086c31ffa7725a55717",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q019",
+          "booklet_type": "01",
+          "question_number": 19,
+          "source_pdf_page": 7,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q020",
+          "booklet_type": "02",
+          "question_number": 20,
+          "source_pdf_page": 24,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q021",
+          "booklet_type": "03",
+          "question_number": 21,
+          "source_pdf_page": 41,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q022",
+          "booklet_type": "04",
+          "question_number": 22,
+          "source_pdf_page": 59,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "HOLD_THRESHOLD_FORMULATION",
+      "open_issue": "Revisar a imprecisão >65 versus ≥65. Os limiares respiratórios/pressóricos das versões consultadas também devem ser reconciliados antes de ensinar valores; leitura integral NICE pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-090",
+        "SRC-091"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q020",
+      "canonical_id": "PMGO-CG-2022-U020",
+      "question_number": 20,
+      "historical_answer": "B",
+      "uploaded_key_answer": "B",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "239a5fc1cea72ca6fa36ab977255a08c1e468a0c09a624d7bccd9f901b11a29a",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q020",
+          "booklet_type": "01",
+          "question_number": 20,
+          "source_pdf_page": 7,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q021",
+          "booklet_type": "02",
+          "question_number": 21,
+          "source_pdf_page": 24,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q022",
+          "booklet_type": "03",
+          "question_number": 22,
+          "source_pdf_page": 42,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q023",
+          "booklet_type": "04",
+          "question_number": 23,
+          "source_pdf_page": 60,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_EPIDEMIOLOGY_CONTEXT_PENDING",
+      "open_issue": "Conferir epidemiologia e recomendações posteriores; evitar dizer que patógenos das demais alternativas jamais causam PAC.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-091"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q021",
+      "canonical_id": "PMGO-CG-2022-U021",
+      "question_number": 21,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "8b8d0fc7e9af12d2469e1314aa3fd148baf856615cfaa081489db97c6bd3224e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q021",
+          "booklet_type": "01",
+          "question_number": 21,
+          "source_pdf_page": 7,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q022",
+          "booklet_type": "02",
+          "question_number": 22,
+          "source_pdf_page": 24,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q023",
+          "booklet_type": "03",
+          "question_number": 23,
+          "source_pdf_page": 42,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q024",
+          "booklet_type": "04",
+          "question_number": 24,
+          "source_pdf_page": 60,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "open_issue": "Completar leitura primária de pneumocistose e revisão independente das três associações; sem prescrição empírica derivada dessa lista.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-091",
+        "SRC-092",
+        "SRC-093"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q022",
+      "canonical_id": "PMGO-CG-2022-U022",
+      "question_number": 22,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "f3b79563f83142f302d642a5d4915afeed8398ccc8b1464916618eda864e5181",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q022",
+          "booklet_type": "01",
+          "question_number": 22,
+          "source_pdf_page": 8,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q023",
+          "booklet_type": "02",
+          "question_number": 23,
+          "source_pdf_page": 25,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q024",
+          "booklet_type": "03",
+          "question_number": 24,
+          "source_pdf_page": 42,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q025",
+          "booklet_type": "04",
+          "question_number": 25,
+          "source_pdf_page": 60,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "open_issue": "Conferir prazo e modalidade de afastamento em documento de vigilância; revisão independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-094"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q023",
+      "canonical_id": "PMGO-CG-2022-U023",
+      "question_number": 23,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "810aa1b7e51fc76a4eff6a8de2a3fe6c56b6a0c3ac63e2d1e7c1fdcd11449ecf",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q023",
+          "booklet_type": "01",
+          "question_number": 23,
+          "source_pdf_page": 8,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q024",
+          "booklet_type": "02",
+          "question_number": 24,
+          "source_pdf_page": 25,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q025",
+          "booklet_type": "03",
+          "question_number": 25,
+          "source_pdf_page": 42,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q026",
+          "booklet_type": "04",
+          "question_number": 26,
+          "source_pdf_page": 60,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "open_issue": "Revisar contexto vacinal e limitações dos testes; não concluir exclusão de sífilis recente apenas de um VDRL negativo.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-095"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q024",
+      "canonical_id": "PMGO-CG-2022-U024",
+      "question_number": 24,
+      "historical_answer": "X",
+      "uploaded_key_answer": "X",
+      "key_matches": true,
+      "disposition": "ANNULLED_EXCLUDED",
+      "content_fingerprint_sha256": "93e44563b560a969f6e7bdbc1e96d55dffc5cae9692a619397d4f3ca36949628",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q024",
+          "booklet_type": "01",
+          "question_number": 24,
+          "source_pdf_page": 8,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q025",
+          "booklet_type": "02",
+          "question_number": 25,
+          "source_pdf_page": 25,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q026",
+          "booklet_type": "03",
+          "question_number": 26,
+          "source_pdf_page": 43,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q027",
+          "booklet_type": "04",
+          "question_number": 27,
+          "source_pdf_page": 61,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q025",
+      "canonical_id": "PMGO-CG-2022-U025",
+      "question_number": 25,
+      "historical_answer": "X",
+      "uploaded_key_answer": "X",
+      "key_matches": true,
+      "disposition": "ANNULLED_EXCLUDED",
+      "content_fingerprint_sha256": "a8c203f2d819c921e1c48dc8b8806d33e8792619137f8f34f6fa6ce80b034827",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q025",
+          "booklet_type": "01",
+          "question_number": 25,
+          "source_pdf_page": 8,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q026",
+          "booklet_type": "02",
+          "question_number": 26,
+          "source_pdf_page": 25,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q027",
+          "booklet_type": "03",
+          "question_number": 27,
+          "source_pdf_page": 43,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q028",
+          "booklet_type": "04",
+          "question_number": 28,
+          "source_pdf_page": 61,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q026",
+      "canonical_id": "PMGO-CG-2022-U026",
+      "question_number": 26,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "df51b8c46a8591fe13ab8f479e4b143b5cf510a81d72be00699e4c8f719fe301",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q026",
+          "booklet_type": "01",
+          "question_number": 26,
+          "source_pdf_page": 9,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q027",
+          "booklet_type": "02",
+          "question_number": 27,
+          "source_pdf_page": 26,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q028",
+          "booklet_type": "03",
+          "question_number": 28,
+          "source_pdf_page": 43,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q029",
+          "booklet_type": "04",
+          "question_number": 29,
+          "source_pdf_page": 61,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-17",
+      "imported_topic_key": "CE-17",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_CRITICAL_CONTEXT_PENDING",
+      "open_issue": "Conferir atualização de reperfusão/pressão arterial e neuroimagem até2026; item crítico exige revisão clínica independente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-096"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q027",
+      "canonical_id": "PMGO-CG-2022-U027",
+      "question_number": 27,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "1c587380364c533da5fcf9f8e2989e8657af1ddf596ea4eb0737a0377710cf6f",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q027",
+          "booklet_type": "01",
+          "question_number": 27,
+          "source_pdf_page": 9,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q028",
+          "booklet_type": "02",
+          "question_number": 28,
+          "source_pdf_page": 26,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q029",
+          "booklet_type": "03",
+          "question_number": 29,
+          "source_pdf_page": 43,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q030",
+          "booklet_type": "04",
+          "question_number": 30,
+          "source_pdf_page": 61,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-18",
+      "imported_topic_key": "CE-18",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "HOLD_OVERGENERALIZATION",
+      "open_issue": "Reter o item para revisão da formulação e unicidade; preservar C como histórico e não declarar anulação sem documento oficial.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-097"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q028",
+      "canonical_id": "PMGO-CG-2022-U028",
+      "question_number": 28,
+      "historical_answer": "X",
+      "uploaded_key_answer": "X",
+      "key_matches": true,
+      "disposition": "ANNULLED_EXCLUDED",
+      "content_fingerprint_sha256": "026641002e912cbf7e75e64eda30dc47b73ccd84f76d0fc4d6c7661ce29f35c9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q028",
+          "booklet_type": "01",
+          "question_number": 28,
+          "source_pdf_page": 9,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q029",
+          "booklet_type": "02",
+          "question_number": 29,
+          "source_pdf_page": 26,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q030",
+          "booklet_type": "03",
+          "question_number": 30,
+          "source_pdf_page": 44,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q031",
+          "booklet_type": "04",
+          "question_number": 31,
+          "source_pdf_page": 62,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q029",
+      "canonical_id": "PMGO-CG-2022-U029",
+      "question_number": 29,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "b6e9d71b0ff32ff394dc8e57fdfa0daab3c1e1ffd7d05a70dc867fadbcc33a1e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q029",
+          "booklet_type": "01",
+          "question_number": 29,
+          "source_pdf_page": 9,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q030",
+          "booklet_type": "02",
+          "question_number": 30,
+          "source_pdf_page": 26,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q031",
+          "booklet_type": "03",
+          "question_number": 31,
+          "source_pdf_page": 44,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q032",
+          "booklet_type": "04",
+          "question_number": 32,
+          "source_pdf_page": 62,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-07",
+      "imported_topic_key": "CE-07",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "open_issue": "Conferir comparação anatômica com outros padrões articulares e revisar o comentário independentemente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-098"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q030",
+      "canonical_id": "PMGO-CG-2022-U030",
+      "question_number": 30,
+      "historical_answer": "B",
+      "uploaded_key_answer": "B",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "879cb904417b3724c99a4955e0ece8ee9c3c2b1f13bcc990bf80966482aeece0",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q030",
+          "booklet_type": "01",
+          "question_number": 30,
+          "source_pdf_page": 9,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q031",
+          "booklet_type": "02",
+          "question_number": 31,
+          "source_pdf_page": 26,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q032",
+          "booklet_type": "03",
+          "question_number": 32,
+          "source_pdf_page": 44,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q033",
+          "booklet_type": "04",
+          "question_number": 33,
+          "source_pdf_page": 62,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-07",
+      "imported_topic_key": "CE-07",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "open_issue": "Confirmar execução padronizada do teste e revisão independente; não ensinar ponto de corte sem conferência específica.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-099",
+        "SRC-100"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q031",
+      "canonical_id": "PMGO-CG-2022-U031",
+      "question_number": 31,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "241bf2c53d93dc4d4e316d11fad238ccffe5207bc554e6fd8ee12cb64f19a3e2",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q031",
+          "booklet_type": "01",
+          "question_number": 31,
+          "source_pdf_page": 10,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q032",
+          "booklet_type": "02",
+          "question_number": 32,
+          "source_pdf_page": 27,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q033",
+          "booklet_type": "03",
+          "question_number": 33,
+          "source_pdf_page": 44,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q034",
+          "booklet_type": "04",
+          "question_number": 34,
+          "source_pdf_page": 62,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-04",
+      "imported_topic_key": "CE-04",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "PARTIAL_EVIDENCE_FREQUENCY_PENDING",
+      "open_issue": "Conferir frequência comparativa cutânea e referência de retocolite; não promover a letra histórica D a validação médica atual.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-101"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q032",
+      "canonical_id": "PMGO-CG-2022-U032",
+      "question_number": 32,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "d2005a8fd5f628d56bdd1af55591bbe652c3c972f9a10d82755551b3082d27e1",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q032",
+          "booklet_type": "01",
+          "question_number": 32,
+          "source_pdf_page": 10,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q033",
+          "booklet_type": "02",
+          "question_number": 33,
+          "source_pdf_page": 27,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q034",
+          "booklet_type": "03",
+          "question_number": 34,
+          "source_pdf_page": 44,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q035",
+          "booklet_type": "04",
+          "question_number": 35,
+          "source_pdf_page": 62,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-01",
+      "imported_topic_key": "CE-01-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "open_issue": "Obter texto integral NICE e conferir instrumentos por cenário; não transformar comentário em indicação genérica de antipsicótico.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-102"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q033",
+      "canonical_id": "PMGO-CG-2022-U033",
+      "question_number": 33,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "e372b6a8b41d326b96cde0fbc8b4e1b17a955d324f4665ceb465670b8ae49644",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q033",
+          "booklet_type": "01",
+          "question_number": 33,
+          "source_pdf_page": 10,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q034",
+          "booklet_type": "02",
+          "question_number": 34,
+          "source_pdf_page": 27,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q035",
+          "booklet_type": "03",
+          "question_number": 35,
+          "source_pdf_page": 45,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q036",
+          "booklet_type": "04",
+          "question_number": 36,
+          "source_pdf_page": 63,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-04",
+      "imported_topic_key": "CE-04-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "DRAFT_SCOPE_REVIEW_PENDING",
+      "open_issue": "Conferir causas de sangramento baixo e terapia varicosa, além da correção publicada da diretriz ACG; revisão clínica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": [
+        "SRC-103"
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q034",
+      "canonical_id": "PMGO-CG-2022-U034",
+      "question_number": 34,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "5420e2dc3fc8b722edd742442236c62c593be1361f1dbac3510aa0332ae1579e",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q034",
+          "booklet_type": "01",
+          "question_number": 34,
+          "source_pdf_page": 10,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q035",
+          "booklet_type": "02",
+          "question_number": 35,
+          "source_pdf_page": 27,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q036",
+          "booklet_type": "03",
+          "question_number": 36,
+          "source_pdf_page": 45,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q037",
+          "booklet_type": "04",
+          "question_number": 37,
+          "source_pdf_page": 63,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-08",
+      "imported_topic_key": "CE-08",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q035",
+      "canonical_id": "PMGO-CG-2022-U035",
+      "question_number": 35,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "c0d57a0e81c03ad0fdb8457cc31764bf7f79a1c56ba9486098b34b98cb9413b9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q035",
+          "booklet_type": "01",
+          "question_number": 35,
+          "source_pdf_page": 10,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q036",
+          "booklet_type": "02",
+          "question_number": 36,
+          "source_pdf_page": 27,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q037",
+          "booklet_type": "03",
+          "question_number": 37,
+          "source_pdf_page": 45,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q038",
+          "booklet_type": "04",
+          "question_number": 38,
+          "source_pdf_page": 63,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-02",
+      "imported_topic_key": "CE-02",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q036",
+      "canonical_id": "PMGO-CG-2022-U036",
+      "question_number": 36,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "18a2de4c6e836bbaa9b93b2b3b5e710d79d5dc140d205c3d4f7d3ca5f96296c9",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q036",
+          "booklet_type": "01",
+          "question_number": 36,
+          "source_pdf_page": 11,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q037",
+          "booklet_type": "02",
+          "question_number": 37,
+          "source_pdf_page": 28,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q038",
+          "booklet_type": "03",
+          "question_number": 38,
+          "source_pdf_page": 45,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q039",
+          "booklet_type": "04",
+          "question_number": 39,
+          "source_pdf_page": 63,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-02",
+      "imported_topic_key": "CE-02",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q037",
+      "canonical_id": "PMGO-CG-2022-U037",
+      "question_number": 37,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "074c9367b7d3d28026f8711c7ec06caae7c784362786dc3ae0a712ca8f0185f1",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q037",
+          "booklet_type": "01",
+          "question_number": 37,
+          "source_pdf_page": 11,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q038",
+          "booklet_type": "02",
+          "question_number": 38,
+          "source_pdf_page": 28,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q039",
+          "booklet_type": "03",
+          "question_number": 39,
+          "source_pdf_page": 45,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q040",
+          "booklet_type": "04",
+          "question_number": 40,
+          "source_pdf_page": 63,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-02",
+      "imported_topic_key": "CE-02-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q038",
+      "canonical_id": "PMGO-CG-2022-U038",
+      "question_number": 38,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "c0044de5067c8d87f2639214cfb2db711cdabbc7074fb0b3e0aa19ec9f3cc9e0",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q038",
+          "booklet_type": "01",
+          "question_number": 38,
+          "source_pdf_page": 11,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q039",
+          "booklet_type": "02",
+          "question_number": 39,
+          "source_pdf_page": 28,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q040",
+          "booklet_type": "03",
+          "question_number": 40,
+          "source_pdf_page": 46,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q041",
+          "booklet_type": "04",
+          "question_number": 41,
+          "source_pdf_page": 64,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-03",
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q039",
+      "canonical_id": "PMGO-CG-2022-U039",
+      "question_number": 39,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "1e04d60cff975d927551134f6e84f46b2b4f473d9fdfb1ff6b83a1caabc328a1",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q039",
+          "booklet_type": "01",
+          "question_number": 39,
+          "source_pdf_page": 11,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q040",
+          "booklet_type": "02",
+          "question_number": 40,
+          "source_pdf_page": 28,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q041",
+          "booklet_type": "03",
+          "question_number": 41,
+          "source_pdf_page": 46,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q042",
+          "booklet_type": "04",
+          "question_number": 42,
+          "source_pdf_page": 64,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-05",
+      "imported_topic_key": "CE-05",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q040",
+      "canonical_id": "PMGO-CG-2022-U040",
+      "question_number": 40,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "eb46ce2bc727c2d161ca1f88f144c67b96df7d61bac283b0355a9f8c0fffe162",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q040",
+          "booklet_type": "01",
+          "question_number": 40,
+          "source_pdf_page": 12,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q041",
+          "booklet_type": "02",
+          "question_number": 41,
+          "source_pdf_page": 29,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q042",
+          "booklet_type": "03",
+          "question_number": 42,
+          "source_pdf_page": 46,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q043",
+          "booklet_type": "04",
+          "question_number": 43,
+          "source_pdf_page": 64,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-04",
+      "imported_topic_key": "CE-04",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q041",
+      "canonical_id": "PMGO-CG-2022-U041",
+      "question_number": 41,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "7e46c3447daf8a337f50a2e8ced2ebad0eccf0ce78ebb35db7d6940ef3119446",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q041",
+          "booklet_type": "01",
+          "question_number": 41,
+          "source_pdf_page": 12,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q042",
+          "booklet_type": "02",
+          "question_number": 42,
+          "source_pdf_page": 29,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q043",
+          "booklet_type": "03",
+          "question_number": 43,
+          "source_pdf_page": 46,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q044",
+          "booklet_type": "04",
+          "question_number": 44,
+          "source_pdf_page": 64,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-06",
+      "imported_topic_key": "CE-06",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q042",
+      "canonical_id": "PMGO-CG-2022-U042",
+      "question_number": 42,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "d21f24b63151c9c39ab913aabd28d912a1ec9e51db528c9019095cbf66de79ad",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q042",
+          "booklet_type": "01",
+          "question_number": 42,
+          "source_pdf_page": 12,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q043",
+          "booklet_type": "02",
+          "question_number": 43,
+          "source_pdf_page": 29,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q044",
+          "booklet_type": "03",
+          "question_number": 44,
+          "source_pdf_page": 47,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q045",
+          "booklet_type": "04",
+          "question_number": 45,
+          "source_pdf_page": 65,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-06",
+      "imported_topic_key": "CE-06",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q043",
+      "canonical_id": "PMGO-CG-2022-U043",
+      "question_number": 43,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "1eb07ab9736417d6c054f187cce413c8ddaecddc177f5dc8a97d6176c990c728",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q043",
+          "booklet_type": "01",
+          "question_number": 43,
+          "source_pdf_page": 12,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q044",
+          "booklet_type": "02",
+          "question_number": 44,
+          "source_pdf_page": 29,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q045",
+          "booklet_type": "03",
+          "question_number": 45,
+          "source_pdf_page": 47,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q046",
+          "booklet_type": "04",
+          "question_number": 46,
+          "source_pdf_page": 65,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-06",
+      "imported_topic_key": "CE-06",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q044",
+      "canonical_id": "PMGO-CG-2022-U044",
+      "question_number": 44,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "e1dc1044ff5273f4df4a74d7768b94b0263862436cdab0115c186f1a41864e7c",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q044",
+          "booklet_type": "01",
+          "question_number": 44,
+          "source_pdf_page": 12,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q045",
+          "booklet_type": "02",
+          "question_number": 45,
+          "source_pdf_page": 29,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q046",
+          "booklet_type": "03",
+          "question_number": 46,
+          "source_pdf_page": 47,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q047",
+          "booklet_type": "04",
+          "question_number": 47,
+          "source_pdf_page": 65,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-16",
+      "imported_topic_key": "CE-16",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q045",
+      "canonical_id": "PMGO-CG-2022-U045",
+      "question_number": 45,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "e5a30b3a1568ac9f77f4b4ea071423dda3a4a105c61cb5e6faa9869bcb89f1ed",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q045",
+          "booklet_type": "01",
+          "question_number": 45,
+          "source_pdf_page": 13,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q046",
+          "booklet_type": "02",
+          "question_number": 46,
+          "source_pdf_page": 30,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q047",
+          "booklet_type": "03",
+          "question_number": 47,
+          "source_pdf_page": 47,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q048",
+          "booklet_type": "04",
+          "question_number": 48,
+          "source_pdf_page": 65,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-16",
+      "imported_topic_key": "CE-16",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q046",
+      "canonical_id": "PMGO-CG-2022-U046",
+      "question_number": 46,
+      "historical_answer": "B",
+      "uploaded_key_answer": "B",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "a81375babcda77d6e49574b8f40a6946da74b43235052acc6d93955a9d99cfd0",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q046",
+          "booklet_type": "01",
+          "question_number": 46,
+          "source_pdf_page": 13,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q047",
+          "booklet_type": "02",
+          "question_number": 47,
+          "source_pdf_page": 30,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q048",
+          "booklet_type": "03",
+          "question_number": 48,
+          "source_pdf_page": 47,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q049",
+          "booklet_type": "04",
+          "question_number": 49,
+          "source_pdf_page": 65,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-16",
+      "imported_topic_key": "CE-16",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q047",
+      "canonical_id": "PMGO-CG-2022-U047",
+      "question_number": 47,
+      "historical_answer": "C",
+      "uploaded_key_answer": "C",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "ffb507d69cffb2b9825c412d39dd4ca503b63e327a6ac26de398deda44f3aa2d",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q047",
+          "booklet_type": "01",
+          "question_number": 47,
+          "source_pdf_page": 13,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q048",
+          "booklet_type": "02",
+          "question_number": 48,
+          "source_pdf_page": 30,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q049",
+          "booklet_type": "03",
+          "question_number": 49,
+          "source_pdf_page": 47,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q050",
+          "booklet_type": "04",
+          "question_number": 50,
+          "source_pdf_page": 65,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-18",
+      "imported_topic_key": "CE-18",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q048",
+      "canonical_id": "PMGO-CG-2022-U048",
+      "question_number": 48,
+      "historical_answer": "D",
+      "uploaded_key_answer": "D",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "bc7bfec9a026b6a4e1035be4ac6eaf3244be496eff7ec5b3f50deec936f10716",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q048",
+          "booklet_type": "01",
+          "question_number": 48,
+          "source_pdf_page": 13,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q049",
+          "booklet_type": "02",
+          "question_number": 49,
+          "source_pdf_page": 30,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q050",
+          "booklet_type": "03",
+          "question_number": 50,
+          "source_pdf_page": 48,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q011",
+          "booklet_type": "04",
+          "question_number": 11,
+          "source_pdf_page": 57,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-17",
+      "imported_topic_key": "CE-17",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q049",
+      "canonical_id": "PMGO-CG-2022-U049",
+      "question_number": 49,
+      "historical_answer": "A",
+      "uploaded_key_answer": "A",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "fbce0201de463e5c8ab736b18fcc847c30b3672fe011bb50861e9ee208575f9f",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q049",
+          "booklet_type": "01",
+          "question_number": 49,
+          "source_pdf_page": 13,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q050",
+          "booklet_type": "02",
+          "question_number": 50,
+          "source_pdf_page": 30,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q011",
+          "booklet_type": "03",
+          "question_number": 11,
+          "source_pdf_page": 39,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q012",
+          "booklet_type": "04",
+          "question_number": 12,
+          "source_pdf_page": 57,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-04",
+      "imported_topic_key": "CE-04",
+      "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
+      "priority": "OFICIAL",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q050",
+      "canonical_id": "PMGO-CG-2022-U050",
+      "question_number": 50,
+      "historical_answer": "E",
+      "uploaded_key_answer": "E",
+      "key_matches": true,
+      "disposition": "INCLUDED_BLOCKED",
+      "content_fingerprint_sha256": "21043062631f3a9913800d07831d97dd7ff0597c7f3ce1148bdd850875e3c265",
+      "occurrences": [
+        {
+          "id": "PMGO-2022-CG-T01-Q050",
+          "booklet_type": "01",
+          "question_number": 50,
+          "source_pdf_page": 13,
+          "source_column": "direita",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T02-Q011",
+          "booklet_type": "02",
+          "question_number": 11,
+          "source_pdf_page": 22,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T03-Q012",
+          "booklet_type": "03",
+          "question_number": 12,
+          "source_pdf_page": 39,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        },
+        {
+          "id": "PMGO-2022-CG-T04-Q013",
+          "booklet_type": "04",
+          "question_number": 13,
+          "source_pdf_page": 57,
+          "source_column": "esquerda",
+          "shared_text_id": null,
+          "option_correspondence_to_canonical": {
+            "A": "A",
+            "B": "B",
+            "C": "C",
+            "D": "D",
+            "E": "E"
+          }
+        }
+      ],
+      "underlined_spans": [],
+      "countable": false,
+      "topic_candidate": "CE-03",
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
+      "priority": "COMPLEMENTAR",
+      "clinical_currency": "PENDING",
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "difficulty_status": "PROVISIONAL_UNCALIBRATED",
+      "commentary_status": "NOT_DRAFTED",
+      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "current_medical_answer": null,
+      "supporting_source_ids": []
+    }
+  ],
+  "summary": {
+    "key_entries_matched": 50,
+    "questions_in_manifest": 37,
+    "options_in_manifest": 185,
+    "explicit_theme_pending_review": 28,
+    "complementary_pending_review": 9,
+    "annulled_excluded": 3,
+    "portuguese_pending_scope": 8,
+    "goias_outside_scope": 2,
+    "draft_commentaries_reused": 20,
+    "commentaries_not_drafted": 17
+  }
+}

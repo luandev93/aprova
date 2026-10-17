@@ -312,3 +312,7 @@ Descoberta secundária: https://pontuaconcursos.com.br/noticias/concurso-pmpe-20
 ## PDF fornecido — checkpoint045
 
 SRC-104: arquivo enviado pelo usuário, `instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf`,69 páginas, SHA256 `497bacad962784765e258d5683d17a4c9d01d56c71a56363f149183f5805b0a9`. BYTES_EXTRACTED_LOCAL; mesmos quatro tipos do cadernoSRC-008. Extraídos200 itens/50 únicos e1 discursiva. Upload não comprova publicação primária, licença ou validade clínica. Ver PMGO_UPLOAD_EXTRACTION.md.
+
+## Gabarito enviado — checkpoint046
+
+SRC-105: imagem enviada pelo usuário, `image(20261017-175457).png`, SHA256 `26d0218ca5ad368c56bc9391e9b4c163b5ffae29e4c738a0b638b130cfc825af`. VISUALLY_READ_LOCAL; título Clínica Geral PROVA 1; 50 símbolos lidos, incluindo X em 24/25/28. Concorda 50/50 com SRC-006 já pareada. A imagem isolada não identifica edição definitiva, data ou URL oficial; o estado FINAL continua sustentado por SRC-006. Não modifica respostas clínicas atuais ou pendências de direitos.

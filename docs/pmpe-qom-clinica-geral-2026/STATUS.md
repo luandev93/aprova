@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 045 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 046 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 270 referências; zero verificadas/publicáveis. CE 96 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 045 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Extração do PDF fornecido concluída e entregue:50 objetivas únicas e1 discursiva. Retomar comentários PMGO Q34–43, mantendo exclusão das anuladas no banco. Receber outros cadernos/definitivos quando fornecidos; resolver revisão clínica independente, direitos e bloqueios do edital antes do release.
+Completar os 17 comentários médicos PMGO Q34–50, com análise A–E e fontes atuais. Executar revisão clínica independente e de direitos; resolver matriz/retificações/Português antes de publicar. Lote editorial de 37 questões já preparado no schema real e protegido no CI; nenhuma gravação em produção.
 
 ## Histórico significativo
 
@@ -258,3 +258,7 @@ Corpus permanece270 referências,128 pareamentos e zero verificadas/publicáveis
 [Extração concluída](PMGO_UPLOAD_EXTRACTION.md):69 páginas, quatro tipos,200 posições objetivas/1000 alternativas;50 objetivas únicas(40 específicas,8 Português,2 Goiás) e1 discursiva. Texto-base e destaques preservados; correspondências entre tipos no manifesto. Arquivos completos de leitura/JSON/ZIP preparados para o usuário. Sem gabarito nestePDF; respostasnull na extração.
 
 Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 achados,128 pareamentos históricos e zero aprovadas/publicáveis. Nenhuma importação/publicação. CI044 success: https://github.com/luandev93/aprova/actions/runs/39054644180 .
+
+## Integração do conteúdo e gabarito — checkpoint046
+
+[37 questões completas e 185 alternativas no schema v3](../../content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json), com 50/50 respostas da imagem conciliadas ao definitivo primário já catalogado. [Auditoria do lote](PMGO_STAGING.md): 28 vínculos temáticos explícitos e 9 complementares; 3 anuladas excluídas, 2 de Goiás fora e 8 de Português aguardam programa oficial. Reutilizados 20 comentários/100 análises em revisão; 17 comentários pendentes. Todas BLOQUEADA, curso não publicado, zero aprovadas. CLI real incluído em job dedicado de dry-run no CI; não requer banco. CI045 success: https://github.com/luandev93/aprova/actions/runs/39056106593 .
