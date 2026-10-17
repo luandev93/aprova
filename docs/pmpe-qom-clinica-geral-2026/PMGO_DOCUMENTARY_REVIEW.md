@@ -19,3 +19,9 @@ SRC-005 e a página paralela da Escola de Governo foram consultadas. O link “2
 Zero novas referências e zero aprovações. Caderno primário, revisão clínica e independente, deduplicação, aderência e direitos continuam pendentes. A investigação das versões fica em [pmgo-documentary-audit.json](pmgo-documentary-audit.json).
 
 [Pareceres 19/08](https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-PareceresTenente-910.pdf) · [Key 09/08](https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/090822-GabDef-Tenente-d5b.pdf) · [Key 19/08](https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-GabDefTenente-961.pdf).
+
+## Primeiro lote médico — checkpoint 041
+
+[Cinco comentários de Clínica Geral e 25 análises A–E](CLINICAL_REVIEW_BATCH_001.md), PMGO Q11–15: síndrome nefrótica, doença péptica, gota, insuficiência cardíaca/choque e dengue. Corrigidas Q12 (intestinal → doença péptica; caso=true), Q14 (pé diabético/CE-06 → insuficiência cardíaca e choque/CE-02, aderência ampla) e Q15 (leptospirose → dengue; caso=true). As outras 35 referências médicas PMGO ainda exigem reconferência temática. Q11/Q12/Q13 retidas por contexto clínico/generalização/unicidade; Q14/Q15 exigem revisão de classificação e gravidade. Gabaritos históricos preservados.
+
+Agora há 10 comentários HP + 5 CE, com 50 + 25 análises de alternativas. São rascunhos de revisão de anteriores, não inéditas ou itens importáveis. Zero aprovadas, zero publicáveis; 269 referências e 128 pareamentos mantidos. Revisão independente, direitos e comparação com caderno primário pendentes. CI checkpoint 040 confirmado success: https://github.com/luandev93/aprova/actions/runs/39050939780 .

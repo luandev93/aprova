@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 040 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 041 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 040 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Concluir HP-REVIEW-003 (evidência específica Q43), destinação de Q41 e unicidade Q44; resolver lacunas de evidência nas análises A–E. Submeter lote a revisão independente e esclarecer direitos/transcrição antes de candidate. Resolver em paralelo Português/GS-11/idioma e inventário documental; inéditas e produção continuam condicionadas aos gates.
+Revisar classificação e comentários das 35 questões PMGO restantes; resolver unicidade Q13, contexto HBV Q11 e gravidade Q15; revisão clínica independente, primária e direitos pendentes. Manter HP Q41/43/44 em fila própria. Resolver Português/GS-11/idioma e inventário documental antes do marco 1 e release.
 
 ## Histórico significativo
 
@@ -67,7 +67,7 @@ Concluir HP-REVIEW-003 (evidência específica Q43), destinação de Q41 e unici
 
 52 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 035 — success](https://github.com/luandev93/aprova/actions/runs/37507159666). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 040 — success](https://github.com/luandev93/aprova/actions/runs/39050939780). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -228,3 +228,9 @@ No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com c
 ## Comentários A–E e fundamento Q40 — lote 040
 
 Q40 teve a fundamentação inicial completada com dissertação UNICAP SRC-077. Lote mantém 10 questões históricas e 10 comentários principais: 7 apoiados inicialmente, 1 parcial e 2 retidos. Redigidas 50 análises por alternativa, com corroboração, inferências e lacunas explícitas; zero revisões independentes ou aprovações. [Conteúdo](HISTORY_REVIEW_BATCH_001.md). Corpus sem alteração: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 039 confirmado success.
+
+## Primeiro lote médico — checkpoint 041
+
+[Cinco comentários de Clínica Geral e 25 análises A–E](CLINICAL_REVIEW_BATCH_001.md), PMGO Q11–15: síndrome nefrótica, doença péptica, gota, insuficiência cardíaca/choque e dengue. Corrigidas Q12 (intestinal → doença péptica; caso=true), Q14 (pé diabético/CE-06 → insuficiência cardíaca e choque/CE-02, aderência ampla) e Q15 (leptospirose → dengue; caso=true). As outras 35 referências médicas PMGO ainda exigem reconferência temática. Q11/Q12/Q13 retidas por contexto clínico/generalização/unicidade; Q14/Q15 exigem revisão de classificação e gravidade. Gabaritos históricos preservados.
+
+Agora há 10 comentários HP + 5 CE, com 50 + 25 análises de alternativas. São rascunhos de revisão de anteriores, não inéditas ou itens importáveis. Zero aprovadas, zero publicáveis; 269 referências e 128 pareamentos mantidos. Revisão independente, direitos e comparação com caderno primário pendentes. CI checkpoint 040 confirmado success: https://github.com/luandev93/aprova/actions/runs/39050939780 .

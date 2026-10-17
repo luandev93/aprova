@@ -78,3 +78,5 @@ Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o contro
 [**Primeiro lote de questões comentadas — História PE**](HISTORY_REVIEW_BATCH_001.md): dez comentários redigidos, revisão e liberação pendentes; checkpoint 039.
 
 Checkpoint 040: [50 comentários por alternativa no primeiro lote HP](HISTORY_REVIEW_BATCH_001.md), fundamento Q40 completado; revisão independente e liberação pendentes.
+
+[**Primeiro lote médico — Clínica Geral**](CLINICAL_REVIEW_BATCH_001.md): cinco comentários e 25 análises de alternativas; três classificações corrigidas, gabaritos históricos preservados e revisão clínica independente pendente. Checkpoint 041.
