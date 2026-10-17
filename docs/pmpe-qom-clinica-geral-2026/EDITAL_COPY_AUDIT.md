@@ -20,3 +20,7 @@ A cópia repete achados já documentados; não é fonte independente do DOE e n�
 A p.14 desta cópia e a localização p.26 usada no visualizador primário SRC-015 pertencem a representações diferentes; não substituir automaticamente esses locators. O manifesto fixa o hash do arquivo de matriz comparado: se ele mudar, refazer a comparação com a cópia identificada antes de reutilizar o resultado 62/62. Os hashes registram identidade de bytes; não autenticam origem ou assinatura.
 
 Próximo documento necessário: publicação/retificação AOCP 714 identificada por cargo, título, portaria e data, confrontada com CEPE. Esta conferência não congela matriz, aprova questão ou autoriza inéditas.
+
+## Confronto AOCP e retificação — lote 038
+
+SRC-061 (abertura primária AOCP) confirma os 62 textos da matriz; página PDF14/impressa26. SRC-062 primeiro termo lido, sem alteração do Anexo II/10.1.3. ED-003 parcialmente resolvido quanto à leitura da primária; bytes/assinatura e inventário completo de atos ainda pendentes. ED-001/002/004 continuam abertos; ED-005/006 registram conflitos TAF/cronograma. [Auditoria](RETIFICATION_01_REVIEW.md). Matriz NOT_FROZEN, sem inferir programa LP, item GS-11 ou idioma QOM.

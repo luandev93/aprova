@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 036, 06/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 038, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -10,7 +10,7 @@ Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE
 
 ## Próxima execução
 
-Priorizar resolução documental ED-001/002/004: obter programa Português QOM, esclarecer GS-11 e alcance de idioma; rascunho em CLARIFICATION_REQUEST.md não enviado. Retificações/primária integral continuam incompletas. Obter caderno primário PMGO com identidade inequívoca; concluir clínica, revisão independente, aderência, deduplicação e direitos. Marco 1 exige evidências antes de qualquer inédita; checkpoint agora aplica o bloqueio, sem alterar zero aprovações.
+Obter esclarecimento primário sobre Português QOM, GS-11 e idioma (ED-001/002/004); fechar inventário de retificações/comunicados e esclarecer ED-005/006 do termo 1. Depois concluir âncoras/capacidade/blueprint e revisões independentes. GS-CONTENT-001 continua retido; inéditas e release bloqueados.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -191,3 +191,9 @@ Checkpoint exige marco 1 APPROVED com oito gates PASS/evidências, revisor/data 
 ## Triagem GS e retenção conceitual — lote 037
 
 Triagem de 25 candidatas GS (9 PMDF/16 UFPA): 9 com saúde explícita, 1 nas alternativas e 15 genéricas/policiais. Q39 UFPA retida por conflito conceitual missão/visão; gabarito histórico A preservado, sem inferir anulação. Revisão independente NOT_RUN; nenhuma aprovação. [Auditoria](GS_SCOPE_REVIEW.md). Corpus permanece 269 referências e 128 pareamentos; zero verificadas/publicáveis. CI lote 036 confirmado success; 52 testes.
+
+## Primária AOCP e primeiro termo — lote 038
+
+Abertura AOCP SRC-061 lida e 62/62 textos da matriz reconferidos. Primeiro termo SRC-062 (Portaria 310 de 14/10) conciliado: remissão 10.1.2 corrigida, cronograma substituído e QOM 30 pontos de redação mantidos. Anexo II não alterado: LP/GS-11/idioma pendentes. ED-005/006 abertos; inventário de atos INCOMPLETE. Bytes/assinatura não obtidos; nenhum item aprovado. [Revisão](RETIFICATION_01_REVIEW.md). Corpus: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 037 confirmado success.
+
+Comunicado SRC-063 de 08/10 também lido em primária: prazos de isenção 14/10 às 13h/14h concordam com termo 1; já encerrados em 17/10. Inventário global continua INCOMPLETE.

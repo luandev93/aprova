@@ -72,3 +72,5 @@ Lote 032: [Revisão das lacunas](GAP_REVIEW.md); 62/62 tópicos com candidatas p
 Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o controle de atualização normativa. Suíte com 48 testes; aprovações continuam zero.
 
 [Triagem de Gestão de Saúde e conflito conceitual Q39](GS_SCOPE_REVIEW.md) — lote 037, 25 referências examinadas; zero aprovações.
+
+[Edital primário AOCP e primeiro termo de retificação](RETIFICATION_01_REVIEW.md) — lote 038: 62 tópicos reconferidos; novos prazos documentados, Português ainda bloqueado.

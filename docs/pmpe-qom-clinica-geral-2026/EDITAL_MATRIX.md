@@ -71,3 +71,7 @@ Fontes SRC-001 e SRC-015 (comparação textual primária, página 26); íntegra 
 Não preencher GS-11 nem migrar conteúdo de outro cargo. Toda unidade exige aula, fonte e cobertura após congelamento; predição modifica profundidade, nunca remove cobertura.
 
 Lote 018: os 62 textos desta matriz foram encontrados na p.14 de SRC-001 após normalização. [Manifesto](edital-copy-audit.json) fixa hash do arquivo de matriz/cópia e limites; conferência visual do cabeçalho QOM não resolveu Português ou retificações.
+
+## Confronto AOCP e retificação — lote 038
+
+SRC-061 (abertura primária AOCP) confirma os 62 textos da matriz; página PDF14/impressa26. SRC-062 primeiro termo lido, sem alteração do Anexo II/10.1.3. ED-003 parcialmente resolvido quanto à leitura da primária; bytes/assinatura e inventário completo de atos ainda pendentes. ED-001/002/004 continuam abertos; ED-005/006 registram conflitos TAF/cronograma. [Auditoria](RETIFICATION_01_REVIEW.md). Matriz NOT_FROZEN, sem inferir programa LP, item GS-11 ou idioma QOM.

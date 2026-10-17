@@ -228,3 +228,18 @@ SRC-027 Q13 p.5 relida: quilombos, não revoltas. Correção HP-05→HP-08 sem n
 | SRC-060 | PMGO 003/2022 · key pós-recursos de 09/08/2022 · 25 páginas | https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/090822-GabDef-Tenente-d5b.pdf | 2026-10-06; PRIMARY_ACCESSED; Clínica Geral tipo 01 p.5; 50/50 símbolos concordam com SRC-006 |
 
 Datas de publicação vêm de SRC-005. Os documentos não são novos cadernos nem novas questões. [Reconciliação](PMGO_DOCUMENTARY_REVIEW.md). Link 2º Tenente em SRC-005 leva a /concursos/419; navegação direta não identifica cargo, enquanto indexação descreve CBMGO. Conflito preservado, sem promoção de caderno primário.
+
+## Documentos primários AOCP — lote 038 · 17/10/2026
+
+| ID | URL | Estado / alcance |
+|---|---|---|
+| SRC-061 | https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf | PRIMARY_PDF_TEXT_READ_AND_ANNEX_VISUALLY_CHECKED; abertura 001/2026, Portaria 299; 15 páginas PDF; QOM/Clínica p.PDF14/impressa26; 62 textos comparados; bytes/assinatura pendentes |
+| SRC-062 | https://arquivos-site.institutoaocp.org.br/publicacoes/9d200cc4-05df-4d87-9185-0df026e9d3fa.pdf | PRIMARY_RECTIFICATION_TEXT_READ; Portaria 310 de 14/10/2026; 4 páginas; I–X conciliados com pendências ED-005/006; visual p.1–3; publicação DOE não confirmada nesta passagem |
+
+Descoberta secundária: https://pontuaconcursos.com.br/noticias/concurso-pmpe-2026-edital/ ; não usada para sanar ambiguidades. [Auditoria](RETIFICATION_01_REVIEW.md). Não declarar ausência de outros atos nem RECONCILED global.
+
+## Comunicado de isenção — lote 038
+
+| ID | URL | Estado / alcance |
+|---|---|---|
+| SRC-063 | https://arquivos-site.institutoaocp.org.br/publicacoes/58f9a794-16e3-43d0-b742-0d55a402880e.pdf | PRIMARY_COMMUNICATION_TEXT_AND_VISUAL_READ; comunicado datado 08/10/2026, PMPE 001/2026; uma página; ampliação de isenção até 14/10, 13h solicitação/14h documentos; compatível com termo 1; sem efeito no Anexo II |

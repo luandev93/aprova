@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 06/10/2026 · checkpoint 037 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 038 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -9,7 +9,7 @@ Atualizado em 06/10/2026 · checkpoint 037 · branch `content/pmpe-qom-clinica-g
 | Matriz | 62 tópicos comparados com texto primário CEPE; NOT_FROZEN |
 | Coleta por tópico | 62/62 com candidatas, 0 lacunas; zero com publicáveis |
 | Português | BLOCKED_PENDING_OFFICIAL_CONFIRMATION |
-| Retificações | INCOMPLETE; consulta CEPE limitada e AOCP 714 sem documentos extraídos |
+| Retificações | INCOMPLETE; primeiro termo AOCP conciliado, inventário de atos e conflitos pendentes |
 | Âncoras verificadas | 0 |
 | Aulas / disciplinas concluídas | 0 / 0 |
 | Revisões médica, editorial, jurídica, gabarito e anti-reuso | NOT_RUN |
@@ -20,7 +20,7 @@ Atualizado em 06/10/2026 · checkpoint 037 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Resolver GS-CONTENT-001 (UFPA Q39) por revisão independente e documentos primários; conferir aderência das 25 candidatas GS em GS_SCOPE_REVIEW.md. Priorizar ED-001/002/004, Português QOM, GS-11 e idioma, retificações e caderno primário PMGO. Marco 1 permanece bloqueado; sem inéditas ou aprovações antes das evidências requeridas.
+Obter esclarecimento primário sobre Português QOM, GS-11 e idioma (ED-001/002/004); fechar inventário de retificações/comunicados e esclarecer ED-005/006 do termo 1. Depois concluir âncoras/capacidade/blueprint e revisões independentes. GS-CONTENT-001 continua retido; inéditas e release bloqueados.
 
 ## Histórico significativo
 
@@ -212,3 +212,9 @@ Checkpoint exige marco 1 APPROVED com oito gates PASS/evidências, revisor/data 
 ## Triagem GS e retenção conceitual — lote 037
 
 Triagem de 25 candidatas GS (9 PMDF/16 UFPA): 9 com saúde explícita, 1 nas alternativas e 15 genéricas/policiais. Q39 UFPA retida por conflito conceitual missão/visão; gabarito histórico A preservado, sem inferir anulação. Revisão independente NOT_RUN; nenhuma aprovação. [Auditoria](GS_SCOPE_REVIEW.md). Corpus permanece 269 referências e 128 pareamentos; zero verificadas/publicáveis. CI lote 036 confirmado success; 52 testes.
+
+## Primária AOCP e primeiro termo — lote 038
+
+Abertura AOCP SRC-061 lida e 62/62 textos da matriz reconferidos. Primeiro termo SRC-062 (Portaria 310 de 14/10) conciliado: remissão 10.1.2 corrigida, cronograma substituído e QOM 30 pontos de redação mantidos. Anexo II não alterado: LP/GS-11/idioma pendentes. ED-005/006 abertos; inventário de atos INCOMPLETE. Bytes/assinatura não obtidos; nenhum item aprovado. [Revisão](RETIFICATION_01_REVIEW.md). Corpus: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 037 confirmado success.
+
+Comunicado SRC-063 de 08/10 também lido em primária: prazos de isenção 14/10 às 13h/14h concordam com termo 1; já encerrados em 17/10. Inventário global continua INCOMPLETE.
