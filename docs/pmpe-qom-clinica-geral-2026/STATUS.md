@@ -1,13 +1,13 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 042 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 043 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
+270 referências; zero verificadas/publicáveis. CE 96 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
 | Métrica | Estado |
 |---|---|
 | Matriz | 62 tópicos comparados com texto primário CEPE; NOT_FROZEN |
-| Coleta por tópico | 61/62 com candidatas, 1 lacuna (CE-11); zero com publicáveis |
+| Coleta por tópico | 62/62 com candidatas provisórias; zero com publicáveis |
 | Português | BLOCKED_PENDING_OFFICIAL_CONFIRMATION |
 | Retificações | INCOMPLETE; primeiro termo AOCP conciliado, inventário de atos e conflitos pendentes |
 | Âncoras verificadas | 0 |
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 042 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Localizar candidata autêntica CE-11 (lacuna reaberta após corrigir sorologia HBV Q23); prosseguir comentários médicos Q16–20, com fontes e revisão clínica. Revisar os demais cadernos antes de estimar incidência. Resolver retenções Q11/Q13/Q15, primárias/direitos e Português/retificações antes de release.
+Prosseguir comentários PMGO Q21–23 e Q26–27; Q24/Q25 anuladas excluídas do banco. Obter gabarito/primária e revisar candidata ética SES-SC Q58; Q55 retida por suspensão normativa. Revisar retenções clínicas Q11/Q13/Q15/Q18/Q19 e os demais cadernos. Português/retificações, revisão independente e direitos continuam pendentes antes de release.
 
 ## Histórico significativo
 
@@ -67,7 +67,7 @@ Localizar candidata autêntica CE-11 (lacuna reaberta após corrigir sorologia H
 
 52 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 041 — success](https://github.com/luandev93/aprova/actions/runs/39053010006). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 042 — success](https://github.com/luandev93/aprova/actions/runs/39053213320). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -240,3 +240,9 @@ Agora há 10 comentários HP + 5 CE, com 50 + 25 análises de alternativas. São
 [40/40 referências médicas PMGO relidas por número](PMGO_THEMATIC_REVIEW.md): cinco no lote 041 e 35 agora. Neste checkpoint, 29 tópicos e 28 indicadores de caso corrigidos; demais descrições refinadas. São 13 casos individualizados no conjunto, não 40. Não houve revisão clínica independente ou mudança de gabaritos; Q24/25/28 permanecem anuladas.
 
 Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corrigida para **61/62**, uma lacuna real, zero aprovadas. 269 referências e 128 pareamentos mantidos. Estatísticas temáticas antigas deste caderno não devem sustentar predição. CI lote 041 success: https://github.com/luandev93/aprova/actions/runs/39053010006 .
+
+## Ética e segundo lote médico — checkpoint 043
+
+[Cinco novos comentários médicos e 25 análises A–E](CLINICAL_REVIEW_BATCH_002.md), PMGO Q16–20: Child-Pugh, Glasgow, SOFA e pneumonia. São 10 comentários CE/50 análises CE, além de 10 HP/50 análises HP. Gabaritos históricos preservados; Q18/Q19 com retenções de definição/versão/limiar, zero aprovadas.
+
+[Ética CE-11](ETHICS_REVIEW.md): candidata SES-SC Q58 catalogada com aderência ampla, sem letra oficial. Q55 foi lida, mas fica fora das contagens: a norma citada tem dispositivos assinalados como suspensos no arquivo oficial CFM. Não restaurado o erro PMGO Q23. Coleta volta a 62/62 com candidatas provisórias, sem comprovar suficiência ou publicação. Totais: 270 referências, CE96 (três legais), AOCP259/IAUPE11; 128 pareamentos históricos e zero verificadas/publicáveis. CI checkpoint042 success: https://github.com/luandev93/aprova/actions/runs/39053213320 .

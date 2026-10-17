@@ -3,10 +3,8 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 61,
-  "topics_without_candidates": [
-    "CE-11"
-  ],
+  "topics_with_candidates": 62,
+  "topics_without_candidates": [],
   "topics_with_publishable_references": 0,
   "unmapped_references": [
     {
@@ -957,12 +955,14 @@
     {
       "topic_id": "CE-11",
       "text": "Ética e legislação profi ssional",
-      "references_found": 0,
+      "references_found": 1,
       "annulled_references": 0,
-      "non_annulled_candidates": 0,
+      "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
-      "reference_ids": []
+      "reference_ids": [
+        "SES-SC-2026-AUD-T01-Q058"
+      ]
     },
     {
       "topic_id": "CE-12",

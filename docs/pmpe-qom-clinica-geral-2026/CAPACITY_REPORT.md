@@ -1,4 +1,6 @@
-# Capacidade e cobertura — checkpoint 042
+# Capacidade e cobertura — checkpoint 043
+
+**Estado atual — checkpoint 043:** 270 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Há candidatas em 62/62 tópicos, incluindo SES-SC Q58 para CE-11, de aderência ampla e ainda sem gabarito. Q55 não catalogada por retenção normativa. Trechos anteriores são históricos. [Ética](ETHICS_REVIEW.md) · [Segundo lote médico](CLINICAL_REVIEW_BATCH_002.md).
 
 **Estado atual — checkpoint 042:** 269 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Coleta corrigida para 61/62 tópicos: CE-11 sem candidata após reconferir PMGO Q23 como sorologia HBV. Os trechos dos checkpoints anteriores abaixo são históricos. [Auditoria temática](PMGO_THEMATIC_REVIEW.md).
 
@@ -10,10 +12,10 @@ EVIDENCE: past-question-references.json, past-exams.json e fontes registradas no
 | História PE | 21 | 0 | 215 |
 | Gestão de Saúde | 77 | 0 | 645 |
 | Saúde Pública | 33 | 0 | 215 |
-| Clínica Geral, incluindo legislação CE-20 | 95 | 0 | 1.285 |
+| Clínica Geral, incluindo legislação CE-20 | 96 | 0 | 1.285 |
 | Fora do escopo | 15 | 0 | — |
 | Não classificados | 0 | 0 | — |
-| Total de referências | 269 | 0 | 3.000 |
+| Total de referências | 270 | 0 | 3.000 |
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 

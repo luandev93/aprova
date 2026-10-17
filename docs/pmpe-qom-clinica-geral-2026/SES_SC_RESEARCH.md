@@ -62,3 +62,9 @@ SRC-055: caderno espelhado T0535081N, tipo 01, edital 001/2025. SRC-044 informa 
 Seleção textual de sete posições, sem reproduzir enunciados/opções. Q37 não foi catalogada: risco no serviço público e projeto somente em alternativa. Q49 pertence a licitações, não resolve GS-20. Q48, fundamentada na Lei 8.666/1993, ficou fora da seleção. Bloco comum não recontado.
 
 Respostas finais/preliminares null, versão UNKNOWN, anulação PENDING, gates P1–P13 pendentes, direitos REVIEW_REQUIRED. SRC-034 não é documento de resposta. Sem transferência de keys entre cargos/tipos; revisão normativa e aderência independente pendentes. Sete candidatas ampliam pesquisa em tópicos já representados; HP-08/GS-20 continuam vazios.
+
+## Ética e segundo lote médico — checkpoint 043
+
+[Cinco novos comentários médicos e 25 análises A–E](CLINICAL_REVIEW_BATCH_002.md), PMGO Q16–20: Child-Pugh, Glasgow, SOFA e pneumonia. São 10 comentários CE/50 análises CE, além de 10 HP/50 análises HP. Gabaritos históricos preservados; Q18/Q19 com retenções de definição/versão/limiar, zero aprovadas.
+
+[Ética CE-11](ETHICS_REVIEW.md): candidata SES-SC Q58 catalogada com aderência ampla, sem letra oficial. Q55 foi lida, mas fica fora das contagens: a norma citada tem dispositivos assinalados como suspensos no arquivo oficial CFM. Não restaurado o erro PMGO Q23. Coleta volta a 62/62 com candidatas provisórias, sem comprovar suficiência ou publicação. Totais: 270 referências, CE96 (três legais), AOCP259/IAUPE11; 128 pareamentos históricos e zero verificadas/publicáveis. CI checkpoint042 success: https://github.com/luandev93/aprova/actions/runs/39053213320 .

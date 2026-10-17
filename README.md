@@ -17,7 +17,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 |---|---|
 | Percurso de aproximadamente 140h | Proposta pedagógica provisória |
 | ≥3.000 questões líquidas | 0 aprovadas |
-| ≥2.000 questões anteriores verificadas/publicáveis | 269 referências localizadas; 0 aprovadas |
+| ≥2.000 questões anteriores verificadas/publicáveis | 270 referências localizadas; 0 aprovadas |
 | ≥1.000 inéditas aprovadas | Autoria aguarda marco 1 |
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |
@@ -67,4 +67,4 @@ Conteúdo novo precisa de edital confirmado, fonte rastreável, direito de uso, 
 
 O [README anterior preservado](docs/APROVA_LEGACY_README.md) reúne histórico das demais frentes, decisões de custos e operação. A referência médica de Exu está na [branch integrada de conteúdo](https://github.com/luandev93/aprova/tree/codex/integracao-medico-exu-final); orienta qualidade sem autorizar cópia ou integração automática.
 
-[Mapa de lacunas por tópico](docs/pmpe-qom-clinica-geral-2026/TOPIC_COVERAGE.md): pesquisa provisória derivada do corpus; 61/62 tópicos com candidatas provisórias; CE-11 sem candidata após reconferência; nenhum com itens publicáveis.
+[Mapa de lacunas por tópico](docs/pmpe-qom-clinica-geral-2026/TOPIC_COVERAGE.md): pesquisa provisória derivada do corpus; 62/62 tópicos com candidatas provisórias; CE-11 com candidata ampla ainda sem gabarito; nenhum com itens publicáveis.

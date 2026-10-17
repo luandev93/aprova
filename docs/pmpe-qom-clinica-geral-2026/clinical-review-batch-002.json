@@ -1,0 +1,391 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-PMGO-002",
+  "checked_at": "2026-10-17",
+  "question_count": 5,
+  "commentaries_drafted": 5,
+  "alternative_commentaries_drafted": 25,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "content_review_method": "AUTHORING_PLUS_DOCUMENTARY_FIRST_PASS_NOT_INDEPENDENT_REVIEW",
+  "booklet_source_id": "SRC-008",
+  "booklet_primary_verified": false,
+  "final_key_source_id": "SRC-006",
+  "final_key_locator": "Clínica Geral, tipo01, PDF p.5; Q16 D, Q17 D, Q18 A, Q19 E, Q20 B",
+  "references": [
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q016",
+      "topic_candidate": "CE-04",
+      "title": "Child-Pugh: componentes do escore",
+      "booklet_page": 6,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "commentary": "O Child-Pugh reúne bilirrubina, albumina, tempo de protrombina/INR, ascite e encefalopatia. Não é uma lista de enzimas hepáticas nem equivale ao MELD. O ponto didático é separar marcadores de função/prognóstico de marcadores de lesão. A resposta histórica D reúne o conjunto; nenhuma pontuação individual pode ser calculada sem os dados necessários.",
+      "open_issue": "Conferência clínica independente e aderência da explicação final ainda pendentes.",
+      "supporting_source_ids": [
+        "SRC-087"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Inclui enzimas e omite componentes clínicos e de coagulação.",
+          "supporting_source_ids": [
+            "SRC-087"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Testes de coagulação e enzimas isoladamente não formam o conjunto.",
+          "supporting_source_ids": [
+            "SRC-087"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Reúne alguns critérios, mas mantém enzimas no lugar de outros componentes.",
+          "supporting_source_ids": [
+            "SRC-087"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O conjunto coincide com as cinco variáveis descritas pela AASLD.",
+          "supporting_source_ids": [
+            "SRC-087"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Inclui componentes pertinentes, mas acrescenta testes que não completam o escore.",
+          "supporting_source_ids": [
+            "SRC-087"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q017",
+      "topic_candidate": "CE-01",
+      "title": "Glasgow: mínimo e componentes não testáveis",
+      "booklet_page": 6,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_SOURCE_SUPPORTED",
+      "commentary": "Quando os três componentes são avaliáveis e nenhuma resposta é obtida, cada componente recebe o mínimo e a soma é 3. A escala não começa em zero. É necessário distinguir ausência real de resposta de impossibilidade de testar, por exemplo por interferências na avaliação. Nessa segunda situação, não se deve produzir automaticamente um total artificialmente baixo.",
+      "open_issue": "Aderência ampla CE-01 e revisão independente pendentes; não apresentar Glasgow isolado como diagnóstico etiológico.",
+      "supporting_source_ids": [
+        "SRC-088"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Zero não é o total mínimo da escala.",
+          "supporting_source_ids": [
+            "SRC-088"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Um é pontuação mínima de componente, não da soma dos três.",
+          "supporting_source_ids": [
+            "SRC-088"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Dois também está abaixo do mínimo quando todos os componentes são testáveis.",
+          "supporting_source_ids": [
+            "SRC-088"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "A soma mínima é 3, condicionada à avaliação válida dos três componentes.",
+          "supporting_source_ids": [
+            "SRC-088"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Quinze corresponde ao máximo, incompatível com ausência de respostas.",
+          "supporting_source_ids": [
+            "SRC-088"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q018",
+      "topic_candidate": "CE-08",
+      "title": "Sepse: domínios do SOFA clássico",
+      "booklet_page": 7,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_DEFINITION_AND_VERSION_REVIEW",
+      "commentary": "O SOFA clássico abrange respiração, coagulação, fígado, circulação, consciência e função renal. A resposta A corresponde aos principais parâmetros da tabela publicada com Sepsis-3. A formulação introdutória da questão sobre resposta inflamatória não deve substituir a definição de sepse centrada em disfunção orgânica por resposta desregulada à infecção. O domínio cardiovascular não se resume a usar vasopressor, nem o renal apenas à creatinina.",
+      "open_issue": "Conferir versões posteriores do SOFA e a formulação clínica antes de atribuir CURRENT. Não confundir SOFA, qSOFA e critérios inflamatórios.",
+      "supporting_source_ids": [
+        "SRC-089"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "SUPPORTED_WITH_CONTEXT",
+          "rationale": "Representa os seis domínios, mas é uma enumeração resumida da tabela completa.",
+          "supporting_source_ids": [
+            "SRC-089"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Agrupa sinais inflamatórios; não descreve os seis domínios do SOFA.",
+          "supporting_source_ids": [
+            "SRC-089"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Acrescenta febre/leucócitos e não preserva o conjunto de variáveis.",
+          "supporting_source_ids": [
+            "SRC-089"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Sinais inflamatórios e vitais não substituem a avaliação respiratória e cardiovascular do escore.",
+          "supporting_source_ids": [
+            "SRC-089"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Substitui a avaliação de consciência por leucócitos.",
+          "supporting_source_ids": [
+            "SRC-089"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q019",
+      "topic_candidate": "CE-08",
+      "title": "Pneumonia: CRB-65 e limite de idade",
+      "booklet_page": 7,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_THRESHOLD_FORMULATION",
+      "commentary": "O CRB-65 considera confusão, frequência respiratória, pressão arterial e idade. Não utiliza creatinina, radiografia ou bastonemia. A letra E é histórica, mas o texto das opções usa idade maior que 65; as referências consultadas indicam 65 anos ou mais. Esse detalhe importa no limite de idade. O escore auxilia a avaliação de risco e não substitui o julgamento clínico.",
+      "open_issue": "Revisar a imprecisão >65 versus ≥65. Os limiares respiratórios/pressóricos das versões consultadas também devem ser reconciliados antes de ensinar valores; leitura integral NICE pendente.",
+      "supporting_source_ids": [
+        "SRC-090",
+        "SRC-091"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Creatinina e bastões não pertencem ao CRB-65.",
+          "supporting_source_ids": [
+            "SRC-090",
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Radiografia e bastonemia não substituem frequência respiratória e pressão.",
+          "supporting_source_ids": [
+            "SRC-090",
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Creatinina não substitui confusão; não confundir com ureia do CURB-65.",
+          "supporting_source_ids": [
+            "SRC-090",
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Mantém exames que não integram esse instrumento clínico.",
+          "supporting_source_ids": [
+            "SRC-090",
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "SUPPORTED_WITH_THRESHOLD_HOLD",
+          "rationale": "Reúne os quatro domínios, mas exige ressalva do limite etário escrito na prova.",
+          "supporting_source_ids": [
+            "SRC-090",
+            "SRC-091"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q020",
+      "topic_candidate": "CE-08",
+      "title": "Pneumonia comunitária: agentes bacterianos",
+      "booklet_page": 7,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_EPIDEMIOLOGY_CONTEXT_PENDING",
+      "commentary": "O grupo da resposta histórica B é compatível com os agentes bacterianos abordados na recomendação da SBPT para pneumonia comunitária. A enumeração não é um ranking universal nem lista exaustiva. Ambiente de aquisição, fatores do hospedeiro e epidemiologia local alteram probabilidades; encontrar um agente em contexto hospitalar não torna impossível sua ocorrência na comunidade. O item não autoriza escolher tratamento individual sem avaliação adicional.",
+      "open_issue": "Conferir epidemiologia e recomendações posteriores; evitar dizer que patógenos das demais alternativas jamais causam PAC.",
+      "supporting_source_ids": [
+        "SRC-091"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Não distingue adequadamente o grupo habitual pretendido; ocorrência possível não significa predominância.",
+          "supporting_source_ids": [
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "SUPPORTED_WITH_CONTEXT",
+          "rationale": "Grupo coerente com a referência histórica, sem comprovar frequência atual universal.",
+          "supporting_source_ids": [
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Mistura agentes associados a contextos específicos; requer comparação epidemiológica.",
+          "supporting_source_ids": [
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Inclusão de agente ligado a cenários específicos não demonstra a composição mais habitual.",
+          "supporting_source_ids": [
+            "SRC-091"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING",
+          "rationale": "Mesma limitação: não inferir predominância a partir da possibilidade etiológica.",
+          "supporting_source_ids": [
+            "SRC-091"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-087",
+      "title": "AASLD — Evolution of the MELD Scores, 08/10/2026",
+      "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/evolution-meld-scores",
+      "access_status": "BODY_SECTION_READ",
+      "locator_and_limits": "Seção Child-Turcotte-Pugh e tabela1: variáveis e distinção em relação a MELD. Material educacional institucional, não diretriz integral. A publicação é posterior ao corte normativo, mas serve aqui à conferência clínica do escore, sem alterar norma do edital.",
+      "checked_at": "2026-10-17"
+    },
+    {
+      "id": "SRC-088",
+      "title": "Glasgow Coma Scale — FAQ e instrumento de avaliação",
+      "url": "https://www.glasgowcomascale.org/faq/",
+      "access_status": "BODY_SECTIONS_READ",
+      "locator_and_limits": "Seções Scale versus score e Not testable. Mínimo 3, máximo 15; componente não testável não deve virar automaticamente 1. Instrumento acessado pelo link da página inicial: https://glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf?v=3 .",
+      "checked_at": "2026-10-17"
+    },
+    {
+      "id": "SRC-089",
+      "title": "Singer et al. — Sepsis-3, JAMA 2016; DOI 10.1001/jama.2016.0287",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2492881",
+      "access_status": "BODY_SECTIONS_READ",
+      "locator_and_limits": "Tabela1 e definição de sepse: domínios do SOFA clássico e disfunção orgânica associada à resposta desregulada à infecção. Não equivale a conferir todas as versões posteriores do escore ou protocolos terapêuticos até 2026.",
+      "checked_at": "2026-10-17"
+    },
+    {
+      "id": "SRC-090",
+      "title": "NICE — Pneumonia: diagnosis and management, NG250, 2025",
+      "url": "https://www.nice.org.uk/guidance/NG250/chapter/recommendations",
+      "access_status": "INDEXED_PRIMARY_EXCERPTS_ONLY_BODY_403",
+      "locator_and_limits": "Box1 CRB65: idade ≥65 e domínios clínicos; recomendação de combinar escore com julgamento clínico. Trechos indexados consultados; HTML e PDF retornaram 403. Não registrar leitura integral.",
+      "checked_at": "2026-10-17"
+    },
+    {
+      "id": "SRC-091",
+      "title": "Corrêa et al. — Recomendações para o manejo da PAC 2018, SBPT/JBP; DOI 10.1590/S1806-37562018000000130",
+      "url": "https://www.scielo.br/j/jbpneu/a/9S7zVZvTdSw5DBs7nC3JV5J/?lang=pt",
+      "access_status": "BODY_SECTIONS_AND_ERRATA_READ",
+      "locator_and_limits": "Seções CURB65/CRB65 e tratamento de internados: domínios prognósticos e agentes cobertos. Erratas de biomarcador e quadro posológico identificadas; não usar doses neste lote. Documento de 2018, sem certificação de vigência integral até 2026.",
+      "checked_at": "2026-10-17"
+    }
+  ]
+}

@@ -82,3 +82,5 @@ Checkpoint 040: [50 comentários por alternativa no primeiro lote HP](HISTORY_RE
 [**Primeiro lote médico — Clínica Geral**](CLINICAL_REVIEW_BATCH_001.md): cinco comentários e 25 análises de alternativas; três classificações corrigidas, gabaritos históricos preservados e revisão clínica independente pendente. Checkpoint 041.
 
 [**Reconferência temática PMGO — 40 itens**](PMGO_THEMATIC_REVIEW.md): classificação corrigida; coleta agora 61/62, com lacuna CE-11 reaberta. Sem novas aprovações; checkpoint 042.
+
+[Segundo lote médico](CLINICAL_REVIEW_BATCH_002.md): cinco novos comentários, total CE10/50 análises; [candidata ética e retenção normativa](ETHICS_REVIEW.md). Checkpoint043, 270 referências/62 tópicos com candidatas, zero aprovadas.
