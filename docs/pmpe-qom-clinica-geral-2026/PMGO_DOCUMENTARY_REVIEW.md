@@ -31,3 +31,9 @@ Agora há 10 comentários HP + 5 CE, com 50 + 25 análises de alternativas. São
 [40/40 referências médicas PMGO relidas por número](PMGO_THEMATIC_REVIEW.md): cinco no lote 041 e 35 agora. Neste checkpoint, 29 tópicos e 28 indicadores de caso corrigidos; demais descrições refinadas. São 13 casos individualizados no conjunto, não 40. Não houve revisão clínica independente ou mudança de gabaritos; Q24/25/28 permanecem anuladas.
 
 Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corrigida para **61/62**, uma lacuna real, zero aprovadas. 269 referências e 128 pareamentos mantidos. Estatísticas temáticas antigas deste caderno não devem sustentar predição. CI lote 041 success: https://github.com/luandev93/aprova/actions/runs/39053010006 .
+
+## Extração do PDF enviado — checkpoint045
+
+[Extração concluída](PMGO_UPLOAD_EXTRACTION.md):69 páginas, quatro tipos,200 posições objetivas/1000 alternativas;50 objetivas únicas(40 específicas,8 Português,2 Goiás) e1 discursiva. Texto-base e destaques preservados; correspondências entre tipos no manifesto. Arquivos completos de leitura/JSON/ZIP preparados para o usuário. Sem gabarito nestePDF; respostasnull na extração.
+
+Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 achados,128 pareamentos históricos e zero aprovadas/publicáveis. Nenhuma importação/publicação. CI044 success: https://github.com/luandev93/aprova/actions/runs/39054644180 .

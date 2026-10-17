@@ -92,3 +92,5 @@ Checkpoint 040: [50 comentários por alternativa no primeiro lote HP](HISTORY_RE
 Priorizar caderno PDF e gabarito definitivo juntos, identificando banca, cargo/especialidade, ano e tipo. Incluir pareceres de recursos e link da página oficial quando disponíveis. PDFs pesquisáveis aceleram extração; digitalizações também podem ser examinadas. Enviar vários tipos não multiplica questões equivalentes. Sem definitivo, a prova ainda ajuda na pesquisa, com respostas pendentes.
 
 Arquivos enviados reduzem busca e erros de identificação, mas não substituem atualização clínica, verificação de anulações, deduplicação, revisão independente ou direito de reprodução. Manter registro de origem/hash ao receber os arquivos.
+
+[Extração completa do PDF fornecido](PMGO_UPLOAD_EXTRACTION.md):50 objetivas únicas +1 discursiva, com comparação dos quatro tipos; checkpoint045. Sem aumento artificial do corpus ou aprovação.

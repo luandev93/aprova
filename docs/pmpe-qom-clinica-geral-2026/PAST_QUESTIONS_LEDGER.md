@@ -153,3 +153,9 @@ Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corr
 [Dez novos comentários médicos e 50 análises A–E](CLINICAL_REVIEW_BATCH_003.md), Q21/22/23/26/27/29/30/31/32/33. Total CE20 comentários/100 análises; com HP, são30 comentários principais/150 análises. Não contam como questões inéditas ou aprovadas. Caxumba, sorologiaHBV, AVC, Parkinson, artrites, DII, delirium e sangramento digestivo abordados. Q27 retida por generalização sobre antipsicóticos; outras lacunas por alternativa estão indicadas. Q24/25/28 anuladas excluídas.
 
 Corpus permanece270 referências,128 pareamentos e zero verificadas/publicáveis. Nenhum deploy/import/publicação. CI043 success: https://github.com/luandev93/aprova/actions/runs/39054106528 . A próxima execução prioriza comentários Q34–43, mantendo recepção de provas como apoio à extração e proveniência, não dispensa de revisão clínica ou direitos.
+
+## Extração do PDF enviado — checkpoint045
+
+[Extração concluída](PMGO_UPLOAD_EXTRACTION.md):69 páginas, quatro tipos,200 posições objetivas/1000 alternativas;50 objetivas únicas(40 específicas,8 Português,2 Goiás) e1 discursiva. Texto-base e destaques preservados; correspondências entre tipos no manifesto. Arquivos completos de leitura/JSON/ZIP preparados para o usuário. Sem gabarito nestePDF; respostasnull na extração.
+
+Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 achados,128 pareamentos históricos e zero aprovadas/publicáveis. Nenhuma importação/publicação. CI044 success: https://github.com/luandev93/aprova/actions/runs/39054644180 .

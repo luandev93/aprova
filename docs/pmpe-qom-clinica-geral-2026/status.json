@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Prosseguir comentários PMGO Q34–43 e concluir as 37 não anuladas; conferir retenções clínicas, fontes pendentes e direitos. Incorporar cadernos/gabaritos enviados com identificação de cargo/ano/tipo, sem duplicar tipos equivalentes. Obter primárias e gabarito ética SES-SC Q58; Português/retificações e revisão independente continuam pendentes antes do release.",
-  "checkpoint_batch": "044",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_043",
-  "previous_checkpoint_commit": "b3a6cf475f07d10e08a28ea13a009c88320856f0",
+  "next_action": "Extração do PDF fornecido concluída e entregue:50 objetivas únicas e1 discursiva. Retomar comentários PMGO Q34–43, mantendo exclusão das anuladas no banco. Receber outros cadernos/definitivos quando fornecidos; resolver revisão clínica independente, direitos e bloqueios do edital antes do release.",
+  "checkpoint_batch": "045",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_044",
+  "previous_checkpoint_commit": "79f849a5f0fb05f4e2a2a9f80ee1309e01d0e044",
   "historical_key_entries_paired": 128,
   "clinical_references_thematically_coded": 96,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -113,5 +113,10 @@
     "clinical-review-batch-003.json"
   ],
   "professional_ethics_candidate_references": 1,
-  "professional_ethics_review_file": "ETHICS_REVIEW.md"
+  "professional_ethics_review_file": "ETHICS_REVIEW.md",
+  "uploaded_pdf_extraction_status": "COMPLETE",
+  "uploaded_pdf_objective_occurrences_extracted": 200,
+  "uploaded_pdf_unique_objective_questions_extracted": 50,
+  "uploaded_pdf_unique_discursive_questions_extracted": 1,
+  "uploaded_pdf_extraction_manifest": "pmgo-upload-extraction.json"
 }

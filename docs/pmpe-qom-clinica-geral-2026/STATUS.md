@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 044 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 045 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 270 referências; zero verificadas/publicáveis. CE 96 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 044 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Prosseguir comentários PMGO Q34–43 e concluir as 37 não anuladas; conferir retenções clínicas, fontes pendentes e direitos. Incorporar cadernos/gabaritos enviados com identificação de cargo/ano/tipo, sem duplicar tipos equivalentes. Obter primárias e gabarito ética SES-SC Q58; Português/retificações e revisão independente continuam pendentes antes do release.
+Extração do PDF fornecido concluída e entregue:50 objetivas únicas e1 discursiva. Retomar comentários PMGO Q34–43, mantendo exclusão das anuladas no banco. Receber outros cadernos/definitivos quando fornecidos; resolver revisão clínica independente, direitos e bloqueios do edital antes do release.
 
 ## Histórico significativo
 
@@ -67,7 +67,7 @@ Prosseguir comentários PMGO Q34–43 e concluir as 37 não anuladas; conferir r
 
 52 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 043 — success](https://github.com/luandev93/aprova/actions/runs/39054106528). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 044 — success](https://github.com/luandev93/aprova/actions/runs/39054644180). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -252,3 +252,9 @@ Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corr
 [Dez novos comentários médicos e 50 análises A–E](CLINICAL_REVIEW_BATCH_003.md), Q21/22/23/26/27/29/30/31/32/33. Total CE20 comentários/100 análises; com HP, são30 comentários principais/150 análises. Não contam como questões inéditas ou aprovadas. Caxumba, sorologiaHBV, AVC, Parkinson, artrites, DII, delirium e sangramento digestivo abordados. Q27 retida por generalização sobre antipsicóticos; outras lacunas por alternativa estão indicadas. Q24/25/28 anuladas excluídas.
 
 Corpus permanece270 referências,128 pareamentos e zero verificadas/publicáveis. Nenhum deploy/import/publicação. CI043 success: https://github.com/luandev93/aprova/actions/runs/39054106528 . A próxima execução prioriza comentários Q34–43, mantendo recepção de provas como apoio à extração e proveniência, não dispensa de revisão clínica ou direitos.
+
+## Extração do PDF enviado — checkpoint045
+
+[Extração concluída](PMGO_UPLOAD_EXTRACTION.md):69 páginas, quatro tipos,200 posições objetivas/1000 alternativas;50 objetivas únicas(40 específicas,8 Português,2 Goiás) e1 discursiva. Texto-base e destaques preservados; correspondências entre tipos no manifesto. Arquivos completos de leitura/JSON/ZIP preparados para o usuário. Sem gabarito nestePDF; respostasnull na extração.
+
+Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 achados,128 pareamentos históricos e zero aprovadas/publicáveis. Nenhuma importação/publicação. CI044 success: https://github.com/luandev93/aprova/actions/runs/39054644180 .
