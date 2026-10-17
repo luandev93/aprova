@@ -1,5 +1,7 @@
 # Corpus de provas anteriores
 
+**Estado atual — checkpoint 042:** 269 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Coleta corrigida para 61/62 tópicos: CE-11 sem candidata após reconferir PMGO Q23 como sorologia HBV. Os trechos dos checkpoints anteriores abaixo são históricos. [Auditoria temática](PMGO_THEMATIC_REVIEW.md).
+
 RESEARCH_CORPUS não é STUDENT_BANK. Achado de catálogo não é questão capturada; gabarito isolado não basta. Cadernos tipos A/B com mesma questão não multiplicam contagem.
 
 | Exam ID | Perfil | Prioridade | Evidência encontrada | Estado |

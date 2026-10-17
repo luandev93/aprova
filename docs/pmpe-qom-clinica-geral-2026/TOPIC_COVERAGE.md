@@ -2,7 +2,7 @@
 
 Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN; Português bloqueado. Contagens descrevem a coleta e não medem frequência AOCP, prioridade de prova, qualidade ou disponibilidade comercial.
 
-62 de 62 tópicos têm candidatas não marcadas como anuladas; 0 não têm. 0 têm referências publicáveis.
+61 de 62 tópicos têm candidatas não marcadas como anuladas; 1 não têm. 0 têm referências publicáveis.
 
 “Candidata” inclui anulação ainda desconhecida e match/revisões pendentes. Anulada não compõe esse subtotal. Uma candidata não demonstra cobertura suficiente de todos os subtemas de um tópico.
 
@@ -50,30 +50,30 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | SP-11 | 4 | 0 | 4 | 0 | 0 |
 | SP-12 | 2 | 0 | 2 | 0 | 0 |
 | SP-13 | 1 | 0 | 1 | 0 | 0 |
-| CE-01 | 2 | 0 | 2 | 0 | 0 |
-| CE-02 | 15 | 1 | 14 | 0 | 0 |
-| CE-03 | 7 | 1 | 6 | 0 | 0 |
-| CE-04 | 12 | 0 | 12 | 0 | 0 |
+| CE-01 | 3 | 0 | 3 | 0 | 0 |
+| CE-02 | 13 | 2 | 11 | 0 | 0 |
+| CE-03 | 6 | 0 | 6 | 0 | 0 |
+| CE-04 | 13 | 1 | 12 | 0 | 0 |
 | CE-05 | 6 | 0 | 6 | 0 | 0 |
 | CE-06 | 8 | 0 | 8 | 0 | 0 |
-| CE-07 | 3 | 0 | 3 | 0 | 0 |
-| CE-08 | 10 | 0 | 10 | 0 | 0 |
-| CE-09 | 4 | 0 | 4 | 0 | 0 |
-| CE-10 | 2 | 0 | 2 | 0 | 0 |
-| CE-11 | 1 | 0 | 1 | 0 | 0 |
+| CE-07 | 4 | 0 | 4 | 0 | 0 |
+| CE-08 | 11 | 0 | 11 | 0 | 0 |
+| CE-09 | 3 | 0 | 3 | 0 | 0 |
+| CE-10 | 1 | 0 | 1 | 0 | 0 |
+| CE-11 | 0 | 0 | 0 | 0 | 0 |
 | CE-12 | 4 | 0 | 4 | 0 | 0 |
 | CE-13 | 3 | 0 | 3 | 0 | 0 |
 | CE-14 | 7 | 0 | 7 | 0 | 0 |
 | CE-15 | 1 | 0 | 1 | 0 | 0 |
-| CE-16 | 2 | 1 | 1 | 0 | 0 |
-| CE-17 | 3 | 0 | 3 | 0 | 0 |
-| CE-18 | 1 | 0 | 1 | 0 | 0 |
+| CE-16 | 3 | 0 | 3 | 0 | 0 |
+| CE-17 | 2 | 0 | 2 | 0 | 0 |
+| CE-18 | 3 | 0 | 3 | 0 | 0 |
 | CE-19 | 1 | 0 | 1 | 0 | 0 |
 | CE-20 | 3 | 0 | 3 | 0 | 0 |
 
 ## Lacunas de coleta
 
-.
+CE-11.
 
 43 referências sem tópico desta matriz ficam fora dos subtotais: Português aguarda programa confirmado; itens fora do escopo não cobrem o edital. IDs e títulos dos tópicos estão no [relatório estruturado](topic-coverage.json), com vínculo às referências.
 

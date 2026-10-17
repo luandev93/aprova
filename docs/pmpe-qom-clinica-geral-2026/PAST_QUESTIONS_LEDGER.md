@@ -135,3 +135,9 @@ Q40 teve a fundamentação inicial completada com dissertação UNICAP SRC-077. 
 [Cinco comentários de Clínica Geral e 25 análises A–E](CLINICAL_REVIEW_BATCH_001.md), PMGO Q11–15: síndrome nefrótica, doença péptica, gota, insuficiência cardíaca/choque e dengue. Corrigidas Q12 (intestinal → doença péptica; caso=true), Q14 (pé diabético/CE-06 → insuficiência cardíaca e choque/CE-02, aderência ampla) e Q15 (leptospirose → dengue; caso=true). As outras 35 referências médicas PMGO ainda exigem reconferência temática. Q11/Q12/Q13 retidas por contexto clínico/generalização/unicidade; Q14/Q15 exigem revisão de classificação e gravidade. Gabaritos históricos preservados.
 
 Agora há 10 comentários HP + 5 CE, com 50 + 25 análises de alternativas. São rascunhos de revisão de anteriores, não inéditas ou itens importáveis. Zero aprovadas, zero publicáveis; 269 referências e 128 pareamentos mantidos. Revisão independente, direitos e comparação com caderno primário pendentes. CI checkpoint 040 confirmado success: https://github.com/luandev93/aprova/actions/runs/39050939780 .
+
+## Reconferência temática médica — checkpoint 042
+
+[40/40 referências médicas PMGO relidas por número](PMGO_THEMATIC_REVIEW.md): cinco no lote 041 e 35 agora. Neste checkpoint, 29 tópicos e 28 indicadores de caso corrigidos; demais descrições refinadas. São 13 casos individualizados no conjunto, não 40. Não houve revisão clínica independente ou mudança de gabaritos; Q24/25/28 permanecem anuladas.
+
+Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corrigida para **61/62**, uma lacuna real, zero aprovadas. 269 referências e 128 pareamentos mantidos. Estatísticas temáticas antigas deste caderno não devem sustentar predição. CI lote 041 success: https://github.com/luandev93/aprova/actions/runs/39053010006 .

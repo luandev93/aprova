@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 041, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 042, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -10,7 +10,7 @@ Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE
 
 ## Próxima execução
 
-Revisar classificação e comentários das 35 questões PMGO restantes; resolver unicidade Q13, contexto HBV Q11 e gravidade Q15; revisão clínica independente, primária e direitos pendentes. Manter HP Q41/43/44 em fila própria. Resolver Português/GS-11/idioma e inventário documental antes do marco 1 e release.
+Localizar candidata autêntica CE-11 (lacuna reaberta após corrigir sorologia HBV Q23); prosseguir comentários médicos Q16–20, com fontes e revisão clínica. Revisar os demais cadernos antes de estimar incidência. Resolver retenções Q11/Q13/Q15, primárias/direitos e Português/retificações antes de release.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -48,7 +48,7 @@ Lote 011 substitui a codificação SES-PE anterior: conferir os números impress
 
 Lote 012 deriva também contagens por disciplina, banca e origem da key. SRC-026 (AOCP concurso 588) é lead Soldado 2024, não QOM 2026; extração dinâmica não expôs documentos. Catálogo secundário diverge das notícias na data (27/01 contra 28/01/2024); manter sem confirmação primária. Calendários registram previsão em scheduled_*, não ocorrência em exam_date.
 
-Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 040 — success](https://github.com/luandev93/aprova/actions/runs/39050939780).
+Histórico dos lotes em [STATUS.md](STATUS.md). Último CI confirmado: [lote 041 — success](https://github.com/luandev93/aprova/actions/runs/39053010006).
 
 ## Aderência à matriz — lote 013
 
@@ -208,8 +208,14 @@ No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com c
 
 Q40 teve a fundamentação inicial completada com dissertação UNICAP SRC-077. Lote mantém 10 questões históricas e 10 comentários principais: 7 apoiados inicialmente, 1 parcial e 2 retidos. Redigidas 50 análises por alternativa, com corroboração, inferências e lacunas explícitas; zero revisões independentes ou aprovações. [Conteúdo](HISTORY_REVIEW_BATCH_001.md). Corpus sem alteração: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 039 confirmado success.
 
-## Primeiro lote médico — checkpoint 041
+## Primeiro lote médico — checkpoint 042
 
 [Cinco comentários de Clínica Geral e 25 análises A–E](CLINICAL_REVIEW_BATCH_001.md), PMGO Q11–15: síndrome nefrótica, doença péptica, gota, insuficiência cardíaca/choque e dengue. Corrigidas Q12 (intestinal → doença péptica; caso=true), Q14 (pé diabético/CE-06 → insuficiência cardíaca e choque/CE-02, aderência ampla) e Q15 (leptospirose → dengue; caso=true). As outras 35 referências médicas PMGO ainda exigem reconferência temática. Q11/Q12/Q13 retidas por contexto clínico/generalização/unicidade; Q14/Q15 exigem revisão de classificação e gravidade. Gabaritos históricos preservados.
 
 Agora há 10 comentários HP + 5 CE, com 50 + 25 análises de alternativas. São rascunhos de revisão de anteriores, não inéditas ou itens importáveis. Zero aprovadas, zero publicáveis; 269 referências e 128 pareamentos mantidos. Revisão independente, direitos e comparação com caderno primário pendentes. CI checkpoint 040 confirmado success: https://github.com/luandev93/aprova/actions/runs/39050939780 .
+
+## Reconferência temática médica — checkpoint 042
+
+[40/40 referências médicas PMGO relidas por número](PMGO_THEMATIC_REVIEW.md): cinco no lote 041 e 35 agora. Neste checkpoint, 29 tópicos e 28 indicadores de caso corrigidos; demais descrições refinadas. São 13 casos individualizados no conjunto, não 40. Não houve revisão clínica independente ou mudança de gabaritos; Q24/25/28 permanecem anuladas.
+
+Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corrigida para **61/62**, uma lacuna real, zero aprovadas. 269 referências e 128 pareamentos mantidos. Estatísticas temáticas antigas deste caderno não devem sustentar predição. CI lote 041 success: https://github.com/luandev93/aprova/actions/runs/39053010006 .

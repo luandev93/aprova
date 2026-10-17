@@ -1,5 +1,7 @@
 # Primeiro lote de comentários — Clínica Geral
 
+Atualização posterior: checkpoint 042 concluiu a reconferência temática das outras 35 referências; ver [auditoria](PMGO_THEMATIC_REVIEW.md). Os cinco comentários abaixo continuam pendentes de revisão clínica independente.
+
 17/10/2026 · checkpoint 041 · PMGO/AOCP 2022, edital 003/2022, Clínica Geral, tipo 01.
 
 **5 comentários principais e 25 análises de alternativas redigidos. Zero aprovados.** Caderno SRC-008 espelhado, páginas impressas 5–6; definitivo primário SRC-006, PDF p.5, reconferido: 11B/12D/13C/14C/15C. As letras históricas ficam preservadas; nenhuma resposta médica atual foi atribuída.

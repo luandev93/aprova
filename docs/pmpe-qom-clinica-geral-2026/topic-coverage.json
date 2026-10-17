@@ -3,8 +3,10 @@
   "matrix_status": "NOT_FROZEN",
   "portuguese_status": "BLOCKED_PENDING_OFFICIAL_CONFIRMATION",
   "topics_total": 62,
-  "topics_with_candidates": 62,
-  "topics_without_candidates": [],
+  "topics_with_candidates": 61,
+  "topics_without_candidates": [
+    "CE-11"
+  ],
   "topics_with_publishable_references": 0,
   "unmapped_references": [
     {
@@ -777,33 +779,32 @@
     {
       "topic_id": "CE-01",
       "text": "Cuidados gerais com o paciente em medicina interna",
-      "references_found": 2,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 2,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q018",
+        "PMGO-2022-CG-T01-Q017",
+        "PMGO-2022-CG-T01-Q032",
         "ENARE-2023-AD-T04-Q081"
       ]
     },
     {
       "topic_id": "CE-02",
       "text": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
-      "references_found": 15,
-      "annulled_references": 1,
-      "non_annulled_candidates": 14,
+      "references_found": 13,
+      "annulled_references": 2,
+      "non_annulled_candidates": 11,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q014",
-        "PMGO-2022-CG-T01-Q020",
-        "PMGO-2022-CG-T01-Q021",
-        "PMGO-2022-CG-T01-Q022",
-        "PMGO-2022-CG-T01-Q026",
+        "PMGO-2022-CG-T01-Q024",
         "PMGO-2022-CG-T01-Q028",
+        "PMGO-2022-CG-T01-Q035",
         "PMGO-2022-CG-T01-Q036",
-        "PMGO-2022-CG-T01-Q047",
+        "PMGO-2022-CG-T01-Q037",
         "EBSERH-UFPA-2016-CM-M02780-Q027",
         "EBSERH-UFPA-2016-CM-M02780-Q028",
         "EBSERH-UFPA-2016-CM-M02780-Q029",
@@ -816,15 +817,14 @@
     {
       "topic_id": "CE-03",
       "text": "Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
-      "references_found": 7,
-      "annulled_references": 1,
+      "references_found": 6,
+      "annulled_references": 0,
       "non_annulled_candidates": 6,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q025",
-        "PMGO-2022-CG-T01-Q033",
-        "PMGO-2022-CG-T01-Q035",
+        "PMGO-2022-CG-T01-Q038",
+        "PMGO-2022-CG-T01-Q050",
         "EBSERH-UFPA-2016-CM-M02780-Q033",
         "EBSERH-UFPA-2016-CM-M02780-Q034",
         "EBSERH-UFPA-2016-CM-M02780-Q035",
@@ -834,17 +834,18 @@
     {
       "topic_id": "CE-04",
       "text": "Doenças gastrointestinais e hepáticas: úlcera péptica; doenças intestinais infl amatórias e parasitárias; diarréia; colelitíase e colecistite; pancreatite; hepatopatias tóxicas; insufi ciência hepática crônica",
-      "references_found": 12,
-      "annulled_references": 0,
+      "references_found": 13,
+      "annulled_references": 1,
       "non_annulled_candidates": 12,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q012",
         "PMGO-2022-CG-T01-Q016",
-        "PMGO-2022-CG-T01-Q017",
-        "PMGO-2022-CG-T01-Q037",
-        "PMGO-2022-CG-T01-Q043",
+        "PMGO-2022-CG-T01-Q025",
+        "PMGO-2022-CG-T01-Q031",
+        "PMGO-2022-CG-T01-Q033",
+        "PMGO-2022-CG-T01-Q040",
         "PMGO-2022-CG-T01-Q049",
         "EBSERH-UFPA-2016-CM-M02780-Q037",
         "EBSERH-UFPA-2016-CM-M02780-Q038",
@@ -864,7 +865,7 @@
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q011",
-        "PMGO-2022-CG-T01-Q019",
+        "PMGO-2022-CG-T01-Q039",
         "EBSERH-UFPA-2016-CM-M02780-Q042",
         "EBSERH-UFPA-2016-CM-M02780-Q043",
         "EBSERH-UFPA-2016-CM-M02780-Q049",
@@ -880,9 +881,9 @@
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q030",
-        "PMGO-2022-CG-T01-Q040",
-        "PMGO-2022-CG-T01-Q050",
+        "PMGO-2022-CG-T01-Q041",
+        "PMGO-2022-CG-T01-Q042",
+        "PMGO-2022-CG-T01-Q043",
         "EBSERH-UFPA-2016-CM-M02780-Q045",
         "EBSERH-UFPA-2016-CM-M02780-Q046",
         "EBSERH-UFPA-2016-CM-M02780-Q047",
@@ -893,33 +894,35 @@
     {
       "topic_id": "CE-07",
       "text": "Doenças reumáticas: artrite reumatóide; espondiloartropatias; colagenoses; gota",
-      "references_found": 3,
+      "references_found": 4,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 4,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q013",
-        "PMGO-2022-CG-T01-Q048",
+        "PMGO-2022-CG-T01-Q029",
+        "PMGO-2022-CG-T01-Q030",
         "ENARE-2023-AD-T04-Q005"
       ]
     },
     {
       "topic_id": "CE-08",
       "text": "Doenças infecciosas e terapia antibiótica",
-      "references_found": 10,
+      "references_found": 11,
       "annulled_references": 0,
-      "non_annulled_candidates": 10,
+      "non_annulled_candidates": 11,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q015",
-        "PMGO-2022-CG-T01-Q031",
+        "PMGO-2022-CG-T01-Q018",
+        "PMGO-2022-CG-T01-Q019",
+        "PMGO-2022-CG-T01-Q020",
+        "PMGO-2022-CG-T01-Q021",
+        "PMGO-2022-CG-T01-Q022",
+        "PMGO-2022-CG-T01-Q023",
         "PMGO-2022-CG-T01-Q034",
-        "PMGO-2022-CG-T01-Q039",
-        "PMGO-2022-CG-T01-Q041",
-        "PMGO-2022-CG-T01-Q044",
-        "PMGO-2022-CG-T01-Q046",
         "ENARE-2023-AD-T04-Q002",
         "ENARE-2023-AD-T04-Q006",
         "ENARE-2023-AD-T04-Q091"
@@ -928,13 +931,12 @@
     {
       "topic_id": "CE-09",
       "text": "Distúrbios hidroeletrolíticos e acido-básicos",
-      "references_found": 4,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 4,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q042",
         "EBSERH-UFPA-2016-CM-M02780-Q044",
         "EBSERH-UFPA-2016-CM-M02780-Q050",
         "ENARE-2023-AD-T04-Q007"
@@ -943,27 +945,24 @@
     {
       "topic_id": "CE-10",
       "text": "Exames complementares invasivos e não invasivos de uso corriqueiro na prática clínica diária",
-      "references_found": 2,
-      "annulled_references": 0,
-      "non_annulled_candidates": 2,
-      "verified_references": 0,
-      "publishable_references": 0,
-      "reference_ids": [
-        "PMGO-2022-CG-T01-Q038",
-        "ENARE-2023-AD-T04-Q010"
-      ]
-    },
-    {
-      "topic_id": "CE-11",
-      "text": "Ética e legislação profi ssional",
       "references_found": 1,
       "annulled_references": 0,
       "non_annulled_candidates": 1,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q023"
+        "ENARE-2023-AD-T04-Q010"
       ]
+    },
+    {
+      "topic_id": "CE-11",
+      "text": "Ética e legislação profi ssional",
+      "references_found": 0,
+      "annulled_references": 0,
+      "non_annulled_candidates": 0,
+      "verified_references": 0,
+      "publishable_references": 0,
+      "reference_ids": []
     },
     {
       "topic_id": "CE-12",
@@ -1027,19 +1026,33 @@
     {
       "topic_id": "CE-16",
       "text": "Intoxicações exógenas",
-      "references_found": 2,
-      "annulled_references": 1,
-      "non_annulled_candidates": 1,
+      "references_found": 3,
+      "annulled_references": 0,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q024",
-        "PMGO-2022-CG-T01-Q045"
+        "PMGO-2022-CG-T01-Q044",
+        "PMGO-2022-CG-T01-Q045",
+        "PMGO-2022-CG-T01-Q046"
       ]
     },
     {
       "topic_id": "CE-17",
       "text": "Doenças neurológicas: AVC, polirradiculoneurites, polineurites, doença neurológicas periféricas",
+      "references_found": 2,
+      "annulled_references": 0,
+      "non_annulled_candidates": 2,
+      "verified_references": 0,
+      "publishable_references": 0,
+      "reference_ids": [
+        "PMGO-2022-CG-T01-Q026",
+        "PMGO-2022-CG-T01-Q048"
+      ]
+    },
+    {
+      "topic_id": "CE-18",
+      "text": "Doenças degenerativas e infecciosas do SNC",
       "references_found": 3,
       "annulled_references": 0,
       "non_annulled_candidates": 3,
@@ -1047,19 +1060,7 @@
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q027",
-        "PMGO-2022-CG-T01-Q029",
-        "PMGO-2022-CG-T01-Q032"
-      ]
-    },
-    {
-      "topic_id": "CE-18",
-      "text": "Doenças degenerativas e infecciosas do SNC",
-      "references_found": 1,
-      "annulled_references": 0,
-      "non_annulled_candidates": 1,
-      "verified_references": 0,
-      "publishable_references": 0,
-      "reference_ids": [
+        "PMGO-2022-CG-T01-Q047",
         "ENARE-2023-AD-T04-Q017"
       ]
     },

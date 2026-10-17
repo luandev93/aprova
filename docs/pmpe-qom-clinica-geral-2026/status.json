@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Revisar classificação e comentários das 35 questões PMGO restantes; resolver unicidade Q13, contexto HBV Q11 e gravidade Q15; revisão clínica independente, primária e direitos pendentes. Manter HP Q41/43/44 em fila própria. Resolver Português/GS-11/idioma e inventário documental antes do marco 1 e release.",
-  "checkpoint_batch": "041",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_040",
-  "previous_checkpoint_commit": "7fc8021408f8d5022f153ea84d2e4699a7685feb",
+  "next_action": "Localizar candidata autêntica CE-11 (lacuna reaberta após corrigir sorologia HBV Q23); prosseguir comentários médicos Q16–20, com fontes e revisão clínica. Revisar os demais cadernos antes de estimar incidência. Resolver retenções Q11/Q13/Q15, primárias/direitos e Português/retificações antes de release.",
+  "checkpoint_batch": "042",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_041",
+  "previous_checkpoint_commit": "1f62b37e37179f2ae7db013f30015d6521a955fc",
   "historical_key_entries_paired": 128,
   "clinical_references_thematically_coded": 95,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -104,5 +104,7 @@
   "clinical_commentaries_independently_reviewed": 0,
   "clinical_commentaries_batch": "clinical-review-batch-001.json",
   "clinical_alternative_commentaries_drafted": 25,
-  "clinical_alternative_commentaries_independently_validated": 0
+  "clinical_alternative_commentaries_independently_validated": 0,
+  "pmgo_medical_items_thematically_rechecked": 40,
+  "pmgo_thematic_audit_file": "pmgo-thematic-audit.json"
 }

@@ -80,3 +80,5 @@ Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o contro
 Checkpoint 040: [50 comentários por alternativa no primeiro lote HP](HISTORY_REVIEW_BATCH_001.md), fundamento Q40 completado; revisão independente e liberação pendentes.
 
 [**Primeiro lote médico — Clínica Geral**](CLINICAL_REVIEW_BATCH_001.md): cinco comentários e 25 análises de alternativas; três classificações corrigidas, gabaritos históricos preservados e revisão clínica independente pendente. Checkpoint 041.
+
+[**Reconferência temática PMGO — 40 itens**](PMGO_THEMATIC_REVIEW.md): classificação corrigida; coleta agora 61/62, com lacuna CE-11 reaberta. Sem novas aprovações; checkpoint 042.

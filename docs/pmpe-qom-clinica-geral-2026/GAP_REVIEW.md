@@ -1,5 +1,7 @@
 # Revisão das últimas lacunas — checkpoint 034
 
+**Estado atual — checkpoint 042:** 269 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Coleta corrigida para 61/62 tópicos: CE-11 sem candidata após reconferir PMGO Q23 como sorologia HBV. Os trechos dos checkpoints anteriores abaixo são históricos. [Auditoria temática](PMGO_THEMATIC_REVIEW.md).
+
 ## HP-08: errata e candidatas primárias
 
 O lote 032 classificou incorretamente AOCP Q13 como HP-08 por omitir Formação de Quilombos do texto integral de HP-05. Restaurado HP-05; resposta continua null. O snapshot anterior de 62/62 dependia desse erro.

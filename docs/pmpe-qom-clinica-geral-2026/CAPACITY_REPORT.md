@@ -1,19 +1,21 @@
-# Capacidade e cobertura — checkpoint 030
+# Capacidade e cobertura — checkpoint 042
 
-EVIDENCE: past-question-references.json, past-exams.json e fontes SRC-001–054. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
+**Estado atual — checkpoint 042:** 269 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Coleta corrigida para 61/62 tópicos: CE-11 sem candidata após reconferir PMGO Q23 como sorologia HBV. Os trechos dos checkpoints anteriores abaixo são históricos. [Auditoria temática](PMGO_THEMATIC_REVIEW.md).
+
+EVIDENCE: past-question-references.json, past-exams.json e fontes registradas no SOURCE_LEDGER. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
 
 | Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
 |---|---:|---:|---:|
 | Português | 28 | 0 | 640 |
 | História PE | 21 | 0 | 215 |
-| Gestão de Saúde | 73 | 0 | 645 |
-| Saúde Pública | 29 | 0 | 215 |
+| Gestão de Saúde | 77 | 0 | 645 |
+| Saúde Pública | 33 | 0 | 215 |
 | Clínica Geral, incluindo legislação CE-20 | 95 | 0 | 1.285 |
 | Fora do escopo | 15 | 0 | — |
 | Não classificados | 0 | 0 | — |
-| Total de referências | 261 | 0 | 3.000 |
+| Total de referências | 269 | 0 | 3.000 |
 
-269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 48 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
+269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
 
 **Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 33 candidatas; Gestão tem 77 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF cinco IFPB três Médico Auditor SES-SC e uma UFSCAR) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
 
