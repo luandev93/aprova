@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 038 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 039 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 038 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Obter esclarecimento primário sobre Português QOM, GS-11 e idioma (ED-001/002/004); fechar inventário de retificações/comunicados e esclarecer ED-005/006 do termo 1. Depois concluir âncoras/capacidade/blueprint e revisões independentes. GS-CONTENT-001 continua retido; inéditas e release bloqueados.
+Concluir as quatro pendências abertas HP-REVIEW-001–004 e revisão independente/distratores/direitos do primeiro lote de comentários em HISTORY_REVIEW_BATCH_001.md. Priorizar lote efetivo de questões; resolver em paralelo Português/GS-11/idioma e inventário de atos. Sem candidate aprovado e texto autorizado, não importar nem publicar. Inéditas continuam condicionadas ao marco 1.
 
 ## Histórico significativo
 
@@ -218,3 +218,9 @@ Triagem de 25 candidatas GS (9 PMDF/16 UFPA): 9 com saúde explícita, 1 nas alt
 Abertura AOCP SRC-061 lida e 62/62 textos da matriz reconferidos. Primeiro termo SRC-062 (Portaria 310 de 14/10) conciliado: remissão 10.1.2 corrigida, cronograma substituído e QOM 30 pontos de redação mantidos. Anexo II não alterado: LP/GS-11/idioma pendentes. ED-005/006 abertos; inventário de atos INCOMPLETE. Bytes/assinatura não obtidos; nenhum item aprovado. [Revisão](RETIFICATION_01_REVIEW.md). Corpus: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 037 confirmado success.
 
 Comunicado SRC-063 de 08/10 também lido em primária: prazos de isenção 14/10 às 13h/14h concordam com termo 1; já encerrados em 17/10. Inventário global continua INCOMPLETE.
+
+## Questões: primeiro lote comentado — lote 039
+
+Primeiro lote com 10 comentários explicativos de anteriores HP redigidos (IAUPE Q33/37–45): 6 núcleos apoiados nas fontes lidas, 2 fundamentos parciais e 2 retenções específicas. Q36 anulada excluída. Revisão independente/distratores/direitos/transcrição autorizada pendentes; zero aprovadas/publicáveis. Não é pacote de importação. [Ler comentários](HISTORY_REVIEW_BATCH_001.md). Corpus: 269 referências, 128 pareamentos históricos; 52 testes. CI lote 038 confirmado success.
+
+No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com conflito bibliográfico confirmado, e Q44 exige revisão de possível problema de unicidade. Nenhuma anulação ou letra oficial alterada.

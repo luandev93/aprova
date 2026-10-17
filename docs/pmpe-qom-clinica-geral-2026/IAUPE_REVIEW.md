@@ -21,3 +21,9 @@ As correções são inferências de aderência à matriz, sem aprovação indepe
 P4–P7 passam a PASS_DOCUMENTARY: identidade do caderno, número/página, versão e símbolo pareado. P1–P3 e P8–P13 continuam pendentes. Data efetiva, pareceres, deduplicação textual, revisão independente e direitos permanecem sem conclusão. Q36 conserva NULA e quarentena. Zero verificadas/publicáveis; IAUPE não calibra estilo AOCP.
 
 [Caderno primário](https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/PROVA%20%20CADERNO%2001.pdf) · [Definitivo primário](https://www.upenet.com.br/concluido/2018/18_pm/Provas_Gab/110918_GABARITOS%20DEFINITIVOS.pdf).
+
+## Primeiro lote comentado — checkpoint 039
+
+Primeiro lote com 10 comentários explicativos de anteriores HP redigidos (IAUPE Q33/37–45): 6 núcleos apoiados nas fontes lidas, 2 fundamentos parciais e 2 retenções específicas. Q36 anulada excluída. Revisão independente/distratores/direitos/transcrição autorizada pendentes; zero aprovadas/publicáveis. Não é pacote de importação. [Conteúdo e pendências por item](HISTORY_REVIEW_BATCH_001.md).
+
+No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com conflito bibliográfico confirmado, e Q44 exige revisão de possível problema de unicidade. Nenhuma anulação ou letra oficial alterada.

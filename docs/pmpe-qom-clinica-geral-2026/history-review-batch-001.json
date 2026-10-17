@@ -1,0 +1,196 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "HP-IAUPE-001",
+  "checked_at": "2026-10-17",
+  "question_count": 10,
+  "commentaries_drafted": 10,
+  "counts_by_commentary_status": {
+    "HOLD_DISTRACTOR_REVIEW_DRAFT": 1,
+    "HOLD_FORMULATION_DRAFT": 1,
+    "PARTIAL_EVIDENCE_DRAFT": 2,
+    "SUPPORTED_DRAFT": 6
+  },
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "approved_question_count": 0,
+  "content_review_method": "AUTHORING_PLUS_DOCUMENTARY_FIRST_PASS_NOT_INDEPENDENT_REVIEW",
+  "source_type": "PAST_EXAM_REFERENCE",
+  "board": "IAUPE",
+  "booklet_source_id": "SRC-020",
+  "final_key_source_id": "SRC-021",
+  "references": [
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q033",
+      "topic_candidate": "HP-07",
+      "historical_final_answer": "E",
+      "commentary_anchor": "q033",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "SUPPORTED_DRAFT",
+      "supporting_source_ids": [
+        "SRC-064",
+        "SRC-065"
+      ],
+      "open_issue_ids": [],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q037",
+      "topic_candidate": "HP-01",
+      "historical_final_answer": "C",
+      "commentary_anchor": "q037",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "SUPPORTED_DRAFT",
+      "supporting_source_ids": [
+        "SRC-066"
+      ],
+      "open_issue_ids": [],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q038",
+      "topic_candidate": "HP-04",
+      "historical_final_answer": "D",
+      "commentary_anchor": "q038",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "SUPPORTED_DRAFT",
+      "supporting_source_ids": [
+        "SRC-067"
+      ],
+      "open_issue_ids": [],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q039",
+      "topic_candidate": "HP-05",
+      "historical_final_answer": "A",
+      "commentary_anchor": "q039",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "SUPPORTED_DRAFT",
+      "supporting_source_ids": [
+        "SRC-068"
+      ],
+      "open_issue_ids": [],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q040",
+      "topic_candidate": "HP-02",
+      "historical_final_answer": "E",
+      "commentary_anchor": "q040",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "PARTIAL_EVIDENCE_DRAFT",
+      "supporting_source_ids": [
+        "SRC-069"
+      ],
+      "open_issue_ids": [
+        "HP-REVIEW-001"
+      ],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q041",
+      "topic_candidate": "HP-08",
+      "historical_final_answer": "A",
+      "commentary_anchor": "q041",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "HOLD_FORMULATION_DRAFT",
+      "supporting_source_ids": [
+        "SRC-070",
+        "SRC-076"
+      ],
+      "open_issue_ids": [
+        "HP-REVIEW-002"
+      ],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "finding": "BIBLIOGRAPHIC_CONFLICT_CONFIRMED; historical answer preserved; editorial disposition pending"
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q042",
+      "topic_candidate": "HP-05",
+      "historical_final_answer": "A",
+      "commentary_anchor": "q042",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "SUPPORTED_DRAFT",
+      "supporting_source_ids": [
+        "SRC-070"
+      ],
+      "open_issue_ids": [],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q043",
+      "topic_candidate": "HP-06",
+      "historical_final_answer": "A",
+      "commentary_anchor": "q043",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "PARTIAL_EVIDENCE_DRAFT",
+      "supporting_source_ids": [
+        "SRC-071"
+      ],
+      "open_issue_ids": [
+        "HP-REVIEW-003"
+      ],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q044",
+      "topic_candidate": "HP-06",
+      "historical_final_answer": "D",
+      "commentary_anchor": "q044",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "HOLD_DISTRACTOR_REVIEW_DRAFT",
+      "supporting_source_ids": [
+        "SRC-072",
+        "SRC-075"
+      ],
+      "open_issue_ids": [
+        "HP-REVIEW-004"
+      ],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "finding": "POSSIBLE_ANSWER_UNIQUENESS_CONFLICT; independent specialist review pending"
+    },
+    {
+      "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q045",
+      "topic_candidate": "HP-08",
+      "historical_final_answer": "A",
+      "commentary_anchor": "q045",
+      "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
+      "commentary_status": "SUPPORTED_DRAFT",
+      "supporting_source_ids": [
+        "SRC-074"
+      ],
+      "open_issue_ids": [],
+      "independent_review": "NOT_RUN",
+      "distractor_review": "PENDING",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false
+    }
+  ]
+}

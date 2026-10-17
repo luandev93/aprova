@@ -74,3 +74,5 @@ Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o contro
 [Triagem de Gestão de Saúde e conflito conceitual Q39](GS_SCOPE_REVIEW.md) — lote 037, 25 referências examinadas; zero aprovações.
 
 [Edital primário AOCP e primeiro termo de retificação](RETIFICATION_01_REVIEW.md) — lote 038: 62 tópicos reconferidos; novos prazos documentados, Português ainda bloqueado.
+
+[**Primeiro lote de questões comentadas — História PE**](HISTORY_REVIEW_BATCH_001.md): dez comentários redigidos, revisão e liberação pendentes; checkpoint 039.
