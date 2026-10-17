@@ -27,3 +27,7 @@ P4–P7 passam a PASS_DOCUMENTARY: identidade do caderno, número/página, vers�
 Primeiro lote com 10 comentários explicativos de anteriores HP redigidos (IAUPE Q33/37–45): 6 núcleos apoiados nas fontes lidas, 2 fundamentos parciais e 2 retenções específicas. Q36 anulada excluída. Revisão independente/distratores/direitos/transcrição autorizada pendentes; zero aprovadas/publicáveis. Não é pacote de importação. [Conteúdo e pendências por item](HISTORY_REVIEW_BATCH_001.md).
 
 No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com conflito bibliográfico confirmado, e Q44 exige revisão de possível problema de unicidade. Nenhuma anulação ou letra oficial alterada.
+
+## Revisão das alternativas — lote 040
+
+Q40 teve a fundamentação inicial completada com dissertação UNICAP SRC-077. Lote mantém 10 questões históricas e 10 comentários principais: 7 apoiados inicialmente, 1 parcial e 2 retidos. Redigidas 50 análises por alternativa, com corroboração, inferências e lacunas explícitas; zero revisões independentes ou aprovações. [Lote](HISTORY_REVIEW_BATCH_001.md).

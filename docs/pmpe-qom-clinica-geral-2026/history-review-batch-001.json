@@ -1,5 +1,5 @@
 {
-  "review_schema_version": 1,
+  "review_schema_version": 2,
   "batch_id": "HP-IAUPE-001",
   "checked_at": "2026-10-17",
   "question_count": 10,
@@ -7,8 +7,8 @@
   "counts_by_commentary_status": {
     "HOLD_DISTRACTOR_REVIEW_DRAFT": 1,
     "HOLD_FORMULATION_DRAFT": 1,
-    "PARTIAL_EVIDENCE_DRAFT": 2,
-    "SUPPORTED_DRAFT": 6
+    "PARTIAL_EVIDENCE_DRAFT": 1,
+    "SUPPORTED_DRAFT": 7
   },
   "full_question_text_stored": false,
   "import_ready": false,
@@ -32,9 +32,65 @@
       ],
       "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "Uma combinação precisa contemplar todo o conjunto considerado verdadeiro, não apenas parte dele.",
+          "supporting_source_ids": [
+            "SRC-020",
+            "SRC-064",
+            "SRC-065"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A relação necessária entre preservação cultural e riqueza municipal não foi demonstrada.",
+          "supporting_source_ids": [
+            "SRC-020",
+            "SRC-064",
+            "SRC-065"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "O reconhecimento patrimonial não sustenta, por si, a hipótese de determinismo econômico.",
+          "supporting_source_ids": [
+            "SRC-020",
+            "SRC-064",
+            "SRC-065"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A inclusão de uma generalização econômica compromete a combinação; conferir a lógica dos conjuntos.",
+          "supporting_source_ids": [
+            "SRC-020",
+            "SRC-064",
+            "SRC-065"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O núcleo cultural reúne diversidade, frevo e maracatu; compatível com o definitivo histórico.",
+          "supporting_source_ids": [
+            "SRC-064",
+            "SRC-065"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q037",
@@ -48,9 +104,56 @@
       ],
       "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Delimitar a atuação de cada administrador colonial requer fonte própria; não concluir apenas por comparação retórica.",
+          "supporting_source_ids": [
+            "SRC-066"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "O relato de cerco torna inadequada uma leitura de ocupação uniformemente pacífica.",
+          "supporting_source_ids": [
+            "SRC-066"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O relato consultado documenta o cerco e o socorro por Itamaracá.",
+          "supporting_source_ids": [
+            "SRC-066"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A política de alianças entre potências e povos indígenas precisa de confronto específico.",
+          "supporting_source_ids": [
+            "SRC-066"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Conferir a administração de Beatriz em fonte própria, sem naturalizar incapacidade política feminina.",
+          "supporting_source_ids": [
+            "SRC-066"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q038",
@@ -64,9 +167,56 @@
       ],
       "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A identificação da obra no catálogo acadêmico consultado aponta outro autor.",
+          "supporting_source_ids": [
+            "SRC-067"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Atribuição recusada pelo pareamento da obra; completar a referência individual do artista.",
+          "supporting_source_ids": [
+            "SRC-067"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Atribuição recusada pelo pareamento da obra; completar a referência individual do artista.",
+          "supporting_source_ids": [
+            "SRC-067"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "A figura 44 identifica Frans Post e o ano citado no item.",
+          "supporting_source_ids": [
+            "SRC-067"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Atribuição recusada pelo pareamento da obra; completar a referência individual do artista.",
+          "supporting_source_ids": [
+            "SRC-067"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q039",
@@ -80,9 +230,56 @@
       ],
       "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "A disputa por autonomia municipal altera o equilíbrio de poder entre grupos coloniais.",
+          "supporting_source_ids": [
+            "SRC-068"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "Uma Câmara própria contraria a conservação do mesmo controle municipal anterior.",
+          "supporting_source_ids": [
+            "SRC-068"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Uma alegada recomposição de vínculos ao final do conflito exige comprovação específica.",
+          "supporting_source_ids": [
+            "SRC-068"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A caracterização nacional e revolucionária exige análise historiográfica; não basta reconhecer rivalidade local.",
+          "supporting_source_ids": [
+            "SRC-068"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Conferir a classificação política e a cronologia, evitando rótulo anacrônico sem fundamento.",
+          "supporting_source_ids": [
+            "SRC-068"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q040",
@@ -90,17 +287,63 @@
       "historical_final_answer": "E",
       "commentary_anchor": "q040",
       "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
-      "commentary_status": "PARTIAL_EVIDENCE_DRAFT",
+      "commentary_status": "SUPPORTED_DRAFT",
       "supporting_source_ids": [
-        "SRC-069"
+        "SRC-077"
       ],
-      "open_issue_ids": [
-        "HP-REVIEW-001"
-      ],
+      "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A transferência de experiência atlântica contraria a hipótese de ausência de conhecimento técnico anterior.",
+          "supporting_source_ids": [
+            "SRC-077"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Investimentos e desenvolvimento regional exigem dados próprios; a letra do definitivo não basta.",
+          "supporting_source_ids": [
+            "SRC-077"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "O alcance das restrições religiosas e a atuação comercial precisam de documentação específica.",
+          "supporting_source_ids": [
+            "SRC-077"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Comparações gerais de experiências agrícolas entre populações não podem ser presumidas.",
+          "supporting_source_ids": [
+            "SRC-077"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "A dissertação documenta especialistas e feitores experientes vindos das colônias atlânticas.",
+          "supporting_source_ids": [
+            "SRC-077"
+          ],
+          "independently_validated": false
+        }
+      ],
+      "finding": "HP-REVIEW-001 initial source gap resolved; independent review remains pending"
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q041",
@@ -117,10 +360,57 @@
         "HP-REVIEW-002"
       ],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
       "countable": false,
-      "finding": "BIBLIOGRAPHIC_CONFLICT_CONFIRMED; historical answer preserved; editorial disposition pending"
+      "finding": "BIBLIOGRAPHIC_CONFLICT_CONFIRMED; historical answer preserved; editorial disposition pending",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O estudo identifica manufaturas no circuito mercantil dos traficantes pernambucanos.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Distinguir efeito jurídico, fiscalização e prática social exige exame histórico da norma.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A afirmação quantitativa demanda a série de dados; nenhum percentual foi conferido neste lote.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Conferir tratados, ratificação e continuidade do tráfico; não inferir cumprimento automático.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Uma explicação de causalidade exclusiva exige confronto com fatores internos e externos.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q042",
@@ -134,9 +424,57 @@
       ],
       "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O estudo documenta mobilidade relativa de trabalhadores de ganho; isso não representa liberdade jurídica.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A cronologia documentada do Catucá deve ser confrontada com a periodização empregada na alternativa.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A relação entre capoeira, resistência e divertimento exige referência histórica específica.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "Práticas religiosas documentadas impedem supor desaparecimento cultural completo.",
+          "supporting_source_ids": [
+            "SRC-074",
+            "SRC-079"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Conferir a circulação do temor de revoltas; evitar afirmações gerais sem documentação.",
+          "supporting_source_ids": [
+            "SRC-070"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q043",
@@ -146,15 +484,64 @@
       "commentary_path": "HISTORY_REVIEW_BATCH_001.md",
       "commentary_status": "PARTIAL_EVIDENCE_DRAFT",
       "supporting_source_ids": [
-        "SRC-071"
+        "SRC-071",
+        "SRC-078"
       ],
       "open_issue_ids": [
         "HP-REVIEW-003"
       ],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Contexto corporativista e comemorações estão documentados; a marcha específica ainda precisa de evidência.",
+          "supporting_source_ids": [
+            "SRC-071",
+            "SRC-078"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "As remoções e desigualdades documentadas contrariam uma narrativa de pobreza já eliminada.",
+          "supporting_source_ids": [
+            "SRC-078"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Conferir formas de reassentamento e critérios; remoção urbana não demonstra benefício igualitário universal.",
+          "supporting_source_ids": [
+            "SRC-078"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "O estudo descreve controle da imprensa e propaganda, exigindo rejeitar idealização de liberdade geral.",
+          "supporting_source_ids": [
+            "SRC-078"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A criação e o papel da organização carnavalesca requerem cronologia própria.",
+          "supporting_source_ids": [
+            "SRC-078"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q044",
@@ -171,10 +558,57 @@
         "HP-REVIEW-004"
       ],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
       "countable": false,
-      "finding": "POSSIBLE_ANSWER_UNIQUENESS_CONFLICT; independent specialist review pending"
+      "finding": "POSSIBLE_ANSWER_UNIQUENESS_CONFLICT; independent specialist review pending",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A atuação política e religiosa deve ser conferida em documentação específica.",
+          "supporting_source_ids": [
+            "SRC-072"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "A atribuição de responsabilidade no caso exige fonte específica, não inferência a partir do contexto.",
+          "supporting_source_ids": [
+            "SRC-072"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Não tomar uma generalização sobre participação popular como fato sem delimitar grupos e eventos.",
+          "supporting_source_ids": [
+            "SRC-072"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O acervo CNV registra prisão, saída para o México em 1965 e retorno em 1979.",
+          "supporting_source_ids": [
+            "SRC-072"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "HOLD_UNIQUENESS",
+          "rationale": "O artigo registra apoio cubano a treinamento; revisar termos e eventos antes de excluir esta alternativa.",
+          "supporting_source_ids": [
+            "SRC-075"
+          ],
+          "independently_validated": false
+        }
+      ]
     },
     {
       "reference_id": "PMPE-IAUPE-2018-SOLDADO-01-Q045",
@@ -188,9 +622,65 @@
       ],
       "open_issue_ids": [],
       "independent_review": "NOT_RUN",
-      "distractor_review": "PENDING",
+      "distractor_review": "DRAFTED_NOT_INDEPENDENTLY_VALIDATED",
       "rights_status": "REVIEW_REQUIRED",
-      "countable": false
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "CORE_CORROBORATED",
+          "rationale": "O Iphan explicita a denominação regional e a distingue de outras tradições.",
+          "supporting_source_ids": [
+            "SRC-074"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A descrição institucional remete a cortejos e coroações; a finalidade alternativa precisa de comprovação.",
+          "supporting_source_ids": [
+            "SRC-074"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "A salvaguarda acompanha práticas transmitidas e recriadas, não um objeto necessariamente imutável.",
+          "supporting_source_ids": [
+            "SRC-065",
+            "SRC-074"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "PENDING_SPECIFIC_EVIDENCE",
+          "rationale": "Conferir separadamente origem e cronologia regional da capoeira, sem preencher a lacuna por memória.",
+          "supporting_source_ids": [
+            "SRC-074"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "INFERENCE_FOR_REVIEW",
+          "rationale": "O estudo documenta repressão e estratégias de resistência no Recife.",
+          "supporting_source_ids": [
+            "SRC-079"
+          ],
+          "independently_validated": false
+        }
+      ]
     }
-  ]
+  ],
+  "alternative_commentaries_drafted": 50,
+  "alternative_first_pass_counts": {
+    "CORE_CORROBORATED": 9,
+    "HOLD_UNIQUENESS": 1,
+    "INFERENCE_FOR_REVIEW": 15,
+    "PENDING_SPECIFIC_EVIDENCE": 25
+  },
+  "alternative_commentaries_independently_validated": 0
 }

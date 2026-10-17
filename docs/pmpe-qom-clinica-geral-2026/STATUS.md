@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 039 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 040 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 039 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Concluir as quatro pendências abertas HP-REVIEW-001–004 e revisão independente/distratores/direitos do primeiro lote de comentários em HISTORY_REVIEW_BATCH_001.md. Priorizar lote efetivo de questões; resolver em paralelo Português/GS-11/idioma e inventário de atos. Sem candidate aprovado e texto autorizado, não importar nem publicar. Inéditas continuam condicionadas ao marco 1.
+Concluir HP-REVIEW-003 (evidência específica Q43), destinação de Q41 e unicidade Q44; resolver lacunas de evidência nas análises A–E. Submeter lote a revisão independente e esclarecer direitos/transcrição antes de candidate. Resolver em paralelo Português/GS-11/idioma e inventário documental; inéditas e produção continuam condicionadas aos gates.
 
 ## Histórico significativo
 
@@ -224,3 +224,7 @@ Comunicado SRC-063 de 08/10 também lido em primária: prazos de isenção 14/10
 Primeiro lote com 10 comentários explicativos de anteriores HP redigidos (IAUPE Q33/37–45): 6 núcleos apoiados nas fontes lidas, 2 fundamentos parciais e 2 retenções específicas. Q36 anulada excluída. Revisão independente/distratores/direitos/transcrição autorizada pendentes; zero aprovadas/publicáveis. Não é pacote de importação. [Ler comentários](HISTORY_REVIEW_BATCH_001.md). Corpus: 269 referências, 128 pareamentos históricos; 52 testes. CI lote 038 confirmado success.
 
 No lote 039, Q45 teve fundamento inicial reforçado por SRC-074; Q41 ficou com conflito bibliográfico confirmado, e Q44 exige revisão de possível problema de unicidade. Nenhuma anulação ou letra oficial alterada.
+
+## Comentários A–E e fundamento Q40 — lote 040
+
+Q40 teve a fundamentação inicial completada com dissertação UNICAP SRC-077. Lote mantém 10 questões históricas e 10 comentários principais: 7 apoiados inicialmente, 1 parcial e 2 retidos. Redigidas 50 análises por alternativa, com corroboração, inferências e lacunas explícitas; zero revisões independentes ou aprovações. [Conteúdo](HISTORY_REVIEW_BATCH_001.md). Corpus sem alteração: 269 referências, 128 pareamentos, zero verificadas/publicáveis; 52 testes. CI lote 039 confirmado success.

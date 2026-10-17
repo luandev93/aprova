@@ -6,7 +6,7 @@ Caderno SRC-020 e definitivo SRC-021 reconferidos; leitura visual do key e das p
 
 ## Painel do lote
 
-10 comentários redigidos: seis com núcleo apoiado nas fontes lidas; dois com fundamento parcial; dois retidos para revisão específica. Nenhum equivale a questão validada ou publicável. Os estados medem a maturidade do comentário, não substituem P1–P13.
+10 comentários redigidos: sete com núcleo apoiado nas fontes lidas; um com fundamento parcial; dois retidos para revisão específica. Nenhum equivale a questão validada ou publicável. Os estados medem a maturidade do comentário, não substituem P1–P13.
 
 | Questão | Tema | Key histórico | Estado do comentário |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Caderno SRC-020 e definitivo SRC-021 reconferidos; leitura visual do key e das p
 | Q37 | Colonização e resistência indígena | C | SUPPORTED_DRAFT |
 | Q38 | Arte no Brasil holandês | D | SUPPORTED_DRAFT |
 | Q39 | Guerra dos Mascates | A | SUPPORTED_DRAFT |
-| Q40 | Implantação açucareira | E | PARTIAL_EVIDENCE_DRAFT |
+| Q40 | Implantação açucareira | E | SUPPORTED_DRAFT |
 | Q41 | Circuitos do tráfico atlântico | A | HOLD_FORMULATION_DRAFT |
 | Q42 | Resistência à escravidão | A | SUPPORTED_DRAFT |
 | Q43 | Interventoria de Agamenon | A | PARTIAL_EVIDENCE_DRAFT |
@@ -75,13 +75,13 @@ Fundamentação: SRC-068. Os localizadores e limites constam nas referências ab
 
 ### Q40 · Implantação açucareira · HP-02
 
-**Gabarito histórico: E. Estado: PARTIAL_EVIDENCE_DRAFT.**
+**Gabarito histórico: E. Estado: SUPPORTED_DRAFT.**
 
-A resposta histórica E associa o empreendimento de Duarte Coelho à transferência de experiência técnica das ilhas atlânticas. O trecho indexado da Fundaj menciona feitores experientes na Madeira e em São Tomé. Esse apoio é preliminar: a página integral não foi recuperada nesta sessão. Antes de liberar o comentário, conferir o texto completo e a relação entre trabalho especializado, financiamento e produção. Não apresentar a atividade açucareira como experiência portuguesa inteiramente inédita.
+A dissertação de Jussara Rocha Koury, disponível na UNICAP, documenta a vinda de especialistas na montagem de engenhos e de feitores experientes na Madeira e em São Tomé, com os donatários, incluindo Duarte Coelho. Isso corrobora o mecanismo de transferência de experiência técnica cobrado na resposta E. O comentário deixa de depender do trecho de busca da Fundaj. A implantação produtiva não deve ser ensinada como invenção técnica inteiramente nova de Portugal; análise de capital, comércio e trabalho exige referências próprias.
 
-**Ponto de atenção:** O trecho de busca é pista de fundamento; não equivale à leitura integral da referência.
+**Ponto de atenção:** a confirmação do núcleo de E ainda não valida todas as comparações presentes nas demais alternativas.
 
-Fundamentação: SRC-069. Os localizadores e limites constam nas referências abaixo.
+Fundamentação: SRC-077, página PDF50. SRC-069 permanece pista histórica de pesquisa, não referência integral lida.
 
 <a id="q041"></a>
 
@@ -160,7 +160,7 @@ Fundamentação: SRC-074. SRC-073 fica como pista secundária de busca, não fun
 
 | ID | Item | Pendência concreta |
 |---|---|---|
-| HP-REVIEW-001 | Q40 | Recuperar integral da fonte sobre técnicos das ilhas atlânticas |
+| HP-REVIEW-001 | Q40 | Lacuna inicial resolvida com SRC-077; revisão independente e das comparações restantes pendentes |
 | HP-REVIEW-002 | Q41 | Conflito bibliográfico confirmado por SRC-076; decidir destinação editorial sem alterar enunciado histórico |
 | HP-REVIEW-003 | Q43 | Confirmar o evento de primeiro de maio em fonte específica e revisar terminologia |
 | HP-REVIEW-004 | Q44 | SRC-075 sustenta cautela sobre E; revisar possível duplicidade de respostas, sem inferir anulação |
@@ -177,3 +177,113 @@ O importador da branch usa schema 3 e rejeita campos desconhecidos. Este registr
 - **SRC-075** — [Revista Brasileira de História — A questão agrária, o governo Goulart e o golpe de 1964 meio século depois](https://www.scielo.br/j/rbh/a/R85xbJj5tVgt6YSDphF5gZS/?format=html). BODY_EXCERPT_READ; trecho sobre ligações cubanas e documentos revelados em 1962; apoio ao treinamento não prova sozinho todos os quantificadores e eventos da alternativa E.
 
 - **SRC-076** — [Charles Darwin — Journal of Researches, página impressa499, fac-símile/transcrição Wikisource](https://en.wikisource.org/wiki/Page:Darwin_Journal_of_Researches.djvu/521). PRIMARY_TEXT_TRANSCRIPTION_READ; passagem de agosto1836 sobre saída do Brasil; obra diferente de Origin of Species.
+
+## Análise por alternativa — checkpoint 040
+
+Cinquenta comentários por alternativa redigidos em passagem editorial. CORE_CORROBORATED confirma somente o núcleo indicado; INFERENCE_FOR_REVIEW é inferência a revisar; PENDING_SPECIFIC_EVIDENCE registra lacuna; HOLD_UNIQUENESS impede concluir resposta única. Nenhum estado é aprovação independente. Não há reprodução integral das opções.
+
+### Alternativas Q33
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | INFERENCE_FOR_REVIEW | Uma combinação precisa contemplar todo o conjunto considerado verdadeiro, não apenas parte dele. | SRC-020, SRC-064, SRC-065 |
+| B | INFERENCE_FOR_REVIEW | A relação necessária entre preservação cultural e riqueza municipal não foi demonstrada. | SRC-020, SRC-064, SRC-065 |
+| C | INFERENCE_FOR_REVIEW | O reconhecimento patrimonial não sustenta, por si, a hipótese de determinismo econômico. | SRC-020, SRC-064, SRC-065 |
+| D | INFERENCE_FOR_REVIEW | A inclusão de uma generalização econômica compromete a combinação; conferir a lógica dos conjuntos. | SRC-020, SRC-064, SRC-065 |
+| E | CORE_CORROBORATED | O núcleo cultural reúne diversidade, frevo e maracatu; compatível com o definitivo histórico. | SRC-064, SRC-065 |
+
+### Alternativas Q37
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | PENDING_SPECIFIC_EVIDENCE | Delimitar a atuação de cada administrador colonial requer fonte própria; não concluir apenas por comparação retórica. | SRC-066 |
+| B | INFERENCE_FOR_REVIEW | O relato de cerco torna inadequada uma leitura de ocupação uniformemente pacífica. | SRC-066 |
+| C | CORE_CORROBORATED | O relato consultado documenta o cerco e o socorro por Itamaracá. | SRC-066 |
+| D | PENDING_SPECIFIC_EVIDENCE | A política de alianças entre potências e povos indígenas precisa de confronto específico. | SRC-066 |
+| E | PENDING_SPECIFIC_EVIDENCE | Conferir a administração de Beatriz em fonte própria, sem naturalizar incapacidade política feminina. | SRC-066 |
+
+### Alternativas Q38
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | INFERENCE_FOR_REVIEW | A identificação da obra no catálogo acadêmico consultado aponta outro autor. | SRC-067 |
+| B | PENDING_SPECIFIC_EVIDENCE | Atribuição recusada pelo pareamento da obra; completar a referência individual do artista. | SRC-067 |
+| C | PENDING_SPECIFIC_EVIDENCE | Atribuição recusada pelo pareamento da obra; completar a referência individual do artista. | SRC-067 |
+| D | CORE_CORROBORATED | A figura 44 identifica Frans Post e o ano citado no item. | SRC-067 |
+| E | PENDING_SPECIFIC_EVIDENCE | Atribuição recusada pelo pareamento da obra; completar a referência individual do artista. | SRC-067 |
+
+### Alternativas Q39
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | CORE_CORROBORATED | A disputa por autonomia municipal altera o equilíbrio de poder entre grupos coloniais. | SRC-068 |
+| B | INFERENCE_FOR_REVIEW | Uma Câmara própria contraria a conservação do mesmo controle municipal anterior. | SRC-068 |
+| C | PENDING_SPECIFIC_EVIDENCE | Uma alegada recomposição de vínculos ao final do conflito exige comprovação específica. | SRC-068 |
+| D | PENDING_SPECIFIC_EVIDENCE | A caracterização nacional e revolucionária exige análise historiográfica; não basta reconhecer rivalidade local. | SRC-068 |
+| E | PENDING_SPECIFIC_EVIDENCE | Conferir a classificação política e a cronologia, evitando rótulo anacrônico sem fundamento. | SRC-068 |
+
+### Alternativas Q40
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | INFERENCE_FOR_REVIEW | A transferência de experiência atlântica contraria a hipótese de ausência de conhecimento técnico anterior. | SRC-077 |
+| B | PENDING_SPECIFIC_EVIDENCE | Investimentos e desenvolvimento regional exigem dados próprios; a letra do definitivo não basta. | SRC-077 |
+| C | PENDING_SPECIFIC_EVIDENCE | O alcance das restrições religiosas e a atuação comercial precisam de documentação específica. | SRC-077 |
+| D | PENDING_SPECIFIC_EVIDENCE | Comparações gerais de experiências agrícolas entre populações não podem ser presumidas. | SRC-077 |
+| E | CORE_CORROBORATED | A dissertação documenta especialistas e feitores experientes vindos das colônias atlânticas. | SRC-077 |
+
+### Alternativas Q41
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | CORE_CORROBORATED | O estudo identifica manufaturas no circuito mercantil dos traficantes pernambucanos. | SRC-070 |
+| B | PENDING_SPECIFIC_EVIDENCE | Distinguir efeito jurídico, fiscalização e prática social exige exame histórico da norma. | SRC-070 |
+| C | PENDING_SPECIFIC_EVIDENCE | A afirmação quantitativa demanda a série de dados; nenhum percentual foi conferido neste lote. | SRC-070 |
+| D | PENDING_SPECIFIC_EVIDENCE | Conferir tratados, ratificação e continuidade do tráfico; não inferir cumprimento automático. | SRC-070 |
+| E | PENDING_SPECIFIC_EVIDENCE | Uma explicação de causalidade exclusiva exige confronto com fatores internos e externos. | SRC-070 |
+
+### Alternativas Q42
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | CORE_CORROBORATED | O estudo documenta mobilidade relativa de trabalhadores de ganho; isso não representa liberdade jurídica. | SRC-070 |
+| B | INFERENCE_FOR_REVIEW | A cronologia documentada do Catucá deve ser confrontada com a periodização empregada na alternativa. | SRC-070 |
+| C | PENDING_SPECIFIC_EVIDENCE | A relação entre capoeira, resistência e divertimento exige referência histórica específica. | SRC-070 |
+| D | INFERENCE_FOR_REVIEW | Práticas religiosas documentadas impedem supor desaparecimento cultural completo. | SRC-074, SRC-079 |
+| E | PENDING_SPECIFIC_EVIDENCE | Conferir a circulação do temor de revoltas; evitar afirmações gerais sem documentação. | SRC-070 |
+
+### Alternativas Q43
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | PENDING_SPECIFIC_EVIDENCE | Contexto corporativista e comemorações estão documentados; a marcha específica ainda precisa de evidência. | SRC-071, SRC-078 |
+| B | INFERENCE_FOR_REVIEW | As remoções e desigualdades documentadas contrariam uma narrativa de pobreza já eliminada. | SRC-078 |
+| C | PENDING_SPECIFIC_EVIDENCE | Conferir formas de reassentamento e critérios; remoção urbana não demonstra benefício igualitário universal. | SRC-078 |
+| D | INFERENCE_FOR_REVIEW | O estudo descreve controle da imprensa e propaganda, exigindo rejeitar idealização de liberdade geral. | SRC-078 |
+| E | PENDING_SPECIFIC_EVIDENCE | A criação e o papel da organização carnavalesca requerem cronologia própria. | SRC-078 |
+
+### Alternativas Q44
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | PENDING_SPECIFIC_EVIDENCE | A atuação política e religiosa deve ser conferida em documentação específica. | SRC-072 |
+| B | PENDING_SPECIFIC_EVIDENCE | A atribuição de responsabilidade no caso exige fonte específica, não inferência a partir do contexto. | SRC-072 |
+| C | PENDING_SPECIFIC_EVIDENCE | Não tomar uma generalização sobre participação popular como fato sem delimitar grupos e eventos. | SRC-072 |
+| D | CORE_CORROBORATED | O acervo CNV registra prisão, saída para o México em 1965 e retorno em 1979. | SRC-072 |
+| E | HOLD_UNIQUENESS | O artigo registra apoio cubano a treinamento; revisar termos e eventos antes de excluir esta alternativa. | SRC-075 |
+
+### Alternativas Q45
+
+| Letra | Estado da passagem | Comentário | Fontes |
+|---|---|---|---|
+| A | CORE_CORROBORATED | O Iphan explicita a denominação regional e a distingue de outras tradições. | SRC-074 |
+| B | INFERENCE_FOR_REVIEW | A descrição institucional remete a cortejos e coroações; a finalidade alternativa precisa de comprovação. | SRC-074 |
+| C | INFERENCE_FOR_REVIEW | A salvaguarda acompanha práticas transmitidas e recriadas, não um objeto necessariamente imutável. | SRC-065, SRC-074 |
+| D | PENDING_SPECIFIC_EVIDENCE | Conferir separadamente origem e cronologia regional da capoeira, sem preencher a lacuna por memória. | SRC-074 |
+| E | INFERENCE_FOR_REVIEW | O estudo documenta repressão e estratégias de resistência no Recife. | SRC-079 |
+
+### Fontes adicionadas no checkpoint 040
+
+- **SRC-077** — [Jussara Rocha Koury — Raízes antropológicas do preconceito religioso: diálogo com Darcy Ribeiro, UNICAP, 2017](https://tede2.unicap.br/server/api/core/bitstreams/772613d6-bb56-4076-bb4a-f8f0ff78c2e2/content). PDF_EXCERPTS_READ; página PDF50, trecho sobre técnicos de engenhos e feitores Madeira/São Tomé; fonte substitui a dependência do snippet SRC-069.
+- **SRC-078** — [Rita de Cássia Guaraná Bello — Revisitando o Estado Novo através das imagens da Grande Exposição Nacional de Pernambuco 1939–1940, UFPE, 2006; espelho textual](https://www.livrosgratis.com.br/ler-livro-online-141214/revisitando-o-estado-novo-atraves-das-imagens-da-grande-exposicao-nacional-de-pernambuco-1939-1940). AUTHOR_WORK_TEXT_EXCERPTS_READ_ON_MIRROR; festas cívicas/1º de maio, remoção de moradores e propaganda; não confirma isoladamente a marcha específica do item.
+- **SRC-079** — [Bruno Maia Halley — Disfarces, esconderijos e geossimbolismos na Veneza Americana: os catimbolados no Recife (1937–1945), Geo UERJ, 2020](https://www.e-publicacoes.uerj.br/geouerj/article/view/44404). ARTICLE_ABSTRACT_READ; DOI 10.12957/geouerj.2020.44404; perseguição e resistência afrorreligiosa no Recife; acesso ao resumo não é leitura integral do PDF.

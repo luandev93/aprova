@@ -76,3 +76,5 @@ Lote 033: [Diagnóstico de validação](VALIDATION_AUDIT.md); corrigido o contro
 [Edital primário AOCP e primeiro termo de retificação](RETIFICATION_01_REVIEW.md) — lote 038: 62 tópicos reconferidos; novos prazos documentados, Português ainda bloqueado.
 
 [**Primeiro lote de questões comentadas — História PE**](HISTORY_REVIEW_BATCH_001.md): dez comentários redigidos, revisão e liberação pendentes; checkpoint 039.
+
+Checkpoint 040: [50 comentários por alternativa no primeiro lote HP](HISTORY_REVIEW_BATCH_001.md), fundamento Q40 completado; revisão independente e liberação pendentes.

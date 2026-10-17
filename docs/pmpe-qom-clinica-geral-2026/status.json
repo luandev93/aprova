@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Concluir as quatro pendências abertas HP-REVIEW-001–004 e revisão independente/distratores/direitos do primeiro lote de comentários em HISTORY_REVIEW_BATCH_001.md. Priorizar lote efetivo de questões; resolver em paralelo Português/GS-11/idioma e inventário de atos. Sem candidate aprovado e texto autorizado, não importar nem publicar. Inéditas continuam condicionadas ao marco 1.",
-  "checkpoint_batch": "039",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_038",
-  "previous_checkpoint_commit": "42477116ba501abfb19fc3b9cfbbe1cdcdcad644",
+  "next_action": "Concluir HP-REVIEW-003 (evidência específica Q43), destinação de Q41 e unicidade Q44; resolver lacunas de evidência nas análises A–E. Submeter lote a revisão independente e esclarecer direitos/transcrição antes de candidate. Resolver em paralelo Português/GS-11/idioma e inventário documental; inéditas e produção continuam condicionadas aos gates.",
+  "checkpoint_batch": "040",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_039",
+  "previous_checkpoint_commit": "f79abe4f11f9ded9e71f01536099fd66026f6a1f",
   "historical_key_entries_paired": 128,
   "clinical_references_thematically_coded": 95,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -97,5 +97,7 @@
   "primary_communications_reviewed": 1,
   "historical_commentaries_drafted": 10,
   "historical_commentaries_independently_reviewed": 0,
-  "historical_commentaries_batch": "history-review-batch-001.json"
+  "historical_commentaries_batch": "history-review-batch-001.json",
+  "historical_alternative_commentaries_drafted": 50,
+  "historical_alternative_commentaries_independently_validated": 0
 }

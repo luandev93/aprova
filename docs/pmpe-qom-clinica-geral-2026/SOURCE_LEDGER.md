@@ -261,3 +261,11 @@ Descoberta secundária: https://pontuaconcursos.com.br/noticias/concurso-pmpe-20
 | SRC-074 | [Iphan/SICG — Maracatu Nação](https://sicg.iphan.gov.br/sicg/bemImaterial/rel/605/) | BODY_READ; descrição: xangôs como denominação da religião dos orixás em Pernambuco |
 | SRC-075 | [Revista Brasileira de História — A questão agrária, o governo Goulart e o golpe de 1964 meio século depois](https://www.scielo.br/j/rbh/a/R85xbJj5tVgt6YSDphF5gZS/?format=html) | BODY_EXCERPT_READ; trecho sobre ligações cubanas e documentos revelados em 1962; apoio ao treinamento não prova sozinho todos os quantificadores e eventos da alternativa E |
 | SRC-076 | [Charles Darwin — Journal of Researches, página impressa499, fac-símile/transcrição Wikisource](https://en.wikisource.org/wiki/Page:Darwin_Journal_of_Researches.djvu/521) | PRIMARY_TEXT_TRANSCRIPTION_READ; passagem de agosto1836 sobre saída do Brasil; obra diferente de Origin of Species |
+
+## Fundamentação e alternativas HP — lote 040
+
+| ID | Referência | Acesso e limite |
+|---|---|---|
+| SRC-077 | [Jussara Rocha Koury — Raízes antropológicas do preconceito religioso: diálogo com Darcy Ribeiro, UNICAP, 2017](https://tede2.unicap.br/server/api/core/bitstreams/772613d6-bb56-4076-bb4a-f8f0ff78c2e2/content) | PDF_EXCERPTS_READ; página PDF50, trecho sobre técnicos de engenhos e feitores Madeira/São Tomé; fonte substitui a dependência do snippet SRC-069 |
+| SRC-078 | [Rita de Cássia Guaraná Bello — Revisitando o Estado Novo através das imagens da Grande Exposição Nacional de Pernambuco 1939–1940, UFPE, 2006; espelho textual](https://www.livrosgratis.com.br/ler-livro-online-141214/revisitando-o-estado-novo-atraves-das-imagens-da-grande-exposicao-nacional-de-pernambuco-1939-1940) | AUTHOR_WORK_TEXT_EXCERPTS_READ_ON_MIRROR; festas cívicas/1º de maio, remoção de moradores e propaganda; não confirma isoladamente a marcha específica do item |
+| SRC-079 | [Bruno Maia Halley — Disfarces, esconderijos e geossimbolismos na Veneza Americana: os catimbolados no Recife (1937–1945), Geo UERJ, 2020](https://www.e-publicacoes.uerj.br/geouerj/article/view/44404) | ARTICLE_ABSTRACT_READ; DOI 10.12957/geouerj.2020.44404; perseguição e resistência afrorreligiosa no Recife; acesso ao resumo não é leitura integral do PDF |
