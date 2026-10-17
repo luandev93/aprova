@@ -94,3 +94,7 @@ Priorizar caderno PDF e gabarito definitivo juntos, identificando banca, cargo/e
 Arquivos enviados reduzem busca e erros de identificação, mas não substituem atualização clínica, verificação de anulações, deduplicação, revisão independente ou direito de reprodução. Manter registro de origem/hash ao receber os arquivos.
 
 [Extração completa do PDF fornecido](PMGO_UPLOAD_EXTRACTION.md):50 objetivas únicas +1 discursiva, com comparação dos quatro tipos; checkpoint045. Sem aumento artificial do corpus ou aprovação.
+
+## Conteúdo completo em preparação
+
+São97 questões com485 alternativas no formato real da plataforma:37 PMGO e60 PMRN. [Lote PMRN e refinamento pelo edital](PMRN_STAGING.md). Os20 comentários médicos já escritos permanecem em revisão;77 questões do conjunto ainda não têm comentário. Zero publicadas/aprovadas.

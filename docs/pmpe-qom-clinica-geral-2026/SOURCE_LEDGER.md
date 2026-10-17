@@ -316,3 +316,13 @@ SRC-104: arquivo enviado pelo usuário, `instituto-aocp-2022-pm-go-2-tenente-med
 ## Gabarito enviado — checkpoint046
 
 SRC-105: imagem enviada pelo usuário, `image(20261017-175457).png`, SHA256 `26d0218ca5ad368c56bc9391e9b4c163b5ffae29e4c738a0b638b130cfc825af`. VISUALLY_READ_LOCAL; título Clínica Geral PROVA 1; 50 símbolos lidos, incluindo X em 24/25/28. Concorda 50/50 com SRC-006 já pareada. A imagem isolada não identifica edição definitiva, data ou URL oficial; o estado FINAL continua sustentado por SRC-006. Não modifica respostas clínicas atuais ou pendências de direitos.
+
+## PMRN enviada — checkpoint047
+
+SRC-106: `qoaspm_medico_clinica_medica.pdf`, arquivo enviado,20 páginas, SHA256 `aa95b1c10c6b188b70e10d707f0617dc5fdadda43c283e21b2ca68fd9c2bc570`. BYTES_EXTRACTED_LOCAL; PMRN2022, edital01/2022, QOSPM Clínica Médica, Consulplan, Tipo01 Branca.80 questões/400 alternativas. Publicação primária e direitos pendentes.
+
+SRC-107: imagem enviada `image(20261017-180705).png`, SHA256 `fa98ff92cabc291cbdd9328ed0cd2dafc2fc5e1c5c846a6dc375120a19f88e72`. VISUALLY_READ_LOCAL;80 respostas, seção Clínica Médica tipo01 branca, Q66E em vermelho; coincidem com SRC-108.
+
+SRC-108: [Gabarito PMRN pós-recursos — espelho PCI](https://arq.pciconcursos.com.br/provas/29338195/94459c201969/gabarito_definitivo.pdf),47 páginas, SHA256 `45f19dd6ef11700e10ec58aafca9a3852e13c3acb9bb55ed973549f47d2140c5`. PDF_NATIVE_TEXT_AND_VISUAL_READ;p.4 Clínica Médica tipo01 Branca;80 respostas,nenhum #;p.1 legenda: # anula e negrito altera resposta; Q66E em vermelho/negrito. FINAL_MIRROR_PRIMARY_PENDING. Não inferir primária nem revisão clínica.
+
+SRC-109: [Catálogo PCI PMRN Clínica Médica](https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022). PAGE_READ; confirma2022/Consulplan/cargo e lista caderno e gabarito-definitivo. Não comprova data efetiva da prova, primária ou licença.

@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 046, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 047, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-270 referências; zero verificadas/publicáveis. CE 96 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
+350 referências; zero verificadas/publicáveis. CE142 (três legais), LP38, GS90, HP21, SP34 e25 fora do escopo.208 posições com definitivo pareadas (61 primárias,147 espelhadas). Mais40 símbolos SES-PE em campos separados, sem final_answer. Seis referências em quarentena por anulação.52 testes de integridade.97 questões completas/485 alternativas em dois lotes editoriais, todas bloqueadas.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Completar os 17 comentários médicos PMGO Q34–50, com análise A–E e fontes atuais. Executar revisão clínica independente e de direitos; resolver matriz/retificações/Português antes de publicar. Lote editorial de 37 questões já preparado no schema real e protegido no CI; nenhuma gravação em produção.
+Completar comentários e revisão dos lotes estruturados:17 PMGO +60 PMRN sem comentário. São97 questões/485 alternativas no schema v3, todas bloqueadas. Buscar primárias PMRN e revisão independente clínica/normativa, direitos e anti-reuso; resolver matriz, Português e retificações antes de publicar.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -241,3 +241,9 @@ Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 ac
 ## Integração do conteúdo e gabarito — checkpoint046
 
 [37 questões completas e 185 alternativas no schema v3](../../content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json), com 50/50 respostas da imagem conciliadas ao definitivo primário já catalogado. [Auditoria do lote](PMGO_STAGING.md): 28 vínculos temáticos explícitos e 9 complementares; 3 anuladas excluídas, 2 de Goiás fora e 8 de Português aguardam programa oficial. Reutilizados 20 comentários/100 análises em revisão; 17 comentários pendentes. Todas BLOQUEADA, curso não publicado, zero aprovadas. CLI real incluído em job dedicado de dry-run no CI; não requer banco. CI045 success: https://github.com/luandev93/aprova/actions/runs/39056106593 .
+
+## Nova prova e integração PMRN — checkpoint047
+
+[PMRN2022 Consulplan](PMRN_STAGING.md): extraídas80 questões/400 alternativas e conciliadas80 respostas com PDF pós-recursos espelhado e imagem enviada; Q66 alterada para E, nenhuma anulação nesta seção. [Manifesto](../../content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json) com60 questões/300 alternativas:45 vínculos explícitos e15 complementares.10 Português aguardam programa e10 Raciocínio Lógico fora do curso. Três casos compartilhados incorporados integralmente aos seis itens dependentes. Tabela/figura mantidas na extração; nenhum duplicado exato entre130 itens com texto completo comparados; semelhanças e restante do corpus pendentes.
+
+Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 ainda não redigidos. Corpus350 referências,208 pareamentos históricos; zero aprovadas. Nenhuma importação/publicação de banco. CI046 passou tanto documentação quanto importador Go real em dry-run: https://github.com/luandev93/aprova/actions/runs/39056751865 .

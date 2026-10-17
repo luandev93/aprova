@@ -1,0 +1,3363 @@
+{
+  "schema_version": 3,
+  "course": {
+    "title": "PMPE QOM — Lote editorial PMRN 2022",
+    "slug": "pmpe-qom-clinica-geral-2026-pmrn-editorial",
+    "description": "Questões anteriores organizadas pela matriz provisória PMPE. Lote em preparação, com gabarito histórico; não é o curso completo nem conteúdo aprovado.",
+    "is_published": false
+  },
+  "subjects": [
+    {
+      "title": "Conhecimentos Gerais em Saúde",
+      "position": 1,
+      "topics": [
+        {
+          "key": "GS-10",
+          "title": "Sistemas de Informação em Saúde, principais sistemas nacionais e utilização das informações para planejamento, gestão e tomada de decisão",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-03",
+          "title": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
+          "position": 2,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-08",
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 3,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-17",
+          "title": "Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 4,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-17-COMPLEMENTAR",
+          "parent_key": "GS-17",
+          "title": "Complementar: Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 5,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-06",
+          "title": "História natural, níveis e medidas de prevenção das doenças",
+          "position": 6,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-15",
+          "title": "Os direitos dos usuários",
+          "position": 7,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Sistemas de Informação em Saúde, principais sistemas nacionais e utilização das informações para planejamento, gestão e tomada de decisão",
+          "position": 1,
+          "topic_keys": [
+            "GS-10"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "O Departamento de Informática do SUS (DATASUS) tem como competências, EXCETO:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Manter o acervo das bases de dados necessárias ao sistema de informações em saúde e aos sistemas internos de gestão\ninstitucional.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Assegurar aos gestores do SUS e órgãos congêneres o acesso aos serviços de informática e bases de dados, mantidos pelo\nConselho Nacional de Secretários de Saúde (Conass).",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Definir programas de cooperação técnica com entidades de pesquisa e ensino para prospecção e transferência de tecnologia\ne metodologia de informática em saúde, sob a coordenação do Secretário-Executivo.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Fomentar, regulamentar e avaliar as ações de informatização do SUS, direcionadas para a manutenção e desenvolvimento\ndo sistema de informações em saúde e dos sistemas internos de gestão do Ministério.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Desenvolver, pesquisar e incorporar tecnologias de informática que possibilitem a implementação de sistemas e a disseminação\nde informações necessárias às ações de saúde, em consonância com as diretrizes da Política Nacional de Saúde.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q021",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-10"
+              ]
+            },
+            {
+              "statement": "Os Sistemas de Informação da Saúde (SIS) são compostos por uma estrutura capaz de garantir a obtenção e a transformação de\ndados em informação. Para profissionais da saúde, o envolvimento na construção de instrumentos de coletas, treinamentos para\ncaptação correta dos dados e processamento da informação são importantes, uma vez que possibilitam maior domínio desta área\ndo conhecimento. O Departamento de Informática do SUS (DATASUS) mantém à disposição todos os SIS em uso no Brasil, sendo\npossível captar informações a respeito de, EXCETO:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Indicadores de Saúde.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Condições de trabalho e situação de emprego no Brasil.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Epidemiologia e morbidade (morbidade hospitalar do SUS, doenças de notificação, estado nutricional e demais agravos).",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Assistência à Saúde (internação hospitalar, produção ambulatorial, imunização, saúde da família, vigilância alimentar e\nnutricional).",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Rede Assistencial (informações do Cadastro Nacional dos Estabelecimentos de Saúde – CNES) Estatísticas Vitais (natalidade,\nmortalidade, câncer).",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q026",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-10"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
+          "position": 2,
+          "topic_keys": [
+            "GS-03"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Segundo tal Princípio, “a saúde é um direito de todos e é um dever do Poder Público a provisão de serviços e de ações que\nlhe garanta, colocando também o desafio de oferta de serviços e ações de saúde a todos que deles necessitem, enfatizando\nas ações preventivas e reduzindo o tratamento de agravos”. Trata-se do Princípio da:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Equidade.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Integralidade.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Universalidade.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Hierarquização.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Regionalização.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q022",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "“O Art. 7º da Lei nº 8.080/1990 afirma que as ações e serviços públicos de saúde e os serviços privados contratados ou\nconveniados que integram o Sistema Único de Saúde (SUS) são desenvolvidos de acordo com _____________ previstos(as)\nno Art. 198 da Constituição Federal.” Assinale a alternativa que completa corretamente a afirmativa anterior.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "as diretrizes",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "os princípios",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "as atribuições",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "as organizações",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "as competências",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q023",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "O Sistema Único de Saúde (SUS) é regido por alguns princípios e diretrizes que são: universalidade, integralidade, equidade,\nregionalização e hierarquização, descentralização e comando único e participação popular. Define corretamente o conceito\nde equidade:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Organizar recursos e serviços oferecidos pelo SUS de acordo com as necessidades de cada caso atendido.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Organizar serviços que fazem parte do SUS com o objetivo de fazer o sistema funcionar da melhor forma possível.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Proporcionar acesso a um serviço de saúde pública de boa qualidade, sendo tal direito garantido a todas as pessoas.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diminuir a desigualdade oferecendo atendimentos personalizados em que os pacientes possam ser atendidos conforme as\nsuas necessidades específicas.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Ver o paciente como um todo, implementando atendimento que considere diversos aspectos, pela integração de tratamentos e\natendimentos com diferentes profissionais da saúde.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q024",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "Os princípios e as diretrizes do Sistema Único de Saúde (SUS) constituem as bases para o funcionamento e a organização do\nsistema de saúde em nosso país, sendo a base legal do SUS constituída, fundamentalmente, por três documentos que\nexpressam os elementos básicos que estruturam e organizam o sistema de saúde brasileiro; analise-os.\nI. A Constituição Federal de 1988, na qual a saúde é um dos setores que estruturam a seguridade social, ao lado da previdência\ne da assistência social.\nII. A Lei nº 8.080/1990, também conhecida como a Lei Orgânica da Saúde e que dispõe, principalmente, sobre a organização e\na regulação das ações e serviços de saúde em todo território nacional.\nIII. A Lei nº 8.142/1990, que estabelece o formato da participação popular no SUS e dispõe sobre as transferências intergovernamentais\nde recursos financeiros na área da saúde.\nEstá correto o que se afirma em",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "I, II e III.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "I, apenas.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "I e II, apenas.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "I e III, apenas.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "II e III, apenas.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q027",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 3,
+          "topic_keys": [
+            "GS-08"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "A Portaria nº 1.660/2009 institui o Sistema de Notificação e Investigação em Vigilância Sanitária (VIGIPOS), no âmbito do\nSistema Nacional de Vigilância Sanitária, como parte integrante do Sistema Único de Saúde (SUS), que tem como objetivo:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Propor e/ou executar estudos ou pesquisas de interesse nacional.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Identificar e divulgar sinais e/ou alertas relativos às notificações, quando cabível.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Auxiliar os profissionais da saúde, prestando informações sobre a segurança na utilização dos produtos e serviços.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Monitorar, analisar e investigar os eventos adversos e as queixas técnicas relacionadas aos serviços e produtos sob vigilância\nsanitária na fase de pós-comercialização/pós-uso.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Propor parâmetros de implantação do Sistema de Notificação e Investigação em Vigilância Sanitária para a formalização dos\nPlanos de Ação Anuais dos Estados, Distrito Federal e Municípios.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q025",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            },
+            {
+              "statement": "Entende-se corretamente por vigilância epidemiológica:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Elaboração de normas técnicas e estabelecimento de padrões de qualidade e parâmetros de custos que caracterizam a\nassistência à saúde.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Conjunto de atividades que se destina, através das ações de vigilância epidemiológica e vigilância sanitária, à promoção e\nproteção da saúde dos trabalhadores.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Conjunto de ações e serviços de saúde, prestados por órgãos e instituições públicas federais, estaduais e municipais, da\nAdministração direta e indireta e das fundações mantidas pelo Poder Público.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do\nmeio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Conjunto de ações que proporcionam o conhecimento, a detecção ou a prevenção de qualquer mudança nos fatores\ndeterminantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar as medidas de\nprevenção e controle das doenças ou agravos.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q029",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 4,
+          "topic_keys": [
+            "GS-17-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "O Pacto pela Saúde é resultado de um esforço das esferas municipal, estadual e federal para, em conjunto com o Conselho\nNacional de Saúde, rediscutir a organização e o funcionamento do SUS. Seu objetivo principal é avançar na implantação dos\nprincípios constitucionais referentes à saúde. Os gestores do SUS assumem o compromisso público da construção do Pacto\npela Saúde em 2006, com base nos princípios constitucionais do SUS, ênfase nas necessidades de saúde da população e que\nimplicará o exercício simultâneo de definição de prioridades articuladas e integradas em alguns componentes; assinale-os.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Pacto pela Vida; Pacto em Defesa do SUS; e, Pacto de Gestão do SUS.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Pacto da Reforma Sanitária; Pacto de Promoção à Saúde; e, Pacto pela Vida.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Pacto de Gestão do SUS; Pacto pela Vida; e, Pacto de Planejamento e Regionalização.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Pacto pela Vida; Pacto em Defesa da Cidadania; e, Pacto de Planejamento e Regionalização.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Pacto em Defesa do SUS; Pacto de Planejamento; e, Regionalização e Pacto da Reforma Sanitária.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q030",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-17-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "História natural, níveis e medidas de prevenção das doenças",
+          "position": 5,
+          "topic_keys": [
+            "GS-06"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "AC, sexo feminino, 25 anos, deseja ser orientada a respeito da prevenção do câncer de colo uterino. O médico informa sobre\na necessidade da realização do exame Papanicolau. Tal procedimento pode ser considerado como prevenção:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Primária.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Secundária.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Terciária.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Quartenária.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Não pode ser considerado prevenção, pois é um exame diagnóstico.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q031",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-06"
+              ]
+            },
+            {
+              "statement": "Assinale, a seguir, a alternativa que pode ser considerada na medicina preventiva como prevenção terciária.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Reabilitação pós-AVC.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Campanhas de vacinação.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Realização de mamografia.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Rastreio de câncer de próstata.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Campanhas de conscientização sobre obesidade.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q032",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-06"
+              ]
+            },
+            {
+              "statement": "Mulher, 37 anos, levada ao pronto-socorro após acidente doméstico com água fervendo. Avaliação inicial: A: vias aéreas\npérvias, com colar cervical e em prancha rígida. B: expansibilidade torácica simétrica, sato2 94% C: ausência de sangramentos\nativos, pelve estável. D: escala de coma de Glasgow 15. E: queimadura de 2º e 3º graus em 23% da superfície corporal. Cartão\nvacinal completo com três doses de antitetânica, última dose há quatro anos. De acordo com o caso, a indicação de profilaxia\nantitetânica para a paciente é:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Vacinar com um reforço.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Vacinar com três doses de dT (difteria e tétano).",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Administrar imunoglobulina humana antitetânica.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Vacinar com um reforço e administrar imunoglobulina humana antitetânica.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Sem indicação de vacinar ou administrar imunoglobulina humana antitetânica.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q080",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-06"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Os direitos dos usuários",
+          "position": 6,
+          "topic_keys": [
+            "GS-15"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "João, 25 anos, homem trans, vem à consulta em unidade básica de saúde em seu bairro para consulta de rotina. Sobre o\natendimento adequado à população transgênero, assinale a afirmativa INCORRETA.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Caso o paciente tenha práticas sexuais que possam resultar em gravidez indesejada, pode-se oferecer contracepção.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "As unidades de saúde devem exigir que o nome social do paciente esteja retificado em cartório, assim também como o\ngênero, para que o mesmo seja chamado por ele.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "A colpocitologia oncótica deve ser oferecida a todas as pessoas entre 25 e 65 anos que possuem colo do útero e que já\ntiveram algum tipo de penetração vaginal ao longo da vida.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O cuidado deve ser sempre centrado na pessoa atendida; portanto, suas percepções, necessidades e desejos devem ser\ncompreendidos e a construção do plano terapêutico precisa ser compartilhada com o paciente.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O médico deve atuar pelo conforto da pessoa explicando qualquer procedimento antes de realizá-lo, elucidar dúvidas e\ncompreender quais termos são melhores aceitos pelo paciente para tratar de partes do seu corpo.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q038",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conhecimentos em Saúde Pública",
+      "position": 2,
+      "topics": [
+        {
+          "key": "SP-07",
+          "title": "Política Nacional de Atenção Básica (Portaria no 2.436, de 21 de setembro de 2017), Atenção Primária à Saúde; Estratégia Saúde da Família; territorialização; coordenação e continuidade do cuidado; trabalho multiprofi ssional e saúde bucal na Atenção Primária à Saúde",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "SP-07-COMPLEMENTAR",
+          "parent_key": "SP-07",
+          "title": "Complementar: Política Nacional de Atenção Básica (Portaria no 2.436, de 21 de setembro de 2017), Atenção Primária à Saúde; Estratégia Saúde da Família; territorialização; coordenação e continuidade do cuidado; trabalho multiprofi ssional e saúde bucal na Atenção Primária à Saúde",
+          "position": 2,
+          "priority": "COMPLEMENTAR"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Complementar — Política Nacional de Atenção Básica (Portaria no 2.436, de 21 de setembro de 2017), Atenção Primária à Saúde; Estratégia Saúde da Família; territorialização; coordenação e continuidade do cuidado; trabalho multiprofi ssional e saúde bucal na Atenção Primária à Saúde",
+          "position": 1,
+          "topic_keys": [
+            "SP-07-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "A Política Nacional de Vigilância em Saúde juntamente com a Política Nacional de Atenção Básica preconizam a integração\nentre as ações de Vigilância em Saúde e de Atenção Básica como fator essencial para o atendimento das reais necessidades\nde saúde da população, sendo o trabalho conjunto entre os Agentes de Combate às Endemias (ACEs) e os Agentes Comunitá-\nrios de Saúde (ACSs) estratégico e desejável para identificar e intervir nos problemas de saúde-doença da comunidade,\nfacilitar o acesso da população às ações e serviços de saúde e prevenir doenças. De acordo com o Art. 3º da Lei Federal\nnº 13.595/2018, são consideradas atribuições dos ACEs, EXCETO:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Registrar informações referentes às atividades executadas, de acordo com as normas do SUS.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Desenvolver ações de mobilização na comunidade relativas ao tratamento de doenças e agravos à saúde.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Cadastrar e atualizar a base de imóveis para planejamento e definição de estratégias de prevenção e controle de doenças.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Realizar ações de prevenção e controle de doenças e agravos à saúde, em interação com os ACSs e as equipes de Atenção\nBásica.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Divulgar, entre a comunidade, informações sobre sinais, sintomas, riscos e agentes transmissores de doenças e sobre medidas de\nprevenção coletivas e individuais.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q028",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-07-COMPLEMENTAR"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conhecimentos Específicos — Clínica Geral",
+      "position": 3,
+      "topics": [
+        {
+          "key": "CE-11",
+          "title": "Ética e legislação profi ssional",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-13",
+          "title": "Farmacologia",
+          "position": 2,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-12",
+          "title": "Psicologia médica",
+          "position": 3,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-01",
+          "title": "Cuidados gerais com o paciente em medicina interna",
+          "position": 4,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-01-COMPLEMENTAR",
+          "parent_key": "CE-01",
+          "title": "Complementar: Cuidados gerais com o paciente em medicina interna",
+          "position": 5,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-06",
+          "title": "Doenças endócrinas: diabetes mellitus; hipotireoidismo e hipertireoidismo; tireoidite e nódulos tireoidianos; distúrbios das glândulas suprarenais; distúrbios das glândulas paratireóides",
+          "position": 6,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-02",
+          "title": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
+          "position": 7,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-03",
+          "title": "Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
+          "position": 8,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-16",
+          "title": "Intoxicações exógenas",
+          "position": 9,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-05",
+          "title": "Doenças renais: insufi ciência renal aguda e crônica; glomerulonefrites; síndrome nefrótica; litíase renal",
+          "position": 10,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-04",
+          "title": "Doenças gastrointestinais e hepáticas: úlcera péptica; doenças intestinais infl amatórias e parasitárias; diarréia; colelitíase e colecistite; pancreatite; hepatopatias tóxicas; insufi ciência hepática crônica",
+          "position": 11,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-04-COMPLEMENTAR",
+          "parent_key": "CE-04",
+          "title": "Complementar: Doenças gastrointestinais e hepáticas: úlcera péptica; doenças intestinais infl amatórias e parasitárias; diarréia; colelitíase e colecistite; pancreatite; hepatopatias tóxicas; insufi ciência hepática crônica",
+          "position": 12,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-17",
+          "title": "Doenças neurológicas: AVC, polirradiculoneurites, polineurites, doença neurológicas periféricas",
+          "position": 13,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-17-COMPLEMENTAR",
+          "parent_key": "CE-17",
+          "title": "Complementar: Doenças neurológicas: AVC, polirradiculoneurites, polineurites, doença neurológicas periféricas",
+          "position": 14,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-05-COMPLEMENTAR",
+          "parent_key": "CE-05",
+          "title": "Complementar: Doenças renais: insufi ciência renal aguda e crônica; glomerulonefrites; síndrome nefrótica; litíase renal",
+          "position": 15,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-03-COMPLEMENTAR",
+          "parent_key": "CE-03",
+          "title": "Complementar: Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
+          "position": 16,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-08",
+          "title": "Doenças infecciosas e terapia antibiótica",
+          "position": 17,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-19",
+          "title": "Emergências psiquiátricas",
+          "position": 18,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-18",
+          "title": "Doenças degenerativas e infecciosas do SNC",
+          "position": 19,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-02-COMPLEMENTAR",
+          "parent_key": "CE-02",
+          "title": "Complementar: Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
+          "position": 20,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-07",
+          "title": "Doenças reumáticas: artrite reumatóide; espondiloartropatias; colagenoses; gota",
+          "position": 21,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Ética e legislação profi ssional",
+          "position": 1,
+          "topic_keys": [
+            "CE-11"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "EF, sexo feminino, 15 anos, procura atendimento médico pois iniciou a vida sexual com seu namorado e deseja receber\ninformações sobre contracepção. Diante da situação hipotética, o médico deverá:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Orientar a paciente sobre os métodos existentes; e, de acordo com a vontade da mesma, lhe prescrever o mais adequado.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Acionar o conselho tutelar e a assistente social, pois, considerando que a paciente tem menos de 16 anos, o caso se enquadra\ncomo estupro de vulnerável.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Orientar a paciente que, por ser menor de idade, não poderá receber prescrição de contracepção sem estar acompanhada\nde um dos pais ou responsáveis.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Orientar a paciente sobre os métodos existentes; e, de acordo com a vontade da mesma, lhe prescrever o mais adequado.\nPorém, os pais devem ser comunicados por escrito da prescrição.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Orientar a paciente que poderá usar qualquer método contraceptivo, com exceção dos métodos de longa duração, como\nDIU e implante subdérmico, pois só estão autorizados para maiores de 18 anos.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q033",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-11"
+              ]
+            },
+            {
+              "statement": "Paciente, 25 anos, vai ao médico da empresa em que trabalha após ter realizado exame diagnóstico positivo para HIV. Relata\nter iniciado novo relacionamento há dois meses e teme que o diagnóstico prejudique sua relação com a parceira. Diante da\nsituação hipotética, o médico deverá:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Notificar a assistente social e as autoridades policiais, pois ocultar tal diagnóstico da parceira configura crime.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Respeitar a decisão do paciente de não comunicar a parceira, visto que sempre deve ser respeitado o sigilo médico.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Comunicar imediatamente a parceira, independentemente de o paciente decidir lhe transmitir a notícia, pois ele poderá\ndesistir de contá-la.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Orientar o paciente que deve comunicar a parceira. Caso não o faça, o médico deverá tomar medidas para convocá-la e\ncomunicar a notícia.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Orientar o paciente que deve comunicar a parceira. Caso não o faça, deverá convocá-la, assim como também deverá notificar\na empresa onde o paciente trabalha, pois trata de uma doença altamente transmissível no ambiente laboral.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q037",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-11"
+              ]
+            },
+            {
+              "statement": "Considerando o que dispõe o Novo Código de Ética Médica, aprovado pela Resolução CFM nº 2.217/2018, modificada pelas\nResoluções CFM nº 2.222/2018 e 2.226/2019, assinale a afirmativa correta.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Os Conselhos de Medicina exercem tanto o papel de disciplinadores quanto de julgadores da classe médica.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "O Novo Código de Ética Médica foi elaborado a partir das decisões da II Conferência Nacional de Ética Médica realizada em\n2008.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O médico portador de doença grave fica impedido do exercício da profissão enquanto perdurarem as limitações de sua\ncapacidade física.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O Novo Código de Ética Médica busca o melhor relacionamento entre o médico e seu paciente, prescindindo da autonomia\nde vontade deste.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "As regras deontológicas de ética médica destinam-se ao exercício da profissão clínica, não se aplicando às atividades de\nensino e pesquisa.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q039",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-11"
+              ]
+            },
+            {
+              "statement": "De acordo com o Novo Código de Ética Médica, quanto aos princípios fundamentais, assinale a afirmativa correta.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "O aprimoramento contínuo dos conhecimentos é um dever ético, assim como o uso do melhor progresso científico.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "A autonomia ética sempre autoriza a recusa do médico a atender determinados pacientes por razões de índole pessoal.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O dever ético da atuação médica limita-se ao evento morte do paciente, devendo-se guardar sigilo a respeito das informações do\nprontuário.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A medicina somente pode ser exercida como comércio nos limites e circunstâncias expressamente previstos do Código de\nÉtica Médica.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O médico não se limitará a disposições estatutárias ou regimentais de hospital ou instituição pública ou privada, ainda que\nbenéficas ao paciente.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q040",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-11"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Farmacologia",
+          "position": 2,
+          "topic_keys": [
+            "CE-13"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Determinado médico deseja prescrever para seu paciente, com 50 kg, uma medicação anti-hipertensiva por via endovenosa\ndisponível em uma ampola de 5 mL contendo 5 mg/mL. Para isso, dilui uma ampola em 245 mL de soro glicosado a 5%. A\ndose desejada da medicação é de 0,5 mcg/kg/min. Qual deverá ser, em mL/h, a velocidade de infusão da solução em BIC?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "1 mL/hora",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "5 mL/hora",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "10 mL/hora",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "15 mL/hora",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "25 mL/hora",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q034",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-13"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Psicologia médica",
+          "position": 3,
+          "topic_keys": [
+            "CE-12"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "LDF, 70 anos, chega ao pronto-socorro trazido pelos familiares após ser encontrado em casa com rebaixamento do nível de\nconsciência. É realizada uma tomografia de crânio que evidencia grande sangramento intraparenquimatoso com desvio\nconsiderável da linha média. O paciente evolui, desfavoravelmente, necessitando de intubação orotraqueal. Sobre a comu-\nnicação de más notícias, assinale a afirmativa INCORRETA.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "A linguagem deverá ser direta e clara, evitando vocabulário extremamente técnico ou rebuscado, objetivando a compreensão e o\nentendimento do familiar.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O médico deverá procurar saber o que os familiares entendem do quadro e, independente da vontade da família, informar\na situação detalhada e completa do paciente.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "O familiar deve receber o tempo adequado para compreender o quadro do paciente para, então, posteriormente, poder\ndiscutir questões como a abordagem terapêutica.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Quando a proposta terapêutica é paliativa, é de fundamental importância o entendimento da família, para evitar a não\ncompreensão do propósito do manejo e a superestimação de sua eficácia.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O médico deverá sempre procurar um local adequado, reservado, onde não haja interrupções; se for de preferência do\nfamiliar, deve autorizar um acompanhante para poder comunicar as más notícias.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q035",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-12"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Cuidados gerais com o paciente em medicina interna",
+          "position": 4,
+          "topic_keys": [
+            "CE-01-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "Um paciente que pesa 100 kg e mede 1,80 m pode ser classificado, de acordo com seu IMC, em qual grau de obesidade?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Sobrepeso.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Peso normal.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Obesidade grau I.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Obesidade grau II.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Obesidade grau III.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q036",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "FJMO, 17 anos, procura pronto atendimento após jantar de família, com quadro de manchas vermelhas pelo corpo, com\nprurido importante, dor abdominal e diarreia. Refere apenas asma controlada como comorbidade pregressa. Ao exame\nfísico: eritema urticariforme; PA 110 x 60 mmHg; FC 98; FR 20; SatO2 91%; à ausculta respiratória sibilos difusos; e, ausência\nde demais alterações. Assinale a conduta adequada para o caso clínico.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Anti-histamínico e observação em pronto-socorro.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Corticoide EV; anti-histamínico IM; oxigênio em alto fluxo; e, observação.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Monitorização contínua; oxigênio em alto fluxo 8-10 litros; e, adrenalina IM.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Oxigênio em alto fluxo e exames complementares para investigação do quadro.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Corticoide EV; inalação com beta2agonista; oxigênio em alto fluxo; e, monitorização contínua.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q047",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Mulher, 55 anos, é levada pelo SAMU ao setor de emergência de hospital terciário após acidente automobilístico de moto\ncontra anteparo fixo. Avaliação inicial: vias aéreas pérvias, com colar cervical e em prancha rígida; expansibilidade torácica\nsimétrica, SATO2 98%; ausência de sangramentos ativos, pelve estável; escala de Coma de Glasgow 15. Lesão corto contusa\nde 1,4 cm em dorso de pé direito; sangrante; e, com dor e limitação do movimento local. Evidenciado em radiografia fratura\nsimples em 3º metatarso direito. De acordo com o caso clínico, a Classificação de Gustilo e Anderson modificada para fraturas\nexpostas e a conduta adequada são, respectivamente:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Tipo I; sem indicação de terapia antimicrobiana.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Tipo II; sem indicação de terapia antimicrobiana.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Tipo I; terapia antimicrobiana com cefazolina EV.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Tipo II; terapia antimicrobiana com cefazolina EV.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "TIpo III; terapia antimicrobiana com cefazolina EV.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q067",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças endócrinas: diabetes mellitus; hipotireoidismo e hipertireoidismo; tireoidite e nódulos tireoidianos; distúrbios das glândulas suprarenais; distúrbios das glândulas paratireóides",
+          "position": 5,
+          "topic_keys": [
+            "CE-06"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "MRV, 16 anos, sexo masculino, procura atendimento no pronto-socorro com queixa de dor abdominal; náuseas; vômitos; e,\nsonolência. Há um mês refere polidipsia, poliúria e polifagia. Nega comorbidades ou uso de medicação regular. Ao exame\nfísico: desidratado 4+/4; PA 100 x 50 mmHg; FC = 122; FR 25; tempo de enchimento capilar 4 s; sem demais alterações no\nexame. Coletados exames laboratoriais e realizada hidratação venosa com 1.000 ml de SF 0,9% na primeira hora. Exames\nlaboratoriais já disponíveis: glicemia 654; gasometria arterial: pH 7,10; pO2 98; pCO2 15; HCO3 9; Na 140; e, K 2,8. Assinale\na conduta imediata e adequada para o caso clínico.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Insulina regular EV e potássio EV, apenas.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Potássio EV; bicarbonato de sódio EV; hidratação EV com SF 0,9%; e, insulina regular EV.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Potássio EV; hidratação EV com SF 0,45%; não prescrever insulina e bicarbonato de sódio.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Potássio EV; bicarbonato de sódio EV; hidratação EV com SF 0,9%; e, não prescrever insulina.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Potássio EV; bicarbonato de sódio EV; hidratação EV com SF 0,45%; e, não prescrever insulina.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q041",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-06"
+              ]
+            },
+            {
+              "statement": "ABC, 54 anos, procura atendimento em pronto-socorro devido sudorese intensa; tremor; lentificação; e, confusão mental\ncom início dos sintomas na última hora. Portador de Diabetes mellitus; hipertensão; dislipidemia; e, etilista crônico. Faz uso\nde losartana; anlodipino; metformina; glibenclamida; insulina NPH; e, sinvastatina. Ao exame: sudorese intensa; confuso no\ntempo e no espaço; Glasgow 10; hidratado; acianótico; anictérico; e, normocorado. ACV: ritmo cardíaco regular; em dois\ntempos; e, sem sopros. AR: murmúrio vesicular universalmente audível; ausência de ruídos adventícios. Neuro: ausência de\nalterações motoras; de sensibilidade; de marcha ou de fala. PA 160 x 90 mmHg; FC 120; FR 22; e, glicemia 70. Solicitou-se\nexames laboratoriais e tomografia de crânio sem contraste. Diante do quadro e do provável diagnóstico, qual a conduta\nimediata deve ser instituída para o paciente?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Captopril 50 mg VO.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Glicose 50% 40 ml EV.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Glicose 50% 40 ml EV + Tiamina 100 mg EV.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Captopril 50 mg VO + Metoprolol 100 mg VO.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Manter monitorizado e aguardar resultado dos exames laboratoriais e de imagem para definir diagnóstico e conduta.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q042",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-06"
+              ]
+            },
+            {
+              "statement": "Mulher idosa, 69 anos, é levada ao pronto-socorro em noite fria de inverno por seus familiares, devido a quadro de rebaixamento do\nnível da consciência, pele fria e seca. Familiares referem no último mês paciente letárgica, dormindo 18 horas por dia, apática,\nconstipada. Portadora de hipertensão arterial, Diabetes mellitus e hipotiroidismo, com uso de medicação irregular. Ao exame:\nGlasgow 9; FC 52; FR 12; PA 130 x 100 mmHg; T 33° C; edema periorbitário; macroglossia; e, ausência de outras alterações. Exames\nlaboratoriais já liberados: Cr 1,3; U 41; NA 130; K 3,8; Glicemia 100; Gasometria Arterial: pH 7,30; pO2 80; pCO2 55; HCO3 24; colesterol\ntotal 250; triglicerídeos 233; e, TSH 9,8. De acordo com o quadro clínico, assinale o diagnóstico e a conduta, respectivamente:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Crise tireotóxica; propiltiouracil via oral.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Hipotermia; aquecimento com cobertores.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Hipoglicemia; reposição de glicose 50% venosa.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Estado mixedematoso; reposição venosa de T4; e, aquecimento com cobertores.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Delirium hipoativo; investigação e correção; e, fatores precipitantes como infecção.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q045",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-06"
+              ]
+            },
+            {
+              "statement": "ATL, 39 anos, homem, procura atendimento em pronto-socorro com queixa de diarreia; náuseas; vômitos; sudorese; perda\nde peso; fadiga; aumento do apetite; agitação; e, início dos sintomas há 24 horas. Paciente portador de obesidade; hiper-\ntensão e doença de Graves; faz uso irregular das medicações. Refere tabagismo com carga tabágica de 30 maços/ano. Ao\nexame: agitado; sudoreico; FC 110; FR 18; T 39° C; PA 150 x 70 mmHg; Glasgow 15; ausência de demais alterações. Exames\ndisponíveis: HB 15,5; Ht 45%; Leuco 5.505; Plaq 344 mil; Cr 1,0; U 35; Na 137; K 4,5; TSH indetectável; e, T4L 5,5. De acordo com o\ncaso clínico, assinale a conduta imediata e adequada para o paciente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Levotiroxina via oral.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Metimazol e lugol via oral.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Dipirona e captopril via oral.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Reposição venosa de T4 livre.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Propiltiouracil e propranolol via oral.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q046",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-06"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
+          "position": 6,
+          "topic_keys": [
+            "CE-02"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "“Paciente, sexo masculino, 35 anos, sobrepeso, sedentário, retorna em consulta em Unidade Básica de Saúde para segunda\naferição de pressão arterial. Em primeira consulta PA de 150 x 90 mmHg; nega comorbidades; uso de medicação regular;\ntabagismo; e, etilismo. Médico da família avalia paciente e PA aferida em 2ª consulta de 145 x 90 mmHg; sem outras alterações\nao exame físico. Avaliado e determinado risco cardiovascular baixo do paciente.”\n\nO paciente questiona ao médico o seu diagnóstico e o tratamento inicial a ser realizado. Assinale as orientações adequadas\nao paciente segundo a Sociedade Brasileira de Cardiologia.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Diagnóstico de Hipertensão Arterial Estágio I; indicação de uso de um tipo de anti-hipertensivo e mudanças de estilo de vida.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diagnóstico de Hipertensão Arterial Estágio I; indicação de uso de dois tipos de anti-hipertensivo de classes diferentes e\nmudanças de estilo de vida.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diagnóstico de Hipertensão Arterial Estágio II; indicação de uso de dois tipos de anti-hipertensivos de classes diferentes e\nmudanças de estilo de vida.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diagnóstico de Hipertensão Arterial Estágio I; paciente com risco cardiovascular baixo; indicação de mudanças de estilo de\nvida por três meses e reavaliação.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Diagnóstico de Hipertensão Arterial Estágio II; paciente com risco cardiovascular baixo; indicação de mudanças de estilo de\nvida por três meses e reavaliação.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q043",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“Paciente, sexo masculino, 35 anos, sobrepeso, sedentário, retorna em consulta em Unidade Básica de Saúde para segunda\naferição de pressão arterial. Em primeira consulta PA de 150 x 90 mmHg; nega comorbidades; uso de medicação regular;\ntabagismo; e, etilismo. Médico da família avalia paciente e PA aferida em 2ª consulta de 145 x 90 mmHg; sem outras alterações\nao exame físico. Avaliado e determinado risco cardiovascular baixo do paciente.”\n\nMédico da família solicita exames complementares de rotina segundo as orientações da Diretriz de Hipertensão Arterial da\nSociedade Brasileira de Cardiologia. Assinale os exames complementares adequados para o caso.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Glicemia de jejum; colesterol total e frações; triglicérides; creatinina; potássio; sódio; e, eletrocardiograma.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Hemograma; ureia; creatinina; sódio; potássio; glicemia de jejum; colesterol total e frações; triglicérides; e, eletrocardiograma.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Hemograma; ureia; creatinina; sódio; potássio; glicemia de jejum; colesterol total e frações; triglicérides; análise de urina;\nfiltração glomerular estimada; e, eletrocardiograma.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Análise de urina; filtração glomerular estimada; glicemia de jejum; colesterol total e frações; triglicérides; creatinina; potássio;\nácido úrico; eletrocardiograma; e, radiografia de tórax.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Análise de urina; filtração glomerular estimada; glicemia de jejum; hemoglobina glicada; colesterol total e frações; triglicérides;\ncreatinina; potássio; ácido úrico; e, eletrocardiograma.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q044",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "Mulher, 47 anos, portadora de hipertensão arterial há dez anos, em uso regular de hidroclorotiazida, losartana e anlodipino, em\ndoses adequadas; porém, nos últimos meses, sem controle adequado de PA. Em consulta de rotina em UBS, queixa-se da fadiga;\nronco; e, sonolência diurna. Ao exame físico: PA 153 x 90 mmHg; FC 85; FR 19; SatO2 96%; ausculta cardíaca e pulmonar sem\nalterações; abdômen inocente; e, membros inferiores sem alterações. Assinale a melhor conduta a ser instituída para a paciente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Investigação de hipertensão secundária; provável causa – hipotiroidismo.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Investigação de hipertensão secundária; provável causa – hipertiroidismo.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Associação de mais um anti-hipertensivo de classe diferente das já usadas pela paciente.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Investigação de hipertensão secundária; provável causa – síndrome da apneia e hipopneia obstrutiva do sono.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Associação de mais um anti-hipertensivo de classe diferente das já usadas pela paciente e prescrever ansiolítico.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q048",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“ATS, 47 anos, sexo feminino, portadora de hipertensão arterial há cinco anos, em uso de losartana e hidroclorotiazida;\ndecide iniciar atividade física regular com o objetivo de melhorar condicionamento físico e prevenção de obesidade, diabetes\ne complicações hipertensivas. Agenda consulta médica em sua UBS para recomendações em relação à atividade física para\nhipertensos. Segundo a Sociedade Brasileira de Cardiologia, a orientação dada a tal paciente é fazer, no mínimo, ______\nminutos/dia de atividade física moderada, de forma contínua em ______ dias da semana.” Assinale a alternativa que\ncompleta correta e sequencialmente a afirmativa anterior.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "30 / 3",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "60 / 3",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "30 / 5-7",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "45 / 5-7",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "60 / 5-7",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q050",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“Paciente, mulher, 55 anos, procura atendimento em pronto-socorro com queixa de dor de cabeça e pressão alta aferida em casa;\ninício de sintomas após briga familiar. Hipertensa de base, em uso de losartana 50 mg, 1x/dia. Nega outras comorbidades e uso de\noutras medicações. Ao exame: agitada; chorosa; PA 180 x 100 mmHg; FC 94; FR 19; SatO2 97%; e, ausência de outras alterações. O\ndiagnóstico mais provável e a conduta adequada são, respectivamente, __________________ hipertensiva; __________________;\ne, nova aferição da PA em 30 minutos.” Assinale a alternativa que completa correta e sequencialmente a afirmativa anterior.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "urgência / captopril VO",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "emergência / captopril VO",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "pseudocrise / captopril VO",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "emergência / nitroglicerina EV",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "pseudocrise / analgesia e ansiolítico VO",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q051",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“JAC, 54 anos, hipertenso de longa data, é trazido no pronto-socorro devido à falta de ar. Ao exame, paciente taquidispneico;\nfala entrecortada; e, piora da dispneia aos mínimos esforços. PA 190 x 120 mmHg; FC 93; FR 30; SaTO2 90%; pálido; sudoreico;\nturgência jugular; ritmo cardíaco regular; em 3 tempos; presença de B3; sem sopros. Ausculta respiratória com murmúrio\nvesicular diminuído bilateralmente em 2/3 inferiores do tórax, associado a crepitações.”\n\nDiante da situação hipotética, assinale o diagnóstico sindrômico e o etiológico, respectivamente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Emergência hipertensiva e dissecção aórtica aguda.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Urgência hipertensiva e infarto agudo do miocárdio.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Emergência hipertensiva e infarto agudo do miocárdio.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Urgência hipertensiva e edema agudo de pulmão hipertensivo.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Emergência hipertensiva e edema agudo de pulmão hipertensivo.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q052",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“JAC, 54 anos, hipertenso de longa data, é trazido no pronto-socorro devido à falta de ar. Ao exame, paciente taquidispneico;\nfala entrecortada; e, piora da dispneia aos mínimos esforços. PA 190 x 120 mmHg; FC 93; FR 30; SaTO2 90%; pálido; sudoreico;\nturgência jugular; ritmo cardíaco regular; em 3 tempos; presença de B3; sem sopros. Ausculta respiratória com murmúrio\nvesicular diminuído bilateralmente em 2/3 inferiores do tórax, associado a crepitações.”\n\nAssinale a alternativa com a melhor conduta a ser tomada para o paciente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Monitorização; oxigênio complementar; e, controle pressórico com nitroprusiato EV.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Monitorização; oxigênio complementar; diureticoterapia com furosemida EV; e, fisioterapia respiratória com VNI.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Monitorização; oxigênio complementar; controle pressórico com captopril VO; e, fisioterapia respiratória com VNI.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Monitorização; oxigênio complementar; controle pressórico com nitroprussiato EV; diureticoterapia com furosemida EV; e,\nfisioterapia respiratória com VNI.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Monitorização; oxigênio complementar; controle pressórico com captopril VO; diureticoterapia com furosemida EV; e,\nfisioterapia respiratória com VNI.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q053",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“MMA, 64 anos, é hipertensa e dislipidêmica há dez anos; faz uso de losartana 50 mg 2x/dia com bom controle pressórico e\nsinvastatina 20 mg 1x/dia. Nega etilismo ou tabagismo. Procura o pronto-socorro devido epistaxe, cefaleia e parestesia\nocasionais. Nega demais queixas. Ao exame físico: PA 180 X 120 mmHg; FC 84; FR 17; SATO2 96%; epistaxe em moderada\nquantidade em abertura nasal direita; e, ausência de outras alterações. O diagnóstico e a conduta indicada são ___________;\nhipertensiva; controle pressórico com ________________; e, observação hospitalar.” Assinale a alternativa que completa\ncorreta e sequencialmente a afirmativa anterior.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "urgência / captopril VO",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "emergência / captopril VO",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "pseudocrise / captopril VO",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "urgência / nitroprussiato de sódio EV",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "emergência / nitroprussiato de sódio EV",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q060",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“Mulher, 52 anos, portadora de hipertensão arterial, Diabetes mellitus tipo II e dislipidemia, procura pronto-socorro devido dor\nprecordial iniciada há 30 minutos, irradiada para membro superior esquerdo, associado a náuseas e sudorese. Exame físico:\nfácies de dor; sudorese intensa; ausculta cardíaca e ritmo cardíaco regular; 3 tempos; presença de B4; ausência de sopros; PA\n150 x 90 mmHg; FC 87; FR 21; e, SATO2 95%. Realizado ECG que evidenciou supradesnível de segmento ST nas seguintes\nderivações: DII, DIII e aVF e infradesnível de segmento ST em V1, V2, V3.”\n\nO diagnóstico correto da paciente é Infarto Agudo do Miocárdio com Supra ST:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Inferoapical.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Inferodorsal.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Ântero-lateral.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Parede inferior.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Anterior extenso.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q065",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            },
+            {
+              "statement": "“Mulher, 52 anos, portadora de hipertensão arterial, Diabetes mellitus tipo II e dislipidemia, procura pronto-socorro devido dor\nprecordial iniciada há 30 minutos, irradiada para membro superior esquerdo, associado a náuseas e sudorese. Exame físico:\nfácies de dor; sudorese intensa; ausculta cardíaca e ritmo cardíaco regular; 3 tempos; presença de B4; ausência de sopros; PA\n150 x 90 mmHg; FC 87; FR 21; e, SATO2 95%. Realizado ECG que evidenciou supradesnível de segmento ST nas seguintes\nderivações: DII, DIII e aVF e infradesnível de segmento ST em V1, V2, V3.”\n\nConsiderando que no hospital onde a paciente recebeu o primeiro atendimento não há disponibilidade de serviço de hemo-\ndinâmica e a transferência para outro serviço com angioplastia disponível demora 1 hora e 45 minutos de transporte, assinale\na melhor conduta para a paciente:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Solicitar vaga de UTI; e, trombólise imediata.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar vaga de UTI; AAS; clopidogrel; enoxaparina; e, estatina.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "AAS; clopidogrel; enoxaparina; estatina; e, trombólise imediata.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "AAS; clopidogrel; enoxaparina; estatina; e, trombólise durante o transporte para serviço com angioplastia disponível.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "AAS; clopidogrel; heparina não fracionada; estatina; e, transferência imediata para serviço com angioplastia disponível.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q066",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. Q66: resposta alterada para E no pós-recursos."
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
+          "position": 7,
+          "topic_keys": [
+            "CE-03"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Paciente, 63 anos, sexo masculino, em tratamento quimioterápico para neoplasia gástrica, sem intercorrências até o momento.\nProcura atendimento em pronto-socorro devido a início de dispneia súbita, associado à dor pleurítica e hemoptise. Ao exame,\npaciente em regular estado geral; agitado; taquipneico; e, taquicárdico. Realizado eletrocardiograma e evidenciado S1-Q3-T3.\nConsiderando a situação hipotética, o tratamento com trombólise indicado é:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Troponina positiva.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Hemoptise e SatO2 < 90%.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gasometria arterial com hipóxia.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Dor torácica recorrente e refratária à analgesia.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Falência de ventrículo direito e instabilidade hemodinâmica.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q049",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Intoxicações exógenas",
+          "position": 8,
+          "topic_keys": [
+            "CE-16"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Homem, 37 anos, procura pronto-socorro devido acidente ofídico em área de mata no interior de Minas Gerais. Em recipiente\nde vidro traz o animal para determinação de espécie. Após a avaliação do animal, foi definido como acidente botrópico.\nAssinale, seguir, as três ações da peçonha do acidente botrópico:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Preolítica; miotóxica; e, coagulante.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Neurotóxica; coagulante; e, miotóxica.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Proteolítica; neurotóxica; e, miotóxica.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Proteolítica; coagulante; e, hemorrágica.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Hemorrágica; neurotóxica; e, proteolítica.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q054",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-16"
+              ]
+            },
+            {
+              "statement": "Mulher jovem, 23 anos, trazida pelos pais ao departamento de emergência com agitação, confusão mental e fala desconexa.\nPais encontraram em seu quarto frasco vazio de comprimidos; não sabem relatar qual medicação estava no frasco. No último\nmês, a paciente apresentou humor deprimido diante de processo de separação dos pais. Ao exame físico: pupilas midriáticas;\nmucosas e peles secas; taquicardica; taquipneica; hipertensa; e, presença de bexigoma; ausência de demais alterações.\nAssinale a classificação da síndrome tóxica apresentada pela paciente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Opioide.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Colinérgica.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Alucinogênica.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Anticolinérgica.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Sedativo-hipnótica.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q062",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-16"
+              ]
+            },
+            {
+              "statement": "As intoxicações exógenas representam um diagnóstico comum em departamentos de emergência. A gravidade de cada caso\nvaria de acordo com a exposição. Porém, todos os pacientes com intoxicação exógena suspeita ou confirmada devem ser\ntratados como potencialmente graves, mesmo que na avaliação inicial se apresentem com sintomas discretos. Sobre as\nintoxicações exógenas, assinale a afirmativa correta.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "O antídoto para intoxicação por opioides é o flumazenil.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O antídoto para intoxicação por benzodiazepínicos é a naloxona.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O antídoto para intoxicação por anestésicos locais é a emulsão lipídica.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Não há necessidade de notificação aos órgãos competentes em casos de intoxicações exógenas.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A descontaminação gástrica, através de lavagem gástrica e/ou uso de carvão ativado, está indicada a pacientes que chegam\nao departamento de emergência até quatro horas da intoxicação.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q063",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-16"
+              ]
+            },
+            {
+              "statement": "Criança, 4 anos, é levada ao pronto-socorro pelos pais com quadro de dor; parestesia e eritema em 2º quirodáctilo da mão\ndireita, associado à sudorese profusa; vômitos incoercíveis; salivação excessiva; alternância de agitação com prostração; e,\nbradicardia. Familiar refere que moram em área urbana com várias casas em construção ao redor e que a criança estava\nbrincando na rua quando chegou em casa chorando muito. Assinale o provável diagnóstico; a classificação; e, a conduta para\na criança, respectivamente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Escorpionismo; acidente grave; e, 4-6 ampolas EV de soro antiescorpiônico.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Acidente loxoscélico; acidente grave; e, 4-6 ampolas EV de soro antiaracnídico.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Escorpionismo; acidente moderado; e, 2-3 ampolas EV de soro antiescorpiônico.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Acidente botrópico; acidente moderado; e, 2-3 ampolas EV de soro antiaracnídico.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Acidente loxoscélico; acidente moderado; manter paciente monitorizado, analgésico EV e hidratação venosa.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q070",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-16"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças renais: insufi ciência renal aguda e crônica; glomerulonefrites; síndrome nefrótica; litíase renal",
+          "position": 9,
+          "topic_keys": [
+            "CE-05"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Homem, 27 anos, procura atendimento em pronto-socorro com queixas de dor há três dias, cólica em região lombar direita, com\nirradiação para virilha, associado a náuseas; vômitos; oligúria; disúria; e, hematúria. Há 24 horas com febre aferida de 39° C e calafrios.\nRefere história prévia de cálculo renal, nega comorbidades, uso de medicação regular e alergias. Ao exame físico: fácies álgica;\nsudorese; temperatura de 38,9° C; Giordano positivo lado direito; ausência de outras alterações. Realizada tomografia de abdômen\nsem contraste e detectado cálculo ureteral próximo a JUV de 0,5 cm. Qual a conduta adequada frente ao quadro clínico do paciente?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Analgesia EV; Tansulosina VO; e, acompanhamento ambulatorial.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Urocultura; antibioticoterapia VO; e, acompanhamento ambulatorial.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Antibioticoterapia VO; Tansulosina VO; e, acompanhamento ambulatorial.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Urocultura; antibioticoterapia VO; Tansulosina VO; e, acompanhamento ambulatorial.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Internação hospitalar; urocultura; antibioticoterapia EV; e, intervenção para desobstrução.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q055",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-05"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Doenças gastrointestinais e hepáticas: úlcera péptica; doenças intestinais infl amatórias e parasitárias; diarréia; colelitíase e colecistite; pancreatite; hepatopatias tóxicas; insufi ciência hepática crônica",
+          "position": 10,
+          "topic_keys": [
+            "CE-04-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "Homem, 21 anos, procura atendimento médico em pronto-socorro com queixa de dor abdominal difusa há um dia, associado\na anorexia, náuseas e vômitos. Apresentou febre aferida de 38,4° C e dor intensa em fossa ilíaca direita. Ao exame: fácies de\ndor; afebril; desidratado; abdômen atípico; peristalse presente; timpânico; dor à palpação; e, a descompressão brusca da\nfossa ilíaca direita. FR 20; FC 110; PA 130 x 90 mmHg; SATO2 96%. Exames laboratoriais já disponíveis: HB 13; Ht 45%; Plaq\n333.000; Leuc 14.500; B 7%; U 35; Cr 0,9; Na 139; K 4,1; e, PCR 5. De acordo com o provável diagnóstico do paciente, qual a\nconduta indicada?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Apendicectomia.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Ultrassonografia abdominal.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Tomografia computorizada de abdômen com contraste.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Analgesia EV e encaminhamento para ambulatório da cirurgia geral.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Jejum, hidratação EV e tomografia computorizada de abdômen com contraste em 48 horas.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q056",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-04-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Doenças neurológicas: AVC, polirradiculoneurites, polineurites, doença neurológicas periféricas",
+          "position": 11,
+          "topic_keys": [
+            "CE-17-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "Paciente, sexo masculino, 28 anos, vítima de acidente de moto contra anteparo fixo; é socorrido no local pelo SAMU e levado\npara hospital de referência em politraumatizado. Avaliação inicial: vias aéreas pérvias, com colar cervical e em prancha rígida;\nexpansibilidade torácica simétrica, SATO2 94%; ausência de sangramentos ativos, pelve estável; abertura ocular ao chamado,\nresposta verbal com palavras inapropriadas e localiza a dor; ausência de escoriações. PA 100 x 80 mmHg; FR 17; e, FC 101.\nFoi realizada uma tomografia computorizada de crânio que evidenciou hematoma em forma de lua crescente, acompa-\nnhando a tábua e o parênquima encefálico lateralmente. O diagnóstico tomográfico mais provável do paciente é hematoma:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Epidural.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Subdural.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Subgaleal.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Subaracnoide.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Intraparenquimatoso.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q057",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-17-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Doenças renais: insufi ciência renal aguda e crônica; glomerulonefrites; síndrome nefrótica; litíase renal",
+          "position": 12,
+          "topic_keys": [
+            "CE-05-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "Homem, 63 anos, procura pronto atendimento com queixa de dor em região hipogástrica; intensa; com piora nas últimas\ndoze horas; associada à oligúria. Refere que há seis meses o jato urinário é fraco e intermitente; esforço para iniciar a micção\ne noctúria. Ao exame: abdômen atípico; peristalse presente; macicez à percussão de hipogástrio; e, massa palpável dolorosa\nem região hipogástrica. Toque retal: próstata de consistência fibroelástica, sem nódulos e com dimensões aumentadas. A\nprimeira e adequada conduta para o paciente é:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Realizar punção suprapúbica.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar urina tipo I e urocultura.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Realizar cateterismo vesical de demora.",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Iniciar antibioticoterapia para prostatite.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar ultrassonografia de vias urinárias.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q058",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "C",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-05-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
+          "position": 13,
+          "topic_keys": [
+            "CE-03-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "Homem, 27 anos, vítima de acidente automobilístico é levado à emergência pelo SAMU. Ao exame inicial: vias aéreas pérvias; com\ncolar cervical e em prancha rígida; expansibilidade torácica assimétrica; murmúrio vesicular abolido em hemitórax direito;\npercussão hipertimpânica em mesmo hemitórax; SATO2 74%; turgência jugular; ausência de sangramentos ativos; pelve estável;\nGlasgow 12; e, ausência de escoriações. A conduta imediata e mais adequada para o paciente é a realização de:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Toracocentese.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Traqueostomia.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Drenagem torácica.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Radiografia de tórax.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Intubação orotraqueal.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q059",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Homem, 57 anos, portador de doença pulmonar obstrutiva crônica, em acompanhamento ambulatorial, em uso de oxigênio\ndomiciliar, levado a pronto-socorro devido dispneia; dificuldade para falar; confusão mental; e, cianose de extremidades.\nAcompanhante refere há uma semana quadro de tosse com expectoração amarelada, o que o fez elevar o volume de oxigênio\ncomplementar usado. Ao exame: FR 26; FC 88; PA 130 X 70 mmHg; afebril; SATO2 89% em ar ambiente; ausculta pulmonar\ncom murmúrio vesicular difusamente; e, diminuído, ausência de ruídos adventícios. Gasometria arterial: pH 7,20; PO2 67\nmmHg; pCO2 110 mmHg; e, HCO3 38 mmol/L. Sobre o caso hipotético, assinale a afirmativa correta.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "A ventilação não invasiva está contraindicada ao paciente devido à confusão mental; está indicada intubação de emergência.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Deve-se investigar outras causas para o quadro clínico do paciente, pois ele não condiz com descompensação da doença de\nbase.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A primeira conduta a ser instituída é a instalação de máscara de oxigênio não reinalante 10 L/min com o objetivo de alcançar\nSATO2 > 94%.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O quadro clínico de expectoração amarelada caracteriza pneumonia adquirida na comunidade, com indicação de amoxicilina\ne azitromicina via oral para uso em domicilio.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O paciente tem indicação de ventilação não invasiva e reavaliação em uma hora, devido a quadro de hipercapnia ocasionado\npor aumento do fluxo de oxigênio complementar.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q068",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Paciente idoso, 77 anos, sexo masculino, portador de Doença Pulmonar Obstrutiva Crônica (DPOC), faz acompanhamento\nambulatorial com pneumologia para controle sintomático e exacerbações. O médico afirma na consulta que o paciente tem\nindicação de receber oxigenoterapia domiciliar, com objetivo de melhorar os sintomas e prolongar sua sobrevida. De acordo\ncom o GOLD, quais os critérios para indicar oxigenoterapia domiciliar a pacientes DPOC?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Pacientes muito sintomáticos com escore CAT maior ou igual a 10.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gasometria em ar ambiente com PaO2 menor ou igual a 55 mmHg ou SATO2 menor ou igual 88%.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Duas ou mais exacerbações da DPOC no último ano, sendo uma delas com necessidade de hospitalização.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gasometria em uso de oxigênio complementar com PaO2 menor ou igual a 55 mmHg ou SATO2 menor ou igual 88%.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gasometria em ar ambiente com PaO2 maior que 60 mmHg ou SATO2 maior que 90% associada à policitemia, cor pulmonale\nou hipertensão pulmonar.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q069",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Mulher, 22 anos, procura a UBS para acompanhamento de asma brônquica, diagnosticada aos sete anos de idade. Não faz uso de\nmedicação regular e nega outras comorbidades. Refere, há um mês, sintomas diurnos pelo menos três vezes na semana, limitações\nde atividade física e despertares noturnos. Faz uso de salbutamol para alívio dos sintomas. Ao exame físico: ausculta pulmonar\ncom murmúrios vesiculares presentes e sibilos expiratórios; ausência de outras alterações. Espirometria realizada na semana\nanterior: VEF1/CVF: 70%; VEF1 58% do predito após broncodilatador, com variação pré para pós-broncodilatador de 27%; e, 270\nmL de volume. Considerando o estágio de controle da asma da paciente, o tratamento adequado é o uso contínuo de:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Fenoterol.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Formoterol.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Montelucaste.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Fenoterol + budesonida.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Formoterol + budesonida.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q075",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Mulher, 27 anos, portadora de asma e atopia, apresenta-se ao pronto-socorro com agitação; fala frases curtas monossilábicas;\ntaquipneica; dispneica; taquicardica; e, sudoreica. Ausculta respiratória com murmúrio vesicular diminuído e ausência de sibilos,\nSATO2 90% em ar ambiente. Assinale a classificação da crise de asma e o tratamento adequado da paciente:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Asma leve; iniciar beta-2-agonista de curta duração, corticoide sistêmico e oxigênio complementar.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Asma moderada; solicitar vaga de UTI, iniciar beta-2-agonista de curta duração, corticoide sistêmico e oxigênio complementar.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Asma muito grave; solicitar vaga de UTI, iniciar beta-2-agonista de curta duração, corticoide sistêmico e oxigênio complementar.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Asma moderada; solicitar vaga de UTI, iniciar beta-2-agonista de curta duração, brometo de ipratrópio e corticoide sistêmico.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Asma muito grave; solicitar vaga de UTI, iniciar beta-2-agonista de curta duração, brometo de ipratrópio, corticoide sistêmico\ne preparar para intubação.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q076",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças infecciosas e terapia antibiótica",
+          "position": 14,
+          "topic_keys": [
+            "CE-08"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "TCB, 24 anos, sexo feminino, procura atendimento em UBS preocupada com o resultado de seu exame de urina (EAS ou Urina\nTipo I). Nega queixas urinárias, dentre quaisquer outras. DUM há uma semana. Nega comorbidades; uso de medicação\nregular; tabagismo, etilismo ou alergias. Urina Tipo I: leucócitos 32 mil; nitrito negativo; bactéria ++; e, hemácias 3/campo.\nQuestiona ao médico da UBS se tem o diagnóstico de cistite e qual antibiótico deverá tomar. Assinale a resposta adequada\npara tal paciente.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Diagnóstico de cistite; sem indicação de tratamento, pois está assintomática.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diagnóstico de cistite; com indicação de antibioticoterapia por cinco dias com nitrofurantoína.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diagnóstico de pielonefrite; com indicação de antibioticoterapia com ciprofloxacino por sete dias.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Não apresenta diagnóstico de cistite; apresenta bacteriúria assintomática, sem indicação de tratamento.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Não apresenta diagnóstico de cistite; apresenta bacteriúria assintomática, com indicação de antibioticoterapia por cinco dias\ncom nitrofurantoína.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q061",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-08"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças neurológicas: AVC, polirradiculoneurites, polineurites, doença neurológicas periféricas",
+          "position": 15,
+          "topic_keys": [
+            "CE-17"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "O Ataque Isquêmico Transitório Encefálico (AIT) é definido “como um episódio transitório de disfunção neurológica provocado por\numa isquemia focal do encéfalo, medula espinhal e/ou retina, com duração de sintomas menor que uma hora, e na ausência de\nevidência de infarto agudo”. O principal objetivo no tratamento do paciente com AIT é a identificação do mecanismo etiológico e\na instituição de profilaxia secundária. Qual o principal mecanismo fisiopatológico do AIT?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "AIT criptogênico.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Cardioembolismo.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Anemia falciforme.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Doença de Moyamoya.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Aterosclerose de grande artéria.",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q064",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "E",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-17"
+              ]
+            },
+            {
+              "statement": "Mulher, 72 anos, é levada por familiares ao pronto-socorro devido início há quatro horas de deficit neurológico focal, caracterizado\npor hemiparesia esquerda de predomínio braquiofacial, associado à heminegligência esquerda. Portadora de hipertensão arterial,\nDiabetes mellitus e dislipidemia. Refere tabagismo de alta carga tabágica. Sinais vitais: PA 170 x 95 mmHg; FC 85; FR 20; afebril; e,\nSATO2 94%. Tomografia de crânio realizada na admissão não revela alterações agudas. A conduta mais indicada para tal paciente é:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Trombólise com alteplase.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Administração de ácido acetilsalicílico e clopidogrel.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Complementação da avaliação com ressonância magnética.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Vigilância neurológica em UTI; controle pressórico; glicêmico e de SATO2; sem indicação de medicação; e, trombólise.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Monitorização; administração de ácido acetilsalicílico e estatina; controle pressórico; glicêmico e da SATO2; sem indicação\nde trombólise.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q072",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-17"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Emergências psiquiátricas",
+          "position": 16,
+          "topic_keys": [
+            "CE-19"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Paciente, 63 anos, sexo masculino, portador de hipertensão, em uso de losartana e hidroclorotiazida, nega demais comorbidades\ne uso de outras medicações. Refere tabagismo e etilismo crônico. Admitido em setor de emergência devido à queda da própria\naltura após libação alcóolica. Ao exame: ferimento cortocontuso em face e confusão mental. Realizada tomografia de crânio, sem\nalterações. Mantido no setor em observação neurológica. Após doze horas da internação, evoluiu com tremores de mãos; náuseas;\nvômitos; agitação; alucinações visuais; sudorese; FC 129; e, PA 180 x 110 mmHg. De acordo com o caso clínico, assinale a conduta\ninicial indicada.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Captopril.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diazepam.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Metoprolol.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Haloperidol.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Risperidona.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q071",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-19"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças degenerativas e infecciosas do SNC",
+          "position": 17,
+          "topic_keys": [
+            "CE-18"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "Mulher, 47 anos, levada por familiares ao setor de emergência devido à cefaleia e febre de início há três dias. Refere, ainda, piora\ndos sintomas, associado à apatia. Ao exame físico: confusão mental; sonolência; sinal de Kernig presente, sem demais alterações.\nSinais vitais: PA 170 x 100 mmHg; FC 88; FR 20; SATO2 94%; T 38,9° C; e, glicemia normal. TC de crânio sem alterações. Líquor:\npressão de abertura aumentada; 888 células; 85% de neutrófilos; glicose 30; proteína 200; e, ADA normal. Pode-se afirmar que o\ndiagnóstico mais provável é a meningoencefalite:",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Viral.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Herpética.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Por fungo.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Bacteriana.",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Tuberculosa.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q073",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-18"
+              ]
+            },
+            {
+              "statement": "Homem, 67 anos, levado pela filha para avaliação médica devido à alteração de comportamento nas últimas semanas e, hoje,\numa crise tônico-clônica generalizada. Além disso, filha refere febre de 38,1° C nesta semana e, o paciente queixa-se, tam-\nbém, de cefaleia. Ao exame físico: febril; sonolento; com abertura ocular ao estímulo verbal; retirada de membro à dor;\nfalando palavras confusas; e, sem demais alterações. Realizada TC de crânio; evidenciou hipoatenuação no lobo temporal\nmesial, lobo frontal e ínsula. Líquor: límpido; 80 células; 66% de linfócitos; 32% de monócitos e 2% de neutrófilos; glicose\nnormal; e, proteína 50. Qual o provável diagnóstico e o tratamento adequado?",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Meningite meningocócica; ceftriaxona EV.",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Meningoencefalite por herpes; aciclovir EV.",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Meningoencefalite fúngica; anfotericina B EV.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Meningoencefalite por tuberculose; esquema RIPE.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "AVC hemorrágico; internação em UTI, vigilância neurológica e avaliação da neurocirurgia.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q074",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "B",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-18"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
+          "position": 18,
+          "topic_keys": [
+            "CE-02-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nConteúdo complementar ao texto expresso do edital PMPE.",
+          "questions": [
+            {
+              "statement": "Homem, 61 anos, hipertenso e diabético há vinte anos, procura a UBS devido à queixa de dispneia progressiva aos esforços há um\nano. Exame físico: PA: 135 X 90 mmHg; FC 87; FR 21; ausculta cardíaca com ritmo regular em 3 tempos; presença de B3; ausência\nde sopros; edemas de membros inferiores; ausência de outras alterações. ECG: sobrecarga de ventrículo esquerdo. Ecocardiograma\ncom hipocinesia septal e fração de ejeção de 32%. Assinale a terapêutica mais adequada com objetivo de melhora de sobrevida.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Enalapril; carvedilol; e, espironolactona.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Losartana; digoxina; e, espironolactona.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Losartana; diltiazem; e, espironolactona.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Captopril; furosemida; e, espironolactona.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Enalapril; carvedilol; espironolactona, e, furosemida.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q077",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Mulher, 51 anos, portadora de hipertensão arterial, dislipidemia, história prévia de cardiopatia isquêmica e ecocardiograma com\nfração de ejeção do ventrículo esquerdo de 27%, é levada ao serviço de emergência por seus familiares devido dispneia intensa,\nconfusão mental e sonolência. Familiares referem no dia anterior ingesta de alimentos ricos em gordura e sal. Ao exame:\nsonolenta; PA 80 x 55 mmHg; FC 110; FR 27; SATO2 87% em ar ambiente; e, tempo de enchimento capilar 6s. Ausculta cardíaca e\nritmo cardíaco regular; 3 tempos; presença de B3; e, ausculta pulmonar com crepitações bilaterais nos 2/3 inferiores. O diagnóstico\nda paciente é provável choque ___________, com perfil _____ clínico hemodinâmico da IC descompensada.” Assinale a alternativa\nque completa correta e sequencialmente a afirmativa correta.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "obstrutivo / B",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "obstrutivo / C",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "cardiogênico / B",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "cardiogênico / C",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "cardiogênico / D",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q079",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "D",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. BROAD_OR_CONTEXT_REVIEW. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "DIFICIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças reumáticas: artrite reumatóide; espondiloartropatias; colagenoses; gota",
+          "position": 19,
+          "topic_keys": [
+            "CE-07"
+          ],
+          "content_markdown": "## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\nVínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.",
+          "questions": [
+            {
+              "statement": "ABF, sexo feminino, 52 anos, procura UBS devido a quadro de fraqueza e fadiga muscular proximal e simétrica de membros\nsuperiores nos últimos dois meses; associado a febre e mal-estar. Ao exame físico: apresenta rash eritematovioláceo nas\npálpebras superiores e rash eritematoso na região extensora dos dedos, predominando nas metacarpofalangianas e nas\ninterfalangianas. De acordo com o provável diagnóstico do paciente, sobre tal doença assinale a afirmativa correta.",
+              "explanation": "",
+              "options": [
+                {
+                  "body": "Em adultos possui associação com neoplasias.",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "A hipótese diagnóstica para o caso clínico é a polimiosite.",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Em adultos há ausência de sintomas respiratórios associados.",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O padrão-ouro para o diagnóstico é a ressonância nuclear magnética.",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apesar da doença se caracterizar por fraqueza muscular, a mialgia é um sintoma raro.",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "Instituto Consulplan",
+                "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+                "organization": "PMRN",
+                "role": "QOSPM — Médico — Clínica Médica",
+                "exam_year": 2022,
+                "question_ref": "PMRN-2022-CM-T01-Q078",
+                "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+                "definitive_answer": "A",
+                "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-07"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

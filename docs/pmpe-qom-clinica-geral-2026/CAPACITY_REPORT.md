@@ -1,29 +1,18 @@
-# Capacidade e cobertura — checkpoint 043
+# Capacidade e cobertura — checkpoint 047
 
-**Estado atual — checkpoint 043:** 270 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Há candidatas em 62/62 tópicos, incluindo SES-SC Q58 para CE-11, de aderência ampla e ainda sem gabarito. Q55 não catalogada por retenção normativa. Trechos anteriores são históricos. [Ética](ETHICS_REVIEW.md) · [Segundo lote médico](CLINICAL_REVIEW_BATCH_002.md).
+**Estado atual:**350 referências,208 pareamentos históricos (61 primárias/147 espelhadas), zero aprovadas/publicáveis.62/62 tópicos têm candidatas provisórias; matriz NOT_FROZEN e capacidade ≥2.000 anteriores publicáveis NOT_DEMONSTRATED. Os checkpoints abaixo são históricos e não substituem este quadro.
 
-**Estado atual — checkpoint 042:** 269 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Coleta corrigida para 61/62 tópicos: CE-11 sem candidata após reconferir PMGO Q23 como sorologia HBV. Os trechos dos checkpoints anteriores abaixo são históricos. [Auditoria temática](PMGO_THEMATIC_REVIEW.md).
-
-EVIDENCE: past-question-references.json, past-exams.json e fontes registradas no SOURCE_LEDGER. Referências localizadas não são itens aprovados. Este relatório substitui exemplos aritméticos como diagnóstico do estado atual, sem provar disponibilidade futura.
-
-| Disciplina | Referências candidatas | Publicáveis | Banco inicial planejado (anteriores + inéditas) |
+| Disciplina | Referências | Publicáveis | Banco inicial planejado |
 |---|---:|---:|---:|
-| Português | 28 | 0 | 640 |
-| História PE | 21 | 0 | 215 |
-| Gestão de Saúde | 77 | 0 | 645 |
-| Saúde Pública | 33 | 0 | 215 |
-| Clínica Geral, incluindo legislação CE-20 | 96 | 0 | 1.285 |
-| Fora do escopo | 15 | 0 | — |
-| Não classificados | 0 | 0 | — |
-| Total de referências | 270 | 0 | 3.000 |
+| Português |38|0|640|
+| História PE |21|0|215|
+| Gestão de Saúde |90|0|645|
+| Saúde Pública |34|0|215|
+| Clínica Geral, incluindo três legais CE-20 |142|0|1.285|
+| Fora do escopo |25|0|—|
+| Total |350|0|3.000|
 
-269 referências; zero verificadas/publicáveis. CE 95 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes. Português bloqueado. Deduplicação textual entre provas/cargos não executada; IDs únicos não comprovam originalidade entre exames.
-
-**Capacidade ≥2.000 anteriores publicáveis: NOT_DEMONSTRATED.** Faltam 2.000 aprovadas, não 1.860. O banco final planejado por disciplina não define automaticamente a divisão de anteriores/inéditas; essa alocação precisa do corpus. HP tem 11 referências IAUPE (uma anulada) e dez referências AOCP em espelho textual; SP tem 33 candidatas; Gestão tem 77 (25 SES-PE, quatro UFPA médicos, 16 UFPA administrativos, sete SES-SC, sete ENARE, nove PMDF cinco IFPB três Médico Auditor SES-SC e uma UFSCAR) — as nove PMDF têm aderência hospitalar pendente, com primárias de caderno e revisões pendentes. Clínica depende de primárias e revisão médica/normativa. Direitos comerciais pendentes em todo o corpus.
-
-INFERENCE: coletar primeiro HP, SP e gestão aplicada reduz lacunas que a coleta apenas médica não resolve. O CFO PMPE 2018 oficial consultado não contém História PE; não incluí-lo como fonte de HP nem confundir CFO com Soldado. Soldado PMPE 2024 é lead AOCP, sem caderno primário pareado nesta frente.
-
-EDITORIAL_HYPOTHESIS: 2.500 candidatas brutas com aproveitamento de 80% produziriam 2.000; é cenário matemático, não previsão ou fonte existente. Antes do marco 1, medir contagens após todos os filtros, por disciplina e tópico; obter fontes/cadernos/definitivos e permissões rastreáveis. Não reduzir o mínimo nem iniciar inéditas para compensar o déficit sem decisão explícita de escopo.
+[PMRN integrada](PMRN_STAGING.md):80 novas referências e60 questões aproveitadas em lote bloqueado. Com PMGO,97 questões completas/485 alternativas estão no schema real;20 comentários em revisão e77 ainda pendentes. Full text disponível para130 itens; deduplicação exata nesses130 sem colisões, comparação de semelhanças/restante do catálogo pendente. Fonte primária PMRN e direitos não foram certificados. Continuam faltando2.000 anteriores publicáveis e1.000 inéditas independentes, cuja autoria aguarda marco1; não substituir aprovação por coleta ou dry-run.
 
 ## Ampliação 009
 

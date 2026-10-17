@@ -1,5 +1,8 @@
 # Ledger de questões anteriores
 
+**Atualização checkpoint047:**350 referências e208 pareamentos históricos (61 primárias/147 espelhadas), zero verificadas/publicáveis. [PMRN2022](PMRN_STAGING.md) acrescenta80 referências:60 questões aproveitadas no manifesto bloqueado,10 Português pendentes e10 Raciocínio Lógico fora. Com PMGO há97 questões completas/485 alternativas estruturadas;130 itens com texto integral extraído. As contagens e afirmações de ausência de transcrição nos checkpoints abaixo são históricas.
+
+
 Registros: 0. Não inserir linhas fictícias de exemplo no conjunto contado.
 
 Campos mínimos: id, exam_id, source_type, board, year, institution, contest, position, specialty, exam, question_number, official_answer, final_answer, annulled, topic, subtopic, difficulty, source_url, source_document, verified_at, pmpe_match, clinical_currency, publication_permission_status; acrescentar current_medical_answer, permission_evidence e gate_evidence.

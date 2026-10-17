@@ -178,6 +178,86 @@
     {
       "id": "SESPE-2018-SANITARISTA-01-Q020",
       "subject_candidate": "OUTSIDE_PMPE"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q001",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q002",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q003",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q004",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q005",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q006",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q007",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q008",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q009",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q010",
+      "subject_candidate": "LP"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q011",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q012",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q013",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q014",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q015",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q016",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q017",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q018",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q019",
+      "subject_candidate": "OUTSIDE_RLM"
+    },
+    {
+      "id": "PMRN-2022-CM-T01-Q020",
+      "subject_candidate": "OUTSIDE_RLM"
     }
   ],
   "topics": [
@@ -321,15 +401,19 @@
     {
       "topic_id": "GS-03",
       "text": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
-      "references_found": 3,
+      "references_found": 7,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 7,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "EBSERH-UFPA-2016-CM-M02780-Q025",
         "SESPE-2018-SANITARISTA-01-Q030",
-        "SESSC-2026-SANITARISTA-T01-Q015"
+        "SESSC-2026-SANITARISTA-T01-Q015",
+        "PMRN-2022-CM-T01-Q022",
+        "PMRN-2022-CM-T01-Q023",
+        "PMRN-2022-CM-T01-Q024",
+        "PMRN-2022-CM-T01-Q027"
       ]
     },
     {
@@ -362,15 +446,18 @@
     {
       "topic_id": "GS-06",
       "text": "História natural, níveis e medidas de prevenção das doenças",
-      "references_found": 3,
+      "references_found": 6,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 6,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q016",
         "SESPE-2018-SANITARISTA-01-Q025",
-        "IFPB-2025-ENF-T01-Q044"
+        "IFPB-2025-ENF-T01-Q044",
+        "PMRN-2022-CM-T01-Q031",
+        "PMRN-2022-CM-T01-Q032",
+        "PMRN-2022-CM-T01-Q080"
       ]
     },
     {
@@ -390,9 +477,9 @@
     {
       "topic_id": "GS-08",
       "text": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
-      "references_found": 5,
+      "references_found": 7,
       "annulled_references": 0,
-      "non_annulled_candidates": 5,
+      "non_annulled_candidates": 7,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -400,7 +487,9 @@
         "SESPE-2018-SANITARISTA-01-Q027",
         "SESPE-2018-SANITARISTA-01-Q028",
         "SESPE-2018-SANITARISTA-01-Q029",
-        "ENARE-2023-AD-T04-Q098"
+        "ENARE-2023-AD-T04-Q098",
+        "PMRN-2022-CM-T01-Q025",
+        "PMRN-2022-CM-T01-Q029"
       ]
     },
     {
@@ -420,16 +509,18 @@
     {
       "topic_id": "GS-10",
       "text": "Sistemas de Informação em Saúde, principais sistemas nacionais e utilização das informações para planejamento, gestão e tomada de decisão",
-      "references_found": 4,
+      "references_found": 6,
       "annulled_references": 1,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 5,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q017",
         "SESPE-2018-SANITARISTA-01-Q034",
         "SESPE-2018-SANITARISTA-01-Q035",
-        "SES-SC-2026-AUD-T01-Q053"
+        "SES-SC-2026-AUD-T01-Q053",
+        "PMRN-2022-CM-T01-Q021",
+        "PMRN-2022-CM-T01-Q026"
       ]
     },
     {
@@ -482,14 +573,15 @@
     {
       "topic_id": "GS-15",
       "text": "Os direitos dos usuários",
-      "references_found": 2,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 2,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESPE-2018-SANITARISTA-01-Q032",
-        "ENARE-2023-ODONTO-T01-Q014"
+        "ENARE-2023-ODONTO-T01-Q014",
+        "PMRN-2022-CM-T01-Q038"
       ]
     },
     {
@@ -512,15 +604,16 @@
     {
       "topic_id": "GS-17",
       "text": "Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
-      "references_found": 3,
+      "references_found": 4,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 4,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMDF-2023-ADMIN-T02-Q063",
         "SES-SC-2026-AUD-T01-Q049",
-        "SES-SC-2026-AUD-T01-Q056"
+        "SES-SC-2026-AUD-T01-Q056",
+        "PMRN-2022-CM-T01-Q030"
       ]
     },
     {
@@ -688,14 +781,15 @@
     {
       "topic_id": "SP-07",
       "text": "Política Nacional de Atenção Básica (Portaria no 2.436, de 21 de setembro de 2017), Atenção Primária à Saúde; Estratégia Saúde da Família; territorialização; coordenação e continuidade do cuidado; trabalho multiprofi ssional e saúde bucal na Atenção Primária à Saúde",
-      "references_found": 2,
+      "references_found": 3,
       "annulled_references": 0,
-      "non_annulled_candidates": 2,
+      "non_annulled_candidates": 3,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "SESSC-2026-SANITARISTA-T01-Q032",
-        "ENARE-2023-ODONTO-T01-Q018"
+        "ENARE-2023-ODONTO-T01-Q018",
+        "PMRN-2022-CM-T01-Q028"
       ]
     },
     {
@@ -777,23 +871,26 @@
     {
       "topic_id": "CE-01",
       "text": "Cuidados gerais com o paciente em medicina interna",
-      "references_found": 3,
+      "references_found": 6,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 6,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q017",
         "PMGO-2022-CG-T01-Q032",
-        "ENARE-2023-AD-T04-Q081"
+        "ENARE-2023-AD-T04-Q081",
+        "PMRN-2022-CM-T01-Q036",
+        "PMRN-2022-CM-T01-Q047",
+        "PMRN-2022-CM-T01-Q067"
       ]
     },
     {
       "topic_id": "CE-02",
       "text": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
-      "references_found": 13,
+      "references_found": 25,
       "annulled_references": 2,
-      "non_annulled_candidates": 11,
+      "non_annulled_candidates": 23,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -809,15 +906,27 @@
         "EBSERH-UFPA-2016-CM-M02780-Q030",
         "EBSERH-UFPA-2016-CM-M02780-Q032",
         "ENARE-2023-AD-T04-Q008",
-        "ENARE-2023-AD-T04-Q012"
+        "ENARE-2023-AD-T04-Q012",
+        "PMRN-2022-CM-T01-Q043",
+        "PMRN-2022-CM-T01-Q044",
+        "PMRN-2022-CM-T01-Q048",
+        "PMRN-2022-CM-T01-Q050",
+        "PMRN-2022-CM-T01-Q051",
+        "PMRN-2022-CM-T01-Q052",
+        "PMRN-2022-CM-T01-Q053",
+        "PMRN-2022-CM-T01-Q060",
+        "PMRN-2022-CM-T01-Q065",
+        "PMRN-2022-CM-T01-Q066",
+        "PMRN-2022-CM-T01-Q077",
+        "PMRN-2022-CM-T01-Q079"
       ]
     },
     {
       "topic_id": "CE-03",
       "text": "Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
-      "references_found": 6,
+      "references_found": 12,
       "annulled_references": 0,
-      "non_annulled_candidates": 6,
+      "non_annulled_candidates": 12,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -826,15 +935,21 @@
         "EBSERH-UFPA-2016-CM-M02780-Q033",
         "EBSERH-UFPA-2016-CM-M02780-Q034",
         "EBSERH-UFPA-2016-CM-M02780-Q035",
-        "EBSERH-UFPA-2016-CM-M02780-Q036"
+        "EBSERH-UFPA-2016-CM-M02780-Q036",
+        "PMRN-2022-CM-T01-Q049",
+        "PMRN-2022-CM-T01-Q059",
+        "PMRN-2022-CM-T01-Q068",
+        "PMRN-2022-CM-T01-Q069",
+        "PMRN-2022-CM-T01-Q075",
+        "PMRN-2022-CM-T01-Q076"
       ]
     },
     {
       "topic_id": "CE-04",
       "text": "Doenças gastrointestinais e hepáticas: úlcera péptica; doenças intestinais infl amatórias e parasitárias; diarréia; colelitíase e colecistite; pancreatite; hepatopatias tóxicas; insufi ciência hepática crônica",
-      "references_found": 13,
+      "references_found": 14,
       "annulled_references": 1,
-      "non_annulled_candidates": 12,
+      "non_annulled_candidates": 13,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -850,15 +965,16 @@
         "EBSERH-UFPA-2016-CM-M02780-Q039",
         "EBSERH-UFPA-2016-CM-M02780-Q040",
         "EBSERH-UFPA-2016-CM-M02780-Q041",
-        "ENARE-2023-AD-T04-Q013"
+        "ENARE-2023-AD-T04-Q013",
+        "PMRN-2022-CM-T01-Q056"
       ]
     },
     {
       "topic_id": "CE-05",
       "text": "Doenças renais: insufi ciência renal aguda e crônica; glomerulonefrites; síndrome nefrótica; litíase renal",
-      "references_found": 6,
+      "references_found": 8,
       "annulled_references": 0,
-      "non_annulled_candidates": 6,
+      "non_annulled_candidates": 8,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -867,15 +983,17 @@
         "EBSERH-UFPA-2016-CM-M02780-Q042",
         "EBSERH-UFPA-2016-CM-M02780-Q043",
         "EBSERH-UFPA-2016-CM-M02780-Q049",
-        "ENARE-2023-AD-T04-Q016"
+        "ENARE-2023-AD-T04-Q016",
+        "PMRN-2022-CM-T01-Q055",
+        "PMRN-2022-CM-T01-Q058"
       ]
     },
     {
       "topic_id": "CE-06",
       "text": "Doenças endócrinas: diabetes mellitus; hipotireoidismo e hipertireoidismo; tireoidite e nódulos tireoidianos; distúrbios das glândulas suprarenais; distúrbios das glândulas paratireóides",
-      "references_found": 8,
+      "references_found": 12,
       "annulled_references": 0,
-      "non_annulled_candidates": 8,
+      "non_annulled_candidates": 12,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -886,30 +1004,35 @@
         "EBSERH-UFPA-2016-CM-M02780-Q046",
         "EBSERH-UFPA-2016-CM-M02780-Q047",
         "EBSERH-UFPA-2016-CM-M02780-Q048",
-        "ENARE-2023-AD-T04-Q095"
+        "ENARE-2023-AD-T04-Q095",
+        "PMRN-2022-CM-T01-Q041",
+        "PMRN-2022-CM-T01-Q042",
+        "PMRN-2022-CM-T01-Q045",
+        "PMRN-2022-CM-T01-Q046"
       ]
     },
     {
       "topic_id": "CE-07",
       "text": "Doenças reumáticas: artrite reumatóide; espondiloartropatias; colagenoses; gota",
-      "references_found": 4,
+      "references_found": 5,
       "annulled_references": 0,
-      "non_annulled_candidates": 4,
+      "non_annulled_candidates": 5,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q013",
         "PMGO-2022-CG-T01-Q029",
         "PMGO-2022-CG-T01-Q030",
-        "ENARE-2023-AD-T04-Q005"
+        "ENARE-2023-AD-T04-Q005",
+        "PMRN-2022-CM-T01-Q078"
       ]
     },
     {
       "topic_id": "CE-08",
       "text": "Doenças infecciosas e terapia antibiótica",
-      "references_found": 11,
+      "references_found": 12,
       "annulled_references": 0,
-      "non_annulled_candidates": 11,
+      "non_annulled_candidates": 12,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
@@ -923,7 +1046,8 @@
         "PMGO-2022-CG-T01-Q034",
         "ENARE-2023-AD-T04-Q002",
         "ENARE-2023-AD-T04-Q006",
-        "ENARE-2023-AD-T04-Q091"
+        "ENARE-2023-AD-T04-Q091",
+        "PMRN-2022-CM-T01-Q061"
       ]
     },
     {
@@ -955,42 +1079,48 @@
     {
       "topic_id": "CE-11",
       "text": "Ética e legislação profi ssional",
-      "references_found": 1,
+      "references_found": 5,
       "annulled_references": 0,
-      "non_annulled_candidates": 1,
+      "non_annulled_candidates": 5,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "SES-SC-2026-AUD-T01-Q058"
+        "SES-SC-2026-AUD-T01-Q058",
+        "PMRN-2022-CM-T01-Q033",
+        "PMRN-2022-CM-T01-Q037",
+        "PMRN-2022-CM-T01-Q039",
+        "PMRN-2022-CM-T01-Q040"
       ]
     },
     {
       "topic_id": "CE-12",
       "text": "Psicologia médica",
-      "references_found": 4,
+      "references_found": 5,
       "annulled_references": 0,
-      "non_annulled_candidates": 4,
+      "non_annulled_candidates": 5,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "ENARE-2023-AD-T04-Q003",
         "ENARE-2023-AD-T04-Q083",
         "ENARE-2023-AD-T04-Q085",
-        "ENARE-2023-AD-T04-Q090"
+        "ENARE-2023-AD-T04-Q090",
+        "PMRN-2022-CM-T01-Q035"
       ]
     },
     {
       "topic_id": "CE-13",
       "text": "Farmacologia",
-      "references_found": 3,
+      "references_found": 4,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 4,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "EBSERH-UFPA-2016-CM-M02780-Q026",
         "EBSERH-UFPA-2016-CM-M02780-Q031",
-        "ENARE-2023-AD-T04-Q019"
+        "ENARE-2023-AD-T04-Q019",
+        "PMRN-2022-CM-T01-Q034"
       ]
     },
     {
@@ -1026,54 +1156,64 @@
     {
       "topic_id": "CE-16",
       "text": "Intoxicações exógenas",
-      "references_found": 3,
+      "references_found": 7,
       "annulled_references": 0,
-      "non_annulled_candidates": 3,
+      "non_annulled_candidates": 7,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
         "PMGO-2022-CG-T01-Q044",
         "PMGO-2022-CG-T01-Q045",
-        "PMGO-2022-CG-T01-Q046"
+        "PMGO-2022-CG-T01-Q046",
+        "PMRN-2022-CM-T01-Q054",
+        "PMRN-2022-CM-T01-Q062",
+        "PMRN-2022-CM-T01-Q063",
+        "PMRN-2022-CM-T01-Q070"
       ]
     },
     {
       "topic_id": "CE-17",
       "text": "Doenças neurológicas: AVC, polirradiculoneurites, polineurites, doença neurológicas periféricas",
+      "references_found": 5,
+      "annulled_references": 0,
+      "non_annulled_candidates": 5,
+      "verified_references": 0,
+      "publishable_references": 0,
+      "reference_ids": [
+        "PMGO-2022-CG-T01-Q026",
+        "PMGO-2022-CG-T01-Q048",
+        "PMRN-2022-CM-T01-Q057",
+        "PMRN-2022-CM-T01-Q064",
+        "PMRN-2022-CM-T01-Q072"
+      ]
+    },
+    {
+      "topic_id": "CE-18",
+      "text": "Doenças degenerativas e infecciosas do SNC",
+      "references_found": 5,
+      "annulled_references": 0,
+      "non_annulled_candidates": 5,
+      "verified_references": 0,
+      "publishable_references": 0,
+      "reference_ids": [
+        "PMGO-2022-CG-T01-Q027",
+        "PMGO-2022-CG-T01-Q047",
+        "ENARE-2023-AD-T04-Q017",
+        "PMRN-2022-CM-T01-Q073",
+        "PMRN-2022-CM-T01-Q074"
+      ]
+    },
+    {
+      "topic_id": "CE-19",
+      "text": "Emergências psiquiátricas",
       "references_found": 2,
       "annulled_references": 0,
       "non_annulled_candidates": 2,
       "verified_references": 0,
       "publishable_references": 0,
       "reference_ids": [
-        "PMGO-2022-CG-T01-Q026",
-        "PMGO-2022-CG-T01-Q048"
-      ]
-    },
-    {
-      "topic_id": "CE-18",
-      "text": "Doenças degenerativas e infecciosas do SNC",
-      "references_found": 3,
-      "annulled_references": 0,
-      "non_annulled_candidates": 3,
-      "verified_references": 0,
-      "publishable_references": 0,
-      "reference_ids": [
-        "PMGO-2022-CG-T01-Q027",
-        "PMGO-2022-CG-T01-Q047",
-        "ENARE-2023-AD-T04-Q017"
-      ]
-    },
-    {
-      "topic_id": "CE-19",
-      "text": "Emergências psiquiátricas",
-      "references_found": 1,
-      "annulled_references": 0,
-      "non_annulled_candidates": 1,
-      "verified_references": 0,
-      "publishable_references": 0,
-      "reference_ids": [
-        "ENARE-2023-AD-T04-Q014"
+        "ENARE-2023-AD-T04-Q014",
+        "PMRN-2022-CM-T01-Q071"
       ]
     },
     {

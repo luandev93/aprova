@@ -1,5 +1,8 @@
 # Corpus de provas anteriores
 
+**Atualização checkpoint047:**350 referências e208 pareamentos históricos (61 primárias/147 espelhadas), zero verificadas/publicáveis. [PMRN2022](PMRN_STAGING.md) acrescenta80 referências:60 questões aproveitadas no manifesto bloqueado,10 Português pendentes e10 Raciocínio Lógico fora. Com PMGO há97 questões completas/485 alternativas estruturadas;130 itens com texto integral extraído. As contagens e afirmações de ausência de transcrição nos checkpoints abaixo são históricas.
+
+
 **Estado atual — checkpoint 043:** 270 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Há candidatas em 62/62 tópicos, incluindo SES-SC Q58 para CE-11, de aderência ampla e ainda sem gabarito. Q55 não catalogada por retenção normativa. Trechos anteriores são históricos. [Ética](ETHICS_REVIEW.md) · [Segundo lote médico](CLINICAL_REVIEW_BATCH_002.md).
 
 **Estado atual — checkpoint 042:** 269 referências, 128 pareamentos históricos, zero aprovadas/publicáveis. Coleta corrigida para 61/62 tópicos: CE-11 sem candidata após reconferir PMGO Q23 como sorologia HBV. Os trechos dos checkpoints anteriores abaixo são históricos. [Auditoria temática](PMGO_THEMATIC_REVIEW.md).
