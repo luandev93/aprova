@@ -1,7 +1,0 @@
-# Copy to terraform.tfvars and adjust if needed.
-# Defaults already match the infra handoff (aprova-33 / us-central1), so an
-# empty terraform.tfvars is fine for the standard setup.
-
-project_id = "aprova-33"
-region     = "us-central1"
-zone       = "us-central1-a"

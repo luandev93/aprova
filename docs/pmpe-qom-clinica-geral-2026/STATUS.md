@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 049 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 050 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-410 referências; zero verificadas/publicáveis. CE172 (três legais), LP48, GS98, HP21, SP36 e35 fora do escopo.268 posições com definitivo pareadas (121 primárias,147 espelhadas), além de40 símbolos SES-PE em campos separados. Oito referências em quarentena por anulação.97 questões completas/485 alternativas,51 comentadas em primeira autoria e46 sem comentário; todas bloqueadas.52 testes.
+410 referências; zero verificadas/publicáveis. CE172 (três legais), LP48, GS98, HP21, SP36 e35 fora do escopo.268 posições com definitivo pareadas (121 primárias,147 espelhadas), além de40 símbolos SES-PE em campos separados. Oito referências em quarentena por anulação.97 questões completas/485 alternativas,61 comentadas em primeira autoria e36 sem comentário; todas bloqueadas.52 testes.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 049 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Comentar as46 questões clínicas PMRN restantes e continuar o pareamento IADES/Consulplan;38 candidatas IBFC ainda aguardam transcrição/proveniência/direitos/revisão.97 questões estruturadas,51 com primeira autoria e255 análises; revisão independente, anti-reuso, matriz, Português e retificações pendentes antes de publicar.
+Completar36 comentários clínicos PMRN remanescentes (todos os não comentados do manifesto), priorizando cardiologia/urgências com fonte atual e unicidade. Preparar38 candidatas IBFC após direitos/proveniência; parear cadernos IADES807 HUGV e Consulplan24h.61/97 questões com primeira autoria,305 análises; revisão independente e gates do edital/release ainda pendentes.
 
 ## Histórico significativo
 
@@ -276,3 +276,7 @@ Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 a
 ## PMRN Gestão/Saúde Pública — checkpoint049
 
 [14 comentários/70 análises novos](PUBLIC_HEALTH_REVIEW_BATCH_001.md) incorporados ao manifesto:Q21–32,Q38,Q80.97 questões estruturadas,51 comentadas/255 análises;46 clínicas PMRN ainda sem comentário. Q24/Q26/Q31/Q38 com ressalvas de unicidade/atualização;Q31/Q38/Q80 exigem revisão clínica apesar da classificação GS. Normativa independente e recorte temporal pendentes em todos os14. Nenhuma publicação de banco. CI048 success: https://github.com/luandev93/aprova/actions/runs/39058736439 .
+
+## PMRN Clínica Geral — checkpoint050
+
+[10 comentários/50 análises novos](CLINICAL_REVIEW_PMRN_BATCH_001.md),Q34/36/39/40/54/61/62/63/73/78,integrados ao manifesto. Cálculos conferidos;Q61 com retenção diagnóstica,demais ressalvas por questão. Agora61/97 questões comentadas com305 análises;36 sem comentário. Todas bloqueadas,zero aprovadas. Corpus410 referências/268 pareamentos,sem alteração de contagem nesta passagem. CI049 success: https://github.com/luandev93/aprova/actions/runs/39059074213 .

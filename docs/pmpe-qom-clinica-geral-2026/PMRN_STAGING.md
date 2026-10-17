@@ -1,5 +1,8 @@
 # PMRN 2022 — extração e integração ao programa
 
+**Atualização050:**97 questões estruturadas;61 comentadas/305 análises e36 sem comentário. [Novo lote clínico PMRN](CLINICAL_REVIEW_PMRN_BATCH_001.md). Corpus410 referências,zero aprovadas;contagens de checkpoints anteriores abaixo são históricas.
+
+
 **Atualização049:**97 questões estruturadas;51 comentadas/255 análises e46 sem comentário. [Novo lote PMRN](PUBLIC_HEALTH_REVIEW_BATCH_001.md). Corpus410 referências, zero aprovadas; contagens de checkpoints anteriores abaixo são históricas.
 
 

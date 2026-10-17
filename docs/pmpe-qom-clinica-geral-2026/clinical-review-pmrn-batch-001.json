@@ -1,0 +1,683 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-PMRN-001",
+  "checkpoint": "050",
+  "checked_at": "2026-10-17",
+  "question_count": 10,
+  "commentaries_drafted": 10,
+  "alternative_commentaries_drafted": 50,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "booklet_source_id": "SRC-106",
+  "booklet_primary_verified": false,
+  "final_key_source_id": "SRC-108",
+  "references": [
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q034",
+      "topic_candidate": "CE-13",
+      "title": "Velocidade de infusão: conversão de unidades",
+      "booklet_page": 9,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_ARITHMETIC_CHECKED_CLINICAL_REVIEW_PENDING",
+      "commentary": "A ampola contém25mg; em volume final250mL, a concentração é100mcg/mL. A dose descrita equivale a25mcg/min, ou1500mcg/h. Dividindo pela concentração, obtém-se15mL/h: D. O cálculo não identifica nem valida a indicação do fármaco não nomeado.",
+      "open_issue": "Revisão independente de unidades e segurança da situação clínica.",
+      "supporting_source_ids": [
+        "SRC-106"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Essa velocidade forneceria100mcg/h, abaixo da dose calculada.",
+          "supporting_source_ids": [
+            "SRC-106"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Forneceria500mcg/h, abaixo do valor solicitado.",
+          "supporting_source_ids": [
+            "SRC-106"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Forneceria1000mcg/h, ainda abaixo do cálculo.",
+          "supporting_source_ids": [
+            "SRC-106"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "15mL/h vezes100mcg/mL resulta em1500mcg/h.",
+          "supporting_source_ids": [
+            "SRC-106"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Forneceria2500mcg/h, acima da dose calculada.",
+          "supporting_source_ids": [
+            "SRC-106"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q036",
+      "topic_candidate": "CE-01",
+      "title": "IMC e classificação de obesidade",
+      "booklet_page": 10,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_CALCULATION_CONTEXT_PENDING",
+      "commentary": "IMC=100/(1,80²)=aproximadamente30,9kg/m². Na classificação de adultos por IMC, o intervalo30 a menos de35 corresponde à classeI, sustentando C. O indicador é instrumento de avaliação, não uma medida isolada de composição corporal ou de gravidade clínica.",
+      "open_issue": "Conferir população e interpretação clínica, além da conta.",
+      "supporting_source_ids": [
+        "SRC-146"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Sobrepeso corresponde ao intervalo25 a menos de30.",
+          "supporting_source_ids": [
+            "SRC-146"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O valor calculado não está no intervalo de peso saudável.",
+          "supporting_source_ids": [
+            "SRC-146"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "30,9 está no intervalo correspondente à classeI.",
+          "supporting_source_ids": [
+            "SRC-146"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "ClasseII corresponde a35 a menos de40.",
+          "supporting_source_ids": [
+            "SRC-146"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "ClasseIII começa em40.",
+          "supporting_source_ids": [
+            "SRC-146"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q039",
+      "topic_candidate": "CE-11",
+      "title": "Código de Ética e função dos Conselhos",
+      "booklet_page": 10,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "A encontra suporte nos considerandos da Resolução2.217/2018: os Conselhos exercem funções de disciplina e julgamento ético. O código também abrange ensino, pesquisa e administração em saúde; não se restringe ao consultório. A leitura deve considerar modificações e o recorte normativo do curso.",
+      "open_issue": "Revisão normativa independente e inventário de alterações pendentes.",
+      "supporting_source_ids": [
+        "SRC-147"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Corresponde ao papel descrito nos considerandos da resolução.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A revisão de2018 remete à III Conferência Nacional, não à II de2008.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Doença grave não implica impedimento automático sem avaliação cabível.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A autonomia do paciente integra a orientação do código.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ensino e pesquisa estão incluídos no âmbito do preâmbulo.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q040",
+      "topic_candidate": "CE-11",
+      "title": "Princípios fundamentais da ética médica",
+      "booklet_page": 10,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "A corresponde ao princípio de aperfeiçoar conhecimentos e empregar o progresso científico em benefício do paciente. Autonomia profissional convive com limites e responsabilidades; o respeito ao ser humano permanece mesmo após a morte. Não transformar uma prerrogativa condicionada em autorização absoluta.",
+      "open_issue": "Conferir dispositivos e alterações no recorte temporal exigido.",
+      "supporting_source_ids": [
+        "SRC-147"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o núcleo do princípio de atualização e benefício ao paciente.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O termo sempre ignora exceções e deveres de atendimento.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O respeito ao ser humano não termina com a morte.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O código não autoriza transformar medicina em comércio por essa fórmula.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A redação não corresponde à proteção da escolha tecnicamente adequada.",
+          "supporting_source_ids": [
+            "SRC-147"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q054",
+      "topic_candidate": "CE-16",
+      "title": "Acidente botrópico: ações da peçonha",
+      "booklet_page": 13,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_HISTORICAL_PATHOPHYSIOLOGY_REVIEW",
+      "commentary": "D é a tríade clássica: ação proteolítica, coagulante e hemorrágica. A expressão proteolítica resume processos locais complexos, com inflamação e lesão tecidual; não explica sozinha toda a patogênese. Identificar a espécie e classificar gravidade são etapas distintas da questão conceitual.",
+      "open_issue": "Conferir atualização do manual e não derivar esquema de soroterapia do item.",
+      "supporting_source_ids": [
+        "SRC-148"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A ação miotóxica não integra a tríade clássica cobrada.",
+          "supporting_source_ids": [
+            "SRC-148"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A opção reúne ações que não representam o padrão botrópico clássico.",
+          "supporting_source_ids": [
+            "SRC-148"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Neurotoxicidade não substitui o componente hemorrágico nessa tríade.",
+          "supporting_source_ids": [
+            "SRC-148"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a combinação clássica indicada pelo gabarito.",
+          "supporting_source_ids": [
+            "SRC-148"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui neurotoxicidade no lugar do componente coagulante.",
+          "supporting_source_ids": [
+            "SRC-148"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q061",
+      "topic_candidate": "CE-08",
+      "title": "EAS alterado sem sintomas: limite diagnóstico",
+      "booklet_page": 15,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_ASYMPTOMATIC_BACTERIURIA_DIAGNOSTIC_CRITERIA",
+      "commentary": "D é a resposta histórica, mas EAS com bactérias não confirma sozinho bacteriúria assintomática: a definição depende de cultura quantitativa e, em mulheres, confirmação apropriada. Sem sintomas, não se deve rotular cistite apenas por esse resultado. Gestação e determinados procedimentos urológicos mudam a abordagem.",
+      "open_issue": "Rever confirmação diagnóstica, gestação e condições especiais antes de publicar.",
+      "supporting_source_ids": [
+        "SRC-149"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A ausência de sintomas não sustenta a rotulagem de cistite.",
+          "supporting_source_ids": [
+            "SRC-149"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há justificativa de cistite sintomática para essa prescrição automática.",
+          "supporting_source_ids": [
+            "SRC-149"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O caso não descreve quadro clínico de pielonefrite.",
+          "supporting_source_ids": [
+            "SRC-149"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Melhor opção histórica; ressalvar que o EAS não fecha a definição de bacteriúria assintomática.",
+          "supporting_source_ids": [
+            "SRC-149"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O achado isolado não determina indicação genérica de antibiótico.",
+          "supporting_source_ids": [
+            "SRC-149"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q062",
+      "topic_candidate": "CE-16",
+      "title": "Síndrome anticolinérgica",
+      "booklet_page": 15,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_TOXIDROME_CONTEXT_PENDING",
+      "commentary": "D é a resposta histórica. Midríase, secura de pele e mucosas, retenção urinária e delirium formam um padrão antimuscarínico. O reconhecimento da síndrome orienta a investigação, mas não identifica por si só o fármaco ingerido nem demonstra ausência de coingestões.",
+      "open_issue": "Rever diferencial e completar avaliação toxicológica; não indicar antídoto automaticamente.",
+      "supporting_source_ids": [
+        "SRC-150"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O padrão não é a apresentação típica da síndrome opioide.",
+          "supporting_source_ids": [
+            "SRC-150"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Secura e retenção contrastam com o padrão de excesso colinérgico.",
+          "supporting_source_ids": [
+            "SRC-150"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A opção não reúne tão especificamente os sinais periféricos descritos.",
+          "supporting_source_ids": [
+            "SRC-150"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o toxíndrome compatível com o conjunto apresentado.",
+          "supporting_source_ids": [
+            "SRC-150"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não explica adequadamente o conjunto de agitação e sinais antimuscarínicos.",
+          "supporting_source_ids": [
+            "SRC-150"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q063",
+      "topic_candidate": "CE-16",
+      "title": "Antídotos e limites da descontaminação",
+      "booklet_page": 15,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_TOXICOLOGY_CONTEXT_PENDING",
+      "commentary": "C corresponde ao uso de emulsão lipídica na toxicidade sistêmica grave por anestésicos locais. Isso não torna toda exposição uma indicação. Flumazenil e naloxona têm alvos diferentes; descontaminação depende da substância, do tempo e da segurança, não de uma regra automática de quatro horas.",
+      "open_issue": "Conferir critérios de descontaminação e a lista vigente de notificação.",
+      "supporting_source_ids": [
+        "SRC-127",
+        "SRC-153"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Flumazenil não é antagonista de opioides.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-153"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Naloxona não é antagonista de benzodiazepínicos.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-153"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "AHA recomenda emulsão lipídica em toxicidade grave por anestésico local.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-153"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Intoxicação exógena integra a vigilância/notificação no Sinan.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-153"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Quatro horas não estabelecem indicação universal de lavagem ou carvão.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-153"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q073",
+      "topic_candidate": "CE-18",
+      "title": "Meningoencefalite: interpretação integrada do líquor",
+      "booklet_page": 17,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_DIAGNOSTIC_CONTEXT_PENDING",
+      "commentary": "D é a hipótese mais compatível com o conjunto: febre, meningismo, pleocitose neutrofílica, glicose baixa e proteína elevada. Esse padrão favorece etiologia bacteriana, mas não identifica o agente nem dispensa microbiologia e avaliação do contexto clínico. Um marcador isolado não exclui outros diagnósticos.",
+      "open_issue": "Revisão clínica independente e critérios microbiológicos pendentes.",
+      "supporting_source_ids": [
+        "SRC-151"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O conjunto não é o padrão viral típico predominante.",
+          "supporting_source_ids": [
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há evidência suficiente para especificar herpes.",
+          "supporting_source_ids": [
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A alternativa não é a hipótese mais apoiada pelo conjunto fornecido.",
+          "supporting_source_ids": [
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a hipótese sindrômica mais consistente com os dados apresentados.",
+          "supporting_source_ids": [
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "ADA normal isoladamente não exclui tuberculose; avaliar todo o contexto.",
+          "supporting_source_ids": [
+            "SRC-151"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q078",
+      "topic_candidate": "CE-07",
+      "title": "Dermatomiosite e associação com câncer",
+      "booklet_page": 18,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "commentary": "A é a resposta histórica. Fraqueza proximal e lesões cutâneas descritas orientam a investigação de dermatomiosite; em adultos, existe associação com malignidade. A estratificação depende do subtipo e de outras características: não implica que todo paciente tenha neoplasia nem substitui confirmação diagnóstica.",
+      "open_issue": "Conciliar correção da diretriz e completar fontes de diagnóstico e mialgia.",
+      "supporting_source_ids": [
+        "SRC-152"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A associação é reconhecida; investigação deve ser estratificada.",
+          "supporting_source_ids": [
+            "SRC-152"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Os achados cutâneos favorecem dermatomiosite, não polimiosite isolada.",
+          "supporting_source_ids": [
+            "SRC-152"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Miopatias inflamatórias podem ter manifestações pulmonares.",
+          "supporting_source_ids": [
+            "SRC-152"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Imagem auxilia; o padrão diagnóstico completo ainda precisa de revisão.",
+          "supporting_source_ids": [
+            "SRC-152"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A afirmação de frequência da mialgia exige evidência específica adicional.",
+          "supporting_source_ids": [
+            "SRC-152"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ]
+}

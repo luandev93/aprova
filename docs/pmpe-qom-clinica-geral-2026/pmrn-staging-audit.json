@@ -1,5 +1,5 @@
 {
-  "checkpoint": "049",
+  "checkpoint": "050",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "records": [
     {
@@ -677,14 +677,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_ARITHMETIC_CHECKED_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-13"
+      "imported_topic_key": "CE-13",
+      "open_issue": "Revisão independente de unidades e segurança da situação clínica.",
+      "supporting_source_ids": [
+        "SRC-106"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q035",
@@ -727,14 +731,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CALCULATION_CONTEXT_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-01-COMPLEMENTAR"
+      "imported_topic_key": "CE-01-COMPLEMENTAR",
+      "open_issue": "Conferir população e interpretação clínica, além da conta.",
+      "supporting_source_ids": [
+        "SRC-146"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q037",
@@ -807,14 +815,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-11"
+      "imported_topic_key": "CE-11",
+      "open_issue": "Revisão normativa independente e inventário de alterações pendentes.",
+      "supporting_source_ids": [
+        "SRC-147"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q040",
@@ -832,14 +844,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-11"
+      "imported_topic_key": "CE-11",
+      "open_issue": "Conferir dispositivos e alterações no recorte temporal exigido.",
+      "supporting_source_ids": [
+        "SRC-147"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q041",
@@ -1190,14 +1206,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_HISTORICAL_PATHOPHYSIOLOGY_REVIEW",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-16"
+      "imported_topic_key": "CE-16",
+      "open_issue": "Conferir atualização do manual e não derivar esquema de soroterapia do item.",
+      "supporting_source_ids": [
+        "SRC-148"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q055",
@@ -1365,14 +1385,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_ASYMPTOMATIC_BACTERIURIA_DIAGNOSTIC_CRITERIA",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-08"
+      "imported_topic_key": "CE-08",
+      "open_issue": "Rever confirmação diagnóstica, gestação e condições especiais antes de publicar.",
+      "supporting_source_ids": [
+        "SRC-149"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q062",
@@ -1390,14 +1414,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_TOXIDROME_CONTEXT_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-16"
+      "imported_topic_key": "CE-16",
+      "open_issue": "Rever diferencial e completar avaliação toxicológica; não indicar antídoto automaticamente.",
+      "supporting_source_ids": [
+        "SRC-150"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q063",
@@ -1415,14 +1443,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_TOXICOLOGY_CONTEXT_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-16"
+      "imported_topic_key": "CE-16",
+      "open_issue": "Conferir critérios de descontaminação e a lista vigente de notificação.",
+      "supporting_source_ids": [
+        "SRC-127",
+        "SRC-153"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q064",
@@ -1669,14 +1702,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_DIAGNOSTIC_CONTEXT_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-18"
+      "imported_topic_key": "CE-18",
+      "open_issue": "Revisão clínica independente e critérios microbiológicos pendentes.",
+      "supporting_source_ids": [
+        "SRC-151"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q074",
@@ -1794,14 +1831,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-07"
+      "imported_topic_key": "CE-07",
+      "open_issue": "Conciliar correção da diretriz e completar fontes de diagnóstico e mialgia.",
+      "supporting_source_ids": [
+        "SRC-152"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q079",
@@ -1869,8 +1910,8 @@
     "portuguese_pending_scope": 10,
     "logic_outside_scope": 10,
     "annulled_in_key_section": 0,
-    "commentaries_drafted": 14,
-    "commentaries_not_drafted": 46,
+    "commentaries_drafted": 24,
+    "commentaries_not_drafted": 36,
     "approved": 0
   },
   "deduplication": {

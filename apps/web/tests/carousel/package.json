@@ -1,7 +1,0 @@
-{
-  "name": "aprova-carousel-regression-tests",
-  "private": true,
-  "type": "module",
-  "scripts": { "test": "node persistence.test.mjs" },
-  "devDependencies": { "esbuild": "0.28.2", "jsdom": "30.1.1" }
-}

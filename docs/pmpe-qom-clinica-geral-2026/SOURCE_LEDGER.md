@@ -407,3 +407,22 @@ SRC-144: [INCA detecção precoce](https://www.gov.br/inca/pt-br/assuntos/gestor
 
 SRC-145: [MS vacina dT](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dt) — PRIMARY_WEB_BODY_READ_AND_HISTORICAL_TABLE_INDEXED; Reforço5anos em ferimentos graves; tabela do Guia5ed em https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/meningite/publicacoes/guia-de-vigilancia-em-saude-5a-edicao.pdf indica histórico3doses/<5anos. Conferir tabela atual completa e exceções.
 
+
+## PMRN Clínica Geral lote001 — checkpoint050
+
+SRC-146: [CDC BMI adulto](https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html) — PRIMARY_WEB_BODY_READ; Faixas IMC adulto e limites do indicador; cálculo100/1.8² conferido separadamente.
+
+SRC-147: [CFM Resolução2217/2018](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2217_2018.pdf) — PRIMARY_PDF_SECTIONS_READ; PDF17 páginas,considerandos/preâmbulo/princípios pp.1–3; alterações2222/2018 e2226/2019 indicadas na capa. Sem certificação integral do inventário normativo.
+
+SRC-148: [MS Manual acidentes animais peçonhentos](https://bvsms.saude.gov.br/bvs/publicacoes/manual_diagnostico_tratamento_acidendes_animais_peconhentos_2ed_rev.pdf) — OFFICIAL_MANUAL_PDF_SECTIONS_READ; PDFp.23,açõe locais/coagulantes/hemorrágicas; documento histórico para núcleo fisiopatológico,sem atualizar soroterapia.
+
+SRC-149: [IDSA bacteriúria assintomática2019](https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/) — PRIMARY_WEB_BODY_SECTIONS_READ; Página marcada CURRENT;seçãoDefinitions e população saudável não gestante. EAS isolado não satisfaz definição quantitativa por cultura.
+
+SRC-150: [MS SAMU suporte avançado2016](https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_avancado_vida.pdf) — OFFICIAL_PROTOCOL_PDF_SECTION_READ; PDFp.550,ATox2 tabela4: síndrome anticolinérgica;fonte histórica sobre reconhecimento de padrão,não certificação de conduta atual.
+
+SRC-151: [WHO meningitis2025](https://www.who.int/publications/i/item/9789240108042) — PRIMARY_INDEX_AND_HOSTED_PRIMARY_EXCERPTS_READ; Definições e perfil liquórico indexados no documento OMS hospedado em https://www.ncbi.nlm.nih.gov/books/NBK614844/table/ch3.tab1/ ;corpo do espelho não retornou texto. Não reproduzida a tabela.
+
+SRC-152: [IMACS câncer e miopatias2023](https://www.nature.com/articles/s41584-023-01045-w) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Texto e resumo primários indexados em https://pubmed.ncbi.nlm.nih.gov/37945774/ ; associação adulta com câncer. Correção2024 identificada https://www.nature.com/articles/s41584-024-01111-x ,corpo não conciliado; sem aplicar algoritmos de rastreamento.
+
+SRC-153: [MS Intoxicação exógena e notificação](https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigipeq) — PRIMARY_OFFICIAL_INDEXED_EXCERPTS; Notificação/Sinan,também https://bvsms.saude.gov.br/bvs/publicacoes/intoxicacao_exogena_sinan.pdf ;lista normativa e recorte temporal ainda pendentes.
+

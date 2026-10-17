@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Comentar as46 questões clínicas PMRN restantes e continuar o pareamento IADES/Consulplan;38 candidatas IBFC ainda aguardam transcrição/proveniência/direitos/revisão.97 questões estruturadas,51 com primeira autoria e255 análises; revisão independente, anti-reuso, matriz, Português e retificações pendentes antes de publicar.",
-  "checkpoint_batch": "049",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_048",
-  "previous_checkpoint_commit": "e92befb4e135791eb40f59d05ce73a5df5ecda92",
+  "next_action": "Completar36 comentários clínicos PMRN remanescentes (todos os não comentados do manifesto), priorizando cardiologia/urgências com fonte atual e unicidade. Preparar38 candidatas IBFC após direitos/proveniência; parear cadernos IADES807 HUGV e Consulplan24h.61/97 questões com primeira autoria,305 análises; revisão independente e gates do edital/release ainda pendentes.",
+  "checkpoint_batch": "050",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_049",
+  "previous_checkpoint_commit": "fa6cc1f0f313524647f1a55dd93bbbcc37cae783",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -100,10 +100,10 @@
   "historical_commentaries_batch": "history-review-batch-001.json",
   "historical_alternative_commentaries_drafted": 50,
   "historical_alternative_commentaries_independently_validated": 0,
-  "clinical_commentaries_drafted": 37,
+  "clinical_commentaries_drafted": 47,
   "clinical_commentaries_independently_reviewed": 0,
   "clinical_commentaries_batch": "clinical-review-batch-001.json",
-  "clinical_alternative_commentaries_drafted": 185,
+  "clinical_alternative_commentaries_drafted": 235,
   "clinical_alternative_commentaries_independently_validated": 0,
   "pmgo_medical_items_thematically_rechecked": 40,
   "pmgo_thematic_audit_file": "pmgo-thematic-audit.json",
@@ -111,7 +111,8 @@
     "clinical-review-batch-001.json",
     "clinical-review-batch-002.json",
     "clinical-review-batch-003.json",
-    "clinical-review-batch-004.json"
+    "clinical-review-batch-004.json",
+    "clinical-review-pmrn-batch-001.json"
   ],
   "professional_ethics_candidate_references": 1,
   "professional_ethics_review_file": "ETHICS_REVIEW.md",
@@ -135,7 +136,7 @@
   "pmrn_uploaded_objective_questions_extracted": 80,
   "pmrn_uploaded_alternatives_extracted": 400,
   "pmrn_uploaded_key_entries_matched": 80,
-  "staging_commentaries_not_drafted": 46,
+  "staging_commentaries_not_drafted": 36,
   "pmrn_staging_audit_file": "pmrn-staging-audit.json",
   "pmrn_source_extraction_file": "content/pmpe-qom-clinica-geral-2026/staging/sources/pmrn-2022-extracted.json",
   "staging_audit_files": [
@@ -150,12 +151,17 @@
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
   "ibfc_non_annulled_scope_candidates": 38,
-  "staging_commentaries_drafted": 51,
-  "staging_alternative_commentaries_drafted": 255,
+  "staging_commentaries_drafted": 61,
+  "staging_alternative_commentaries_drafted": 305,
   "public_health_commentaries_drafted": 14,
   "public_health_alternative_commentaries_drafted": 70,
   "public_health_commentaries_independently_reviewed": 0,
   "public_health_commentaries_batches": [
     "public-health-review-batch-001.json"
+  ],
+  "pmrn_clinical_commentaries_drafted": 10,
+  "pmrn_clinical_alternative_commentaries_drafted": 50,
+  "pmrn_clinical_commentaries_batches": [
+    "clinical-review-pmrn-batch-001.json"
   ]
 }
