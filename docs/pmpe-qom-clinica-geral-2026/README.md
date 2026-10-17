@@ -1,4 +1,7 @@
 # APROVA · PMPE QOM
+
+**Atualização048:**410 referências,268 pareamentos históricos e zero aprovadas.97 questões completas;37 PMGO agora comentadas com185 análises,60 PMRN sem comentário. [Lote004](CLINICAL_REVIEW_BATCH_004.md) · [Bancas ampliadas](EXPANDED_BOARDS_RESEARCH.md). Contagens de checkpoints anteriores abaixo são históricas.
+
 ### Clínica Geral · 2º Tenente · Instituto AOCP
 
 **Estudar com direção. Produzir com evidência. Publicar com segurança.**

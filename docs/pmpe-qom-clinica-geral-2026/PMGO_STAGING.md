@@ -1,5 +1,8 @@
 # PMGO 2022 — conteúdo integrado ao programa PMPE
 
+**Atualização048:**410 referências,268 pareamentos históricos e zero aprovadas.97 questões completas;37 PMGO agora comentadas com185 análises,60 PMRN sem comentário. [Lote004](CLINICAL_REVIEW_BATCH_004.md) · [Bancas ampliadas](EXPANDED_BOARDS_RESEARCH.md). Contagens de checkpoints anteriores abaixo são históricas.
+
+
 Checkpoint 046 · 17/10/2026. O [manifesto schema v3](../../content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json) contém **37 questões médicas completas, 185 alternativas e uma resposta histórica por item**, organizadas por tema da matriz PMPE. É um lote editorial versionado, não o curso completo nem conteúdo já publicado no banco de produção.
 
 ## Refinamento pelo edital

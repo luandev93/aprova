@@ -326,3 +326,57 @@ SRC-107: imagem enviada `image(20261017-180705).png`, SHA256 `fa98ff92cabc291cbd
 SRC-108: [Gabarito PMRN pós-recursos — espelho PCI](https://arq.pciconcursos.com.br/provas/29338195/94459c201969/gabarito_definitivo.pdf),47 páginas, SHA256 `45f19dd6ef11700e10ec58aafca9a3852e13c3acb9bb55ed973549f47d2140c5`. PDF_NATIVE_TEXT_AND_VISUAL_READ;p.4 Clínica Médica tipo01 Branca;80 respostas,nenhum #;p.1 legenda: # anula e negrito altera resposta; Q66E em vermelho/negrito. FINAL_MIRROR_PRIMARY_PENDING. Não inferir primária nem revisão clínica.
 
 SRC-109: [Catálogo PCI PMRN Clínica Médica](https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022). PAGE_READ; confirma2022/Consulplan/cargo e lista caderno e gabarito-definitivo. Não comprova data efetiva da prova, primária ou licença.
+
+## Ampliação de bancas — checkpoint048
+
+SRC-110: [SRC-110](https://arquivos.qconcursos.com/prova/arquivo_prova/114982/ibfc-2023-ebserh-medico-clinica-medica-prova.pdf) — IBFC_26,13 páginas físicas,60 itens. Capa/numeração e texto por coluna lidos. MIRROR_BOOKLET_PRIMARY_PENDING.
+
+SRC-111: [SRC-111](https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/pdf/GABARITO_DEFINITIVO_MED_IBFC_26.pdf) — PDF primário IBFC,uma página, GABARITO OFICIAL PÓS-RECURSO;60 posições,56/57* anuladas. FINAL_PRIMARY_READ.
+
+SRC-112: [SRC-112](https://concursos.ibfc.org.br/informacoes/434/) — Página primária de publicações EBSERH2023; definitivo médico listado31/01/2024. Índice específico https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/ lido,linkpdf em subpasta pdf/.
+
+SRC-113: [SRC-113](https://www.iades.com.br/inscricao/upload/93/2014041713336123.pdf) — Definitivo primário16/04/2014;807 Clínica Médica,p.1. Contexto HUGV-UFAM confirmado no processo71ee6b (hostteste). Caderno ainda não pareado; zero referências novas. Não associar807 de outro hospital.
+
+SRC-114: [SRC-114](https://arquivos.qconcursos.com/prova/arquivo_gabarito/100879/instituto-consulplan-2023-prefeitura-de-nova-friburgo-rj-medico-intensivista-24-hs-gabarito.pdf) — PDF espelhado pós-recursos Nova Friburgo; contém Clínica Geral24h, mas caderno ainda não pareado. Zero referências novas. Catálogo PCI Clínica Geral consultado.
+
+SRC-115: [SRC-115](https://www.qconcursos.com/questoes-de-concursos/provas/ibfc-2023-ebserh-medico-clinica-medica) — Catálogo secundário aponta68 questões; rejeitado como contagem do caderno IBFC_26,que possui60. Divergência preservada.
+
+
+## Apoio clínico lote004 — checkpoint048
+
+SRC-116: [EAU Urological Infections](https://uroweb.org/guidelines/urological-infections/chapter/the-guideline) — PRIMARY_WEB_SECTIONS_READ; Capítulo de infecções urinárias; apoio ao núcleo etiológico/terapêutico, sem validar todos os cenários de candidúria.
+
+SRC-117: [CDC Urethritis and Cervicitis](https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm) — PRIMARY_WEB_SECTIONS_READ; Etiologia/testagem e seção NGU Treatment; não generalizar quinolonas para toda uretrite.
+
+SRC-118: [ESC2024 Atrial Fibrillation](https://academic.oup.com/eurheartj/article/45/36/3314/7738779) — INDEXED_PRIMARY_EXCERPTS_ONLY; Conteúdo indexado; corpo integral indisponível. Escore, risco e controle de ritmo requerem revisão clínica contextual.
+
+SRC-119: [ESC2025 Myocarditis and Pericarditis](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis) — PRIMARY_INDEX_AND_PRIMARY_INDEXED_EXCERPTS; Índice e resumo essencial indexado sobre CMR; PDF essencial retornou403. Não confirma etiologia viral individual.
+
+SRC-120: [GOLD2026 / comparação2025](https://goldcopd.org/2026-gold-report-and-pocket-guide/) — PRIMARY_INDEX_2026_AND_INDEXED_PRIMARY_2025_EXCERPTS; Relatório2026 localizado; leitura integral pendente. Trechos primários2025: https://goldcopd.org/wp-content/uploads/2024/11/GOLD-2025-Report-v1.0-12Nov2024_WMV-Draft.pdf ; núcleo AAT/obstrução em passagem preliminar, sem certificar atualização integral.
+
+SRC-121: [EAU Urolithiasis](https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention) — PRIMARY_WEB_SECTIONS_READ; Capítulo4 prevenção e capítulo3 diagnóstico, este em https://uroweb.org/guidelines/urolithiasis/chapter/guidelines ; TC/US e individualização metabólica.
+
+SRC-122: [ACG Acute Pancreatitis2024](https://pubmed.ncbi.nlm.nih.gov/38857482/) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; DOI10.14309/ajg.0000000000002645; trechos da diretriz em https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/ sobre alimentação/antibióticos. Corpo PMC bloqueado; não alegar leitura integral nem validação da pancreatite crônica.
+
+SRC-123: [ATA Hypothyroidism in Children and Adolescents](https://www.thyroid.org/hypothyroidism-children-adolescents/) — PRIMARY_WEB_BODY_READ; Hashimoto como principal causa adquirida e reposição hormonal; comparação etária da alternativa necessita delimitação.
+
+SRC-124: [Methimazole: fabricante e NLM](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74238d87-5f82-4a5e-a920-a9fc68115e91) — OFFICIAL_LABEL_BODY_READ; Síntese hormonal/indicação. Mecanismo também em https://meshb.nlm.nih.gov/record/ui?ui=D008713 ; não é auditoria integral do hipertireoidismo.
+
+SRC-125: [ADA/EASD Consensus2024](https://doi.org/10.2337/dci24-0032) — PRIMARY_REPORT_INDEXED_EXCERPTS; Precipitantes de CAD; texto indexado em https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/ ; acesso ao corpo limitado.
+
+SRC-126: [Acetadote: bula do fabricante](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39) — OFFICIAL_LABEL_INDEXED_SECTIONS; Antídoto para paracetamol e avaliação temporal; não reproduzida posologia ou bula.
+
+SRC-127: [AHA2025 Special Circumstances](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) — PRIMARY_WEB_BODY_SECTIONS_READ; Seções benzodiazepínicos e opioides. Flumazenil restrito a pacientes selecionados; risco de convulsão/arritmia e suporte respiratório.
+
+SRC-128: [Flumazenil: bula do fabricante](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a72d9fc1-121c-455d-93a9-002378c9968f) — OFFICIAL_LABEL_INDEXED_SECTIONS; Precauções de convulsões, dependência e coingestão; não representa indicação automática após autoenvenenamento.
+
+SRC-129: [NIA: sintomas de Alzheimer](https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease) — OFFICIAL_INSTITUTE_INDEXED_EXCERPTS; Julgamento pode ser afetado cedo; corpo não retornou texto utilizável. Revisão de estágios/imagem ainda necessária.
+
+SRC-130: [MS PCDT AVC Isquêmico Agudo2023](https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acidente-vascular-cerebral-isquemico-agudo/@@download/file) — PRIMARY_PDF_SECTIONS_READ; Portaria conjunta29/2023,83 páginas; contraindicações pp.5–6 e25; cirurgia grande porte14 dias. Não substitui avaliação de elegibilidade integral.
+
+SRC-131: [AASLD e NIDDK: cirrose](https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-conundrum-coagulopathy-cirrhosis) — SOCIETY_INDEXED_EXCERPTS_AND_OFFICIAL_WEB_READ; Plaquetopenia e hemostasia; complicações em https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/definition-facts . Evidência específica óssea/hematológica adicional pendente.
+
+SRC-132: [GINA Summary Guide2026](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf) — PRIMARY_PDF_SECTIONS_READ; Julho2026,47 páginas; definições/gravidade p.13 e tratamento p.23. Comentário próprio, sem copiar tabelas/fluxogramas; uso comercial dos materiais depende de autorização indicada pelo titular.
+
+SRC-133: [ACC/AHA/ACCP/HRS AF2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Componentes CHA2DS2-VASc e idade≥75, sem certificar acesso ao texto integral.
+

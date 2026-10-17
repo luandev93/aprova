@@ -1,5 +1,5 @@
 {
-  "checkpoint": "046",
+  "checkpoint": "048",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "manifest": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
   "uploaded_pdf_sha256": "497bacad962784765e258d5683d17a4c9d01d56c71a56363f149183f5805b0a9",
@@ -2923,10 +2923,13 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "open_issue": "Conferir candidúria e prevalência por população em revisão independente.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-116",
+        "SRC-117"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q035",
@@ -3009,10 +3012,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_INCOMPLETE_ARRHYTHMIA_CONTEXT",
+      "open_issue": "Rever estabilidade, anticoagulação, função ventricular e indicação farmacológica.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-118"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q036",
@@ -3095,10 +3100,13 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_AGE_THRESHOLD_AND_VERSION",
+      "open_issue": "Corrigir apenas no comentário; manter enunciado original e revisar versão.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-118",
+        "SRC-133"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q037",
@@ -3181,10 +3189,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_ETIOLOGY_NOT_ESTABLISHED",
+      "open_issue": "Não afirmar etiologia viral confirmada; completar leitura da diretriz.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-119"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q038",
@@ -3267,10 +3277,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "open_issue": "Completar leitura GOLD2026 e fonte específica do padrão histológico.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-120"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q039",
@@ -3353,10 +3365,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "open_issue": "Individualizar dieta, hidratação e investigação metabólica.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-121"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q040",
@@ -3439,10 +3453,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "open_issue": "Completar fontes de epidemiologia e pancreatite crônica.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-122"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q041",
@@ -3525,10 +3541,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_PEDIATRIC_QUALIFIER",
+      "open_issue": "Rever o qualificador pediátrico; não declarar nova anulação.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-123"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q042",
@@ -3611,10 +3629,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "open_issue": "Completar revisão das opções de radioiodo e contextos especiais.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-124"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q043",
@@ -3697,10 +3717,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "open_issue": "Revisão independente da formulação negativa e dos contextos metabólicos.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-125"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q044",
@@ -3783,10 +3805,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_TOXICOLOGY_CONTEXT_PENDING",
+      "open_issue": "Não converter o item em protocolo individual de atendimento.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-126"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q045",
@@ -3869,10 +3893,13 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_FLUMAZENIL_SAFETY",
+      "open_issue": "Revisão crítica obrigatória de contraindicações, coingestão e dependência.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-127",
+        "SRC-128"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q046",
@@ -3955,10 +3982,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_TOXICOLOGY_CONTEXT_PENDING",
+      "open_issue": "Rever composição do xarope, coingestões e monitorização.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-127"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q047",
@@ -4041,10 +4070,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_STAGE_SPECIFICITY",
+      "open_issue": "Revisar especificidade dos estágios e afirmações sobre neuroimagem.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-129"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q048",
@@ -4127,10 +4158,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_PROTOCOL_CONTEXT_PENDING",
+      "open_issue": "Aplicar protocolo completo; revisar atualização e tipo de cirurgia.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-130"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q049",
@@ -4213,10 +4246,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "open_issue": "Completar evidência específica para anemia e comprometimento ósseo.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-131"
+      ]
     },
     {
       "reference_id": "PMGO-2022-CG-T01-Q050",
@@ -4299,10 +4334,12 @@
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
-      "commentary_status": "NOT_DRAFTED",
-      "open_issue": "Redigir comentário fundamentado e análise das cinco alternativas; revisão médica independente pendente.",
+      "commentary_status": "HOLD_OUTDATED_SEVERITY_TREATMENT_FRAME",
+      "open_issue": "Não apresentar E como prescrição completa atual; manter complementar.",
       "current_medical_answer": null,
-      "supporting_source_ids": []
+      "supporting_source_ids": [
+        "SRC-132"
+      ]
     }
   ],
   "summary": {
@@ -4314,7 +4351,7 @@
     "annulled_excluded": 3,
     "portuguese_pending_scope": 8,
     "goias_outside_scope": 2,
-    "draft_commentaries_reused": 20,
-    "commentaries_not_drafted": 17
+    "draft_commentaries_reused": 37,
+    "commentaries_not_drafted": 0
   }
 }

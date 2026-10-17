@@ -16,20 +16,20 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | HP-06 | 3 | 0 | 3 | 0 | 0 |
 | HP-07 | 2 | 0 | 2 | 0 | 0 |
 | HP-08 | 2 | 0 | 2 | 0 | 0 |
-| GS-01 | 2 | 0 | 2 | 0 | 0 |
+| GS-01 | 4 | 0 | 4 | 0 | 0 |
 | GS-02 | 4 | 0 | 4 | 0 | 0 |
-| GS-03 | 7 | 0 | 7 | 0 | 0 |
+| GS-03 | 8 | 0 | 8 | 0 | 0 |
 | GS-04 | 1 | 0 | 1 | 0 | 0 |
-| GS-05 | 4 | 0 | 4 | 0 | 0 |
+| GS-05 | 5 | 0 | 5 | 0 | 0 |
 | GS-06 | 6 | 0 | 6 | 0 | 0 |
 | GS-07 | 3 | 0 | 3 | 0 | 0 |
 | GS-08 | 7 | 0 | 7 | 0 | 0 |
 | GS-09 | 3 | 0 | 3 | 0 | 0 |
 | GS-10 | 6 | 1 | 5 | 0 | 0 |
-| GS-12 | 3 | 0 | 3 | 0 | 0 |
+| GS-12 | 5 | 0 | 5 | 0 | 0 |
 | GS-13 | 6 | 0 | 6 | 0 | 0 |
 | GS-14 | 5 | 0 | 5 | 0 | 0 |
-| GS-15 | 3 | 0 | 3 | 0 | 0 |
+| GS-15 | 5 | 0 | 5 | 0 | 0 |
 | GS-16 | 6 | 0 | 6 | 0 | 0 |
 | GS-17 | 4 | 0 | 4 | 0 | 0 |
 | GS-18 | 11 | 0 | 11 | 0 | 0 |
@@ -41,8 +41,8 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | SP-02 | 1 | 0 | 1 | 0 | 0 |
 | SP-03 | 4 | 0 | 4 | 0 | 0 |
 | SP-04 | 2 | 0 | 2 | 0 | 0 |
-| SP-05 | 8 | 0 | 8 | 0 | 0 |
-| SP-06 | 3 | 0 | 3 | 0 | 0 |
+| SP-05 | 9 | 0 | 9 | 0 | 0 |
+| SP-06 | 4 | 0 | 4 | 0 | 0 |
 | SP-07 | 3 | 0 | 3 | 0 | 0 |
 | SP-08 | 1 | 0 | 1 | 0 | 0 |
 | SP-09 | 1 | 0 | 1 | 0 | 0 |
@@ -50,24 +50,24 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 | SP-11 | 4 | 0 | 4 | 0 | 0 |
 | SP-12 | 2 | 0 | 2 | 0 | 0 |
 | SP-13 | 1 | 0 | 1 | 0 | 0 |
-| CE-01 | 6 | 0 | 6 | 0 | 0 |
-| CE-02 | 25 | 2 | 23 | 0 | 0 |
-| CE-03 | 12 | 0 | 12 | 0 | 0 |
-| CE-04 | 14 | 1 | 13 | 0 | 0 |
-| CE-05 | 8 | 0 | 8 | 0 | 0 |
-| CE-06 | 12 | 0 | 12 | 0 | 0 |
-| CE-07 | 5 | 0 | 5 | 0 | 0 |
-| CE-08 | 12 | 0 | 12 | 0 | 0 |
+| CE-01 | 8 | 0 | 8 | 0 | 0 |
+| CE-02 | 32 | 2 | 30 | 0 | 0 |
+| CE-03 | 15 | 0 | 15 | 0 | 0 |
+| CE-04 | 17 | 2 | 15 | 0 | 0 |
+| CE-05 | 10 | 0 | 10 | 0 | 0 |
+| CE-06 | 16 | 0 | 16 | 0 | 0 |
+| CE-07 | 7 | 0 | 7 | 0 | 0 |
+| CE-08 | 15 | 1 | 14 | 0 | 0 |
 | CE-09 | 3 | 0 | 3 | 0 | 0 |
-| CE-10 | 1 | 0 | 1 | 0 | 0 |
+| CE-10 | 2 | 0 | 2 | 0 | 0 |
 | CE-11 | 5 | 0 | 5 | 0 | 0 |
 | CE-12 | 5 | 0 | 5 | 0 | 0 |
-| CE-13 | 4 | 0 | 4 | 0 | 0 |
+| CE-13 | 5 | 0 | 5 | 0 | 0 |
 | CE-14 | 7 | 0 | 7 | 0 | 0 |
 | CE-15 | 1 | 0 | 1 | 0 | 0 |
 | CE-16 | 7 | 0 | 7 | 0 | 0 |
-| CE-17 | 5 | 0 | 5 | 0 | 0 |
-| CE-18 | 5 | 0 | 5 | 0 | 0 |
+| CE-17 | 6 | 0 | 6 | 0 | 0 |
+| CE-18 | 6 | 0 | 6 | 0 | 0 |
 | CE-19 | 2 | 0 | 2 | 0 | 0 |
 | CE-20 | 3 | 0 | 3 | 0 | 0 |
 
@@ -75,6 +75,6 @@ Gerado de edital-topics.json e past-question-references.json. Matriz NOT_FROZEN;
 
 .
 
-63 referências sem tópico desta matriz ficam fora dos subtotais: Português aguarda programa confirmado; itens fora do escopo não cobrem o edital. IDs e títulos dos tópicos estão no [relatório estruturado](topic-coverage.json), com vínculo às referências.
+83 referências sem tópico desta matriz ficam fora dos subtotais: Português aguarda programa confirmado; itens fora do escopo não cobrem o edital. IDs e títulos dos tópicos estão no [relatório estruturado](topic-coverage.json), com vínculo às referências.
 
 Este relatório não autoriza inéditas nem resolve o marco 1. Todas as aprovações dependem dos gates. Regerar com `python3 scripts/pmpe_coverage.py --write`; validar com `--check`.

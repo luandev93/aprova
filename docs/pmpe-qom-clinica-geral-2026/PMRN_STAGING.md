@@ -1,5 +1,8 @@
 # PMRN 2022 — extração e integração ao programa
 
+**Atualização048:**410 referências,268 pareamentos históricos e zero aprovadas.97 questões completas;37 PMGO agora comentadas com185 análises,60 PMRN sem comentário. [Lote004](CLINICAL_REVIEW_BATCH_004.md) · [Bancas ampliadas](EXPANDED_BOARDS_RESEARCH.md). Contagens de checkpoints anteriores abaixo são históricas.
+
+
 Checkpoint 047 · 17/10/2026. Prova enviada: PMRN, concurso01/2022, QOSPM Médico Clínica Médica, Instituto Consulplan, tipo01 Branca,20 páginas. A extração contém **80 questões e400 alternativas**. O [manifesto no formato do Aprova](../../content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json) integra **60 questões com300 alternativas**, organizadas pela matriz provisória PMPE.
 
 ## Seleção pelo edital

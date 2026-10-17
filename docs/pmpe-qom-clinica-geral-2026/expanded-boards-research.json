@@ -1,0 +1,654 @@
+{
+  "checkpoint": "048",
+  "board_expansion_authorized_by_user": "2026-10-17",
+  "primary_board": "Instituto AOCP",
+  "complementary_boards": [
+    "IBFC",
+    "Instituto Consulplan",
+    "IADES"
+  ],
+  "style_equivalence": "NOT_CALIBRATED",
+  "ibfc": {
+    "exam_id": "EXAM-EBSERH-IBFC-2023-CM",
+    "booklet_sha256": "630aa8c1a0b73113259bd87fb6379666f972321195f7915edaa0ca01a2c74a48",
+    "final_key_sha256": "a34a27367283a8d048093a20db38bb8bea1cb1ac04e8f1e993d4d4c69dbb35ea",
+    "booklet_pages": 13,
+    "final_key_pages": 1,
+    "actual_question_count": 60,
+    "secondary_catalog_count_not_used": 68,
+    "annulled_question_numbers": [
+      56,
+      57
+    ],
+    "scope_candidates_not_annulled": 38,
+    "full_text_in_import_manifest": false,
+    "records": [
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q001",
+        "question_number": 1,
+        "booklet_page": 3,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q002",
+        "question_number": 2,
+        "booklet_page": 3,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q003",
+        "question_number": 3,
+        "booklet_page": 3,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q004",
+        "question_number": 4,
+        "booklet_page": 3,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q005",
+        "question_number": 5,
+        "booklet_page": 3,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q006",
+        "question_number": 6,
+        "booklet_page": 4,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q007",
+        "question_number": 7,
+        "booklet_page": 4,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q008",
+        "question_number": 8,
+        "booklet_page": 4,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q009",
+        "question_number": 9,
+        "booklet_page": 4,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q010",
+        "question_number": 10,
+        "booklet_page": 4,
+        "topic": null,
+        "subject_candidate": "LP",
+        "scope_fit_candidate": "PORTUGUESE_PENDING_PROGRAM",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q011",
+        "question_number": 11,
+        "booklet_page": 4,
+        "topic": "GS-12",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q012",
+        "question_number": 12,
+        "booklet_page": 4,
+        "topic": "GS-01",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q013",
+        "question_number": 13,
+        "booklet_page": 4,
+        "topic": "GS-01",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q014",
+        "question_number": 14,
+        "booklet_page": 5,
+        "topic": "GS-03",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q015",
+        "question_number": 15,
+        "booklet_page": 5,
+        "topic": "GS-12",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q016",
+        "question_number": 16,
+        "booklet_page": 5,
+        "topic": "SP-06",
+        "subject_candidate": "SP",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q017",
+        "question_number": 17,
+        "booklet_page": 5,
+        "topic": "GS-15",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q018",
+        "question_number": 18,
+        "booklet_page": 6,
+        "topic": "GS-05",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q019",
+        "question_number": 19,
+        "booklet_page": 6,
+        "topic": "GS-15",
+        "subject_candidate": "GS",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q020",
+        "question_number": 20,
+        "booklet_page": 6,
+        "topic": "SP-05",
+        "subject_candidate": "SP",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q021",
+        "question_number": 21,
+        "booklet_page": 6,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q022",
+        "question_number": 22,
+        "booklet_page": 6,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q023",
+        "question_number": 23,
+        "booklet_page": 7,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q024",
+        "question_number": 24,
+        "booklet_page": 7,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q025",
+        "question_number": 25,
+        "booklet_page": 7,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q026",
+        "question_number": 26,
+        "booklet_page": 7,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q027",
+        "question_number": 27,
+        "booklet_page": 8,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q028",
+        "question_number": 28,
+        "booklet_page": 8,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q029",
+        "question_number": 29,
+        "booklet_page": 8,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q030",
+        "question_number": 30,
+        "booklet_page": 8,
+        "topic": null,
+        "subject_candidate": "OUTSIDE_EBSERH",
+        "scope_fit_candidate": "OUTSIDE_SCOPE",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q031",
+        "question_number": 31,
+        "booklet_page": 9,
+        "topic": "CE-07",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q032",
+        "question_number": 32,
+        "booklet_page": 9,
+        "topic": "CE-07",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q033",
+        "question_number": 33,
+        "booklet_page": 9,
+        "topic": "CE-03",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q034",
+        "question_number": 34,
+        "booklet_page": 9,
+        "topic": "CE-03",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q035",
+        "question_number": 35,
+        "booklet_page": 9,
+        "topic": "CE-08",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q036",
+        "question_number": 36,
+        "booklet_page": 10,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q037",
+        "question_number": 37,
+        "booklet_page": 10,
+        "topic": "CE-06",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q038",
+        "question_number": 38,
+        "booklet_page": 10,
+        "topic": "CE-06",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q039",
+        "question_number": 39,
+        "booklet_page": 10,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q040",
+        "question_number": 40,
+        "booklet_page": 10,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q041",
+        "question_number": 41,
+        "booklet_page": 10,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q042",
+        "question_number": 42,
+        "booklet_page": 11,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q043",
+        "question_number": 43,
+        "booklet_page": 11,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q044",
+        "question_number": 44,
+        "booklet_page": 11,
+        "topic": "CE-10",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q045",
+        "question_number": 45,
+        "booklet_page": 11,
+        "topic": "CE-13",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q046",
+        "question_number": 46,
+        "booklet_page": 11,
+        "topic": "CE-01",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q047",
+        "question_number": 47,
+        "booklet_page": 11,
+        "topic": "CE-04",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q048",
+        "question_number": 48,
+        "booklet_page": 11,
+        "topic": "CE-04",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q049",
+        "question_number": 49,
+        "booklet_page": 12,
+        "topic": "CE-05",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "E",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q050",
+        "question_number": 50,
+        "booklet_page": 12,
+        "topic": "CE-17",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "A",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q051",
+        "question_number": 51,
+        "booklet_page": 12,
+        "topic": "CE-06",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q052",
+        "question_number": 52,
+        "booklet_page": 12,
+        "topic": "CE-06",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q053",
+        "question_number": 53,
+        "booklet_page": 12,
+        "topic": "CE-02",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q054",
+        "question_number": 54,
+        "booklet_page": 12,
+        "topic": "CE-01",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW",
+        "historical_symbol": "B",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q055",
+        "question_number": 55,
+        "booklet_page": 12,
+        "topic": "CE-05",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "C",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q056",
+        "question_number": 56,
+        "booklet_page": 13,
+        "topic": "CE-04",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "X",
+        "annulled": true
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q057",
+        "question_number": 57,
+        "booklet_page": 13,
+        "topic": "CE-08",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "X",
+        "annulled": true
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q058",
+        "question_number": 58,
+        "booklet_page": 13,
+        "topic": "CE-03",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q059",
+        "question_number": 59,
+        "booklet_page": 13,
+        "topic": "CE-08",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "D",
+        "annulled": false
+      },
+      {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q060",
+        "question_number": 60,
+        "booklet_page": 13,
+        "topic": "CE-18",
+        "subject_candidate": "CE",
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING",
+        "historical_symbol": "C",
+        "annulled": false
+      }
+    ]
+  },
+  "leads": [
+    {
+      "board": "IADES",
+      "institution": "EBSERH HUGV-UFAM",
+      "year": 2014,
+      "role_code": "807",
+      "source_id": "SRC-113",
+      "primary_final_key_located": true,
+      "final_key_url": "https://www.iades.com.br/inscricao/upload/93/2014041713336123.pdf",
+      "primary_context_url": "https://teste.iades.com.br/inscricao/ProcessoSeletivo.aspx?id=71ee6b",
+      "booklet_matched": false,
+      "cataloged_question_count": 0,
+      "next_action": "Obter caderno807 do mesmo concurso10/2013; não misturar807 HUOL (Ecocardiografia). JC41670 caderno404 e gabarito preliminar, sem pareamento."
+    },
+    {
+      "board": "Instituto Consulplan",
+      "institution": "Nova Friburgo",
+      "year": 2023,
+      "role": "Médico Clínico Geral 24h",
+      "source_id": "SRC-114",
+      "key_url": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/100879/instituto-consulplan-2023-prefeitura-de-nova-friburgo-rj-medico-intensivista-24-hs-gabarito.pdf",
+      "booklet_matched": false,
+      "cataloged_question_count": 0,
+      "next_action": "Parear caderno/carga horária/tipo ao pós-recursos; não transferir gabarito de20h para24h."
+    }
+  ]
+}

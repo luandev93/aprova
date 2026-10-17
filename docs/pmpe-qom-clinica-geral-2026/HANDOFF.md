@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 047, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 048, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-350 referências; zero verificadas/publicáveis. CE142 (três legais), LP38, GS90, HP21, SP34 e25 fora do escopo.208 posições com definitivo pareadas (61 primárias,147 espelhadas). Mais40 símbolos SES-PE em campos separados, sem final_answer. Seis referências em quarentena por anulação.52 testes de integridade.97 questões completas/485 alternativas em dois lotes editoriais, todas bloqueadas.
+410 referências; zero verificadas/publicáveis. CE172 (três legais), LP48, GS98, HP21, SP36 e35 fora do escopo.268 posições com definitivo pareadas (121 primárias,147 espelhadas), além de40 símbolos SES-PE em campos separados. Oito referências em quarentena por anulação.97 questões completas/485 alternativas,37 comentadas em primeira autoria e60 sem comentário; todas bloqueadas.52 testes.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Completar comentários e revisão dos lotes estruturados:17 PMGO +60 PMRN sem comentário. São97 questões/485 alternativas no schema v3, todas bloqueadas. Buscar primárias PMRN e revisão independente clínica/normativa, direitos e anti-reuso; resolver matriz, Português e retificações antes de publicar.
+Completar comentários PMRN:14 GS/SP e46 CE; as37 PMGO já têm primeira autoria com185 análises. Parear cadernos IADES HUGV-UFAM807 e Consulplan Nova Friburgo24h; preparar conteúdo IBFC após proveniência/direitos e revisão. Resolver revisão independente, anti-reuso, edital, Português e retificações antes de publicação.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -247,3 +247,7 @@ Não são50 referências novas: o tipo01 já estava no catálogo. Mantidos270 ac
 [PMRN2022 Consulplan](PMRN_STAGING.md): extraídas80 questões/400 alternativas e conciliadas80 respostas com PDF pós-recursos espelhado e imagem enviada; Q66 alterada para E, nenhuma anulação nesta seção. [Manifesto](../../content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json) com60 questões/300 alternativas:45 vínculos explícitos e15 complementares.10 Português aguardam programa e10 Raciocínio Lógico fora do curso. Três casos compartilhados incorporados integralmente aos seis itens dependentes. Tabela/figura mantidas na extração; nenhum duplicado exato entre130 itens com texto completo comparados; semelhanças e restante do corpus pendentes.
 
 Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 ainda não redigidos. Corpus350 referências,208 pareamentos históricos; zero aprovadas. Nenhuma importação/publicação de banco. CI046 passou tanto documentação quanto importador Go real em dry-run: https://github.com/luandev93/aprova/actions/runs/39056751865 .
+
+## Ampliação e conteúdo implementado — checkpoint048
+
+[IBFC/Consulplan/IADES](EXPANDED_BOARDS_RESEARCH.md):60 referências IBFC com definitivo primário, Q56/57 anuladas;38 candidatas temáticas não anuladas. IADES e Consulplan adicionais permanecem leads sem inflar contagens. [17 comentários médicos/85 análises novos](CLINICAL_REVIEW_BATCH_004.md) incorporados ao manifesto PMGO; total37 CE/185 análises CE.97 questões estruturadas,37 comentadas e60 ainda pendentes. Não houve gravação em banco ou aprovação independente. CI047 success: https://github.com/luandev93/aprova/actions/runs/39057696371 .

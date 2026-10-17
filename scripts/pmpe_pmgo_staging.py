@@ -29,11 +29,11 @@ def build():
     refs = {r['id']: r for r in read(DOC / 'past-question-references.json')['references']}
     topics = {t['topic_id']: t for t in read(DOC / 'edital-topics.json')['topics']}
     reviews = {}
-    for number in (1, 2, 3):
+    for number in (1, 2, 3, 4):
         for r in read(DOC / f'clinical-review-batch-{number:03}.json')['references']:
             reviews[r['reference_id']] = r
     subject = {'title': 'Conhecimentos Específicos — Clínica Geral', 'position': 1, 'topics': [], 'lessons': []}
-    audit = {'checkpoint': '046', 'status': 'EDITORIAL_STAGING_NOT_RELEASE',
+    audit = {'checkpoint': '048', 'status': 'EDITORIAL_STAGING_NOT_RELEASE',
              'manifest': 'content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json',
              'uploaded_pdf_sha256': source['metadata']['source_sha256'],
              'extraction_sha256': hashlib.sha256(source_path.read_bytes()).hexdigest(),
@@ -112,7 +112,7 @@ def build():
     assert audit['summary']['questions_in_manifest'] == 37
     assert audit['summary']['explicit_theme_pending_review'] == 28
     assert audit['summary']['complementary_pending_review'] == 9
-    assert audit['summary']['draft_commentaries_reused'] == 20
+    assert audit['summary']['draft_commentaries_reused'] == 37
     assert len({r['canonical_id'] for r in included}) == 37
     return {STAGING / 'pmgo-2022.json': manifest, DOC / 'pmgo-staging-audit.json': audit}
 

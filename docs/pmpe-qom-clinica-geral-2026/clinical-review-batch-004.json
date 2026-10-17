@@ -1,0 +1,1141 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-PMGO-004",
+  "checkpoint": "048",
+  "checked_at": "2026-10-17",
+  "question_count": 17,
+  "commentaries_drafted": 17,
+  "alternative_commentaries_drafted": 85,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "content_review_method": "AUTHORING_PLUS_PRIMARY_SOURCE_FIRST_PASS_NOT_INDEPENDENT_REVIEW",
+  "booklet_source_id": "SRC-104",
+  "booklet_primary_verified": false,
+  "final_key_source_id": "SRC-006",
+  "references": [
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q034",
+      "topic_candidate": "CE-08",
+      "title": "Infecções urinárias",
+      "booklet_page": 10,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "commentary": "A é o gabarito histórico: enterobactérias predominam nas ITUs usuais. Uretrite pode ter etiologia sexualmente transmissível e exige abordagem própria. Não generalizar o esquema da cistite para toda disúria.",
+      "open_issue": "Conferir candidúria e prevalência por população em revisão independente.",
+      "supporting_source_ids": [
+        "SRC-116",
+        "SRC-117"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A predominância de bacilos gram-negativos sustenta a resposta histórica.",
+          "supporting_source_ids": [
+            "SRC-116",
+            "SRC-117"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A exclusão absoluta de leveduras é inadequada; conferir contexto de candidúria.",
+          "supporting_source_ids": [
+            "SRC-116",
+            "SRC-117"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Uretrite não implica quinolona empírica universal; investigar a etiologia.",
+          "supporting_source_ids": [
+            "SRC-116",
+            "SRC-117"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não existe contraindicação universal de betalactâmicos em cistites.",
+          "supporting_source_ids": [
+            "SRC-116",
+            "SRC-117"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A afirmação inverte o padrão usual das ITUs comunitárias.",
+          "supporting_source_ids": [
+            "SRC-116",
+            "SRC-117"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q035",
+      "topic_candidate": "CE-02",
+      "title": "Flutter: diagnóstico e segurança da conduta",
+      "booklet_page": 10,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_INCOMPLETE_ARRHYTHMIA_CONTEXT",
+      "commentary": "O padrão serrilhado favorece flutter; D é a associação histórica. A duração de cinco dias exige considerar risco tromboembólico antes de conversão do ritmo. A descrição não permite transformar amiodarona em conduta automática.",
+      "open_issue": "Rever estabilidade, anticoagulação, função ventricular e indicação farmacológica.",
+      "supporting_source_ids": [
+        "SRC-118"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há descrição suficiente de síndrome coronariana aguda.",
+          "supporting_source_ids": [
+            "SRC-118"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fibrilação não corresponde ao padrão atrial organizado descrito.",
+          "supporting_source_ids": [
+            "SRC-118"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Adenosina não constitui tratamento definitivo do flutter.",
+          "supporting_source_ids": [
+            "SRC-118"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Diagnóstico plausível; medicamento e segurança exigem contexto adicional.",
+          "supporting_source_ids": [
+            "SRC-118"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há suporte para miocardite e nitroprussiato.",
+          "supporting_source_ids": [
+            "SRC-118"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q036",
+      "topic_candidate": "CE-02",
+      "title": "CHA2DS2-VASc: componentes e limiar etário",
+      "booklet_page": 11,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_AGE_THRESHOLD_AND_VERSION",
+      "commentary": "A é a resposta histórica, mas escreve idade maior que75. O limiar do componente é ≥75 anos. Preservar o nome do escore pedido; a ESC2024 passou a utilizar CHA2DS2-VA para suas decisões, sem tornar os dois instrumentos idênticos.",
+      "open_issue": "Corrigir apenas no comentário; manter enunciado original e revisar versão.",
+      "supporting_source_ids": [
+        "SRC-118",
+        "SRC-133"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Componentes pretendidos corretos; ressalva no limiar de75 anos.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Insuficiência hepática e albumina não compõem o escore.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Albumina e sexo masculino não substituem seus componentes.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Sexo masculino não pontua no CHA2DS2-VASc.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O escore não usa albumina nessa composição.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q037",
+      "topic_candidate": "CE-02",
+      "title": "Suspeita de miocardite e limite etiológico",
+      "booklet_page": 11,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_ETIOLOGY_NOT_ESTABLISHED",
+      "commentary": "A é a hipótese esperada pela prova. Troponina e alterações do ST após infecção justificam investigar lesão miocárdica, mas não comprovam etiologia viral. A avaliação atual exige diagnóstico diferencial e, conforme o cenário, imagem cardíaca.",
+      "open_issue": "Não afirmar etiologia viral confirmada; completar leitura da diretriz.",
+      "supporting_source_ids": [
+        "SRC-119"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hipótese histórica; falta demonstração da etiologia viral.",
+          "supporting_source_ids": [
+            "SRC-119"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O texto não descreve traçado diagnóstico de fibrilação.",
+          "supporting_source_ids": [
+            "SRC-119"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não foi descrito padrão de flutter.",
+          "supporting_source_ids": [
+            "SRC-119"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há achados valvares suficientes para essa conclusão.",
+          "supporting_source_ids": [
+            "SRC-119"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há avaliação que estabeleça hipertensão pulmonar.",
+          "supporting_source_ids": [
+            "SRC-119"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q038",
+      "topic_candidate": "CE-03",
+      "title": "DPOC e alfa1-antitripsina",
+      "booklet_page": 11,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "commentary": "A deficiência de alfa1-antitripsina é fator de risco reconhecido, sustentando E. Na obstrução, a relação VEF1/CVF se reduz. Grau espirométrico não determina, isoladamente, extensão anatômica do enfisema.",
+      "open_issue": "Completar leitura GOLD2026 e fonte específica do padrão histológico.",
+      "supporting_source_ids": [
+        "SRC-120"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A relação aumentada não representa o padrão obstrutivo típico.",
+          "supporting_source_ids": [
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antileucotrienos não são primeira linha de exacerbação da DPOC.",
+          "supporting_source_ids": [
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Rever a associação histológica específica; não usar generalização.",
+          "supporting_source_ids": [
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "GOLD1 não equivale automaticamente a enfisema extenso.",
+          "supporting_source_ids": [
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Associação genética reconhecida; mantém-se a letra histórica.",
+          "supporting_source_ids": [
+            "SRC-120"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q039",
+      "topic_candidate": "CE-05",
+      "title": "Nefrolitíase: prevenção e diagnóstico",
+      "booklet_page": 11,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "commentary": "D é compatível com orientação dietética que favorece citratúria. A prevenção depende da composição do cálculo e da avaliação metabólica. Ultrassonografia tem papel inicial importante; TC sem contraste é referência na confirmação em cólica renal, conforme o contexto.",
+      "open_issue": "Individualizar dieta, hidratação e investigação metabólica.",
+      "supporting_source_ids": [
+        "SRC-121"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Cistina não é cálculo exclusivamente associado a bactéria urease-positiva.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hiperparatireoidismo se relaciona sobretudo ao metabolismo do cálcio.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ultrassom não é padrão universal para todas as situações.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A orientação é compatível com prevenção, sem dispensar individualização.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Leucocitúria não caracteriza isoladamente a litíase; investigar infecção.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q040",
+      "topic_candidate": "CE-04",
+      "title": "Pancreatite: diagnóstico e manejo",
+      "booklet_page": 12,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "commentary": "D é a alternativa incorreta histórica. O manejo não inclui antibiótico profilático universal nem dieta rica em gordura. Dor típica associada a enzimas ≥3 vezes o limite atende dois critérios diagnósticos; gravidade e indicação de intervenções exigem avaliação própria.",
+      "open_issue": "Completar fontes de epidemiologia e pancreatite crônica.",
+      "supporting_source_ids": [
+        "SRC-122"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "As categorias etiológicas listadas são reconhecidas.",
+          "supporting_source_ids": [
+            "SRC-122"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Dois critérios podem estabelecer o diagnóstico; não exige sempre imagem.",
+          "supporting_source_ids": [
+            "SRC-122"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Distinguir fatores de ocorrência de marcadores de gravidade.",
+          "supporting_source_ids": [
+            "SRC-122"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não constitui esquema geral correto para pancreatite aguda.",
+          "supporting_source_ids": [
+            "SRC-122"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A afirmação sobre doença crônica exige referência específica adicional.",
+          "supporting_source_ids": [
+            "SRC-122"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q041",
+      "topic_candidate": "CE-06",
+      "title": "Hipotireoidismo e Hashimoto na infância",
+      "booklet_page": 12,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_PEDIATRIC_QUALIFIER",
+      "commentary": "E é o gabarito histórico, porém “incomum em crianças” precisa de contexto epidemiológico. Hashimoto é a principal causa de hipotireoidismo adquirido na infância e adolescência. A reposição hormonal, e não antitireoidianos, é o princípio terapêutico do hipotireoidismo manifesto.",
+      "open_issue": "Rever o qualificador pediátrico; não declarar nova anulação.",
+      "supporting_source_ids": [
+        "SRC-123"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Magnésio não é a deficiência etiológica clássica apresentada.",
+          "supporting_source_ids": [
+            "SRC-123"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Taquicardia não representa o padrão habitual esperado.",
+          "supporting_source_ids": [
+            "SRC-123"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Metimazol reduz síntese hormonal; não repõe hormônio.",
+          "supporting_source_ids": [
+            "SRC-123"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Radioiodo não é reposição para hipotireoidismo.",
+          "supporting_source_ids": [
+            "SRC-123"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Autoimunidade correta; frequência pediátrica exige ressalva.",
+          "supporting_source_ids": [
+            "SRC-123"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q042",
+      "topic_candidate": "CE-06",
+      "title": "Metimazol e hipertireoidismo",
+      "booklet_page": 12,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "commentary": "C é a resposta histórica. Metimazol inibe a síntese de hormônios tireoidianos; a interferência na peroxidase participa do mecanismo. Seleção terapêutica depende da etiologia e das características do paciente.",
+      "open_issue": "Completar revisão das opções de radioiodo e contextos especiais.",
+      "supporting_source_ids": [
+        "SRC-124"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A alternativa não identifica a etiologia usual do hipertireoidismo.",
+          "supporting_source_ids": [
+            "SRC-124"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Levotiroxina é reposição; não é antitireoidiano.",
+          "supporting_source_ids": [
+            "SRC-124"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Mecanismo compatível com a ação do metimazol.",
+          "supporting_source_ids": [
+            "SRC-124"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Graves não exclui benefício do radioiodo em pacientes selecionados.",
+          "supporting_source_ids": [
+            "SRC-124"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Constipação não é o padrão clássico de tireotoxicose.",
+          "supporting_source_ids": [
+            "SRC-124"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q043",
+      "topic_candidate": "CE-06",
+      "title": "Desencadeantes de cetoacidose",
+      "booklet_page": 12,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_CONTEXT_REVIEW_PENDING",
+      "commentary": "E é a exceção pretendida. Infecção, omissão de insulina, eventos cardiovasculares e uso de substâncias podem precipitar cetoacidose. Alta ingestão proteica isolada não é um desencadeante clássico equivalente; não confundir cetoacidose diabética com outras formas de cetose.",
+      "open_issue": "Revisão independente da formulação negativa e dos contextos metabólicos.",
+      "supporting_source_ids": [
+        "SRC-125"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Omissão ou uso insuficiente de insulina é precipitante reconhecido.",
+          "supporting_source_ids": [
+            "SRC-125"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Infecções são precipitantes frequentes.",
+          "supporting_source_ids": [
+            "SRC-125"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Uso de substâncias pode contribuir para a descompensação.",
+          "supporting_source_ids": [
+            "SRC-125"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Infarto pode precipitar a crise metabólica.",
+          "supporting_source_ids": [
+            "SRC-125"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Exceção histórica; não equiparar ingestão proteica isolada aos demais.",
+          "supporting_source_ids": [
+            "SRC-125"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q044",
+      "topic_candidate": "CE-16",
+      "title": "Paracetamol e acetilcisteína",
+      "booklet_page": 12,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_TOXICOLOGY_CONTEXT_PENDING",
+      "commentary": "A é a resposta histórica: acetilcisteína é o antídoto para intoxicação por paracetamol. A avaliação deve considerar tempo, padrão da ingestão e evidência de lesão; sintomas isolados não definem a extensão da toxicidade.",
+      "open_issue": "Não converter o item em protocolo individual de atendimento.",
+      "supporting_source_ids": [
+        "SRC-126"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antídoto específico reconhecido para exposição hepatotóxica ao paracetamol.",
+          "supporting_source_ids": [
+            "SRC-126"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Bicarbonato não é o antídoto específico solicitado.",
+          "supporting_source_ids": [
+            "SRC-126"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Vasodilatador não reverte essa hepatotoxicidade.",
+          "supporting_source_ids": [
+            "SRC-126"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Benzodiazepínico não é antídoto do paracetamol.",
+          "supporting_source_ids": [
+            "SRC-126"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "AINE não neutraliza o paracetamol ingerido.",
+          "supporting_source_ids": [
+            "SRC-126"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q045",
+      "topic_candidate": "CE-16",
+      "title": "Clonazepam: limites do flumazenil",
+      "booklet_page": 13,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_FLUMAZENIL_SAFETY",
+      "commentary": "A identifica o antagonista histórico, mas não autoriza uso rotineiro em tentativa de suicídio. Flumazenil pode precipitar convulsões e arritmias, sobretudo com dependência ou coingestão. Suporte ventilatório e avaliação toxicológica continuam essenciais.",
+      "open_issue": "Revisão crítica obrigatória de contraindicações, coingestão e dependência.",
+      "supporting_source_ids": [
+        "SRC-127",
+        "SRC-128"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antagonista específico; indicação depende de avaliação de risco.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-128"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não antagoniza diretamente o receptor benzodiazepínico.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-128"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antídoto do paracetamol, não do clonazepam.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-128"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não reverte o mecanismo benzodiazepínico.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-128"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antagoniza opioides; considerar apenas quando houver exposição compatível.",
+          "supporting_source_ids": [
+            "SRC-127",
+            "SRC-128"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q046",
+      "topic_candidate": "CE-16",
+      "title": "Codeína e naloxona",
+      "booklet_page": 13,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_TOXICOLOGY_CONTEXT_PENDING",
+      "commentary": "B é a resposta histórica. Codeína é opioide; naloxona pode reverter sua depressão respiratória. A melhora inicial não dispensa monitorização, pois pode haver recorrência da toxicidade e necessidade de suporte respiratório.",
+      "open_issue": "Rever composição do xarope, coingestões e monitorização.",
+      "supporting_source_ids": [
+        "SRC-127"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não é antagonista opioide.",
+          "supporting_source_ids": [
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antagonista opioide compatível com a situação descrita.",
+          "supporting_source_ids": [
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode agravar depressão do sistema nervoso central.",
+          "supporting_source_ids": [
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não é o antagonista específico solicitado.",
+          "supporting_source_ids": [
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não reverte a depressão respiratória por opioide.",
+          "supporting_source_ids": [
+            "SRC-127"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q047",
+      "topic_candidate": "CE-18",
+      "title": "Alzheimer: sintomas e estágios",
+      "booklet_page": 13,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_STAGE_SPECIFICITY",
+      "commentary": "C é a resposta histórica, mas alterações de julgamento e sono não são exclusivas da fase final. O raciocínio deve distinguir perda cognitiva progressiva, impacto funcional e achados de outras demências; não localizar estágios por um sintoma isolado.",
+      "open_issue": "Revisar especificidade dos estágios e afirmações sobre neuroimagem.",
+      "supporting_source_ids": [
+        "SRC-129"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há promessa de cura no manejo descrito.",
+          "supporting_source_ids": [
+            "SRC-129"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Alterações motoras importantes não são apresentação inicial universal.",
+          "supporting_source_ids": [
+            "SRC-129"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Sintomas possíveis; sua exclusividade no estágio final não se sustenta.",
+          "supporting_source_ids": [
+            "SRC-129"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Corpos de Lewy não são identificados diretamente em RM rotineira.",
+          "supporting_source_ids": [
+            "SRC-129"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Levodopa não é o tratamento padrão da doença de Alzheimer.",
+          "supporting_source_ids": [
+            "SRC-129"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q048",
+      "topic_candidate": "CE-17",
+      "title": "Trombólise e cirurgia recente",
+      "booklet_page": 13,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_PROTOCOL_CONTEXT_PENDING",
+      "commentary": "D é compatível com o PCDT brasileiro consultado, que exclui trombólise após cirurgia de grande porte nos últimos14 dias. A cirurgia cardíaca há cinco dias exige essa verificação. A janela temporal, sozinha, não estabelece elegibilidade.",
+      "open_issue": "Aplicar protocolo completo; revisar atualização e tipo de cirurgia.",
+      "supporting_source_ids": [
+        "SRC-130"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Infarto remoto não constitui a restrição cirúrgica apresentada.",
+          "supporting_source_ids": [
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ausência de hemorragia é condição favorável, não contraindicação.",
+          "supporting_source_ids": [
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ser adulto não constitui contraindicação isolada.",
+          "supporting_source_ids": [
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Cirurgia cardíaca recente corresponde ao risco hemorrágico destacado.",
+          "supporting_source_ids": [
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Tempo dentro da janela não é contraindicação por si só.",
+          "supporting_source_ids": [
+            "SRC-130"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q049",
+      "topic_candidate": "CE-04",
+      "title": "Complicações da cirrose e plaquetas",
+      "booklet_page": 13,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "DRAFT_PARTIAL_SOURCE_REVIEW",
+      "commentary": "A é a exceção histórica: cirrose se associa habitualmente a plaquetopenia, não a trombocitose como complicação típica. Hipertensão portal e repercussões nutricionais podem acompanhar a doença. A contagem plaquetária isolada não resume o risco hemorrágico.",
+      "open_issue": "Completar evidência específica para anemia e comprometimento ósseo.",
+      "supporting_source_ids": [
+        "SRC-131"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Trombocitose não é a alteração plaquetária típica esperada.",
+          "supporting_source_ids": [
+            "SRC-131"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Varizes podem resultar da hipertensão portal.",
+          "supporting_source_ids": [
+            "SRC-131"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A avaliação de anemia exige identificar mecanismos associados.",
+          "supporting_source_ids": [
+            "SRC-131"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Repercussão óssea exige referência específica antes de validar o distrator.",
+          "supporting_source_ids": [
+            "SRC-131"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Desnutrição é uma repercussão reconhecida da doença.",
+          "supporting_source_ids": [
+            "SRC-131"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q050",
+      "topic_candidate": "CE-03",
+      "title": "Asma: resposta histórica e tratamento atual",
+      "booklet_page": 13,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "commentary_status": "HOLD_OUTDATED_SEVERITY_TREATMENT_FRAME",
+      "commentary": "E é o gabarito histórico. A classificação antiga por persistência não substitui avaliação atual de controle, risco, adesão e técnica inalatória. O tratamento deve conter corticoide inalatório; asma grave requer avaliação especializada e terapias adicionais conforme o fenótipo.",
+      "open_issue": "Não apresentar E como prescrição completa atual; manter complementar.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Dose alta isolada não é regra para asma leve.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "SABA isolado não oferece tratamento anti-inflamatório adequado.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Corticoide oral não é esquema automático de manutenção da asma moderada.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Monoterapia ignora a avaliação escalonada da asma grave.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Combinação histórica; precisa de atualização e individualização.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ]
+}

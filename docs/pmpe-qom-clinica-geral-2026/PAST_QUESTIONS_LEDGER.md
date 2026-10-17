@@ -1,5 +1,8 @@
 # Ledger de questões anteriores
 
+**Atualização048:**410 referências,268 pareamentos históricos e zero aprovadas.97 questões completas;37 PMGO agora comentadas com185 análises,60 PMRN sem comentário. [Lote004](CLINICAL_REVIEW_BATCH_004.md) · [Bancas ampliadas](EXPANDED_BOARDS_RESEARCH.md). Contagens de checkpoints anteriores abaixo são históricas.
+
+
 **Atualização checkpoint047:**350 referências e208 pareamentos históricos (61 primárias/147 espelhadas), zero verificadas/publicáveis. [PMRN2022](PMRN_STAGING.md) acrescenta80 referências:60 questões aproveitadas no manifesto bloqueado,10 Português pendentes e10 Raciocínio Lógico fora. Com PMGO há97 questões completas/485 alternativas estruturadas;130 itens com texto integral extraído. As contagens e afirmações de ausência de transcrição nos checkpoints abaixo são históricas.
 
 

@@ -343,9 +343,14 @@ class CorpusIntegrityTest(unittest.TestCase):
     def test_inflated_primary_key_count_is_rejected(self):
         path = self.doc / 'status.json'
         state = json.loads(path.read_text())
-        state['primary_final_key_entries_paired'] = 111
+        actual = sum(r.get('answer_pairing_status') == 'HISTORICAL_FINAL_KEY_PAIRED'
+                     and r.get('answer_key_primary_verified') is True
+                     for r in self.data['references'])
+        inflated = actual + 50
+        state['primary_final_key_entries_paired'] = inflated
         path.write_text(json.dumps(state))
-        self.assertTrue(any('primary_final_key_entries_paired: status=111 ledger=61' in e for e in self.errors()))
+        expected = f'primary_final_key_entries_paired: status={inflated} ledger={actual}'
+        self.assertTrue(any(expected in e for e in self.errors()))
 
     def test_stale_subject_coverage_count_is_rejected(self):
         path = self.doc / 'status.json'

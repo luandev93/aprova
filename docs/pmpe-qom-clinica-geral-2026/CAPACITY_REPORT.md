@@ -1,5 +1,8 @@
 # Capacidade e cobertura — checkpoint 047
 
+**Atualização048:**410 referências,268 pareamentos históricos e zero aprovadas.97 questões completas;37 PMGO agora comentadas com185 análises,60 PMRN sem comentário. [Lote004](CLINICAL_REVIEW_BATCH_004.md) · [Bancas ampliadas](EXPANDED_BOARDS_RESEARCH.md). Contagens de checkpoints anteriores abaixo são históricas.
+
+
 **Estado atual:**350 referências,208 pareamentos históricos (61 primárias/147 espelhadas), zero aprovadas/publicáveis.62/62 tópicos têm candidatas provisórias; matriz NOT_FROZEN e capacidade ≥2.000 anteriores publicáveis NOT_DEMONSTRATED. Os checkpoints abaixo são históricos e não substituem este quadro.
 
 | Disciplina | Referências | Publicáveis | Banco inicial planejado |
