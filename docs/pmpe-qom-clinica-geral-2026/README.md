@@ -84,3 +84,11 @@ Checkpoint 040: [50 comentários por alternativa no primeiro lote HP](HISTORY_RE
 [**Reconferência temática PMGO — 40 itens**](PMGO_THEMATIC_REVIEW.md): classificação corrigida; coleta agora 61/62, com lacuna CE-11 reaberta. Sem novas aprovações; checkpoint 042.
 
 [Segundo lote médico](CLINICAL_REVIEW_BATCH_002.md): cinco novos comentários, total CE10/50 análises; [candidata ética e retenção normativa](ETHICS_REVIEW.md). Checkpoint043, 270 referências/62 tópicos com candidatas, zero aprovadas.
+
+[**Lote médico ampliado: dez questões**](CLINICAL_REVIEW_BATCH_003.md), checkpoint044. Total20 comentários CE/100 análises, ainda sem aprovação clínica independente.
+
+## Receber provas anteriores
+
+Priorizar caderno PDF e gabarito definitivo juntos, identificando banca, cargo/especialidade, ano e tipo. Incluir pareceres de recursos e link da página oficial quando disponíveis. PDFs pesquisáveis aceleram extração; digitalizações também podem ser examinadas. Enviar vários tipos não multiplica questões equivalentes. Sem definitivo, a prova ainda ajuda na pesquisa, com respostas pendentes.
+
+Arquivos enviados reduzem busca e erros de identificação, mas não substituem atualização clínica, verificação de anulações, deduplicação, revisão independente ou direito de reprodução. Manter registro de origem/hash ao receber os arquivos.

@@ -147,3 +147,9 @@ Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corr
 [Cinco novos comentários médicos e 25 análises A–E](CLINICAL_REVIEW_BATCH_002.md), PMGO Q16–20: Child-Pugh, Glasgow, SOFA e pneumonia. São 10 comentários CE/50 análises CE, além de 10 HP/50 análises HP. Gabaritos históricos preservados; Q18/Q19 com retenções de definição/versão/limiar, zero aprovadas.
 
 [Ética CE-11](ETHICS_REVIEW.md): candidata SES-SC Q58 catalogada com aderência ampla, sem letra oficial. Q55 foi lida, mas fica fora das contagens: a norma citada tem dispositivos assinalados como suspensos no arquivo oficial CFM. Não restaurado o erro PMGO Q23. Coleta volta a 62/62 com candidatas provisórias, sem comprovar suficiência ou publicação. Totais: 270 referências, CE96 (três legais), AOCP259/IAUPE11; 128 pareamentos históricos e zero verificadas/publicáveis. CI checkpoint042 success: https://github.com/luandev93/aprova/actions/runs/39053213320 .
+
+## Lote médico ampliado — checkpoint044
+
+[Dez novos comentários médicos e 50 análises A–E](CLINICAL_REVIEW_BATCH_003.md), Q21/22/23/26/27/29/30/31/32/33. Total CE20 comentários/100 análises; com HP, são30 comentários principais/150 análises. Não contam como questões inéditas ou aprovadas. Caxumba, sorologiaHBV, AVC, Parkinson, artrites, DII, delirium e sangramento digestivo abordados. Q27 retida por generalização sobre antipsicóticos; outras lacunas por alternativa estão indicadas. Q24/25/28 anuladas excluídas.
+
+Corpus permanece270 referências,128 pareamentos e zero verificadas/publicáveis. Nenhum deploy/import/publicação. CI043 success: https://github.com/luandev93/aprova/actions/runs/39054106528 . A próxima execução prioriza comentários Q34–43, mantendo recepção de provas como apoio à extração e proveniência, não dispensa de revisão clínica ou direitos.

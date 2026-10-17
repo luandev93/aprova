@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 043 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 044 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 270 referências; zero verificadas/publicáveis. CE 96 (três legais), LP 28, GS 77, HP 21, SP 33 e 15 fora do escopo. 128 posições com definitivo pareadas (61 primárias, 67 espelhadas). Mais 40 símbolos SES-PE transcritos de HTML pós-recursos em campos separados, sem final_answer. Seis referências em quarentena por anulação: quatro documentais e duas indicadas pelo espelho textual (SES Q9/Q35), primária pendente. 52 testes.
 
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 043 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Prosseguir comentários PMGO Q21–23 e Q26–27; Q24/Q25 anuladas excluídas do banco. Obter gabarito/primária e revisar candidata ética SES-SC Q58; Q55 retida por suspensão normativa. Revisar retenções clínicas Q11/Q13/Q15/Q18/Q19 e os demais cadernos. Português/retificações, revisão independente e direitos continuam pendentes antes de release.
+Prosseguir comentários PMGO Q34–43 e concluir as 37 não anuladas; conferir retenções clínicas, fontes pendentes e direitos. Incorporar cadernos/gabaritos enviados com identificação de cargo/ano/tipo, sem duplicar tipos equivalentes. Obter primárias e gabarito ética SES-SC Q58; Português/retificações e revisão independente continuam pendentes antes do release.
 
 ## Histórico significativo
 
@@ -67,7 +67,7 @@ Prosseguir comentários PMGO Q21–23 e Q26–27; Q24/Q25 anuladas excluídas do
 
 52 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 042 — success](https://github.com/luandev93/aprova/actions/runs/39053213320). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado: [lote 043 — success](https://github.com/luandev93/aprova/actions/runs/39054106528). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -246,3 +246,9 @@ Q23 é sorologia HBV, não ética. CE-11 perde sua única candidata: coleta corr
 [Cinco novos comentários médicos e 25 análises A–E](CLINICAL_REVIEW_BATCH_002.md), PMGO Q16–20: Child-Pugh, Glasgow, SOFA e pneumonia. São 10 comentários CE/50 análises CE, além de 10 HP/50 análises HP. Gabaritos históricos preservados; Q18/Q19 com retenções de definição/versão/limiar, zero aprovadas.
 
 [Ética CE-11](ETHICS_REVIEW.md): candidata SES-SC Q58 catalogada com aderência ampla, sem letra oficial. Q55 foi lida, mas fica fora das contagens: a norma citada tem dispositivos assinalados como suspensos no arquivo oficial CFM. Não restaurado o erro PMGO Q23. Coleta volta a 62/62 com candidatas provisórias, sem comprovar suficiência ou publicação. Totais: 270 referências, CE96 (três legais), AOCP259/IAUPE11; 128 pareamentos históricos e zero verificadas/publicáveis. CI checkpoint042 success: https://github.com/luandev93/aprova/actions/runs/39053213320 .
+
+## Lote médico ampliado — checkpoint044
+
+[Dez novos comentários médicos e 50 análises A–E](CLINICAL_REVIEW_BATCH_003.md), Q21/22/23/26/27/29/30/31/32/33. Total CE20 comentários/100 análises; com HP, são30 comentários principais/150 análises. Não contam como questões inéditas ou aprovadas. Caxumba, sorologiaHBV, AVC, Parkinson, artrites, DII, delirium e sangramento digestivo abordados. Q27 retida por generalização sobre antipsicóticos; outras lacunas por alternativa estão indicadas. Q24/25/28 anuladas excluídas.
+
+Corpus permanece270 referências,128 pareamentos e zero verificadas/publicáveis. Nenhum deploy/import/publicação. CI043 success: https://github.com/luandev93/aprova/actions/runs/39054106528 . A próxima execução prioriza comentários Q34–43, mantendo recepção de provas como apoio à extração e proveniência, não dispensa de revisão clínica ou direitos.
