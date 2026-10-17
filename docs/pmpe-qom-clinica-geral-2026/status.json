@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Completar comentários PMRN:14 GS/SP e46 CE; as37 PMGO já têm primeira autoria com185 análises. Parear cadernos IADES HUGV-UFAM807 e Consulplan Nova Friburgo24h; preparar conteúdo IBFC após proveniência/direitos e revisão. Resolver revisão independente, anti-reuso, edital, Português e retificações antes de publicação.",
-  "checkpoint_batch": "048",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_047",
-  "previous_checkpoint_commit": "50da578078c4b00a60d1e192eac934564a8ba16c",
+  "next_action": "Comentar as46 questões clínicas PMRN restantes e continuar o pareamento IADES/Consulplan;38 candidatas IBFC ainda aguardam transcrição/proveniência/direitos/revisão.97 questões estruturadas,51 com primeira autoria e255 análises; revisão independente, anti-reuso, matriz, Português e retificações pendentes antes de publicar.",
+  "checkpoint_batch": "049",
+  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_048",
+  "previous_checkpoint_commit": "e92befb4e135791eb40f59d05ce73a5df5ecda92",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -135,7 +135,7 @@
   "pmrn_uploaded_objective_questions_extracted": 80,
   "pmrn_uploaded_alternatives_extracted": 400,
   "pmrn_uploaded_key_entries_matched": 80,
-  "staging_commentaries_not_drafted": 60,
+  "staging_commentaries_not_drafted": 46,
   "pmrn_staging_audit_file": "pmrn-staging-audit.json",
   "pmrn_source_extraction_file": "content/pmpe-qom-clinica-geral-2026/staging/sources/pmrn-2022-extracted.json",
   "staging_audit_files": [
@@ -149,5 +149,13 @@
   ],
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
-  "ibfc_non_annulled_scope_candidates": 38
+  "ibfc_non_annulled_scope_candidates": 38,
+  "staging_commentaries_drafted": 51,
+  "staging_alternative_commentaries_drafted": 255,
+  "public_health_commentaries_drafted": 14,
+  "public_health_alternative_commentaries_drafted": 70,
+  "public_health_commentaries_independently_reviewed": 0,
+  "public_health_commentaries_batches": [
+    "public-health-review-batch-001.json"
+  ]
 }

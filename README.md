@@ -22,7 +22,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |
 
-**Conteúdo já estruturado: 97 questões completas e 485 alternativas; 37 comentadas em primeira autoria.** [PMGO:37 questões](content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json) · [PMRN:60 questões](content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json). Gabaritos históricos conciliados e vínculos ao edital registrados; todos os itens em revisão e sem publicação. [Comentários PMGO concluídos em primeira autoria](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_BATCH_004.md) · [Ampliação de bancas](docs/pmpe-qom-clinica-geral-2026/EXPANDED_BOARDS_RESEARCH.md).
+**Conteúdo já estruturado: 97 questões completas e 485 alternativas; 51 comentadas em primeira autoria.** [PMGO:37 questões](content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json) · [PMRN:60 questões](content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json). Gabaritos históricos conciliados e vínculos ao edital registrados; todos os itens em revisão e sem publicação. [Comentários PMGO em primeira autoria](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_BATCH_004.md) · [14 novos comentários PMRN](docs/pmpe-qom-clinica-geral-2026/PUBLIC_HEALTH_REVIEW_BATCH_001.md) · [Ampliação de bancas](docs/pmpe-qom-clinica-geral-2026/EXPANDED_BOARDS_RESEARCH.md).
 
 [**Abrir painel do curso →**](docs/pmpe-qom-clinica-geral-2026/README.md)
 

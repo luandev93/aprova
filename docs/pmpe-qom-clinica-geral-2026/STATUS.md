@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 048 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 049 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-410 referências; zero verificadas/publicáveis. CE172 (três legais), LP48, GS98, HP21, SP36 e35 fora do escopo.268 posições com definitivo pareadas (121 primárias,147 espelhadas), além de40 símbolos SES-PE em campos separados. Oito referências em quarentena por anulação.97 questões completas/485 alternativas,37 comentadas em primeira autoria e60 sem comentário; todas bloqueadas.52 testes.
+410 referências; zero verificadas/publicáveis. CE172 (três legais), LP48, GS98, HP21, SP36 e35 fora do escopo.268 posições com definitivo pareadas (121 primárias,147 espelhadas), além de40 símbolos SES-PE em campos separados. Oito referências em quarentena por anulação.97 questões completas/485 alternativas,51 comentadas em primeira autoria e46 sem comentário; todas bloqueadas.52 testes.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 048 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Completar comentários PMRN:14 GS/SP e46 CE; as37 PMGO já têm primeira autoria com185 análises. Parear cadernos IADES HUGV-UFAM807 e Consulplan Nova Friburgo24h; preparar conteúdo IBFC após proveniência/direitos e revisão. Resolver revisão independente, anti-reuso, edital, Português e retificações antes de publicação.
+Comentar as46 questões clínicas PMRN restantes e continuar o pareamento IADES/Consulplan;38 candidatas IBFC ainda aguardam transcrição/proveniência/direitos/revisão.97 questões estruturadas,51 com primeira autoria e255 análises; revisão independente, anti-reuso, matriz, Português e retificações pendentes antes de publicar.
 
 ## Histórico significativo
 
@@ -272,3 +272,7 @@ Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 a
 ## Ampliação e conteúdo implementado — checkpoint048
 
 [IBFC/Consulplan/IADES](EXPANDED_BOARDS_RESEARCH.md):60 referências IBFC com definitivo primário, Q56/57 anuladas;38 candidatas temáticas não anuladas. IADES e Consulplan adicionais permanecem leads sem inflar contagens. [17 comentários médicos/85 análises novos](CLINICAL_REVIEW_BATCH_004.md) incorporados ao manifesto PMGO; total37 CE/185 análises CE.97 questões estruturadas,37 comentadas e60 ainda pendentes. Não houve gravação em banco ou aprovação independente. CI047 success: https://github.com/luandev93/aprova/actions/runs/39057696371 .
+
+## PMRN Gestão/Saúde Pública — checkpoint049
+
+[14 comentários/70 análises novos](PUBLIC_HEALTH_REVIEW_BATCH_001.md) incorporados ao manifesto:Q21–32,Q38,Q80.97 questões estruturadas,51 comentadas/255 análises;46 clínicas PMRN ainda sem comentário. Q24/Q26/Q31/Q38 com ressalvas de unicidade/atualização;Q31/Q38/Q80 exigem revisão clínica apesar da classificação GS. Normativa independente e recorte temporal pendentes em todos os14. Nenhuma publicação de banco. CI048 success: https://github.com/luandev93/aprova/actions/runs/39058736439 .

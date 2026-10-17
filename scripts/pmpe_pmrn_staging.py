@@ -34,6 +34,7 @@ def build():
     mapping={r['question_number']:r for r in read(DOC/'pmrn-scope.json')['records']}
     topics={r['topic_id']:r for r in read(DOC/'edital-topics.json')['topics']}
     refs={r['id']:r for r in read(DOC/'past-question-references.json')['references']}
+    reviews={r['reference_id']:r for r in read(DOC/'public-health-review-batch-001.json')['references']}
     shared={r['id']:r['text'] for r in source['shared_texts']}
     answers={r['question_number']:r['symbol'] for r in key['answers']}
     assert sorted(answers)==list(range(1,81)) and answers[66]=='E'
@@ -61,9 +62,10 @@ def build():
         records.append(record)
         if not included:continue
         m=mapping[n];subject_key=m['topic'].split('-')[0]
+        review=reviews.get(q['id'])
         record.update(topic_candidate=m['topic'],priority=m['priority'],scope_fit=m['scope_fit'],
-                      clinical_review_priority=m['clinical_review_priority'],commentary_status='NOT_DRAFTED',
-                      independent_review='NOT_RUN',clinical_currency='PENDING' if subject_key=='CE' else 'NOT_APPLICABLE',
+                      clinical_review_priority=m['clinical_review_priority'],commentary_status=review['commentary_status'] if review else 'NOT_DRAFTED',
+                      independent_review='NOT_RUN',clinical_currency=review['clinical_currency'] if review else 'PENDING' if subject_key=='CE' else 'NOT_APPLICABLE',
                       normative_currency='PENDING',rights_status='REVIEW_REQUIRED',difficulty_status='PROVISIONAL_UNCALIBRATED',
                       current_medical_answer=None)
         if subject_key not in subjects:
@@ -81,7 +83,13 @@ def build():
                     'content_markdown':'## Questões anteriores — PMRN 2022\n\nLeia o caso e compare as cinco alternativas. As respostas registradas são históricas, conforme o gabarito pós-recursos da prova tipo 01. Os comentários e a revisão atual deste lote estão em preparação.\n\n'+('Conteúdo complementar ao texto expresso do edital PMPE.' if m['priority']=='COMPLEMENTAR' else 'Vínculo temático com a matriz provisória PMPE, sujeito à revisão de aderência.'),
                     'questions':[]}
             subject['lessons'].append(lesson)
-        lesson['questions'].append({'statement':statement,'explanation':'',
+        explanation=''
+        if review:
+            explanation='Comentário em revisão — gabarito histórico: '+answer+'.\n\n'+review['commentary']
+            explanation+='\n\n'+'\n'.join(f"{o['letter']}) {o['rationale']}" for o in review['option_analysis'])
+            explanation+='\n\nRessalva de revisão: '+review['open_issue']
+            record.update(open_issue=review['open_issue'],supporting_source_ids=review['supporting_source_ids'])
+        lesson['questions'].append({'statement':statement,'explanation':explanation,
             'options':[{'body':o['text'],'position':i,'is_correct':o['letter']==answer} for i,o in enumerate(q['options'],1)],
             'source':{'source_type':'OFICIAL_OUTRA_BANCA','board':'Instituto Consulplan','exam_title':'PMRN 2022 — Tipo 01 — Branca — Edital 01/2022',
                       'organization':'PMRN','role':'QOSPM — Médico — Clínica Médica','exam_year':2022,'question_ref':q['id'],
@@ -93,10 +101,11 @@ def build():
     included=[r for r in records if r['disposition']=='INCLUDED_BLOCKED']
     assert len(included)==60 and sum(r['priority']=='OFICIAL' for r in included)==45
     assert not duplicates
-    audit={'checkpoint':'047','status':'EDITORIAL_STAGING_NOT_RELEASE','records':records,
+    assert len(reviews)==14 and set(reviews)<={r['reference_id'] for r in included}
+    audit={'checkpoint':'049','status':'EDITORIAL_STAGING_NOT_RELEASE','records':records,
            'summary':{'extracted_questions':80,'extracted_options':400,'image_pdf_answers_matched':80,'questions_in_manifest':len(included),
                       'options_in_manifest':len(included)*5,'explicit_theme_pending_review':45,'complementary_pending_review':15,
-                      'portuguese_pending_scope':10,'logic_outside_scope':10,'annulled_in_key_section':0,'commentaries_not_drafted':60,'approved':0},
+                      'portuguese_pending_scope':10,'logic_outside_scope':10,'annulled_in_key_section':0,'commentaries_drafted':len(reviews),'commentaries_not_drafted':len(included)-len(reviews),'approved':0},
            'deduplication':{'method':'NFKC/casefold/whitespace and line-break hyphen normalization; effective shared context plus unordered options',
                             'full_text_questions_compared':130,'exact_duplicates':duplicates,'near_duplicates_review':'NOT_RUN','remaining_catalog_full_text_comparison':'PENDING'},
            'final_key_provenance':'FINAL_MIRROR_PRIMARY_PENDING','booklet_primary_verified':False,'independent_review':'NOT_RUN',

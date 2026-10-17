@@ -1,5 +1,8 @@
 # Capacidade e cobertura — checkpoint 047
 
+**Atualização049:**97 questões estruturadas;51 comentadas/255 análises e46 sem comentário. [Novo lote PMRN](PUBLIC_HEALTH_REVIEW_BATCH_001.md). Corpus410 referências, zero aprovadas; contagens de checkpoints anteriores abaixo são históricas.
+
+
 **Atualização048:**410 referências,268 pareamentos históricos e zero aprovadas.97 questões completas;37 PMGO agora comentadas com185 análises,60 PMRN sem comentário. [Lote004](CLINICAL_REVIEW_BATCH_004.md) · [Bancas ampliadas](EXPANDED_BOARDS_RESEARCH.md). Contagens de checkpoints anteriores abaixo são históricas.
 
 

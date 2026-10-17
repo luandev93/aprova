@@ -380,3 +380,30 @@ SRC-132: [GINA Summary Guide2026](https://ginasthma.org/wp-content/uploads/2026/
 
 SRC-133: [ACC/AHA/ACCP/HRS AF2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Componentes CHA2DS2-VASc e idade≥75, sem certificar acesso ao texto integral.
 
+
+## PMRN Gestão/Saúde Pública — checkpoint049
+
+SRC-134: [Lei8.080](https://www.planalto.gov.br/ccivil_03/leis/l8080.htm) — PRIMARY_LEGAL_BODY_READ; Arts.2,6,7 e estrutura SUS. Página consolidada contém alterações2026; não houve certificação integral do recorte29/09/2026.
+
+SRC-135: [Lei8.142](https://www.planalto.gov.br/ccivil_03/leis/l8142.htm) — PRIMARY_LEGAL_BODY_READ; Participação da comunidade e transferências.
+
+SRC-136: [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) — PRIMARY_LEGAL_SECTIONS_READ; Seguridade e saúde,arts.194/196/198; sem auditoria integral de emendas.
+
+SRC-137: [Portaria1660/2009 VIGIPOS](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2009/prt1660_22_07_2009.html) — PRIMARY_LEGAL_BODY_READ; Art.1 objetivo e atribuições; texto histórico, consolidação posterior pendente.
+
+SRC-138: [DATASUS institucional](https://datasus.saude.gov.br/sobre-o-datasus/) — PRIMARY_WEB_BODY_READ; Competências gerais; correspondência de decreto/regimento pendente.
+
+SRC-139: [DATASUS TABNET](https://datasus.saude.gov.br/informacoes-de-saude-tabnet/) — PRIMARY_WEB_BODY_READ; CNES Recursos Humanos e Trabalho e renda (censos) explicitamente presentes; retençãoQ26 por abrangência da exceção.
+
+SRC-140: [Lei13.595/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13595.htm) — PRIMARY_LEGAL_BODY_READ; Atribuições ACE; conciliação com Lei11.350 consolidada e alterações pendente.
+
+SRC-141: [Portaria399/2006 Pacto](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2006/prt0399_22_02_2006.html) — PRIMARY_LEGAL_BODY_READ; Três componentes do Pacto; contexto histórico sem certificar todas as regras atuais.
+
+SRC-142: [CDC: níveis de prevenção](https://www.cdc.gov/mmWR/preview/mmwrhtml/00016403.htm) — PRIMARY_REPORT_BODY_READ; Definições primária/secundária/terciária; documento conceitual histórico, não protocolo clínico atualizado.
+
+SRC-143: [Portaria1820/2009 direitos usuários](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2009/prt1820_13_08_2009.html) — PRIMARY_LEGAL_BODY_READ; Art.4,parágrafo único,I: nome social independente do registro civil. Consolidação/alterações posteriores pendentes.
+
+SRC-144: [INCA detecção precoce](https://www.gov.br/inca/pt-br/assuntos/gestor-e-profissional-de-saude/controle-do-cancer-do-colo-do-utero/acoes/deteccao-precoce) — PRIMARY_WEB_BODY_READ; Faixa25–64 e diretriz2025 DNA-HPV; implementação progressiva e especificidades clínicas a revisar.
+
+SRC-145: [MS vacina dT](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dt) — PRIMARY_WEB_BODY_READ_AND_HISTORICAL_TABLE_INDEXED; Reforço5anos em ferimentos graves; tabela do Guia5ed em https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/meningite/publicacoes/guia-de-vigilancia-em-saude-5a-edicao.pdf indica histórico3doses/<5anos. Conferir tabela atual completa e exceções.
+
