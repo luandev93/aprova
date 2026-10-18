@@ -16,13 +16,15 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 | Objetivo | Estado |
 |---|---|
 | Percurso de aproximadamente 140h | Proposta pedagógica provisória |
-| ≥3.000 questões líquidas | 0 aprovadas |
+| ≥3.000 questões líquidas | 0 aprovadas; **faltam3.000** |
 | ≥2.000 questões anteriores verificadas/publicáveis | 410 referências localizadas; 0 aprovadas |
 | ≥1.000 inéditas aprovadas | Autoria aguarda marco 1 |
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |
 
-**Conteúdo já estruturado: 97 questões completas e 485 alternativas; 61 comentadas em primeira autoria.** [PMGO:37 questões](content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json) · [PMRN:60 questões](content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json). Gabaritos históricos conciliados e vínculos ao edital registrados; todos os itens em revisão e sem publicação. [Comentários PMGO em primeira autoria](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_BATCH_004.md) · [14 novos comentários PMRN](docs/pmpe-qom-clinica-geral-2026/PUBLIC_HEALTH_REVIEW_BATCH_001.md) · [10 novos comentários clínicos PMRN](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_PMRN_BATCH_001.md) · [Ampliação de bancas](docs/pmpe-qom-clinica-geral-2026/EXPANDED_BOARDS_RESEARCH.md).
+**Conteúdo já estruturado: 97 questões completas e 485 alternativas; 73 comentadas em primeira autoria.** [PMGO:37 questões](content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json) · [PMRN:60 questões](content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json). Gabaritos históricos conciliados e vínculos ao edital registrados; todos os itens em revisão e sem publicação. [Comentários PMGO em primeira autoria](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_BATCH_004.md) · [14 novos comentários PMRN](docs/pmpe-qom-clinica-geral-2026/PUBLIC_HEALTH_REVIEW_BATCH_001.md) · [10 novos comentários clínicos PMRN](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_PMRN_BATCH_001.md) · [Ampliação de bancas](docs/pmpe-qom-clinica-geral-2026/EXPANDED_BOARDS_RESEARCH.md).
+
+**Checkpoint051:**97 estruturadas,73 comentadas e24 sem comentário. [Saldo atualizado da meta](docs/pmpe-qom-clinica-geral-2026/GOAL_PROGRESS.md) · [12 comentários novos](docs/pmpe-qom-clinica-geral-2026/CLINICAL_REVIEW_PMRN_BATCH_002.md).
 
 [**Abrir painel do curso →**](docs/pmpe-qom-clinica-geral-2026/README.md)
 
@@ -37,7 +39,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 3. Atualizar STATUS, status.json e HANDOFF no mesmo commit de toda alteração significativa.
 4. Regerar os indicadores com `python3 scripts/pmpe_progress.py --write` e executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
 
-A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 52 testes; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
+A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 54 testes; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
 
 ## Estrutura da plataforma
 

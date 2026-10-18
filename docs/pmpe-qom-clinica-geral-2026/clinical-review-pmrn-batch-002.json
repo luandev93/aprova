@@ -1,0 +1,875 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-PMRN-002",
+  "checkpoint": "051",
+  "checked_at": "2026-10-17",
+  "question_count": 12,
+  "commentaries_drafted": 12,
+  "alternative_commentaries_drafted": 60,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "booklet_source_id": "SRC-106",
+  "booklet_primary_verified": false,
+  "final_key_source_id": "SRC-108",
+  "references": [
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q043",
+      "topic_candidate": "CE-02",
+      "title": "Hipertensão estágio 1: resposta histórica e mudança de diretriz",
+      "booklet_page": 11,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_GUIDELINE_VERSION_CHANGE",
+      "commentary": "As duas medidas descritas situam o paciente no estágio 1 na classificação brasileira. D é a resposta histórica: em 2020, o quadro 9.1 permitia aguardar três meses de medidas de estilo de vida em estágio 1 com baixo risco. A diretriz de 2025 passou a recomendar tratamento medicamentoso desde o diagnóstico para PA ≥140/90 mmHg. Por isso, o aluno precisa distinguir o fundamento da prova antiga da conduta apoiada na versão mais recente, além de confirmar medidas e risco.",
+      "open_issue": "Conflito de versão confirmado; não publicar D como orientação clínica atual. Conciliar a fonte exigida pelo edital e a confirmação diagnóstica.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Compatível com início de fármaco mais medidas de estilo de vida na orientação de 2025, mas não foi a letra oficial de 2022.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A associação inicial não era a estratégia histórica cobrada para esse paciente de baixo risco; em 2025, monoterapia pode ser opção nesse perfil.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A classificação em estágio 2 não corresponde às medidas fornecidas.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Corresponde ao quadro 9.1 de 2020; a espera isolada de três meses exige ressalva de atualização.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Erra o estágio e não resolve a mudança de recomendação para início de fármacos.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q044",
+      "topic_candidate": "CE-02",
+      "title": "Avaliação inicial do hipertenso: exames básicos",
+      "booklet_page": 11,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_HISTORICAL_PANEL_CURRENT_REVIEW_PENDING",
+      "commentary": "E reúne o painel de rotina do quadro 4.4 da diretriz de 2020, incluindo urina, função renal estimada, potássio, glicemia/HbA1c, lipídios, ácido úrico e ECG. O ponto do item é reconhecer avaliação renal, metabólica e de lesão de órgão-alvo. Exames adicionais podem ser indicados pelo caso; o fato de aparecerem em uma alternativa não os torna proibidos. O painel precisa ser conciliado com a versão de 2025 antes de ser ensinado como lista atual fixa.",
+      "open_issue": "Revisar painel e indicações por população na diretriz atual; manter a resposta como histórica até essa conciliação.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não reúne o painel histórico completo: omite, entre outros componentes, urina e estimativa da filtração glomerular.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hemograma e ureia não compensam a ausência de elementos do painel básico cobrado.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui parte da avaliação, mas omite HbA1c e ácido úrico da lista histórica.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Radiografia de tórax não integra a lista básica do quadro 4.4; também não contempla HbA1c.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a lista que melhor corresponde ao quadro histórico de referência.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q048",
+      "topic_candidate": "CE-02",
+      "title": "Hipertensão de difícil controle e suspeita de apneia",
+      "booklet_page": 12,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_DIFFERENTIAL_REVIEW_PENDING",
+      "commentary": "Ronco e sonolência diurna, associados à PA não controlada com três classes incluindo diurético, tornam D a melhor hipótese entre as opções. A investigação de apneia não dispensa verificar técnica de medida, adesão, doses e efeito do avental branco. O enunciado sugere hipertensão aparentemente resistente; confirmar resistência verdadeira e apneia requer investigação adicional.",
+      "open_issue": "Conferir avaliação de pseudorresistência, diagnóstico objetivo de apneia e manejo atual; não rotular causa confirmada por sintomas.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fadiga isolada é inespecífica; o conjunto com ronco e sonolência favorece distúrbio respiratório do sono.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não é a hipótese mais apoiada pelos sintomas apresentados.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Apenas acrescentar fármaco deixa de investigar a causa sugerida e a possível pseudorresistência.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a hipótese de investigação mais compatível com o conjunto, sem ser diagnóstico confirmado.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ansiolítico não trata automaticamente a suspeita de apneia e pode ser inadequado sem avaliação.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q050",
+      "topic_candidate": "CE-02",
+      "title": "Atividade física e hipertensão: frequência semanal",
+      "booklet_page": 13,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_EXERCISE_VERSION_REVIEW_PENDING",
+      "commentary": "C reproduz a prescrição aeróbica histórica de 30 minutos em 5 a 7 dias por semana. Trinta minutos em cinco dias correspondem a 150 minutos semanais. A orientação deve considerar intensidade, progressão, limitações e segurança; o item não significa que o exercício só produza benefício quando feito de modo contínuo, nem substitui as recomendações atuais de volume semanal e fortalecimento.",
+      "open_issue": "Conciliar a prescrição e o fracionamento de atividade com a diretriz atual e a avaliação individual.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Totaliza apenas 90 minutos semanais, abaixo do mínimo moderado histórico de 150.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Totaliza 180 minutos, mas não corresponde à frequência e duração mínimas solicitadas na redação histórica.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Corresponde à combinação de duração e frequência da fonte histórica.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode superar o mínimo de volume, mas não é a duração mínima solicitada no item.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É volume maior que o mínimo; não completa corretamente a prescrição mínima histórica.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q051",
+      "topic_candidate": "CE-02",
+      "title": "Elevação pressórica após estresse: investigar lesão aguda",
+      "booklet_page": 13,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_CONTEXT_AND_TERMINOLOGY_REVIEW_PENDING",
+      "commentary": "E é a resposta histórica: o vínculo com sofrimento emocional e a ausência de lesão aguda descrita favorecem a chamada pseudocrise. PA elevada isolada não define emergência. É necessário examinar e excluir lesão de órgão-alvo antes dessa classificação; analgesia e ansiolítico dependem de indicação individual, não devem ser prescritos automaticamente a toda pessoa com pressão elevada.",
+      "open_issue": "Revisar critérios de exclusão de lesão aguda e indicação de sintomáticos; não usar o caso como receita automática de ansiolítico.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O contexto favorece abordagem do desencadeante, sem indicação automática de captopril pelo número isolado.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Falta lesão aguda descrita para classificar emergência; captopril oral também não representa manejo universal de emergência.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece a hipótese histórica, mas propõe redução pressórica automática em vez de tratar o contexto.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há suporte no enunciado para emergência que exija vasodilatador intravenoso.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o par histórico pretendido, sujeito à avaliação clínica e à indicação real dos sintomáticos.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q052",
+      "topic_candidate": "CE-02",
+      "title": "Edema agudo de pulmão hipertensivo",
+      "booklet_page": 13,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_SYNDROMIC_REVIEW_PENDING",
+      "commentary": "E é a resposta histórica. Dispneia intensa, hipoxemia, estertores, turgência jugular e B3 apontam para congestão pulmonar de origem cardíaca em contexto de PA muito elevada. A lesão aguda de órgão-alvo diferencia esse quadro de uma elevação pressórica sem dano agudo. Edema pulmonar é a manifestação aguda; a causa precipitante, inclusive isquemia miocárdica, ainda deve ser investigada.",
+      "open_issue": "Confirmar avaliação etiológica e diferencial; não inferir exclusão de infarto apenas porque a alternativa final menciona edema pulmonar.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O enunciado não fornece os achados típicos necessários para priorizar dissecção.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Há lesão aguda compatível com edema pulmonar; a classificação como urgência não a contempla.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Isquemia pode precipitar o quadro, mas infarto não foi demonstrado pelos dados fornecidos.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece o edema, porém o dano agudo exige classificação de emergência.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a combinação sindrômica pretendida pelo gabarito; a investigação do precipitante continua necessária.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q053",
+      "topic_candidate": "CE-02",
+      "title": "Edema pulmonar hipertensivo: suporte e vasodilatação",
+      "booklet_page": 13,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_HISTORICAL_EMERGENCY_REGIMEN_REVIEW_PENDING",
+      "commentary": "D é a alternativa histórica mais completa: reúne suporte, vasodilatador intravenoso, diurético e VNI. As demais deixam componentes relevantes de fora ou utilizam captopril oral em situação de emergência. Isso não torna nitroprussiato o vasodilatador obrigatório em todo edema pulmonar. Escolha de fármaco, indicação de VNI, diurético e suporte de oxigênio dependem da avaliação e monitorização; devem ser conciliadas com a diretriz atual.",
+      "open_issue": "Revisar seleção do vasodilatador e elegibilidade para VNI; não converter a alternativa em protocolo universal.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui vasodilatação, mas omite o suporte ventilatório não invasivo e a diureticoterapia contemplados na opção mais completa.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Oferece suporte e diurético, mas não inclui a redução controlada de pós-carga por via intravenosa nessa apresentação hipertensiva.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Captopril oral não substitui a estratégia intravenosa titulável na emergência descrita.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o conjunto histórico mais completo entre as opções, com indicação de cada medida sujeita à avaliação clínica.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Mantém o problema da escolha de captopril oral para a situação de emergência.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q060",
+      "topic_candidate": "CE-02",
+      "title": "PA elevada e epistaxe: cuidado com a classificação",
+      "booklet_page": 15,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_NEUROLOGICAL_ASSESSMENT_AND_TERMINOLOGY",
+      "commentary": "A é a resposta histórica. Epistaxe e cefaleia isoladas não comprovam lesão aguda de órgão-alvo. Entretanto, a parestesia exige esclarecimento e exame neurológico; não é seguro declarar ausência de emergência sem essa avaliação. A diretriz de 2025 discute substituir o termo urgência hipertensiva por elevação importante da PA sem lesão progressiva de órgãos-alvo. A via oral e o tempo de observação devem ser definidos após a avaliação.",
+      "open_issue": "Retenção: esclarecer parestesia, excluir lesão neurológica e conciliar nomenclatura atual antes de publicar.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a combinação histórica, condicionada à ausência de lesão aguda; essa ausência não está suficientemente documentada.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A classificação de emergência não é demonstrada só por epistaxe ou número pressórico.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Atribuir tudo a pseudocrise também requer contexto e exclusão de lesão, especialmente diante da parestesia.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nitroprussiato não é indicação automática em elevação importante sem lesão aguda.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Exige prova de emergência e indicação específica de terapia intravenosa, ausentes na descrição.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q065",
+      "topic_candidate": "CE-02",
+      "title": "ECG: território inferior e possível extensão posterior",
+      "booklet_page": 16,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_ECG_LOCALIZATION_REVIEW_PENDING",
+      "commentary": "B é a resposta histórica. O supradesnível em DII, DIII e aVF localiza o comprometimento inferior; a depressão em V1 a V3 sugere extensão posterior por imagem recíproca. Derivações V7 a V9 podem ajudar a demonstrar acometimento posterior. A ausência de traçado na questão limita detalhes de morfologia e não permite definir a artéria culpada apenas por essa descrição.",
+      "open_issue": "Revisar nomenclatura inferodorsal/inferoposterior e a necessidade de derivações complementares; sem diagnóstico anatômico absoluto pela descrição.",
+      "supporting_source_ids": [
+        "SRC-156"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não é a extensão mais sugerida pelo infra nas precordiais anteriores.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Integra o território inferior com a suspeita de extensão posterior.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não corresponde ao território principal das derivações com supra descritas.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece o território inferior, mas não incorpora a pista adicional de extensão posterior.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não corresponde à distribuição fornecida.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q066",
+      "topic_candidate": "CE-02",
+      "title": "IAM com supra: transporte não é tempo total até reperfusão",
+      "booklet_page": 16,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_TOTAL_REPERFUSION_DELAY_UNSPECIFIED",
+      "commentary": "E é a letra final pós-recursos, preservada na importação. A comparação entre angioplastia primária e fibrinólise usa o tempo total estimado entre diagnóstico e reperfusão, não apenas o trajeto de 1h45. Pela ESC 2023, o limiar de decisão é 120 minutos até reperfusão por angioplastia; espera, preparação e passagem do fio também contam. O enunciado não informa todo esse intervalo. Assim, não se deve justificar E simplesmente porque 105 é menor que 120.",
+      "open_issue": "Retenção: obter parecer do recurso e estimativa completa do atraso; conciliar estratégia antitrombótica e contraindicações antes da liberação.",
+      "supporting_source_ids": [
+        "SRC-156"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Transferência e reperfusão precisam de estratégia definida; solicitação de UTI isolada não resolve o fluxo.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Omite a decisão de reperfusão no infarto com supra de início recente.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode ser estratégia a considerar se a angioplastia não for oportuna e não houver contraindicação, mas não foi a letra final oficial.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fibrinólise durante o transporte não é uma resposta automática sem protocolo, equipe e avaliação de segurança.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a resposta final histórica, mas sua adequação depende de reperfusão oportuna e de dados de tempo que o enunciado não explicita.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q077",
+      "topic_candidate": "CE-02",
+      "title": "IC com fração reduzida: sobrevida e possível sobreposição A/E",
+      "booklet_page": 18,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_OPTION_OVERLAP_AND_THERAPY_UPDATE",
+      "commentary": "A é a resposta histórica e reúne três classes com benefício prognóstico estabelecido para IC com fração reduzida. Porém, E contém o mesmo trio acrescido de furosemida: o diurético pode aliviar a congestão, embora não acrescente benefício de sobrevida demonstrado por si. Portanto, sua presença não elimina automaticamente os benefícios do trio; há possível problema de unicidade. Além disso, a terapia contemporânea não deve ser reduzida a esse trio antigo; a referência AHA 2022 já inclui quatro classes, e a ESC publicou atualização em 2026 que ainda exige conciliação integral.",
+      "open_issue": "Retenção por sobreposição A/E e atualização terapêutica; conferir pareceres e diretriz ESC 2026 completa. Não apresentar A como esquema contemporâneo completo.",
+      "supporting_source_ids": [
+        "SRC-157",
+        "SRC-158",
+        "SRC-159"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a letra histórica; reúne o trio prognóstico cobrado, mas não esgota a terapia atual.",
+          "supporting_source_ids": [
+            "SRC-157",
+            "SRC-158",
+            "SRC-159"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A presença de digoxina não substitui os componentes prognósticos ausentes no conjunto.",
+          "supporting_source_ids": [
+            "SRC-157",
+            "SRC-158",
+            "SRC-159"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Diltiazem exige atenção à disfunção sistólica e não constitui substituto da terapia prognóstica.",
+          "supporting_source_ids": [
+            "SRC-157",
+            "SRC-158",
+            "SRC-159"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Furosemida trata congestão, mas a opção não inclui o betabloqueador do trio histórico.",
+          "supporting_source_ids": [
+            "SRC-157",
+            "SRC-158",
+            "SRC-159"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Contém o mesmo trio de A mais diurético; isso exige revisão da unicidade, não descarte automático.",
+          "supporting_source_ids": [
+            "SRC-157",
+            "SRC-158",
+            "SRC-159"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q079",
+      "topic_candidate": "CE-02",
+      "title": "IC descompensada: congestão e hipoperfusão",
+      "booklet_page": 19,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_HEMODYNAMIC_PROFILE_REVIEW_PENDING",
+      "commentary": "D é a resposta histórica. Hipotensão, enchimento capilar prolongado e alteração mental sugerem hipoperfusão; estertores e hipoxemia sugerem congestão. O conjunto corresponde ao perfil frio e congesto, tradicionalmente chamado perfil C, e favorece choque cardiogênico no contexto descrito. A hipótese exige avaliação imediata e investigação do precipitante; a classificação clínica não substitui a comprovação hemodinâmica quando indicada.",
+      "open_issue": "Conferir classificação e manejo na diretriz contemporânea; investigar precipitantes e diagnósticos alternativos sem presumir que a refeição explica tudo.",
+      "supporting_source_ids": [
+        "SRC-159",
+        "SRC-158"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Perfil B representa congestão com perfusão preservada na classificação tradicional, incompatível com os sinais de hipoperfusão.",
+          "supporting_source_ids": [
+            "SRC-159",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A hipótese obstrutiva não é a mais apoiada pelos dados apresentados.",
+          "supporting_source_ids": [
+            "SRC-159",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece a hipótese de choque, mas o perfil B não contempla a hipoperfusão descrita.",
+          "supporting_source_ids": [
+            "SRC-159",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Integra a hipótese cardiogênica com o perfil frio e congesto C.",
+          "supporting_source_ids": [
+            "SRC-159",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Perfil D, frio e seco, não contempla a congestão pulmonar evidente.",
+          "supporting_source_ids": [
+            "SRC-159",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ]
+}

@@ -426,3 +426,14 @@ SRC-152: [IMACS câncer e miopatias2023](https://www.nature.com/articles/s41584-
 
 SRC-153: [MS Intoxicação exógena e notificação](https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigipeq) — PRIMARY_OFFICIAL_INDEXED_EXCERPTS; Notificação/Sinan,também https://bvsms.saude.gov.br/bvs/publicacoes/intoxicacao_exogena_sinan.pdf ;lista normativa e recorte temporal ainda pendentes.
 
+
+## Checkpoint051 — cardiologia PMRN
+
+| ID | Fonte | URL | Alcance e pendências |
+|---|---|---|---|
+| SRC-154 | SBC/SBH/SBN — Diretrizes Brasileiras de Hipertensão Arterial 2020 | https://pmc.ncbi.nlm.nih.gov/articles/PMC9949730/ | PRIMARY_ARTICLE_SECTIONS_READ; Quadros4.4 e9.1, exercício e capítulos13/15. Fonte histórica da prova2022. PDF da edição oficial também consultado anteriormente; não representa conduta atual. |
+| SRC-155 | SBC/SBH/SBN — Diretriz Brasileira de Hipertensão Arterial 2025 | https://www.scielo.br/j/abc/a/BXT7Vk4B9VKQnJFsJhgJ4Hn/?format=html&ilang=pt_BR | PRIMARY_ARTICLE_SECTIONS_READ; Início de fármaco com PA≥140/90; capítulo11: lesão aguda de órgão-alvo e nomenclatura. Painel completo e aplicação por população ainda não conciliados. PDF inicialmente localizado retornou404, não tratado como lido. |
+| SRC-156 | ESC — acute coronary syndromes2023 | https://academic.oup.com/eurheartj/article/44/38/3720/7243210 | PRIMARY_GUIDELINE_INDEXED_EXCERPTS_READ; ECG com depressãoV1–V3 e extensão posterior;120min entre diagnóstico e reperfusão por angioplastia, não só tempo de transporte. Corpo integral não obtido; fármacos e parecer do recurso Q66 pendentes. |
+| SRC-157 | AHA/ACC/HFSA — Heart Failure2022, Top Things to Know | https://professional.heart.org/en/science-news/2022-guideline-for-the-management-of-heart-failure/top-things-to-know | PRIMARY_SOCIETY_SUMMARY_READ; Resumo oficial, item1: quatro classes incluindoSGLT2i. Não utilizado como certificação da diretriz contemporânea completa. |
+| SRC-158 | ESC — publicação da diretriz Heart Failure2026 | https://www.escardio.org/news/press/press-releases/major-changes-made-to-the-esc-guidelines-on-heart-failure/ | PRIMARY_SOCIETY_RELEASE_READ_FULL_GUIDELINE_PENDING; Publicação28/08/2026,doi10.1093/eurheartj/ehag100. Atualização identificada; conciliação integral ainda não realizada. Não afirmar que o trio da questão antiga é tratamento contemporâneo completo. |
+| SRC-159 | SBC — Insuficiência Cardíaca Crônica e Aguda2018 | https://www.abccardiol.org/wp-content/uploads/articles_xml/0066-782X-abc-111-03-0436/0066-782X-abc-111-03-0436.x60556.pdf | PRIMARY_PDF_SELECTED_SECTIONS_READ; Classificação clínica de congestão e perfusão. PDF baixado na passagem anterior; excertos sobre frio-congesto lidos. Tratamento atual e particularidades da furosemida ainda exigem revisão independente. |

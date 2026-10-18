@@ -2,15 +2,15 @@
 
 ## Ponto de retomada
 
-Checkpoint 050, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 051, 17/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
-410 referências; zero verificadas/publicáveis. CE172 (três legais), LP48, GS98, HP21, SP36 e35 fora do escopo.268 posições com definitivo pareadas (121 primárias,147 espelhadas), além de40 símbolos SES-PE em campos separados. Oito referências em quarentena por anulação.97 questões completas/485 alternativas,61 comentadas em primeira autoria e36 sem comentário; todas bloqueadas.52 testes.
+410 referências em pesquisa;268 pareamentos históricos. 97 questões completas/485 alternativas;73 comentadas em primeira autoria,365 análises A–E e24 sem comentário. Todas bloqueadas. Meta: **0/3.000 aprovadas; faltam3.000**, incluindo2.000 anteriores publicáveis e1.000 inéditas validadas.54 testes de integridade.
 
 Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE.txt → EDITAL_AUDIT/MATRIX → RETIFICATION_LOG → CAPACITY_REPORT → registros do corpus. Não reiniciar planejamento.
 
 ## Próxima execução
 
-Completar36 comentários clínicos PMRN remanescentes (todos os não comentados do manifesto), priorizando cardiologia/urgências com fonte atual e unicidade. Preparar38 candidatas IBFC após direitos/proveniência; parear cadernos IADES807 HUGV e Consulplan24h.61/97 questões com primeira autoria,305 análises; revisão independente e gates do edital/release ainda pendentes.
+Completar os24 comentários clínicos PMRN restantes. Resolver retenções Q43(versão),Q60(neurologia),Q66(tempo total de reperfusão/parecer),Q77(unicidade A/E). Ampliar questões completas IBFC com proveniência e direitos; conciliar edital e revisões independentes. Informar em cada checkpoint:0/3000 aprovadas,faltam3000;73/97 comentadas,24 sem comentário.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -259,3 +259,9 @@ Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 a
 ## PMRN Clínica Geral — checkpoint050
 
 [10 comentários/50 análises novos](CLINICAL_REVIEW_PMRN_BATCH_001.md),Q34/36/39/40/54/61/62/63/73/78,integrados ao manifesto. Cálculos conferidos;Q61 com retenção diagnóstica,demais ressalvas por questão. Agora61/97 questões comentadas com305 análises;36 sem comentário. Todas bloqueadas,zero aprovadas. Corpus410 referências/268 pareamentos,sem alteração de contagem nesta passagem. CI049 success: https://github.com/luandev93/aprova/actions/runs/39059074213 .
+
+## Checkpoint051 — saldo obrigatório e cardiologia
+
+[Saldo derivado da meta](GOAL_PROGRESS.md): **0/3.000 aprovadas; faltam3.000**. Em preparação:97 questões completas,73 comentadas,24 sem comentário. Anteriores0/2.000; inéditas0/1.000. Essa linha deve aparecer em cada atualização ao usuário.
+
+[12 comentários/60 análises novos](CLINICAL_REVIEW_PMRN_BATCH_002.md) integrados:Q43/44/48/50/51/52/53/60/65/66/77/79. Gabaritos históricos preservados; nenhuma revisão independente ou importação de banco. CI050 ainda não observado; não confundir com CI049 aprovado. Relatório de saldo gerado automaticamente e verificado junto aos demais indicadores.

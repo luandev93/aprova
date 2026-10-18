@@ -1,5 +1,5 @@
 {
-  "checkpoint": "050",
+  "checkpoint": "051",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "records": [
     {
@@ -925,14 +925,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_GUIDELINE_VERSION_CHANGE",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Conflito de versão confirmado; não publicar D como orientação clínica atual. Conciliar a fonte exigida pelo edital e a confirmação diagnóstica.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q044",
@@ -952,14 +957,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_HISTORICAL_PANEL_CURRENT_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Revisar painel e indicações por população na diretriz atual; manter a resposta como histórica até essa conciliação.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q045",
@@ -1052,14 +1062,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_DIFFERENTIAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Conferir avaliação de pseudorresistência, diagnóstico objetivo de apneia e manejo atual; não rotular causa confirmada por sintomas.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q049",
@@ -1102,14 +1117,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_EXERCISE_VERSION_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Conciliar a prescrição e o fracionamento de atividade com a diretriz atual e a avaliação individual.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q051",
@@ -1127,14 +1147,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CONTEXT_AND_TERMINOLOGY_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Revisar critérios de exclusão de lesão aguda e indicação de sintomáticos; não usar o caso como receita automática de ansiolítico.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q052",
@@ -1154,14 +1179,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_SYNDROMIC_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Confirmar avaliação etiológica e diferencial; não inferir exclusão de infarto apenas porque a alternativa final menciona edema pulmonar.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q053",
@@ -1181,14 +1211,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_HISTORICAL_EMERGENCY_REGIMEN_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Revisar seleção do vasodilatador e elegibilidade para VNI; não converter a alternativa em protocolo universal.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q054",
@@ -1360,14 +1395,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_NEUROLOGICAL_ASSESSMENT_AND_TERMINOLOGY",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Retenção: esclarecer parestesia, excluir lesão neurológica e conciliar nomenclatura atual antes de publicar.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q061",
@@ -1500,14 +1540,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_ECG_LOCALIZATION_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Revisar nomenclatura inferodorsal/inferoposterior e a necessidade de derivações complementares; sem diagnóstico anatômico absoluto pela descrição.",
+      "supporting_source_ids": [
+        "SRC-156"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q066",
@@ -1527,14 +1571,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_TOTAL_REPERFUSION_DELAY_UNSPECIFIED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02"
+      "imported_topic_key": "CE-02",
+      "open_issue": "Retenção: obter parecer do recurso e estimativa completa do atraso; conciliar estratégia antitrombótica e contraindicações antes da liberação.",
+      "supporting_source_ids": [
+        "SRC-156"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q067",
@@ -1806,14 +1854,20 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_OPTION_OVERLAP_AND_THERAPY_UPDATE",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02-COMPLEMENTAR"
+      "imported_topic_key": "CE-02-COMPLEMENTAR",
+      "open_issue": "Retenção por sobreposição A/E e atualização terapêutica; conferir pareceres e diretriz ESC 2026 completa. Não apresentar A como esquema contemporâneo completo.",
+      "supporting_source_ids": [
+        "SRC-157",
+        "SRC-158",
+        "SRC-159"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q078",
@@ -1860,14 +1914,19 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_HEMODYNAMIC_PROFILE_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-02-COMPLEMENTAR"
+      "imported_topic_key": "CE-02-COMPLEMENTAR",
+      "open_issue": "Conferir classificação e manejo na diretriz contemporânea; investigar precipitantes e diagnósticos alternativos sem presumir que a refeição explica tudo.",
+      "supporting_source_ids": [
+        "SRC-159",
+        "SRC-158"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q080",
@@ -1910,8 +1969,8 @@
     "portuguese_pending_scope": 10,
     "logic_outside_scope": 10,
     "annulled_in_key_section": 0,
-    "commentaries_drafted": 24,
-    "commentaries_not_drafted": 36,
+    "commentaries_drafted": 36,
+    "commentaries_not_drafted": 24,
     "approved": 0
   },
   "deduplication": {

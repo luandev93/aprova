@@ -1,5 +1,8 @@
 # Capacidade e cobertura — checkpoint 047
 
+**Atualização051:** 97 questões completas/485 alternativas;73 comentadas em primeira autoria,365 análises A–E e24 sem comentário. Todas bloqueadas. Meta: **0/3.000 aprovadas; faltam3.000**, incluindo2.000 anteriores publicáveis e1.000 inéditas validadas.54 testes de integridade. [Saldo da meta](GOAL_PROGRESS.md) · [Novo lote de cardiologia](CLINICAL_REVIEW_PMRN_BATCH_002.md). Contagens anteriores abaixo são históricas.
+
+
 **Atualização050:**97 questões estruturadas;61 comentadas/305 análises e36 sem comentário. [Novo lote clínico PMRN](CLINICAL_REVIEW_PMRN_BATCH_001.md). Corpus410 referências,zero aprovadas;contagens de checkpoints anteriores abaixo são históricas.
 
 

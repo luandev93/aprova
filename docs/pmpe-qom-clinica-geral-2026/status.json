@@ -29,15 +29,15 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Completar36 comentários clínicos PMRN remanescentes (todos os não comentados do manifesto), priorizando cardiologia/urgências com fonte atual e unicidade. Preparar38 candidatas IBFC após direitos/proveniência; parear cadernos IADES807 HUGV e Consulplan24h.61/97 questões com primeira autoria,305 análises; revisão independente e gates do edital/release ainda pendentes.",
-  "checkpoint_batch": "050",
-  "documentation_check": "PASS_LOCAL_AND_GITHUB_CI_BATCH_049",
-  "previous_checkpoint_commit": "fa6cc1f0f313524647f1a55dd93bbbcc37cae783",
+  "next_action": "Completar os24 comentários clínicos PMRN restantes. Resolver retenções Q43(versão),Q60(neurologia),Q66(tempo total de reperfusão/parecer),Q77(unicidade A/E). Ampliar questões completas IBFC com proveniência e direitos; conciliar edital e revisões independentes. Informar em cada checkpoint:0/3000 aprovadas,faltam3000;73/97 comentadas,24 sem comentário.",
+  "checkpoint_batch": "051",
+  "documentation_check": "PASS_LOCAL_CI_050_NOT_OBSERVED",
+  "previous_checkpoint_commit": "204856c173afd495d635f1106a36f76e869e7b34",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
   "corpus_consistency_check": "PASS_LOCAL",
-  "corpus_regression_tests": 52,
+  "corpus_regression_tests": 54,
   "management_references_thematically_coded": 98,
   "primary_edital_status": "AOCP_PRIMARY_ANNEX_TEXT_AND_VISUAL_COMPARED_NOT_FROZEN",
   "primary_topics_compared": 62,
@@ -100,10 +100,10 @@
   "historical_commentaries_batch": "history-review-batch-001.json",
   "historical_alternative_commentaries_drafted": 50,
   "historical_alternative_commentaries_independently_validated": 0,
-  "clinical_commentaries_drafted": 47,
+  "clinical_commentaries_drafted": 59,
   "clinical_commentaries_independently_reviewed": 0,
   "clinical_commentaries_batch": "clinical-review-batch-001.json",
-  "clinical_alternative_commentaries_drafted": 235,
+  "clinical_alternative_commentaries_drafted": 295,
   "clinical_alternative_commentaries_independently_validated": 0,
   "pmgo_medical_items_thematically_rechecked": 40,
   "pmgo_thematic_audit_file": "pmgo-thematic-audit.json",
@@ -112,7 +112,8 @@
     "clinical-review-batch-002.json",
     "clinical-review-batch-003.json",
     "clinical-review-batch-004.json",
-    "clinical-review-pmrn-batch-001.json"
+    "clinical-review-pmrn-batch-001.json",
+    "clinical-review-pmrn-batch-002.json"
   ],
   "professional_ethics_candidate_references": 1,
   "professional_ethics_review_file": "ETHICS_REVIEW.md",
@@ -136,7 +137,7 @@
   "pmrn_uploaded_objective_questions_extracted": 80,
   "pmrn_uploaded_alternatives_extracted": 400,
   "pmrn_uploaded_key_entries_matched": 80,
-  "staging_commentaries_not_drafted": 36,
+  "staging_commentaries_not_drafted": 24,
   "pmrn_staging_audit_file": "pmrn-staging-audit.json",
   "pmrn_source_extraction_file": "content/pmpe-qom-clinica-geral-2026/staging/sources/pmrn-2022-extracted.json",
   "staging_audit_files": [
@@ -151,17 +152,25 @@
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
   "ibfc_non_annulled_scope_candidates": 38,
-  "staging_commentaries_drafted": 61,
-  "staging_alternative_commentaries_drafted": 305,
+  "staging_commentaries_drafted": 73,
+  "staging_alternative_commentaries_drafted": 365,
   "public_health_commentaries_drafted": 14,
   "public_health_alternative_commentaries_drafted": 70,
   "public_health_commentaries_independently_reviewed": 0,
   "public_health_commentaries_batches": [
     "public-health-review-batch-001.json"
   ],
-  "pmrn_clinical_commentaries_drafted": 10,
-  "pmrn_clinical_alternative_commentaries_drafted": 50,
+  "pmrn_clinical_commentaries_drafted": 22,
+  "pmrn_clinical_alternative_commentaries_drafted": 110,
   "pmrn_clinical_commentaries_batches": [
-    "clinical-review-pmrn-batch-001.json"
-  ]
+    "clinical-review-pmrn-batch-001.json",
+    "clinical-review-pmrn-batch-002.json"
+  ],
+  "checkpoint_reporting": {
+    "goal_report": "GOAL_PROGRESS.md",
+    "required_user_update": "A cada checkpoint informar aprovadas/meta/faltam e preparação separada; não descontar rascunhos ou referências.",
+    "approved_goal": 3000,
+    "historical_minimum": 2000,
+    "original_minimum": 1000
+  }
 }
