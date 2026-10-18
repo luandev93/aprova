@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 18/10/2026 · checkpoint 055 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 18/10/2026 · checkpoint 056 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-135 questões completas/675 alternativas; 97 comentadas em primeira autoria e 38 comentários IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação.
+135 questões completas/675 alternativas; 107 comentadas em primeira autoria e 28 comentários clínicos IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 18/10/2026 · checkpoint 055 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Redigir os38 comentários IBFC; resolver retenções clínicas/normativas e pendências de edital, direitos e revisão independente.135 questões estruturadas,97 comentadas,38 sem comentário.0/3.000 aprovadas;faltam3.000. Conferir CI055 e preservar todos os arquivos da árvore remota.
+Concluir28 comentários clínicos IBFC e revisar as retenções; conciliar edital, direitos e revisão independente.135 estruturadas,107 comentadas,28 sem comentário.0/3.000 aprovadas;faltam3.000. Preservar árvore completa e conferir CI056.
 
 ## Histórico significativo
 
@@ -310,3 +310,10 @@ A comparação remota detectou que a árvore do checkpoint050 tinha apenas22 ent
 
 
 CI054 confirmado: ambos os jobs (checkpoint e importador Go real em dry-run) passaram em https://github.com/luandev93/aprova/actions/runs/39096268518 . A validação do novo terceiro manifesto depende do CI055.
+
+
+## Checkpoint056 — comentários SUS IBFC
+
+135 questões completas/675 alternativas; 107 comentadas em primeira autoria e 28 comentários clínicos IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação. Dez comentários e50 análises A–E integrados ao manifesto IBFC. [Relatório](PUBLIC_HEALTH_REVIEW_IBFC_BATCH_001.md).
+
+CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir resultado remoto; validação056 pendente.

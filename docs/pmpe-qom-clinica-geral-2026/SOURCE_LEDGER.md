@@ -484,3 +484,22 @@ SRC-181: [ERS/ATS ventilação não invasiva 2017](https://www.thoracic.org/stat
 SRC-182: [MS Meu SUS Digital antivenenos escorpiônicos](https://miniapps.saude.gov.br/animais-peconhentos/guia-de-vigilancia/antivenenos/acidentes-escorpionicos) — PRIMARY_PAGE_INDEXED_EXCERPTS; Indexação cita PCDT2025: grave6 ampolas; página dinâmica sem corpo na abertura direta. Conferir PCDT integral.
 
 SRC-183: [MS Acidentes por Escorpiões](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes) — PRIMARY_PAGE_INDEXED_EXCERPTS; Tabela indexada ainda registra grave4a6; divergência com guia PCDT2025 preservada.
+
+
+## Checkpoint056 — reconferência normativa IBFC
+
+SRC-184: [CNS453/2012](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2012/res0453_10_05_2012rep.html) — PRIMARY_BODY_SELECTED_SECTIONS; Diretrizes1–4; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-185: [Constituição Federal](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) — PRIMARY_BODY_SELECTED_SECTIONS; Arts194 e197; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-186: [Lei8080/1990](https://www.planalto.gov.br/ccivil_03/leis/l8080.htm) — PRIMARY_BODY_SELECTED_SECTIONS; Art2 e parágrafos; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-187: [Lei8142/1990](https://www.planalto.gov.br/ccivil_03/leis/l8142.htm) — PRIMARY_BODY_SELECTED_SECTIONS; Art1 e parágrafos; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-188: [RDC63/2011](https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html) — PRIMARY_BODY_SELECTED_SECTIONS; Arts2,3,5,6; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-189: [CNS553/2017](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2018/res0553_15_01_2018.html) — PRIMARY_BODY_SELECTED_SECTIONS; Primeira e segunda diretrizes; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-190: [Decreto7508/2011](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm) — PRIMARY_BODY_SELECTED_SECTIONS; Art2; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+SRC-191: [RDC36/2013](https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html) — PRIMARY_BODY_SELECTED_SECTIONS; Art6; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.

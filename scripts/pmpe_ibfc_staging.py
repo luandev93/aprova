@@ -23,6 +23,8 @@ def build():
             for lesson in subject['lessons']:
                 for q in lesson['questions']:
                     previous[signature(q['statement'], [{'text':o['body']} for o in q['options']])] = q['source']['question_ref']
+    reviews = {r['reference_id']: r for r in read(DOC/'public-health-review-ibfc-batch-001.json')['references']}
+    assert len(reviews)==10
     subjects = {}; records = []; seen = set(); duplicates = []
     assert len(source['objective_questions']) == 40
     for q in source['objective_questions']:
@@ -42,6 +44,12 @@ def build():
                       full_content_sha256=hashlib.sha256(sig.encode()).hexdigest(), review_status='BLOQUEADA', countable=False,
                       commentary_status='NOT_DRAFTED', independent_review='NOT_RUN', clinical_currency='PENDING' if n>=31 else 'NOT_APPLICABLE',
                       normative_currency='PENDING', current_medical_answer=None, rights_status='REVIEW_REQUIRED')
+        review = reviews.get(q['id'])
+        explanation = ''
+        if review:
+            assert review['historical_final_answer'] == answer
+            explanation = 'Comentário em revisão — gabarito histórico: '+answer+'.\n\n'+review['commentary']+'\n\n'+'\n'.join(o['letter']+') '+o['rationale'] for o in review['option_analysis'])+'\n\nRessalva: '+review['open_issue']
+            record.update(commentary_status=review['commentary_status'],open_issue=review['open_issue'],supporting_source_ids=review['supporting_source_ids'])
         records.append(record)
         if not include: continue
         official = m['topic']; subject_key = official.split('-')[0]
@@ -56,11 +64,11 @@ def build():
         if lesson is None:
             lesson = dict(title=('Complementar — ' if priority=='COMPLEMENTAR' else '')+topics[official]['text'],position=len(s['lessons'])+1,topic_keys=[tk],content_markdown='## Questões anteriores — IBFC EBSERH 2023\n\nLote editorial com respostas históricas do gabarito pós-recursos. Comentários e revisão de atualidade pendentes. Vínculo à matriz provisória PMPE; não publicado.',questions=[])
             s['lessons'].append(lesson)
-        lesson['questions'].append(dict(statement=q['statement'],explanation='',options=[dict(body=o['text'],position=i,is_correct=o['letter']==answer) for i,o in enumerate(q['options'],1)],source=dict(source_type='OFICIAL_OUTRA_BANCA',board='IBFC',exam_title='EBSERH Nacional — Edital 2/2023 — IBFC_26',organization='EBSERH',role='Médico — Clínica Médica',exam_year=2023,question_ref=q['id'],source_url=source['source_url'],definitive_answer=answer,notes=f'Caderno espelhado, página PDF{q["source_pdf_page"]}; gabarito primário pós-recursos. {m["scope_fit_candidate"]}. Direitos, clínica/normas, dificuldade, comentários e revisão independente pendentes.'),difficulty='MEDIO',review_status='BLOQUEADA',topic_keys=[tk]))
+        lesson['questions'].append(dict(statement=q['statement'],explanation=explanation,options=[dict(body=o['text'],position=i,is_correct=o['letter']==answer) for i,o in enumerate(q['options'],1)],source=dict(source_type='OFICIAL_OUTRA_BANCA',board='IBFC',exam_title='EBSERH Nacional — Edital 2/2023 — IBFC_26',organization='EBSERH',role='Médico — Clínica Médica',exam_year=2023,question_ref=q['id'],source_url=source['source_url'],definitive_answer=answer,notes=f'Caderno espelhado, página PDF{q["source_pdf_page"]}; gabarito primário pós-recursos. {m["scope_fit_candidate"]}. Direitos, clínica/normas, dificuldade, comentários e revisão independente pendentes.'),difficulty='MEDIO',review_status='BLOQUEADA',topic_keys=[tk]))
     included = [r for r in records if r['disposition']=='INCLUDED_BLOCKED']
     assert len(included)==38 and not duplicates
-    audit = dict(checkpoint='055',status='EDITORIAL_STAGING_NOT_RELEASE',records=records,
-                 summary=dict(extracted_questions=40,extracted_options=200,final_key_answers_matched=60,questions_in_manifest=38,options_in_manifest=190,annulled_excluded=2,portuguese_not_transcribed=10,institutional_law_not_transcribed=10,explicit_theme_pending_review=sum(r['priority']=='OFICIAL' for r in included),complementary_pending_review=sum(r['priority']=='COMPLEMENTAR' for r in included),commentaries_drafted=0,commentaries_not_drafted=38,approved=0),
+    audit = dict(checkpoint='056',status='EDITORIAL_STAGING_NOT_RELEASE',records=records,
+                 summary=dict(extracted_questions=40,extracted_options=200,final_key_answers_matched=60,questions_in_manifest=38,options_in_manifest=190,annulled_excluded=2,portuguese_not_transcribed=10,institutional_law_not_transcribed=10,explicit_theme_pending_review=sum(r['priority']=='OFICIAL' for r in included),complementary_pending_review=sum(r['priority']=='COMPLEMENTAR' for r in included),commentaries_drafted=10,commentaries_not_drafted=28,approved=0),
                  deduplication=dict(method='Normalized statement plus unordered alternatives; compared with all97 existing manifest questions',exact_duplicates=duplicates,near_duplicates_review='NOT_RUN'),database_import='NOT_RUN',published=False)
     manifest = dict(schema_version=3,course=dict(title='PMPE QOM — Lote editorial IBFC EBSERH 2023',slug='pmpe-qom-clinica-geral-2026-ibfc-editorial',description='Questões anteriores vinculadas à matriz provisória. Gabarito histórico; conteúdo não aprovado.',is_published=False),subjects=list(subjects.values()))
     return {STAGING/'ibfc-2023.json':manifest,DOC/'ibfc-staging-audit.json':audit}

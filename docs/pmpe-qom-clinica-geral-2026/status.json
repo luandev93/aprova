@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Redigir os38 comentários IBFC; resolver retenções clínicas/normativas e pendências de edital, direitos e revisão independente.135 questões estruturadas,97 comentadas,38 sem comentário.0/3.000 aprovadas;faltam3.000. Conferir CI055 e preservar todos os arquivos da árvore remota.",
-  "checkpoint_batch": "055",
-  "documentation_check": "PASS_LOCAL_CI_054_SUCCESS_CI_055_PENDING",
-  "previous_checkpoint_commit": "f12dc5975771cd861ffbbee5d1675060ca6788ea",
+  "next_action": "Concluir28 comentários clínicos IBFC e revisar as retenções; conciliar edital, direitos e revisão independente.135 estruturadas,107 comentadas,28 sem comentário.0/3.000 aprovadas;faltam3.000. Preservar árvore completa e conferir CI056.",
+  "checkpoint_batch": "056",
+  "documentation_check": "PASS_LOCAL_CI_055_SUCCESS_CI_056_PENDING",
+  "previous_checkpoint_commit": "d2b9b54d9ce987f5424726f480df2f9756c65098",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -140,7 +140,7 @@
   "pmrn_uploaded_objective_questions_extracted": 80,
   "pmrn_uploaded_alternatives_extracted": 400,
   "pmrn_uploaded_key_entries_matched": 80,
-  "staging_commentaries_not_drafted": 38,
+  "staging_commentaries_not_drafted": 28,
   "pmrn_staging_audit_file": "pmrn-staging-audit.json",
   "pmrn_source_extraction_file": "content/pmpe-qom-clinica-geral-2026/staging/sources/pmrn-2022-extracted.json",
   "staging_audit_files": [
@@ -156,13 +156,14 @@
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
   "ibfc_non_annulled_scope_candidates": 38,
-  "staging_commentaries_drafted": 97,
-  "staging_alternative_commentaries_drafted": 485,
-  "public_health_commentaries_drafted": 14,
-  "public_health_alternative_commentaries_drafted": 70,
+  "staging_commentaries_drafted": 107,
+  "staging_alternative_commentaries_drafted": 535,
+  "public_health_commentaries_drafted": 24,
+  "public_health_alternative_commentaries_drafted": 120,
   "public_health_commentaries_independently_reviewed": 0,
   "public_health_commentaries_batches": [
-    "public-health-review-batch-001.json"
+    "public-health-review-batch-001.json",
+    "public-health-review-ibfc-batch-001.json"
   ],
   "pmrn_clinical_commentaries_drafted": 46,
   "pmrn_clinical_alternative_commentaries_drafted": 230,
@@ -181,5 +182,6 @@
   },
   "ibfc_staging_questions": 38,
   "ibfc_extracted_questions": 40,
-  "ibfc_extracted_options": 200
+  "ibfc_extracted_options": 200,
+  "ibfc_commentaries_drafted": 10
 }
