@@ -1,5 +1,7 @@
 # Bancas complementares — pesquisa048
 
+**Atualização055:** 135 questões completas/675 alternativas; 97 comentadas em primeira autoria e 38 comentários IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação. [Novo lote](IBFC_STAGING.md). Contagens anteriores abaixo são históricas.
+
 O usuário autorizou ampliar a coleta para IBFC, Instituto Consulplan e IADES em17/10/2026. AOCP continua referência prioritária. As outras bancas servem para temas aderentes e lacunas; equivalência estatística de estilo, dificuldade e frequência ainda não foi calibrada.
 
 [Registro estruturado](expanded-boards-research.json).

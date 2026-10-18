@@ -21,7 +21,7 @@
       57
     ],
     "scope_candidates_not_annulled": 38,
-    "full_text_in_import_manifest": false,
+    "full_text_in_import_manifest": true,
     "records": [
       {
         "reference_id": "EBSERH-IBFC-2023-CM-Q001",
@@ -623,7 +623,9 @@
         "historical_symbol": "C",
         "annulled": false
       }
-    ]
+    ],
+    "full_text_manifest": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+    "full_text_checkpoint": "055"
   },
   "leads": [
     {

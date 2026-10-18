@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Validar CI da árvore restaurada; estruturar 38 candidatas IBFC. 97/97 comentadas em primeira autoria. 0/3.000 aprovadas; faltam 3.000. Revisões independentes, edital e direitos pendentes.",
-  "checkpoint_batch": "054",
-  "documentation_check": "PASS_LOCAL_REMOTE_TREE_RESTORED_CI_PENDING",
-  "previous_checkpoint_commit": "1180a375253f31795a2f11665eb7ad69d7755c4d",
+  "next_action": "Redigir os38 comentários IBFC; resolver retenções clínicas/normativas e pendências de edital, direitos e revisão independente.135 questões estruturadas,97 comentadas,38 sem comentário.0/3.000 aprovadas;faltam3.000. Conferir CI055 e preservar todos os arquivos da árvore remota.",
+  "checkpoint_batch": "055",
+  "documentation_check": "PASS_LOCAL_CI_054_SUCCESS_CI_055_PENDING",
+  "previous_checkpoint_commit": "f12dc5975771cd861ffbbee5d1675060ca6788ea",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -124,27 +124,29 @@
   "uploaded_pdf_unique_objective_questions_extracted": 50,
   "uploaded_pdf_unique_discursive_questions_extracted": 1,
   "uploaded_pdf_extraction_manifest": "pmgo-upload-extraction.json",
-  "staging_questions": 97,
-  "staging_options": 485,
-  "staging_explicit_theme_questions": 73,
-  "staging_complementary_questions": 24,
+  "staging_questions": 135,
+  "staging_options": 675,
+  "staging_explicit_theme_questions": 104,
+  "staging_complementary_questions": 31,
   "staging_review_status": "ALL_BLOCKED",
   "staging_database_import": "NOT_RUN",
   "uploaded_answer_key_entries_matched": 50,
   "staging_manifests": [
     "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
-    "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json"
+    "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+    "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json"
   ],
   "pmrn_staging_questions": 60,
   "pmrn_uploaded_objective_questions_extracted": 80,
   "pmrn_uploaded_alternatives_extracted": 400,
   "pmrn_uploaded_key_entries_matched": 80,
-  "staging_commentaries_not_drafted": 0,
+  "staging_commentaries_not_drafted": 38,
   "pmrn_staging_audit_file": "pmrn-staging-audit.json",
   "pmrn_source_extraction_file": "content/pmpe-qom-clinica-geral-2026/staging/sources/pmrn-2022-extracted.json",
   "staging_audit_files": [
     "pmgo-staging-audit.json",
-    "pmrn-staging-audit.json"
+    "pmrn-staging-audit.json",
+    "ibfc-staging-audit.json"
   ],
   "expanded_boards_authorized": [
     "IBFC",
@@ -176,5 +178,8 @@
     "approved_goal": 3000,
     "historical_minimum": 2000,
     "original_minimum": 1000
-  }
+  },
+  "ibfc_staging_questions": 38,
+  "ibfc_extracted_questions": 40,
+  "ibfc_extracted_options": 200
 }

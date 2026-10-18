@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 18/10/2026 · checkpoint 054 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 18/10/2026 · checkpoint 055 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-97 questões completas/485 alternativas; 97 comentadas em primeira autoria, 485 análises A–E e nenhuma sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam 3.000**. Anteriores 0/2.000, inéditas 0/1.000. 54 testes de integridade.
+135 questões completas/675 alternativas; 97 comentadas em primeira autoria e 38 comentários IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 18/10/2026 · checkpoint 054 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Validar CI da árvore restaurada; estruturar 38 candidatas IBFC. 97/97 comentadas em primeira autoria. 0/3.000 aprovadas; faltam 3.000. Revisões independentes, edital e direitos pendentes.
+Redigir os38 comentários IBFC; resolver retenções clínicas/normativas e pendências de edital, direitos e revisão independente.135 questões estruturadas,97 comentadas,38 sem comentário.0/3.000 aprovadas;faltam3.000. Conferir CI055 e preservar todos os arquivos da árvore remota.
 
 ## Histórico significativo
 
@@ -302,3 +302,11 @@ Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 a
 A comparação remota detectou que a árvore do checkpoint050 tinha apenas22 entradas, contra4541 no049. Os checkpoints seguintes herdaram a perda de arquivos; a suíte local não detectava a divergência. Restaurados os arquivos do049 por SHA, preservando todos os blobs presentes no053. União conferida:3781 blobs, incluindo aplicação, workflow e dados prévios. Nenhuma publicação ou gravação no banco.
 
 97 questões estruturadas e comentadas; **0/3.000 aprovadas; faltam3.000**. CI remoto será verificado após salvar; testes locais não substituem essa verificação. [Auditoria](REMOTE_TREE_RECOVERY.md).
+
+
+## Checkpoint055 — questões IBFC completas
+
+135 questões completas/675 alternativas; 97 comentadas em primeira autoria e 38 comentários IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação. [Auditoria IBFC](IBFC_STAGING.md). Extraídas40 questões com200 alternativas;38 incluídas,2 anuladas excluídas.60 respostas do definitivo primário reconciliadas. Nenhuma duplicata exata contra97 questões prévias.
+
+
+CI054 confirmado: ambos os jobs (checkpoint e importador Go real em dry-run) passaram em https://github.com/luandev93/aprova/actions/runs/39096268518 . A validação do novo terceiro manifesto depende do CI055.

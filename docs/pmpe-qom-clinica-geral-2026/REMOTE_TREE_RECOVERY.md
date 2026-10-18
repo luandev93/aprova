@@ -21,3 +21,6 @@ Antes de mover a referência, comparar a árvore candidata com o pai: nenhum arq
 ## Saldo
 
 97 questões estruturadas e comentadas,0/3000 aprovadas; faltam3000. Recuperação técnica não aprova conteúdo nem constitui deploy.
+
+
+CI054 confirmado: ambos os jobs (checkpoint e importador Go real em dry-run) passaram em https://github.com/luandev93/aprova/actions/runs/39096268518 . A validação do novo terceiro manifesto depende do CI055.
