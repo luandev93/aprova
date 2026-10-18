@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 17/10/2026 · checkpoint 051 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 17/10/2026 · checkpoint 052 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-97 questões completas/485 alternativas;73 comentadas em primeira autoria,365 análises A–E e24 sem comentário. Todas bloqueadas. Meta: **0/3.000 aprovadas; faltam3.000**, incluindo2.000 anteriores publicáveis e1.000 inéditas validadas.54 testes de integridade.
+97 questões completas/485 alternativas;85 comentadas em primeira autoria,425 análises A–E e12 sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam3.000**. Anteriores0/2.000,inéditas0/1.000.54 testes de integridade.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 17/10/2026 · checkpoint 051 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Completar os24 comentários clínicos PMRN restantes. Resolver retenções Q43(versão),Q60(neurologia),Q66(tempo total de reperfusão/parecer),Q77(unicidade A/E). Ampliar questões completas IBFC com proveniência e direitos; conciliar edital e revisões independentes. Informar em cada checkpoint:0/3000 aprovadas,faltam3000;73/97 comentadas,24 sem comentário.
+Completar12 comentários PMRN:Q33/35/37/41/42/45/46/64/68/70/75/76. Depois priorizar revisão de retenções e ampliar textos completos IBFC com proveniência. Conciliar edital e revisões independentes. A cada checkpoint informar0/3000 aprovadas,faltam3000;85/97 comentadas,12 pendentes. CI050/051 não observado; último confirmado049.
 
 ## Histórico significativo
 
@@ -286,3 +286,7 @@ Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 a
 [Saldo derivado da meta](GOAL_PROGRESS.md): **0/3.000 aprovadas; faltam3.000**. Em preparação:97 questões completas,73 comentadas,24 sem comentário. Anteriores0/2.000; inéditas0/1.000. Essa linha deve aparecer em cada atualização ao usuário.
 
 [12 comentários/60 análises novos](CLINICAL_REVIEW_PMRN_BATCH_002.md) integrados:Q43/44/48/50/51/52/53/60/65/66/77/79. Gabaritos históricos preservados; nenhuma revisão independente ou importação de banco. CI050 ainda não observado; não confundir com CI049 aprovado. Relatório de saldo gerado automaticamente e verificado junto aos demais indicadores.
+
+## Checkpoint052 — urgências e saldo
+
+[12 comentários/60 análises novos](CLINICAL_REVIEW_PMRN_BATCH_003.md) integrados,Q47/49/55/56/57/58/59/67/69/71/72/74. **0/3.000 aprovadas; faltam3.000**.97 estruturadas,85 comentadas,12 sem comentário. [Relatório automático](GOAL_PROGRESS.md). Fontes parciais e históricas explicitadas; retenções Q56/59/67 registradas. Não houve aprovação independente,importação ou publicação. CI051 não observado.

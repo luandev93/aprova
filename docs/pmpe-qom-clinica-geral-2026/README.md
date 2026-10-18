@@ -1,5 +1,8 @@
 # APROVA · PMPE QOM
 
+**Atualização052:** 97 questões completas/485 alternativas;85 comentadas em primeira autoria,425 análises A–E e12 sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam3.000**. Anteriores0/2.000,inéditas0/1.000.54 testes de integridade. [Saldo da meta](GOAL_PROGRESS.md) · [Novo lote](CLINICAL_REVIEW_PMRN_BATCH_003.md). Contagens abaixo são históricas.
+
+
 **Atualização051:** 97 questões completas/485 alternativas;73 comentadas em primeira autoria,365 análises A–E e24 sem comentário. Todas bloqueadas. Meta: **0/3.000 aprovadas; faltam3.000**, incluindo2.000 anteriores publicáveis e1.000 inéditas validadas.54 testes de integridade. [Saldo da meta](GOAL_PROGRESS.md) · [Novo lote de cardiologia](CLINICAL_REVIEW_PMRN_BATCH_002.md). Contagens anteriores abaixo são históricas.
 
 

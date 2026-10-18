@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Completar os24 comentários clínicos PMRN restantes. Resolver retenções Q43(versão),Q60(neurologia),Q66(tempo total de reperfusão/parecer),Q77(unicidade A/E). Ampliar questões completas IBFC com proveniência e direitos; conciliar edital e revisões independentes. Informar em cada checkpoint:0/3000 aprovadas,faltam3000;73/97 comentadas,24 sem comentário.",
-  "checkpoint_batch": "051",
-  "documentation_check": "PASS_LOCAL_CI_050_NOT_OBSERVED",
-  "previous_checkpoint_commit": "204856c173afd495d635f1106a36f76e869e7b34",
+  "next_action": "Completar12 comentários PMRN:Q33/35/37/41/42/45/46/64/68/70/75/76. Depois priorizar revisão de retenções e ampliar textos completos IBFC com proveniência. Conciliar edital e revisões independentes. A cada checkpoint informar0/3000 aprovadas,faltam3000;85/97 comentadas,12 pendentes. CI050/051 não observado; último confirmado049.",
+  "checkpoint_batch": "052",
+  "documentation_check": "PASS_LOCAL_CI_051_NOT_OBSERVED",
+  "previous_checkpoint_commit": "ebac7b9d28a640fb2ba10cd0ec0e4948029a6673",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -100,10 +100,10 @@
   "historical_commentaries_batch": "history-review-batch-001.json",
   "historical_alternative_commentaries_drafted": 50,
   "historical_alternative_commentaries_independently_validated": 0,
-  "clinical_commentaries_drafted": 59,
+  "clinical_commentaries_drafted": 71,
   "clinical_commentaries_independently_reviewed": 0,
   "clinical_commentaries_batch": "clinical-review-batch-001.json",
-  "clinical_alternative_commentaries_drafted": 295,
+  "clinical_alternative_commentaries_drafted": 355,
   "clinical_alternative_commentaries_independently_validated": 0,
   "pmgo_medical_items_thematically_rechecked": 40,
   "pmgo_thematic_audit_file": "pmgo-thematic-audit.json",
@@ -113,7 +113,8 @@
     "clinical-review-batch-003.json",
     "clinical-review-batch-004.json",
     "clinical-review-pmrn-batch-001.json",
-    "clinical-review-pmrn-batch-002.json"
+    "clinical-review-pmrn-batch-002.json",
+    "clinical-review-pmrn-batch-003.json"
   ],
   "professional_ethics_candidate_references": 1,
   "professional_ethics_review_file": "ETHICS_REVIEW.md",
@@ -137,7 +138,7 @@
   "pmrn_uploaded_objective_questions_extracted": 80,
   "pmrn_uploaded_alternatives_extracted": 400,
   "pmrn_uploaded_key_entries_matched": 80,
-  "staging_commentaries_not_drafted": 24,
+  "staging_commentaries_not_drafted": 12,
   "pmrn_staging_audit_file": "pmrn-staging-audit.json",
   "pmrn_source_extraction_file": "content/pmpe-qom-clinica-geral-2026/staging/sources/pmrn-2022-extracted.json",
   "staging_audit_files": [
@@ -152,19 +153,20 @@
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
   "ibfc_non_annulled_scope_candidates": 38,
-  "staging_commentaries_drafted": 73,
-  "staging_alternative_commentaries_drafted": 365,
+  "staging_commentaries_drafted": 85,
+  "staging_alternative_commentaries_drafted": 425,
   "public_health_commentaries_drafted": 14,
   "public_health_alternative_commentaries_drafted": 70,
   "public_health_commentaries_independently_reviewed": 0,
   "public_health_commentaries_batches": [
     "public-health-review-batch-001.json"
   ],
-  "pmrn_clinical_commentaries_drafted": 22,
-  "pmrn_clinical_alternative_commentaries_drafted": 110,
+  "pmrn_clinical_commentaries_drafted": 34,
+  "pmrn_clinical_alternative_commentaries_drafted": 170,
   "pmrn_clinical_commentaries_batches": [
     "clinical-review-pmrn-batch-001.json",
-    "clinical-review-pmrn-batch-002.json"
+    "clinical-review-pmrn-batch-002.json",
+    "clinical-review-pmrn-batch-003.json"
   ],
   "checkpoint_reporting": {
     "goal_report": "GOAL_PROGRESS.md",

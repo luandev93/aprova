@@ -1,0 +1,821 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-PMRN-003",
+  "checkpoint": "052",
+  "checked_at": "2026-10-17",
+  "question_count": 12,
+  "commentaries_drafted": 12,
+  "alternative_commentaries_drafted": 60,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "booklet_source_id": "SRC-106",
+  "booklet_primary_verified": false,
+  "final_key_source_id": "SRC-108",
+  "references": [
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q047",
+      "topic_candidate": "CE-01",
+      "title": "Anafilaxia: prioridade da adrenalina intramuscular",
+      "booklet_page": 12,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_EMERGENCY_REVIEW_PENDING",
+      "commentary": "Urticária acompanhada de broncoespasmo e hipoxemia após uma refeição sugere anafilaxia, mesmo sem hipotensão. C é a resposta histórica porque inclui adrenalina intramuscular, medida de primeira linha, além do suporte respiratório e da monitorização. Anti-histamínico e corticoide não substituem adrenalina. A questão não especifica dose, local de aplicação ou resposta às medidas iniciais; esses elementos e o tempo de observação precisam de avaliação clínica.",
+      "open_issue": "Revisar gravidade, dose por peso e medidas de suporte; não transformar o fluxo de oxigênio da alternativa em regra universal.",
+      "supporting_source_ids": [
+        "SRC-160"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Anti-histamínico isolado não aborda adequadamente o comprometimento respiratório da anafilaxia.",
+          "supporting_source_ids": [
+            "SRC-160"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui adjuvantes e oxigênio, mas omite adrenalina, o tratamento de primeira linha.",
+          "supporting_source_ids": [
+            "SRC-160"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a opção que reúne adrenalina IM e suporte na apresentação descrita.",
+          "supporting_source_ids": [
+            "SRC-160"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A investigação não deve adiar o tratamento da anafilaxia provável.",
+          "supporting_source_ids": [
+            "SRC-160"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Broncodilatador pode ser adjuvante, mas o conjunto omite adrenalina.",
+          "supporting_source_ids": [
+            "SRC-160"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q049",
+      "topic_candidate": "CE-03",
+      "title": "TEP: instabilidade e decisão de reperfusão",
+      "booklet_page": 12,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_HIGH_RISK_PE_CURRENT_CLASSIFICATION_PENDING",
+      "commentary": "E é a resposta histórica: falência ventricular direita com instabilidade hemodinâmica caracteriza apresentação de alto risco e demanda avaliar reperfusão. Troponina ou hipoxemia isoladas não tornam a trombólise obrigatória. O padrão S1-Q3-T3 sugere sobrecarga direita, mas não confirma TEP por si. Câncer, risco hemorrágico, contraindicações e alternativas de reperfusão devem entrar na decisão. A classificação AHA/ACC2026 exige conciliação com a terminologia antiga do item.",
+      "open_issue": "Confirmar diagnóstico, contraindicações e estratégia de reperfusão; revisar classificação contemporânea sem presumir trombólise para qualquer disfunção de VD.",
+      "supporting_source_ids": [
+        "SRC-166"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Troponina elevada integra estratificação de risco; isoladamente não impõe trombólise.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hemoptise e dessaturação não bastam para estabelecer benefício líquido de trombólise.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hipoxemia sozinha não define a indicação.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Dor refratária não substitui critérios de gravidade e avaliação hemodinâmica.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o conjunto de maior gravidade entre as opções; a decisão exige avaliação de contraindicações e alternativas.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q055",
+      "topic_candidate": "CE-05",
+      "title": "Cálculo ureteral com sinais infecciosos: controle do foco",
+      "booklet_page": 14,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_UROLOGICAL_EMERGENCY_REVIEW_PENDING",
+      "commentary": "Febre alta e calafrios associados a cálculo ureteral e oligúria levantam suspeita de infecção com obstrução. E é a resposta histórica mais segura: avaliação hospitalar, culturas, antibiótico e descompressão quando confirmada a obstrução infectada. O pequeno tamanho do cálculo não elimina o risco. Drenar o sistema e retirar definitivamente o cálculo são decisões distintas; a EAU orienta adiar o tratamento definitivo até controlar a infecção.",
+      "open_issue": "Conferir evidência de obstrução, função renal, sepse e forma de drenagem; não interpretar desobstrução como retirada definitiva imediata obrigatória.",
+      "supporting_source_ids": [
+        "SRC-121"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Analgesia e terapia expulsiva ambulatorial não contemplam o risco infeccioso descrito.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antibiótico oral ambulatorial não resolve um possível foco obstruído infectado.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Acrescentar tansulosina não controla o risco de obstrução infectada.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Culturas são úteis, mas não substituem avaliação hospitalar e controle do foco.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reúne os componentes históricos adequados à suspeita de emergência urológica.",
+          "supporting_source_ids": [
+            "SRC-121"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q056",
+      "topic_candidate": "CE-04",
+      "title": "Suspeita de apendicite: tratamento e confirmação",
+      "booklet_page": 14,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_IMAGING_AND_PATIENT_SELECTION",
+      "commentary": "A é a letra histórica: a apresentação é altamente sugestiva de apendicite. Contudo, a escolha entre imagem, cirurgia e manejo não operatório depende do risco clínico e da avaliação cirúrgica. A diretriz WSES edição2025 reconhece o papel de escores e imagem, além de antibióticos em pacientes selecionados com doença não complicada. O item antigo não deve ensinar que toda suspeita clínica dispensa imagem ou exige apendicectomia sem avaliação adicional.",
+      "open_issue": "Rever indicação de imagem e risco de complicação; esclarecer o pressuposto de diagnóstico estabelecido antes da liberação.",
+      "supporting_source_ids": [
+        "SRC-167"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o tratamento cirúrgico histórico pretendido, condicionado à avaliação diagnóstica e cirúrgica.",
+          "supporting_source_ids": [
+            "SRC-167"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode contribuir para a avaliação em situações selecionadas; não é universalmente inadequada.",
+          "supporting_source_ids": [
+            "SRC-167"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode ser necessária conforme risco e dúvida diagnóstica; a ausência de imagem exige contextualização.",
+          "supporting_source_ids": [
+            "SRC-167"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Alta ambulatorial não aborda adequadamente a suspeita de abdome agudo descrita.",
+          "supporting_source_ids": [
+            "SRC-167"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Adiar investigação por48h não se sustenta como rotina nesse quadro.",
+          "supporting_source_ids": [
+            "SRC-167"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q057",
+      "topic_candidate": "CE-17",
+      "title": "Trauma craniano: coleção em crescente",
+      "booklet_page": 14,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_IMAGING_PATTERN_REVIEW_PENDING",
+      "commentary": "B é a resposta histórica. Uma coleção extra-axial em crescente acompanhando a convexidade é o padrão clássico de hematoma subdural. A forma ajuda a reconhecer o compartimento, mas não define sozinha idade, volume ou necessidade de cirurgia. A gravidade depende da avaliação neurológica e dos demais achados tomográficos, como efeito de massa; o enunciado fornece somente a descrição básica.",
+      "open_issue": "Conferir morfologia e interpretação do exame; não derivar conduta neurocirúrgica apenas da palavra crescente.",
+      "supporting_source_ids": [
+        "SRC-168"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O epidural tem classicamente configuração lentiforme, não a crescente descrita.",
+          "supporting_source_ids": [
+            "SRC-168"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o compartimento mais compatível com a morfologia apresentada.",
+          "supporting_source_ids": [
+            "SRC-168"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Subgaleal é extracraniano, fora do espaço intracraniano descrito.",
+          "supporting_source_ids": [
+            "SRC-168"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hemorragia subaracnoide ocupa sulcos/cisternas, padrão distinto da coleção em crescente.",
+          "supporting_source_ids": [
+            "SRC-168"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Intraparenquimatoso está no tecido encefálico, não é o compartimento sugerido.",
+          "supporting_source_ids": [
+            "SRC-168"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q058",
+      "topic_candidate": "CE-05",
+      "title": "Retenção urinária aguda: alívio inicial",
+      "booklet_page": 14,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_INITIAL_MANAGEMENT_REVIEW_PENDING",
+      "commentary": "Massa hipogástrica dolorosa e sintomas obstrutivos prévios sugerem globo vesical por retenção urinária aguda. C é a resposta histórica: descompressão por cateterismo vesical, se a via uretral for segura. A avaliação da causa, da função renal e de possíveis complicações continua após o alívio. A descrição prostática sugere aumento benigno, mas não exclui todos os diagnósticos nem dispensa acompanhamento.",
+      "open_issue": "Conferir contraindicações ou dificuldade de acesso uretral e necessidade de drenagem alternativa; não prescrever duração de sondagem sem avaliação.",
+      "supporting_source_ids": [
+        "SRC-162"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Drenagem suprapúbica pode ser necessária quando a via uretral não é viável; não é a primeira opção automática neste caso.",
+          "supporting_source_ids": [
+            "SRC-162"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Exames são úteis, mas não devem retardar o alívio da retenção dolorosa.",
+          "supporting_source_ids": [
+            "SRC-162"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Corresponde à medida inicial pretendida, respeitando segurança da via uretral.",
+          "supporting_source_ids": [
+            "SRC-162"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há descrição suficiente de prostatite para indicar antibiótico como primeira medida.",
+          "supporting_source_ids": [
+            "SRC-162"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Imagem pode ajudar depois; não substitui a descompressão inicial da retenção evidente.",
+          "supporting_source_ids": [
+            "SRC-162"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q059",
+      "topic_candidate": "CE-03",
+      "title": "Pneumotórax hipertensivo: descompressão e técnica",
+      "booklet_page": 14,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_DECOMPRESSION_TECHNIQUE_CONTEXT",
+      "commentary": "A é a letra histórica. Hipoxemia grave, ausência unilateral de murmúrio, hipertimpanismo e turgência jugular após trauma sugerem pneumotórax hipertensivo. A prioridade é descomprimir sem aguardar radiografia diante de comprometimento respiratório grave. Entretanto, toracocentese é termo pouco específico, e a técnica depende do cenário e da equipe. O NICE descreve toracostomia aberta seguida de dreno no ambiente hospitalar; por isso, a oposição A/C requer contexto.",
+      "open_issue": "Retenção: especificar se A significa descompressão por agulha e conciliar cenário pré-hospitalar/hospitalar, técnica e sequência de drenagem.",
+      "supporting_source_ids": [
+        "SRC-161"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Representa a descompressão inicial por agulha na leitura histórica, mas o termo e a técnica precisam de esclarecimento.",
+          "supporting_source_ids": [
+            "SRC-161"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não trata a pressão pleural responsável pelo quadro.",
+          "supporting_source_ids": [
+            "SRC-161"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É tratamento definitivo relevante; sua relação temporal com a descompressão depende da técnica disponível.",
+          "supporting_source_ids": [
+            "SRC-161"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Imagem não deve atrasar a descompressão em comprometimento respiratório grave.",
+          "supporting_source_ids": [
+            "SRC-161"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Via aérea pode exigir suporte, mas não substitui descompressão pleural e pode agravar a fisiologia se isolada.",
+          "supporting_source_ids": [
+            "SRC-161"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q067",
+      "topic_candidate": "CE-01",
+      "title": "Fratura exposta: classificação e profilaxia",
+      "booklet_page": 16,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_SOFT_TISSUE_CLASSIFICATION",
+      "commentary": "D é a resposta histórica: o corte de1,4cm foi interpretado como tipoII e cefazolina EV como profilaxia inicial. A classificação de Gustilo não depende apenas do comprimento da ferida: energia, contaminação, descolamento e lesão de partes moles importam. É necessária avaliação ortopédica, incluindo limpeza cirúrgica e proteção antitetânica conforme indicação; cefazolina isoladamente não resume todo o manejo.",
+      "open_issue": "Retenção: confirmar comunicação da ferida com a fratura e extensão de dano/contaminação; revisar classificação final e protocolo antimicrobiano local.",
+      "supporting_source_ids": [
+        "SRC-165"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fratura exposta exige prevenção de infecção; a opção omite esse cuidado.",
+          "supporting_source_ids": [
+            "SRC-165"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece o grau pretendido, mas nega indevidamente profilaxia antimicrobiana.",
+          "supporting_source_ids": [
+            "SRC-165"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui um fármaco historicamente usado, mas a classificaçãoI não corresponde à interpretação pretendida para1,4cm.",
+          "supporting_source_ids": [
+            "SRC-165"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a letra histórica, condicionada à ausência de dano mais grave de partes moles.",
+          "supporting_source_ids": [
+            "SRC-165"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "TipoIII exige avaliar gravidade e energia do trauma; não pode ser confirmado ou afastado só pelo tamanho do corte.",
+          "supporting_source_ids": [
+            "SRC-165"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q069",
+      "topic_candidate": "CE-03",
+      "title": "Oxigênio domiciliar na DPOC: hipoxemia em estabilidade",
+      "booklet_page": 17,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_STABLE_HYPOXEMIA_CRITERIA_REVIEW_PENDING",
+      "commentary": "B é a resposta histórica: hipoxemia importante em ar ambiente, com PaO2≤55mmHg ou saturação≤88%, é um dos critérios clássicos para oxigenoterapia de longa duração em DPOC estável. A indicação exige contexto de estabilidade, confirmação adequada e reavaliação, e não se baseia apenas em dispneia ou número de exacerbações. A ATS2020 corrobora esses limites; a conciliação integral com o GOLD2026 continua pendente.",
+      "open_issue": "Rever método de saturação, repetição/estabilidade e critérios adicionais; não confundir valor durante exacerbação com indicação domiciliar definitiva.",
+      "supporting_source_ids": [
+        "SRC-169",
+        "SRC-120"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "CAT mede sintomas; sozinho não comprova hipoxemia para indicação de oxigênio de longa duração.",
+          "supporting_source_ids": [
+            "SRC-169",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Contém o critério clássico de hipoxemia importante em ar ambiente, com condições de confirmação a acrescentar.",
+          "supporting_source_ids": [
+            "SRC-169",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Exacerbações frequentes não substituem critérios de hipoxemia.",
+          "supporting_source_ids": [
+            "SRC-169",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A aferição sob oxigênio não é equivalente à avaliação basal em ar ambiente pretendida.",
+          "supporting_source_ids": [
+            "SRC-169",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Os limites descritos não correspondem ao critério clássico adicional para policitemia/cor pulmonale.",
+          "supporting_source_ids": [
+            "SRC-169",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q071",
+      "topic_candidate": "CE-19",
+      "title": "Abstinência alcoólica: tratamento da síndrome",
+      "booklet_page": 17,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_WITHDRAWAL_DIFFERENTIAL_REVIEW_PENDING",
+      "commentary": "B é a resposta histórica. Tremor, hiperatividade autonômica e alterações perceptivas após interrupção do consumo sustentam abstinência alcoólica. Benzodiazepínicos são a classe de primeira linha na diretriz ASAM; escolha, dose e monitorização dependem da gravidade e de comorbidades. Como houve trauma e confusão, é preciso manter o diferencial e avaliar suporte, tiamina e distúrbios metabólicos. O tempo isolado não basta para rotular delirium tremens.",
+      "open_issue": "Conferir gravidade, avaliação neurológica pós-trauma, função hepática e protocolo monitorado; não derivar dose de diazepam do gabarito.",
+      "supporting_source_ids": [
+        "SRC-164"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reduzir a PA isoladamente não trata o mecanismo da abstinência.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o fármaco da classe de primeira linha pretendida, com uso dependente de avaliação e monitorização.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode modificar sinais autonômicos, mas não substitui tratamento da abstinência nem previne sozinho suas complicações.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antipsicótico pode ter papel adjuvante em situações específicas; não substitui benzodiazepínico como monoterapia padrão.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não corresponde à primeira linha de tratamento da abstinência descrita.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q072",
+      "topic_candidate": "CE-17",
+      "title": "AVC isquêmico em janela: elegibilidade para reperfusão",
+      "booklet_page": 17,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_REPERFUSION_ELIGIBILITY_REVIEW_PENDING",
+      "commentary": "A é a resposta histórica: déficit focal incapacitante com quatro horas de evolução e TC sem hemorragia permite considerar trombólise, se os critérios de elegibilidade forem atendidos. TC inicial normal não exclui isquemia. É preciso confirmar o último momento bem, glicemia, uso de anticoagulantes, contraindicações e tempo real até o tratamento, além de investigar oclusão de grande vaso sem atraso indevido. A AHA/ASA2026 também contempla tenecteplase na janela de4,5h; alteplase não é a única opção contemporânea.",
+      "open_issue": "Completar critérios clínicos e de segurança; não interpretar apenas o relógio e a TC como autorização automática de trombólise.",
+      "supporting_source_ids": [
+        "SRC-170",
+        "SRC-130"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a opção de reperfusão histórica compatível com paciente elegível na janela.",
+          "supporting_source_ids": [
+            "SRC-170",
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Dupla antiagregação não substitui trombólise em todo déficit incapacitante elegível.",
+          "supporting_source_ids": [
+            "SRC-170",
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ressonância não é requisito universal que deva atrasar a reperfusão nessa janela.",
+          "supporting_source_ids": [
+            "SRC-170",
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A redação não organiza de forma adequada a decisão de elegibilidade; observação isolada não responde ao quadro.",
+          "supporting_source_ids": [
+            "SRC-170",
+            "SRC-130"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nega trombólise sem apresentar contraindicação suficiente no enunciado.",
+          "supporting_source_ids": [
+            "SRC-170",
+            "SRC-130"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q074",
+      "topic_candidate": "CE-18",
+      "title": "Encefalite temporal: hipótese herpética e tratamento empírico",
+      "booklet_page": 18,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_ENCEPHALITIS_DIAGNOSIS_REVIEW_PENDING",
+      "commentary": "B é a resposta histórica. Febre, alterações comportamentais, crise convulsiva e envolvimento temporal/insular sugerem encefalite por HSV. A hipótese justifica aciclovir intravenoso empírico enquanto se investiga, mas os achados não confirmam o agente; a avaliação inclui exames apropriados, como PCR liquórico quando indicado. Função renal e monitorização importam. A diretriz IDSA consultada é de2008; sua idade e a atualização do manejo precisam ficar explícitas.",
+      "open_issue": "Completar referências atuais, critérios de PCR/repetição, dose e segurança renal; não tomar a distribuição tomográfica como confirmação etiológica.",
+      "supporting_source_ids": [
+        "SRC-163"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O padrão de encefalite temporal não é o mais típico para meningite meningocócica.",
+          "supporting_source_ids": [
+            "SRC-163"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a hipótese etiológica e o tratamento empírico histórico mais compatíveis.",
+          "supporting_source_ids": [
+            "SRC-163"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O quadro não estabelece etiologia fúngica para justificar esse tratamento específico.",
+          "supporting_source_ids": [
+            "SRC-163"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há confirmação de tuberculose; a hipótese precisa de critérios adicionais.",
+          "supporting_source_ids": [
+            "SRC-163"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A TC descrita não demonstra hemorragia que sustente esse diagnóstico.",
+          "supporting_source_ids": [
+            "SRC-163"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ]
+}

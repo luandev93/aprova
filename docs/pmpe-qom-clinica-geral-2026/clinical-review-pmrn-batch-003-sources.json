@@ -1,0 +1,92 @@
+{
+  "checkpoint": "052",
+  "checked_at": "2026-10-17",
+  "approved": false,
+  "records": [
+    {
+      "source_id": "SRC-160",
+      "title": "WAO Anaphylaxis Guidance2020",
+      "url": "https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "Adrenalina IM como primeira linha; espelhoPMC bloqueado porcaptcha. Dose e observação ainda não conciliadas."
+    },
+    {
+      "source_id": "SRC-161",
+      "title": "NICE NG39 major trauma",
+      "url": "https://www.nice.org.uk/guidance/ng39/chapter/Recommendations",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "Descompressão antes da imagem no comprometimento respiratório grave/instabilidade; técnica de toracostomia aberta seguida de dreno no hospital. Leitura direta não expôs o corpo completo."
+    },
+    {
+      "source_id": "SRC-162",
+      "title": "NICE CG97 LUTS men",
+      "url": "https://www.nice.org.uk/guidance/cg97/chapter/recommendations",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "Cateterização imediata na retenção aguda; corpo completo indisponível nesta consulta. Contraindicações e protocolo local pendentes."
+    },
+    {
+      "source_id": "SRC-163",
+      "title": "IDSA encephalitis2008",
+      "url": "https://www.idsociety.org/practice-guideline/encephalitis/",
+      "read_status": "PRIMARY_INDEX_AND_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "Documento2008,DOI10.1086/589747, também https://academic.oup.com/cid/article/47/3/303/313455 ;aciclovir empírico em suspeita. Corpo integral não obtido; fonte atual adicional pendente."
+    },
+    {
+      "source_id": "SRC-164",
+      "title": "ASAM Alcohol Withdrawal Management2020",
+      "url": "https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "RecomendaçãoV.13 e classe benzodiazepínica como primeira linha; escolha e monitorização exigem avaliação. Página oficial https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline ."
+    },
+    {
+      "source_id": "SRC-165",
+      "title": "AO Surgery Reference open fractures",
+      "url": "https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/further-reading/principles-of-management-of-open-fractures",
+      "read_status": "PRIMARY_PROFESSIONAL_REFERENCE_EXCERPTS",
+      "scope": "Classificação por gravidade/partes moles e antibiótico precoce; cefazolina como exemplo, sem copiar doses. Energia e contaminação impedem classificar apenas pelo comprimento da ferida."
+    },
+    {
+      "source_id": "SRC-166",
+      "title": "AHA/ACC Acute PE2026 Top Things to Know",
+      "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/top-things-to-know",
+      "read_status": "PRIMARY_SOCIETY_SUMMARY_BODY_READ",
+      "scope": "Resumo oficial19/02/2026, categoriasA–E e terapias avançadas conforme gravidade. Não certifica trombólise universal por troponina/hipoxemia."
+    },
+    {
+      "source_id": "SRC-167",
+      "title": "WSES Jerusalem Guidelines edição2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41604201/",
+      "read_status": "PRIMARY_GUIDELINE_ABSTRACT_INDEXED",
+      "scope": "DOI10.1001/jamasurg.2025.6218. Escores/imagem, seleção para tratamento não operatório e cirurgia; acesso direto não retornou corpo. Não substituir juízo cirúrgico por resumo."
+    },
+    {
+      "source_id": "SRC-168",
+      "title": "NIH/NINDS Common Data Element — subdural acute status",
+      "url": "https://cde.nlm.nih.gov/deView?tinyId=DMau9W869sG",
+      "read_status": "PRIMARY_DATA_DICTIONARY_INDEXED",
+      "scope": "Definição oficial do padrão extra-axial em crescente; também https://pdbp.ninds.nih.gov/dictionary/publicData/dataElementAction%21view.action?dataElementName=SubDurHematmAcutInd&publicArea=true&style.key=pdbp-style . Não sustenta classificação temporal ou indicação operatória isolada."
+    },
+    {
+      "source_id": "SRC-169",
+      "title": "ATS Home Oxygen Therapy2020",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "PaO2≤55 ouSpO2≤88 para hipoxemia grave em estabilidade. DOI10.1164/rccm.202009-3608ST. Conciliação integral GOLD2026 e condições de confirmação pendentes."
+    },
+    {
+      "source_id": "SRC-170",
+      "title": "AHA/ASA Acute Ischemic Stroke2026 Top Things to Know",
+      "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know",
+      "read_status": "PRIMARY_SOCIETY_SUMMARY_BODY_READ",
+      "scope": "Resumo oficial26/01/2026: janela4,5h, déficit incapacitante e elegibilidade; alteplase outenecteplase. Não é algoritmo completo de contraindicações."
+    }
+  ],
+  "reused_sources": [
+    {
+      "source_id": "SRC-121",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+      "read_status": "PRIMARY_WEB_SECTION_3_4_2_READ",
+      "scope": "Descompressão do rim obstruído infectado, culturas, antibiótico e adiamento da retirada definitiva até controle da infecção."
+    }
+  ]
+}

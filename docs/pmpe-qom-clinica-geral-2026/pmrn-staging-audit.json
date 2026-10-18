@@ -1,5 +1,5 @@
 {
-  "checkpoint": "051",
+  "checkpoint": "052",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "records": [
     {
@@ -1037,14 +1037,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_EMERGENCY_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-01-COMPLEMENTAR"
+      "imported_topic_key": "CE-01-COMPLEMENTAR",
+      "open_issue": "Revisar gravidade, dose por peso e medidas de suporte; não transformar o fluxo de oxigênio da alternativa em regra universal.",
+      "supporting_source_ids": [
+        "SRC-160"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q048",
@@ -1092,14 +1096,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_HIGH_RISK_PE_CURRENT_CLASSIFICATION_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-03"
+      "imported_topic_key": "CE-03",
+      "open_issue": "Confirmar diagnóstico, contraindicações e estratégia de reperfusão; revisar classificação contemporânea sem presumir trombólise para qualquer disfunção de VD.",
+      "supporting_source_ids": [
+        "SRC-166"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q050",
@@ -1270,14 +1278,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_UROLOGICAL_EMERGENCY_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-05"
+      "imported_topic_key": "CE-05",
+      "open_issue": "Conferir evidência de obstrução, função renal, sepse e forma de drenagem; não interpretar desobstrução como retirada definitiva imediata obrigatória.",
+      "supporting_source_ids": [
+        "SRC-121"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q056",
@@ -1295,14 +1307,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_IMAGING_AND_PATIENT_SELECTION",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-04-COMPLEMENTAR"
+      "imported_topic_key": "CE-04-COMPLEMENTAR",
+      "open_issue": "Rever indicação de imagem e risco de complicação; esclarecer o pressuposto de diagnóstico estabelecido antes da liberação.",
+      "supporting_source_ids": [
+        "SRC-167"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q057",
@@ -1320,14 +1336,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_IMAGING_PATTERN_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-17-COMPLEMENTAR"
+      "imported_topic_key": "CE-17-COMPLEMENTAR",
+      "open_issue": "Conferir morfologia e interpretação do exame; não derivar conduta neurocirúrgica apenas da palavra crescente.",
+      "supporting_source_ids": [
+        "SRC-168"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q058",
@@ -1345,14 +1365,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_INITIAL_MANAGEMENT_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-05-COMPLEMENTAR"
+      "imported_topic_key": "CE-05-COMPLEMENTAR",
+      "open_issue": "Conferir contraindicações ou dificuldade de acesso uretral e necessidade de drenagem alternativa; não prescrever duração de sondagem sem avaliação.",
+      "supporting_source_ids": [
+        "SRC-162"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q059",
@@ -1370,14 +1394,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_DECOMPRESSION_TECHNIQUE_CONTEXT",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-03-COMPLEMENTAR"
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "open_issue": "Retenção: especificar se A significa descompressão por agulha e conciliar cenário pré-hospitalar/hospitalar, técnica e sequência de drenagem.",
+      "supporting_source_ids": [
+        "SRC-161"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q060",
@@ -1600,14 +1628,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_SOFT_TISSUE_CLASSIFICATION",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-01-COMPLEMENTAR"
+      "imported_topic_key": "CE-01-COMPLEMENTAR",
+      "open_issue": "Retenção: confirmar comunicação da ferida com a fratura e extensão de dano/contaminação; revisar classificação final e protocolo antimicrobiano local.",
+      "supporting_source_ids": [
+        "SRC-165"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q068",
@@ -1650,14 +1682,19 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_STABLE_HYPOXEMIA_CRITERIA_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-03-COMPLEMENTAR"
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "open_issue": "Rever método de saturação, repetição/estabilidade e critérios adicionais; não confundir valor durante exacerbação com indicação domiciliar definitiva.",
+      "supporting_source_ids": [
+        "SRC-169",
+        "SRC-120"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q070",
@@ -1700,14 +1737,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_WITHDRAWAL_DIFFERENTIAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-19"
+      "imported_topic_key": "CE-19",
+      "open_issue": "Conferir gravidade, avaliação neurológica pós-trauma, função hepática e protocolo monitorado; não derivar dose de diazepam do gabarito.",
+      "supporting_source_ids": [
+        "SRC-164"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q072",
@@ -1725,14 +1766,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_REPERFUSION_ELIGIBILITY_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-17"
+      "imported_topic_key": "CE-17",
+      "open_issue": "Completar critérios clínicos e de segurança; não interpretar apenas o relógio e a TC como autorização automática de trombólise.",
+      "supporting_source_ids": [
+        "SRC-170",
+        "SRC-130"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q073",
@@ -1779,14 +1825,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_ENCEPHALITIS_DIAGNOSIS_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-18"
+      "imported_topic_key": "CE-18",
+      "open_issue": "Completar referências atuais, critérios de PCR/repetição, dose e segurança renal; não tomar a distribuição tomográfica como confirmação etiológica.",
+      "supporting_source_ids": [
+        "SRC-163"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q075",
@@ -1969,8 +2019,8 @@
     "portuguese_pending_scope": 10,
     "logic_outside_scope": 10,
     "annulled_in_key_section": 0,
-    "commentaries_drafted": 36,
-    "commentaries_not_drafted": 24,
+    "commentaries_drafted": 48,
+    "commentaries_not_drafted": 12,
     "approved": 0
   },
   "deduplication": {
