@@ -1,5 +1,5 @@
 {
-  "checkpoint": "052",
+  "checkpoint": "053",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "records": [
     {
@@ -652,14 +652,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_ETHICS_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-11"
+      "imported_topic_key": "CE-11",
+      "open_issue": "Conferir os critérios de capacidade, proteção e exceções ao sigilo; nenhuma alternativa dispensa avaliar violência.",
+      "supporting_source_ids": [
+        "SRC-171",
+        "SRC-147"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q034",
@@ -706,14 +711,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_COMMUNICATION_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-12"
+      "imported_topic_key": "CE-12",
+      "open_issue": "Adaptar a comunicação ao representante do paciente incapaz, sem omitir informações necessárias às decisões urgentes.",
+      "supporting_source_ids": [
+        "SRC-172"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q036",
@@ -760,14 +769,20 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_LEGAL_CONTEXT_REQUIRED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-11"
+      "imported_topic_key": "CE-11",
+      "open_issue": "Revisão jurídica e ética necessária: avaliar risco real, proteção dos envolvidos e fundamento da eventual exceção; não confundir notificação sanitária com divulgação ao empregador.",
+      "supporting_source_ids": [
+        "SRC-173",
+        "SRC-174",
+        "SRC-147"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q038",
@@ -873,14 +888,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_PEDIATRIC_FLUID_REVIEW",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-06"
+      "imported_topic_key": "CE-06",
+      "open_issue": "Faltam peso, cetonas e avaliação seriada; não converter o volume inicial ou o fluido da alternativa em protocolo universal.",
+      "supporting_source_ids": [
+        "SRC-175"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q042",
@@ -898,14 +917,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_GLYCEMIA_AND_THIAMINE_CONTEXT",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-06"
+      "imported_topic_key": "CE-06",
+      "open_issue": "Reavaliar glicose, via aérea, recorrência por glibenclamida e causas de coma. A dose de tiamina da prova não é protocolo para toda suspeita de encefalopatia de Wernicke.",
+      "supporting_source_ids": [
+        "SRC-164"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q043",
@@ -987,14 +1010,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_INCOMPLETE_EMERGENCY_REGIMEN",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-06"
+      "imported_topic_key": "CE-06",
+      "open_issue": "Conciliar com o consenso de 2026, ainda não lido integralmente; TSH isolado não mede a gravidade e a alternativa não descreve o tratamento completo.",
+      "supporting_source_ids": [
+        "SRC-176",
+        "SRC-177"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q046",
@@ -1012,14 +1040,18 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_PARTIAL_REGIMEN",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-06"
+      "imported_topic_key": "CE-06",
+      "open_issue": "Revisar critérios de tempestade, estabilidade circulatória antes de betabloqueio e sequência do iodeto após bloqueio da síntese; não tratar E como prescrição completa.",
+      "supporting_source_ids": [
+        "SRC-178"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q047",
@@ -1541,14 +1573,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_UNIVERSAL_MECHANISM_CLAIM",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-17"
+      "imported_topic_key": "CE-17",
+      "open_issue": "Não publicar a superioridade universal de E sem suporte epidemiológico específico; investigar etiologia vascular e cardíaca individualmente.",
+      "supporting_source_ids": [
+        "SRC-179",
+        "SRC-180"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q065",
@@ -1657,14 +1694,19 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_NIV_ELIGIBILITY_AND_CAUSALITY",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-03-COMPLEMENTAR"
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "open_issue": "Conferir proteção de via aérea, cooperação e estabilidade; reavaliar precocemente, sem aguardar uma hora se houver deterioração.",
+      "supporting_source_ids": [
+        "SRC-181",
+        "SRC-120"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q069",
@@ -1712,14 +1754,19 @@
       "priority": "OFICIAL",
       "scope_fit": "EXPLICIT_THEME_REVIEW_PENDING",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_HISTORICAL_DOSE_UPDATE",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-16"
+      "imported_topic_key": "CE-16",
+      "open_issue": "Conferir o PCDT integral e a norma vigente antes de validar a dose; registrar a divergência sem modificar a alternativa original.",
+      "supporting_source_ids": [
+        "SRC-182",
+        "SRC-183"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q071",
@@ -1854,14 +1901,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "STANDARD",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_ASTHMA_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-03-COMPLEMENTAR"
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "open_issue": "Confirmar tratamento prévio e regime de manutenção/alívio; não presumir dose ou dispositivo ausentes no enunciado.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q076",
@@ -1879,14 +1930,18 @@
       "priority": "COMPLEMENTAR",
       "scope_fit": "BROAD_OR_CONTEXT_REVIEW",
       "clinical_review_priority": "HIGH",
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_OXYGEN_OMITTED_FROM_OPTION",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "rights_status": "REVIEW_REQUIRED",
       "difficulty_status": "PROVISIONAL_UNCALIBRATED",
       "current_medical_answer": null,
-      "imported_topic_key": "CE-03-COMPLEMENTAR"
+      "imported_topic_key": "CE-03-COMPLEMENTAR",
+      "open_issue": "Avaliar resposta e necessidade de via aérea avançada; preparar intubação não significa intubar automaticamente todo caso semelhante.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ]
     },
     {
       "reference_id": "PMRN-2022-CM-T01-Q077",
@@ -2019,8 +2074,8 @@
     "portuguese_pending_scope": 10,
     "logic_outside_scope": 10,
     "annulled_in_key_section": 0,
-    "commentaries_drafted": 48,
-    "commentaries_not_drafted": 12,
+    "commentaries_drafted": 60,
+    "commentaries_not_drafted": 0,
     "approved": 0
   },
   "deduplication": {

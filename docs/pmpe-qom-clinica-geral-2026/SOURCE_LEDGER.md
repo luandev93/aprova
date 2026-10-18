@@ -455,3 +455,32 @@ SRC-153: [MS Intoxicação exógena e notificação](https://www.gov.br/saude/pt
 | SRC-170 | AHA/ASA Acute Ischemic Stroke2026 Top Things to Know | https://professional.heart.org/en/science-news/2026-guideline-for-the-early-management-of-patients-with-acute-ischemic-stroke/top-things-to-know | PRIMARY_SOCIETY_SUMMARY_BODY_READ; Resumo oficial26/01/2026: janela4,5h, déficit incapacitante e elegibilidade; alteplase outenecteplase. Não é algoritmo completo de contraindicações. |
 
 SRC-121 relida:EAU urolithiasis,seção3.4.2,obstrução infectada,descompressão e controle do foco.
+
+
+## Checkpoint053 — fontes e limites
+
+SRC-171: [MS Nota Técnica Conjunta 419/2025](https://www.gov.br/saude/pt-br/composicao/saps/notas-tecnicas-e-informativas/nota-tecnica-conjunta-no-419-2025-dgci-desco-saps-ms) — PRIMARY_PDF_SELECTED_SECTIONS; Implante e acesso de adolescentes; leitura seletiva, não auditoria jurídica completa.
+
+SRC-172: [INCA Comunicação de notícias difíceis 2010](https://www.inca.gov.br/sites/ufu.sti.inca.local/files/media/document/comunicacao-de-noticias-dificeis-compartilhando-desafios-na-atencao-a-saude-2010.pdf) — PRIMARY_PDF_SELECTED_SECTIONS; Comunicação individualizada; obra histórica, não diretriz clínica atual.
+
+SRC-173: [CFM Resolução 1665/2003](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2003/1665_2003.pdf) — PRIMARY_PDF_ARTICLES_9_10_READ; Sigilo e exceções. O art.10 não contém ordem automática de convocar parceiro após recusa.
+
+SRC-174: [Lei 14.289/2022](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14289.htm) — PRIMARY_BODY_READ; Sigilo HIV, inclusive no trabalho; exceções do art.2. Aplicação individual requer revisão jurídica.
+
+SRC-175: [CPS manejo de cetoacidose pediátrica](https://cps.ca/en/documents/position/current-recommendations-for-management-of-paediatric-diabetic-ketoacidosis) — PRIMARY_BODY_SELECTED_SECTIONS; Cetonas, potássio antes de insulina quando <=3, fluidos individualizados e vigilância neurológica.
+
+SRC-176: [ATA hipotireoidismo 2014](https://pmc.ncbi.nlm.nih.gov/articles/4267409/) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Recomendação21: levotiroxina IV e cobertura glicocorticoide prévia; leitura direta bloqueada por captcha.
+
+SRC-177: [Joint consensus myxoedema coma 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13452032/) — PRIMARY_GUIDELINE_INDEXED_ABSTRACT_ONLY; Novo consenso localizado; corpo bloqueado por captcha. Não usado para declarar atualidade validada.
+
+SRC-178: [ATA hipertireoidismo 2016](https://doi.org/10.1089/thy.2016.0229) — PRIMARY_GUIDELINE_INDEXED_RECOMMENDATION_35; Tratamento multimodal da tempestade. Abertura direta falhou; indexação da recomendação lida.
+
+SRC-179: [AHA AIT 2023 resumo institucional](https://professional.heart.org/en/science-news/diagnosis-workup-risk-reduction-of-transient-ischemic-attack-in-the-emergency-department-setting/top-things-to-know) — PRIMARY_SUMMARY_BODY_READ; Investigação vascular e cardíaca; não estabelece predominância universal de aterosclerose.
+
+SRC-180: [AHA definição de AIT 2009](https://professional.heart.org/en/science-news/definition-and-evaluation-of-transient-ischemic-attack/top-things-to-know) — PRIMARY_SUMMARY_AND_INDEXED_COMMENTARY; Definição baseada em tecido; comentário institucional indexado sobre retirada do limite temporal. Fonte histórica.
+
+SRC-181: [ERS/ATS ventilação não invasiva 2017](https://www.thoracic.org/statements/resources/cc/niv-guidelines.pdf) — PRIMARY_PDF_SELECTED_SECTIONS; VNI na acidose respiratória por exacerbação de DPOC; monitorização e acesso à intubação. Atualização completa com GOLD pendente.
+
+SRC-182: [MS Meu SUS Digital antivenenos escorpiônicos](https://miniapps.saude.gov.br/animais-peconhentos/guia-de-vigilancia/antivenenos/acidentes-escorpionicos) — PRIMARY_PAGE_INDEXED_EXCERPTS; Indexação cita PCDT2025: grave6 ampolas; página dinâmica sem corpo na abertura direta. Conferir PCDT integral.
+
+SRC-183: [MS Acidentes por Escorpiões](https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/acidentes-por-escorpioes) — PRIMARY_PAGE_INDEXED_EXCERPTS; Tabela indexada ainda registra grave4a6; divergência com guia PCDT2025 preservada.

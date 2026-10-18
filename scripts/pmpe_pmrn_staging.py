@@ -35,7 +35,7 @@ def build():
     topics={r['topic_id']:r for r in read(DOC/'edital-topics.json')['topics']}
     refs={r['id']:r for r in read(DOC/'past-question-references.json')['references']}
     reviews={}
-    for batch in ('public-health-review-batch-001.json','clinical-review-pmrn-batch-001.json','clinical-review-pmrn-batch-002.json','clinical-review-pmrn-batch-003.json'):
+    for batch in ('public-health-review-batch-001.json','clinical-review-pmrn-batch-001.json','clinical-review-pmrn-batch-002.json','clinical-review-pmrn-batch-003.json','clinical-review-pmrn-batch-004.json'):
         for review in read(DOC/batch)['references']:
             assert review['reference_id'] not in reviews, 'Duplicate commentary reference'
             reviews[review['reference_id']]=review
@@ -105,8 +105,8 @@ def build():
     included=[r for r in records if r['disposition']=='INCLUDED_BLOCKED']
     assert len(included)==60 and sum(r['priority']=='OFICIAL' for r in included)==45
     assert not duplicates
-    assert len(reviews)==48 and set(reviews)<={r['reference_id'] for r in included}
-    audit={'checkpoint':'052','status':'EDITORIAL_STAGING_NOT_RELEASE','records':records,
+    assert len(reviews)==60 and set(reviews)<={r['reference_id'] for r in included}
+    audit={'checkpoint':'053','status':'EDITORIAL_STAGING_NOT_RELEASE','records':records,
            'summary':{'extracted_questions':80,'extracted_options':400,'image_pdf_answers_matched':80,'questions_in_manifest':len(included),
                       'options_in_manifest':len(included)*5,'explicit_theme_pending_review':45,'complementary_pending_review':15,
                       'portuguese_pending_scope':10,'logic_outside_scope':10,'annulled_in_key_section':0,'commentaries_drafted':len(reviews),'commentaries_not_drafted':len(included)-len(reviews),'approved':0},

@@ -1,0 +1,851 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-PMRN-004",
+  "checkpoint": "053",
+  "checked_at": "2026-10-18",
+  "question_count": 12,
+  "commentaries_drafted": 12,
+  "alternative_commentaries_drafted": 60,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "booklet_source_id": "SRC-106",
+  "booklet_primary_verified": false,
+  "final_key_source_id": "SRC-108",
+  "references": [
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q033",
+      "topic_candidate": "CE-11",
+      "title": "Contracepção e confidencialidade na adolescência",
+      "booklet_page": 9,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_ETHICS_REVIEW_PENDING",
+      "commentary": "A resposta histórica A valoriza a escolha informada da adolescente e a avaliação de elegibilidade do método. O atendimento deve incluir prevenção de IST, investigação de coerção e capacidade de compreensão. Ter 15 anos não torna obrigatória a comunicação aos pais em toda consulta.",
+      "open_issue": "Conferir os critérios de capacidade, proteção e exceções ao sigilo; nenhuma alternativa dispensa avaliar violência.",
+      "supporting_source_ids": [
+        "SRC-171",
+        "SRC-147"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Aconselhamento e decisão compartilhada sustentam a escolha histórica, após avaliação clínica.",
+          "supporting_source_ids": [
+            "SRC-171",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A idade inferior a 16 anos, isoladamente, não sustenta a conclusão automática apresentada. A suspeita de violência exige avaliação própria.",
+          "supporting_source_ids": [
+            "SRC-171",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A ausência dos pais não é motivo geral para negar atenção contraceptiva.",
+          "supporting_source_ids": [
+            "SRC-171",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Comunicação escrita obrigatória aos pais em todos os casos desconsidera o sigilo.",
+          "supporting_source_ids": [
+            "SRC-171",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A idade inferior a 18 anos não constitui proibição geral de contracepção reversível de longa duração.",
+          "supporting_source_ids": [
+            "SRC-171",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q035",
+      "topic_candidate": "CE-12",
+      "title": "Comunicação de notícias difíceis",
+      "booklet_page": 9,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_COMMUNICATION_REVIEW_PENDING",
+      "commentary": "O comando pede a conduta INCORRETA. O problema de B é impor detalhes independentemente da disponibilidade e preferência de quem recebe a notícia. Explorar a compreensão, comunicar por etapas e acolher emoções favorece decisões compartilhadas.",
+      "open_issue": "Adaptar a comunicação ao representante do paciente incapaz, sem omitir informações necessárias às decisões urgentes.",
+      "supporting_source_ids": [
+        "SRC-172"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Linguagem compreensível favorece entendimento.",
+          "supporting_source_ids": [
+            "SRC-172"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Explorar a compreensão é adequado; impor todos os detalhes sem considerar a preferência torna a proposta inadequada.",
+          "supporting_source_ids": [
+            "SRC-172"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Dar espaço para processar a notícia ajuda a conversa; decisões urgentes continuam necessárias.",
+          "supporting_source_ids": [
+            "SRC-172"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Explicar cuidados paliativos reduz equívocos e permite discutir objetivos do cuidado.",
+          "supporting_source_ids": [
+            "SRC-172"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Privacidade e apoio de pessoa de confiança favorecem o acolhimento.",
+          "supporting_source_ids": [
+            "SRC-172"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q037",
+      "topic_candidate": "CE-11",
+      "title": "HIV: sigilo e comunicação ao parceiro",
+      "booklet_page": 10,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_LEGAL_CONTEXT_REQUIRED",
+      "commentary": "D é o gabarito histórico, mas sua formulação não deve virar ordem automática de convocar o parceiro. A Lei 14.289/2022 protege o sigilo e admite exceções por lei, justa causa ou autorização expressa. A recusa de comunicar exige aconselhamento e avaliação individual documentada, não exposição indiscriminada.",
+      "open_issue": "Revisão jurídica e ética necessária: avaliar risco real, proteção dos envolvidos e fundamento da eventual exceção; não confundir notificação sanitária com divulgação ao empregador.",
+      "supporting_source_ids": [
+        "SRC-173",
+        "SRC-174",
+        "SRC-147"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O relato não autoriza concluir automaticamente crime nem acionar polícia pela simples sorologia.",
+          "supporting_source_ids": [
+            "SRC-173",
+            "SRC-174",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O sigilo é regra, mas a formulação absoluta ignora exceções legais.",
+          "supporting_source_ids": [
+            "SRC-173",
+            "SRC-174",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Comunicar imediatamente sem avaliação individual desconsidera a proteção do sigilo.",
+          "supporting_source_ids": [
+            "SRC-173",
+            "SRC-174",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Preservada como resposta histórica; a segunda etapa depende de fundamento e contexto, não apenas da recusa.",
+          "supporting_source_ids": [
+            "SRC-173",
+            "SRC-174",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não há justificativa para divulgação automática ao empregador; HIV não se transmite pelo convívio laboral usual.",
+          "supporting_source_ids": [
+            "SRC-173",
+            "SRC-174",
+            "SRC-147"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q041",
+      "topic_candidate": "CE-06",
+      "title": "Cetoacidose provável e hipocalemia no adolescente",
+      "booklet_page": 11,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_PEDIATRIC_FLUID_REVIEW",
+      "commentary": "A combinação de hiperglicemia e acidose sugere cetoacidose, mas a confirmação exige cetonas. Com potássio de 2,8, a reposição precede a insulina. C preserva essa prioridade e evita bicarbonato rotineiro. A escolha de NaCl 0,45% depende da avaliação pediátrica e neurológica.",
+      "open_issue": "Faltam peso, cetonas e avaliação seriada; não converter o volume inicial ou o fluido da alternativa em protocolo universal.",
+      "supporting_source_ids": [
+        "SRC-175"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Iniciar insulina com esse potássio pode agravar a hipocalemia.",
+          "supporting_source_ids": [
+            "SRC-175"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Além da insulina precoce, propõe bicarbonato sem indicação demonstrada.",
+          "supporting_source_ids": [
+            "SRC-175"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a resposta histórica pela reposição de potássio sem insulina imediata; tonicidade requer avaliação individual.",
+          "supporting_source_ids": [
+            "SRC-175"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Omitir insulina inicialmente é apropriado, mas bicarbonato não é rotina nessa apresentação.",
+          "supporting_source_ids": [
+            "SRC-175"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O bicarbonato acrescentado não está justificado pelos dados apresentados.",
+          "supporting_source_ids": [
+            "SRC-175"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q042",
+      "topic_candidate": "CE-06",
+      "title": "Alteração de consciência, glicemia limítrofe e etilismo",
+      "booklet_page": 11,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_GLYCEMIA_AND_THIAMINE_CONTEXT",
+      "commentary": "C é histórica por associar glicose e tiamina. Entretanto, glicemia de 70 mg/dL isolada não explica necessariamente Glasgow 10: repetir a medida e investigar causas concomitantes é essencial. Se houver suspeita de hipoglicemia, não atrasar sua correção para administrar tiamina.",
+      "open_issue": "Reavaliar glicose, via aérea, recorrência por glibenclamida e causas de coma. A dose de tiamina da prova não é protocolo para toda suspeita de encefalopatia de Wernicke.",
+      "supporting_source_ids": [
+        "SRC-164"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reduzir a pressão com captopril não resolve a prioridade neurológica/metabólica descrita.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Glicose pode ser necessária, mas a alternativa não aborda a consideração de tiamina no contexto de risco.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Resposta histórica preservada com ressalvas sobre diagnóstico, dose e monitorização.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A associação anti-hipertensiva não aborda a causa imediata suspeita da alteração de consciência.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Exames não devem atrasar estabilização e correção de hipoglicemia suspeita.",
+          "supporting_source_ids": [
+            "SRC-164"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q045",
+      "topic_candidate": "CE-06",
+      "title": "Hipotireoidismo descompensado e suporte intensivo",
+      "booklet_page": 12,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_INCOMPLETE_EMERGENCY_REGIMEN",
+      "commentary": "Hipotermia, bradicardia, hipoventilação e rebaixamento em pessoa com reposição irregular sugerem descompensação hipotireoidiana grave. D é a resposta histórica. Levotiroxina IV e aquecimento passivo são parte do manejo, que também exige suporte e avaliação de cobertura glicocorticoide antes do hormônio.",
+      "open_issue": "Conciliar com o consenso de 2026, ainda não lido integralmente; TSH isolado não mede a gravidade e a alternativa não descreve o tratamento completo.",
+      "supporting_source_ids": [
+        "SRC-176",
+        "SRC-177"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O quadro não sugere tempestade tireotóxica; PTU não repõe o hormônio deficiente.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-177"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Aquecimento isolado não trata a descompensação endócrina e ventilatória.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-177"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Glicose de 100 não documenta hipoglicemia como explicação.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-177"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece a síndrome e inclui reposição IV, mas omite medidas essenciais de suporte.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-177"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A classificação genérica como delirium não contempla a emergência endócrina sugerida.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-177"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q046",
+      "topic_candidate": "CE-06",
+      "title": "Tireotoxicose grave: tratamento combinado",
+      "booklet_page": 12,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_PARTIAL_REGIMEN",
+      "commentary": "Febre, manifestações digestivas e alteração comportamental em Graves mal controlado levantam suspeita de tempestade tireotóxica. E é histórica, mas PTU e propranolol não esgotam o tratamento. A diretriz ATA descreve abordagem combinada, suporte intensivo e individualização.",
+      "open_issue": "Revisar critérios de tempestade, estabilidade circulatória antes de betabloqueio e sequência do iodeto após bloqueio da síntese; não tratar E como prescrição completa.",
+      "supporting_source_ids": [
+        "SRC-178"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Levotiroxina não trata excesso de hormônio tireoidiano.",
+          "supporting_source_ids": [
+            "SRC-178"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Metimazol e iodeto têm papel, mas a proposta é parcial e não explicita a sequência de administração.",
+          "supporting_source_ids": [
+            "SRC-178"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Antitérmico e captopril não controlam a produção e os efeitos da tireotoxicose.",
+          "supporting_source_ids": [
+            "SRC-178"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "T4 intravenoso não é tratamento de tempestade tireotóxica.",
+          "supporting_source_ids": [
+            "SRC-178"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui antitireoidiano e controle adrenérgico; resposta histórica, sujeita às ressalvas de segurança e completude.",
+          "supporting_source_ids": [
+            "SRC-178"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q064",
+      "topic_candidate": "CE-17",
+      "title": "AIT: mecanismo e definição",
+      "booklet_page": 15,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_UNIVERSAL_MECHANISM_CLAIM",
+      "commentary": "E é a resposta histórica. Aterosclerose de grandes artérias é mecanismo possível, mas o enunciado não fornece população ou dados que sustentem um mecanismo principal universal. A definição contemporânea de AIT valoriza ausência de infarto; duração inferior a uma hora não funciona como limite diagnóstico absoluto.",
+      "open_issue": "Não publicar a superioridade universal de E sem suporte epidemiológico específico; investigar etiologia vascular e cardíaca individualmente.",
+      "supporting_source_ids": [
+        "SRC-179",
+        "SRC-180"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Criptogênico indica causa não determinada, não um mecanismo etiológico estabelecido.",
+          "supporting_source_ids": [
+            "SRC-179",
+            "SRC-180"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Cardioembolia é causa possível e precisa ser investigada.",
+          "supporting_source_ids": [
+            "SRC-179",
+            "SRC-180"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Doença falciforme pode produzir eventos cerebrovasculares, mas não justifica generalização para toda população.",
+          "supporting_source_ids": [
+            "SRC-179",
+            "SRC-180"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Moyamoya é causa específica, não demonstrada neste enunciado.",
+          "supporting_source_ids": [
+            "SRC-179",
+            "SRC-180"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Preservada como gabarito histórico; a afirmação de predominância universal permanece retida.",
+          "supporting_source_ids": [
+            "SRC-179",
+            "SRC-180"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q068",
+      "topic_candidate": "CE-03",
+      "title": "DPOC e insuficiência respiratória hipercápnica",
+      "booklet_page": 16,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_NIV_ELIGIBILITY_AND_CAUSALITY",
+      "commentary": "A gasometria sugere insuficiência respiratória hipercápnica aguda sobre crônica. E é histórica por propor VNI e reavaliação, mas não se pode provar que o aumento de oxigênio causou sozinho a piora. VNI exige seleção, monitorização e capacidade de intubação imediata se falhar.",
+      "open_issue": "Conferir proteção de via aérea, cooperação e estabilidade; reavaliar precocemente, sem aguardar uma hora se houver deterioração.",
+      "supporting_source_ids": [
+        "SRC-181",
+        "SRC-120"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Confusão exige avaliação da via aérea; não é justificativa isolada para uma regra universal de contraindicação.",
+          "supporting_source_ids": [
+            "SRC-181",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A gasometria e o contexto são compatíveis com exacerbação; causas associadas continuam sob investigação.",
+          "supporting_source_ids": [
+            "SRC-181",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Oxigênio deve ser titulado; alvo indiscriminado superior a 94% é inadequado nesse contexto.",
+          "supporting_source_ids": [
+            "SRC-181",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Escarro purulento não confirma pneumonia nem torna seguro tratamento domiciliar na insuficiência respiratória grave.",
+          "supporting_source_ids": [
+            "SRC-181",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A tentativa monitorizada de VNI pode ser apropriada; a certeza causal atribuída ao oxigênio é excessiva.",
+          "supporting_source_ids": [
+            "SRC-181",
+            "SRC-120"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q070",
+      "topic_candidate": "CE-16",
+      "title": "Escorpionismo grave e atualização do antiveneno",
+      "booklet_page": 17,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_HISTORICAL_DOSE_UPDATE",
+      "commentary": "Sialorreia intensa, vômitos profusos, prostração e bradicardia após picada são compatíveis com escorpionismo grave. A é histórica. Há diferença documental: página geral do MS ainda apresenta 4–6 ampolas, enquanto o guia que cita o PCDT 2025 informa 6 para casos graves.",
+      "open_issue": "Conferir o PCDT integral e a norma vigente antes de validar a dose; registrar a divergência sem modificar a alternativa original.",
+      "supporting_source_ids": [
+        "SRC-182",
+        "SRC-183"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Identifica escorpionismo grave; dose histórica requer atualização documentada.",
+          "supporting_source_ids": [
+            "SRC-182",
+            "SRC-183"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O conjunto autonômico descrito favorece escorpionismo, não loxoscelismo.",
+          "supporting_source_ids": [
+            "SRC-182",
+            "SRC-183"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Bradicardia e manifestações intensas não sustentam classificação apenas moderada.",
+          "supporting_source_ids": [
+            "SRC-182",
+            "SRC-183"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O padrão sistêmico apresentado não favorece acidente botrópico.",
+          "supporting_source_ids": [
+            "SRC-182",
+            "SRC-183"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Analgesia isolada e classificação moderada não contemplam os sinais de gravidade.",
+          "supporting_source_ids": [
+            "SRC-182",
+            "SRC-183"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q075",
+      "topic_candidate": "CE-03",
+      "title": "Asma não controlada e tratamento com corticoide inalatório",
+      "booklet_page": 18,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "DRAFT_ASTHMA_REVIEW_PENDING",
+      "commentary": "E é histórica por associar budesonida e formoterol. Sintomas frequentes e limitação indicam necessidade de controle anti-inflamatório. O esquema e a dose dependem da avaliação de controle, técnica, adesão e risco; uma espirometria isolada não define toda a gravidade.",
+      "open_issue": "Confirmar tratamento prévio e regime de manutenção/alívio; não presumir dose ou dispositivo ausentes no enunciado.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fenoterol isolado não oferece controle anti-inflamatório.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "LABA isolado não é estratégia adequada para asma.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Montelucaste isolado não é a melhor opção controladora entre as apresentadas.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inclui corticoide, mas não a associação controladora com formoterol selecionada pela banca.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Combina corticoide inalatório e formoterol; requer definição individual do regime.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q076",
+      "topic_candidate": "CE-03",
+      "title": "Exacerbação de asma com tórax silencioso",
+      "booklet_page": 18,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "NOT_APPLICABLE",
+      "commentary_status": "HOLD_OXYGEN_OMITTED_FROM_OPTION",
+      "commentary": "Tórax silencioso e fala em monossílabos indicam obstrução grave, não melhora. E é histórica e reconhece necessidade de cuidados intensivos, broncodilatadores e corticoide. Porém, a ausência de oxigênio nessa alternativa não significa dispensá-lo diante da hipoxemia.",
+      "open_issue": "Avaliar resposta e necessidade de via aérea avançada; preparar intubação não significa intubar automaticamente todo caso semelhante.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A classificação leve contradiz os sinais clínicos.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A classificação moderada subestima o risco.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Reconhece gravidade, mas não inclui o conjunto de medidas da opção histórica.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A classificação moderada é inadequada para a apresentação.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É histórica, porém incompleta: oxigênio titulado e reavaliação continuam necessários.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ]
+}

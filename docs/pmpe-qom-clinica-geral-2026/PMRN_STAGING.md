@@ -1,5 +1,7 @@
 # PMRN 2022 — extração e integração ao programa
 
+**Atualização053:** 97 questões completas/485 alternativas; 97 comentadas em primeira autoria, 485 análises A–E e nenhuma sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam 3.000**. Anteriores 0/2.000, inéditas 0/1.000. 54 testes de integridade. [Último lote](CLINICAL_REVIEW_PMRN_BATCH_004.md). Contagens abaixo são históricas.
+
 **Atualização052:** 97 questões completas/485 alternativas;85 comentadas em primeira autoria,425 análises A–E e12 sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam3.000**. Anteriores0/2.000,inéditas0/1.000.54 testes de integridade. [Saldo da meta](GOAL_PROGRESS.md) · [Novo lote](CLINICAL_REVIEW_PMRN_BATCH_003.md). Contagens abaixo são históricas.
 
 
