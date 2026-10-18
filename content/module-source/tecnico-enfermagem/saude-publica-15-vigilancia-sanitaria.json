@@ -1,0 +1,1043 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Vigilância sanitária",
+    "position": 15,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão das vigilâncias analisado, sem anexar ID ou gabarito não confirmado inequivocamente.",
+  "normative_references": [
+    {
+      "title": "Lei nº 8.080/1990",
+      "url": "https://www.gov.br/saude/pt-br/sus/legislacao/lei-no-8-080-de-19-de-setembro-de-1990"
+    },
+    {
+      "title": "Política Nacional de Vigilância em Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/pnvs"
+    },
+    {
+      "title": "Agência Nacional de Vigilância Sanitária",
+      "url": "https://www.gov.br/anvisa/pt-br"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 15 — Vigilância sanitária",
+    "objective": "Dominar vigilância sanitária, seus objetos, processos e integração no SUS.",
+    "content_markdown": "# Aula 15 — Vigilância sanitária\n\n## 1. Definição legal\nVigilância sanitária é conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e intervir em problemas decorrentes do meio ambiente, produção e circulação de bens e prestação de serviços de interesse da saúde.\n\n## 2. Abrangência\nAtua sobre alimentos, medicamentos, cosméticos, saneantes, produtos para saúde, sangue, serviços assistenciais, laboratórios, portos, aeroportos e fronteiras, entre outros. Não se limita a farmácias ou inspeção de restaurantes.\n\n## 3. Regulação do risco\nNormas, registro, autorização, licenciamento, inspeção, monitoramento, análise laboratorial, comunicação e medidas administrativas integram a atuação. Fiscalização é instrumento, não a totalidade da vigilância sanitária.\n\n## 4. Produtos\nAvaliam-se composição, qualidade, eficácia quando aplicável, rotulagem, fabricação, armazenamento, transporte, comercialização e uso. Produto registrado pode tornar-se objeto de alerta ou recolhimento se surgir risco.\n\n## 5. Serviços\nEstrutura, processo, equipamentos, pessoal, resíduos, infecção e segurança do paciente são analisados conforme o serviço. Licença vigente não dispensa manutenção contínua das condições sanitárias.\n\n## 6. Poder de polícia\nQuando previsto, a autoridade pode inspecionar, apreender, interditar, autuar e aplicar sanções com base legal e devido processo. A finalidade é proteger saúde coletiva, não arrecadar ou punir arbitrariamente.\n\n## 7. Precaução e proporcionalidade\nIncerteza científica não impede medida diante de risco plausível grave. A resposta deve ser motivada e proporcional, atualizada conforme novas evidências, evitando tanto omissão quanto excesso sem fundamento.\n\n## 8. Sistema Nacional\nAnvisa coordena o Sistema Nacional de Vigilância Sanitária no âmbito federal; estados e municípios executam competências descentralizadas e complementares. Descentralização não significa ausência de coordenação.\n\n## 9. Queixa e tecnovigilância\nEventos adversos, desvios de qualidade e queixas técnicas alimentam monitoramento pós-mercado. Notificar problema não prova culpa, mas permite investigar e reduzir risco.\n\nA gestão do risco continua depois da inspeção: requer acompanhamento das correções, avaliação de reincidência e comunicação entre vigilância, serviço, fabricante e população quando pertinente. A medida deve ser encerrada ou revista conforme evidências e cumprimento das exigências.\n\n## 10. Prova\nDiferencie sanitária (bens, serviços e riscos regulados), epidemiológica (doenças e agravos) e ambiental (fatores ambientais). Rejeite vigilância sanitária como inspeção apenas ou licença como garantia permanente.",
+    "question_pool_policy": {
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Camada aditiva: enunciados completos com comando de prova, distratores plausíveis e situações-problema, conforme o item 3.1.7 do Edital 001/2026 (IGEDUC). A baseline anterior foi integralmente preservada."
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-VSAN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Vigilância sanitária atua sobre:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente epidemias.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "riscos de bens e serviços de interesse da saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas clima.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "só prontuários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente vetores.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Seu campo envolve produtos, serviços e ambientes regulados.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Fiscalização é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "toda a vigilância.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "um dos instrumentos de regulação do risco.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "desnecessária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atividade clínica.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "epidemiologia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A atuação inclui muitas ferramentas.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Instrumentos"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Licença sanitária:",
+        "options": [
+          {
+            "position": 1,
+            "body": "garante segurança eterna.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não dispensa manutenção das condições.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "elimina inspeção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substitui norma.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "impede denúncia.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conformidade precisa ser contínua.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Licenciamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Produto registrado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "nunca oferece risco.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode ser monitorado e recolhido se necessário.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa qualidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não tem rotulagem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é imune a alerta.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Monitoramento pós-mercado continua.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Produtos"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Poder de polícia deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ser arbitrário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ter base legal, motivação e finalidade protetiva.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "buscar arrecadação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ignorar defesa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensar competência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Medidas sanitárias obedecem legalidade.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Poder de polícia"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Precaução permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "agir sem qualquer plausibilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "adotar medida proporcional diante de risco plausível e incerteza.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "omitir sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "punir sem motivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ignorar evidência nova.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A resposta deve equilibrar proteção e proporcionalidade.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Precaução"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Queixa técnica:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prova culpa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "gera informação para investigação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "deve ser ocultada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substitui análise.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é diagnóstico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sinal pós-mercado precisa ser avaliado.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Monitoramento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Anvisa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "executa tudo sozinha.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "coordena o sistema federal com atuação dos entes.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "substitui municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é conselho social.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atua só em hospitais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O SNVS é descentralizado e coordenado.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "SNVS"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Inspeção de serviço considera:",
+        "options": [
+          {
+            "position": 1,
+            "body": "só pintura.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "estrutura, processos e segurança.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas receita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente faturamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "nome do gestor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Risco sanitário depende de vários componentes.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Serviços"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VSAN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A associação correta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sanitária—incidência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "sanitária—qualidade de medicamentos e serviços.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "epidemiológica—licença.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ambiental—registro de cosmético.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sanitária—clima apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Bens e serviços são objeto típico da sanitária.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Distinção"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Segundo a Lei 8.080/1990, entende-se por vigilância sanitária o conjunto de ações capaz de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "eliminar, diminuir ou prevenir riscos à saúde e intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "detectar mudanças nos fatores determinantes das doenças, recomendando medidas de prevenção e controle de agravos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "prestar assistência médica e odontológica à população adscrita de um território definido.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "gerir os recursos financeiros transferidos fundo a fundo entre os entes federados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "formar e qualificar os recursos humanos que atuam nos serviços públicos de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A definição legal da vigilância sanitária centra-se em risco: eliminar, diminuir ou prevenir riscos e intervir em problemas sanitários de ambiente, bens e serviços de interesse da saúde. A segunda alternativa é a definição de vigilância epidemiológica — a troca entre as duas é a pegadinha mais frequente.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Lei 8.080/1990",
+          "Definição legal"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa que apresenta atividade típica da vigilância sanitária.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Inspeção e licenciamento sanitário de estabelecimentos que produzem ou comercializam alimentos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Investigação de contatos de um caso confirmado de doença de notificação compulsória.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Aplicação de vacinas na rotina da sala de imunização da unidade básica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cadastramento das famílias do território pela equipe de Saúde da Família.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Elaboração do Projeto Político-Pedagógico da escola municipal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Inspecionar e licenciar estabelecimentos é ação clássica de vigilância sanitária, que atua sobre o risco de bens e serviços. Investigar contatos é vigilância epidemiológica; vacinação e cadastramento são ações da atenção primária; a última alternativa é de outro setor.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Inspeção",
+          "Licenciamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A atuação da vigilância sanitária é fundamentada no poder de polícia administrativa, o que significa que ela pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "condicionar, limitar ou interromper atividades privadas quando houver risco sanitário, observados o devido processo legal e a proporcionalidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aplicar sanções penais e determinar a prisão dos responsáveis pelo estabelecimento autuado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "intervir em atividades privadas sem qualquer previsão legal, bastando a percepção do agente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atuar apenas mediante autorização judicial prévia em todas as suas ações de fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fiscalizar exclusivamente serviços públicos de saúde, sendo vedada a atuação sobre entes privados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O poder de polícia sanitária permite condicionar e até interromper atividades diante de risco, sempre com base legal, devido processo e proporcionalidade. Sanção penal e prisão competem ao sistema de justiça; a atuação não é discricionária sem lei, não exige autorização judicial prévia como regra, e alcança tanto entes privados quanto públicos.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Poder de polícia",
+          "Proporcionalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O princípio da precaução, aplicado à vigilância sanitária, autoriza que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sejam adotadas medidas protetivas diante de risco plausível, mesmo sem certeza científica definitiva sobre o dano.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "nenhuma medida seja adotada enquanto não houver prova científica conclusiva do dano.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "as medidas sejam sempre as mais severas possíveis, independentemente da magnitude do risco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o órgão sanitário dispense qualquer fundamentação técnica ao autuar um estabelecimento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "as decisões sejam tomadas exclusivamente com base na repercussão pública do caso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A precaução autoriza agir diante de risco plausível mesmo sem certeza científica plena — é o oposto da segunda alternativa. Ela não dispensa fundamentação técnica nem justifica severidade automática: precaução convive com proporcionalidade, que calibra a medida ao risco.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Precaução",
+          "Risco sanitário"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Sobre a organização do Sistema Nacional de Vigilância Sanitária, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A Anvisa coordena o sistema em âmbito nacional, e Estados e Municípios executam ações de vigilância sanitária em seus territórios, conforme suas competências.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A Anvisa executa diretamente toda a fiscalização sanitária em todos os municípios do país.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A vigilância sanitária é atribuição exclusivamente municipal, sem participação federal ou estadual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Estados e Municípios apenas opinam, cabendo a decisão sanitária unicamente ao Ministério Público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O sistema é composto apenas por órgãos privados credenciados pelas secretarias de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sistema é descentralizado e articulado: coordenação nacional pela Anvisa e execução local por Estados e Municípios, coerente com a descentralização do SUS. As demais alternativas concentram tudo na esfera federal, tudo na municipal ou deslocam a decisão sanitária para fora do sistema de saúde.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Anvisa",
+          "Sistema Nacional"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Constitui objeto da vigilância sanitária no campo dos produtos:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o controle sanitário de alimentos, medicamentos, cosméticos, saneantes e produtos para a saúde, da produção ao consumo.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "apenas o controle de medicamentos vendidos sob prescrição médica em farmácias privadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusivamente os alimentos comercializados em estabelecimentos com mais de dez funcionários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente os produtos importados, ficando a produção nacional sob outra esfera de controle.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "os produtos agrícolas ainda no campo, sendo vedada a atuação após a industrialização.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A abrangência é ampla: alimentos, medicamentos, cosméticos, saneantes e produtos para a saúde, acompanhando toda a cadeia, da produção ao consumo. As demais alternativas criam recortes inexistentes por tipo de venda, porte do estabelecimento, origem ou etapa da cadeia.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Produtos",
+          "Abrangência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "No campo dos serviços, a vigilância sanitária atua sobre:",
+        "options": [
+          {
+            "position": 1,
+            "body": "serviços de interesse da saúde, como estabelecimentos assistenciais, clínicas, laboratórios, salões de beleza e estabelecimentos que manipulam alimentos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "apenas hospitais públicos de grande porte, por concentrarem procedimentos complexos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somente serviços que já tenham sofrido denúncia formal de usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclusivamente serviços de saúde privados, ficando os públicos sujeitos apenas à auditoria interna.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "qualquer atividade econômica do município, independentemente de relação com risco à saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O critério é o interesse da saúde e o risco envolvido, o que alcança desde serviços assistenciais até atividades como manipulação de alimentos e estética. Restringir a hospitais, a serviços denunciados ou apenas aos privados reduz indevidamente o campo; por outro lado, a última alternativa extrapola, pois nem toda atividade econômica envolve risco sanitário.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Serviços",
+          "Abrangência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante inspeção em um restaurante, o agente identifica armazenamento de alimentos em temperatura inadequada, com risco iminente à saúde dos consumidores. A conduta tecnicamente adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "adotar a medida cautelar cabível sobre o alimento em risco, registrar as irregularidades em termo próprio e assegurar ao estabelecimento o direito de defesa no processo sanitário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "interditar definitivamente o estabelecimento no ato, sem possibilidade de regularização posterior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "orientar verbalmente o responsável e encerrar a inspeção, sem qualquer registro formal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aguardar a ocorrência de casos de intoxicação alimentar para então adotar medidas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "encaminhar o caso à vigilância epidemiológica, por se tratar de risco relacionado a alimentos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Risco iminente exige medida cautelar imediata sobre o objeto do risco, com registro formal e garantia de defesa — proporcionalidade e devido processo andam juntos. Interdição definitiva no ato desconsidera a possibilidade de regularização; orientação verbal sem registro esvazia a ação; esperar casos contraria a lógica preventiva; e o objeto aqui é risco de produto, competência da vigilância sanitária.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Poder de polícia",
+          "Devido processo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que diferencia corretamente vigilância sanitária e vigilância epidemiológica quanto ao objeto de atuação.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A sanitária atua sobre riscos decorrentes de produtos, serviços e ambientes sujeitos a regulação; a epidemiológica acompanha a ocorrência de doenças e agravos e seus determinantes.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A sanitária acompanha doenças transmissíveis e a epidemiológica fiscaliza estabelecimentos comerciais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ambas têm objeto idêntico, distinguindo-se apenas pelo nível de governo responsável.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A sanitária atua somente após a ocorrência de doenças e a epidemiológica somente antes.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A epidemiológica é responsável pelo licenciamento de estabelecimentos de interesse da saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O corte é pelo objeto: risco de produtos, serviços e ambientes regulados na sanitária; doenças, agravos e determinantes na epidemiológica. A segunda alternativa inverte exatamente os papéis, e a quarta cria uma separação temporal que não existe — a vigilância sanitária é essencialmente preventiva.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Vigilância epidemiológica",
+          "Distinções"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um usuário relata à unidade de saúde reação adversa após o uso de um medicamento e apresenta a embalagem com indícios de alteração do produto. Do ponto de vista sanitário, a providência adequada inclui:",
+        "options": [
+          {
+            "position": 1,
+            "body": "registrar e encaminhar a notificação de queixa técnica ou evento adverso ao órgão sanitário competente, preservando o produto para análise.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "descartar imediatamente o produto para evitar novo uso, sem qualquer registro.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "orientar o usuário a procurar diretamente o fabricante, encerrando a atuação do serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aguardar novos relatos semelhantes antes de qualquer providência formal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "tratar o caso exclusivamente como intercorrência clínica, sem repercussão sanitária.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Queixa técnica e evento adverso alimentam o monitoramento pós-comercialização, e o produto é evidência — descartá-lo inviabiliza a análise. Remeter o usuário ao fabricante ou esperar novos relatos retarda a identificação de lotes ou desvios de qualidade que podem afetar outras pessoas.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Tecnovigilância",
+          "Queixa técnica"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A exigência de licenciamento sanitário para o funcionamento de determinados estabelecimentos tem como finalidade principal:",
+        "options": [
+          {
+            "position": 1,
+            "body": "verificar previamente o cumprimento de requisitos sanitários mínimos, prevenindo riscos antes do início ou da continuidade da atividade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "arrecadar recursos para o financiamento das ações de vigilância no município.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "restringir a concorrência entre estabelecimentos do mesmo ramo econômico.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir a fiscalização posterior, que se torna desnecessária após a concessão da licença.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "atender exigência meramente formal, sem relação com risco à saúde da população.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O licenciamento é controle prévio de risco, verificando requisitos antes de a atividade funcionar. Ele não substitui a fiscalização posterior — licença concedida não encerra o dever de inspecionar — nem tem finalidade arrecadatória ou concorrencial.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Licenciamento",
+          "Prevenção"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Sobre a relação entre vigilância sanitária e ambiente de trabalho, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A vigilância sanitária pode atuar sobre riscos à saúde presentes em ambientes e processos de trabalho, em articulação com a saúde do trabalhador.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Ambientes de trabalho estão inteiramente fora do alcance da vigilância sanitária, por serem matéria trabalhista.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A atuação só é possível mediante autorização do empregador responsável pelo estabelecimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A vigilância sanitária atua apenas em ambientes de trabalho do setor público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A competência é exclusiva do Ministério do Trabalho, sem qualquer interface com o SUS.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Saúde do trabalhador integra o campo de atuação do SUS, e ambientes e processos de trabalho podem gerar risco sanitário, o que autoriza atuação articulada. As demais alternativas excluem o tema do SUS, condicionam a fiscalização à autorização do fiscalizado ou restringem indevidamente ao setor público.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Saúde do trabalhador",
+          "Ambiente"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A proporcionalidade, como critério da atuação sanitária, implica que a medida adotada deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ser adequada e suficiente para afastar o risco identificado, sem exceder o necessário para esse fim.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "ser sempre a mais branda disponível, ainda que insuficiente para afastar o risco.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ser sempre a mais gravosa disponível, para desestimular novas irregularidades.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "variar conforme a capacidade econômica do estabelecimento fiscalizado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ser definida por votação entre os agentes presentes na inspeção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Proporcionalidade é ajuste entre risco e resposta: nem insuficiente, nem excessiva. Escolher sempre a medida mais branda deixa o risco de pé; escolher sempre a mais gravosa converte a fiscalização em punição. Capacidade econômica e deliberação informal não são critérios sanitários.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Proporcionalidade",
+          "Risco sanitário"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A vigilância sanitária tem caráter predominantemente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "preventivo, atuando sobre o risco antes que o dano à saúde se concretize.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "curativo, atuando somente após a instalação da doença na população.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "assistencial, prestando atendimento clínico individual aos usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pericial, restringindo-se à emissão de laudos para o sistema de justiça.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "estatístico, limitando-se à consolidação de dados de morbimortalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O objeto da vigilância sanitária é o risco, o que a torna essencialmente preventiva: intervém antes de o dano ocorrer. Assistência clínica, perícia e consolidação estatística são funções de outras áreas do sistema.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Prevenção",
+          "Risco sanitário"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um estabelecimento autuado pela vigilância sanitária alega nulidade porque não lhe foi permitido apresentar defesa antes da aplicação da penalidade definitiva. Sobre o processo administrativo sanitário, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A garantia do contraditório e da ampla defesa deve ser assegurada antes da penalidade definitiva, o que não impede a adoção de medidas cautelares imediatas diante de risco iminente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O contraditório é dispensável no processo sanitário, dada a supremacia do interesse público.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A medida cautelar imediata é vedada, pois qualquer providência exige defesa prévia do autuado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A defesa somente é admitida após o pagamento integral da multa aplicada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O processo sanitário é regido exclusivamente por normas internas do órgão, sem garantias ao administrado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "As duas coisas convivem: cautelar imediata para conter risco iminente e contraditório antes da penalidade definitiva. Dispensar a defesa viola garantia constitucional; vedar a cautelar impediria conter risco urgente; e condicionar a defesa ao pagamento prévio é exigência sem respaldo.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Devido processo",
+          "Poder de polícia"
+        ]
+      },
+      {
+        "id": "APROVA-SP-VISA-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um município, a equipe de vigilância sanitária identifica que um serviço de estética utiliza material perfurocortante sem processo adequado de esterilização. Considerando objeto e competência, a situação é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "de vigilância sanitária, por envolver risco decorrente da prestação de serviço de interesse da saúde, cabendo inspeção e medidas sobre o processo de trabalho.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "de vigilância epidemiológica, pois envolve potencial transmissão de doenças entre usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "de vigilância ambiental, por se tratar de resíduo gerado pelo estabelecimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "estranha ao SUS, por se tratar de atividade econômica privada de estética.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "de competência exclusiva da Anvisa, sendo vedada a atuação do município.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O objeto é o risco do serviço prestado, o que caracteriza vigilância sanitária, com execução local pelo município. A vigilância epidemiológica entraria se houvesse casos de doença a investigar; a ambiental cuidaria do descarte de resíduos como fator ambiental; e ser atividade privada não afasta a regulação sanitária.",
+        "topic_tags": [
+          "Vigilância sanitária",
+          "Serviços",
+          "Competência"
+        ]
+      }
+    ]
+  }
+}

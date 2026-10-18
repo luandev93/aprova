@@ -1,0 +1,6 @@
+DROP TABLE IF EXISTS question_options;
+DROP TABLE IF EXISTS questions;
+DROP TABLE IF EXISTS subjects;
+DROP TABLE IF EXISTS courses;
+DROP TABLE IF EXISTS subscriptions;
+DROP TABLE IF EXISTS plans;

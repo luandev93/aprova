@@ -1,0 +1,679 @@
+{
+  "version": 1,
+  "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+  "subject_title": "Língua Portuguesa",
+  "batches": [
+    {
+      "topic_title": "Ortografia oficial",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Assinale a alternativa em que todas as palavras estão grafadas segundo a ortografia oficial vigente.",
+          "options": [
+            {
+              "position": 1,
+              "body": "micro-ondas, antirreligioso, ultrassom, autoescola",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "microondas, anti-religioso, ultra-som, auto-escola",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "micro ondas, antirreligioso, ultra-som, auto escola",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "micro-ondas, anti religioso, ultra som, auto-escola",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "microondas, antireligioso, ultrassom, auto-escola",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Micro-ondas mantém hífen pela repetição da vogal no encontro; antirreligioso e ultrassom duplicam r/s sem hífen; autoescola se escreve sem hífen.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        },
+        {
+          "statement": "Qual alternativa apresenta uso correto do hífen?",
+          "options": [
+            {
+              "position": 1,
+              "body": "anti-inflamatório",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "auto-escola",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "extra-escolar",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "contra-regra",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "semi-aberto",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Quando o prefixo termina com a mesma vogal que inicia o segundo elemento, usa-se hífen, como em anti-inflamatório. Nos demais exemplos, a grafia esperada é autoescola, extraescolar, contrarregra e semiaberto.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        },
+        {
+          "statement": "Em qual palavra a duplicação de consoante decorre da união com prefixo sem hífen?",
+          "options": [
+            {
+              "position": 1,
+              "body": "ultrassom",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "micro-ondas",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "ex-aluno",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "vice-presidente",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "pré-escola",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Em ultrassom, o prefixo ultra- se liga a palavra iniciada por s, duplicando-se essa consoante para preservar o som.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        },
+        {
+          "statement": "Um aluno escreve 'excessão' e justifica que a grafia segue a pronúncia. Qual orientação está correta?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A grafia correta é 'exceção'; pronúncia isolada não determina a ortografia oficial.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A forma 'excessão' é aceita porque reproduz melhor a fala.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "As duas grafias são equivalentes na norma-padrão.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A palavra deve ser escrita 'esceção'.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A ortografia oficial permite qualquer variante fonética regional.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Ortografia oficial depende da forma normatizada, não de tentativa de reproduzir individualmente a pronúncia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Pontuação",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Compare: I. 'Os alunos que estudaram passaram.' II. 'Os alunos, que estudaram, passaram.' A diferença de pontuação indica que:",
+          "options": [
+            {
+              "position": 1,
+              "body": "I restringe o grupo aos alunos que estudaram; II apresenta a oração como explicativa, sugerindo que todos os alunos estudaram.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "As duas frases têm exatamente o mesmo sentido.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "I está obrigatoriamente errada por ausência de vírgulas.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "II transforma 'alunos' em vocativo.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A vírgula em II serve apenas para marcar pausa respiratória.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Orações adjetivas restritivas não são isoladas por vírgulas; as explicativas são. A pontuação altera a abrangência do referente e, portanto, o sentido.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "Assinale a frase corretamente pontuada.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Quando terminou a reunião, a diretora encaminhou a ata.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A diretora, encaminhou a ata após a reunião.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Os professores discutiram, e aprovaram o plano sem necessidade de pausa sintática.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A escola informou que, as aulas seriam retomadas.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Os alunos que chegaram cedo, entraram primeiro.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A oração adverbial anteposta 'Quando terminou a reunião' é separada por vírgula. As demais alternativas inserem vírgulas entre termos sintaticamente ligados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Regência nominal",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Assinale a construção adequada à norma-padrão quanto à regência nominal.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A equipe estava consciente dos riscos envolvidos.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A equipe estava consciente aos riscos envolvidos.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A equipe estava consciente com os riscos envolvidos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A equipe estava consciente pelos riscos envolvidos.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A equipe estava consciente para os riscos envolvidos.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O adjetivo 'consciente' rege normalmente a preposição 'de': consciente de algo. A regência nominal depende do termo regente e da construção consagrada pela norma.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-11"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Regência verbal",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Quanto à regência do verbo 'obedecer', assinale a frase adequada à norma-padrão.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Os estudantes obedeceram às orientações da professora.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Os estudantes obedeceram as orientações da professora, sem preposição.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Os estudantes obedeceram com as orientações da professora.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Os estudantes obedeceram pelas orientações da professora.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Os estudantes obedeceram para as orientações da professora.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Na norma-padrão, o verbo obedecer é transitivo indireto e rege preposição 'a'; diante de artigo feminino plural, ocorre 'às'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-12"
+          ]
+        },
+        {
+          "statement": "Em 'A professora assistiu ao filme com a turma', o emprego de 'ao' decorre de qual regência?",
+          "options": [
+            {
+              "position": 1,
+              "body": "No sentido de ver/presenciar, 'assistir' rege a preposição 'a'.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "O verbo 'assistir' é sempre transitivo direto em qualquer sentido.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A preposição é exigida pela palavra 'filme'.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A preposição é facultativa porque todo objeto masculino admite 'a'.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O artigo 'o' transforma o verbo em intransitivo.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Assistir, no sentido de ver ou presenciar, rege preposição 'a' na norma-padrão: assistir ao filme.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-12"
+          ]
+        },
+        {
+          "statement": "Qual reescrita mantém a regência correta e explica a ocorrência de crase?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A diretora referiu-se à proposta, pois 'referir-se' exige preposição a e 'proposta' admite artigo a.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A diretora referiu-se a proposta, porque verbos pronominais nunca exigem preposição.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A diretora referiu-se à propor mudanças, pois antes de verbo há crase obrigatória.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A diretora referiu-se o projeto, porque o verbo é transitivo direto.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A diretora referiu-se com a proposta, porque 'com' é a única regência possível.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Regência verbal e artigo do termo regido se combinam: referir-se a + a proposta = à proposta.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-12"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Significação das palavras (sinônimos, antônimos, homônimos e parônimos)",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Assinale a alternativa em que o par de palavras é formado por parônimos.",
+          "options": [
+            {
+              "position": 1,
+              "body": "descrição / discrição",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "bonito / belo",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "claro / escuro",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "manga / manga",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "cedo / tarde",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Parônimos têm formas semelhantes e sentidos distintos, como descrição e discrição. Bonito/belo são sinônimos contextuais; claro/escuro e cedo/tarde são antônimos; manga/manga exemplifica homonímia/polissemia conforme análise.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-13"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Tipos e gêneros textuais",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Um texto apresenta ingredientes, quantidades e uma sequência de comandos para preparar um alimento. Sua organização predominante é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "injuntiva, em um gênero como receita culinária.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "narrativa, porque todo texto sequencial conta uma história.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "descritiva exclusivamente, porque lista objetos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "argumentativa, porque pretende convencer sobre uma tese.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "lírica, por apresentar verbos no imperativo.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A injunção orienta ações do destinatário. Receita é gênero textual que frequentemente mobiliza sequência injuntiva.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-14"
+          ]
+        },
+        {
+          "statement": "Qual afirmação distingue adequadamente tipo textual de gênero textual?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Narração, descrição e exposição são formas de organização linguística; notícia, receita e carta são gêneros situados em práticas comunicativas.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Notícia e narração são sempre a mesma categoria.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Gêneros não possuem finalidade comunicativa.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Tipos textuais dependem exclusivamente do suporte físico.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Todo gênero apresenta somente um tipo textual, sem mistura de sequências.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Tipos são sequências estruturais mais gerais; gêneros são formas socialmente reconhecidas de comunicação e podem combinar diferentes tipos textuais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-14"
+          ]
+        },
+        {
+          "statement": "Uma reportagem apresenta dados, depoimentos, trechos descritivos e explicações. Isso demonstra que:",
+          "options": [
+            {
+              "position": 1,
+              "body": "um mesmo gênero pode combinar diferentes sequências textuais conforme sua finalidade.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "a reportagem deixa de ser gênero por misturar tipos.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "todo texto jornalístico é exclusivamente narrativo.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "descrição e exposição não podem coexistir.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "gêneros são definidos apenas pelo tamanho do texto.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Gêneros podem mobilizar várias sequências textuais. A classificação depende de finalidade, contexto, estrutura e funcionamento social do texto.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-14"
+          ]
+        },
+        {
+          "statement": "Uma professora do 5º ano organiza um projeto em que os alunos produzirão textos para finalidades distintas: um convite para a comunidade, um relato da visita a um museu e um pequeno artigo defendendo a criação de uma horta escolar. Sobre tipos e gêneros textuais nessa proposta, analise as afirmativas a seguir.\n\nI. Gênero textual e tipo textual não se confundem: o gênero é definido socialmente por sua esfera de circulação e finalidade, enquanto o tipo se caracteriza por sequências como a narrativa, a descritiva, a expositiva, a argumentativa e a injuntiva.\nII. Um mesmo gênero pode combinar mais de uma sequência tipológica, como no relato de visita, que costuma articular narração e descrição.\nIII. O número de gêneros textuais é fechado e definido gramaticalmente, ao contrário dos tipos textuais, que se multiplicam conforme as práticas sociais.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 5,
+              "body": "apenas I e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A distinção entre gênero, socialmente situado, e tipo, definido por sequências linguísticas (I), e a combinação de sequências em um mesmo gênero (II) são corretas. O item III inverte a relação: os tipos textuais formam conjunto restrito, enquanto os gêneros são abertos e se multiplicam conforme as práticas sociais de linguagem.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-14"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Uso e colocação dos pronomes",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Assinale a frase adequada à norma-padrão quanto à colocação pronominal.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Não me disseram quando a reunião começaria.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Não disseram-me quando a reunião começaria.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Jamais entregarei-lhe o documento nessa condição.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Quem informou-me sobre a mudança?",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Nunca direi-lhe isso novamente.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Palavras negativas como 'não', 'jamais' e 'nunca', além de certos pronomes interrogativos, atraem o pronome para próclise na norma-padrão.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-15"
+          ]
+        },
+        {
+          "statement": "Na frase 'O livro que comprei chegou ontem', o pronome relativo 'que':",
+          "options": [
+            {
+              "position": 1,
+              "body": "retoma 'livro' e exerce função sintática na oração subordinada.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "não possui antecedente nem função sintática.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "substitui o verbo 'comprei'.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "serve apenas como sinal de pontuação.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "transforma 'livro' em advérbio.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Pronomes relativos retomam antecedente e desempenham função dentro da oração que introduzem; aqui, 'que' funciona como objeto direto de 'comprei'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-15"
+          ]
+        },
+        {
+          "statement": "Em qual alternativa o pronome destacado apresenta referente potencialmente ambíguo?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Marina falou com Paula quando ela saiu da sala.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Marina saiu da sala e depois telefonou para Paula.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O relatório foi revisado antes de ser enviado.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Os livros chegaram e foram catalogados.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A diretora chegou cedo porque precisava abrir a reunião.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Em 'Marina falou com Paula quando ela saiu', 'ela' pode retomar Marina ou Paula. Referência pronominal clara é importante para coesão e precisão.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-15"
+          ]
+        }
+      ]
+    }
+  ]
+}

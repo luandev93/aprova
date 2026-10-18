@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Concordância nominal",
+    "position": 5,
+    "source_section": "Anexo — Língua Portuguesa",
+    "course_slug": "tecnico-enfermagem-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 05 — Concordância nominal",
+    "objective": "Revisar as regras de concordância entre substantivos, adjetivos, artigos e numerais.",
+    "content_markdown": "# Aula 05 — Concordância nominal\n\n## 1. Regra geral\nAdjetivos, artigos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem: \"os imóveis inspecionados\", \"a água parada\".\n\n## 2. Um adjetivo para vários substantivos\nQuando um único adjetivo se refere a mais de um substantivo, e estes têm o mesmo gênero, o adjetivo vai para esse gênero no plural (\"casa e escola limpas\"); se os gêneros forem diferentes, o adjetivo costuma ir para o masculino plural (\"casa e prédio abandonados\"), embora também seja aceitável concordar apenas com o substantivo mais próximo quando o adjetivo vem antes dos substantivos.\n\n## 3. \"É necessário\", \"é proibido\", \"é bom\" e expressões semelhantes\nEssas expressões ficam invariáveis quando não há artigo definido antes do sujeito (\"é proibido entrada\" — uso raro e não recomendado; o comum é \"é proibida a entrada\", com artigo, exigindo concordância). Com artigo definido, a concordância é obrigatória.\n\n## 4. \"Mesmo\", \"próprio\", \"anexo\", \"incluso\", \"obrigado\"\nEssas palavras, quando funcionam como adjetivos, concordam normalmente com o substantivo a que se referem: \"a cópia anexa\", \"as vias inclusas\", \"ela mesma resolveu\".\n\n## 5. \"Bastante\", \"meio\", \"caro\", \"barato\" como advérbios\nQuando modificam um verbo ou adjetivo (função de advérbio), essas palavras ficam invariáveis: \"eles trabalharam bastante\", \"ela está meio cansada\" (\"meio\" aqui é advérbio de \"cansada\", não numeral).",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-TEC-PORT-CNOM-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa com concordância nominal correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Os imóveis inspecionados apresentaram criadouros.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Os imóvel inspecionado apresentaram criadouros\", com singular e plural misturados incorretamente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Os imóveis inspecionado apresentaram criadouros\", com adjetivo no singular",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"O imóveis inspecionados apresentaram criadouros\", com artigo no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"Os imóveis inspecionadas apresentaram criadouros\", com gênero incorreto",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Imóveis\" (masculino plural) exige concordância no mesmo gênero e número: \"inspecionados\".",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que a concordância de \"anexo\" está correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Envio a cópia anexa do relatório de visita.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Envio a cópia anexo do relatório de visita\", sem concordância de gênero",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Envio as cópias anexo do relatório\", sem concordância de número",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Anexo\" nunca varia, mesmo funcionando como adjetivo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"Envio a cópia anexos do relatório\", com plural indevido",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Anexo\", funcionando como adjetivo, concorda com o substantivo: \"cópia anexa\" (feminino singular).",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em \"Eles trabalharam bastante durante a campanha\", a palavra \"bastante\":",
+        "options": [
+          {
+            "position": 1,
+            "body": "Funciona como advérbio, modificando o verbo, e por isso é invariável",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Deveria concordar em número com \"eles\", ficando \"bastantes\"",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É um substantivo nessa frase",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Deveria concordar em gênero com \"campanha\"",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É empregada de forma incorreta nessa frase",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Bastante\" modificando o verbo \"trabalharam\" funciona como advérbio, sendo invariável.",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa correta quanto à concordância de \"é proibido\":",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"É proibida a entrada de pessoas não autorizadas na área de tratamento.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"É proibido a entrada de pessoas não autorizadas\", mantendo invariável mesmo com artigo definido",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"São proibidos a entrada de pessoas\", no plural indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"É proibidas a entrada de pessoas\", com concordância incorreta de número",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"É proibido as entradas de pessoas\", misturando singular e plural",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Havendo artigo definido antes do substantivo (\"a entrada\"), \"proibido\" deve concordar: \"é proibida a entrada\".",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em \"Ela está meio cansada após a visita domiciliar\", a palavra \"meio\":",
+        "options": [
+          {
+            "position": 1,
+            "body": "Funciona como advérbio de \"cansada\", sendo invariável",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Deveria concordar em gênero, ficando \"meia cansada\"",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É um numeral que indica metade de uma unidade",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Deveria concordar em número com \"visita\"",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É empregada de forma incorreta nessa frase",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Meio\" modificando o adjetivo \"cansada\" funciona como advérbio (\"um pouco\"), sendo invariável.",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que a concordância nominal está correta quando um adjetivo se refere a dois substantivos de gêneros diferentes, vindo depois deles:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Encontramos casa e terreno abandonados.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Encontramos casa e terreno abandonada\", concordando apenas com o feminino",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Encontramos casa e terreno abandonado\", no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Encontramos casa e terreno abandonadas\", no feminino plural indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não há regra aplicável a essa situação",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Adjetivo posposto a substantivos de gêneros diferentes normalmente vai para o masculino plural: \"casa e terreno abandonados\".",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa em que \"ela mesma\" está corretamente concordado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Ela mesma resolveu orientar os moradores.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Ela mesmo resolveu orientar os moradores\", com \"mesmo\" invariável",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Ela mesmos resolveu orientar os moradores\", no plural indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Mesmo\" nunca varia em concordância",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"Ela mesma\" está gramaticalmente incorreto em qualquer contexto",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Mesmo\", reforçando o sujeito, concorda em gênero e número: \"ela mesma\" (feminino singular).",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Seguem inclusas as fotos do imóvel vistoriado.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Seguem incluso as fotos do imóvel vistoriado\", sem concordância",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Segue inclusas as fotos do imóvel\", com verbo no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Inclusas\" é sempre invariável, independentemente do contexto",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"Seguem inclusa as fotos do imóvel\", no singular indevidamente",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Incluso\", funcionando como adjetivo, concorda com \"fotos\" (feminino plural): \"inclusas\".",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa em que a concordância de \"caro\" como advérbio está correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Os equipamentos custaram caro à unidade de saúde.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Os equipamentos custaram caros à unidade de saúde\", concordando indevidamente com o sujeito",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Os equipamentos custaram cara à unidade de saúde\", com gênero incorreto",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Caro\", como advérbio, deve sempre concordar com o sujeito da frase",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Não é possível usar \"caro\" como advérbio na língua portuguesa",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Caro\", modificando o verbo \"custaram\" (função de advérbio), permanece invariável.",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CNOM-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O domínio das regras de concordância nominal é relevante, entre outros contextos, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A elaboração correta de relatórios e registros profissionais",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Uma finalidade exclusivamente decorativa da escrita",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Situações restritas à comunicação oral informal",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Contextos sem qualquer relação com a comunicação escrita profissional",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas a leitura de textos literários",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O domínio da concordância nominal é relevante para a elaboração correta de relatórios e registros profissionais.",
+        "topic_tags": [
+          "Concordância nominal"
+        ]
+      }
+    ]
+  }
+}

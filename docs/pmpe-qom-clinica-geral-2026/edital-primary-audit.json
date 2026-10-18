@@ -1,0 +1,430 @@
+{
+  "checkpoint": "038",
+  "checked_at": "2026-10-17",
+  "status": "PRIMARY_DOCUMENTS_READ_RETIFICATION_1_RECONCILED_WITH_OPEN_ISSUES",
+  "opening": {
+    "source_id": "SRC-061",
+    "url": "https://arquivos-site.institutoaocp.org.br/publicacoes/2900b54e-fae0-462e-8a77-58784523dfa0.pdf",
+    "title": "Edital de Abertura 001/2026 — Portaria Conjunta SAD/SDS 299, 29/09/2026",
+    "pdf_pages": 15,
+    "qom_annex_pdf_page": 14,
+    "qom_annex_printed_page": 26,
+    "access": "WEB_PDF_TEXT_AND_VISUAL",
+    "download_status": "HTTP_403_IN_LOCAL_RUNTIME",
+    "pdf_bytes_sha256": null,
+    "signature_validation": "NOT_RUN"
+  },
+  "matrix": {
+    "path": "edital-topics.json",
+    "sha256": "405972b3148403920df92a6379212f3580f449459dcbda93311ea76b57fb3e21",
+    "comparison": "Unicode NFKD, lowercase, remove non-ASCII alphanumeric; exact normalized substring, not semantic approval",
+    "source_text_lines": [
+      3165,
+      3222
+    ],
+    "topic_count": 62,
+    "matched_count": 62,
+    "results": [
+      {
+        "topic_id": "HP-01",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-02",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-03",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-04",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-05",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-06",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-07",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "HP-08",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-01",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-02",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-03",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-04",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-05",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-06",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-07",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-08",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-09",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-10",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-12",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-13",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-14",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-15",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-16",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-17",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-18",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-19",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-20",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-21",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "GS-22",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-01",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-02",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-03",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-04",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-05",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-06",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-07",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-08",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-09",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-10",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-11",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-12",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "SP-13",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-01",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-02",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-03",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-04",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-05",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-06",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-07",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-08",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-09",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-10",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-11",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-12",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-13",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-14",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-15",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-16",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-17",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-18",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-19",
+        "normalized_text_match": true
+      },
+      {
+        "topic_id": "CE-20",
+        "normalized_text_match": true
+      }
+    ],
+    "frozen": false
+  },
+  "rectification": {
+    "source_id": "SRC-062",
+    "url": "https://arquivos-site.institutoaocp.org.br/publicacoes/9d200cc4-05df-4d87-9185-0df026e9d3fa.pdf",
+    "title": "Primeiro Termo de Retificação do Edital de Abertura — PMPE",
+    "act": "Portaria Conjunta SAD/SDS 310",
+    "act_date": "2026-10-14",
+    "pdf_pages": 4,
+    "access": "WEB_PDF_TEXT_AND_VISUAL_PAGES_1_TO_3_TEXT_PAGE_4",
+    "local_bytes_status": "NOT_OBTAINED",
+    "pdf_bytes_sha256": null,
+    "signature_validation": "NOT_RUN",
+    "publication_date_primary_confirmed": false,
+    "sections_reviewed": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX",
+      "X"
+    ],
+    "changed_annexes": [
+      "I"
+    ],
+    "annex_II_changed": false
+  },
+  "resolved_documentary_changes": [
+    {
+      "item": "10.1.2",
+      "section": "IV",
+      "pdf_page": 1,
+      "effect": "Remissão às tabelas do item 10, substituindo item 9."
+    },
+    {
+      "item": "Tabela 12.2",
+      "section": "V",
+      "pdf_page": 1,
+      "effect": "QOM: rubrica 8/8/7/7, total 30; nenhum aumento de pontos QOM."
+    },
+    {
+      "item": "Anexo I",
+      "section": "IX",
+      "pdf_pages": [
+        2,
+        3,
+        4
+      ],
+      "effect": "Cronograma substituído; somente eventos abaixo transcritos em forma estruturada."
+    }
+  ],
+  "selected_schedule": [
+    {
+      "event": "inscription_close",
+      "date": "2026-11-23",
+      "time_local": "14:00",
+      "timezone": "America/Sao_Paulo",
+      "pdf_page": 3
+    },
+    {
+      "event": "payment_deadline",
+      "date": "2026-11-23",
+      "time_local": null,
+      "bank_compensation_hours_apply": true,
+      "pdf_page": 3
+    },
+    {
+      "event": "registration_result",
+      "date": "2026-12-04",
+      "pdf_page": 3
+    },
+    {
+      "event": "exam_place_notice",
+      "date": "2027-02-02",
+      "pdf_page": 3
+    },
+    {
+      "event": "candidate_card",
+      "date": "2027-02-15",
+      "pdf_page": 3
+    },
+    {
+      "event": "objective_exam",
+      "date": "2027-02-21",
+      "pdf_page": 3
+    },
+    {
+      "event": "final_answer_key",
+      "date": "2027-04-09",
+      "pdf_page": 3
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "ED-001",
+      "status": "OPEN",
+      "finding": "Programa QOM/QOD inicia em História PE; LP continua sem programa confirmado. Anexo II não alterado pelo termo."
+    },
+    {
+      "id": "ED-002",
+      "status": "OPEN",
+      "finding": "Gestão salta 10 para 12 na publicação AOCP; não criar GS-11."
+    },
+    {
+      "id": "ED-003",
+      "status": "PARTIALLY_RESOLVED",
+      "finding": "Edital primário AOCP agora lido e confrontado; bytes/assinatura e inventário completo de comunicados/retificações pendentes."
+    },
+    {
+      "id": "ED-004",
+      "status": "OPEN",
+      "finding": "Item 10.1.3 não alterado; alcance de língua estrangeira não esclarecido para QOM."
+    },
+    {
+      "id": "ED-005",
+      "status": "OPEN_TEXTUAL_CONFLICT",
+      "source_id": "SRC-062",
+      "pdf_pages": [
+        1,
+        2
+      ],
+      "finding": "VII modifica 14.23; VIII lista 14.23 entre exclusões do item 14. Não consolidar por interpretação própria."
+    },
+    {
+      "id": "ED-006",
+      "status": "OPEN_CHRONOLOGY_CONFLICT",
+      "source_id": "SRC-062",
+      "pdf_page": 2,
+      "finding": "Resultado de isenção pós-recurso em 28/10/2026, com recursos até 30/10/2026. Não corrigir a data por inferência."
+    }
+  ],
+  "retification_inventory_status": "INCOMPLETE",
+  "independent_review": "NOT_RUN",
+  "content_approvals_changed": false,
+  "communications": [
+    {
+      "source_id": "SRC-063",
+      "url": "https://arquivos-site.institutoaocp.org.br/publicacoes/58f9a794-16e3-43d0-b742-0d55a402880e.pdf",
+      "title": "Comunicado de Ampliação do Prazo para Solicitação de Isenção da Taxa de Inscrição — PMPE 001/2026",
+      "act_date": "2026-10-08",
+      "pdf_pages": 1,
+      "access": "WEB_PDF_TEXT_AND_VISUAL",
+      "application_deadline": "2026-10-14T13:00:00-03:00",
+      "documentation_deadline": "2026-10-14T14:00:00-03:00",
+      "effect": "Concordante com Anexo I do termo 1 quanto aos dois prazos; não altera Anexo II nem datas dos resultados de isenção.",
+      "pdf_bytes_sha256": null,
+      "signature_validation": "NOT_RUN"
+    }
+  ]
+}

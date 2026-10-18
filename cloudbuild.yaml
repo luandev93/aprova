@@ -1,0 +1,46 @@
+# VALIDATION pipeline: builds the API and WEB images only.
+# It intentionally does NOT push to Artifact Registry and does NOT deploy to Cloud Run.
+# Production releases must use cloudbuild-release.yaml explicitly.
+
+substitutions:
+  _REPO: aprova
+  _AR_HOST: us-central1-docker.pkg.dev
+  _API_BASE_URL: https://aprova-api-681658596417.us-central1.run.app
+  # Public Firebase client configuration is supplied by the release workflow.
+  _FIREBASE_API_KEY: ''
+  _FIREBASE_AUTH_DOMAIN: aprova-33.firebaseapp.com
+  _FIREBASE_PROJECT_ID: aprova-33
+  _FIREBASE_APP_ID: ''
+
+steps:
+  - id: build-api
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/api:validation-$BUILD_ID
+      - apps/api
+
+  - id: build-web
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/web:validation-$BUILD_ID
+      - --build-arg
+      - NEXT_PUBLIC_API_BASE_URL=${_API_BASE_URL}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_API_KEY=${_FIREBASE_API_KEY}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=${_FIREBASE_AUTH_DOMAIN}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_PROJECT_ID=${_FIREBASE_PROJECT_ID}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
+      - apps/web
+    waitFor: [build-api]
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+
+serviceAccount: projects/$PROJECT_ID/serviceAccounts/aprova-deploy@$PROJECT_ID.iam.gserviceaccount.com

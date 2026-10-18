@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "subject_title": "Legislação em Saúde",
+  "batches": [
+    {
+      "topic_title": "Sistema Único de Saúde — Lei Federal nº 8.080/1990",
+      "required_new_hard_questions": 8,
+      "questions": [
+        {
+          "statement": "Uma gestão pretende organizar ações de saúde apenas em resposta à doença já instalada, excluindo promoção e prevenção. À luz da Lei nº 8.080/1990, qual análise é correta?",
+          "options": [
+            {"position": 1, "body": "A proposta é incompatível com a concepção legal do SUS, que articula promoção, proteção e recuperação e inclui ações preventivas e assistenciais.", "is_correct": true},
+            {"position": 2, "body": "A proposta é obrigatória, porque o SUS deve atuar somente após diagnóstico confirmado.", "is_correct": false},
+            {"position": 3, "body": "A prevenção pertence exclusivamente ao setor privado.", "is_correct": false},
+            {"position": 4, "body": "A lei separa completamente vigilância e assistência.", "is_correct": false},
+            {"position": 5, "body": "Promoção da saúde não integra o campo de atuação do SUS.", "is_correct": false}
+          ],
+          "explanation": "A Lei nº 8.080/1990 adota visão ampla de saúde e organiza ações que incluem promoção, proteção e recuperação, integrando dimensões preventivas e assistenciais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Um município afirma que alimentação, moradia, saneamento, renda e trabalho não devem ser considerados no planejamento sanitário porque não são atos clínicos. Essa afirmação contraria a Lei nº 8.080/1990 porque:",
+          "options": [
+            {"position": 1, "body": "A lei reconhece fatores como alimentação, moradia, saneamento, trabalho e renda entre os determinantes e condicionantes da saúde.", "is_correct": true},
+            {"position": 2, "body": "A lei limita os determinantes da saúde exclusivamente à genética.", "is_correct": false},
+            {"position": 3, "body": "Somente hospitais podem analisar condições de vida.", "is_correct": false},
+            {"position": 4, "body": "Saneamento é definido pela lei como tema sem relação com saúde.", "is_correct": false},
+            {"position": 5, "body": "A lei proíbe articulação do SUS com outros setores.", "is_correct": false}
+          ],
+          "explanation": "O art. 3º apresenta uma lista ampla e exemplificativa de determinantes e condicionantes, reforçando que saúde é influenciada pelas condições de vida e trabalho.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Dois municípios desejam organizar conjuntamente determinados serviços de saúde para ganhar escala regional. Qual afirmação é compatível com a Lei nº 8.080/1990?",
+          "options": [
+            {"position": 1, "body": "Municípios podem constituir consórcios para desenvolver em conjunto ações e serviços de saúde, sem eliminar a direção do SUS em cada esfera.", "is_correct": true},
+            {"position": 2, "body": "Qualquer consórcio extingue automaticamente a gestão municipal do SUS.", "is_correct": false},
+            {"position": 3, "body": "Consórcios municipais são vedados pela lei.", "is_correct": false},
+            {"position": 4, "body": "A regionalização exige que todos os serviços sejam administrados diretamente pela União.", "is_correct": false},
+            {"position": 5, "body": "Consórcios só podem existir para serviços privados sem vínculo com o SUS.", "is_correct": false}
+          ],
+          "explanation": "A lei admite consórcios intermunicipais para ações e serviços, preservando a lógica descentralizada, regionalizada e com direção única em cada esfera de governo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "A rede pública de uma região não consegue, com sua capacidade própria, assegurar toda a cobertura assistencial necessária. Segundo a Lei nº 8.080/1990, é correto afirmar que:",
+          "options": [
+            {"position": 1, "body": "O SUS pode recorrer de forma complementar a serviços privados, mediante contrato ou convênio, com preferência para entidades filantrópicas e sem fins lucrativos.", "is_correct": true},
+            {"position": 2, "body": "A insuficiência pública extingue o dever estatal de garantir assistência.", "is_correct": false},
+            {"position": 3, "body": "A participação privada passa a substituir integralmente o SUS.", "is_correct": false},
+            {"position": 4, "body": "A lei permite participação complementar apenas sem qualquer instrumento formal.", "is_correct": false},
+            {"position": 5, "body": "Entidades com fins lucrativos têm preferência legal sobre as filantrópicas.", "is_correct": false}
+          ],
+          "explanation": "A participação da iniciativa privada pode ser complementar quando a capacidade pública for insuficiente, formalizada e sob diretrizes do SUS; a preferência legal recai sobre entidades filantrópicas e sem fins lucrativos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Uma secretaria propõe concentrar todos os serviços, dos mais simples aos mais complexos, em um único estabelecimento e eliminar fluxos regionais. Qual diretriz organizativa prevista na Lei nº 8.080/1990 é contrariada?",
+          "options": [
+            {"position": 1, "body": "Regionalização e hierarquização em níveis de complexidade crescente.", "is_correct": true},
+            {"position": 2, "body": "Participação privada complementar.", "is_correct": false},
+            {"position": 3, "body": "Sigilo profissional, exclusivamente.", "is_correct": false},
+            {"position": 4, "body": "Cobertura parcial temporária.", "is_correct": false},
+            {"position": 5, "body": "Carência contratual de planos de saúde.", "is_correct": false}
+          ],
+          "explanation": "A organização do SUS deve ser regionalizada e hierarquizada, distribuindo ações e serviços em rede segundo complexidade e necessidades territoriais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Sobre a direção do SUS, qual situação está de acordo com a Lei nº 8.080/1990?",
+          "options": [
+            {"position": 1, "body": "Cada esfera de governo possui direção única do SUS por meio do órgão competente de saúde em seu nível.", "is_correct": true},
+            {"position": 2, "body": "A direção municipal deve ser exercida obrigatoriamente por órgão federal.", "is_correct": false},
+            {"position": 3, "body": "Cada unidade de saúde constitui uma esfera autônoma de governo.", "is_correct": false},
+            {"position": 4, "body": "A descentralização elimina qualquer responsabilidade dos estados.", "is_correct": false},
+            {"position": 5, "body": "A direção única impede articulação regional entre municípios.", "is_correct": false}
+          ],
+          "explanation": "A lei combina descentralização com direção única em cada esfera. Isso não impede cooperação, pactuação ou regionalização entre entes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Um gestor afirma que garantir o direito à saúde é obrigação estatal e, por isso, empresas, famílias e sociedade ficam juridicamente isentas de qualquer responsabilidade relacionada à saúde. Essa leitura é:",
+          "options": [
+            {"position": 1, "body": "Incorreta, pois o dever do Estado não exclui o das pessoas, da família, das empresas e da sociedade.", "is_correct": true},
+            {"position": 2, "body": "Correta, porque a Lei nº 8.080/1990 transfere toda responsabilidade social ao poder público.", "is_correct": false},
+            {"position": 3, "body": "Correta apenas para empresas privadas.", "is_correct": false},
+            {"position": 4, "body": "Incorreta apenas porque o SUS não é responsabilidade do Estado.", "is_correct": false},
+            {"position": 5, "body": "Correta porque saúde é direito restrito a contribuintes.", "is_correct": false}
+          ],
+          "explanation": "O art. 2º estabelece a saúde como direito fundamental e dever estatal, mas preserva expressamente responsabilidades das pessoas, família, empresas e sociedade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Qual alternativa apresenta conjunto coerente com campos de atuação do SUS previstos na Lei nº 8.080/1990?",
+          "options": [
+            {"position": 1, "body": "Vigilância sanitária, vigilância epidemiológica, saúde do trabalhador e assistência terapêutica integral, inclusive farmacêutica.", "is_correct": true},
+            {"position": 2, "body": "Somente internação hospitalar e cobrança de mensalidades.", "is_correct": false},
+            {"position": 3, "body": "Exclusivamente fiscalização tributária de empresas.", "is_correct": false},
+            {"position": 4, "body": "Apenas assistência médica individual, sem vigilância.", "is_correct": false},
+            {"position": 5, "body": "Somente regulação de planos privados, sem atuação em saúde pública.", "is_correct": false}
+          ],
+          "explanation": "A lei atribui ao SUS um campo amplo que inclui vigilâncias, saúde do trabalhador e assistência terapêutica integral, inclusive farmacêutica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Participação da comunidade na gestão do SUS — Lei Federal nº 8.142/1990",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Em determinado município, o Conselho de Saúde funciona de modo contínuo e delibera sobre a política sanitária. Periodicamente, uma Conferência examina o quadro de saúde e formula orientações gerais, e os usuários ocupam número de assentos equivalente à soma das demais representações. À luz da Lei nº 8.142/1990, qual conclusão é correta?",
+          "options": [
+            {"position": 1, "body": "O desenho descrito é compatível com as atribuições das duas instâncias e com a regra de equilíbrio da representação dos usuários prevista em lei.", "is_correct": true},
+            {"position": 2, "body": "O Conselho deveria existir apenas nos períodos em que a Conferência estivesse reunida.", "is_correct": false},
+            {"position": 3, "body": "A Conferência substitui o Conselho e assume suas deliberações cotidianas.", "is_correct": false},
+            {"position": 4, "body": "Os usuários devem ocupar menos assentos que o conjunto dos demais segmentos.", "is_correct": false},
+            {"position": 5, "body": "O Conselho pode ser apenas consultivo, sem participação no acompanhamento da política de saúde.", "is_correct": false}
+          ],
+          "explanation": "A Lei nº 8.142/1990 prevê Conselho de Saúde com atuação contínua e função deliberativa, Conferência periódica voltada ao exame da situação sanitária e à formulação de diretrizes, além de paridade da representação dos usuários em relação ao conjunto dos demais segmentos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Um município deixa de cumprir requisito legal para receber regularmente os recursos previstos na Lei nº 8.142/1990, incluindo a manutenção de Conselho de Saúde com composição exigida. Segundo a própria lei, enquanto persistir a falta do requisito, os recursos concernentes:",
+          "options": [
+            {"position": 1, "body": "Serão administrados pelo Estado, sem que isso transforme o Conselho em órgão estadual permanente do município.", "is_correct": true},
+            {"position": 2, "body": "Devem ser automaticamente transferidos a empresa privada escolhida pelo prefeito.", "is_correct": false},
+            {"position": 3, "body": "Deixam de integrar qualquer política pública de saúde.", "is_correct": false},
+            {"position": 4, "body": "Passam obrigatoriamente à União para uso fora da saúde.", "is_correct": false},
+            {"position": 5, "body": "São distribuídos diretamente aos usuários em espécie.", "is_correct": false}
+          ],
+          "explanation": "A aula registra a regra do art. 4º: quando o município não atende às condições legais, os recursos concernentes são administrados pelo Estado enquanto perdurar a situação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Saúde na Constituição Federal de 1988",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um regulamento local condiciona o acesso a serviço público do SUS ao pagamento prévio de contribuição específica. Qual comando constitucional é mais diretamente incompatível com essa exigência?",
+          "options": [
+            {"position": 1, "body": "A garantia de acesso universal e igualitário às ações e serviços para promoção, proteção e recuperação da saúde.", "is_correct": true},
+            {"position": 2, "body": "A autorização para que cada município substitua a Constituição por regras próprias.", "is_correct": false},
+            {"position": 3, "body": "A exclusão de ações preventivas do SUS.", "is_correct": false},
+            {"position": 4, "body": "A reserva constitucional do SUS somente a trabalhadores formais.", "is_correct": false},
+            {"position": 5, "body": "A obrigatoriedade de atendimento apenas por hospitais federais.", "is_correct": false}
+          ],
+          "explanation": "O art. 196 afirma a saúde como direito de todos e dever do Estado, garantida por políticas e por acesso universal e igualitário às ações e serviços.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Assinale a alternativa que reúne corretamente diretrizes constitucionais do SUS previstas no art. 198:",
+          "options": [
+            {"position": 1, "body": "Descentralização com direção única em cada esfera, atendimento integral com prioridade preventiva sem prejuízo da assistência e participação da comunidade.", "is_correct": true},
+            {"position": 2, "body": "Centralização federal, exclusividade curativa e ausência de participação social.", "is_correct": false},
+            {"position": 3, "body": "Descentralização sem direção definida, atendimento apenas preventivo e gestão exclusivamente privada.", "is_correct": false},
+            {"position": 4, "body": "Direção múltipla em cada esfera, prioridade hospitalar e proibição de participação comunitária.", "is_correct": false},
+            {"position": 5, "body": "Atendimento integral condicionado à contribuição previdenciária e direção exclusivamente municipal.", "is_correct": false}
+          ],
+          "explanation": "O art. 198 consagra exatamente essas três diretrizes: descentralização com direção única, integralidade com prioridade preventiva sem prejuízo assistencial e participação da comunidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Organização do SUS — Decreto Federal nº 7.508/2011",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Para ser instituída como Região de Saúde nos termos do Decreto nº 7.508/2011, uma área deve conter, no mínimo, ações e serviços de atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e:",
+          "options": [
+            {"position": 1, "body": "Vigilância em saúde.", "is_correct": true},
+            {"position": 2, "body": "Somente assistência odontológica privada.", "is_correct": false},
+            {"position": 3, "body": "Exclusivamente serviços de alta complexidade federal.", "is_correct": false},
+            {"position": 4, "body": "Apenas regulação de planos privados.", "is_correct": false},
+            {"position": 5, "body": "Serviços militares de saúde como condição obrigatória.", "is_correct": false}
+          ],
+          "explanation": "O Decreto nº 7.508/2011 define um conjunto mínimo de ações e serviços para a Região de Saúde, incluindo vigilância em saúde além dos demais componentes listados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Segundo a organização prevista no Decreto nº 7.508/2011, qual alternativa apresenta portas de entrada do SUS compatíveis com o decreto?",
+          "options": [
+            {"position": 1, "body": "Atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto.", "is_correct": true},
+            {"position": 2, "body": "Somente hospitais terciários.", "is_correct": false},
+            {"position": 3, "body": "Exclusivamente consultórios privados não contratados pelo SUS.", "is_correct": false},
+            {"position": 4, "body": "Apenas serviços administrativos das secretarias de saúde.", "is_correct": false},
+            {"position": 5, "body": "Somente atenção primária, sendo vedadas outras portas de entrada.", "is_correct": false}
+          ],
+          "explanation": "O decreto reconhece essas quatro categorias de portas de entrada, que se articulam com a rede regionalizada e hierarquizada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Política Nacional de Atenção Básica — Portaria GM/MS nº 2.436/2017",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma equipe de Atenção Básica organiza seu processo de trabalho sem cadastro territorial, sem população de referência e apenas atende quem chega espontaneamente. Qual dimensão central da PNAB fica enfraquecida?",
+          "options": [
+            {"position": 1, "body": "Responsabilização sanitária e organização do cuidado a partir do território e da população acompanhada.", "is_correct": true},
+            {"position": 2, "body": "A obrigação de substituir todos os hospitais.", "is_correct": false},
+            {"position": 3, "body": "A proibição de atender demanda espontânea.", "is_correct": false},
+            {"position": 4, "body": "A exclusividade de ações administrativas.", "is_correct": false},
+            {"position": 5, "body": "A ausência de qualquer vínculo comunitário como objetivo da política.", "is_correct": false}
+          ],
+          "explanation": "A Atenção Básica combina acesso à demanda espontânea com planejamento territorial, população adscrita e responsabilidade sanitária, não se reduzindo a atendimento episódico.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Uma gestão pretende substituir a Estratégia Saúde da Família por arranjo sem justificativa territorial, alegando que a PNAB não estabelece prioridade de modelo. Qual afirmação é mais adequada?",
+          "options": [
+            {"position": 1, "body": "A PNAB reconhece a Saúde da Família como estratégia prioritária para expansão e consolidação da Atenção Básica.", "is_correct": true},
+            {"position": 2, "body": "A PNAB proíbe equipes de Saúde da Família.", "is_correct": false},
+            {"position": 3, "body": "A PNAB determina que toda atenção básica seja hospitalar.", "is_correct": false},
+            {"position": 4, "body": "A política elimina territorialização e vínculo.", "is_correct": false},
+            {"position": 5, "body": "A prioridade da Saúde da Família significa que nenhum outro arranjo de Atenção Básica pode existir.", "is_correct": false}
+          ],
+          "explanation": "A PNAB define a Estratégia Saúde da Família como prioritária, sem que isso signifique inexistência absoluta de outras modalidades previstas ou transicionais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Política Nacional de Humanização",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma unidade considera acolhimento sinônimo de classificar risco na porta e encerrar o contato quando o usuário não é prioritário. À luz da PNH, qual correção é adequada?",
+          "options": [
+            {"position": 1, "body": "A classificação de risco pode integrar o acolhimento, mas acolher é mais amplo e envolve escuta, responsabilização e construção de resposta ao longo dos encontros de cuidado.", "is_correct": true},
+            {"position": 2, "body": "Acolhimento corresponde apenas à entrega de senha.", "is_correct": false},
+            {"position": 3, "body": "Usuários sem risco imediato devem sair sem orientação.", "is_correct": false},
+            {"position": 4, "body": "A PNH substitui critérios clínicos por ordem de chegada.", "is_correct": false},
+            {"position": 5, "body": "Acolhimento é atribuição exclusiva de recepcionistas.", "is_correct": false}
+          ],
+          "explanation": "A PNH trata acolhimento como postura e tecnologia relacional transversal; classificação de risco é apenas uma ferramenta possível dentro desse processo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Uma equipe solicita apoio matricial para caso complexo e transfere integralmente o caso ao especialista, deixando de acompanhar a pessoa. Por que essa conduta não corresponde ao apoio matricial da PNH?",
+          "options": [
+            {"position": 1, "body": "Porque o apoio matricial busca ampliar a capacidade da equipe de referência mantendo corresponsabilidade, e não produzir simples encaminhamento com perda de vínculo.", "is_correct": true},
+            {"position": 2, "body": "Porque especialistas não podem participar de casos complexos.", "is_correct": false},
+            {"position": 3, "body": "Porque todo caso deve permanecer exclusivamente com um único profissional.", "is_correct": false},
+            {"position": 4, "body": "Porque corresponsabilidade significa duplicar todos os procedimentos.", "is_correct": false},
+            {"position": 5, "body": "Porque apoio matricial é apenas mecanismo financeiro.", "is_correct": false}
+          ],
+          "explanation": "Apoio matricial articula saber especializado e equipe de referência. A responsabilidade é compartilhada e o vínculo não é abandonado pelo simples acionamento do apoiador.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    }
+  ]
+}

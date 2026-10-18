@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "subject_title": "Saúde Pública",
+  "batches": [
+    {
+      "topic_title": "Atenção primária à saúde",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Uma pessoa com hipertensão retira medicamentos regularmente na unidade básica, mas passa por atendimentos especializados sem que as informações retornem à equipe de referência. Qual atributo da APS está mais comprometido?",
+          "options": [
+            {"position": 1, "body": "Coordenação do cuidado.", "is_correct": true},
+            {"position": 2, "body": "Acesso de primeiro contato, exclusivamente.", "is_correct": false},
+            {"position": 3, "body": "Orientação comunitária, exclusivamente.", "is_correct": false},
+            {"position": 4, "body": "Integralidade entendida como concentração de tudo em um único profissional.", "is_correct": false},
+            {"position": 5, "body": "Territorialização como mera divisão geográfica.", "is_correct": false}
+          ],
+          "explanation": "A coordenação depende de integrar informações e condutas dos diversos pontos da rede. Sem retorno do especialista, a equipe de referência perde capacidade de acompanhar o percurso terapêutico.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Uma equipe conhece a população adscrita, acompanha usuários ao longo dos anos e reconhece mudanças no uso de medicamentos porque mantém vínculo continuado. Qual atributo está mais diretamente representado?",
+          "options": [
+            {"position": 1, "body": "Longitudinalidade.", "is_correct": true},
+            {"position": 2, "body": "Hospitalocentrismo.", "is_correct": false},
+            {"position": 3, "body": "Atendimento episódico.", "is_correct": false},
+            {"position": 4, "body": "Fragmentação do cuidado.", "is_correct": false},
+            {"position": 5, "body": "Centralização administrativa.", "is_correct": false}
+          ],
+          "explanation": "Longitudinalidade corresponde à relação contínua entre equipe e usuário ao longo do tempo, permitindo conhecimento acumulado e acompanhamento de mudanças.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "A unidade básica resolve a maior parte das demandas comuns, encaminha situações que exigem especialista e continua acompanhando os usuários após o encaminhamento. Essa prática demonstra que resolutividade na APS:",
+          "options": [
+            {"position": 1, "body": "Inclui resolver o que é próprio da atenção primária e organizar adequadamente o acesso e a continuidade quando outros pontos são necessários.", "is_correct": true},
+            {"position": 2, "body": "Exige que a APS realize todos os procedimentos de alta complexidade.", "is_correct": false},
+            {"position": 3, "body": "É incompatível com qualquer encaminhamento.", "is_correct": false},
+            {"position": 4, "body": "Significa apenas reduzir filas.", "is_correct": false},
+            {"position": 5, "body": "Termina quando o usuário deixa fisicamente a unidade.", "is_correct": false}
+          ],
+          "explanation": "APS resolutiva não é APS isolada. Ela responde à maior parte das necessidades e coordena o cuidado quando recursos de outros níveis são necessários.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Uma farmácia da unidade identifica alto abandono de tratamento em determinado território. A equipe decide analisar horários, transporte, renda e disponibilidade de medicamentos antes de criar a intervenção. Qual característica da APS é reforçada?",
+          "options": [
+            {"position": 1, "body": "Orientação para território e necessidades da população, articulando cuidado individual e planejamento coletivo.", "is_correct": true},
+            {"position": 2, "body": "Atendimento apenas por demanda espontânea.", "is_correct": false},
+            {"position": 3, "body": "Exclusão dos determinantes sociais do cuidado.", "is_correct": false},
+            {"position": 4, "body": "Centralização em internação hospitalar.", "is_correct": false},
+            {"position": 5, "body": "Ausência de responsabilização sanitária.", "is_correct": false}
+          ],
+          "explanation": "A APS trabalha com população e território, utilizando informações clínicas e sociais para organizar ações e reduzir barreiras ao cuidado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Um usuário procura diretamente a atenção básica por uma necessidade nova, sem encaminhamento prévio, e recebe avaliação inicial e orientação. Qual atributo essencial aparece nessa situação?",
+          "options": [
+            {"position": 1, "body": "Acesso de primeiro contato.", "is_correct": true},
+            {"position": 2, "body": "Internação subsidiária.", "is_correct": false},
+            {"position": 3, "body": "Contrarreferência obrigatoriamente hospitalar.", "is_correct": false},
+            {"position": 4, "body": "Vigilância sanitária de produtos.", "is_correct": false},
+            {"position": 5, "body": "Atenção terciária como porta preferencial.", "is_correct": false}
+          ],
+          "explanation": "A APS deve funcionar como contato inicial preferencial para novas necessidades, acolhendo e direcionando o usuário conforme a complexidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Determinantes sociais da saúde",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Um usuário não consegue manter determinado esquema medicamentoso porque trabalha em jornada extensa sem possibilidade de pausas e teme perder o emprego. Qual leitura é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Condições de trabalho podem atuar como determinante social que interfere concretamente na adesão e nos resultados do tratamento.", "is_correct": true},
+            {"position": 2, "body": "A dificuldade é exclusivamente uma escolha individual sem relação com contexto social.", "is_correct": false},
+            {"position": 3, "body": "Determinantes sociais só influenciam doenças infecciosas.", "is_correct": false},
+            {"position": 4, "body": "Questões ocupacionais não devem ser consideradas no cuidado farmacêutico.", "is_correct": false},
+            {"position": 5, "body": "A única solução é aumentar a dose prescrita.", "is_correct": false}
+          ],
+          "explanation": "Trabalho, renda e condições de vida podem criar barreiras de adesão. Reconhecer o determinante permite buscar estratégias assistenciais e intersetoriais mais realistas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Dois grupos possuem a mesma doença, mas um apresenta muito mais complicações por menor acesso a diagnóstico, alimentação adequada e transporte para consultas. Qual conceito ajuda a interpretar essa diferença?",
+          "options": [
+            {"position": 1, "body": "Distribuição desigual de determinantes e oportunidades de cuidado, produzindo vulnerabilidades diferentes.", "is_correct": true},
+            {"position": 2, "body": "Prova de que fatores sociais não influenciam saúde.", "is_correct": false},
+            {"position": 3, "body": "Evidência de que todos os indivíduos do grupo têm o mesmo prognóstico.", "is_correct": false},
+            {"position": 4, "body": "Consequência exclusiva da idade, independentemente das demais condições.", "is_correct": false},
+            {"position": 5, "body": "Resultado que só pode ser explicado por genética.", "is_correct": false}
+          ],
+          "explanation": "Determinantes sociais explicam parte das diferenças de exposição, acesso e capacidade de proteção entre grupos. Eles não produzem destino individual inevitável, mas influenciam resultados populacionais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Epidemiologia básica",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Em janeiro havia 80 pessoas com determinada condição crônica. Durante o ano surgiram 20 novos casos e nenhum caso foi curado ou perdido do acompanhamento. Qual distinção é correta?",
+          "options": [
+            {"position": 1, "body": "Os 20 representam casos incidentes; o conjunto de casos existentes ao longo do período contribui para a prevalência.", "is_correct": true},
+            {"position": 2, "body": "Os 80 casos antigos compõem a incidência do ano.", "is_correct": false},
+            {"position": 3, "body": "Incidência e prevalência são sempre o mesmo número.", "is_correct": false},
+            {"position": 4, "body": "Prevalência considera somente casos novos.", "is_correct": false},
+            {"position": 5, "body": "Nenhuma medida pode usar casos existentes.", "is_correct": false}
+          ],
+          "explanation": "Incidência mede casos novos; prevalência considera o conjunto de pessoas que apresentam a condição em determinado momento ou período, conforme a medida adotada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Um município A registra 100 casos numa população de 10.000 e o município B registra 200 numa população de 100.000, no mesmo período. Por que comparar apenas os números absolutos pode ser enganoso?",
+          "options": [
+            {"position": 1, "body": "Porque medidas relativas ao tamanho da população podem mostrar risco proporcional maior no município com menor número absoluto de casos.", "is_correct": true},
+            {"position": 2, "body": "Porque populações nunca devem ser usadas como denominador.", "is_correct": false},
+            {"position": 3, "body": "Porque 200 casos sempre representam risco maior, independentemente da população.", "is_correct": false},
+            {"position": 4, "body": "Porque taxas só podem ser calculadas para doenças raras.", "is_correct": false},
+            {"position": 5, "body": "Porque contagens absolutas são proibidas em epidemiologia.", "is_correct": false}
+          ],
+          "explanation": "A comparação de risco precisa considerar denominadores. Contagens absolutas podem refletir apenas diferenças de tamanho populacional.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Uma doença tem incidência estável, mas passa a apresentar sobrevida muito maior após avanço terapêutico. Mantidas outras condições, o que pode ocorrer com sua prevalência?",
+          "options": [
+            {"position": 1, "body": "Pode aumentar, porque as pessoas permanecem por mais tempo vivendo com a condição.", "is_correct": true},
+            {"position": 2, "body": "Deve cair a zero imediatamente.", "is_correct": false},
+            {"position": 3, "body": "Não pode mudar porque prevalência independe da duração da doença.", "is_correct": false},
+            {"position": 4, "body": "Passa a ser igual à mortalidade geral.", "is_correct": false},
+            {"position": 5, "body": "A prevalência só aumenta quando a população diminui.", "is_correct": false}
+          ],
+          "explanation": "Maior duração dos casos tende a elevar o estoque de pessoas vivendo com a doença, podendo aumentar prevalência mesmo sem aumento da incidência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        },
+        {
+          "statement": "Após identificar concentração de agravo em um bairro, a equipe direciona investigação e ações preventivas à área. Esse uso dos dados epidemiológicos exemplifica:",
+          "options": [
+            {"position": 1, "body": "Aplicação da epidemiologia ao planejamento e priorização de ações em saúde.", "is_correct": true},
+            {"position": 2, "body": "Uso de epidemiologia apenas para descrever o passado, sem orientar intervenção.", "is_correct": false},
+            {"position": 3, "body": "Substituição de qualquer avaliação individual por dados populacionais.", "is_correct": false},
+            {"position": 4, "body": "Eliminação da necessidade de confirmar a qualidade dos dados.", "is_correct": false},
+            {"position": 5, "body": "Prova automática de causalidade para cada morador.", "is_correct": false}
+          ],
+          "explanation": "Epidemiologia apoia identificação de padrões, prioridades e avaliação de ações. Dados populacionais orientam planejamento sem substituir análise clínica individual.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Educação em saúde",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Em grupo educativo sobre medicamentos, o farmacêutico pergunta como os participantes organizam seus tratamentos, identifica dúvidas reais e constrói exemplos a partir dessas experiências. Qual princípio está sendo aplicado?",
+          "options": [
+            {"position": 1, "body": "Educação dialógica, que considera saberes prévios e realidade concreta dos participantes.", "is_correct": true},
+            {"position": 2, "body": "Transmissão unilateral de conteúdo sem participação.", "is_correct": false},
+            {"position": 3, "body": "Substituição de todo cuidado por palestra.", "is_correct": false},
+            {"position": 4, "body": "Exclusão das experiências dos usuários para evitar viés.", "is_correct": false},
+            {"position": 5, "body": "Educação baseada apenas em memorização de termos técnicos.", "is_correct": false}
+          ],
+          "explanation": "Educação em saúde efetiva reconhece pessoas como sujeitos ativos e utiliza diálogo para conectar conhecimento técnico a problemas reais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Após uma oficina, os participantes conseguem explicar por que determinados medicamentos não devem ser compartilhados e aplicam esse conhecimento em situações novas. O resultado indica principalmente:",
+          "options": [
+            {"position": 1, "body": "Compreensão e autonomia, além de simples repetição de informação.", "is_correct": true},
+            {"position": 2, "body": "Fracasso da educação por não haver prescrição durante a oficina.", "is_correct": false},
+            {"position": 3, "body": "Aprendizagem exclusivamente passiva.", "is_correct": false},
+            {"position": 4, "body": "Que educação em saúde só produz efeito quando substitui consulta.", "is_correct": false},
+            {"position": 5, "body": "Que o conhecimento prévio deve ser ignorado.", "is_correct": false}
+          ],
+          "explanation": "Capacidade de justificar e transferir o aprendizado para novos contextos mostra compreensão e autonomia, objetivos centrais de uma educação participativa.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Humanização no atendimento em saúde",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Em um atendimento de alta demanda, o profissional interrompe repetidamente o usuário e entrega instruções padronizadas sem verificar o que ele compreendeu. Qual dimensão de humanização está mais fragilizada?",
+          "options": [
+            {"position": 1, "body": "Escuta qualificada e comunicação centrada na pessoa.", "is_correct": true},
+            {"position": 2, "body": "Somente limpeza do ambiente.", "is_correct": false},
+            {"position": 3, "body": "Apenas controle de estoque.", "is_correct": false},
+            {"position": 4, "body": "Exclusivamente regulação de leitos.", "is_correct": false},
+            {"position": 5, "body": "Nenhuma, pois rapidez é o único critério de qualidade.", "is_correct": false}
+          ],
+          "explanation": "Humanização pressupõe respeito, escuta e adaptação da comunicação. Alta demanda não elimina a necessidade de assegurar compreensão e dignidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Uma pessoa relata efeito adverso diante de fila extensa. O profissional diz que 'não há tempo para isso' e orienta que volte outro dia sem avaliar risco. Qual princípio de acolhimento foi comprometido?",
+          "options": [
+            {"position": 1, "body": "Responsabilização pela demanda apresentada, com escuta e direcionamento compatível com o risco.", "is_correct": true},
+            {"position": 2, "body": "A obrigação de atender todos os casos por ordem de chegada.", "is_correct": false},
+            {"position": 3, "body": "A regra de nunca encaminhar usuários.", "is_correct": false},
+            {"position": 4, "body": "A exclusão de critérios clínicos do atendimento.", "is_correct": false},
+            {"position": 5, "body": "A prioridade de rotinas administrativas sobre segurança.", "is_correct": false}
+          ],
+          "explanation": "Acolhimento implica receber e responsabilizar-se pela demanda, ainda que a resposta seja orientação ou encaminhamento. Ignorar possível risco por pressão de tempo é incompatível com essa lógica.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Um serviço protege a privacidade física do atendimento, mas profissionais discutem casos identificáveis em grupo de mensagens aberto a pessoas sem vínculo assistencial. A humanização permanece comprometida porque:",
+          "options": [
+            {"position": 1, "body": "Respeito à dignidade inclui confidencialidade também na circulação digital das informações.", "is_correct": true},
+            {"position": 2, "body": "Sigilo se aplica apenas a documentos em papel.", "is_correct": false},
+            {"position": 3, "body": "Dados clínicos podem circular livremente entre qualquer pessoa da instituição.", "is_correct": false},
+            {"position": 4, "body": "A comunicação digital nunca permite identificação de usuários.", "is_correct": false},
+            {"position": 5, "body": "Privacidade depende somente de haver uma porta fechada.", "is_correct": false}
+          ],
+          "explanation": "Humanização e ética exigem proteção de informações em qualquer meio. Compartilhamento deve estar vinculado ao cuidado e limitado ao necessário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Uma equipe deseja melhorar humanização, mas define ações apenas para usuários e ignora sobrecarga extrema dos trabalhadores. Qual aspecto da PNH e da abordagem de humanização está ausente?",
+          "options": [
+            {"position": 1, "body": "Valorização dos trabalhadores e das condições de trabalho como parte da qualidade do cuidado.", "is_correct": true},
+            {"position": 2, "body": "A obrigação de priorizar conforto profissional sobre usuários em qualquer situação.", "is_correct": false},
+            {"position": 3, "body": "A ideia de que condições de trabalho são irrelevantes para segurança.", "is_correct": false},
+            {"position": 4, "body": "A substituição da gestão por atendimento clínico.", "is_correct": false},
+            {"position": 5, "body": "A proibição de participação dos trabalhadores nas decisões.", "is_correct": false}
+          ],
+          "explanation": "Humanização envolve usuários, trabalhadores e gestão. Condições de trabalho influenciam segurança, vínculo, comunicação e sustentabilidade do cuidado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Um farmacêutico explica opções possíveis, verifica preferências do usuário e participa de decisão compartilhada sem abandonar critérios técnicos. Essa prática combina:",
+          "options": [
+            {"position": 1, "body": "Autonomia do usuário e corresponsabilidade profissional.", "is_correct": true},
+            {"position": 2, "body": "Transferência integral de responsabilidade ao usuário.", "is_correct": false},
+            {"position": 3, "body": "Paternalismo sem informação.", "is_correct": false},
+            {"position": 4, "body": "Decisão administrativa sem relação com cuidado.", "is_correct": false},
+            {"position": 5, "body": "Eliminação da responsabilidade técnica do profissional.", "is_correct": false}
+          ],
+          "explanation": "Decisão compartilhada respeita autonomia, mas não significa abandonar responsabilidade técnica. Profissional e usuário participam conforme informações, riscos e preferências.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Modelos de atenção à saúde",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma rede investe quase exclusivamente em atendimento especializado de episódios agudos, com pouca prevenção, acompanhamento ou articulação territorial. Qual característica predomina?",
+          "options": [
+            {"position": 1, "body": "Modelo fragmentado e centrado na doença, com forte componente hospitalocêntrico/curativo.", "is_correct": true},
+            {"position": 2, "body": "Modelo integral orientado pela APS.", "is_correct": false},
+            {"position": 3, "body": "Vigilância em saúde territorial plenamente integrada.", "is_correct": false},
+            {"position": 4, "body": "Promoção da saúde como eixo exclusivo.", "is_correct": false},
+            {"position": 5, "body": "Coordenação longitudinal consolidada.", "is_correct": false}
+          ],
+          "explanation": "Predomínio de tratamento episódico e hospitalar, com pouca prevenção e continuidade, caracteriza lógica biomédica/fragmentada em contraste com atenção integral.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Qual mudança representa reorientação do modelo assistencial em direção aos princípios do SUS?",
+          "options": [
+            {"position": 1, "body": "Fortalecer APS, promoção, prevenção e coordenação em rede, sem eliminar assistência especializada quando necessária.", "is_correct": true},
+            {"position": 2, "body": "Concentrar toda demanda em pronto-socorro.", "is_correct": false},
+            {"position": 3, "body": "Separar assistência de vigilância e do território.", "is_correct": false},
+            {"position": 4, "body": "Atender somente doenças já instaladas.", "is_correct": false},
+            {"position": 5, "body": "Eliminar acompanhamento longitudinal.", "is_correct": false}
+          ],
+          "explanation": "Reorientação valoriza cuidado integral e contínuo, APS e articulação da rede, mantendo acesso aos demais níveis conforme necessidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Participação e controle social na saúde",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Em um Conselho de Saúde, representantes dos usuários ocupam 25% das vagas, trabalhadores 25% e gestores/prestadores 50%. Qual problema existe em relação à paridade prevista?",
+          "options": [
+            {"position": 1, "body": "Usuários deveriam representar metade do colegiado, equivalente ao conjunto dos demais segmentos.", "is_correct": true},
+            {"position": 2, "body": "Usuários não devem integrar Conselhos de Saúde.", "is_correct": false},
+            {"position": 3, "body": "Gestores devem ocupar obrigatoriamente 75%.", "is_correct": false},
+            {"position": 4, "body": "A composição é correta porque todos os segmentos têm alguma vaga.", "is_correct": false},
+            {"position": 5, "body": "Paridade significa número igual para cada categoria individualmente.", "is_correct": false}
+          ],
+          "explanation": "A representação dos usuários deve ser paritária em relação ao conjunto dos demais segmentos, isto é, 50% do total no modelo legal de composição.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Uma Conferência de Saúde é convocada apenas para homologar decisões já tomadas, sem analisar a situação de saúde ou propor diretrizes. Qual função foi esvaziada?",
+          "options": [
+            {"position": 1, "body": "Avaliação da situação de saúde e proposição de diretrizes para a política.", "is_correct": true},
+            {"position": 2, "body": "Gestão diária de estoque da farmácia.", "is_correct": false},
+            {"position": 3, "body": "Fiscalização de cada prescrição individual.", "is_correct": false},
+            {"position": 4, "body": "Substituição do Poder Legislativo.", "is_correct": false},
+            {"position": 5, "body": "Atendimento clínico de usuários.", "is_correct": false}
+          ],
+          "explanation": "Conferências são espaços periódicos de avaliação e proposição de diretrizes, não simples cerimônias de homologação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Um Conselho de Saúde recebe dados de execução orçamentária, mas a linguagem impede qualquer compreensão pelos representantes. Qual condição do controle social fica prejudicada?",
+          "options": [
+            {"position": 1, "body": "Acesso qualificado à informação necessário para deliberar e acompanhar a gestão.", "is_correct": true},
+            {"position": 2, "body": "A obrigatoriedade de decisões secretas.", "is_correct": false},
+            {"position": 3, "body": "A exclusão de usuários da análise de recursos.", "is_correct": false},
+            {"position": 4, "body": "A regra de que somente gestores podem compreender orçamento.", "is_correct": false},
+            {"position": 5, "body": "Nenhuma, porque fornecer qualquer documento já garante participação efetiva.", "is_correct": false}
+          ],
+          "explanation": "Participação depende de informação acessível e compreensível. Transparência meramente formal não permite controle social efetivo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Qual ação melhor demonstra que controle social não se limita a reclamar de serviços?",
+          "options": [
+            {"position": 1, "body": "Participar da formulação de prioridades, acompanhar execução e avaliar resultados e recursos utilizados.", "is_correct": true},
+            {"position": 2, "body": "Apenas registrar queixas individuais sem discussão coletiva.", "is_correct": false},
+            {"position": 3, "body": "Delegar toda decisão a prestadores privados.", "is_correct": false},
+            {"position": 4, "body": "Evitar análise de indicadores para não interferir na gestão.", "is_correct": false},
+            {"position": 5, "body": "Participar somente em período eleitoral.", "is_correct": false}
+          ],
+          "explanation": "Controle social abrange participação contínua na formulação, acompanhamento e fiscalização das políticas de saúde.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Políticas públicas de saúde",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma política foi bem formulada, mas na implementação os municípios não receberam recursos, treinamento ou fluxos operacionais. O que essa situação demonstra?",
+          "options": [
+            {"position": 1, "body": "Boa formulação não garante efetividade; implementação depende de capacidade operacional e adaptação ao contexto.", "is_correct": true},
+            {"position": 2, "body": "Implementação é irrelevante quando a norma foi publicada.", "is_correct": false},
+            {"position": 3, "body": "Avaliação deve ocorrer antes de qualquer execução e substituir a implementação.", "is_correct": false},
+            {"position": 4, "body": "Recursos e treinamento não influenciam políticas públicas.", "is_correct": false},
+            {"position": 5, "body": "Políticas nacionais dispensam participação de estados e municípios.", "is_correct": false}
+          ],
+          "explanation": "Políticas passam por formulação, implementação e avaliação. Gargalos operacionais podem impedir que boas diretrizes produzam resultados reais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Após implementação, indicadores mostram que a política alcançou cobertura alta, mas não reduziu o problema que motivou sua criação. Qual etapa deve utilizar essa informação para revisar a estratégia?",
+          "options": [
+            {"position": 1, "body": "Avaliação, retroalimentando formulação e implementação.", "is_correct": true},
+            {"position": 2, "body": "Apenas publicação inicial da política.", "is_correct": false},
+            {"position": 3, "body": "Somente controle de frequência dos trabalhadores.", "is_correct": false},
+            {"position": 4, "body": "Nenhuma; cobertura alta torna resultado final irrelevante.", "is_correct": false},
+            {"position": 5, "body": "Exclusivamente atendimento individual sem análise populacional.", "is_correct": false}
+          ],
+          "explanation": "Avaliação compara execução e resultados aos objetivos, identifica problemas e orienta ajustes. Cobertura é importante, mas não substitui análise de efetividade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        }
+      ]
+    }
+  ]
+}

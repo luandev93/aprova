@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Agente de Combate às Endemias",
+    "topic": "Preenchimento e atualização de formulários e sistemas de informação de vigilância em saúde",
+    "position": 12,
+    "source_section": "II.I",
+    "course_slug": "agente-endemias-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "A busca não confirmou questão oficial IGEDUC com ID e gabarito inequívocos para este tópico. As questões são autorais e não simulam proveniência oficial.",
+  "normative_references": [
+    {
+      "title": "Lei nº 11.350/2006 — texto atualizado",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11350.htm",
+      "usage": "Registro de atividades, atualização da base de imóveis e planejamento."
+    },
+    {
+      "title": "Edital nº 001/2026 — Trindade/PE",
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/188/anexos/dfce1f12-1446-4219-9af9-e448700ba50b.pdf",
+      "usage": "Tópico oficial da página 67."
+    }
+  ],
+  "lesson": {
+    "title": "Aula 12 — Formulários e sistemas de vigilância",
+    "objective": "Preencher, validar, sincronizar e atualizar dados de vigilância com padronização, consistência, rastreabilidade e proteção.",
+    "content_markdown": "# Aula 12 — Formulários e sistemas de informação de vigilância em saúde\n\n## 1. Informação para agir\n\nSistemas de vigilância transformam registros individuais em conhecimento sobre território, tempo, risco e resultado. O formulário coleta dados padronizados; o sistema armazena, valida, consolida e disponibiliza análises.\n\nPreencher não é apenas transmitir números. O objetivo é orientar visitas, localizar áreas prioritárias, acompanhar focos, medir cobertura e avaliar intervenções.\n\n## 2. Definições padronizadas\n\nCada campo possui conceito: imóvel programado, trabalhado, fechado, positivo, foco, depósito, tratamento e pendência não podem ser usados como sinônimos. O ACE deve conhecer o manual e a versão em uso.\n\nAbreviações pessoais e categorias inventadas impedem comparação. Quando um campo não se aplica, usa-se a opção oficial; não se fabrica valor.\n\n## 3. Identificação e cadastro\n\nImóvel, área, equipe, profissional e atividade precisam de identificadores consistentes. Mudança de morador não significa necessariamente novo imóvel; alteração de endereço, divisão ou unificação segue fluxo cadastral.\n\nDuplicidades fragmentam histórico e inflam cobertura. A regularização deve preservar vínculos e rastreabilidade.\n\n## 4. Preenchimento oportuno\n\nQuanto maior o intervalo entre campo e registro, maior o risco de esquecimento. A entrada deve ocorrer no momento definido pelo processo, preferencialmente durante ou logo após a atividade.\n\nCampos essenciais são conferidos antes do envio. O sistema pode rejeitar formatos, mas validação automática não detecta toda informação falsa ou incoerente.\n\n## 5. Regras de consistência\n\nExemplos de incompatibilidade: imóvel fechado com inspeção completa; tratamento sem depósito ou produto; foco sem método de identificação; visita anterior à data de cadastro; quantidade negativa.\n\nAlertas devem ser resolvidos com base na fonte, não apenas removidos para permitir envio.\n\n## 6. Modo offline e contingência\n\nEm território sem conexão, pode haver aplicativo offline ou formulário de contingência. O agente preserva data, identificador e autoria e sincroniza quando possível.\n\nAntes de reenviar, verifica se o registro já foi recebido. Repetir envio sem controle cria duplicidade.\n\n## 7. Atualização e retificação\n\nAtualizar significa corrigir dado vigente ou acrescentar informação pelo mecanismo autorizado. Retificar registro histórico pode exigir permissão, justificativa e trilha.\n\nNunca se usa acesso de outro profissional nem alteração direta fora do sistema para “facilitar”.\n\n## 8. Segurança e privacidade\n\nSenha é individual. Dispositivo deve ser protegido, bloqueado e usado conforme política. Listas e dados pessoais não devem ser exportados para aplicativos ou grupos não autorizados.\n\nSó se coletam dados necessários à finalidade. Acesso e compartilhamento seguem perfil e necessidade.\n\n## 9. Transmissão e fechamento\n\nA equipe acompanha filas, rejeições, sincronização e competência do período. Registro enviado não é necessariamente validado; pode haver crítica ou devolução.\n\nAntes do fechamento, revisam-se completude, duplicidade, inconsistência e pendências. Depois, correções seguem fluxo formal.\n\n## 10. Indicadores\n\nIndicador depende do numerador, denominador e qualidade. Cobertura aparente de 100% pode ser falsa se fechados foram registrados como trabalhados. Ausência de focos pode refletir baixa inspeção.\n\nA análise deve apresentar completude, oportunidade e limitações junto do resultado.\n\n## 11. Retroalimentação\n\nO sistema precisa devolver informação ao campo. Mapas, listas de pendências e relatórios orientam o próximo ciclo. Se a equipe apenas envia dados e nunca os utiliza, perde-se a função da vigilância.\n\nO ACE pode identificar padrões e comunicar inconsistências, contribuindo para melhoria.\n\n## 12. Padrão de prova\n\nPegadinhas autorizam senha compartilhada, preenchimento tardio de memória, duplicação após falha ou invenção de valor obrigatório. A resposta correta usa definição padronizada, contingência oficial, validação, retificação rastreável e proteção de dados.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-ACE-SISTEMAS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Ao preencher formulário de vigilância, o ACE deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar abreviações próprias.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "deixar campos essenciais em branco para preencher semanas depois.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "seguir definições e campos padronizados, registrando o dado no momento oportuno.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "copiar o formulário anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "registrar o resultado planejado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Padronização e oportunidade são requisitos para dados comparáveis e confiáveis.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Se o sistema estiver temporariamente indisponível, a conduta correta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "deixar de registrar a atividade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "usar o procedimento oficial de contingência e lançar depois com controle para evitar perda ou duplicidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "criar conta pessoal em outro aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar dados pessoais em grupo público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "registrar todas as visitas como pendentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Contingência preserva o dado e permite sincronização posterior controlada.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Um campo obrigatório não se aplica à situação. O agente deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "inventar um valor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "repetir o valor anterior.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "preencher com qualquer número.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usar a opção prevista para não aplicável ou seguir a orientação do sistema, sem fabricar informação.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "excluir o formulário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ausência legítima e dado inventado são diferentes; utiliza-se a codificação oficial.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Após digitar dados em modo offline, antes de repetir o envio o ACE deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apagar o registro original.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "criar nova visita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "alterar a data.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "usar outro usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "verificar o estado de sincronização e o identificador para evitar duplicidade.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Falha visual ou atraso não significa que o dado não foi recebido; conferir evita duplicação.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Qualidade do dado"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Qual validação indica inconsistência lógica?",
+        "options": [
+          {
+            "position": 1,
+            "body": "imóvel registrado como fechado e, ao mesmo tempo, com inspeção completa e depósitos tratados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "visita realizada com orientação.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "foco com medida registrada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "área não aplicável marcada conforme regra.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "retorno programado após pendência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Estados incompatíveis sinalizam erro de preenchimento.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Qualidade do dado"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Atualizar cadastro de imóvel significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "criar novo imóvel a cada visita.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apagar o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "corrigir ou complementar dados pelos mecanismos oficiais, preservando identidade e rastreabilidade.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "mudar endereço para facilitar a rota.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compartilhar o cadastro publicamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Atualização mantém continuidade e evita fragmentação ou perda do histórico.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Qualidade do dado"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Indicador calculado com muitos campos vazios deve ser interpretado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "como resultado definitivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "com cautela, avaliando completude e qualidade antes de decidir.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "como ausência de risco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "como prova de alta cobertura.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sem necessidade de revisão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Qualidade do dado condiciona a validade do indicador.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Qualidade do dado"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Dois cadastros representam o mesmo imóvel com grafias diferentes. A melhor conduta é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "manter ambos para aumentar cobertura.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "excluir aleatoriamente um.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "somar os resultados sem revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "seguir o fluxo de deduplicação/regularização, conferindo identificadores e preservando histórico.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "alterar os dois para endereços diferentes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Duplicidade cadastral precisa ser corrigida de modo controlado, sem perder dados.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Governança"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Uma correção feita após fechamento do período deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "seguir permissão e fluxo de retificação, com justificativa e trilha quando exigidas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "ser feita diretamente no banco pelo agente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "apagar o fechamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ser ocultada da supervisão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "usar a senha de outro profissional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Retificação tardia precisa ser autorizada e auditável.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Governança"
+        ]
+      },
+      {
+        "id": "APROVA-ACE-SISTEMAS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Qual sequência melhora a qualidade do sistema de informação?",
+        "options": [
+          {
+            "position": 1,
+            "body": "coletar tudo, transmitir e nunca revisar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "digitar, imprimir e descartar inconsistências.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "priorizar quantidade e ignorar completude.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substituir definições por opinião local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "padronizar coleta, validar, corrigir com rastreabilidade, transmitir, monitorar completude e devolver análise à equipe.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Sistema de informação é ciclo de coleta, crítica, uso e retroalimentação.",
+        "topic_tags": [
+          "Sistemas de informação",
+          "Formulários de vigilância",
+          "Governança"
+        ]
+      }
+    ]
+  }
+}

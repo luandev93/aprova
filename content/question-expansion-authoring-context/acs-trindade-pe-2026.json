@@ -1,0 +1,3634 @@
+{
+  "version": 1,
+  "purpose": "Contexto editorial para autoria humana/model-assisted das questões difíceis; exclui qualquer questão marcada como expansão sintética.",
+  "course_slug": "acs-trindade-pe-2026",
+  "course_title": "Preparação ACS — Trindade-PE 2026",
+  "baseline_questions": 651,
+  "required_new_hard_questions": 196,
+  "target_questions": 847,
+  "rules": {
+    "new_questions_must_be_original": true,
+    "difficulty": "DIFICIL",
+    "options": 5,
+    "one_correct_answer": true,
+    "must_stay_inside_official_edital": true,
+    "do_not_copy_baseline_statement": true,
+    "do_not_copy_baseline_option_sets": true,
+    "source_type_default": "INEDITA_APROVA_VALIDADA"
+  },
+  "subjects": [
+    {
+      "title": "Língua Portuguesa",
+      "exam_weight_percent": 20,
+      "required_new_hard_questions": 39,
+      "topics": [
+        {
+          "title": "Acentuação gráfica",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 01 — Acentuação gráfica",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa que apresenta somente grafias corretas segundo as regras atuais de acentuação.",
+              "correct_answer": "órgão, história, ideia",
+              "explanation": "Órgão e história recebem acento; ideia perdeu o acento após a reforma ortográfica. Portanto, a alternativa A é a única inteiramente correta.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-paroxitonas",
+                "edital-01-reforma-ortografica"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre a oposição entre pode e pôde, assinale a afirmativa correta.",
+              "correct_answer": "Pôde é forma do pretérito perfeito, enquanto pode pertence ao presente do indicativo.",
+              "explanation": "O acento diferencial distingue pôde, forma de passado, de pode, forma de presente.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-acento-diferencial"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa em que há erro de acentuação.",
+              "correct_answer": "papeis",
+              "explanation": "Papéis é a grafia correta. O erro está em papeis, que deve receber acento no ditongo aberto tônico da oxítona.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-ditongos-abertos",
+                "edital-01-oxitonas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa em que a palavra está corretamente escrita após a aplicação das regras atuais de acentuação.",
+              "correct_answer": "ideia",
+              "explanation": "Após o Acordo Ortográfico, palavras paroxítonas com os ditongos abertos ei e oi perderam o acento: ideia, assembleia e heroico.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-reforma-ortografica",
+                "edital-01-ditongos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Análise e interpretação de textos",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 02 — Análise e interpretação de textos",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "DIFICIL",
+              "statement": "Se um texto apresenta uma sequência de fatos e termina afirmando que uma medida reduziu determinado problema, a ideia principal tende a ser identificada pela relação entre:",
+              "correct_answer": "os fatos apresentados e a conclusão desenvolvida pelo autor.",
+              "explanation": "A ideia principal depende da leitura global e da progressão das informações até a conclusão.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-ideia-principal",
+                "edital-02-progressao-textual"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "DIFICIL",
+              "statement": "Uma inferência correta em interpretação textual é aquela que:",
+              "correct_answer": "decorre logicamente de pistas fornecidas pelo texto.",
+              "explanation": "Inferência válida nasce de elementos presentes no texto e não pode contrariá-los.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-inferencia",
+                "edital-02-informacoes-implicitas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "DIFICIL",
+              "statement": "Leia: 'A equipe registrou maior procura por orientação após a divulgação da campanha. O aumento ocorreu principalmente entre moradores que ainda não conheciam o serviço.' Pode-se inferir que a campanha:",
+              "correct_answer": "contribuiu para ampliar o conhecimento do serviço entre parte dos moradores.",
+              "explanation": "A ligação entre divulgação, aumento da procura e público que desconhecia o serviço sustenta essa inferência.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-inferencia",
+                "edital-02-relacao-entre-ideias"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "DIFICIL",
+              "statement": "Em uma questão de interpretação com várias proposições, a melhor técnica é:",
+              "correct_answer": "avaliar cada proposição separadamente e retornar ao texto para verificar o suporte de cada uma.",
+              "explanation": "Questões em formato de proposições exigem conferência individual contra o texto-base e depois a seleção da combinação correta.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-proposicoes",
+                "edital-02-estrategia-de-prova"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coerência textual",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 03 — Coerência textual",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa em que a conclusão é logicamente compatível com a informação apresentada: 'A equipe identificou aumento das faltas às consultas. Como consequência, decidiu reforçar a confirmação prévia dos horários.'",
+              "correct_answer": "A conclusão é compatível, pois o reforço da confirmação busca reduzir faltas.",
+              "explanation": "A medida indicada guarda relação lógica com o problema identificado.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-causa-e-consequencia",
+                "edital-03-conclusao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "DIFICIL",
+              "statement": "Uma alternativa pode ser gramaticalmente correta e ainda assim comprometer a coerência quando:",
+              "correct_answer": "as ideias apresentadas não puderem ser articuladas de modo lógico no contexto.",
+              "explanation": "Correção gramatical não garante coerência; o sentido global também precisa ser logicamente construído.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-gramatica-x-sentido"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "DIFICIL",
+              "statement": "Leia: 'O município ampliou o número de agentes disponíveis para visitas. Portanto, nenhuma família precisará mais de acompanhamento.' A conclusão apresenta problema de coerência por:",
+              "correct_answer": "generalização que não é sustentada pela informação anterior.",
+              "explanation": "Mais agentes disponíveis não implica que nenhuma família precise de acompanhamento; a conclusão extrapola a premissa.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-generalizacao",
+                "edital-03-extrapolacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "DIFICIL",
+              "statement": "Para resolver uma questão de coerência textual, o procedimento mais seguro é:",
+              "correct_answer": "verificar se as ideias mantêm unidade temática, progressão e compatibilidade lógica.",
+              "explanation": "A coerência é global; por isso, a avaliação deve considerar tema, progressão e relações lógicas.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-estrategia-de-prova",
+                "edital-03-unidade-tematica"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coesão textual",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 04 — Coesão textual",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "DIFICIL",
+              "statement": "Em uma questão sobre coesão referencial, a primeira providência deve ser:",
+              "correct_answer": "identificar qual termo ou informação o elemento destacado retoma ou antecipa.",
+              "explanation": "A análise referencial exige localizar o referente e a relação construída pelo elemento destacado dentro do contexto.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-coesao-referencial",
+                "edital-04-estrategia-de-prova"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "DIFICIL",
+              "statement": "Leia: 'O município divulgou o calendário. Depois, as equipes iniciaram a mobilização.' O termo 'Depois' contribui para a coesão ao:",
+              "correct_answer": "estabelecer uma sequência temporal entre as ações.",
+              "explanation": "'Depois' organiza temporalmente os acontecimentos, indicando que a segunda ação ocorre posteriormente à primeira.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-coesao-sequencial",
+                "edital-04-marcador-temporal",
+                "edital-04-sequencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "DIFICIL",
+              "statement": "Qual alternativa apresenta um mecanismo de coesão referencial por substituição nominal?",
+              "correct_answer": "O programa foi ampliado. A iniciativa alcançou novas famílias.",
+              "explanation": "'A iniciativa' retoma 'o programa' por uma expressão nominal relacionada, mantendo o referente sem repetir a mesma forma.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-coesao-referencial",
+                "edital-04-substituicao-lexical"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre coesão e coerência, assinale a correta:",
+              "correct_answer": "Coesão envolve mecanismos de ligação textual; coerência está ligada à construção global do sentido.",
+              "explanation": "Os conceitos são relacionados, mas não idênticos: coesão enfatiza mecanismos linguísticos de articulação, enquanto coerência envolve a organização global do sentido.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-coerencia-textual",
+                "edital-04-diferenca-conceitual"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Concordância nominal",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 05 — Concordância nominal",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "DIFICIL",
+              "statement": "Em 'Seguem anexas as fichas solicitadas', a forma 'anexas' está adequada porque:",
+              "correct_answer": "concorda com o substantivo feminino plural 'fichas'.",
+              "explanation": "'Anexas' é adjetivo e concorda em gênero e número com 'fichas'.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-adjetivo",
+                "edital-05-genero-e-numero"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa em que há erro de concordância nominal:",
+              "correct_answer": "Foram realizado as atividades previstas.",
+              "explanation": "O correto é 'Foram realizadas as atividades previstas', pois o particípio deve concordar com 'atividades', feminino plural.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-participio",
+                "edital-05-identificacao-de-erro"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "DIFICIL",
+              "statement": "Compare: I. 'Havia bastantes motivos para a mudança.' II. 'As equipes estavam bastante motivadas.' Sobre 'bastante', é correto afirmar que:",
+              "correct_answer": "varia no primeiro caso e permanece invariável no segundo.",
+              "explanation": "Em 'bastantes motivos', a palavra acompanha o substantivo plural e varia; em 'bastante motivadas', intensifica o adjetivo e é advérbio invariável.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-bastante",
+                "edital-05-funcao-da-palavra"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "DIFICIL",
+              "statement": "Ao resolver uma questão de concordância nominal com várias palavras destacadas, a estratégia mais segura é:",
+              "correct_answer": "analisar a relação de gênero e número de cada termo com o substantivo a que se refere.",
+              "explanation": "A banca pode reunir mais de uma regra na mesma alternativa; a análise deve ser completa e contextual.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-estrategia-de-prova",
+                "edital-05-bastante",
+                "edital-05-participio"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Concordância verbal",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 06 — Concordância verbal",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "DIFICIL",
+              "statement": "Na construção 'Fui eu quem organizei os documentos', a análise da concordância deve considerar que:",
+              "correct_answer": "a oração com 'quem' admite análise própria e não deve ser resolvida apenas pela palavra imediatamente anterior.",
+              "explanation": "Construções com 'quem' exigem análise sintática do período; a escolha da forma verbal não deve ser feita por aproximação mecânica.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-pronome-relativo",
+                "edital-06-quem"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa em que a concordância verbal está inadequada:",
+              "correct_answer": "As famílias recebeu novas orientações.",
+              "explanation": "O sujeito 'as famílias' está no plural; a forma adequada é 'receberam'.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-identificacao-de-erro"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "DIFICIL",
+              "statement": "Ao analisar uma frase com sujeito distante do verbo, a estratégia mais segura é:",
+              "correct_answer": "localizar o núcleo do sujeito antes de avaliar a forma verbal.",
+              "explanation": "Termos intercalados podem dificultar a identificação do sujeito; o núcleo é o ponto de partida para a concordância.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-estrategia-de-prova",
+                "edital-06-nucleo-do-sujeito"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre concordância verbal e o emprego de 'se', assinale a correta:",
+              "correct_answer": "É necessário distinguir partícula apassivadora de índice de indeterminação do sujeito para avaliar a concordância.",
+              "explanation": "A função do 'se' muda conforme a estrutura. Na voz passiva sintética há concordância com o sujeito paciente; no índice de indeterminação, a construção permanece no singular.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-particula-se",
+                "edital-06-voz-passiva-sintetica",
+                "edital-06-indice-de-indeterminacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Emprego da crase",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 07 — Emprego da crase",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa inteiramente correta quanto ao emprego do acento grave:",
+              "correct_answer": "À medida que a campanha avançava, a equipe atendia à população.",
+              "explanation": "'À medida que' é locução conjuntiva feminina; 'atender a' combina-se com o artigo de 'a população'.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-crase",
+                "edital-07-locucao-conjuntiva",
+                "edital-07-regencia-verbal"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa correta:",
+              "correct_answer": "O protocolo faz referência àquele procedimento.",
+              "explanation": "'Referência' exige preposição 'a', que se funde ao 'a' inicial de 'aquele': àquele.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-crase",
+                "edital-07-pronomes-demonstrativos",
+                "edital-07-regencia-nominal"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "DIFICIL",
+              "statement": "Em 'A orientação é útil à prevenção e ao controle de doenças', a construção está correta porque:",
+              "correct_answer": "o adjetivo 'útil' exige preposição 'a', combinada com os artigos de 'prevenção' e 'controle'.",
+              "explanation": "A regência nominal de 'útil' fornece a preposição 'a'; os artigos formam 'à prevenção' e 'ao controle'.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-crase",
+                "edital-07-regencia-nominal",
+                "edital-07-paralelismo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "MEDIO",
+              "statement": "A justificativa correta para a crase em 'O profissional recorreu à supervisora' é:",
+              "correct_answer": "o verbo 'recorrer' exige preposição 'a', e 'supervisora' admite artigo feminino.",
+              "explanation": "A crase resulta da soma da preposição exigida por 'recorrer' com o artigo de 'a supervisora'.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-crase",
+                "edital-07-regencia-verbal",
+                "edital-07-padrao-igeduc"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ortografia oficial",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 08 — Ortografia oficial",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a forma correta.",
+              "correct_answer": "Anti-higiênico.",
+              "explanation": "Usa-se hífen diante de palavra iniciada por h.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "DIFICIL",
+              "statement": "Em qual alternativa todas as palavras estão corretas?",
+              "correct_answer": "Beneficente, espontâneo, exceção.",
+              "explanation": "Beneficente, espontâneo e exceção são as formas corretas.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "DIFICIL",
+              "statement": "Complete: “A equipe explicou o ___ da mudança.”",
+              "correct_answer": "porquê",
+              "explanation": "Com artigo e valor de substantivo, emprega-se porquê.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "MEDIO",
+              "statement": "Complete: “A visita ocorreu ___ dois dias.”",
+              "correct_answer": "há",
+              "explanation": "Há indica tempo decorrido.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-aplicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pontuação",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 09 — Pontuação",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a pontuação adequada.",
+              "correct_answer": "Se chover, a ação será remarcada.",
+              "explanation": "A oração adverbial condicional antecipada é separada por vírgula.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "DIFICIL",
+              "statement": "Qual alternativa evita separação indevida entre sujeito e predicado?",
+              "correct_answer": "A lista de moradores da microárea foi atualizada.",
+              "explanation": "Mesmo longo, o sujeito não deve ser separado do verbo.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a frase corretamente pontuada.",
+              "correct_answer": "O resultado, contudo, depende de acompanhamento.",
+              "explanation": "A expressão intercalada contudo fica isolada por vírgulas.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa correta.",
+              "correct_answer": "A equipe planejou a ação, mas não a executou.",
+              "explanation": "A oração adversativa introduzida por mas é precedida de vírgula.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-aplicacao"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Informática",
+      "exam_weight_percent": 20,
+      "required_new_hard_questions": 39,
+      "topics": [
+        {
+          "title": "Aplicativos de edição de texto",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 1 — Aplicativos de edição de texto",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 1 — Aplicativos de edição de texto",
+              "difficulty": "DIFICIL",
+              "statement": "Substituir tudo requer cautela porque:",
+              "correct_answer": "pode alterar ocorrências indesejadas.",
+              "explanation": "A mesma sequência pode aparecer em outros contextos.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-localizar"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Aplicativos de edição de texto",
+              "difficulty": "DIFICIL",
+              "statement": "Para iniciar página nova, prefere-se:",
+              "correct_answer": "quebra de página.",
+              "explanation": "A quebra preserva paginação controlada.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-paginacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Aplicativos de edição de texto",
+              "difficulty": "DIFICIL",
+              "statement": "Ocultar marcações de revisão:",
+              "correct_answer": "não equivale necessariamente a aceitar alterações.",
+              "explanation": "Exibição e estado da revisão são conceitos distintos.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-pegadinha"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Aplicativos de edição de texto",
+              "difficulty": "MEDIO",
+              "statement": "Alinhamento é propriedade de:",
+              "correct_answer": "parágrafo.",
+              "explanation": "Alinhamento organiza linhas do parágrafo.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-paragrafo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Armazenamento em nuvem",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 2 — Armazenamento em nuvem",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 2 — Armazenamento em nuvem",
+              "difficulty": "DIFICIL",
+              "statement": "Histórico de versões:",
+              "correct_answer": "ajuda recuperar estados anteriores, sujeito à retenção.",
+              "explanation": "É útil, mas não cobre todos os cenários.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-versoes"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Armazenamento em nuvem",
+              "difficulty": "DIFICIL",
+              "statement": "Cota cheia pode:",
+              "correct_answer": "impedir novos uploads ou atualizações.",
+              "explanation": "Limite de armazenamento afeta operações.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-cota"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Armazenamento em nuvem",
+              "difficulty": "DIFICIL",
+              "statement": "Criptografia:",
+              "correct_answer": "protege dados em contextos definidos, sem eliminar compartilhamento indevido.",
+              "explanation": "Controles de acesso continuam necessários.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-criptografia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Armazenamento em nuvem",
+              "difficulty": "MEDIO",
+              "statement": "Item somente online:",
+              "correct_answer": "normalmente exige conexão para abrir.",
+              "explanation": "O conteúdo é obtido sob demanda.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-sob-demanda"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Backup de dados",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 3 — Backup de dados",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 3 — Backup de dados",
+              "difficulty": "DIFICIL",
+              "statement": "Tarefa concluída com sucesso:",
+              "correct_answer": "não substitui teste de recuperação.",
+              "explanation": "Somente restaurar valida o processo completo.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-teste"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Backup de dados",
+              "difficulty": "DIFICIL",
+              "statement": "Cópia offline ajuda contra:",
+              "correct_answer": "ransomware que tenta apagar cópias acessíveis.",
+              "explanation": "Isolamento reduz alcance do invasor.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-ransomware"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Backup de dados",
+              "difficulty": "DIFICIL",
+              "statement": "Sincronização:",
+              "correct_answer": "pode propagar exclusão e corrupção.",
+              "explanation": "Por isso exige estratégia de backup separada.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-pegadinha"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Backup de dados",
+              "difficulty": "MEDIO",
+              "statement": "Incremental copia alterações desde:",
+              "correct_answer": "último backup de qualquer tipo.",
+              "explanation": "Essa é a diferença central.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-incremental"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Conceitos básicos de hardware e software",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 4 — Conceitos básicos de hardware e software",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 4 — Conceitos básicos de hardware e software",
+              "difficulty": "DIFICIL",
+              "statement": "Software gratuito é necessariamente livre?",
+              "correct_answer": "Não; preço e liberdades da licença são critérios diferentes.",
+              "explanation": "Gratuidade não garante acesso, modificação e redistribuição.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-licenciamento"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Conceitos básicos de hardware e software",
+              "difficulty": "DIFICIL",
+              "statement": "Mais GHz garante melhor desempenho em qualquer comparação?",
+              "correct_answer": "Não; arquitetura, núcleos e carga também importam.",
+              "explanation": "Frequência isolada não define desempenho global.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-desempenho"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Conceitos básicos de hardware e software",
+              "difficulty": "DIFICIL",
+              "statement": "Na inicialização, UEFI/BIOS:",
+              "correct_answer": "inicializa hardware e localiza o processo de boot.",
+              "explanation": "O firmware prepara a máquina antes do carregamento do SO.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-boot"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Conceitos básicos de hardware e software",
+              "difficulty": "MEDIO",
+              "statement": "A cache busca:",
+              "correct_answer": "reduzir a espera da CPU por dados frequentes.",
+              "explanation": "É pequena, rápida e próxima do processador.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-cache"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Correio eletrônico (e-mail)",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 5 — Correio eletrônico (e-mail)",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 5 — Correio eletrônico (e-mail)",
+              "difficulty": "DIFICIL",
+              "statement": "TLS no e-mail:",
+              "correct_answer": "pode proteger o canal, mas não corrige destinatário errado.",
+              "explanation": "Proteção de transporte tem escopo limitado.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-criptografia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Correio eletrônico (e-mail)",
+              "difficulty": "DIFICIL",
+              "statement": "Para enviar a uma lista sem divulgar endereços, usa-se:",
+              "correct_answer": "Cco.",
+              "explanation": "Cco evita exposição entre destinatários.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-privacidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Correio eletrônico (e-mail)",
+              "difficulty": "DIFICIL",
+              "statement": "Ao receber pedido financeiro incomum, a melhor conduta é:",
+              "correct_answer": "confirmar por canal independente conhecido.",
+              "explanation": "Validação fora da mensagem reduz engenharia social.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-verificacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Correio eletrônico (e-mail)",
+              "difficulty": "MEDIO",
+              "statement": "IMAP favorece:",
+              "correct_answer": "sincronização de pastas e estados em vários dispositivos.",
+              "explanation": "Mensagens permanecem gerenciadas no servidor.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-imap"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ferramentas de planilhas eletrônicas",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 6 — Ferramentas de planilhas eletrônicas",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 6 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "DIFICIL",
+              "statement": "Se A1=2, a fórmula =A1+3*2 resulta:",
+              "correct_answer": "8.",
+              "explanation": "Multiplicação precede adição: 2+6=8.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-precedencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "DIFICIL",
+              "statement": "A fórmula =$A1, copiada uma coluna à direita:",
+              "correct_answer": "mantém coluna A e preserva linha relativa.",
+              "explanation": "Cifrão antes de A fixa a coluna.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-referencia-mista"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "DIFICIL",
+              "statement": "Proteger planilha significa necessariamente criptografar arquivo?",
+              "correct_answer": "Não; restrição de edição e confidencialidade são controles distintos.",
+              "explanation": "Proteção estrutural não equivale automaticamente a criptografia.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-protecao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "DIFICIL",
+              "statement": "Em relação ao uso combinado de ÍNDICE e CORRESP comparado ao PROCV, é correto afirmar que:",
+              "correct_answer": "a combinação de ÍNDICE e CORRESP permite buscas em qualquer direção, superando a limitação do PROCV de buscar apenas à direita da coluna de referência.",
+              "explanation": "PROCV exige que a coluna buscada esteja à esquerda da coluna de retorno; ÍNDICE combinado com CORRESP não tem essa restrição de direção.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-indice-e-corresp",
+                "edital-06-procv"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Formatação de documentos",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 7 — Formatação de documentos",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 7 — Formatação de documentos",
+              "difficulty": "DIFICIL",
+              "statement": "Aumentar fonte e aplicar negrito cria necessariamente título estrutural?",
+              "correct_answer": "Não; é preciso nível/estilo apropriado.",
+              "explanation": "Aparência isolada não define estrutura.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-semantica"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Formatação de documentos",
+              "difficulty": "DIFICIL",
+              "statement": "Quebra de página e seção são iguais?",
+              "correct_answer": "Não; seção também separa configurações de layout.",
+              "explanation": "A seção tem função estrutural adicional.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-pegadinha"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Formatação de documentos",
+              "difficulty": "DIFICIL",
+              "statement": "Exportar PDF:",
+              "correct_answer": "preserva layout, mas ainda exige revisão.",
+              "explanation": "O formato não elimina a validação final.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-pdf"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Formatação de documentos",
+              "difficulty": "MEDIO",
+              "statement": "Quebra de seção permite:",
+              "correct_answer": "alterar layout em parte do documento.",
+              "explanation": "Seções admitem configurações distintas.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-secoes"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Internet e navegação em navegadores",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 8 — Internet e navegação em navegadores",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 8 — Internet e navegação em navegadores",
+              "difficulty": "DIFICIL",
+              "statement": "O cadeado HTTPS prova que o site é honesto?",
+              "correct_answer": "Não; prova proteção do canal e identidade certificada do domínio.",
+              "explanation": "Sites fraudulentos também podem obter certificados.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-https"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Internet e navegação em navegadores",
+              "difficulty": "DIFICIL",
+              "statement": "Limpar somente cache:",
+              "correct_answer": "não equivale necessariamente a encerrar todas as sessões.",
+              "explanation": "Cache e cookies são armazenamentos distintos.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-sessao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Internet e navegação em navegadores",
+              "difficulty": "DIFICIL",
+              "statement": "Em uma URL, o fragmento após # normalmente:",
+              "correct_answer": "aponta para parte do recurso e não integra a requisição HTTP usual.",
+              "explanation": "O fragmento é interpretado no cliente.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-url"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Internet e navegação em navegadores",
+              "difficulty": "MEDIO",
+              "statement": "Cookie pode armazenar:",
+              "correct_answer": "identificador de sessão e preferências.",
+              "explanation": "É pequeno dado associado ao site.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-cookies"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Noções de segurança da informação",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 9 — Noções de segurança da informação",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 9 — Noções de segurança da informação",
+              "difficulty": "DIFICIL",
+              "statement": "Assinatura digital garante sigilo do conteúdo por si só?",
+              "correct_answer": "Não; seu foco é autenticidade e integridade.",
+              "explanation": "Confidencialidade requer criptografia apropriada.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-assinatura"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Noções de segurança da informação",
+              "difficulty": "DIFICIL",
+              "statement": "Ameaça e vulnerabilidade são iguais?",
+              "correct_answer": "Não; ameaça pode explorar uma fraqueza.",
+              "explanation": "São componentes distintos do risco.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-risco"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Noções de segurança da informação",
+              "difficulty": "DIFICIL",
+              "statement": "Ao suspeitar de incidente institucional deve-se:",
+              "correct_answer": "seguir resposta definida, conter e preservar evidências.",
+              "explanation": "Resposta coordenada reduz dano e favorece análise.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-incidentes"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Noções de segurança da informação",
+              "difficulty": "MEDIO",
+              "statement": "Autorização define:",
+              "correct_answer": "o que o usuário autenticado pode fazer.",
+              "explanation": "Permissões vêm após autenticação.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-acesso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema operacional Windows",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 10 — Sistema operacional Windows",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "DIFICIL",
+              "statement": "Shift+Delete tende a:",
+              "correct_answer": "excluir sem usar a Lixeira.",
+              "explanation": "O atalho ignora a recuperação comum pela Lixeira.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-exclusao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "DIFICIL",
+              "statement": "Uso alto de CPU prova malware?",
+              "correct_answer": "Não; há várias causas e é preciso contexto.",
+              "explanation": "Carga legítima também eleva o uso.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-diagnostico"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "DIFICIL",
+              "statement": "Executar tudo como administrador é recomendado?",
+              "correct_answer": "Não; viola menor privilégio.",
+              "explanation": "Privilégio elevado amplia impacto de falhas.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-seguranca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "MEDIO",
+              "statement": "Copiar um arquivo:",
+              "correct_answer": "mantém original e cria cópia no destino.",
+              "explanation": "Copiar difere de mover.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-arquivos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Softwares de apresentação",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 11 — Softwares de apresentação",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "DIFICIL",
+              "statement": "Tema e layout são iguais?",
+              "correct_answer": "Não; tema define identidade e layout, disposição.",
+              "explanation": "São conceitos relacionados, mas distintos.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-estrutura"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "DIFICIL",
+              "statement": "Agrupar objetos:",
+              "correct_answer": "permite manipulá-los como conjunto.",
+              "explanation": "Os objetos permanecem separáveis.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-agrupamento"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "DIFICIL",
+              "statement": "Mídia vinculada pode falhar quando:",
+              "correct_answer": "arquivo externo muda de local.",
+              "explanation": "O vínculo depende do caminho externo.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-midia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "MEDIO",
+              "statement": "Classificação de Slides facilita:",
+              "correct_answer": "reordenar slides.",
+              "explanation": "Mostra miniaturas para organização global.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-modos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Teclas de atalho",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 12 — Teclas de atalho",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "DIFICIL",
+              "statement": "Alt+F4 e Ctrl+W são idênticos sempre?",
+              "correct_answer": "Não; geralmente fecham janela e aba/documento, respectivamente.",
+              "explanation": "O escopo do fechamento difere.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-pegadinha"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "DIFICIL",
+              "statement": "F4 no Excel pode:",
+              "correct_answer": "alternar tipos de referência durante edição.",
+              "explanation": "Pode alternar A1, $A$1, A$1 e $A1.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-planilhas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "DIFICIL",
+              "statement": "Shift+Delete em arquivo normalmente:",
+              "correct_answer": "exclui sem enviar à Lixeira.",
+              "explanation": "É exclusão direta no fluxo comum.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-arquivos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "MEDIO",
+              "statement": "Alt+Tab:",
+              "correct_answer": "alterna entre janelas.",
+              "explanation": "Percorre tarefas abertas.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-windows"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+              "difficulty": "DIFICIL",
+              "statement": "Pausar a impressora:",
+              "correct_answer": "suspende processamento sem necessariamente cancelar trabalhos.",
+              "explanation": "Pausa e cancelamento são ações distintas.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-fila"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+              "difficulty": "DIFICIL",
+              "statement": "Maior resolução no scanner tende a:",
+              "correct_answer": "aumentar detalhes e tamanho.",
+              "explanation": "Mais amostras exigem mais dados.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-digitalizacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+              "difficulty": "DIFICIL",
+              "statement": "USB desconhecido deve ser:",
+              "correct_answer": "evitado e tratado conforme política de segurança.",
+              "explanation": "Pode executar ou transportar conteúdo malicioso.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-seguranca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos (impressora, scanner, teclado e mouse)",
+              "difficulty": "MEDIO",
+              "statement": "DPI relaciona-se a:",
+              "correct_answer": "resolução.",
+              "explanation": "Pontos por polegada medem densidade.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-impressao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Uso de pastas e gerenciamento de arquivos",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "DIFICIL",
+              "statement": "Excluir um atalho normalmente:",
+              "correct_answer": "remove apenas o apontador.",
+              "explanation": "Atalho não é cópia do conteúdo.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-atalhos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "DIFICIL",
+              "statement": "Tamanho e tamanho em disco podem diferir por:",
+              "correct_answer": "alocação, compressão e sistema de arquivos.",
+              "explanation": "O armazenamento físico usa unidades de alocação.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-propriedades"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "DIFICIL",
+              "statement": "Atributo oculto é controle seguro de acesso?",
+              "correct_answer": "Não; apenas reduz exibição habitual.",
+              "explanation": "Permissões são o controle adequado.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-seguranca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "MEDIO",
+              "statement": "Ctrl+clique seleciona normalmente:",
+              "correct_answer": "itens não contíguos.",
+              "explanation": "Permite acrescentar itens separados.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-selecao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vírus e malware",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 15 — Vírus e malware",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "DIFICIL",
+              "statement": "Pagar resgate garante recuperação?",
+              "correct_answer": "Não; criminoso pode não fornecer chave ou manter os dados.",
+              "explanation": "Pagamento não oferece garantia.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-ransomware"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "DIFICIL",
+              "statement": "Sincronização substitui backup isolado?",
+              "correct_answer": "Não; pode propagar cifragem e exclusão.",
+              "explanation": "Cópia recuperável e isolada continua necessária.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-recuperacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "DIFICIL",
+              "statement": "Após incidente, restaurar antes de remover a causa é seguro?",
+              "correct_answer": "Não; pode provocar reinfecção.",
+              "explanation": "O ambiente deve estar limpo e corrigido.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-resposta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "MEDIO",
+              "statement": "Trojan:",
+              "correct_answer": "disfarça-se de software legítimo.",
+              "explanation": "O engano induz instalação ou execução.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-trojan"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+      "exam_weight_percent": 30,
+      "required_new_hard_questions": 59,
+      "topics": [
+        {
+          "title": "Realização de visitas domiciliares às famílias da área de atuação",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 01 — Realização de visitas domiciliares",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 01 — Realização de visitas domiciliares",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a atividade que ultrapassa a competência comum do ACS:",
+              "correct_answer": "prescrever medicamento após ouvir sintomas.",
+              "explanation": "Prescrição exige profissional habilitado; o ACS orienta, identifica, registra e articula.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-visita-domiciliar",
+                "edital-01-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Realização de visitas domiciliares",
+              "difficulty": "DIFICIL",
+              "statement": "Ao observar risco no trajeto e presença de animal agressivo, o ACS deve:",
+              "correct_answer": "seguir medidas de segurança e o protocolo da equipe, evitando exposição imprudente.",
+              "explanation": "Segurança e saúde do trabalhador integram a execução da atividade; risco deve ser manejado pelo fluxo adequado.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-visita-domiciliar",
+                "edital-01-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Realização de visitas domiciliares",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre visita domiciliar e trabalho em equipe, assinale a correta:",
+              "correct_answer": "achados relevantes devem alimentar o planejamento e a continuidade do cuidado.",
+              "explanation": "A visita integra o processo de trabalho da APS e deve produzir informação para planejamento e cuidado continuado.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-visita-domiciliar",
+                "edital-01-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Realização de visitas domiciliares",
+              "difficulty": "MEDIO",
+              "statement": "Durante a visita, o usuário relata piora importante e sinais que podem indicar urgência. O ACS deve:",
+              "correct_answer": "seguir o fluxo local e comunicar imediatamente a equipe ou serviço indicado.",
+              "explanation": "O ACS reconhece a necessidade, protege o usuário e aciona o fluxo; não diagnostica nem altera tratamento.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-visita-domiciliar",
+                "edital-01-conduta-profissional"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Identificação e cadastramento das famílias e dos usuários da área",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 02 — Identificação e cadastramento das famílias e dos usuários",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 02 — Identificação e cadastramento das famílias e dos usuários",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a sequência coerente:",
+              "correct_answer": "identificar território/domicílio, conferir pessoas, registrar e revisar.",
+              "explanation": "A coleta parte do território e confirma vínculos e pessoas antes da finalização.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Identificação e cadastramento das famílias e dos usuários",
+              "difficulty": "DIFICIL",
+              "statement": "Cadastro Individual e Domiciliar/Territorial:",
+              "correct_answer": "têm finalidades complementares.",
+              "explanation": "As duas dimensões captam objetos diferentes e complementares.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Identificação e cadastramento das famílias e dos usuários",
+              "difficulty": "DIFICIL",
+              "statement": "Ao desconhecer uma informação obrigatória, o ACS deve:",
+              "correct_answer": "seguir a regra do campo e registrar pendência para confirmação.",
+              "explanation": "A integridade do dado é superior ao preenchimento artificial.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Identificação e cadastramento das famílias e dos usuários",
+              "difficulty": "MEDIO",
+              "statement": "Diante de homônimo e dados divergentes, o ACS deve:",
+              "correct_answer": "confirmar identificadores e seguir o fluxo de resolução da equipe.",
+              "explanation": "A conferência previne duplicidade e vínculo incorreto.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-aplicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Atualização dos cadastros e das informações das famílias acompanhadas",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 03 — Atualização dos cadastros e das informações",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 03 — Atualização dos cadastros e das informações",
+              "difficulty": "DIFICIL",
+              "statement": "Falha temporária de sincronização autoriza:",
+              "correct_answer": "seguir o fluxo seguro e sincronizar quando possível, sem duplicar.",
+              "explanation": "Problema técnico não justifica perda de integridade.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Atualização dos cadastros e das informações",
+              "difficulty": "DIFICIL",
+              "statement": "Qual evento pode exigir atualização domiciliar?",
+              "correct_answer": "mudança nas condições de abastecimento de água.",
+              "explanation": "Condições estruturais do domicílio integram a dimensão territorial.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Atualização dos cadastros e das informações",
+              "difficulty": "DIFICIL",
+              "statement": "Ao encontrar inconsistência que não consegue resolver, o ACS deve:",
+              "correct_answer": "registrar a pendência e comunicar pelo fluxo da equipe.",
+              "explanation": "Pendência deve ser tratada de modo rastreável, sem falsificação.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Atualização dos cadastros e das informações",
+              "difficulty": "MEDIO",
+              "statement": "Ao saber de mudança relevante confirmada, o ACS deve:",
+              "correct_answer": "atualizar conforme o fluxo vigente e a rotina da equipe.",
+              "explanation": "Informação conhecida como desatualizada deve ser corrigida oportunamente.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-aplicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Acompanhamento das condições de saúde das famílias da área",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 04 — Acompanhamento das condições de saúde das famílias",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 04 — Acompanhamento das condições de saúde das famílias",
+              "difficulty": "DIFICIL",
+              "statement": "Ao comunicar um achado à equipe, o ACS deve:",
+              "correct_answer": "relatar objetivamente fatos, tempo e providências.",
+              "explanation": "Comunicação objetiva apoia decisão segura.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-acompanhamento-familiar",
+                "edital-04-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Acompanhamento das condições de saúde das famílias",
+              "difficulty": "DIFICIL",
+              "statement": "A família como unidade de cuidado significa:",
+              "correct_answer": "considerar contexto e relações relevantes sem invadir privacidade.",
+              "explanation": "Contexto familiar importa, dentro da finalidade e do respeito.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-acompanhamento-familiar",
+                "edital-04-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Acompanhamento das condições de saúde das famílias",
+              "difficulty": "DIFICIL",
+              "statement": "O histórico de visitas:",
+              "correct_answer": "apoia continuidade, mas risco pode exigir comunicação direta.",
+              "explanation": "Registro e comunicação cumprem funções complementares.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-acompanhamento-familiar",
+                "edital-04-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Acompanhamento das condições de saúde das famílias",
+              "difficulty": "MEDIO",
+              "statement": "Um evento social como perda da rede de apoio:",
+              "correct_answer": "pode mudar vulnerabilidade e precisa ser considerado quando pertinente.",
+              "explanation": "Eventos sociais podem afetar cuidado e acesso, com respeito à privacidade.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-acompanhamento-familiar",
+                "edital-04-atuacao-do-acs"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Orientação dos usuários sobre os serviços disponíveis na unidade de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 05 — Orientação sobre os serviços disponíveis",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 05 — Orientação sobre os serviços disponíveis",
+              "difficulty": "DIFICIL",
+              "statement": "Equidade na orientação significa:",
+              "correct_answer": "oferecer apoio proporcional às barreiras e necessidades.",
+              "explanation": "Equidade busca acesso justo conforme necessidades.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-orientacao-sobre-servicos",
+                "edital-05-equidade-e-comunicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Orientação sobre os serviços disponíveis",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre dados de usuários, o ACS deve:",
+              "correct_answer": "preservar sigilo e usar canais autorizados.",
+              "explanation": "Orientação não elimina dever de sigilo.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-orientacao-sobre-servicos",
+                "edital-05-equidade-e-comunicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Orientação sobre os serviços disponíveis",
+              "difficulty": "DIFICIL",
+              "statement": "Uma mudança de horário deve ser divulgada:",
+              "correct_answer": "com fonte institucional e orientação alternativa quando disponível.",
+              "explanation": "Informação atualizada e alternativa protegem o acesso.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-orientacao-sobre-servicos",
+                "edital-05-equidade-e-comunicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Orientação sobre os serviços disponíveis",
+              "difficulty": "MEDIO",
+              "statement": "A recusa ao cadastro permite:",
+              "correct_answer": "orientar sobre o direito ao atendimento e seguir o fluxo aplicável.",
+              "explanation": "Cadastro não pode ser barreira absoluta ao cuidado.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-orientacao-sobre-servicos",
+                "edital-05-coordenacao-do-cuidado"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Identificação de situações de risco e vulnerabilidade em saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 06 — Identificação de situações de risco e vulnerabilidade",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 06 — Identificação de situações de risco e vulnerabilidade",
+              "difficulty": "DIFICIL",
+              "statement": "Qual registro é adequado?",
+              "correct_answer": "usuária relata ameaça hoje; equipe acionada conforme fluxo.",
+              "explanation": "Fato, tempo e providência são objetivos e úteis.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Identificação de situações de risco e vulnerabilidade",
+              "difficulty": "DIFICIL",
+              "statement": "Intersetorialidade significa:",
+              "correct_answer": "articular saúde com outros setores quando necessário.",
+              "explanation": "Demandas complexas podem requerer rede coordenada.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Identificação de situações de risco e vulnerabilidade",
+              "difficulty": "DIFICIL",
+              "statement": "Pertencer a família pobre:",
+              "correct_answer": "é um dado que pode compor análise, sem reduzir pessoa a rótulo.",
+              "explanation": "Condições sociais importam sem determinismo ou estigma.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Identificação de situações de risco e vulnerabilidade",
+              "difficulty": "MEDIO",
+              "statement": "Sobre grupos prioritários:",
+              "correct_answer": "a situação concreta deve orientar a prioridade.",
+              "explanation": "Grupo indica atenção, mas o risco é contextual.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-conduta-profissional"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Comunicação à equipe de saúde sobre problemas e necessidades identificados nas visitas",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 07 — Comunicação de problemas e necessidades à equipe",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 07 — Comunicação de problemas e necessidades à equipe",
+              "difficulty": "DIFICIL",
+              "statement": "Falha de internet diante de urgência:",
+              "correct_answer": "exige canal alternativo previsto.",
+              "explanation": "Contingência deve preservar oportunidade e sigilo.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Comunicação de problemas e necessidades à equipe",
+              "difficulty": "DIFICIL",
+              "statement": "O ACS deve evitar:",
+              "correct_answer": "emitir diagnóstico definitivo fora de sua competência.",
+              "explanation": "A decisão clínica cabe ao profissional habilitado.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Comunicação de problemas e necessidades à equipe",
+              "difficulty": "DIFICIL",
+              "statement": "Retorno ao usuário deve:",
+              "correct_answer": "ser compatível com o fluxo e preservar dados internos.",
+              "explanation": "Transparência responsável não cria promessa indevida.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-analise-de-situacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Comunicação de problemas e necessidades à equipe",
+              "difficulty": "MEDIO",
+              "statement": "Registrar no sistema:",
+              "correct_answer": "é importante, mas não substitui comunicação imediata quando necessária.",
+              "explanation": "Registro e aviso têm funções complementares.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-conduta-profissional"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Acompanhamento de gestantes e orientação quanto ao pré-natal",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 08 — Acompanhamento de gestantes e pré-natal",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 08 — Acompanhamento de gestantes e pré-natal",
+              "difficulty": "DIFICIL",
+              "statement": "Falta ao pré-natal deve gerar:",
+              "correct_answer": "busca ativa respeitosa e investigação de barreiras.",
+              "explanation": "Busca ativa promove acesso.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-situacao-de-alerta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Acompanhamento de gestantes e pré-natal",
+              "difficulty": "DIFICIL",
+              "statement": "Registro adequado contém:",
+              "correct_answer": "visita, orientação, barreira e providência.",
+              "explanation": "Objetividade apoia continuidade.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-situacao-de-alerta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Acompanhamento de gestantes e pré-natal",
+              "difficulty": "DIFICIL",
+              "statement": "Redução de movimentos fetais relatada deve:",
+              "correct_answer": "ser comunicada e encaminhada conforme fluxo.",
+              "explanation": "Relato pode indicar alerta e exige avaliação.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-situacao-de-alerta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Acompanhamento de gestantes e pré-natal",
+              "difficulty": "MEDIO",
+              "statement": "Sangramento na gestação exige:",
+              "correct_answer": "avaliação pelo fluxo oportuno/urgente.",
+              "explanation": "É sinal de alerta.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-acompanhamento"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Acompanhamento de crianças e orientação sobre vacinação, alimentação e cuidados básicos",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 09 — Acompanhamento de crianças",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 09 — Acompanhamento de crianças",
+              "difficulty": "DIFICIL",
+              "statement": "A Caderneta da Criança:",
+              "correct_answer": "apoia registro e acompanhamento integral.",
+              "explanation": "Reúne informações de crescimento, desenvolvimento e vacinação.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-situacao-de-alerta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Acompanhamento de crianças",
+              "difficulty": "DIFICIL",
+              "statement": "Suspeita de violência requer:",
+              "correct_answer": "abordagem segura e articulação pelo protocolo.",
+              "explanation": "Proteção da criança orienta a resposta.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-situacao-de-alerta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Acompanhamento de crianças",
+              "difficulty": "DIFICIL",
+              "statement": "Segundo o padrão de atribuições, é indevido ao ACS:",
+              "correct_answer": "interpretar exames e prescrever dieta autonomamente.",
+              "explanation": "Atos clínicos especializados cabem a profissional habilitado.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-situacao-de-alerta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Acompanhamento de crianças",
+              "difficulty": "MEDIO",
+              "statement": "O ACS pode:",
+              "correct_answer": "promover alimentação saudável e encaminhar dificuldades.",
+              "explanation": "Educação e articulação respeitam limites profissionais.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-acompanhamento"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 10 — Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 10 — Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+              "difficulty": "DIFICIL",
+              "statement": "Problema de acesso a medicamento deve:",
+              "correct_answer": "ser comunicado e articulado com a equipe.",
+              "explanation": "É barreira relevante.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+              "difficulty": "DIFICIL",
+              "statement": "Prioridade de acompanhamento considera:",
+              "correct_answer": "risco, vulnerabilidade e plano da equipe.",
+              "explanation": "A análise é integrada.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+              "difficulty": "DIFICIL",
+              "statement": "O ACS não deve:",
+              "correct_answer": "interromper tratamento por conta própria.",
+              "explanation": "Alterar tratamento ultrapassa competência.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Acompanhamento de pessoas com hipertensão, diabetes e outras condições crônicas",
+              "difficulty": "MEDIO",
+              "statement": "Dor no peito e falta de ar importante exigem:",
+              "correct_answer": "fluxo urgente.",
+              "explanation": "São sinais de alerta.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-acompanhamento"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 11 — Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 11 — Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+              "difficulty": "DIFICIL",
+              "statement": "Não localizado deve:",
+              "correct_answer": "corresponder a tentativa real registrada.",
+              "explanation": "Rastreabilidade é necessária.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+              "difficulty": "DIFICIL",
+              "statement": "Priorização considera:",
+              "correct_answer": "risco, vulnerabilidade e tempo de atraso.",
+              "explanation": "Critérios técnicos orientam recursos.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+              "difficulty": "DIFICIL",
+              "statement": "Recusa informada deve:",
+              "correct_answer": "ser respeitada e registrada conforme fluxo.",
+              "explanation": "Autonomia e registro são essenciais.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Busca ativa de usuários com acompanhamento ou vacinação em atraso",
+              "difficulty": "MEDIO",
+              "statement": "Pessoa ausente da lista pode indicar:",
+              "correct_answer": "cadastro ausente ou vínculo incorreto.",
+              "explanation": "Qualidade cadastral afeta relatórios.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-acompanhamento"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 12 — Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 12 — Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+              "difficulty": "DIFICIL",
+              "statement": "Saúde mental saudável significa:",
+              "correct_answer": "incluir vínculos, descanso e acesso a apoio.",
+              "explanation": "Bem-estar não é ausência absoluta de sofrimento.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+              "difficulty": "DIFICIL",
+              "statement": "Prevenção de infecções pode incluir:",
+              "correct_answer": "vacinação e medidas adequadas ao risco.",
+              "explanation": "Medidas devem ter base técnica.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+              "difficulty": "DIFICIL",
+              "statement": "Equidade significa:",
+              "correct_answer": "adaptar apoio às necessidades e barreiras.",
+              "explanation": "Necessidades diferentes podem exigir suporte diferente.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Orientação sobre prevenção de doenças e promoção de hábitos saudáveis",
+              "difficulty": "MEDIO",
+              "statement": "Atividade física:",
+              "correct_answer": "deve considerar capacidade e orientação.",
+              "explanation": "Segurança e contexto importam.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-aplicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Divulgação e orientação sobre campanhas, programas e ações de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 13 — Divulgação e orientação sobre campanhas, programas e ações de saúde",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 13 — Divulgação e orientação sobre campanhas, programas e ações de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Indicador útil é:",
+              "correct_answer": "comparecimento e barreiras de acesso.",
+              "explanation": "Avaliação deve observar efeito.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Divulgação e orientação sobre campanhas, programas e ações de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "O ACS não deve:",
+              "correct_answer": "prometer atendimento não confirmado.",
+              "explanation": "Promessas fora da governabilidade quebram confiança.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Divulgação e orientação sobre campanhas, programas e ações de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Canal digital:",
+              "correct_answer": "pode ser usado com proteção e sem dados pessoais abertos.",
+              "explanation": "Canal deve respeitar privacidade e acesso.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-analise"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Divulgação e orientação sobre campanhas, programas e ações de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Campanha:",
+              "correct_answer": "complementa cuidado contínuo.",
+              "explanation": "Ações pontuais precisam de continuidade.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-aplicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Acompanhamento após consultas, exames e encaminhamentos",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 14 — Acompanhamento após consultas, exames e encaminhamentos",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 14 — Acompanhamento após consultas, exames e encaminhamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Um usuário afirma ter comparecido ao especialista, mas não entendeu o retorno. Qual sequência é mais adequada?",
+              "correct_answer": "registrar o relato, verificar orientações disponíveis e comunicar a equipe para organizar o seguimento.",
+              "explanation": "A sequência preserva vínculo, registro, sigilo e decisão clínica pela equipe.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-coordenacao-do-cuidado"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Acompanhamento após consultas, exames e encaminhamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Qual anotação separa adequadamente observação e relato?",
+              "correct_answer": "“Usuário relata que não compareceu por falta de transporte; equipe comunicada em 8/9”.",
+              "explanation": "A anotação descreve fonte, fato e providência, sem inferência indevida.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-qualidade-do-registro"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Acompanhamento após consultas, exames e encaminhamentos",
+              "difficulty": "DIFICIL",
+              "statement": "O princípio mais importante após referência para outro ponto da rede é:",
+              "correct_answer": "manter vínculo e acompanhar o percurso sem invadir competências clínicas.",
+              "explanation": "Coordenação implica continuidade longitudinal e atuação dentro das atribuições.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-integralidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Acompanhamento após consultas, exames e encaminhamentos",
+              "difficulty": "MEDIO",
+              "statement": "Usuária faltou duas vezes a exame por não ter com quem deixar os filhos. O ACS deve:",
+              "correct_answer": "identificar a barreira e discuti-la com a equipe.",
+              "explanation": "Faltas podem revelar barreiras sociais; cabe acolher, registrar e articular resposta com a equipe.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-barreiras-de-acesso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Identificação e comunicação de doenças e agravos na comunidade",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 15 — Identificação e comunicação de doenças e agravos na comunidade",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 15 — Identificação e comunicação de doenças e agravos na comunidade",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre integração ACS–ACE, é correto afirmar que:",
+              "correct_answer": "combina informações e ações planejadas, preservando competências.",
+              "explanation": "Integração soma capacidades, mas não apaga limites profissionais e protocolos.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-trabalho-integrado"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Identificação e comunicação de doenças e agravos na comunidade",
+              "difficulty": "DIFICIL",
+              "statement": "Qual comunicação é tecnicamente mais útil?",
+              "correct_answer": "“Quatro moradores da Rua X relataram febre e náusea desde ontem; equipe avisada às 10h, sem causa definida”.",
+              "explanation": "A comunicação delimita pessoa/grupo, lugar, tempo, sinais e providência sem inventar causa.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-descricao-epidemiologica"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Identificação e comunicação de doenças e agravos na comunidade",
+              "difficulty": "DIFICIL",
+              "statement": "Após comunicar suspeita coletiva, o ACS deve:",
+              "correct_answer": "seguir orientação da equipe, apoiar medidas e acompanhar o território com sigilo.",
+              "explanation": "O ACS permanece no acompanhamento integrado, dentro do protocolo e com confidencialidade.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-acompanhamento"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Identificação e comunicação de doenças e agravos na comunidade",
+              "difficulty": "MEDIO",
+              "statement": "Três famílias da mesma rua relatam sintomas semelhantes em dois dias. A conduta adequada é:",
+              "correct_answer": "registrar o padrão e comunicá-lo prontamente à equipe.",
+              "explanation": "A concentração no tempo e lugar é informação relevante para vigilância, sem permitir conclusão autônoma.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-padrao-coletivo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação em ações educativas, campanhas e atividades coletivas",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 16 — Participação em ações educativas, campanhas e atividades coletivas",
+              "topic_keys": [
+                "edital-16"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 16 — Participação em ações educativas, campanhas e atividades coletivas",
+              "difficulty": "DIFICIL",
+              "statement": "Após campanha de vacinação, avaliar apenas presentes é insuficiente porque:",
+              "correct_answer": "é preciso analisar cobertura, faltosos, barreiras e continuidade.",
+              "explanation": "A avaliação precisa mostrar alcance e lacunas.",
+              "topic_keys": [
+                "edital-16",
+                "edital-16-avaliacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 16 — Participação em ações educativas, campanhas e atividades coletivas",
+              "difficulty": "DIFICIL",
+              "statement": "Qual conduta respeita limites profissionais?",
+              "correct_answer": "encaminhar dúvida específica ao profissional responsável e reforçar orientação oficial.",
+              "explanation": "O ACS educa e articula sem invadir atos clínicos.",
+              "topic_keys": [
+                "edital-16",
+                "edital-16-limites"
+              ]
+            },
+            {
+              "lesson_title": "Aula 16 — Participação em ações educativas, campanhas e atividades coletivas",
+              "difficulty": "DIFICIL",
+              "statement": "A melhor síntese da atividade coletiva é:",
+              "correct_answer": "ação planejada, participativa, inclusiva, registrada e ligada ao cuidado.",
+              "explanation": "A síntese reúne os componentes de qualidade.",
+              "topic_keys": [
+                "edital-16",
+                "edital-16-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 16 — Participação em ações educativas, campanhas e atividades coletivas",
+              "difficulty": "MEDIO",
+              "statement": "Para incluir pessoas com barreira de acesso, a equipe deve:",
+              "correct_answer": "adaptar canais, local ou apoio conforme a necessidade.",
+              "explanation": "Equidade exige resposta proporcional às barreiras.",
+              "topic_keys": [
+                "edital-16",
+                "edital-16-equidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Registro de visitas, orientações e acompanhamentos",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 17 — Registro de visitas, orientações e acompanhamentos",
+              "topic_keys": [
+                "edital-17"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 17 — Registro de visitas, orientações e acompanhamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Por que o registro tardio é arriscado?",
+              "correct_answer": "porque favorece esquecimento, duplicidade e decisão desatualizada.",
+              "explanation": "A oportunidade é dimensão da qualidade.",
+              "topic_keys": [
+                "edital-17",
+                "edital-17-oportunidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 17 — Registro de visitas, orientações e acompanhamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Qual prática viola minimização de dados?",
+              "correct_answer": "manter fotos nominais em telefone pessoal sem autorização.",
+              "explanation": "Cópias pessoais ampliam exposição sem finalidade legítima.",
+              "topic_keys": [
+                "edital-17",
+                "edital-17-privacidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 17 — Registro de visitas, orientações e acompanhamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Registro de qualidade serve para:",
+              "correct_answer": "continuidade, planejamento e avaliação do território.",
+              "explanation": "O dado apoia cuidado e gestão.",
+              "topic_keys": [
+                "edital-17",
+                "edital-17-uso-da-informacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 17 — Registro de visitas, orientações e acompanhamentos",
+              "difficulty": "MEDIO",
+              "statement": "Se o sistema estiver indisponível, o ACS deve:",
+              "correct_answer": "seguir contingência local e evitar duplicidade ao lançar depois.",
+              "explanation": "Contingência preserva informação e segurança.",
+              "topic_keys": [
+                "edital-17",
+                "edital-17-contingencia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Uso de sistemas de informação para registro e atualização",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 18 — Uso de sistemas de informação para registro e atualização",
+              "topic_keys": [
+                "edital-18"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 18 — Uso de sistemas de informação para registro e atualização",
+              "difficulty": "DIFICIL",
+              "statement": "Duplicidade cadastral pode causar:",
+              "correct_answer": "distorção de população e acompanhamento.",
+              "explanation": "Duplicatas degradam indicadores e continuidade.",
+              "topic_keys": [
+                "edital-18",
+                "edital-18-qualidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 18 — Uso de sistemas de informação para registro e atualização",
+              "difficulty": "DIFICIL",
+              "statement": "O uso do tablet durante a visita deve:",
+              "correct_answer": "apoiar o registro sem prejudicar vínculo e privacidade.",
+              "explanation": "Tecnologia é meio, não fim.",
+              "topic_keys": [
+                "edital-18",
+                "edital-18-humanizacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 18 — Uso de sistemas de informação para registro e atualização",
+              "difficulty": "DIFICIL",
+              "statement": "Meta de produção:",
+              "correct_answer": "não justifica falsificar atividade.",
+              "explanation": "Integridade do dado é inegociável.",
+              "topic_keys": [
+                "edital-18",
+                "edital-18-etica"
+              ]
+            },
+            {
+              "lesson_title": "Aula 18 — Uso de sistemas de informação para registro e atualização",
+              "difficulty": "MEDIO",
+              "statement": "Campo obrigatório desconhecido deve:",
+              "correct_answer": "ser confirmado ou tratado conforme o fluxo, sem falsificação.",
+              "explanation": "Dados inexistentes não podem ser fabricados.",
+              "topic_keys": [
+                "edital-18",
+                "edital-18-integridade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação em reuniões e planejamento com a equipe",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 19 — Participação em reuniões e planejamento com a equipe",
+              "topic_keys": [
+                "edital-19"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 19 — Participação em reuniões e planejamento com a equipe",
+              "difficulty": "DIFICIL",
+              "statement": "Indicadores devem ser:",
+              "correct_answer": "interpretados junto da qualidade do dado e realidade local.",
+              "explanation": "Números dependem de contexto e registro confiável.",
+              "topic_keys": [
+                "edital-19",
+                "edital-19-indicadores"
+              ]
+            },
+            {
+              "lesson_title": "Aula 19 — Participação em reuniões e planejamento com a equipe",
+              "difficulty": "DIFICIL",
+              "statement": "Conflito na equipe é melhor tratado com:",
+              "correct_answer": "escuta, evidência e foco no cuidado.",
+              "explanation": "Comunicação respeitosa favorece decisão segura.",
+              "topic_keys": [
+                "edital-19",
+                "edital-19-comunicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 19 — Participação em reuniões e planejamento com a equipe",
+              "difficulty": "DIFICIL",
+              "statement": "Articulação intersetorial adequada:",
+              "correct_answer": "define finalidade, fluxo e informação necessária.",
+              "explanation": "Integração requer coordenação e proteção de dados.",
+              "topic_keys": [
+                "edital-19",
+                "edital-19-intersetorialidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 19 — Participação em reuniões e planejamento com a equipe",
+              "difficulty": "MEDIO",
+              "statement": "Priorização territorial considera:",
+              "correct_answer": "risco, vulnerabilidade, magnitude e capacidade de resposta.",
+              "explanation": "Critérios objetivos orientam equidade.",
+              "topic_keys": [
+                "edital-19",
+                "edital-19-priorizacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Atuação integrada com a equipe da unidade",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 20 — Atuação integrada com a equipe da unidade",
+              "topic_keys": [
+                "edital-20"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 20 — Atuação integrada com a equipe da unidade",
+              "difficulty": "DIFICIL",
+              "statement": "Falha recorrente de fluxo pede:",
+              "correct_answer": "análise do processo, pactuação e educação permanente.",
+              "explanation": "Melhoria contínua atua sobre causas do processo.",
+              "topic_keys": [
+                "edital-20",
+                "edital-20-qualidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 20 — Atuação integrada com a equipe da unidade",
+              "difficulty": "DIFICIL",
+              "statement": "O ACS recebe pedido para executar ato fora de sua competência. Deve:",
+              "correct_answer": "explicitar o limite e acionar responsável pelo canal institucional.",
+              "explanation": "Integração não autoriza ato vedado.",
+              "topic_keys": [
+                "edital-20",
+                "edital-20-limites"
+              ]
+            },
+            {
+              "lesson_title": "Aula 20 — Atuação integrada com a equipe da unidade",
+              "difficulty": "DIFICIL",
+              "statement": "A melhor síntese do trabalho em equipe é:",
+              "correct_answer": "coordenação, comunicação, limites claros e continuidade centrada no usuário.",
+              "explanation": "Esses elementos caracterizam colaboração efetiva.",
+              "topic_keys": [
+                "edital-20",
+                "edital-20-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 20 — Atuação integrada com a equipe da unidade",
+              "difficulty": "MEDIO",
+              "statement": "Após encaminhamento, a equipe deve:",
+              "correct_answer": "manter coordenação e seguimento.",
+              "explanation": "Referência não elimina responsabilidade da APS.",
+              "topic_keys": [
+                "edital-20",
+                "edital-20-continuidade"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Saúde Pública",
+      "exam_weight_percent": 30,
+      "required_new_hard_questions": 59,
+      "topics": [
+        {
+          "title": "Atenção primária à saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 1 — Atenção primária à saúde",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Após consulta especializada, a conduta coerente é:",
+              "correct_answer": "incorporar informações ao seguimento da APS.",
+              "explanation": "A coordenação mantém continuidade após referência.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-aplicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ser resolutiva significa:",
+              "correct_answer": "responder ao que cabe à APS e coordenar o restante.",
+              "explanation": "Resolutividade combina capacidade própria e coordenação.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-resolutividade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Qual associação está correta?",
+              "correct_answer": "longitudinalidade—relação contínua.",
+              "explanation": "Relação contínua define longitudinalidade.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "MEDIO",
+              "statement": "Primeiro contato refere-se a:",
+              "correct_answer": "porta preferencial acessível diante de nova necessidade.",
+              "explanation": "Acesso de primeiro contato é atributo essencial da APS.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-acesso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Determinantes sociais da saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 2 — Determinantes sociais da saúde",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ofertar o mesmo horário a grupos com barreiras distintas pode:",
+              "correct_answer": "manter desigualdades de acesso.",
+              "explanation": "Igualdade formal pode ser insuficiente diante de necessidades diferentes.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-aplicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A participação comunitária:",
+              "correct_answer": "qualifica diagnóstico e prioridades sem retirar dever público.",
+              "explanation": "Participação e responsabilidade estatal são complementares.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-participacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A abordagem mais adequada é:",
+              "correct_answer": "combinar cuidado individual e ação sobre condições de vida.",
+              "explanation": "A resposta atua em múltiplos níveis.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "MEDIO",
+              "statement": "Vulnerabilidade deve orientar:",
+              "correct_answer": "prioridade e proteção sem retirar autonomia.",
+              "explanation": "Vulnerabilidade é base para apoio, não rótulo moral.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-vulnerabilidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Epidemiologia básica",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 3 — Epidemiologia básica",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "DIFICIL",
+              "statement": "100 casos em 1.000 habitantes e 150 em 10.000 indicam:",
+              "correct_answer": "a primeira tem maior ocorrência proporcional.",
+              "explanation": "10% é maior que 1,5%, apesar do menor número absoluto.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-calculo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "DIFICIL",
+              "statement": "Alta prevalência pode resultar de:",
+              "correct_answer": "doença duradoura.",
+              "explanation": "Maior duração mantém casos existentes.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-relacao-entre-medidas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "DIFICIL",
+              "statement": "Antes de comparar indicadores, deve-se verificar:",
+              "correct_answer": "definição de caso, período e qualidade do dado.",
+              "explanation": "Método e qualidade condicionam interpretação.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-qualidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "MEDIO",
+              "statement": "Mortalidade utiliza como referência:",
+              "correct_answer": "população sob análise.",
+              "explanation": "Mortalidade mede óbitos na população.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-mortalidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Educação em saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 4 — Educação em saúde",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Avaliar apenas presença é insuficiente porque:",
+              "correct_answer": "não mede compreensão ou efeito.",
+              "explanation": "Avaliação deve alcançar resultados.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-avaliacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Valorizar saber popular:",
+              "correct_answer": "permite diálogo crítico com evidências.",
+              "explanation": "Reconhecimento não equivale a validar erro.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-educacao-popular"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A melhor ação combina:",
+              "correct_answer": "território, participação, clareza e avaliação.",
+              "explanation": "Esses elementos promovem aprendizagem real.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "MEDIO",
+              "statement": "Objetivo observável é:",
+              "correct_answer": "ensinar participantes a reconhecer sinais e fluxo.",
+              "explanation": "Objetivo descreve resultado esperado.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-objetivo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Humanização no atendimento em saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 5 — Humanização no atendimento em saúde",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Qual prática viola humanização?",
+              "correct_answer": "discutir caso nominal em corredor.",
+              "explanation": "Exposição viola direitos.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-privacidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Valorizar trabalhador:",
+              "correct_answer": "inclui condições e educação permanente.",
+              "explanation": "Cuidado e trabalho são indissociáveis.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-trabalho"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A síntese correta é:",
+              "correct_answer": "autonomia, direitos, vínculo e corresponsabilidade.",
+              "explanation": "A PNH transforma relações e processos.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "MEDIO",
+              "statement": "Clínica ampliada:",
+              "correct_answer": "integra doença, sujeito e contexto.",
+              "explanation": "Amplia sem abandonar técnica.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-clinica-ampliada"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Modelos de atenção à saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 6 — Modelos de atenção à saúde",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Mudar placa da unidade:",
+              "correct_answer": "não basta sem alterar processos.",
+              "explanation": "Mudança real envolve organização do trabalho.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-mudanca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Serviços sem comunicação:",
+              "correct_answer": "permanecem fragmentados.",
+              "explanation": "Rede exige integração funcional.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-fragmentacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Território, adscrição e equipe indicam:",
+              "correct_answer": "orientação pela APS/ESF.",
+              "explanation": "Esses elementos caracterizam Saúde da Família.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "MEDIO",
+              "statement": "Vigilância em saúde articula:",
+              "correct_answer": "território, prevenção, promoção e assistência.",
+              "explanation": "É abordagem integrada dos problemas.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-vigilancia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação e controle social na saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 7 — Participação e controle social na saúde",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ouvidoria:",
+              "correct_answer": "complementa participação por manifestações.",
+              "explanation": "É canal complementar, não substitutivo.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-ouvidoria"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Transparência efetiva requer:",
+              "correct_answer": "informação acessível e retorno sobre decisões.",
+              "explanation": "Compreensão e prestação de contas viabilizam controle.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-transparencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "DIFICIL",
+              "statement": "O ACS deve:",
+              "correct_answer": "informar canais e favorecer participação com neutralidade.",
+              "explanation": "A função é facilitar acesso democrático sem instrumentalização.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-papel-do-acs"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "MEDIO",
+              "statement": "O Conselho atua:",
+              "correct_answer": "na formulação e controle da execução da política.",
+              "explanation": "Sua competência alcança estratégia e fiscalização.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-competencia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Políticas públicas de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 8 — Políticas públicas de saúde",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Intersetorialidade exige:",
+              "correct_answer": "objetivo comum e responsabilidades pactuadas.",
+              "explanation": "Coordenação é essencial.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-intersetorialidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Regionalização permite:",
+              "correct_answer": "organizar acesso entre territórios e capacidades.",
+              "explanation": "A rede regional complementa capacidades locais.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-regionalizacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Indicador de consultas realizadas mede principalmente:",
+              "correct_answer": "produção ou atividade.",
+              "explanation": "Produto não equivale, sozinho, a resultado sanitário.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-indicadores"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Monitoramento ocorre:",
+              "correct_answer": "continuamente durante execução.",
+              "explanation": "Monitorar acompanha o andamento.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-monitoramento"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prevenção e promoção da saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 9 — Prevenção e promoção da saúde",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Campanha que culpa indivíduos e ignora barreiras:",
+              "correct_answer": "é limitada e pode reforçar estigma.",
+              "explanation": "Condições de vida moldam possibilidades.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-equidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Prevenção terciária:",
+              "correct_answer": "refere-se à fase da doença, não ao local do serviço.",
+              "explanation": "Níveis preventivos não são níveis assistenciais.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-pegadinha"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A relação correta é:",
+              "correct_answer": "são complementares, com promoção mais ampla.",
+              "explanation": "Promoção atua amplamente e prevenção em riscos/doenças.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "MEDIO",
+              "statement": "Evitar exame desnecessário expressa prevenção:",
+              "correct_answer": "quaternária.",
+              "explanation": "Previne dano por excesso de intervenção.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-quaternaria"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Programas de saúde pública",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 10 — Programas de saúde pública",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "DIFICIL",
+              "statement": "Recusa do usuário deve:",
+              "correct_answer": "ser registrada e compreendida, preservando autonomia.",
+              "explanation": "Busca ativa não suspende direitos.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-autonomia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "DIFICIL",
+              "statement": "Produção sem denominador confiável:",
+              "correct_answer": "pode distorcer avaliação.",
+              "explanation": "Qualidade do dado condiciona o indicador.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-qualidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "DIFICIL",
+              "statement": "A melhor organização:",
+              "correct_answer": "integra prevenção, assistência, vigilância e seguimento.",
+              "explanation": "Programas efetivos articulam rede e continuidade.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "MEDIO",
+              "statement": "Universalidade e público-alvo:",
+              "correct_answer": "podem coexistir com priorização equitativa.",
+              "explanation": "Linhas específicas concretizam necessidades dentro do direito universal.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-equidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rede de atenção à saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 11 — Rede de atenção à saúde",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Usuário como único mensageiro:",
+              "correct_answer": "indica fragilidade de comunicação entre serviços.",
+              "explanation": "A rede deve transmitir informação com segurança.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-transicao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Rede temática:",
+              "correct_answer": "articula pontos e dialoga com APS.",
+              "explanation": "Redes temáticas integram o sistema.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-redes-tematicas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Estrutura de RAS inclui:",
+              "correct_answer": "pontos, apoio, logística e governança.",
+              "explanation": "Componentes organizacionais sustentam integração.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-estrutura"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "MEDIO",
+              "statement": "Contrarreferência:",
+              "correct_answer": "devolve informação para continuidade.",
+              "explanation": "Retorno informacional fecha o ciclo.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-contrarreferencia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema Único de Saúde (SUS)",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "DIFICIL",
+              "statement": "Equidade busca:",
+              "correct_answer": "responder a necessidades diferentes com justiça.",
+              "explanation": "Equidade reduz desigualdades injustas.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-equidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "DIFICIL",
+              "statement": "O SUS atua em:",
+              "correct_answer": "assistência, vigilâncias e saúde do trabalhador, entre outros.",
+              "explanation": "Seu campo legal é amplo.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-campo-de-atuacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "DIFICIL",
+              "statement": "Descentralização significa:",
+              "correct_answer": "responsabilidades distribuídas com cooperação.",
+              "explanation": "Os entes mantêm responsabilidades articuladas.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-federalismo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "MEDIO",
+              "statement": "Descentralização mantém:",
+              "correct_answer": "direção única em cada esfera.",
+              "explanation": "A direção é única por nível de governo.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-descentralizacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância ambiental em saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 13 — Vigilância ambiental em saúde",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Comunicação adequada:",
+              "correct_answer": "informa risco, condutas e atualizações.",
+              "explanation": "Clareza e atualização apoiam proteção.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-comunicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Vulnerabilidade ambiental:",
+              "correct_answer": "modifica exposição e capacidade de resposta.",
+              "explanation": "Condições sociais modulam impacto.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-equidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A vigilância ambiental:",
+              "correct_answer": "integra dados ambientais e de saúde para agir.",
+              "explanation": "Monitoramento deve orientar intervenção.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "MEDIO",
+              "statement": "Vigilância e controle do abastecimento:",
+              "correct_answer": "possuem responsabilidades distintas e complementares.",
+              "explanation": "O SUS vigia; o responsável opera e controla o sistema.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-responsabilidades"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância epidemiológica",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 14 — Vigilância epidemiológica",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "DIFICIL",
+              "statement": "Dados coletados sem análise:",
+              "correct_answer": "não se transformam adequadamente em ação.",
+              "explanation": "Vigilância requer análise e resposta.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-ciclo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "DIFICIL",
+              "statement": "Divulgação deve:",
+              "correct_answer": "informar risco preservando identidade.",
+              "explanation": "Comunicação pública e sigilo coexistem.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-sigilo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "DIFICIL",
+              "statement": "Medida de controle deve:",
+              "correct_answer": "seguir agravo, evidência e protocolo.",
+              "explanation": "Intervenções variam conforme o evento.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-controle"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "MEDIO",
+              "statement": "Definição de caso serve para:",
+              "correct_answer": "padronizar classificação para vigilância.",
+              "explanation": "Padronização permite comparar e investigar.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-definicao-de-caso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância sanitária",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 6,
+          "lessons": [
+            {
+              "title": "Aula 15 — Vigilância sanitária",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "DIFICIL",
+              "statement": "Anvisa:",
+              "correct_answer": "coordena o sistema federal com atuação dos entes.",
+              "explanation": "O SNVS é descentralizado e coordenado.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-snvs"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "DIFICIL",
+              "statement": "Inspeção de serviço considera:",
+              "correct_answer": "estrutura, processos e segurança.",
+              "explanation": "Risco sanitário depende de vários componentes.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-servicos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "DIFICIL",
+              "statement": "A associação correta é:",
+              "correct_answer": "sanitária—qualidade de medicamentos e serviços.",
+              "explanation": "Bens e serviços são objeto típico da sanitária.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-distincao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "MEDIO",
+              "statement": "Produto registrado:",
+              "correct_answer": "pode ser monitorado e recolhido se necessário.",
+              "explanation": "Monitoramento pós-mercado continua.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-produtos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

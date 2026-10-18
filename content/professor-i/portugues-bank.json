@@ -1,0 +1,155 @@
+{
+  "subject": "Língua Portuguesa",
+  "role": "Professor I dos Anos Iniciais (1º ao 5º Ano)",
+  "policy": {
+    "minimum_questions_per_lesson": 10,
+    "purpose": "Evitar reaproveitamento de exemplos e questões contextualizados para ACS ou Enfermagem e manter Português aderente ao edital de Magistério.",
+    "benchmark": "IGEDUC — Pão de Açúcar/AL 2026 — Professor de Educação Infantil e do 1º ao 5º Ano"
+  },
+  "lessons": [
+    {
+      "topic_position": 1,
+      "title": "Acentuação gráfica",
+      "summary": "Revisão das regras de tonicidade e acentuação gráfica, com atenção às mudanças do Acordo Ortográfico e às distinções que a IGEDUC costuma explorar em alternativas próximas.",
+      "core_points": ["Classificação em oxítonas, paroxítonas e proparoxítonas.", "Regras de acentuação de monossílabos tônicos, oxítonas, paroxítonas e proparoxítonas.", "Hiatos com i e u tônicos.", "Ditongos abertos e alterações do Acordo Ortográfico.", "Acentos diferenciais mantidos e eliminados.", "Relação entre tonicidade e grafia."],
+      "igeduc_focus": ["regra de acentuação", "Acordo Ortográfico", "classificação tônica", "hiato"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q6 — acentuação/Novo Acordo — gabarito A"],
+      "truths": ["Todas as proparoxítonas são acentuadas graficamente.", "Em regra, oxítonas terminadas em a, e, o, em e ens recebem acento gráfico quando a tonicidade recai na última sílaba.", "O hiato formado por i ou u tônico pode receber acento quando essas vogais formam sílaba sozinhas ou com s, observadas as exceções normativas.", "O Acordo Ortográfico suprimiu o acento de palavras como ideia e assembleia, nas quais ocorre ditongo aberto em paroxítona.", "O verbo pôr mantém acento diferencial para distingui-lo da preposição por."],
+      "myths": ["Toda palavra paroxítona deve ser acentuada graficamente.", "O Acordo Ortográfico eliminou o acento de todas as palavras com hiato.", "As palavras ideia e heroico continuam obrigatoriamente acentuadas pela regra dos ditongos abertos.", "Toda palavra terminada em a recebe acento gráfico.", "O acento gráfico depende apenas do número de sílabas, sem relação com a posição da sílaba tônica."]
+    },
+    {
+      "topic_position": 2,
+      "title": "Análise e interpretação de textos",
+      "summary": "Leitura global e inferencial de textos, distinguindo informação explícita, inferência válida, tema, ideia principal, finalidade comunicativa e extrapolação.",
+      "core_points": ["Tema e ideia principal.", "Informações explícitas e implícitas.", "Inferência apoiada em pistas textuais.", "Finalidade e posicionamento do autor.", "Relações lógicas entre trechos.", "Distinção entre interpretação e extrapolação."],
+      "igeduc_focus": ["ideia principal", "inferência", "finalidade comunicativa", "informação explícita"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q9 — interpretação — gabarito A"],
+      "truths": ["Uma inferência válida precisa ser sustentada por elementos do próprio texto.", "A ideia principal corresponde ao núcleo de sentido que organiza o desenvolvimento textual.", "A finalidade comunicativa ajuda a explicar por que o texto foi produzido e que efeito pretende alcançar.", "Uma informação explícita pode ser localizada diretamente no texto, ainda que esteja parafraseada na alternativa.", "A interpretação deve considerar o conjunto textual, e não apenas palavras isoladas."],
+      "myths": ["Interpretar um texto autoriza acrescentar fatos externos que pareçam plausíveis.", "A alternativa que repete mais palavras do texto é necessariamente a correta.", "Tema e ideia principal são sempre expressões idênticas e intercambiáveis.", "Uma inferência pode contrariar informação explícita do texto se for compatível com o conhecimento de mundo.", "A opinião pessoal do leitor prevalece sobre as pistas textuais na resolução de questões de interpretação."]
+    },
+    {
+      "topic_position": 3,
+      "title": "Coerência textual",
+      "summary": "Construção global de sentido, não contradição, progressão temática e compatibilidade lógica entre informações do texto.",
+      "core_points": ["Unidade de sentido.", "Não contradição.", "Progressão temática.", "Compatibilidade entre informações e contexto.", "Relações de causa, consequência e conclusão.", "Coerência local e global."],
+      "igeduc_focus": ["não contradição", "unidade de sentido", "progressão temática", "relação lógica"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q9 — interpretação global e coerência semântica"],
+      "truths": ["A coerência depende da compatibilidade das ideias com o contexto e com o sentido global do texto.", "Contradições não justificadas podem comprometer a coerência textual.", "A progressão temática evita que o texto permaneça apenas repetindo a mesma informação sem desenvolvimento.", "Um texto pode ser gramaticalmente correto e ainda assim apresentar problema de coerência.", "Conhecimentos de mundo podem contribuir para a coerência, desde que não sejam usados para contrariar o texto."],
+      "myths": ["Coerência é apenas o uso correto de pronomes e conectivos.", "Todo texto sem erros ortográficos é automaticamente coerente.", "Repetir a mesma frase várias vezes garante progressão temática.", "Contradições internas nunca afetam a coerência se as frases estiverem pontuadas corretamente.", "Coerência e coesão são exatamente o mesmo fenômeno linguístico."]
+    },
+    {
+      "topic_position": 4,
+      "title": "Coesão textual",
+      "summary": "Mecanismos linguísticos que conectam partes do texto por referenciação, substituição, elipse, repetição controlada e conectores.",
+      "core_points": ["Coesão referencial.", "Pronomes e expressões de retomada.", "Coesão sequencial.", "Conectivos e relações de sentido.", "Elipse e substituição lexical.", "Progressão por encadeamento."],
+      "igeduc_focus": ["referenciação", "conectivos", "retomada pronominal", "coesão sequencial"],
+      "truths": ["Pronomes podem atuar como mecanismos de retomada e evitar repetição excessiva.", "Conectivos contribuem para explicitar relações como causa, oposição, conclusão e condição.", "A coesão referencial ajuda o leitor a identificar a que elemento uma expressão retoma ou antecipa.", "A elipse pode contribuir para a coesão quando o elemento omitido é recuperável pelo contexto.", "Substituições lexicais podem manter o referente sem repetir exatamente a mesma palavra."],
+      "myths": ["Coesão textual depende exclusivamente de pontuação.", "Todo pronome empregado em um texto possui referente fora do próprio texto.", "Conectivos não alteram relações de sentido entre orações.", "A repetição literal da mesma palavra é a única forma de manter um referente no texto.", "Coesão e coerência são conceitos idênticos e não podem ser analisados separadamente."]
+    },
+    {
+      "topic_position": 5,
+      "title": "Concordância nominal",
+      "summary": "Relações de gênero e número entre substantivos e seus determinantes ou modificadores, incluindo casos frequentes de prova.",
+      "core_points": ["Concordância de artigo, pronome, numeral e adjetivo com o substantivo.", "Adjetivo relacionado a mais de um substantivo.", "Expressões como é proibido, é necessário e é bom.", "Palavras anexo, incluso, mesmo, próprio e obrigado.", "Menos como palavra invariável.", "Possíveis concordâncias conforme posição e sentido."],
+      "igeduc_focus": ["adjetivo", "expressões invariáveis", "mais de um substantivo", "casos especiais"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q5 — concordância nominal/verbal — gabarito A"],
+      "truths": ["Em regra, adjetivos, artigos, pronomes e numerais concordam em gênero e número com o substantivo a que se referem.", "A palavra menos é invariável, inclusive quando acompanha substantivo feminino plural.", "A palavra obrigado varia de acordo com o gênero de quem agradece.", "As palavras anexo e incluso normalmente variam quando funcionam como adjetivos.", "Em expressões como é proibido entrada, o predicativo pode permanecer invariável quando o substantivo aparece sem determinante."],
+      "myths": ["A palavra menos deve variar para menas diante de substantivo feminino.", "A palavra obrigado é sempre invariável independentemente de quem fala.", "Adjetivos nunca podem concordar com mais de um substantivo.", "As palavras anexo e incluso são sempre invariáveis em qualquer emprego.", "Concordância nominal trata exclusivamente da relação entre sujeito e verbo."]
+    },
+    {
+      "topic_position": 6,
+      "title": "Concordância verbal",
+      "summary": "Concordância do verbo com o núcleo do sujeito e casos especiais recorrentes, com atenção a sujeitos compostos, expressões partitivas e verbos impessoais.",
+      "core_points": ["Identificação do núcleo do sujeito.", "Sujeito simples e composto.", "Verbos haver e fazer impessoais.", "Expressões partitivas e percentuais.", "Pronome relativo que e quem.", "Concordância com sujeito posposto."],
+      "igeduc_focus": ["núcleo do sujeito", "verbos impessoais", "sujeito composto", "pronome relativo"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q5 — gabarito A", "Pão de Açúcar/AL 2026 — Professor — Q3 — gabarito definitivo D"],
+      "truths": ["Em regra, o verbo concorda com o núcleo do sujeito em número e pessoa.", "O verbo haver com sentido de existir é impessoal e permanece na terceira pessoa do singular.", "O verbo fazer indicando tempo decorrido ou fenômeno meteorológico é impessoal.", "Com o pronome relativo que como sujeito, o verbo tende a concordar com o antecedente desse pronome.", "A identificação correta do sujeito é etapa decisiva para resolver questões de concordância verbal."],
+      "myths": ["O verbo haver com sentido de existir deve ir ao plural quando o termo seguinte estiver no plural.", "O verbo fazer indicando tempo decorrido concorda obrigatoriamente com a expressão temporal.", "Todo sujeito composto exige verbo no singular.", "A concordância verbal depende apenas da palavra imediatamente anterior ao verbo.", "O pronome relativo que impede qualquer concordância do verbo com seu antecedente."]
+    },
+    {
+      "topic_position": 7,
+      "title": "Emprego da crase",
+      "summary": "Reconhecimento da fusão entre preposição a e artigo ou pronome iniciado por a, além de casos obrigatórios, proibidos e facultativos.",
+      "core_points": ["Regência que exige preposição a.", "Presença de artigo definido feminino.", "Locuções femininas.", "Indicação de horas.", "Casos proibidos diante de verbo, palavra masculina e pronomes em geral.", "Casos facultativos e teste de substituição."],
+      "igeduc_focus": ["regência + artigo", "locuções femininas", "casos proibidos", "horas"],
+      "truths": ["A crase pode ocorrer quando um termo regente exige preposição a e o termo seguinte admite artigo feminino a ou as.", "Em locuções adverbiais, prepositivas e conjuntivas femininas, a crase é frequente, como em à tarde e à medida que.", "Não se usa crase antes de verbo.", "Não se usa crase antes de palavra masculina, salvo situações específicas em que haja expressão feminina subentendida ou outro mecanismo justificável.", "A indicação de horas determinadas normalmente admite crase, como em às oito horas."],
+      "myths": ["Toda ocorrência da letra a antes de palavra feminina deve receber acento grave.", "A crase é obrigatória antes de qualquer verbo no infinitivo.", "A presença de palavra feminina basta para justificar crase, independentemente da regência.", "Nunca se usa crase na indicação de horas.", "Crase e acento agudo são o mesmo fenômeno ortográfico."]
+    },
+    {
+      "topic_position": 8,
+      "title": "Figuras de linguagem",
+      "summary": "Identificação de efeitos expressivos produzidos por figuras de palavra, pensamento e construção, distinguindo pares frequentemente confundidos em prova.",
+      "core_points": ["Metáfora e comparação.", "Metonímia.", "Personificação ou prosopopeia.", "Hipérbole e eufemismo.", "Ironia.", "Antítese e paradoxo.", "Gradação.", "Anáfora, elipse, zeugma, pleonasmo, aliteração e onomatopeia."],
+      "igeduc_focus": ["metáfora x comparação", "antítese x paradoxo", "hipérbole x eufemismo", "personificação"],
+      "truths": ["A metáfora estabelece aproximação de sentidos sem conectivo comparativo explícito.", "A comparação costuma apresentar conectivo comparativo explícito, como como ou tal qual.", "A metonímia ocorre por relação de contiguidade, como autor pela obra ou parte pelo todo.", "A personificação atribui características ou ações humanas a seres não humanos.", "A antítese aproxima ideias opostas, enquanto o paradoxo reúne no mesmo enunciado ideias aparentemente contraditórias."],
+      "myths": ["Metáfora e comparação são sempre indistinguíveis porque ambas exigem conectivo explícito.", "Metonímia é necessariamente uma comparação entre dois seres semelhantes.", "Personificação consiste apenas em exagerar numericamente uma informação.", "Eufemismo intensifica uma ideia por exagero, sendo sinônimo de hipérbole.", "Antítese e paradoxo são obrigatoriamente a mesma figura em qualquer contexto."]
+    },
+    {
+      "topic_position": 9,
+      "title": "Ortografia oficial",
+      "summary": "Emprego da grafia padrão, hífen, letras e formas estabelecidas pelo Acordo Ortográfico, com foco em armadilhas de grafia visualmente semelhantes.",
+      "core_points": ["Grafia oficial e consulta ao vocabulário ortográfico.", "Uso do hífen com prefixos.", "Regras quando o prefixo termina com a mesma vogal que inicia o segundo elemento.", "Uso com h inicial.", "Duplicação de r e s em certos encontros sem hífen.", "Formas alteradas pelo Acordo Ortográfico."],
+      "igeduc_focus": ["hífen", "prefixos", "Acordo Ortográfico", "grafia oficial"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q1 — hífen — gabarito C", "Pão de Açúcar/AL 2026 — Professor — Q6 — Novo Acordo — gabarito A"],
+      "truths": ["Emprega-se hífen diante de segundo elemento iniciado por h em diversas formações prefixais, como anti-higiênico.", "Quando o prefixo termina em vogal diferente da vogal inicial do segundo elemento, em regra não se usa hífen.", "Em muitas formações sem hífen, r e s são duplicados para preservar o som, como antirreligioso e ultrassom.", "Quando o prefixo termina com a mesma vogal que inicia o segundo elemento, o hífen é empregado em diversas formações, como micro-ondas.", "A ortografia oficial deve seguir a norma vigente, e não apenas a pronúncia espontânea."],
+      "myths": ["Todo prefixo exige hífen antes do segundo elemento.", "O hífen foi completamente eliminado pelo Acordo Ortográfico.", "As letras r e s nunca são duplicadas em palavras formadas por prefixação.", "A pronúncia individual de uma palavra é suficiente para determinar sua grafia oficial.", "O uso do hífen independe das letras que aparecem no encontro entre prefixo e segundo elemento."]
+    },
+    {
+      "topic_position": 10,
+      "title": "Pontuação",
+      "summary": "Uso sintático e semântico dos sinais de pontuação, especialmente vírgula, dois-pontos, ponto e vírgula, travessão e parênteses.",
+      "core_points": ["Vírgula em termos deslocados e explicativos.", "Proibição de separar sujeito de verbo sem motivo sintático.", "Orações subordinadas adverbiais deslocadas.", "Orações explicativas e restritivas.", "Dois-pontos para introdução e esclarecimento.", "Pontuação e mudança de sentido."],
+      "igeduc_focus": ["vírgula", "oração explicativa", "termo deslocado", "efeito de sentido"],
+      "truths": ["A vírgula pode isolar adjuntos adverbiais deslocados, especialmente quando extensos.", "Não se deve separar por vírgula o sujeito de seu verbo apenas por pausa de leitura.", "Orações subordinadas adverbiais antepostas costumam ser separadas por vírgula da oração principal.", "Orações adjetivas explicativas são isoladas por vírgulas, diferentemente das restritivas em regra.", "A pontuação pode alterar relações sintáticas e efeitos de sentido do enunciado."],
+      "myths": ["Toda pausa percebida na fala deve ser representada por vírgula na escrita.", "É obrigatório colocar vírgula entre qualquer sujeito e verbo.", "Orações adjetivas restritivas devem sempre ser isoladas por duas vírgulas.", "Dois-pontos só podem ser empregados antes de listas numéricas.", "A pontuação não interfere no sentido porque possui função apenas estética."]
+    },
+    {
+      "topic_position": 11,
+      "title": "Regência nominal",
+      "summary": "Relações entre nomes e seus complementos preposicionados, incluindo substantivos, adjetivos e advérbios que exigem preposição específica.",
+      "core_points": ["Nome regente e complemento nominal.", "Preposições exigidas por adjetivos.", "Regência de substantivos abstratos.", "Diferença entre complemento nominal e adjunto adnominal quando pertinente.", "Regência e crase.", "Uso consagrado na norma-padrão."],
+      "igeduc_focus": ["preposição exigida pelo nome", "complemento nominal", "regência e crase", "norma-padrão"],
+      "truths": ["Regência nominal estuda a relação entre nomes e termos que os completam, muitas vezes por meio de preposição.", "Adjetivos como favorável e contrário normalmente selecionam a preposição a em seus complementos.", "A regência nominal pode criar contexto para ocorrência de crase quando a preposição a encontra artigo feminino.", "A escolha da preposição depende do nome regente e do uso previsto na norma-padrão.", "Substantivos, adjetivos e advérbios podem apresentar relações de regência nominal."],
+      "myths": ["Regência nominal trata apenas de verbos transitivos.", "Todo nome exige necessariamente a preposição de.", "A preposição usada após um nome pode ser escolhida livremente sem relação com a norma.", "Regência nominal nunca se relaciona ao emprego da crase.", "Somente substantivos concretos podem funcionar como termos regentes."]
+    },
+    {
+      "topic_position": 12,
+      "title": "Regência verbal",
+      "summary": "Relações de transitividade e preposição entre verbos e complementos, com atenção a mudanças de sentido conforme a regência.",
+      "core_points": ["Verbo intransitivo e transitivo.", "Objeto direto e indireto.", "Verbos com mais de uma regência conforme o sentido.", "Assistir, visar, aspirar, obedecer, preferir e implicar.", "Regência e pronomes relativos.", "Regência e crase."],
+      "igeduc_focus": ["transitividade", "preposição exigida", "mudança de sentido", "objeto direto e indireto"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q2 — regência verbal/transitividade — gabarito E"],
+      "truths": ["Regência verbal examina a relação entre o verbo e seus complementos, inclusive a necessidade ou não de preposição.", "Um mesmo verbo pode apresentar regências diferentes conforme o sentido em que é empregado.", "Objeto direto, em regra, liga-se ao verbo sem preposição obrigatória, enquanto objeto indireto é introduzido por preposição exigida pelo verbo.", "Na norma-padrão, obedecer rege normalmente a preposição a.", "A regência do verbo pode influenciar o emprego da crase diante de complemento feminino."],
+      "myths": ["Todo verbo transitivo exige obrigatoriamente a preposição a.", "A regência de um verbo permanece idêntica em todos os seus sentidos possíveis.", "Objeto indireto nunca é introduzido por preposição.", "Regência verbal e transitividade não possuem qualquer relação.", "O emprego da crase independe completamente da regência do verbo."]
+    },
+    {
+      "topic_position": 13,
+      "title": "Significação das palavras (sinônimos, antônimos, homônimos e parônimos)",
+      "summary": "Relações de sentido entre palavras, considerando contexto, sinonímia, antonímia, homonímia, paronímia, polissemia e adequação vocabular.",
+      "core_points": ["Sinonímia contextual.", "Antonímia.", "Homônimos homógrafos e homófonos.", "Parônimos.", "Polissemia.", "Sentido denotativo e conotativo."],
+      "igeduc_focus": ["sinônimo contextual", "parônimos", "homônimos", "polissemia"],
+      "truths": ["Sinônimos podem apresentar proximidade de sentido sem serem perfeitamente intercambiáveis em todos os contextos.", "Antônimos estabelecem relação de oposição de sentidos em determinado contexto.", "Homônimos apresentam identidade de forma ou de som, mas significados distintos.", "Parônimos possuem formas semelhantes e significados diferentes, como descrição e discrição.", "A polissemia ocorre quando uma mesma palavra apresenta sentidos relacionados conforme o contexto."],
+      "myths": ["Palavras sinônimas podem sempre substituir uma à outra sem qualquer alteração de sentido ou registro.", "Parônimos são palavras de grafia e pronúncia necessariamente idênticas.", "Homônimos possuem sempre o mesmo significado.", "Antonímia significa identidade total de sentido entre duas palavras.", "Polissemia ocorre apenas quando duas palavras diferentes possuem grafia semelhante."]
+    },
+    {
+      "topic_position": 14,
+      "title": "Tipos e gêneros textuais",
+      "summary": "Distinção entre tipologias textuais e gêneros socialmente situados, reconhecendo finalidade, estrutura, circulação e sequências predominantes.",
+      "core_points": ["Narração, descrição, exposição, argumentação e injunção.", "Gêneros como notícia, reportagem, artigo, carta, receita, regulamento e anúncio.", "Finalidade comunicativa.", "Suporte e esfera de circulação.", "Heterogeneidade tipológica.", "Características composicionais e linguísticas."],
+      "igeduc_focus": ["tipo x gênero", "finalidade", "sequência predominante", "texto jornalístico"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — texto jornalístico usado como suporte das Q1–Q10"],
+      "truths": ["Gênero textual é uma forma de ação comunicativa socialmente reconhecida, vinculada a finalidade e contexto de circulação.", "Um mesmo gênero pode combinar diferentes sequências tipológicas, ainda que uma delas predomine.", "A injunção busca orientar ou instruir ações do destinatário.", "Notícia e reportagem são gêneros textuais, enquanto narração e exposição são tipos ou sequências textuais.", "Finalidade, estrutura e situação comunicativa ajudam a identificar o gênero de um texto."],
+      "myths": ["Gênero textual e tipo textual são expressões sempre sinônimas.", "Todo gênero textual contém apenas uma única tipologia sem qualquer mistura.", "Narração é obrigatoriamente um gênero e nunca uma tipologia.", "A finalidade comunicativa não possui relação com a identificação de gêneros.", "Receita e regulamento são exemplos exclusivos de narração literária."]
+    },
+    {
+      "topic_position": 15,
+      "title": "Uso e colocação dos pronomes",
+      "summary": "Emprego de pronomes e colocação pronominal, com foco em referência, função sintática e próclise, mesóclise e ênclise na norma-padrão.",
+      "core_points": ["Pronomes pessoais, demonstrativos, possessivos e relativos.", "Referência e retomada.", "Próclise por palavras atrativas.", "Ênclise em contextos previstos pela norma.", "Mesóclise com futuro sem fator de próclise.", "Função sintática de pronomes oblíquos e relativos."],
+      "igeduc_focus": ["referência pronominal", "próclise", "função sintática", "pronome relativo"],
+      "igeduc_evidence": ["Pão de Açúcar/AL 2026 — Professor — Q3 — funções pronominais — gabarito definitivo D"],
+      "truths": ["Pronomes podem retomar termos anteriores e contribuir para a coesão textual.", "Palavras negativas podem atrair pronome oblíquo átono para posição proclítica.", "Pronomes relativos retomam um antecedente e exercem função sintática na oração que introduzem.", "Na norma-padrão, a colocação pronominal depende da estrutura sintática e da presença de elementos atrativos.", "A análise de um pronome deve considerar tanto sua referência quanto sua função no enunciado."],
+      "myths": ["Todo pronome deve aparecer obrigatoriamente depois do verbo.", "Palavras negativas nunca influenciam a colocação de pronomes átonos.", "Pronomes relativos não exercem função sintática na oração subordinada.", "A referência de um pronome é irrelevante para a coesão textual.", "Próclise, mesóclise e ênclise são escolhas puramente estéticas sem relação com a norma sintática."]
+    }
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Concordância verbal",
+    "position": 6,
+    "source_section": "Anexo — Língua Portuguesa",
+    "course_slug": "tecnico-enfermagem-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 06 — Concordância verbal",
+    "objective": "Revisar as regras de concordância entre o verbo e o sujeito, incluindo casos de sujeito composto e expressões partitivas.",
+    "content_markdown": "# Aula 06 — Concordância verbal\n\n## 1. Regra geral\nO verbo concorda em número e pessoa com o sujeito: \"O agente visita\" (singular), \"os agentes visitam\" (plural).\n\n## 2. Sujeito composto\nQuando o sujeito composto vem antes do verbo, este normalmente vai para o plural: \"O agente e o supervisor visitaram o imóvel.\" Quando o sujeito composto vem depois do verbo, este pode concordar no plural ou apenas com o núcleo mais próximo, dependendo do contexto.\n\n## 3. Verbo \"haver\" no sentido de existir\nNo sentido de \"existir\", o verbo \"haver\" é impessoal e fica sempre na terceira pessoa do singular, mesmo diante de plural: \"Havia muitos criadouros no terreno\" (nunca \"haviam\").\n\n## 4. Verbo \"fazer\" indicando tempo\nO verbo \"fazer\", indicando tempo decorrido, também é impessoal, permanecendo na terceira pessoa do singular: \"Faz dois anos que a campanha começou\" (nunca \"fazem\").\n\n## 5. Expressões partitivas e de quantidade aproximada\nEm expressões como \"a maioria dos moradores\", \"grande parte dos imóveis\", tanto a concordância no singular (com o núcleo \"maioria\"/\"parte\") quanto no plural (com o termo especificador) são aceitas na norma-padrão, a depender do contexto e da ênfase pretendida.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-TEC-PORT-CVERB-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa com concordância verbal correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"O agente e o supervisor visitaram o imóvel.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"O agente e o supervisor visitou o imóvel\", no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"O agente e o supervisor visita o imóvel\", no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"O agente e o supervisor visitam o imóveis\", com erro adicional de concordância nominal",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"O agentes e o supervisor visitaram o imóvel\", com erro de artigo",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sujeito composto anteposto ao verbo geralmente exige concordância no plural: \"visitaram\".",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto ao uso do verbo \"haver\" no sentido de \"existir\":",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Havia muitos criadouros no terreno inspecionado.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Haviam muitos criadouros no terreno inspecionado\", concordando indevidamente no plural",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Hão muitos criadouros no terreno\", forma incorreta para o sentido de existir",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Havemos muitos criadouros no terreno\", forma incorreta",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O verbo \"haver\", no sentido de existir, deve sempre concordar com o termo seguinte",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Haver\" no sentido de \"existir\" é impessoal, ficando sempre na terceira pessoa do singular: \"havia\".",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta quanto ao uso do verbo \"fazer\" indicando tempo decorrido:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Faz dois anos que a campanha contra o Aedes aegypti começou.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Fazem dois anos que a campanha começou\", concordando indevidamente no plural",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Fizeram dois anos que a campanha começou\", forma incorreta",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Faziam dois anos que a campanha começou\", forma incorreta para esse uso",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O verbo \"fazer\", indicando tempo, sempre concorda com o período mencionado",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Fazer\" indicando tempo decorrido é impessoal, permanecendo na terceira pessoa do singular: \"faz\".",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em \"A maioria dos moradores ___ orientada sobre os cuidados\", a lacuna admite corretamente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "foi (concordando com o núcleo \"maioria\", singular)",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "foram, forma que jamais é aceita nesse tipo de construção",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sou, por concordância com a primeira pessoa",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "és, por concordância com a segunda pessoa",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fostes, por concordância inadequada",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Em expressões partitivas como \"a maioria de\", a concordância no singular com o núcleo (\"maioria\") é gramaticalmente correta (o plural também é aceito por muitas bancas, mas o singular nunca está errado).",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O verbo deve concordar, como regra geral, em número e pessoa com:",
+        "options": [
+          {
+            "position": 1,
+            "body": "O sujeito da oração",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O objeto direto da oração",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O adjunto adverbial presente na frase",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O vocativo, quando existir",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Nenhum termo específico da oração",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A regra geral de concordância verbal é que o verbo concorda em número e pessoa com o sujeito.",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa com concordância verbal correta, considerando um sujeito composto posposto ao verbo:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Compareceram à reunião o agente e o coordenador.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Compareceu à reunião o agente e o coordenador\", exclusivamente essa forma seria aceitável",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Nenhuma das duas formas de concordância é aceita quando o sujeito vem depois do verbo",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O verbo nunca pode vir antes do sujeito composto na língua portuguesa",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A concordância nesse caso depende exclusivamente da pontuação empregada",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com sujeito composto posposto, a concordância no plural é sempre aceita (também se admite, em certos contextos, concordar apenas com o núcleo mais próximo).",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Grande parte dos imóveis apresentava água parada.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Grande parte dos imóveis apresentavam água parada\" é a única forma correta",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"Grande parte dos imóveis apresento água parada\", concordando com a primeira pessoa",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Grande parte dos imóveis apresentas água parada\", concordando com a segunda pessoa",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Expressões partitivas nunca admitem concordância no singular",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Com expressão partitiva (\"grande parte de\"), a concordância no singular com o núcleo (\"parte\") é correta.",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a alternativa correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "\"Os moradores relataram dificuldade de acesso à unidade de saúde.\"",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "\"Os moradores relatou dificuldade de acesso\", no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "\"O moradores relataram dificuldade\", com artigo no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "\"Os morador relataram dificuldade\", com substantivo no singular indevidamente",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "\"Os moradores relataram dificuldades de acesso à unidades\", com erro adicional de concordância nominal",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Moradores\" (plural) exige o verbo no plural: \"relataram\".",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O verbo \"haver\", quando empregado no sentido de \"existir\", é classificado como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Verbo impessoal, sem sujeito, por isso permanecendo na terceira pessoa do singular",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Verbo pessoal, exigindo concordância com o termo que o segue",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Verbo auxiliar, exigindo concordância com o verbo principal",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Verbo transitivo direto, exigindo objeto direto obrigatório",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Verbo de ligação, exigindo predicativo do sujeito",
+            "is_correct": false
+          }
+        ],
+        "explanation": "\"Haver\" no sentido de existir é impessoal (sem sujeito), permanecendo na terceira pessoa do singular.",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-PORT-CVERB-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O domínio das regras de concordância verbal é relevante, entre outros contextos, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A elaboração de registros e relatórios profissionais claros e corretos",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Uma finalidade exclusivamente decorativa da escrita",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Situações restritas à comunicação oral informal",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Contextos sem qualquer relação com a comunicação escrita profissional",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas a leitura de textos literários",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O domínio da concordância verbal é relevante para a elaboração de registros e relatórios profissionais claros e corretos.",
+        "topic_tags": [
+          "Concordância verbal"
+        ]
+      }
+    ]
+  }
+}

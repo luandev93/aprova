@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 18/10/2026 · checkpoint 053 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 18/10/2026 · checkpoint 054 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 97 questões completas/485 alternativas; 97 comentadas em primeira autoria, 485 análises A–E e nenhuma sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam 3.000**. Anteriores 0/2.000, inéditas 0/1.000. 54 testes de integridade.
 
@@ -20,7 +20,7 @@ Atualizado em 18/10/2026 · checkpoint 053 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Ampliar os textos completos com 38 candidatas IBFC não anuladas; conciliar edital, direitos, retenções e revisões independentes. 97/97 questões estruturadas comentadas em primeira autoria. 0/3.000 aprovadas; faltam 3.000. CI052 não observado; último confirmado049.
+Validar CI da árvore restaurada; estruturar 38 candidatas IBFC. 97/97 comentadas em primeira autoria. 0/3.000 aprovadas; faltam 3.000. Revisões independentes, edital e direitos pendentes.
 
 ## Histórico significativo
 
@@ -295,3 +295,10 @@ Total estruturado97 questões/485 alternativas;20 comentários em revisão e77 a
 ## Checkpoint053 — comentários do lote atual concluídos
 
 97 questões completas/485 alternativas; 97 comentadas em primeira autoria, 485 análises A–E e nenhuma sem comentário. Todas bloqueadas. **0/3.000 aprovadas; faltam 3.000**. Anteriores 0/2.000, inéditas 0/1.000. 54 testes de integridade. [12 comentários/60 análises novos](CLINICAL_REVIEW_PMRN_BATCH_004.md). Gabaritos, enunciados e alternativas preservados. Não houve importação ou publicação.
+
+
+## Checkpoint054 — restauração da árvore remota
+
+A comparação remota detectou que a árvore do checkpoint050 tinha apenas22 entradas, contra4541 no049. Os checkpoints seguintes herdaram a perda de arquivos; a suíte local não detectava a divergência. Restaurados os arquivos do049 por SHA, preservando todos os blobs presentes no053. União conferida:3781 blobs, incluindo aplicação, workflow e dados prévios. Nenhuma publicação ou gravação no banco.
+
+97 questões estruturadas e comentadas; **0/3.000 aprovadas; faltam3.000**. CI remoto será verificado após salvar; testes locais não substituem essa verificação. [Auditoria](REMOTE_TREE_RECOVERY.md).

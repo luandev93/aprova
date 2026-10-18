@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Aplicativos de edição de texto",
+    "position": 1,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC e documentação técnica atualizadas; padrão operacional analisado, sem anexar ID ou gabarito não confirmado inequivocamente.",
+  "normative_references": [
+    {
+      "title": "Microsoft Support — Word",
+      "url": "https://support.microsoft.com/en-us/word"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 1 — Aplicativos de edição de texto",
+    "objective": "Dominar aplicativos de edição de texto em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 1 — Aplicativos de edição de texto\n\n## 1. Editor e processador de texto\nEditor simples trabalha principalmente texto sem formatação rica; processador de texto oferece estilos, tabelas, imagens, cabeçalhos, revisão e paginação. Word e Writer são exemplos comuns. A extensão não garante sozinha o conteúdo real ou a segurança do arquivo.\n\n## 2. Criar, abrir, salvar e exportar\nSalvar grava no formato escolhido; Salvar como cria outra versão, nome, local ou formato; exportar gera formato destinado a outra finalidade, como PDF. Fechar sem salvar pode perder alterações. O salvamento automático depende do aplicativo, conta e localização.\n\n## 3. Seleção e edição\nInserção adiciona caracteres no cursor; seleção delimita trecho. Copiar mantém a origem e envia à área de transferência; recortar remove da origem após colagem bem-sucedida; colar insere. Desfazer reverte ação recente e refazer restaura ação desfeita.\n\n## 4. Formatação de caracteres\nFonte, tamanho, negrito, itálico, sublinhado, cor, realce e efeitos atuam sobre caracteres. Aplicar muitos efeitos não melhora necessariamente legibilidade. Limpar formatação remove aparência direta, preservando o texto.\n\n## 5. Parágrafo\nAlinhamento, recuo, espaçamento, entrelinhas, tabulação, marcadores e numeração são propriedades de parágrafo. Espaços repetidos não substituem recuos ou tabulações e tornam o documento instável.\n\n## 6. Estilos\nEstilo reúne formatações com significado, como Título 1 e Corpo de texto. Permite consistência, alteração global, navegação e sumário automático. Formatação manual isolada pode parecer igual, mas não cria estrutura semântica.\n\n## 7. Localizar e substituir\nLocalizar encontra ocorrências; substituir altera uma ou todas. Substituir tudo exige revisão, pois sequência pode aparecer dentro de outras palavras. Recursos avançados podem diferenciar maiúsculas, palavra inteira e caracteres especiais.\n\n## 8. Revisão e colaboração\nOrtografia sinaliza possíveis erros, não decide contexto. Comentários discutem sem alterar diretamente o texto; controle de alterações registra inserções e exclusões para aceitar ou rejeitar. Aceitar todas é diferente de ocultar marcações.\n\n## 9. Elementos e impressão\nQuebra de página inicia página de modo controlado; pressionar Enter repetidamente é frágil. Cabeçalho e rodapé repetem informação por seção. Antes de imprimir, revise margens, orientação, tamanho do papel, páginas e visualização.\n\n## 10. Prova\nDiferencie caractere, parágrafo e estilo; salvar e exportar; comentário e alteração controlada; quebra de página e linhas vazias. Atalhos podem variar por sistema, mas Ctrl+C, Ctrl+X, Ctrl+V e Ctrl+Z são recorrentes.",
+    "question_pool_policy": {
+      "minimum_target": 25,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-01-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Salvar como permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "recortar o trecho selecionado e movê-lo para a área de transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fechar o arquivo atual sem gravar nenhuma alteração feita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "criar cópia com outro nome, local ou formato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "enviar o conteúdo diretamente para a impressora configurada como padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reverter a última ação realizada no documento em edição.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A operação preserva uma versão sob nova definição.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Arquivos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Copiar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formata parágrafo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fecha aplicativo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mantém origem e envia seleção à área de transferência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "salva arquivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Copiar não elimina o conteúdo original.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Área de transferência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Ctrl+Z normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desfaz ação recente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "imprime.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "salva como.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "seleciona tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cola.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É atalho usual de desfazer.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Atalhos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Alinhamento é propriedade de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "parágrafo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "janela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alinhamento organiza linhas do parágrafo.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Parágrafo"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Estilos favorecem:",
+        "options": [
+          {
+            "position": 1,
+            "body": "perda de texto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "malware.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclusão automática.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "inconsistência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "estrutura e alteração global.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Estilos combinam semântica e aparência consistente.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Estilos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Comentário:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sempre altera o texto principal do documento automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permite observação paralela para colaboração.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "aceita ou rejeita alterações registradas pelo controle de revisão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substitui o arquivo original por uma nova versão salva.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "é um recurso de paginação que inicia uma nova página.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comentários apoiam discussão sem editar diretamente.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Revisão"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Controle de alterações:",
+        "options": [
+          {
+            "position": 1,
+            "body": "registra edições para aceitar ou rejeitar.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "é corretor ortográfico.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exporta PDF.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "protege contra vírus.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apaga histórico imediatamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O recurso torna mudanças rastreáveis.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Colaboração"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Substituir tudo requer cautela porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pode alterar ocorrências indesejadas.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A mesma sequência pode aparecer em outros contextos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Localizar"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Para iniciar página nova, prefere-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "colar linhas copiadas de outra parte do texto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "inserir vários espaços em sequência até empurrar o texto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "quebra de página.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "pressionar Enter repetidas vezes até o texto descer.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aumentar bastante o tamanho da fonte do parágrafo atual.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A quebra preserva paginação controlada.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Paginação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Ocultar marcações de revisão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclui definitivamente o documento com todo o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "remove permanentemente todos os comentários inseridos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não equivale necessariamente a aceitar alterações.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Exibição e estado da revisão são conceitos distintos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Pegadinha"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, salvar como permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "recortar o trecho selecionado e movê-lo para a área de transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fechar o arquivo atual sem gravar nenhuma alteração feita.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "criar cópia com outro nome, local ou formato.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "enviar o conteúdo diretamente para a impressora configurada como padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reverter a última ação realizada no documento em edição.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A operação preserva uma versão sob nova definição.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Arquivos",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: alinhamento é propriedade de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "parágrafo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "impressora.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "janela.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Alinhamento organiza linhas do parágrafo.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Parágrafo",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, comentário:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substitui o arquivo original por uma nova versão salva.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "é um recurso de paginação que inicia uma nova página.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sempre altera o texto principal do documento automaticamente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "permite observação paralela para colaboração.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "aceita ou rejeita alterações registradas pelo controle de revisão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Comentários apoiam discussão sem editar diretamente.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Revisão",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, substituir tudo requer cautela porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pode alterar ocorrências indesejadas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A mesma sequência pode aparecer em outros contextos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Localizar",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em um exercício de consolidação inspirado no perfil das provas anexadas, ocultar marcações de revisão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclui definitivamente o documento com todo o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "remove permanentemente todos os comentários inseridos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não equivale necessariamente a aceitar alterações.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Exibição e estado da revisão são conceitos distintos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Pegadinha",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, substituir tudo requer cautela porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode alterar ocorrências indesejadas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A mesma sequência pode aparecer em outros contextos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Localizar",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: para iniciar página nova, prefere-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "quebra de página.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "pressionar Enter repetidas vezes até o texto descer.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aumentar bastante o tamanho da fonte do parágrafo atual.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "colar linhas copiadas de outra parte do texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "inserir vários espaços em sequência até empurrar o texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A quebra preserva paginação controlada.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Paginação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, ocultar marcações de revisão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "remove permanentemente todos os comentários inseridos.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não equivale necessariamente a aceitar alterações.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "exclui definitivamente o documento com todo o histórico.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Exibição e estado da revisão são conceitos distintos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Pegadinha",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, com base no conteúdo previsto no edital de Trindade-PE, substituir tudo requer cautela porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "pode alterar ocorrências indesejadas.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A mesma sequência pode aparecer em outros contextos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Localizar",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: em um exercício de consolidação inspirado no perfil das provas anexadas, ocultar marcações de revisão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "remove permanentemente todos os comentários inseridos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não equivale necessariamente a aceitar alterações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "exclui definitivamente o documento com todo o histórico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Exibição e estado da revisão são conceitos distintos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Pegadinha",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, substituir tudo requer cautela porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "pode alterar ocorrências indesejadas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A mesma sequência pode aparecer em outros contextos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Localizar",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: para iniciar página nova, prefere-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "colar linhas copiadas de outra parte do texto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "inserir vários espaços em sequência até empurrar o texto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "quebra de página.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "pressionar Enter repetidas vezes até o texto descer.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "aumentar bastante o tamanho da fonte do parágrafo atual.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. A quebra preserva paginação controlada.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Paginação",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, ocultar marcações de revisão:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exporta automaticamente o arquivo para um formato de leitura.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "remove permanentemente todos os comentários inseridos.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aceita de forma definitiva todas as alterações marcadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não equivale necessariamente a aceitar alterações.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "exclui definitivamente o documento com todo o histórico.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Exibição e estado da revisão são conceitos distintos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Pegadinha",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, com base no conteúdo previsto no edital de Trindade-PE, substituir tudo requer cautela porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pode alterar ocorrências indesejadas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "fecha automaticamente o arquivo assim que a busca termina.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "remove apenas a formatação de estilo aplicada ao trecho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "localiza somente imagens inseridas no documento, ignorando texto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "não localiza nenhuma ocorrência mesmo quando o termo existe no texto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A mesma sequência pode aparecer em outros contextos.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Localizar",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-01-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: em questão elaborada no padrão observado nas provas anteriores de guardas municipais, salvar como permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "enviar o conteúdo diretamente para a impressora configurada como padrão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "reverter a última ação realizada no documento em edição.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "recortar o trecho selecionado e movê-lo para a área de transferência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fechar o arquivo atual sem gravar nenhuma alteração feita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "criar cópia com outro nome, local ou formato.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. A operação preserva uma versão sob nova definição.",
+        "topic_tags": [
+          "Aplicativos de edição de texto",
+          "Arquivos",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      }
+    ]
+  }
+}

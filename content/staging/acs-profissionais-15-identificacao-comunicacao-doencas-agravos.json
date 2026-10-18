@@ -1,0 +1,426 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+    "topic": "Identificação e comunicação de doenças e agravos na comunidade",
+    "position": 15,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão funcional de acompanhamento, vigilância e limites de atuação identificado, sem anexar ID ou gabarito que não pôde ser confirmado de forma inequívoca.",
+  "normative_references": [
+    {
+      "title": "Papel do Agente Comunitário de Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/equipe-saude-da-familia/faq/qual-e-o-papel-do-agente-comunitario-de-saude"
+    },
+    {
+      "title": "Estratégia Saúde da Família",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf"
+    },
+    {
+      "title": "Atenção Primária à Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps"
+    },
+    {
+      "title": "Guia de Vigilância em Saúde — 6ª edição revisada, volume 1",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/vigilancia/guia-de-vigilancia-em-saude-volume-1-6a-edicao/view"
+    },
+    {
+      "title": "Lei nº 13.595/2018 — integração entre ACS, ACE e atenção básica",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/legislacao/lei-no-13-595-de-5-de-janeiro-de-2018"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 15 — Identificação e comunicação de doenças e agravos na comunidade",
+    "objective": "Dominar identificação e comunicação de doenças e agravos na comunidade na prática territorial do ACS, distinguindo acompanhamento, orientação, comunicação à equipe e atos privativos de outros profissionais.",
+    "content_markdown": "# Aula 15 — Identificação e comunicação de doenças e agravos na comunidade\n\n## 1. Vigilância no território\nO ACS conhece pessoas, ambientes e mudanças do território. Esse vínculo permite perceber situações individuais e padrões incomuns que precisam chegar rapidamente à equipe. Identificar suspeita não é diagnosticar: é reconhecer sinais, riscos ou concentração de eventos e acionar o fluxo previsto.\n\n## 2. Doença, agravo e evento\nDoença é uma condição que afeta a saúde. Agravo abrange danos como intoxicação, acidente e violência. Evento de saúde pública pode ser uma ocorrência inesperada ou agrupamento com potencial coletivo. Em prova, não restrinja vigilância apenas às doenças transmissíveis.\n\n## 3. Informação mínima útil\nAo comunicar, descreva pessoa ou grupo afetado conforme necessidade e sigilo, local, período, sinais ou relatos, exposições relevantes conhecidas e medidas já tomadas. Não invente causa, nexo ou diagnóstico. Informações incompletas devem ser qualificadas, não escondidas.\n\n## 4. Suspeita e notificação\nA resposta de vigilância pode começar na suspeita; esperar confirmação laboratorial pode atrasar controle. O ACS comunica prontamente à equipe ou autoridade definida no protocolo. O preenchimento e envio da notificação oficial seguem responsabilidades e fluxos locais — comunicar a suspeita não autoriza agir fora deles.\n\n## 5. Caso isolado e padrão coletivo\nUm caso pode exigir cuidado individual imediato. Vários casos semelhantes em tempo e lugar próximos podem sinalizar surto ou exposição comum. O ACS deve destacar esse padrão à equipe, sem anunciar publicamente uma epidemia nem produzir conclusão epidemiológica independente.\n\n## 6. Urgência não é sinônimo de notificação\nUrgência clínica e relevância para vigilância são dimensões diferentes. Um usuário grave precisa de assistência imediata; um evento de notificação imediata exige também comunicação rápida à vigilância. Uma providência não substitui a outra.\n\n## 7. Orientação comunitária\nUse mensagens oficiais sobre sinais de alerta, prevenção e onde buscar cuidado. Evite boatos, culpabilização e estigma contra pessoas, bairros ou grupos. Dados nominais não devem circular em reunião aberta ou aplicativo comunitário.\n\n## 8. Integração ACS–ACE–equipe\nAções integradas unem conhecimento das famílias, ambiente e vigilância. O ACS comunica achados e mobiliza conforme planejamento; o ACE e outros profissionais executam atribuições específicas. Integração não significa que todos possam realizar qualquer procedimento.\n\n## 9. Registro e retorno\nRegistre quando e a quem comunicou, os elementos observados ou relatados e a orientação dada. A equipe deve organizar investigação, assistência e retorno. O acompanhamento verifica evolução e adesão às medidas, sempre preservando confidencialidade.\n\n## 10. Padrão de cobrança\nQuestões objetivas opõem comunicação precoce e atuação integrada a diagnóstico autônomo, espera por confirmação, exposição pública e omissão. Prefira a alternativa que reconhece suspeita, protege o usuário, aciona o fluxo e mantém registro verificável.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-ACS-AGRAVO-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Ao identificar sinais compatíveis com agravo relevante, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "confirmar o diagnóstico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "comunicar a suspeita pelo fluxo da equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "divulgar o nome no bairro.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "esperar sempre resultado laboratorial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prescrever tratamento preventivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A vigilância pode começar na suspeita; diagnóstico e prescrição não cabem ao ACS.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Comunicação de suspeita"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Agravo à saúde pode incluir:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente infecção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apenas doença rara.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "intoxicação, acidente ou violência.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "exclusivamente febre.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "somente evento confirmado em laboratório.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Agravo é conceito amplo e inclui danos não transmissíveis.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Conceitos"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em orientação comunitária, o ACS deve usar:",
+        "options": [
+          {
+            "position": 1,
+            "body": "boato local.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "mensagem oficial e linguagem acessível.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "nome dos casos suspeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ameaça para obter adesão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "diagnóstico não confirmado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Comunicação de risco deve ser correta, compreensível e sem exposição.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Educação em saúde"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Três famílias da mesma rua relatam sintomas semelhantes em dois dias. A conduta adequada é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "anunciar uma epidemia.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ignorar porque não há laudo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "registrar o padrão e comunicá-lo prontamente à equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "escolher uma causa e divulgá-la.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "esperar a visita mensal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A concentração no tempo e lugar é informação relevante para vigilância, sem permitir conclusão autônoma.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Padrão coletivo"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A respeito de suspeita e confirmação, assinale a correta:",
+        "options": [
+          {
+            "position": 1,
+            "body": "toda comunicação depende de confirmação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a suspeita pode exigir comunicação imediata conforme protocolo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o ACS deve emitir laudo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente caso grave interessa à vigilância.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "notificação exclui assistência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alguns eventos exigem ação já diante da suspeita, conforme normas vigentes.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Notificação"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Um caso grave e potencialmente notificável exige:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas registro futuro.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente comunicação à vigilância.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "assistência urgente e acionamento do fluxo de vigilância pertinente.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "publicação em rede social.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "investigação independente pelo ACS.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Urgência clínica e vigilância podem demandar providências simultâneas.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Urgência e vigilância"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na comunicação à equipe, é inadequado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "informar local e período.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "distinguir observação de relato.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "registrar quando comunicou.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "afirmar causalidade sem evidência.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "mencionar sinais relatados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O ACS transmite fatos e relatos, sem fabricar nexo causal.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Qualidade da informação"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sobre integração ACS–ACE, é correto afirmar que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "elimina atribuições específicas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permite ao ACS executar qualquer procedimento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "combina informações e ações planejadas, preservando competências.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "dispensa a equipe de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "autoriza divulgação nominal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Integração soma capacidades, mas não apaga limites profissionais e protocolos.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Trabalho integrado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Qual comunicação é tecnicamente mais útil?",
+        "options": [
+          {
+            "position": 1,
+            "body": "“Há uma doença estranha”.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "“O bairro inteiro está contaminado”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "“Quatro moradores da Rua X relataram febre e náusea desde ontem; equipe avisada às 10h, sem causa definida”.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "“A água causou tudo”, sem investigação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "lista nominal em grupo aberto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A comunicação delimita pessoa/grupo, lugar, tempo, sinais e providência sem inventar causa.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Descrição epidemiológica"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-AGRAVO-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Após comunicar suspeita coletiva, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "encerrar contato.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "conduzir investigação epidemiológica sozinho.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "seguir orientação da equipe, apoiar medidas e acompanhar o território com sigilo.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "divulgar responsáveis.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prometer resultado laboratorial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O ACS permanece no acompanhamento integrado, dentro do protocolo e com confidencialidade.",
+        "topic_tags": [
+          "Identificação e comunicação de doenças e agravos na comunidade",
+          "Acompanhamento"
+        ]
+      }
+    ]
+  }
+}

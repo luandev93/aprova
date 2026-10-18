@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Modelos de atenção à saúde",
+    "position": 6,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão conceitual identificado, sem anexar ID ou gabarito não confirmado de modo inequívoco.",
+  "normative_references": [
+    {
+      "title": "Diretrizes para organização das Redes de Atenção à Saúde",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/gestao-do-sus/articulacao-interfederativa/cit/pautas-de-reunioes-e-resumos/2010/dezembro/2-b-documento-de-diretrizes-para-organiza-o-das-redes-de-aten-o-sa-de-do-sus.pdf/%40%40download/file"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 6 — Modelos de atenção à saúde",
+    "objective": "Dominar modelos de atenção à saúde no SUS e em situações objetivas de prova.",
+    "content_markdown": "# Aula 6 — Modelos de atenção à saúde\n\n## 1. Conceito\nModelo de atenção é a forma como sistema, serviços e práticas se organizam para responder às necessidades de saúde. Expressa visão do processo saúde-doença, prioridades, tecnologias, divisão do trabalho, financiamento e relação com usuários.\n\n## 2. Biomédico e curativista\nCentraliza doença, diagnóstico, procedimento e hospital, frequentemente de modo fragmentado. A clínica é indispensável; o problema surge quando o cuidado ignora prevenção, contexto, continuidade e determinantes sociais.\n\n## 3. Campanhista\nMobiliza recursos verticalmente contra problema específico e pode obter resultado rápido. Porém, quando isolado, fragmenta serviços e enfraquece continuidade. Campanhas devem integrar rotina e rede.\n\n## 4. Vigilância em saúde\nArticula promoção, prevenção, assistência e vigilâncias a partir de território, risco e determinantes. Usa epidemiologia e planejamento para intervir sobre problemas, sem reduzir vigilância a notificação.\n\n## 5. Atenção Primária e Saúde da Família\nA APS coordena o cuidado e a ESF reorganiza práticas por território, população adscrita, equipe multiprofissional e participação. Busca longitudinalidade, integralidade e orientação comunitária.\n\n## 6. Redes de Atenção\nPontos com diferentes densidades tecnológicas cooperam em rede, tendo a APS como coordenadora. Rede não é pirâmide rígida nem conjunto de serviços sem comunicação; precisa de fluxos, sistemas logísticos e governança.\n\n## 7. Condições agudas e crônicas\nAgudos exigem resposta oportuna e estabilização; crônicos demandam acompanhamento contínuo, autocuidado apoiado e estratificação de risco. Um sistema voltado só a episódios agudos falha diante de condições crônicas.\n\n## 8. Tecnologias do cuidado\nTecnologias duras incluem equipamentos; leve-duras, saberes estruturados; leves, vínculo, comunicação e acolhimento. Alta qualidade combina tipos conforme necessidade, sem fetichizar equipamento nem desprezar ciência.\n\n## 9. Mudança de modelo\nAlterar nome da unidade ou criar programa não basta. É preciso mudar processo, acesso, agenda, integração, informação, participação e avaliação. Modelo deve responder ao perfil epidemiológico e social.\n\n## 10. Prova\nIdentifique foco e organização: procedimento fragmentado aponta modelo biomédico; ação vertical, campanhista; território e integração, vigilância; vínculo e coordenação, APS/ESF; continuidade entre pontos, RAS.",
+    "question_pool_policy": {
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Camada aditiva: enunciados completos com comando de prova, distratores plausíveis e situações-problema, conforme o item 3.1.7 do Edital 001/2026 (IGEDUC). A baseline anterior foi integralmente preservada."
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-MOD-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Modelo de atenção é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "prédio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "forma de organizar respostas às necessidades.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "lista de cargos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "equipamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conceito articula práticas e organização.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Modelo biomédico enfatiza:",
+        "options": [
+          {
+            "position": 1,
+            "body": "território.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "doença e procedimento.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "participação social.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "intersetorialidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "determinantes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Seu foco clássico é biológico e curativo.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Biomédico"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Campanha isolada pode:",
+        "options": [
+          {
+            "position": 1,
+            "body": "garantir longitudinalidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "fragmentar continuidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "substituir rede.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "eliminar rotina.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "resolver determinantes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ações verticais precisam integrar o cuidado.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Campanhista"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Vigilância em saúde articula:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente notificação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "território, prevenção, promoção e assistência.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "hospital apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mercado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "um agravo sem contexto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É abordagem integrada dos problemas.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Vigilância"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na RAS, a APS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é dispensável.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "coordena cuidado e comunicação entre pontos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "faz tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "subordina hospitais administrativamente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "encerra referência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Coordenação é função central da APS.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "RAS"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Condição crônica requer:",
+        "options": [
+          {
+            "position": 1,
+            "body": "episódio único.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "seguimento e autocuidado apoiado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente urgência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "campanha anual apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alta sem plano.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Crônicos exigem continuidade.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Crônicos"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Tecnologia leve é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tomógrafo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "vínculo e comunicação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "medicamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "laboratório.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "software apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Relações compõem tecnologias leves.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Tecnologias"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Mudar placa da unidade:",
+        "options": [
+          {
+            "position": 1,
+            "body": "muda o modelo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não basta sem alterar processos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "elimina fragmentação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "garante rede.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cria vínculo automático.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Mudança real envolve organização do trabalho.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Mudança"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Serviços sem comunicação:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formam rede plena.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permanecem fragmentados.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "garantem integralidade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "coordenam cuidado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduzem repetição.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Rede exige integração funcional.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Fragmentação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Território, adscrição e equipe indicam:",
+        "options": [
+          {
+            "position": 1,
+            "body": "modelo hospitalocêntrico.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "orientação pela APS/ESF.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "campanha isolada.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mercado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "procedimento sem vínculo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Esses elementos caracterizam Saúde da Família.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Síntese"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Modelo de atenção à saúde pode ser definido como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "a forma de organizar e articular recursos, saberes e práticas para responder às necessidades de saúde de uma população.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "o conjunto de equipamentos médicos disponíveis em uma unidade hospitalar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o organograma administrativo da secretaria municipal de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a tabela de procedimentos utilizada para faturamento no SUS.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o número de profissionais contratados por habitante em um município.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Modelo de atenção diz respeito ao modo de combinar saberes, práticas e recursos diante das necessidades de saúde — é uma escolha organizativa e política, não um inventário de equipamentos, cargos ou procedimentos.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O modelo biomédico, também chamado curativista, caracteriza-se por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "centrar-se na doença e no procedimento, com ênfase na intervenção curativa individual e na especialização.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "priorizar ações coletivas de promoção da saúde sobre o atendimento individual.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "organizar-se a partir do território e do vínculo com a população adscrita.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "articular vigilância, promoção, prevenção e assistência de forma integrada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "basear-se na participação comunitária como eixo estruturante do cuidado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O modelo biomédico foca doença, procedimento e especialização. As demais alternativas descrevem características de modelos alternativos, como a vigilância da saúde e a estratégia de saúde da família.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Modelo biomédico"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O modelo campanhista ou sanitarista caracteriza-se historicamente por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ações coletivas e verticais dirigidas ao controle de doenças específicas, frequentemente com uso de autoridade sanitária e mobilização temporária.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "acompanhamento longitudinal de famílias por equipe multiprofissional de referência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "atenção centrada no consultório e na relação individual entre médico e paciente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "organização da rede em pontos de atenção articulados por linhas de cuidado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "gestão participativa com deliberação de conselhos locais de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O campanhismo organiza campanhas verticais contra doenças específicas, com forte uso da autoridade sanitária e caráter episódico. As outras alternativas descrevem atenção primária, modelo biomédico, redes e cogestão.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Modelo campanhista"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O modelo de vigilância da saúde propõe:",
+        "options": [
+          {
+            "position": 1,
+            "body": "integrar promoção, prevenção e assistência a partir da análise de problemas de saúde em territórios definidos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "substituir a assistência individual pelas ações exclusivamente coletivas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "restringir a atuação sanitária ao controle de doenças transmissíveis.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "concentrar as ações no ambiente hospitalar, por sua maior densidade tecnológica.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "eliminar a análise epidemiológica em favor da percepção subjetiva das equipes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Vigilância da saúde articula promoção, prevenção e assistência sobre problemas identificados no território — integra, em vez de substituir, a dimensão individual do cuidado, e se apoia justamente na análise epidemiológica.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Vigilância da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A Estratégia Saúde da Família representa mudança de modelo porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "desloca o eixo do cuidado da doença para a pessoa, a família e o território, com equipe de referência e vínculo longitudinal.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "amplia o número de consultas especializadas ofertadas por município.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "concentra o cuidado em unidades de pronto atendimento com classificação de risco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "substitui a atenção individual por campanhas periódicas de vacinação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "reduz a atuação da equipe ao cumprimento de metas de procedimentos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A ESF muda o objeto e o modo do cuidado: pessoa, família e território, com vínculo e responsabilidade sanitária. Ampliar consultas especializadas ou reforçar prontos atendimentos não configura, por si, mudança de modelo.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Estratégia Saúde da Família"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "As condições crônicas exigem um desenho de atenção distinto porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "demandam acompanhamento continuado, autocuidado apoiado e ações programadas, e não apenas resposta episódica à agudização.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "podem ser resolvidas integralmente em um único atendimento de urgência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "não requerem acompanhamento por equipe de referência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "devem ser conduzidas exclusivamente por especialistas, sem participação da atenção primária.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "dispensam a participação do usuário nas decisões sobre seu cuidado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Cronicidade pede continuidade, programação e apoio ao autocuidado. Tratar condição crônica apenas quando agudiza é justamente a falha que a mudança de modelo busca corrigir, e o usuário é parte ativa desse processo.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Condições crônicas"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na classificação das tecnologias do cuidado, as tecnologias leves correspondem:",
+        "options": [
+          {
+            "position": 1,
+            "body": "às relações produzidas no encontro entre trabalhador e usuário, como vínculo, acolhimento e escuta.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "aos equipamentos de imagem e aos exames laboratoriais de alta complexidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "aos protocolos clínicos e às normas técnicas padronizadas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "aos medicamentos de alto custo dispensados pelo componente especializado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "à estrutura física e ao mobiliário das unidades de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Tecnologias leves são relacionais (vínculo, escuta, acolhimento); as leve-duras correspondem a saberes estruturados, como protocolos e clínica; e as duras, a equipamentos e insumos. Confundir leve com equipamento inverte a classificação.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Tecnologias do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um município amplia o número de unidades de pronto atendimento sem fortalecer a atenção primária, e a demanda por urgência continua crescendo. A leitura tecnicamente consistente é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "sem atenção primária resolutiva e coordenadora, parte da demanda que chega à urgência é composta por condições que poderiam ser acompanhadas de forma programada, o que perpetua a sobrecarga.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "a ampliação de prontos atendimentos sempre reduz a demanda por urgência de forma sustentada.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a demanda por urgência independe do funcionamento da atenção primária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a solução correta seria fechar as unidades básicas e concentrar o atendimento na urgência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o crescimento da demanda indica apenas aumento populacional, sem relação com o modelo de atenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Urgência absorve o que a atenção básica não conseguiu acompanhar: sem fortalecer a APS, a porta de urgência é continuamente realimentada. A relação entre os dois níveis é justamente o que as alternativas erradas negam.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Modelo de atenção",
+          "Atenção primária"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A afirmação de que a mudança de modelo de atenção depende exclusivamente da aquisição de novos equipamentos é incorreta porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "mudar o modelo envolve reorganizar processos de trabalho, saberes e relações, sendo a tecnologia dura apenas um dos componentes.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "equipamentos não têm qualquer utilidade na organização do cuidado em saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a mudança de modelo depende apenas da edição de normas pelo gestor federal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "modelos de atenção não podem ser modificados após sua implantação inicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "a tecnologia dura é incompatível com os princípios do SUS.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Modelo é modo de organizar trabalho, saberes e relações — equipamento sozinho não muda isso. Mas dizer que equipamentos são inúteis ou incompatíveis com o SUS é o erro oposto, igualmente incorreto.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Mudança de modelo",
+          "Tecnologias"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que compara corretamente o modelo biomédico e o modelo de vigilância da saúde.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O biomédico centra-se na doença e na intervenção curativa individual; o de vigilância da saúde parte de problemas do território e integra promoção, prevenção e assistência.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O biomédico parte do território e o de vigilância da saúde centra-se no procedimento individual.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ambos são equivalentes, diferindo apenas quanto ao financiamento adotado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O de vigilância da saúde exclui a assistência individual de seu escopo de atuação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O biomédico é o modelo oficialmente adotado como diretriz da atenção básica no Brasil.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A comparação correta opõe foco na doença e no procedimento, de um lado, e leitura territorial com integração de ações, de outro. A segunda alternativa inverte os modelos, e a quarta atribui à vigilância da saúde uma exclusão que ela não faz.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Modelo biomédico",
+          "Vigilância da saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A integralidade, como orientadora do modelo de atenção, exige que o serviço:",
+        "options": [
+          {
+            "position": 1,
+            "body": "articule ações de promoção, prevenção, cura e reabilitação, considerando a pessoa em seu contexto, e não apenas a queixa apresentada.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "realize o maior número possível de procedimentos por usuário atendido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "concentre-se apenas nas ações de maior densidade tecnológica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atenda exclusivamente a demanda espontânea que chega ao serviço.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "organize-se em programas isolados por doença, sem comunicação entre si.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Integralidade é articulação de ações e olhar sobre o contexto da pessoa. Volume de procedimentos não é sinônimo de integralidade, e programas isolados por doença reproduzem exatamente a fragmentação que ela busca superar.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Integralidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A organização do cuidado por linhas de cuidado contribui para a mudança do modelo de atenção porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "define o itinerário do usuário entre os pontos de atenção para determinada condição, favorecendo continuidade e integralidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "restringe o acesso do usuário a um único serviço da rede.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "elimina a necessidade de coordenação pela atenção primária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "organiza os serviços por ordem hierárquica de importância administrativa.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substitui a avaliação clínica por fluxos administrativos automatizados.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Linha de cuidado organiza o caminho do usuário e sustenta a continuidade — o que reforça, e não dispensa, a coordenação pela atenção primária. Ela também não substitui avaliação clínica.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Linhas de cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A territorialização, como elemento do modelo de atenção, permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "conhecer a população adscrita, identificar riscos e planejar ações conforme as necessidades identificadas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "delimitar a área em que o serviço pode recusar atendimento a não residentes.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "substituir o diagnóstico epidemiológico pela experiência pessoal da equipe.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "definir metas de produção desvinculadas do perfil da população.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "restringir a atuação da equipe às atividades realizadas dentro da unidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Territorializar é conhecer para planejar segundo necessidade e risco. Isso não autoriza recusar atendimento a não residentes, nem substitui análise epidemiológica, nem confina a equipe ao interior da unidade.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Territorialização"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A atenção primária, no modelo de atenção proposto pelo SUS, deve funcionar como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "porta de entrada preferencial e coordenadora do cuidado ao longo da rede.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "último recurso, acionado apenas quando os demais serviços não resolvem.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "serviço exclusivamente voltado a campanhas de vacinação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "instância de auditoria dos atendimentos realizados na rede especializada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ponto de atenção de maior densidade tecnológica do sistema.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A APS é porta de entrada preferencial e coordenadora do cuidado. Reduzi-la a campanhas, colocá-la ao final da linha ou atribuir-lhe a maior densidade tecnológica contraria o desenho do modelo.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Atenção primária"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Uma equipe organiza sua agenda exclusivamente por demanda espontânea, sem acompanhamento programado de condições crônicas nem ações no território. Sobre esse arranjo, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Reproduz a lógica do modelo queixa-conduta, limitando a atuação sobre determinantes, prevenção e seguimento longitudinal.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Corresponde ao modelo de vigilância da saúde, por responder rapidamente às necessidades.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É o arranjo recomendado pela política de atenção básica para equipes de saúde da família.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Garante maior equidade, por atender rigorosamente na ordem de chegada.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "É indiferente do ponto de vista do modelo de atenção adotado pelo serviço.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Agenda só de demanda espontânea reproduz o queixa-conduta: perde programação, seguimento e ação territorial. Atender por ordem de chegada tampouco produz equidade, já que ignora risco e necessidade.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Queixa-conduta",
+          "Programação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-MOD-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A coexistência de elementos do modelo campanhista, do modelo biomédico e da atenção primária nos serviços brasileiros indica que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "modelos de atenção não se substituem de forma abrupta, coexistindo e disputando espaço nas práticas cotidianas dos serviços.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "apenas um modelo pode operar em cada serviço, sendo impossível a coexistência.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "a legislação brasileira impede formalmente a existência de mais de um modelo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a coexistência demonstra que os modelos são conceitualmente idênticos entre si.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "campanhas de vacinação são incompatíveis com a Estratégia Saúde da Família.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A transição entre modelos é histórica e incompleta: elementos convivem e disputam hegemonia nas práticas. Coexistir não significa serem idênticos, e campanhas podem perfeitamente integrar o trabalho de equipes de saúde da família.",
+        "topic_tags": [
+          "Modelos de atenção à saúde",
+          "Mudança de modelo",
+          "Coexistência"
+        ]
+      }
+    ]
+  }
+}

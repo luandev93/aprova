@@ -1,0 +1,3572 @@
+{
+  "version": 1,
+  "purpose": "Contexto editorial para autoria humana/model-assisted das questões difíceis; exclui qualquer questão marcada como expansão sintética.",
+  "course_slug": "tecnico-enfermagem-trindade-pe-2026",
+  "course_title": "Preparação Técnico de Enfermagem — Trindade/PE 2026",
+  "baseline_questions": 590,
+  "required_new_hard_questions": 177,
+  "target_questions": 767,
+  "rules": {
+    "new_questions_must_be_original": true,
+    "difficulty": "DIFICIL",
+    "options": 5,
+    "one_correct_answer": true,
+    "must_stay_inside_official_edital": true,
+    "do_not_copy_baseline_statement": true,
+    "do_not_copy_baseline_option_sets": true,
+    "source_type_default": "INEDITA_APROVA_VALIDADA"
+  },
+  "subjects": [
+    {
+      "title": "Língua Portuguesa",
+      "exam_weight_percent": 20,
+      "required_new_hard_questions": 36,
+      "topics": [
+        {
+          "title": "Acentuação gráfica",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 01 — Acentuação gráfica",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "DIFICIL",
+              "statement": "Na palavra \"saúde\", o acento no \"u\" se justifica porque:",
+              "correct_answer": "O \"u\" tônico forma hiato, estando sozinho na sílaba após vogal e não seguido de \"nh\"",
+              "explanation": "O \"u\" tônico de \"saúde\" forma hiato (sa-ú-de), estando sozinho na sílaba após a vogal \"a\", o que exige acento.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "MEDIO",
+              "statement": "A palavra \"também\" é acentuada porque é:",
+              "correct_answer": "Uma oxítona terminada em \"em\"",
+              "explanation": "\"Também\" é oxítona (tônica na última sílaba) terminada em \"em\", regra que exige acento.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa em que todas as palavras são paroxítonas acentuadas corretamente:",
+              "correct_answer": "fácil, tórax, vírus",
+              "explanation": "\"Fácil\" (terminada em l), \"tórax\" (terminada em x) e \"vírus\" (terminada em us) são paroxítonas que devem ser acentuadas.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Acentuação gráfica",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa correta quanto à acentuação de oxítonas:",
+              "correct_answer": "\"Sofá\" e \"você\" são acentuadas por terminarem em \"a\" e \"e\" tônicos",
+              "explanation": "Oxítonas terminadas em a, e, o tônicos (sozinhos ou seguidos de s) são acentuadas: \"sofá\", \"você\".",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Análise e interpretação de textos",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 02 — Análise e interpretação de textos",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "DIFICIL",
+              "statement": "Ao ler um texto que afirma \"Muitos moradores relataram dificuldade de acesso à água tratada\", uma inferência válida, sem extrapolar o texto, seria:",
+              "correct_answer": "O acesso à água tratada é percebido como um problema por parte da comunidade mencionada",
+              "explanation": "A inferência válida é limitada ao que o texto permite concluir (percepção de dificuldade por parte de \"muitos\"), sem generalizar para \"todos\" ou afirmar algo não dito.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "MEDIO",
+              "statement": "Uma informação implícita em um texto é aquela que:",
+              "correct_answer": "Não está dita diretamente, mas pode ser deduzida a partir de pistas textuais",
+              "explanation": "Informação implícita é aquela deduzida a partir de pistas do texto, sem estar dita literalmente.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "MEDIO",
+              "statement": "Um erro comum ao interpretar textos em provas é:",
+              "correct_answer": "Responder com base em conhecimento externo que extrapola ou contradiz o texto",
+              "explanation": "Um erro comum é extrapolar o texto com conhecimento externo, em vez de se basear no que ele efetivamente diz.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Análise e interpretação de textos",
+              "difficulty": "MEDIO",
+              "statement": "O sentido de uma palavra dentro de um texto deve ser interpretado, principalmente, a partir de:",
+              "correct_answer": "O contexto em que ela está inserida na passagem",
+              "explanation": "O sentido de uma palavra deve ser buscado no contexto da passagem em que está inserida.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coerência textual",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 03 — Coerência textual",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "DIFICIL",
+              "statement": "A coerência de um texto também depende do conhecimento de mundo compartilhado porque:",
+              "correct_answer": "Um texto pode parecer incoerente se contradisser fatos amplamente conhecidos, sem qualquer ressalva",
+              "explanation": "A coerência depende, em parte, do conhecimento de mundo compartilhado; contradizer fatos conhecidos sem ressalva compromete a coerência.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "MEDIO",
+              "statement": "Um texto pode estar gramaticalmente correto e, mesmo assim, ser incoerente porque:",
+              "correct_answer": "Coerência é uma propriedade de sentido, não apenas de forma gramatical",
+              "explanation": "Coerência é uma propriedade de sentido; um texto gramaticalmente correto ainda pode apresentar contradições de ideias.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "MEDIO",
+              "statement": "A contradição interna, como sinal de incoerência, ocorre quando:",
+              "correct_answer": "O texto afirma algo em um trecho e nega o mesmo, sem justificativa, em outro trecho",
+              "explanation": "A contradição interna ocorre quando o texto afirma e depois nega algo incompatível, sem justificativa.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Coerência textual",
+              "difficulty": "MEDIO",
+              "statement": "Um texto com progressão adequada de ideias caracteriza-se por:",
+              "correct_answer": "Cada parte acrescentar algo novo, sem repetição circular nem saltos abruptos entre assuntos",
+              "explanation": "A progressão adequada envolve cada parte acrescentando algo novo, sem repetição circular ou saltos abruptos.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coesão textual",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 04 — Coesão textual",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "DIFICIL",
+              "statement": "A palavra \"portanto\", ao ligar duas orações, estabelece uma relação de:",
+              "correct_answer": "Conclusão, indicando que a segunda ideia decorre da primeira",
+              "explanation": "\"Portanto\" é um conectivo conclusivo, indicando que a ideia seguinte decorre logicamente da anterior.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "MEDIO",
+              "statement": "Em \"O agente visitou a residência. Ele orientou a família\", o pronome \"ele\" exerce a função de:",
+              "correct_answer": "Retomar o termo \"agente\", evitando repetição desnecessária",
+              "explanation": "O pronome \"ele\" retoma o termo \"agente\" já mencionado, evitando repetição — coesão por referência.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "MEDIO",
+              "statement": "Em \"O mosquito foi identificado no imóvel. O vetor já havia sido notificado antes\", a substituição de \"mosquito\" por \"vetor\" exemplifica:",
+              "correct_answer": "Coesão por substituição lexical, usando um termo equivalente para evitar repetição",
+              "explanation": "A substituição por um termo equivalente (\"vetor\" por \"mosquito\") é um mecanismo de coesão lexical.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Coesão textual",
+              "difficulty": "MEDIO",
+              "statement": "A diferença central entre coesão e coerência está em que:",
+              "correct_answer": "Coesão é a conexão visível na superfície do texto; coerência é o sentido lógico do texto como um todo",
+              "explanation": "Coesão é a conexão visível na superfície do texto (conectivos, pronomes); coerência é o sentido lógico do todo.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Concordância nominal",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 05 — Concordância nominal",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa correta quanto à concordância de \"é proibido\":",
+              "correct_answer": "\"É proibida a entrada de pessoas não autorizadas na área de tratamento.\"",
+              "explanation": "Havendo artigo definido antes do substantivo (\"a entrada\"), \"proibido\" deve concordar: \"é proibida a entrada\".",
+              "topic_keys": [
+                "edital-05"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa em que a concordância de \"anexo\" está correta:",
+              "correct_answer": "\"Envio a cópia anexa do relatório de visita.\"",
+              "explanation": "\"Anexo\", funcionando como adjetivo, concorda com o substantivo: \"cópia anexa\" (feminino singular).",
+              "topic_keys": [
+                "edital-05"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "MEDIO",
+              "statement": "Em \"Eles trabalharam bastante durante a campanha\", a palavra \"bastante\":",
+              "correct_answer": "Funciona como advérbio, modificando o verbo, e por isso é invariável",
+              "explanation": "\"Bastante\" modificando o verbo \"trabalharam\" funciona como advérbio, sendo invariável.",
+              "topic_keys": [
+                "edital-05"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Concordância nominal",
+              "difficulty": "MEDIO",
+              "statement": "Em \"Ela está meio cansada após a visita domiciliar\", a palavra \"meio\":",
+              "correct_answer": "Funciona como advérbio de \"cansada\", sendo invariável",
+              "explanation": "\"Meio\" modificando o adjetivo \"cansada\" funciona como advérbio (\"um pouco\"), sendo invariável.",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Concordância verbal",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 06 — Concordância verbal",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa com concordância verbal correta, considerando um sujeito composto posposto ao verbo:",
+              "correct_answer": "\"Compareceram à reunião o agente e o coordenador.\"",
+              "explanation": "Com sujeito composto posposto, a concordância no plural é sempre aceita (também se admite, em certos contextos, concordar apenas com o núcleo mais próximo).",
+              "topic_keys": [
+                "edital-06"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa correta quanto ao uso do verbo \"haver\" no sentido de \"existir\":",
+              "correct_answer": "\"Havia muitos criadouros no terreno inspecionado.\"",
+              "explanation": "\"Haver\" no sentido de \"existir\" é impessoal, ficando sempre na terceira pessoa do singular: \"havia\".",
+              "topic_keys": [
+                "edital-06"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa correta quanto ao uso do verbo \"fazer\" indicando tempo decorrido:",
+              "correct_answer": "\"Faz dois anos que a campanha contra o Aedes aegypti começou.\"",
+              "explanation": "\"Fazer\" indicando tempo decorrido é impessoal, permanecendo na terceira pessoa do singular: \"faz\".",
+              "topic_keys": [
+                "edital-06"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Concordância verbal",
+              "difficulty": "MEDIO",
+              "statement": "Em \"A maioria dos moradores ___ orientada sobre os cuidados\", a lacuna admite corretamente:",
+              "correct_answer": "foi (concordando com o núcleo \"maioria\", singular)",
+              "explanation": "Em expressões partitivas como \"a maioria de\", a concordância no singular com o núcleo (\"maioria\") é gramaticalmente correta (o plural também é aceito por muitas bancas, mas o singular nunca está errado).",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Emprego da crase",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 07 — Emprego da crase",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre a crase antes de nomes de lugares, é correto afirmar que:",
+              "correct_answer": "Depende de o lugar admitir o artigo \"a\" antes de seu nome",
+              "explanation": "A crase antes de nomes de lugares depende de o lugar admitir o artigo \"a\" (ex.: \"a Bahia\" admite, \"Recife\" normalmente não).",
+              "topic_keys": [
+                "edital-07"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "MEDIO",
+              "statement": "Não ocorre crase antes de:",
+              "correct_answer": "Verbos, pronomes pessoais e substantivos masculinos",
+              "explanation": "A crase não ocorre antes de verbos, pronomes pessoais e substantivos masculinos.",
+              "topic_keys": [
+                "edital-07"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "MEDIO",
+              "statement": "O teste de substituição para verificar a crase consiste em:",
+              "correct_answer": "Substituir a palavra feminina por uma masculina equivalente; se aparecer \"ao\", há crase",
+              "explanation": "O teste de substituição por termo masculino equivalente é uma forma prática de verificar a ocorrência de crase.",
+              "topic_keys": [
+                "edital-07"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Emprego da crase",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa correta quanto ao emprego da crase diante de horas determinadas:",
+              "correct_answer": "\"A reunião da equipe começará às 8 horas.\"",
+              "explanation": "Diante de horas determinadas, ocorre a crase: \"às 8 horas\".",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ortografia oficial",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 08 — Ortografia oficial",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa que emprega corretamente \"seção\", \"cessão\" e \"sessão\":",
+              "correct_answer": "\"Na sessão de treinamento, foi discutida a cessão do imóvel para a seção de vigilância.\"",
+              "explanation": "\"Sessão\" é reunião, \"cessão\" é ato de ceder, \"seção\" é parte de um órgão/repartição — palavras foneticamente parecidas, mas com sentidos distintos.",
+              "topic_keys": [
+                "edital-08"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa com grafia correta quanto ao uso do hífen:",
+              "correct_answer": "\"micro-organismo\"",
+              "explanation": "\"Micro-organismo\" mantém o hífen porque a vogal final do prefixo (o) é igual à vogal inicial da palavra seguinte (o).",
+              "topic_keys": [
+                "edital-08"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "MEDIO",
+              "statement": "Sobre o uso do trema na ortografia oficial vigente, é correto afirmar que:",
+              "correct_answer": "Foi eliminado em palavras portuguesas, sendo mantido apenas em nomes próprios estrangeiros e derivados",
+              "explanation": "O Acordo Ortográfico eliminou o trema em palavras portuguesas, mantendo-o apenas em nomes próprios estrangeiros e derivados.",
+              "topic_keys": [
+                "edital-08"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Ortografia oficial",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa que emprega corretamente \"mau\" e \"mal\":",
+              "correct_answer": "\"O mau armazenamento do produto pode causar mal à saúde.\"",
+              "explanation": "\"Mau\" é adjetivo (oposto de \"bom\"), usado antes de substantivo; \"mal\" é advérbio ou substantivo (oposto de \"bem\").",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pontuação",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 09 — Pontuação",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "DIFICIL",
+              "statement": "Assinale a alternativa em que o ponto e vírgula está corretamente empregado:",
+              "correct_answer": "\"Uns preferem trabalhar de manhã; outros, à tarde.\"",
+              "explanation": "O ponto e vírgula separa orações coordenadas relacionadas, mas com certa independência entre si.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa em que NÃO há separação indevida entre sujeito e predicado:",
+              "correct_answer": "\"O agente visitou o imóvel identificado como área de risco.\"",
+              "explanation": "Não se separa o sujeito do predicado por vírgula quando não há termo intercalado entre eles.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa com pontuação correta de oração explicativa:",
+              "correct_answer": "\"O Aedes aegypti, principal vetor da dengue, prolifera em água parada.\"",
+              "explanation": "O aposto explicativo \"principal vetor da dengue\" deve ser isolado por vírgulas nos dois lados.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Pontuação",
+              "difficulty": "MEDIO",
+              "statement": "Assinale a alternativa em que os dois-pontos estão corretamente empregados:",
+              "correct_answer": "\"A visita teve um objetivo claro: identificar focos do mosquito.\"",
+              "explanation": "Os dois-pontos introduzem, corretamente, a explicação do objetivo mencionado antes.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Informática",
+      "exam_weight_percent": 20,
+      "required_new_hard_questions": 35,
+      "topics": [
+        {
+          "title": "Aplicativos de edição de texto",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 01 — Aplicativos de edição de texto",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 01 — Aplicativos de edição de texto",
+              "difficulty": "MEDIO",
+              "statement": "Salvar um documento em formato PDF, em vez do formato nativo do editor, é útil principalmente quando:",
+              "correct_answer": "Não se deseja que o destinatário edite facilmente o conteúdo do documento",
+              "explanation": "O PDF é útil quando não se deseja permitir edição fácil do conteúdo pelo destinatário.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Aplicativos de edição de texto",
+              "difficulty": "MEDIO",
+              "statement": "O recurso de \"controle de alterações\" (rastrear mudanças) em um editor de texto é útil, principalmente, para:",
+              "correct_answer": "A revisão colaborativa de documentos, mostrando o que foi modificado por cada revisor",
+              "explanation": "O controle de alterações permite a revisão colaborativa, mostrando as modificações feitas por cada revisor.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Aplicativos de edição de texto",
+              "difficulty": "MEDIO",
+              "statement": "Salvar o trabalho regularmente durante a edição de um documento é uma boa prática porque:",
+              "correct_answer": "Evita a perda de dados em caso de falha do programa ou do computador",
+              "explanation": "Salvar regularmente evita a perda de dados em caso de falha do programa ou do computador.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Aplicativos de edição de texto",
+              "difficulty": "MEDIO",
+              "statement": "São exemplos de aplicativos de edição de texto amplamente utilizados:",
+              "correct_answer": "Microsoft Word, LibreOffice Writer e Google Docs",
+              "explanation": "Microsoft Word, LibreOffice Writer e Google Docs são exemplos comuns de editores de texto.",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Armazenamento em nuvem",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 02 — Armazenamento em nuvem",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 02 — Armazenamento em nuvem",
+              "difficulty": "DIFICIL",
+              "statement": "O compartilhamento de um arquivo na nuvem com permissão apenas de \"visualização\" significa que o destinatário poderá:",
+              "correct_answer": "Ver o conteúdo do arquivo, mas não poderá editá-lo",
+              "explanation": "A permissão de apenas visualização permite ver o conteúdo, mas não editar o arquivo.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Armazenamento em nuvem",
+              "difficulty": "MEDIO",
+              "statement": "Uma das principais vantagens do armazenamento em nuvem é:",
+              "correct_answer": "Permitir acesso aos arquivos de qualquer dispositivo com internet",
+              "explanation": "A principal vantagem é permitir o acesso aos arquivos de qualquer dispositivo com internet.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Armazenamento em nuvem",
+              "difficulty": "MEDIO",
+              "statement": "A sincronização automática entre uma pasta local e a nuvem significa que:",
+              "correct_answer": "Alterações feitas em um arquivo são refletidas em todos os dispositivos conectados à conta",
+              "explanation": "A sincronização automática reflete alterações em todos os dispositivos conectados à mesma conta.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Armazenamento em nuvem",
+              "difficulty": "MEDIO",
+              "statement": "O armazenamento em nuvem serve como forma de backup principalmente porque:",
+              "correct_answer": "Reduz o risco de perda de dados por dano físico ao equipamento local",
+              "explanation": "O armazenamento em nuvem reduz o risco de perda de dados por dano físico ao equipamento local.",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Backup de dados",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 03 — Backup de dados",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 03 — Backup de dados",
+              "difficulty": "DIFICIL",
+              "statement": "A diferença entre backup completo e backup incremental está em que:",
+              "correct_answer": "O completo copia todos os dados de uma vez; o incremental copia apenas o que mudou desde o último backup",
+              "explanation": "O backup completo copia tudo de uma vez; o incremental copia apenas as mudanças desde o último backup.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Backup de dados",
+              "difficulty": "MEDIO",
+              "statement": "O ideal é que o backup fique armazenado:",
+              "correct_answer": "Em um local fisicamente separado do dado original, protegendo contra danos ao equipamento principal",
+              "explanation": "O backup ideal fica em local separado fisicamente, protegendo contra danos ao equipamento principal.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Backup de dados",
+              "difficulty": "MEDIO",
+              "statement": "Um backup muito antigo, sem atualização regular, apresenta como principal limitação:",
+              "correct_answer": "Poder não conter as informações mais recentes, comprometendo sua utilidade",
+              "explanation": "Um backup desatualizado pode não conter as informações mais recentes, comprometendo sua utilidade.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Backup de dados",
+              "difficulty": "MEDIO",
+              "statement": "O backup pode ser armazenado, entre outras opções, em:",
+              "correct_answer": "Um dispositivo físico diferente (HD externo, pendrive) ou em um serviço de nuvem",
+              "explanation": "O backup pode ser armazenado em dispositivo físico separado (HD externo, pendrive) ou em nuvem.",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Conceitos básicos de hardware e software",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 04 — Conceitos básicos de hardware e software",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 04 — Conceitos básicos de hardware e software",
+              "difficulty": "MEDIO",
+              "statement": "A memória RAM de um computador tem como característica:",
+              "correct_answer": "Armazenar dados temporariamente enquanto o computador está ligado, sendo apagada ao desligar",
+              "explanation": "A memória RAM armazena dados temporariamente, sendo apagada ao desligar o computador.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Conceitos básicos de hardware e software",
+              "difficulty": "MEDIO",
+              "statement": "O disco de armazenamento (HD ou SSD) de um computador tem como função principal:",
+              "correct_answer": "Guardar os dados permanentemente, mesmo com o computador desligado",
+              "explanation": "O disco de armazenamento guarda os dados permanentemente, mesmo com o computador desligado.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Conceitos básicos de hardware e software",
+              "difficulty": "MEDIO",
+              "statement": "O processador (CPU) de um computador tem como função principal:",
+              "correct_answer": "Executar as instruções e cálculos necessários ao funcionamento do computador",
+              "explanation": "O processador executa as instruções e cálculos necessários ao funcionamento do computador.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Conceitos básicos de hardware e software",
+              "difficulty": "MEDIO",
+              "statement": "A diferença entre software de sistema e software de aplicação está em que:",
+              "correct_answer": "O de sistema gerencia os recursos do computador; o de aplicação executa tarefas específicas para o usuário",
+              "explanation": "O software de sistema gerencia os recursos do computador; o de aplicação executa tarefas específicas para o usuário.",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Correio eletrônico (e-mail)",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 05 — Correio eletrônico (e-mail)",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 05 — Correio eletrônico (e-mail)",
+              "difficulty": "DIFICIL",
+              "statement": "Receber um e-mail de remetente desconhecido solicitando dados bancários com urgência é uma situação que exige:",
+              "correct_answer": "Desconfiança e cautela, evitando clicar em links ou fornecer dados sem verificação",
+              "explanation": "Solicitações urgentes de dados sensíveis por remetente desconhecido são um sinal clássico de phishing, exigindo cautela.",
+              "topic_keys": [
+                "edital-05"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Correio eletrônico (e-mail)",
+              "difficulty": "MEDIO",
+              "statement": "Quando um anexo é muito grande para o limite de tamanho do serviço de e-mail, uma solução comum é:",
+              "correct_answer": "Compartilhar o arquivo por um link de armazenamento em nuvem",
+              "explanation": "Para arquivos maiores que o limite de anexo, uma solução comum é compartilhar por link de nuvem.",
+              "topic_keys": [
+                "edital-05"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Correio eletrônico (e-mail)",
+              "difficulty": "MEDIO",
+              "statement": "Phishing é uma prática fraudulenta que consiste em:",
+              "correct_answer": "Enganar o destinatário para que forneça dados pessoais ou clique em links maliciosos",
+              "explanation": "Phishing é uma fraude que engana o destinatário para fornecer dados pessoais ou clicar em links maliciosos.",
+              "topic_keys": [
+                "edital-05"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Correio eletrônico (e-mail)",
+              "difficulty": "MEDIO",
+              "statement": "Recursos como pastas, marcadores/etiquetas e filtros automáticos em um serviço de e-mail servem, principalmente, para:",
+              "correct_answer": "Organizar mensagens recebidas, facilitando localizá-las posteriormente",
+              "explanation": "Pastas, marcadores e filtros ajudam a organizar mensagens, facilitando localizá-las depois.",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ferramentas de planilhas eletrônicas",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "MEDIO",
+              "statement": "A célula identificada como \"B3\" em uma planilha corresponde a:",
+              "correct_answer": "A interseção da coluna B com a linha 3",
+              "explanation": "O endereçamento de célula combina coluna (letra) e linha (número): \"B3\" é coluna B, linha 3.",
+              "topic_keys": [
+                "edital-06"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "MEDIO",
+              "statement": "Toda fórmula em uma planilha eletrônica começa, tipicamente, com o sinal:",
+              "correct_answer": "De igual (=)",
+              "explanation": "Fórmulas em planilhas eletrônicas começam tipicamente com o sinal de igual (=).",
+              "topic_keys": [
+                "edital-06"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "MEDIO",
+              "statement": "A fórmula \"=SOMA(A1:A10)\" tem como função:",
+              "correct_answer": "Somar os valores contidos nas células de A1 até A10",
+              "explanation": "A fórmula \"=SOMA(A1:A10)\" soma os valores contidos no intervalo de células A1 até A10.",
+              "topic_keys": [
+                "edital-06"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+              "difficulty": "MEDIO",
+              "statement": "Para organizar registros de visitas domiciliares em uma planilha, uma boa prática é:",
+              "correct_answer": "Usar cada linha para um registro (um imóvel visitado) e cada coluna para uma informação sobre ele",
+              "explanation": "Organizar cada registro em uma linha e cada informação em uma coluna facilita análise e organização dos dados.",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Formatação de documentos",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 07 — Formatação de documentos",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 07 — Formatação de documentos",
+              "difficulty": "DIFICIL",
+              "statement": "Um documento oficial que utiliza fonte muito pequena e sem qualquer espaçamento entre parágrafos apresenta um problema de:",
+              "correct_answer": "Formatação, comprometendo a legibilidade e a apresentação profissional do documento",
+              "explanation": "Fonte muito pequena e falta de espaçamento comprometem a legibilidade e apresentação — um problema de formatação.",
+              "topic_keys": [
+                "edital-07"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Formatação de documentos",
+              "difficulty": "MEDIO",
+              "statement": "Margens adequadas e espaçamento entre linhas em um documento contribuem para:",
+              "correct_answer": "Uma leitura mais confortável e uma aparência mais profissional",
+              "explanation": "Margens adequadas e espaçamento contribuem para leitura mais confortável e aparência profissional.",
+              "topic_keys": [
+                "edital-07"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Formatação de documentos",
+              "difficulty": "MEDIO",
+              "statement": "O uso de cabeçalho, rodapé e numeração de página é especialmente útil em:",
+              "correct_answer": "Documentos mais longos, para incluir informações como título e data sem repetir manualmente em cada página",
+              "explanation": "Cabeçalho, rodapé e numeração de página são especialmente úteis em documentos longos.",
+              "topic_keys": [
+                "edital-07"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Formatação de documentos",
+              "difficulty": "MEDIO",
+              "statement": "O uso de tabelas em um documento de texto é indicado, principalmente, para:",
+              "correct_answer": "Apresentar informações comparativas ou estruturadas de forma mais clara do que em texto corrido",
+              "explanation": "Tabelas apresentam informações comparativas ou estruturadas de forma mais clara do que texto corrido.",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Internet e navegação em navegadores",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 08 — Internet e navegação em navegadores",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 08 — Internet e navegação em navegadores",
+              "difficulty": "MEDIO",
+              "statement": "Um ícone de cadeado ao lado da URL no navegador geralmente indica que:",
+              "correct_answer": "A conexão com o site é criptografada, usando o protocolo HTTPS",
+              "explanation": "O cadeado geralmente indica conexão criptografada com o protocolo HTTPS, mais segura que HTTP.",
+              "topic_keys": [
+                "edital-08"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Internet e navegação em navegadores",
+              "difficulty": "MEDIO",
+              "statement": "Motores de busca, como o Google, têm como principal função:",
+              "correct_answer": "Encontrar páginas relacionadas a um termo pesquisado, organizadas por relevância",
+              "explanation": "Motores de busca encontram páginas relacionadas a um termo pesquisado, organizadas por relevância.",
+              "topic_keys": [
+                "edital-08"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Internet e navegação em navegadores",
+              "difficulty": "MEDIO",
+              "statement": "Antes de inserir dados sensíveis, como senha ou número de documento, em um site, uma boa prática de segurança é:",
+              "correct_answer": "Verificar se o site usa conexão segura (HTTPS)",
+              "explanation": "Verificar a conexão segura (HTTPS) é uma boa prática antes de inserir dados sensíveis em um site.",
+              "topic_keys": [
+                "edital-08"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Internet e navegação em navegadores",
+              "difficulty": "MEDIO",
+              "statement": "Manter o navegador sempre atualizado é importante porque:",
+              "correct_answer": "As atualizações costumam corrigir falhas de segurança conhecidas",
+              "explanation": "Atualizações do navegador costumam corrigir falhas de segurança conhecidas.",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Noções de segurança da informação",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 09 — Noções de segurança da informação",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 09 — Noções de segurança da informação",
+              "difficulty": "DIFICIL",
+              "statement": "O ataque conhecido como ransomware (sequestro de dados) é um exemplo de risco que reforça a importância de:",
+              "correct_answer": "Manter backups regulares dos dados, protegendo contra a perda causada por esse tipo de ataque",
+              "explanation": "O backup regular protege contra a perda de dados causada por ataques de ransomware, entre outros riscos.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Noções de segurança da informação",
+              "difficulty": "MEDIO",
+              "statement": "Reutilizar a mesma senha em vários serviços diferentes é uma prática que:",
+              "correct_answer": "Aumenta o risco de segurança, pois o vazamento de um serviço compromete todos os demais",
+              "explanation": "Reutilizar senha em vários serviços aumenta o risco: o vazamento de um compromete todos os demais.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Noções de segurança da informação",
+              "difficulty": "MEDIO",
+              "statement": "A autenticação em duas etapas tem como finalidade:",
+              "correct_answer": "Exigir uma segunda confirmação além da senha, dificultando acesso não autorizado",
+              "explanation": "A autenticação em duas etapas exige confirmação adicional, dificultando acesso não autorizado mesmo com a senha descoberta.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Noções de segurança da informação",
+              "difficulty": "MEDIO",
+              "statement": "Manter sistemas operacionais e aplicativos atualizados é importante, principalmente, porque:",
+              "correct_answer": "As atualizações costumam corrigir vulnerabilidades de segurança conhecidas",
+              "explanation": "Atualizações corrigem vulnerabilidades de segurança que poderiam ser exploradas por pessoas mal-intencionadas.",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema operacional Windows",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 4,
+          "lessons": [
+            {
+              "title": "Aula 10 — Sistema operacional Windows",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "DIFICIL",
+              "statement": "Esvaziar a Lixeira do Windows tem como consequência:",
+              "correct_answer": "Tornar a recuperação dos arquivos excluídos consideravelmente mais difícil, por meios comuns do sistema",
+              "explanation": "Esvaziar a Lixeira torna a recuperação dos arquivos consideravelmente mais difícil pelos meios comuns do sistema.",
+              "topic_keys": [
+                "edital-10"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "MEDIO",
+              "statement": "A barra de tarefas do Windows, geralmente localizada na parte inferior da tela, tem como função:",
+              "correct_answer": "Mostrar programas abertos, permitir acesso ao menu iniciar e exibir informações como data e hora",
+              "explanation": "A barra de tarefas mostra programas abertos, dá acesso ao menu iniciar e exibe informações como data e hora.",
+              "topic_keys": [
+                "edital-10"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "MEDIO",
+              "statement": "O Explorador de Arquivos do Windows é utilizado, principalmente, para:",
+              "correct_answer": "Navegar entre pastas e arquivos, permitindo copiar, mover, renomear e excluir itens",
+              "explanation": "O Explorador de Arquivos permite navegar entre pastas e arquivos, copiando, movendo, renomeando e excluindo itens.",
+              "topic_keys": [
+                "edital-10"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Sistema operacional Windows",
+              "difficulty": "MEDIO",
+              "statement": "Ao excluir um arquivo no Windows, ele normalmente é enviado:",
+              "correct_answer": "Para a Lixeira, permitindo recuperação até que ela seja esvaziada",
+              "explanation": "Arquivos excluídos normalmente vão para a Lixeira, podendo ser recuperados até que ela seja esvaziada.",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Softwares de apresentação",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 11 — Softwares de apresentação",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "MEDIO",
+              "statement": "O uso de modelos (templates) prontos em uma apresentação de slides tem como principal vantagem:",
+              "correct_answer": "Manter um visual consistente entre os slides",
+              "explanation": "Modelos prontos ajudam a manter um visual consistente entre os slides da apresentação.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "MEDIO",
+              "statement": "O uso excessivo de transições e animações em uma apresentação de slides pode:",
+              "correct_answer": "Distrair a atenção do público em relação à mensagem principal",
+              "explanation": "O uso excessivo de transições e animações pode distrair a atenção do público em relação à mensagem principal.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "MEDIO",
+              "statement": "Apresentações de slides são uma ferramenta comum em contextos de:",
+              "correct_answer": "Educação em saúde e capacitação de equipes",
+              "explanation": "Apresentações de slides são comuns em educação em saúde e capacitação de equipes.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Softwares de apresentação",
+              "difficulty": "MEDIO",
+              "statement": "A transição, em um software de apresentação, controla:",
+              "correct_answer": "Como um slide aparece ao passar para o próximo",
+              "explanation": "A transição controla como um slide aparece ao passar para o próximo slide.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Teclas de atalho",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 12 — Teclas de atalho",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "MEDIO",
+              "statement": "O atalho \"Ctrl+Z\", na maioria dos programas, tem como função:",
+              "correct_answer": "Desfazer a última ação realizada",
+              "explanation": "\"Ctrl+Z\" desfaz a última ação realizada na maioria dos programas.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "MEDIO",
+              "statement": "O atalho \"Ctrl+S\", amplamente usado em aplicativos de produtividade, tem como função:",
+              "correct_answer": "Salvar o documento em edição",
+              "explanation": "\"Ctrl+S\" salva o documento em edição na maioria dos aplicativos de produtividade.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "MEDIO",
+              "statement": "O atalho \"Alt+Tab\", no sistema Windows, é utilizado para:",
+              "correct_answer": "Alternar entre janelas de programas abertos",
+              "explanation": "\"Alt+Tab\" permite alternar entre janelas de programas abertos.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Teclas de atalho",
+              "difficulty": "MEDIO",
+              "statement": "O atalho \"Ctrl+A\", na maioria dos programas de edição, tem como função:",
+              "correct_answer": "Selecionar todo o conteúdo do documento",
+              "explanation": "\"Ctrl+A\" seleciona todo o conteúdo do documento na maioria dos programas de edição.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Uso de periféricos (impressora, scanner, teclado e mouse)",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 13 — Uso de periféricos",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos",
+              "difficulty": "MEDIO",
+              "statement": "A impressora é classificada como um periférico de:",
+              "correct_answer": "Saída de dados, convertendo um documento digital em cópia física",
+              "explanation": "A impressora é periférico de saída, convertendo um documento digital em cópia física.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-uso-de-perifericos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos",
+              "difficulty": "MEDIO",
+              "statement": "O scanner é um periférico utilizado para:",
+              "correct_answer": "Digitalizar documentos físicos, convertendo-os em arquivos de imagem ou PDF",
+              "explanation": "O scanner digitaliza documentos físicos, convertendo-os em arquivos de imagem ou PDF.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-uso-de-perifericos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos",
+              "difficulty": "MEDIO",
+              "statement": "Um scanner é particularmente útil, em contexto de trabalho de campo, para:",
+              "correct_answer": "Digitalizar formulários preenchidos manualmente, permitindo armazenamento e compartilhamento digital",
+              "explanation": "O scanner é útil para digitalizar formulários preenchidos manualmente, permitindo armazenamento e compartilhamento digital.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-uso-de-perifericos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Uso de periféricos",
+              "difficulty": "MEDIO",
+              "statement": "Manter periféricos limpos e conectados corretamente contribui para:",
+              "correct_answer": "Prolongar a vida útil dos equipamentos e evitar falhas no momento de uso",
+              "explanation": "Manter periféricos limpos e bem conectados prolonga sua vida útil e evita falhas no momento de uso.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-uso-de-perifericos"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Uso de pastas e gerenciamento de arquivos",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 1,
+          "lessons": [
+            {
+              "title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "DIFICIL",
+              "statement": "Ao organizar registros de visitas de campo em pastas por mês dentro de uma pasta anual (\"Visitas 2026\"), essa prática exemplifica:",
+              "correct_answer": "Uma estrutura hierárquica de pastas, organizando dados por critério temporal",
+              "explanation": "Organizar pastas por mês dentro de uma pasta anual é um exemplo de estrutura hierárquica organizada por critério temporal.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "MEDIO",
+              "statement": "A hierarquia de pastas, em que uma pasta pode conter subpastas, forma uma estrutura organizacional semelhante a:",
+              "correct_answer": "Uma árvore, com ramificações a partir de uma pasta principal",
+              "explanation": "A hierarquia de pastas forma uma estrutura semelhante a uma árvore, com ramificações a partir de uma pasta principal.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "MEDIO",
+              "statement": "Nomear arquivos de forma clara e padronizada, incluindo, por exemplo, a data no nome, tem como principal vantagem:",
+              "correct_answer": "Facilitar a localização rápida do arquivo certo, especialmente entre muitos documentos",
+              "explanation": "Nomes claros e padronizados facilitam a localização rápida do arquivo certo entre muitos documentos.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+              "difficulty": "MEDIO",
+              "statement": "Manter uma estrutura de pastas organizada e consistente contribui, entre outros benefícios, para:",
+              "correct_answer": "Economizar tempo na busca por documentos e reduzir o risco de arquivos duplicados",
+              "explanation": "Uma estrutura organizada economiza tempo na busca e reduz o risco de arquivos duplicados.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vírus e malware",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 3,
+          "lessons": [
+            {
+              "title": "Aula 15 — Vírus e malware",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "DIFICIL",
+              "statement": "A diferença entre um vírus e um worm está, principalmente, em que:",
+              "correct_answer": "O vírus precisa de um arquivo hospedeiro para se propagar; o worm se propaga sozinho pela rede",
+              "explanation": "O vírus precisa de um arquivo hospedeiro para se propagar; o worm se propaga sozinho pela rede, sem precisar de arquivo.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "MEDIO",
+              "statement": "Um vírus de computador, especificamente, caracteriza-se por:",
+              "correct_answer": "Anexar-se a arquivos e se propagar quando o arquivo infectado é executado",
+              "explanation": "O vírus se anexa a arquivos e se propaga quando o arquivo infectado é executado.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "MEDIO",
+              "statement": "O ransomware é um tipo de malware que tem como característica:",
+              "correct_answer": "Sequestrar dados do usuário, exigindo pagamento para liberá-los",
+              "explanation": "Ransomware sequestra dados do usuário, exigindo pagamento para liberá-los.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vírus e malware",
+              "difficulty": "MEDIO",
+              "statement": "Um trojan (cavalo de troia) caracteriza-se por:",
+              "correct_answer": "Disfarçar-se de programa legítimo, mas executar ações maliciosas",
+              "explanation": "O trojan se disfarça de programa legítimo, mas executa ações maliciosas.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conhecimentos Profissionais — Técnico de Enfermagem",
+      "exam_weight_percent": 30,
+      "required_new_hard_questions": 53,
+      "topics": [
+        {
+          "title": "Atendimento e acolhimento de pacientes na unidade de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 01 — Atendimento e acolhimento na unidade de saúde",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 01 — Atendimento e acolhimento na unidade de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Uma pessoa chega pedindo apenas renovação de receita, mas apresenta palidez, sudorese e tontura iniciada naquela manhã. O técnico deve:",
+              "correct_answer": "acolher, obter dados iniciais, verificar parâmetros indicados e comunicar prontamente o enfermeiro.",
+              "explanation": "Demandas aparentemente administrativas podem esconder necessidade clínica. Palidez, sudorese e tontura exigem avaliação inicial segura, verificação de parâmetros conforme protocolo e comunicação ao enfermeiro; o técnico não renova prescrição.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-01-necessidade-oculta",
+                "edital-01-avaliacao-inicial",
+                "edital-01-limite-profissional"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Atendimento e acolhimento na unidade de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Durante a escuta, o acompanhante responde por uma paciente apreensiva e impede que ela fale. A atitude mais segura é:",
+              "correct_answer": "buscar oportunidade segura de escuta privativa, comunicar a equipe responsável e seguir o fluxo institucional de proteção.",
+              "explanation": "O comportamento pode indicar controle ou violência. A abordagem deve evitar aumentar o risco: criar oportunidade segura de escuta privativa, acionar enfermeiro/equipe e seguir os fluxos assistenciais e de proteção, registrando fatos objetivos.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-01-violencia",
+                "edital-01-escuta-privativa",
+                "edital-01-protecao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Atendimento e acolhimento na unidade de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Qual registro do técnico melhor assegura continuidade após o acolhimento?",
+              "correct_answer": "Horário, queixa relatada, observações e parâmetros obtidos, ações executadas, comunicação ao enfermeiro, orientações e destino do paciente.",
+              "explanation": "O registro deve ser objetivo, cronológico e rastreável: identifica a demanda, dados observados, ações, comunicação, orientação e continuidade. Frases genéricas ou julgamentos pessoais não sustentam segurança nem passagem de cuidado.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-01-registro-de-enfermagem",
+                "edital-01-continuidade-do-cuidado",
+                "edital-01-rastreabilidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 01 — Atendimento e acolhimento na unidade de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Uma usuária procura a unidade sem agendamento e a agenda do dia está lotada. A conduta coerente com o acolhimento é:",
+              "correct_answer": "escutar a demanda, identificar sinais de alerta e levar ao enfermeiro as situações que necessitem avaliação.",
+              "explanation": "Agenda cheia não elimina o dever de acolher. O técnico participa da escuta inicial, observa riscos, colhe dados previstos e comunica o enfermeiro; a equipe então define resposta imediata, no mesmo dia, programada ou encaminhamento responsável.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-01-demanda-espontanea",
+                "edital-01-acesso",
+                "edital-01-fluxo-assistencial"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Verificação e registro de sinais vitais dos pacientes",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 02 — Verificação e registro de sinais vitais",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 02 — Verificação e registro de sinais vitais",
+              "difficulty": "DIFICIL",
+              "statement": "Após procedimento, paciente torna-se pálido, sudorético, confuso e apresenta alteração rápida dos sinais vitais. O técnico deve:",
+              "correct_answer": "interromper o que for seguro, acionar imediatamente o enfermeiro e o fluxo de urgência, manter vigilância e executar medidas autorizadas.",
+              "explanation": "Alteração rápida associada a sinais de má perfusão e consciência exige resposta imediata. Comunicação e suporte não devem ser atrasados pelo registro, que será feito após as ações iniciais.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-02-deterioracao-clinica",
+                "edital-02-urgencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Verificação e registro de sinais vitais",
+              "difficulty": "DIFICIL",
+              "statement": "Na passagem do cuidado, qual comunicação é mais segura?",
+              "correct_answer": "Informar identificação, valores com horários, tendência, sintomas, condições da medida, ações realizadas e resposta.",
+              "explanation": "Comunicação estruturada inclui quem é o paciente, o que mudou, valores e horários, tendência, sintomas, condições de medida e ações. Isso permite priorização e continuidade.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-02-comunicacao-estruturada",
+                "edital-02-tendencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Verificação e registro de sinais vitais",
+              "difficulty": "DIFICIL",
+              "statement": "Em paciente com tremor e extremidades frias, o oxímetro oscila e mostra valor inesperadamente baixo. A conduta adequada é:",
+              "correct_answer": "avaliar o paciente, melhorar condições do sensor e perfusão quando possível, repetir e comunicar prontamente se a alteração ou sintomas persistirem.",
+              "explanation": "A oscilação pode refletir artefato, mas sintomas não devem ser ignorados. O técnico verifica sensor, movimento e perfusão, repete de modo seguro e comunica alteração persistente ou quadro preocupante.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-02-oximetria",
+                "edital-02-intercorrencia",
+                "edital-02-validacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 02 — Verificação e registro de sinais vitais",
+              "difficulty": "MEDIO",
+              "statement": "Na aferição da pressão arterial, é adequado:",
+              "correct_answer": "usar manguito compatível com a circunferência do braço, posicionar e apoiar o membro conforme a técnica.",
+              "explanation": "Manguito inadequado, braço sem apoio, fala e ausência de repouso podem distorcer a medida. O técnico deve usar equipamento adequado e registrar condições relevantes.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-02-pressao-arterial",
+                "edital-02-manguito"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Administração de medicamentos conforme prescrição e orientação da equipe de enfermagem",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 03 — Administração segura de medicamentos",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 03 — Administração segura de medicamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Logo após a administração surgem dispneia, urticária disseminada e sinais de instabilidade. O técnico deve:",
+              "correct_answer": "reconhecer possível reação grave, acionar imediatamente enfermeiro e emergência e executar medidas protocoladas de sua competência.",
+              "explanation": "Sinais respiratórios e cutâneos com instabilidade sugerem reação grave. A resposta é imediata; o técnico aciona ajuda e atua segundo protocolo e competência.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-03-administracao-de-medicamentos",
+                "edital-03-evento-adverso",
+                "edital-03-anafilaxia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Administração segura de medicamentos",
+              "difficulty": "DIFICIL",
+              "statement": "O técnico percebe que administrou dose diferente da prescrita. A primeira prioridade é:",
+              "correct_answer": "avaliar o paciente, comunicar imediatamente e iniciar as medidas definidas pela equipe/protocolo para reduzir dano.",
+              "explanation": "Após erro, a pessoa vem primeiro: avaliação, comunicação e redução de dano. Em seguida, registro fiel, notificação e acompanhamento.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-03-administracao-de-medicamentos",
+                "edital-03-erro-de-medicacao",
+                "edital-03-resposta-ao-incidente"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Administração segura de medicamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Uma prescrição determina administrar medicamento somente se determinado parâmetro estiver dentro do limite estabelecido, mas o valor medido é duvidoso. O técnico deve:",
+              "correct_answer": "verificar técnica e equipamento, repetir conforme protocolo e comunicar antes de decidir quando persistir dúvida.",
+              "explanation": "Condição clínica vinculada à administração precisa de dado confiável. Dúvida técnica exige confirmação e comunicação; o técnico não inventa valor nem muda critério prescrito.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-03-administracao-de-medicamentos",
+                "edital-03-parametro-clinico",
+                "edital-03-validacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 03 — Administração segura de medicamentos",
+              "difficulty": "MEDIO",
+              "statement": "Paciente relata alergia ao medicamento prescrito, embora o prontuário não contenha alerta. O técnico deve:",
+              "correct_answer": "interromper o processo, investigar o relato, registrar e comunicar antes da administração.",
+              "explanation": "Relato novo de alergia é informação crítica. Deve ser esclarecido e comunicado antes da exposição; ausência de alerta eletrônico não autoriza ignorá-lo.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-03-administracao-de-medicamentos",
+                "edital-03-alergia",
+                "edital-03-seguranca-do-paciente"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Realização de curativos e cuidados com feridas",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 04 — Curativos e cuidados com feridas",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 04 — Curativos e cuidados com feridas",
+              "difficulty": "DIFICIL",
+              "statement": "Ferida não melhora apesar de curativos regulares. A melhor abordagem é:",
+              "correct_answer": "reavaliar etiologia, perfusão, pressão, infecção, nutrição, glicemia, adesão e plano.",
+              "explanation": "Falha de cicatrização frequentemente envolve fatores locais e sistêmicos que precisam ser corrigidos.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-04-feridas-e-curativos",
+                "edital-04-cicatrizacao",
+                "edital-04-fatores-sistemicos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Curativos e cuidados com feridas",
+              "difficulty": "DIFICIL",
+              "statement": "Sobre desbridamento por técnico de enfermagem, é correto afirmar:",
+              "correct_answer": "só pode ser executado quando compatível com habilitação, capacitação, protocolo, prescrição e supervisão, respeitando procedimentos privativos.",
+              "explanation": "A decisão e o método dependem de avaliação e competência. O técnico não ultrapassa sua habilitação nem substitui a decisão clínica do enfermeiro.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-04-feridas-e-curativos",
+                "edital-04-desbridamento"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Curativos e cuidados com feridas",
+              "difficulty": "DIFICIL",
+              "statement": "O melhor registro do técnico após o curativo inclui:",
+              "correct_answer": "comparação objetiva de dimensões e tecidos, sintomas, exsudato, pele, intervenção e resposta.",
+              "explanation": "O registro demonstra a execução e os achados comunicados, permitindo que o enfermeiro acompanhe a evolução e revise o plano.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-04-feridas-e-curativos",
+                "edital-04-registro",
+                "edital-04-evolucao-da-ferida"
+              ]
+            },
+            {
+              "lesson_title": "Aula 04 — Curativos e cuidados com feridas",
+              "difficulty": "MEDIO",
+              "statement": "Exsudato deve ser avaliado quanto a:",
+              "correct_answer": "quantidade, aspecto, odor após limpeza e impacto na pele ao redor.",
+              "explanation": "Características e efeito perilesional orientam avaliação e manejo.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-04-feridas-e-curativos",
+                "edital-04-exsudato"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Preparação e organização de materiais para procedimentos de enfermagem",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 05 — Preparação e organização de materiais",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 05 — Preparação e organização de materiais",
+              "difficulty": "DIFICIL",
+              "statement": "Após perfuração acidental com material biológico, a resposta adequada inclui:",
+              "correct_answer": "cuidado local imediato, comunicação, avaliação do risco e seguimento do protocolo de exposição.",
+              "explanation": "A exposição demanda medidas imediatas e avaliação oportuna; ocultação aumenta risco.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-05-preparacao-de-materiais",
+                "edital-05-exposicao-ocupacional",
+                "edital-05-biosseguranca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Preparação e organização de materiais",
+              "difficulty": "DIFICIL",
+              "statement": "Ao testar um equipamento antes do procedimento, a leitura ou funcionamento parece incorreto. A conduta é:",
+              "correct_answer": "verificar técnica e equipamento, repetir quando indicado e manter avaliação clínica.",
+              "explanation": "Medida deve ser validada; falha técnica não pode substituir raciocínio clínico.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-05-preparacao-de-materiais",
+                "edital-05-equipamentos",
+                "edital-05-validacao-de-dados"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Preparação e organização de materiais",
+              "difficulty": "DIFICIL",
+              "statement": "Ao constatar que o material indicado está em falta, o técnico deve:",
+              "correct_answer": "comunicar a indisponibilidade e confirmar alternativa compatível com o enfermeiro e o protocolo antes de prosseguir.",
+              "explanation": "Substituição segura exige compatibilidade e autorização no fluxo; improviso pode alterar esterilidade, dose, técnica ou resultado.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-05-preparacao-de-materiais",
+                "edital-05-delegacao",
+                "edital-05-supervisao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 05 — Preparação e organização de materiais",
+              "difficulty": "MEDIO",
+              "statement": "Ao encontrar embalagem estéril úmida ou violada, a conduta correta é:",
+              "correct_answer": "não usar o material e substituí-lo por outro íntegro dentro da validade.",
+              "explanation": "Umidade ou violação compromete a barreira e exige descarte conforme rotina.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-05-preparacao-de-materiais",
+                "edital-05-tecnica-asseptica",
+                "edital-05-integridade-do-material"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Coleta de materiais para exames laboratoriais",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 06 — Coleta de materiais para exames laboratoriais",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 06 — Coleta de materiais para exames laboratoriais",
+              "difficulty": "DIFICIL",
+              "statement": "O paciente informa ter coletado urina em recipiente doméstico reutilizado. A melhor conduta é:",
+              "correct_answer": "verificar os critérios do exame, explicar a não conformidade e providenciar nova coleta em recipiente apropriado quando indicada.",
+              "explanation": "Recipiente inadequado pode contaminar a amostra. A decisão segue critérios de aceitação; não se corrige o problema apenas transferindo o conteúdo.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-06-coleta-de-materiais-para-exames",
+                "edital-06-urina",
+                "edital-06-contaminacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Coleta de materiais para exames laboratoriais",
+              "difficulty": "DIFICIL",
+              "statement": "Após punção venosa, o local continua sangrando além do esperado. O técnico deve:",
+              "correct_answer": "manter compressão e avaliação, verificar condições de risco, comunicar o enfermeiro e registrar a intercorrência.",
+              "explanation": "Sangramento persistente requer hemostasia, observação e investigação de fatores como anticoagulantes ou distúrbios referidos, com comunicação e registro.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-06-coleta-de-materiais-para-exames",
+                "edital-06-sangramento",
+                "edital-06-pos-coleta"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Coleta de materiais para exames laboratoriais",
+              "difficulty": "DIFICIL",
+              "statement": "Após acidente perfurocortante com material biológico, o técnico deve:",
+              "correct_answer": "realizar o cuidado local indicado, comunicar imediatamente e seguir o fluxo de avaliação, profilaxia e acompanhamento.",
+              "explanation": "A exposição ocupacional exige resposta imediata. A NR-32 determina comunicação; avaliação oportuna permite medidas profiláticas quando indicadas.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-06-coleta-de-materiais-para-exames",
+                "edital-06-exposicao-ocupacional",
+                "edital-06-comunicacao-de-acidente"
+              ]
+            },
+            {
+              "lesson_title": "Aula 06 — Coleta de materiais para exames laboratoriais",
+              "difficulty": "MEDIO",
+              "statement": "Uma amostra chega ao ponto de envio sem identificação. O técnico reconhece o paciente pela aparência. Deve:",
+              "correct_answer": "tratar como não conformidade e seguir o fluxo de rejeição/recoleta, sem presumir a origem.",
+              "explanation": "Reconhecimento visual ou memória não recuperam rastreabilidade. A segurança do paciente prevalece sobre evitar uma recoleta.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-06-coleta-de-materiais-para-exames",
+                "edital-06-nao-conformidade",
+                "edital-06-rastreabilidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Realização de testes e procedimentos de enfermagem conforme as atribuições profissionais",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 07 — Testes e procedimentos de enfermagem",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 07 — Testes e procedimentos de enfermagem",
+              "difficulty": "DIFICIL",
+              "statement": "Durante teste com amostra biológica ocorre respingo em mucosa do trabalhador. A prioridade é:",
+              "correct_answer": "realizar imediatamente o cuidado local indicado, comunicar a exposição e seguir o fluxo ocupacional de avaliação e acompanhamento.",
+              "explanation": "Exposição a material biológico exige resposta imediata. A NR-32 prevê comunicação e acompanhamento; atrasar pode comprometer medidas pós-exposição.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-07-testes-e-procedimentos",
+                "edital-07-exposicao-ocupacional",
+                "edital-07-biosseguranca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Testes e procedimentos de enfermagem",
+              "difficulty": "DIFICIL",
+              "statement": "Um teste rápido reagente é obtido em paciente sem diagnóstico anterior. O técnico deve:",
+              "correct_answer": "registrar e comunicar conforme o fluxo, preservar confidencialidade e orientar o seguimento confirmatório previsto, sem declarar diagnóstico além do alcance do teste.",
+              "explanation": "Triagem reagente deve seguir o algoritmo aplicável. O técnico comunica e orienta dentro de sua competência, sem extrapolar a capacidade diagnóstica do método.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-07-testes-e-procedimentos",
+                "edital-07-resultado-reagente",
+                "edital-07-confidencialidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Testes e procedimentos de enfermagem",
+              "difficulty": "DIFICIL",
+              "statement": "O protocolo institucional e a instrução vigente do fabricante divergem quanto a uma etapa essencial. O técnico deve:",
+              "correct_answer": "interromper a execução e buscar esclarecimento do enfermeiro e do responsável técnico antes de prosseguir.",
+              "explanation": "Divergência que pode afetar validade ou segurança não deve ser resolvida por improviso. É necessário suspender, esclarecer e documentar conforme o fluxo.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-07-testes-e-procedimentos",
+                "edital-07-protocolo",
+                "edital-07-limite-profissional"
+              ]
+            },
+            {
+              "lesson_title": "Aula 07 — Testes e procedimentos de enfermagem",
+              "difficulty": "MEDIO",
+              "statement": "O controle do teste não apresenta o sinal esperado. O técnico deve:",
+              "correct_answer": "considerar o teste inválido, não liberar o resultado e repetir conforme instrução/protocolo com material adequado.",
+              "explanation": "Falha do controle invalida a corrida. Resultado inválido não é negativo nem positivo e exige tratamento conforme protocolo, incluindo investigação de kit, técnica e condições.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-07-testes-e-procedimentos",
+                "edital-07-controle-de-qualidade",
+                "edital-07-resultado-invalido"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Auxílio em consultas, exames e demais procedimentos de enfermagem",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 08 — Auxílio em consultas, exames e procedimentos",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 08 — Auxílio em consultas, exames e procedimentos",
+              "difficulty": "DIFICIL",
+              "statement": "A solicitação identifica um procedimento, mas o paciente relata ser outro e os dados não coincidem. O técnico deve:",
+              "correct_answer": "suspender o encaminhamento e resolver a divergência pelo fluxo responsável antes de prosseguir.",
+              "explanation": "Divergência de identidade ou procedimento é barreira de segurança. Não se corrige por suposição.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-08-auxilio-em-consultas-e-exames",
+                "edital-08-divergencia",
+                "edital-08-seguranca-do-paciente"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Auxílio em consultas, exames e procedimentos",
+              "difficulty": "DIFICIL",
+              "statement": "Durante procedimento invasivo auxiliado, rompe-se uma barreira de assepsia. A conduta é:",
+              "correct_answer": "comunicar imediatamente e substituir ou reorganizar o campo/material conforme protocolo antes de continuar.",
+              "explanation": "Quebra de técnica deve ser reconhecida e corrigida no momento; ocultá-la expõe o paciente.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-08-auxilio-em-consultas-e-exames",
+                "edital-08-assepsia",
+                "edital-08-quebra-de-tecnica"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Auxílio em consultas, exames e procedimentos",
+              "difficulty": "DIFICIL",
+              "statement": "O profissional responsável pede ao técnico que execute uma etapa para a qual ele não possui capacitação e que excede sua competência. O técnico deve:",
+              "correct_answer": "informar o limite, não executar de forma insegura e buscar o enfermeiro ou responsável para reorganizar a assistência.",
+              "explanation": "Ordem hierárquica não elimina responsabilidade profissional. O técnico deve atuar dentro da habilitação, capacitação e supervisão.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-08-auxilio-em-consultas-e-exames",
+                "edital-08-limite-profissional",
+                "edital-08-supervisao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 08 — Auxílio em consultas, exames e procedimentos",
+              "difficulty": "MEDIO",
+              "statement": "No momento de iniciar um exame, o paciente informa que o preparo orientado não foi realizado. O técnico deve:",
+              "correct_answer": "não ocultar a informação; interromper o fluxo quando necessário e comunicar para decidir conforme o protocolo.",
+              "explanation": "Preparo inadequado pode comprometer segurança ou validade. A informação deve ser confirmada e encaminhada, sem improviso.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-08-auxilio-em-consultas-e-exames",
+                "edital-08-preparo-inadequado",
+                "edital-08-comunicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Acompanhamento dos pacientes durante o atendimento e período de observação",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 09 — Acompanhamento durante o atendimento e observação",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 09 — Acompanhamento durante o atendimento e observação",
+              "difficulty": "DIFICIL",
+              "statement": "Os sinais vitais isolados parecem normais, mas o paciente está mais sonolento, pálido e com respiração diferente. O técnico deve:",
+              "correct_answer": "valorizar a mudança clínica, reavaliar e comunicar imediatamente, sem depender apenas de números isolados.",
+              "explanation": "Tendência e condição global são importantes. Deterioração pode surgir antes de ultrapassar limites numéricos.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-09-acompanhamento-e-observacao",
+                "edital-09-avaliacao-global",
+                "edital-09-tendencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Acompanhamento durante o atendimento e observação",
+              "difficulty": "DIFICIL",
+              "statement": "Durante observação, o paciente tenta sair apesar de confusão aguda e risco de queda. O técnico deve:",
+              "correct_answer": "proteger de dano com abordagem proporcional, acionar equipe, investigar causas e seguir protocolo, preservando dignidade.",
+              "explanation": "Confusão aguda exige segurança, avaliação de causas e medidas menos restritivas possíveis; contenção não é automática.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-09-acompanhamento-e-observacao",
+                "edital-09-confusao-aguda",
+                "edital-09-seguranca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Acompanhamento durante o atendimento e observação",
+              "difficulty": "DIFICIL",
+              "statement": "Um resultado crítico é comunicado por telefone durante a observação. O técnico deve:",
+              "correct_answer": "seguir o fluxo de comunicação segura, confirmar os dados, avisar imediatamente o responsável e registrar recebimento e encaminhamento.",
+              "explanation": "Informação crítica precisa de identificação, confirmação, comunicação imediata e rastreabilidade.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-09-acompanhamento-e-observacao",
+                "edital-09-resultado-critico",
+                "edital-09-comunicacao-segura"
+              ]
+            },
+            {
+              "lesson_title": "Aula 09 — Acompanhamento durante o atendimento e observação",
+              "difficulty": "MEDIO",
+              "statement": "Paciente em observação refere dor crescente após procedimento. O técnico deve:",
+              "correct_answer": "avaliar características e sinais associados, verificar parâmetros pertinentes, comunicar e executar medidas prescritas/protocoladas.",
+              "explanation": "A evolução da dor e sinais associados orientam prioridade. O técnico avalia e comunica, sem prescrever.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-09-acompanhamento-e-observacao",
+                "edital-09-dor",
+                "edital-09-comunicacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Cuidados de higiene, conforto, alimentação e mobilidade dos pacientes",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 10 — Higiene, conforto, alimentação e mobilidade",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 10 — Higiene, conforto, alimentação e mobilidade",
+              "difficulty": "DIFICIL",
+              "statement": "Paciente com fraqueza súbita precisa ser reposicionado, mas possui cateteres e drenos. A melhor conduta é:",
+              "correct_answer": "planejar equipe e movimentos, conferir dispositivos antes, durante e depois, e interromper se houver tração ou instabilidade.",
+              "explanation": "Reposicionamento exige proteção de acessos, coordenação e avaliação contínua.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-10-higiene-conforto-alimentacao-e-mobilidade",
+                "edital-10-reposicionamento",
+                "edital-10-dispositivos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Higiene, conforto, alimentação e mobilidade",
+              "difficulty": "DIFICIL",
+              "statement": "Na higiene oral de paciente com consciência reduzida, o princípio de segurança é:",
+              "correct_answer": "avaliar risco de aspiração, posicionar adequadamente e usar técnica/material conforme protocolo e supervisão.",
+              "explanation": "Consciência reduzida aumenta risco de aspiração; o cuidado deve controlar volume, posicionamento e secreções conforme protocolo.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-10-higiene-conforto-alimentacao-e-mobilidade",
+                "edital-10-higiene-oral",
+                "edital-10-aspiracao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Higiene, conforto, alimentação e mobilidade",
+              "difficulty": "DIFICIL",
+              "statement": "Durante mudança de posição, o paciente apresenta dor torácica e dispneia súbitas. O técnico deve:",
+              "correct_answer": "interromper, posicionar com segurança, avaliar dentro de sua competência e acionar imediatamente enfermeiro/equipe de emergência.",
+              "explanation": "Sintomas súbitos potencialmente graves têm prioridade sobre a rotina de mobilização.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-10-higiene-conforto-alimentacao-e-mobilidade",
+                "edital-10-intercorrencia",
+                "edital-10-emergencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Higiene, conforto, alimentação e mobilidade",
+              "difficulty": "MEDIO",
+              "statement": "Durante a oferta de alimento, o paciente tosse repetidamente, apresenta voz molhada e dificuldade para respirar. O técnico deve:",
+              "correct_answer": "interromper a oferta, manter segurança, avaliar, acionar ajuda e comunicar imediatamente.",
+              "explanation": "Tosse, voz alterada e dificuldade respiratória sugerem deglutição insegura ou aspiração e exigem interrupção e avaliação.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-conhecimentos-profissionais-tecnico-de-enfermagem",
+                "edital-10-higiene-conforto-alimentacao-e-mobilidade",
+                "edital-10-disfagia",
+                "edital-10-broncoaspiracao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Administração de vacinas e participação nas ações de imunização, conforme protocolos",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 11 — Administração de vacinas e ações de imunização",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 11 — Administração de vacinas e ações de imunização",
+              "difficulty": "DIFICIL",
+              "statement": "O registro adequado da vacinação, incluindo o lote do imunobiológico, é especialmente importante porque:",
+              "correct_answer": "Permite rastreabilidade em caso de eventos adversos relacionados a um lote específico",
+              "explanation": "O registro do lote permite rastreabilidade em caso de eventos adversos relacionados a um lote específico.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Administração de vacinas e ações de imunização",
+              "difficulty": "MEDIO",
+              "statement": "A cadeia de frio, relacionada à conservação de vacinas, refere-se a:",
+              "correct_answer": "Manter a temperatura controlada do imunobiológico desde a fabricação até a aplicação",
+              "explanation": "A cadeia de frio mantém a temperatura controlada da vacina desde a fabricação até a aplicação.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Administração de vacinas e ações de imunização",
+              "difficulty": "MEDIO",
+              "statement": "Diante de suspeita de quebra da cadeia de frio de um lote de vacinas, a conduta correta é:",
+              "correct_answer": "Não utilizar o produto até a verificação da situação pela equipe responsável",
+              "explanation": "Diante de suspeita de quebra da cadeia de frio, o produto não deve ser utilizado até a verificação da situação.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Administração de vacinas e ações de imunização",
+              "difficulty": "MEDIO",
+              "statement": "O registro de uma vacina aplicada deve incluir, entre outras informações:",
+              "correct_answer": "Lote e data de aplicação, no sistema de informação vigente e na caderneta do paciente",
+              "explanation": "O registro deve incluir lote e data de aplicação, no sistema e na caderneta do paciente.",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Identificação e comunicação de alterações nas condições de saúde dos pacientes",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 10,
+          "lessons": [
+            {
+              "title": "Aula 12 — Identificação e comunicação de alterações nas condições de saúde",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 12 — Identificação e comunicação de alterações nas condições de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Atrasar a comunicação de um sinal de alerta identificado em um paciente pode:",
+              "correct_answer": "Comprometer a segurança do paciente e o tempo de resposta da equipe",
+              "explanation": "Atrasar a comunicação de um sinal de alerta pode comprometer a segurança do paciente e o tempo de resposta da equipe.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Identificação e comunicação de alterações nas condições de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Sinais como queda de pressão arterial, taquicardia e dificuldade respiratória exigem, do técnico de enfermagem:",
+              "correct_answer": "Comunicação imediata à equipe responsável",
+              "explanation": "Sinais de alerta como esses exigem comunicação imediata à equipe responsável, pois podem indicar agravamento.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Identificação e comunicação de alterações nas condições de saúde",
+              "difficulty": "MEDIO",
+              "statement": "A comunicação de uma alteração observada no paciente deve ser, principalmente:",
+              "correct_answer": "Clara, objetiva e feita o quanto antes",
+              "explanation": "A comunicação deve ser clara, objetiva e feita o quanto antes, para não comprometer a segurança do paciente.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Identificação e comunicação de alterações nas condições de saúde",
+              "difficulty": "MEDIO",
+              "statement": "A decisão sobre condutas clínicas mais complexas diante de uma alteração observada no paciente cabe:",
+              "correct_answer": "Ao enfermeiro ou ao médico responsável, conforme o caso",
+              "explanation": "Decisões clínicas mais complexas cabem ao enfermeiro ou ao médico responsável, dentro de suas competências legais.",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Orientação aos pacientes sobre cuidados básicos de saúde e procedimentos realizados",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 13 — Orientação aos pacientes sobre cuidados básicos e procedimentos",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 13 — Orientação aos pacientes sobre cuidados básicos e procedimentos",
+              "difficulty": "DIFICIL",
+              "statement": "O respeito à autonomia do paciente, no contexto da orientação sobre cuidados e procedimentos, implica que:",
+              "correct_answer": "O paciente tem direito a fazer perguntas e participar, dentro dos limites éticos e legais, das decisões sobre seu cuidado",
+              "explanation": "Respeitar a autonomia significa reconhecer o direito do paciente a perguntar e participar das decisões sobre seu cuidado.",
+              "topic_keys": [
+                "edital-13"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Orientação aos pacientes sobre cuidados básicos e procedimentos",
+              "difficulty": "MEDIO",
+              "statement": "Orientar o paciente antes de um procedimento tem como principal benefício:",
+              "correct_answer": "Favorecer a cooperação do paciente e reduzir sua ansiedade",
+              "explanation": "A orientação prévia favorece a cooperação do paciente e reduz sua ansiedade.",
+              "topic_keys": [
+                "edital-13"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Orientação aos pacientes sobre cuidados básicos e procedimentos",
+              "difficulty": "MEDIO",
+              "statement": "Ao orientar um paciente idoso com baixa escolaridade, o técnico de enfermagem deve:",
+              "correct_answer": "Adaptar a linguagem, evitando termos técnicos excessivos sem explicação",
+              "explanation": "A orientação deve adaptar a linguagem ao perfil do paciente, evitando termos técnicos sem explicação.",
+              "topic_keys": [
+                "edital-13"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Orientação aos pacientes sobre cuidados básicos e procedimentos",
+              "difficulty": "MEDIO",
+              "statement": "Pedir que o paciente repita a orientação recebida com suas próprias palavras é uma prática que serve para:",
+              "correct_answer": "Confirmar o entendimento e identificar dúvidas remanescentes",
+              "explanation": "Pedir que o paciente repita a orientação ajuda a confirmar entendimento e identificar dúvidas.",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Organização, limpeza e desinfecção de materiais e equipamentos de enfermagem",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 14 — Organização, limpeza e desinfecção de materiais e equipamentos",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 14 — Organização, limpeza e desinfecção de materiais e equipamentos",
+              "difficulty": "DIFICIL",
+              "statement": "Manter materiais limpos separados dos sujos, com identificação clara de itens estéreis, tem como principal finalidade:",
+              "correct_answer": "Reduzir o risco de contaminação cruzada",
+              "explanation": "Separar materiais limpos dos sujos e identificar itens estéreis reduz o risco de contaminação cruzada.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Organização, limpeza e desinfecção de materiais e equipamentos",
+              "difficulty": "MEDIO",
+              "statement": "A limpeza deve ser realizada antes da desinfecção ou esterilização de um material porque:",
+              "correct_answer": "Sujidade residual compromete a eficácia dos processos posteriores",
+              "explanation": "Sujidade residual compromete a eficácia da desinfecção ou esterilização, por isso a limpeza deve vir primeiro.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Organização, limpeza e desinfecção de materiais e equipamentos",
+              "difficulty": "MEDIO",
+              "statement": "A desinfecção de superfícies e materiais tem como característica:",
+              "correct_answer": "Eliminar a maioria dos microrganismos patogênicos, mas não necessariamente esporos",
+              "explanation": "A desinfecção elimina a maioria dos microrganismos patogênicos, mas não necessariamente os esporos.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Organização, limpeza e desinfecção de materiais e equipamentos",
+              "difficulty": "MEDIO",
+              "statement": "A esterilização é exigida, principalmente, para materiais que:",
+              "correct_answer": "Entrarão em contato com tecidos estéreis ou o sistema vascular",
+              "explanation": "A esterilização é exigida para materiais que entrarão em contato com tecidos estéreis ou o sistema vascular.",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Controle, armazenamento e conferência de medicamentos, materiais e insumos",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 15 — Controle, armazenamento e conferência de medicamentos e insumos",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 15 — Controle, armazenamento e conferência de medicamentos e insumos",
+              "difficulty": "DIFICIL",
+              "statement": "A verificação periódica dos prazos de validade dos itens sob responsabilidade do técnico de enfermagem tem como finalidade principal:",
+              "correct_answer": "Evitar o uso de itens vencidos e reduzir perdas por vencimento",
+              "explanation": "A verificação periódica evita o uso de itens vencidos e reduz perdas por vencimento.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Controle, armazenamento e conferência de medicamentos e insumos",
+              "difficulty": "MEDIO",
+              "statement": "A regra de priorizar o uso de itens com validade mais próxima é conhecida como:",
+              "correct_answer": "Primeiro que vence, primeiro que sai",
+              "explanation": "A regra é conhecida como \"primeiro que vence, primeiro que sai\", priorizando o uso dos itens com validade mais próxima.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Controle, armazenamento e conferência de medicamentos e insumos",
+              "difficulty": "MEDIO",
+              "statement": "Medicamentos sujeitos a controle especial, como psicotrópicos, exigem:",
+              "correct_answer": "Armazenamento em local de acesso restrito e registro detalhado de cada movimentação",
+              "explanation": "Medicamentos de controle especial exigem armazenamento restrito e registro detalhado de movimentação.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Controle, armazenamento e conferência de medicamentos e insumos",
+              "difficulty": "MEDIO",
+              "statement": "Diante de uma divergência entre o saldo registrado e o estoque físico de medicamentos, o técnico de enfermagem deve:",
+              "correct_answer": "Comunicar a divergência à equipe responsável",
+              "explanation": "Divergências devem ser comunicadas à equipe responsável, não resolvidas de forma isolada.",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aplicação de medidas de prevenção e controle de infecções",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 16 — Prevenção e controle de infecções",
+              "topic_keys": [
+                "edital-16"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 16 — Prevenção e controle de infecções",
+              "difficulty": "DIFICIL",
+              "statement": "A observação de sinais como febre, secreção purulenta ou piora inesperada de um paciente, no contexto de prevenção e controle de infecções, exige:",
+              "correct_answer": "Comunicação à equipe e, quando aplicável, participação na notificação conforme os fluxos estabelecidos",
+              "explanation": "Esses sinais exigem comunicação à equipe e participação na notificação conforme os fluxos estabelecidos.",
+              "topic_keys": [
+                "edital-16"
+              ]
+            },
+            {
+              "lesson_title": "Aula 16 — Prevenção e controle de infecções",
+              "difficulty": "MEDIO",
+              "statement": "As precauções padrão devem ser aplicadas:",
+              "correct_answer": "A todos os pacientes, independentemente de diagnóstico conhecido",
+              "explanation": "As precauções padrão se aplicam a todos os pacientes, independentemente de diagnóstico conhecido.",
+              "topic_keys": [
+                "edital-16"
+              ]
+            },
+            {
+              "lesson_title": "Aula 16 — Prevenção e controle de infecções",
+              "difficulty": "MEDIO",
+              "statement": "Precauções específicas, adicionais às precauções padrão, são aplicadas conforme:",
+              "correct_answer": "A via de transmissão de um agente infeccioso conhecido ou suspeito",
+              "explanation": "Precauções específicas são definidas conforme a via de transmissão do agente infeccioso conhecido ou suspeito.",
+              "topic_keys": [
+                "edital-16"
+              ]
+            },
+            {
+              "lesson_title": "Aula 16 — Prevenção e controle de infecções",
+              "difficulty": "MEDIO",
+              "statement": "Reencapar uma agulha após o uso é uma prática que:",
+              "correct_answer": "Deve ser evitada, por aumentar o risco de acidente com material biológico",
+              "explanation": "Reencapar agulhas deve ser evitado, pois aumenta o risco de acidente com material biológico.",
+              "topic_keys": [
+                "edital-16"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Utilização adequada de equipamentos de proteção individual durante os procedimentos",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 17 — Utilização adequada de equipamentos de proteção individual (EPI)",
+              "topic_keys": [
+                "edital-17"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 17 — Utilização adequada de equipamentos de proteção individual (EPI)",
+              "difficulty": "DIFICIL",
+              "statement": "A responsabilidade pela segurança relacionada ao uso de EPIs é considerada compartilhada porque:",
+              "correct_answer": "Cabe à instituição disponibilizar os equipamentos adequados, e ao profissional utilizá-los corretamente",
+              "explanation": "A responsabilidade é compartilhada: a instituição disponibiliza EPIs adequados, e o profissional os utiliza corretamente.",
+              "topic_keys": [
+                "edital-17"
+              ]
+            },
+            {
+              "lesson_title": "Aula 17 — Utilização adequada de equipamentos de proteção individual (EPI)",
+              "difficulty": "MEDIO",
+              "statement": "A escolha do EPI adequado deve considerar, principalmente:",
+              "correct_answer": "O risco específico do procedimento a ser realizado",
+              "explanation": "A escolha do EPI deve considerar o risco específico do procedimento a ser realizado.",
+              "topic_keys": [
+                "edital-17"
+              ]
+            },
+            {
+              "lesson_title": "Aula 17 — Utilização adequada de equipamentos de proteção individual (EPI)",
+              "difficulty": "MEDIO",
+              "statement": "A ordem de colocação e retirada dos EPIs deve seguir uma sequência lógica porque:",
+              "correct_answer": "Evita a contaminação do profissional durante o processo",
+              "explanation": "A sequência lógica de colocação e retirada evita a contaminação do profissional durante o processo.",
+              "topic_keys": [
+                "edital-17"
+              ]
+            },
+            {
+              "lesson_title": "Aula 17 — Utilização adequada de equipamentos de proteção individual (EPI)",
+              "difficulty": "MEDIO",
+              "statement": "O reuso indevido de EPIs descartáveis entre pacientes diferentes é uma prática que representa risco de:",
+              "correct_answer": "Contaminação cruzada entre pacientes",
+              "explanation": "O reuso indevido de EPIs descartáveis representa risco de contaminação cruzada entre pacientes.",
+              "topic_keys": [
+                "edital-17"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Registro de procedimentos, cuidados e informações nos prontuários e sistemas de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 18 — Registro de procedimentos e cuidados em prontuários e sistemas",
+              "topic_keys": [
+                "edital-18"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 18 — Registro de procedimentos e cuidados em prontuários e sistemas",
+              "difficulty": "DIFICIL",
+              "statement": "O acesso e o compartilhamento de informações registradas em prontuário devem:",
+              "correct_answer": "Respeitar os limites legais e éticos, restritos a quem tem necessidade legítima de conhecê-las",
+              "explanation": "O acesso deve respeitar limites legais e éticos, restrito a quem tem necessidade legítima para o cuidado do paciente.",
+              "topic_keys": [
+                "edital-18"
+              ]
+            },
+            {
+              "lesson_title": "Aula 18 — Registro de procedimentos e cuidados em prontuários e sistemas",
+              "difficulty": "MEDIO",
+              "statement": "Um bom registro em prontuário deve ser, entre outras características:",
+              "correct_answer": "Objetivo, claro, legível e informar data, horário e identificação de quem realizou o cuidado",
+              "explanation": "Um bom registro deve ser objetivo, claro, legível, com data, horário e identificação do responsável.",
+              "topic_keys": [
+                "edital-18"
+              ]
+            },
+            {
+              "lesson_title": "Aula 18 — Registro de procedimentos e cuidados em prontuários e sistemas",
+              "difficulty": "MEDIO",
+              "statement": "Registrar um cuidado prestado o mais próximo possível do momento em que ele ocorreu é importante porque:",
+              "correct_answer": "Reduz o risco de esquecimento de detalhes e mantém a fidelidade da informação",
+              "explanation": "Registrar tempestivamente reduz o risco de esquecimento e mantém a fidelidade da informação.",
+              "topic_keys": [
+                "edital-18"
+              ]
+            },
+            {
+              "lesson_title": "Aula 18 — Registro de procedimentos e cuidados em prontuários e sistemas",
+              "difficulty": "MEDIO",
+              "statement": "No conteúdo de um registro em prontuário, NÃO devem constar:",
+              "correct_answer": "Opiniões pessoais não fundamentadas ou julgamentos sobre o paciente",
+              "explanation": "Opiniões pessoais não fundamentadas ou julgamentos sobre o paciente não devem constar no registro.",
+              "topic_keys": [
+                "edital-18"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação em ações de educação em saúde, campanhas e atividades coletivas",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 19 — Participação em ações de educação em saúde e campanhas",
+              "topic_keys": [
+                "edital-19"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 19 — Participação em ações de educação em saúde e campanhas",
+              "difficulty": "DIFICIL",
+              "statement": "Em uma atividade educativa sobre prevenção da dengue, um técnico de enfermagem que orienta a comunidade sobre eliminação de água parada está contribuindo para:",
+              "correct_answer": "A promoção da saúde e a prevenção de agravos na comunidade",
+              "explanation": "Orientar sobre prevenção de doenças contribui para a promoção da saúde e prevenção de agravos na comunidade.",
+              "topic_keys": [
+                "edital-19"
+              ]
+            },
+            {
+              "lesson_title": "Aula 19 — Participação em ações de educação em saúde e campanhas",
+              "difficulty": "MEDIO",
+              "statement": "São exemplos de campanhas de saúde em que o técnico de enfermagem pode atuar diretamente:",
+              "correct_answer": "Campanhas de vacinação e prevenção de doenças sazonais, como a dengue",
+              "explanation": "Campanhas de vacinação e prevenção de doenças sazonais são exemplos de atuação direta do técnico de enfermagem.",
+              "topic_keys": [
+                "edital-19"
+              ]
+            },
+            {
+              "lesson_title": "Aula 19 — Participação em ações de educação em saúde e campanhas",
+              "difficulty": "MEDIO",
+              "statement": "Atividades educativas em grupo, como rodas de conversa em salas de espera, devem ser conduzidas de forma:",
+              "correct_answer": "Acessível e dialogada, ouvindo dúvidas e adaptando a linguagem ao público",
+              "explanation": "Atividades educativas em grupo devem ser acessíveis e dialogadas, ouvindo dúvidas e adaptando a linguagem.",
+              "topic_keys": [
+                "edital-19"
+              ]
+            },
+            {
+              "lesson_title": "Aula 19 — Participação em ações de educação em saúde e campanhas",
+              "difficulty": "MEDIO",
+              "statement": "A participação do técnico de enfermagem em ações de educação em saúde amplia o impacto do seu trabalho porque:",
+              "correct_answer": "Vai além do atendimento individual, contribuindo para a prevenção de agravos na comunidade",
+              "explanation": "A participação amplia o impacto do trabalho para além do atendimento individual, contribuindo para prevenção de agravos.",
+              "topic_keys": [
+                "edital-19"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Trabalho integrado com enfermeiros e demais profissionais da equipe de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 20 — Trabalho integrado com a equipe de saúde",
+              "topic_keys": [
+                "edital-20"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 20 — Trabalho integrado com a equipe de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ao identificar uma dúvida sobre a prescrição de um medicamento, a conduta adequada do técnico de enfermagem é:",
+              "correct_answer": "Esclarecer a dúvida com o enfermeiro ou o prescritor antes de administrar o medicamento",
+              "explanation": "Dúvidas sobre a prescrição devem ser esclarecidas com o enfermeiro ou prescritor antes da administração.",
+              "topic_keys": [
+                "edital-20"
+              ]
+            },
+            {
+              "lesson_title": "Aula 20 — Trabalho integrado com a equipe de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Comunicar dúvidas ou dificuldades na execução de um procedimento ao enfermeiro responsável é uma conduta que:",
+              "correct_answer": "Deve ser adotada, sendo essencial para o trabalho seguro em equipe",
+              "explanation": "Comunicar dúvidas e dificuldades é essencial para o trabalho seguro em equipe.",
+              "topic_keys": [
+                "edital-20"
+              ]
+            },
+            {
+              "lesson_title": "Aula 20 — Trabalho integrado com a equipe de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Realizar um procedimento que extrapola a formação e as atribuições legais do técnico de enfermagem, sem orientação do enfermeiro, é uma conduta que:",
+              "correct_answer": "Extrapola os limites de competência e compromete a segurança do cuidado",
+              "explanation": "Realizar procedimentos fora da competência, sem orientação, extrapola limites e compromete a segurança do cuidado.",
+              "topic_keys": [
+                "edital-20"
+              ]
+            },
+            {
+              "lesson_title": "Aula 20 — Trabalho integrado com a equipe de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Uma equipe de saúde que trabalha de forma integrada e comunicativa proporciona ao paciente, principalmente:",
+              "correct_answer": "Um cuidado mais seguro e coerente, com menor risco de erro por falta de alinhamento",
+              "explanation": "Uma equipe integrada proporciona cuidado mais seguro e coerente, reduzindo riscos de erro por falta de alinhamento.",
+              "topic_keys": [
+                "edital-20"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Saúde Pública",
+      "exam_weight_percent": 30,
+      "required_new_hard_questions": 53,
+      "topics": [
+        {
+          "title": "Atenção primária à saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 1 — Atenção primária à saúde",
+              "topic_keys": [
+                "edital-01"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Após consulta especializada, a conduta coerente é:",
+              "correct_answer": "incorporar informações ao seguimento da APS.",
+              "explanation": "A coordenação mantém continuidade após referência.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-aplicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ser resolutiva significa:",
+              "correct_answer": "responder ao que cabe à APS e coordenar o restante.",
+              "explanation": "Resolutividade combina capacidade própria e coordenação.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-resolutividade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Qual associação está correta?",
+              "correct_answer": "longitudinalidade—relação contínua.",
+              "explanation": "Relação contínua define longitudinalidade.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 1 — Atenção primária à saúde",
+              "difficulty": "MEDIO",
+              "statement": "Primeiro contato refere-se a:",
+              "correct_answer": "porta preferencial acessível diante de nova necessidade.",
+              "explanation": "Acesso de primeiro contato é atributo essencial da APS.",
+              "topic_keys": [
+                "edital-01",
+                "edital-01-acesso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Determinantes sociais da saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 2 — Determinantes sociais da saúde",
+              "topic_keys": [
+                "edital-02"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ofertar o mesmo horário a grupos com barreiras distintas pode:",
+              "correct_answer": "manter desigualdades de acesso.",
+              "explanation": "Igualdade formal pode ser insuficiente diante de necessidades diferentes.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-aplicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A participação comunitária:",
+              "correct_answer": "qualifica diagnóstico e prioridades sem retirar dever público.",
+              "explanation": "Participação e responsabilidade estatal são complementares.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-participacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A abordagem mais adequada é:",
+              "correct_answer": "combinar cuidado individual e ação sobre condições de vida.",
+              "explanation": "A resposta atua em múltiplos níveis.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 2 — Determinantes sociais da saúde",
+              "difficulty": "MEDIO",
+              "statement": "Vulnerabilidade deve orientar:",
+              "correct_answer": "prioridade e proteção sem retirar autonomia.",
+              "explanation": "Vulnerabilidade é base para apoio, não rótulo moral.",
+              "topic_keys": [
+                "edital-02",
+                "edital-02-vulnerabilidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Epidemiologia básica",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 3 — Epidemiologia básica",
+              "topic_keys": [
+                "edital-03"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "DIFICIL",
+              "statement": "100 casos em 1.000 habitantes e 150 em 10.000 indicam:",
+              "correct_answer": "a primeira tem maior ocorrência proporcional.",
+              "explanation": "10% é maior que 1,5%, apesar do menor número absoluto.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-calculo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "DIFICIL",
+              "statement": "Alta prevalência pode resultar de:",
+              "correct_answer": "doença duradoura.",
+              "explanation": "Maior duração mantém casos existentes.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-relacao-entre-medidas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "DIFICIL",
+              "statement": "Antes de comparar indicadores, deve-se verificar:",
+              "correct_answer": "definição de caso, período e qualidade do dado.",
+              "explanation": "Método e qualidade condicionam interpretação.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-qualidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 3 — Epidemiologia básica",
+              "difficulty": "MEDIO",
+              "statement": "Mortalidade utiliza como referência:",
+              "correct_answer": "população sob análise.",
+              "explanation": "Mortalidade mede óbitos na população.",
+              "topic_keys": [
+                "edital-03",
+                "edital-03-mortalidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Educação em saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 4 — Educação em saúde",
+              "topic_keys": [
+                "edital-04"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Avaliar apenas presença é insuficiente porque:",
+              "correct_answer": "não mede compreensão ou efeito.",
+              "explanation": "Avaliação deve alcançar resultados.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-avaliacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Valorizar saber popular:",
+              "correct_answer": "permite diálogo crítico com evidências.",
+              "explanation": "Reconhecimento não equivale a validar erro.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-educacao-popular"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A melhor ação combina:",
+              "correct_answer": "território, participação, clareza e avaliação.",
+              "explanation": "Esses elementos promovem aprendizagem real.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 4 — Educação em saúde",
+              "difficulty": "MEDIO",
+              "statement": "Objetivo observável é:",
+              "correct_answer": "ensinar participantes a reconhecer sinais e fluxo.",
+              "explanation": "Objetivo descreve resultado esperado.",
+              "topic_keys": [
+                "edital-04",
+                "edital-04-objetivo"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Humanização no atendimento em saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 5 — Humanização no atendimento em saúde",
+              "topic_keys": [
+                "edital-05"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Qual prática viola humanização?",
+              "correct_answer": "discutir caso nominal em corredor.",
+              "explanation": "Exposição viola direitos.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-privacidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Valorizar trabalhador:",
+              "correct_answer": "inclui condições e educação permanente.",
+              "explanation": "Cuidado e trabalho são indissociáveis.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-trabalho"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A síntese correta é:",
+              "correct_answer": "autonomia, direitos, vínculo e corresponsabilidade.",
+              "explanation": "A PNH transforma relações e processos.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 5 — Humanização no atendimento em saúde",
+              "difficulty": "MEDIO",
+              "statement": "Clínica ampliada:",
+              "correct_answer": "integra doença, sujeito e contexto.",
+              "explanation": "Amplia sem abandonar técnica.",
+              "topic_keys": [
+                "edital-05",
+                "edital-05-clinica-ampliada"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Modelos de atenção à saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 6 — Modelos de atenção à saúde",
+              "topic_keys": [
+                "edital-06"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Mudar placa da unidade:",
+              "correct_answer": "não basta sem alterar processos.",
+              "explanation": "Mudança real envolve organização do trabalho.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-mudanca"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Serviços sem comunicação:",
+              "correct_answer": "permanecem fragmentados.",
+              "explanation": "Rede exige integração funcional.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-fragmentacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Território, adscrição e equipe indicam:",
+              "correct_answer": "orientação pela APS/ESF.",
+              "explanation": "Esses elementos caracterizam Saúde da Família.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 6 — Modelos de atenção à saúde",
+              "difficulty": "MEDIO",
+              "statement": "Vigilância em saúde articula:",
+              "correct_answer": "território, prevenção, promoção e assistência.",
+              "explanation": "É abordagem integrada dos problemas.",
+              "topic_keys": [
+                "edital-06",
+                "edital-06-vigilancia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação e controle social na saúde",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 7 — Participação e controle social na saúde",
+              "topic_keys": [
+                "edital-07"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Ouvidoria:",
+              "correct_answer": "complementa participação por manifestações.",
+              "explanation": "É canal complementar, não substitutivo.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-ouvidoria"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Transparência efetiva requer:",
+              "correct_answer": "informação acessível e retorno sobre decisões.",
+              "explanation": "Compreensão e prestação de contas viabilizam controle.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-transparencia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "DIFICIL",
+              "statement": "O ACS deve:",
+              "correct_answer": "informar canais e favorecer participação com neutralidade.",
+              "explanation": "A função é facilitar acesso democrático sem instrumentalização.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-papel-do-acs"
+              ]
+            },
+            {
+              "lesson_title": "Aula 7 — Participação e controle social na saúde",
+              "difficulty": "MEDIO",
+              "statement": "O Conselho atua:",
+              "correct_answer": "na formulação e controle da execução da política.",
+              "explanation": "Sua competência alcança estratégia e fiscalização.",
+              "topic_keys": [
+                "edital-07",
+                "edital-07-competencia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Políticas públicas de saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 8 — Políticas públicas de saúde",
+              "topic_keys": [
+                "edital-08"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Intersetorialidade exige:",
+              "correct_answer": "objetivo comum e responsabilidades pactuadas.",
+              "explanation": "Coordenação é essencial.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-intersetorialidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Regionalização permite:",
+              "correct_answer": "organizar acesso entre territórios e capacidades.",
+              "explanation": "A rede regional complementa capacidades locais.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-regionalizacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Indicador de consultas realizadas mede principalmente:",
+              "correct_answer": "produção ou atividade.",
+              "explanation": "Produto não equivale, sozinho, a resultado sanitário.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-indicadores"
+              ]
+            },
+            {
+              "lesson_title": "Aula 8 — Políticas públicas de saúde",
+              "difficulty": "MEDIO",
+              "statement": "Monitoramento ocorre:",
+              "correct_answer": "continuamente durante execução.",
+              "explanation": "Monitorar acompanha o andamento.",
+              "topic_keys": [
+                "edital-08",
+                "edital-08-monitoramento"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Prevenção e promoção da saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 9 — Prevenção e promoção da saúde",
+              "topic_keys": [
+                "edital-09"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Campanha que culpa indivíduos e ignora barreiras:",
+              "correct_answer": "é limitada e pode reforçar estigma.",
+              "explanation": "Condições de vida moldam possibilidades.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-equidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Prevenção terciária:",
+              "correct_answer": "refere-se à fase da doença, não ao local do serviço.",
+              "explanation": "Níveis preventivos não são níveis assistenciais.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-pegadinha"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A relação correta é:",
+              "correct_answer": "são complementares, com promoção mais ampla.",
+              "explanation": "Promoção atua amplamente e prevenção em riscos/doenças.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 9 — Prevenção e promoção da saúde",
+              "difficulty": "MEDIO",
+              "statement": "Evitar exame desnecessário expressa prevenção:",
+              "correct_answer": "quaternária.",
+              "explanation": "Previne dano por excesso de intervenção.",
+              "topic_keys": [
+                "edital-09",
+                "edital-09-quaternaria"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Programas de saúde pública",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 10 — Programas de saúde pública",
+              "topic_keys": [
+                "edital-10"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "DIFICIL",
+              "statement": "Recusa do usuário deve:",
+              "correct_answer": "ser registrada e compreendida, preservando autonomia.",
+              "explanation": "Busca ativa não suspende direitos.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-autonomia"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "DIFICIL",
+              "statement": "Produção sem denominador confiável:",
+              "correct_answer": "pode distorcer avaliação.",
+              "explanation": "Qualidade do dado condiciona o indicador.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-qualidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "DIFICIL",
+              "statement": "A melhor organização:",
+              "correct_answer": "integra prevenção, assistência, vigilância e seguimento.",
+              "explanation": "Programas efetivos articulam rede e continuidade.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 10 — Programas de saúde pública",
+              "difficulty": "MEDIO",
+              "statement": "Universalidade e público-alvo:",
+              "correct_answer": "podem coexistir com priorização equitativa.",
+              "explanation": "Linhas específicas concretizam necessidades dentro do direito universal.",
+              "topic_keys": [
+                "edital-10",
+                "edital-10-equidade"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rede de atenção à saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 11 — Rede de atenção à saúde",
+              "topic_keys": [
+                "edital-11"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Usuário como único mensageiro:",
+              "correct_answer": "indica fragilidade de comunicação entre serviços.",
+              "explanation": "A rede deve transmitir informação com segurança.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-transicao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Rede temática:",
+              "correct_answer": "articula pontos e dialoga com APS.",
+              "explanation": "Redes temáticas integram o sistema.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-redes-tematicas"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Estrutura de RAS inclui:",
+              "correct_answer": "pontos, apoio, logística e governança.",
+              "explanation": "Componentes organizacionais sustentam integração.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-estrutura"
+              ]
+            },
+            {
+              "lesson_title": "Aula 11 — Rede de atenção à saúde",
+              "difficulty": "MEDIO",
+              "statement": "Contrarreferência:",
+              "correct_answer": "devolve informação para continuidade.",
+              "explanation": "Retorno informacional fecha o ciclo.",
+              "topic_keys": [
+                "edital-11",
+                "edital-11-contrarreferencia"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema Único de Saúde (SUS)",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 2,
+          "required_new_hard_questions": 7,
+          "lessons": [
+            {
+              "title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "topic_keys": [
+                "edital-12"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "DIFICIL",
+              "statement": "Equidade busca:",
+              "correct_answer": "responder a necessidades diferentes com justiça.",
+              "explanation": "Equidade reduz desigualdades injustas.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-equidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "DIFICIL",
+              "statement": "O SUS atua em:",
+              "correct_answer": "assistência, vigilâncias e saúde do trabalhador, entre outros.",
+              "explanation": "Seu campo legal é amplo.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-campo-de-atuacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "DIFICIL",
+              "statement": "Descentralização significa:",
+              "correct_answer": "responsabilidades distribuídas com cooperação.",
+              "explanation": "Os entes mantêm responsabilidades articuladas.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-federalismo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 12 — Sistema Único de Saúde (SUS)",
+              "difficulty": "MEDIO",
+              "statement": "Descentralização mantém:",
+              "correct_answer": "direção única em cada esfera.",
+              "explanation": "A direção é única por nível de governo.",
+              "topic_keys": [
+                "edital-12",
+                "edital-12-descentralizacao"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância ambiental em saúde",
+          "priority_tier": "C",
+          "igeduc_evidence_count": 0,
+          "required_new_hard_questions": 2,
+          "lessons": [
+            {
+              "title": "Aula 13 — Vigilância ambiental em saúde",
+              "topic_keys": [
+                "edital-13"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Comunicação adequada:",
+              "correct_answer": "informa risco, condutas e atualizações.",
+              "explanation": "Clareza e atualização apoiam proteção.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-comunicacao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "Vulnerabilidade ambiental:",
+              "correct_answer": "modifica exposição e capacidade de resposta.",
+              "explanation": "Condições sociais modulam impacto.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-equidade"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "DIFICIL",
+              "statement": "A vigilância ambiental:",
+              "correct_answer": "integra dados ambientais e de saúde para agir.",
+              "explanation": "Monitoramento deve orientar intervenção.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-sintese"
+              ]
+            },
+            {
+              "lesson_title": "Aula 13 — Vigilância ambiental em saúde",
+              "difficulty": "MEDIO",
+              "statement": "Vigilância e controle do abastecimento:",
+              "correct_answer": "possuem responsabilidades distintas e complementares.",
+              "explanation": "O SUS vigia; o responsável opera e controla o sistema.",
+              "topic_keys": [
+                "edital-13",
+                "edital-13-responsabilidades"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância epidemiológica",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 14 — Vigilância epidemiológica",
+              "topic_keys": [
+                "edital-14"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "DIFICIL",
+              "statement": "Dados coletados sem análise:",
+              "correct_answer": "não se transformam adequadamente em ação.",
+              "explanation": "Vigilância requer análise e resposta.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-ciclo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "DIFICIL",
+              "statement": "Divulgação deve:",
+              "correct_answer": "informar risco preservando identidade.",
+              "explanation": "Comunicação pública e sigilo coexistem.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-sigilo"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "DIFICIL",
+              "statement": "Medida de controle deve:",
+              "correct_answer": "seguir agravo, evidência e protocolo.",
+              "explanation": "Intervenções variam conforme o evento.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-controle"
+              ]
+            },
+            {
+              "lesson_title": "Aula 14 — Vigilância epidemiológica",
+              "difficulty": "MEDIO",
+              "statement": "Definição de caso serve para:",
+              "correct_answer": "padronizar classificação para vigilância.",
+              "explanation": "Padronização permite comparar e investigar.",
+              "topic_keys": [
+                "edital-14",
+                "edital-14-definicao-de-caso"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância sanitária",
+          "priority_tier": "B",
+          "igeduc_evidence_count": 1,
+          "required_new_hard_questions": 5,
+          "lessons": [
+            {
+              "title": "Aula 15 — Vigilância sanitária",
+              "topic_keys": [
+                "edital-15"
+              ]
+            }
+          ],
+          "baseline_samples": [
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "DIFICIL",
+              "statement": "Anvisa:",
+              "correct_answer": "coordena o sistema federal com atuação dos entes.",
+              "explanation": "O SNVS é descentralizado e coordenado.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-snvs"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "DIFICIL",
+              "statement": "Inspeção de serviço considera:",
+              "correct_answer": "estrutura, processos e segurança.",
+              "explanation": "Risco sanitário depende de vários componentes.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-servicos"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "DIFICIL",
+              "statement": "A associação correta é:",
+              "correct_answer": "sanitária—qualidade de medicamentos e serviços.",
+              "explanation": "Bens e serviços são objeto típico da sanitária.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-distincao"
+              ]
+            },
+            {
+              "lesson_title": "Aula 15 — Vigilância sanitária",
+              "difficulty": "MEDIO",
+              "statement": "Produto registrado:",
+              "correct_answer": "pode ser monitorado e recolhido se necessário.",
+              "explanation": "Monitoramento pós-mercado continua.",
+              "topic_keys": [
+                "edital-15",
+                "edital-15-produtos"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

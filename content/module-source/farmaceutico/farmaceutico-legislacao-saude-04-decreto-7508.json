@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Legislação em Saúde",
+    "topic": "Organização do SUS — Decreto Federal nº 7.508/2011",
+    "position": 4,
+    "source_section": "Anexo — conteúdo profissional",
+    "course_slug": "farmaceutico-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 04 — Organização do SUS: Decreto Federal nº 7.508/2011",
+    "objective": "Compreender como o Decreto 7.508/2011 organiza o funcionamento do SUS — Regiões de Saúde, Rede de Atenção à Saúde, RENASES e RENAME — e como a Assistência Farmacêutica se estrutura em componentes para garantir acesso a medicamentos.",
+    "content_markdown": "# Aula 04 — Organização do SUS: Decreto Federal nº 7.508/2011\n\n## 1. O que o decreto regulamenta\nO Decreto Federal nº 7.508/2011 regulamenta a Lei nº 8.080/1990, detalhando como o SUS se organiza na prática: planejamento regional, portas de entrada, e os instrumentos que garantem o acesso a ações e serviços de saúde.\n\n## 2. Região de Saúde e Rede de Atenção à Saúde (RAS)\nRegião de Saúde é um espaço geográfico contínuo, com identidade cultural, econômica e social, e redes de comunicação e infraestrutura de transporte compartilhadas, organizado para o planejamento e a execução de ações de saúde. Dentro dela, a Rede de Atenção à Saúde (RAS) articula os serviços em diferentes níveis de complexidade, com a Atenção Básica atuando como ordenadora e coordenadora do cuidado do usuário — é ela quem organiza o fluxo do paciente pela rede, não apenas mais um nível isolado.\n\n## 3. Portas de entrada\nO decreto define as portas de entrada do SUS: Atenção Básica, Urgência e Emergência, Atenção Psicossocial e serviços especiais de acesso aberto. É por meio delas que o usuário acessa a rede de forma ordenada.\n\n## 4. RENASES e RENAME\nDois instrumentos centrais organizam o que o SUS oferece:\n- **RENASES** (Relação Nacional de Ações e Serviços de Saúde): reúne todas as ações e serviços que o SUS disponibiliza aos usuários.\n- **RENAME** (Relação Nacional de Medicamentos Essenciais): lista oficial de medicamentos e insumos garantidos no SUS, servindo de base para estados e municípios definirem suas próprias relações (REMUME/RESME).\n\nA atualização da RENAME passa pela avaliação técnica da **CONITEC** (Comissão Nacional de Incorporação de Tecnologias no SUS), órgão responsável por analisar incorporação, exclusão ou alteração de medicamentos e outras tecnologias em saúde no âmbito do SUS.\n\n## 5. Componentes da Assistência Farmacêutica\nPara garantir o acesso aos medicamentos da RENAME, a Assistência Farmacêutica no SUS se organiza em três componentes:\n- **Componente Básico**: medicamentos voltados aos agravos mais prevalentes da Atenção Básica (como hipertensão e diabetes), com financiamento compartilhado entre União, estados e municípios.\n- **Componente Estratégico**: medicamentos vinculados a programas de saúde pública com perfil epidemiológico definido nacionalmente — doenças endêmicas e de vigilância, como tuberculose e hanseníase —, geralmente com aquisição centralizada pelo Ministério da Saúde.\n- **Componente Especializado**: medicamentos de maior complexidade e custo, vinculados a Protocolos Clínicos e Diretrizes Terapêuticas (PCDT), destinados a tratamentos continuados de condições mais específicas.\n\n### Erro comum\nUm erro frequente é trocar as definições de Componente Estratégico e Componente Especializado: o Estratégico está ligado a programas de saúde pública/doenças endêmicas, enquanto o Especializado está ligado a protocolos clínicos de maior complexidade — são coisas diferentes, e confundir um pelo outro é o tipo de pegadinha mais comum nesse tema.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-FARM-LEG04-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Qual órgão é responsável por avaliar a incorporação, exclusão ou alteração de medicamentos na RENAME?",
+        "options": [
+          {"position": 1, "body": "ANVISA", "is_correct": false},
+          {"position": 2, "body": "Comissão Intergestores Tripartite", "is_correct": false},
+          {"position": 3, "body": "CONITEC", "is_correct": true},
+          {"position": 4, "body": "Conselho Nacional de Saúde", "is_correct": false},
+          {"position": 5, "body": "Secretaria Estadual de Saúde", "is_correct": false}
+        ],
+        "explanation": "A CONITEC (Comissão Nacional de Incorporação de Tecnologias no SUS) avalia tecnicamente a incorporação, exclusão ou alteração de medicamentos e outras tecnologias na RENAME.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "RENAME", "CONITEC"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O Decreto Federal nº 7.508/2011 regulamenta qual lei, detalhando a organização do SUS?",
+        "options": [
+          {"position": 1, "body": "Lei nº 8.142/1990", "is_correct": false},
+          {"position": 2, "body": "Lei nº 8.080/1990", "is_correct": true},
+          {"position": 3, "body": "Lei nº 9.656/1998", "is_correct": false},
+          {"position": 4, "body": "Lei nº 10.216/2001", "is_correct": false},
+          {"position": 5, "body": "Lei nº 12.764/2012", "is_correct": false}
+        ],
+        "explanation": "O Decreto 7.508/2011 regulamenta a Lei nº 8.080/1990, detalhando aspectos práticos da organização do SUS.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "Lei 8.080/1990"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Segundo o Decreto 7.508/2011, a Relação Nacional de Medicamentos Essenciais é conhecida pela sigla:",
+        "options": [
+          {"position": 1, "body": "RENASES", "is_correct": false},
+          {"position": 2, "body": "RENAME", "is_correct": true},
+          {"position": 3, "body": "PCDT", "is_correct": false},
+          {"position": 4, "body": "CEAF", "is_correct": false},
+          {"position": 5, "body": "CIT", "is_correct": false}
+        ],
+        "explanation": "RENAME é a Relação Nacional de Medicamentos Essenciais. RENASES é a relação de ações e serviços (não de medicamentos) — é o par que a banca mais gosta de trocar.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "RENAME"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Medicamentos vinculados a programas de saúde pública com perfil epidemiológico definido nacionalmente — como tuberculose e hanseníase — pertencem a qual componente da Assistência Farmacêutica?",
+        "options": [
+          {"position": 1, "body": "Componente Básico", "is_correct": false},
+          {"position": 2, "body": "Componente Especializado", "is_correct": false},
+          {"position": 3, "body": "Componente Estratégico", "is_correct": true},
+          {"position": 4, "body": "Componente Suplementar", "is_correct": false},
+          {"position": 5, "body": "Componente Hospitalar", "is_correct": false}
+        ],
+        "explanation": "O Componente Estratégico cobre medicamentos de programas de saúde pública e doenças de perfil epidemiológico definido nacionalmente, como tuberculose e hanseníase.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "Assistência Farmacêutica", "Componente Estratégico"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a alternativa correta sobre o Componente Básico da Assistência Farmacêutica:",
+        "options": [
+          {"position": 1, "body": "Financiamento exclusivo da União", "is_correct": false},
+          {"position": 2, "body": "Financiamento compartilhado entre União, estados e municípios, voltado aos agravos mais prevalentes da Atenção Básica", "is_correct": true},
+          {"position": 3, "body": "Cobre apenas medicamentos de alto custo", "is_correct": false},
+          {"position": 4, "body": "Vinculado exclusivamente a Protocolos Clínicos e Diretrizes Terapêuticas", "is_correct": false},
+          {"position": 5, "body": "Aquisição sempre centralizada pelo Ministério da Saúde", "is_correct": false}
+        ],
+        "explanation": "O Componente Básico tem financiamento compartilhado entre os três entes federados e cobre os agravos mais prevalentes da Atenção Básica (como hipertensão e diabetes).",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "Assistência Farmacêutica", "Componente Básico"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O Componente Especializado da Assistência Farmacêutica caracteriza-se principalmente por:",
+        "options": [
+          {"position": 1, "body": "Medicamentos de uso pontual em urgência", "is_correct": false},
+          {"position": 2, "body": "Medicamentos vinculados a Protocolos Clínicos e Diretrizes Terapêuticas, voltados a tratamentos continuados de maior complexidade", "is_correct": true},
+          {"position": 3, "body": "Insumos de uso exclusivamente hospitalar e baixo custo", "is_correct": false},
+          {"position": 4, "body": "Medicamentos fitoterápicos apenas", "is_correct": false},
+          {"position": 5, "body": "Medicamentos isentos de prescrição", "is_correct": false}
+        ],
+        "explanation": "O Componente Especializado é caracterizado pela vinculação a PCDT e pelo tratamento continuado de condições de maior complexidade — não deve ser confundido com o Componente Estratégico (programas de saúde pública).",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "Assistência Farmacêutica", "Componente Especializado"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A organização do SUS em Regiões de Saúde tem como objetivo principal:",
+        "options": [
+          {"position": 1, "body": "Substituir os municípios na gestão da saúde", "is_correct": false},
+          {"position": 2, "body": "Garantir espaços geográficos contínuos, com identidade social e redes de comunicação compartilhadas, para organizar o planejamento dos serviços de saúde", "is_correct": true},
+          {"position": 3, "body": "Centralizar toda a assistência farmacêutica na esfera federal", "is_correct": false},
+          {"position": 4, "body": "Eliminar a Atenção Básica como porta de entrada", "is_correct": false},
+          {"position": 5, "body": "Definir exclusivamente o financiamento hospitalar", "is_correct": false}
+        ],
+        "explanation": "As Regiões de Saúde são espaços geográficos contínuos, com identidade cultural, econômica e social, organizados para planejar e executar ações de saúde de forma regionalizada.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "Região de Saúde"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Na Rede de Atenção à Saúde (RAS), a Atenção Básica ocupa o papel de:",
+        "options": [
+          {"position": 1, "body": "Nível de menor importância no sistema", "is_correct": false},
+          {"position": 2, "body": "Serviço de uso exclusivo em situações de urgência", "is_correct": false},
+          {"position": 3, "body": "Ordenadora e coordenadora do cuidado do usuário na rede", "is_correct": true},
+          {"position": 4, "body": "Componente vinculado apenas ao Componente Especializado", "is_correct": false},
+          {"position": 5, "body": "Instância responsável apenas por internações hospitalares", "is_correct": false}
+        ],
+        "explanation": "A Atenção Básica é a ordenadora e coordenadora do cuidado do usuário dentro da RAS — organiza o fluxo do paciente pelos demais níveis de atenção.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "Rede de Atenção à Saúde"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A Relação Nacional de Ações e Serviços de Saúde (RENASES) tem como finalidade:",
+        "options": [
+          {"position": 1, "body": "Listar exclusivamente medicamentos essenciais", "is_correct": false},
+          {"position": 2, "body": "Definir todas as ações e serviços que o SUS deve oferecer aos usuários", "is_correct": true},
+          {"position": 3, "body": "Regular somente a assistência farmacêutica especializada", "is_correct": false},
+          {"position": 4, "body": "Substituir a RENAME", "is_correct": false},
+          {"position": 5, "body": "Organizar apenas os serviços privados conveniados ao SUS", "is_correct": false}
+        ],
+        "explanation": "A RENASES reúne todas as ações e serviços que o SUS deve oferecer — é diferente da RENAME, que é específica de medicamentos.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "RENASES"]
+      },
+      {
+        "id": "APROVA-FARM-LEG04-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sobre a atualização periódica da RENAME, é correto afirmar que:",
+        "options": [
+          {"position": 1, "body": "É feita anualmente pela ANVISA", "is_correct": false},
+          {"position": 2, "body": "Passa por avaliação técnica da CONITEC antes de qualquer alteração", "is_correct": true},
+          {"position": 3, "body": "Depende exclusivamente de decisão dos municípios", "is_correct": false},
+          {"position": 4, "body": "Não pode incluir novos medicamentos, apenas excluir", "is_correct": false},
+          {"position": 5, "body": "É de responsabilidade única dos estados", "is_correct": false}
+        ],
+        "explanation": "Qualquer alteração na RENAME (inclusão, exclusão ou modificação) passa pela avaliação técnica da CONITEC.",
+        "topic_tags": ["Organização do SUS — Decreto Federal nº 7.508/2011", "RENAME", "CONITEC"]
+      }
+    ]
+  }
+}

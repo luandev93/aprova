@@ -1,0 +1,713 @@
+{
+  "version": 1,
+  "course_slug": "enfermeiro-trindade-pe-2026",
+  "subject_title": "Língua Portuguesa",
+  "batches": [
+    {
+      "topic_title": "Sintaxe",
+      "required_new_hard_questions": 20,
+      "questions": [
+        {
+          "statement": "Assinale a alternativa correta quanto à concordância verbal.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Fazem três meses que o protocolo entrou em vigor.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Faz três meses que o protocolo entrou em vigor.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Houveram mudanças importantes no período.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Devem haver registros complementares no sistema.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Existiu muitas dúvidas após a mudança.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "'Fazer' indicando tempo decorrido é impessoal e permanece no singular. 'Haver' no sentido de existir também é impessoal; já 'existir' concorda com o sujeito.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a frase plenamente adequada quanto à concordância nominal.",
+          "options": [
+            {
+              "position": 1,
+              "body": "É necessária a revisão das fichas e seguem anexos os documentos solicitados.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "É necessário a revisão das fichas e seguem anexo os documentos.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "É necessária revisão das fichas e segue anexos os documentos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "É necessário a revisão e seguem anexas os documentos.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "É necessárias a revisão e seguem anexo os documentos.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com artigo, 'necessária' concorda com 'a revisão'; 'anexos' concorda com 'documentos', e 'seguem' concorda com sujeito plural.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Em qual alternativa a regência verbal está de acordo com a norma-padrão?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A equipe assistiu o treinamento obrigatório ontem.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A equipe assistiu ao treinamento obrigatório ontem.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "O profissional preferiu o turno noturno do que o diurno.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Todos obedeceram o novo protocolo.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A medida visa melhorar à segurança.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "'Assistir' no sentido de presenciar rege preposição 'a'. 'Preferir' constrói-se preferir X a Y; 'obedecer' rege 'a'; 'visar', no sentido de objetivar, também rege 'a', sem crase antes de verbo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa correta quanto ao emprego da crase.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O enfermeiro referiu-se à pacientes de alto risco.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A equipe retornou à unidade após o atendimento externo.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "O profissional começou à revisar os prontuários.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "O documento foi entregue à todos os responsáveis.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A orientação ocorreu face à face com o paciente.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Em 'retornou à unidade', há preposição exigida pelo verbo e artigo feminino. Não há crase antes de plural sem artigo, verbo, 'todos' ou na locução 'face a face'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Compare: I. 'Os pacientes que apresentaram febre foram reavaliados.' II. 'Os pacientes, que apresentaram febre, foram reavaliados.' A pontuação altera o sentido porque:",
+          "options": [
+            {
+              "position": 1,
+              "body": "I restringe o conjunto aos pacientes com febre; II trata a informação como explicativa do conjunto referido.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "I e II têm obrigatoriamente o mesmo alcance.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "II é sempre incorreta por separar sujeito e predicado.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "I contém oração explicativa e II restritiva.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "As vírgulas transformam 'pacientes' em vocativo.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Orações adjetivas restritivas não levam vírgulas; explicativas são isoladas e ampliam a informação ao conjunto já identificado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa em que a regência nominal está adequada.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A equipe estava favorável à mudança proposta.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A equipe estava favorável com a mudança proposta.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O profissional mostrou-se apto de assumir a função.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "O relatório é incompatível ao padrão adotado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Todos estavam conscientes aos riscos existentes.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "'Favorável' rege a preposição 'a', que se funde ao artigo feminino em 'à mudança'. As demais construções apresentam regências inadequadas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Em qual alternativa o pronome relativo está empregado com a preposição exigida pela regência?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Este é o protocolo que a equipe obedece.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Este é o protocolo a que a equipe obedece.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Este é o treinamento que todos assistiram ontem, no sentido de presenciar.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Este é o resultado que precisamos, no sentido de necessitar.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Esta é a medida que somos favoráveis.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A preposição exigida pelo verbo ou nome deve anteceder o relativo: obedecer a algo → 'a que'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa em que a vírgula foi empregada corretamente.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O enfermeiro responsável pelo setor, revisou o protocolo.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Durante o plantão, a equipe reavaliou os pacientes de maior risco.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "A equipe, realizou a conferência dos medicamentos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Foram avaliados, os pacientes que aguardavam atendimento.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O protocolo determina que, todos assinem o registro.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Adjunto adverbial deslocado pode ser isolado por vírgula; não se deve separar sujeito de verbo, verbo de objeto ou conjunção integrante de sua oração sem motivo sintático.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Qual alternativa apresenta concordância correta com expressão partitiva?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A maioria dos profissionais participou da reunião.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A maioria dos profissionais participaram obrigatoriamente, sendo o singular sempre proibido.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A maioria dos profissionais participastes da reunião.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A maioria dos profissional participou da reunião.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A maioria dos profissionais participara-se da reunião.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com expressões partitivas, a concordância com o núcleo singular ('a maioria participou') é correta; em muitos contextos, o plural por atração também é admitido, mas não obrigatório.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a frase correta quanto à colocação e regência associadas ao verbo 'informar'.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Informaram os pacientes de que o horário mudaria.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Informaram aos pacientes de que o horário mudaria, única construção possível.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Informaram os pacientes ao novo horário.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Informaram de os pacientes que o horário mudaria.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Informaram para os pacientes do que o horário mudaria.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Uma construção padrão é 'informar alguém de algo'. Também se admite 'informar algo a alguém', mas não as combinações inadequadas das demais alternativas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Em 'É proibida a entrada de pessoas não autorizadas', a flexão de 'proibida' ocorre porque:",
+          "options": [
+            {
+              "position": 1,
+              "body": "o substantivo 'entrada' está determinado por artigo e exige concordância do predicativo.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "a expressão 'é proibido' é sempre variável, mesmo sem artigo.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "o adjetivo concorda com 'pessoas', e não com 'entrada'.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "todo verbo de ligação exige feminino.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "a forma masculina seria obrigatória diante de qualquer substantivo.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com substantivo determinado ('a entrada'), o predicativo concorda com ele. Em construções genéricas sem determinante, pode ocorrer forma invariável masculina.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa em que o verbo 'implicar' foi empregado segundo a regência tradicional no sentido de 'acarretar'.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A mudança implica em novos registros.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A mudança implica novos registros.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "A mudança implica com novos registros.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A mudança implica aos novos registros.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A mudança implica de novos registros.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "No sentido de acarretar, 'implicar' é tradicionalmente transitivo direto: 'implica novos registros'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Em qual frase o emprego do acento indicativo de crase diante de pronome demonstrativo está correto?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A equipe se referiu àquela ocorrência registrada pela manhã.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A equipe se referiu aquela ocorrência, sem necessidade de preposição.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O profissional começou àquele revisar o relatório.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A orientação foi entregue à isto.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O atendimento foi dirigido à quem aguardava.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "'Referir-se' rege 'a'; diante de 'aquela', ocorre fusão: 'àquela'. Não há crase antes de 'isto' ou 'quem' nesses usos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa em que o ponto e vírgula está adequadamente empregado.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Participaram Ana, da triagem; Bruno, da farmácia; e Carla, da recepção.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A equipe; iniciou o atendimento às oito horas.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O enfermeiro verificou; os registros do plantão.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Foram definidos; três objetivos principais.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O protocolo determina; que todos registrem a conduta.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O ponto e vírgula pode separar elementos de enumeração que já contêm vírgulas internas; não deve romper relações sintáticas essenciais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Qual alternativa está correta quanto à concordância de 'mesmo' e 'meio'?",
+          "options": [
+            {
+              "position": 1,
+              "body": "As enfermeiras mesmas estavam meio preocupadas com o resultado.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "As enfermeiras mesmo estavam meias preocupadas com o resultado.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "As enfermeiras mesmos estavam meia preocupadas com o resultado.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "As enfermeiras mesma estavam meios preocupadas com o resultado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "As enfermeiras mesmo estavam meios preocupada com o resultado.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "'Mesmas' concorda com 'enfermeiras' no sentido de 'próprias'; 'meio' é advérbio invariável quando significa 'um pouco'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa correta quanto à regência do verbo 'preferir'.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A equipe prefere o registro eletrônico do que o formulário em papel.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A equipe prefere o registro eletrônico ao formulário em papel.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "A equipe prefere mais o registro eletrônico ao formulário.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A equipe prefere antes o registro eletrônico que o formulário.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A equipe prefere do registro eletrônico ao formulário.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Na norma-padrão, a construção clássica é 'preferir X a Y', sem intensificador 'mais' ou comparação com 'do que'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Em 'Chegaram ao setor o enfermeiro e a técnica responsáveis pela conferência', a concordância verbal no plural é justificada porque:",
+          "options": [
+            {
+              "position": 1,
+              "body": "o sujeito composto posposto é formado por dois núcleos.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "todo verbo que inicia período deve ficar no plural.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "'setor' é substantivo coletivo.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "a expressão 'responsáveis pela conferência' exige plural do verbo independentemente do sujeito.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "verbos de movimento são impessoais.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O sujeito composto 'o enfermeiro e a técnica' possui dois núcleos; a concordância plural é plenamente adequada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a alternativa em que a pontuação preserva corretamente uma expressão intercalada.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A equipe, segundo o relatório, atingiu a meta prevista.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A equipe segundo, o relatório atingiu, a meta prevista.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A equipe segundo o relatório, atingiu a meta prevista, separando sujeito e verbo.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A equipe, segundo o relatório atingiu a meta prevista.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A equipe segundo o relatório atingiu, a meta prevista.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A expressão intercalada 'segundo o relatório' pode ser isolada por vírgulas, sem separar indevidamente sujeito e verbo fora dessa intercalação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Leia o período a seguir, extraído de um relatório de serviço.\n\n\"Ficaram prontos, na tarde de ontem, os relatórios de produção e a planilha de insumos que a coordenação havia solicitado.\"\n\nConsiderando a concordância verbal e nominal empregada no período, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A concordância está correta: o verbo concorda com o sujeito composto posposto e o predicativo \"prontos\" assume o masculino plural, forma adotada quando os núcleos têm gêneros diferentes.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A forma \"Ficaram\" está incorreta, pois, com sujeito posposto, o verbo deve permanecer no singular.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O predicativo deveria assumir a forma \"prontas\", concordando com o núcleo mais próximo do verbo.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Houve erro de regência no emprego do verbo \"solicitar\", que exige preposição antes do objeto direto.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A forma correta seria \"Ficou pronto\", pois o sujeito composto posposto admite concordância apenas com o primeiro núcleo.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O sujeito é composto e posposto (\"os relatórios de produção e a planilha de insumos\"), com o que o plural \"Ficaram\" é a concordância esperada. Havendo núcleos de gêneros diferentes, o predicativo vai para o masculino plural: \"prontos\". \"Solicitar\" é transitivo direto, sem exigência de preposição.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Leia o período a seguir.\n\n\"Aos profissionais que atuam no território, cabe-lhes acompanhar as famílias cujas condições de moradia agravam o risco de adoecimento.\"\n\nSobre a estrutura sintática do período, analise as afirmativas a seguir.\n\nI. Há redundância no emprego simultâneo de \"Aos profissionais\" e do pronome \"lhes\", que retomam a mesma função sintática.\nII. O pronome relativo \"cujas\" estabelece relação de posse entre \"famílias\" e \"condições de moradia\", e por isso não admite artigo entre ele e o substantivo.\nIII. A oração \"que atuam no território\" tem valor de oração subordinada substantiva, exercendo a função de sujeito do verbo \"cabe\".\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "I, II e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O item I aponta corretamente a redundância: \"Aos profissionais\" e \"lhes\" cumprem a mesma função, e a norma culta pede a supressão de um deles. O item II está correto, pois \"cujo\" indica posse e não admite artigo após si. O item III é falso: \"que atuam no território\" é oração subordinada adjetiva restritiva, que caracteriza \"profissionais\"; o sujeito de \"cabe\" é a oração \"acompanhar as famílias...\".",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        }
+      ]
+    }
+  ]
+}

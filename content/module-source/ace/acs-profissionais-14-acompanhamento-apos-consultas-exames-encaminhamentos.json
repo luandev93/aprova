@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+    "topic": "Acompanhamento após consultas, exames e encaminhamentos",
+    "position": 14,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão funcional de acompanhamento, vigilância e limites de atuação identificado, sem anexar ID ou gabarito que não pôde ser confirmado de forma inequívoca.",
+  "normative_references": [
+    {
+      "title": "Papel do Agente Comunitário de Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/equipe-saude-da-familia/faq/qual-e-o-papel-do-agente-comunitario-de-saude"
+    },
+    {
+      "title": "Estratégia Saúde da Família",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf"
+    },
+    {
+      "title": "Atenção Primária à Saúde",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps"
+    },
+    {
+      "title": "Nota Técnica nº 39/2024 — atuação integrada e acompanhamento territorial",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2024/nota-tecnica-no-39-2024-cgesco-desco-saps-ms"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 14 — Acompanhamento após consultas, exames e encaminhamentos",
+    "objective": "Dominar acompanhamento após consultas, exames e encaminhamentos na prática territorial do ACS, distinguindo acompanhamento, orientação, comunicação à equipe e atos privativos de outros profissionais.",
+    "content_markdown": "# Aula 14 — Acompanhamento após consultas, exames e encaminhamentos\n\n## 1. Por que acompanhar\nConsulta, exame ou encaminhamento não encerram o cuidado. A Atenção Primária coordena o percurso do usuário e mantém vínculo ao longo do tempo. O ACS ajuda a verificar se o acesso ocorreu, se as orientações foram compreendidas e se existe obstáculo que precise chegar à equipe.\n\n## 2. O ciclo do acompanhamento\nO ciclo inclui: identificar a necessidade; orientar o fluxo pactuado; verificar comparecimento; escutar o relato do usuário; reconhecer barreiras; comunicar achados relevantes; registrar; e combinar o próximo contato. Encaminhar sem verificar o desfecho deixa uma lacuna assistencial.\n\n## 3. O que o ACS deve verificar\nPerguntas objetivas ajudam: conseguiu comparecer? recebeu orientação de retorno? há exame agendado ou resultado a apresentar à equipe? ocorreu mudança do estado de saúde? há dificuldade de transporte, documento, horário, custo indireto, medo ou falta de acompanhante? O ACS não culpa o usuário pela ausência.\n\n## 4. Limites profissionais\nO ACS não interpreta laudo, confirma diagnóstico, prescreve, suspende ou altera dose. Pode reforçar orientação já definida pela equipe, identificar dúvida ou uso divergente relatado e encaminhar a situação ao profissional responsável. Resultado e diagnóstico são dados sensíveis e devem circular somente no fluxo autorizado.\n\n## 5. Referência e contrarreferência\nO serviço especializado não substitui o vínculo com a unidade de origem. A referência leva o usuário a outro ponto da rede; a contrarreferência devolve informações e continuidade à APS. Se o retorno não está claro, o ACS comunica a equipe para organizar o seguimento, sem criar uma conduta clínica por conta própria.\n\n## 6. Barreiras e equidade\nFaltas repetidas podem sinalizar barreira, não desinteresse. A resposta é investigar com respeito e levar à equipe alternativas possíveis dentro da rede. Pessoas com mobilidade reduzida, deficiência, baixa alfabetização ou vulnerabilidade social podem precisar de apoio diferenciado.\n\n## 7. Mudança do quadro e urgência\nNo contato posterior, sinais de agravamento exigem orientação pelo fluxo de urgência do território e comunicação imediata à equipe. Não se deve aguardar a próxima visita programada nem prometer avaliação futura quando há risco atual.\n\n## 8. Comunicação e registro\nRegistre data, motivo do acompanhamento, comparecimento ou ausência, barreira relatada, orientação fornecida e encaminhamento à equipe. Separe fato observado de relato do usuário. Evite julgamento como “não aderente” sem descrever o ocorrido.\n\n## 9. Situações de prova\nAlternativas corretas preservam continuidade, sigilo, comunicação à equipe e atuação conforme protocolo. Desconfie de respostas que autorizem o ACS a interpretar exames, mudar tratamento, abrir documentos sem consentimento ou abandonar o caso após encaminhá-lo.\n\n## 10. Roteiro de resolução\nPergunte: há risco imediato? o ato cabe ao ACS? o vínculo com a APS foi mantido? a barreira foi identificada e comunicada? o registro é objetivo? A melhor conduta costuma fechar o ciclo sem ultrapassar competência profissional.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-ACS-POS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Após encaminhar um usuário, a conduta compatível com a coordenação do cuidado é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "encerrar o acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "verificar acesso e comunicar barreiras à equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "aguardar apenas o especialista.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "interpretar o laudo na visita.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alterar o tratamento se houver demora.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O encaminhamento não rompe o vínculo com a APS; o ACS acompanha o acesso e informa a equipe.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Continuidade do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Ao receber relato de dúvida sobre a dose prescrita, o ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "definir uma dose menor.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "suspender o medicamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "reforçar que a dúvida seja avaliada pela equipe, sem alterar a prescrição.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "sugerir medicamento semelhante.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "interpretar a receita por aproximação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Alterar prescrição não é atribuição do ACS; a dúvida deve chegar ao profissional responsável.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Limites profissionais"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O registro de acompanhamento deve conter:",
+        "options": [
+          {
+            "position": 1,
+            "body": "julgamentos sobre o usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "somente a palavra “visitado”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "fatos, relatos relevantes, orientação e providência adotada.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "diagnóstico elaborado pelo ACS.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "comentários de vizinhos sem relação com o cuidado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O registro útil é objetivo, rastreável e vinculado ao cuidado.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Registro objetivo"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Usuária faltou duas vezes a exame por não ter com quem deixar os filhos. O ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "classificá-la como desinteressada.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "retirá-la do acompanhamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "identificar a barreira e discuti-la com a equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "prometer transporte sem confirmação.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "marcar diretamente qualquer serviço especializado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Faltas podem revelar barreiras sociais; cabe acolher, registrar e articular resposta com a equipe.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Barreiras de acesso"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Contrarreferência significa, no contexto da rede:",
+        "options": [
+          {
+            "position": 1,
+            "body": "transferência definitiva da responsabilidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "retorno de informações e continuidade do cuidado na APS.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "alta automática de todos os serviços.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "autorização para o ACS interpretar exames.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "cancelamento do vínculo territorial.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A contrarreferência sustenta a continuidade e a coordenação pela APS.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Rede de atenção"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante visita após consulta, o usuário relata piora súbita e sinais de gravidade. A prioridade é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "aguardar a visita do mês seguinte.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "registrar apenas ao fim da semana.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "orientar o fluxo de urgência e comunicar imediatamente a equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "explicar que já foi encaminhado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "recomendar mudança de dose.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sinais de agravamento exigem resposta imediata conforme o fluxo local.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Sinais de alerta"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Sobre resultados de exames, é correto afirmar que o ACS:",
+        "options": [
+          {
+            "position": 1,
+            "body": "pode divulgar o resultado à família extensa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "deve abrir envelopes para agilizar o cuidado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "pode diagnosticar quando o valor está destacado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "protege o sigilo e encaminha dúvidas à equipe.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "deve fotografar todo laudo no telefone pessoal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Resultados são dados sensíveis; interpretação clínica cabe aos profissionais habilitados.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Sigilo"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um usuário afirma ter comparecido ao especialista, mas não entendeu o retorno. Qual sequência é mais adequada?",
+        "options": [
+          {
+            "position": 1,
+            "body": "presumir alta e encerrar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "solicitar todos os detalhes em grupo aberto.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "registrar o relato, verificar orientações disponíveis e comunicar a equipe para organizar o seguimento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "criar nova prescrição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "definir sozinho a periodicidade clínica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A sequência preserva vínculo, registro, sigilo e decisão clínica pela equipe.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Coordenação do cuidado"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Qual anotação separa adequadamente observação e relato?",
+        "options": [
+          {
+            "position": 1,
+            "body": "“Paciente irresponsável”.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "“Diagnóstico confirmado pelo ACS”.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "“Usuário relata que não compareceu por falta de transporte; equipe comunicada em 8/9”.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "“Provavelmente não quis ir”.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "“Tratamento ineficaz”, sem avaliação profissional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A anotação descreve fonte, fato e providência, sem inferência indevida.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Qualidade do registro"
+        ]
+      },
+      {
+        "id": "APROVA-ACS-POS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O princípio mais importante após referência para outro ponto da rede é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substituir a APS pelo especialista.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "manter vínculo e acompanhar o percurso sem invadir competências clínicas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "exigir que o usuário resolva sozinho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "limitar o contato a quem trouxe laudo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "condicionar nova visita à alta especializada.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Coordenação implica continuidade longitudinal e atuação dentro das atribuições.",
+        "topic_tags": [
+          "Acompanhamento após consultas, exames e encaminhamentos",
+          "Integralidade"
+        ]
+      }
+    ]
+  }
+}

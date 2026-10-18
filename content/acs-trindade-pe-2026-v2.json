@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "course": {
+    "title": "Preparação ACS — Trindade-PE 2026",
+    "slug": "acs-trindade-pe-2026",
+    "description": "Curso preparatório progressivo para Agente Comunitário de Saúde do Município de Trindade-PE, organizado a partir do Edital nº 001/2026 e do perfil de cobrança recente da IGEDUC.",
+    "is_published": false
+  },
+  "subjects": [
+    {
+      "title": "Conhecimentos Profissionais — Agente Comunitário de Saúde",
+      "position": 1,
+      "lessons": [
+        {
+          "title": "Aula 01 — Papel, atribuições e limites de atuação do ACS",
+          "position": 1,
+          "content_markdown": "# Aula 01 — Papel, atribuições e limites de atuação do ACS\n\n## 1. Quem é o ACS\n\nO Agente Comunitário de Saúde atua no território da Atenção Primária à Saúde e mantém contato direto com indivíduos, famílias e comunidade. Seu trabalho articula ações de promoção da saúde, prevenção de doenças, acompanhamento e comunicação com a equipe de saúde.\n\nNo concurso de Trindade-PE, esse conteúdo é central porque o edital descreve o cargo a partir das atividades de prevenção, promoção da saúde e atuação domiciliar ou comunitária segundo as diretrizes do SUS e da Atenção Primária.\n\n## 2. O que o ACS faz\n\nEntre as atividades cobradas para prova estão: realizar visitas domiciliares; cadastrar e atualizar informações das famílias e indivíduos; acompanhar famílias da área de atuação; identificar situações de risco e vulnerabilidade; orientar a população; estimular ações de promoção e prevenção; realizar busca ativa quando pertinente; comunicar situações à equipe; participar do planejamento das ações no território; registrar informações e colaborar com atividades coletivas.\n\n## 3. O que o ACS não deve fazer autonomamente\n\nO ACS não substitui profissionais responsáveis por diagnóstico clínico, prescrição, decisões terapêuticas ou procedimentos para os quais não possua competência legal e profissional. Em situações que exigem avaliação clínica ou decisão da equipe, seu papel é identificar, orientar dentro de suas atribuições, registrar e comunicar/encaminhar conforme o fluxo da unidade.\n\n### ATENÇÃO PARA A PROVA\nA banca pode apresentar uma situação correta de atuação do ACS ao lado de uma alternativa que atribui ao agente uma função clínica exclusiva de outro profissional.\n\n### PEGADINHA DA BANCA\n“Orientar” não significa “prescrever”; “identificar” não significa “diagnosticar”; “acompanhar” não significa “substituir a equipe”.\n\n### COMO A IGEDUC PODE COBRAR\nA IGEDUC tem utilizado enunciados situacionais, afirmativas para julgar V/F e questões que pedem a alternativa que melhor descreve a conduta do ACS.\n\n### DECORAÇÃO ESSENCIAL\nACS = território + famílias + vínculo + prevenção + promoção + informação + acompanhamento + articulação com a equipe.\n\nFontes-base: Edital nº 001/2026 do Município de Trindade-PE; Lei Federal nº 11.350/2006; organização da Atenção Primária/SUS.",
+          "questions": [
+            {
+              "statement": "Durante uma visita domiciliar, o ACS identifica que uma usuária apresenta sintomas que precisam de avaliação clínica. Qual conduta melhor corresponde ao papel do agente?",
+              "explanation": "Resposta: B. O ACS deve acolher e orientar dentro de suas atribuições, registrar a situação quando cabível e comunicá-la à equipe para avaliação. A conduta não é realizar diagnóstico nem prescrever tratamento. Questão adaptada ao padrão situacional observado em provas recentes da IGEDUC.",
+              "options": [
+                {"body": "Prescrever imediatamente um medicamento de uso contínuo.", "is_correct": false, "position": 1},
+                {"body": "Orientar a usuária e comunicar a situação à equipe para a avaliação adequada.", "is_correct": true, "position": 2},
+                {"body": "Emitir diagnóstico clínico para acelerar o atendimento.", "is_correct": false, "position": 3},
+                {"body": "Definir sozinho a conduta terapêutica que deverá ser seguida.", "is_correct": false, "position": 4},
+                {"body": "Realizar procedimento invasivo antes de avisar a equipe.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Sobre a atuação do ACS no território, assinale a alternativa correta.",
+              "explanation": "Resposta: D. O ACS atua próximo das famílias, participa de ações de promoção e prevenção, identifica situações de risco e articula informações com a equipe. As alternativas que restringem o trabalho ao setor administrativo ou atribuem funções clínicas autônomas estão incorretas. Questão adaptada.",
+              "options": [
+                {"body": "Sua atuação é limitada ao atendimento interno da unidade de saúde.", "is_correct": false, "position": 1},
+                {"body": "Sua principal função é substituir consultas médicas no território.", "is_correct": false, "position": 2},
+                {"body": "Não deve registrar informações coletadas durante as visitas.", "is_correct": false, "position": 3},
+                {"body": "Atua com famílias e comunidade, desenvolvendo ações de promoção, prevenção e acompanhamento.", "is_correct": true, "position": 4},
+                {"body": "Pode definir autonomamente tratamentos para doenças crônicas.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Analise as proposições: I. O ACS mantém contato direto com famílias do território. II. O ACS pode identificar situações que demandem atenção da equipe. III. O ACS realiza autonomamente diagnóstico e prescrição. Assinale a alternativa correta.",
+              "explanation": "Resposta: A. As proposições I e II estão de acordo com o trabalho do ACS; a III extrapola suas atribuições. Questão adaptada de situações recorrentes da IGEDUC sobre atribuições e limites profissionais.",
+              "options": [
+                {"body": "I e II apenas.", "is_correct": true, "position": 1},
+                {"body": "I e III apenas.", "is_correct": false, "position": 2},
+                {"body": "II e III apenas.", "is_correct": false, "position": 3},
+                {"body": "I, II e III.", "is_correct": false, "position": 4},
+                {"body": "III apenas.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Ao perceber uma situação de vulnerabilidade social que pode interferir na saúde de uma família, a atuação mais adequada do ACS é:",
+              "explanation": "Resposta: C. O conhecimento próximo do território permite identificar vulnerabilidades e levar a informação à equipe, contribuindo para o planejamento e acompanhamento. Não cabe ao ACS resolver sozinho a situação complexa.",
+              "options": [
+                {"body": "Ignorar a situação por não ser uma doença diagnosticada.", "is_correct": false, "position": 1},
+                {"body": "Manter a informação apenas com o ACS para evitar exposição à equipe.", "is_correct": false, "position": 2},
+                {"body": "Registrar/compartilhar a situação pelos fluxos de trabalho e articular o acompanhamento com a equipe.", "is_correct": true, "position": 3},
+                {"body": "Aplicar sanção administrativa à família.", "is_correct": false, "position": 4},
+                {"body": "Definir sozinho benefício social para a família.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Em uma questão de prova, qual afirmação representa uma confusão típica entre a função do ACS e a de um profissional clínico?",
+              "explanation": "Resposta: E. Prescrever medicamento é uma atribuição clínica que não decorre automaticamente da função do ACS. A banca pode explorar justamente a troca entre orientar/acompanhamento e prescrever/diagnosticar. Questão adaptada.",
+              "options": [
+                {"body": "Realizar visita domiciliar.", "is_correct": false, "position": 1},
+                {"body": "Participar de ações educativas.", "is_correct": false, "position": 2},
+                {"body": "Identificar risco no território.", "is_correct": false, "position": 3},
+                {"body": "Acompanhar famílias de sua área de atuação.", "is_correct": false, "position": 4},
+                {"body": "Prescrever medicamentos por decisão própria.", "is_correct": true, "position": 5}
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula 02 — Visita domiciliar, vínculo e acompanhamento das famílias",
+          "position": 2,
+          "content_markdown": "# Aula 02 — Visita domiciliar, vínculo e acompanhamento das famílias\n\nA visita domiciliar é uma das expressões mais visíveis do trabalho do ACS no território. Ela não deve ser reduzida a uma simples coleta mecânica de dados. A visita pode envolver escuta, observação das condições de vida, orientação de saúde, identificação de riscos, acompanhamento de situações prioritárias e comunicação com a equipe.\n\n## Preparação da visita\n\nO planejamento considera as famílias acompanhadas, prioridades definidas pela equipe, mudanças no território e situações que necessitem de acompanhamento. A organização do trabalho deve buscar continuidade e não apenas visitas aleatórias.\n\n## Durante a visita\n\nO ACS deve estabelecer comunicação respeitosa, observar aspectos relevantes para a saúde, orientar conforme suas atribuições e registrar as informações necessárias. A abordagem deve respeitar a realidade da família e a organização do serviço.\n\n## Vínculo e respeito\n\nO vínculo não significa invadir a privacidade da família nem transformar a visita em fiscalização. O trabalho deve ser orientador, ético e articulado com a equipe. Uma família pode apresentar resistência; isso não autoriza o ACS a ameaçá-la ou inventar sanções.\n\n### ATENÇÃO PARA A PROVA\nA IGEDUC pode descrever uma família que resiste à visita e pedir a conduta mais adequada. A alternativa correta tende a combinar respeito, orientação e continuidade do acompanhamento.\n\n### PEGADINHA DA BANCA\nVisita domiciliar não é sinônimo de “coleta de dados apenas”. Também não significa que o ACS possa obrigar a família a aceitar qualquer procedimento.\n\n### DECORAÇÃO ESSENCIAL\nVisita = vínculo + observação + orientação + identificação de necessidades + registro + articulação com a equipe.\n\nFontes-base: Edital nº 001/2026 de Trindade-PE; atribuições legais do ACS; APS/SUS.",
+          "questions": [
+            {
+              "statement": "Uma família demonstra resistência em receber orientações durante uma visita domiciliar. Qual conduta é mais adequada?",
+              "explanation": "Resposta: B. O profissional deve respeitar a família, orientar de forma adequada e buscar manter o acompanhamento, acionando a equipe quando a situação exigir. Não cabe afirmar que a visita gera punição administrativa.",
+              "options": [
+                {"body": "Ameaçar a família com sanções se houver nova recusa.", "is_correct": false, "position": 1},
+                {"body": "Respeitar a realidade da família, orientar dentro das atribuições e manter o acompanhamento conforme o trabalho da equipe.", "is_correct": true, "position": 2},
+                {"body": "Encerrar definitivamente o acompanhamento daquela família.", "is_correct": false, "position": 3},
+                {"body": "Realizar diagnóstico clínico durante a visita para convencer os moradores.", "is_correct": false, "position": 4},
+                {"body": "Registrar a recusa como falta administrativa automaticamente.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Em relação à visita domiciliar, assinale a alternativa incorreta.",
+              "explanation": "Resposta: D. A visita não se limita à coleta de dados; ela pode envolver orientação, acompanhamento, identificação de riscos e comunicação com a equipe.",
+              "options": [
+                {"body": "Pode apoiar o acompanhamento contínuo de famílias.", "is_correct": false, "position": 1},
+                {"body": "Pode permitir a identificação de situações de risco.", "is_correct": false, "position": 2},
+                {"body": "Pode contribuir para orientar ações da equipe.", "is_correct": false, "position": 3},
+                {"body": "Deve ser realizada exclusivamente para coletar dados, sem orientação ou vínculo.", "is_correct": true, "position": 4},
+                {"body": "Deve respeitar a realidade e a dignidade das pessoas acompanhadas.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Durante uma visita, o ACS observa que um idoso vive sozinho e apresenta dificuldade importante para organizar sua rotina de cuidados. Qual conduta é mais adequada?",
+              "explanation": "Resposta: C. A observação de uma situação de fragilidade ou vulnerabilidade deve ser considerada no acompanhamento e comunicada à equipe para avaliação e planejamento das ações necessárias. O ACS não assume sozinho todas as tarefas do idoso.",
+              "options": [
+                {"body": "Assumir integralmente as tarefas domésticas do idoso.", "is_correct": false, "position": 1},
+                {"body": "Ignorar a situação porque não houve diagnóstico médico.", "is_correct": false, "position": 2},
+                {"body": "Registrar/acompanhar a situação e articular a avaliação com a equipe de saúde.", "is_correct": true, "position": 3},
+                {"body": "Indicar internação por decisão própria.", "is_correct": false, "position": 4},
+                {"body": "Prescrever medicamentos para melhorar a autonomia.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "O vínculo entre ACS e comunidade é importante porque:",
+              "explanation": "Resposta: A. O vínculo favorece comunicação, confiança, identificação de necessidades e integração entre população e serviço de saúde.",
+              "options": [
+                {"body": "Facilita a comunicação entre população e equipe e melhora a compreensão das necessidades do território.", "is_correct": true, "position": 1},
+                {"body": "Permite que o ACS substitua a equipe clínica.", "is_correct": false, "position": 2},
+                {"body": "Autoriza o ACS a determinar tratamentos individuais.", "is_correct": false, "position": 3},
+                {"body": "Dispensa registros das informações coletadas.", "is_correct": false, "position": 4},
+                {"body": "Transforma toda visita em fiscalização obrigatória.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Uma visita domiciliar bem organizada deve considerar prioritariamente:",
+              "explanation": "Resposta: E. O planejamento deve considerar prioridades, acompanhamento das famílias, características do território e ações definidas pela equipe. Questão adaptada.",
+              "options": [
+                {"body": "Somente a preferência pessoal do ACS.", "is_correct": false, "position": 1},
+                {"body": "Apenas as famílias com maior renda.", "is_correct": false, "position": 2},
+                {"body": "Somente situações de urgência hospitalar.", "is_correct": false, "position": 3},
+                {"body": "Exclusivamente o número de casas visitadas por dia, sem considerar prioridades.", "is_correct": false, "position": 4},
+                {"body": "As prioridades do território e o acompanhamento planejado com a equipe.", "is_correct": true, "position": 5}
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Aula 03 — Cadastramento, atualização e conhecimento do território",
+          "position": 3,
+          "content_markdown": "# Aula 03 — Cadastramento, atualização e conhecimento do território\n\nO cadastramento é uma ferramenta essencial para conhecer quem vive no território e quais características podem influenciar suas condições de saúde. O cadastro não é uma tarefa encerrada no primeiro contato: mudanças de endereço, composição familiar, nascimento, óbito e outras alterações exigem atualização das informações segundo os fluxos do serviço.\n\n## O que o cadastro permite\n\nO cadastro contribui para produzir um diagnóstico da realidade local e apoiar o planejamento. Quanto melhor a informação disponível, maior a capacidade da equipe de reconhecer necessidades, prioridades e situações de vulnerabilidade.\n\n## Atualização contínua\n\nO território muda. Famílias chegam e saem, pessoas mudam de domicílio, novas situações aparecem e outras deixam de existir. Por isso, o cadastro precisa ser mantido atualizado.\n\n## Território não é apenas mapa\n\nTerritorialização envolve conhecer características sociais, culturais, ambientais e sanitárias da população. Limites geográficos são importantes, mas não explicam sozinhos as necessidades de saúde.\n\n### ATENÇÃO PARA A PROVA\nQuestões podem trocar “territorialização” por uma ideia puramente geográfica. A compreensão correta é mais ampla: conhecer o território para orientar o planejamento das ações.\n\n### PEGADINHA DA BANCA\nCadastramento não é um ato único e definitivo. Também não deve ser confundido com simples contagem de casas.\n\n### COMO A IGEDUC PODE COBRAR\nÉ comum a banca usar afirmativas V/F sobre atualização cadastral, mudanças no território e participação do ACS no planejamento.\n\n### DECORAÇÃO ESSENCIAL\nCadastro = conhecer + registrar + atualizar + acompanhar.\nTerritório = espaço geográfico + pessoas + condições sociais + ambiente + necessidades de saúde.\n\nFontes-base: Edital nº 001/2026 de Trindade-PE; princípios de territorialização e cadastramento na APS; referências legais e operacionais do ACS.",
+          "questions": [
+            {
+              "statement": "Sobre o cadastramento das famílias e indivíduos, assinale a alternativa correta.",
+              "explanation": "Resposta: C. O cadastro serve para conhecer a população e apoiar um diagnóstico da realidade de saúde, devendo ser mantido atualizado conforme as mudanças identificadas no território. Questão adaptada de cobrança recente da IGEDUC sobre cadastramento.",
+              "options": [
+                {"body": "É feito uma única vez e nunca precisa ser revisado.", "is_correct": false, "position": 1},
+                {"body": "Tem finalidade exclusivamente administrativa e não interfere no planejamento.", "is_correct": false, "position": 2},
+                {"body": "Ajuda a conhecer a população e deve ser atualizado diante das mudanças no território.", "is_correct": true, "position": 3},
+                {"body": "Não pode ser realizado durante a visita domiciliar.", "is_correct": false, "position": 4},
+                {"body": "Deve registrar apenas a quantidade de moradores, sem outras informações pertinentes.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Analise: I. O território pode apresentar mudanças na composição das famílias. II. O cadastramento precisa acompanhar essas mudanças. III. A atualização cadastral é incompatível com o trabalho domiciliar. Assinale a sequência correta.",
+              "explanation": "Resposta: A. I e II são verdadeiras; III é falsa. A atualização é justamente uma atividade compatível com o conhecimento próximo do território. Questão adaptada.",
+              "options": [
+                {"body": "V, V, F.", "is_correct": true, "position": 1},
+                {"body": "V, F, V.", "is_correct": false, "position": 2},
+                {"body": "F, V, V.", "is_correct": false, "position": 3},
+                {"body": "F, F, V.", "is_correct": false, "position": 4},
+                {"body": "V, F, F.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "A territorialização contribui para o trabalho da equipe porque:",
+              "explanation": "Resposta: D. A territorialização permite reconhecer características sociais, ambientais e sanitárias e identificar riscos, vulnerabilidades e prioridades para o planejamento. Questão adaptada de cobrança recente da IGEDUC.",
+              "options": [
+                {"body": "Considera apenas os limites formais dos bairros.", "is_correct": false, "position": 1},
+                {"body": "É uma tarefa exclusiva da administração municipal.", "is_correct": false, "position": 2},
+                {"body": "Serve apenas para produzir mapas sem relação com o cuidado.", "is_correct": false, "position": 3},
+                {"body": "Ajuda a compreender o território, identificar necessidades e orientar o planejamento das ações.", "is_correct": true, "position": 4},
+                {"body": "Elimina a necessidade de acompanhar as famílias ao longo do tempo.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Uma família mudou de endereço dentro da área de atuação. Qual é a implicação mais adequada para o trabalho do ACS?",
+              "explanation": "Resposta: B. A mudança modifica a informação territorial e deve ser refletida no cadastro conforme os procedimentos do serviço, mantendo o acompanhamento atualizado.",
+              "options": [
+                {"body": "Nenhuma, porque o cadastro é imutável.", "is_correct": false, "position": 1},
+                {"body": "A situação deve gerar atualização das informações cadastrais de acordo com o fluxo da equipe.", "is_correct": true, "position": 2},
+                {"body": "A família deve ser retirada definitivamente do acompanhamento.", "is_correct": false, "position": 3},
+                {"body": "O ACS deve criar um novo diagnóstico clínico para cada mudança de endereço.", "is_correct": false, "position": 4},
+                {"body": "A mudança só importa se houver internação hospitalar.", "is_correct": false, "position": 5}
+              ]
+            },
+            {
+              "statement": "Qual associação representa melhor o uso do cadastro no planejamento da Atenção Primária?",
+              "explanation": "Resposta: E. Os dados cadastrais ajudam a conhecer a população e identificar necessidades, apoiando a definição de prioridades e ações pela equipe.",
+              "options": [
+                {"body": "Cadastro → cobrança financeira das famílias.", "is_correct": false, "position": 1},
+                {"body": "Cadastro → substituição de consultas clínicas.", "is_correct": false, "position": 2},
+                {"body": "Cadastro → autorização automática de tratamentos.", "is_correct": false, "position": 3},
+                {"body": "Cadastro → eliminação das visitas domiciliares.", "is_correct": false, "position": 4},
+                {"body": "Cadastro → conhecimento da população → identificação de necessidades → planejamento das ações.", "is_correct": true, "position": 5}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
