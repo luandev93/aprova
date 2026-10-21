@@ -1,0 +1,1326 @@
+{
+  "schema_version": 3,
+  "course": {
+    "title": "PMPE QOM — Checkpoint parcial IBFC063",
+    "slug": "pmpe-qom-clinica-geral-2026-incremental-063",
+    "description": "Vinte e três anteriores IBFC em elaboração; checkpoint parcial do próximo lote de100.",
+    "is_published": false
+  },
+  "subjects": [
+    {
+      "title": "Gestão de Saúde",
+      "position": 1,
+      "topics": [
+        {
+          "key": "GS-13",
+          "title": "Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-13-COMPLEMENTAR",
+          "parent_key": "GS-13",
+          "title": "Complementar: Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 2,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-20",
+          "title": "Gestão de projetos em saúde",
+          "position": 3,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-20-COMPLEMENTAR",
+          "parent_key": "GS-20",
+          "title": "Complementar: Gestão de projetos em saúde",
+          "position": 4,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-18",
+          "title": "Gestão de materiais, suprimentos, estoques e logística aplicada aos serviços de saúde",
+          "position": 5,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-18-COMPLEMENTAR",
+          "parent_key": "GS-18",
+          "title": "Complementar: Gestão de materiais, suprimentos, estoques e logística aplicada aos serviços de saúde",
+          "position": 6,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-22",
+          "title": "Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 7,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-22-COMPLEMENTAR",
+          "parent_key": "GS-22",
+          "title": "Complementar: Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 8,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-08",
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 9,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-08-COMPLEMENTAR",
+          "parent_key": "GS-08",
+          "title": "Complementar: Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 10,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-21",
+          "title": "Gestão de custos em saúde",
+          "position": 11,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Complementar — Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 1,
+          "topic_keys": [
+            "GS-13-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Analise as afirmativas abaixo e assinale a alternativa correta. I. Taylorismo é o sistema de produção baseado na organização racional do trabalho e na remuneração das pessoas pelo resultado obtido, para conseguir o máximo de produção, com alta qualidade e no tempo mínimo. II. O administrador enfocado por Taylor é o administrador da produção. Taylor acreditava na identidade de interesses de empregadores e empregados, a partir do aumento da eficiência da produção, para obter a prosperidade de ambos. III. Para Taylor o administrador deve concentrar-se na fixação de metas, na melhoria dos processos e na cooperação entre os operários. O administrador tem a responsabilidade de desenvolver seu pessoal e de premiá-lo por bons resultados.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o conjunto aceito no gabarito. A administração científica associa estudo e racionalização das tarefas, seleção e desenvolvimento do trabalhador, cooperação e incentivo ao desempenho. São descrições históricas dessa escola; não prescrevem subordinar o cuidado clínico à produção.\n\nA) I é compatível com o estudo racional do trabalho, mas II e III também integram a descrição histórica cobrada. [Fonte: SRC-245; Teorias da Administração II, Unidade2, Administração Científica, PDFpp33–38]\nB) II expressa o foco de Taylor na produção e na prosperidade vinculada à eficiência; não é a única afirmativa admitida. [Fonte: SRC-245; Teorias da Administração II, Unidade2, Administração Científica, PDFpp33–38]\nC) I e III não esgotam o conjunto: II também foi considerada correta pela banca. [Fonte: SRC-245; Teorias da Administração II, Unidade2, Administração Científica, PDFpp33–38]\nD) Reúne as três afirmativas sobre racionalização, convergência de interesses e papel da gerência. [Fonte: SRC-245; Teorias da Administração II, Unidade2, Administração Científica, PDFpp33–38]\nE) II e III estão incluídas, porém a exclusão de I torna o conjunto incompleto. [Fonte: SRC-245; Teorias da Administração II, Unidade2, Administração Científica, PDFpp33–38]\n\nRessalva: A alta qualidade não decorre automaticamente da aceleração produtiva; aplicação a serviços de saúde é complementar e exige juízo crítico. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Apenas a afirmativa I está correta",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa II está correta",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas as afirmativas I e III estão corretas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "As afirmativas I, II e III estão corretas",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Apenas as afirmativas II e III estão corretas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q031",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-238 p.7/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "A Escola Clássica teve várias abordagens, devendo-se a pioneira ao engenheiro francês Henri Fayol. A ênfase da teoria clássica é a estrutura organizacional e as funções do administrador. Fayol enumera 14 princípios de organização. ______ diz que mudanças nas atribuições dos empregados são necessárias, mas, se ocorrerem com frequência excessiva, prejudicam o moral e a eficiência. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA corresponde à estabilidade do pessoal. Fayol destaca a preservação de trabalhadores qualificados; transferências excessivas dificultam aprendizagem e continuidade. Isso não significa estabilidade jurídica do servidor nem proibição de mudanças necessárias.\n\nA) É o princípio relacionado à permanência e ao aproveitamento da experiência do pessoal. [Fonte: SRC-245; Teorias da Administração II, quadro dos14 princípios de Fayol, PDFpp41–42]\nB) Cadeia escalar trata da linha de autoridade entre os níveis, não da frequência de mudanças de atribuições. [Fonte: SRC-245; Teorias da Administração II, quadro dos14 princípios de Fayol, PDFpp41–42]\nC) Unidade de comando trata de receber ordens de um superior. [Fonte: SRC-245; Teorias da Administração II, quadro dos14 princípios de Fayol, PDFpp41–42]\nD) Unidade de direção reúne esforços orientados ao mesmo objetivo; não é a permanência do trabalhador. [Fonte: SRC-245; Teorias da Administração II, quadro dos14 princípios de Fayol, PDFpp41–42]\nE) Autoridade e responsabilidade devem corresponder, mas esse não é o princípio descrito na lacuna. [Fonte: SRC-245; Teorias da Administração II, quadro dos14 princípios de Fayol, PDFpp41–42]\n\nRessalva: Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Princípio da estabilidade do pessoal",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Princípio da cadeia escalar",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Princípio da unidade de comando",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Princípio da unidade de direção",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Princípio da responsabilidade",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q032",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-238 p.7/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Max Weber diz que uma burocracia deve ter as características que estão relacionadas nas alternativas a seguir. Assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nO comando pede a incorreta: E. Na burocracia racional, o cargo e seus meios não são propriedade pessoal de quem administra. Normas, competências e hierarquia caracterizam o modelo; sua existência não garante ausência de disfunções burocráticas.\n\nA) Continuidade dos cargos e normas formais são compatíveis com a organização burocrática. [Fonte: SRC-245; Teorias da Administração II, Modelo Burocrático, PDFpp51–54]\nB) Divisão racional de trabalho e competências delimitadas são características do modelo. [Fonte: SRC-245; Teorias da Administração II, Modelo Burocrático, PDFpp51–54]\nC) A hierarquia ordena cargos e relações de autoridade. [Fonte: SRC-245; Teorias da Administração II, Modelo Burocrático, PDFpp51–54]\nD) A formalização de regras e comunicações faz parte do modelo burocrático. [Fonte: SRC-245; Teorias da Administração II, Modelo Burocrático, PDFpp51–54]\nE) Confundir propriedade e administração contraria a separação entre cargo, patrimônio institucional e esfera pessoal. [Fonte: SRC-245; Teorias da Administração II, Modelo Burocrático, PDFpp51–54]\n\nRessalva: Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Organização contínua de cargos, limitados por normas escritas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Divisão do trabalho bem definida e sistemática, com áreas específicas de competência",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Cargos organizados segundo o princípio hierárquico",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Regras e normas técnicas claramente definidas por escrito",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "União de propriedade e administração",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q033",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-238 p.7/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "O modelo ______ é adequado a situações estáveis. Cada indivíduo desempenha atividades precisamente definidas que lhe são atribuídas. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB identifica a organização mecânica ou mecanicista, associada no modelo contingencial a condições relativamente estáveis e papéis mais definidos. A adequação depende do ambiente; não se conclui que esse seja o melhor modelo para todo hospital.\n\nA) O modelo orgânico é mais flexível e associado a ambientes de mudança. [Fonte: SRC-245; Teorias da Administração II, Teoria Contingencial/Burns e Stalker, PDFpp88–89]\nB) É a associação entre estabilidade ambiental e estrutura mecanicista apresentada por Burns e Stalker. [Fonte: SRC-245; Teorias da Administração II, Teoria Contingencial/Burns e Stalker, PDFpp88–89]\nC) Cêntrico não é o polo da comparação mecanicista/orgânica descrita. [Fonte: SRC-245; Teorias da Administração II, Teoria Contingencial/Burns e Stalker, PDFpp88–89]\nD) Periférico não designa o modelo correspondente à estabilidade ambiental nessa comparação. [Fonte: SRC-245; Teorias da Administração II, Teoria Contingencial/Burns e Stalker, PDFpp88–89]\nE) Linear descreve outra classificação de estrutura; não é o termo da dicotomia ambiental cobrada. [Fonte: SRC-245; Teorias da Administração II, Teoria Contingencial/Burns e Stalker, PDFpp88–89]\n\nRessalva: Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "orgânico",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "mecânico",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "cêntrico",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "periférico",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "linear",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q034",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-238 p.8/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Sobre liderança e poder, analise afirmativas abaixo. I. O poder legitimo é o conferido pela posição ocupada na organização. Inclui, quase sempre, dois poderes que o complementam: o poder de recompensa e o coercitivo ou de punição, instrumentos para o exercício do poder legitimo. II. O poder referente que é a influência exercida pelo líder em virtude da afeição e do respeito que as pessoas têm por ele, em função das suas qualidades como seu caráter, a força de sua personalidade, sua coragem, sua capacidade de agir e sua ousadia. III. O poder do saber, baseado nos conhecimentos que a pessoa tem. Inclui os conhecimentos técnicos, a experiência e o poder da informação. Assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é o conjunto histórico aceito: legitimidade deriva da posição, referência da identificação com o líder, e saber de conhecimentos e experiência. Bases de poder podem coexistir, mas recompensa e coerção são categorias distinguíveis, não componentes logicamente inseparáveis do poder legítimo.\n\nA) I e II integram o conjunto, mas III também descreve influência baseada no saber. [Fonte: SRC-246; Teorias da Administração I, Delegação e poder/French e Raven, PDFpp119–120]\nB) II descreve identificação e respeito; a opção omite I e III. [Fonte: SRC-246; Teorias da Administração I, Delegação e poder/French e Raven, PDFpp119–120]\nC) Reúne as três descrições consideradas corretas no gabarito. [Fonte: SRC-246; Teorias da Administração I, Delegação e poder/French e Raven, PDFpp119–120]\nD) I não é a única afirmação aceita; referência e saber também são bases de influência. [Fonte: SRC-246; Teorias da Administração I, Delegação e poder/French e Raven, PDFpp119–120]\nE) III caracteriza o saber, mas não exclui as outras duas descrições. [Fonte: SRC-246; Teorias da Administração I, Delegação e poder/French e Raven, PDFpp119–120]\n\nRessalva: A fonte distingue poder técnico e controle da informação. O item os reúne em poder do saber; revisar nomenclatura e a frase inclui quase sempre em I. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Apenas as afirmativas I e II estão corretas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa II está correta",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "As afirmativas I, II e III estão corretas",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Apenas a afirmativa I está correta",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa III está correta",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q035",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-238 p.8/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Sobre o conceito de cultura organizacional, analise as afirmativas abaixo. I. Crenças, costumes, sistemas de valores, normas de comportamento e formas de fazer negócios, que são peculiares a cada empresa, que definem um padrão geral para as atividades, decisões e ações da empresa e descrevem os padrões explícitos e implícitos de comportamento e as emoções que caracterizam a vida na organização. II. Conjunto de crenças e atitudes da organização em relação a: importância das pessoas; disponibilidade dos administradores; aceitação do não conformismo; clareza dos padrões; empenho em relação ao treinamento e desenvolvimento das pessoas; intimidade; valores éticos e morais; competição interna; orientação para o mercado ou a produção; comunicação interna; capacidade de ação e de adaptação às mudanças externas. III. Um padrão de suposições e valores básicos − inventados, descobertos, ou desenvolvidos por determinado grupo, à medida que ele aprende a lidar com seus problemas de adaptação externa e integração interna − que funcionaram suficientemente bem para serem considerados válidos e, portanto, para serem ensinados aos novos membros como o modo correto de perceber, pensar e sentir em relação a esses problemas. Estão corretas as afirmativas:",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA reúne três formulações compatíveis com cultura organizacional: valores e crenças compartilhados, atitudes institucionalizadas e pressupostos aprendidos pelo grupo. Cultura é mais duradoura e profunda que uma medição momentânea de satisfação.\n\nA) As três descrições integram dimensões da cultura, inclusive aprendizagem e transmissão aos novos membros. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Cultura Organizacional, PDFpp60–62]\nB) I e II são pertinentes, mas III também expressa a aprendizagem coletiva do grupo. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Cultura Organizacional, PDFpp60–62]\nC) I é válida como descrição ampla, porém não exclui II e III. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Cultura Organizacional, PDFpp60–62]\nD) II descreve valores e atitudes, mas o conjunto não se limita a ela. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Cultura Organizacional, PDFpp60–62]\nE) III é compatível com a formulação de Schein, sem invalidar as outras descrições. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Cultura Organizacional, PDFpp60–62]\n\nRessalva: Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "I, II e III",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "I e II apenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "I apenas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "II apenas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "III apenas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q036",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-238 p.8/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "O clima organizacional reflete o grau de satisfação do pessoal com o ambiente interno da empresa. A esse respeito, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a opção destoante no conjunto: desenho dos processos do cliente é um instrumento ou objeto de gestão de processos; as demais opções descrevem atitudes e relações ligadas à experiência das pessoas no trabalho. Processos podem influenciar o clima, mas não se tornam por isso sinônimos dele.\n\nA) Motivação é influenciada pela percepção do ambiente e integra a discussão sobre clima. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Clima Organizacional, PDFpp62–64]\nB) Lealdade pode expressar vínculo e comprometimento com a organização. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Clima Organizacional, PDFpp62–64]\nC) Identificação com a instituição está ligada à percepção e às atitudes das pessoas no trabalho. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Clima Organizacional, PDFpp62–64]\nD) Colaboração descreve relações interpessoais relevantes para o clima. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Clima Organizacional, PDFpp62–64]\nE) O desenho de processos é uma atividade de gestão; não corresponde ao tipo de atitude ou relação enumerado nas outras opções. [Fonte: SRC-247; Enap, Gestão de Pessoas: fundamentos e tendências, Clima Organizacional, PDFpp62–64]\n\nRessalva: Não inferir que desenho de processos seja incapaz de influenciar satisfação; o contraste é conceitual no conjunto de opções. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Motivação",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Lealdade",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Identificação com a empresa",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Colaboração entre as pessoas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Desenho dos processos do cliente",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q037",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-238 p.8/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "O recrutamento e seleção de pessoal tem sido considerado como a “porta de entrada” do futuro trabalhador na empresa. É o primeiro contato do candidato com a instituição. Sobre o recrutamento e seleção de pessoal na área de enfermagem, assinale a alternativa correta:",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC reproduz uma crítica presente no texto didático: práticas de recrutamento podem privilegiar a instituição e negligenciar o desenvolvimento do trabalhador. A crítica descreve uma situação discutida pela fonte; não recomenda desconsiderar o indivíduo nem demonstra que toda instituição age assim.\n\nA) O texto critica a visão estática e exige adequação a mudanças e às competências necessárias. [Fonte: SRC-254; UFJF, Aula8, seção2.2, PDFpp5–6]\nB) A seleção precisa de pessoas capacitadas com conhecimento do cargo; pertencer ao RH, isoladamente, não basta. [Fonte: SRC-254; UFJF, Aula8, seção2.2, PDFpp5–6]\nC) É a crítica descrita na seção sobre recrutamento, e não uma recomendação normativa para negligenciar pessoas. [Fonte: SRC-254; UFJF, Aula8, seção2.2, PDFpp5–6]\nD) A fonte defende a participação de quem conhece o serviço de enfermagem no processo de seleção da equipe. [Fonte: SRC-254; UFJF, Aula8, seção2.2, PDFpp5–6]\nE) O perfil deve acompanhar mudanças nas necessidades do trabalho; a imutabilidade proposta é incorreta. [Fonte: SRC-254; UFJF, Aula8, seção2.2, PDFpp5–6]\n\nRessalva: Enfermagem é o contexto de origem; reaproveitamento para gestão de pessoas é complementar. Não transferir atribuições profissionais ao médico nem tratar a crítica como prevalência atual medida. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "A seleção de pessoal é um processo estático que busca encontrar a pessoa certa para o lugar certo, sem considerar as mudanças constantes no ambiente organizacional",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O processo de recrutamento e seleção deve ser conduzido apenas por profissionais da área de recursos humanos, independentemente de seu conhecimento sobre o cargo ou função a ser preenchido",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Verifica-se ainda que as abordagens dos processos de recrutamento ainda se pautam no enfoque das necessidades da empresa desconsiderando o indivíduo. As empresas buscam encontrar pessoas talentosas, porém negligenciam no desenvolvimento dos potenciais",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "A participação do enfermeiro nos processos seletivos do pessoal de enfermagem é considerada desnecessária, uma vez que as informações necessárias podem ser obtidas pelos departamentos de pessoal",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A descrição do perfil de candidato necessário ao cargo deve ser estática e raramente modificada, para garantir a estabilidade no processo de recrutamento",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q041",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_194.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-240 p.9/SRC-233 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Gestão de projetos em saúde",
+          "position": 2,
+          "topic_keys": [
+            "GS-20-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Os projetos contemporâneos apresentam-se em muitas formas e tamanhos. Alguns são de curta duração, empreendimentos baratos que duram apenas alguns dias e necessitam de recursos mínimos. Há projetos que precisam ser executados em poucas horas ou não farão sentido. Mas continuam tendo características comuns. Assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nO erro solicitado é B: um projeto necessita de objetivos delimitados, e não sempre gerais. Temporalidade e resultado singular distinguem projetos de operações contínuas. Independência não significa isolamento de outros projetos ou ausência de dependências.\n\nA) A independência pode indicar empreendimento delimitado, mas não impede vínculos com programas e portfólios. [Fonte: SRC-248, SRC-249; PMI, What is a Project, definição; Strategic alignment, seções2–3]\nB) A expressão sempre gerais é incompatível com definir entregas e objetivos específicos do projeto. [Fonte: SRC-248, SRC-249; PMI, What is a Project, definição; Strategic alignment, seções2–3]\nC) Temporalidade faz parte da definição de projeto; duração limitada não significa necessariamente curta. [Fonte: SRC-248, SRC-249; PMI, What is a Project, definição; Strategic alignment, seções2–3]\nD) Criar produto, serviço ou resultado singular caracteriza o projeto. [Fonte: SRC-248, SRC-249; PMI, What is a Project, definição; Strategic alignment, seções2–3]\nE) O projeto pode ter arranjos de gestão próprios; isso não exige departamento autônomo em todos os casos. [Fonte: SRC-248, SRC-249; PMI, What is a Project, definição; Strategic alignment, seções2–3]\n\nRessalva: A/E usam formulações amplas que dependem do arranjo organizacional; revisar o alcance antes de validar todas as alternativas. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "são empreendimentos independentes",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "possuem propósito e objetivos sempre gerais",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "têm duração limitada",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "entregam um resultado único",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "têm administração e estrutura administrativa próprias",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q039",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-238 p.8/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-20-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Projetos se desenvolvem em organizações que têm estrutura organizacional preparada para sua execução. Sobre essas estruturas, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a incorreta no conjunto histórico. Funcional, projetizada e matricial são formas de organizar autoridade e equipes; combinações híbridas também são possíveis. Qualidade é uma responsabilidade e um sistema de gestão, não o nome de uma dessas estruturas de autoridade.\n\nA) A estrutura funcional distribui pessoas por especialidade e pode abrigar projetos. [Fonte: SRC-249; PMI, Strategic alignment of project management organizational structure, seção3]\nB) Na projetizada, o gerente do projeto concentra a autoridade sobre a equipe do projeto. [Fonte: SRC-249; PMI, Strategic alignment of project management organizational structure, seção3]\nC) A matricial combina relações funcionais e de projeto, com diferentes graus de autoridade. [Fonte: SRC-249; PMI, Strategic alignment of project management organizational structure, seção3]\nD) Híbridos combinam características de estruturas; o termo é admitido nesse contexto. [Fonte: SRC-249; PMI, Strategic alignment of project management organizational structure, seção3]\nE) Estrutura de qualidade não é uma categoria equivalente às formas organizacionais enumeradas. [Fonte: SRC-249; PMI, Strategic alignment of project management organizational structure, seção3]\n\nRessalva: Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Estrutura funcional",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Estrutura projetizada",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Estrutura matricial",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Estrutura híbrida",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Estrutura de qualidade",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q041",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-238 p.9/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-20-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Gestão de materiais, suprimentos, estoques e logística aplicada aos serviços de saúde",
+          "position": 3,
+          "topic_keys": [
+            "GS-18-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Sobre gestão de materiais, analise as afirmativas abaixo. I. Todos os materiais precisam ser adequadamente administrados. Suas quantidades devem ser planejadas e controladas para que não haja faltas que paralisem a produção, nem excessos que elevem os custos operacionais desnecessariamente. II. Gestão de Materiais consiste em ter os materiais necessários na quantidade certa, no local certo e no tempo certo à disposição dos órgãos que compõem o processo produtivo da empresa. III. Na prática, utilizam-se indistintamente vários termos para gestão de materiais – como suprimentos, fornecimento, abastecimento, logística etc. Assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é o gabarito histórico: planejamento e controle de materiais procuram evitar falta e excesso e assegurar disponibilidade. No hospital, isso exige considerar consumo, reposição, validade e condições de armazenamento. Logística e gestão de materiais são campos relacionados; seus termos não são rigorosamente sinônimos em qualquer modelo.\n\nA) Reúne I e II, sobre planejamento e disponibilidade, e III, aceita como observação de uso corrente de termos pela banca. [Fonte: SRC-258; IN205/1988, itens2.4–2.5 e7, controle e renovação de estoques]\nB) Omite I, que descreve o controle necessário para reduzir faltas e excessos. [Fonte: SRC-258; IN205/1988, itens2.4–2.5 e7, controle e renovação de estoques]\nC) I é pertinente, mas o conjunto histórico também aceita II e III. [Fonte: SRC-258; IN205/1988, itens2.4–2.5 e7, controle e renovação de estoques]\nD) II descreve disponibilidade no local e no momento necessários; não é a única afirmativa aceita. [Fonte: SRC-258; IN205/1988, itens2.4–2.5 e7, controle e renovação de estoques]\nE) III não esgota o conteúdo; planejamento e disponibilidade também fazem parte da gestão. [Fonte: SRC-258; IN205/1988, itens2.4–2.5 e7, controle e renovação de estoques]\n\nRessalva: A norma sustenta planejamento e controle, não a equivalência terminológica absoluta em III; fonte didática adicional pendente. Não transportar automaticamente norma SISG para PMPE. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "As afirmativas I, II e III estão corretas",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Apenas as afirmativas II e III estão corretas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa I está correta",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa II está correta",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa III está correta",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q043",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-238 p.9/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-18-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 4,
+          "topic_keys": [
+            "GS-22-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Em Administração Pública ______ é a capacidade e habilidade administrativa de supervisionar e orientar os recursos humanos, financeiros, tecnológicos, materiais e equipamentos alocados nas atividades das instituições públicas, visando otimizar o processo decisório direcionado ao alcance dos resultados estabelecidos no planejamento anteriormente elaborado. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a expressão escolhida pela banca para direção: orientar pessoas e coordenar recursos na execução do planejamento. Direção se relaciona à liderança; controle acompanha resultados, e planejamento define objetivos e meios. O comentário explica as funções, sem afirmar uma taxonomia universal com esses cinco nomes.\n\nA) Atuação coletiva indica participação de várias pessoas, sem nomear especificamente a função de orientar recursos. [Fonte: SRC-246; Teorias da Administração I, Processo Administrativo Integrado, direção/execução/controle, PDFpp94–100]\nB) Atuação diretiva corresponde, no vocabulário do item, à orientação dos esforços para os resultados planejados. [Fonte: SRC-246; Teorias da Administração I, Processo Administrativo Integrado, direção/execução/controle, PDFpp94–100]\nC) Colaboração descreve cooperação, mas não é a função gerencial especificamente pedida. [Fonte: SRC-246; Teorias da Administração I, Processo Administrativo Integrado, direção/execução/controle, PDFpp94–100]\nD) Controle verifica desempenho e corrige desvios; não se confunde com todo o processo de direção. [Fonte: SRC-246; Teorias da Administração I, Processo Administrativo Integrado, direção/execução/controle, PDFpp94–100]\nE) Planejamento antecede e orienta a execução, enquanto a lacuna descreve direção e orientação dos recursos. [Fonte: SRC-246; Teorias da Administração I, Processo Administrativo Integrado, direção/execução/controle, PDFpp94–100]\n\nRessalva: Fonte confirma funções gerais; nomenclatura exata atuação diretiva da obra usada pela banca ainda pendente. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "atuação coletiva",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "atuação diretiva",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "atuação colaborativa",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "atuação de controle",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "atuação de plano",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q047",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-238 p.9/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-22-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Com base nos princípios constitucionais na Administração Pública, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é o gabarito histórico compatível com a busca de eficiência. O art.37 reúne legalidade, impessoalidade, moralidade, publicidade e eficiência. Eficiência não autoriza violar a lei ou sacrificar a qualidade para obter apenas o menor custo.\n\nA) Interesse próprio não autoriza afastar a lei; moralidade também exige conduta ética na gestão pública. [Fonte: SRC-255; ConstituiçãoFederal, art.37,caput; art.5,XXXIII]\nB) A impessoalidade impede favorecer interesses privados como finalidade da ação; a opção inverte esse sentido. [Fonte: SRC-255; ConstituiçãoFederal, art.37,caput; art.5,XXXIII]\nC) O uso adequado de recursos e a obtenção de resultados são compatíveis com eficiência, observadas legalidade e qualidade. [Fonte: SRC-255; ConstituiçãoFederal, art.37,caput; art.5,XXXIII]\nD) Discricionariedade existe dentro de limites legais, não como dispensa geral de obedecer à lei. [Fonte: SRC-255; ConstituiçãoFederal, art.37,caput; art.5,XXXIII]\nE) A publicidade é orientação de transparência; sigilo depende de hipóteses legais específicas e não define o princípio. [Fonte: SRC-255; ConstituiçãoFederal, art.37,caput; art.5,XXXIII]\n\nRessalva: A Constituição enumera princípios, mas a formulação econômica é interpretação didática. Confrontar eventual alteração até29/09/2026, sem declarar revisão jurídica completa. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O princípio da Moralidade na Administração Pública permite ao administrador afastar-se dos mandamentos da lei quando necessário para atender a interesses próprios",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A Impessoalidade proíbe o administrador de buscar outros objetivos que não sejam de interesse próprio ou de terceiros",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O princípio da Eficiência exige que o administrador utilize os recursos disponíveis de maneira econômica, priorizando a obtenção de benefícios máximos com custos mínimos",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "A Legalidade na Administração Pública permite que o administrador atue de forma discricionária, sem a necessidade de obedecer às leis estabelecidas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A Publicidade, como princípio constitucional, diz respeito à prática de atos administrativos de forma sigilosa, sem divulgação para o conhecimento público",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q044",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_194.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-240 p.10/SRC-233 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-22-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 5,
+          "topic_keys": [
+            "GS-08-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "No contexto do controle de qualidade da água e dos lançamentos de efluentes, assinale a alternativa que apresenta qual dos seguintes parâmetros é comumente utilizado para avaliar a contaminação orgânica da água.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a medida ligada à carga orgânica biodegradável: a DBO representa o oxigênio consumido na decomposição microbiana aeróbia em condições de ensaio. Não é medição direta de microrganismos patogênicos nem prova isolada de potabilidade.\n\nA) pH expressa caráter ácido ou básico e não quantifica a demanda bioquímica de oxigênio. [Fonte: SRC-250; ANA, PortalPNQA, Indicadores/IQA, seçõespH,DBO eTurbidez]\nB) Condutividade reflete condução elétrica associada a íons; não substitui a medida da demanda de oxigênio por degradação orgânica. [Fonte: SRC-250; ANA, PortalPNQA, Indicadores/IQA, seçõespH,DBO eTurbidez]\nC) A DBO é usada para avaliar a demanda de oxigênio associada à decomposição da matéria orgânica. [Fonte: SRC-250; ANA, PortalPNQA, Indicadores/IQA, seçõespH,DBO eTurbidez]\nD) Turbidez indica interferência na passagem da luz por partículas; pode acompanhar poluição, mas não mede especificamente carga orgânica biodegradável. [Fonte: SRC-250; ANA, PortalPNQA, Indicadores/IQA, seçõespH,DBO eTurbidez]\nE) Cloro residual é relacionado ao desinfetante remanescente, não à quantificação específica da carga orgânica por DBO. [Fonte: SRC-250; ANA, PortalPNQA, Indicadores/IQA, seçõespH,DBO eTurbidez]\n\nRessalva: A fonteANA não detalha condutividade e cloro nesta página; completar a documentação específica dessas duas opções. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "pH",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Condutividade elétrica",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Demanda Bioquímica de Oxigênio (DBO)",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Turbidez",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Nível de cloro residual",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q035",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_187.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-239 p.8/SRC-231 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "O Regulamento Sanitário Internacional (RSI) é um instrumento internacional que visa prevenir e controlar a disseminação de doenças transmissíveis em nível global. Ele é administrado por uma agência das Nações Unidas e estabelece diretrizes e regras que os países devem seguir para lidar com ameaças à saúde pública. Sobre o RSI, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE identifica a OMS como organismo relacionado ao RSI. O regulamento organiza capacidades e cooperação para riscos de disseminação internacional; não se limita a países desenvolvidos nem a alimentos. O objeto é mais amplo que doenças transmissíveis em sentido estrito.\n\nA) O alcance do RSI não é restrito a países desenvolvidos. [Fonte: SRC-253; OMS, International Health Regulations, Overview e texto emendado]\nB) Cooperação, comunicação e coordenação internacional são centrais ao instrumento. [Fonte: SRC-253; OMS, International Health Regulations, Overview e texto emendado]\nC) O RSI não se restringe a transmissão alimentar; abrange eventos de saúde pública com potencial internacional. [Fonte: SRC-253; OMS, International Health Regulations, Overview e texto emendado]\nD) O instrumento estabelece obrigações e capacidades nacionais, portanto repercute nas políticas dos Estados Partes. [Fonte: SRC-253; OMS, International Health Regulations, Overview e texto emendado]\nE) A OMS desempenha funções de alerta e coordenação previstas no RSI; é a organização pedida. [Fonte: SRC-253; OMS, International Health Regulations, Overview e texto emendado]\n\nRessalva: Emendas2024 passaram a integrar o texto em2025 com exceções por Estado Parte; conferir versão, aplicabilidade ao Brasil e corte. Não tratar todos os países como juridicamente idênticos. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O RSI é um tratado internacional que apenas se aplica a países desenvolvidos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O RSI não aborda a cooperação entre os países no combate a doenças transmissíveis",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O RSI é um acordo que se concentra exclusivamente em doenças transmitidas por alimentos",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O RSI não tem influência nas políticas de saúde dos países signatários",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O RSI é administrado pela Organização Mundial da Saúde (OMS)",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q037",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_187.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-239 p.8/SRC-231 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gestão de custos em saúde",
+          "position": 6,
+          "topic_keys": [
+            "GS-21"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A gestão financeira é um componente essencial na administração de instituições de saúde no contexto da graduação em Saúde Coletiva. Considerando os conceitos fundamentais de gestão financeira, identifique a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD reúne orçamento e fluxo de caixa como instrumentos de gestão financeira. Origem pública do recurso não elimina restrições, incerteza, necessidade de controle ou de análise de sustentabilidade. Impacto social e viabilidade devem ser examinados conjuntamente.\n\nA) O financiamento público não elimina planejamento; há programação de despesas e limites de recursos. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Planejamento/Controle]\nB) Relevância social não dispensa avaliar recursos necessários e sustentabilidade do projeto. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Planejamento/Controle]\nC) A opção generaliza dispensa de auditoria por porte; a questão não oferece fundamento para essa exclusão. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Planejamento/Controle]\nD) Orçamentos e previsão de pagamentos permitem planejar e acompanhar a utilização dos recursos. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Planejamento/Controle]\nE) Concentrar todo investimento no curto prazo ignora necessidades e custos de continuidade dos serviços. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Planejamento/Controle]\n\nRessalva: A página hospitalar exemplifica fluxo e relatórios; não constitui demonstração integral de regras de auditoria ou de toda análise de investimentos. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O planejamento financeiro em saúde coletiva é irrelevante, uma vez que a maioria dos recursos é proveniente de fontes governamentais fixas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A análise de viabilidade financeira não é necessária em projetos de saúde coletiva, pois o impacto social é o único critério de avaliação",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Em gestão financeira, a auditoria interna é considerada uma prática opcional, sendo realizada apenas em grandes instituições de saúde",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A elaboração de orçamentos detalhados e a previsão de fluxo de caixa são práticas essenciais na gestão financeira em saúde coletiva",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Investimentos em saúde coletiva devem se concentrar apenas em curto prazo, focando em retornos imediatos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q038",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_187.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-239 p.8/SRC-231 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-21"
+              ]
+            },
+            {
+              "statement": "Gerir os recursos de uma empresa hospitalar pode ser um desafio, visto que envolve um sistema peculiarmente complexo. A fim de exemplificar, a aquisição de insumos, pesquisa e formalização de contratos, controle de estoque, folha de pagamentos, repasse médico e relatório gerencial são apenas alguns dos tópicos que fazem parte dessa exaustiva rotina administrativa. Sobre planejamento e sistematização na gestão hospitalar, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE descreve apoio de sistemas e indicadores à decisão financeira. Informação atualizada pode ajudar a identificar desvios; software não garante solvência nem substitui orçamento, fluxo de caixa, pessoas e controles.\n\nA) A incerteza torna o planejamento mais necessário; não demonstra irrelevância de projeções. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Controle, PDFpp98–100]\nB) Higiene e manutenção também integram a sustentação dos serviços; a restrição a assistência e medicamentos é indevida. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Controle, PDFpp98–100]\nC) Digitalizar não elimina programação de pagamentos e controle do fluxo financeiro. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Controle, PDFpp98–100]\nD) Setores interdependem; decisões isoladas podem prejudicar continuidade e recursos do hospital. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Controle, PDFpp98–100]\nE) Painéis podem apoiar acompanhamento e decisões; a redação não deve ser lida como garantia automática de equilíbrio financeiro. [Fonte: SRC-256, SRC-246; HUSM, UEOF, atribuições2–5; Teorias da Administração I, Controle, PDFpp98–100]\n\nRessalva: Fontes sustentam fluxo e uso gerencial da informação; comprovação específica da eficácia de dashboards e da logística citada emB permanece pendente. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O planejamento financeiro não é relevante na gestão hospitalar, pois as variáveis são imprevisíveis, tornando difícil a projeção de impactos econômicos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A logística estratégica na gestão hospitalar envolve apenas a assistência profissional e medicamentosa, sem a necessidade de cuidados com a higienização dos espaços e utensílios",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A previsibilidade financeira na gestão hospitalar é garantida pela digitalização dos dados e informações, tornando desnecessária a manutenção do fluxo de caixa e o controle rígido dos trabalhos no departamento de finanças",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A comunicação integrada na gestão hospitalar não é relevante, pois cada setor pode operar de forma independente, sem a necessidade de alinhamento entre eles",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Softwares de gerenciamento com dashboards e indicadores em tempo real ajudam a garantir a saúde do orçamento e evitar inadimplências",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q046",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_194.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-240 p.10/SRC-233 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-21"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 7,
+          "topic_keys": [
+            "GS-13"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "No contexto da Saúde Coletiva, a Gestão de Pessoas em organizações públicas de saúde desempenha um papel crucial na eficiência e qualidade dos serviços prestados. Considerando as dinâmicas e desafios associados a esta área, assinale a alternativa que melhor descreve um aspecto fundamental da Gestão de Pessoas nessas organizações.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a descrição abrangente: gerir pessoas envolve qualificação, organização do trabalho e acompanhamento das relações institucionais. Recrutamento é uma etapa, e administração de folha ou orçamento não substitui desenvolvimento de equipes.\n\nA) Alocação financeira é dimensão gerencial, mas não define primariamente toda a gestão de pessoas. [Fonte: SRC-254, SRC-247; UFJF, Aula8, PDFpp1–4 e7; Enap, processos de Gestão de Pessoas]\nB) A gestão não termina no ingresso; educação permanente e desenvolvimento precisam de continuidade. [Fonte: SRC-254, SRC-247; UFJF, Aula8, PDFpp1–4 e7; Enap, processos de Gestão de Pessoas]\nC) A redução a rotinas administrativas exclui indevidamente qualificação e desenvolvimento. [Fonte: SRC-254, SRC-247; UFJF, Aula8, PDFpp1–4 e7; Enap, processos de Gestão de Pessoas]\nD) A opção articula formação, organização do trabalho e acompanhamento da equipe. [Fonte: SRC-254, SRC-247; UFJF, Aula8, PDFpp1–4 e7; Enap, processos de Gestão de Pessoas]\nE) As pessoas têm papel estratégico na prestação e na qualidade do cuidado, não marginal. [Fonte: SRC-254, SRC-247; UFJF, Aula8, PDFpp1–4 e7; Enap, processos de Gestão de Pessoas]\n\nRessalva: O acompanhamento contínuo do ambiente também requer instrumentos específicos; não converter o comentário em validação de um método único. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "A Gestão de Pessoas está focada primariamente na alocação de recursos financeiros para a saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Enfatiza principalmente o recrutamento, sem dar muita atenção ao desenvolvimento de competências dos funcionários",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Concentra-se exclusivamente em questões administrativas, sem envolver estratégias de qualificação e treinamento",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Inclui estratégias de qualificação, estruturação da gestão do trabalho, e práticas de monitoramento contínuo do ambiente grupal/institucional",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "É um aspecto marginal e de pouca relevância para o funcionamento eficiente de organizações públicas de saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q039",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_187.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-239 p.8/SRC-231 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13"
+              ]
+            },
+            {
+              "statement": "Sobre a gestão de recursos humanos na área da saúde, assinale a alternativa que apresenta a principal conclusão em relação à importância dos recursos humanos nos sistemas de saúde.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE destaca cobertura e fixação da força de trabalho como condições para ampliar acesso com equidade. A gestão considera quantidade, distribuição, competências e condições de trabalho. Diferenças entre instituições impedem uma explicação uniforme dos desafios.\n\nA) A força de trabalho é estratégica para viabilizar o modelo assistencial e a qualidade do serviço. [Fonte: SRC-254, SRC-235; UFJF, Aula8, PDFpp1–3; Lei8.080/1990, arts.6,III e27]\nB) Organização, território e condições de trabalho diferem; os desafios não são uniformes em toda instituição. [Fonte: SRC-254, SRC-235; UFJF, Aula8, PDFpp1–3; Lei8.080/1990, arts.6,III e27]\nC) A organização do SUS e seus princípios orientam políticas de trabalhadores e formação. [Fonte: SRC-254, SRC-235; UFJF, Aula8, PDFpp1–3; Lei8.080/1990, arts.6,III e27]\nD) A referência a saúde emocional não constitui a principal conclusão sobre cobertura e fixação que o item solicita; sua redação exige esclarecimento. [Fonte: SRC-254, SRC-235; UFJF, Aula8, PDFpp1–3; Lei8.080/1990, arts.6,III e27]\nE) Ampliar cobertura e fixar equipes contribui para disponibilidade e equidade no acesso aos serviços. [Fonte: SRC-254, SRC-235; UFJF, Aula8, PDFpp1–3; Lei8.080/1990, arts.6,III e27]\n\nRessalva: A opçãoD é vaga e parcialmente plausível; revisão de unicidade pendente. A fonte não demonstra ranking universal de prioridades. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "A gestão de recursos humanos é um aspecto secundário e pouco relevante para a qualidade dos serviços de saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Os desafios de recursos humanos são uniformemente enfrentados por todas as instituições de saúde, independentemente de sua organização interna",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A definição de saúde na Constituição Federal do Brasil não tem impacto significativo na formulação de políticas de recursos humanos para a saúde",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A superação dos desafios em recursos humanos na área da saúde emocional é abordada de maneira diversificada por diferentes gestores e instituições",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O aumento da cobertura e fixação das equipes de profissionais é um dos objetivos prioritários para garantir a prestação de serviços de saúde de forma adequada e equitativa",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q038",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_194.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-240 p.8/SRC-233 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13"
+              ]
+            },
+            {
+              "statement": "Ao se candidatar a um cargo o indivíduo analisa, de acordo com o método utilizado para o recrutamento da instituição, se possui perfil para se candidatar a vaga do cargo. Assinale a alternativa que apresenta o que vem a ser perfil profissional.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD corresponde à definição de perfil profissional usada no material didático: explicitar tarefas e competências necessárias e desejáveis. Perfil deve ser revisto diante de mudanças no trabalho, e competências não se limitam à técnica.\n\nA) No material citado, a descrição corresponde a função, não ao perfil completo. [Fonte: SRC-254; UFJF, Aula8, seção2.1, PDFp5]\nB) Posição hierárquica e organograma descrevem o cargo naquela classificação. [Fonte: SRC-254; UFJF, Aula8, seção2.1, PDFp5]\nC) O respeito à legislação profissional não restringe competências à dimensão técnica; há necessidades do serviço e das pessoas. [Fonte: SRC-254; UFJF, Aula8, seção2.1, PDFp5]\nD) A formulação reúne tarefas e competências em uma descrição organizada do perfil. [Fonte: SRC-254; UFJF, Aula8, seção2.1, PDFp5]\nE) O material recomenda avaliar e atualizar o perfil; competências não são necessariamente estáticas. [Fonte: SRC-254; UFJF, Aula8, seção2.1, PDFp5]\n\nRessalva: A definição cita Greco2009 através de texto didático posterior. Classificações de cargo/função são do material e não regra legal universal. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O perfil profissional é um conjunto de tarefas e atribuições exercidas de maneira sistemática e reiterada por alguém que ocupe um cargo específico",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O perfil profissional consiste na posição hierárquica do conjunto de tarefas ou atribuições dentro da organização, definida no organograma",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "De acordo com a Lei do Exercício Profissional e o Código de Ética de Enfermagem, o perfil profissional refere-se apenas às competências técnicas necessárias para o exercício da enfermagem",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O perfil profissional, segundo Greco (2009), é a determinação, por escrito, das atribuições ou tarefas e das competências indispensáveis e desejáveis que compõem a natureza de um cargo de forma organizada",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "As competências do perfil profissional são estáticas e não sofrem transformações ao longo do tempo, garantindo a estabilidade nas descrições de cargos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q040",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_194.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-240 p.9/SRC-233 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13"
+              ]
+            },
+            {
+              "statement": "Considerando as fontes de recrutamento de pessoal, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB corresponde à fonte externa: candidatos são procurados no mercado, inclusive por escolas, entidades e agências. A descrição de candidatos prontos é uma vantagem potencial, não garantia de adaptação imediata. O ingresso exige seleção e integração.\n\nA) A opção transforma uma limitação potencial do recrutamento interno em desvantagem absoluta, ignorando valorização e conhecimento institucional. [Fonte: SRC-254; UFJF, Aula8, seção2.2.1, PDFpp6–7]\nB) O mercado externo e os canais enumerados correspondem à classificação da fonte. [Fonte: SRC-254; UFJF, Aula8, seção2.2.1, PDFpp6–7]\nC) A periodicidade depende da instituição e de sua necessidade; a fonte não estabelece calendário anual universal. [Fonte: SRC-254; UFJF, Aula8, seção2.2.1, PDFpp6–7]\nD) Conhecimento prévio das rotinas é vantagem típica do recrutamento interno, não pressuposto geral do externo. [Fonte: SRC-254; UFJF, Aula8, seção2.2.1, PDFpp6–7]\nE) O recebimento de formulários pode ser uma triagem inicial, anterior à seleção, e não necessariamente a etapa final. [Fonte: SRC-254; UFJF, Aula8, seção2.2.1, PDFpp6–7]\n\nRessalva: Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O recrutamento interno é desvantajoso para a empresa, pois não permite a renovação de ideias e experiências trazidas por profissionais externos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Externo: mercado de trabalho (divulgação em agências de emprego, escolas, entidades de classe) Vantagem: indivíduos já prontos para atuarem e disponíveis no mercado",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "A periodicidade do recrutamento é padronizada e ocorre de forma anual em todas as instituições, independentemente de suas necessidades específicas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A vantagem do recrutamento externo é que os candidatos já conhecem as normas e rotinas da instituição, facilitando a adaptação ao novo cargo",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A recepção dos candidatos, geralmente feita por meio de formulários, é considerada a última etapa do processo de recrutamento, após a seleção dos candidatos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q042",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_194.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-240 p.9/SRC-233 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Saúde Pública",
+      "position": 2,
+      "topics": [
+        {
+          "key": "SP-06",
+          "title": "Gestão da Qualidade e Acreditação em Serviços de Saúde",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "SP-06-COMPLEMENTAR",
+          "parent_key": "SP-06",
+          "title": "Complementar: Gestão da Qualidade e Acreditação em Serviços de Saúde",
+          "position": 2,
+          "priority": "COMPLEMENTAR"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Complementar — Gestão da Qualidade e Acreditação em Serviços de Saúde",
+          "position": 1,
+          "topic_keys": [
+            "SP-06-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Sobre qualidade, analise as afirmativas abaixo. I. Qualidade é o grau em que um conjunto de característicos inerentes atende a requisitos. II. Os requisitos de qualidade são especificados pelo cliente ou pela sociedade em forma de expectativas e desejos. III. Qualidade é o atendimento de exigências e expectativas de clientes. Assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nO gabarito histórico D aceita as três formulações sobre qualidade. O núcleo é atender a requisitos, que podem envolver usuários e outras partes interessadas. Em saúde, satisfação não substitui segurança, efetividade ou obrigações legais.\n\nA) I corresponde ao núcleo conceitual, mas a banca também aceitou II e III. [Fonte: SRC-257; ISO13940:2015, seção3.5.1 e nota sobre ISO9000:2015,3.6.2]\nB) II aborda expectativas e desejos; não é a única formulação aceita. [Fonte: SRC-257; ISO13940:2015, seção3.5.1 e nota sobre ISO9000:2015,3.6.2]\nC) III relaciona atendimento a exigências e expectativas, sem excluir I e II. [Fonte: SRC-257; ISO13940:2015, seção3.5.1 e nota sobre ISO9000:2015,3.6.2]\nD) Reúne as três formulações aceitas no item histórico. [Fonte: SRC-257; ISO13940:2015, seção3.5.1 e nota sobre ISO9000:2015,3.6.2]\nE) Omite I, que é justamente a definição baseada em características e requisitos. [Fonte: SRC-257; ISO13940:2015, seção3.5.1 e nota sobre ISO9000:2015,3.6.2]\n\nRessalva: A fonte aberta sustenta diretamente I; II/III são sínteses didáticas, com fonte integral adicional pendente. Conferir ediçãoISO aplicável ao corte; não afirmar leitura integral de norma paga. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "Apenas a afirmativa I está correta",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa II está correta",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Apenas a afirmativa III está correta",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "As afirmativas I, II e III estão corretas",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Apenas as afirmativas II e III estão corretas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_188",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-ADM188-Q038",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_188.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-238 p.8/SRC-229 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-06-COMPLEMENTAR"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conhecimentos Específicos — Clínica Geral",
+      "position": 3,
+      "topics": [
+        {
+          "key": "CE-11",
+          "title": "Ética e legislação profi ssional",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-11-COMPLEMENTAR",
+          "parent_key": "CE-11",
+          "title": "Complementar: Ética e legislação profi ssional",
+          "position": 2,
+          "priority": "COMPLEMENTAR"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Complementar — Ética e legislação profi ssional",
+          "position": 1,
+          "topic_keys": [
+            "CE-11-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial063\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A pesquisa em seres humanos é uma área complexa que levanta várias questões éticas e legais. Sobre os princípios éticos envolvidos na pesquisa em seres humanos, assinale a alternativa correta:",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC identifica autonomia: decisão voluntária baseada em informação compreensível. Beneficência, não maleficência, justiça e confidencialidade têm sentidos próprios e não autorizam prometer ganho financeiro ou expor a identidade do participante.\n\nA) Beneficência exige ponderar benefícios e riscos; não se define por assegurar lucro financeiro ao participante. [Fonte: SRC-251, SRC-252; CNS466/2012, I,III.1 eIII.2; Lei14.874/2024, arts.3,18–19]\nB) Não maleficência implica evitar ou minimizar danos, e não dispensar essa obrigação. [Fonte: SRC-251, SRC-252; CNS466/2012, I,III.1 eIII.2; Lei14.874/2024, arts.3,18–19]\nC) Consentimento informado e respeito à decisão do participante expressam autonomia. [Fonte: SRC-251, SRC-252; CNS466/2012, I,III.1 eIII.2; Lei14.874/2024, arts.3,18–19]\nD) Justiça e equidade não legitimam escolher participantes apenas por condição financeira, ignorando proteção e consentimento. [Fonte: SRC-251, SRC-252; CNS466/2012, I,III.1 eIII.2; Lei14.874/2024, arts.3,18–19]\nE) Validade científica não dispensa confidencialidade e proteção da identidade dos participantes. [Fonte: SRC-251, SRC-252; CNS466/2012, I,III.1 eIII.2; Lei14.874/2024, arts.3,18–19]\n\nRessalva: Separar fundamento histórico2023 da Lei2024; a lei posterior é confronto de atualidade, não fonte disponível à banca. Conciliação do Decreto12.651/2025 e atos/julgamentos no corte permanece pendente. Revisão independente, aderência final ao edital, dificuldade, direitos e atualidade no corte29/09/2026 pendentes.",
+              "options": [
+                {
+                  "body": "O princípio da beneficência se refere à obrigação de garantir que os participantes da pesquisa sejam beneficiados financeiramente",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O princípio da não maleficência significa que os pesquisadores não têm a obrigação de evitar qualquer dano aos participantes da pesquisa",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O princípio da autonomia enfatiza a importância do consentimento informado dos participantes e do respeito à sua capacidade de tomar decisões",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "O princípio da justiça implica que os participantes da pesquisa devem ser selecionados com base em critérios financeiros, independentemente de sua capacidade de dar consentimento",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O princípio da confidencialidade não se aplica à pesquisa em seres humanos, pois a divulgação de informações é necessária para a validade dos resultados",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q036",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_187.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-239 p.8/SRC-231 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-11-COMPLEMENTAR"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

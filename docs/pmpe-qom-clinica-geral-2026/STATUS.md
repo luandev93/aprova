@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 21/10/2026 · checkpoint 062 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 21/10/2026 · checkpoint 063 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-**256 questões estruturadas e comentadas**, 1.280 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. Checkpoint técnico062 acrescenta12 anteriores IBFC (11GS/1SP), com fontes primárias selecionadas por alternativa. Não fecha o lote de100: faltam88 para344. Todas bloqueadas; confronto normativo integral e revisão independente pendentes.
+**279 questões estruturadas e comentadas**,1.395 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Checkpoint técnico063 adiciona23 questões (21GS/1SP/1CE) com localizadores de fontes por alternativa. Todas bloqueadas; suporte integral, atualidade, aderência e revisão independente pendentes. Ciclo atual35/100: faltam65 até344.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 21/10/2026 · checkpoint 062 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Completar88 questões até344, priorizando LP/GS/SP, com fontes e gabaritos identificados. Adjudicar36 referências novas ainda sem comentário e as retenções de conteúdo. Revisar cumulativamente em440 (faltam184), depois880/1320/1760/2200. Não avançar além do marco sem relatório por item e hash. [Entrega062](INCREMENTAL_BATCH_062.md).
+Completar65 questões até344. Adjudicadas as36 referências pendentes062:23 receberam comentários e13 ficaram retidas com motivos por item. Novas34 referências continuam apenas pesquisa. Revisão acumulada em440 (faltam161), depois880/1320/1760/2200. [Entrega063](INCREMENTAL_BATCH_063.md).
 
 ## Histórico significativo
 
@@ -344,3 +344,5 @@ Meta revisada pelo usuário: **2.200 questões** — Português 500, História P
 **244 questões estruturadas e comentadas**, 1.220 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Lote061 adiciona100 anterioresAOCP:66GS/26CE/8SP. Todas em primeira autoria e bloqueadas; fontes por alternativa e revisão independente pendentes. [Conteúdo e retenções](INCREMENTAL_BATCH_061.md) · [Rotina obrigatória](INCREMENTAL_WORKFLOW.md). Revisões acumuladas em440/880/1320/1760/2200; primeiro marco a196 questões. Relatar após mais100 (344); se o lote cruzar440, fracionar e revisar antes de continuar. Corrigidos29 vínculos temáticos;27 referências novas e40 posiçõesSES conciliadas ao PDF pós-recursos espelhado. Total437 referências/335 pareamentos. Não houve aprovação, importação ou publicação. CI060 confirmado success: https://github.com/luandev93/aprova/actions/runs/39641052515 .
 
 | 062 | 48 novas referências,12 questões comentadas/60 análises com fontes por opção; parcial do lote100, sem aprovação |
+
+| 063 | 23 questões/115 análises;13 retenções explícitas;34 novas referências;48 cadernos de referências confirmados na primária por hash |
