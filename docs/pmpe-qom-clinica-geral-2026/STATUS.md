@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 21/10/2026 · checkpoint 059 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 21/10/2026 · checkpoint 060 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-144 questões completas/720 alternativas; 144 comentadas em primeira autoria. **0/3.000 aprovadas; faltam 3.000**. Nove questões de História PE integradas; Q36 anulada excluída e Q38 retida por imagem. Todas bloqueadas, sem importação ou publicação.
+Meta revisada pelo usuário: **2.200 questões** — Português 500, História PE 100, Gestão 500, Saúde Pública 100 e Clínica Geral 1.000. Preparação: 144 questões completas e comentadas. **0/2.200 aprovadas; faltam 2.200**. Nova divisão entre anteriores/inéditas pendente; demais gates preservados.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 21/10/2026 · checkpoint 059 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Integrar imagem e proveniência de IAUPE Q38; ampliar textos completos AOCP do catálogo. Adjudicar retenções IBFC Q33/34/44/45/54, conciliar edital e direitos e realizar revisão independente. 144 estruturadas e comentadas; 0/3.000 aprovadas; faltam 3.000. Conferir CI059.
+Ampliar Português (programa oficial pendente), Gestão e Saúde Pública; integrar imagem IAUPE Q38 e prosseguir revisão. Meta revisada pelo usuário: 2.200, por matéria LP500/HP100/GS500/SP100/CE1000. 144 estruturadas, 0/2.200 aprovadas; faltam 2.200. Distribuição anteriores/inéditas a redefinir após redução da meta.
 
 ## Histórico significativo
 
@@ -332,3 +332,8 @@ CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir
 ## Checkpoint 059 — História PE no manifesto
 
 144 questões completas/720 alternativas; 144 comentadas em primeira autoria. **0/3.000 aprovadas; faltam 3.000**. Nove questões de História PE integradas; Q36 anulada excluída e Q38 retida por imagem. Todas bloqueadas, sem importação ou publicação. [Auditoria](IAUPE_STAGING.md). Fontes primárias SRC-020/021 baixadas e identificadas por SHA-256; nove respostas históricas conciliadas com o catálogo e os comentários. Comparadas com as 135 questões anteriores: nenhuma duplicata exata. Proximidade temática, direitos e revisão independente pendentes. Comentários preexistentes reutilizados, sem alegar nova autoria ou nova referência. CI058 confirmado success: https://github.com/luandev93/aprova/actions/runs/39620129423 .
+
+
+## Checkpoint 060 — metas por matéria revisadas
+
+Meta revisada pelo usuário: **2.200 questões** — Português 500, História PE 100, Gestão 500, Saúde Pública 100 e Clínica Geral 1.000. Preparação: 144 questões completas e comentadas. **0/2.200 aprovadas; faltam 2.200**. Nova divisão entre anteriores/inéditas pendente; demais gates preservados. As metas anteriores dos checkpoints até059 são históricas. SPEC, currículo e indicadores seguem os novos valores. Não houve alteração de questões, importação ou publicação. CI059 confirmado success: https://github.com/luandev93/aprova/actions/runs/39639946283 .

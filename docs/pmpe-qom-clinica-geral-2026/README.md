@@ -1,5 +1,7 @@
 # APROVA · PMPE QOM
 
+**Atualização 060:** Meta revisada pelo usuário: **2.200 questões** — Português 500, História PE 100, Gestão 500, Saúde Pública 100 e Clínica Geral 1.000. Preparação: 144 questões completas e comentadas. **0/2.200 aprovadas; faltam 2.200**. Nova divisão entre anteriores/inéditas pendente; demais gates preservados. [Especificação atual](SPEC.md). Contagens abaixo são históricas.
+
 **Atualização 059:** 144 questões completas/720 alternativas; 144 comentadas em primeira autoria. **0/3.000 aprovadas; faltam 3.000**. Nove questões de História PE integradas; Q36 anulada excluída e Q38 retida por imagem. Todas bloqueadas, sem importação ou publicação. [Lote História PE](IAUPE_STAGING.md). Contagens abaixo são históricas.
 
 **Atualização057:** 135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação. [Clínica IBFC](CLINICAL_REVIEW_IBFC_BATCH_001.md). Contagens abaixo são históricas.

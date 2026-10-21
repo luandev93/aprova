@@ -82,9 +82,18 @@ def validate(root=ROOT):
     errors.extend(corpus_errors)
     errors.extend(coverage_errors(root))
     errors.extend(progress_errors(root))
+    goals = state.get('checkpoint_reporting', {})
+    targets = goals.get('subject_targets', {})
+    if set(targets) != {'LP', 'HP', 'GS', 'SP', 'CE'} or any(type(v) is not int or v <= 0 for v in targets.values()) or sum(targets.values()) != goals.get('approved_goal'):
+        errors.append('Subject targets must be positive and sum to the approved goal')
     if state.get('release_status') == 'READY_FOR_PUBLICATION':
         # This is a documentary consistency check, not a release certification.
-        if state['total_validated'] < 3000 or state['past_questions_publishable'] < 2000 or state['original_questions_validated'] < 1000:
+        minima = [goals.get('historical_minimum'), goals.get('original_minimum')]
+        if any(type(v) is not int or v < 0 for v in minima):
+            errors.append('Origin allocation must be defined before publication')
+        elif state['past_questions_publishable'] < minima[0] or state['original_questions_validated'] < minima[1]:
+            errors.append('Minimum cumulative origin counts not met')
+        if state['total_validated'] < goals['approved_goal']:
             errors.append('Minimum cumulative counts not met')
         if state.get('portuguese_spec_status') != 'CONFIRMED' or state.get('retification_status') != 'RECONCILED':
             errors.append('Official specification unresolved')

@@ -239,18 +239,19 @@ class CorpusIntegrityTest(unittest.TestCase):
         report = build_progress(state, {'topics_with_candidates': 41, 'topics_total': 62})
         self.assertEqual(report['bank']['percent'], 0)
         self.assertEqual(report['collection']['percent'], 66.1)
-        self.assertEqual(report['bank']['remaining'], 3000)
+        self.assertEqual(report['bank']['remaining'], 2200)
 
     def test_remaining_goal_ignores_editorial_drafts(self):
         state = json.loads((self.doc / 'status.json').read_text())
         state.update(staging_questions=2999, staging_commentaries_drafted=2500,
                      staging_commentaries_not_drafted=499)
         report = build_progress(state, {'topics_with_candidates': 62, 'topics_total': 62})
-        self.assertEqual(report['bank']['remaining'], 3000)
+        self.assertEqual(report['bank']['remaining'], 2200)
         self.assertFalse(report['editorial']['counts_toward_approved_goal'])
 
     def test_remaining_goal_preserves_cumulative_subtargets(self):
         state = json.loads((self.doc / 'status.json').read_text())
+        state['checkpoint_reporting'].update(approved_goal=3000, historical_minimum=2000, original_minimum=1000)
         state.update(total_validated=3000, past_questions_publishable=2500,
                      original_questions_validated=500)
         report = build_progress(state, {'topics_with_candidates': 62, 'topics_total': 62})
@@ -258,6 +259,14 @@ class CorpusIntegrityTest(unittest.TestCase):
         self.assertEqual(report['historical']['remaining'], 0)
         self.assertEqual(report['original']['remaining'], 500)
         self.assertEqual(metric('exceeded', 3100, 3000)['remaining'], 0)
+
+    def test_revised_goal_leaves_unspecified_origin_targets_pending(self):
+        state = json.loads((self.doc / 'status.json').read_text())
+        report = build_progress(state, {'topics_with_candidates': 62, 'topics_total': 62})
+        self.assertEqual(report['bank']['target'], 2200)
+        self.assertEqual(sum(state['checkpoint_reporting']['subject_targets'].values()), 2200)
+        self.assertIsNone(report['historical']['target'])
+        self.assertIsNone(report['original']['remaining'])
 
     def test_empty_matrix_does_not_divide_by_zero(self):
         self.assertEqual(metric('fixture', 0, 0)['percent'], 0)

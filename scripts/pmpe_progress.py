@@ -9,16 +9,17 @@ from pmpe_coverage import build_coverage
 
 def metric(label, value, target):
     return {'label': label, 'value': value, 'target': target,
-            'remaining': max(0, target - value),
+            'remaining': max(0, target - value) if target is not None else None,
             'percent': round(100 * value / target, 1) if target else 0}
 
 
 def build_progress(state, coverage):
+    goals = state['checkpoint_reporting']
     return {
         'checkpoint': state['checkpoint_batch'],
-        'bank': metric('Questões aprovadas', state['total_validated'], 3000),
-        'historical': metric('Anteriores publicáveis', state['past_questions_publishable'], 2000),
-        'original': metric('Inéditas validadas', state['original_questions_validated'], 1000),
+        'bank': metric('Questões aprovadas', state['total_validated'], goals['approved_goal']),
+        'historical': metric('Anteriores publicáveis', state['past_questions_publishable'], goals['historical_minimum']),
+        'original': metric('Inéditas validadas', state['original_questions_validated'], goals['original_minimum']),
         'collection': metric('Tópicos com candidatas', coverage['topics_with_candidates'], coverage['topics_total']),
         'references_found': state['past_questions_found'],
         'editorial': {
@@ -38,13 +39,13 @@ def render_goal_report(report):
              '|---|---:|---:|---:|']
     for key in ('bank', 'historical', 'original'):
         m = report[key]
-        lines.append(f"| {m['label']} | {m['value']} | {m['target']} | {m['remaining']} |")
+        lines.append(f"| {m['label']} | {m['value']} | {m['target'] if m['target'] is not None else 'A definir'} | {m['remaining'] if m['remaining'] is not None else 'A definir'} |")
     e = report['editorial']
     lines += ['', f"Em preparação: **{e['structured_questions']} questões estruturadas**, "
               f"**{e['commentaries_drafted']} com comentários em primeira autoria** e "
               f"**{e['commentaries_not_drafted']} sem comentários**.", '',
               'Os rascunhos e as referências de pesquisa não reduzem o saldo de questões aprovadas. '
-              'As metas de anteriores e inéditas são cumulativas. Este relatório é gerado de status.json '
+              'A divisão entre anteriores e inéditas está pendente após a revisão da meta total. Este relatório é gerado de status.json '
               'em cada checkpoint; o validador rejeita arquivo desatualizado.', '']
     return '\n'.join(lines)
 

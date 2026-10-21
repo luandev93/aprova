@@ -12,7 +12,7 @@ P1 prova; P2 banca; P3 ano; P4 cargo; P5 item; P6 gabarito oficial; P7 definitiv
 
 ## Banco e release
 
-≥3.000 líquido E ≥2.000 anteriores verificadas/publicáveis E ≥1.000 originais validadas; matriz 100% e Português resolvido; retificações reconciliadas; currículo 140h testável; zero duplicata exata/crítica; zero erro médico/legal conhecido; zero fonte inválida; anti-padrão, médica, editorial, normativa e red team PASS; CRITICAL/HIGH=0 após auditoria efetiva; MEDIUM resolvido ou formalmente justificado. Schema/build/tests PASS no commit do candidate. Hash candidate/release. Dry-run real. Backup e restauração verificados. Import unpublished. Recontagem/relacionamentos e smoke de persistência/progresso/simulados. Ordem expressa antes de publicar.
+≥2.200 líquido, com metas por matéria LP500/HP100/GS500/SP100/CE1000 e divisão anteriores/inéditas definida e cumprida (pendente após revisão explícita do usuário no checkpoint060); matriz 100% e Português resolvido; retificações reconciliadas; currículo 140h testável; zero duplicata exata/crítica; zero erro médico/legal conhecido; zero fonte inválida; anti-padrão, médica, editorial, normativa e red team PASS; CRITICAL/HIGH=0 após auditoria efetiva; MEDIUM resolvido ou formalmente justificado. Schema/build/tests PASS no commit do candidate. Hash candidate/release. Dry-run real. Backup e restauração verificados. Import unpublished. Recontagem/relacionamentos e smoke de persistência/progresso/simulados. Ordem expressa antes de publicar.
 
 ## Gate documental por commit
 
@@ -44,7 +44,7 @@ VERIFIED exige verification_reviewer como texto sem os marcadores pendentes do c
 
 ## Progresso derivado — lote 021
 
-O checkpoint deriva progress.json/progress.svg de status.json, edital-topics.json e past-question-references.json e bloqueia divergências. Meta de aprovação 3.000, anteriores 2.000 e inéditas 1.000 são mínimos cumulativos; pesquisa por tópico tem denominador próprio. A imagem não comprova conclusão de aulas, suficiência temática ou autorização de publicação. Após cada alteração das entradas, regerar com `python3 scripts/pmpe_progress.py --write`. Suíte atual: 37 testes.
+O checkpoint deriva progress.json/progress.svg de status.json, edital-topics.json e past-question-references.json e bloqueia divergências. Meta de aprovação 2.200; divisão entre anteriores e inéditas pendente após revisão060; pesquisa por tópico tem denominador próprio. A imagem não comprova conclusão de aulas, suficiência temática ou autorização de publicação. Após cada alteração das entradas, regerar com `python3 scripts/pmpe_progress.py --write`. Suíte atual: 37 testes.
 
 ## Separação do preliminar — lote 022
 

@@ -29,15 +29,15 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Integrar imagem e proveniência de IAUPE Q38; ampliar textos completos AOCP do catálogo. Adjudicar retenções IBFC Q33/34/44/45/54, conciliar edital e direitos e realizar revisão independente. 144 estruturadas e comentadas; 0/3.000 aprovadas; faltam 3.000. Conferir CI059.",
-  "checkpoint_batch": "059",
-  "documentation_check": "PASS_LOCAL_CI_058_SUCCESS_CI_059_PENDING",
-  "previous_checkpoint_commit": "f6ffa49158e5d8f19e84b1cde74012250903219e",
+  "next_action": "Ampliar Português (programa oficial pendente), Gestão e Saúde Pública; integrar imagem IAUPE Q38 e prosseguir revisão. Meta revisada pelo usuário: 2.200, por matéria LP500/HP100/GS500/SP100/CE1000. 144 estruturadas, 0/2.200 aprovadas; faltam 2.200. Distribuição anteriores/inéditas a redefinir após redução da meta.",
+  "checkpoint_batch": "060",
+  "documentation_check": "PASS_LOCAL_CI_059_SUCCESS_CI_060_PENDING",
+  "previous_checkpoint_commit": "523e73a232af60d88d1ac8ef2ea13aede9f730a0",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
   "corpus_consistency_check": "PASS_LOCAL",
-  "corpus_regression_tests": 54,
+  "corpus_regression_tests": 55,
   "management_references_thematically_coded": 98,
   "primary_edital_status": "AOCP_PRIMARY_ANNEX_TEXT_AND_VISUAL_COMPARED_NOT_FROZEN",
   "primary_topics_compared": 62,
@@ -179,9 +179,17 @@
   "checkpoint_reporting": {
     "goal_report": "GOAL_PROGRESS.md",
     "required_user_update": "A cada checkpoint informar aprovadas/meta/faltam e preparação separada; não descontar rascunhos ou referências.",
-    "approved_goal": 3000,
-    "historical_minimum": 2000,
-    "original_minimum": 1000
+    "approved_goal": 2200,
+    "historical_minimum": null,
+    "original_minimum": null,
+    "origin_allocation_status": "PENDING_AFTER_USER_TOTAL_REVISION",
+    "subject_targets": {
+      "LP": 500,
+      "HP": 100,
+      "GS": 500,
+      "SP": 100,
+      "CE": 1000
+    }
   },
   "ibfc_staging_questions": 38,
   "ibfc_extracted_questions": 40,
@@ -194,5 +202,14 @@
   "iaupe_staging_commentaries_drafted": 9,
   "iaupe_staging_figure_pending": [
     38
-  ]
+  ],
+  "goal_revision": {
+    "checkpoint": "060",
+    "requested_at": "2026-10-21",
+    "source": "USER_EXPLICIT_INSTRUCTION",
+    "previous_total": 3000,
+    "new_total": 2200,
+    "instruction": "500, 100, 500, 100, 1000",
+    "origin_split": "Not specified by user; previous cumulative 2000+1000 superseded, new split pending."
+  }
 }
