@@ -2,19 +2,19 @@
 
 ## Ponto de retomada
 
-Checkpoint064, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `af031f48c044d4414f4a7f173b87ec02a8838271` (063), CI39651382349 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI, sem autorreferência fixa.
+Checkpoint065, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `4664e73012a052eddb019edc30e8f88483b008fd` (064), CI39664465601 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI, sem autorreferência fixa.
 
-304 questões completas/comentadas, 1.520 alternativas/análises; LP0/HP9/GS142/SP14/CE139. Todas BLOQUEADA; 0/2.200 aprovadas, faltam 2.200. Corpus 567 referências, 465 pareamentos históricos (251 com gabarito primário, 214 espelhados). Pesquisa e preparação não reduzem o saldo aprovado.
+344 questões completas/comentadas,1.720 alternativas/análises; LP0/HP9/GS156/SP19/CE160. Todas BLOQUEADA;0/2.200 aprovadas,faltam2.200. Corpus586 referências,484 pareamentos históricos (270primários/214espelhados). Pesquisa/preparação não reduzem o saldo aprovado.
 
 ## Continuação
 
-Ciclo após 244: 60/100; faltam 40 até 344. Checkpoint técnico parcial. Revisão acumulada em 440 (faltam 136), depois 880/1320/1760/2200. Não ultrapassar o marco sem revisar todos os itens por ID/hash e critérios.
+Ciclo100 após244 concluído em344:062(12)+063(23)+064(25)+065(40). Relação individual/hash em cycle-002-report.json. Próximo checkpoint444, mas parar após96 em440 e revisar cumulativamente todos os440 porID/hash antes de escrever as4 restantes. Demais marcos880/1320/1760/2200. Nenhuma revisão acumulada realizada nesta entrega.
 
-Ler SPEC, STATUS, INCREMENTAL_WORKFLOW e INCREMENTAL_BATCH_064. Das 34 referências novas em 063, 16 foram comentadas e 18 retidas. Outras 48 referências primárias IBFC Medicina de Emergência (22) e Medicina Preventiva e Social (26) foram pesquisadas: 9 comentadas/staging, 1 retida com crítica, 38 apenas pesquisa. Research064 tem 64 registros (16 anteriores + 48 novos), não 64 novas questões.
+Ler SPEC,STATUS,INCREMENTAL_WORKFLOW e INCREMENTAL_BATCH_065. Das38 referências064 ainda em pesquisa,21 foram comentadas/staging e17retidas em research-holds-065.json. Outras19 novas primáriasIBFC2023:8Medicina de Família56 e11Medicina do Trabalho59, com gabaritos definitivos pós-recursos. Bloco comumSUS repetido excluído. Não importar programa integral dos cargos; itens complementares explicitamente separados.
 
-Cinco comentários críticos estão fora do staging: 189Q31, 207Q31/Q38/Q42 e M66Q50. Esta última repete alternativas A/C; não reescrever a prova para criar questão inédita antes do marco1. Retenções detalhadas em research-holds-064.json; as13 de063 permanecem. Corrigida a continuação de E de207Q42, cortada por mudança de página; ambiguidade A/B persiste e a questão não foi estruturada. Registro de hashes em extraction-corrections-064.json.
+M66Q53 tem comentário crítico fora do staging: art84CEM não contém a ressalva de correlação clínico-patológica usada em outros atos sobreDO; possível concorrênciaD/E. Não inventar exceção para forçar o gabarito. M66Q39 retida por suporte histórico integral/percentual não obtido. M55Q54 confunde leucócitos e neutrófilos/unidade;M55Q51 generaliza cardioversão sincronizada, inadequada àTVpolimórfica; M55Q47 ignora avaliação de sangramento após fratura. Demais motivos porID/hash.
 
-Revisões064 são de primeira autoria, não independentes nem acumuladas. Fontes selecionadas por alternativa não liberam atualidade, aderência integral ou direitos. Questões médicas de tratamento/emergência ainda em pesquisa exigem fontes clínicas atuais antes da elaboração. Priorizar LP/GS/SP sem transferir programas de cargos ou forçar justificativas para coincidir com gabarito.
+Comentários de primeira autoria, sem revisão independente. Fontes/doses AHA2025 confrontadas, sem current_medical_answer validada. M56Q58: PCDT2025 exclui Babinski isolado do alerta piramidal; não criar exclusão absoluta deParkinson. M66Q52 usa elenco histórico635/2023, alterado depois; norma atual integral pendente. M55Q48/53 e fontes indexadas têm limites de suporte explícitos. Página APSdemência retornou conteúdo estranho, descartada como evidência; substituída por recomendaçãoOMS/mhGAP. Direitos comerciais não liberados.
 
 ## Restrições e pendências preservadas
 
@@ -28,6 +28,6 @@ Sem importação no banco ou publicação. Schema v3; conservar fontes/hashes/si
 
 ## Validação e envio
 
-Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os oito builders e pmpe_review_cycle_test.py (8 testes). Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos oito manifestos, sem banco; Go não está disponível localmente.
+Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os nove builders e pmpe_review_cycle_test.py (8 testes). Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos nove manifestos, sem banco; Go não está disponível localmente.
 
 Checkout local é parcial: criar árvore GitHub com base na árvore remota, verificar nenhuma exclusão e somente paths planejados, conferir hashes dos arquivos locais, atualizar ref com expected_sha. Nunca substituir toda a árvore remota pela pasta local. Não incluir __pycache__. A execução continua apenas na sessão ativa.

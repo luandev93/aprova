@@ -1,0 +1,461 @@
+{
+  "checkpoint": "065",
+  "sources": [
+    {
+      "key": "arrest",
+      "source_id": "SRC-273",
+      "title": "AHA2025 — algoritmo PCR",
+      "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf",
+      "scope": "Algoritmo, fármacos, capnografia e causas reversíveis; não aprovação clínica independente.",
+      "sha256": "b3ff73cf22a8ff98c6c7b39a2b42d8bf36d89d3e53eefd40afb1b21826bb8862",
+      "pages": 1,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "brady",
+      "source_id": "SRC-274",
+      "title": "AHA2025 — bradicardia",
+      "url": "https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf",
+      "scope": "Boxes5–6 e doses; infusão, não bolus.",
+      "sha256": "e20e7799c939cd1a153fdaf5167f2cc4219cd0c8ab10a0525027694950c2d5d1",
+      "pages": 2,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "als",
+      "source_id": "SRC-275",
+      "title": "AHA2025 — suporte avançado",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support",
+      "scope": "Seções vasopressores, capnografia e tratamento da bradicardia; ETCO2 não isolado.",
+      "sha256": "66f328e977f1d44071d3fd33eb2131fa1dd729dc95af1d364b73f6640055e49e",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "cdc",
+      "source_id": "SRC-276",
+      "title": "CDC — medidas de frequência",
+      "url": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html",
+      "scope": "Lição3 seção2, incidência, taxa de ataque e população no meio do período; material metodológico histórico.",
+      "sha256": "76755f77c88da7ae0c76d0780b2a5786d78e041c99aea630ce565566f580fc65",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "pnab",
+      "source_id": "SRC-277",
+      "title": "MS — PNAB operacionalização",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/250693.html",
+      "scope": "Seções1.1/1.2, integralidade e coordenação; não inventário completo das alterações.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_WEB_SELECTED_SECTION_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "emulti",
+      "source_id": "SRC-278",
+      "title": "MS — Portaria635/2023",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2023/prt0635_22_05_2023.html",
+      "scope": "AnexoI categorias profissionais da versão2023; não composição atual integral.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_WEB_SELECTED_PROVISIONS_AND_INDEXED_ANNEX",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "pnps",
+      "source_id": "SRC-279",
+      "title": "MS — Portaria2446/2014",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2014/prt2446_11_11_2014.html",
+      "scope": "Art10 temas prioritários históricos, confrontar consolidação/alterações antes de liberar.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_WEB_SELECTED_ART10_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "nv",
+      "source_id": "SRC-280",
+      "title": "MS — nascimento vivo",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/6044.html",
+      "scope": "Art2II definição, sinais de vida e condições independentes.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_INDEXED_DEFINITION_EXCERPT_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "hist",
+      "source_id": "SRC-281",
+      "title": "Fiocruz/EPSJV — Políticas de Saúde, volume3",
+      "url": "https://www.rets.epsjv.fiocruz.br/sites/default/files/arquivos/biblioteca/vol_3.pdf",
+      "scope": "Capítulo histórico, INPS, AIS, SUDS e reforma; números específicos não automaticamente confirmados.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "failed_previous_url": "https://bvsms.saude.gov.br/bvs/publicacoes/sistema_saude_brasil_organizacao_financiamento.pdf",
+      "read_status": "PRIMARY_INDEXED_HISTORICAL_EXCERPTS_ONLY_BODY_FAILED",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "lops",
+      "source_id": "SRC-282",
+      "title": "Planalto — Lei3807/1960",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/1950-1969/L3807.htm",
+      "scope": "Data e objeto da LOPS; norma histórica revogada.",
+      "sha256": "95a8a0f8230db972221cc8ed4fa91c3a3d9a1b6f82ca5a80ee966e5ce557c85b",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "pacto",
+      "source_id": "SRC-283",
+      "title": "MS — Pacto pela Saúde2006",
+      "url": "https://bvsms.saude.gov.br/bvs/saudelegis/gm/2006/prt0399_22_02_2006.html",
+      "scope": "AnexoI Saúde do Idoso, diretrizes; versão histórica.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_WEB_SELECTED_OLDER_PEOPLE_SECTION_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "mbe",
+      "source_id": "SRC-284",
+      "title": "Cochrane — handbook",
+      "url": "https://training.cochrane.org/handbook/current",
+      "scope": "Métodos de seleção, avaliação de viés e interpretação de evidências, não garantia de benefício universal.",
+      "sha256": "0678b58d7260dff66abad0e7fe91de206f84728d3cde69ccee4d66f3255cc562",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "meta",
+      "source_id": "SRC-285",
+      "title": "Cochrane — metanálise",
+      "url": "https://training.cochrane.org/handbook/current/chapter-10",
+      "scope": "10.1–10.3 definição e ponderação; combinar estudos não elimina viés.",
+      "sha256": "8f2bb2c1d02e74572914f2ce5ac9dbfe3d6282fe58c67c300772c20be637a5b7",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "bec",
+      "source_id": "SRC-286",
+      "title": "OMS — Basic Emergency Care",
+      "url": "https://www.who.int/publications/i/item/9789241513081",
+      "scope": "Abordagem ABCDE e avaliação de ameaças imediatas; índice de curso, não leitura integral do manual.",
+      "sha256": "6830be630aff98b1098cbc31e73c4a2c46ab7291b00ee11295c6e5c2842a4ea7",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "shock",
+      "source_id": "SRC-287",
+      "title": "MS/Conitec — suporte hemodinâmicoCOVID",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/diretrizes/diretrizesbrasileiras_tratamentohopitalar_pacientecovid_capitulo4.pdf/@@download/file",
+      "scope": "Avaliação clínica da perfusão e preferência por cristaloides no contexto especificado; extrapolações de etiologia exigem fontes próprias.",
+      "sha256": "d519534e7d21173aa3b2bca5ac45f0e4d03426579757f0788711cdffc1fe15f3",
+      "pages": 18,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "airway",
+      "source_id": "SRC-288",
+      "title": "Pesquisa clínica2022 — regra3-3-2",
+      "url": "https://www.mdpi.com/2077-0383/11/9/2316",
+      "scope": "Methods, avaliação prévia da via aérea, interincisivos/hioide/mento/tireoide. Não garante previsão individual.",
+      "sha256": "1316a2a06029a864d0e98f57126660c81182234ff0126e53637da039bf4a3679",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "tls",
+      "source_id": "SRC-289",
+      "title": "Cancer Institute NSW/eviQ — lise tumoral",
+      "url": "https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/108-prevention-of-tumour-lysis-syndrome",
+      "scope": "Background/definition e fatores de risco; não revisão integral nem autorização terapêutica.",
+      "sha256": "96d984aa92bc069d97072cbd610ed7c1133bae7db1a28798bca788e85b8ef9a6",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "foot",
+      "source_id": "SRC-290",
+      "title": "MS — Manual do Pé Diabético2016",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2016/manual-do-pe-diabetico.pdf",
+      "scope": "Periodicidade, inspeção, exame vascular/neurológico; edição histórica.",
+      "sha256": "6ba2eb81a398d2c022c7698d2665bcb5464825175a0f514f78b8f4b3b6a001fe",
+      "pages": 64,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "hans",
+      "source_id": "SRC-291",
+      "title": "MS — Guia Prático de Hanseníase2017",
+      "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/hanseniase/guia-pratico-de-hanseniase.pdf",
+      "scope": "Reações tipo1/2 e continuidade da PQT; confrontar PCDT2022 antes de aprovação.",
+      "sha256": "b82ee8ec4260ab49c822a707aa1e5df5a50667e79891a78a18de56ebf831f247",
+      "pages": 70,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "dementia",
+      "source_id": "SRC-292",
+      "title": "OMS/mhGAP — diagnóstico de demência",
+      "url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/dementia/diagnosis-of-dementia",
+      "scope": "Recomendação sobre história clínica, informante e testes cognitivos; página anterior APS retornou conteúdo estranho e foi excluída como evidência.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "failed_previous_url": "https://linhasdecuidado.saude.gov.br/portal/demencia/unidade-de-atencao-primaria/",
+      "read_status": "PRIMARY_WHO_WEB_RECOMMENDATION_READ_LOCAL_FAILED",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "parkinson",
+      "source_id": "SRC-293",
+      "title": "MS — PCDT Parkinson2025",
+      "url": "https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-doenca-de-parkinson/@@display-file/file",
+      "scope": "Diagnóstico e sinais de alerta piramidais; não considerar Babinski exclusão automática absoluta.",
+      "sha256": "bd772fa9b21a73fabf7cf7bdcc051f8522524911d397f492835517736b64bf30",
+      "pages": 77,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "q4",
+      "source_id": "SRC-294",
+      "title": "MS — curso epidemiologia, prevenção quaternária",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/vigiepi_curso_epidemiologia_caderno_teorico.pdf",
+      "scope": "Níveis de prevenção e prevenção de intervenções desnecessárias; uso metodológico.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_INDEXED_QUATERNARY_PREVENTION_EXCERPT_ONLY",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "nr7",
+      "source_id": "SRC-295",
+      "title": "MTE — NR7 texto2020",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2020/portaria_seprt_6-734_-altera_a_nr_07.pdf",
+      "scope": "7.5.18 e7.6.1.1: outros exames e prontuário mínimo20anos; exceções/anexos e corte normativo pendentes.",
+      "sha256": "36dc45138c7c070b36677284359eb6bab71ccf4b02c4dda5b789fd12dfdfe417",
+      "pages": 37,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "asbestos",
+      "source_id": "SRC-296",
+      "title": "OMS — asbesto",
+      "url": "https://www.who.int/teams/environment-climate-change-and-health/chemical-safety-and-health/health-impacts/chemicals/asbestos",
+      "scope": "Doenças causadas por asbesto, texto institucional e ficha referenciada.",
+      "sha256": "0a710362f4f32e49c7beed0093e7f90f55896917e05e877f09c09896e60bd208",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "silica",
+      "source_id": "SRC-297",
+      "title": "Fundacentro — marmorarias2025",
+      "url": "https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2025/junho/artigo-aponta-riscos-do-beneficiamento-de-marmores-e-granitos",
+      "scope": "Trecho institucional sobre sílica, silicose e lesões nodulares superiores; resumo técnico, não diagnóstico confirmado.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "read_status": "PRIMARY_INDEXED_INSTITUTIONAL_EXCERPT_ONLY_401_BODY",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "derm",
+      "source_id": "SRC-298",
+      "title": "MS — Dermatoses Ocupacionais2006",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/06_0553_M.pdf",
+      "scope": "Irritantes/alérgenos, capítulo3; lesões/cobalto complementados por307/308. Reprodução comercial não liberada.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "failed_previous_url": "https://bvsms.saude.gov.br/bvs/publicacoes/06_0553_M.pdf",
+      "read_status": "PRIMARY_WEB_PDF_SELECTED_SECTIONS_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "ilo",
+      "source_id": "SRC-300",
+      "title": "OIT — diálogo social e tripartismo",
+      "url": "https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism",
+      "scope": "Governos, empregadores e trabalhadores; verificar instrumentos antes de aplicação jurídica.",
+      "sha256": "f3bac13c86a9eec957fbe9738704936f6ee9b111ed3f878b8622673b12438791",
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "56",
+      "source_id": "SRC-301",
+      "title": "IBFC2023 — Medicina de Família e Comunidade",
+      "url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+      "scope": "Caderno primário; oito posições selecionadas,43/44anuladas excluídas.",
+      "sha256": "0ddc2991ccaaf074f4aa04b456c0b40db4451acf888729fc442c61e8a5d80186",
+      "pages": 12,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "56key",
+      "source_id": "SRC-302",
+      "title": "IBFC2023 — definitivo Medicina de Família",
+      "url": "https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/pdf/GABARITO_DEFINITIVO_MED_IBFC_56.pdf",
+      "scope": "Gabarito primário pós-recurso; identidade de cargo56.",
+      "sha256": "74fd393d89d0f1a3fe4aac97f5f3f43840c96075c771edca496ec78e541a6dec",
+      "pages": 1,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "59",
+      "source_id": "SRC-303",
+      "title": "IBFC2023 — Medicina do Trabalho",
+      "url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+      "scope": "Caderno primário; dez posições selecionadas, não transferência do programa do cargo.",
+      "sha256": "46a3519e839382664ad75cdf8bf37aeb2074b3e4e629cebf17e9fc3c1216ab02",
+      "pages": 14,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "59key",
+      "source_id": "SRC-304",
+      "title": "IBFC2023 — definitivo Medicina do Trabalho",
+      "url": "https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/pdf/GABARITO_DEFINITIVO_MED_IBFC_59.pdf",
+      "scope": "Gabarito primário pós-recurso; identidade de cargo59.",
+      "sha256": "dca925e575a2904597e9e173ecac80492275de810d547094a754ff75db59fcf4",
+      "pages": 1,
+      "download_status": "BODY_AVAILABLE_NOT_YET_INDEPENDENTLY_REVIEWED",
+      "read_status": "PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "nr15",
+      "source_id": "SRC-305",
+      "title": "MTE — NR15 Anexo14",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-15-anexo-14.pdf",
+      "scope": "Anexo14, grau máximo/médio; avaliação qualitativa e limites da atividade concreta.",
+      "read_status": "PRIMARY_WEB_PDF_BODY_READ",
+      "pages": 1,
+      "grants_full_clearance": false
+    },
+    {
+      "key": "hyperk",
+      "source_id": "SRC-306",
+      "title": "Royal Devon NHS — hipercalemia no adulto",
+      "url": "https://www.royaldevon.nhs.uk/media/qnmhbjop/clinical-guideline-emergency-management-of-hyperkalaemia-in-adults_redacted.pdf",
+      "scope": "Causas de hipercalemia, função renal e medicamentos; não esquema de tratamento individual. O PDF mostra campo de ratificação XXDecember2023; não tratar como comprovação de aprovação de protocolo local ou de vigência.",
+      "read_status": "PRIMARY_SELECTED_SECTIONS_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "lesions",
+      "source_id": "SRC-307",
+      "title": "UNESP — Dicionário de Dermatologia",
+      "url": "https://repositorio.unesp.br/server/api/core/bitstreams/a549aa13-3bc5-4a86-92ca-9fdcd8440deb/content",
+      "scope": "Verbetes de vesícula, bolha, pústula, furúnculo e abscesso; obra terminológica, não diretriz clínica.",
+      "read_status": "PRIMARY_AUTHORIAL_DICTIONARY_SELECTED_ENTRIES_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "spderm",
+      "source_id": "SRC-308",
+      "title": "SMS São Paulo — Dermatose Ocupacional",
+      "url": "https://prefeitura.sp.gov.br/web/saude/w/vigilancia_em_saude/saude_do_trabalhador/254257",
+      "scope": "Irritantes/alérgenos e cromo/cobalto como contaminantes do cimento; texto institucional.",
+      "read_status": "PRIMARY_INSTITUTIONAL_SELECTED_BODY_READ",
+      "grants_full_clearance": false
+    },
+    {
+      "key": "dort2",
+      "source_id": "SRC-309",
+      "title": "MS/INSS — protocoloLER/DORT",
+      "url": "https://bvsms.saude.gov.br/bvs/trabalhador/pdf/protocolo_ler_dort.pdf",
+      "scope": "Quadro de fatores de risco: duração do ciclo, pausas, horários; conteúdo histórico.",
+      "read_status": "PRIMARY_INDEXED_FACTOR_TABLE_EXCERPT_ONLY",
+      "grants_full_clearance": false
+    },
+    {
+      "source_id": "SRC-263",
+      "title": "MTE — NR32, edição atualizada2023",
+      "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/nr-32-atualizada-2023-1.pdf/@@download/file",
+      "read_status": "PRIMARY_SELECTED_PROVISIONS_READ",
+      "scope": "PDFpp3–4,32.2.4.1/7/9; EPI/capacitação. Não auditoria integral de alterações até cortePMPE."
+    }
+  ],
+  "unused_or_failed_leads": [
+    {
+      "key": "dort",
+      "source_id": "SRC-299",
+      "title": "MS — Dor relacionada ao trabalho LER/DORT",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/dor_relacionada_trabalho_ler_dort.pdf",
+      "scope": "Fatores organizacionais: ciclo, pausas e horários; dor sem sinal objetivo não descartada.",
+      "download_status": "LOCAL_DOWNLOAD_FAILED",
+      "error": "HTTP Error 503: Service Unavailable",
+      "read_status": "UNAVAILABLE_NOT_USED_AS_SOLE_SUPPORT",
+      "grants_full_clearance": false
+    }
+  ],
+  "grants_normative_clearance": false,
+  "grants_publication": false,
+  "independent_review": "NOT_RUN",
+  "visual_inspection": {
+    "scope": "PRIMARY_BOOKLETS_SELECTED_PAGES_AND_TWO_KEYS_NOT_INDEPENDENT_REVIEW",
+    "files": [
+      {
+        "file": "CADERNO_IBFC_56.pdf",
+        "pdf_pages": [
+          9,
+          10,
+          11,
+          12
+        ],
+        "verified": "Texto/opções das8 posições selecionadas, incluindo51/58. Página8 também visualizada, sem item selecionado."
+      },
+      {
+        "file": "CADERNO_IBFC_59.pdf",
+        "pdf_pages": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "verified": "Texto/opções das11 posições selecionadas, inclusive46,51,54,57,58."
+      },
+      {
+        "file": "GABARITO_DEFINITIVO_MED_IBFC_56.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "verified": "Cargo56 e pós-recurso; oito símbolos selecionados;39/42/43/44anuladas fora da seleção."
+      },
+      {
+        "file": "GABARITO_DEFINITIVO_MED_IBFC_59.pdf",
+        "pdf_pages": [
+          1
+        ],
+        "verified": "Cargo59 e pós-recurso;11 símbolos selecionados."
+      }
+    ],
+    "independent_review": false
+  }
+}

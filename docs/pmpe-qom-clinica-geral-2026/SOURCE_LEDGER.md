@@ -659,3 +659,83 @@ Gabaritos primários188/187/194 explicitamente pós-recurso, cargo/código e pá
 | SRC-270 | Gabarito primário definitivo pós-recursoIBFC_66 | https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/pdf/GABARITO_DEFINITIVO_MED_IBFC_66.pdf | PRIMARY_PDF_TEXT_READ_SELECTED_POSITIONS; Caderno/cargo/código e gabarito final identificados; somente seleção de pesquisa. Não equivalem a resposta clínica atual. |
 
 SRC-221 reconferida nos arts9–11; SRC-235 no art19-I e participação complementar; SRC-237 no art1. Inventário completo de vigência continua pendente.
+
+## Checkpoint065 — fontes por alternativa e fechamento do ciclo
+
+Fontes selecionadas, limites explícitos e sem liberação de direitos, atualidade ou publicação. Download não equivale a leitura integral. Índices/excertos são identificados separadamente. Página da APS para demência retornou conteúdo estranho; descartada e substituída pela recomendação OMS.
+
+SRC-273: [AHA2025 — algoritmo PCR](https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-CA-250527.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Algoritmo, fármacos, capnografia e causas reversíveis; não aprovação clínica independente.
+
+SRC-274: [AHA2025 — bradicardia](https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-Bradycardia-LngDscrp-250725-Ed.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Boxes5–6 e doses; infusão, não bolus.
+
+SRC-275: [AHA2025 — suporte avançado](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Seções vasopressores, capnografia e tratamento da bradicardia; ETCO2 não isolado.
+
+SRC-276: [CDC — medidas de frequência](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Lição3 seção2, incidência, taxa de ataque e população no meio do período; material metodológico histórico.
+
+SRC-277: [MS — PNAB operacionalização](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/250693.html) — PRIMARY_WEB_SELECTED_SECTION_READ; Seções1.1/1.2, integralidade e coordenação; não inventário completo das alterações.
+
+SRC-278: [MS — Portaria635/2023](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2023/prt0635_22_05_2023.html) — PRIMARY_WEB_SELECTED_PROVISIONS_AND_INDEXED_ANNEX; AnexoI categorias profissionais da versão2023; não composição atual integral.
+
+SRC-279: [MS — Portaria2446/2014](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2014/prt2446_11_11_2014.html) — PRIMARY_WEB_SELECTED_ART10_READ; Art10 temas prioritários históricos, confrontar consolidação/alterações antes de liberar.
+
+SRC-280: [MS — nascimento vivo](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2017/MatrizesConsolidacao/comum/6044.html) — PRIMARY_INDEXED_DEFINITION_EXCERPT_READ; Art2II definição, sinais de vida e condições independentes.
+
+SRC-281: [Fiocruz/EPSJV — Políticas de Saúde, volume3](https://www.rets.epsjv.fiocruz.br/sites/default/files/arquivos/biblioteca/vol_3.pdf) — PRIMARY_INDEXED_HISTORICAL_EXCERPTS_ONLY_BODY_FAILED; Capítulo histórico, INPS, AIS, SUDS e reforma; números específicos não automaticamente confirmados.
+
+SRC-282: [Planalto — Lei3807/1960](https://www.planalto.gov.br/ccivil_03/leis/1950-1969/L3807.htm) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Data e objeto da LOPS; norma histórica revogada.
+
+SRC-283: [MS — Pacto pela Saúde2006](https://bvsms.saude.gov.br/bvs/saudelegis/gm/2006/prt0399_22_02_2006.html) — PRIMARY_WEB_SELECTED_OLDER_PEOPLE_SECTION_READ; AnexoI Saúde do Idoso, diretrizes; versão histórica.
+
+SRC-284: [Cochrane — handbook](https://training.cochrane.org/handbook/current) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Métodos de seleção, avaliação de viés e interpretação de evidências, não garantia de benefício universal.
+
+SRC-285: [Cochrane — metanálise](https://training.cochrane.org/handbook/current/chapter-10) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; 10.1–10.3 definição e ponderação; combinar estudos não elimina viés.
+
+SRC-286: [OMS — Basic Emergency Care](https://www.who.int/publications/i/item/9789241513081) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Abordagem ABCDE e avaliação de ameaças imediatas; índice de curso, não leitura integral do manual.
+
+SRC-287: [MS/Conitec — suporte hemodinâmicoCOVID](https://www.gov.br/conitec/pt-br/midias/protocolos/diretrizes/diretrizesbrasileiras_tratamentohopitalar_pacientecovid_capitulo4.pdf/@@download/file) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Avaliação clínica da perfusão e preferência por cristaloides no contexto especificado; extrapolações de etiologia exigem fontes próprias.
+
+SRC-288: [Pesquisa clínica2022 — regra3-3-2](https://www.mdpi.com/2077-0383/11/9/2316) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Methods, avaliação prévia da via aérea, interincisivos/hioide/mento/tireoide. Não garante previsão individual.
+
+SRC-289: [Cancer Institute NSW/eviQ — lise tumoral](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/prophylaxis-and-treatment/108-prevention-of-tumour-lysis-syndrome) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Background/definition e fatores de risco; não revisão integral nem autorização terapêutica.
+
+SRC-290: [MS — Manual do Pé Diabético2016](https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/guias-e-manuais/2016/manual-do-pe-diabetico.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Periodicidade, inspeção, exame vascular/neurológico; edição histórica.
+
+SRC-291: [MS — Guia Prático de Hanseníase2017](https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/svsa/hanseniase/guia-pratico-de-hanseniase.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Reações tipo1/2 e continuidade da PQT; confrontar PCDT2022 antes de aprovação.
+
+SRC-292: [OMS/mhGAP — diagnóstico de demência](https://www.who.int/teams/mental-health-and-substance-use/treatment-care/mental-health-gap-action-programme/evidence-centre/dementia/diagnosis-of-dementia) — PRIMARY_WHO_WEB_RECOMMENDATION_READ_LOCAL_FAILED; Recomendação sobre história clínica, informante e testes cognitivos; página anterior APS retornou conteúdo estranho e foi excluída como evidência.
+
+SRC-293: [MS — PCDT Parkinson2025](https://www.gov.br/conitec/pt-br/midias/protocolos/pcdt-doenca-de-parkinson/@@display-file/file) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Diagnóstico e sinais de alerta piramidais; não considerar Babinski exclusão automática absoluta.
+
+SRC-294: [MS — curso epidemiologia, prevenção quaternária](https://bvsms.saude.gov.br/bvs/publicacoes/vigiepi_curso_epidemiologia_caderno_teorico.pdf) — PRIMARY_INDEXED_QUATERNARY_PREVENTION_EXCERPT_ONLY; Níveis de prevenção e prevenção de intervenções desnecessárias; uso metodológico.
+
+SRC-295: [MTE — NR7 texto2020](https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/sst-portarias/2020/portaria_seprt_6-734_-altera_a_nr_07.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; 7.5.18 e7.6.1.1: outros exames e prontuário mínimo20anos; exceções/anexos e corte normativo pendentes.
+
+SRC-296: [OMS — asbesto](https://www.who.int/teams/environment-climate-change-and-health/chemical-safety-and-health/health-impacts/chemicals/asbestos) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Doenças causadas por asbesto, texto institucional e ficha referenciada.
+
+SRC-297: [Fundacentro — marmorarias2025](https://www.gov.br/fundacentro/pt-br/comunicacao/noticias/noticias/2025/junho/artigo-aponta-riscos-do-beneficiamento-de-marmores-e-granitos) — PRIMARY_INDEXED_INSTITUTIONAL_EXCERPT_ONLY_401_BODY; Trecho institucional sobre sílica, silicose e lesões nodulares superiores; resumo técnico, não diagnóstico confirmado.
+
+SRC-298: [MS — Dermatoses Ocupacionais2006](https://bvsms.saude.gov.br/bvs/publicacoes/06_0553_M.pdf) — PRIMARY_WEB_PDF_SELECTED_SECTIONS_READ; Irritantes/alérgenos, capítulo3; lesões/cobalto complementados por307/308. Reprodução comercial não liberada.
+
+SRC-300: [OIT — diálogo social e tripartismo](https://www.ilo.org/topics-and-sectors/social-dialogue-and-tripartism) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Governos, empregadores e trabalhadores; verificar instrumentos antes de aplicação jurídica.
+
+SRC-301: [IBFC2023 — Medicina de Família e Comunidade](https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Caderno primário; oito posições selecionadas,43/44anuladas excluídas.
+
+SRC-302: [IBFC2023 — definitivo Medicina de Família](https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/pdf/GABARITO_DEFINITIVO_MED_IBFC_56.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Gabarito primário pós-recurso; identidade de cargo56.
+
+SRC-303: [IBFC2023 — Medicina do Trabalho](https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Caderno primário; dez posições selecionadas, não transferência do programa do cargo.
+
+SRC-304: [IBFC2023 — definitivo Medicina do Trabalho](https://fs.ibfc.org.br/arquivos/2317/MGabarito_definitivomedicoWsalej/pdf/GABARITO_DEFINITIVO_MED_IBFC_59.pdf) — PRIMARY_LOCAL_SELECTED_BODY_SECTIONS_READ_NOT_INDEPENDENT_REVIEW; Gabarito primário pós-recurso; identidade de cargo59.
+
+SRC-305: [MTE — NR15 Anexo14](https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/nr-15-anexo-14.pdf) — PRIMARY_WEB_PDF_BODY_READ; Anexo14, grau máximo/médio; avaliação qualitativa e limites da atividade concreta.
+
+SRC-306: [Royal Devon NHS — hipercalemia no adulto](https://www.royaldevon.nhs.uk/media/qnmhbjop/clinical-guideline-emergency-management-of-hyperkalaemia-in-adults_redacted.pdf) — PRIMARY_SELECTED_SECTIONS_READ; Causas de hipercalemia, função renal e medicamentos; não esquema de tratamento individual.
+
+SRC-307: [UNESP — Dicionário de Dermatologia](https://repositorio.unesp.br/server/api/core/bitstreams/a549aa13-3bc5-4a86-92ca-9fdcd8440deb/content) — PRIMARY_AUTHORIAL_DICTIONARY_SELECTED_ENTRIES_READ; Verbetes de vesícula, bolha, pústula, furúnculo e abscesso; obra terminológica, não diretriz clínica.
+
+SRC-308: [SMS São Paulo — Dermatose Ocupacional](https://prefeitura.sp.gov.br/web/saude/w/vigilancia_em_saude/saude_do_trabalhador/254257) — PRIMARY_INSTITUTIONAL_SELECTED_BODY_READ; Irritantes/alérgenos e cromo/cobalto como contaminantes do cimento; texto institucional.
+
+SRC-309: [MS/INSS — protocoloLER/DORT](https://bvsms.saude.gov.br/bvs/trabalhador/pdf/protocolo_ler_dort.pdf) — PRIMARY_INDEXED_FACTOR_TABLE_EXCERPT_ONLY; Quadro de fatores de risco: duração do ciclo, pausas, horários; conteúdo histórico.
+
+SRC-263 (NR32) reutilizada para campo de aplicação; SRC-266 (CEM) usada na crítica daM66Q53, fora do staging. Anexos das eMulti mudaram após2023; texto635/2023 não certificado como atual.
+
+SRC-306: ressalva documental adicional — campo de ratificação no PDF indica XXDecember2023; uso limitado às causas/excertos consultados, sem certificar aprovação/vigência de protocolo local.
