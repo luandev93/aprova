@@ -4,7 +4,7 @@
   "base_commit": "5f2e24a433a014fe30b86ebb00a7071363b424c1",
   "latest_commit": "SELF: git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md",
   "updated_at": "2026-10-21",
-  "past_questions_found": 437,
+  "past_questions_found": 485,
   "past_questions_verified": 0,
   "past_questions_publishable": 0,
   "original_questions_drafted": 0,
@@ -29,25 +29,25 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Continuar próximo lote de100 questões até344, priorizando déficits LP/GS/SP e fontes primárias. Completar fontes por alternativa e adjudicar retenções061. Antes de ultrapassar440, registrar revisão acumulada de todas as440 por item; depois880/1320/1760/2200. 244 estruturadas e comentadas;0/2.200 aprovadas;faltam2.200. Português e revisão independente seguem pendentes.",
-  "checkpoint_batch": "061",
-  "documentation_check": "PASS_LOCAL_CI_060_SUCCESS_CI_061_PENDING",
-  "previous_checkpoint_commit": "9a0c688bd73b93bdde036a62ee69fb60d36216d2",
-  "historical_key_entries_paired": 335,
-  "clinical_references_thematically_coded": 173,
+  "next_action": "Completar88 questões do lote iniciado após244 até344; checkpoint062 preserva12 completas/comentadas, sem declarar lote100 concluído. Adjudicar36 novas referências sem comentários e retenções, priorizar LP/GS/SP. Revisão acumulada obrigatória em440 (faltam184), depois880/1320/1760/2200. 256 estruturadas/comentadas;0/2.200 aprovadas;faltam2.200. Sem importação/publicação.",
+  "checkpoint_batch": "062",
+  "documentation_check": "PASS_LOCAL_CI_061_SUCCESS_CI_062_PENDING",
+  "previous_checkpoint_commit": "2fa5fef384b56d4ce871d25332a9499ad2f46cf8",
+  "historical_key_entries_paired": 383,
+  "clinical_references_thematically_coded": 175,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
   "corpus_consistency_check": "PASS_LOCAL",
   "corpus_regression_tests": 55,
-  "management_references_thematically_coded": 119,
+  "management_references_thematically_coded": 163,
   "primary_edital_status": "AOCP_PRIMARY_ANNEX_TEXT_AND_VISUAL_COMPARED_NOT_FROZEN",
   "primary_topics_compared": 62,
-  "primary_final_key_entries_paired": 121,
+  "primary_final_key_entries_paired": 169,
   "mirror_final_key_entries_paired": 214,
-  "public_health_references_thematically_coded": 41,
+  "public_health_references_thematically_coded": 43,
   "corpus_capacity_status": "NOT_DEMONSTRATED",
   "history_references_thematically_coded": 21,
   "aocp_references_found": 286,
-  "other_board_references_found": 151,
+  "other_board_references_found": 199,
   "text_mirror_post_resource_entries_transcribed": 0,
   "edital_matrix_status": "NOT_FROZEN",
   "milestone_1_review": {
@@ -125,9 +125,9 @@
   "uploaded_pdf_unique_objective_questions_extracted": 50,
   "uploaded_pdf_unique_discursive_questions_extracted": 1,
   "uploaded_pdf_extraction_manifest": "pmgo-upload-extraction.json",
-  "staging_questions": 244,
-  "staging_options": 1220,
-  "staging_explicit_theme_questions": 184,
+  "staging_questions": 256,
+  "staging_options": 1280,
+  "staging_explicit_theme_questions": 196,
   "staging_complementary_questions": 60,
   "staging_review_status": "ALL_BLOCKED",
   "staging_database_import": "NOT_RUN",
@@ -137,7 +137,8 @@
     "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
     "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
     "content/pmpe-qom-clinica-geral-2026/staging/iaupe-2018-hp.json",
-    "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json"
+    "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+    "content/pmpe-qom-clinica-geral-2026/staging/incremental-062.json"
   ],
   "pmrn_staging_questions": 60,
   "pmrn_uploaded_objective_questions_extracted": 80,
@@ -151,7 +152,8 @@
     "pmrn-staging-audit.json",
     "ibfc-staging-audit.json",
     "iaupe-staging-audit.json",
-    "incremental-staging-audit-061.json"
+    "incremental-staging-audit-061.json",
+    "incremental-staging-audit-062.json"
   ],
   "expanded_boards_authorized": [
     "IBFC",
@@ -161,8 +163,8 @@
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
   "ibfc_non_annulled_scope_candidates": 38,
-  "staging_commentaries_drafted": 244,
-  "staging_alternative_commentaries_drafted": 1220,
+  "staging_commentaries_drafted": 256,
+  "staging_alternative_commentaries_drafted": 1280,
   "public_health_commentaries_drafted": 24,
   "public_health_alternative_commentaries_drafted": 120,
   "public_health_commentaries_independently_reviewed": 0,
@@ -214,13 +216,14 @@
     "instruction": "500, 100, 500, 100, 1000",
     "origin_split": "Not specified by user; previous cumulative 2000+1000 superseded, new split pending."
   },
-  "incremental_commentaries_drafted": 100,
-  "incremental_alternative_commentaries_drafted": 500,
+  "incremental_commentaries_drafted": 112,
+  "incremental_alternative_commentaries_drafted": 560,
   "incremental_clinical_commentaries_drafted": 26,
-  "incremental_management_commentaries_drafted": 66,
-  "incremental_public_health_commentaries_drafted": 8,
+  "incremental_management_commentaries_drafted": 77,
+  "incremental_public_health_commentaries_drafted": 9,
   "mixed_commentaries_batches": [
-    "review-batch-061.json"
+    "review-batch-061.json",
+    "review-batch-062.json"
   ],
   "incremental_workflow": {
     "authorized_at": "2026-10-21",
@@ -237,7 +240,7 @@
       2200
     ],
     "next_review_at": 440,
-    "questions_until_next_review": 196,
+    "questions_until_next_review": 184,
     "completed_reviews": [],
     "review_scope": "CUMULATIVE_ALL_PREVIOUS_ITEMS_WITH_ITEM_HASHES",
     "review_before_more_authoring": true,
@@ -248,8 +251,8 @@
   "staging_by_subject": {
     "LP": 0,
     "HP": 9,
-    "GS": 87,
-    "SP": 11,
+    "GS": 98,
+    "SP": 12,
     "CE": 137
   }
 }

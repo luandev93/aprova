@@ -1,5 +1,7 @@
 # APROVA · PMPE QOM
 
+**Atualização062:** **256 questões estruturadas e comentadas**, 1.280 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. Checkpoint técnico062 acrescenta12 anteriores IBFC (11GS/1SP), com fontes primárias selecionadas por alternativa. Não fecha o lote de100: faltam88 para344. Todas bloqueadas; confronto normativo integral e revisão independente pendentes. [Entrega parcial](INCREMENTAL_BATCH_062.md). Contagens abaixo são históricas.
+
 **Atualização061:** **244 questões estruturadas e comentadas**, 1.220 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Lote061 adiciona100 anterioresAOCP:66GS/26CE/8SP. Todas em primeira autoria e bloqueadas; fontes por alternativa e revisão independente pendentes. [Lote100](INCREMENTAL_BATCH_061.md) · [Revisão a cada20%](INCREMENTAL_WORKFLOW.md). Contagens abaixo são históricas.
 
 **Atualização 060:** Meta revisada pelo usuário: **2.200 questões** — Português 500, História PE 100, Gestão 500, Saúde Pública 100 e Clínica Geral 1.000. Preparação: 144 questões completas e comentadas. **0/2.200 aprovadas; faltam 2.200**. Nova divisão entre anteriores/inéditas pendente; demais gates preservados. [Especificação atual](SPEC.md). Contagens abaixo são históricas.
