@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Priorizar adjudicação das ambiguidades IBFC Q33/34/54 e completar evidência específica deQ44/45; ampliar textos completos do catálogo com proveniência. Conciliar edital,direitos e revisão independente.135/135 estruturadas comentadas.0/3.000 aprovadas;faltam3.000. ConferirCI058.",
-  "checkpoint_batch": "058",
-  "documentation_check": "PASS_LOCAL_CI_057_SUCCESS_CI_058_PENDING",
-  "previous_checkpoint_commit": "685f7e04261072b9af39672844eb30679dc9c165",
+  "next_action": "Integrar imagem e proveniência de IAUPE Q38; ampliar textos completos AOCP do catálogo. Adjudicar retenções IBFC Q33/34/44/45/54, conciliar edital e direitos e realizar revisão independente. 144 estruturadas e comentadas; 0/3.000 aprovadas; faltam 3.000. Conferir CI059.",
+  "checkpoint_batch": "059",
+  "documentation_check": "PASS_LOCAL_CI_058_SUCCESS_CI_059_PENDING",
+  "previous_checkpoint_commit": "f6ffa49158e5d8f19e84b1cde74012250903219e",
   "historical_key_entries_paired": 268,
   "clinical_references_thematically_coded": 172,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -125,9 +125,9 @@
   "uploaded_pdf_unique_objective_questions_extracted": 50,
   "uploaded_pdf_unique_discursive_questions_extracted": 1,
   "uploaded_pdf_extraction_manifest": "pmgo-upload-extraction.json",
-  "staging_questions": 135,
-  "staging_options": 675,
-  "staging_explicit_theme_questions": 104,
+  "staging_questions": 144,
+  "staging_options": 720,
+  "staging_explicit_theme_questions": 113,
   "staging_complementary_questions": 31,
   "staging_review_status": "ALL_BLOCKED",
   "staging_database_import": "NOT_RUN",
@@ -135,7 +135,8 @@
   "staging_manifests": [
     "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
     "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
-    "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json"
+    "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+    "content/pmpe-qom-clinica-geral-2026/staging/iaupe-2018-hp.json"
   ],
   "pmrn_staging_questions": 60,
   "pmrn_uploaded_objective_questions_extracted": 80,
@@ -147,7 +148,8 @@
   "staging_audit_files": [
     "pmgo-staging-audit.json",
     "pmrn-staging-audit.json",
-    "ibfc-staging-audit.json"
+    "ibfc-staging-audit.json",
+    "iaupe-staging-audit.json"
   ],
   "expanded_boards_authorized": [
     "IBFC",
@@ -157,8 +159,8 @@
   "expanded_boards_research_file": "expanded-boards-research.json",
   "ibfc_new_references": 60,
   "ibfc_non_annulled_scope_candidates": 38,
-  "staging_commentaries_drafted": 135,
-  "staging_alternative_commentaries_drafted": 675,
+  "staging_commentaries_drafted": 144,
+  "staging_alternative_commentaries_drafted": 720,
   "public_health_commentaries_drafted": 24,
   "public_health_alternative_commentaries_drafted": 120,
   "public_health_commentaries_independently_reviewed": 0,
@@ -187,5 +189,10 @@
   "ibfc_commentaries_drafted": 38,
   "ibfc_clinical_commentaries_drafted": 28,
   "ibfc_documentary_followup_questions": 5,
-  "ibfc_documentary_followup_file": "ibfc-documentary-followup-058.json"
+  "ibfc_documentary_followup_file": "ibfc-documentary-followup-058.json",
+  "iaupe_staging_questions": 9,
+  "iaupe_staging_commentaries_drafted": 9,
+  "iaupe_staging_figure_pending": [
+    38
+  ]
 }

@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 21/10/2026 · checkpoint 058 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 21/10/2026 · checkpoint 059 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação.
+144 questões completas/720 alternativas; 144 comentadas em primeira autoria. **0/3.000 aprovadas; faltam 3.000**. Nove questões de História PE integradas; Q36 anulada excluída e Q38 retida por imagem. Todas bloqueadas, sem importação ou publicação.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 21/10/2026 · checkpoint 058 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Priorizar adjudicação das ambiguidades IBFC Q33/34/54 e completar evidência específica deQ44/45; ampliar textos completos do catálogo com proveniência. Conciliar edital,direitos e revisão independente.135/135 estruturadas comentadas.0/3.000 aprovadas;faltam3.000. ConferirCI058.
+Integrar imagem e proveniência de IAUPE Q38; ampliar textos completos AOCP do catálogo. Adjudicar retenções IBFC Q33/34/44/45/54, conciliar edital e direitos e realizar revisão independente. 144 estruturadas e comentadas; 0/3.000 aprovadas; faltam 3.000. Conferir CI059.
 
 ## Histórico significativo
 
@@ -327,3 +327,8 @@ CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir
 ## Checkpoint058 — retenções com evidência adicional
 
 135 questões estruturadas e comentadas,675 análises A–E. **0/3.000 aprovadas; faltam3.000**. Cinco comentários IBFC aprofundados; nenhuma questão ou aprovação nova. [Auditoria](IBFC_DOCUMENTARY_FOLLOWUP_058.md). Genebra possui validações anteriores à prova; manterQ54 retida por ambiguidade. Q33 diferencia definição documental de inferência de sobreposição; Q34 explicita associação de alívio; Q44 obtém diretrizSBC primária; Q45 recebe bulas sem inferir segurança por ausência de contraindicação expressa. CI057 passou nos dois jobs,incluindo importador Go emdry-run.
+
+
+## Checkpoint 059 — História PE no manifesto
+
+144 questões completas/720 alternativas; 144 comentadas em primeira autoria. **0/3.000 aprovadas; faltam 3.000**. Nove questões de História PE integradas; Q36 anulada excluída e Q38 retida por imagem. Todas bloqueadas, sem importação ou publicação. [Auditoria](IAUPE_STAGING.md). Fontes primárias SRC-020/021 baixadas e identificadas por SHA-256; nove respostas históricas conciliadas com o catálogo e os comentários. Comparadas com as 135 questões anteriores: nenhuma duplicata exata. Proximidade temática, direitos e revisão independente pendentes. Comentários preexistentes reutilizados, sem alegar nova autoria ou nova referência. CI058 confirmado success: https://github.com/luandev93/aprova/actions/runs/39620129423 .

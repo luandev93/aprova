@@ -34,6 +34,7 @@ jobs:
           python3 scripts/pmpe_pmgo_staging.py
           python3 scripts/pmpe_pmrn_staging.py
           python3 scripts/pmpe_ibfc_staging.py
+          python3 scripts/pmpe_iaupe_staging.py
           if [[ "$EVENT_NAME" == "pull_request" ]]; then
             base="$PR_BASE_SHA"
           else
@@ -55,7 +56,7 @@ jobs:
         with:
           go-version-file: apps/api/go.mod
           cache-dependency-path: apps/api/go.sum
-      - name: Validate all three editorial manifests with the real importer (no database)
+      - name: Validate all four editorial manifests with the real importer (no database)
         working-directory: apps/api
         env:
           DATABASE_URL: ''
@@ -64,3 +65,4 @@ jobs:
           go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json --dry-run
 
           go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/iaupe-2018-hp.json --dry-run

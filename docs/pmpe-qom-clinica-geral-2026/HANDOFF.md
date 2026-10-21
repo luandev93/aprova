@@ -306,3 +306,8 @@ CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir
 ## Checkpoint058 — retenções com evidência adicional
 
 135 questões estruturadas e comentadas,675 análises A–E. **0/3.000 aprovadas; faltam3.000**. Cinco comentários IBFC aprofundados; nenhuma questão ou aprovação nova. [Auditoria](IBFC_DOCUMENTARY_FOLLOWUP_058.md). Genebra possui validações anteriores à prova; manterQ54 retida por ambiguidade. Q33 diferencia definição documental de inferência de sobreposição; Q34 explicita associação de alívio; Q44 obtém diretrizSBC primária; Q45 recebe bulas sem inferir segurança por ausência de contraindicação expressa. CI057 passou nos dois jobs,incluindo importador Go emdry-run.
+
+
+## Checkpoint 059 — História PE no manifesto
+
+144 questões completas/720 alternativas; 144 comentadas em primeira autoria. **0/3.000 aprovadas; faltam 3.000**. Nove questões de História PE integradas; Q36 anulada excluída e Q38 retida por imagem. Todas bloqueadas, sem importação ou publicação. [Auditoria](IAUPE_STAGING.md). Fontes primárias SRC-020/021 baixadas e identificadas por SHA-256; nove respostas históricas conciliadas com o catálogo e os comentários. Comparadas com as 135 questões anteriores: nenhuma duplicata exata. Proximidade temática, direitos e revisão independente pendentes. Comentários preexistentes reutilizados, sem alegar nova autoria ou nova referência. CI058 confirmado success: https://github.com/luandev93/aprova/actions/runs/39620129423 .

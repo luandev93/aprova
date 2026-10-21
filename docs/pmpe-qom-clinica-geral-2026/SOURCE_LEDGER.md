@@ -567,3 +567,8 @@ SRC-218: [Risk Assessment Models for VTE in Medical Inpatients2024](https://jama
 SRC-219: [SBC laudos eletrocardiográficos2022](https://www.scielo.br/j/abc/a/4QcQvX3T6kZBjNQLzrt5cXj/?ilang=pt_BR&lang=pt) — PRIMARY_BODY_AND_PDF_SECTION_6_1_4_1_READ; DOI10.36660/abc.20220623; página impressa655; componentes A–D. Texto de amplitude por plano não resolve isoladamente a especificação da onda/derivação em E. Errata na páginaHTML identificada, sem alteração desse núcleo.
 
 SRC-132 reconferido: guiaGINA2026, páginasPDF9,24,27 e31 sobre gestação, associação para alívio e redução. Relatório completo2026 retornou403; não alegar sua leitura integral.
+
+
+## Checkpoint 059 — bytes primários IAUPE
+
+SRC-020/021 novamente obtidos em 21/10/2026. Hashes dos PDFs, páginas e extração registrados em [auditoria](iaupe-staging-audit.json) e fontes do manifesto. Nove questões completas com gabaritos históricos conferidos. Q36 anulada excluída; Q38 aguarda imagem. Não são fontes novas nem permissão de reutilização comercial.
