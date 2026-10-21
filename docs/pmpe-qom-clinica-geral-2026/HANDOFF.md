@@ -2,7 +2,7 @@
 
 ## Ponto de retomada
 
-Checkpoint 057, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
+Checkpoint 058, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`; base `fix/question-carousel-persistence`, commit `5f2e24a433a014fe30b86ebb00a7071363b424c1`.
 
 410 referências em pesquisa;268 pareamentos históricos. 135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação.
 
@@ -10,7 +10,7 @@ Ler README raiz → docs/STATUS.md → docs/HANDOFF.md → SPEC.md e SPEC_SOURCE
 
 ## Próxima execução
 
-Revisar retenções por questão e completar fontes integrais prioritárias; ampliar questões completas do catálogo e conciliar edital, direitos e revisão independente.135/135 estruturadas comentadas em primeira autoria.0/3.000 aprovadas;faltam3.000. Conferir CI057 e preservar árvore remota completa.
+Priorizar adjudicação das ambiguidades IBFC Q33/34/54 e completar evidência específica deQ44/45; ampliar textos completos do catálogo com proveniência. Conciliar edital,direitos e revisão independente.135/135 estruturadas comentadas.0/3.000 aprovadas;faltam3.000. ConferirCI058.
 
 1. SES-PE: SRC-017 PDF espelhado; Q16–40 reconferidas visualmente por número; Q11–15 lidas em SRC-023/024 textuais. Q19 plano estadual e Q20 estatuto dos servidores fora. Q13 redes → SP-03, Q18 segurança do paciente → SP-05, Q26 qualidade → SP-06, conforme matriz alvo. SRC-023 transcreve 40 símbolos pós-recursos: Q9/Q35 X. Campos transcribed_post_resource_* isolados; final_answer null e versão UNKNOWN. final_key_paired false; não promover transcrição a definitivo. SRC-019 não lido; candidato Qconcursos falhou DisabledError. Obter primária/PDF/pareceres, especialmente antes de resolver anulações.
 2. HP: SRC-020–022 IAUPE Soldado 2018 primários; SRC-025 calendário com datas agendadas (26/08/2018 prova, 11/09/2018 key), ocorrência efetiva não comprovada; só Q33 e Q36–45 catalogadas (11), não 60. Q36 NULA normalizada para X internamente, símbolo original preservado. Q36/42/44 aderência ampla a revisar. Estes itens não calibram AOCP; obter caderno/key primários Soldado 2024 AOCP: dez posições tipo 02 Q11–20 já catalogadas de SRC-027; SRC-028 só comentário secundário. CFO 2018 não contém História.
@@ -301,3 +301,8 @@ CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir
 ## Checkpoint057 — primeira autoria IBFC concluída
 
 135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação. [28 comentários/140 análises novos](CLINICAL_REVIEW_IBFC_BATCH_001.md). Retenções incluemQ33 (sobreposição de conceitos),Q34 (LABA não especificado),Q44 (tabela original),Q45 (evidência farmacológica),Q49 (rim único) eQ54 (modelosGenebra). Gabaritos,enunciados e opções preservados. CI056 passou nos dois jobs; CI057 deve ser conferido.
+
+
+## Checkpoint058 — retenções com evidência adicional
+
+135 questões estruturadas e comentadas,675 análises A–E. **0/3.000 aprovadas; faltam3.000**. Cinco comentários IBFC aprofundados; nenhuma questão ou aprovação nova. [Auditoria](IBFC_DOCUMENTARY_FOLLOWUP_058.md). Genebra possui validações anteriores à prova; manterQ54 retida por ambiguidade. Q33 diferencia definição documental de inferência de sobreposição; Q34 explicita associação de alívio; Q44 obtém diretrizSBC primária; Q45 recebe bulas sem inferir segurança por ausência de contraindicação expressa. CI057 passou nos dois jobs,incluindo importador Go emdry-run.

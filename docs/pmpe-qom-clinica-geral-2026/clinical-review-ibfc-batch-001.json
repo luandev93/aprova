@@ -151,11 +151,12 @@
       "current_medical_answer": null,
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
-      "commentary_status": "HOLD_OVERLAPPING_PRECOPD_PRISM",
-      "commentary": "D é histórica e descreve alterações clínicas, funcionais ou estruturais sem obstrução espirométrica. PRISm é um padrão de relação preservada com função reduzida, e pode se sobrepor a conceitos de pré-DPOC. Por isso, A não deve ser descartada apenas afirmando que esses grupos são mutuamente exclusivos.",
-      "open_issue": "Comparar integralmente GOLD2023 e2026; verificar sobreposição A/D e critérios espirométricos, sem declarar resposta médica atual única.",
+      "commentary_status": "HOLD_PRECOPD_PRISM_OVERLAP_REVIEW",
+      "commentary": "D é o gabarito histórico. O resumo executivo GOLD2023 define pré-DPOC por sintomas e/ou alterações estruturais ou funcionais sem obstrução e define PRISm por relação preservada com VEF1 reduzido após broncodilatação. A aproximação de A com PRISm é documental; concluir que A também deve ser aceita como pré-DPOC é inferência editorial que exige revisão. Não tratar os dois conceitos como mutuamente exclusivos.",
+      "open_issue": "Definições históricas primárias agora lidas; resolver a abrangência de A e a possível sobreposição A/D por revisão independente, sem alterar a chave oficial.",
       "supporting_source_ids": [
-        "SRC-120"
+        "SRC-120",
+        "SRC-213"
       ],
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
@@ -164,49 +165,63 @@
         {
           "letter": "A",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "A descrição se aproxima de PRISm; a possível sobreposição com pré-DPOC exige análise, não exclusão automática.",
+          "rationale": "O padrão é compatível com PRISm se os dados forem pós-broncodilatador; a relação desse grupo com pré-DPOC não autoriza descarte automático nem aceitação automática de A.",
           "supporting_source_ids": [
-            "SRC-120"
+            "SRC-120",
+            "SRC-213"
           ],
           "independently_validated": false
         },
         {
           "letter": "B",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "A definição de DPOC em jovens não se limita a diagnóstico antes dos20 anos.",
+          "rationale": "GOLD2023 usa a faixa operacional de20–50 anos para DPOC em jovens, não apenas diagnóstico antes dos20.",
           "supporting_source_ids": [
-            "SRC-120"
+            "SRC-120",
+            "SRC-213"
           ],
           "independently_validated": false
         },
         {
           "letter": "C",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "PRISm não é sigla de etiologia industrial ou ocupacional.",
+          "rationale": "PRISm descreve um padrão espirométrico e não uma etiologia ocupacional.",
           "supporting_source_ids": [
-            "SRC-120"
+            "SRC-120",
+            "SRC-213"
           ],
           "independently_validated": false
         },
         {
           "letter": "D",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Corresponde à definição histórica selecionada pela banca.",
+          "rationale": "Resume a definição histórica de pré-DPOC e permanece a resposta oficial.",
           "supporting_source_ids": [
-            "SRC-120"
+            "SRC-120",
+            "SRC-213"
           ],
           "independently_validated": false
         },
         {
           "letter": "E",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Disanapse relaciona dimensões das vias aéreas e pulmão, não simplesmente caixa torácica e volume pulmonar.",
+          "rationale": "O conceito envolve tamanho das vias aéreas em relação ao pulmão; não a simples comparação caixa torácica/volume pulmonar.",
           "supporting_source_ids": [
-            "SRC-120"
+            "SRC-120",
+            "SRC-213"
           ],
           "independently_validated": false
         }
-      ]
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-213"
+        ],
+        "current_answer_promoted": false
+      }
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q034",
@@ -217,9 +232,9 @@
       "current_medical_answer": null,
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
-      "commentary_status": "HOLD_LABA_SPECIFICATION",
-      "commentary": "C é a incorreta histórica: gestação não deve ser apresentada como oportunidade rotineira para reduzir tratamento. A decisão exige estabilidade, avaliação de riscos e acompanhamento. A alternativa E também precisa de precisão: o uso de associação como alívio depende do broncodilatador e regime estudados, não de qualquer LABA.",
-      "open_issue": "Explicitar formoterol quando aplicável e manter corticoide inalatório; conferir os critérios do regime antes de validar E.",
+      "commentary_status": "HOLD_UNSPECIFIED_LABA_CONFIRMED",
+      "commentary": "C é a incorreta histórica. O guia GINA2026 orienta evitar redução na gestação e manter tratamento com corticoide inalatório. Para alívio com corticoide associado a LABA, não basta nomear a classe: o esquema deve especificar formoterol e a associação/regime respaldados. Assim, a redação de E também precisa de ressalva.",
+      "open_issue": "Seções de gestação, redução e associação para alívio reconferidas no guia2026. Preservar C histórica; revisar se a imprecisão de E compromete a unicidade da questão original.",
       "supporting_source_ids": [
         "SRC-132"
       ],
@@ -230,7 +245,7 @@
         {
           "letter": "A",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Controle sustentado e função estável são condições a avaliar antes de reduzir.",
+          "rationale": "Controle sustentado e função estável devem ser avaliados antes da redução.",
           "supporting_source_ids": [
             "SRC-132"
           ],
@@ -239,7 +254,7 @@
         {
           "letter": "B",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Fatores de risco exigem cautela e supervisão, não decisão automática.",
+          "rationale": "Fatores de risco exigem supervisão e reavaliação; não dispensam seleção individual.",
           "supporting_source_ids": [
             "SRC-132"
           ],
@@ -248,7 +263,7 @@
         {
           "letter": "C",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "A gestação não sustenta o exemplo de momento oportuno usado na alternativa.",
+          "rationale": "A gestação é uma situação a evitar ao planejar a redução do tratamento.",
           "supporting_source_ids": [
             "SRC-132"
           ],
@@ -257,7 +272,7 @@
         {
           "letter": "D",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Redução gradual pode ser considerada; percentual e intervalo precisam de plano individual.",
+          "rationale": "A redução gradual exige plano e monitorização; não representa garantia universal de segurança.",
           "supporting_source_ids": [
             "SRC-132"
           ],
@@ -266,13 +281,22 @@
         {
           "letter": "E",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "A expressão LABA é ampla demais para validar qualquer associação como medicação de alívio.",
+          "rationale": "LABA sem especificação não identifica corretamente qualquer regime de alívio; formoterol e associação elegível precisam ser explicitados.",
           "supporting_source_ids": [
             "SRC-132"
           ],
           "independently_validated": false
         }
-      ]
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-132"
+        ],
+        "current_answer_promoted": false
+      }
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q035",
@@ -913,11 +937,12 @@
       "current_medical_answer": null,
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
-      "commentary_status": "HOLD_ORIGINAL_SCORE_TABLE_REQUIRED",
-      "commentary": "E é a incorreta histórica: o critério precordial lateral se refere à onda R, enquanto S de grande amplitude é avaliada nas precordiais direitas. O artigo original foi localizado, mas sua tabela completa ainda precisa ser confrontada. Não atribuir pontos exatos com base apenas no resumo bibliográfico.",
-      "open_issue": "Obter tabela original ou diretriz primária com definições completas, incluindo sinal e limiar de eixo e alterações de P.",
+      "commentary_status": "HOLD_ORIGINAL_SCORE_WAVE_SPECIFICATION",
+      "commentary": "E é a incorreta histórica pela troca de R lateral por S em V5–V6. A seção6.1.4.1 da diretriz SBC2022 foi lida e confirma os componentes citados em A–D: índice de Morris, strain, eixo e tempo de ativação. Entretanto, sua descrição de amplitude por plano não explicita sozinha toda a combinação onda/derivação; o confronto específico com a formulação original ainda está pendente.",
+      "open_issue": "Componentes A–D apoiados por diretriz primária. Obter definição completa de onda/derivação para E e conciliar limiares entre fontes; não reproduzir pontos ou tempos como universais.",
       "supporting_source_ids": [
-        "SRC-200"
+        "SRC-200",
+        "SRC-219"
       ],
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
@@ -926,49 +951,63 @@
         {
           "letter": "A",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "A referência a Morris corresponde ao componente atrial a conferir na definição completa.",
+          "rationale": "Índice de Morris aparece expressamente entre os componentes na diretriz SBC2022.",
           "supporting_source_ids": [
-            "SRC-200"
+            "SRC-200",
+            "SRC-219"
           ],
           "independently_validated": false
         },
         {
           "letter": "B",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Strain integra os componentes de repolarização do sistema.",
+          "rationale": "Strain aparece na diretriz, com distinção quanto ao uso de digitálico.",
           "supporting_source_ids": [
-            "SRC-200"
+            "SRC-200",
+            "SRC-219"
           ],
           "independently_validated": false
         },
         {
           "letter": "C",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Desvio do eixo à esquerda é componente do escore, com limiar específico.",
+          "rationale": "A diretriz inclui desvio de eixo à esquerda, com limiar próprio.",
           "supporting_source_ids": [
-            "SRC-200"
+            "SRC-200",
+            "SRC-219"
           ],
           "independently_validated": false
         },
         {
           "letter": "D",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Tempo de ativação ventricular é componente com critério próprio.",
+          "rationale": "O tempo de ativação ventricular aparece na diretriz, com limiar a conciliar com a formulação original.",
           "supporting_source_ids": [
-            "SRC-200"
+            "SRC-200",
+            "SRC-219"
           ],
           "independently_validated": false
         },
         {
           "letter": "E",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Troca o padrão lateral de R por S em V5–V6; erro histórico selecionado.",
+          "rationale": "A troca de R lateral por S é a razão histórica; a diretriz consultada resume amplitude por plano e não encerra esse confronto específico.",
           "supporting_source_ids": [
-            "SRC-200"
+            "SRC-200",
+            "SRC-219"
           ],
           "independently_validated": false
         }
-      ]
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-219"
+        ],
+        "current_answer_promoted": false
+      }
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q045",
@@ -979,11 +1018,13 @@
       "current_medical_answer": null,
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
-      "commentary_status": "HOLD_DRUG_SPECIFIC_EVIDENCE_REQUIRED",
-      "commentary": "D é a sequência histórica V–F–V. A escolha de sedativo e bloqueador depende da hemodinâmica, fisiologia e contraindicações específicas. A diretriz SCCM consultada aborda a técnica, mas não valida, sozinha, todas as afirmações particulares sobre miastenia, gestação e quetamina.",
-      "open_issue": "Conferir bulas e evidência específica antes de ensinar a sequência como atual; em especial, distinguir precaução de contraindicação absoluta.",
+      "commentary_status": "HOLD_SPECIFIC_ANESTHETIC_CONTEXT",
+      "commentary": "D é a sequência histórica V–F–V. A bula de quetamina contraindica seu uso quando elevação importante da pressão representa risco grave, dando apoio ao cuidado hemodinâmico de I. A bula de succinilcolina lista contraindicações específicas, mas não mencionar miastenia expressamente não prova segurança: doença e tratamento podem alterar a resposta. A afirmação sobre propofol na gestação ainda precisa de fonte obstétrica específica.",
+      "open_issue": "Duas bulas primárias lidas nas seções pertinentes; não equiparar ausência de miastenia na lista a indicação. Faltam revisão anestésica especializada, fonte obstétrica para III e conciliação regulatória brasileira.",
       "supporting_source_ids": [
-        "SRC-201"
+        "SRC-201",
+        "SRC-214",
+        "SRC-215"
       ],
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
@@ -992,49 +1033,69 @@
         {
           "letter": "A",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Considera a segunda verdadeira e a terceira falsa, diferindo da sequência histórica; requer evidência específica.",
+          "rationale": "Não corresponde ao gabarito histórico; a segunda e a terceira afirmações exigem análise específica, ainda incompleta.",
           "supporting_source_ids": [
-            "SRC-201"
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
           ],
           "independently_validated": false
         },
         {
           "letter": "B",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Marca todas falsas, sem representar a interpretação histórica da banca.",
+          "rationale": "Nega também o risco hemodinâmico que a bula de quetamina reconhece em pacientes selecionados.",
           "supporting_source_ids": [
-            "SRC-201"
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
           ],
           "independently_validated": false
         },
         {
           "letter": "C",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Mantém a segunda verdadeira e a primeira falsa; não é a sequência oficial.",
+          "rationale": "A primeira não pode ser descartada sem avaliar o risco de elevação pressórica; a segunda não tem validação suficiente como proibição universal.",
           "supporting_source_ids": [
-            "SRC-201"
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
           ],
           "independently_validated": false
         },
         {
           "letter": "D",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "É o gabarito histórico; a validade clínica de cada componente permanece retida.",
+          "rationale": "É a chave histórica. O apoio parcial das bulas não valida integralmente V–F–V.",
           "supporting_source_ids": [
-            "SRC-201"
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
           ],
           "independently_validated": false
         },
         {
           "letter": "E",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Marca segunda verdadeira e terceira falsa, sem apoio suficiente para substituir a chave histórica.",
+          "rationale": "Não é a chave oficial; a lista de contraindicações não basta para decidir segurança na miastenia nem para julgar propofol na gestação.",
           "supporting_source_ids": [
-            "SRC-201"
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
           ],
           "independently_validated": false
         }
-      ]
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-214",
+          "SRC-215"
+        ],
+        "current_answer_promoted": false
+      }
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q046",
@@ -1585,12 +1646,15 @@
       "current_medical_answer": null,
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
-      "commentary_status": "HOLD_MULTIPLE_VALIDATED_MODELS",
-      "commentary": "B é a resposta histórica, e Pádua é um modelo usado em pacientes clínicos hospitalizados. Contudo, a literatura primária também descreve modelos de Genebra para risco deTEV nesse cenário, além do escore homônimo de probabilidade diagnóstica deTEP. Sem especificar qual versão, C não deve ser rejeitada como exclusivamente diagnóstica.",
-      "open_issue": "Revisão independente de ambiguidade B/C: identificar a versão de Genebra. Avaliar risco hemorrágico separadamente; não publicar como questão atual de resposta única sem resolução.",
+      "commentary_status": "HOLD_HISTORICAL_GENEVA_VALIDATION_DOCUMENTED",
+      "commentary": "B é o gabarito histórico, e Pádua é um modelo para pacientes clínicos internados. Foram localizadas validação multicêntrica do Genebra original publicada em2014 e validação externa do Genebra simplificado em2020, ambas anteriores à prova2023. Isso impede rejeitar C dizendo que Genebra serve exclusivamente para diagnosticar TEP. Um estudo comparativo2024 encontrou desempenho prognóstico limitado dos quatro modelos avaliados; existência de validação não significa alta precisão em toda população.",
+      "open_issue": "Ambiguidade editorial B/C agora fundamentada em publicações anteriores à prova. Reter para adjudicação independente e eventual exclusão da avaliação de resposta única; não declarar anulação oficial nem trocar B por C.",
       "supporting_source_ids": [
         "SRC-208",
-        "SRC-209"
+        "SRC-209",
+        "SRC-216",
+        "SRC-217",
+        "SRC-218"
       ],
       "independent_review": "NOT_RUN",
       "rights_status": "REVIEW_REQUIRED",
@@ -1599,54 +1663,80 @@
         {
           "letter": "A",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Caprini é associado principalmente a avaliação cirúrgica, com aplicações específicas.",
+          "rationale": "Caprini é associado principalmente ao contexto cirúrgico; uma afirmação absoluta de uso exclusivo também exigiria cautela.",
           "supporting_source_ids": [
             "SRC-208",
-            "SRC-209"
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
           ],
           "independently_validated": false
         },
         {
           "letter": "B",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "É modelo válido para o contexto e a resposta da banca.",
+          "rationale": "É modelo de risco no contexto clínico e a resposta histórica oficial.",
           "supporting_source_ids": [
             "SRC-208",
-            "SRC-209"
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
           ],
           "independently_validated": false
         },
         {
           "letter": "C",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Há modelos homônimos; a versão para profilaxia clínica torna esta opção potencialmente defensável.",
+          "rationale": "Há Genebra original e simplificado para estratificação de risco hospitalar, distintos do homônimo diagnóstico de TEP; a redação sem versão é ambígua.",
           "supporting_source_ids": [
             "SRC-208",
-            "SRC-209"
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
           ],
           "independently_validated": false
         },
         {
           "letter": "D",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Khorana é voltado a risco em contexto oncológico específico.",
+          "rationale": "Khorana se destina a um contexto oncológico específico e não é o modelo geral selecionado pela banca.",
           "supporting_source_ids": [
             "SRC-208",
-            "SRC-209"
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
           ],
           "independently_validated": false
         },
         {
           "letter": "E",
           "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
-          "rationale": "Alvarado é escore de suspeita de apendicite, não de profilaxia deTEV.",
+          "rationale": "Alvarado é voltado à avaliação de suspeita de apendicite, não à profilaxia de TEV.",
           "supporting_source_ids": [
             "SRC-208",
-            "SRC-209"
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
           ],
           "independently_validated": false
         }
-      ]
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-216",
+          "SRC-217",
+          "SRC-218"
+        ],
+        "current_answer_promoted": false
+      }
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q055",
@@ -1918,5 +2008,6 @@
         }
       ]
     }
-  ]
+  ],
+  "last_documentary_followup_checkpoint": "058"
 }

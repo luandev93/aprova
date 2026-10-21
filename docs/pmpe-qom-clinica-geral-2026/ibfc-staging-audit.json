@@ -1,5 +1,5 @@
 {
-  "checkpoint": "057",
+  "checkpoint": "058",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "records": [
     {
@@ -316,15 +316,16 @@
       "full_content_sha256": "6b1740bf6921ce4175a5d8842d61b14d0d5109c56de47cd4de1f25912224e12e",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "HOLD_OVERLAPPING_PRECOPD_PRISM",
+      "commentary_status": "HOLD_PRECOPD_PRISM_OVERLAP_REVIEW",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
       "rights_status": "REVIEW_REQUIRED",
-      "open_issue": "Comparar integralmente GOLD2023 e2026; verificar sobreposição A/D e critérios espirométricos, sem declarar resposta médica atual única.",
+      "open_issue": "Definições históricas primárias agora lidas; resolver a abrangência de A e a possível sobreposição A/D por revisão independente, sem alterar a chave oficial.",
       "supporting_source_ids": [
-        "SRC-120"
+        "SRC-120",
+        "SRC-213"
       ]
     },
     {
@@ -341,13 +342,13 @@
       "full_content_sha256": "044d9cbc76da1f140146d1c4f7a315ee46fc45b14d23e9c965db6d82a7434058",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "HOLD_LABA_SPECIFICATION",
+      "commentary_status": "HOLD_UNSPECIFIED_LABA_CONFIRMED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
       "rights_status": "REVIEW_REQUIRED",
-      "open_issue": "Explicitar formoterol quando aplicável e manter corticoide inalatório; conferir os critérios do regime antes de validar E.",
+      "open_issue": "Seções de gestação, redução e associação para alívio reconferidas no guia2026. Preservar C histórica; revisar se a imprecisão de E compromete a unicidade da questão original.",
       "supporting_source_ids": [
         "SRC-132"
       ]
@@ -597,15 +598,16 @@
       "full_content_sha256": "5298000bd5bfe92e08375a18e85bfff1addec838a9c64b054a41f00f0feb71b8",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "HOLD_ORIGINAL_SCORE_TABLE_REQUIRED",
+      "commentary_status": "HOLD_ORIGINAL_SCORE_WAVE_SPECIFICATION",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
       "rights_status": "REVIEW_REQUIRED",
-      "open_issue": "Obter tabela original ou diretriz primária com definições completas, incluindo sinal e limiar de eixo e alterações de P.",
+      "open_issue": "Componentes A–D apoiados por diretriz primária. Obter definição completa de onda/derivação para E e conciliar limiares entre fontes; não reproduzir pontos ou tempos como universais.",
       "supporting_source_ids": [
-        "SRC-200"
+        "SRC-200",
+        "SRC-219"
       ]
     },
     {
@@ -622,15 +624,17 @@
       "full_content_sha256": "aed3d2c59e3f98a06c7e8fd106448f58dec93901d89d800084cc8f15dc53afcc",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "HOLD_DRUG_SPECIFIC_EVIDENCE_REQUIRED",
+      "commentary_status": "HOLD_SPECIFIC_ANESTHETIC_CONTEXT",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
       "rights_status": "REVIEW_REQUIRED",
-      "open_issue": "Conferir bulas e evidência específica antes de ensinar a sequência como atual; em especial, distinguir precaução de contraindicação absoluta.",
+      "open_issue": "Duas bulas primárias lidas nas seções pertinentes; não equiparar ausência de miastenia na lista a indicação. Faltam revisão anestésica especializada, fonte obstétrica para III e conciliação regulatória brasileira.",
       "supporting_source_ids": [
-        "SRC-201"
+        "SRC-201",
+        "SRC-214",
+        "SRC-215"
       ]
     },
     {
@@ -849,16 +853,19 @@
       "full_content_sha256": "e767e4947f0a42bf5beaea6ccb5e3816dbfc416c1745aa8d6240bd0f3e5fc72f",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "HOLD_MULTIPLE_VALIDATED_MODELS",
+      "commentary_status": "HOLD_HISTORICAL_GENEVA_VALIDATION_DOCUMENTED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
       "rights_status": "REVIEW_REQUIRED",
-      "open_issue": "Revisão independente de ambiguidade B/C: identificar a versão de Genebra. Avaliar risco hemorrágico separadamente; não publicar como questão atual de resposta única sem resolução.",
+      "open_issue": "Ambiguidade editorial B/C agora fundamentada em publicações anteriores à prova. Reter para adjudicação independente e eventual exclusão da avaliação de resposta única; não declarar anulação oficial nem trocar B por C.",
       "supporting_source_ids": [
         "SRC-208",
-        "SRC-209"
+        "SRC-209",
+        "SRC-216",
+        "SRC-217",
+        "SRC-218"
       ]
     },
     {

@@ -548,3 +548,22 @@ SRC-210: [Mullens etal congestão venosa2009](https://pubmed.ncbi.nlm.nih.gov/19
 SRC-211: [IDSA/SHEA CDI2021](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/) — PRIMARY_WEB_SELECTED_SECTIONS; Fidaxomicina preferida conforme disponibilidade; vancomicina oral alternativa aceitável. Não abrange todas as situações de doença fulminante.
 
 SRC-212: [OMS meningite2025 resumo executivo](https://www.ncbi.nlm.nih.gov/books/NBK614846/) — HOSTED_PRIMARY_EXECUTIVE_SUMMARY_INDEXED_EXCERPTS; Ampicilina/amoxicilina adicionais diante de riscoListeria, incluindo idade>60. Índice primário jáSRC151; leitura integral do documento pendente.
+
+
+## Checkpoint058 — aprofundamento de cinco retenções IBFC
+
+SRC-213: [GOLD2023 Executive Summary](https://academic.oup.com/ajrccm/article/207/7/819/8428320) — PRIMARY_BODY_SELECTED_SECTIONS; Seções YoungCOPD,Pre-COPD ePRISm lidas; relação entre A/D é inferência editorial, não decisão oficial.
+
+SRC-214: [Quetamina: bula de fabricante viaDailyMed](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76d6aad3-0515-49da-a6e1-3fe2a1938a24) — PRIMARY_LABEL_SECTIONS_4_5_1_READ; Contraindicação quando elevação pressórica é risco grave; não equivale a protocolo de intubação ou auditoria de bula brasileira.
+
+SRC-215: [Succinilcolina Hikma: bula viaDailyMed](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=488e1689-84d4-4f96-ac85-fa0cbc661cb6&type=display) — PRIMARY_LABEL_SELECTED_SECTIONS_READ; Lista de contraindicações e alertas. Ausência do termo miastenia não estabelece segurança ou preferência de uso. Revisão especializada pendente.
+
+SRC-216: [Nendaz etal ESTIMATE2014](https://pubmed.ncbi.nlm.nih.gov/24226257/) — PRIMARY_STUDY_INDEXED_ABSTRACT; DOI10.1160/TH13-05-0427; Genebra original para risco deTEV em clínicos hospitalizados.1478 participantes no resumo. Abertura PubMed não expôs o corpo; artigo completo não lido.
+
+SRC-217: [Blondon etal validaçãoGenebra2020](https://pubmed.ncbi.nlm.nih.gov/31782886/) — PRIMARY_STUDY_INDEXED_ABSTRACT; DOI10.1111/jth.14688; validação externa doGenebra simplificado na coortePádua; artigo integral não obtido.
+
+SRC-218: [Risk Assessment Models for VTE in Medical Inpatients2024](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2818562) — PRIMARY_STUDY_BODY_SELECTED_SECTIONS_READ; Coorte prospectiva comparaGenebra original/simplificado,Pádua eIMPROVE; desempenho limitado. Não usar estudo2024 como evidência disponível para a banca em2023.
+
+SRC-219: [SBC laudos eletrocardiográficos2022](https://www.scielo.br/j/abc/a/4QcQvX3T6kZBjNQLzrt5cXj/?ilang=pt_BR&lang=pt) — PRIMARY_BODY_AND_PDF_SECTION_6_1_4_1_READ; DOI10.36660/abc.20220623; página impressa655; componentes A–D. Texto de amplitude por plano não resolve isoladamente a especificação da onda/derivação em E. Errata na páginaHTML identificada, sem alteração desse núcleo.
+
+SRC-132 reconferido: guiaGINA2026, páginasPDF9,24,27 e31 sobre gestação, associação para alívio e redução. Relatório completo2026 retornou403; não alegar sua leitura integral.
