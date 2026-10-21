@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 18/10/2026 · checkpoint 056 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 21/10/2026 · checkpoint 057 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-135 questões completas/675 alternativas; 107 comentadas em primeira autoria e 28 comentários clínicos IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação.
+135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 18/10/2026 · checkpoint 056 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Concluir28 comentários clínicos IBFC e revisar as retenções; conciliar edital, direitos e revisão independente.135 estruturadas,107 comentadas,28 sem comentário.0/3.000 aprovadas;faltam3.000. Preservar árvore completa e conferir CI056.
+Revisar retenções por questão e completar fontes integrais prioritárias; ampliar questões completas do catálogo e conciliar edital, direitos e revisão independente.135/135 estruturadas comentadas em primeira autoria.0/3.000 aprovadas;faltam3.000. Conferir CI057 e preservar árvore remota completa.
 
 ## Histórico significativo
 
@@ -317,3 +317,8 @@ CI054 confirmado: ambos os jobs (checkpoint e importador Go real em dry-run) pas
 135 questões completas/675 alternativas; 107 comentadas em primeira autoria e 28 comentários clínicos IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação. Dez comentários e50 análises A–E integrados ao manifesto IBFC. [Relatório](PUBLIC_HEALTH_REVIEW_IBFC_BATCH_001.md).
 
 CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir resultado remoto; validação056 pendente.
+
+
+## Checkpoint057 — primeira autoria IBFC concluída
+
+135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação. [28 comentários/140 análises novos](CLINICAL_REVIEW_IBFC_BATCH_001.md). Retenções incluemQ33 (sobreposição de conceitos),Q34 (LABA não especificado),Q44 (tabela original),Q45 (evidência farmacológica),Q49 (rim único) eQ54 (modelosGenebra). Gabaritos,enunciados e opções preservados. CI056 passou nos dois jobs; CI057 deve ser conferido.

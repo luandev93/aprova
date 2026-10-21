@@ -23,8 +23,12 @@ def build():
             for lesson in subject['lessons']:
                 for q in lesson['questions']:
                     previous[signature(q['statement'], [{'text':o['body']} for o in q['options']])] = q['source']['question_ref']
-    reviews = {r['reference_id']: r for r in read(DOC/'public-health-review-ibfc-batch-001.json')['references']}
-    assert len(reviews)==10
+    reviews = {}
+    for name in ('public-health-review-ibfc-batch-001.json', 'clinical-review-ibfc-batch-001.json'):
+        for review in read(DOC/name)['references']:
+            assert review['reference_id'] not in reviews
+            reviews[review['reference_id']] = review
+    assert len(reviews)==38
     subjects = {}; records = []; seen = set(); duplicates = []
     assert len(source['objective_questions']) == 40
     for q in source['objective_questions']:
@@ -67,8 +71,8 @@ def build():
         lesson['questions'].append(dict(statement=q['statement'],explanation=explanation,options=[dict(body=o['text'],position=i,is_correct=o['letter']==answer) for i,o in enumerate(q['options'],1)],source=dict(source_type='OFICIAL_OUTRA_BANCA',board='IBFC',exam_title='EBSERH Nacional — Edital 2/2023 — IBFC_26',organization='EBSERH',role='Médico — Clínica Médica',exam_year=2023,question_ref=q['id'],source_url=source['source_url'],definitive_answer=answer,notes=f'Caderno espelhado, página PDF{q["source_pdf_page"]}; gabarito primário pós-recursos. {m["scope_fit_candidate"]}. Direitos, clínica/normas, dificuldade, comentários e revisão independente pendentes.'),difficulty='MEDIO',review_status='BLOQUEADA',topic_keys=[tk]))
     included = [r for r in records if r['disposition']=='INCLUDED_BLOCKED']
     assert len(included)==38 and not duplicates
-    audit = dict(checkpoint='056',status='EDITORIAL_STAGING_NOT_RELEASE',records=records,
-                 summary=dict(extracted_questions=40,extracted_options=200,final_key_answers_matched=60,questions_in_manifest=38,options_in_manifest=190,annulled_excluded=2,portuguese_not_transcribed=10,institutional_law_not_transcribed=10,explicit_theme_pending_review=sum(r['priority']=='OFICIAL' for r in included),complementary_pending_review=sum(r['priority']=='COMPLEMENTAR' for r in included),commentaries_drafted=10,commentaries_not_drafted=28,approved=0),
+    audit = dict(checkpoint='057',status='EDITORIAL_STAGING_NOT_RELEASE',records=records,
+                 summary=dict(extracted_questions=40,extracted_options=200,final_key_answers_matched=60,questions_in_manifest=38,options_in_manifest=190,annulled_excluded=2,portuguese_not_transcribed=10,institutional_law_not_transcribed=10,explicit_theme_pending_review=sum(r['priority']=='OFICIAL' for r in included),complementary_pending_review=sum(r['priority']=='COMPLEMENTAR' for r in included),commentaries_drafted=len(reviews),commentaries_not_drafted=38-len(reviews),approved=0),
                  deduplication=dict(method='Normalized statement plus unordered alternatives; compared with all97 existing manifest questions',exact_duplicates=duplicates,near_duplicates_review='NOT_RUN'),database_import='NOT_RUN',published=False)
     manifest = dict(schema_version=3,course=dict(title='PMPE QOM — Lote editorial IBFC EBSERH 2023',slug='pmpe-qom-clinica-geral-2026-ibfc-editorial',description='Questões anteriores vinculadas à matriz provisória. Gabarito histórico; conteúdo não aprovado.',is_published=False),subjects=list(subjects.values()))
     return {STAGING/'ibfc-2023.json':manifest,DOC/'ibfc-staging-audit.json':audit}

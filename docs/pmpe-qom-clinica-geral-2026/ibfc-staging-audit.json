@@ -1,5 +1,5 @@
 {
-  "checkpoint": "056",
+  "checkpoint": "057",
   "status": "EDITORIAL_STAGING_NOT_RELEASE",
   "records": [
     {
@@ -266,12 +266,16 @@
       "full_content_sha256": "ac6cc195eb79658a775f495ba1ef96d0969ae3120cd1757197b77a42350329a2",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_DOSE_AND_REPRODUCTIVE_UPDATE",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conciliar diretriz SBR, recomendações reprodutivas atuais e dose de folato; não ensinar as letras B/X como classificação regulatória atual.",
+      "supporting_source_ids": [
+        "SRC-192"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q032",
@@ -287,12 +291,16 @@
       "full_content_sha256": "86cd8963dbd55aa8c7968236df56f599c603165031bae913b51e71954998cb90",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_FULL_GOUT_SOURCE_REVIEW",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir fonte diagnóstica para cronologia e epidemiologia e evidência específica para cada classe farmacológica; efeito sobre urato não equivale a indicação para tratar gota.",
+      "supporting_source_ids": [
+        "SRC-193"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q033",
@@ -308,12 +316,16 @@
       "full_content_sha256": "6b1740bf6921ce4175a5d8842d61b14d0d5109c56de47cd4de1f25912224e12e",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_OVERLAPPING_PRECOPD_PRISM",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Comparar integralmente GOLD2023 e2026; verificar sobreposição A/D e critérios espirométricos, sem declarar resposta médica atual única.",
+      "supporting_source_ids": [
+        "SRC-120"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q034",
@@ -329,12 +341,16 @@
       "full_content_sha256": "044d9cbc76da1f140146d1c4f7a315ee46fc45b14d23e9c965db6d82a7434058",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_LABA_SPECIFICATION",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Explicitar formoterol quando aplicável e manter corticoide inalatório; conferir os critérios do regime antes de validar E.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q035",
@@ -350,12 +366,16 @@
       "full_content_sha256": "e6b5d9dc2264df073a33aa598a66c0b24e245cb87194c11de381d086fd31e0cf",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_AMR_VERSION_COMPARISON",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir a recomendação histórica e a classificação de ITU da versão2026, além de função renal e segurança dos aminoglicosídeos.",
+      "supporting_source_ids": [
+        "SRC-194"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q036",
@@ -371,12 +391,17 @@
       "full_content_sha256": "349d8f0d0f0a61535bc87a66b202f3dd6710d4c7cf90d78e3816d7cab9b7a9c8",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_HF_2026_UPDATE",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir definição de deficiência de ferro, elegibilidade, desfechos e a diretriz2026; evitar transformar A em indicação universal.",
+      "supporting_source_ids": [
+        "SRC-195",
+        "SRC-158"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q037",
@@ -392,12 +417,16 @@
       "full_content_sha256": "f166dacf4d7b8a1407ea2fff67ac67b9a3edd48d9ac9e03467f3b302d212676e",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_PIOGLITAZONE_ABSOLUTE_WORDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir a bula brasileira e a classe funcional antes de validar a formulação absoluta de A.",
+      "supporting_source_ids": [
+        "SRC-196"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q038",
@@ -413,12 +442,17 @@
       "full_content_sha256": "a3c19d533fd684a43010232015b91f2add982ac562adec1d03f2b5902907024c",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir bula e fatores predisponentes; perda de peso discreta não ocorre obrigatoriamente em toda pessoa tratada.",
+      "supporting_source_ids": [
+        "SRC-196",
+        "SRC-197"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q039",
@@ -434,12 +468,17 @@
       "full_content_sha256": "fe19d8c8e83cfc80a8f6a56d3493a19af59bda97ef4d2dea5a3ada7672725ff0",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Reconferir tabela e técnica de medida na diretriz brasileira vigente; os valores da prova não devem ser transplantados para outra diretriz sem identificação.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q040",
@@ -455,12 +494,18 @@
       "full_content_sha256": "e3f584c163b505d802a4e8d58393b2e7145d7bc62e861746d06232acad6b6ba5",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_HF_BROAD_STATEMENTS",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Revisar metas e classes à luz da diretriz atual; a escolha histórica não aprova automaticamente a abrangência de C ouD.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-157",
+        "SRC-158"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q041",
@@ -476,12 +521,17 @@
       "full_content_sha256": "467aa933b55acfcc9e7f19856ef972e2c259f3a944b18501da0b0cfc70b204cc",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_AF_GUIDELINE_AND_COMORBIDITIES",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir texto integral ESC2024 e contexto das opções D/E; evitar recomendar bloqueador não di-hidropiridínico sem avaliar fração de ejeção.",
+      "supporting_source_ids": [
+        "SRC-118",
+        "SRC-133"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q042",
@@ -497,12 +547,16 @@
       "full_content_sha256": "e4ff3784cb966c4801487a67e476879ccb56d22df1f483e9e046d9ba2ba0b5d0",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir bula brasileira e contexto de uso; não converter a questão de mecanismo em recomendação terapêutica individual.",
+      "supporting_source_ids": [
+        "SRC-198"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q043",
@@ -518,12 +572,16 @@
       "full_content_sha256": "4bdfa05203329ce43d38296aef1dc9b5f6523b1ea001b164bf423b85f154bb53",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_EPIDEMIOLOGY_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Localizar confirmação epidemiológica mais recente; não extrapolar a distribuição brasileira para toda população.",
+      "supporting_source_ids": [
+        "SRC-199"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q044",
@@ -539,12 +597,16 @@
       "full_content_sha256": "5298000bd5bfe92e08375a18e85bfff1addec838a9c64b054a41f00f0feb71b8",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_ORIGINAL_SCORE_TABLE_REQUIRED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Obter tabela original ou diretriz primária com definições completas, incluindo sinal e limiar de eixo e alterações de P.",
+      "supporting_source_ids": [
+        "SRC-200"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q045",
@@ -560,12 +622,16 @@
       "full_content_sha256": "aed3d2c59e3f98a06c7e8fd106448f58dec93901d89d800084cc8f15dc53afcc",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_DRUG_SPECIFIC_EVIDENCE_REQUIRED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir bulas e evidência específica antes de ensinar a sequência como atual; em especial, distinguir precaução de contraindicação absoluta.",
+      "supporting_source_ids": [
+        "SRC-201"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q046",
@@ -581,12 +647,17 @@
       "full_content_sha256": "15267c89e2f1a1a8911cbd822ebaca69ce78a5225cb63e7ce35151a4a2e4315d",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir os detalhes de gestação e intoxicação nas circunstâncias especiais; não confundir parada respiratória com parada cardíaca.",
+      "supporting_source_ids": [
+        "SRC-202",
+        "SRC-127"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q047",
@@ -602,12 +673,16 @@
       "full_content_sha256": "4a6d0872150dc4d9983ebc4c79d822a001a44518d5fa0e6e56ea95892d9b4f3f",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_POPULATION_DENOMINATOR",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir série epidemiológica e denominador antes de publicar a hierarquia como atual e geral.",
+      "supporting_source_ids": [
+        "SRC-203"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q048",
@@ -623,12 +698,16 @@
       "full_content_sha256": "6ea7a3ed3ee3ed89768f5ea335e6dcf86eecedf009fa5ce8a089c29082253861",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_MANAGEMENT_SOURCE_REQUIRED",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Acrescentar diretriz específica de manejo e fonte para fatores de risco; não transformar cirurgia aberta em solução universal.",
+      "supporting_source_ids": [
+        "SRC-204"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q049",
@@ -644,12 +723,16 @@
       "full_content_sha256": "d90b13e69f074f05be29f563569425ea4e7222b896da3f141b2829a802ae17c6",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_SOLITARY_KIDNEY_CONTEXT",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir o caráter universal de I e a classificação do transplantado; não usar intervalo obrigatório de12 meses para estabelecer cronicidade.",
+      "supporting_source_ids": [
+        "SRC-205"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q050",
@@ -665,12 +748,16 @@
       "full_content_sha256": "b4bc67e012ddfd2cba526af0397598adb6ea86b168769494fd37ba9c139bfc76",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir critérios clínicos e duração do diabetes; não atribuir todo sintoma neuropático ao diabetes sem avaliação.",
+      "supporting_source_ids": [
+        "SRC-197"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q051",
@@ -686,12 +773,17 @@
       "full_content_sha256": "86d9b3b4baf82b7f65cf62e91d2414cb5bc37c41448205a89000358aeb3f7f0e",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Individualizar dose e metas; a página institucional de gestação não substitui avaliação e monitorização clínica.",
+      "supporting_source_ids": [
+        "SRC-176",
+        "SRC-206"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q052",
@@ -707,12 +799,16 @@
       "full_content_sha256": "d9babe9d25a23e826fbf84dd81762dfaf0893834404536f4e41e68a1620185b5",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir o limiar numérico de captação segundo método e contexto; manter seguimento para identificar disfunção persistente.",
+      "supporting_source_ids": [
+        "SRC-207"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q053",
@@ -728,12 +824,16 @@
       "full_content_sha256": "d2d6bc76a8cae0e29d9cee1ee85506bdecc5e8c6486750aab2cf3435857d2481",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir os qualificadores da diretriz, em especial recorrência de alterações doST e contexto de dor/instabilidade.",
+      "supporting_source_ids": [
+        "SRC-156"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q054",
@@ -749,12 +849,17 @@
       "full_content_sha256": "e767e4947f0a42bf5beaea6ccb5e3816dbfc416c1745aa8d6240bd0f3e5fc72f",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "HOLD_MULTIPLE_VALIDATED_MODELS",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Revisão independente de ambiguidade B/C: identificar a versão de Genebra. Avaliar risco hemorrágico separadamente; não publicar como questão atual de resposta única sem resolução.",
+      "supporting_source_ids": [
+        "SRC-208",
+        "SRC-209"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q055",
@@ -770,12 +875,16 @@
       "full_content_sha256": "c50b3b89e7e2c5017bca04c9e2fe339bdc535ab9bf0ac0fad023cb67643459ca",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Não inferir causa única da creatinina em todo paciente com perfilB; avaliar volume, pressão, medicamentos e causas renais associadas.",
+      "supporting_source_ids": [
+        "SRC-210"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q056",
@@ -833,12 +942,16 @@
       "full_content_sha256": "c41b9f1842e330384f46e7730a46e886fded2c8854220c1033f48d45a79e9bb6",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir indicação, contraindicações, função renal e gravidade; trombólise não é conduta universal noTEP.",
+      "supporting_source_ids": [
+        "SRC-166"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q059",
@@ -854,12 +967,16 @@
       "full_content_sha256": "87fa6a0fcb260d6d7693f270fbc336878aa6b837da5224dd124509a116858cde",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir gravidade e recorrência; a escolha depende de recursos e contexto, e não se aplica automaticamente à doença fulminante.",
+      "supporting_source_ids": [
+        "SRC-211"
+      ]
     },
     {
       "reference_id": "EBSERH-IBFC-2023-CM-Q060",
@@ -875,12 +992,17 @@
       "full_content_sha256": "dea3b1f1fc0dc56c5d74e3dba8e9688d50a7742074e86a7c05086427f90c66f8",
       "review_status": "BLOQUEADA",
       "countable": false,
-      "commentary_status": "NOT_DRAFTED",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
       "independent_review": "NOT_RUN",
       "clinical_currency": "PENDING",
       "normative_currency": "PENDING",
       "current_medical_answer": null,
-      "rights_status": "REVIEW_REQUIRED"
+      "rights_status": "REVIEW_REQUIRED",
+      "open_issue": "Conferir alergias, resistência, função renal e cobertura concomitante; não apresentar ampicilina isolada como terapia empírica completa.",
+      "supporting_source_ids": [
+        "SRC-212",
+        "SRC-151"
+      ]
     }
   ],
   "summary": {
@@ -894,8 +1016,8 @@
     "institutional_law_not_transcribed": 10,
     "explicit_theme_pending_review": 31,
     "complementary_pending_review": 7,
-    "commentaries_drafted": 10,
-    "commentaries_not_drafted": 28,
+    "commentaries_drafted": 38,
+    "commentaries_not_drafted": 0,
     "approved": 0
   },
   "deduplication": {

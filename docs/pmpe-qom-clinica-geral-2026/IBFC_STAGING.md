@@ -1,5 +1,7 @@
 # IBFC EBSERH — questões completas em preparação
 
+**Atualização057:** 135 questões completas/675 alternativas; **135 comentadas em primeira autoria**, com675 análises A–E e nenhum comentário pendente de redação no lote estruturado. **0/3.000 aprovadas; faltam3.000**. Todas bloqueadas; sem importação ou publicação. [Clínica IBFC](CLINICAL_REVIEW_IBFC_BATCH_001.md). Contagens abaixo são históricas.
+
 **Atualização056:** 135 questões completas/675 alternativas; 107 comentadas em primeira autoria e 28 comentários clínicos IBFC pendentes. **0/3.000 aprovadas; faltam 3.000**. Todas bloqueadas; sem importação ou publicação. Contagens anteriores abaixo são históricas.
 
 Checkpoint055,18/10/2026.

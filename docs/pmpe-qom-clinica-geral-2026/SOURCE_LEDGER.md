@@ -503,3 +503,48 @@ SRC-189: [CNS553/2017](https://bvsms.saude.gov.br/bvs/saudelegis/cns/2018/res055
 SRC-190: [Decreto7508/2011](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm) — PRIMARY_BODY_SELECTED_SECTIONS; Art2; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
 
 SRC-191: [RDC36/2013](https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2013/rdc0036_25_07_2013.html) — PRIMARY_BODY_SELECTED_SECTIONS; Art6; reconferência em18/10/2026. Inventário completo de alterações/revogações não encerrado.
+
+
+## Checkpoint057 — clínica IBFC
+
+SRC-192: [FDA metotrexato 2026](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/008085s072lbl.pdf) — PRIMARY_PDF_SELECTED_SECTIONS; Bula: dose semanal paraAR e risco fatal de administração diária; não valida todas as opções reprodutivas.
+
+SRC-193: [ACR gota 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Tratamento e medicamentos concomitantes; cronologia diagnóstica, epidemiologia e todos os fármacos daQ32 ainda precisam de fonte específica.
+
+SRC-194: [IDSA AMR Guidance2026](https://www.idsociety.org/practice-guideline/amr-guidance/) — PRIMARY_WEB_SELECTED_SECTIONS; ESBL: distinguir infecção baixa/complicada e fosfomicina oral/IV; comparação histórica2024 também localizada em DOI10.1093/cid/ciae403.
+
+SRC-195: [ESC HF focused update2023](https://www.escardio.org/education/content-collections/focus/heart-failure/) — PRIMARY_INDEX_AND_PRIMARY_INDEXED_EXCERPTS; SGLT2 ampliado na atualização2023; fonte institucional ESC365 sobre expansão em https://esc365.escardio.org/journal/104561 . Tabela integral de ferro e atualização2026 pendentes.
+
+SRC-196: [ADA Standards2026 farmacoterapia](https://diabetesjournals.org/care/article/49/Supplement_1/S183/163934/9-Pharmacologic-Approaches-to-Glycemic-Treatment) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Comorbidades, função renal e sinal de IC com saxagliptina; não é auditoria integral de bulas brasileiras.
+
+SRC-197: [ADA Standards2026 neuropatia](https://diabetesjournals.org/care/article/49/Supplement_1/S261/163919/12-Retinopathy-Neuropathy-and-Foot-Care-Standards) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Avaliação da polineuropatia distal e diagnósticos diferenciais, incluindo deficiênciaB12 em uso crônico de metformina.
+
+SRC-198: [EMA trimetazidina](https://www.ema.europa.eu/en/medicines/human/referrals/trimetazidine) — PRIMARY_WEB_SELECTED_SECTIONS; Identificação como agente metabólico; indicação e restrições precisam de conciliação com bula brasileira.
+
+SRC-199: [SBC valvopatias2020](https://www.scielo.br/j/abc/a/ZQhHYbGRF9RM5PTb8c8M8Xs/?format=html) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Predomínio da etiologia reumática de estenose mitral no Brasil na referência histórica; atualização epidemiológica pendente.
+
+SRC-200: [Romhilt e Estes1968](https://pubmed.ncbi.nlm.nih.gov/4231231/) — PRIMARY_ARTICLE_METADATA_AND_ABSTRACT_ONLY; Artigo original localizado, DOI10.1016/0002-8703(68)90035-5. Tabela de critérios não validada integralmente;Q44 retida.
+
+SRC-201: [SCCM intubação2023](https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-rapid-sequence-intubation) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Indutor e bloqueador na intubação; insuficiente para validar cada afirmação específica deQ45.
+
+SRC-202: [AHA PCR adulto2025](https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/2025-Accessible/Algorithm-ACLS-CA-LngDscrp-250725-Ed.pdf) — PRIMARY_PDF_BODY_READ; AESP/assistolia: RCP, adrenalina e causas reversíveis; amiodarona no ramo chocável. Comentário autoral, sem reprodução do algoritmo.
+
+SRC-203: [ACG sangramento alto2021](https://pubmed.ncbi.nlm.nih.gov/33929377/) — PRIMARY_GUIDELINE_ABSTRACT_ONLY; Diretriz localizada; resumo não demonstra a principal causa em toda população. Necessária fonte epidemiológica paraQ47.
+
+SRC-204: [Microangiopathy in acute acalculous cholecystitis1997](https://pubmed.ncbi.nlm.nih.gov/9313705/) — PRIMARY_STUDY_ABSTRACT_READ; Estudo primário: preenchimento capilar reduzido/irregular; não estabelece manejo ou mortalidade atual.
+
+SRC-205: [KDIGO DRC2024](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf) — PRIMARY_PDF_SELECTED_SECTIONS; Definição e marcadores de cronicidade; contexto de rim único e transplante exige revisão específica. Documento não centrado em receptores de transplante.
+
+SRC-206: [ATA hipotireoidismo e gestação](https://www.thyroid.org/hypothyroidism-in-pregnancy/) — PRIMARY_INSTITUTIONAL_INDEXED_EXCERPTS; Necessidade de reposição frequentemente aumenta; não reduzir automaticamente a um quarto. Monitorização individual.
+
+SRC-207: [ATA thyroiditis](https://www.thyroid.org/thyroiditis/) — PRIMARY_WEB_SELECTED_SECTIONS; Forma subaguda dolorosa, curso usual autolimitado e risco de hipotireoidismo persistente; limiar numérico de captação não validado.
+
+SRC-208: [ASH profilaxia2018](https://ashpublications.org/bloodadvances/article/2/22/3198/16115/American-Society-of-Hematology-2018-guidelines-for) — PRIMARY_GUIDELINE_INDEXED_EXCERPTS; Pádua e risco hemorrágico; não excluir outros modelos validados.
+
+SRC-209: [ASH modelos de risco TEV2020](https://ashpublications.org/bloodadvances/article/4/19/4929/464328/Risk-assessment-models-for-VTE-and-bleeding-in) — PRIMARY_RESEARCH_INDEXED_EXCERPTS_DIRECT_403; Artigo descreve estudos de impacto de Pádua,Genebra,Kucher; abertura direta403. Versão deGenebra precisa ser identificada paraQ54.
+
+SRC-210: [Mullens etal congestão venosa2009](https://pubmed.ncbi.nlm.nih.gov/19215833/) — PRIMARY_STUDY_ABSTRACT_READ; DOI10.1016/j.jacc.2008.05.068; associação entre congestão e piora renal emIC avançada descompensada. Não prova mecanismo único em todo perfilB.
+
+SRC-211: [IDSA/SHEA CDI2021](https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/) — PRIMARY_WEB_SELECTED_SECTIONS; Fidaxomicina preferida conforme disponibilidade; vancomicina oral alternativa aceitável. Não abrange todas as situações de doença fulminante.
+
+SRC-212: [OMS meningite2025 resumo executivo](https://www.ncbi.nlm.nih.gov/books/NBK614846/) — HOSTED_PRIMARY_EXECUTIVE_SUMMARY_INDEXED_EXCERPTS; Ampicilina/amoxicilina adicionais diante de riscoListeria, incluindo idade>60. Índice primário jáSRC151; leitura integral do documento pendente.
