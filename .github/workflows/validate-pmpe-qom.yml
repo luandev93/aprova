@@ -38,6 +38,7 @@ jobs:
           python3 scripts/pmpe_incremental_staging.py
           python3 scripts/pmpe_incremental_ibfc_staging.py
           python3 scripts/pmpe_incremental_ibfc_next_staging.py
+          python3 scripts/pmpe_incremental_064_staging.py
           python3 scripts/pmpe_review_cycle_test.py
           if [[ "$EVENT_NAME" == "pull_request" ]]; then
             base="$PR_BASE_SHA"
@@ -73,3 +74,4 @@ jobs:
           go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json --dry-run
           go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-062.json --dry-run
           go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-063.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-064.json --dry-run

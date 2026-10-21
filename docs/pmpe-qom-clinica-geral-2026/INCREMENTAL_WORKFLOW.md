@@ -2,7 +2,7 @@
 
 Ordem do usuário em 21/10/2026: avançar automaticamente na pesquisa e elaboração; checkpoint a cada100 questões e revisão a cada20% da meta, mantendo os critérios de qualidade.
 
-Meta atual:2.200, distribuída em LP500/HP100/GS500/SP100/CE1000. O ciclo inicia com144 questões já estruturadas/comentadas; o primeiro lote novo fecha244. O próximo checkpoint de produção fecha344. 062 preservou12 novas e063 mais23: total279,35/100 no ciclo; faltam65 para o lote e161 para a revisão440. Checkpoints técnicos menores podem preservar trabalho, sem inflar contagens.
+Meta atual:2.200, distribuída em LP500/HP100/GS500/SP100/CE1000. O ciclo inicia com144 questões já estruturadas/comentadas; o primeiro lote novo fecha244. O próximo checkpoint de produção fecha344. 062 preservou 12 novas, 063 mais 23 e 064 mais 25: total 304, 60/100 no ciclo; faltam 40 para o lote e 136 para a revisão 440. Checkpoints técnicos menores podem preservar trabalho, sem inflar contagens.
 
 | Marco acumulado | Percentual | Revisão necessária antes de prosseguir |
 |---|---:|---|

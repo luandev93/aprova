@@ -1,5 +1,7 @@
 # APROVA · PMPE QOM
 
+**Atualização 064:** **304 questões estruturadas e comentadas**, 1.520 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. Checkpoint técnico 064 adiciona 25 questões (23 GS/1 SP/1 CE). Todas bloqueadas; atualidade, suporte integral e revisão independente pendentes. Ciclo atual 60/100: faltam 40 até 344 e 136 até a revisão acumulada em 440. [Entrega](INCREMENTAL_BATCH_064.md). Contagens abaixo são históricas.
+
 **Atualização063:** **279 questões estruturadas e comentadas**,1.395 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Checkpoint técnico063 adiciona23 questões (21GS/1SP/1CE) com localizadores de fontes por alternativa. Todas bloqueadas; suporte integral, atualidade, aderência e revisão independente pendentes. Ciclo atual35/100: faltam65 até344. [Entrega](INCREMENTAL_BATCH_063.md). Contagens abaixo são históricas.
 
 **Atualização062:** **256 questões estruturadas e comentadas**, 1.280 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. Checkpoint técnico062 acrescenta12 anteriores IBFC (11GS/1SP), com fontes primárias selecionadas por alternativa. Não fecha o lote de100: faltam88 para344. Todas bloqueadas; confronto normativo integral e revisão independente pendentes. [Entrega parcial](INCREMENTAL_BATCH_062.md). Contagens abaixo são históricas.

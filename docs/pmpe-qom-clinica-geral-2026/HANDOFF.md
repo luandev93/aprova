@@ -2,21 +2,19 @@
 
 ## Ponto de retomada
 
-Checkpoint063, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `403121166302d04493fa49f823cc815bd12d17a7` (062), CI39647867105 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI, sem autorreferência fixa.
+Checkpoint064, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `af031f48c044d4414f4a7f173b87ec02a8838271` (063), CI39651382349 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI, sem autorreferência fixa.
 
-279 questões completas/comentadas,1.395 alternativas/análises; LP0/HP9/GS119/SP13/CE138. Todas BLOQUEADA,0/2.200 aprovadas;faltam2.200. Corpus519 referências,417 pareamentos históricos (203 com gabarito primário,214 espelhados). Pesquisa e preparação não reduzem o saldo aprovado.
+304 questões completas/comentadas, 1.520 alternativas/análises; LP0/HP9/GS142/SP14/CE139. Todas BLOQUEADA; 0/2.200 aprovadas, faltam 2.200. Corpus 567 referências, 465 pareamentos históricos (251 com gabarito primário, 214 espelhados). Pesquisa e preparação não reduzem o saldo aprovado.
 
 ## Continuação
 
-O ciclo iniciado após244 tem35 novas estruturadas; faltam65 até344.063 é checkpoint técnico parcial, não conclusão do lote100. Revisão acumulada em440 (faltam161),depois880/1320/1760/2200. Não ultrapassar o marco sem revisar todos os itens por ID/hash e critérios.
+Ciclo após 244: 60/100; faltam 40 até 344. Checkpoint técnico parcial. Revisão acumulada em 440 (faltam 136), depois 880/1320/1760/2200. Não ultrapassar o marco sem revisar todos os itens por ID/hash e critérios.
 
-Ler SPEC,STATUS,INCREMENTAL_WORKFLOW e entrega063. As36 pendentes062 foram triadas:23 receberam comentário/manifesto063 e13 continuam retidas com motivo em research-holds-063.json. São análises de primeira autoria, não revisão independente nem revisão acumulada440. Fontes por opção têm limites explícitos; não equivalem a suporte integral das generalizações.
+Ler SPEC, STATUS, INCREMENTAL_WORKFLOW e INCREMENTAL_BATCH_064. Das 34 referências novas em 063, 16 foram comentadas e 18 retidas. Outras 48 referências primárias IBFC Medicina de Emergência (22) e Medicina Preventiva e Social (26) foram pesquisadas: 9 comentadas/staging, 1 retida com crítica, 38 apenas pesquisa. Research064 tem 64 registros (16 anteriores + 48 novos), não 64 novas questões.
 
-48 referências062 agora têm cadernos primários IBFC188/187/194, com hashes idênticos aos espelhos anteriores. Registro da mudança em primary-provenance-upgrade-063.json; os artefatos062 não foram reescritos. O índice público IBFC também forneceu189/207:34 posições novas só de pesquisa, ainda sem comentários/manifesto. Research063 contém23 referências anteriores comentadas +34 novas; não contar57 como novas referências ou como questões elaboradas.
+Cinco comentários críticos estão fora do staging: 189Q31, 207Q31/Q38/Q42 e M66Q50. Esta última repete alternativas A/C; não reescrever a prova para criar questão inédita antes do marco1. Retenções detalhadas em research-holds-064.json; as13 de063 permanecem. Corrigida a continuação de E de207Q42, cortada por mudança de página; ambiguidade A/B persiste e a questão não foi estruturada. Registro de hashes em extraction-corrections-064.json.
 
-Priorizar LP/GS/SP. ADM188Q40 tem conflito de gabarito com conceito de ciclos/fases; Q42/44/49 dependem de taxonomias não obtidas; Q45/Q50 não justificar por inferência forçada. SC187Q47/Q50,GH194Q31/32/43/48/49 seguem retidas. GH194Q41 foi fundamentada por texto docenteUFJF, mas é crítica descritiva ao recrutamento, não recomendação para negligenciar trabalhadores. SC187Q36 exige confronto normativo2023/2026.
-
-Entre as novas34,189Q38 menciona RDCs antigas;207Q33 usa contagem histórica de municípios;207Q49 confunde limites de gestão e profissão. Reter para crítica antes de elaborar.189Q40 e207Q43 anuladas excluídas;189Q34/37/49/50 fora desta seleção por CLT/marketing/regime de servidores. Não transferir programas de cargos.
+Revisões064 são de primeira autoria, não independentes nem acumuladas. Fontes selecionadas por alternativa não liberam atualidade, aderência integral ou direitos. Questões médicas de tratamento/emergência ainda em pesquisa exigem fontes clínicas atuais antes da elaboração. Priorizar LP/GS/SP sem transferir programas de cargos ou forçar justificativas para coincidir com gabarito.
 
 ## Restrições e pendências preservadas
 
@@ -30,6 +28,6 @@ Sem importação no banco ou publicação. Schema v3; conservar fontes/hashes/si
 
 ## Validação e envio
 
-Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os sete builders e pmpe_review_cycle_test.py (8 testes). Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos sete manifestos, sem banco; Go não está disponível localmente.
+Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os oito builders e pmpe_review_cycle_test.py (8 testes). Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos oito manifestos, sem banco; Go não está disponível localmente.
 
 Checkout local é parcial: criar árvore GitHub com base na árvore remota, verificar nenhuma exclusão e somente paths planejados, conferir hashes dos arquivos locais, atualizar ref com expected_sha. Nunca substituir toda a árvore remota pela pasta local. Não incluir __pycache__. A execução continua apenas na sessão ativa.

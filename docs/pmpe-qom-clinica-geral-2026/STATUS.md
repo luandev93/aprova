@@ -1,8 +1,8 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 21/10/2026 · checkpoint 063 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 21/10/2026 · checkpoint 064 · branch `content/pmpe-qom-clinica-geral-2026`.
 
-**279 questões estruturadas e comentadas**,1.395 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Checkpoint técnico063 adiciona23 questões (21GS/1SP/1CE) com localizadores de fontes por alternativa. Todas bloqueadas; suporte integral, atualidade, aderência e revisão independente pendentes. Ciclo atual35/100: faltam65 até344.
+**304 questões estruturadas e comentadas**, 1.520 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. Checkpoint técnico 064 adiciona 25 questões (23 GS/1 SP/1 CE). Todas bloqueadas; atualidade, suporte integral e revisão independente pendentes. Ciclo atual 60/100: faltam 40 até 344 e 136 até a revisão acumulada em 440.
 
 | Métrica | Estado |
 |---|---|
@@ -20,7 +20,7 @@ Atualizado em 21/10/2026 · checkpoint 063 · branch `content/pmpe-qom-clinica-g
 
 ## Próximo passo
 
-Completar65 questões até344. Adjudicadas as36 referências pendentes062:23 receberam comentários e13 ficaram retidas com motivos por item. Novas34 referências continuam apenas pesquisa. Revisão acumulada em440 (faltam161), depois880/1320/1760/2200. [Entrega063](INCREMENTAL_BATCH_063.md).
+Completar 40 questões até 344. Das 34 referências pendentes de 063, 16 avançaram e 18 ficaram retidas. Foram coletadas mais 48 referências médicas: 9 estruturadas, 1 retida com crítica e 38 apenas em pesquisa. Cinco comentários críticos permanecem fora do manifesto. Revisão acumulada em 440 (faltam 136), depois 880/1320/1760/2200. [Entrega 064](INCREMENTAL_BATCH_064.md).
 
 ## Histórico significativo
 
@@ -65,9 +65,9 @@ Completar65 questões até344. Adjudicadas as36 referências pendentes062:23 rec
 
 ## Integridade e validação
 
-52 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
+63 testes locais passam. O validador confere proveniência, tema/disciplina, estados P1–P13 e todas as contagens do painel. Metadados clínicos indevidos em HP e trocas de números na leitura SES-PE foram corrigidos. Evidências textuais de gabarito ficam separadas do pareamento documental. Estes controles não executam revisão médica, independente ou jurídica.
 
-Último CI confirmado: [lote 044 — success](https://github.com/luandev93/aprova/actions/runs/39054644180). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
+Último CI confirmado antes desta entrega: [checkpoint 063 — success](https://github.com/luandev93/aprova/actions/runs/39651382349). O CI deste checkpoint deve ser consultado pelo SHA. `latest_commit`: resolver `git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md`; não gravar SHA autorreferencial.
 
 Toda alteração significativa atualiza STATUS, HANDOFF e status.json no mesmo commit. Aplicação, produção, banco, importação e publicação não alterados.
 
@@ -346,3 +346,7 @@ Meta revisada pelo usuário: **2.200 questões** — Português 500, História P
 | 062 | 48 novas referências,12 questões comentadas/60 análises com fontes por opção; parcial do lote100, sem aprovação |
 
 | 063 | 23 questões/115 análises;13 retenções explícitas;34 novas referências;48 cadernos de referências confirmados na primária por hash |
+
+## Checkpoint 064
+
+25 novas estruturadas, 48 referências primárias novas, correção de extração de 207Q42 sem aumento de contagem e cinco críticas fora do staging. Oito manifestos mantidos bloqueados.

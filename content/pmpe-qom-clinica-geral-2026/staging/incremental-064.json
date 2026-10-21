@@ -1,0 +1,1533 @@
+{
+  "schema_version": 3,
+  "course": {
+    "title": "PMPE QOM — Checkpoint parcial IBFC064",
+    "slug": "pmpe-qom-clinica-geral-2026-incremental-064",
+    "description": "Vinte e cinco anteriores IBFC em elaboração; checkpoint parcial do próximo lote de100.",
+    "is_published": false
+  },
+  "subjects": [
+    {
+      "title": "Gestão de Saúde",
+      "position": 1,
+      "topics": [
+        {
+          "key": "GS-21",
+          "title": "Gestão de custos em saúde",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-08",
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 2,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-08-COMPLEMENTAR",
+          "parent_key": "GS-08",
+          "title": "Complementar: Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 3,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-13",
+          "title": "Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 4,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-13-COMPLEMENTAR",
+          "parent_key": "GS-13",
+          "title": "Complementar: Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 5,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-22",
+          "title": "Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 6,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-18",
+          "title": "Gestão de materiais, suprimentos, estoques e logística aplicada aos serviços de saúde",
+          "position": 7,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-19",
+          "title": "Gestão da informação e da tecnologia em saúde, transformação digital, segurança da informação e proteção de dados em saúde",
+          "position": 8,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-19-COMPLEMENTAR",
+          "parent_key": "GS-19",
+          "title": "Complementar: Gestão da informação e da tecnologia em saúde, transformação digital, segurança da informação e proteção de dados em saúde",
+          "position": 9,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-12",
+          "title": "Participação popular e controle social, Conselhos e Conferências de Saúde",
+          "position": 10,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-12-COMPLEMENTAR",
+          "parent_key": "GS-12",
+          "title": "Complementar: Participação popular e controle social, Conselhos e Conferências de Saúde",
+          "position": 11,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-09",
+          "title": "Indicadores de saúde: construção, interpretação e utilização no planejamento, monitoramento e avaliação em saúde",
+          "position": 12,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-07",
+          "title": "Epidemiologia, conceitos fundamentais; medidas de frequência, associação e impacto; principais desenhos de estudos epidemiológicos",
+          "position": 13,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-04",
+          "title": "Decreto nº 7.508 de 28 de junho de 2011, organização do SUS, planejamento da saúde, assistência à saúde, regionalização e articulação interfederativa",
+          "position": 14,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-01",
+          "title": "Constituição da República Federativa do Brasil - Saúde",
+          "position": 15,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-03",
+          "title": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
+          "position": 16,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-05",
+          "title": "Contrato Organizativo da Ação Pública da Saúde – COAP, Regiões de Saúde, portas de entrada, RENASES, RENAME e Comissões Intergestores",
+          "position": 17,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Gestão de custos em saúde",
+          "position": 1,
+          "topic_keys": [
+            "GS-21"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Perante as boas práticas relacionadas a administração hospitalar para diminuição de custos um administrador deve atentar-se: I. Automatizar ou seja usar programas e máquinas na execução das rotinas da unidade de saúde, ocorrendo a liberação da intervenção humana. II. A automatização vem se popularizando em diversos setores, implicando na economia financeira e no tempo dedicado a tarefas repetitivas. III. Esse processo confere na diminuição dos erros no preenchimento de arquivos, agendamento, entre outros. IV. Recepção, enfermaria, setor de diagnóstico por imagem, emergência e centro cirúrgico são áreas que se beneficiam com a automação, através de sistemas como prontuários eletrônicos. Estão corretas as afirmativas:",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o gabarito histórico. Automação pode apoiar rotinas administrativas e informação clínica; benefícios dependem de implantação, treinamento, segurança e qualidade dos dados. Liberar intervenção humana numa tarefa repetitiva não equivale a eliminar supervisão clínica.\n\nA) I e II não incluem as aplicações mencionadas em III e IV aceitas pela banca. [Fonte: SRC-264, SRC-246; Guia ARQS, gestão da informação/tecnologias; PNAP, Controle, PDFpp98–100]\nB) Omite IV, que enumera áreas potencialmente apoiadas por sistemas. [Fonte: SRC-264, SRC-246; Guia ARQS, gestão da informação/tecnologias; PNAP, Controle, PDFpp98–100]\nC) Omite as proposições II e III, também aceitas no conjunto histórico. [Fonte: SRC-264, SRC-246; Guia ARQS, gestão da informação/tecnologias; PNAP, Controle, PDFpp98–100]\nD) Reúne as quatro proposições que a banca considerou corretas. [Fonte: SRC-264, SRC-246; Guia ARQS, gestão da informação/tecnologias; PNAP, Controle, PDFpp98–100]\nE) Exclui III; a redução de erros é benefício potencial, cuja magnitude exige evidência e não pode ser garantida pelo comentário. [Fonte: SRC-264, SRC-246; Guia ARQS, gestão da informação/tecnologias; PNAP, Controle, PDFpp98–100]\n\nRessalva: Suporte institucional para sistemas não demonstra todos os efeitos causais I–IV. Necessária evidência empírica específica; manter bloqueada para evitar promessa automática de economia/segurança. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "I e II apenas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "I, II e III apenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "I e IV apenas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "I, II, III e IV",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "I, II e IV apenas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q032",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-241 p.7/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-21"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 2,
+          "topic_keys": [
+            "GS-08-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Para que a hotelaria hospitalar seja eficiente, é necessário tomar todo cuidado ao contratar a equipe ou empresa que prestará esses serviços. Assinale a alternativa incorreta sobre o que pode fazer parte desse cuidado.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a incorreta histórica. Proteção individual não pode ser dispensada de modo geral no trabalho em saúde: a seleção e o uso dependem dos riscos. EPI se articula à proteção coletiva, capacitação e condições de trabalho.\n\nA) Higienização deve considerar ambiente e risco; não implica um procedimento único para todo hospital. [Fonte: SRC-263, SRC-264; NR32,32.2.4.1,32.2.4.7–9; Guia ARQS, gestão de recursos]\nB) A dispensa geral de EPI contraria a disponibilidade e o fornecimento previstos na NR32. [Fonte: SRC-263, SRC-264; NR32,32.2.4.1,32.2.4.7–9; Guia ARQS, gestão de recursos]\nC) Manutenção é necessária à segurança das tecnologias; atribuí-la a hotelaria depende da organização e da fonte específica. [Fonte: SRC-263, SRC-264; NR32,32.2.4.1,32.2.4.7–9; Guia ARQS, gestão de recursos]\nD) Insumos necessários à assistência devem estar disponíveis conforme as atividades realizadas. [Fonte: SRC-263, SRC-264; NR32,32.2.4.1,32.2.4.7–9; Guia ARQS, gestão de recursos]\nE) Qualidade e acolhimento são desejáveis; recuperação mais rápida não é resultado automaticamente comprovado por hotelaria. [Fonte: SRC-263, SRC-264; NR32,32.2.4.1,32.2.4.7–9; Guia ARQS, gestão de recursos]\n\nRessalva: Reclassificada paraGS08, complementar. NR32 não prova a divisão de competências da hotelaria nem o desfecho causal deE. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Níveis de higienização de acordo com cada ambiente hospitalar",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Não há a necessidade do uso de equipamentos de proteção individual (EPI)",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Manutenção dos equipamentos médicos hospitalares",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Disponibilidade de itens que se fazem necessários nos quartos de enfermaria",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A hotelaria hospitalar visa qualidade no atendimento do paciente proporcionando com isso uma recuperação mais rápida deste",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q036",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-241 p.8/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 3,
+          "topic_keys": [
+            "GS-13-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A gerência de enfermagem busca qualificar sua equipe, exceto:",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nO comando pede a exceção: D. Educação permanente e qualificação integram a gestão do trabalho; existência de custo não torna dispensável formar a equipe. O contexto é enfermagem e não transfere ao médico suas atribuições profissionais.\n\nA) A aprendizagem relacionada à prática é compatível com educação permanente. [Fonte: SRC-254, SRC-263; UFJF,Aula8, PDFpp1–4,7; NR32,32.2.4.9]\nB) Identificar necessidades do serviço ajuda a direcionar ações educativas. [Fonte: SRC-254, SRC-263; UFJF,Aula8, PDFpp1–4,7; NR32,32.2.4.9]\nC) POP pode apoiar padronização e formação, sem substituir análise crítica e aprendizagem. [Fonte: SRC-254, SRC-263; UFJF,Aula8, PDFpp1–4,7; NR32,32.2.4.9]\nD) Negar investimento só por gerar gastos é incompatível com qualificação e melhoria do trabalho. [Fonte: SRC-254, SRC-263; UFJF,Aula8, PDFpp1–4,7; NR32,32.2.4.9]\nE) Planejar e acompanhar qualidade são atividades gerenciais; extensão específica às profissões e estabelecimentos exige fonte própria. [Fonte: SRC-254, SRC-263; UFJF,Aula8, PDFpp1–4,7; NR32,32.2.4.9]\n\nRessalva: A redaçãoC é pouco clara; manter transcrição e pedir adjudicação de sentido, sem corrigir silenciosamente o enunciado. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "proporcionar a capacitação baseada na prática assistencial diária",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "proporcionar a capacitação nas necessidades específicas das seções",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "proporcionar as instituições mediante os Procedimentos Operacionais Padrão (POP)",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "não há investimento na capacitação de seus profissionais uma vez que isso gera gastos para a instituição",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "a gerência em enfermagem proporciona o planejamento, organização, direção e o controle da qualidade em clínicas ou consultórios médico; seja ele um hospital ou demais instituições de saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q042",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-241 p.9/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 4,
+          "topic_keys": [
+            "GS-22"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "O planejamento estratégico deve seguir um fluxo composto, exceto:",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a opção incorreta histórica: métricas precisam apoiar confronto entre objetivos e resultados, acompanhamento de desvios e decisões. Planejamento não se reduz a listar indicadores nem ocorre sempre numa sequência rígida única.\n\nA) Missão, visão e valores orientam identidade e direção institucional. [Fonte: SRC-246, SRC-264; PNAP,Controle,PDFpp98–100; Guia ARQS,1.1.8–10]\nB) Objetivos e metas explicitam resultados desejados; valores não são sinônimos de objetivos. [Fonte: SRC-246, SRC-264; PNAP,Controle,PDFpp98–100; Guia ARQS,1.1.8–10]\nC) Estratégias articulam meios e escolhas para alcançar objetivos. [Fonte: SRC-246, SRC-264; PNAP,Controle,PDFpp98–100; Guia ARQS,1.1.8–10]\nD) O texto afasta o uso de resultados; acompanhar desempenho exige confrontá-los com o que foi planejado. [Fonte: SRC-246, SRC-264; PNAP,Controle,PDFpp98–100; Guia ARQS,1.1.8–10]\nE) Indicadores podem apoiar avaliação de qualidade e eficiência quando bem definidos e contextualizados. [Fonte: SRC-246, SRC-264; PNAP,Controle,PDFpp98–100; Guia ARQS,1.1.8–10]\n\nRessalva: A expressão sem adotar os resultados é imprecisa. Não reescrever a alternativa para fingir que a redação original é inequívoca. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "missão, visão e valores",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "objetivos (valores e metas estabelecidas)",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "estratégia",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "métricas (acompanham o andamento dos processos sem adotar os resultados como foi esperado)",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "métricas podem ser usadas para avaliar a qualidade e eficiência dos serviços prestados por um hospital ou outra instituição de saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q043",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-241 p.10/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-22"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gestão de materiais, suprimentos, estoques e logística aplicada aos serviços de saúde",
+          "position": 5,
+          "topic_keys": [
+            "GS-18"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Assinale a alternativa incorreta que podemos considerar em relação as principais práticas de controle de estoque.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a incorreta. Insumos de proteção têm relevância operacional e de segurança; controlar estoque inclui acompanhar consumo, reposição e disponibilidade. A NR32 exige EPI em quantidade suficiente para fornecimento ou reposição imediatos.\n\nA) Tratar a falta de itens de segurança como irrelevante contraria continuidade e proteção no trabalho. [Fonte: SRC-263, SRC-258; NR32,32.2.4.7; IN205/1988,itens7–8]\nB) Registrar entradas e saídas permite conhecer movimentação e saldo. [Fonte: SRC-263, SRC-258; NR32,32.2.4.7; IN205/1988,itens7–8]\nC) Inventários confrontam registros com existência física e ajudam a identificar divergências. [Fonte: SRC-263, SRC-258; NR32,32.2.4.7; IN205/1988,itens7–8]\nD) Ferramentas de gestão podem apoiar controle; sua utilidade depende da qualidade de dados e do processo. [Fonte: SRC-263, SRC-258; NR32,32.2.4.7; IN205/1988,itens7–8]\nE) EPI também requer aquisição e reposição compatíveis com os riscos e o consumo dos serviços. [Fonte: SRC-263, SRC-258; NR32,32.2.4.7; IN205/1988,itens7–8]\n\nRessalva: A normaSISG é referência de gestão de estoques; não declarar aplicação automática do seu regime àPMPE. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A falta de equipamentos de segurança em saúde não é um fator importante nessa prática",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "O controle de entrada e saída de produtos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A realização de inventários periodicamente",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Uso de ferramentas de gestão",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A aquisição de equipamentos de proteção individual (EPI) faz parte do estoque dos setores prestadores de saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q047",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-241 p.10/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-18"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gestão de pessoas em saúde: dimensionamento e organização da força de trabalho, liderança, trabalho em equipe, educação permanente e gestão de confl itos",
+          "position": 6,
+          "topic_keys": [
+            "GS-13"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Assinale a alternativa incorreta sobre as principais atuações do Recursos Humanos (RH) na área da saúde.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a incorreta histórica: feedback pode orientar aprendizagem e desempenho. O efeito não é garantido por qualquer mensagem; depende de conteúdo, oportunidade e relação de trabalho. Formação, carreira e gestão também precisam de avaliação.\n\nA) A negação geral de influência do feedback desconsidera sua função no acompanhamento e no desenvolvimento. [Fonte: SRC-247, SRC-254; Enap,Gestão de Pessoas,desenvolvimento/desempenho; UFJF,Aula8,pp1–4]\nB) Ações formativas integram desenvolvimento de pessoas, conforme necessidades identificadas. [Fonte: SRC-247, SRC-254; Enap,Gestão de Pessoas,desenvolvimento/desempenho; UFJF,Aula8,pp1–4]\nC) Carreiras podem apoiar desenvolvimento; melhoria de produtividade não é consequência necessária em toda implantação. [Fonte: SRC-247, SRC-254; Enap,Gestão de Pessoas,desenvolvimento/desempenho; UFJF,Aula8,pp1–4]\nD) Gerir pessoas envolve organização do trabalho e condições para desempenho e motivação. [Fonte: SRC-247, SRC-254; Enap,Gestão de Pessoas,desenvolvimento/desempenho; UFJF,Aula8,pp1–4]\nE) Devolutivas podem orientar a atuação, desde que construtivas; não há garantia de estímulo positivo em todo contexto. [Fonte: SRC-247, SRC-254; Enap,Gestão de Pessoas,desenvolvimento/desempenho; UFJF,Aula8,pp1–4]\n\nRessalva: Fonte não demonstra causalidade universal deC/E; comentário distingue possibilidade de garantia. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Feedbacks (geralmente não influencia na atuação de funcionários)",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Treinamentos como por exemplos os cursos de capacitação",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Planos de carreira (gera melhoria na produtividade)",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gestão de pessoas, sendo mais eficiente e motivadora",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Para os funcionários os feedbacks estimulam as atividades desenvolvidas nos serviços prestados",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q048",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-241 p.10/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-13"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gestão da informação e da tecnologia em saúde, transformação digital, segurança da informação e proteção de dados em saúde",
+          "position": 7,
+          "topic_keys": [
+            "GS-19"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "O aparato que envolve a informação em saúde necessita estar a serviço dos sujeitos políticos; sendo assim, o acesso às informações precisa ser democratizado e as barreiras existentes, superadas. Para tanto, na perspectiva de fortalecer o exercício do controle social na política de saúde. Portanto se faz necessário:",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE preserva o sentido de qualificar o controle social com conhecimento e acompanhamento da informação. Acesso não é só disponibilizar uma base: exige compreender conteúdo, contexto e uso na decisão.\n\nA) Desordenar o sistema não corresponde à finalidade de acompanhamento e avaliação. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,informação para controle social; Lei8.142,art1§2]\nB) Fantasia epidemiológica não substitui conhecer a realidade de saúde. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,informação para controle social; Lei8.142,art1§2]\nC) Descomprometimento não equivale a conhecimento e participação informada. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,informação para controle social; Lei8.142,art1§2]\nD) Desestimular e não avaliar inverte as funções de acompanhamento. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,informação para controle social; Lei8.142,art1§2]\nE) Reúne compreensão do contexto e acompanhamento, estímulo e avaliação dos sistemas. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,informação para controle social; Lei8.142,art1§2]\n\nRessalva: Distratores lexicais fracos: usar como candidata fácil, não como evidência de domínio avançado. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "por parte dos sujeitos políticos envolvidos no processo, o efetivo conhecimento do Sistema Único de Saúde, da Legislação, da realidade epidemiológica, assistencial, financeira, política. Para desordenar, estimular e avaliar o sistema de informações em saúde no nível municipal, estadual e nacional",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "por parte dos sujeitos políticos envolvidos no processo, o efetivo conhecimento do Sistema Único de Saúde, da Legislação, da fantasia epidemiológica, assistencial, financeira, política. Para acompanhar, estimular e avaliar o sistema de informações em saúde no nível municipal, estadual e nacional",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "por parte dos sujeitos políticos envolvidos no processo, o efetivo descomprometimento do Sistema Único de Saúde, da Legislação, da realidade epidemiológica, assistencial, financeira, política. Para acompanhar, estimular e avaliar o sistema de informações em saúde no nível municipal, estadual e nacional",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "por parte dos sujeitos políticos envolvidos no processo, o efetivo conhecimento do Sistema Único de Saúde, da Legislação, da realidade epidemiológica, assistencial, financeira, política. Para acompanhar, desestimular e não avaliar o sistema de informações em saúde no nível municipal, estadual e nacional",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "por parte dos sujeitos políticos envolvidos no processo, o efetivo conhecimento do Sistema Único de Saúde, da Legislação, da realidade epidemiológica, assistencial, financeira, política. Para acompanhar, estimular e avaliar o sistema de informações em saúde no nível municipal, estadual e nacional",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q034",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-243 p.9/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19"
+              ]
+            },
+            {
+              "statement": "Observa-se, atualmente, que tem crescido a divulgação de informações e dados envolvendo doenças, pesquisas, diagnósticos, entre outros, pelos meios de comunicação, o que já caracteriza um grande avanço na disseminação da informação em saúde. Assinale a alternativa que apresenta o grande desafio para o setor .",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE distingue divulgação de compreensão: informação precisa chegar de modo acessível ao usuário. Linguagem obscura e dados sem contexto podem impedir seu uso. Esse é um objetivo de comunicação; não assegura, por si só, acesso efetivo ao cuidado.\n\nA) Linguagem inadequada dificulta compreender e usar a informação. [Fonte: SRC-261; ColetâneaCNS2006,apropriação da informação e comunicação pública]\nB) Ponderar do conhecimento e a inclusão de carros quebram o sentido do trecho. [Fonte: SRC-261; ColetâneaCNS2006,apropriação da informação e comunicação pública]\nC) Ponderação substitui o objeto informação sem manter a formulação pedida. [Fonte: SRC-261; ColetâneaCNS2006,apropriação da informação e comunicação pública]\nD) Forma incompreensiva é incompatível com comunicação acessível. [Fonte: SRC-261; ColetâneaCNS2006,apropriação da informação e comunicação pública]\nE) Preserva clareza e acessibilidade ao público. [Fonte: SRC-261; ColetâneaCNS2006,apropriação da informação e comunicação pública]\n\nRessalva: A expressão atualmente pertence ao contexto histórico da fonte. Distratores artificiais e leitura literal exigem revisão editorial. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "De tornar essa informação acessível aos usuários do SUS de maneira universal. Ou seja, não basta divulgar os dados pura e simplesmente, é necessário apresentar a informação numa linguagem inadequada, de forma a permitir que qualquer sujeito possa se apropriar do conhecimento. Em outras palavras, um dos maiores avanços da saúde pública brasileira será quando pudermos socializar dados, pesquisas e informações através dos diferentes meios de comunicação (internet, jornais, revistas, rádio, TV, etc.) para a população usuária do SUS, de forma ágil e clara",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "De tornar essa informação acessível aos usuários do SUS de maneira universal. Ou seja, não basta divulgar os dados pura e simplesmente, é necessário apresentar a informação numa linguagem adequada, de forma a permitir que qualquer sujeito possa se ponderar do conhecimento. Em outras palavras, um dos maiores avanços da saúde pública brasileira será quando pudermos socializar dados, pesquisas e informações através dos diferentes meios de comunicação (internet, jornais, carros, rádio, TV, etc.) para a população usuária do SUS, de forma ágil e clara",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "De tornar essa ponderação acessível aos usuários do SUS de maneira universal. Ou seja, não basta divulgar os dados pura e simplesmente, é necessário apresentar a informação numa linguagem adequada, de forma a permitir que qualquer sujeito possa se apropriar do conhecimento. Em outras palavras, um dos maiores avanços da saúde pública brasileira será quando pudermos socializar dados, pesquisas e informações através dos diferentes meios de comunicação (internet, jornais, revistas, rádio, TV, etc.) para a população usuária do SUS, de forma ágil e clara",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "De tornar essa informação acessível aos usuários do SUS de maneira universal. Ou seja, não basta divulgar os dados pura e simplesmente, é necessário apresentar a informação numa linguagem adequada, de forma a permitir que qualquer sujeito possa se apropriar do conhecimento. Em outras palavras, um dos maiores avanços da saúde pública brasileira será quando pudermos socializar dados, pesquisas e informações através dos diferentes meios de comunicação (internet, jornais, revistas, rádio, TV, etc.) para a população usuária do SUS, de forma incompreensiva",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "De tornar essa informação acessível aos usuários do SUS de maneira universal. Ou seja, não basta divulgar os dados pura e simplesmente, é necessário apresentar a informação numa linguagem adequada, de forma a permitir que qualquer sujeito possa se apropriar do conhecimento. Em outras palavras, um dos maiores avanços da saúde pública brasileira será quando pudermos socializar dados, pesquisas e informações através dos diferentes meios de comunicação (internet, jornais, revistas, rádio, TV, etc.) para a população usuária do SUS, de forma ágil e clara",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q037",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-243 p.10/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19"
+              ]
+            },
+            {
+              "statement": "A comunicação vem assumindo importância crescente na sociedade contemporânea. A face mais visível desse processo talvez seja o acelerado desenvolvimento de tecnologias de informação e comunicação observado nas últimas décadas. Tal fato traz alguns desafios:",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA expressa comunicação como parte da participação e do acesso à informação. Tecnologia é meio; seu uso precisa considerar pessoas, contexto e capacidade de participar das decisões.\n\nA) Articula participação social, descentralização e acesso aos meios de comunicação. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,capítulo Comunicação e Saúde; Lei8.142,art1]\nB) Controle emocional é outro objeto, distinto da participação social no SUS. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,capítulo Comunicação e Saúde; Lei8.142,art1]\nC) Visão oftalmológica troca o campo conceitual da comunicação por um termo clínico. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,capítulo Comunicação e Saúde; Lei8.142,art1]\nD) A centralização contraria a ampliação e a descentralização discutidas. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,capítulo Comunicação e Saúde; Lei8.142,art1]\nE) Vias oculares não são a categoria de acesso às tecnologias de comunicação pedida. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,capítulo Comunicação e Saúde; Lei8.142,art1]\n\nRessalva: Distratores pouco plausíveis e proximidade com207Q34/Q37; revisão de redundância pendente. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "para o exercício do controle social, na perspectiva de superar a visão instrumental da comunicação e as práticas campanhistas; efetivar a descentralização e democratizar o acesso às tecnologias de comunicação",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "para o exercício do controle emocional, na perspectiva de superar a visão instrumental da comunicação e as práticas campanhistas; efetivar a descentralização e democratizar o acesso às tecnologias de comunicação",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "para o exercício do controle social, na perspectiva de superar a visão oftalmológica da comunicação e as práticas campanhistas; efetivar a descentralização e democratizar o acesso às tecnologias de comunicação",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "para o exercício do controle social, na perspectiva de superar a visão instrumental da comunicação e as práticas campanhistas; efetivar a centralização e democratizar o acesso às tecnologias de comunicação",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "para o exercício do controle social, na perspectiva de superar a visão instrumental da comunicação e as práticas campanhistas; efetivar a descentralização e democratizar o acesso às vias oculares",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q039",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-243 p.11/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19"
+              ]
+            },
+            {
+              "statement": "No eixo X da 12ª Conferência Nacional de Saúde, ficou definido que o Conselho Nacional de Saúde deverá definir estratégias para deliberação e implementação de políticas articuladas de informação e comunicação na perspectiva de dar maior visibilidade para as diretrizes do SUS, a Política de Saúde, as ações e a utilização de recursos no sentido de ampliar a participação e o controle social. Analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F) para que ela se faz necessária ( ) democratizar a informação e comunicação, em todos os aspectos ( ) viabilizar a rede de informação em saúde de âmbito nacional e ( ) desenvolver projetos nas três esferas de governo para garantir a divulgação permanente para a população, de decisões e informações dos conselhos e conferências de saúde Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nA sequência histórica é V–V–V, alternativaD. Os três enunciados articulam abertura da informação, infraestrutura de rede e divulgação das decisões. São ações do debate referido, não comprovação de que todas tenham sido executadas.\n\nA) V–F–V rejeita a rede nacional, que integra o conjunto descrito. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação/pacto; artigo2007,seçãoPacto]\nB) F–V–V rejeita democratização, central ao conjunto. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação/pacto; artigo2007,seçãoPacto]\nC) V–V–F rejeita divulgação nas três esferas, também prevista no trecho. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação/pacto; artigo2007,seçãoPacto]\nD) V–V–V reúne as três proposições do item. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação/pacto; artigo2007,seçãoPacto]\nE) F–F–F nega todas as ações, contrariando o conjunto histórico. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação/pacto; artigo2007,seçãoPacto]\n\nRessalva: Exige cotejo com relatório original da12ªCNS antes de validação histórica independente. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "V - F - V",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "F - V - V",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - V - F",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - V - V",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "F - F - F",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q041",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-243 p.12/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Gestão da informação e da tecnologia em saúde, transformação digital, segurança da informação e proteção de dados em saúde",
+          "position": 8,
+          "topic_keys": [
+            "GS-19-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A 12ª Conferência Nacional de Saúde4 discutiu e avaliou a necessidade de elaboração e implementação de uma política de informação, comunicação e informática para o Sistema Único de Saúde-SUS e, conseqüentemente, para o controle social. Assinale a alternativa que apresenta como deve ser essa política.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é o gabarito histórico, coerente com acesso amplo à informação e participação no SUS. A referência é o debate da12ªCNS; não constitui inventário das obrigações digitais atuais.\n\nA) Hierarquia do acesso não corresponde à proposta de democratização tratada no item. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação/pacto; Lei8.142,art1]\nB) A opção mantém diretrizes do SUS e ampliação do acesso à comunicação e informação. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação/pacto; Lei8.142,art1]\nC) Parada nas diretrizes é uma substituição textual sem sentido de orientação da política. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação/pacto; Lei8.142,art1]\nD) Exclui a capacidade de gerar mudanças, contrariando o propósito de aperfeiçoamento institucional. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação/pacto; Lei8.142,art1]\nE) Antigos processos não corresponde à ideia de novas possibilidades descrita no trecho. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação/pacto; Lei8.142,art1]\n\nRessalva: Leitura histórica e complementar. A seleção depende fortemente de substituições literais; revisar qualidade dos distratores. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Deve estar pautada nas diretrizes do SUS, na política de saúde vigente e, também, na garantia das ações e dos recursos que permitam a hierarquia do acesso à informação, comunicação e informática em saúde. Essa discussão trata da possibilidade da geração de novos processos, produtos e de mudanças nos modelos institucionais de gestão",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Deve estar pautada nas diretrizes do SUS, na política de saúde vigente e, também, na garantia das ações e dos recursos que permitam a democratização do acesso à informação, comunicação e informática em saúde. Essa discussão trata da possibilidade da geração de novos processos, produtos e de mudanças nos modelos institucionais de gestão",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Deve estar parada nas diretrizes do SUS, na política de saúde vigente e, também, na garantia das ações e dos recursos que permitam a democratização do acesso à informação, comunicação e informática em educação. Essa discussão trata da impossibilidade da geração de novos processos, produtos e de mudanças nos modelos institucionais de gestão",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Deve estar pautada nas diretrizes do Estado, na política de saúde vigente e, também, na garantia das ações e dos recursos que permitam a democratização do acesso à informação, comunicação e informática em saúde. Essa discussão trata da possibilidade da geração de novos processos, produtos e de mudanças nos modelos institucionais de gestão",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Deve estar pautada nas diretrizes do SUS, na política de saúde, vigilância e, também, na garantia das ações e dos recursos que impeçam a democratização do acesso à informação, comunicação e informática em saúde. Essa discussão trata da possibilidade da geração de antigos processos, produtos e de mudanças nos modelos institucionais de gestão",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q035",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-243 p.9/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "O Conselho Nacional de Saúde, instância máxima de deliberação do SUS, vem pautando, nos últimos anos, discussões de temáticas sobre a informação e comunicação em saúde. As Conferências Nacionais de Saúde 10ª, 11ª e 12ª discutiram e apontaram. Assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o gabarito histórico para a ampliação do debate sobre informação e comunicação nas conferências. A menção a um eixo próprio refere-se à12ªCNS; não significa que todas as conferências citadas tenham usado a mesma organização temática.\n\nA) Incapacidade não corresponde à identificação da necessidade de aprofundar o debate. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação; Silva,Cruz,Melo2007,seçãoPacto]\nB) Formação e conjunção substitui o tema informação e comunicação. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação; Silva,Cruz,Melo2007,seçãoPacto]\nC) Em mídia restringe e altera o campo de informação e comunicação em saúde. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação; Silva,Cruz,Melo2007,seçãoPacto]\nD) Mantém o tema e a referência ao seu aprofundamento histórico. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação; Silva,Cruz,Melo2007,seçãoPacto]\nE) Convenção não é a mesma afirmação que aprofundar a discussão do tema. [Fonte: SRC-261, SRC-262; ColetâneaCNS2006,apresentação; Silva,Cruz,Melo2007,seçãoPacto]\n\nRessalva: Fonte262 é relato analítico de autores vinculados aoCNS, não relatório primário de cada conferência. Cronologia documental e distratores pendentes. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A incapacidade de discussão mais aprofundada do tema, a informação e comunicação em Saúde foram discutidas em um eixo próprio, o que permitiu apontar propostas importantes para a área e iniciar uma discussão mais ampla sobre a questão",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A necessidade de discussão mais aprofundada do tema a formação e conjunção em Saúde foram discutidas em um eixo próprio, o que permitiu apontar propostas importantes para a área e iniciar uma discussão mais ampla sobre a questão",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A necessidade de discussão mais aprofundada do tema a informação e comunicação em mídia foram discutidas em um eixo próprio, o que permitiu apontar propostas importantes para a área e iniciar uma discussão mais ampla sobre a questão",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A necessidade de discussão mais aprofundada do tema a informação e comunicação em Saúde foram discutidas em um eixo próprio, o que permitiu apontar propostas importantes para a área e iniciar uma discussão mais ampla sobre a questão",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A necessidade de convenção mais aprofundada do tema a informação e comunicação em Saúde foram discutidas em um eixo próprio, o que permitiu apontar propostas importantes para a área e iniciar uma discussão mais ampla sobre a questão",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q040",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-243 p.11/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Foi avaliado que, no cenário mundial e no Brasil, as políticas e estratégias setoriais de comunicação e informação encontram-se:",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD preserva o sentido da avaliação histórica: informação e comunicação podem apoiar mudanças institucionais e controle social. Não se trata de afirmar que o pacto ou seus resultados estejam integralmente implementados hoje.\n\nA) Troca informação por educação e altera a ação de implementação descrita. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação e pacto; Lei8.142,art1]\nB) Dizer desnecessário democratizar contradiz a finalidade de participação. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação e pacto; Lei8.142,art1]\nC) Conselho Nacional da Educação não substitui oCNS nesse contexto. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação e pacto; Lei8.142,art1]\nD) Mantém a relação entre comunicação, articulação dos conselhos e participação noSUS. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação e pacto; Lei8.142,art1]\nE) Impossibilidades e desnecessário invertem a tese apresentada. [Fonte: SRC-261, SRC-237; ColetâneaCNS2006,apresentação e pacto; Lei8.142,art1]\n\nRessalva: Contexto2006; não validar diagnóstico contemporâneo por uma avaliação histórica. Distratores fracos e repetição temática pendentes. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "no eixo central das possibilidades de geração de novos processos e de mudanças nos modelos institucionais de gestão. Para tanto, se faz necessário democratizar a comunicação e a educação e intervir a implementação de uma política de comunicação e informação em saúde no Conselho Nacional de Saúde, fortalecido e articulado com os conselhos estaduais e municipais, no sentido de ampliar a comunicação destes com o governo e a sociedade. Isso consiste num desafio para o exercício do controle social no sentido de garantir a democratização, a apropriação do acesso e o direito à saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "no eixo central das possibilidades de geração de novos processos e de mudanças nos modelos governamentais de gestão. Para tanto, se faz desnecessário democratizar a comunicação e a informação e garantir a implementação de uma política de comunicação e informação em saúde no Conselho Nacional de Saúde, fortalecido e articulado com os conselhos estaduais e municipais, no sentido de ampliar a comunicação destes com o governo e a sociedade. Isso consiste num desafio para o exercício do controle social no sentido de garantir a democratização, a apropriação do acesso e o direito à saúde",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "no eixo central das possibilidades de geração de novos parceiros e de mudanças nos modelos organizacionais de gestão. Para tanto, se faz necessário democratizar a comunicação e a informação e garantir a implementação de uma política de comunicação e informação em saúde no Conselho Nacional da Educação, fortalecido e articulado com os conselhos estaduais e municipais, no sentido de ampliar a comunicação destes com o governo e a sociedade. Isso consiste num desafio para o exercício do controle social no sentido de garantir a democratização, a apropriação do acesso e o direito à saúde",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "no eixo central das possibilidades de geração de novos processos e de mudanças nos modelos institucionais de gestão. Para tanto, se faz necessário democratizar a comunicação e a informação e garantir a implementação de uma política de comunicação e informação em saúde no Conselho Nacional de Saúde, fortalecido e articulado com os conselhos estaduais e municipais, no sentido de ampliar a comunicação destes com o governo e a sociedade. Isso consiste num desafio para o exercício do controle social no sentido de garantir a democratização, a apropriação do acesso e o direito à saúde",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "no eixo central das impossibilidades de geração de novos processos e de mudanças nos modelos institucionais de gestão. Para tanto, se faz desnecessário democratizar a comunicação e a informação e garantir a implementação de uma política de comunicação e informação em saúde no Conselho Nacional de Saúde, fortalecido e articulado com os conselhos estaduais e municipais, no sentido de ampliar a comunicação destes com o governo e a sociedade. Isso consiste num desafio para o exercício do controle social no sentido de garantir a democratização, a apropriação do acesso e o direito à saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q046",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-243 p.14/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação popular e controle social, Conselhos e Conferências de Saúde",
+          "position": 9,
+          "topic_keys": [
+            "GS-12"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Alguns desafios são postos nesse debate para o exercício do controle social, os quais se destacam:",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB organiza três escolhas gerenciais: selecionar conteúdo relevante, escolher meios adequados ao público e definir tratamento e suporte tecnológico. São perguntas de comunicação; não prescrevem uma tecnologia única.\n\nA) Intervenção das informações não é a seleção do conteúdo relevante que o item pretende nomear. [Fonte: SRC-261; ColetâneaCNS2006,comunicação pública e apropriação da informação]\nB) Preserva as decisões sobre conteúdo, acesso e tratamento da informação. [Fonte: SRC-261; ColetâneaCNS2006,comunicação pública e apropriação da informação]\nC) O que confirmar altera a pergunta sobre o conteúdo a comunicar. [Fonte: SRC-261; ColetâneaCNS2006,comunicação pública e apropriação da informação]\nD) Acesso venoso é conceito clínico e não mecanismo de comunicação com conselhos. [Fonte: SRC-261; ColetâneaCNS2006,comunicação pública e apropriação da informação]\nE) Diferentes ajustes não explicita a adaptação às situações e necessidades dos conselhos. [Fonte: SRC-261; ColetâneaCNS2006,comunicação pública e apropriação da informação]\n\nRessalva: Várias alternativas exploram palavras absurdas, sem discriminação conceitual suficiente. Dificuldade fácil provisória. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "a intervenção das informações relevantes (o que informar?)o mecanismo de acesso mais adequado às diferentes situações dos Conselhos de Saúde (como informar?)como tratar a informação e a opção tecnológica a ser adotada",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "a definição das informações relevantes (o que informar?)o mecanismo de acesso mais adequado às diferentes situações dos Conselhos de Saúde (como informar?)como tratar a informação e a opção tecnológica a ser adotada",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "a definição das informações relevantes (o que confirmar?)o mecanismo de acesso mais adequado às diferentes situações dos Conselhos de Saúde (como informar?)como tratar a informação e a opção tecnológica a ser adotada",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "a definição das informações relevantes (o que informar?)o mecanismo de acesso venoso às diferentes situações dos Conselhos de Saúde (como informar?)como tratar a informação e a opção tecnológica a ser adotada",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "a definição das informações relevantes (o que informar?)o mecanismo de acesso mais adequado a diferentes ajustes dos Conselhos de Saúde (como informar?)como tratar a informação e a opção tecnológica a ser adotada",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q044",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-243 p.13/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-12"
+              ]
+            },
+            {
+              "statement": "Ao dispor sobre a participação da comunidade na gestão do Sistema Único de Saúde (SUS), a legislação vigente versa sobre a constituição e funcionamento dos Conselhos de Saúde. Considerando os princípios assim estabelecidos para a organização dos conselhos, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) Decisões homologadas pelo chefe do poder legalmente constituído em cada esfera do governo. ( ) Caráter permanente e consultivo. ( ) Composição paritária entre representantes do governo e profissionais de saúde. ( ) Atua na formulação de estratégias da política de saúde, inclusive nos aspectos econômicos e financeiros. ( ) Suas normas de funcionamento serão definidas em regimento próprio, aprovadas pelo respectivo conselho. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB corresponde a V–F–F–V–V. Conselho é permanente e deliberativo; usuários têm representação paritária em relação ao conjunto dos demais segmentos. Homologação e regimento próprio constam da Lei8.142.\n\nA) ErraI,II,III eV: homologação/regimento são verdadeiros, consultivo e paridade governo/profissionais são falsos. [Fonte: SRC-237; Lei8.142/1990,art1,§§2,4–5]\nB) É a sequência compatível com o art.1,§§2,4 e5. [Fonte: SRC-237; Lei8.142/1990,art1,§§2,4–5]\nC) ErraII eV: conselho é deliberativo, e o regimento é aprovado pelo próprio conselho. [Fonte: SRC-237; Lei8.142/1990,art1,§§2,4–5]\nD) ErraI,III eIV: nega homologação/estratégias e aceita paridade que não é a legal. [Fonte: SRC-237; Lei8.142/1990,art1,§§2,4–5]\nE) ErraI eIV: ambas são verdadeiras, não falsas. [Fonte: SRC-237; Lei8.142/1990,art1,§§2,4–5]\n\nRessalva: Não confundir paridade dos usuários com igualdade numérica entre todos os segmentos. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "F - V - V - V - F",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - F - F - V - V",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "V - V - F - V - F",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "F - F - V - V - V",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "F - F - V - F - V",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q048",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-269 p.12/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-12"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Participação popular e controle social, Conselhos e Conferências de Saúde",
+          "position": 10,
+          "topic_keys": [
+            "GS-12-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "O acesso à informação amplia a capacidade de argumentação dos sujeitos políticos coletivos nos processos decisórios, ou seja, na construção do Pacto pela Democratização e Qualidade da Comunicação e Informação em Saúde. Isso implica:",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a resposta histórica. A participação dos conselhos exige capacidade de compreender e discutir informação. A frase sobre gestão nas mãos dos técnicos é uma crítica do texto de origem; não é recomendação de monopólio técnico nem conclusão atual sobre todos os serviços.\n\nA) Conselhos parlamentares não são os conselhos de saúde do contexto. [Fonte: SRC-261, SRC-262, SRC-237; ColetâneaCNS2006,PDFpp24–25; artigo2007,seçãoPacto; Lei8.142,art1]\nB) Política de educação substitui a política de informação citada no comando. [Fonte: SRC-261, SRC-262, SRC-237; ColetâneaCNS2006,PDFpp24–25; artigo2007,seçãoPacto; Lei8.142,art1]\nC) Mantém os conselhos de saúde e a crítica histórica à concentração do saber técnico. [Fonte: SRC-261, SRC-262, SRC-237; ColetâneaCNS2006,PDFpp24–25; artigo2007,seçãoPacto; Lei8.142,art1]\nD) Nega a possibilidade de deliberação e inverte o sentido da participação. [Fonte: SRC-261, SRC-262, SRC-237; ColetâneaCNS2006,PDFpp24–25; artigo2007,seçãoPacto; Lei8.142,art1]\nE) Troca técnicos por políticos, alterando a crítica do trecho de origem. [Fonte: SRC-261, SRC-262, SRC-237; ColetâneaCNS2006,PDFpp24–25; artigo2007,seçãoPacto; Lei8.142,art1]\n\nRessalva: Não alegar leitura integral deMoraes2005 citada indiretamente; cronologia e direitos pendentes. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A possibilidade dos conselhos parlamentares deliberarem sobre a política de informação e comunicação em saúde e intervir na realidade hoje existente. De acordo com Moraes11, a gestão da informação, inclusive da saúde, permanece nas mãos dos que entendem, dos que sabem, enfim dos técnicos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A possibilidade dos conselhos de saúde deliberar sobre a política de educação e comunicação em saúde e intervir na realidade hoje existente. De acordo com Moraes11, a gestão da informação, inclusive da saúde, permanece nas mãos dos que entendem, dos que sabem, enfim dos técnicos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A possibilidade dos conselhos de saúde deliberar sobre a política de informação e comunicação em saúde e intervir na realidade hoje existente. De acordo com Moraes, a gestão da informação, inclusive da saúde, permanece nas mãos dos que entendem, dos que sabem, enfim dos técnicos",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "A impossibilidade dos conselhos de saúde deliberar sobre a política de informação e comunicação em saúde e intervir na realidade hoje existente. De acordo com Moraes, a gestão da informação, inclusive da saúde, permanece nas mãos dos que não entendem, dos que não sabem, enfim dos técnicos",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A possibilidade dos conselhos de saúde deliberar sobre a política de informação e comunicação em saúde e intervir na realidade hoje existente. De acordo com Moraes, a gestão da informação, inclusive da saúde, permanece nas mãos dos que entendem, dos que sabem, enfim dos políticos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_207",
+                "organization": "EBSERH Nacional",
+                "role": "Tecnólogo em Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-207-Q045",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_207.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-243 p.14/SRC-244 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-12-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Indicadores de saúde: construção, interpretação e utilização no planejamento, monitoramento e avaliação em saúde",
+          "position": 11,
+          "topic_keys": [
+            "GS-09"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A Taxa ou Coeficiente de Mortalidade Materna é expressa por uma razão matemática em que o numerador representa o “número de óbitos de mulheres, por causas e condições consideradas de morte materna”. Assinale a alternativa que expressa corretamente o denominador desta razão.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é o denominador da razão de mortalidade materna: nascidos vivos no mesmo período e território. O fator de apresentação usual é100.000. Não se deve confundir essa razão com mortalidade proporcional entre mulheres nem com uma taxa cujo denominador seja toda a população feminina.\n\nA) Óbitos femininos formariam uma proporção de mortes, não a razão de mortalidade materna solicitada. [Fonte: SRC-271; OMS,GHO,metadadosMaternal mortality ratio,definição]\nB) Mulheres de10–49 anos não são o denominador da razão solicitada. [Fonte: SRC-271; OMS,GHO,metadadosMaternal mortality ratio,definição]\nC) Perdas fetais não integram o denominador de nascidos vivos usado nessa definição. [Fonte: SRC-271; OMS,GHO,metadadosMaternal mortality ratio,definição]\nD) População feminina total mede outro universo e não corresponde ao indicador. [Fonte: SRC-271; OMS,GHO,metadadosMaternal mortality ratio,definição]\nE) Nascidos vivos é o denominador; período e área devem ser compatíveis com o numerador. [Fonte: SRC-271; OMS,GHO,metadadosMaternal mortality ratio,definição]\n\nRessalva: O enunciado usa taxa/coeficiente, mas o indicador é uma razão; explicar a terminologia e não tratar as grandezas como equivalentes. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Número total de óbitos em mulheres de 10 a 49 anos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "População feminina de 10 a 49 anos de idade",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Número de nascimentos (nascidos vivos + perdas fetais)",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "População feminina total",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Número de nascidos vivos",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q031",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-269 p.8/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-09"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Epidemiologia, conceitos fundamentais; medidas de frequência, associação e impacto; principais desenhos de estudos epidemiológicos",
+          "position": 12,
+          "topic_keys": [
+            "GS-07"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Leia o seguinte trecho: “Nos estudos epidemiológicos ______, sujeitos são classificados de acordo com a presença ou a ausência de determinado fator de exposição e, então, os grupos são seguidos por determinado tempo para se verificar quem desenvolve ou não o desfecho de interesse/ doença. Já nos estudos ______, parte-se de um grupo de indivíduos com determinada doença e de um outro grupo sem a doença, buscando-se, no passado de cada grupo a presença ou ausência de um fator de interesse/exposição, comparando-se suas proporções.” Assinale a alternativa que preencha correta e respectivamente as lacunas.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC distingue a direção de seleção: coorte parte da exposição e acompanha o desfecho; caso-controle seleciona pela condição de doença e compara exposições anteriores. Coorte pode ser retrospectiva: a diferença não é simplesmente olhar para o futuro versus para o passado.\n\nA) Caso-controle não é o desenho que começa selecionando pela exposição; ensaio envolve atribuição de intervenção. [Fonte: SRC-272; CDC,Principles of Epidemiology,Lesson1,Section7]\nB) O primeiro trecho não descreve atribuição de intervenção, e o segundo não é medição transversal. [Fonte: SRC-272; CDC,Principles of Epidemiology,Lesson1,Section7]\nC) Coorte/caso-controle correspondem às duas lógicas de seleção apresentadas. [Fonte: SRC-272; CDC,Principles of Epidemiology,Lesson1,Section7]\nD) Ecológico usa unidades agregadas; o segundo trecho começa pela doença, não pela exposição de uma coorte. [Fonte: SRC-272; CDC,Principles of Epidemiology,Lesson1,Section7]\nE) Transversal mede exposição e desfecho num recorte; descritivo não nomeia especificamente o desenho do segundo trecho. [Fonte: SRC-272; CDC,Principles of Epidemiology,Lesson1,Section7]\n\nRessalva: Desenho não prova causalidade por si só; distinguir lógica de seleção de cronologia da coleta. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "de caso-controle / de ensaios clínicos controlados",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "de ensaios clínicos controlados / transversais",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "de coortes / de caso-controle",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "ecológicos / de coortes",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "transversais / descritivos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q036",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-269 p.10/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-07"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Decreto nº 7.508 de 28 de junho de 2011, organização do SUS, planejamento da saúde, assistência à saúde, regionalização e articulação interfederativa",
+          "position": 13,
+          "topic_keys": [
+            "GS-04"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Leia o seguinte trecho: “Na organização do Sistema Único de Saúde (SUS), pelo Decreto nº 7.508/ 2011, o acesso universal e igualitário às ações e aos serviços de saúde deve ser fundamentados na avaliação da gravidade do risco individual e coletivo e no critério cronológico, tendo como ordenador ______.” Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC preenche a lacuna. O art.11 do Decreto7.508 atribui à atenção primária a ordenação do acesso, considerando risco individual/coletivo e critério cronológico. Isso não elimina portas específicas de urgência nem priorização clínica.\n\nA) COAP é instrumento de articulação entre entes, não a atenção ordenadora citada no art.11. [Fonte: SRC-221; Decreto7.508/2011,arts9–11]\nB) Departamento regional pode integrar um arranjo de gestão, mas não é o termo legal da lacuna. [Fonte: SRC-221; Decreto7.508/2011,arts9–11]\nC) A atenção primária é a referência expressa do art.11 para ordenação do acesso. [Fonte: SRC-221; Decreto7.508/2011,arts9–11]\nD) A regulação especializada não substitui a atribuição geral explicitada no dispositivo. [Fonte: SRC-221; Decreto7.508/2011,arts9–11]\nE) CIR é instância interfederativa; não corresponde ao ordenador nomeado no art.11. [Fonte: SRC-221; Decreto7.508/2011,arts9–11]\n\nRessalva: Não confundir ordenação do acesso com exigência de passar pelaAPS em toda emergência. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "o Contrato Organizativo da Ação Pública da Saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "o Departamento Regional de Saúde",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "a Atenção Primária",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "a Central de Regulação dos serviços especializados de referência",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "a Comissão Intergestores Regional (CIR)",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q041",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-269 p.10/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-04"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Constituição da República Federativa do Brasil - Saúde",
+          "position": 14,
+          "topic_keys": [
+            "GS-01"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A Constituição da República Federativa do Brasil, em seu Artigo 198 e parágrafos, trata da organização das ações e serviços de saúde. Sobre o conteúdo do texto constitucional vigente, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F): ( ) Atendimento integral, com prioridade para os serviços assistenciais, sem prejuízo das atividades preventivas. ( ) Centralização normativa pelo Ministério da Saúde e descentralização executiva. ( ) Participação da comunidade. ( ) As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único. ( ) Lei federal instituirá pisos salariais profissionais nacionais para o enfermeiro, o técnico de enfermagem, o auxiliar de enfermagem e a parteira. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nA sequência é F–F–V–V–V, alternativaE. A Constituição prioriza atividades preventivas sem prejuízo da assistência, prevê descentralização com direção única em cada esfera e participação comunitária. O item também cobra a previsão constitucional de pisos da enfermagem.\n\nA) ErraII,IV eV: não há a centralização descrita, a rede é regionalizada/hierarquizada e a previsão do piso está no§12. [Fonte: SRC-265; ConstituiçãoFederal,art.198,caput,I–III e§12]\nB) ErraI,III eV: inverte a prioridade constitucional, nega a participação comunitária e nega a previsão do§12. [Fonte: SRC-265; ConstituiçãoFederal,art.198,caput,I–III e§12]\nC) ErraI,II eIII: as duas primeiras são falsas e a participação da comunidade é verdadeira. [Fonte: SRC-265; ConstituiçãoFederal,art.198,caput,I–III e§12]\nD) ErraI eIV: a primeira inverte a prioridade e a quarta corresponde ao caput. [Fonte: SRC-265; ConstituiçãoFederal,art.198,caput,I–III e§12]\nE) Corresponde aos incisosI–III, ao caput e ao§12 do art.198. [Fonte: SRC-265; ConstituiçãoFederal,art.198,caput,I–III e§12]\n\nRessalva: O item cobra o texto constitucional, não valores, implementação ou decisões judiciais sobre pisos; não generalizar a resposta para essas questões. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "F - V - V - F - F",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - F - F - V - F",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - V - F - V - F",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - F - V - F - V",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "F - F - V - V - V",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q042",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-269 p.11/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-01"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
+          "position": 15,
+          "topic_keys": [
+            "GS-03"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A Lei Orgânica da Saúde (Lei nº 8080, de 1990) estabelece que o Sistema Único de Saúde (SUS) poderá recorrer aos serviços ofertados pela iniciativa privada. Analise as afirmativas abaixo, sobre condições que devem ser observadas na participação complementar da iniciativa privada no SUS. I. Quando as disponibilidades do SUS forem insuficientes para garantir a cobertura assistencial à população de uma determinada área. II. Os dirigentes das entidades privadas não poderão integrar os órgãos de controle social do SUS (Conselhos de Saúde). III. As atividades privadas devem se circunscrever à assistência de média e alta complexidade, vedada a participação na Atenção Básica à Saúde. IV. As entidades privadas devem ter igual tratamento independentemente de seus fins, sem preferências, em observância ao princípio constitucional da impessoalidade. V. Os serviços privados contratados submeter-se- ão às normas técnicas e administrativas e aos princípios e diretrizes do SUS. Estão corretas as afirmativas:",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB reúne I eV. A participação privada é complementar diante da insuficiência da rede pública, com submissão às regras doSUS. A lei prefere entidades filantrópicas e sem fins lucrativos; não proíbe genericamente seus dirigentes de participar dos conselhos.\n\nA) II cria vedação geral não expressa no dispositivo, eIV ignora a preferência do art.25. [Fonte: SRC-235, SRC-237; Lei8.080,arts24–26; Lei8.142,art1§2]\nB) I corresponde ao art.24 eV ao art.26§2; são as duas corretas. [Fonte: SRC-235, SRC-237; Lei8.080,arts24–26; Lei8.142,art1§2]\nC) IncluiIII, que inventa proibição geral da participação complementar na atenção básica. [Fonte: SRC-235, SRC-237; Lei8.080,arts24–26; Lei8.142,art1§2]\nD) III eIV são falsas: a restrição por nível não está na regra e existe preferência legal. [Fonte: SRC-235, SRC-237; Lei8.080,arts24–26; Lei8.142,art1§2]\nE) IncluiII,III eIV, que apresentam restrições ou igualdade sem preferência não previstas nesses termos. [Fonte: SRC-235, SRC-237; Lei8.080,arts24–26; Lei8.142,art1§2]\n\nRessalva: Representação e conflitos de interesse demandam análise própria; não ler ausência de vedação geral como permissão irrestrita. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "II e IV apenas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "I e V apenas",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "I, III e V apenas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "III e IV apenas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "II, III, IV e V apenas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q043",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-269 p.11/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "“A saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício”. Assinale a alternativa que apresenta o documento onde consta literalmente essa frase.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA identifica a fonte literal: art.2 da Lei8.080. Documentos podem compartilhar o direito à saúde, mas o comando pede a localização dessa redação. A Constituição usa outra formulação no art.196.\n\nA) O art.2 contém a formulação indicada. [Fonte: SRC-235, SRC-265; Lei8.080,art2; Constituição,art196]\nB) O Pacto pela Saúde não é a fonte literal solicitada. [Fonte: SRC-235, SRC-265; Lei8.080,art2; Constituição,art196]\nC) O art.196 afirma direito de todos e dever do Estado, com redação diferente. [Fonte: SRC-235, SRC-265; Lei8.080,art2; Constituição,art196]\nD) A existência de proteção à saúde nos direitos humanos não localiza a frase específica nesse documento. [Fonte: SRC-235, SRC-265; Lei8.080,art2; Constituição,art196]\nE) A PNH não é a fonte do art.2 da Lei8.080. [Fonte: SRC-235, SRC-265; Lei8.080,art2; Constituição,art196]\n\nRessalva: Identificação textual não substitui compreender o conteúdo de cada instrumento. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Lei Orgânica da Saúde (Lei 8.080/1990)",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "“Pacto pela Saúde” (Portaria nº 399/ 2006)",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Constituição da República Federativa do Brasil, de 1988",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Declaração Universal dos Direitos Humanos (ONU, 1948)",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Política Nacional de Humanização (Brasil, 2004)",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q044",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-269 p.11/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Contrato Organizativo da Ação Pública da Saúde – COAP, Regiões de Saúde, portas de entrada, RENASES, RENAME e Comissões Intergestores",
+          "position": 16,
+          "topic_keys": [
+            "GS-05"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Leia o seguinte trecho: “Em conformidade com a legislação vigente no Sistema Único de Saúde (SUS), são portas de entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde, dentre outras, os serviços de ______ e de _____”. Assinale a alternativa que preencha correta e respectivamente as lacunas.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC reúne duas portas previstas no art.9 do Decreto7.508: atenção primária e atenção psicossocial. O artigo inclui também urgência/emergência e serviços especiais de acesso aberto. Novas portas podem ser pactuadas nas condições do parágrafo único.\n\nA) A atenção especializada/hospitalar não é genericamente enumerada como porta de entrada pelo art.9. [Fonte: SRC-221; Decreto7.508/2011,art9 eparágrafo único]\nB) Vigilância em saúde não consta como categoria geral nessa enumeração. [Fonte: SRC-221; Decreto7.508/2011,art9 eparágrafo único]\nC) As duas categorias constam expressamente nos incisosI eIII. [Fonte: SRC-221; Decreto7.508/2011,art9 eparágrafo único]\nD) Urgência consta, mas comunidades terapêuticas não são a categoria geral enumerada no art.9. [Fonte: SRC-221; Decreto7.508/2011,art9 eparágrafo único]\nE) APS consta, porém vigilância não integra a lista geral; a combinação não atende ao comando. [Fonte: SRC-221; Decreto7.508/2011,art9 eparágrafo único]\n\nRessalva: Não concluir impossibilidade absoluta de fluxos específicos ou portas pactuadas. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "atenção ambulatorial especializada e hospitalar / urgência e emergência",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "atenção psicossocial / vigilância em saúde",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "atenção primária / atenção psicossocial",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "urgência e emergência / comunidades terapêuticas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "vigilância em saúde / atenção primária",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q045",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-269 p.11/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Saúde Pública",
+      "position": 2,
+      "topics": [
+        {
+          "key": "SP-06",
+          "title": "Gestão da Qualidade e Acreditação em Serviços de Saúde",
+          "position": 1,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Gestão da Qualidade e Acreditação em Serviços de Saúde",
+          "position": 1,
+          "topic_keys": [
+            "SP-06"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Auditoria hospitalar é uma ferramenta de gestão em saúde, estando atualmente presente nas instituições de saúde. Sendo um trabalho multidisciplinar que avalia em profundidade o desempenho de procedimentos no âmbito hospitalar situando o seu nível de qualidade. A esse respeito, analise as afirmativas abaixo. I. O trabalho de auditoria pode ser feito por uma pessoa qualificada ou uma equipe. II. Há a opção da auditoria interna, com membros da própria equipe hospitalar; uma externa, com equipe de consultoria, ou até mesmo uma parceria mista. III. O auditor necessita ter conhecimentos em legislação na área da saúde, além de noções de gestão e administração hospitalar. IV. Para se chegarem aos resultados esperados, os auditores usam métodos quantitativos e qualitativos para expressarem suas opiniões sobre os procedimentos avaliados. Estão corretas as afirmativas:",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD reúne os quatro enunciados aceitos. Auditoria usa critérios, evidências e profissionais capacitados para avaliar serviços. O arranjo interno, externo ou misto depende da finalidade e do contexto; não se deve confundir auditoria clínica, contábil e controle administrativo como se fossem idênticos.\n\nA) I e III são aceitas, mas não esgotam o conjunto do gabarito. [Fonte: SRC-264; Guia ARQS, item1.1.13 e seções de auditoria/qualidade]\nB) Exclui IV, que admite métodos quantitativos e qualitativos. [Fonte: SRC-264; Guia ARQS, item1.1.13 e seções de auditoria/qualidade]\nC) Omite I e III, sobre execução e competência do auditor. [Fonte: SRC-264; Guia ARQS, item1.1.13 e seções de auditoria/qualidade]\nD) Reúne I–IV, conforme o gabarito histórico. [Fonte: SRC-264; Guia ARQS, item1.1.13 e seções de auditoria/qualidade]\nE) II é apenas uma das afirmativas aceitas; a opção é incompleta. [Fonte: SRC-264; Guia ARQS, item1.1.13 e seções de auditoria/qualidade]\n\nRessalva: O guia comprova a função de auditoria, sem demonstrar integralmente a taxonomia interna/externa/mista e métodos de todas as opções. Revisar fonte metodológica específica. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "I e III apenas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "I,II,III apenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "II e IV apenas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "I,II III, IV",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "II apenas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_189",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Administração Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-189-Q035",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_adm_ndkclb/pdf/CADERNO_IBFC_189.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-241 p.8/SRC-242 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conhecimentos Específicos — Clínica Geral",
+      "position": 3,
+      "topics": [
+        {
+          "key": "CE-11",
+          "title": "Ética e legislação profi ssional",
+          "position": 1,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Ética e legislação profi ssional",
+          "position": 1,
+          "topic_keys": [
+            "CE-11"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial064\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Conforme disposto no Código de Ética Médica (2018), é vedado ao médico revelar fato de que tenha conhecimento em virtude do exercício de sua profissão. Assinale a alternativa que expressa situação de exceção à mencionada vedação.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é uma exceção expressa ao dever de sigilo: consentimento escrito do paciente. O art.73 também prevê motivo justo e dever legal. Exceções têm alcance concreto; uma autorização não permite divulgação irrestrita ou além da finalidade consentida.\n\nA) Exame ocupacional não dispensa sigilo por si só; o art.76 também trata desse contexto. [Fonte: SRC-266; Código de Ética Médica2018,arts73 e76]\nB) O depoimento como testemunha não afasta automaticamente o sigilo; o art.73 orienta declarar impedimento. [Fonte: SRC-266; Código de Ética Médica2018,arts73 e76]\nC) O consentimento por escrito é hipótese expressa do art.73. [Fonte: SRC-266; Código de Ética Médica2018,arts73 e76]\nD) O dever persiste após a morte do paciente. [Fonte: SRC-266; Código de Ética Médica2018,arts73 e76]\nE) O fato ser público não extingue o dever profissional de sigilo. [Fonte: SRC-266; Código de Ética Médica2018,arts73 e76]\n\nRessalva: Conferir inventário de alterações e hipóteses legais no corte. Não substituir motivo justo/dever legal por uma lista automática de quebras de sigilo. Aderência final, fontes integrais por alternativa, corte29/09/2026, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Quando da realização de exame médico de trabalhadores",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Quando de seu depoimento como testemunha",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Quando tiver consentimento, por escrito, do paciente",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Quando o paciente tiver falecido",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Quando o fato seja de conhecimento público",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q054",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-269 p.13/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-11"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

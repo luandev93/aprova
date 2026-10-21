@@ -1,0 +1,16 @@
+{
+  "checkpoint": "064",
+  "records": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-207-Q042",
+      "old_full_content_sha256": "46dc8d1472f755bc41080099c0321145c71545c1148b9beb1943b28591435551",
+      "new_full_content_sha256": "1c9f66add6b94a5192a647244d8212a81456ba4f56230722ee0ffe83f2417dae",
+      "old_last_option": "a implementação do Cadastro Nacional de Conselhos de Saúde com informações dos conselhos de classe municipais para fortalecer a interlocução contínua entre os conselhos de saúde; a criação do fique atento, um espaço de democratização da informação e comunicação em saúde a ser divulgado no jornal do CNS e outros meios de comunicação para tratar de",
+      "new_last_option": "a implementação do Cadastro Nacional de Conselhos de Saúde com informações dos conselhos de classe municipais para fortalecer a interlocução contínua entre os conselhos de saúde; a criação do fique atento, um espaço de democratização da informação e comunicação em saúde a ser divulgado no jornal do CNS e outros meios de comunicação para tratar de temas que abranjam um problema/dimensão da saúde de relevância internacional que possua pacto para a saúde da população e; projeto de inclusão digital no sentido de equipar e capacitar os conselhos de saúde para apropriação de novas tecnologias e conseqüentemente melhorar e ter acesso à comunicação e informação em saúde",
+      "reason": "Previous per-column segmentation dropped continuation at start of next column/page; continuous reading order restores it.",
+      "staged_before": false
+    }
+  ],
+  "counts_changed": false,
+  "method": "Concatenate all columns in page/left/right order before detecting question boundaries; do not discard leading continuation."
+}
