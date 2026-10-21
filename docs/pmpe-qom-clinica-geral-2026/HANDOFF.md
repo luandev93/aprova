@@ -316,3 +316,8 @@ CI055: https://github.com/luandev93/aprova/actions/runs/39096404234 — conferir
 ## Checkpoint 060 — metas por matéria revisadas
 
 Meta revisada pelo usuário: **2.200 questões** — Português 500, História PE 100, Gestão 500, Saúde Pública 100 e Clínica Geral 1.000. Preparação: 144 questões completas e comentadas. **0/2.200 aprovadas; faltam 2.200**. Nova divisão entre anteriores/inéditas pendente; demais gates preservados. As metas anteriores dos checkpoints até059 são históricas. SPEC, currículo e indicadores seguem os novos valores. Não houve alteração de questões, importação ou publicação. CI059 confirmado success: https://github.com/luandev93/aprova/actions/runs/39639946283 .
+
+
+## Checkpoint061 — primeiro lote de100 e revisão progressiva
+
+**244 questões estruturadas e comentadas**, 1.220 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Lote061 adiciona100 anterioresAOCP:66GS/26CE/8SP. Todas em primeira autoria e bloqueadas; fontes por alternativa e revisão independente pendentes. [Conteúdo e retenções](INCREMENTAL_BATCH_061.md) · [Rotina obrigatória](INCREMENTAL_WORKFLOW.md). Revisões acumuladas em440/880/1320/1760/2200; primeiro marco a196 questões. Relatar após mais100 (344); se o lote cruzar440, fracionar e revisar antes de continuar. Corrigidos29 vínculos temáticos;27 referências novas e40 posiçõesSES conciliadas ao PDF pós-recursos espelhado. Total437 referências/335 pareamentos. Não houve aprovação, importação ou publicação. CI060 confirmado success: https://github.com/luandev93/aprova/actions/runs/39641052515 .

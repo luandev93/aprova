@@ -71,3 +71,7 @@ Fixtures temporárias reproduzem o bypass antigo e testam política de atenção
 O checkpoint antes só verificava a relação entre contagens de inéditas; agora recusa qualquer contagem positiva sem milestone_1_review aprovado, revisor, data válida e oito gates PASS com evidência: auditoria do repositório, matriz, retificações, Português, âncoras, blueprint, currículo e capacidade. Estados concretos são confrontados: matriz FROZEN, Português CONFIRMED, retificações RECONCILED, capacidade DEMONSTRATED e ao menos uma âncora verificada. PASS_DOCUMENTARY não libera autoria.
 
 Quatro regressões verificam ausência de revisão, aprovação alegada com requisitos bloqueados, cada gate/evidência/revisor/data e caminho positivo sintético. São 52 testes. O controle exige registro consistente, mas não autentica o parecer, autoria do revisor nem suficiência pedagógica. Estado real BLOCKED/PENDING, zero inéditas e zero aprovações.
+
+## Revisão antecipada —061
+
+Controle do usuário: relatório de produção a cada100 e revisão acumulada a cada20% do banco (440/880/1320/1760/2200). O checkpoint rejeita marco sem relatório por questão, critérios/retencões e hash de conteúdo. Uma inspeção com retenções registradas permite continuar a elaboração mantendo os itens bloqueados; não concede aprovação clínica, normativa, jurídica ou de publicação. [Rotina](INCREMENTAL_WORKFLOW.md).

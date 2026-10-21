@@ -17,14 +17,14 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 |---|---|
 | Percurso de aproximadamente 140h | Proposta pedagógica provisória |
 | 2.200 questões líquidas | 0 aprovadas; **faltam 2.200** |
-| Anteriores verificadas/publicáveis | 410 referências localizadas; 0 aprovadas; nova meta por origem pendente |
+| Anteriores verificadas/publicáveis | 437 referências localizadas; 0 aprovadas; nova meta por origem pendente |
 | Inéditas aprovadas | Nova meta por origem pendente; autoria aguarda marco 1 |
 | Prova prevista em 21/02/2027 | Extraída do cronograma enviado; retificações pendentes |
 | Publicação | Bloqueada |
 
-**Conteúdo já estruturado: 144 questões completas e 720 alternativas; 144 comentadas em primeira autoria.** PMGO: 37; PMRN: 60; IBFC: 38; História IAUPE: 9. Todas em revisão.
+**244 questões estruturadas e comentadas**, 1.220 alternativas e análises A–E. **0/2.200 aprovadas; faltam2.200**. Lote061 adiciona100 anterioresAOCP:66GS/26CE/8SP. Todas em primeira autoria e bloqueadas; fontes por alternativa e revisão independente pendentes.
 
-**Checkpoint 060:** meta revisada para **2.200**: LP500/HP100/GS500/SP100/CE1000. Divisão anteriores/inéditas a redefinir. [Auditoria do lote](docs/pmpe-qom-clinica-geral-2026/IAUPE_STAGING.md) · [Saldo da meta](docs/pmpe-qom-clinica-geral-2026/GOAL_PROGRESS.md).
+**Checkpoint061:**100 questões adicionadas. [Lote e ressalvas](docs/pmpe-qom-clinica-geral-2026/INCREMENTAL_BATCH_061.md) · [Revisões progressivas](docs/pmpe-qom-clinica-geral-2026/INCREMENTAL_WORKFLOW.md).
 
 [**Abrir painel do curso →**](docs/pmpe-qom-clinica-geral-2026/README.md)
 
@@ -39,7 +39,7 @@ Curso para **2º Tenente · cargo 402 · Instituto AOCP · 2026/2027**. Esta bra
 3. Atualizar STATUS, status.json e HANDOFF no mesmo commit de toda alteração significativa.
 4. Regerar os indicadores com `python3 scripts/pmpe_progress.py --write` e executar `python3 scripts/pmpe_checkpoint.py --check` antes de registrar o checkpoint.
 
-A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte de integridade inclui 55 testes; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
+A validação documental no GitHub verifica essa rotina e confere as contagens contra o catálogo individual. A suíte inclui 55 testes de integridade e oito de revisão progressiva; aprovação dos tópicos médicos exige revisão clínica atual; CE-20 (legislação) exige revisão normativa atual. Toda aprovação exige proveniência de revisão válida. Cada sessão deve deixar alterações versionadas e um próximo passo concreto, sem depender da memória do chat.
 
 ## Estrutura da plataforma
 

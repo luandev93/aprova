@@ -36,3 +36,7 @@ Legislação: corte de **29/09/2026** (item 1.4.2). Diretrizes clínicas respeit
 ## Revisão de meta — checkpoint 060
 
 Ordem explícita do usuário: LP 500, História PE 100, Gestão 500, Saúde Pública 100 e Clínica Geral 1.000; total 2.200. Essa distribuição substitui a anterior e é aproximada ao peso da prova, sem exigir proporcionalidade exata. SPEC_SOURCE.txt preserva o pedido original como histórico. Divisão por origem a redefinir; isso não autoriza inéditas antes do marco 1.
+
+## Produção e revisão incremental — ordem061
+
+Checkpoint após cada100 questões elaboradas; revisão acumulada obrigatória em440/880/1320/1760/2200. Fracionar lotes nos marcos para revisar antes de continuar. [Critérios e evidência por item](INCREMENTAL_WORKFLOW.md). Essa revisão não substitui os gates independentes e não libera inéditas antes do marco1.

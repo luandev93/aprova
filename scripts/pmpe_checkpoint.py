@@ -8,6 +8,7 @@ from pathlib import Path
 from pmpe_corpus import validate_corpus, has_review_evidence, has_review_date
 from pmpe_coverage import coverage_errors
 from pmpe_progress import progress_errors
+from pmpe_review_cycle import review_cycle_errors
 
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / 'docs/pmpe-qom-clinica-geral-2026'
@@ -82,6 +83,7 @@ def validate(root=ROOT):
     errors.extend(corpus_errors)
     errors.extend(coverage_errors(root))
     errors.extend(progress_errors(root))
+    errors.extend(review_cycle_errors(state, root))
     goals = state.get('checkpoint_reporting', {})
     targets = goals.get('subject_targets', {})
     if set(targets) != {'LP', 'HP', 'GS', 'SP', 'CE'} or any(type(v) is not int or v <= 0 for v in targets.values()) or sum(targets.values()) != goals.get('approved_goal'):

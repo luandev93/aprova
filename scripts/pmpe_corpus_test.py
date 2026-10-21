@@ -308,12 +308,15 @@ class CorpusIntegrityTest(unittest.TestCase):
 
     def test_text_mirror_cannot_be_promoted_to_final_key(self):
         row = next(r for r in self.data['references'] if r.get('transcribed_post_resource_symbol') == 'D')
-        row.update(final_answer='D', official_answer='D', answer_key_version='FINAL')
+        # The live SES corpus now has a paired PDF; recreate the HTML-only state.
+        row.update(final_answer='D', official_answer='D', answer_key_version='FINAL',
+                   answer_pairing_status='TEXT_MIRROR_POST_RESOURCE_TRANSCRIBED')
         self.assertTrue(any('text mirror cannot certify final answer' in e for e in self.errors()))
 
     def test_annulment_in_text_mirror_cannot_be_ignored(self):
         row = next(r for r in self.data['references'] if r.get('transcribed_post_resource_symbol') == 'X')
-        row.update(annulled=False, answer_key_symbol=None)
+        row.update(annulled=False, answer_key_symbol=None,
+                   answer_pairing_status='TEXT_MIRROR_POST_RESOURCE_TRANSCRIBED')
         self.assertTrue(any('text mirror X must be quarantined' in e for e in self.errors()))
 
     def test_answer_from_another_exam_is_rejected(self):

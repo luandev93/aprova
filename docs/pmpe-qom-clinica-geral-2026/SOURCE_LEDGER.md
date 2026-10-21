@@ -572,3 +572,19 @@ SRC-132 reconferido: guiaGINA2026, páginasPDF9,24,27 e31 sobre gestação, asso
 ## Checkpoint 059 — bytes primários IAUPE
 
 SRC-020/021 novamente obtidos em 21/10/2026. Hashes dos PDFs, páginas e extração registrados em [auditoria](iaupe-staging-audit.json) e fontes do manifesto. Nove questões completas com gabaritos históricos conferidos. Q36 anulada excluída; Q38 aguarda imagem. Não são fontes novas nem permissão de reutilização comercial.
+
+
+## Checkpoint061 — PDFs conciliados e fontes de comentário
+
+SRC-019 agora obtida comoPDF pós-recursos espelhado: Sanitarista Diarista Prova1 p22,40 símbolos iguais à transcriçãoSRC-023. Não é primária e não muda direitos. SRC-012/016/046/048/056/057 baixadas e identificadas porSHA-256 no lote061. Cadernos lidos por colunas; página12 do administrativoUFPA é largura integral e foi tratada separadamente. Doze páginas relevantes renderizadas para conferência de layout e seções de gabarito. Não alegar revisão visual independente integral das100.
+
+| Fonte | Documento | URL | Leitura e alcance |
+|---|---|---|---|
+| SRC-220 | Lei8.080/1990 | https://www.planalto.gov.br/ccivil_03/leis/l8080.htm | PRIMARY_SELECTED_PROVISIONS_READ; Artigos8/10/14-A/14-B/36; confronto temporal completo pendente. |
+| SRC-221 | Decreto7.508/2011 | https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7508.htm | PRIMARY_SELECTED_PROVISIONS_READ; Definições, portas eRENAME/COAP; não é revisão integral do decreto. |
+| SRC-222 | Lei8.142/1990 | https://www.planalto.gov.br/ccivil_03/leis/l8142.htm | PRIMARY_SELECTED_PROVISIONS_READ; Artigo1: conselho, conferência e periodicidade. |
+| SRC-223 | SBD2026 doença renal do diabetes | https://diretriz.diabetes.org.br/avaliacao-e-tratamento-da-doenca-renal-do-diabetes-2/ | PRIMARY_SELECTED_SECTIONS_READ; Seçãoinsulina: decisão depende deTFGe eHbA1c; não valida toda farmacoterapia. |
+| SRC-224 | AHA2025 suporte básico | https://www.ahajournals.org/doi/pdf/10.1161/CIR.0000000000001369 | PRIMARY_INDEXED_EXCERPT_ONLY; Indexação corrobora evitar compressão excessiva; abertura integral falhou. |
+| SRC-225 | AHA2024 cardiomiopatia hipertrófica | https://www.ahajournals.org/doi/pdf/10.1161/cir.0000000000001250 | PRIMARY_INDEXED_EXCERPT_ONLY; Trecho sobre betabloqueadores; texto integral não lido. |
+| SRC-226 | Fiocruz Planejamento em Saúde | https://www.epsjv.fiocruz.br/dicionario/verbetes/plasau.html | PRIMARY_INDEXED_EXCERPT_ONLY; Quatro momentosPES; abertura direta falhou. |
+| SRC-227 | HU-UFMA missão/visão | https://www.gov.br/hubrasil/pt-br/hospitais-universitarios/regiao-nordeste/hu-ufma/comunicacao/noticias/hu-ufma-reformula-missao-visao-e-valores | PRIMARY_INDEXED_EXCERPT_ONLY; Missão como razão de ser; abertura direta falhou. |
