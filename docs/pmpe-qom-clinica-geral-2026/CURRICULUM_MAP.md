@@ -25,3 +25,10 @@ Relacionar cada aula com topic_ids, fonte, pré-requisito, tempo, banco, status 
 Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.
 
 Ver medical-068/README.md e medical-068/sources.json. A ordem altera o foco de execução; preserva critérios de qualidade, rastreabilidade e revisão. As dez aulas escritas ainda não equivalem a aulas validadas.
+
+
+## Fonte oficial PMGO consolidada —069
+
+Checkpoint069 —22/10/2026. O gabarito pós-recursos definitivo da PMGO 003/2022 para 2º Tenente QOS — Oficial Médico Clínica Geral foi registrado a partir da fonte primária do Governo de Goiás/SEAD. A PROVA 1 permanece a numeração canônica: 40 questões médicas (Q11–Q50), 37 utilizáveis e 3 anuladas (Q24, Q25 e Q28). O novo verificador confere os 50 símbolos contra o catálogo editorial.
+
+Nenhuma questão foi somada novamente: CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Mantém-se a parada obrigatória em440, a96 novas questões. Próxima fonte de prova priorizada: CBMGO 005/2022 — 2º Tenente Oficial Médico — Clínica Médica (AOCP), condicionada a caderno verificável e gabarito pós-recursos. Ver medical-069/README.md e medical-069/sources.json.
