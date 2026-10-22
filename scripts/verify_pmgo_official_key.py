@@ -11,6 +11,7 @@ DOC = ROOT / "docs/pmpe-qom-clinica-geral-2026"
 STAGING = ROOT / "content/pmpe-qom-clinica-geral-2026/staging"
 KEY_FILE = STAGING / "sources/pmgo-2022-final-key.json"
 REFS_FILE = DOC / "past-question-references.json"
+CANONICAL_PREFIX = "PMGO-2022-CG-T01-Q"
 
 
 def read(path: Path):
@@ -41,7 +42,7 @@ def main():
     assert annulled == {24, 25, 28}
 
     refs = read(REFS_FILE)["references"]
-    pmgo_refs = [r for r in refs if r.get("id", "").startswith("PMGO-2022-CG-Q")]
+    pmgo_refs = [r for r in refs if r.get("id", "").startswith(CANONICAL_PREFIX)]
     assert len(pmgo_refs) == 50
     for ref in pmgo_refs:
         number = int(ref["id"][-3:])
