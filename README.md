@@ -159,6 +159,32 @@ Funcionalidades relevantes já implementadas:
 - avatar personalizado;
 - PWA instalável.
 
+## Frente paralela — Aula PT-BR / AVA — 22/10/2026
+
+Nova feature comum a todos os alunos em desenvolvimento na branch `feat/aula-ptbr-ava-aaa`, criada a partir de `hotfix/fox-on-current-prod` para incorporar o hotfix mais recente conhecido antes da bifurcação.
+
+**Não publicada em produção.**
+
+Escopo implementado no primeiro lote:
+
+- rota autenticada `/aula-ptbr`;
+- item global `Aula PT-BR` no menu do aluno;
+- 7 módulos e 20 aulas iniciais a partir do material `BECHARA_37.md` recebido do proprietário;
+- mapa de conteúdo, busca, objetivos e leitura guiada;
+- checagem rápida formativa por aula;
+- progresso local por UID e botão `Continuar estudando`;
+- controles de tamanho do texto, foco e redução de movimento;
+- layout responsivo e tratamento de forced colors;
+- nenhuma migration, importação em banco ou alteração dos cursos/progressos existentes.
+
+Documentação da frente:
+
+1. [`docs/aula-ptbr-ava-status.md`](docs/aula-ptbr-ava-status.md)
+2. [`docs/aula-ptbr-ava-handoff.md`](docs/aula-ptbr-ava-handoff.md)
+3. [`docs/aula-ptbr-ava-tasks.md`](docs/aula-ptbr-ava-tasks.md)
+
+O lote é uma adaptação didática condensada da fonte e não uma transposição integral linha a linha. Antes de release ainda são obrigatórios lint/build, auditoria em browser, revisão editorial, canário e smoke autenticado.
+
 ## Banco de dados
 
 PostgreSQL 16 em produção.
@@ -278,13 +304,19 @@ Sempre preservar uma revisão anterior apta para rollback de código.
 
 ## Continuidade do trabalho
 
-Antes de continuar esta frente, leia:
+Antes de continuar a frente visual/produção, leia:
 
 1. [`AGENTS.md`](AGENTS.md)
 2. [`docs/visual-refresh-release-status.md`](docs/visual-refresh-release-status.md)
 3. [`docs/visual-refresh-handoff.md`](docs/visual-refresh-handoff.md)
 4. [`docs/visual-refresh-tasks.md`](docs/visual-refresh-tasks.md)
 5. [`docs/billing-legal-status.md`](docs/billing-legal-status.md)
+
+Para continuar especificamente a Aula PT-BR, leia também:
+
+1. [`docs/aula-ptbr-ava-status.md`](docs/aula-ptbr-ava-status.md)
+2. [`docs/aula-ptbr-ava-handoff.md`](docs/aula-ptbr-ava-handoff.md)
+3. [`docs/aula-ptbr-ava-tasks.md`](docs/aula-ptbr-ava-tasks.md)
 
 Regra de manutenção:
 
@@ -303,6 +335,7 @@ AVATAR............ CORRIGIDO
 QUIZ SYNC......... ATIVO
 QUIZ SOUND........ ATIVO
 SINGLE LOGIN...... ATIVO
+AULA PT-BR........ BRANCH ISOLADA / NÃO PUBLICADA
 ASAAS REAL........ DESABILITADO
-CI WEB............ PASS
+CI WEB............ PASS NA LINHA DE PRODUÇÃO; PT-BR A VALIDAR
 ```
