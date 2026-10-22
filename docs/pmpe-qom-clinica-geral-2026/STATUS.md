@@ -1,6 +1,6 @@
 # Status — PMPE QOM · Clínica Geral
 
-Atualizado em 21/10/2026 · checkpoint 065 · branch `content/pmpe-qom-clinica-geral-2026`.
+Atualizado em 21/10/2026 · checkpoint 066 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 **344 questões estruturadas e comentadas**, 1.720 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. O checkpoint 065 acrescenta 40 questões (14 GS/5 SP/21 CE) e fecha o ciclo de 100 iniciado em244. Todas bloqueadas. Próxima revisão acumulada em440, a96 questões; o próximo ciclo deve parar nesse marco antes de continuar até444.
 
@@ -18,9 +18,13 @@ Atualizado em 21/10/2026 · checkpoint 065 · branch `content/pmpe-qom-clinica-g
 
 [Estado estruturado](status.json) · [Capacidade e cobertura](CAPACITY_REPORT.md) · [Handoff](HANDOFF.md).
 
+## Reaproveitamento Exu — checkpoint066
+
+200LP inventariadas; primeira passagem de100 núcleos (enunciado, gabarito marcado e comentário geral), sem revisão integral dos distratores originais.20 adaptações com100 análises de opções em quarentena;21 retenções semânticas;59 pré-triadas aguardam revisão completa das alternativas; outras100 aguardam triagem. Nenhuma acrescida às344. Reuso autorizado pelo usuário, sem liberação de produção ou aprovação automática. [Relatório](reuse-exu/README.md). CI065 confirmado success: https://github.com/luandev93/aprova/actions/runs/39667765101 .
+
 ## Próximo passo
 
-Ciclo100 concluído:12+23+25+40=100, total344. Prosseguir no máximo96 até440 e realizar revisão acumulada de todos os itens porID/hash antes de escrever as4 que faltariam ao checkpoint444. Das38 referências ainda em pesquisa064,21 avançaram e17 ficaram retidas. Outras19 referências novas foram estruturadas, com fonte primária e gabarito pós-recurso. [Entrega065](INCREMENTAL_BATCH_065.md) · [Relação dos100](cycle-002-report.json).
+Triar101–200 de Exu, revisar alternativas originais e obter fontes específicas; confirmar programa oficial de Português antes de integrar. Ciclo100 anterior concluído:12+23+25+40=100, total344. Prosseguir no máximo96 até440 e realizar revisão acumulada de todos os itens porID/hash antes de escrever as4 que faltariam ao checkpoint444. Das38 referências ainda em pesquisa064,21 avançaram e17 ficaram retidas. Outras19 referências novas foram estruturadas, com fonte primária e gabarito pós-recurso. [Entrega065](INCREMENTAL_BATCH_065.md) · [Relação dos100](cycle-002-report.json).
 
 ## Histórico significativo
 

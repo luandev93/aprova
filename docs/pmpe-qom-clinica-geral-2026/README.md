@@ -1,5 +1,7 @@
 # APROVA · PMPE QOM
 
+**Atualização066:**200 questões de Português do próprio módulo Exu inventariadas;100 núcleos triados;20 adaptações com100 análises de alternativas;21 retenções. Tudo em quarentena, sem entrada no staging. Permanecem344 preparadas e0/2.200 aprovadas;faltam2.200. Próxima revisão acumulada440, a96 itens. [Auditoria e limites](reuse-exu/README.md).
+
 **Atualização065:** **344 questões estruturadas e comentadas**, 1.720 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. O checkpoint 065 acrescenta 40 questões (14 GS/5 SP/21 CE) e fecha o ciclo de 100 iniciado em244. Todas bloqueadas. Próxima revisão acumulada em440, a96 questões; o próximo ciclo deve parar nesse marco antes de continuar até444. [Entrega](INCREMENTAL_BATCH_065.md). Contagens abaixo são históricas.
 
 **Atualização 064:** **304 questões estruturadas e comentadas**, 1.520 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. Checkpoint técnico 064 adiciona 25 questões (23 GS/1 SP/1 CE). Todas bloqueadas; atualidade, suporte integral e revisão independente pendentes. Ciclo atual 60/100: faltam 40 até 344 e 136 até a revisão acumulada em 440. [Entrega](INCREMENTAL_BATCH_064.md). Contagens abaixo são históricas.
@@ -78,7 +80,7 @@ Ler README → STATUS → HANDOFF → SPEC. Executar o próximo item pendente, r
 
 ## Integração com APROVA
 
-Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica Exu orienta qualidade e organização; não autoriza copiar banco nem transportar o estilo IGEDUC para AOCP. Produção permanece protegida por gates de candidate, dry-run, backup, import unpublished e smoke; `-replace` não faz parte desta frente.
+Reutilizar arquitetura, taxonomia e schema v3 da plataforma. Referência médica Exu orienta qualidade e organização. Atualização066: o usuário autorizou expressamente verificar e adaptar Português do próprio módulo Exu do GitHub; reuso rastreado em quarentena, sem alegar ineditismo ou transferir automaticamente estilo/escopo para AOCP. Produção permanece protegida por gates de candidate, dry-run, backup, import unpublished e smoke; `-replace` não faz parte desta frente.
 
 [Capacidade e cobertura atual](CAPACITY_REPORT.md): diagnóstico do corpus para o marco 1.
 

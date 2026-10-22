@@ -40,3 +40,7 @@ Ordem explícita do usuário: LP 500, História PE 100, Gestão 500, Saúde Púb
 ## Produção e revisão incremental — ordem061
 
 Checkpoint após cada100 questões elaboradas; revisão acumulada obrigatória em440/880/1320/1760/2200. Fracionar lotes nos marcos para revisar antes de continuar. [Critérios e evidência por item](INCREMENTAL_WORKFLOW.md). Essa revisão não substitui os gates independentes e não libera inéditas antes do marco1.
+
+## Reuso autorizado — ordem066
+
+O usuário autorizou verificar e adaptar Português do próprio módulo Médico Exu disponível no GitHub. O escopo permite rascunhos rastreáveis de adaptação de conteúdo já existente, conservando origem e sem alegar novas inéditas. Não muda o bloqueio para autoria de questões novas antes do marco1, nem confirma programa PMPE, calibragem AOCP ou direitos de trechos de terceiros. Adaptações ficam em quarentena fora do staging até resolver esses critérios; aprovação e produção permanecem separadas. Ver reuse-exu/README.md.

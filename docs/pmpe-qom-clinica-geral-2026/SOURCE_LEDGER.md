@@ -739,3 +739,7 @@ SRC-309: [MS/INSS — protocoloLER/DORT](https://bvsms.saude.gov.br/bvs/trabalha
 SRC-263 (NR32) reutilizada para campo de aplicação; SRC-266 (CEM) usada na crítica daM66Q53, fora do staging. Anexos das eMulti mudaram após2023; texto635/2023 não certificado como atual.
 
 SRC-306: ressalva documental adicional — campo de ratificação no PDF indica XXDecember2023; uso limitado às causas/excertos consultados, sem certificar aprovação/vigência de protocolo local.
+
+## SRC-EXU-REUSE-066 — módulo próprio no GitHub
+
+Fonte interna, sem relação com caderno oficialIGEDUC. Manifesto content/medico-plantonista-exu-pe-2026-v3.json, commit1138717a7c1b8cc7866a727c369eccff464de7a3, blob a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd confirmado na árvore fixada. Snapshot de200LP em reuse-exu/portuguese-source-snapshot.json; hash do arquivo e de cada objeto em audit-066.json. Todas PENDENTE na origem; fonte_type VALIDADA não comprova aprovação. Fontes de suporte/localizadores e limites de acesso em reuse-exu/sources-066.json. Sem consulta ao banco de produção.

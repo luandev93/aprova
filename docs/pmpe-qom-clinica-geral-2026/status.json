@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Ciclo100 após244 concluído em344: LP0/HP9/GS156/SP19/CE160. Próximo trecho limitado a96 até440; executar revisão acumulada integral porID/hash antes das4 restantes que fecham444.0/2.200 aprovadas;faltam2.200.17 referências064 retidas, críticaM66Q53fora do staging. Sem importação/publicação.",
-  "checkpoint_batch": "065",
-  "documentation_check": "PASS_LOCAL_CI_064_SUCCESS_CI_065_PENDING",
-  "previous_checkpoint_commit": "4664e73012a052eddb019edc30e8f88483b008fd",
+  "next_action": "Reuso Exu autorizado:200LP inventariadas,100 núcleos triados,20 adaptações bloqueadas com100 análises,21 retenções e59 aguardando revisão integral de alternativas;101–200 aguardam triagem semântica. Nenhuma adicionada ao staging:344,LP0/HP9/GS156/SP19/CE160;0/2200 aprovadas,faltam2200. Faltam96 até440 e revisão acumulada obrigatória. Sem produção.",
+  "checkpoint_batch": "066",
+  "documentation_check": "PASS_LOCAL_CI_065_SUCCESS_CI_066_PENDING",
+  "previous_checkpoint_commit": "7d0a7ee58309b3ddbcad51f4ad8647e2047ea61a",
   "historical_key_entries_paired": 484,
   "clinical_references_thematically_coded": 210,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -263,5 +263,16 @@
     "GS": 156,
     "SP": 19,
     "CE": 160
+  },
+  "portuguese_reuse": {
+    "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3",
+    "inventory_count": 200,
+    "first_pass_nucleus_count": 100,
+    "adaptation_drafts_count": 20,
+    "semantic_holds_count": 21,
+    "staging_added": 0,
+    "approved": 0,
+    "report_path": "docs/pmpe-qom-clinica-geral-2026/reuse-exu/audit-066.json",
+    "status": "QUARANTINED_PENDING_OFFICIAL_SYLLABUS_AND_FULL_REVIEW"
   }
 }

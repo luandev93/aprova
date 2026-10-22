@@ -2,7 +2,9 @@
 
 ## Ponto de retomada
 
-Checkpoint065, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `4664e73012a052eddb019edc30e8f88483b008fd` (064), CI39664465601 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI, sem autorreferência fixa.
+Checkpoint066,21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `7d0a7ee58309b3ddbcad51f4ad8647e2047ea61a` (065), CI39667765101 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI.
+
+Reuso Exu expressamente autorizado pelo usuário: usar o próprio módulo do GitHub, não a prova pública. Fonte fixada no commit1138717a7c1b8cc7866a727c369eccff464de7a3, manifesto content/medico-plantonista-exu-pe-2026-v3.json. Não voltar a pedir login em produção: banco ativo não foi lido. Ver reuse-exu/README.md:200LP inventariadas,100 núcleos triados,20 rascunhos adaptados com100 análises,21 retidas e59 aguardando revisão de alternativas. Outras100 ainda sem triagem semântica. Sem revisão integral dos500 distratores originais nem revisão independente. Reuso existente, não novas inéditas; nenhum item adicionado ao staging ou à aprovação.
 
 344 questões completas/comentadas,1.720 alternativas/análises; LP0/HP9/GS156/SP19/CE160. Todas BLOQUEADA;0/2.200 aprovadas,faltam2.200. Corpus586 referências,484 pareamentos históricos (270primários/214espelhados). Pesquisa/preparação não reduzem o saldo aprovado.
 
@@ -10,7 +12,9 @@ Checkpoint065, 21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último
 
 Ciclo100 após244 concluído em344:062(12)+063(23)+064(25)+065(40). Relação individual/hash em cycle-002-report.json. Próximo checkpoint444, mas parar após96 em440 e revisar cumulativamente todos os440 porID/hash antes de escrever as4 restantes. Demais marcos880/1320/1760/2200. Nenhuma revisão acumulada realizada nesta entrega.
 
-Ler SPEC,STATUS,INCREMENTAL_WORKFLOW e INCREMENTAL_BATCH_065. Das38 referências064 ainda em pesquisa,21 foram comentadas/staging e17retidas em research-holds-065.json. Outras19 novas primáriasIBFC2023:8Medicina de Família56 e11Medicina do Trabalho59, com gabaritos definitivos pós-recursos. Bloco comumSUS repetido excluído. Não importar programa integral dos cargos; itens complementares explicitamente separados.
+Prioridade da retomada: ler reuse-exu/README.md, audit-066.json e adaptations-066.json. Triar101–200, revisar alternativas das59 pré-triadas, adjudicar21 retenções e completar fontes específicas. LP continua sem programa oficial; não inventar tópicos oficiais PMPE. `python3 scripts/pmpe_exu_reuse.py --check` regenera e confere o inventário. O código é verificação técnica, não revisão de conteúdo.
+
+Ler também SPEC,STATUS,INCREMENTAL_WORKFLOW e INCREMENTAL_BATCH_065. Das38 referências064 ainda em pesquisa,21 foram comentadas/staging e17retidas em research-holds-065.json. Outras19 novas primáriasIBFC2023:8Medicina de Família56 e11Medicina do Trabalho59, com gabaritos definitivos pós-recursos. Bloco comumSUS repetido excluído. Não importar programa integral dos cargos; itens complementares explicitamente separados.
 
 M66Q53 tem comentário crítico fora do staging: art84CEM não contém a ressalva de correlação clínico-patológica usada em outros atos sobreDO; possível concorrênciaD/E. Não inventar exceção para forçar o gabarito. M66Q39 retida por suporte histórico integral/percentual não obtido. M55Q54 confunde leucócitos e neutrófilos/unidade;M55Q51 generaliza cardioversão sincronizada, inadequada àTVpolimórfica; M55Q47 ignora avaliação de sangramento após fratura. Demais motivos porID/hash.
 
@@ -28,6 +32,6 @@ Sem importação no banco ou publicação. Schema v3; conservar fontes/hashes/si
 
 ## Validação e envio
 
-Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os nove builders e pmpe_review_cycle_test.py (8 testes). Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos nove manifestos, sem banco; Go não está disponível localmente.
+Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os nove builders e pmpe_review_cycle_test.py (8 testes). Executar também pmpe_exu_reuse.py --check. Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos nove manifestos, sem banco; Go não está disponível localmente.
 
 Checkout local é parcial: criar árvore GitHub com base na árvore remota, verificar nenhuma exclusão e somente paths planejados, conferir hashes dos arquivos locais, atualizar ref com expected_sha. Nunca substituir toda a árvore remota pela pasta local. Não incluir __pycache__. A execução continua apenas na sessão ativa.
