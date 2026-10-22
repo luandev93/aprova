@@ -1,0 +1,594 @@
+.page {
+  display: grid;
+  gap: 20px;
+  color: var(--foreground);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.8fr);
+  gap: 22px;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background:
+    radial-gradient(circle at 92% 12%, color-mix(in srgb, var(--primary) 16%, transparent) 0, transparent 36%),
+    var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.heroCopy {
+  min-width: 0;
+}
+
+.heroCopy h1 {
+  margin: 5px 0 8px;
+  max-width: 820px;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.heroCopy > p:not(.eyebrow) {
+  margin: 0;
+  max-width: 780px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.accessibilityBadge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--foreground);
+  font-size: 11.5px;
+  font-weight: 750;
+}
+
+.progressCard {
+  align-self: stretch;
+  display: grid;
+  align-content: center;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid color-mix(in srgb, var(--primary) 28%, var(--line));
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--primary-soft) 74%, var(--surface));
+}
+
+.progressTop {
+  display: grid;
+  gap: 2px;
+}
+
+.progressTop strong {
+  font-size: 34px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.progressTop span,
+.progressCard small {
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.progressCard progress {
+  width: 100%;
+  height: 12px;
+  accent-color: var(--primary);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(290px, 340px) minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.curriculum {
+  position: sticky;
+  top: 76px;
+  max-height: calc(100vh - 96px);
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  scrollbar-gutter: stable;
+}
+
+.curriculumHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: start;
+}
+
+.curriculumHeader h2 {
+  margin: 4px 0 0;
+  font-size: 20px;
+}
+
+.curriculumHeader > span {
+  flex: none;
+  padding: 5px 8px;
+  border-radius: 999px;
+  background: var(--background);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.searchLabel {
+  display: block;
+  margin: 17px 0 6px;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.searchInput {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--background);
+  color: var(--foreground);
+  font: inherit;
+  font-size: 13px;
+}
+
+.searchInput:focus-visible,
+.lessonButton:focus-visible,
+.textControls button:focus-visible,
+.answerOption:focus-within {
+  outline: 3px solid color-mix(in srgb, var(--primary) 74%, white);
+  outline-offset: 2px;
+}
+
+.lessonNav {
+  display: grid;
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.moduleGroup {
+  display: grid;
+  gap: 8px;
+}
+
+.moduleHeading h3 {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.moduleHeading p {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.moduleLessons {
+  display: grid;
+  gap: 6px;
+}
+
+.lessonButton {
+  width: 100%;
+  min-height: 52px;
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 9px;
+  align-items: center;
+  padding: 9px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--foreground);
+  text-align: left;
+  cursor: pointer;
+}
+
+.lessonButton:hover {
+  border-color: var(--line);
+  background: var(--background);
+}
+
+.lessonButtonActive {
+  border-color: color-mix(in srgb, var(--primary) 45%, var(--line));
+  background: var(--primary-soft);
+}
+
+.lessonState {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 850;
+}
+
+.lessonButtonActive .lessonState {
+  border-color: var(--primary);
+}
+
+.lessonButtonCopy {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.lessonButtonCopy strong {
+  overflow: hidden;
+  color: var(--foreground);
+  font-size: 12px;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lessonButtonCopy small {
+  color: var(--muted);
+  font-size: 10.5px;
+}
+
+.emptySearch {
+  margin: 0;
+  padding: 12px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.reader {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.readerToolbar {
+  min-height: 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--background);
+}
+
+.readerToolbar > div:first-child {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 650;
+}
+
+.textControls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.textControls > span {
+  margin-right: 3px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.textControls button {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--foreground);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.textControls button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.lessonHeader,
+.objectives,
+.lessonContent,
+.quickCheck,
+.lessonFooter {
+  margin-inline: auto;
+  width: min(100% - 36px, 860px);
+}
+
+.lessonHeader {
+  padding-top: 30px;
+}
+
+.lessonHeader h2 {
+  margin: 5px 0 7px;
+  font-size: clamp(25px, 4vw, 34px);
+  line-height: 1.13;
+  letter-spacing: -0.025em;
+}
+
+.lessonHeader h2:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+
+.duration {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.objectives {
+  margin-top: 20px;
+  padding: 15px 16px;
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--line));
+  border-left: 4px solid var(--primary);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--primary-soft) 58%, var(--surface));
+}
+
+.objectives h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+
+.objectives ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--foreground);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+.lessonContent {
+  margin-top: 28px;
+  line-height: 1.9;
+}
+
+.lessonContent :global(p),
+.lessonContent :global(li) {
+  max-width: 76ch;
+}
+
+.quickCheck {
+  display: grid;
+  gap: 16px;
+  margin-top: 34px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--background);
+}
+
+.quickCheck h3 {
+  margin: 4px 0 0;
+  font-size: 18px;
+}
+
+.quickCheck fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.quickCheck legend {
+  width: 100%;
+  margin-bottom: 11px;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.55;
+}
+
+.answerOptions {
+  display: grid;
+  gap: 8px;
+}
+
+.answerOption {
+  min-height: 48px;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 9px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.answerOptionSelected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.answerOption input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+}
+
+.answerOption span {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.answerFeedback {
+  min-height: 48px;
+  display: grid;
+  gap: 3px;
+  padding: 11px 12px;
+  border-left: 4px solid var(--primary);
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.answerFeedback strong {
+  font-size: 13px;
+}
+
+.lessonFooter {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-top: 28px;
+  padding: 18px 0 26px;
+  border-top: 1px solid var(--line);
+}
+
+.lessonFooter > :last-child {
+  justify-self: end;
+}
+
+.lessonFooter button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.sourceNote {
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.sourceNote strong {
+  color: var(--foreground);
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .workspace {
+    grid-template-columns: minmax(240px, 300px) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .curriculum {
+    position: static;
+    max-height: none;
+  }
+
+  .lessonNav {
+    max-height: 420px;
+    overflow: auto;
+    padding-right: 4px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .heroActions > button {
+    width: 100%;
+  }
+
+  .readerToolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .textControls {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .lessonHeader,
+  .objectives,
+  .lessonContent,
+  .quickCheck,
+  .lessonFooter {
+    width: min(100% - 28px, 860px);
+  }
+
+  .lessonFooter {
+    grid-template-columns: 1fr;
+  }
+
+  .lessonFooter > button,
+  .lessonFooter > :last-child {
+    width: 100%;
+    justify-self: stretch;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page *,
+  .page *::before,
+  .page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .lessonButtonActive,
+  .answerOptionSelected,
+  .objectives,
+  .quickCheck,
+  .progressCard {
+    border: 2px solid CanvasText;
+  }
+}
