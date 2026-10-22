@@ -88,8 +88,9 @@ export function PtBrLearningWorkspace() {
 
   useEffect(() => {
     if (!saved.ready) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     lessonHeadingRef.current?.focus({ preventScroll: true });
-    lessonHeadingRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    lessonHeadingRef.current?.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
   }, [saved.ready, saved.selectedLessonId]);
 
   if (loading) return <LoadingScreen />;
@@ -258,8 +259,8 @@ export function PtBrLearningWorkspace() {
               </ul>
             </section>
 
-            <div className={styles.lessonContent} style={{ fontSize: `${saved.readerScale}rem` }}>
-              <LessonMarkdown content={selectedLesson.contentMarkdown} />
+            <div className={styles.lessonContent}>
+              <LessonMarkdown content={selectedLesson.contentMarkdown} fontScale={saved.readerScale} />
             </div>
 
             <section className={styles.quickCheck} aria-labelledby="quick-check-title">
