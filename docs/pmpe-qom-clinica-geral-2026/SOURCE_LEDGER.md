@@ -743,3 +743,10 @@ SRC-306: ressalva documental adicional — campo de ratificação no PDF indica 
 ## SRC-EXU-REUSE-066 — módulo próprio no GitHub
 
 Fonte interna, sem relação com caderno oficialIGEDUC. Manifesto content/medico-plantonista-exu-pe-2026-v3.json, commit1138717a7c1b8cc7866a727c369eccff464de7a3, blob a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd confirmado na árvore fixada. Snapshot de200LP em reuse-exu/portuguese-source-snapshot.json; hash do arquivo e de cada objeto em audit-066.json. Todas PENDENTE na origem; fonte_type VALIDADA não comprova aprovação. Fontes de suporte/localizadores e limites de acesso em reuse-exu/sources-066.json. Sem consulta ao banco de produção.
+
+
+## Checkpoint067 — reuso autorizado Exu
+
+Checkpoint067 — 22/10/2026: 200 questões de Português de Exu com primeira triagem de enunciado, gabarito marcado e comentário geral; 40 adaptações em quarentena (20 novas), com 200 justificativas de alternativas; 46 retenções semânticas e 114 aguardando revisão integral. Nenhuma revisão integral dos distratores originais ou revisão independente concluída. Quatro grupos sinalizados por proximidade pedagógica, sem declarar deduplicação semântica concluída. Staging permanece344 (LP0/HP9/GS156/SP19/CE160), todas bloqueadas;0/2200 aprovadas. Faltam96 até a revisão acumulada obrigatória em440. CI066:39762713295 success; CI067 pendente até sincronização.
+
+Fontes e limites de consulta: `reuse-exu/sources-067.json`. Snapshot original preservado; nenhuma leitura do banco de produção.

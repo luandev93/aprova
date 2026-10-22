@@ -3,7 +3,7 @@
   "branch": "content/pmpe-qom-clinica-geral-2026",
   "base_commit": "5f2e24a433a014fe30b86ebb00a7071363b424c1",
   "latest_commit": "SELF: git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md",
-  "updated_at": "2026-10-21",
+  "updated_at": "2026-10-22",
   "past_questions_found": 586,
   "past_questions_verified": 0,
   "past_questions_publishable": 0,
@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Reuso Exu autorizado:200LP inventariadas,100 núcleos triados,20 adaptações bloqueadas com100 análises,21 retenções e59 aguardando revisão integral de alternativas;101–200 aguardam triagem semântica. Nenhuma adicionada ao staging:344,LP0/HP9/GS156/SP19/CE160;0/2200 aprovadas,faltam2200. Faltam96 até440 e revisão acumulada obrigatória. Sem produção.",
-  "checkpoint_batch": "066",
-  "documentation_check": "PASS_LOCAL_CI_065_SUCCESS_CI_066_PENDING",
-  "previous_checkpoint_commit": "7d0a7ee58309b3ddbcad51f4ad8647e2047ea61a",
+  "next_action": "Revisar integralmente alternativas das114 pré-triadas de Exu, adjudicar46 retenções, conferir fontes específicas e programa oficial de Português;40 adaptações em quarentena,200 núcleos triados. Staging344;0/2200 aprovadas,faltam2200. Revisão acumulada obrigatória em440, a96 questões. Sem produção.",
+  "checkpoint_batch": "067",
+  "documentation_check": "PASS_LOCAL_CI_066_SUCCESS_CI_067_PENDING",
+  "previous_checkpoint_commit": "131288d631f026f0a13210c7626bfa945c5a0a70",
   "historical_key_entries_paired": 484,
   "clinical_references_thematically_coded": 210,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -267,12 +267,14 @@
   "portuguese_reuse": {
     "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3",
     "inventory_count": 200,
-    "first_pass_nucleus_count": 100,
-    "adaptation_drafts_count": 20,
-    "semantic_holds_count": 21,
+    "first_pass_nucleus_count": 200,
+    "adaptation_drafts_count": 40,
+    "semantic_holds_count": 46,
     "staging_added": 0,
     "approved": 0,
-    "report_path": "docs/pmpe-qom-clinica-geral-2026/reuse-exu/audit-066.json",
-    "status": "QUARANTINED_PENDING_OFFICIAL_SYLLABUS_AND_FULL_REVIEW"
+    "report_path": "docs/pmpe-qom-clinica-geral-2026/reuse-exu/audit-067.json",
+    "status": "QUARANTINED_PENDING_OFFICIAL_SYLLABUS_AND_FULL_REVIEW",
+    "adapted_option_rationales": 200,
+    "full_alternative_review_pending_count": 114
   }
 }

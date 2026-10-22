@@ -1,3 +1,13 @@
+# Estado vigente: checkpoint067
+
+Checkpoint067 — 22/10/2026: 200 questões de Português de Exu com primeira triagem de enunciado, gabarito marcado e comentário geral; 40 adaptações em quarentena (20 novas), com 200 justificativas de alternativas; 46 retenções semânticas e 114 aguardando revisão integral. Nenhuma revisão integral dos distratores originais ou revisão independente concluída. Quatro grupos sinalizados por proximidade pedagógica, sem declarar deduplicação semântica concluída. Staging permanece344 (LP0/HP9/GS156/SP19/CE160), todas bloqueadas;0/2200 aprovadas. Faltam96 até a revisão acumulada obrigatória em440. CI066:39762713295 success; CI067 pendente até sincronização.
+
+[Relatório atual](REUSE_BATCH_067.md). Arquivos correntes: audit-067.json e adaptations-067.json.
+
+---
+
+## Registro histórico066
+
 # Reaproveitamento de Português do próprio módulo Exu — checkpoint066
 
 ## Resultado verificável

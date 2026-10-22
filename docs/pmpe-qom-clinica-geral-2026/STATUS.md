@@ -1,5 +1,12 @@
 # Status — PMPE QOM · Clínica Geral
 
+## Atualização vigente — checkpoint067
+
+Checkpoint067 — 22/10/2026: 200 questões de Português de Exu com primeira triagem de enunciado, gabarito marcado e comentário geral; 40 adaptações em quarentena (20 novas), com 200 justificativas de alternativas; 46 retenções semânticas e 114 aguardando revisão integral. Nenhuma revisão integral dos distratores originais ou revisão independente concluída. Quatro grupos sinalizados por proximidade pedagógica, sem declarar deduplicação semântica concluída. Staging permanece344 (LP0/HP9/GS156/SP19/CE160), todas bloqueadas;0/2200 aprovadas. Faltam96 até a revisão acumulada obrigatória em440. CI066:39762713295 success; CI067 pendente até sincronização.
+
+Usar `reuse-exu/audit-067.json` e `reuse-exu/adaptations-067.json`. Verificar com `python3 scripts/pmpe_exu_reuse_067.py --check`. Os registros de066 abaixo são históricos e ficam substituídos por esta atualização quanto à contagem e ao próximo passo.
+
+
 Atualizado em 21/10/2026 · checkpoint 066 · branch `content/pmpe-qom-clinica-geral-2026`.
 
 **344 questões estruturadas e comentadas**, 1.720 alternativas e análises A–E. **0/2.200 aprovadas; faltam 2.200**. O checkpoint 065 acrescenta 40 questões (14 GS/5 SP/21 CE) e fecha o ciclo de 100 iniciado em244. Todas bloqueadas. Próxima revisão acumulada em440, a96 questões; o próximo ciclo deve parar nesse marco antes de continuar até444.

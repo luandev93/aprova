@@ -42,6 +42,7 @@ jobs:
           python3 scripts/pmpe_incremental_065_staging.py
           python3 scripts/pmpe_review_cycle_test.py
           python3 scripts/pmpe_exu_reuse.py --check
+          python3 scripts/pmpe_exu_reuse_067.py --check
           if [[ "$EVENT_NAME" == "pull_request" ]]; then
             base="$PR_BASE_SHA"
           else

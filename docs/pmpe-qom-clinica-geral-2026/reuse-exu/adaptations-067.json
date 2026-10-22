@@ -1,0 +1,2539 @@
+{
+  "format": "EDITORIAL_REUSE_QUARANTINE_NOT_IMPORT_MANIFEST",
+  "user_authorization": "Reaproveitar e adaptar Português do próprio módulo Médico Exu no GitHub; sem autorização para produção.",
+  "portuguese_program": "UNCONFIRMED",
+  "grants_publication": false,
+  "questions": [
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-001",
+      "origin_reference_id": "EXU-LP-001",
+      "origin_question_sha256": "4001c08a4e87c0c6672263f1dc2a50dadb3f44b83dfc0afa63ee5c453c2a23ec",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Classifique 'café', 'fácil' e 'médico' quanto à posição da sílaba tônica, nessa ordem.",
+      "options": [
+        {
+          "position": 1,
+          "body": "Paroxítona, oxítona e proparoxítona.",
+          "is_correct": false,
+          "rationale": "Inverte as classificações de café e fácil."
+        },
+        {
+          "position": 2,
+          "body": "Oxítona, proparoxítona e paroxítona.",
+          "is_correct": false,
+          "rationale": "Inverte as classificações de fácil e médico."
+        },
+        {
+          "position": 3,
+          "body": "Oxítona, paroxítona e proparoxítona.",
+          "is_correct": true,
+          "rationale": "Café tem tônica final; fácil, penúltima; médico, antepenúltima."
+        },
+        {
+          "position": 4,
+          "body": "Monossílaba tônica, oxítona e paroxítona.",
+          "is_correct": false,
+          "rationale": "Café tem duas sílabas; as outras duas classificações também estão incorretas."
+        },
+        {
+          "position": 5,
+          "body": "Proparoxítona, paroxítona e oxítona.",
+          "is_correct": false,
+          "rationale": "Café não é proparoxítona e médico não é oxítona."
+        }
+      ],
+      "explanation": "Café tem tônica final; fácil, penúltima; médico, antepenúltima.",
+      "change_reason": "Enxugados enunciado e opções; eliminada cronologia imprecisa da referência.",
+      "review_basis": [
+        "AO-BASE-VIII",
+        "AO-BASE-IX",
+        "AO-BASE-XI"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "8aa506cc39a3015bbe5c13f8923c3df4a9d6f0f056ff710ada000a24be0f267d",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "2d704cdf598cb9a167e8da60cca995b2451bb3317834046b545030ad35d274c0"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-002",
+      "origin_reference_id": "EXU-LP-002",
+      "origin_question_sha256": "3b58d3bf40a32d1ed502d07b41ef13e853b50f91bd223072b8e0710703ab6bd6",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Qual regra justifica os acentos gráficos de 'lâmpada', 'público' e 'xícara'?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Acentuam-se todas as proparoxítonas.",
+          "is_correct": true,
+          "rationale": "Lâm-pa-da, pú-bli-co e xí-ca-ra têm tônica na antepenúltima sílaba."
+        },
+        {
+          "position": 2,
+          "body": "Acentuam-se as oxítonas terminadas em a.",
+          "is_correct": false,
+          "rationale": "As três palavras têm tônica na antepenúltima sílaba, não na última."
+        },
+        {
+          "position": 3,
+          "body": "Acentuam-se os hiatos com i tônico.",
+          "is_correct": false,
+          "rationale": "Não é a regra que explica os três vocábulos."
+        },
+        {
+          "position": 4,
+          "body": "Acentuam-se as paroxítonas terminadas em ditongo.",
+          "is_correct": false,
+          "rationale": "Os vocábulos apresentados são proparoxítonos."
+        },
+        {
+          "position": 5,
+          "body": "Acentuam-se os monossílabos tônicos terminados em a.",
+          "is_correct": false,
+          "rationale": "Os três vocábulos têm três sílabas."
+        }
+      ],
+      "explanation": "Lâm-pa-da, pú-bli-co e xí-ca-ra têm tônica na antepenúltima sílaba.",
+      "change_reason": "Removidos alongamentos das opções e mantida a regra nuclear.",
+      "review_basis": [
+        "AO-BASE-XI"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "3018a777d8c579d550be55a8471b72f7414bb5014840176ce61e41ce6afa0014",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "6a733d89b2fa148e492b2302cd658b4cae1aa635905384b04f41c360163d491f"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-003",
+      "origin_reference_id": "EXU-LP-003",
+      "origin_question_sha256": "2601e94925f79e032b2dbe681c2426f6178983362cd8e0671fe159399bf1f320",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Por que 'sofá', 'também' e 'ninguém' recebem acento gráfico?",
+      "options": [
+        {
+          "position": 1,
+          "body": "São paroxítonas terminadas em vogal ou em m.",
+          "is_correct": false,
+          "rationale": "A sílaba tônica é a última nas três palavras."
+        },
+        {
+          "position": 2,
+          "body": "São proparoxítonas com vogal tônica aberta.",
+          "is_correct": false,
+          "rationale": "Não têm tônica na antepenúltima sílaba."
+        },
+        {
+          "position": 3,
+          "body": "São monossílabos tônicos terminados em ditongo.",
+          "is_correct": false,
+          "rationale": "Nenhuma das três palavras é monossílaba."
+        },
+        {
+          "position": 4,
+          "body": "São pares distinguidos por acento diferencial.",
+          "is_correct": false,
+          "rationale": "Os acentos decorrem das regras gerais de acentuação das oxítonas."
+        },
+        {
+          "position": 5,
+          "body": "São oxítonas terminadas, respectivamente, em a, em e em.",
+          "is_correct": true,
+          "rationale": "Sofá termina em a; também e ninguém terminam em em. As três terminações justificam o acento das oxítonas."
+        }
+      ],
+      "explanation": "Sofá termina em a; também e ninguém terminam em em. As três terminações justificam o acento das oxítonas.",
+      "change_reason": "Corrigida a lista a/em/ens: ninguém termina em em, não em ens.",
+      "review_basis": [
+        "AO-BASE-VIII"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "2e4330b914d0494d5f39eb964cd1228e35e8e573036b0dd1dce4fe480311d57f",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "e2eaf1ab7cb8d19931f2965edf74a194d4efc4a4dac04f516a5b3408269f6eaf"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-004",
+      "origin_reference_id": "EXU-LP-004",
+      "origin_question_sha256": "a3eae6dc18f4270f07844a64a63a7f4e2bba8801436077f717dd1dce6f589da1",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Segundo o Acordo Ortográfico, por que 'ideia', 'plateia' e 'joia' são grafadas sem acento agudo?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Porque são oxítonas terminadas em a.",
+          "is_correct": false,
+          "rationale": "São paroxítonas; as oxítonas terminadas em a recebem acento."
+        },
+        {
+          "position": 2,
+          "body": "Porque não se acentuam os ditongos abertos ei e oi em paroxítonas.",
+          "is_correct": true,
+          "rationale": "O acordo retirou o acento desses ditongos em palavras paroxítonas, como ideia e joia."
+        },
+        {
+          "position": 3,
+          "body": "Porque os ditongos abertos deixaram de existir.",
+          "is_correct": false,
+          "rationale": "A alteração ortográfica não elimina o encontro vocálico da pronúncia."
+        },
+        {
+          "position": 4,
+          "body": "Porque são proparoxítonas aparentes.",
+          "is_correct": false,
+          "rationale": "A classificação não explica essas grafias; o caso é de ditongos abertos ei e oi em paroxítonas."
+        },
+        {
+          "position": 5,
+          "body": "Porque o acento passou a ser facultativo nesses três casos.",
+          "is_correct": false,
+          "rationale": "As grafias atuais apresentadas não têm acento; não há facultatividade nesses casos."
+        }
+      ],
+      "explanation": "O acordo retirou o acento desses ditongos em palavras paroxítonas, como ideia e joia.",
+      "change_reason": "Corrigido o gabarito original que situava o ditongo tônico na última sílaba; retiradas pistas nos distratores.",
+      "review_basis": [
+        "AO-BASE-IX"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "f3b831e29b1e050cb8e40f42a2d395e9b0d41abb788097cecae111da94e421f6",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "8ec1993c0230e68e943651cc4b178c81c6933c5496e5a1b3d6d1937c3d86b5b7"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-005",
+      "origin_reference_id": "EXU-LP-005",
+      "origin_question_sha256": "0e61ee530036a38b53d899d1fd32542d9dc1ee248d82e06b2dd4377e80c41899",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Analise as proposições sobre o Acordo Ortográfico.\nI. O trema foi suprimido em palavras portuguesas, preservado em nomes próprios estrangeiros e seus derivados.\nII. Voo e enjoo são grafados sem circunflexo.\nIII. O acento de pára, forma do verbo parar, continua obrigatório para distingui-la da preposição para.\nIV. Permanecem as distinções pôde/pode e pôr/por.\nQuais estão corretas?",
+      "options": [
+        {
+          "position": 1,
+          "body": "I e II, apenas.",
+          "is_correct": false,
+          "rationale": "A proposição IV também é verdadeira."
+        },
+        {
+          "position": 2,
+          "body": "II e III, apenas.",
+          "is_correct": false,
+          "rationale": "III é falsa; I e IV são verdadeiras."
+        },
+        {
+          "position": 3,
+          "body": "I, III e IV, apenas.",
+          "is_correct": false,
+          "rationale": "Inclui III, falsa, e exclui II, verdadeira."
+        },
+        {
+          "position": 4,
+          "body": "I, II e IV, apenas.",
+          "is_correct": true,
+          "rationale": "O acordo suprime o trema nesses usos e os acentos de voo/enjoo e pára, conservando pôde e pôr."
+        },
+        {
+          "position": 5,
+          "body": "I, II, III e IV.",
+          "is_correct": false,
+          "rationale": "III é falsa: o acento de pára foi eliminado."
+        }
+      ],
+      "explanation": "O acordo suprime o trema nesses usos e os acentos de voo/enjoo e pára, conservando pôde e pôr.",
+      "change_reason": "Substituído verbo pausar por verbo parar; não se generaliza a lista como todos os diferenciais existentes.",
+      "review_basis": [
+        "AO-BASE-VIII",
+        "AO-BASE-IX",
+        "AO-BASE-XIV"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "e76bf2617473633f4dff4da87d2a5e6c8ab421e07f9605e77a5ea3f59190b6e8",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "8b320e8c436e9c43ac167691283584f557c28244a281f1d3229578a760105ca1"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-006",
+      "origin_reference_id": "EXU-LP-006",
+      "origin_question_sha256": "a50b8b15e9179d38e764467369483ffce97d705a3b93812bee858dafcb40a829",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Por que 'rainha' não recebe acento agudo no i, embora esse i seja tônico?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Porque o i tônico seguido de nh não recebe esse acento.",
+          "is_correct": true,
+          "rationale": "Rainha é um dos casos expressamente relacionados na Base X, 2º, sem acento agudo."
+        },
+        {
+          "position": 2,
+          "body": "Porque o i é átono nessa palavra.",
+          "is_correct": false,
+          "rationale": "A tonicidade recai no i de rainha."
+        },
+        {
+          "position": 3,
+          "body": "Porque todo hiato é grafado sem acento.",
+          "is_correct": false,
+          "rationale": "Hiatos como os de saída e país recebem acento conforme as condições da regra."
+        },
+        {
+          "position": 4,
+          "body": "Porque toda palavra com nh é proparoxítona.",
+          "is_correct": false,
+          "rationale": "O dígrafo nh não determina essa classificação; rainha é paroxítona."
+        },
+        {
+          "position": 5,
+          "body": "Porque o acento seria facultativo nesse vocábulo.",
+          "is_correct": false,
+          "rationale": "A grafia normativa rainha não apresenta esse acento."
+        }
+      ],
+      "explanation": "Rainha é um dos casos expressamente relacionados na Base X, 2º, sem acento agudo.",
+      "change_reason": "Removida a regra inventada sobre consoantes que iniciariam outra sílaba; usada a exceção expressa nh.",
+      "review_basis": [
+        "AO-BASE-X"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "41babf024a415ee11931c4bbad445897cd959cdc12d38fedcf5093804267771e",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "aa502a3f1081281e64d4635ba69776630793e229f43cc00fbf52930b7d2539a5"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-008",
+      "origin_reference_id": "EXU-LP-008",
+      "origin_question_sha256": "b3599566fde01ec9e478d096dbb5618028de17832af6743fc36e523a0ed214e2",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Um redator usa 'fôrma' para nomear o utensílio de assar bolos. Qual afirmação descreve esse acento na norma ortográfica?",
+      "options": [
+        {
+          "position": 1,
+          "body": "É obrigatório sempre que o vocábulo designa o utensílio.",
+          "is_correct": false,
+          "rationale": "A norma admite o circunflexo, mas não o torna obrigatório nesse caso."
+        },
+        {
+          "position": 2,
+          "body": "É proibido desde a adoção do Acordo Ortográfico.",
+          "is_correct": false,
+          "rationale": "O acordo preserva expressamente a possibilidade de usar fôrma."
+        },
+        {
+          "position": 3,
+          "body": "É obrigatório em receitas e proibido em outros gêneros.",
+          "is_correct": false,
+          "rationale": "A facultatividade não depende dessa divisão de gêneros textuais."
+        },
+        {
+          "position": 4,
+          "body": "É facultativo e pode distinguir fôrma de forma.",
+          "is_correct": true,
+          "rationale": "A Base IX admite expressamente o circunflexo facultativo nessa distinção."
+        },
+        {
+          "position": 5,
+          "body": "Deve ser substituído por um acento agudo.",
+          "is_correct": false,
+          "rationale": "O sinal facultativo previsto para fôrma é o circunflexo."
+        }
+      ],
+      "explanation": "A Base IX admite expressamente o circunflexo facultativo nessa distinção.",
+      "change_reason": "Facultatividade atribuída ao próprio acordo, não apenas a alguns dicionários; removida lista incompleta de diferenciais.",
+      "review_basis": [
+        "AO-BASE-IX"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "90bc3c1a41b9b4beb32046cf016f85de53ce8571b8180ed7894c94ab1362cd27",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "814f5e4ac0a4747deaa23c2d356b9da854001c047615fd5f02bccc9c1b3da557"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-009",
+      "origin_reference_id": "EXU-LP-009",
+      "origin_question_sha256": "965ed00d03de9e41fe7074f6469cf0c07488d7d0346c0c191d12594387214663",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Como se justificam os acentos de 'tórax', 'órgão' e 'vírus'?",
+      "options": [
+        {
+          "position": 1,
+          "body": "São oxítonas terminadas em consoante.",
+          "is_correct": false,
+          "rationale": "As três palavras são paroxítonas; órgão tampouco termina em consoante."
+        },
+        {
+          "position": 2,
+          "body": "São paroxítonas terminadas em x, ão e us, respectivamente.",
+          "is_correct": true,
+          "rationale": "Essas terminações justificam o acento nas paroxítonas apresentadas."
+        },
+        {
+          "position": 3,
+          "body": "São proparoxítonas terminadas em vogal.",
+          "is_correct": false,
+          "rationale": "As três têm tônica na penúltima sílaba."
+        },
+        {
+          "position": 4,
+          "body": "São monossílabos tônicos com ditongo.",
+          "is_correct": false,
+          "rationale": "Os três vocábulos são dissílabos."
+        },
+        {
+          "position": 5,
+          "body": "São pares diferenciados exclusivamente pelo acento.",
+          "is_correct": false,
+          "rationale": "Os acentos se explicam pelas regras gerais de acentuação."
+        }
+      ],
+      "explanation": "Essas terminações justificam o acento nas paroxítonas apresentadas.",
+      "change_reason": "Eliminada comparação imprecisa com cinco terminações e os comentários inseridos nos distratores.",
+      "review_basis": [
+        "AO-BASE-IX"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "7a4f1c4f6a1cfcb5aae6deaa8f62b93e38966510fc2b26bcc36c97a0b3a4babe",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "7c5122daee3a2990875b041341cac5eae09035b2a59ea3483ae7731fb805cc81"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-010",
+      "origin_reference_id": "EXU-LP-010",
+      "origin_question_sha256": "120fcb88e44f82ef15cd6162e760f07e1488bbe7d6b1737ed927516970b2432b",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Analise as proposições sobre acentuação.\nI. Mágoa e várzea recebem acento.\nII. Fácil e útil são paroxítonas terminadas em l e recebem acento.\nIII. Casa e livro devem receber acento por terminarem em a e o.\nIV. Álbum e álbuns recebem acento.\nQuais estão corretas?",
+      "options": [
+        {
+          "position": 1,
+          "body": "I e III, apenas.",
+          "is_correct": false,
+          "rationale": "III é falsa; II e IV também são verdadeiras."
+        },
+        {
+          "position": 2,
+          "body": "II e III, apenas.",
+          "is_correct": false,
+          "rationale": "III é falsa e a combinação omite I e IV."
+        },
+        {
+          "position": 3,
+          "body": "I, II e III, apenas.",
+          "is_correct": false,
+          "rationale": "Inclui III, falsa, e exclui IV, verdadeira."
+        },
+        {
+          "position": 4,
+          "body": "I, II, III e IV.",
+          "is_correct": false,
+          "rationale": "III é falsa: a regra das oxítonas não se transfere a casa e livro."
+        },
+        {
+          "position": 5,
+          "body": "I, II e IV, apenas.",
+          "is_correct": true,
+          "rationale": "As grafias de I, II e IV estão acentuadas corretamente; casa e livro não levam acento."
+        }
+      ],
+      "explanation": "As grafias de I, II e IV estão acentuadas corretamente; casa e livro não levam acento.",
+      "change_reason": "A proposição I pergunta pela grafia, evitando fazer da alternativa entre ditongo crescente e proparoxítona aparente o objeto de adjudicação.",
+      "review_basis": [
+        "AO-BASE-IX",
+        "AO-BASE-XI"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "af309d67c31a07d3b3dc874550332cef71d237fdb4b00b483fd0484ef8a674fa",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "57c7bafa468b7b6b4a0130b081db809d919380d0cc8ca239ae54de7d48f66da0"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-012",
+      "origin_reference_id": "EXU-LP-012",
+      "origin_question_sha256": "9d65d7bfa6f7df919a3961d2ff2f0f07fbc72e80ee9bd3c3ea3b53501c925506",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Na frase 'Ele disse que pode vir amanhã, mas ontem não pôde comparecer', por que pôde conserva o circunflexo?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Para marcar o plural do verbo poder.",
+          "is_correct": false,
+          "rationale": "Pôde é terceira pessoa do singular do pretérito perfeito."
+        },
+        {
+          "position": 2,
+          "body": "Para indicar o futuro do subjuntivo.",
+          "is_correct": false,
+          "rationale": "O tempo empregado é pretérito perfeito do indicativo."
+        },
+        {
+          "position": 3,
+          "body": "Para distinguir o pretérito perfeito pôde do presente pode.",
+          "is_correct": true,
+          "rationale": "O acordo mantém o circunflexo nessa forma de pretérito perfeito."
+        },
+        {
+          "position": 4,
+          "body": "Para representar uma acentuação facultativa.",
+          "is_correct": false,
+          "rationale": "A distinção gráfica de pôde em relação a pode é obrigatória."
+        },
+        {
+          "position": 5,
+          "body": "Para assinalar um monossílabo terminado em e.",
+          "is_correct": false,
+          "rationale": "Pôde é dissílabo; não se aplica essa justificativa."
+        }
+      ],
+      "explanation": "O acordo mantém o circunflexo nessa forma de pretérito perfeito.",
+      "change_reason": "Preservado o contraste temporal; retiradas falsas regras e remissões cronológicas desnecessárias.",
+      "review_basis": [
+        "AO-BASE-IX"
+      ],
+      "source_topic": "lp-01",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "9eff15f0bc1acf0da46ee6e489e2d209e529c7ee672e1fabd9fd0cff8b3ce612",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "5f1da639b2c6f3cf22a16eae08d1e36ee49639d5d604df0874d7ec841765a76a"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-014",
+      "origin_reference_id": "EXU-LP-014",
+      "origin_question_sha256": "6617b1a5732cbd7b5594734e85fb5b45e18c6d49bb8fe1b0abf39e8224ae58cf",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em 'A prefeitura considerou o projeto viável' e 'O projeto viável foi aprovado', quais funções viável exerce, respectivamente?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Objeto direto e predicativo do sujeito.",
+          "is_correct": false,
+          "rationale": "O objeto direto é o projeto; viável não é predicativo na segunda construção."
+        },
+        {
+          "position": 2,
+          "body": "Predicativo do objeto e adjunto adnominal.",
+          "is_correct": true,
+          "rationale": "No primeiro caso, atribui uma propriedade ao objeto projeto; no segundo, integra o grupo nominal o projeto viável."
+        },
+        {
+          "position": 3,
+          "body": "Adjunto adverbial e objeto direto.",
+          "is_correct": false,
+          "rationale": "Viável qualifica projeto, não indica circunstância nem recebe a ação verbal."
+        },
+        {
+          "position": 4,
+          "body": "Predicativo do sujeito e adjunto adverbial.",
+          "is_correct": false,
+          "rationale": "O termo qualificado no primeiro caso é objeto, e no segundo o adjetivo modifica um substantivo."
+        },
+        {
+          "position": 5,
+          "body": "Adjunto adnominal e predicativo do objeto.",
+          "is_correct": false,
+          "rationale": "Inverte a análise das duas ocorrências."
+        }
+      ],
+      "explanation": "No primeiro caso, atribui uma propriedade ao objeto projeto; no segundo, integra o grupo nominal o projeto viável.",
+      "change_reason": "Mantido o contraste sintático, com distratores paralelos; referência gramatical específica ainda pendente.",
+      "review_basis": [
+        "GRAMMAR-SPECIFIC-SOURCE-PENDING"
+      ],
+      "source_topic": "lp-02",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "7a4a5b159773c30d1ba1764225dbb460b8d6436134c46a15806da794fc2afc11",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "21a88e041cb47c77e3a3acebfaf8afed9e57b517703dc74d3f56690360814f20"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-026",
+      "origin_reference_id": "EXU-LP-026",
+      "origin_question_sha256": "76a4b2fc3a2dcf98057c649a0e9e1f6e911be68cedd363e6d73e531d67baa2b0",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Quantas letras compõem o alfabeto da língua portuguesa segundo a Base I do Acordo Ortográfico?",
+      "options": [
+        {
+          "position": 1,
+          "body": "23, sem k, w e y.",
+          "is_correct": false,
+          "rationale": "A Base I inclui essas três letras na contagem."
+        },
+        {
+          "position": 2,
+          "body": "26, incluindo ch, lh e nh como letras.",
+          "is_correct": false,
+          "rationale": "Ch, lh e nh são dígrafos, não letras adicionais da contagem."
+        },
+        {
+          "position": 3,
+          "body": "29, incluindo ch, lh e nh como letras.",
+          "is_correct": false,
+          "rationale": "A contagem oficial não soma dígrafos como letras independentes."
+        },
+        {
+          "position": 4,
+          "body": "25, incluindo k e w, mas excluindo y.",
+          "is_correct": false,
+          "rationale": "Y também integra o alfabeto previsto no acordo."
+        },
+        {
+          "position": 5,
+          "body": "26, incluindo k, w e y.",
+          "is_correct": true,
+          "rationale": "A Base I apresenta as 26 letras, com k, w e y em suas posições alfabéticas."
+        }
+      ],
+      "explanation": "A Base I apresenta as 26 letras, com k, w e y em suas posições alfabéticas.",
+      "change_reason": "Foco na contagem expressa; excluídas generalizações sobre estrangeirismos e data de vigência.",
+      "review_basis": [
+        "AO-BASE-I"
+      ],
+      "source_topic": "lp-03",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "c56b669f744a4283cc5307b7fe41bf8c2aef99ebc395f0101b40815aa17e0ed3",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "7835403f0bdaa54ae2c6ca401adbb28666c4ab0b5debbb0fcde43b2903a98540"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-027",
+      "origin_reference_id": "EXU-LP-027",
+      "origin_question_sha256": "7da8f0a238a68e9a066ba7a21dd4c87f5a255434d5024b67fd6d1f741250344b",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Ordenando letra a letra em ordem alfabética crescente, qual sequência está correta?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Cunha, Cardoso, Chaves.",
+          "is_correct": false,
+          "rationale": "A segunda letra u deveria vir depois de a e h."
+        },
+        {
+          "position": 2,
+          "body": "Chaves, Cardoso, Cunha.",
+          "is_correct": false,
+          "rationale": "Na segunda posição, a antecede h."
+        },
+        {
+          "position": 3,
+          "body": "Cardoso, Chaves, Cunha.",
+          "is_correct": true,
+          "rationale": "As letras da segunda posição são a, h e u, nessa ordem."
+        },
+        {
+          "position": 4,
+          "body": "Cardoso, Cunha, Chaves.",
+          "is_correct": false,
+          "rationale": "Na segunda posição, h antecede u."
+        },
+        {
+          "position": 5,
+          "body": "Cunha, Chaves, Cardoso.",
+          "is_correct": false,
+          "rationale": "Essa sequência inverte a ordem das letras da segunda posição."
+        }
+      ],
+      "explanation": "As letras da segunda posição são a, h e u, nessa ordem.",
+      "change_reason": "Critério de ordenação declarado; removida formulação indireta do gabarito.",
+      "review_basis": [
+        "AO-BASE-I",
+        "EXPLICIT-LEXICOGRAPHIC-RULE"
+      ],
+      "source_topic": "lp-03",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "45c3877e4e185f9cf6a513466facba32512e2510db03690ed0c79d2210890ab0",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "c1b305186ce64864ca06d631aff82f0e2e263c2643770a7b5b44daaf8dd03c07"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-035",
+      "origin_reference_id": "EXU-LP-035",
+      "origin_question_sha256": "e5fe6aa3c157f8c364b550bd510e21af4df04960bbd101c9fa21f96b6f5b3890",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Compare amora, amoroso e amortecedor, letra a letra, em ordem alfabética crescente. Qual explicação está correta?",
+      "options": [
+        {
+          "position": 1,
+          "body": "A quinta letra decide a ordem: a, o e t, respectivamente.",
+          "is_correct": true,
+          "rationale": "Após amor, as letras seguintes são a em amora, o em amoroso e t em amortecedor."
+        },
+        {
+          "position": 2,
+          "body": "Amora vem primeiro por ser prefixo completo das outras duas.",
+          "is_correct": false,
+          "rationale": "Amora não é prefixo de amoroso nem de amortecedor; compartilham apenas amor."
+        },
+        {
+          "position": 3,
+          "body": "Amortecedor precede amoroso porque t vem antes de o.",
+          "is_correct": false,
+          "rationale": "Na ordem alfabética, o precede t."
+        },
+        {
+          "position": 4,
+          "body": "O número de sílabas determina a posição das três palavras.",
+          "is_correct": false,
+          "rationale": "O critério declarado compara letras, não sílabas."
+        },
+        {
+          "position": 5,
+          "body": "Amoroso precede amora porque palavras maiores têm prioridade.",
+          "is_correct": false,
+          "rationale": "O comprimento não substitui a comparação da quinta letra, que já desempata as três."
+        }
+      ],
+      "explanation": "Após amor, as letras seguintes são a em amora, o em amoroso e t em amortecedor.",
+      "change_reason": "Corrigida a afirmação de que amora seria prefixo das outras palavras.",
+      "review_basis": [
+        "AO-BASE-I",
+        "EXPLICIT-LEXICOGRAPHIC-RULE"
+      ],
+      "source_topic": "lp-03",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "dd764cdc85af6d2fc7337aece72f950a42244f6790b3a933eec1d3cbb6c05748",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "1903b229ae1ecfc57a1ed5ac50a3e65242e67bcc311d01af38ccd4f4395b19b1"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-053",
+      "origin_reference_id": "EXU-LP-053",
+      "origin_question_sha256": "e0a3735b355d3ec79687fbe0fc333066d11509c8989ded10c7a795f2666af520",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em 'dúvidas sobre a viabilidade do prazo', qual é a classe da palavra a?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Pronome pessoal oblíquo.",
+          "is_correct": false,
+          "rationale": "Não substitui um nome; acompanha o substantivo viabilidade."
+        },
+        {
+          "position": 2,
+          "body": "Preposição.",
+          "is_correct": false,
+          "rationale": "A preposição que introduz o grupo é sobre; a determina viabilidade."
+        },
+        {
+          "position": 3,
+          "body": "Pronome demonstrativo.",
+          "is_correct": false,
+          "rationale": "Nesse emprego não substitui aquilo ou aquela; determina o substantivo expresso."
+        },
+        {
+          "position": 4,
+          "body": "Artigo definido.",
+          "is_correct": true,
+          "rationale": "A acompanha e determina o substantivo feminino singular viabilidade."
+        },
+        {
+          "position": 5,
+          "body": "Conjunção integrante.",
+          "is_correct": false,
+          "rationale": "Não introduz uma oração subordinada."
+        }
+      ],
+      "explanation": "A acompanha e determina o substantivo feminino singular viabilidade.",
+      "change_reason": "Retirada premissa falsa do comando original, que chamava artigo de pronome e exigia referente inexistente.",
+      "review_basis": [
+        "GRAMMAR-SPECIFIC-SOURCE-PENDING"
+      ],
+      "source_topic": "lp-05",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "7cb4477c0ae27905bb54ce14ae0730de1f96fa7d52abcd11000761de9fc6b642",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "9b251875df3ed3d8df7404c650655a8cbe991468a9687e3ccc51dd59daa0dce0"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-057",
+      "origin_reference_id": "EXU-LP-057",
+      "origin_question_sha256": "29133574ecba8b1a20564bdb7e9142bcf323d5894bcca669347e03c324ae9131",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em 'O diretor recebeu o funcionário em sua sala e assinou o documento que ele havia preparado', por que não se identifica com segurança quem preparou o documento?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Preparado apresenta duas flexões de tempo verbal.",
+          "is_correct": false,
+          "rationale": "A ambiguidade está no referente de ele, não na flexão do particípio."
+        },
+        {
+          "position": 2,
+          "body": "Documento pode funcionar como antecedente humano de ele.",
+          "is_correct": false,
+          "rationale": "O problema é qual dos dois homens preparou o documento, não a atribuição da ação ao documento."
+        },
+        {
+          "position": 3,
+          "body": "Sua sala determina que apenas o diretor preparou o documento.",
+          "is_correct": false,
+          "rationale": "A expressão não resolve o referente do pronome ele."
+        },
+        {
+          "position": 4,
+          "body": "A conjunção e impede identificar o tempo da ação.",
+          "is_correct": false,
+          "rationale": "A conjunção coordena orações; não é a causa da ambiguidade referencial."
+        },
+        {
+          "position": 5,
+          "body": "Ele pode retomar tanto diretor quanto funcionário.",
+          "is_correct": true,
+          "rationale": "Os dois antecedentes masculinos singulares são compatíveis com o pronome nesse contexto."
+        }
+      ],
+      "explanation": "Os dois antecedentes masculinos singulares são compatíveis com o pronome nesse contexto.",
+      "change_reason": "Identificada como ambiguidade referencial, sem equipará-la imprecisamente à polissemia lexical.",
+      "review_basis": [
+        "INTERNAL-TEXT-EVIDENCE"
+      ],
+      "source_topic": "lp-05",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "c500bdc672bafd10f2891b15dd9752d3e486cbc3956a4bcb5e2123172f5915b2",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "c3c69b1b252eacf06dade8cfb6c682f642b871a2316a880952a7579762ce83cd"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-080",
+      "origin_reference_id": "EXU-LP-080",
+      "origin_question_sha256": "b44149693a906943ebf6abe925bf57bb1ff327fac2fc7cc93d435da9d6c4605e",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em 'Chegou o diretor e a secretária', qual análise explica o singular chegou na norma-padrão?",
+      "options": [
+        {
+          "position": 1,
+          "body": "O verbo concorda com secretária, o primeiro núcleo depois dele.",
+          "is_correct": false,
+          "rationale": "O primeiro núcleo depois do verbo é diretor, não secretária."
+        },
+        {
+          "position": 2,
+          "body": "O verbo chegar é impessoal e deve ficar no singular.",
+          "is_correct": false,
+          "rationale": "Chegar tem sujeito nessa frase e não é impessoal."
+        },
+        {
+          "position": 3,
+          "body": "O sujeito está posposto e admite concordância com o núcleo próximo diretor.",
+          "is_correct": true,
+          "rationale": "A concordância por atração com diretor explica chegou; chegaram também concorda com o conjunto."
+        },
+        {
+          "position": 4,
+          "body": "A presença de e torna os dois núcleos um sujeito simples.",
+          "is_correct": false,
+          "rationale": "Há dois núcleos coordenados, formando sujeito composto."
+        },
+        {
+          "position": 5,
+          "body": "A concordância com o sujeito composto exige sempre o singular.",
+          "is_correct": false,
+          "rationale": "O plural chegaram também é admitido; a opção generaliza indevidamente."
+        }
+      ],
+      "explanation": "A concordância por atração com diretor explica chegou; chegaram também concorda com o conjunto.",
+      "change_reason": "Corrigido o núcleo mais próximo: diretor, não secretária.",
+      "review_basis": [
+        "UFLA-SUBJECT-POSTPOSED"
+      ],
+      "source_topic": "lp-06",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "6cd335c68c536d933f5470cf64dac3f3a05f50bd0b892f24cc948e878fdfde14",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "84ff884711800b35b0b754f07b60d3b567598b4caabdcddfaae79feeb347dd02"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-086",
+      "origin_reference_id": "EXU-LP-086",
+      "origin_question_sha256": "3c475bf1766bb06f8ef5e418b8bb3e58187546a86cfc419d0ead671dd004cf0f",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Por que a vírgula está inadequada em 'O prefeito, anunciou novas medidas'?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Porque todo sujeito deve ser isolado por duas vírgulas.",
+          "is_correct": false,
+          "rationale": "O sujeito não deve ser isolado do verbo dessa forma."
+        },
+        {
+          "position": 2,
+          "body": "Porque se exige ponto e vírgula depois de prefeito.",
+          "is_correct": false,
+          "rationale": "A troca de sinal manteria a separação indevida entre sujeito e verbo."
+        },
+        {
+          "position": 3,
+          "body": "Porque anunciou é um vocativo que exige duas vírgulas.",
+          "is_correct": false,
+          "rationale": "Anunciou é o verbo da oração, não um chamamento."
+        },
+        {
+          "position": 4,
+          "body": "Porque separa diretamente o sujeito do verbo, sem intercalação.",
+          "is_correct": true,
+          "rationale": "A oração está em ordem direta; a vírgula após prefeito deve ser retirada."
+        },
+        {
+          "position": 5,
+          "body": "Porque uma pausa na fala exige sempre um ponto.",
+          "is_correct": false,
+          "rationale": "A pontuação depende da estrutura sintática e não dessa regra de pausa."
+        }
+      ],
+      "explanation": "A oração está em ordem direta; a vírgula após prefeito deve ser retirada.",
+      "change_reason": "A intercalação é isolada pelas vírgulas; não constitui licença para separar diretamente sujeito e verbo.",
+      "review_basis": [
+        "SENADO-COMMA"
+      ],
+      "source_topic": "lp-07",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "19a34c65c295129e45c6ea4bb07dbe561ff87ceccaa294ac788a715c3677aeae",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "1b9aefede533a23d7df2be991933ad0eb916d1f7101efc4ef567f1d8fa545300"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-096",
+      "origin_reference_id": "EXU-LP-096",
+      "origin_question_sha256": "3fffb9a77f6a1cf35cb46b5ac1b6cdeefefa598ddd68b22572968bca4cbf10fb",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em 'O produto, testado em três países diferentes obteve resultados inconsistentes', qual correção isola adequadamente a informação explicativa intercalada?",
+      "options": [
+        {
+          "position": 1,
+          "body": "O produto, testado em três países diferentes, obteve resultados inconsistentes.",
+          "is_correct": true,
+          "rationale": "As duas vírgulas delimitam a informação explicativa testado em três países diferentes."
+        },
+        {
+          "position": 2,
+          "body": "O produto testado, em três países diferentes obteve resultados inconsistentes.",
+          "is_correct": false,
+          "rationale": "A vírgula proposta não fecha a informação explicativa e separa indevidamente seus termos."
+        },
+        {
+          "position": 3,
+          "body": "O produto, testado em três países diferentes obteve, resultados inconsistentes.",
+          "is_correct": false,
+          "rationale": "Falta fechar a intercalação após diferentes; a vírgula depois de obteve separa o verbo de seu complemento."
+        },
+        {
+          "position": 4,
+          "body": "O produto, testado em três países diferentes obteve resultados, inconsistentes.",
+          "is_correct": false,
+          "rationale": "A vírgula depois de resultados não isola a informação sobre o teste."
+        },
+        {
+          "position": 5,
+          "body": "O produto testado em três países, diferentes obteve resultados inconsistentes.",
+          "is_correct": false,
+          "rationale": "A vírgula interrompe o grupo nominal três países diferentes e não delimita a intercalação."
+        }
+      ],
+      "explanation": "As duas vírgulas delimitam a informação explicativa testado em três países diferentes.",
+      "change_reason": "Retirado o rótulo aposto: trata-se de estrutura participial de valor adjetivo explicativo; a questão avalia seu isolamento.",
+      "review_basis": [
+        "SENADO-COMMA"
+      ],
+      "source_topic": "lp-07",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "37fd0afa07285629446de86f3829289b09d2c1b834d3ffb35337496a3da2f17d",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "c3b4e37eed257e8220125ee580bf7b3c79f9a478982d5431b0e044cb1962934b"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-100",
+      "origin_reference_id": "EXU-LP-100",
+      "origin_question_sha256": "451585e7855dcb008809ada6620207d7b5ef97aa0177f1c634349838bc0c5fa7",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Qual substituição de 'eu' adequa 'Ele viu eu na festa' à norma-padrão escrita, preservando a primeira pessoa como complemento de viu?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Ele viu meu na festa.",
+          "is_correct": false,
+          "rationale": "Meu é possessivo e não exerce aqui a função de complemento pessoal pretendida."
+        },
+        {
+          "position": 2,
+          "body": "Ele me viu na festa.",
+          "is_correct": true,
+          "rationale": "Me é pronome oblíquo átono de primeira pessoa e funciona como objeto direto de viu."
+        },
+        {
+          "position": 3,
+          "body": "Ele viu mim na festa.",
+          "is_correct": false,
+          "rationale": "Mim é forma tônica e requer preposição nesse emprego; a construção proposta não a apresenta."
+        },
+        {
+          "position": 4,
+          "body": "Ele lhe viu na festa.",
+          "is_correct": false,
+          "rationale": "Lhe não mantém a referência à primeira pessoa e, na análise normativa adotada, não é o objeto direto pessoal exigido aqui."
+        },
+        {
+          "position": 5,
+          "body": "Ele viu nós na festa.",
+          "is_correct": false,
+          "rationale": "Além do emprego da forma reta como complemento, muda a referência de singular para plural."
+        }
+      ],
+      "explanation": "Me é pronome oblíquo átono de primeira pessoa e funciona como objeto direto de viu.",
+      "change_reason": "Removidas generalizações sobre todos os pronomes retos e a suposta maior formalidade automática de a mim.",
+      "review_basis": [
+        "PRONOUN-SPECIFIC-SOURCE-PARTIAL"
+      ],
+      "source_topic": "lp-08",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "previous_full_content_sha256": "2a36f9b724b18d21583a32dfe7e9ea86cd91cb7888fc623f25b60e4c05ba5854",
+      "revision_note": "Reordenadas opções com suas justificativas; removida sequência ABCDE periódica do checkpoint066.",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "997f09671bb537aecd6ec9ac0bf04a05f84cc18a0d5a90d6a531b60092546249"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-101",
+      "origin_reference_id": "EXU-LP-101",
+      "origin_question_sha256": "39f95adc0c07964ee876781515b18490ea4c716d0cead84178c8bfa3601445e2",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Compare 'Não me trouxeram o documento' e 'Trouxeram-me o documento'. Qual análise explica a posição de me nessas frases, segundo a norma-padrão escrita?",
+      "options": [
+        {
+          "position": 1,
+          "body": "A negação exige ênclise na primeira; o início de oração exige próclise na segunda.",
+          "rationale": "Inverte as posições normativas para os dois exemplos apresentados.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A negação favorece a próclise na primeira; na segunda, o verbo inicia a oração e admite a ênclise.",
+          "rationale": "Não é fator de próclise na primeira oração; na segunda, trouxeram está em início absoluto e o pronome vem depois do verbo.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "O pronome ocupa a mesma posição relativa ao verbo nas duas frases.",
+          "rationale": "Na primeira, me vem antes de trouxeram; na segunda, vem depois.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "As duas frases apresentam mesóclise.",
+          "rationale": "Não há inserção do pronome em forma de futuro; são próclise e ênclise.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "O hífen indica que me passou a ser parte do radical verbal.",
+          "rationale": "Me continua sendo pronome; o hífen marca sua ligação na ênclise.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Não é fator de próclise na primeira oração; na segunda, trouxeram está em início absoluto e o pronome vem depois do verbo.",
+      "change_reason": "Inserido pronome efetivo na primeira frase e comparado o mesmo verbo; não há pronome implícito a inventar.",
+      "review_basis": [
+        "CAMARA-PRONOUN-PLACEMENT"
+      ],
+      "source_topic": "lp-08",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "4e757afb82b8202b7435b6f0ed5cf1e519a07b3daa7db20da44867ebeb82c98b"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-103",
+      "origin_reference_id": "EXU-LP-103",
+      "origin_question_sha256": "72d7e9a20dc5543e0a481c312f2dce4e6d247701ef1f6f7010b27f0ab3a79c93",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em uma mensagem dirigida a uma mulher, lê-se 'Vossa Excelência está convidada para a solenidade'. Por que está, e não estás, é a forma verbal adequada?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Todo verbo que acompanha uma destinatária deve ficar no presente.",
+          "rationale": "O gênero da destinatária não determina o tempo verbal.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "A palavra Vossa exige que o verbo concorde com vós.",
+          "rationale": "O pronome de tratamento completo leva o verbo à terceira pessoa.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A concordância verbal depende do gênero de convidada.",
+          "rationale": "O verbo flexiona em pessoa e número; o gênero aparece no adjetivo.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "O pronome de tratamento exige concordância verbal na terceira pessoa do singular.",
+          "rationale": "Embora se dirija à interlocutora, Vossa Excelência combina com está, forma de terceira pessoa.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "body": "Está e estás são duas formas da mesma pessoa gramatical.",
+          "rationale": "Está é terceira pessoa; estás é segunda pessoa do singular.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Embora se dirija à interlocutora, Vossa Excelência combina com está, forma de terceira pessoa.",
+      "change_reason": "Explicitada a destinatária; questão exclusivamente gramatical, sem prescrever protocolo administrativo de tratamento.",
+      "review_basis": [
+        "CASA-MILITAR-AGREEMENT"
+      ],
+      "source_topic": "lp-08",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "84dc83acee94ac4a4169c6e78ec3eaf907a5d6da52898d2300d8bb09b80a87d2"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-107",
+      "origin_reference_id": "EXU-LP-107",
+      "origin_question_sha256": "4a029bcd15ddbe57d56d6e5db1defd0914e2f28e92d93cc9a184dc6e081bc63a",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Compare 'O presente é para eu entregar ao diretor' e 'O presente é para mim'. Por que as formas eu e mim são adequadas nesses exemplos?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Eu é sujeito de entregar; mim é regido pela preposição para.",
+          "rationale": "A função sintática distingue os usos: na primeira frase eu pratica entregar; na segunda para mim indica o destinatário.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "Eu é objeto direto de entregar; mim é sujeito de é.",
+          "rationale": "O sujeito de entregar é eu; mim não é sujeito de é.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Todo pronome após para deve obrigatoriamente ser eu.",
+          "rationale": "A segunda frase usa corretamente mim regido por para.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Mim substitui eu sempre que a oração contém um infinitivo.",
+          "rationale": "A simples presença de infinitivo não determina a escolha; eu é sujeito de entregar na primeira frase.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A escolha depende apenas de a situação ser formal ou informal.",
+          "rationale": "O contraste apresentado é sintático, não apenas de registro.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A função sintática distingue os usos: na primeira frase eu pratica entregar; na segunda para mim indica o destinatário.",
+      "change_reason": "Substituída regra de adjacência por função sintática; não se condena indiscriminadamente para mim seguido de infinitivo.",
+      "review_basis": [
+        "TRF3-EU-MIM"
+      ],
+      "source_topic": "lp-08",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "8cad3a1453dd421379976f9d9962f7c322c44f512fa544dec6c61f51793f1eb1"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-110",
+      "origin_reference_id": "EXU-LP-110",
+      "origin_question_sha256": "1c59c04695f80b35097a17238d789d23444d16367a74c229597afe68f2c8f7cc",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Qual alteração corrige a concordância verbal em 'Solicito a Vossa Senhoria que autorizeis a liberação dos documentos em anexo'?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Substituir autorizeis por autorizes.",
+          "rationale": "Autorizes é segunda pessoa do singular, inadequada ao tratamento empregado.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Substituir autorizeis por autorizemos.",
+          "rationale": "Autorizemos é primeira pessoa do plural e altera a pessoa solicitada.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Substituir documentos por documento.",
+          "rationale": "A mudança no objeto não corrige a concordância com Vossa Senhoria.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Substituir em anexo por anexos e manter autorizeis.",
+          "rationale": "A alteração final não resolve o erro verbal apontado.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Substituir autorizeis por autorize.",
+          "rationale": "Vossa Senhoria leva a concordância para a terceira pessoa do singular: autorize.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Vossa Senhoria leva a concordância para a terceira pessoa do singular: autorize.",
+      "change_reason": "Comando passa a pedir um erro real; o original prometia dois problemas e apresentava somente um.",
+      "review_basis": [
+        "CASA-MILITAR-AGREEMENT"
+      ],
+      "source_topic": "lp-08",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "4b85de9d276a7e4b1157e98e9200f3fc03ca7b4a0ffbbd2166f46603c4467325"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-112",
+      "origin_reference_id": "EXU-LP-112",
+      "origin_question_sha256": "a939eeb33a91b12e929eb859d324cb9006b70bdadd3d9c5a2e92e01e0c944864",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em 'Quem chegar atrasado não poderá participar', qual reformulação explicita o referente de quem e mantém a concordância?",
+      "options": [
+        {
+          "position": 1,
+          "body": "A pessoa que chegar atrasado não poderá participar.",
+          "rationale": "Ao explicitar pessoa, deve-se ajustar o predicativo ao feminino: atrasada.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Que chegar atrasado não poderá participar.",
+          "rationale": "A substituição isolada por que deixa de explicitar o antecedente exigido pela reformulação.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A pessoa que chegar atrasada não poderá participar.",
+          "rationale": "A pessoa que explicita a referência humana de quem; atrasada concorda com pessoa.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "As pessoas que chegar atrasadas não poderá participar.",
+          "rationale": "Com pessoas no plural, os verbos precisam ser ajustados: chegarem e poderão.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "A pessoa cujo chegar atrasada não poderá participar.",
+          "rationale": "Cujo não substitui que nessa oração e exige outra construção sintática.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A pessoa que explicita a referência humana de quem; atrasada concorda com pessoa.",
+      "change_reason": "Corrigida a concordância da paráfrase com pessoa; manteve-se a análise do relativo sem antecedente expresso.",
+      "review_basis": [
+        "GRAMMAR-SPECIFIC-SOURCE-PENDING"
+      ],
+      "source_topic": "lp-08",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "1010eef5fe89c35bebf860da7f9b675d2121ac24264702b65efe0cb09f88b60c"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-115",
+      "origin_reference_id": "EXU-LP-115",
+      "origin_question_sha256": "dd9fc0471f6ff6b8c5971fb81e5a324fc7e0b3d990bdc818a0dab34385cb9344",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Na divisão silábica ortográfica, como se divide carro e como se tratam as letras do dígrafo rr?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Ca-rro; as duas letras devem permanecer com a vogal final.",
+          "rationale": "Na divisão ortográfica de carro, rr é separado: car-ro.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Carr-o; o grupo rr fica integralmente na primeira parte.",
+          "rationale": "A divisão normativa é car-ro, não carr-o.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "C-ar-ro; a primeira parte contém apenas uma consoante.",
+          "rationale": "A divisão proposta cria uma parte sem núcleo vocálico e não corresponde a carro.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Carro não admite divisão porque rr representa um único som.",
+          "rationale": "O dígrafo não impede a divisão silábica gráfica car-ro.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Car-ro; uma letra r fica em cada parte da divisão.",
+          "rationale": "A translineação separa graficamente as duas letras de rr; não divide um fonema em dois sons.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "A translineação separa graficamente as duas letras de rr; não divide um fonema em dois sons.",
+      "change_reason": "Corrigida a confusão entre separação das letras do dígrafo e separação de um som.",
+      "review_basis": [
+        "AO-BASE-XX"
+      ],
+      "source_topic": "lp-09",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "68be267e8f1303751e610e1155f75cc3f61e2e566f5d6d5fc6455598fbef3a7f"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-125",
+      "origin_reference_id": "EXU-LP-125",
+      "origin_question_sha256": "b308e479f866c490d584cf749a979b5adb2d3346076ee83c4dbbfdb6e8d5d4b1",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Qual afirmação descreve corretamente a tonicidade de casa?",
+      "options": [
+        {
+          "position": 1,
+          "body": "É átona porque não apresenta acento gráfico.",
+          "rationale": "A ausência de sinal gráfico não elimina a sílaba tônica ca.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "É paroxítona, com sílaba tônica ca, embora não tenha acento gráfico.",
+          "rationale": "Ca é a penúltima sílaba em ca-sa; tonicidade não exige necessariamente acento escrito.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "É oxítona porque a última letra é uma vogal.",
+          "rationale": "A classificação depende da posição da sílaba tônica, não da última letra.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "É proparoxítona porque tem duas sílabas.",
+          "rationale": "Uma palavra de duas sílabas não tem antepenúltima sílaba.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "É monossílaba tônica, pois só uma sílaba é mais forte.",
+          "rationale": "Casa tem duas sílabas; ter uma tônica não a torna monossílaba.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Ca é a penúltima sílaba em ca-sa; tonicidade não exige necessariamente acento escrito.",
+      "change_reason": "Removida a regra absoluta sobre toda palavra polissilábica; análise restrita a casa.",
+      "review_basis": [
+        "AO-BASE-IX"
+      ],
+      "source_topic": "lp-10",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "51c8f452967ecb50d1f589edd1556245209f37d64179901f51cdb7e8824c3475"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-143",
+      "origin_reference_id": "EXU-LP-143",
+      "origin_question_sha256": "62b24d2a7d3d4285e52e709671ae6da5479d978a7bd0e726ba3e721ffed77680",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Compare 'Ele procura fazer o bem' e 'Os bens foram partilhados'. Qual análise descreve a palavra destacada em cada contexto?",
+      "options": [
+        {
+          "position": 1,
+          "body": "A diferença de sentido decorre obrigatoriamente do plural, pois bem nunca designa patrimônio.",
+          "rationale": "Também se usa um bem para nomear elemento do patrimônio.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Bem e bens exprimem apenas modo de realizar uma ação nos dois exemplos.",
+          "rationale": "Nos dois trechos, são usos substantivos, não advérbios de modo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "No primeiro, bem remete ao que é moralmente bom; no segundo, bens designa patrimônio.",
+          "rationale": "O contexto seleciona sentidos diferentes. O sentido patrimonial também pode aparecer no singular, como em um bem.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "As duas ocorrências designam necessariamente objetos materiais.",
+          "rationale": "Fazer o bem não designa, nesse contexto, objetos materiais.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Bens é uma forma verbal correspondente a bem.",
+          "rationale": "Bens é forma plural do substantivo bem, não verbo.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O contexto seleciona sentidos diferentes. O sentido patrimonial também pode aparecer no singular, como em um bem.",
+      "change_reason": "Corrigida a exclusividade do sentido patrimonial no plural; preservado o contraste lexical contextual.",
+      "review_basis": [
+        "LEXICON-BEM-PENDING_FULL_ENTRY"
+      ],
+      "source_topic": "lp-11",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "8ecdf447082302dfd2d0c51103f082263ea471880774924a15a3b82b82171e8e"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-145",
+      "origin_reference_id": "EXU-LP-145",
+      "origin_question_sha256": "b88caffaf8e207429e16c801d2170c46c06a1978062158c0ab2e1c6caadeadc5",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Quais são os plurais de mal, empregado como substantivo, jovem e cônsul, nessa ordem?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Mais, jovens e cônsules.",
+          "rationale": "O plural do substantivo mal é males, não mais.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Males, jovems e cônsules.",
+          "rationale": "Jovem faz jovens, com ns no final.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Males, jovens e cônsuis.",
+          "rationale": "Cônsul faz cônsules, não cônsuis.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Males, jovens e cônsules.",
+          "rationale": "Mal e cônsul fazem males e cônsules; jovem troca o m final por ns.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "body": "Mais, jovems e cônsuis.",
+          "rationale": "As três formas divergem dos plurais males, jovens e cônsules.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Mal e cônsul fazem males e cônsules; jovem troca o m final por ns.",
+      "change_reason": "Eliminada a afirmação sem sentido de que mais seria plural de mais; recuperados os três exemplos do original.",
+      "review_basis": [
+        "LEXICON-PLURALS-PENDING_FULL_ENTRY"
+      ],
+      "source_topic": "lp-11",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "f0ffb7473375f59c3902b64ee5923ff19920df5faf3342972c262750fa4a50c8"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-150",
+      "origin_reference_id": "EXU-LP-150",
+      "origin_question_sha256": "d66676dd79483c62a32a3e73858cd4b82597847d78f713a5c55af4ec2935c505",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Na expressão 'O diretor foi a pé até a sala', por que a pé se escreve sem acento grave?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Nesse uso, a preposição a não se combina com um artigo feminino.",
+          "rationale": "A pé não contém a fusão a+a que justificaria o grave; o substantivo pé é masculino.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "Porque toda expressão de modo dispensa o acento grave.",
+          "rationale": "Há expressões de modo com grave, como às pressas; essa generalização é falsa.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Porque palavras monossílabas impedem qualquer acento grave anterior.",
+          "rationale": "O número de sílabas não estabelece essa proibição.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Porque a palavra pé elimina a preposição da construção.",
+          "rationale": "A preposição a continua presente em a pé.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Porque toda preposição deve ser escrita sem sinal em qualquer combinação.",
+          "rationale": "A preposição a pode combinar-se com artigo ou demonstrativo em outros contextos.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A pé não contém a fusão a+a que justificaria o grave; o substantivo pé é masculino.",
+      "change_reason": "Restrita a justificativa a a pé; removidas proibições universais que ignoravam elipse e demonstrativos.",
+      "review_basis": [
+        "SENADO-CRASE"
+      ],
+      "source_topic": "lp-12",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "d518c18e2a9dec9ca31dafb2b76b0f7aea3d19eebf3837f4c91712b3c82949fd"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-164",
+      "origin_reference_id": "EXU-LP-164",
+      "origin_question_sha256": "0b0e02cd5655f0c58823cda022a6fdcada66d9504b0716cb56b98d68f9d411ef",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Para se referir a uma apresentação musical de piano, qual grafia deve substituir consêrto em 'Ela foi convidada para o consêrto de piano'?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Conserto.",
+          "rationale": "Conserto designa reparo, não a apresentação musical descrita.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Concêrto.",
+          "rationale": "Concerto não leva circunflexo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Consêrto.",
+          "rationale": "Além de usar s no lugar de c para esse sentido, conserva um circunflexo indevido.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Concerto.",
+          "rationale": "Concerto designa apresentação musical; escreve-se com c depois de n e sem circunflexo.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "body": "Conçerto.",
+          "rationale": "Não se usa ç antes de e; a grafia musical é concerto.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Concerto designa apresentação musical; escreve-se com c depois de n e sem circunflexo.",
+      "change_reason": "Esclarecida a letra que distingue concerto e conserto: depois de n, não a inicial.",
+      "review_basis": [
+        "LEXICON-CONCERTO-PENDING_FULL_ENTRY"
+      ],
+      "source_topic": "lp-13",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "2a4e233019e5058e264f6ad55aef5f9260313c393b190ea53f2a7e7d805940dd"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-166",
+      "origin_reference_id": "EXU-LP-166",
+      "origin_question_sha256": "a7104a5a2299731f7ece7b0a3dce791eee7b16b7349eb25a7fb8211fce35c363",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Em laço, moço e açúcar, quais letras aparecem imediatamente depois de ç, respectivamente?",
+      "options": [
+        {
+          "position": 1,
+          "body": "A, o e u.",
+          "rationale": "Em laço, a letra depois de ç é o, não a.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "O, a e u.",
+          "rationale": "Em moço, a letra depois de ç é o, não a.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "O, o e u.",
+          "rationale": "Laço e moço têm ço; açúcar tem çu. A observação corrige a sequência a/o/u atribuída indevidamente aos exemplos.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "A, a e u.",
+          "rationale": "Nos dois primeiros vocábulos, a letra seguinte é o.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "O, o e a.",
+          "rationale": "Em açúcar, a letra imediatamente depois de ç é u.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Laço e moço têm ço; açúcar tem çu. A observação corrige a sequência a/o/u atribuída indevidamente aos exemplos.",
+      "change_reason": "Corrigida a sequência material dos exemplos; nível provisório fácil e baixa prioridade até calibragem PMPE.",
+      "review_basis": [
+        "INTERNAL-TEXT-EVIDENCE"
+      ],
+      "source_topic": "lp-13",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "5e4c34efa98426e57d36f31bc417c4cfbdce4b8ea0e17faae7ed7ffb599ac5a0"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-173",
+      "origin_reference_id": "EXU-LP-173",
+      "origin_question_sha256": "1aff23a7cf97e4887a645d68b7a5a0987b004763100ea3bac22d389d3f2446d5",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Na pronúncia padrão considerada, que valores o x apresenta em exame, fixo e trouxe, nessa ordem?",
+      "options": [
+        {
+          "position": 1,
+          "body": "/z/, /ks/ e /ʃ/, como ch.",
+          "rationale": "Trouxe não tem, nessa pronúncia, o valor de ch atribuído pela alternativa.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "/s/, /ks/ e /z/.",
+          "rationale": "Inverte os valores de exame e trouxe.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "/ks/, /z/ e /s/.",
+          "rationale": "Troca os valores de exame e fixo.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "/ʃ/, como ch, nas três palavras.",
+          "rationale": "Os exemplos apresentam valores distintos de x, não ch em todos eles.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "/z/, /ks/ e /s/.",
+          "rationale": "Exame tem x sonoro como z; fixo apresenta /ks/; em trouxe o x tem valor de s surdo.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "Exame tem x sonoro como z; fixo apresenta /ks/; em trouxe o x tem valor de s surdo.",
+      "change_reason": "Corrigido o valor de x em trouxe; não confundir trouxe com trouxa.",
+      "review_basis": [
+        "DICIO-TROUXE",
+        "AO-BASE-III-PARTIAL"
+      ],
+      "source_topic": "lp-13",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "48073365b12471bff210812355ce56ae6c8c945c3fb466d33e13699d4620895f"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-175",
+      "origin_reference_id": "EXU-LP-175",
+      "origin_question_sha256": "4b968750c86e98f4e56bd31814041e4c7d5de58f697eb90e58ae3d8f6a88a07e",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Qual par apresenta as grafias corretas segundo as regras de prefixação do Acordo Ortográfico?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Autoescola e micro-ondas.",
+          "rationale": "Auto- encontra e, vogal diferente; micro- encontra o, a mesma vogal final, nesses dois casos.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "Auto-escola e microondas.",
+          "rationale": "Inverte o tratamento: autoescola é aglutinado e micro-ondas leva hífen.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Auto-escola e micro-ondas.",
+          "rationale": "Micro-ondas está correto, mas autoescola não leva hífen.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Autoescola e microondas.",
+          "rationale": "Autoescola está correto, mas micro-ondas exige hífen.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Auto escola e micro ondas.",
+          "rationale": "As formas não são duas palavras independentes separadas por espaço nesses usos.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "Auto- encontra e, vogal diferente; micro- encontra o, a mesma vogal final, nesses dois casos.",
+      "change_reason": "Aplicadas as regras aos elementos concretos, sem universalizar qualquer letra igual.",
+      "review_basis": [
+        "AO-BASE-XVI"
+      ],
+      "source_topic": "lp-14",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "7a1c395e4bce466a2d39fc1de5211d9b36b8f3887f8f729edbb236f590d081f2"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-180",
+      "origin_reference_id": "EXU-LP-180",
+      "origin_question_sha256": "e9d9a745e4a2694367b8031660d8eefe59aa1ae572c8c4bb9b67c776c71f7fab",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Por que hiper-requintado e inter-regional são escritos com hífen?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Todo prefixo terminado em consoante leva hífen diante de qualquer vogal.",
+          "rationale": "A generalização não explica os exemplos, cujos segundos elementos começam por r.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Os prefixos hiper- e inter- levam hífen diante de elemento iniciado por r.",
+          "rationale": "A Base XVI prevê especificamente esse tratamento para hiper-, inter- e super- diante de r.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "Qualquer palavra iniciada por r exige hífen, mesmo sem prefixo.",
+          "rationale": "O hífen depende da formação, não apenas da letra inicial de uma palavra.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Os segundos elementos começam pela mesma vogal dos prefixos.",
+          "rationale": "Hiper- e inter- terminam em r, não em vogal.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "O hífen pode ser retirado sem alterar a grafia normativa desses exemplos.",
+          "rationale": "Essas duas formações estão sujeitas à regra específica com hífen.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A Base XVI prevê especificamente esse tratamento para hiper-, inter- e super- diante de r.",
+      "change_reason": "Eliminada regra inventada para toda consoante antes de r/s e premissa de letras diferentes.",
+      "review_basis": [
+        "AO-BASE-XVI"
+      ],
+      "source_topic": "lp-14",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "53e874d40c55d0c04b842ab780243923038c4ba8acb3e63e1c283ec7d442e665"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-184",
+      "origin_reference_id": "EXU-LP-184",
+      "origin_question_sha256": "f97b44892516f66f3df1a8ed72dd539cf32a15d89804eaa9c23b4340a15d6aba",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Qual análise descreve contar-lhe-ei?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Futuro do pretérito do indicativo, com ênclise.",
+          "rationale": "O futuro do pretérito seria contaria; a colocação apresentada é mesóclise.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Pretérito perfeito do indicativo, com próclise.",
+          "rationale": "Contar-lhe-ei não é pretérito perfeito nem tem pronome anteposto.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Futuro do presente do indicativo, com mesóclise delimitada por dois hífens.",
+          "rationale": "A forma corresponde a contarei com lhe inserido: contar-lhe-ei; o tempo é futuro do presente.",
+          "is_correct": true
+        },
+        {
+          "position": 4,
+          "body": "Presente do subjuntivo, com um hífen facultativo.",
+          "rationale": "A forma é de futuro do presente e usa dois hífens na mesóclise.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Infinitivo impessoal, com pronome incorporado ao radical.",
+          "rationale": "A terminação ei integra a forma de futuro; lhe permanece pronome.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A forma corresponde a contarei com lhe inserido: contar-lhe-ei; o tempo é futuro do presente.",
+      "change_reason": "Corrigido futuro do pretérito para futuro do presente; retirado radical como rótulo impreciso de contar.",
+      "review_basis": [
+        "AO-BASE-XVII",
+        "MICHAELIS-VERBS"
+      ],
+      "source_topic": "lp-14",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "a9561a7f4273b65fee23ce9ba8b8856f0fa4dc57a81c2d0a862099f75a394fa2"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-185",
+      "origin_reference_id": "EXU-LP-185",
+      "origin_question_sha256": "3164a6c7ffb24e5e3656e73b680ce46bd40706437b6b514a0955ebad62527e41",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Segundo a ortografia atual, qual grafia deve ser empregada para a locução que designa trabalho ou conjunto de trabalhadores?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Mão de obra.",
+          "rationale": "A locução é escrita sem hífen; não se torna facultativamente hifenizada por expressar uma unidade de sentido.",
+          "is_correct": true
+        },
+        {
+          "position": 2,
+          "body": "Mão-de-obra.",
+          "rationale": "A grafia com hífens não é a forma atual da locução apresentada.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Mãodeobra.",
+          "rationale": "A norma não aglutina os três elementos em uma palavra.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Mão-de obra.",
+          "rationale": "Não há hífen apenas entre mão e de nessa locução.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Mão de-obra.",
+          "rationale": "Não há hífen apenas entre de e obra nessa locução.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "A locução é escrita sem hífen; não se torna facultativamente hifenizada por expressar uma unidade de sentido.",
+      "change_reason": "Substituída alegação de variação entre obras por grafia definida; lexicalização não determina hífen por si só.",
+      "review_basis": [
+        "AO-BASE-XV",
+        "LEXICON-MAO-DE-OBRA-PENDING_FULL_ENTRY"
+      ],
+      "source_topic": "lp-14",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "64d095ae7d085819e8fd240664e197c980cd881bd8430eff2fce5c3a8757522a"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-192",
+      "origin_reference_id": "EXU-LP-192",
+      "origin_question_sha256": "e9f0e674ba8fec11d512b77dcee003ebfd47ca95110259bf0fc1064b29bd0867",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Para exprimir uma condição hipotética, como se ajusta a correlação em 'Se eu estudasse mais, passarei no concurso', mantendo estudasse?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Se eu estudasse mais, passarei no concurso.",
+          "rationale": "Mantém a correlação que o comando solicita ajustar para a condição hipotética indicada.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Se eu estudasse mais, passaria no concurso.",
+          "rationale": "O futuro do pretérito passaria se correlaciona com o imperfeito do subjuntivo estudasse na hipótese apresentada.",
+          "is_correct": true
+        },
+        {
+          "position": 3,
+          "body": "Se eu estudasse mais, passasse no concurso.",
+          "rationale": "A oração principal fica sem a forma finita indicativa que expressaria a consequência nessa estrutura.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Se eu estudasse mais, passar no concurso.",
+          "rationale": "O infinitivo isolado não exprime a consequência como oração principal completa nesse período.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Se eu estudasse mais, passando no concurso.",
+          "rationale": "O gerúndio isolado não completa a relação solicitada.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "O futuro do pretérito passaria se correlaciona com o imperfeito do subjuntivo estudasse na hipótese apresentada.",
+      "change_reason": "Delimitada a condição hipotética; não se universalizam correlações. Se eu estudar é futuro do subjuntivo, não presente.",
+      "review_basis": [
+        "MICHAELIS-VERBS-PARTIAL_CORRELATION_PENDING"
+      ],
+      "source_topic": "lp-15",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "1e65576dafa3d54eb38497f299246dd3f0fe617e3a9a174a96ab8f933168e2fd"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-198",
+      "origin_reference_id": "EXU-LP-198",
+      "origin_question_sha256": "ef580e8a69112c619e79b9ce1089a25e8ee48b99f6363d080900e17873f69071",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Sobre reaver e a forma reouve, qual afirmação corresponde à descrição normativa tradicional do verbo?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Reaver é conjugado somente quando o radical termina em e.",
+          "rationale": "Esse não é o critério tradicional de distribuição das formas do verbo.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Reouve deve ser substituído obrigatoriamente por reaveu.",
+          "rationale": "Reouve é forma registrada; reaveu não é o pretérito perfeito normativo.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "A primeira pessoa do presente é eu reavo, sem lacuna no paradigma.",
+          "rationale": "A descrição tradicional trata o verbo como defectivo e não registra eu reavo nesse paradigma.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Reouve é futuro do subjuntivo.",
+          "rationale": "Reouve é pretérito perfeito; o futuro do subjuntivo apresenta reouver.",
+          "is_correct": false
+        },
+        {
+          "position": 5,
+          "body": "Reaver segue haver nas formas em que este apresenta v; reouve é forma válida do pretérito perfeito.",
+          "rationale": "O critério tradicional se refere ao v das formas de haver; reouve corresponde a houve, não a uma regra de vogal e no radical.",
+          "is_correct": true
+        }
+      ],
+      "explanation": "O critério tradicional se refere ao v das formas de haver; reouve corresponde a houve, não a uma regra de vogal e no radical.",
+      "change_reason": "Corrigida regra e/v e removida especulação não documentada sobre preferência dos falantes.",
+      "review_basis": [
+        "ABL-REAVER",
+        "PRIBERAM-REAVER"
+      ],
+      "source_topic": "lp-15",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "73c15aa99dcf502a4671d6b0bbbac871dbfc954f2397393154a06946d2fdb2c1"
+    },
+    {
+      "reference_id": "PMPE-REUSE-EXU-LP-200",
+      "origin_reference_id": "EXU-LP-200",
+      "origin_question_sha256": "edfc45a38fdfc7c190226fb5135f8657e9fc5f5a4e3c3b4e360aa1b3efe63f12",
+      "origin": {
+        "source_repository": "luandev93/aprova",
+        "source_branch": "codex/integracao-medico-exu-final",
+        "source_manifest_path": "content/medico-plantonista-exu-pe-2026-v3.json",
+        "source_git_blob_sha": "a1ead5f8309c22a7a7d51a733eb9ebaff4bdf5bd",
+        "source_commit": "1138717a7c1b8cc7866a727c369eccff464de7a3"
+      },
+      "source_type": "REUSED_EXISTING_APROVA_AUTHORIAL_CONTENT_ADAPTED",
+      "statement": "Nas instruções dirigidas a você, 'Não estacione neste local' e 'Estacione com cuidado', como se classificam as formas verbais destacadas?",
+      "options": [
+        {
+          "position": 1,
+          "body": "Presente do indicativo e pretérito perfeito, respectivamente.",
+          "rationale": "Nenhuma das duas ocorrências descreve esses tempos do indicativo.",
+          "is_correct": false
+        },
+        {
+          "position": 2,
+          "body": "Imperativo afirmativo e imperativo negativo, respectivamente.",
+          "rationale": "Inverte a polaridade: a primeira contém não.",
+          "is_correct": false
+        },
+        {
+          "position": 3,
+          "body": "Futuro do subjuntivo nas duas ocorrências.",
+          "rationale": "Embora a forma tenha relação morfológica com o presente do subjuntivo, o emprego nas instruções é imperativo.",
+          "is_correct": false
+        },
+        {
+          "position": 4,
+          "body": "Imperativo negativo e imperativo afirmativo, respectivamente.",
+          "rationale": "As duas frases dão instruções: a primeira proíbe e a segunda orienta. Para você, ambas usam a forma estacione.",
+          "is_correct": true
+        },
+        {
+          "position": 5,
+          "body": "Infinitivo pessoal e gerúndio, respectivamente.",
+          "rationale": "Estacione não é infinitivo nem gerúndio em nenhuma das frases.",
+          "is_correct": false
+        }
+      ],
+      "explanation": "As duas frases dão instruções: a primeira proíbe e a segunda orienta. Para você, ambas usam a forma estacione.",
+      "change_reason": "Eliminada contradição da resposta original, que negava o mesmo modo e depois reconhecia imperativo em ambas.",
+      "review_basis": [
+        "MICHAELIS-VERBS"
+      ],
+      "source_topic": "lp-15",
+      "pmpe_topic_id": null,
+      "difficulty": "PROVISIONAL_FACIL_NOT_AOCP_CALIBRATED",
+      "review_status": "BLOCKED_PENDING_SYLLABUS_AND_INDEPENDENT_REVIEW",
+      "counts_toward_pmpe_staging": false,
+      "publication_allowed": false,
+      "editorial_first_author_pass": "STEM_AND_ALL_FIVE_OPTIONS_AND_RATIONALES_INSPECTED",
+      "independent_review": "NOT_RUN",
+      "rights_review": "PENDING",
+      "revision_checkpoint": "067",
+      "full_content_sha256": "1b9473759eb0c6c626e5041d64f61025e4f481281dd03ce99e33b9c2d3d9a61f"
+    }
+  ]
+}
