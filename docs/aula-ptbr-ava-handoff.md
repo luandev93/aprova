@@ -14,7 +14,32 @@ A feature ainda **não foi publicada em produção**.
 
 ## Pedido do proprietário
 
-Criar uma feature nova e comum a todos os usuários do APROVA: **Aula de PT-BR**, com experiência de AVA de alto padrão, usando o material `BECHARA_37.md` como base e preservando a produção ativa com usuários reais.
+Criar uma feature nova e comum a todos os usuários do APROVA: **Aula de PT-BR**, usando o material `BECHARA_37.md` como base, preservando a produção ativa com usuários reais.
+
+Em 22/10/2026 o proprietário definiu explicitamente que **este novo ambiente deve seguir o padrão de frontend do Canvas LMS**.
+
+## Direção de UX obrigatória
+
+Canvas LMS é referência de arquitetura de informação e interação, não de branding.
+
+Preservar:
+
+- marca APROVA;
+- azul e tokens atuais;
+- Geist e componentes próprios;
+- AppShell como navegação global do produto.
+
+Seguir no ambiente PT-BR:
+
+- navegação específica do curso na coluna esquerda;
+- breadcrumbs no topo;
+- área central de conteúdo;
+- sidebar contextual à direita;
+- módulos expansíveis e ordenados;
+- aula aberta como página própria do curso;
+- Início, Módulos, Progresso e Material-base como destinos funcionais;
+- densidade visual maior e menos cartões decorativos;
+- fluxo linear claro de estudo.
 
 ## Arquitetura adotada
 
@@ -31,8 +56,10 @@ Rota autenticada: `/aula-ptbr`.
 Responsável por:
 
 - carregar o usuário autenticado;
+- controlar a seção atual do curso;
 - selecionar aula;
-- filtrar currículo;
+- filtrar módulos;
+- expandir/recolher módulos;
 - salvar conclusão local por UID;
 - exibir progresso;
 - controlar tamanho do texto;
@@ -44,7 +71,13 @@ Responsável por:
 
 `apps/web/src/components/ptbr-learning-workspace.module.css`
 
-Layout responsivo com currículo lateral em desktop e fluxo empilhado no celular. Reutiliza os tokens visuais do APROVA e não redesenha a marca.
+Layout Canvas-inspired com três regiões no desktop:
+
+1. navegação do curso;
+2. conteúdo;
+3. sidebar contextual.
+
+No tablet, a sidebar desce sob o conteúdo. No celular, a navegação do curso vira uma faixa horizontal rolável e o restante fica em coluna única.
 
 ### Conteúdo
 
@@ -66,7 +99,7 @@ A estrutura segue os grandes blocos do material recebido: fundamentos linguísti
 
 Foi ampliado com `fontScale?: number`, padrão `1`. O comportamento existente permanece inalterado para as telas que não passam essa propriedade.
 
-### Navegação
+### Navegação global
 
 `apps/web/src/components/app-shell.tsx`
 
@@ -74,7 +107,7 @@ Novo item global:
 
 `Aula PT-BR` → `/aula-ptbr`
 
-Isso torna a feature visível para todo usuário autenticado sem atrelar a experiência a um curso específico.
+O AppShell funciona como a camada global do APROVA; a nova navegação interna da Aula PT-BR funciona como a Navegação do Curso no Canvas.
 
 ## Persistência atual
 
@@ -96,21 +129,21 @@ Não persistido:
 
 Essa escolha é temporária e deliberada para evitar migration e escrita em produção durante a construção.
 
-## Acessibilidade e UX implementadas
+## Acessibilidade e UX
 
-- semântica de `nav`, `article`, `fieldset`, `legend`, `progress`;
-- `aria-current` na aula ativa;
+- semântica de navegação, conteúdo, fieldset, legend e progress;
+- breadcrumbs navegáveis;
+- estado ativo da Navegação do Curso;
+- módulos com `aria-expanded`;
 - `aria-live` no feedback da checagem;
 - foco no título da nova aula;
 - controles de texto A−/A+;
-- alvos de controle de 44 px;
-- layout legível com linha curta;
-- `prefers-reduced-motion` respeitado também no scroll programático;
+- `prefers-reduced-motion` respeitado no scroll programático;
 - `forced-colors` contemplado;
 - estado não depende apenas de cor;
 - mobile responsivo.
 
-A implementação é orientada a alta acessibilidade, mas **não declarar conformidade WCAG AAA sem auditoria manual e automatizada em browser real**.
+Não declarar WCAG AAA sem auditoria real.
 
 ## Produção
 
@@ -118,16 +151,13 @@ Não fazer merge/deploy por inferência.
 
 Antes de produção:
 
-1. obter lint/build verde;
+1. obter CI verde no HEAD;
 2. revisar o conteúdo em amostra;
-3. criar revisão Cloud Run sem tráfego;
-4. smoke autenticado;
-5. verificar alunos/cursos atuais;
-6. promover somente após aprovação explícita do proprietário.
-
-## CI
-
-`Validate Web` só dispara automaticamente em `push` para `feat/mascote-raposa-visual-refresh`. Para esta branch, usar pull request ou `workflow_dispatch` antes de declarar CI aprovado.
+3. revisar visual desktop/mobile em browser real;
+4. criar revisão Cloud Run sem tráfego;
+5. smoke autenticado;
+6. verificar alunos/cursos atuais;
+7. promover somente após aprovação explícita do proprietário.
 
 ## Próximas decisões
 
