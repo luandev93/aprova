@@ -44,3 +44,10 @@ Checkpoint após cada100 questões elaboradas; revisão acumulada obrigatória e
 ## Reuso autorizado — ordem066
 
 O usuário autorizou verificar e adaptar Português do próprio módulo Médico Exu disponível no GitHub. O escopo permite rascunhos rastreáveis de adaptação de conteúdo já existente, conservando origem e sem alegar novas inéditas. Não muda o bloqueio para autoria de questões novas antes do marco1, nem confirma programa PMPE, calibragem AOCP ou direitos de trechos de terceiros. Adaptações ficam em quarentena fora do staging até resolver esses critérios; aprovação e produção permanecem separadas. Ver reuse-exu/README.md.
+
+
+## Prioridade vigente — ordem068
+
+Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.
+
+Ver medical-068/README.md e medical-068/sources.json. A ordem altera o foco de execução; preserva critérios de qualidade, rastreabilidade e revisão. As dez aulas escritas ainda não equivalem a aulas validadas.

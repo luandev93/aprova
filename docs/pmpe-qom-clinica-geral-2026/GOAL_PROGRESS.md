@@ -1,4 +1,4 @@
-# Questões restantes — checkpoint 067
+# Questões restantes — checkpoint 068
 
 | Objetivo | Aprovadas | Meta mínima | Faltam |
 |---|---:|---:|---:|

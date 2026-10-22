@@ -750,3 +750,10 @@ Fonte interna, sem relação com caderno oficialIGEDUC. Manifesto content/medico
 Checkpoint067 — 22/10/2026: 200 questões de Português de Exu com primeira triagem de enunciado, gabarito marcado e comentário geral; 40 adaptações em quarentena (20 novas), com 200 justificativas de alternativas; 46 retenções semânticas e 114 aguardando revisão integral. Nenhuma revisão integral dos distratores originais ou revisão independente concluída. Quatro grupos sinalizados por proximidade pedagógica, sem declarar deduplicação semântica concluída. Staging permanece344 (LP0/HP9/GS156/SP19/CE160), todas bloqueadas;0/2200 aprovadas. Faltam96 até a revisão acumulada obrigatória em440. CI066:39762713295 success; CI067 pendente até sincronização.
 
 Fontes e limites de consulta: `reuse-exu/sources-067.json`. Snapshot original preservado; nenhuma leitura do banco de produção.
+
+
+## Fontes médicas —068
+
+Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.
+
+Ver medical-068/README.md e medical-068/sources.json. A ordem altera o foco de execução; preserva critérios de qualidade, rastreabilidade e revisão. As dez aulas escritas ainda não equivalem a aulas validadas.

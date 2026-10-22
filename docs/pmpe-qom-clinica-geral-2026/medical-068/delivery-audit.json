@@ -1,0 +1,94 @@
+{
+  "checkpoint": "068",
+  "scope": "MEDICAL_ONLY",
+  "focused_lessons_written": 10,
+  "existing_questions_in_workbook": 21,
+  "new_question_count": 0,
+  "medical_staging_questions": 160,
+  "approved_medical_questions": 0,
+  "medical_goal": 1000,
+  "remaining_to_prepare": 840,
+  "remaining_to_approve": 1000,
+  "new_lesson_words": 3676,
+  "medical_independent_review": "NOT_RUN",
+  "all_question_origin_hashes_match": true,
+  "publication_allowed": false,
+  "review_dispositions": {
+    "PARTIAL_SPECIAL_CIRCUMSTANCES_PENDING": 1,
+    "CORE_DOCUMENTARY_SUPPORT": 5,
+    "CORE_WITH_EXPLICIT_CAVEAT": 3,
+    "PARTIAL_LINEAR_TIMING_PENDING": 1,
+    "PARTIAL_SOFA_VERSION_PENDING": 1,
+    "HOLD_PEDIATRIC_PROTOCOL": 1,
+    "HOLD_UNIVERSAL_SOLITARY_KIDNEY_CLAIM": 1,
+    "HOLD_SOURCE_TRANSCRIPTION_AND_DIFFERENTIAL": 1,
+    "PARTIAL_ETIOLOGY_REFERENCE_PENDING": 2,
+    "PARTIAL_CONTRAINDICATIONS_PENDING": 1,
+    "PARTIAL_DRUG_SPECIFIC_REFERENCE_PENDING": 1,
+    "HOLD_STEM_ERROR_AND_OTHER_ASSERTIONS": 1,
+    "HOLD_SEVERITY_ADJUDICATION": 1,
+    "ARITHMETIC_VERIFIED_NOT_CLINICAL_PRESCRIPTION": 1
+  },
+  "lessons": [
+    {
+      "lesson_id": "PMPE-MED-068-01",
+      "title": "PCR: ritmo, qualidade e capnografia",
+      "question_count": 6,
+      "content_sha256": "4f6c9fb188dc449a1ece4916ad65665897b17135705bd94eedaf9cd6f1acec30"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-02",
+      "title": "Bradicardia com pulso: perfusão e unidades",
+      "question_count": 3,
+      "content_sha256": "41162d25d4af54ca4d826e33b3f7d0bf6ceb6fa8294e169be5d1da99af734b48"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-03",
+      "title": "Sepse: reconhecimento e prioridades de tratamento",
+      "question_count": 1,
+      "content_sha256": "dd714c9b85af287c3c6a6875a69ae2b975de8b23663eb875d72d74bb68f7c7c3"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-04",
+      "title": "Crises hiperglicêmicas: cetonas, acidose e potássio",
+      "question_count": 2,
+      "content_sha256": "980a1e19a32ee7064704273d8f84febe03a2e60a05c0ed033f9584c86e885f06"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-05",
+      "title": "Doença renal: função, dano e tempo",
+      "question_count": 2,
+      "content_sha256": "f5611b7d18f8472281b02c0b2e37b41f224ec22f169d0b71a3478988cfe9eaa2"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-06",
+      "title": "Hipercalemia: reconhecer o risco e monitorar o tratamento",
+      "question_count": 1,
+      "content_sha256": "53232d2bf15d78994f50cda987f8292879a3f35f35a2c85e6675836225009139"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-07",
+      "title": "TEP: gravidade e escolha da estratégia",
+      "question_count": 2,
+      "content_sha256": "f66a952c70e5611eb25bebb2ae379cb4de064caca0ac94872d42b2c890559f70"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-08",
+      "title": "Pancreatite aguda: suporte e intervenções indicadas",
+      "question_count": 2,
+      "content_sha256": "94d433601006e8b21a3134300f30ba3d5151cff3e0a562a8ef2ca3535403783a"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-09",
+      "title": "Dengue: sinais de alarme e perfusão",
+      "question_count": 1,
+      "content_sha256": "d44c6f077ba84bd35383bfb09427a88396139013a251600f33f80cfcf496628a"
+    },
+    {
+      "lesson_id": "PMPE-MED-068-10",
+      "title": "Cálculo de infusão: concentração e análise dimensional",
+      "question_count": 1,
+      "content_sha256": "caadfcce63176ab323eb9b2907054f1160cd1f51582ab468371447331d427ee2"
+    }
+  ]
+}

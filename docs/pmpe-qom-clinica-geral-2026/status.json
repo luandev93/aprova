@@ -29,10 +29,10 @@
   "anchor_candidates": 1,
   "anchors_verified": 0,
   "discovery_leads": 7,
-  "next_action": "Revisar integralmente alternativas das114 pré-triadas de Exu, adjudicar46 retenções, conferir fontes específicas e programa oficial de Português;40 adaptações em quarentena,200 núcleos triados. Staging344;0/2200 aprovadas,faltam2200. Revisão acumulada obrigatória em440, a96 questões. Sem produção.",
-  "checkpoint_batch": "067",
-  "documentation_check": "PASS_LOCAL_CI_066_SUCCESS_CI_067_PENDING",
-  "previous_checkpoint_commit": "131288d631f026f0a13210c7626bfa945c5a0a70",
+  "next_action": "Foco exclusivo em Clínica Geral por ordem do usuário:10 aulas focais escritas e21 questões existentes com acompanhamento documental dirigido. Expandir aulas e questões médicas; resolver pendências específicas do caderno068. CE160/1000 em preparação,faltam840 preparar;0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões.",
+  "checkpoint_batch": "068",
+  "documentation_check": "PASS_LOCAL_CI_067_SUCCESS_CI_068_PENDING",
+  "previous_checkpoint_commit": "0ee88df9d58436c1307029721e8e388a386decee",
   "historical_key_entries_paired": 484,
   "clinical_references_thematically_coded": 210,
   "anchor_calibration_status": "DOCUMENTARY_PARTIAL_NOT_CALIBRATED",
@@ -276,5 +276,19 @@
     "status": "QUARANTINED_PENDING_OFFICIAL_SYLLABUS_AND_FULL_REVIEW",
     "adapted_option_rationales": 200,
     "full_alternative_review_pending_count": 114
+  },
+  "medical_delivery": {
+    "checkpoint": "068",
+    "focused_lessons_written": 10,
+    "lessons_independently_reviewed": 0,
+    "existing_questions_targeted_followup": 21,
+    "new_questions_added": 0,
+    "medical_staging_questions": 160,
+    "medical_goal": 1000,
+    "remaining_to_prepare": 840,
+    "medical_approved": 0,
+    "remaining_to_approve": 1000,
+    "report_path": "docs/pmpe-qom-clinica-geral-2026/medical-068/README.md",
+    "active_scope": "MEDICAL_ONLY_USER_REQUEST_2026_10_22"
   }
 }

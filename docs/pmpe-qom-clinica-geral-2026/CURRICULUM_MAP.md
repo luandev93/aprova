@@ -18,3 +18,10 @@ EDITORIAL_HYPOTHESIS: esse é orçamento, não carga validada por consumo. Dez p
 Lições clínicas cobrem CE-01–20; Gestão segue 1–10/12–22; História HP-01–08; Saúde Pública SP-01–13; redação segue 15–20 linhas/rubrica 8/8/7/7. Português só após documento suficiente. Teoria 75h inclui redação; questões 50h para 2.200 significariam média de aproximadamente 1,36 min por item, ainda a medir para resolver/comentar o banco médico: percurso usa subconjunto adaptativo e o banco completo serve reforço opcional. Medir tempos no piloto, sem prometer resolução integral das 2.200 em 140h.
 
 Relacionar cada aula com topic_ids, fonte, pré-requisito, tempo, banco, status e prioridade ainda PENDING_EVIDENCE. Conteúdo do simulado final não exposto em aulas.
+
+
+## Dez aulas focais médicas escritas —068
+
+Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.
+
+Ver medical-068/README.md e medical-068/sources.json. A ordem altera o foco de execução; preserva critérios de qualidade, rastreabilidade e revisão. As dez aulas escritas ainda não equivalem a aulas validadas.
