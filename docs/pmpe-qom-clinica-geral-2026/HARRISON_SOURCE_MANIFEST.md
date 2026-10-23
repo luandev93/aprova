@@ -24,13 +24,13 @@ A revisão direta do PDF original identificou `III-286`, que havia ficado fora d
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | **CONCLUÍDA — revisão 082** |
 | III | Infectious Diseases | **286** | 153 / 206 | PROCESSADA — 073 | **CONCLUÍDA — 286/286** |
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | **CONCLUÍDA — 171/171** |
-| V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | **PRÓXIMA** |
-| VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | PENDENTE |
+| V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | **CONCLUÍDA — 95/95** |
+| VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | **PRÓXIMA** |
 | VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PROCESSADA — 077 | PENDENTE |
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — 078 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.279** |  | **100% TRIADO** | **708/1.279 (55,4%)** |
+| **TOTAL** |  | **1.279** |  | **100% TRIADO** | **803/1.279 (62,8%)** |
 
 ## Status da triagem Harrison
 
@@ -42,12 +42,13 @@ A revisão direta do PDF original identificou `III-286`, que havia ficado fora d
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **708/1.279 (55,4%)**.
-- Restantes: **571**.
+- Revisadas cientificamente: **803/1.279 (62,8%)**.
+- Restantes: **476**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
 - Seção III: **168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286/286**.
 - Seção IV: **129 KEEP + 31 MODERNIZE + 11 REBUILD = 171/171**.
+- Seção V: **62 KEEP + 22 MODERNIZE + 11 REBUILD = 95/95**.
 - Revisadas e descartadas: **0**.
 
 Artefatos principais:
@@ -58,12 +59,13 @@ Artefatos principais:
 - `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART3.md`
 - `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART1.md`
 - `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART2.md`
+- `medical-075/HARRISON_SECTION_V_SCIENTIFIC_REVIEW.md`
 
-Bloqueios novos de IV-101–IV-171 incluem `IV-118` (pericardite sem colchicina), `IV-132` (vasoespasmo com alternativas concorrentes), `IV-134` (CK-MB histórico), `IV-141` (cirurgia precoce após DES/DAPT), `IV-152` (D-dímero/PE simplificado) e `IV-154` (TEP alto risco pós-operatório). Itens `IV-107`, `IV-127/128`, `IV-139`, `IV-145/146`, `IV-155` e `IV-170` exigem modernização.
+Bloqueios novos de V incluem `V-17` (SABA-only), `V-32` (exacerbações DPOC sem fenótipo), `V-34` (LTOT sem hipoxemia documentada), `V-44` (pneumotórax), `V-65/66` (ARDS/NIV), `V-77/78` (Sepsis-3/febre neutropênica), `V-80` (morfina em edema pulmonar), `V-87` (temperature control pós-ROSC) e `V-94` (hiponatremia pós-HSA).
 
 ## Próxima faixa
 
-**Seção V — Disorders of the Respiratory System and Critical Care Illness (95 questões).**
+**Seção VI — Disorders of the Kidney and Urinary Tract (44 questões).**
 
 ## Segurança de produção
 
