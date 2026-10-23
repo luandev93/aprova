@@ -19,21 +19,20 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - Batch 007 — REBUILD VI: **3/3**.
 - Batch 008 — REBUILD VII: **14/14**.
 - Batch 009 — REBUILD VIII: **7/7**.
-- Batch 010 — REBUILD IX: **9/9** — `BATCH_010_REBUILD_SECTION_IX.json`.
+- Batch 010 — REBUILD IX: **9/9**.
+- Batch 011 — REBUILD X: **11/11** — `BATCH_011_REBUILD_SECTION_X.json`.
 
-## Progresso da intervenção
-- Intervenções obrigatórias: **478**.
-- Concluídas: **144/478 (30,1%)**.
-- REPAIR: **20/20 concluídos**.
-- REBUILD: **124/135 concluídos**; **11 restantes**.
-- MODERNIZE: **0/343 concluídos**.
-- KEEP aguardando adaptação/copyedit: 782.
-- HISTORICAL_BONUS: 1.
+## Fechamento REBUILD
+- **135/135 REBUILD concluídos (100%)** em redação própria APROVA.
+- **20/20 REPAIR concluídos (100%)**.
+- Intervenções fechadas até aqui: **155/478 (32,4%)**.
+- Restam: **343 MODERNIZE**.
+- Após MODERNIZE: adaptar/copyedit dos 782 KEEP + 1 HISTORICAL_BONUS, auditoria visual, deduplicação e artefato importável.
 
 ## Próximo lote
-**Batch 011 — REBUILD Seção X: 11 itens.**
+**Batch 012 — MODERNIZE Seção I: 46 itens.**
 
 ## Gates antes de produção
-Fechar REBUILD/MODERNIZE, adaptar KEEP/HISTORICAL_BONUS, auditar figuras, deduplicar contra banco ativo, gerar artefato do importador, validar em staging e somente então canário/smoke/produção.
+Fechar MODERNIZE, adaptar KEEP/HISTORICAL_BONUS, auditar figuras, deduplicar contra banco ativo, gerar artefato do importador, validar em staging e somente então canário/smoke/produção.
 
 Produção permanece intocada.
