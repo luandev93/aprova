@@ -1,49 +1,72 @@
-# HANDOFF — PMPE QOM Clínica Geral — Harrison revisão científica
+# HANDOFF — PMPE QOM Clínica Geral — Harrison revisão científica concluída
 
 Branch de continuidade: `content/pmpe-harrison-section-i-complete`
 
-## Estado atual
+## Estado fechado
 
-- Harrison corrigido: **1.281/1.281 questões triadas (100%)**.
-- Correções de inventário incorporadas: III = **286**; VI = **46**; VII = **118**; VIII = **95** confirmada diretamente no PDF.
-- Classificação provisória corrigida: **917 EDITAL médico + 13 TRANSVERSAL + 351 BÔNUS = 1.281**.
+- Harrison confirmado no PDF original: **1.281 questões**.
+- Triagem: **1.281/1.281 (100%)**.
+- Revisão científica/editorial: **1.281/1.281 (100%)**.
 - Questões descartadas/perdidas: **0**.
-- Revisão científica/editorial: **1.062/1.281 (82,9%)**.
-- Seção I: 156/156.
-- Seção II: 95/95.
-- Seção III: 286/286 — 168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD.
-- Seção IV: 171/171 — 129 KEEP + 31 MODERNIZE + 11 REBUILD.
-- Seção V: 95/95 — 62 KEEP + 22 MODERNIZE + 11 REBUILD.
-- Seção VI: 46/46 — 31 KEEP + 12 MODERNIZE + 3 REBUILD.
-- Seção VII: 118/118 — 72 KEEP + 32 MODERNIZE + 14 REBUILD.
-- Seção VIII: **95/95 — 64 KEEP + 24 MODERNIZE + 7 REBUILD**.
-- Restantes no Harrison: **219**.
-- Próxima seção: **IX — Endocrinology and Metabolism (inventário inicial 123; confirmar último ID no PDF)**.
+- Seções concluídas: **10/10**.
+- Classificação provisória: **917 EDITAL médico + 13 TRANSVERSAL + 351 BÔNUS = 1.281**.
 - Produção: **intocada**.
+
+## Correções de inventário recuperadas durante revisão
+
+- `III-286`: Seção III possui 286 questões, não 285.
+- `VI-45` e `VI-46`: Seção VI possui 46 questões, não 44.
+- Total inicial 1.278 foi corrigido para **1.281**.
+- VII, VIII, IX e X tiveram último ID confirmado diretamente no PDF: `VII-118`, `VIII-95`, `IX-123`, `X-96`.
+
+## Distribuição final da revisão
+
+- **782 KEEP**
+- **343 MODERNIZE**
+- **20 REPAIR**
+- **135 REBUILD**
+- **1 HISTORICAL_BONUS**
+- Soma: **1.281**
+
+### Por seção
+
+- I: 156 — 76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS.
+- II: 95 — 38 KEEP + 34 MODERNIZE + 23 REBUILD.
+- III: 286 — 168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD.
+- IV: 171 — 129 KEEP + 31 MODERNIZE + 11 REBUILD.
+- V: 95 — 62 KEEP + 22 MODERNIZE + 11 REBUILD.
+- VI: 46 — 31 KEEP + 12 MODERNIZE + 3 REBUILD.
+- VII: 118 — 72 KEEP + 32 MODERNIZE + 14 REBUILD.
+- VIII: 95 — 64 KEEP + 24 MODERNIZE + 7 REBUILD.
+- IX: 123 — 81 KEEP + 33 MODERNIZE + 9 REBUILD.
+- X: 96 — 61 KEEP + 24 MODERNIZE + 11 REBUILD.
 
 ## Regra inviolável
 
-Todo material do usuário deve ser preservado e receber destino. Não omitir questões. Destinos de triagem permanecem `EDITAL_CE`, `EDITAL_TRANSVERSAL` e `BONUS`. Na revisão usar `KEEP`, `MODERNIZE`, `REPAIR`, `REBUILD` ou `HISTORICAL_BONUS`. `REVIEWED/CLASSIFIED` não significa `PREPARED/APPROVED`.
+Todo material deve ser preservado e receber destino. Destinos de aderência permanecem `EDITAL_CE`, `EDITAL_TRANSVERSAL` e `BONUS`. Status científicos são `KEEP`, `MODERNIZE`, `REPAIR`, `REBUILD` ou `HISTORICAL_BONUS`.
 
-## Bloqueios críticos mais recentes — Seção VIII
+`CLASSIFIED`/`REVIEWED` **não significam** `PREPARED`/`APPROVED`.
 
-- `VIII-20`: APS não é confirmado por anticardiolipina isolada; exige critério clínico + anticorpos apropriados persistentes.
-- `VIII-21`: opções não oferecem anticoagulação prolongada VKA INR 2–3 adequada para APS venosa confirmada.
-- `VIII-40`: PsA precisa ser reescrita por domínio clínico/terapias atuais.
-- `VIII-58`: critérios modernos de Behçet são pontuados; úlcera oral não é requisito absoluto em todo caso.
-- `VIII-61`: “polymyositis” ampla é categoria histórica após reclassificação moderna das miopatias inflamatórias.
-- `VIII-85`: diferença sexual de fibromialgia ~9:1 é artefato de critérios históricos.
-- `VIII-91`: corticoide em epicondilalgia lateral não deve ser apresentado como opção equivalente de longo prazo.
+## Principais bloqueios da Seção X
 
-Modernizar também: `VIII-3`, `VIII-7`, `VIII-9`, `VIII-11`, `VIII-15`, `VIII-18/19`, `VIII-22–28`, `VIII-30`, `VIII-34`, `VIII-36–39`, `VIII-41–49`, `VIII-51/52/55`, `VIII-57/59/60`, `VIII-62–64`, `VIII-67`, `VIII-72–77`, `VIII-80/83/86/89/95`.
+- `X-10`: status epilepticus — levetiracetam/valproate/fosphenytoin são opções de segunda linha; item antigo é excessivamente único.
+- `X-23`: ICH jovem — faltam CTA/MRA/angiografia na investigação etiológica.
+- `X-29`: MCI — tornou-se desatualizada após antiamyloid therapies para biomarker-confirmed early AD.
+- `X-38`: Parkinson — “first choice” precisa ser individualizada, com levodopa frequentemente oferecendo maior benefício motor.
+- `X-49`: trigeminal neuralgia — integrar MRI e carbamazepine/oxcarbazepine.
+- `X-68`: generalized MG — item omite corticosteroid/modern immunotherapy e papel de thymectomy.
+- `X-73`: ME/CFS — CBT não é cura; graded exercise com incremento fixo não deve ser recomendado.
+- `X-75`: GAD — alternativas misturam diagnósticos/comorbidades e tornam o EXCEPT ambíguo.
+- `X-78`: duloxetine e venlafaxine têm classificações descritas incorretamente; múltiplas respostas erradas.
+- `X-79`: PTSD — priorizar trauma-focused psychotherapy e farmacoterapia baseada em evidência; trazodone não sustenta “all of the above”.
+- `X-85`: concentração letal fixa de álcool é inadequada clinicamente.
 
-## Fontes contemporâneas-chave da VIII
-
-- ACR 2025 SLE guideline: hydroxychloroquine quando possível, menor exposição a glicocorticoides, imunossupressão/biológicos precoces conforme órgão e gravidade.
-- EULAR 2022 RA: treat-to-target, MTX como componente central, ajuste se sem melhora em 3 meses/alvo em 6 meses e atenção a MACE/malignidade/VTE com JAK inhibitors.
+Modernizações de alto impacto incluem AHA/ASA stroke 2026 (`X-13/16/20`), biomarcadores/anti-amyloid em AD (`X-28/29`), NMOSD/MOGAD (`X-58/59`), MG (`X-66`), schizophrenia/PTSD/depression, alcohol biomarkers e smoking cessation.
 
 ## Arquivos canônicos
 
+- `HARRISON_SOURCE_MANIFEST.md`
+- `HARRISON_SCIENTIFIC_REVIEW_FINAL.md`
 - `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`
 - `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`
 - `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`
@@ -55,13 +78,26 @@ Modernizar também: `VIII-3`, `VIII-7`, `VIII-9`, `VIII-11`, `VIII-15`, `VIII-18
 - `medical-076/HARRISON_SECTION_VI_SCIENTIFIC_REVIEW.md`
 - `medical-077/HARRISON_SECTION_VII_SCIENTIFIC_REVIEW.md`
 - `medical-078/HARRISON_SECTION_VIII_SCIENTIFIC_REVIEW.md`
-- `HARRISON_SOURCE_MANIFEST.md`
+- `medical-079/HARRISON_SECTION_IX_SCIENTIFIC_REVIEW.md`
+- `medical-080/HARRISON_SECTION_X_SCIENTIFIC_REVIEW.md`
 - `medical-071/HANDOFF.md`
 
 ## Próxima ação exata
 
-Revisar **Seção IX — Endocrinology and Metabolism**, confirmar o último ID diretamente no PDF, atualizar manifesto/handoff e depois fechar Seção X.
+Iniciar a **fase de remediação e transformação**:
+
+1. corrigir 20 `REPAIR`;
+2. atualizar 343 `MODERNIZE`;
+3. reconstruir 135 `REBUILD` como itens originais do APROVA;
+4. auditar todas as figuras;
+5. deduplicar contra banco atual;
+6. gerar questões importáveis com gabarito/explicação/dificuldade/tags;
+7. validar em staging;
+8. canário + smoke test;
+9. só então produção.
+
+A próxima etapa deve começar pelos itens de maior impacto do edital médico e pelos `REBUILD`, sem perder rastreabilidade ao ID Harrison.
 
 ## Segurança
 
-Não publicar/importar em produção até finalizar as 10 seções, auditoria de figuras, deduplicação, transformação editorial em itens próprios do APROVA, validação de artefato e canário/smoke test.
+Não publicar/importar em produção antes da conclusão da remediação, auditoria visual, deduplicação, validação de artefato e canário/smoke test.
