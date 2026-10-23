@@ -24,21 +24,25 @@ Branch: `content/pmpe-harrison-section-i-complete`
 ### Batch 003 — REBUILD Seção II
 - **23/23 REBUILD da Seção II** concluídos.
 - Artefato: `BATCH_003_REBUILD_SECTION_II.json`.
-- Atualizações incorporadas: vacinação pós-HCT, TLS sem alcalinização rotineira, KRAS G12C, nódulo pulmonar >8 mm, risco mamário, aspirina/CRC, câncer pancreático hereditário, RCC/VHL, hematúria/câncer de bexiga, mpMRI de próstata, vigilância em seminoma I, prevenção do câncer cervical, transfusão na síndrome torácica aguda, anemia megaloblástica, trombocitose, PV (JAK2/EPO e Hct <45%), smoldering myeloma, amiloidose, HIT, TTP, trombofilias e D-dímero ajustado por idade.
+
+### Batch 004 — REBUILD Seção III
+- **30/30 REBUILD da Seção III** concluídos.
+- Artefato: `BATCH_004_REBUILD_SECTION_III.json`.
+- Atualizações centrais: vacinação pneumocócica, profilaxia de endocardite, CDI recorrente, meningite sem atraso terapêutico, gonorreia na gestação, S. maltophilia, sífilis ocular/neurossífilis, M. genitalium, toxicidade de TDF, PrEP/ART, Ebola com mAbs, meningite coccidioidal, candidemia, PJP, malária grave, toxocaríase e neurocisticercose.
 
 ## Progresso da intervenção
 
 - Intervenções obrigatórias: **478**.
-- Concluídas: **59/478 (12,3%)**.
+- Concluídas: **89/478 (18,6%)**.
 - REPAIR: **20/20 concluídos**.
-- REBUILD: **39/135 concluídos**; **96 restantes**.
+- REBUILD: **69/135 concluídos**; **66 restantes**.
 - MODERNIZE: **0/343 concluídos**.
 - KEEP aguardando adaptação/copyedit: 782.
 - HISTORICAL_BONUS: 1.
 
 ## Próximo lote
 
-**Batch 004 — REBUILD Seção III: 30 itens.**
+**Batch 005 — REBUILD Seção IV: 11 itens.**
 
 ## Gates antes de produção
 
