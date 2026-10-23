@@ -14,40 +14,34 @@ Branch: `content/pmpe-harrison-section-i-complete`
 ## Remediação executada
 
 ### Batch 001 — REPAIR
-
-- **20/20 REPAIR transformados em redação própria APROVA**.
-- Estado: `PREPARED_QA`.
+- **20/20 REPAIR** em redação própria APROVA.
 - Artefato: `BATCH_001_REPAIR.json`.
-- IDs: I-41, I-42, I-43, I-54, I-58, I-66, I-71, I-80, I-83, I-91, I-110, I-116, I-117, I-121, I-124, I-148, I-156, III-234, III-267, III-282.
 
 ### Batch 002 — REBUILD Seção I
-
-- **16/16 REBUILD da Seção I reconstruídos em redação própria APROVA**.
-- Estado: `PREPARED_QA`.
+- **16/16 REBUILD da Seção I** concluídos.
 - Artefato: `BATCH_002_REBUILD_SECTION_I.json`.
-- IDs: I-18, I-21, I-45, I-48, I-59, I-76, I-98, I-101, I-119, I-120, I-125, I-130, I-133, I-141, I-145, I-151.
-- Bloqueios históricos removidos: conversão opioide insegura, DRESS com latência inadequada, neurite óptica inadequada no idoso, sobrecorreção de hiponatremia, correção excessiva de hipernatremia, morfologia errada no etilenoglicol, múltiplos fotossensibilizantes, resposta não exclusiva na falciforme e rastreio coagulométrico pré-operatório indiscriminado.
+
+### Batch 003 — REBUILD Seção II
+- **23/23 REBUILD da Seção II** concluídos.
+- Artefato: `BATCH_003_REBUILD_SECTION_II.json`.
+- Atualizações incorporadas: vacinação pós-HCT, TLS sem alcalinização rotineira, KRAS G12C, nódulo pulmonar >8 mm, risco mamário, aspirina/CRC, câncer pancreático hereditário, RCC/VHL, hematúria/câncer de bexiga, mpMRI de próstata, vigilância em seminoma I, prevenção do câncer cervical, transfusão na síndrome torácica aguda, anemia megaloblástica, trombocitose, PV (JAK2/EPO e Hct <45%), smoldering myeloma, amiloidose, HIT, TTP, trombofilias e D-dímero ajustado por idade.
 
 ## Progresso da intervenção
 
-- Intervenções obrigatórias na baseline: **478**.
-- Concluídas em corpus transformado: **36/478 (7,5%)**.
+- Intervenções obrigatórias: **478**.
+- Concluídas: **59/478 (12,3%)**.
 - REPAIR: **20/20 concluídos**.
-- REBUILD: **16/135 concluídos**; **119 restantes**.
-- MODERNIZE: **0/343 concluídos**; 343 restantes.
+- REBUILD: **39/135 concluídos**; **96 restantes**.
+- MODERNIZE: **0/343 concluídos**.
 - KEEP aguardando adaptação/copyedit: 782.
-- HISTORICAL_BONUS aguardando adaptação histórica: 1.
+- HISTORICAL_BONUS: 1.
+
+## Próximo lote
+
+**Batch 004 — REBUILD Seção III: 30 itens.**
 
 ## Gates antes de produção
 
-1. Fechar os 119 REBUILD restantes.
-2. Fechar 343 MODERNIZE.
-3. Adaptar 782 KEEP + 1 HISTORICAL_BONUS para redação própria APROVA.
-4. Auditoria visual/figuras.
-5. Deduplicação contra o banco ativo.
-6. Montar artefato no schema do importador.
-7. Validar integridade: uma correta por questão, opções, explicação, tags, dificuldade e rastreabilidade.
-8. Staging/canário/smoke.
-9. Produção somente depois dos gates.
+Fechar REBUILD/MODERNIZE, adaptar KEEP/HISTORICAL_BONUS, auditar figuras, deduplicar contra banco ativo, gerar artefato do importador, validar em staging e somente então canário/smoke/produção.
 
 Produção permanece intocada.
