@@ -1,5 +1,66 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## NOVO PONTO DE RETOMADA — Harrison / questões em Markdown
+
+Em 23/10/2026 o usuário iniciou uma nova fonte editorial: **Harrison's Principles of Internal Medicine – Self-Assessment and Board Review (20ª edição)**, enviando no chat a **Seção I – Manifestações Cardinais de Doença**, questões **I-1 a I-156** com respostas/comentários.
+
+Ordem expressa do usuário para esta e para as próximas seções em `.md`:
+
+1. confrontar cada questão com o edital PMPE/QOM;
+2. **somar ao banco oficial apenas as que estiverem aderentes ao edital**;
+3. tudo que não estiver no edital deve permanecer separado em uma aba/coleção chamada **BONUS**;
+4. não tocar em produção; trabalhar apenas nesta branch/staging;
+5. preservar rastreabilidade, deduplicação e revisão editorial;
+6. o usuário informou que possui **mais seções** e quer repetir exatamente o mesmo fluxo.
+
+### Estado antes do Harrison
+
+Branch: `content/pmpe-qom-clinica-geral-2026`.
+HEAD confirmado antes deste handoff: `ad493f431905132d33ea4f00bc939eaa457cac81` (`fix(pmpe): align official key verifier with canonical PMGO T01 ids`).
+
+Contagem vigente antes de incorporar qualquer questão Harrison:
+- Clínica Geral: **160/1000 em preparação**, 0 aprovadas;
+- total: **344/2200 em preparação**, 0 aprovadas;
+- faltam **96 novas** para alcançar o marco obrigatório de revisão acumulada em **440**.
+
+### Triagem preliminar feita no chat de origem — NÃO contar ainda
+
+A leitura inicial da Seção I encontrou **107 itens com alguma aderência potencial ao bloco CE**. Desses, **96 aparentam aderência direta suficiente** para, em princípio, preencher exatamente o intervalo 344→440; **11 foram considerados limítrofes** e devem ficar em quarentena editorial até conferência fina. Há ainda questões que pertencem a Gestão/Saúde Pública e questões fora do escopo clínico direto; elas não devem inflar CE.
+
+**Atenção:** essa triagem de 96/11 é preliminar e ainda **não foi serializada nem commitada como banco**. O próximo chat deve revisar item a item contra `EDITAL_MATRIX.md`, checar duplicidade/semelhança com o staging já existente e só então alterar contagens.
+
+### Inconsistências já detectadas na própria fonte Harrison
+
+Não aprovar silenciosamente estes itens sem correção/adjudicação:
+- **I-68**: o gabarito apresentado é incompatível com a própria justificativa textual;
+- **I-91**: há contradição entre a alternativa/gabarito e a explicação sobre necessidade de cultura após RADT negativo;
+- **I-124**: o texto usa “pseudohipernatremia”, mas o fenômeno descrito é pseudohiponatremia por interferência analítica/hiperlipidemia.
+
+Esses itens devem ficar bloqueados/quarentenados até correção editorial, mesmo que o tema esteja no edital.
+
+### Regras para as próximas seções Harrison
+
+- Repetir o mesmo processo: `ADERENTE AO EDITAL` / `LIMÍTROFE-QUARENTENA` / `BONUS` / `OUTRA DISCIPLINA`.
+- Não contar uma questão apenas porque é médica; ela precisa mapear para tópico(s) CE da `EDITAL_MATRIX.md`.
+- Questões de prevenção, MBE, ética, cuidados gerais, intoxicações, neurologia, cardiovascular, respiratório, GI/hepático, renal, endócrino/metabólico, infeccioso etc. podem caber em CE quando mapeadas ao edital.
+- Dermatologia, oftalmologia, otorrino, hematologia e outros blocos muito específicos devem ir para **BONUS** quando não houver vínculo explícito com o programa CE.
+- Se uma questão estiver aderente a Gestão/Saúde Pública, classificar na disciplina correta e **não usar para fechar a meta de CE**.
+- Antes de somar qualquer nova questão, verificar hash/semelhança contra o banco existente para evitar duplicação de itens já preparados de AOCP/IBFC/Consulplan/IADES ou de fontes anteriores.
+- Ao atingir **440 questões totais em preparação**, parar a expansão e executar a **revisão acumulada obrigatória de todas as 440** antes de continuar.
+- Manter separado `em preparação` de `aprovadas`; pesquisa, triagem ou adaptação não reduzem o saldo aprovado.
+- Não importar/publicar no banco de produção durante esta fase.
+
+### Arquivos que o próximo chat deve ler primeiro
+
+1. `docs/pmpe-qom-clinica-geral-2026/HANDOFF.md`
+2. `docs/pmpe-qom-clinica-geral-2026/EDITAL_MATRIX.md`
+3. `docs/pmpe-qom-clinica-geral-2026/CURRICULUM_MAP.md`
+4. `docs/pmpe-qom-clinica-geral-2026/medical-069/README.md`
+5. `docs/pmpe-qom-clinica-geral-2026/medical-069/sources.json`
+6. `docs/pmpe-qom-clinica-geral-2026/past-question-references.json`
+
+O próximo chat deve retomar do Harrison, receber as novas seções `.md` do usuário e aplicar a mesma classificação. Se decidir usar as 96 preliminarmente aderentes da Seção I, primeiro reconfirmar cada uma e remover da contagem qualquer item duplicado, inconsistente ou pertencente a outra disciplina.
+
 ## Estado vigente — foco médico068
 
 Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.
@@ -12,8 +73,7 @@ Checkpoint067 — 22/10/2026: 200 questões de Português de Exu com primeira tr
 
 Usar `reuse-exu/audit-067.json` e `reuse-exu/adaptations-067.json`. Verificar com `python3 scripts/pmpe_exu_reuse_067.py --check`. Os registros de066 abaixo são históricos e ficam substituídos por esta atualização quanto à contagem e ao próximo passo.
 
-
-## Ponto de retomada
+## Ponto de retomada histórico
 
 Checkpoint066,21/10/2026. Branch `content/pmpe-qom-clinica-geral-2026`. Último checkpoint remoto antes desta entrega: `7d0a7ee58309b3ddbcad51f4ad8647e2047ea61a` (065), CI39667765101 concluído com sucesso. O SHA desta entrega deve ser obtido pelo Git/CI.
 
@@ -21,7 +81,7 @@ Reuso Exu expressamente autorizado pelo usuário: usar o próprio módulo do Git
 
 344 questões completas/comentadas,1.720 alternativas/análises; LP0/HP9/GS156/SP19/CE160. Todas BLOQUEADA;0/2.200 aprovadas,faltam2.200. Corpus586 referências,484 pareamentos históricos (270primários/214espelhados). Pesquisa/preparação não reduzem o saldo aprovado.
 
-## Continuação
+## Continuação histórica
 
 Ciclo100 após244 concluído em344:062(12)+063(23)+064(25)+065(40). Relação individual/hash em cycle-002-report.json. Próximo checkpoint444, mas parar após96 em440 e revisar cumulativamente todos os440 porID/hash antes de escrever as4 restantes. Demais marcos880/1320/1760/2200. Nenhuma revisão acumulada realizada nesta entrega.
 
