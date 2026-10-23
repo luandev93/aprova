@@ -1,4 +1,4 @@
-# HANDOFF — PMPE QOM Clínica Geral — Harrison após Seção I
+# HANDOFF — PMPE QOM Clínica Geral — Harrison revisão científica
 
 Branch de continuidade: `content/pmpe-harrison-section-i-complete`
 
@@ -6,49 +6,39 @@ Base anterior: `content/pmpe-qom-clinica-geral-2026`
 
 ## Estado atual
 
-- Harrison Seção I recebida: **156 questões**.
-- Aproveitamento: **156/156**.
-- EDITAL-CE: **119**.
-- EDITAL-TRANSVERSAL GS/SP: **8**.
-- BÔNUS: **29**.
-- Questões descartadas: **0**.
-- Clínica Geral: **279/1000 PREPARED**; faltam **721** para a meta CE.
-- Banco principal total: **471/2200 PREPARED**.
-- Revisão final/aprovação: ainda não executada.
-- Produção: intocada.
+- Harrison completo: **1.278/1.278 questões triadas (100%)**.
+- Classificação provisória: **914 EDITAL médico + 13 TRANSVERSAL + 351 BÔNUS**.
+- Questões descartadas/perdidas: **0**.
+- Revisão científica/editorial: **156/1.278 (12,2%)**.
+- Seção I revisada integralmente: **156/156**.
+- Resultado Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS**.
+- Restantes para revisão científica: **1.122**.
+- Próxima seção: **II — Oncology and Hematology (95 questões)**.
+- Produção: **intocada**.
 
-## Regra inviolável para a continuação
+## Regra inviolável
 
-Todo material que o usuário enviar deve ser preservado e receber destino. Não omitir questões por falta de aderência ao edital. Classificar em:
+Todo material do usuário deve ser preservado e receber destino. Não omitir questões por falta de aderência ao edital. Destinos de triagem permanecem `EDITAL_CE`, `EDITAL_TRANSVERSAL` e `BONUS`. Na revisão, usar `KEEP`, `MODERNIZE`, `REPAIR`, `REBUILD` ou `HISTORICAL_BONUS`. Nenhum item vira `PREPARED/APPROVED` apenas por ter sido classificado ou revisado.
 
-- `EDITAL_CE` — aderente à Clínica Geral;
-- `EDITAL_TRANSVERSAL` — aderente a GS/SP ou outro bloco do edital;
-- `BONUS` — fora da matriz principal, mas preservado para o curso.
+## Resultado crítico da Seção I
 
-A revisão científica/editorial consolidada deve ocorrer **após** a incorporação das seções fornecidas pelo usuário. Durante a revisão final: atualizar recomendações antigas da 20ª edição, checar gabaritos, duplicidades, ambiguidade, qualidade das alternativas e aderência exata ao edital.
+- `I-58`: gabarito-fonte registrado como A está incorreto para o quadro descrito; espasticidade + hiperreflexia = **upper motor neuron (D)**.
+- `I-124`: uniformizar para **pseudohyponatremia / pseudohiponatremia**, não pseudohipernatremia.
+- `I-18`, `I-21`, `I-45`, `I-48`, `I-59`, `I-76`, `I-98`, `I-101`, `I-119`, `I-120`, `I-125`, `I-130`, `I-133`, `I-141`, `I-145`, `I-151`: `REBUILD` antes de uso.
+- `I-153`: esplenectomia de estadiamento para Hodgkin é obsoleta; manter apenas como `HISTORICAL_BONUS` ou reconstruir para ensinar PET-CT moderno.
+- Rastreamento, vacinas, Alzheimer, SAH, faringite, profilaxia de endocardite, UGIB, eletrólitos, hipercalcemia e trombofilia foram marcados para atualização conforme diretrizes atuais.
 
-## Próxima ação
+## Arquivos canônicos
 
-O usuário informou que ainda enviará **mais 8 seções** do Harrison. Para cada seção:
+- `medical-071/harrison-section-i-complete.json` — classificação original e gabarito-fonte.
+- `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md` — revisão científica completa da Seção I.
+- `HARRISON_SOURCE_MANIFEST.md` — progresso global.
+- `medical-071/HANDOFF.md` — este estado de continuidade.
 
-1. registrar quantidade exata recebida;
-2. garantir `recebidas = classificadas`;
-3. separar EDITAL-CE / EDITAL-TRANSVERSAL / BONUS;
-4. gerar manifesto com todos os IDs e gabarito fornecido;
-5. atualizar contadores sem contar BONUS na meta principal;
-6. nunca publicar em produção nesta etapa;
-7. somente ao final de todas as seções executar a revisão consolidada.
+## Próxima ação exata
 
-## Arquivos canônicos deste checkpoint
+Revisar **Seção II (II-1 a II-95)** diretamente contra o PDF original em inglês e fontes atuais. Não refazer a triagem. Gerar checkpoint de revisão com soma exata 95, atualizar manifesto e handoff e seguir para III.
 
-- `medical-071/README.md`
-- `medical-071/harrison-section-i-complete.json`
-- `medical-071/HANDOFF.md`
-- `CURRICULUM_MAP.md`
+## Segurança
 
-## Flags já identificadas para a revisão final
-
-- `I-124`: a explicação usa o termo “pseudohipernatremia”; revisar como provável **pseudohiponatremia** associada à hiperlipidemia.
-- Recomendações de rastreamento, vacinação, farmacoterapia e algumas condutas do Harrison 20ª edição devem ser confrontadas com referências atuais somente no passe final.
-
-Não refazer a triagem da Seção I do zero. Continuar a partir deste checkpoint e preservar rastreabilidade por seção.
+Não publicar/importar em produção até finalizar revisão das 10 seções, auditoria de figuras, deduplicação, transformação editorial em itens próprios do APROVA, validação do artefato e canário/smoke test.
