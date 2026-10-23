@@ -18,7 +18,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 |---|---|---:|---|---|---|
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — 071 | **CONCLUÍDA — revisão 081** |
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | **CONCLUÍDA — revisão 082** |
-| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | **100/285 revisadas — checkpoint III-1 a III-100** |
+| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | **200/285 revisadas — III-1 a III-200** |
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | PENDENTE |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | PENDENTE |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | PENDENTE |
@@ -26,7 +26,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — 078 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **351/1.278 (27,5%)** |
+| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **451/1.278 (35,3%)** |
 
 ## Status da triagem Harrison
 
@@ -38,16 +38,18 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **351/1.278 (27,5%)**.
-- Restantes: **927**.
+- Revisadas cientificamente: **451/1.278 (35,3%)**.
+- Restantes: **827**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
-- Seção III parcial (`III-1`–`III-100`): **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
-- Seção III restante: **185 questões (`III-101`–`III-285`)**.
+- Seção III parcial `III-1`–`III-100`: **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
+- Seção III parcial `III-101`–`III-200`: **66 KEEP + 27 MODERNIZE + 7 REBUILD = 100**.
+- Seção III acumulada: **128 KEEP + 56 MODERNIZE + 16 REBUILD = 200/285**.
+- Seção III restante: **85 questões (`III-201`–`III-285`)**.
 - Revisadas e descartadas: **0**.
-- Artefatos: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`, `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md` e `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`.
-- Novos bloqueios críticos da Seção III incluem `III-12` (vacinação pneumocócica), `III-26/27` (Duke/profilaxia de endocardite), `III-37/38` (abscesso hepático/diarreia do viajante), `III-42` (CDI recorrente), `III-45` (pielonefrite complicada com choque), `III-55` (meningite), `III-97` (tétano) e `III-100` (bacteremia por C. perfringens).
-- Próxima faixa: **III-101 a III-200**.
+- Artefatos: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`, `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`, `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md` e `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART2.md`.
+- Bloqueios novos do segundo lote incluem `III-104` (gonorreia na gestação), `III-120` (mastite/leite rosado), `III-126` (*S. maltophilia*), `III-143` (cat-scratch), `III-167/169` (sífilis ocular/CSF) e `III-181` (uretrite não gonocócica / *M. genitalium*).
+- Próxima faixa: **III-201 a III-285**.
 
 ## Fase obrigatória — revisão consolidada
 
