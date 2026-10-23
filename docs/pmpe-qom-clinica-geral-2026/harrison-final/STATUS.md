@@ -15,19 +15,20 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - Batch 003 — REBUILD II: **23/23**.
 - Batch 004 — REBUILD III: **30/30**.
 - Batch 005 — REBUILD IV: **11/11**.
-- Batch 006 — REBUILD V: **11/11** — `BATCH_006_REBUILD_SECTION_V.json`.
+- Batch 006 — REBUILD V: **11/11**.
+- Batch 007 — REBUILD VI: **3/3** — `BATCH_007_REBUILD_SECTION_VI.json`.
 
 ## Progresso da intervenção
 - Intervenções obrigatórias: **478**.
-- Concluídas: **111/478 (23,2%)**.
+- Concluídas: **114/478 (23,8%)**.
 - REPAIR: **20/20 concluídos**.
-- REBUILD: **91/135 concluídos**; **44 restantes**.
+- REBUILD: **94/135 concluídos**; **41 restantes**.
 - MODERNIZE: **0/343 concluídos**.
 - KEEP aguardando adaptação/copyedit: 782.
 - HISTORICAL_BONUS: 1.
 
 ## Próximo lote
-**Batch 007 — REBUILD Seção VI: 3 itens.**
+**Batch 008 — REBUILD Seção VII: 14 itens.**
 
 ## Gates antes de produção
 Fechar REBUILD/MODERNIZE, adaptar KEEP/HISTORICAL_BONUS, auditar figuras, deduplicar contra banco ativo, gerar artefato do importador, validar em staging e somente então canário/smoke/produção.
