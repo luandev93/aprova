@@ -32,3 +32,12 @@ Ver medical-068/README.md e medical-068/sources.json. A ordem altera o foco de e
 Checkpoint069 —22/10/2026. O gabarito pós-recursos definitivo da PMGO 003/2022 para 2º Tenente QOS — Oficial Médico Clínica Geral foi registrado a partir da fonte primária do Governo de Goiás/SEAD. A PROVA 1 permanece a numeração canônica: 40 questões médicas (Q11–Q50), 37 utilizáveis e 3 anuladas (Q24, Q25 e Q28). O novo verificador confere os 50 símbolos contra o catálogo editorial.
 
 Nenhuma questão foi somada novamente: CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Mantém-se a parada obrigatória em440, a96 novas questões. Próxima fonte de prova priorizada: CBMGO 005/2022 — 2º Tenente Oficial Médico — Clínica Médica (AOCP), condicionada a caderno verificável e gabarito pós-recursos. Ver medical-069/README.md e medical-069/sources.json.
+
+
+## Harrison Seção I — triagem e gate de revisão —070
+
+Checkpoint070 —23/10/2026. Lote de 156 questões fornecido pelo usuário foi confrontado com a matriz vigente do edital. Classificação editorial:119 aderentes à especialidade médica/Clínica Geral;8 aderentes ao edital, mas transversais de Gestão/Saúde Pública;29 fora da enumeração médica explícita e preservadas como BONUS.
+
+Para respeitar a ordem vigente (somente especialidade médica) e o gate acumulado, foram admitidas exatamente96 questões médicas novas: CE passa de160 para256/1000 em preparação; total geral passa de344 para440/2200 em preparação;0 aprovadas/validadas. Gate obrigatório de revisão acumulada em440 atingido. As23 médicas aderentes restantes (I-108–I-130) ficam em fila pós-revisão. As8 transversais não entram na contagem médica. Ver medical-070/README.md, medical-070/harrison-section-i-triage.json e medical-070/BONUS.md.
+
+Nenhuma publicação em produção ou alteração de banco ativo foi feita.
