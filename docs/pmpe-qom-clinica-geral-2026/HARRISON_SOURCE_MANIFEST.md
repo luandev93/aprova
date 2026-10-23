@@ -24,17 +24,17 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — checkpoint 076 |
 | VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PROCESSADA — checkpoint 077 |
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — checkpoint 078 |
-| IX | Endocrinology and Metabolism | 123 | 593 / 610 | PRÓXIMA |
-| X | Neurologic Disorders | 96 | 667 / 681 | PENDENTE |
+| IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — checkpoint 079 |
+| X | Neurologic Disorders | 96 | 667 / 681 | PRÓXIMA |
 | **TOTAL** |  | **1.278** |  |  |
 
 ## Status acumulado do processamento do Harrison
 
 - Fonte total: **1.278/1.278 inventariadas**.
-- Seções I–VIII processadas: **1.059/1.278 (82,9%)**.
-- Pendentes nas Seções IX–X: **219**.
-- Classificação acumulada: **804 aderentes médicas + 13 transversais + 242 BONUS = 1.059**.
-- Figuras catalogadas: II = 8; III = 52; IV = 15; V = 6; VI = 3; VII = 6; VIII = 6.
+- Seções I–IX processadas: **1.182/1.278 (92,5%)**.
+- Pendente: **96** (Seção X).
+- Classificação acumulada: **848 aderentes médicas + 13 transversais + 321 BONUS = 1.182**.
+- Figuras catalogadas: II = 8; III = 52; IV = 15; V = 6; VI = 3; VII = 6; VIII = 6; IX = 4 no bloco de questões.
 - Nenhuma questão será descartada; fora da matriz principal significa BONUS.
 
 ## Segurança de produção
