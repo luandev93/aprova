@@ -2,44 +2,55 @@
 
 Fonte canônica: PDF original em inglês `Harrison's Principles of Internal Medicine – Self-Assessment and Board Review`, 20th Edition (McGraw-Hill, 2021), fornecido pelo usuário em 23/10/2026.
 
-## Integridade do lote
+## Integridade do lote — corrigida após revisão do PDF original
 
 - Seção: **III — Infectious Diseases**.
-- Questões: **285/285 preservadas**, IDs canônicos `III-1` a `III-285`.
-- Páginas impressas: questões **153–205**; respostas iniciam na p. **206**.
+- Questões: **286/286 preservadas**, IDs canônicos `III-1` a `III-286`.
+- Páginas impressas: questões **153–206**; `III-286` aparece na p. impressa 206 imediatamente antes das respostas.
+- O inventário anterior terminava equivocadamente em `III-285`; a revisão científica identificou e recuperou **`III-286`**, sem perda de conteúdo.
 - Questões descartadas: **0**.
 - Aderência primária: **CE-08 — Doenças infecciosas e terapia antibiótica**.
-- Aderências secundárias frequentes: CE-01, CE-03, CE-04, CE-05, CE-10, CE-13, CE-14, CE-18 e GS-08/SP-12 quando a questão envolve vigilância/notificação.
+- `III-286` (equinococose/hidatidose hepática) também tem aderência secundária a **CE-04 — GI/hepático**.
 
-## Classificação provisória contra a matriz PMPE
+## Classificação contra a matriz PMPE
 
-A matriz do edital enumera explicitamente `CE-08 — Doenças infecciosas e terapia antibiótica`. Por isso, **as 285 questões desta seção são preservadas como aderentes à Clínica Geral**, sem necessidade de deslocamento para BONUS nesta etapa. Questões com componente epidemiológico, vacinação, controle de infecção, vigilância, isolamento ou notificação permanecem no banco médico com tags transversais adicionais, sem dupla contagem.
+A matriz do edital enumera explicitamente `CE-08 — Doenças infecciosas e terapia antibiótica`. Por isso, **as 286 questões desta seção são preservadas como aderentes à Clínica Geral**, com tags transversais adicionais quando necessário.
 
-- `EDITAL_CE`: **285** (`III-1`–`III-285`).
-- `EDITAL_TRANSVERSAL exclusivo`: **0** (tags transversais poderão coexistir).
+- `EDITAL_CE`: **286** (`III-1`–`III-286`).
+- `EDITAL_TRANSVERSAL exclusivo`: **0**.
 - `BONUS`: **0**.
-- Total classificado: **285/285**.
+- Total classificado: **286/286**.
 
-## Cobertura editorial do bloco
+## Revisão científica concluída
 
-O conjunto cobre, entre outros, princípios gerais de infectologia, sepse e choque infeccioso, antibioticoterapia, infecções bacterianas, endocardite, infecções osteoarticulares, gastrointestinais e sexualmente transmissíveis, tuberculose e outras micobacterioses, espiroquetas/rickettsioses, infecções virais, HIV e oportunistas, micoses sistêmicas e oportunistas, protozooses e helmintíases.
+- `III-1`–`III-100`: **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
+- `III-101`–`III-200`: **66 KEEP + 27 MODERNIZE + 7 REBUILD = 100**.
+- `III-201`–`III-286`: **40 KEEP + 29 MODERNIZE + 3 REPAIR + 14 REBUILD = 86**.
+- **Total Seção III: 168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286/286**.
+- Descartadas na revisão: **0**.
 
-A revisão científica consolidada permanece para o fechamento global do Harrison. Nessa fase serão atualizados esquemas antimicrobianos, doses, resistências, recomendações de vacinação, isolamento, profilaxias e diretrizes que tenham mudado desde 2021.
+Arquivos de revisão:
+- `HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`
+- `HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART2.md`
+- `HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART3.md`
 
 ## Figuras
 
-Foram catalogados **52 identificadores de figuras distintos** no bloco de questões. O inventário está em `section-iii-figures.md`. O vínculo figura↔questão deve ser mantido; nenhuma questão dependente de imagem poderá ser marcada como pronta para publicação sem validação visual da figura ou substituição editorial aprovada.
+O inventário anterior registrava 52 rótulos. Com a recuperação de `III-286`, deve ser considerado também **`FIGURE III-286`**, elevando o controle esperado para **53 rótulos de figura** na seção até a auditoria visual consolidada.
 
-## Status Harrison após este checkpoint
+Nenhuma questão dependente de imagem pode ser promovida a `APPROVED` sem validação visual ou substituição editorial aprovada.
+
+## Status Harrison após a correção
 
 - Seção I: **156/156**.
 - Seção II: **95/95**.
-- Seção III: **285/285**.
-- Total processado: **536/1.278 (41,9%)**.
-- Pendentes: **742** questões nas Seções IV–X.
-- Classificação acumulada I–III: **432 EDITAL-CE + 12 EDITAL-TRANSVERSAL + 92 BONUS = 536**.
+- Seção III: **286/286**.
+- Acumulado I–III: **537 questões**.
+- Harrison total corrigido: **1.279 questões**.
+- Pendentes nas Seções IV–X: **742**.
+- Classificação acumulada I–III: **433 EDITAL-CE + 12 EDITAL-TRANSVERSAL + 92 BONUS = 537**.
 
-Importante: `processado/classificado` não significa automaticamente `PREPARED` no banco nem `APPROVED`. O contador histórico de PREPARED só deve subir quando houver artefato de questão adaptada/importável e checagens editoriais correspondentes.
+Importante: `processado/classificado/revisado` não significa automaticamente `PREPARED` nem `APPROVED`.
 
 ## Segurança
 
