@@ -18,7 +18,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 |---|---|---:|---|---|---|
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — 071 | **CONCLUÍDA — revisão 081** |
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | **CONCLUÍDA — revisão 082** |
-| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | PRÓXIMA |
+| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | **100/285 revisadas — checkpoint III-1 a III-100** |
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | PENDENTE |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | PENDENTE |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | PENDENTE |
@@ -26,7 +26,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — 078 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **251/1.278 (19,6%)** |
+| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **351/1.278 (27,5%)** |
 
 ## Status da triagem Harrison
 
@@ -38,14 +38,16 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **251/1.278 (19,6%)**.
-- Restantes: **1.027**.
+- Revisadas cientificamente: **351/1.278 (27,5%)**.
+- Restantes: **927**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
+- Seção III parcial (`III-1`–`III-100`): **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
+- Seção III restante: **185 questões (`III-101`–`III-285`)**.
 - Revisadas e descartadas: **0**.
-- Artefatos: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md` e `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`.
-- Achados críticos bloqueados para correção antes de APPROVED incluem: I-58, I-124, I-18, I-125, I-130, I-151, I-153; II-18 (TLS), II-25 (KRAS), II-43 (RCC), II-61 (síndrome torácica aguda), II-70/71 (PV), II-86 (HIT), II-88 (TTP) e II-90 (trombofilia).
-- Próxima: **Seção III — Infectious Diseases (285)**.
+- Artefatos: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`, `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md` e `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`.
+- Novos bloqueios críticos da Seção III incluem `III-12` (vacinação pneumocócica), `III-26/27` (Duke/profilaxia de endocardite), `III-37/38` (abscesso hepático/diarreia do viajante), `III-42` (CDI recorrente), `III-45` (pielonefrite complicada com choque), `III-55` (meningite), `III-97` (tétano) e `III-100` (bacteremia por C. perfringens).
+- Próxima faixa: **III-101 a III-200**.
 
 ## Fase obrigatória — revisão consolidada
 
