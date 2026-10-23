@@ -41,3 +41,12 @@ Checkpoint070 —23/10/2026. Lote de 156 questões fornecido pelo usuário foi c
 Para respeitar a ordem vigente (somente especialidade médica) e o gate acumulado, foram admitidas exatamente96 questões médicas novas: CE passa de160 para256/1000 em preparação; total geral passa de344 para440/2200 em preparação;0 aprovadas/validadas. Gate obrigatório de revisão acumulada em440 atingido. As23 médicas aderentes restantes (I-108–I-130) ficam em fila pós-revisão. As8 transversais não entram na contagem médica. Ver medical-070/README.md, medical-070/harrison-section-i-triage.json e medical-070/BONUS.md.
 
 Nenhuma publicação em produção ou alteração de banco ativo foi feita.
+
+
+## Harrison Seção I — aproveitamento integral —071
+
+Checkpoint071 —23/10/2026. Por determinação do usuário, o material enviado deve ser sempre aproveitado integralmente: questão aderente ao edital entra no banco principal ou fila transversal; questão sem aderência suficiente permanece como BÔNUS; descarte é proibido. A revisão científica/editorial fica para o fechamento posterior dos materiais.
+
+A Seção I está agora **156/156 contabilizada**:119 questões EDITAL-CE,8 EDITAL-TRANSVERSAL e29 BÔNUS. As23 questões CE anteriormente retidas pelo gate (`I-108`–`I-130`) foram liberadas para PREPARED, levando Clínica Geral de256 para279/1000. As8 transversais (`I-1`,`I-5`,`I-6`,`I-8`,`I-9`,`I-10`,`I-11`,`I-12`) foram formalmente destinadas a GS/SP. O banco principal passa de440 para471/2200 PREPARED. Os29 BÔNUS ficam fora da meta principal, mas preservados.
+
+Ver `medical-071/README.md` e `medical-071/harrison-section-i-complete.json`. Nenhuma publicação em produção ou alteração de banco ativo foi feita.
