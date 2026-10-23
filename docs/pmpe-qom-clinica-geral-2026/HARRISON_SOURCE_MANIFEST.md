@@ -22,8 +22,8 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — checkpoint 074 |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — checkpoint 075 |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — checkpoint 076 |
-| VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PRÓXIMA |
-| VIII | Rheumatology and Immunology | 95 | 543 / 557 | PENDENTE |
+| VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PROCESSADA — checkpoint 077 |
+| VIII | Rheumatology and Immunology | 95 | 543 / 557 | PRÓXIMA |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PENDENTE |
 | **TOTAL** |  | **1.278** |  |  |
@@ -31,10 +31,10 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 ## Status acumulado do processamento do Harrison
 
 - Fonte total: **1.278/1.278 inventariadas**.
-- Seções I–VI processadas: **846/1.278 (66,2%)**.
-- Pendentes nas Seções VII–X: **432**.
-- Classificação acumulada: **671 aderentes médicas + 13 transversais + 162 BONUS = 846**.
-- Figuras catalogadas: II = 8; III = 52; IV = 15; V = 6; VI = 3.
+- Seções I–VII processadas: **964/1.278 (75,4%)**.
+- Pendentes nas Seções VIII–X: **314**.
+- Classificação acumulada: **749 aderentes médicas + 13 transversais + 202 BONUS = 964**.
+- Figuras catalogadas: II = 8; III = 52; IV = 15; V = 6; VI = 3; VII = 6 rótulos.
 - Nenhuma questão será descartada; fora da matriz principal significa BONUS.
 
 ## Segurança de produção
