@@ -4,53 +4,49 @@ Branch de continuidade: `content/pmpe-harrison-section-i-complete`
 
 ## Estado atual
 
-- Harrison corrigido: **1.279/1.279 questões triadas (100%)**.
-- Correção crítica já incorporada: Seção III possui **286 questões (`III-1`–`III-286`)**, não 285.
-- Classificação provisória: **915 EDITAL médico + 13 TRANSVERSAL + 351 BÔNUS = 1.279**.
+- Harrison corrigido: **1.281/1.281 questões triadas (100%)**.
+- Correções de inventário incorporadas:
+  - Seção III possui **286 (`III-1`–`III-286`)**, não 285.
+  - Seção VI possui **46 (`VI-1`–`VI-46`)**, não 44.
+- Classificação provisória corrigida: **917 EDITAL médico + 13 TRANSVERSAL + 351 BÔNUS = 1.281**.
 - Questões descartadas/perdidas: **0**.
-- Revisão científica/editorial: **708/1.279 (55,4%)**.
+- Revisão científica/editorial: **849/1.281 (66,3%)**.
 - Seção I: **156/156 revisada**.
 - Seção II: **95/95 revisada**.
 - Seção III: **286/286 revisada** — 168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD.
 - Seção IV: **171/171 revisada** — 129 KEEP + 31 MODERNIZE + 11 REBUILD.
-- Restantes no Harrison inteiro: **571**.
-- Próxima seção: **V — Respiratory System and Critical Care Illness (95)**.
+- Seção V: **95/95 revisada** — 62 KEEP + 22 MODERNIZE + 11 REBUILD.
+- Seção VI: **46/46 revisada** — 31 KEEP + 12 MODERNIZE + 3 REBUILD.
+- Restantes no Harrison inteiro: **432**.
+- Próxima seção: **VII — Gastrointestinal System**; inventário inicial = 118, mas o último ID deverá ser confirmado no PDF antes de fechar, pois III e VI revelaram subcontagens no inventário inicial.
 - Produção: **intocada**.
 
 ## Regra inviolável
 
 Todo material do usuário deve ser preservado e receber destino. Não omitir questões por falta de aderência ao edital. Destinos de triagem permanecem `EDITAL_CE`, `EDITAL_TRANSVERSAL` e `BONUS`. Na revisão, usar `KEEP`, `MODERNIZE`, `REPAIR`, `REBUILD` ou `HISTORICAL_BONUS`. Nenhum item vira `PREPARED/APPROVED` apenas por ter sido classificado ou revisado.
 
-## Bloqueios críticos consolidados mais recentes
+## Bloqueios críticos mais recentes
 
-### Seção III
-- `III-211/214/216/217`: atualizar testagem HIV, PrEP e ART.
-- `III-223`: atualizar PEP antirrábica.
-- `III-227`: Ebola possui terapias monoclonais aprovadas para Zaire ebolavirus; REBUILD.
-- `III-230`: meningite por coccidioides — fluconazol em dose alta como padrão inicial.
-- `III-253/254`: PJP — critérios atuais e corticoide adjuvante correto.
-- `III-256`: malária grave — IV artesunato confirmado.
-- `III-285`: neurocisticercose — reconstruir conforme número/localização/viabilidade + corticoide.
-- `III-286`: hidatidose hepática — manejo por estágio/tamanho/localização.
+### Seção V
+- `V-17`: SABA-only desatualizado; incorporar ICS-containing reliever/GINA.
+- `V-32`: DPOC com roflumilast/macrolídeo sem fenótipo suficiente; REBUILD.
+- `V-34`: LTOT sem hipoxemia crônica documentada; REBUILD.
+- `V-44`: pneumotórax espontâneo primário; atualizar estratégia conservadora/aspiração/dreno.
+- `V-65/66`: ARDS/NIV — reconstruir frente à evidência atual.
+- `V-77`: remover “severe sepsis”; usar Sepsis-3.
+- `V-78`: febre neutropênica — não usar vancomicina/antifúngico automaticamente.
+- `V-80`: morfina não é rotina em edema pulmonar.
+- `V-87`: pós-ROSC — temperature control 32–37,5°C, não 32–34°C obrigatório.
+- `V-94`: hiponatremia pós-HSA não pode ser rotulada automaticamente como CSW.
 
-### Seção IV — principais bloqueios
-- `IV-40`: REBUILD — taquicardia sinusal secundária/possível TEP.
-- `IV-41`: REBUILD — duração não satisfaz critério contemporâneo de POTS.
-- `IV-75`: REBUILD — HFpEF pré-SGLT2.
-- `IV-78`: REBUILD — HFrEF sem quatro pilares de GDMT.
-- `IV-82`: REBUILD — miocardite de células gigantes.
-- `IV-118`: REBUILD — pericardite aguda deve incorporar AAS/NSAID + colchicina.
-- `IV-132`: REBUILD — vasoespasmo coronariano com alternativas concorrentes.
-- `IV-134`: REBUILD — CK-MB como eixo diagnóstico histórico; usar hs-troponina.
-- `IV-141`: REBUILD — cirurgia precoce após DES/DAPT exige avaliação atual de timing e risco.
-- `IV-152`: REBUILD — D-dímero/TEP requer probabilidade pré-teste e algoritmos atuais.
-- `IV-154`: REBUILD — TEP alto risco pós-operatório requer estratégia de reperfusão individualizada.
-- `IV-107`: modernizar TR grave e papel de intervenção transcateter.
-- `IV-127/128`: chronic coronary disease/ACS com hs-troponina.
-- `IV-139`: mobilização precoce pós-IAM, não repouso rígido histórico.
-- `IV-145/146`: emergência hipertensiva e linguagem contemporânea sobre disparidades raciais.
-- `IV-155`: substituir “submassive” por estratificação moderna de risco intermediário.
-- `IV-170`: atualizar critérios de vasorreatividade em HAP.
+### Seção VI
+- `VI-11`: CKD progression precisa integrar SGLT2i/RAAS e terapia contemporânea.
+- `VI-14`: ESA/anemia CKD precisa seguir KDIGO 2026; evitar alvo fixo alto.
+- `VI-23`: “expanded donor criteria” é terminologia histórica; reconstruir com KDPI/crossmatch/risco atual.
+- `VI-6`: modernizar contrast-associated AKI/causalidade.
+- `VI-30`: ADPKD intracranial aneurysm conforme KDIGO 2025.
+- `VI-35/36`: AIN — eosinófilos não confirmam; papel de corticoide deve ser contextualizado.
+- `VI-41`: prevenção de cálculos — dieta/hidratação e thiazide conforme risco/evidência atual.
 
 ## Arquivos canônicos
 
@@ -61,12 +57,14 @@ Todo material do usuário deve ser preservado e receber destino. Não omitir que
 - `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART3.md`
 - `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART1.md`
 - `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART2.md`
+- `medical-075/HARRISON_SECTION_V_SCIENTIFIC_REVIEW.md`
+- `medical-076/HARRISON_SECTION_VI_SCIENTIFIC_REVIEW.md`
 - `HARRISON_SOURCE_MANIFEST.md`
 - `medical-071/HANDOFF.md`
 
 ## Próxima ação exata
 
-Revisar **Seção V — Disorders of the Respiratory System and Critical Care Illness (95 questões)** diretamente contra o PDF original e fontes atuais. Fechar soma exata da seção, atualizar manifesto/handoff e seguir para VI.
+Revisar **Seção VII — Disorders of the Gastrointestinal System**, conferindo o último ID diretamente no PDF antes de fechar o inventário. Atualizar manifesto/handoff e seguir para VIII.
 
 ## Segurança
 
