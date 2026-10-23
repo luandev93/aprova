@@ -19,8 +19,8 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — checkpoint 071 |
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — checkpoint 072 |
 | III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — checkpoint 073 |
-| IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PRÓXIMA |
-| V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PENDENTE |
+| IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — checkpoint 074 |
+| V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PRÓXIMA |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PENDENTE |
 | VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PENDENTE |
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PENDENTE |
@@ -33,13 +33,11 @@ A contagem usa o último identificador canônico de cada bloco de questões no P
 ## Status acumulado do processamento do Harrison
 
 - Fonte total: **1.278/1.278 inventariadas**.
-- Seção I: **156/156 preservadas e classificadas**.
-- Seção II: **95/95 preservadas e classificadas**.
-- Seção III: **285/285 preservadas e classificadas**.
-- Processadas: **536/1.278 (41,9%)**.
-- Pendentes nas Seções IV–X: **742**.
-- Classificação acumulada I–III: **432 aderentes médicas + 12 transversais + 92 BONUS = 536**.
-- Figuras: Seção II com 8 figuras diretamente vinculadas; Seção III com 52 rótulos distintos catalogados.
+- Seções I–IV processadas integralmente: **707 questões**.
+- Processadas: **707/1.278 (55,3%)**.
+- Pendentes nas Seções V–X: **571**.
+- Classificação acumulada I–IV: **571 aderentes médicas + 13 transversais + 123 BONUS = 707**.
+- Figuras catalogadas: Seção II = 8; Seção III = 52; Seção IV = 15 identificadores distintos.
 - Nenhuma questão será marcada como perdida/descartada; qualquer não aderente irá para BONUS.
 
 ## Segurança de produção
