@@ -17,8 +17,8 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | Seção | Título | Questões | Páginas impressas — questões/respostas | Estado na branch |
 |---|---|---:|---|---|
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — checkpoint 071 |
-| II | Oncology and Hematology | 95 | 91 / 107 | PRÓXIMA — fonte original disponível |
-| III | Infectious Diseases | 285 | 153 / 206 | PENDENTE |
+| II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — checkpoint 072 |
+| III | Infectious Diseases | 285 | 153 / 206 | PRÓXIMA |
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PENDENTE |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PENDENTE |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PENDENTE |
@@ -34,8 +34,10 @@ A contagem usa o último identificador canônico de cada bloco de questões no P
 
 - Fonte total: **1.278/1.278 inventariadas**.
 - Seção I: **156/156 preservadas e classificadas**.
-- Seções II–X: **0/1.122 classificadas nesta branch a partir do PDF original**.
-- Total já preservado/classificado no fluxo Harrison: **156/1.278 (12,2%)**.
+- Seção II: **95/95 preservadas e classificadas**.
+- Processadas: **251/1.278 (19,6%)**.
+- Pendentes nas Seções III–X: **1.027**.
+- Classificação acumulada I+II: **147 aderentes médicas + 12 transversais + 92 BONUS = 251**.
 - Nenhuma questão será marcada como perdida/descartada; qualquer não aderente irá para BONUS.
 
 ## Segurança de produção
