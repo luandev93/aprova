@@ -16,10 +16,10 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 - `III-286` recuperada: Seção III = **286**, não 285.
 - `VI-45` e `VI-46` recuperadas: Seção VI = **46**, não 44.
-- Seção VII confirmada diretamente no PDF como **118 questões (`VII-1`–`VII-118`)**.
-- Seção VIII confirmada diretamente no PDF como **95 questões (`VIII-1`–`VIII-95`)**; `VIII-95` é o último item antes de `ANSWERS`.
+- Seção VII confirmada diretamente no PDF: **118 (`VII-1`–`VII-118`)**.
+- Seção VIII confirmada diretamente no PDF: **95 (`VIII-1`–`VIII-95`)**.
+- Seção IX confirmada diretamente no PDF: **123 (`IX-1`–`IX-123`)**; `IX-123` é o último item antes de `ANSWERS`.
 - Total Harrison corrigido: **1.281 questões**.
-- Todos os itens recuperados foram preservados.
 
 ## Inventário verificado no PDF
 
@@ -33,9 +33,9 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | VI | Disorders of the Kidney and Urinary Tract | **46** | 457 / 463 | PROCESSADA — 076 | **CONCLUÍDA — 46/46** |
 | VII | Disorders of the Gastrointestinal System | **118** | 481 / 501 | PROCESSADA — 077 | **CONCLUÍDA — 118/118** |
 | VIII | Rheumatology and Immunology | **95** | 543 / 557 | PROCESSADA — 078 | **CONCLUÍDA — 95/95** |
-| IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | **PRÓXIMA** |
-| X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.281** |  | **100% TRIADO** | **1.062/1.281 (82,9%)** |
+| IX | Endocrinology and Metabolism | **123** | 593 / 610 | PROCESSADA — 079 | **CONCLUÍDA — 123/123** |
+| X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | **PRÓXIMA** |
+| **TOTAL** |  | **1.281** |  | **100% TRIADO** | **1.185/1.281 (92,5%)** |
 
 ## Status da triagem Harrison
 
@@ -47,36 +47,26 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **1.062/1.281 (82,9%)**.
-- Restantes: **219**.
+- Revisadas cientificamente: **1.185/1.281 (92,5%)**.
+- Restantes: **96**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
-- Seção III: **168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286/286**.
-- Seção IV: **129 KEEP + 31 MODERNIZE + 11 REBUILD = 171/171**.
-- Seção V: **62 KEEP + 22 MODERNIZE + 11 REBUILD = 95/95**.
-- Seção VI: **31 KEEP + 12 MODERNIZE + 3 REBUILD = 46/46**.
-- Seção VII: **72 KEEP + 32 MODERNIZE + 14 REBUILD = 118/118**.
-- Seção VIII: **64 KEEP + 24 MODERNIZE + 7 REBUILD = 95/95**.
+- Seção III: **168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286**.
+- Seção IV: **129 KEEP + 31 MODERNIZE + 11 REBUILD = 171**.
+- Seção V: **62 KEEP + 22 MODERNIZE + 11 REBUILD = 95**.
+- Seção VI: **31 KEEP + 12 MODERNIZE + 3 REBUILD = 46**.
+- Seção VII: **72 KEEP + 32 MODERNIZE + 14 REBUILD = 118**.
+- Seção VIII: **64 KEEP + 24 MODERNIZE + 7 REBUILD = 95**.
+- Seção IX: **81 KEEP + 33 MODERNIZE + 9 REBUILD = 123**.
 - Revisadas e descartadas: **0**.
 
-Artefatos principais:
-- `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`
-- `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`
-- `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`
-- `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART2.md`
-- `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART3.md`
-- `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART1.md`
-- `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART2.md`
-- `medical-075/HARRISON_SECTION_V_SCIENTIFIC_REVIEW.md`
-- `medical-076/HARRISON_SECTION_VI_SCIENTIFIC_REVIEW.md`
-- `medical-077/HARRISON_SECTION_VII_SCIENTIFIC_REVIEW.md`
-- `medical-078/HARRISON_SECTION_VIII_SCIENTIFIC_REVIEW.md`
+Artefatos principais incluem `medical-071` até `medical-079`, cada um com revisão científica da seção correspondente.
 
-Bloqueios novos da Seção VIII incluem `VIII-20`, `VIII-21`, `VIII-40`, `VIII-58`, `VIII-61`, `VIII-85` e `VIII-91`. Modernizações de alto impacto incluem lupus nephritis/SLE, APS, RA treat-to-target/JAK safety, GCA, Behçet, inflammatory myopathies, IgG4-RD, gout e fibromyalgia.
+Bloqueios novos da Seção IX incluem `IX-21`, `IX-38`, `IX-39`, `IX-65`, `IX-76`, `IX-77`, `IX-99`, `IX-100` e `IX-117`. Modernizações de alto impacto: ADA 2026 em diabetes, Endocrine Society 2025 em primary aldosteronism, manejo atual de pituitary/adrenal/thyroid disease, osteoporosis, reproductive endocrinology e metabolic disease.
 
 ## Próxima faixa
 
-**Seção IX — Endocrinology and Metabolism (inventário inicial 123). Confirmar o último ID diretamente no PDF antes de fechar.**
+**Seção X — Neurologic Disorders (inventário inicial 96). Confirmar o último ID diretamente no PDF e fechar a revisão das 10 seções.**
 
 ## Segurança de produção
 
