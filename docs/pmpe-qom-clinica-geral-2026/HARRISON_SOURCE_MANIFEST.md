@@ -12,54 +12,58 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 6. Gabaritos e comentários do livro são preservados como fonte, mas aprovação final depende de revisão científica/atualização posterior.
 7. Cada seção gera checkpoint e commit com contagem recebida, processada, EDITAL, TRANSVERSAL, BONUS, figuras pendentes e total acumulado.
 
+## Correção de inventário em 23/10/2026
+
+A revisão direta do PDF original identificou **`III-286`**, que havia ficado fora do inventário inicial. A Seção III contém **286**, não 285 questões. Assim, o Harrison contém **1.279 questões** no escopo, não 1.278. O item recuperado foi preservado e classificado como `EDITAL_CE`.
+
 ## Inventário verificado no PDF
 
 | Seção | Título | Questões | Páginas impressas — questões/respostas | Triagem | Revisão científica |
 |---|---|---:|---|---|---|
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — 071 | **CONCLUÍDA — revisão 081** |
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | **CONCLUÍDA — revisão 082** |
-| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | **200/285 revisadas — III-1 a III-200** |
-| IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | PENDENTE |
+| III | Infectious Diseases | **286** | 153 / 206 | PROCESSADA — 073 | **CONCLUÍDA — 286/286** |
+| IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | **PRÓXIMA** |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | PENDENTE |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | PENDENTE |
 | VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PROCESSADA — 077 | PENDENTE |
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — 078 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **451/1.278 (35,3%)** |
+| **TOTAL** |  | **1.279** |  | **100% TRIADO** | **537/1.279 (42,0%)** |
 
 ## Status da triagem Harrison
 
-- Fonte total: **1.278/1.278 inventariadas**.
-- Seções I–X triadas integralmente: **1.278/1.278 (100%)**.
-- Classificação: **914 aderentes médicas + 13 transversais + 351 BONUS = 1.278**.
+- Fonte total corrigida: **1.279/1.279 inventariadas**.
+- Seções I–X triadas integralmente: **1.279/1.279 (100%)**.
+- Classificação corrigida: **915 aderentes médicas + 13 transversais + 351 BONUS = 1.279**.
 - Questões descartadas/perdidas: **0**.
-- Figuras/rótulos catalogados no bloco de questões: II = 8; III = 52; IV = 15; V = 6; VI = 3; VII = 6; VIII = 6; IX = 4; X = 0 rótulos explícitos encontrados. A Seção I possui controle próprio e entra na auditoria visual final.
+- Figuras/rótulos catalogados: II = 8; III = **53 esperados após inclusão de FIGURE III-286**; IV = 15; V = 6; VI = 3; VII = 6; VIII = 6; IX = 4; X = 0 rótulos explícitos encontrados. A Seção I possui controle próprio e entra na auditoria visual final.
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **451/1.278 (35,3%)**.
-- Restantes: **827**.
+- Revisadas cientificamente: **537/1.279 (42,0%)**.
+- Restantes: **742**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
-- Seção III parcial `III-1`–`III-100`: **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
-- Seção III parcial `III-101`–`III-200`: **66 KEEP + 27 MODERNIZE + 7 REBUILD = 100**.
-- Seção III acumulada: **128 KEEP + 56 MODERNIZE + 16 REBUILD = 200/285**.
-- Seção III restante: **85 questões (`III-201`–`III-285`)**.
+- Seção III `III-1`–`III-100`: **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
+- Seção III `III-101`–`III-200`: **66 KEEP + 27 MODERNIZE + 7 REBUILD = 100**.
+- Seção III `III-201`–`III-286`: **40 KEEP + 29 MODERNIZE + 3 REPAIR + 14 REBUILD = 86**.
+- **Seção III total: 168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286/286**.
 - Revisadas e descartadas: **0**.
-- Artefatos: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`, `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`, `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md` e `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART2.md`.
-- Bloqueios novos do segundo lote incluem `III-104` (gonorreia na gestação), `III-120` (mastite/leite rosado), `III-126` (*S. maltophilia*), `III-143` (cat-scratch), `III-167/169` (sífilis ocular/CSF) e `III-181` (uretrite não gonocócica / *M. genitalium*).
-- Próxima faixa: **III-201 a III-285**.
 
-## Fase obrigatória — revisão consolidada
+Artefatos principais:
+- `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`
+- `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`
+- `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`
+- `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART2.md`
+- `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART3.md`
 
-1. revisar cientificamente as questões e gabaritos frente a fontes atuais;
-2. corrigir itens desatualizados, ambíguos, com alternativas múltiplas ou tradução defeituosa;
-3. modernizar diretrizes, doses, rastreamentos, farmacoterapia e critérios diagnósticos;
-4. revisar todas as dependências de figuras e reconstruir itens quando a imagem não puder ser usada;
-5. deduplicar contra o banco já existente do APROVA;
-6. transformar o material em questões próprias/importáveis, preservando rastreabilidade ao ID fonte;
-7. só então promover itens de `CLASSIFIED` para `PREPARED`/`APPROVED` e realizar canário/smoke test antes de qualquer produção.
+Bloqueios críticos recentes incluem HIV/PrEP e algoritmos de testagem (`III-211`, `III-214`, `III-216`, `III-217`), PEP antirrábica (`III-223`), Ebola com terapias monoclonais atuais (`III-227`), meningite por coccidioides (`III-230`), candidemia/oftalmo (`III-241`), PJP (`III-253/254`), malária (`III-256/257/258`), tripanossomíase (`III-264`), neurocisticercose (`III-285`) e hidatidose hepática (`III-286`).
+
+## Próxima fase
+
+**Seção IV — Disorders of the Cardiovascular System (171 questões).** Revisar diretamente contra o PDF original e fontes atuais, mantendo soma exata 171, atualizar manifesto/handoff e seguir para V.
 
 ## Segurança de produção
 
