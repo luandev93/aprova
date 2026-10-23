@@ -20,26 +20,23 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — checkpoint 072 |
 | III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — checkpoint 073 |
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — checkpoint 074 |
-| V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PRÓXIMA |
-| VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PENDENTE |
+| V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — checkpoint 075 |
+| VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PRÓXIMA |
 | VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PENDENTE |
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PENDENTE |
 | **TOTAL** |  | **1.278** |  |  |
 
-A contagem usa o último identificador canônico de cada bloco de questões no PDF (I-156, II-95, III-285, IV-171, V-95, VI-44, VII-118, VIII-95, IX-123, X-96), não estimativa por número de páginas.
-
 ## Status acumulado do processamento do Harrison
 
 - Fonte total: **1.278/1.278 inventariadas**.
-- Seções I–IV processadas integralmente: **707 questões**.
-- Processadas: **707/1.278 (55,3%)**.
-- Pendentes nas Seções V–X: **571**.
-- Classificação acumulada I–IV: **571 aderentes médicas + 13 transversais + 123 BONUS = 707**.
-- Figuras catalogadas: Seção II = 8; Seção III = 52; Seção IV = 15 identificadores distintos.
-- Nenhuma questão será marcada como perdida/descartada; qualquer não aderente irá para BONUS.
+- Seções I–V processadas: **802/1.278 (62,8%)**.
+- Pendentes nas Seções VI–X: **476**.
+- Classificação acumulada: **631 aderentes médicas + 13 transversais + 158 BONUS = 802**.
+- Figuras catalogadas: II = 8; III = 52; IV = 15; V = 6 rótulos distintos.
+- Nenhuma questão será descartada; fora da matriz principal significa BONUS.
 
 ## Segurança de produção
 
-Este fluxo é editorial/staging. Não publicar nem importar no banco de produção até revisão final, deduplicação, validação de figuras, auditoria científica e smoke test do artefato de importação.
+Fluxo editorial/staging. Não publicar nem importar no banco de produção até revisão final, deduplicação, validação de figuras, auditoria científica e smoke test.
