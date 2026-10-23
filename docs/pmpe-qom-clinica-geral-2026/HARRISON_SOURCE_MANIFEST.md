@@ -17,8 +17,8 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | Seção | Título | Questões | Páginas impressas — questões/respostas | Triagem | Revisão científica |
 |---|---|---:|---|---|---|
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — 071 | **CONCLUÍDA — revisão 081** |
-| II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | PRÓXIMA |
-| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | PENDENTE |
+| II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | **CONCLUÍDA — revisão 082** |
+| III | Infectious Diseases | 285 | 153 / 206 | PROCESSADA — 073 | PRÓXIMA |
 | IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | PENDENTE |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | PENDENTE |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | PENDENTE |
@@ -26,7 +26,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — 078 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **156/1.278 (12,2%)** |
+| **TOTAL** |  | **1.278** |  | **100% TRIADO** | **251/1.278 (19,6%)** |
 
 ## Status da triagem Harrison
 
@@ -38,13 +38,14 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **156/1.278 (12,2%)**.
-- Restantes: **1.122**.
+- Revisadas cientificamente: **251/1.278 (19,6%)**.
+- Restantes: **1.027**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
-- Seção I descartada: **0**.
-- Artefato detalhado: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md`.
-- Achados críticos já bloqueados para correção antes de APPROVED: gabarito I-58 (UMN), pseudohiponatremia I-124, conversão de opioides I-18, hipernatremia I-125, etilenoglicol I-130, coagulação pré-operatória I-151 e esplenectomia de estadiamento em Hodgkin I-153.
-- Próxima: **Seção II — Oncology and Hematology (95)**.
+- Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
+- Revisadas e descartadas: **0**.
+- Artefatos: `medical-071/HARRISON_SECTION_I_SCIENTIFIC_REVIEW.md` e `medical-072/HARRISON_SECTION_II_SCIENTIFIC_REVIEW.md`.
+- Achados críticos bloqueados para correção antes de APPROVED incluem: I-58, I-124, I-18, I-125, I-130, I-151, I-153; II-18 (TLS), II-25 (KRAS), II-43 (RCC), II-61 (síndrome torácica aguda), II-70/71 (PV), II-86 (HIT), II-88 (TTP) e II-90 (trombofilia).
+- Próxima: **Seção III — Infectious Diseases (285)**.
 
 ## Fase obrigatória — revisão consolidada
 
@@ -58,4 +59,4 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 ## Segurança de produção
 
-Fluxo editorial/staging. Nenhuma publicação, alteração de banco ativo ou modificação de usuários foi executada durante a triagem ou este primeiro passe de revisão.
+Fluxo editorial/staging. Nenhuma publicação, alteração de banco ativo ou modificação de usuários foi executada durante a triagem ou revisão até este checkpoint.
