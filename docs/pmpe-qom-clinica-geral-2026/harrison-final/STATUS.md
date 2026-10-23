@@ -10,23 +10,24 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - Perdidas/descartadas: 0.
 
 ## Remediação executada
-- Batch 001 — REPAIR: **20/20** — `BATCH_001_REPAIR.json`.
-- Batch 002 — REBUILD I: **16/16** — `BATCH_002_REBUILD_SECTION_I.json`.
-- Batch 003 — REBUILD II: **23/23** — `BATCH_003_REBUILD_SECTION_II.json`.
-- Batch 004 — REBUILD III: **30/30** — `BATCH_004_REBUILD_SECTION_III.json`.
-- Batch 005 — REBUILD IV: **11/11** — `BATCH_005_REBUILD_SECTION_IV.json`.
+- Batch 001 — REPAIR: **20/20**.
+- Batch 002 — REBUILD I: **16/16**.
+- Batch 003 — REBUILD II: **23/23**.
+- Batch 004 — REBUILD III: **30/30**.
+- Batch 005 — REBUILD IV: **11/11**.
+- Batch 006 — REBUILD V: **11/11** — `BATCH_006_REBUILD_SECTION_V.json`.
 
 ## Progresso da intervenção
 - Intervenções obrigatórias: **478**.
-- Concluídas: **100/478 (20,9%)**.
+- Concluídas: **111/478 (23,2%)**.
 - REPAIR: **20/20 concluídos**.
-- REBUILD: **80/135 concluídos**; **55 restantes**.
+- REBUILD: **91/135 concluídos**; **44 restantes**.
 - MODERNIZE: **0/343 concluídos**.
 - KEEP aguardando adaptação/copyedit: 782.
 - HISTORICAL_BONUS: 1.
 
 ## Próximo lote
-**Batch 006 — REBUILD Seção V: 11 itens.**
+**Batch 007 — REBUILD Seção VI: 3 itens.**
 
 ## Gates antes de produção
 Fechar REBUILD/MODERNIZE, adaptar KEEP/HISTORICAL_BONUS, auditar figuras, deduplicar contra banco ativo, gerar artefato do importador, validar em staging e somente então canário/smoke/produção.
