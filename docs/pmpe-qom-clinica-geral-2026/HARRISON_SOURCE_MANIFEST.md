@@ -14,7 +14,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 ## Correção de inventário em 23/10/2026
 
-A revisão direta do PDF original identificou **`III-286`**, que havia ficado fora do inventário inicial. A Seção III contém **286**, não 285 questões. Assim, o Harrison contém **1.279 questões** no escopo, não 1.278. O item recuperado foi preservado e classificado como `EDITAL_CE`.
+A revisão direta do PDF original identificou `III-286`, que havia ficado fora do inventário inicial. A Seção III contém **286**, não 285 questões. Assim, o Harrison contém **1.279 questões** no escopo, não 1.278. O item recuperado foi preservado e classificado como `EDITAL_CE`.
 
 ## Inventário verificado no PDF
 
@@ -23,14 +23,14 @@ A revisão direta do PDF original identificou **`III-286`**, que havia ficado fo
 | I | Cardinal Manifestations of Disease | 156 | 1 / 30 | PROCESSADA — 071 | **CONCLUÍDA — revisão 081** |
 | II | Oncology and Hematology | 95 | 91 / 107 | PROCESSADA — 072 | **CONCLUÍDA — revisão 082** |
 | III | Infectious Diseases | **286** | 153 / 206 | PROCESSADA — 073 | **CONCLUÍDA — 286/286** |
-| IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | **PRÓXIMA** |
+| IV | Disorders of the Cardiovascular System | 171 | 327 / 357 | PROCESSADA — 074 | **100/171 revisadas — IV-1 a IV-100** |
 | V | Disorders of the Respiratory System and Critical Care Illness | 95 | 407 / 425 | PROCESSADA — 075 | PENDENTE |
 | VI | Disorders of the Kidney and Urinary Tract | 44 | 457 / 463 | PROCESSADA — 076 | PENDENTE |
 | VII | Disorders of the Gastrointestinal System | 118 | 481 / 501 | PROCESSADA — 077 | PENDENTE |
 | VIII | Rheumatology and Immunology | 95 | 543 / 557 | PROCESSADA — 078 | PENDENTE |
 | IX | Endocrinology and Metabolism | 123 | 593 / 610 | PROCESSADA — 079 | PENDENTE |
 | X | Neurologic Disorders | 96 | 667 / 681 | PROCESSADA — 080 | PENDENTE |
-| **TOTAL** |  | **1.279** |  | **100% TRIADO** | **537/1.279 (42,0%)** |
+| **TOTAL** |  | **1.279** |  | **100% TRIADO** | **637/1.279 (49,8%)** |
 
 ## Status da triagem Harrison
 
@@ -38,18 +38,17 @@ A revisão direta do PDF original identificou **`III-286`**, que havia ficado fo
 - Seções I–X triadas integralmente: **1.279/1.279 (100%)**.
 - Classificação corrigida: **915 aderentes médicas + 13 transversais + 351 BONUS = 1.279**.
 - Questões descartadas/perdidas: **0**.
-- Figuras/rótulos catalogados: II = 8; III = **53 esperados após inclusão de FIGURE III-286**; IV = 15; V = 6; VI = 3; VII = 6; VIII = 6; IX = 4; X = 0 rótulos explícitos encontrados. A Seção I possui controle próprio e entra na auditoria visual final.
+- Figuras/rótulos catalogados: II = 8; III = 53 esperados após inclusão de `FIGURE III-286`; IV = 15; V = 6; VI = 3; VII = 6; VIII = 6; IX = 4; X = 0 rótulos explícitos encontrados. A Seção I possui controle próprio e entra na auditoria visual final.
 
 ## Status da revisão científica/editorial
 
-- Revisadas cientificamente: **537/1.279 (42,0%)**.
-- Restantes: **742**.
+- Revisadas cientificamente: **637/1.279 (49,8%)**.
+- Restantes: **642**.
 - Seção I: **76 KEEP + 46 MODERNIZE + 17 REPAIR + 16 REBUILD + 1 HISTORICAL_BONUS = 156**.
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
-- Seção III `III-1`–`III-100`: **62 KEEP + 29 MODERNIZE + 9 REBUILD = 100**.
-- Seção III `III-101`–`III-200`: **66 KEEP + 27 MODERNIZE + 7 REBUILD = 100**.
-- Seção III `III-201`–`III-286`: **40 KEEP + 29 MODERNIZE + 3 REPAIR + 14 REBUILD = 86**.
-- **Seção III total: 168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286/286**.
+- Seção III: **168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286/286**.
+- Seção IV parcial `IV-1`–`IV-100`: **79 KEEP + 16 MODERNIZE + 5 REBUILD = 100**.
+- Seção IV restante: **71 (`IV-101`–`IV-171`)**.
 - Revisadas e descartadas: **0**.
 
 Artefatos principais:
@@ -58,12 +57,13 @@ Artefatos principais:
 - `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART1.md`
 - `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART2.md`
 - `medical-073/HARRISON_SECTION_III_SCIENTIFIC_REVIEW_PART3.md`
+- `medical-074/HARRISON_SECTION_IV_SCIENTIFIC_REVIEW_PART1.md`
 
-Bloqueios críticos recentes incluem HIV/PrEP e algoritmos de testagem (`III-211`, `III-214`, `III-216`, `III-217`), PEP antirrábica (`III-223`), Ebola com terapias monoclonais atuais (`III-227`), meningite por coccidioides (`III-230`), candidemia/oftalmo (`III-241`), PJP (`III-253/254`), malária (`III-256/257/258`), tripanossomíase (`III-264`), neurocisticercose (`III-285`) e hidatidose hepática (`III-286`).
+Bloqueios novos da Seção IV incluem `IV-40` (taquicardia sinusal/TEP), `IV-41` (POTS sem duração diagnóstica), `IV-75` (HFpEF pré-SGLT2), `IV-78` (HFrEF sem quatro pilares) e `IV-82` (miocardite de células gigantes). Itens `IV-18`, `IV-36/37`, `IV-48/49`, `IV-80`, `IV-89` e `IV-92` exigem modernização de diretriz.
 
-## Próxima fase
+## Próxima faixa
 
-**Seção IV — Disorders of the Cardiovascular System (171 questões).** Revisar diretamente contra o PDF original e fontes atuais, mantendo soma exata 171, atualizar manifesto/handoff e seguir para V.
+**`IV-101`–`IV-171` (71 questões)**. Fechar a Seção IV, atualizar manifesto/handoff e seguir para V.
 
 ## Segurança de produção
 
