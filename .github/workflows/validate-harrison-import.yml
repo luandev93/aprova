@@ -116,8 +116,8 @@ jobs:
         run: |
           set -euo pipefail
           batch='../../docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_034_KEEP_SECTION_X_PART1.json'
-          course_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "INSERT INTO courses(title, slug, description, is_published) VALUES ('Harrison importer CI', 'harrison-importer-ci', 'Disposable CI course', false) RETURNING id")"
-          subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "INSERT INTO subjects(course_id, title, position) VALUES ('$course_id', 'Harrison CI', 1) RETURNING id")"
+          course_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO courses(title, slug, description, is_published) VALUES ('Harrison importer CI', 'harrison-importer-ci', 'Disposable CI course', false) RETURNING id")"
+          subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO subjects(course_id, title, position) VALUES ('$course_id', 'Harrison CI', 1) RETURNING id")"
 
           "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" > "$RUNNER_TEMP/import-first.json"
           "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" > "$RUNNER_TEMP/import-second.json"
