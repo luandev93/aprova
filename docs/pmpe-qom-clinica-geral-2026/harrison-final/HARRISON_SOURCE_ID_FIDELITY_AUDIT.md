@@ -90,7 +90,7 @@ Não se deve excluir uma questão somente por ela parecer duplicada. A política
 
 ## 8. Próximos passos
 
-1. Confirmar o CI mais recente após a correção de I-134 e a regeneração do índice, incluindo contagens e invariantes do importador em PostgreSQL efêmero.
+1. CI atual concluído com sucesso em [40129159009](https://github.com/luandev93/aprova/actions/runs/40129159009) após a correção de I-134 e regeneração do índice; contagens e invariantes do importador em PostgreSQL efêmero passaram.
 2. Adjudicar III-24/III-150 e revisar os candidatos médios; I-134/VII-28 precisa de decisão documentada quanto à redundância residual após correção.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
