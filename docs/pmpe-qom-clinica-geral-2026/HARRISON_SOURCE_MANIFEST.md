@@ -50,8 +50,8 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 - Revisadas cientificamente: **1.281/1.281 (100%)**.
 - Restantes: **0**.
-- KEEP: **782**.
-- MODERNIZE: **343**.
+- KEEP: **682**.
+- MODERNIZE: **443**.
 - REPAIR: **20**.
 - REBUILD: **135**.
 - HISTORICAL_BONUS: **1**.
@@ -63,12 +63,12 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 - Seção II: **38 KEEP + 34 MODERNIZE + 23 REBUILD = 95**.
 - Seção III: **168 KEEP + 85 MODERNIZE + 3 REPAIR + 30 REBUILD = 286**.
 - Seção IV: **129 KEEP + 31 MODERNIZE + 11 REBUILD = 171**.
-- Seção V: **62 KEEP + 22 MODERNIZE + 11 REBUILD = 95**.
-- Seção VI: **31 KEEP + 12 MODERNIZE + 3 REBUILD = 46**.
-- Seção VII: **72 KEEP + 32 MODERNIZE + 14 REBUILD = 118**.
-- Seção VIII: **64 KEEP + 24 MODERNIZE + 7 REBUILD = 95**.
-- Seção IX: **81 KEEP + 33 MODERNIZE + 9 REBUILD = 123**.
-- Seção X: **61 KEEP + 24 MODERNIZE + 11 REBUILD = 96**.
+- Seção V: **54 KEEP + 30 MODERNIZE + 11 REBUILD = 95**.
+- Seção VI: **29 KEEP + 14 MODERNIZE + 3 REBUILD = 46**.
+- Seção VII: **53 KEEP + 51 MODERNIZE + 14 REBUILD = 118**.
+- Seção VIII: **38 KEEP + 50 MODERNIZE + 7 REBUILD = 95**.
+- Seção IX: **41 KEEP + 73 MODERNIZE + 9 REBUILD = 123**.
+- Seção X: **56 KEEP + 29 MODERNIZE + 11 REBUILD = 96**.
 
 ## Artefatos principais
 
@@ -91,7 +91,7 @@ Fonte canônica: `Harrison's Principles of Internal Medicine – Self-Assessment
 
 A revisão científica das dez seções está concluída, mas o banco **ainda não deve ser publicado**. Próxima fase:
 
-1. aplicar as correções dos 343 `MODERNIZE`, 20 `REPAIR` e 135 `REBUILD`;
+1. aplicar as correções dos 443 `MODERNIZE`, 20 `REPAIR` e 135 `REBUILD`;
 2. transformar os conceitos em questões próprias do APROVA, sem reprodução extensa do texto protegido;
 3. auditar todas as figuras e reconstruir itens dependentes de imagem quando necessário;
 4. deduplicar contra o banco existente do APROVA;
