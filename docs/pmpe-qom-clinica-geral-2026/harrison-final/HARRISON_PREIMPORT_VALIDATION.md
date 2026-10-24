@@ -28,6 +28,12 @@ Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, q
 
 **Ação antes de qualquer importação:** definir e testar um adaptador/importer explícito para o modelo de lote, mapear módulo/curso, disciplina e tópico, preservar proveniência Harrison e status editorial em campos compatíveis, e executar integração apenas em staging. Não houve acesso de escrita ao banco nem publicação.
 
+## Progresso após a validação estrutural
+
+Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`. A revisão do código confirmou que o endpoint administrativo comum não preserva todos os metadados editoriais e a coluna `is_active` tem default `true`; por isso, nenhuma importação deve usar esse endpoint. Ainda não existe importador dedicado executado/testado em staging.
+
+A triagem semântica avançou: o pré-filtro por tópico completo encontrou 28 grupos repetidos (57 itens; 30 pares possíveis), e uma varredura lexical parcial analisou 482/1.281 questões, destacando quatro pares de prioridade alta para decisão humana: `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38`. Relatório: `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Isso **não** fecha a deduplicação semântica integral nem a comparação com o banco publicado.
+
 ## Resultado
 
 - Validação estrutural dos lotes: **APROVADA**.
