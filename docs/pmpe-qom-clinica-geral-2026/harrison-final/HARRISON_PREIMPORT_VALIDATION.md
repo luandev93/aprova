@@ -34,6 +34,12 @@ Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_I
 
 A triagem semântica avançou: o pré-filtro por tópico completo encontrou 28 grupos repetidos (57 itens; 30 pares possíveis), e uma varredura lexical parcial analisou 482/1.281 questões, destacando quatro pares de prioridade alta para decisão humana: `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38`. Relatório: `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Isso **não** fecha a deduplicação semântica integral nem a comparação com o banco publicado.
 
+## Implementação inicial de importação segura (não executada)
+
+Após a inspeção do contrato, foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import` (dry-run por padrão, guardas de staging, transação/idempotência e proveniência) e testes unitários de validação. O desenho inclui `PREPARED_QA` como estado editorial explícito, `review_status=PENDENTE`, `is_active=false` e dificuldade nula para não inventar metadados.
+
+Esses arquivos **ainda não foram compilados, testados nem aplicados a um banco**. A validação estrutural dos lotes é independente e não representa validação do importador. Não houve conexão de escrita em staging ou produção.
+
 ## Resultado
 
 - Validação estrutural dos lotes: **APROVADA**.
