@@ -1,119 +1,107 @@
-# Harrison 20e — auditoria de candidatos a quase-duplicata
+# Harrison 20e — auditoria integral de candidatos a quase-duplicata
 
-Branch: `content/pmpe-harrison-section-i-complete`  
-Data do relatório: 2026-10-24  
-Estado: `FULL_CORPUS_PREFILTER_COMPLETE / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPORT_PENDING`
+Branch: content/pmpe-harrison-section-i-complete  
+Data da execução: 24/10/2026  
+Estado: FULL_CORPUS_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPORT_PENDING
 
-## 1. Resultado integral do repositório
+## 1. Resultado da execução oficial do CI
 
-> **Nota de controle de versão (24/10/2026):** a lista e os scores abaixo foram gerados antes da auditoria de fidelidade de `source_id`. Na revisão `4356c73da1e81793e71a58865232439dd7c340e2`, 16 itens de 10 lotes foram re-alinhados ao objetivo de origem. Assim, **os pares e métricas do snapshot anterior estão supersedidos** até a nova execução integral do CI. Consulte `HARRISON_SOURCE_ID_FIDELITY_AUDIT.md`. Não use esta tabela para remover ou excluir itens.
+O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40128408157 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
 
-
-A execução do script `scripts/harrison_semantic_audit.py` terminou com sucesso no CI para os lotes Harrison ativos.
-
-| Verificação | Resultado |
+| Métrica | Resultado |
 |---|---:|
-| Arquivos de lote ativos carregados | **57** |
-| Questões analisadas | **1.281/1.281** |
-| IDs únicos e sincronizados com o índice | **1.281** |
-| Grupos com enunciado normalizado exatamente igual | **0** |
-| Grupos com enunciado + alternativas exatamente iguais | **0** |
-| Grupos com enunciado + alternativas + explicação exatamente iguais | **0** |
-| Grupos com tópico normalizado repetido | **28** |
-| Questões em grupos de tópico repetido | **57** |
-| Pares possíveis entre itens de mesmo tópico | **30** |
-| Pares candidatos por similaridade lexical | **1.631** |
+| Arquivos de lote ativos | 57 |
+| Questões analisadas | 1.281 |
+| Grupos com enunciado normalizado exatamente igual | 0 |
+| Grupos com enunciado + alternativas exatamente iguais | 0 |
+| Grupos com texto completo exatamente igual | 0 |
+| Grupos de tópicos normalizados repetidos | 21 |
+| Questões dentro dos grupos de tópico repetido | 42 |
+| Pares possíveis dentro desses grupos | 21 |
+| Pares gerados pela triagem lexical | 1.599 |
 
-**Interpretação:** a deduplicação textual exata está concluída para os 1.281 itens do repositório. A geração integral de candidatos semânticos também está concluída, mas os 1.631 pares não são duplicatas confirmadas. A adjudicação editorial é uma etapa separada. Ainda falta comparar o corpus com uma exportação somente-leitura de todo o banco publicado.
+Esses 1.599 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.599 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
 
-O JSON completo e reproduzível foi produzido como artefato `harrison-semantic-audit` do workflow [Harrison importer safety validation](https://github.com/luandev93/aprova/actions). O artefato temporário de CI não substitui o script versionado nem uma exportação do banco de produção.
+## 2. Adjudicação editorial inicial dos candidatos mais relevantes
 
-## 2. Como interpretar os scores
+Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação e competência clínica nos lotes atuais. Trata-se de triagem editorial inicial; não substitui a revisão médica final.
 
-A ferramenta normaliza caixa, acentos, pontuação e espaços; calcula cosseno TF-IDF sobre enunciados e Jaccard de tokens para enunciados e para o texto composto (enunciado + alternativas + explicação). Ela também gera grupos de textos normalizados exatamente iguais e identifica tópicos repetidos.
+### Prioridade alta — bloquear importação conjunta até decisão
 
-Um par entra na fila se atingir pelo menos um limiar amplo: cosseno do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto completo ≥ 0,18 ou tópico normalizado igual. O score combinado ordena a fila; **não é probabilidade de duplicação**. Questões com formulações-padrão, mas conceitos diferentes, aparecem na lista.
-
-A ferramenta não exclui, mescla, aprova, altera gabaritos ou publica questões. Cada par deve ser avaliado quanto ao cenário, à decisão clínica cobrada, ao gabarito, aos distratores e à explicação.
-
-## 3. Pares de prioridade alta para adjudicação
-
-Após comparação do enunciado, das cinco alternativas e da explicação nos pares listados abaixo, a avaliação editorial inicial é que há sobreposição substancial. Até decisão final, evitar importar cada dupla como se fossem conteúdos independentes.
-
-| IDs | Similaridade (cosseno / Jaccard do enunciado / Jaccard do texto completo) | Evidência e encaminhamento inicial |
+| Par | Evidência no conteúdo atual | Decisão provisória |
 |---|---|---|
-| `I-31` × `V-95` | **0,7746 / 0,6154 / 0,4444** | Dois cenários de cefaleia thunderclap em paciente neurologicamente íntegro, 3 vs. 4 horas; ambos perguntam o exame inicial, têm TC sem contraste como gabarito e explicações/distratores quase equivalentes. **Suspeita muito forte de quase-duplicata.** |
-| `III-244` × `III-239` | **0,6384 / 0,4000 / 0,3953** | Ambos perguntam a opção antifúngica inicial para aspergilose invasiva; voriconazol é o gabarito em ambos e as alternativas incorretas são praticamente as mesmas. A segunda acrescenta contexto de paciente de alto risco e verificação de interações. **Suspeita forte; decidir se o acréscimo clínico é material ou insuficiente.** |
-| `III-125` × `VII-18` | **0,5027 / 0,5000 / 0,3692** | Ambos cobram teste de cura para *H. pylori*: pelo menos quatro semanas após antibióticos e retirada de PPI por cerca de duas semanas quando possível. **Suspeita forte de quase-duplicata.** |
-| `III-124` × `VII-17` | **0,4797 / 0,3077 / 0,3469** | Ambos perguntam o regime empírico preferido para *H. pylori* quando suscetibilidade é desconhecida; terapia quádrupla otimizada com bismuto por 14 dias é a resposta correta em ambos. **Suspeita forte de quase-duplicata.** |
-| `I-89` × `III-107` | **0,4427 / 0,3000 / 0,2500** | Epiglotite aguda do adulto com sialorreia/voz abafada e estridor; em ambos, a prioridade é proteger a via aérea em ambiente controlado, com equipe experiente e antimicrobiano apropriado. **Suspeita forte de quase-duplicata.** |
-| `X-29` × `I-73` | **0,3182 / 0,2000 / 0,2958** | Ambos tratam de terapia antiamiloide em Alzheimer inicial/MCI com biomarcadores, seleção rigorosa e monitorização de ARIA por RM; gabaritos, distratores e explicações são muito próximos. **Suspeita forte de quase-duplicata.** |
-| `I-35` × `I-38` | **0,3865 / 0,1579 / 0,2267** | Lombalgia aguda/mecânica sem sinais de alarme; ambos recomendam AINE se seguro, atividade e medidas conservadoras, e rejeitam imagem precoce/repouso absoluto. **Sobreposição clínica forte; decidir se o segundo item acrescenta avaliação de competência suficiente.** |
-| `III-8` × `III-136` | **0,3949 / 0,2917 / 0,2222** | Cirrose/doença hepática, sepse e lesões cutâneas bolhosas após exposição marinha ou ostras cruas; ambos pedem o agente e têm *Vibrio vulnificus* como resposta. **Suspeita forte de quase-duplicata.** |
-| `II-16` × `X-52` | **0,0000 / 0,0000 / 0,2759** | Títulos diferentes, mas ambos pedem abordagem inicial da compressão medular metastática e compartilham RM urgente, dexametasona e avaliação para cirurgia/radioterapia como elementos de resposta. A similaridade lexical é baixa, mas o objetivo clínico e o plano de resposta convergem. **Candidato semântico importante para decisão humana.** |
-| `I-84` × `X-51` | **0,1315 / 0,0588 / 0,1970** | Ambos cobram corticoide oral iniciado nas primeiras 72 horas para paralisia de Bell e proteção ocular; um pergunta tratamento na apresentação de 24 horas, outro pergunta qual terapia melhora recuperação quando iniciada cedo. **Possível repetição do mesmo objetivo; confirmar se existe distinção de aprendizagem relevante.** |
-| `VI-6` × `X-4` | **0,1765 / 0,1579 / 0,2063** | Ambos cobram a terminologia `contrast-associated AKI` quando a causalidade do contraste não pode ser comprovada. `VI-6` também inclui avaliação individual de risco, hidratação e indicação; `X-4` é mais diretamente terminológico. **Sobreposição substancial; decidir se o elemento preventivo justifica manter ambos.** |
+| I-134 × VII-28 | Ambos descrevem uma pústula na perna que evolui para úlcera dolorosa/necrosada com borda violácea e perguntam o diagnóstico; em ambos a resposta é pioderma gangrenoso. VII-28 acrescenta colite ulcerativa, mas mantém praticamente o mesmo alvo diagnóstico. | Quase-duplicata provável. Bloquear a importação conjunta até decidir se um item deve focar explicitamente associação com doença inflamatória intestinal ou se a duplicação de objetivo é intencional. |
+| III-24 × III-150 | Dois cenários muito parecidos de abscesso pulmonar por aspiração, com etilismo, má higiene/dentição, halitose/escarro fétido e cavidade com nível hidroaéreo; ambos perguntam cobertura antimicrobiana e convergem para cobertura da flora oral anaeróbia com beta-lactâmico/inibidor de beta-lactamase, como ampicilina-sulbactam. | Quase-duplicata provável. Bloquear a importação conjunta até diferenciar materialmente o objetivo ou registrar uma justificativa editorial para manter ambos. |
 
-Essas avaliações indicam a melhor fila de revisão, não uma ordem automática de exclusão. Nenhum par foi apagado ou bloqueado no banco porque não houve importação do corpus.
+### Prioridade média — sobreposição relevante, sem veredito de duplicidade
 
-## 4. Pares que pedem distinção explícita — não tratar como duplicatas por score
+| Par | Evidência no conteúdo atual | Encaminhamento |
+|---|---|---|
+| VIII-40 × VIII-45 | Ambos avaliam a seleção de terapia sistêmica para artrite psoriásica considerando domínios clínicos e comorbidades. VIII-40 especifica artrite periférica, psoríase extensa e IBD; VIII-45 concentra-se na necessidade de terapia sistêmica por psoríase importante. | Revisar se ambos acrescentam uma decisão clínica distinta. Se ambos forem mantidos, explicitar o objetivo exclusivo de cada um. |
+| III-8 × III-136 | A vinheta de cirrose, choque e lesões bolhosas após ostras cruas é praticamente reutilizada; III-8 pergunta o esquema antimicrobiano, III-136 pergunta o agente etiológico Vibrio vulnificus. | Não são duplicatas diretas de resposta, mas a reutilização do mesmo cenário deve ser justificada ou uma vinheta deve ser diversificada. |
+| IV-148 × IX-28 | Ambos abordam síndromes hereditárias associadas a feocromocitoma. IV-148 pergunta a associação que NÃO é clássica (síndrome de Liddle); IX-28 pergunta a combinação de associações clássicas (MEN2 e von Hippel–Lindau). | Conteúdo parcialmente complementar; confirmar que a repetição do mesmo núcleo é desejada para revisão cruzada. Não excluir automaticamente. |
+| I-85 × I-86 | Ambos tratam de perda auditiva assimétrica/tinnitus unilateral e investigação retrococlear. I-85 já parte de assimetria sensorioneural confirmada; I-86 testa a sequência de audiometria seguida de RM quando indicada. | Manter provisoriamente como objetivos sequenciais distintos, documentando a diferença de etapa diagnóstica. |
+| VI-24 × IX-83 | Ambos abrangem doença renal diabética com albuminúria e proteção renal, incluindo SGLT2i. VI-24 é uma estratégia integrada; IX-83 destaca o benefício renal além do controle pressórico. | Revisão editorial recomendada para assegurar que o segundo item cobra uma decisão adicional, não apenas reformula a primeira. |
 
-| IDs | Por que a semelhança não confirma duplicação |
+## 3. Pares examinados que devem permanecer distintos após a correção de fidelidade
+
+A auditoria piloto de fidelidade ao PDF original (33 IDs verificados; 24 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
+
+| Par | Objetivos agora cobertos | Estado editorial |
+|---|---|---|
+| I-31 × V-95 | I-31 cobra investigação adicional quando a TC sem contraste é normal mas persiste suspeita de HSA; V-95 cobra a interpretação do LCR/xantocromia. | Objetivos sequenciais distintos. |
+| I-89 × III-107 | I-89 trata da prevenção pediátrica da epiglotite pela vacina contra Hib; III-107 trata da proteção emergencial da via aérea na epiglotite do adulto. | Objetivos distintos. |
+| X-29 × I-73 | X-29 aborda terapia antiamiloide em Alzheimer inicial com seleção e monitorização; I-73 cobre epidemiologia/apresentação da doença. | Objetivos distintos. |
+| I-35 × I-38 | I-35 cobra o que evitar no quadro com radiculopatia, incluindo repouso prolongado; I-38 cobre tratamento conservador inicial da lombalgia mecânica aguda sem sinais de alarme. | Objetivos relacionados, mas pergunta e competência não são iguais. |
+| III-23 × III-24 | III-23 recupera a afirmação EXCETO sobre abscesso pulmonar e indicação de intervenção; III-24 pergunta cobertura antimicrobiana em caso clínico. | Objetivos distintos. |
+| I-50 × I-51 | I-50 aplica critérios clínicos de febre de origem indeterminada; I-51 aborda a variação das causas por população/contexto. | Objetivos distintos. |
+| II-87 × II-88 | II-87 pergunta mecanismo da PTT imune; II-88, manejo urgente. | Objetivos distintos. |
+| III-93 × III-95 | III-93 cobra exposição alimentar associada à listeriose na gestação; III-95, tratamento da infecção. | Objetivos distintos. |
+| II-17 × II-18 | Um item cobra alteração laboratorial típica da síndrome de lise tumoral; o outro, prevenção que não deve ser usada rotineiramente. | Objetivos distintos. |
+
+## 4. Tópicos repetidos no corpus inteiro
+
+O script encontrou 21 grupos de tópico normalizado repetido, envolvendo 42 questões e 21 pares possíveis. São uma fila simples de conferência, não uma lista de duplicatas confirmadas.
+
+| Tópico | IDs |
 |---|---|
-| `I-50` × `I-51` — febre de origem indeterminada | Um pergunta a definição/conceito moderno de FOI; o outro, a variação etiológica por idade, região e contexto. **Manter distintos provisoriamente**, documentando os objetivos. |
-| `III-95` × `III-93` — listeriose na gestação | Um pergunta tratamento de bacteremia por *Listeria*; o outro, exposição alimentar característica. São competências diferentes. |
-| `VI-35` × `VI-36` — nefrite intersticial aguda | Um cobre o quadro induzido por fármacos de modo geral; o outro, quando considerar corticosteroide. A relação temática não basta para fundi-los. |
-| `V-69` × `V-70` — ventilação mecânica | Um define ventilação controlada por pressão; o outro, pressão de suporte, que tem disparo e ciclagem diferentes. O contraste pode ser didaticamente intencional. |
-| `II-93` × `II-94` — apixabana/dabigatrana | Ambos perguntam alvo farmacológico, mas são agentes com alvos diferentes. Similaridade de molde não é duplicidade de conhecimento. |
-| `III-64` / `III-65` / `III-66` / `III-67` — mecanismos de antimicrobianos | A frase-base é repetida, mas cada item pergunta o mecanismo de uma classe/fármaco diferente. Revisar a sequência como conjunto de aprendizagem, não removê-la como duplicata textual. |
-| `IX-94` × `X-61` — hipomagnesemia/radiculopatia | O modelo “qual condição não é causa típica?” é parecido, mas os tópicos e respostas-alvo não se sobrepõem. É um falso positivo lexical claro. |
-| `I-85` × `I-86` — perda auditiva assimétrica/tinnitus unilateral | O primeiro parte de assimetria já confirmada e pergunta a investigação retrococlear; o segundo inclui a sequência audiometria → confirmação de assimetria → RM. Podem ser mantidos se essa distinção permanecer explícita. |
-| `I-105` × `IV-11` — manobra de Valsalva/HCM | Ambos cobram a intensificação do sopro da HCM pela redução da pré-carga; um situa a manobra no diferencial com estenose aórtica. **Sobreposição relevante**, mas requer decisão se o contexto diferencial é valor acrescentado suficiente. |
-| `VI-24` × `IX-83` — doença renal diabética | Ambos citam SGLT2i para proteção renal na albuminúria; um resume manejo integrado e o outro foca proteção adicional além do controle pressórico. Manter ambos apenas se os objetivos forem diferenciados materialmente. |
-| `I-10` × `II-24` — rastreamento de câncer de pulmão | Ambos aplicam critérios de elegibilidade à TC de baixa dose; um pergunta critérios gerais, o outro apresenta uma pessoa de 60 anos com 25 maços-ano. Possível repetição entre recall e aplicação clínica: precisa de decisão editorial. |
+| Anemia megaloblástica | I-143, II-62 |
+| Asplenia e sepse | III-5, III-6 |
+| Câncer de cabeça e pescoço | II-22, II-23 |
+| Cessação do tabagismo | I-11, X-95 |
+| Coqueluche | III-114, III-115 |
+| Demência frontotemporal | I-72, X-32 |
+| Difteria | III-91, III-92 |
+| Doença renal diabética | VI-24, IX-83 |
+| ESBL | III-72, III-73 |
+| Estenose lombar | I-36, I-37 |
+| Fasciíte necrosante | III-9, III-85 |
+| Fibromialgia | VIII-85, VIII-86 |
+| Listeriose na gestação | III-93, III-95 |
+| ME/CFS | I-57, X-73 |
+| Neutropenia febril | II-12, V-78 |
+| Peritonite bacteriana espontânea | III-35, VII-91 |
+| Peritonite em diálise peritoneal | III-36, VI-19 |
+| Pneumonia associada à ventilação | III-20, III-127 |
+| Quimioprofilaxia da malária | III-15, III-258 |
+| Rastreamento de câncer de pulmão | I-10, II-24 |
+| Síndrome de lise tumoral | II-17, II-18 |
 
-Outros candidatos permanecem no artefato completo do CI; a similaridade superficial não deve alterar conteúdo nem gabarito automaticamente.
+## 5. Como interpretar os candidatos lexicais
 
-## 5. Pré-filtro integral por tópico repetido
+A ordenação também promove falsos positivos com enunciados-modelo parecidos mas conteúdos distintos, por exemplo:
+- IX-94 × X-61 e VIII-90 × X-61 compartilham a fórmula “qual condição ... não é uma causa típica”, mas tratam de hipomagnesemia, radiculopatia e bursite.
+- III-64/65/66/67 usam a pergunta “qual é o mecanismo principal” para antibióticos diferentes; essa simetria pode ser pedagogicamente desejada.
+- IV-99/IV-104 comparam hemodinâmica de valvopatias diferentes. A similaridade lexical por si só não sinaliza duplicação.
 
-Os 28 grupos de tópicos normalizados repetidos continuam sendo a fila inicial independente do score lexical:
+Portanto, score alto não basta. A revisão precisa confirmar se o mesmo raciocínio clínico, a mesma decisão e a mesma justificativa são avaliados, e se eventual sobreposição é necessária ao plano de ensino.
 
-| Tópico normalizado | IDs |
-|---|---|
-| Síndrome de lise tumoral | `II-17`, `II-18` |
-| Anemia megaloblástica | `I-143`, `II-62` |
-| Neutropenia febril | `II-12`, `V-78` |
-| Fibromialgia | `VIII-85`, `VIII-86` |
-| ME/CFS | `I-57`, `X-73` |
-| Rastreamento de câncer de pulmão | `I-10`, `II-24` |
-| Cefaleia thunderclap e HSA | `I-31`, `V-95` |
-| Estenose lombar | `I-36`, `I-37` |
-| Febre de origem indeterminada | `I-50`, `I-51` |
-| Paralisia de Bell | `I-84`, `X-51` |
-| Compressão medular metastática | `II-16`, `X-52` |
-| Câncer de cabeça e pescoço | `II-22`, `II-23` |
-| Asplenia e sepse | `III-5`, `III-6` |
-| *Vibrio vulnificus* | `III-8`, `III-136` |
-| Fasciíte necrosante | `III-9`, `III-31`, `III-85` |
-| Quimioprofilaxia da malária | `III-15`, `III-258` |
-| Abscesso pulmonar | `III-23`, `III-24` |
-| Peritonite bacteriana espontânea | `III-35`, `VII-91` |
-| ESBL | `III-72`, `III-73` |
-| Difteria | `III-91`, `III-92` |
-| Listeriose na gestação | `III-93`, `III-95` |
-| Coqueluche | `III-114`, `III-115` |
-| Pneumonia associada à ventilação | `III-20`, `III-127` |
-| Lesão renal aguda associada a contraste | `VI-6`, `X-4` |
-| Peritonite em diálise peritoneal | `III-36`, `VI-19` |
-| Doença renal diabética | `VI-24`, `IX-83` |
-| Demência frontotemporal | `I-72`, `X-32` |
-| Cessação do tabagismo | `I-11`, `X-95` |
+## 6. Bloqueios e próximos passos
 
-## 6. Próximos bloqueios
+1. Resolver os dois pares de prioridade alta com decisão humana registrada; continuar a adjudicação dos pares de prioridade média e daqueles em que a vinheta é reaproveitada.
+2. Expandir a auditoria de fidelidade dos source_id além do piloto atual de 33 itens. O piloto encontrou desvios e não prova fidelidade integral de todos os 1.281 itens.
+3. Obter uma exportação somente-leitura autorizada do banco publicado e executar a comparação com o conteúdo ativo. Os 344 itens de staging versionados anteriormente não substituem essa exportação.
+4. Não excluir, fundir, aprovar ou publicar automaticamente nenhum item com base em tópico, hash ou score.
+5. A importação continua bloqueada até adjudicação, fidelidade de fonte, comparação com a produção e QA médico-editorial em staging.
 
-1. Registrar adjudicação humana para os 11 pares de prioridade alta e os demais pares de sobreposição relevante.
-2. Rodar novamente o workflow atualizado após a correção do teste de banco descartável; confirmar o teste de importação/idempotência e a rejeição de conteúdo divergente.
-3. Obter exportação somente-leitura da produção e comparar os 1.281 itens com todo o conteúdo publicado.
-4. Completar revisão médica/editorial e QA em staging antes de qualquer decisão de promoção.
-
-Estado final desta etapa: `FULL_REPOSITORY_EXACT_DEDUP_COMPLETE`; `FULL_CORPUS_CANDIDATE_GENERATION_COMPLETE`; `EDITORIAL_ADJUDICATION_PENDING`; `PRODUCTION_DB_DEDUP_PENDING`; `IMPORTER_INTEGRATION_CI_PENDING`.
+Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.599 candidatos lexicais; 21 grupos de tópico repetido; 2 quase-duplicatas prováveis aguardando decisão; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
