@@ -36,30 +36,34 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 - Pré-filtro integral por tópico: **1.281/1.281** itens, **28 grupos** repetidos, **57 questões** e **30 comparações em pares** possíveis.
 - Varredura lexical parcial: **482/1.281** questões em 20 arquivos de lote; **376 pares** atingiram limiares amplos de similaridade para revisão (não são duplicatas confirmadas).
 - Comparação manual inicial: **4 pares de prioridade alta** — `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38` — devem ficar bloqueados para importação conjunta até adjudicação médica/editorial.
-- Relatório: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. A varredura integral dos demais **799 itens** e a exportação somente-leitura de produção continuam pendentes.
+- Relatório: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Varredura integral do repositório concluída: **1.281/1.281**, zero grupos de duplicatas textuais exatas e **1.631 pares candidatos** para revisão editorial. A exportação somente-leitura do banco publicado continua pendente.
 
-**Bloqueio de importação:** o endpoint CRUD comum continua incompatível com o lote e seu default de `is_active` é `true`. Uma implementação inicial foi adicionada na branch: migrações `000028`, CLI dedicado com dry-run por padrão, guardas explícitas de staging, checks editoriais no banco e testes unitários. **Ainda não foi compilada nem testada, a migração não foi aplicada e nenhuma importação foi executada.** Só avançar após executar testes, revisar migrations e validar o comportamento contra uma base de staging isolada. Nenhuma escrita no banco ou publicação ocorreu.
+**Bloqueio de importação no ambiente real:** o endpoint CRUD comum continua incompatível com o lote e seu default de `is_active` é `true`. A CLI dedicada e a migração `000028` passaram pelo workflow de CI em PostgreSQL efêmero, incluindo dry-run dos 57 lotes e teste de inserção/idempotência. A implementação está validada em banco descartável, mas **nenhuma importação foi executada em staging real nem em produção**. A importação permanece bloqueada até adjudicação dos candidatos semânticos, exportação somente-leitura do banco publicado e revisão editorial/QA.
 
-### Resultado parcial do CI
+### Validação CI dedicada — aprovada em banco descartável
 
-- As migrações até `000028_harrison_editorial_import` passaram aplicadas em PostgreSQL 16 efêmero.
-- Na primeira execução da suíte `go test ./...`, o pacote novo `cmd/harrison-import` passou (`ok .../cmd/harrison-import 0.005s`), mas a suíte completa falhou em `TestMockExamAnswerAndSubmit`, arquivo `apps/api/internal/httpserver/mock_exams_test.go:398`: a resposta de prova tradicional não finalizada expôs `correct_count`, contrariando a asserção do teste.
-- Isso é uma falha do conjunto de testes da API a investigar separadamente; ainda não há evidência suficiente para atribuí-la a uma regressão ou declará-la preexistente.
-- O workflow foi ajustado para executar o teste focado do importador primeiro e continuar os testes de staging mesmo se a suíte geral voltar a falhar. A execução atual dessa revisão ainda está pendente.
+Execução concluída com sucesso: [Harrison importer safety validation](https://github.com/luandev93/aprova/actions/runs/40125712834).
 
-### Automação de validação em andamento
+- Migrações do projeto até `000028_harrison_editorial_import` aplicadas com sucesso em PostgreSQL 16 efêmero.
+- Testes unitários focados em `cmd/harrison-import` e compilação da CLI: aprovados.
+- Dry-run dos **57 lotes ativos** sem conexão ao banco: aprovado.
+- Auditoria reprodutível do corpus integral: **1.281 questões**, zero grupos de duplicatas textuais exatas, 28 grupos com tópico repetido e **1.631 candidatos lexicais**.
+- Teste em curso/discipлина descartáveis não publicados: primeira execução inseriu 28 questões; segunda execução não duplicou linhas (28 skips); as 28 permaneceram `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false`, `difficulty=NULL`; 140 alternativas e um gabarito correto por item; conteúdo divergente para um ID já existente foi rejeitado.
+- O script de CI teve uma falha de fixture ao capturar UUIDs por `psql`; o flag `-qAtc` corrigiu a captura e a execução subsequente ficou verde.
 
-- Foi adicionada a CLI `apps/api/cmd/harrison-import`, sua migração `000028`, testes unitários e os alvos `harrison-dry-run` / `harrison-import-staging`.
-- O workflow `.github/workflows/validate-harrison-import.yml` usa PostgreSQL efêmero; não recebe secrets de produção nem possui etapas de deploy. O plano é testar todas as migrações, a suíte Go, dry-run dos 57 lotes ativos, inserção de 28 questões, reimportação sem duplicar e bloqueio de conteúdo divergente.
-- A varredura lexical completa foi automatizada em `scripts/harrison_semantic_audit.py`; o workflow produz um artefato para análise, sem editar os lotes.
-- **CI pendente:** a execução atual ainda não terminou. A implementação permanece `UNVERIFIED` até resultado verde e revisão dos logs/artefato. Nenhuma execução contra staging real ou produção foi feita.
+### Pendência separada: suíte geral da API
+
+Uma primeira execução de `go test ./...` falhou em `TestMockExamAnswerAndSubmit`, `apps/api/internal/httpserver/mock_exams_test.go:398`, porque `correct_count` foi retornado antes do envio de uma prova tradicional. O workflow dedicado atual roda os testes focados do importador e os testes de integração em banco efêmero; não afirma que essa falha geral foi corrigida. Ela permanece para investigação separada.
+
+A CLI, a migração e a proteção de estado estão **validadas no ambiente efêmero do CI**, não em staging real. Nenhuma escrita em staging real ou produção, publicação ou deploy ocorreu.
 
 ## Próximas etapas obrigatórias
 
-1. Adjudicar primeiro os quatro pares de prioridade alta; ampliar a comparação lexical para os 799 itens ainda não varridos e revisar os demais candidatos; obter exportação somente-leitura do banco ativo para a deduplicação final. A conexão de produção não foi utilizada.
-2. Implementar e testar o adaptador/importer dedicado conforme `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`, incluindo status `PREPARED_QA`, proveniência, idempotência e `is_active=false`.
-3. Reexecutar auditoria de regressão das figuras, deduplicar e executar QA/revisão médica-editorial em staging.
-4. Somente após aprovação: canário e smoke test; qualquer publicação em produção deve ser deliberada e manual.
+1. Adjudicar os **11 pares de prioridade alta** e demais sobreposições listadas em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não remover ou fundir automaticamente.
+2. Obter exportação somente-leitura do banco ativo e executar deduplicação contra todo o conteúdo publicado.
+3. Confirmar identificadores existentes de curso/disciplina em um staging real isolado e executar a CLI somente após liberação editorial explícita, mantendo `PREPARED_QA`, `PENDENTE` e `is_active=false`.
+4. QA/revisão médica-editorial, auditoria de regressão de figuras e aceitação humana. Qualquer promoção/publicação em produção deve ser deliberada e manual.
+5. Investigar separadamente a falha geral `TestMockExamAnswerAndSubmit` antes de considerar toda a suíte da API aprovada.
 
 ## Nota de contagem
 Para as Seções VIII, IX e X, os totais canônicos foram calculados pela expansão dos IDs individuais, não pela quantidade de linhas agrupadas nas revisões científicas. Cobertura validada contra os lotes KEEP, MODERNIZE e REBUILD: VIII **95/95**, IX **123/123**, X **96/96**, sem IDs ausentes ou duplicados.
