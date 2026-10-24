@@ -29,12 +29,16 @@ Foi concluída uma verificação estrutural dos **57 lotes ativos**: JSON e sche
 
 Essa verificação não equivale a execução de um importador real. O handler de API atual persiste enunciado/explicação/alternativas, mas não recebe os metadados de lote como `source_id`, `topic` e `status`; é necessário definir o mapeamento de proveniência antes de qualquer importação.
 
-## Pré-filtro adicional por tópico
+## Triagem lexical parcial
 
-Foi normalizado o campo `topic` do índice ativo: 1.281 entradas, 1.252 rótulos distintos, 28 grupos repetidos, 57 questões envolvidas e 30 pares possíveis para comparação textual/clinicamente semântica. A lista de IDs está em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. **Tópico repetido não confirma duplicata**; nenhum par foi reprovado automaticamente. A comparação de enunciados, alternativas e explicações permanece pendente.
+A varredura de 20 arquivos de lote analisou 482 IDs únicos. Usando cosseno TF-IDF do enunciado, Jaccard de tokens no enunciado e no texto composto (enunciado + alternativas + explicação), 376 pares ultrapassaram limiares amplos para revisão. Esses candidatos incluem falsos positivos por construções semelhantes de prova e não representam 376 duplicatas.
+
+A comparação inicial de texto completo identificou quatro pares de prioridade alta que não devem ser importados juntos sem decisão médica/editorial: `I-31/V-95` (cefaleia thunderclap/HSA), `I-89/III-107` (epiglotite/via aérea), `X-29/I-73` (terapia antiamiloide em Alzheimer inicial) e `I-35/I-38` (lombalgia aguda sem red flags). Outros pares requerem avaliação de diferença de objetivo clínico. Detalhes, métricas e limitações: `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`.
+
+A varredura ainda cobre apenas 482/1.281 questões; os demais 799 itens e a exportação somente-leitura do banco publicado continuam pendentes. Nenhuma questão foi excluída ou aprovada automaticamente.
 
 ## Limitações — não declarar deduplicação completa
 
 Este é um cruzamento de duplicidade textual contra os **344 itens de staging disponíveis no repositório**, não contra todo o banco de produção nem contra o conteúdo atualmente publicado no banco de dados. A verificação de similaridade semântica/near-duplicates também permanece pendente. Não importar nem publicar com base apenas neste resultado; é necessário obter exportação somente-leitura do banco ativo e executar revisão semântica dos candidatos.
 
-Estado: `REPOSITORY_EXACT_TEXT_CHECK_COMPLETE`; `TOPIC_PREFILTER_COMPLETE`; `PRODUCTION_DB_DEDUP_PENDING`; `SEMANTIC_NEAR_DUPLICATE_REVIEW_PENDING`.
+Estado: `REPOSITORY_EXACT_TEXT_CHECK_COMPLETE`; `TOPIC_PREFILTER_COMPLETE`; `PARTIAL_TEXT_SCAN_482_OF_1281`; `HIGH_PRIORITY_NEAR_DUPLICATES_PENDING_REVIEW`; `PRODUCTION_DB_DEDUP_PENDING`; `FULL_SEMANTIC_REVIEW_PENDING`.
