@@ -6,7 +6,7 @@ Estado: FULL_CORPUS_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPO
 
 ## 1. Resultado da execução oficial do CI
 
-O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40130133395 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
+O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40131202794 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
 
 | Métrica | Resultado |
 |---|---:|
@@ -18,9 +18,9 @@ O script versionado scripts/harrison_semantic_audit.py foi executado pelo workfl
 | Grupos de tópicos normalizados repetidos | 20 |
 | Questões dentro dos grupos de tópico repetido | 40 |
 | Pares possíveis dentro desses grupos | 20 |
-| Pares gerados pela triagem lexical | 1.592 |
+| Pares gerados pela triagem lexical | 1.587 |
 
-Esses 1.592 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.592 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
+Esses 1.587 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.587 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
 
 ## 2. Adjudicação editorial inicial dos candidatos mais relevantes
 
@@ -40,12 +40,12 @@ Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação
 
 | III-8 × III-136 | A vinheta de cirrose, choque e lesões bolhosas após ostras cruas é praticamente reutilizada; III-8 pergunta o esquema antimicrobiano, III-136 pergunta o agente etiológico Vibrio vulnificus. Score 0,413. | Não são duplicatas diretas de resposta, mas a reutilização do mesmo cenário deve ser justificada ou uma vinheta deve ser diversificada. |
 | IV-148 × IX-28 | Ambos abordam síndromes hereditárias associadas a feocromocitoma. IV-148 pergunta a associação que NÃO é clássica (síndrome de Liddle); IX-28 pergunta a combinação de associações clássicas (MEN2 e von Hippel–Lindau). | Conteúdo parcialmente complementar; confirmar que a repetição do mesmo núcleo é desejada para revisão cruzada. Não excluir automaticamente. |
-| I-85 × I-86 | Ambos tratam de perda auditiva assimétrica/tinnitus unilateral e investigação retrococlear. I-85 já parte de assimetria sensorioneural confirmada; I-86 testa a sequência de audiometria seguida de RM quando indicada. | Manter provisoriamente como objetivos sequenciais distintos, documentando a diferença de etapa diagnóstica. |
+
 
 
 ## 3. Pares examinados que devem permanecer distintos após a correção de fidelidade
 
-A auditoria piloto de fidelidade ao PDF original (39 IDs verificados; 30 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
+A auditoria piloto de fidelidade ao PDF original (41 IDs verificados; 32 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
 
 | Par | Objetivos agora cobertos | Estado editorial |
 |---|---|---|
@@ -58,6 +58,7 @@ A auditoria piloto de fidelidade ao PDF original (39 IDs verificados; 30 itens r
 | II-87 × II-88 | II-87 pergunta mecanismo da PTT imune; II-88, manejo urgente. | Objetivos distintos. |
 | III-93 × III-95 | III-93 cobra exposição alimentar associada à listeriose na gestação; III-95, tratamento da infecção. | Objetivos distintos. |
 | II-17 × II-18 | Um item cobra alteração laboratorial típica da síndrome de lise tumoral; o outro, prevenção que não deve ser usada rotineiramente. | Objetivos distintos. |
+| I-105 × IV-11 | A auditoria da similaridade identificou duas questões que antes perguntavam qual manobra aumenta o sopro da HCM obstrutiva. I-105 continua cobrando Valsalva como auxílio para diferenciar HCM de estenose aórtica; IV-11 foi reformulada para cobrar a manobra que reduz o sopro ao aumentar a pré-carga (elevação passiva das pernas). O score lexical caiu de 0,445 para 0,342. | Objetivos complementares após diferenciação; manter ambas em `PREPARED_QA` e sem publicação. |
 
 ## 4. Tópicos repetidos no corpus inteiro
 
@@ -98,10 +99,10 @@ Portanto, score alto não basta. A revisão precisa confirmar se o mesmo racioc�
 
 ## 6. Bloqueios e próximos passos
 
-1. Continuar a adjudicação dos candidatos de prioridade média, em especial III-8/III-136, IV-148/IX-28, I-85/I-86 e I-134/VII-28. VIII-40/VIII-45 era falso positivo decorrente do desvio de source_id: VIII-45 foi restaurado para artrite reativa/etiologia de diarreia. III-24/III-150 foi reclassificado após a diferenciação editorial; VI-24/IX-83 deixou de ser candidato após a restauração dos objetivos originais.
+1. Continuar a adjudicação dos candidatos de prioridade média: I-134/VII-28, III-8/III-136 e IV-148/IX-28. VIII-40/VIII-45 e I-85/I-86 eram falsos positivos decorrentes de desvio de source_id e foram restaurados; VI-24/IX-83 saiu da fila após recuperar os objetivos originais. III-24/III-150 foi diferenciado, e I-105/IV-11 foi ajustado para cobrar respostas complementares às manobras de pré-carga.
 2. Expandir a auditoria de fidelidade dos source_id além do piloto atual de 38 itens. O piloto encontrou desvios e não prova fidelidade integral de todos os 1.281 itens.
 3. Obter uma exportação somente-leitura autorizada do banco publicado e executar a comparação com o conteúdo ativo. Os 344 itens de staging versionados anteriormente não substituem essa exportação.
 4. Não excluir, fundir, aprovar ou publicar automaticamente nenhum item com base em tópico, hash ou score.
 5. A importação continua bloqueada até adjudicação, fidelidade de fonte, comparação com a produção e QA médico-editorial em staging.
 
-Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.592 candidatos lexicais; 20 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 5 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
+Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.587 candidatos lexicais; 20 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 3 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
