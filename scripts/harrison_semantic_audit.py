@@ -106,7 +106,7 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
                 "full_tokens": tokens(all_text),
             })
 
-    if len(items) != len(indexed_ids):
+    if seen_ids != indexed_ids:
         missing = sorted(indexed_ids - seen_ids)[:10]
         unexpected = sorted(seen_ids - indexed_ids)[:10]
         raise RuntimeError(
