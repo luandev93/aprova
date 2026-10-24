@@ -758,36 +758,36 @@
     },
     {
       "source_id": "VIII-86",
-      "topic": "fibromialgia",
-      "statement": "Qual estratégia é mais adequada para fibromialgia?",
+      "topic": "fibromialgia — terapias a evitar",
+      "statement": "Mulher de 36 anos com fibromialgia apresenta dor difusa, fadiga, insônia e dificuldade de concentração. Qual das seguintes opções NÃO é recomendada como tratamento rotineiro da fibromialgia?",
       "options": [
         {
-          "body": "Educação, exercício graduado individualizado, sono e abordagem cognitivo-comportamental, com fármacos como duloxetina/pregabalina quando apropriados.",
-          "is_correct": true,
+          "body": "Programa individualizado de exercícios aeróbicos, fortalecimento e técnicas de relaxamento.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Opioide forte crônico como padrão.",
+          "body": "Terapia cognitivo-comportamental para ajudar a lidar com sintomas e distúrbios do sono.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Imunossupressão.",
+          "body": "Duloxetina ou milnaciprano, quando adequados ao perfil clínico.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Repouso prolongado.",
-          "is_correct": false,
+          "body": "Oxicodona em uso crônico como analgésico de rotina.",
+          "is_correct": true,
           "position": 4
         },
         {
-          "body": "Antibiótico contínuo.",
+          "body": "Pregabalina em pacientes selecionados, considerando benefícios e efeitos adversos.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Fibromialgia é síndrome de dor nociplástica; manejo multimodal é preferido.",
+      "explanation": "O tratamento deve combinar educação, melhora funcional, exercício individualizado, sono e intervenções psicológicas quando apropriado, com fármacos selecionados conforme sintomas e comorbidades. Opioides fortes como oxicodona não têm benefício sustentado demonstrado na fibromialgia e podem agravar hiperalgesia e incapacidade.",
       "status": "PREPARED_QA"
     },
     {
