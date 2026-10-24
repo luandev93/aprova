@@ -195,7 +195,7 @@ export function PtBrLearningWorkspace() {
               <section className={styles.homeView} aria-labelledby="home-title">
                 <div className={styles.contentHeading}>
                   <div>
-                    <p className={styles.kicker}>Curso comum do APROVA</p>
+                    <p className={styles.kicker}>Curso de português do APROVA</p>
                     <h2 id="home-title">Português para concursos</h2>
                     <p>{ptBrCourse.description}</p>
                   </div>
