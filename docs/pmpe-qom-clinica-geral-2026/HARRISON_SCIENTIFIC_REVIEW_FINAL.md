@@ -1,6 +1,6 @@
 # Harrison 20e — revisão científica consolidada final
 
-Data de fechamento: 23/10/2026
+Data de fechamento científico: 23/10/2026
 
 Branch: `content/pmpe-harrison-section-i-complete`
 
@@ -13,20 +13,18 @@ O PDF original em inglês foi utilizado como fonte canônica para revisar todas 
 - Perdidas/descartadas: **0**.
 - Seções: **10/10 concluídas**.
 
-O inventário inicial de 1.278 estava incompleto. Foram recuperadas três questões durante a leitura direta do PDF:
+Foram recuperadas três questões ausentes do inventário inicial: `III-286`, `VI-45` e `VI-46`, elevando o total de 1.278 para **1.281**.
 
-- `III-286`;
-- `VI-45`;
-- `VI-46`.
+## Correção de contagem editorial
 
-O total correto passou para **1.281**.
+Durante a remediação foi auditada a lista de IDs explicitamente marcada nos documentos científicos. Nas Seções V–X alguns ranges haviam sido contabilizados como um item no subtotal, embora todos os IDs estivessem documentados. A correção está registrada em `harrison-final/COUNT_AUDIT_CORRECTION.md`.
 
-## Distribuição editorial final
+## Distribuição editorial corrigida
 
 | Status | Total |
 |---|---:|
-| KEEP | **782** |
-| MODERNIZE | **343** |
+| KEEP | **681** |
+| MODERNIZE | **444** |
 | REPAIR | **20** |
 | REBUILD | **135** |
 | HISTORICAL_BONUS | **1** |
@@ -40,17 +38,15 @@ O total correto passou para **1.281**.
 | II | 95 | 38 | 34 | 0 | 23 | 0 |
 | III | 286 | 168 | 85 | 3 | 30 | 0 |
 | IV | 171 | 129 | 31 | 0 | 11 | 0 |
-| V | 95 | 62 | 22 | 0 | 11 | 0 |
-| VI | 46 | 31 | 12 | 0 | 3 | 0 |
-| VII | 118 | 72 | 32 | 0 | 14 | 0 |
-| VIII | 95 | 64 | 24 | 0 | 7 | 0 |
-| IX | 123 | 81 | 33 | 0 | 9 | 0 |
-| X | 96 | 61 | 24 | 0 | 11 | 0 |
-| **TOTAL** | **1.281** | **782** | **343** | **20** | **135** | **1** |
+| V | 95 | 54 | 30 | 0 | 11 | 0 |
+| VI | 46 | 29 | 14 | 0 | 3 | 0 |
+| VII | 118 | 52 | 52 | 0 | 14 | 0 |
+| VIII | 95 | 38 | 50 | 0 | 7 | 0 |
+| IX | 123 | 41 | 73 | 0 | 9 | 0 |
+| X | 96 | 56 | 29 | 0 | 11 | 0 |
+| **TOTAL** | **1.281** | **681** | **444** | **20** | **135** | **1** |
 
 ## Classificação contra o edital
-
-Classificação provisória preservada após correções de inventário:
 
 - **917 EDITAL médico**;
 - **13 TRANSVERSAL**;
@@ -58,52 +54,28 @@ Classificação provisória preservada após correções de inventário:
 - total **1.281**;
 - descartadas: **0**.
 
-A classificação de aderência é independente do status científico/editorial. Um item pode ser `EDITAL_CE` e ainda estar marcado `MODERNIZE` ou `REBUILD`.
+A classificação de aderência é independente do status científico/editorial.
 
-## O que esta revisão significa
+## Estado da remediação
 
-`KEEP` significa conceito cientificamente aproveitável, ainda sujeito a edição própria do APROVA, deduplicação e auditoria de imagem.
+- `REPAIR`: **20/20 concluídos** em redação própria APROVA.
+- `REBUILD`: **135/135 concluídos** em redação própria APROVA.
+- `MODERNIZE`: **444/444 concluídos** em redação própria APROVA.
+- Total de intervenções obrigatórias: **599/599 (100%)**.
+- Estado dos itens transformados: `PREPARED_QA`, não `APPROVED`.
 
-`MODERNIZE` significa conceito útil, mas com diretriz, terapia, nomenclatura, epidemiologia, diagnóstico ou framing que deve ser atualizado antes da publicação.
+## Próxima etapa do corpus
 
-`REPAIR` significa problema localizado de chave, nomenclatura, alternativa, tradução ou explicação que pode ser corrigido sem reconstruir o item inteiro.
-
-`REBUILD` significa que o item não deve ser publicado em seu formato atual, por resposta múltipla/ambiguidade, conduta desatualizada, alternativas inadequadas, dependência problemática de figura ou mudança substancial do padrão de cuidado.
-
-`HISTORICAL_BONUS` preserva conteúdo de interesse histórico fora do fluxo principal atual.
-
-Nenhum desses estados equivale a `PREPARED` ou `APPROVED`.
-
-## Grandes grupos de atualização identificados
-
-A revisão encontrou mudanças relevantes desde 2021 em praticamente todas as áreas, incluindo:
-
-- rastreamentos e imunizações;
-- antibióticos, resistência antimicrobiana e infectologia;
-- oncologia molecular e hematologia;
-- anticoagulação, fibrilação atrial, insuficiência cardíaca, valvopatias e TEP;
-- ARDS, sepse, DPOC, asma e pós-parada;
-- CKD, anemia renal, ADPKD e litíase;
-- *H. pylori*, IBD, hepatites, MASLD/MASH, varizes e pancreatite;
-- SLE/lúpus nefritis, APS, RA, vasculites, miopatias inflamatórias e gota;
-- diabetes, obesidade, adrenal, tireoide, osso e reprodução;
-- stroke 2026, Alzheimer disease-modifying therapy, MG, ME/CFS, PTSD e cessation/addiction.
-
-## Próxima etapa obrigatória
-
-A próxima fase deve transformar revisão em corpus publicável:
-
-1. corrigir todos os `REPAIR`;
-2. modernizar os `MODERNIZE` com fontes atuais;
-3. reconstruir os `REBUILD` como questões originais APROVA;
-4. auditar figuras e substituir/recriar itens dependentes quando necessário;
-5. deduplicar contra o banco atual;
-6. revisar dificuldade, distratores, justificativa e matriz do edital;
-7. gerar artefato importável;
-8. validar em staging;
-9. canário + smoke test;
-10. só depois considerar produção.
+1. adaptar/copyedit dos **681 KEEP** em redação própria APROVA;
+2. adaptar o **1 HISTORICAL_BONUS**;
+3. auditar figuras e substituir/recriar dependências problemáticas;
+4. deduplicar contra o banco atual;
+5. revisar dificuldade, distratores, justificativa e matriz do edital;
+6. gerar artefato importável;
+7. validar em staging;
+8. canário + smoke test;
+9. só então considerar produção.
 
 ## Segurança
 
-**Produção permaneceu intocada durante toda a revisão.**
+**Produção permanece intocada.**
