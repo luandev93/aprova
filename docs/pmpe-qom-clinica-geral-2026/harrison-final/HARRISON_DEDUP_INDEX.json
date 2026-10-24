@@ -1,0 +1,904 @@
+{
+  "schema": "aprova.harrison-dedup-index.v1",
+  "branch": "content/pmpe-harrison-section-i-complete",
+  "method": "FNV-1a 32-bit over normalized statement and statement+options; hash matches require text-level confirmation",
+  "scope": "all active Harrison remediation batches; excludes superseded aggregate VI batch",
+  "entries": [
+    {
+      "source_id": "I-41",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "136a0126",
+      "full_hash": "8541ffb6",
+      "topic": "convulsão febril"
+    },
+    {
+      "source_id": "I-42",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "3d5135e9",
+      "full_hash": "bbad3a2d",
+      "topic": "rubéola versus sarampo"
+    },
+    {
+      "source_id": "I-43",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "3239ca61",
+      "full_hash": "c2c048bd",
+      "topic": "infecção aguda pelo HIV"
+    },
+    {
+      "source_id": "I-54",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "ddeae2db",
+      "full_hash": "9465d250",
+      "topic": "Ramsay Hunt/vertigem periférica"
+    },
+    {
+      "source_id": "I-58",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "813c5085",
+      "full_hash": "69eb36e1",
+      "topic": "localização neurológica"
+    },
+    {
+      "source_id": "I-66",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "a4c56f32",
+      "full_hash": "2d2d10e1",
+      "topic": "marcha frontal/hidrocefalia"
+    },
+    {
+      "source_id": "I-71",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "f15631be",
+      "full_hash": "04c6ffdd",
+      "topic": "MCI e Alzheimer"
+    },
+    {
+      "source_id": "I-80",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "c18a8839",
+      "full_hash": "2857cd7c",
+      "topic": "anosmia persistente"
+    },
+    {
+      "source_id": "I-83",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "1650b53d",
+      "full_hash": "fc7634ce",
+      "topic": "presbiosmia/anosmia"
+    },
+    {
+      "source_id": "I-91",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "b892bf59",
+      "full_hash": "aafe1bcb",
+      "topic": "faringite estreptocócica"
+    },
+    {
+      "source_id": "I-110",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "3fc12bac",
+      "full_hash": "16d58390",
+      "topic": "perda ponderal involuntária no idoso"
+    },
+    {
+      "source_id": "I-116",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "c1826e11",
+      "full_hash": "143e9857",
+      "topic": "ascite cardíaca/hemodinâmica"
+    },
+    {
+      "source_id": "I-117",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "379e6f08",
+      "full_hash": "dd892c90",
+      "topic": "mioglobinúria/rabdomiólise"
+    },
+    {
+      "source_id": "I-121",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "eeb008ce",
+      "full_hash": "9eece943",
+      "topic": "vasopressina e ducto coletor"
+    },
+    {
+      "source_id": "I-124",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "ebd2bae3",
+      "full_hash": "73fc6fbd",
+      "topic": "pseudohiponatremia"
+    },
+    {
+      "source_id": "I-148",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "50ac35dd",
+      "full_hash": "cf539926",
+      "topic": "neutropenia induzida por fármacos"
+    },
+    {
+      "source_id": "I-156",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "f05e8f86",
+      "full_hash": "aebb9199",
+      "topic": "hipofunção esplênica"
+    },
+    {
+      "source_id": "III-234",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "9f4273c4",
+      "full_hash": "2c90f959",
+      "topic": "blastomicose"
+    },
+    {
+      "source_id": "III-267",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "7c76da78",
+      "full_hash": "d3cc1d38",
+      "topic": "diagnóstico de protozooses intestinais"
+    },
+    {
+      "source_id": "III-282",
+      "batch_file": "BATCH_001_REPAIR.json",
+      "stem_hash": "28fdaeb0",
+      "full_hash": "b6d912ba",
+      "topic": "esquistossomose"
+    },
+    {
+      "source_id": "I-18",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "6c6f2aba",
+      "full_hash": "5b4341b1",
+      "topic": "analgesia opioide paliativa"
+    },
+    {
+      "source_id": "I-21",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "6fe76cf7",
+      "full_hash": "6c4a2484",
+      "topic": "dispneia paliativa"
+    },
+    {
+      "source_id": "I-45",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "c5d79127",
+      "full_hash": "485b3f6d",
+      "topic": "urticária"
+    },
+    {
+      "source_id": "I-48",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "96fd2a54",
+      "full_hash": "8ad1068a",
+      "topic": "DRESS"
+    },
+    {
+      "source_id": "I-59",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "c5da298e",
+      "full_hash": "98c713d8",
+      "topic": "paratonia"
+    },
+    {
+      "source_id": "I-76",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "c8471984",
+      "full_hash": "02036f79",
+      "topic": "perda visual monocular no idoso"
+    },
+    {
+      "source_id": "I-98",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "675f1bab",
+      "full_hash": "08a2b121",
+      "topic": "hemoptise ameaçadora à vida"
+    },
+    {
+      "source_id": "I-101",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "3ba9bfa4",
+      "full_hash": "63c0462d",
+      "topic": "curva de dissociação da oxi-hemoglobina"
+    },
+    {
+      "source_id": "I-119",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "be32fd6f",
+      "full_hash": "74d1cd56",
+      "topic": "síndrome de desmielinização osmótica"
+    },
+    {
+      "source_id": "I-120",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "7d3ed92d",
+      "full_hash": "a0a2cb66",
+      "topic": "sobrecorreção de hiponatremia"
+    },
+    {
+      "source_id": "I-125",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "a424f308",
+      "full_hash": "6dc7582c",
+      "topic": "hipernatremia crônica"
+    },
+    {
+      "source_id": "I-130",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "1aff4c3e",
+      "full_hash": "7c012456",
+      "topic": "intoxicação por etilenoglicol"
+    },
+    {
+      "source_id": "I-133",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "5a3f4dda",
+      "full_hash": "80a5f77a",
+      "topic": "dermatite atópica"
+    },
+    {
+      "source_id": "I-141",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "cb0969b6",
+      "full_hash": "9516597d",
+      "topic": "fototoxicidade por medicamentos"
+    },
+    {
+      "source_id": "I-145",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "d198cc61",
+      "full_hash": "8c1e3870",
+      "topic": "doença falciforme e asplenia funcional"
+    },
+    {
+      "source_id": "I-151",
+      "batch_file": "BATCH_002_REBUILD_SECTION_I.json",
+      "stem_hash": "ea4aceee",
+      "full_hash": "f1b8e9c9",
+      "topic": "testes de coagulação pré-operatórios"
+    },
+    {
+      "source_id": "II-11",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "5dce9580",
+      "full_hash": "8db06e17",
+      "topic": "vacinação pós-transplante de células hematopoéticas"
+    },
+    {
+      "source_id": "II-18",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "1f9f047b",
+      "full_hash": "bd899a49",
+      "topic": "síndrome de lise tumoral"
+    },
+    {
+      "source_id": "II-25",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "b5aaa0b0",
+      "full_hash": "b45b0ea0",
+      "topic": "NSCLC KRAS G12C"
+    },
+    {
+      "source_id": "II-27",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "b55a2b45",
+      "full_hash": "5c1f112d",
+      "topic": "nódulo pulmonar sólido >8 mm"
+    },
+    {
+      "source_id": "II-30",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "bc59c505",
+      "full_hash": "1ba882e6",
+      "topic": "risco de câncer de mama"
+    },
+    {
+      "source_id": "II-35",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "1e85da70",
+      "full_hash": "959718cc",
+      "topic": "aspirina e prevenção de câncer colorretal"
+    },
+    {
+      "source_id": "II-40",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "75198043",
+      "full_hash": "cc8dd46c",
+      "topic": "predisposição hereditária ao câncer pancreático"
+    },
+    {
+      "source_id": "II-43",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "b886aa2d",
+      "full_hash": "430f1c48",
+      "topic": "carcinoma de células renais"
+    },
+    {
+      "source_id": "II-45",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "bbca4c41",
+      "full_hash": "157857fc",
+      "topic": "hematúria macroscópica e câncer de bexiga"
+    },
+    {
+      "source_id": "II-49",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "b0f378ae",
+      "full_hash": "2ab2c18d",
+      "topic": "detecção de câncer de próstata"
+    },
+    {
+      "source_id": "II-51",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "1d011324",
+      "full_hash": "1c5ad802",
+      "topic": "seminoma estágio I"
+    },
+    {
+      "source_id": "II-53",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "efb6ad1a",
+      "full_hash": "3f79f20c",
+      "topic": "câncer cervical"
+    },
+    {
+      "source_id": "II-61",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "8baa1a42",
+      "full_hash": "3822f6a5",
+      "topic": "síndrome torácica aguda na doença falciforme"
+    },
+    {
+      "source_id": "II-62",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "fbde1cf0",
+      "full_hash": "1af3a836",
+      "topic": "anemia megaloblástica"
+    },
+    {
+      "source_id": "II-69",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "b44bf7e5",
+      "full_hash": "4d7e9abd",
+      "topic": "trombocitose"
+    },
+    {
+      "source_id": "II-70",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "a4987be9",
+      "full_hash": "5c586ac0",
+      "topic": "investigação de policitemia vera"
+    },
+    {
+      "source_id": "II-71",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "c38846cd",
+      "full_hash": "505e512b",
+      "topic": "tratamento de policitemia vera"
+    },
+    {
+      "source_id": "II-80",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "b61d2a6f",
+      "full_hash": "1a55a7b5",
+      "topic": "smoldering multiple myeloma"
+    },
+    {
+      "source_id": "II-82",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "29c119e9",
+      "full_hash": "7247ec85",
+      "topic": "amiloidose sistêmica"
+    },
+    {
+      "source_id": "II-86",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "c7c0bc53",
+      "full_hash": "2b46be51",
+      "topic": "trombocitopenia induzida por heparina"
+    },
+    {
+      "source_id": "II-88",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "4a1c8a08",
+      "full_hash": "fc7e203c",
+      "topic": "púrpura trombocitopênica trombótica imune"
+    },
+    {
+      "source_id": "II-90",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "fd7c41f4",
+      "full_hash": "a86f16c9",
+      "topic": "trombofilias hereditárias"
+    },
+    {
+      "source_id": "II-91",
+      "batch_file": "BATCH_003_REBUILD_SECTION_II.json",
+      "stem_hash": "a5604155",
+      "full_hash": "d8dc9f5f",
+      "topic": "D-dímero e tromboembolismo venoso"
+    },
+    {
+      "source_id": "III-3",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "a4c0e099",
+      "full_hash": "84957ee8",
+      "topic": "infecções emergentes e mobilidade global"
+    },
+    {
+      "source_id": "III-12",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "c9db9a42",
+      "full_hash": "69c4945f",
+      "topic": "vacinação pneumocócica"
+    },
+    {
+      "source_id": "III-27",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "41f1403a",
+      "full_hash": "46e21bcd",
+      "topic": "profilaxia de endocardite infecciosa"
+    },
+    {
+      "source_id": "III-37",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "bb8836f1",
+      "full_hash": "d3c6369e",
+      "topic": "abscesso hepático piogênico"
+    },
+    {
+      "source_id": "III-38",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "98066bf3",
+      "full_hash": "c308b8fb",
+      "topic": "diarreia do viajante"
+    },
+    {
+      "source_id": "III-42",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "7034cd0f",
+      "full_hash": "09634209",
+      "topic": "recorrência de Clostridioides difficile"
+    },
+    {
+      "source_id": "III-45",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "7c431061",
+      "full_hash": "85bf7d9a",
+      "topic": "pielonefrite complicada com choque"
+    },
+    {
+      "source_id": "III-55",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "2bd83bca",
+      "full_hash": "df4ebbc4",
+      "topic": "meningite bacteriana"
+    },
+    {
+      "source_id": "III-100",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "56b9039f",
+      "full_hash": "fa033f3a",
+      "topic": "Clostridium perfringens em hemocultura"
+    },
+    {
+      "source_id": "III-104",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "cd537988",
+      "full_hash": "d11239ba",
+      "topic": "gonorreia na gestação"
+    },
+    {
+      "source_id": "III-120",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "d2ef6458",
+      "full_hash": "34854c80",
+      "topic": "mastite puerperal"
+    },
+    {
+      "source_id": "III-126",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "3e247053",
+      "full_hash": "017af54a",
+      "topic": "Stenotrophomonas maltophilia"
+    },
+    {
+      "source_id": "III-143",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "bdc26826",
+      "full_hash": "e2a0a1ce",
+      "topic": "doença da arranhadura do gato"
+    },
+    {
+      "source_id": "III-167",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "1fb9206d",
+      "full_hash": "5fc97914",
+      "topic": "sífilis ocular"
+    },
+    {
+      "source_id": "III-169",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "8d6a8f68",
+      "full_hash": "5a75b1b1",
+      "topic": "punção lombar na sífilis"
+    },
+    {
+      "source_id": "III-181",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "2eea88f6",
+      "full_hash": "0f8610b1",
+      "topic": "uretrite não gonocócica persistente"
+    },
+    {
+      "source_id": "III-208",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "1cce194e",
+      "full_hash": "83295c41",
+      "topic": "toxicidade de antirretrovirais"
+    },
+    {
+      "source_id": "III-212",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "ddb02aed",
+      "full_hash": "57b18b28",
+      "topic": "HIV e comprometimento cognitivo"
+    },
+    {
+      "source_id": "III-215",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "0dcbd7b8",
+      "full_hash": "c8360a3a",
+      "topic": "leucoplasia pilosa oral"
+    },
+    {
+      "source_id": "III-216",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "33764ec0",
+      "full_hash": "3c6a9ad8",
+      "topic": "PrEP para HIV"
+    },
+    {
+      "source_id": "III-217",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "438b4ca2",
+      "full_hash": "beff52d6",
+      "topic": "monitorização da ART"
+    },
+    {
+      "source_id": "III-221",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "660843bd",
+      "full_hash": "bb30697b",
+      "topic": "rubéola na gestação"
+    },
+    {
+      "source_id": "III-222",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "2b19a42e",
+      "full_hash": "0c2c0f96",
+      "topic": "caxumba"
+    },
+    {
+      "source_id": "III-227",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "b228a6e3",
+      "full_hash": "eec40922",
+      "topic": "Ebola"
+    },
+    {
+      "source_id": "III-230",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "79f7c5b0",
+      "full_hash": "45504a23",
+      "topic": "meningite coccidioidal"
+    },
+    {
+      "source_id": "III-241",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "a8282302",
+      "full_hash": "8c6f8b8f",
+      "topic": "candidemia e avaliação ocular"
+    },
+    {
+      "source_id": "III-254",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "e79ba672",
+      "full_hash": "8d0fdc19",
+      "topic": "Pneumocystis jirovecii e corticoide"
+    },
+    {
+      "source_id": "III-257",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "40ea0bf2",
+      "full_hash": "2e1723d9",
+      "topic": "malária grave"
+    },
+    {
+      "source_id": "III-273",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "f9a65cda",
+      "full_hash": "063bfc9f",
+      "topic": "toxocaríase visceral com acometimento cardíaco"
+    },
+    {
+      "source_id": "III-285",
+      "batch_file": "BATCH_004_REBUILD_SECTION_III.json",
+      "stem_hash": "536c932a",
+      "full_hash": "c3b7955c",
+      "topic": "neurocisticercose"
+    },
+    {
+      "source_id": "IV-40",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "baa5b0de",
+      "full_hash": "4baec8a6",
+      "topic": "taquicardia sinusal secundária"
+    },
+    {
+      "source_id": "IV-41",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "875a5802",
+      "full_hash": "6d17e1f7",
+      "topic": "POTS"
+    },
+    {
+      "source_id": "IV-75",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "252f2290",
+      "full_hash": "921c5b0a",
+      "topic": "HFpEF"
+    },
+    {
+      "source_id": "IV-78",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "89379a04",
+      "full_hash": "b99b5e38",
+      "topic": "HFrEF GDMT"
+    },
+    {
+      "source_id": "IV-82",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "2ea60e6b",
+      "full_hash": "6a82ffd1",
+      "topic": "miocardite de células gigantes"
+    },
+    {
+      "source_id": "IV-118",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "5c4acea5",
+      "full_hash": "7244708b",
+      "topic": "pericardite aguda"
+    },
+    {
+      "source_id": "IV-132",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "f9e33931",
+      "full_hash": "8260f544",
+      "topic": "vasoespasmo coronariano"
+    },
+    {
+      "source_id": "IV-134",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "19cfcbdc",
+      "full_hash": "a8dc5c3e",
+      "topic": "biomarcadores de infarto"
+    },
+    {
+      "source_id": "IV-141",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "deebbae1",
+      "full_hash": "16771bab",
+      "topic": "cirurgia não cardíaca após PCI"
+    },
+    {
+      "source_id": "IV-152",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "403cffa8",
+      "full_hash": "8e194621",
+      "topic": "D-dímero no TEP"
+    },
+    {
+      "source_id": "IV-154",
+      "batch_file": "BATCH_005_REBUILD_SECTION_IV.json",
+      "stem_hash": "25b59d2a",
+      "full_hash": "e9375a6a",
+      "topic": "TEP de alto risco após cirurgia"
+    },
+    {
+      "source_id": "V-17",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "b8e8fa6d",
+      "full_hash": "85c56c58",
+      "topic": "asma — reliever contendo ICS"
+    },
+    {
+      "source_id": "V-32",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "a074cc0e",
+      "full_hash": "4412683d",
+      "topic": "DPOC — prevenção de exacerbações"
+    },
+    {
+      "source_id": "V-34",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "f744d336",
+      "full_hash": "e29d3218",
+      "topic": "oxigenoterapia domiciliar prolongada"
+    },
+    {
+      "source_id": "V-44",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "0c1c6dbd",
+      "full_hash": "77fb47c5",
+      "topic": "pneumotórax espontâneo primário"
+    },
+    {
+      "source_id": "V-65",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "ef2a5b9e",
+      "full_hash": "b4215e13",
+      "topic": "ARDS — terapia adjuvante"
+    },
+    {
+      "source_id": "V-66",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "c05835f5",
+      "full_hash": "13b4d69a",
+      "topic": "HFNC/NIV na insuficiência respiratória hipoxêmica"
+    },
+    {
+      "source_id": "V-77",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "2129fc3d",
+      "full_hash": "a56aec87",
+      "topic": "Sepsis-3"
+    },
+    {
+      "source_id": "V-78",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "a020bfa3",
+      "full_hash": "f37f2e93",
+      "topic": "neutropenia febril"
+    },
+    {
+      "source_id": "V-80",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "eaf00430",
+      "full_hash": "e6f0ef57",
+      "topic": "edema agudo de pulmão"
+    },
+    {
+      "source_id": "V-87",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "297f6667",
+      "full_hash": "fcc9d81d",
+      "topic": "controle de temperatura pós-ROSC"
+    },
+    {
+      "source_id": "V-94",
+      "batch_file": "BATCH_006_REBUILD_SECTION_V.json",
+      "stem_hash": "2e08defa",
+      "full_hash": "6d09248b",
+      "topic": "hiponatremia após HSA"
+    },
+    {
+      "source_id": "VI-11",
+      "batch_file": "BATCH_007_REBUILD_SECTION_VI.json",
+      "stem_hash": "b1025a0c",
+      "full_hash": "bc080019",
+      "topic": "progressão da doença renal crônica"
+    },
+    {
+      "source_id": "VI-14",
+      "batch_file": "BATCH_007_REBUILD_SECTION_VI.json",
+      "stem_hash": "061af27d",
+      "full_hash": "5f513022",
+      "topic": "anemia da DRC e ESA"
+    },
+    {
+      "source_id": "VI-23",
+      "batch_file": "BATCH_007_REBUILD_SECTION_VI.json",
+      "stem_hash": "4c04eb04",
+      "full_hash": "3780748e",
+      "topic": "avaliação de doador renal"
+    },
+    {
+      "source_id": "VII-14",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "931131bd",
+      "full_hash": "f19f235c",
+      "topic": "esofagite eosinofílica"
+    },
+    {
+      "source_id": "VII-20",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "9b4d0bc9",
+      "full_hash": "60fffd5a",
+      "topic": "efeitos adversos de antiácidos e supressores de ácido"
+    },
+    {
+      "source_id": "VII-24",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "c42b20fb",
+      "full_hash": "2c696a65",
+      "topic": "diarreia osmótica versus secretória"
+    },
+    {
+      "source_id": "VII-30",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "0584c985",
+      "full_hash": "812a35ec",
+      "topic": "Crohn moderado/grave"
+    },
+    {
+      "source_id": "VII-41",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "ce1ab340",
+      "full_hash": "e24d26fd",
+      "topic": "isquemia mesentérica crônica"
+    },
+    {
+      "source_id": "VII-44",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "bb3b2f81",
+      "full_hash": "0c1f3f3d",
+      "topic": "apendicite aguda"
+    },
+    {
+      "source_id": "VII-71",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "81afd600",
+      "full_hash": "b33e69dc",
+      "topic": "hepatite B aguda"
+    },
+    {
+      "source_id": "VII-76",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "e82b9f3c",
+      "full_hash": "ba054180",
+      "topic": "prevenção de hepatites virais"
+    },
+    {
+      "source_id": "VII-87",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "d130a5ac",
+      "full_hash": "8d7942a2",
+      "topic": "hepatite associada ao álcool"
+    },
+    {
+      "source_id": "VII-89",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "08931f1b",
+      "full_hash": "7ec46aa7",
+      "topic": "MASH com fibrose"
+    },
+    {
+      "source_id": "VII-96",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "eae1f3c9",
+      "full_hash": "43c2760e",
+      "topic": "hemorragia varicosa aguda"
+    },
+    {
+      "source_id": "VII-99",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "596c2475",
+      "full_hash": "449abbd4",
+      "topic": "síndrome hepatorrenal-AKI"
+    },
+    {
+      "source_id": "VII-103",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "3cb23f09",
+      "full_hash": "6d8159d4",
+      "topic": "colecistite acalculosa"
+    },
+    {
+      "source_id": "VII-115",
+      "batch_file": "BATCH_008_REBUILD_SECTION_VII.json",
+      "stem_hash": "c59045cc",
+      "full_hash": "3db682f9",
+      "topic": "ressuscitação na pancreatite aguda"
+    }
+  ]
+}
