@@ -2,7 +2,20 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `MAPPING_DESIGNED / IMPORT_BLOCKED`
+Estado: `IMPLEMENTED_UNVERIFIED / STAGING_VALIDATION_PENDING / IMPORT_BLOCKED`
+
+## Implementação inicial versionada (ainda não executada)
+
+Foram adicionados à branch, sem deploy e sem acesso ao banco:
+
+- `apps/api/db/migrations/000028_harrison_editorial_import.up.sql` e `000028_harrison_editorial_import.down.sql`: estado editorial separado, proveniência bibliográfica da obra, identidade externa única, bloqueio de ativação de `PREPARED_QA` e auditoria de execuções.
+- `apps/api/cmd/harrison-import/main.go`: CLI dedicado; modo padrão é validação a seco sem conexão; o modo de escrita exige `-apply -target staging`, `APROVA_IMPORT_TARGET=staging`, allowlists explícitas de host e nome de banco, curso/disciplina existentes e curso não publicado. Não cria nem publica curso/disciplina. A operação é transacional e recusa divergência para IDs já existentes.
+- `apps/api/cmd/harrison-import/main_test.go`: testes unitários de formato, status, contagem, gabarito, IDs duplicados e guardas de destino.
+- `apps/api/Makefile`: alvos explícitos `harrison-dry-run` e `harrison-import-staging`.
+
+O importador grava cada questão como `editorial_status=PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL` (não inventa dificuldade), com proveniência `MATERIAL_REFERENCIA_ADAPTADO` e referência estável `HARRISON20E:{source_id}`. Reimportação idêntica pula o item sem alterar seu estado de revisão; conteúdo divergente aborta a transação. Constraints do banco impedem que itens `PREPARED_QA` fiquem ativos.
+
+**Limitação desta etapa:** a migração, o binário e os testes ainda não foram executados. Não afirmar compilação, aprovação de testes, importação ou eficácia real das guardas até rodar os testes e inspecionar o destino de staging. A importação permanece bloqueada.
 
 ## Decisão operacional
 
