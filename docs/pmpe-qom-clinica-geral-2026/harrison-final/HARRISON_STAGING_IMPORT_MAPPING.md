@@ -12,6 +12,7 @@ Foram adicionados à branch, sem deploy e sem acesso ao banco:
 - `apps/api/cmd/harrison-import/main.go`: CLI dedicado; modo padrão é validação a seco sem conexão; o modo de escrita exige `-apply -target staging`, `APROVA_IMPORT_TARGET=staging`, allowlists explícitas de host e nome de banco, curso/disciplina existentes e curso não publicado. Não cria nem publica curso/disciplina. A operação é transacional e recusa divergência para IDs já existentes.
 - `apps/api/cmd/harrison-import/main_test.go`: testes unitários de formato, status, contagem, gabarito, IDs duplicados e guardas de destino.
 - `apps/api/Makefile`: alvos explícitos `harrison-dry-run` e `harrison-import-staging`.
+- `scripts/harrison_export_published_questions.sql`, `scripts/harrison_compare_published_export.py` e `scripts/test_harrison_compare_published_export.py`: exportação read-only da base publicada + comparação local com fixtures sintéticas.
 
 O importador grava cada questão como `editorial_status=PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL` (não inventa dificuldade), com proveniência `MATERIAL_REFERENCIA_ADAPTADO` e referência estável `HARRISON20E:{source_id}`. Reimportação idêntica pula o item sem alterar seu estado de revisão; conteúdo divergente aborta a transação. Constraints do banco impedem que itens `PREPARED_QA` fiquem ativos.
 
