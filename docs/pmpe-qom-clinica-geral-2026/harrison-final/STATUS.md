@@ -70,7 +70,7 @@ A CLI, a migração e a proteção de estado estão **validadas no ambiente efê
 
 ## Próximas etapas obrigatórias
 
-1. Adjudicar os candidatos médios (I-134/VII-28, III-8/III-136 e IV-148/IX-28) e ampliar a auditoria de fidelidade de source_id além do piloto consolidado de 59 IDs. III-24/III-150, VI-24/IX-83, VIII-40/VIII-45 e I-85/I-86 foram reavaliados e diferenciados. VIII-77 e IX-92 foram realinhadas aos objetivos epidemiológicos originais.
+1. Adjudicar as duas sobreposições de prioridade média restantes (I-134/VII-28 e IV-148/IX-28) e ampliar a auditoria de fidelidade de source_id além do piloto consolidado de 59 IDs. III-8/III-136, III-24/III-150, VI-24/IX-83, VIII-40/VIII-45 e I-85/I-86 foram reavaliados e diferenciados. VIII-77 e IX-92 foram realinhadas aos objetivos epidemiológicos originais.
 2. Obter exportação somente-leitura do banco ativo e executar deduplicação contra todo o conteúdo publicado.
 3. Confirmar identificadores existentes de curso/disciplina em um staging real isolado e executar a CLI somente após liberação editorial explícita, mantendo `PREPARED_QA`, `PENDENTE` e `is_active=false`.
 4. QA/revisão médica-editorial, auditoria de regressão de figuras e aceitação humana. Qualquer promoção/publicação em produção deve ser deliberada e manual.
