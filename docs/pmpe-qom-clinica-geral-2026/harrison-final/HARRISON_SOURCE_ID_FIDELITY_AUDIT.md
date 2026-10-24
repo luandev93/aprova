@@ -2,16 +2,16 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_59_SOURCE_IDS_REVIEWED / 50_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_60_SOURCE_IDS_REVIEWED / 51_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após o piloto inicial de 43 IDs, foram revisados diretamente no material de origem mais 16 IDs distintos que haviam sido deslocados em adaptações posteriores: III-5, III-35, VI-19, VIII-85, VIII-86, III-91, I-10, X-95, I-143, II-62, III-72, III-73, III-114, III-115, IX-69 e X-94. Isso eleva o registro consolidado a **59 IDs de origem revisados**. Os itens VI-24 e IX-83 também foram rechecados e restaurados porque as versões ativas haviam regredido, mas eles já constavam do piloto anterior e não entram novamente na contagem.
+Após o piloto inicial de 43 IDs, foram revisados diretamente no material de origem mais 17 IDs distintos que haviam sido deslocados em adaptações posteriores: III-5, III-35, VI-19, VIII-85, VIII-86, III-91, I-10, X-95, I-143, II-62, III-72, III-73, III-114, III-115, IX-69, X-94 e V-78. Isso eleva o registro consolidado a **60 IDs de origem revisados**. Os itens VI-24 e IX-83 também foram rechecados e restaurados porque as versões ativas haviam regredido, mas eles já constavam do piloto anterior e não entram novamente na contagem.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **59**.
-- Itens re-alinhados à competência clínica de origem na branch: **50**.
+- IDs de origem conferidos diretamente no PDF: **60**.
+- Itens re-alinhados à competência clínica de origem na branch: **51**.
 - Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
@@ -68,7 +68,7 @@ IDs mantidos após esta verificação adicional:
 - `III-24`: tratamento antimicrobiano de abscesso pulmonar por aspiração.
 - `I-51`: epidemiologia/prognóstico da febre de origem indeterminada.
 
-**Nota de controle:** o piloto consolidado registra 59 IDs revisados, 50 realinhados e nove mantidos; a auditoria de fonte ainda não cobre todos os 1.281 itens. Há revisões adicionais em lotes que já estavam representados no piloto e que, por isso, não foram contadas novamente. Outros IDs ainda podem apresentar deslocamento de competência.
+**Nota de controle:** o piloto consolidado registra 60 IDs revisados, 51 realinhados e nove mantidos; a auditoria de fonte ainda não cobre todos os 1.281 itens. Há revisões adicionais em lotes que já estavam representados no piloto e que, por isso, não foram contadas novamente. Outros IDs ainda podem apresentar deslocamento de competência.
 
 ## 5. Verificação adicional — hemocromatose (IX-113 a IX-115)
 
@@ -103,7 +103,7 @@ As questões permanecem em `PREPARED_QA`. Nenhuma delas foi importada, publicada
 
 **Verificação clínica atual:** os critérios de confirmação da albuminúria e a indicação de IECA/BRA foram conferidos nas *Standards of Care in Diabetes—2026* da ADA, seção de doença renal ([publicação oficial](https://doi.org/10.2337/dc26-S011)) e seção cardiovascular/hipertensão ([publicação oficial](https://doi.org/10.2337/dc26-s010)). A escolha empírica com beta-lactâmico/inibidor de beta-lactamase e a inadequação de metronidazol isolado foram verificadas no [MSD Manual Professional — Lung Abscess](https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess) e no material de referência clínica [AccessMedicine 2025 — Anaerobic Infections, Chest](https://accessmedicine.mhmedical.com/content.aspx?TopLevelContentDisplayName=Quick+Reference&bookid=3516&sectionid=289624597).
 
-## 7. Verificações adicionais após o piloto de 43 IDs
+## 7. Verificações adicionais após o piloto anterior
 
 Após a conciliação do piloto anterior, foram corrigidos mais 16 IDs distintos, mantendo todos em `PREPARED_QA` e sem publicação:
 
@@ -125,6 +125,7 @@ Após a conciliação do piloto anterior, foram corrigidos mais 16 IDs distintos
 | `III-115` | Diagnóstico da coqueluche em paciente com tosse paroxística | Restaurada a utilidade de teste molecular em amostra nasofaríngea |
 | `IX-69` | Epidemiologia mundial do diabetes mellitus | Restaurada a afirmação de que a prevalência dos tipos 1 e 2 está aumentando mundialmente |
 | `X-94` | Riscos epidemiológicos do tabagismo | Restaurada a estimativa aproximada de 90% da doença vascular periférica em não diabéticos atribuível ao tabagismo |
+| `V-78` | Regime antimicrobiano empírico em febre neutropênica com cateter PICC, sem choque | Restaurada a vinheta de pós-transplante com PICC e a cobertura inicial antipseudomonas associada à vancomicina, com reavaliação e descalonamento conforme culturas |
 
 **Revalidação de itens já contabilizados:** `VI-24` voltou a cobrar o achado característico da nefropatia do diabetes tipo 1 (associação frequente com retinopatia), e `IX-83` voltou a cobrar confirmação de albuminúria persistente antes de orientar bloqueio do SRAA. Ambos já constavam do piloto anterior; foram corrigidos novamente porque o conteúdo ativo havia regredido, sem duplicar a contagem consolidada.
 
