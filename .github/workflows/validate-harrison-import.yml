@@ -22,6 +22,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: harrison-import-safety-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate-importer:
     runs-on: ubuntu-latest
