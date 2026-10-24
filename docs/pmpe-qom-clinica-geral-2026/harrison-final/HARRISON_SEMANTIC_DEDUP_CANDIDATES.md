@@ -36,13 +36,17 @@ Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação
 
 | Par | Evidência no conteúdo atual | Encaminhamento |
 |---|---|---|
-| I-134 × VII-28 | Após reabrir a fonte, I-134 foi corrigida para restaurar colite ulcerativa, TVP recente e uso de varfarina, além de um distrator de necrose cutânea associada à varfarina. A similaridade atual caiu (score 0,260; cosseno 0,327; Jaccard do enunciado 0,176; texto composto 0,133). Ambos ainda reconhecem pioderma gangrenoso, mas o I-134 agora testa também o diferencial no contexto de anticoagulação. | **Rebaixado para prioridade média.** Manter provisoriamente distintos; revisar se o diferencial adicional é suficiente para justificar dois itens com morfologia semelhante. |
-
-| III-8 × III-136 | III-8 agora apresenta infecção de ferida rapidamente progressiva após exposição costeira e pede o esquema empírico; III-136 conserva a vinheta de ostras cruas e pede o agente etiológico. A fonte e os objetivos foram restabelecidos. | Objetivos complementares com cenários diferentes; manter ambos, sem bloqueio conjunto. |
+| I-134 × VII-28 | I-134 foi corrigida para restaurar colite ulcerativa, TVP recente e uso de varfarina, além de um distrator de necrose cutânea associada à varfarina. A similaridade atual caiu (score 0,260; cosseno 0,327; Jaccard do enunciado 0,176; texto composto 0,133). | Manter provisoriamente distintos; revisar se o diferencial adicional é suficiente para justificar dois itens com morfologia semelhante. |
 | IV-148 × IX-28 | Ambos abordam síndromes hereditárias associadas a feocromocitoma. IV-148 pergunta a associação que NÃO é clássica (síndrome de Liddle); IX-28 pergunta a combinação de associações clássicas (MEN2 e von Hippel–Lindau). | Conteúdo parcialmente complementar; confirmar que a repetição do mesmo núcleo é desejada para revisão cruzada. Não excluir automaticamente. |
 
+### Pares diferenciados após restauração da fidelidade de origem
 
-
+| Par | Evidência no conteúdo atual | Decisão |
+|---|---|---|
+| III-8 × III-136 | III-8 agora apresenta infecção rapidamente progressiva de ferida após exposição costeira e cobra esquema empírico; III-136 conserva a vinheta de ostras cruas e cobra o agente etiológico. | Objetivos complementares com cenários diferentes; manter ambos, sem bloqueio conjunto. |
+| VI-24 × IX-83 | VI-24 cobra a associação entre nefropatia do diabetes tipo 1 e retinopatia; IX-83 cobra confirmação de albuminúria persistente antes de orientar IECA/BRA. | Objetivos distintos após a restauração dos dois IDs. |
+| VIII-40 × VIII-45 | VIII-40 aborda tratamento em artrite psoriásica; VIII-45 foi restaurada para identificar o agente entérico associado à artrite reativa pós-diarreia. | Falso positivo anterior por desvio de source_id; objetivos distintos. |
+| I-85 × I-86 | I-85 cobra o achado no teste de Weber em perda auditiva por ruído; I-86 cobra a audiometria subsequente para caracterizar a perda. | Etapas diagnósticas sequenciais; manter ambas. |
 
 **Correções individuais adicionadas no checkpoint atual:** VIII-77 voltou a testar a prevalência aproximada de osteoartrite sintomática do joelho em pessoas com 60 anos ou mais nos Estados Unidos (12%); IX-92 voltou a testar o aumento de risco cardiovascular associado à síndrome metabólica em pessoas com diabetes. Ambas foram comparadas com os objetivos originais no PDF e estão em `PREPARED_QA`; não alteram a contagem de IDs nem removem questões.
 
@@ -97,4 +101,4 @@ Portanto, score alto não basta. A revisão precisa confirmar se o mesmo racioc�
 4. Não excluir, fundir, aprovar ou publicar automaticamente nenhum item com base em tópico, hash ou score.
 5. A importação continua bloqueada até adjudicação, fidelidade de fonte, comparação com a produção e QA médico-editorial em staging.
 
-Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.575 candidatos lexicais; 10 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 3 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
+Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.575 candidatos lexicais; 10 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 2 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
