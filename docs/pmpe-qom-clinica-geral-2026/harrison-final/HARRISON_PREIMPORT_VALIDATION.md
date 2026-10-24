@@ -32,7 +32,7 @@ Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, q
 
 Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`. A revisão do código confirmou que o endpoint administrativo comum não preserva todos os metadados editoriais e a coluna `is_active` tem default `true`; por isso, nenhuma importação deve usar esse endpoint. Ainda não existe importador dedicado executado/testado em staging.
 
-A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **21 grupos temáticos repetidos (42 questões; 21 pares temáticos possíveis)** e **1.597 pares candidatos lexicais**. Inspeção direta identificou um quase-duplicado provável para adjudicação (III-24/III-150), além de sobreposições que exigem revisão. O par I-134/VII-28 foi rebaixado a prioridade média após restaurar dados de origem e um diferencial clínico no I-134. O piloto de fidelidade ao PDF já alcança 33 IDs (24 realinhados), mas não representa auditoria integral. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
+A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **20 grupos temáticos repetidos (40 questões; 20 pares temáticos possíveis)** e **1.592 pares candidatos lexicais**. Após a reescrita, III-24/III-150 tem score 0,174 e foi reclassificado como objetivos distintos; VI-24/IX-83 deixou de ser par candidato após restaurar os objetivos de origem. I-134/VII-28 segue em revisão média. O piloto de fidelidade ao PDF alcança 38 IDs (29 realinhados), mas não representa auditoria integral. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
 
 ## Implementação e validação automatizada
 
@@ -55,5 +55,5 @@ A primeira tentativa de integração falhou antes de chamar o importador porque 
 
 - Validação estrutural dos lotes: **APROVADA**.
 - Deduplicação textual contra 344 questões versionadas no repositório: **sem candidatos exatos**.
-- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.597 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
+- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.592 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
 - Importação/publicação: **BLOQUEADA** até resolver mapeamento, revisão médica/editorial e QA em staging.
