@@ -9,6 +9,9 @@ on:
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_semantic_audit.py'
+      - 'scripts/harrison_export_published_questions.sql'
+      - 'scripts/harrison_compare_published_export.py'
+      - 'scripts/test_harrison_compare_published_export.py'
       - 'docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_*.json'
       - '.github/workflows/validate-harrison-import.yml'
   pull_request:
@@ -97,6 +100,9 @@ jobs:
           done
           test "$checked" -eq 57
           echo "Dry-run validated $checked active Harrison batches without database connection."
+
+      - name: Test local read-only export comparator with synthetic fixtures
+        run: python3 -m unittest discover -s scripts -p 'test_harrison_compare_published_export.py'
 
       - name: Analyze the full 1,281-question semantic corpus
         run: |
