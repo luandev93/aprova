@@ -2,11 +2,12 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`
 
-## Baseline científico
+## Baseline científico corrigido
 - Inventário/revisão científica: **1.281/1.281 (100%)**.
-- Distribuição: 782 KEEP + 343 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS.
-- Classificação: 917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS.
+- Distribuição corrigida após auditoria dos IDs explícitos: **681 KEEP + 444 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS = 1.281**.
+- Classificação de aderência: 917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS.
 - Perdidas/descartadas: 0.
+- Correção documentada em `COUNT_AUDIT_CORRECTION.md`.
 
 ## Fechamentos
 - REPAIR: **20/20 (100%)**.
@@ -15,17 +16,18 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - MODERNIZE II: **34/34**.
 - MODERNIZE III: **85/85** em três partes.
 - MODERNIZE IV: **31/31**.
-- MODERNIZE V: **22/22**.
-- MODERNIZE VI: **12/12** — `BATCH_019_MODERNIZE_SECTION_VI.json`.
+- MODERNIZE V: **30/30** — o arquivo Batch 018 contém os 30 IDs; o subtotal antigo 22 estava subcontado.
+- MODERNIZE VI: **14/14** — o arquivo Batch 019 contém os 14 IDs; o subtotal antigo 12 estava subcontado.
+- MODERNIZE VII: **52/52** — `BATCH_020_MODERNIZE_SECTION_VII_PART1.json` + `PART2.json`.
 
 ## Progresso da intervenção
-- Intervenções obrigatórias: **478**.
-- Concluídas: **385/478 (80,5%)**.
-- MODERNIZE: **230/343**; **113 restantes**.
-- KEEP aguardando adaptação/copyedit: 782.
-- HISTORICAL_BONUS: 1.
+- Intervenções obrigatórias corrigidas: **599**.
+- Concluídas: **447/599 (74,6%)**.
+- MODERNIZE concluídos: **292/444**; **152 restantes**.
+- KEEP aguardando adaptação/copyedit: **681**.
+- HISTORICAL_BONUS: **1**.
 
 ## Próximo lote
-**Batch 020 — MODERNIZE Seção VII: 32 itens.**
+**MODERNIZE Seção VIII: 50 itens**, seguido de IX (73) e X (29).
 
 Produção permanece intocada; nenhum item está APPROVED apenas por esta remediação.
