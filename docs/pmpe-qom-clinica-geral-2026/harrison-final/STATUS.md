@@ -10,26 +10,31 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - Auditoria: `COUNT_AUDIT_CORRECTION.md`.
 
 ## Fechamentos
-- REPAIR: **20/20**.
-- REBUILD: **135/135**.
-- MODERNIZE I: 46/46.
-- MODERNIZE II: 34/34.
-- MODERNIZE III: 85/85.
-- MODERNIZE IV: 31/31.
-- MODERNIZE V: 30/30.
-- MODERNIZE VI: 14/14.
-- MODERNIZE VII: 52/52.
-- MODERNIZE VIII: 50/50.
-- MODERNIZE IX: **73/73** — `BATCH_022_MODERNIZE_SECTION_IX_PART1.json` + `PART2.json` + `PART3.json`.
+- REPAIR: **20/20 (100%)**.
+- REBUILD: **135/135 (100%)**.
+- MODERNIZE: **444/444 (100%)**.
+  - I 46/46
+  - II 34/34
+  - III 85/85
+  - IV 31/31
+  - V 30/30
+  - VI 14/14
+  - VII 52/52
+  - VIII 50/50
+  - IX 73/73
+  - X 29/29
 
-## Progresso da intervenção
-- Intervenções obrigatórias: **599**.
-- Concluídas: **570/599 (95,2%)**.
-- MODERNIZE concluídos: **415/444**; **29 restantes**.
-- KEEP aguardando adaptação/copyedit: 681.
-- HISTORICAL_BONUS: 1.
+## Progresso da intervenção científica/editorial obrigatória
+- Intervenções obrigatórias: **599/599 concluídas (100%)**.
+- Artefato final desta fase: `BATCH_023_MODERNIZE_SECTION_X.json`.
 
-## Próximo lote
-**MODERNIZE Seção X: 29 itens.**
+## Próxima fase
+1. Adaptar/copyedit dos **681 KEEP** em redação própria APROVA.
+2. Adaptar **1 HISTORICAL_BONUS**.
+3. Auditar figuras e substituir dependências problemáticas.
+4. Deduplicar contra banco ativo.
+5. Consolidar 1.281 itens no schema do importador.
+6. Validar integridade e staging.
+7. Canário + smoke test antes de produção.
 
-Produção permanece intocada; nenhum item está APPROVED apenas por esta remediação.
+Produção permanece intocada; PREPARED_QA não equivale a APPROVED.
