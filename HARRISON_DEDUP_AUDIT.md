@@ -1,0 +1,40 @@
+# Harrison 20e — auditoria de duplicidade e pré-importação
+
+Branch: content/pmpe-harrison-section-i-complete  
+Data: 24/10/2026  
+Estado: FULL_TEXT_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPORT_PENDING
+
+## Resultado textual exato
+
+- Lotes ativos: 57; questões: 1.281; IDs únicos: 1.281.
+- Grupos de enunciados normalizados exatamente iguais: 0.
+- Grupos de enunciado + alternativas normalizados exatamente iguais: 0.
+- Grupos de texto completo normalizado (enunciado + alternativas + explicação) exatamente iguais: 0.
+- O cruzamento textual anterior com 344 questões de staging versionadas também não encontrou candidatos exatos por hash normalizado.
+- O agregado superseded BATCH_030_KEEP_SECTION_VI.json permanece excluído da análise; utilizar somente PART1 e PART2 da Seção VI.
+
+## Varredura lexical integral
+
+O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 20 grupos de tópicos repetidos (40 questões; 20 pares possíveis) e 1.592 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
+
+Execução verde em https://github.com/luandev93/aprova/actions/runs/40130133395. O artefato harrison-semantic-audit fornece o JSON de auditoria reprodutível.
+
+## Adjudicação editorial inicial
+
+III-24/III-150 foi reavaliado após a reescrita: III-24 agora testa a inadequação de metronidazol isolado; III-150 recupera o cenário clínico original e a decisão terapêutica empírica. O score caiu de 0,346 para 0,174 e os objetivos são distintos; o par não permanece como quase-duplicata provável nem exige bloqueio de importação conjunta. I-134/VII-28 permanece em revisão média após restaurar no I-134 o contexto de colite ulcerativa, TVP recente e varfarina, além de um distrator relevante ao diferencial. VI-24/IX-83 não aparece mais na fila como par candidato depois da restauração dos objetivos originais de cada ID. Nenhum item foi excluído, fundido ou aprovado automaticamente.
+
+Outros candidatos que ainda exigem avaliação de sobreposição: III-8/III-136 (vinheta semelhante, mas tratamento versus agente etiológico) e IV-148/IX-28 (síndromes hereditárias de feocromocitoma). I-85/I-86 foi corrigido pela auditoria de fonte e agora cobre duas etapas sequenciais diferentes: Weber para caracterizar o padrão de perda auditiva e audiometria tonal/vocal para determinar tipo, gravidade e lateralidade. VIII-40/VIII-45 deixou de ser candidato após restaurar o objetivo original de VIII-45 — etiologia entérica de artrite reativa. Esses casos não são classificados automaticamente como duplicatas.
+
+A auditoria piloto de fidelidade de source_id (39 IDs comparados diretamente com o PDF; 30 itens realinhados) revelou que candidatos anteriores foram parcialmente criados por desvio de objetivo de aprendizagem. Os pares I-31/V-95, I-89/III-107, X-29/I-73 e I-35/I-38 não devem continuar na lista de alta prioridade após as correções: os objetivos atuais são diferentes. Relatório: HARRISON_SOURCE_ID_FIDELITY_AUDIT.md.
+
+## Importação e produção
+
+A CLI e a migração 000028 foram validadas em PostgreSQL descartável pelo CI, incluindo dry-run de 57 lotes, teste de inserção/reimportação idempotente e invariantes de estado editorial inativo. Isso não é importação em staging real. Nenhuma questão foi importada ou publicada em produção.
+
+Permanecem pendentes:
+1. Decisão humana sobre quase-duplicatas e os demais candidatos relevantes.
+2. Expansão da auditoria de fidelidade de fonte além dos 33 itens do piloto.
+3. Exportação somente-leitura autorizada do banco publicado e comparação com as 1.281 questões.
+4. QA médico/editorial em staging e eventual aprovação deliberada.
+
+Não declarar a deduplicação global concluída: a deduplicação textual exata no repositório passou, mas a adjudicação semântica e a comparação contra o banco publicado continuam pendentes.
