@@ -40,6 +40,13 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 
 **Bloqueio de importação:** o endpoint CRUD comum continua incompatível com o lote e seu default de `is_active` é `true`. Uma implementação inicial foi adicionada na branch: migrações `000028`, CLI dedicado com dry-run por padrão, guardas explícitas de staging, checks editoriais no banco e testes unitários. **Ainda não foi compilada nem testada, a migração não foi aplicada e nenhuma importação foi executada.** Só avançar após executar testes, revisar migrations e validar o comportamento contra uma base de staging isolada. Nenhuma escrita no banco ou publicação ocorreu.
 
+### Resultado parcial do CI
+
+- As migrações até `000028_harrison_editorial_import` passaram aplicadas em PostgreSQL 16 efêmero.
+- Na primeira execução da suíte `go test ./...`, o pacote novo `cmd/harrison-import` passou (`ok .../cmd/harrison-import 0.005s`), mas a suíte completa falhou em `TestMockExamAnswerAndSubmit`, arquivo `apps/api/internal/httpserver/mock_exams_test.go:398`: a resposta de prova tradicional não finalizada expôs `correct_count`, contrariando a asserção do teste.
+- Isso é uma falha do conjunto de testes da API a investigar separadamente; ainda não há evidência suficiente para atribuí-la a uma regressão ou declará-la preexistente.
+- O workflow foi ajustado para executar o teste focado do importador primeiro e continuar os testes de staging mesmo se a suíte geral voltar a falhar. A execução atual dessa revisão ainda está pendente.
+
 ### Automação de validação em andamento
 
 - Foi adicionada a CLI `apps/api/cmd/harrison-import`, sua migração `000028`, testes unitários e os alvos `harrison-dry-run` / `harrison-import-staging`.
