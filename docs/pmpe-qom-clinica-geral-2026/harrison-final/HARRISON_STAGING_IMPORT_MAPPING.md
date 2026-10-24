@@ -2,9 +2,9 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `IMPLEMENTED_UNVERIFIED / STAGING_VALIDATION_PENDING / IMPORT_BLOCKED`
+Estado: `CI_VERIFIED_IN_DISPOSABLE_DB / REAL_STAGING_PENDING / IMPORT_BLOCKED`
 
-## Implementação inicial versionada (ainda não executada)
+## Implementação versionada e verificada em CI
 
 Foram adicionados à branch, sem deploy e sem acesso ao banco:
 
@@ -15,17 +15,17 @@ Foram adicionados à branch, sem deploy e sem acesso ao banco:
 
 O importador grava cada questão como `editorial_status=PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL` (não inventa dificuldade), com proveniência `MATERIAL_REFERENCIA_ADAPTADO` e referência estável `HARRISON20E:{source_id}`. Reimportação idêntica pula o item sem alterar seu estado de revisão; conteúdo divergente aborta a transação. Constraints do banco impedem que itens `PREPARED_QA` fiquem ativos.
 
-**Limitação desta etapa:** a migração, o binário e os testes ainda não foram executados. Não afirmar compilação, aprovação de testes, importação ou eficácia real das guardas até rodar os testes e inspecionar o destino de staging. A importação permanece bloqueada.
+**Resultado de CI:** migrations, compilação, testes unitários, dry-run e integração de importação/idempotência passaram em PostgreSQL 16 descartável. Foi inserido um lote de teste com 28 questões, a reimportação produziu 28 skips, as invariantes editoriais foram confirmadas e conteúdo divergente foi rejeitado.
+
+**Limitação restante:** isso não equivale à execução em staging real. A migração não foi aplicada ao staging do projeto; nenhum lote Harrison foi importado no ambiente real, e nenhum deploy/publicação foi feito. A importação continua bloqueada até adjudicação semântica, exportação somente-leitura do banco publicado e aprovação médica/editorial.
 
 ## Observação sobre a suíte global
 
-Na primeira execução, o comando `go test ./...` falhou em `TestMockExamAnswerAndSubmit` (`mock_exams_test.go:398`), porque `correct_count` foi retornado antes da submissão da prova tradicional. A linha do log confirmou que o pacote `cmd/harrison-import` passou. O workflow agora separa o teste focal do importador e mantém a falha global visível como aviso; ela necessita investigação própria antes de considerar a suíte integral do backend aprovada.
+Uma primeira execução de `go test ./...` falhou em `TestMockExamAnswerAndSubmit` (`mock_exams_test.go:398`), porque `correct_count` foi retornado antes da submissão de uma prova tradicional. Para evitar misturar essa falha fora do escopo com o teste de segurança do importador, o workflow dedicado bloqueia em `go test ./cmd/harrison-import` e executa a integração efêmera separadamente. A suíte geral da API não está declarada aprovada e essa falha precisa de investigação própria.
 
 ## Verificação automatizada adicionada
 
-O workflow `.github/workflows/validate-harrison-import.yml` foi adicionado com escopo restrito a testes. Ele executa as migrações em um PostgreSQL efêmero, roda `go test ./...`, compila a CLI, valida os 57 lotes ativos em modo sem conexão e testa importação, reimportação idempotente e rejeição de conteúdo divergente em um curso descartável não publicado. O script `scripts/harrison_semantic_audit.py` gera um artefato reproduzível do corpus integral.
-
-Execução CI atual: [Harrison importer safety validation](https://github.com/luandev93/aprova/actions). No momento deste checkpoint, a execução ainda está em andamento; nenhum resultado final foi declarado.
+O workflow `.github/workflows/validate-harrison-import.yml` usa somente PostgreSQL efêmero e não contém etapa de deploy. A execução [40125712834](https://github.com/luandev93/aprova/actions/runs/40125712834) passou: migrations, teste focal, build, dry-run dos 57 lotes, análise integral do corpus e teste de inserção/idempotência/divergência. O artefato `harrison-semantic-audit` foi publicado no workflow. Nenhuma escrita em staging real ou produção foi feita.
 
 ## Decisão operacional
 
