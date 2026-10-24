@@ -928,36 +928,36 @@
     },
     {
       "source_id": "X-95",
-      "topic": "cessação do tabagismo",
-      "statement": "Qual estratégia aumenta chance de cessação do tabagismo?",
+      "topic": "cessação do tabagismo — escolha de suporte combinado",
+      "statement": "Mulher de 42 anos, com obesidade e antecedente de depressão tratado com sertralina, suspensa há seis meses, fuma um maço por dia desde os 21 anos. Tentou parar por conta própria e com adesivos de nicotina, mas não manteve abstinência por mais de um mês. Qual recomendação é mais adequada?",
       "options": [
         {
-          "body": "Aconselhamento associado a farmacoterapia, como vareniclina ou reposição combinada de nicotina, quando apropriado.",
+          "body": "Combinar acompanhamento próximo e aconselhamento com farmacoterapia, escolhendo reposição de nicotina ou vareniclina conforme preferências, contraindicações e disponibilidade.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "Aconselhamento sem qualquer suporte em todos.",
+          "body": "Recomendar apenas que pare de fumar, sem seguimento ou suporte adicional.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Cigarro eletrônico como terapia aprovada universal.",
+          "body": "Contraindicar automaticamente vareniclina por qualquer antecedente remoto de depressão, mesmo sem sintomas atuais.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Vareniclina é automaticamente contraindicada por história remota de depressão.",
+          "body": "Prescrever somente adesivo de nicotina novamente, sem revisar a tentativa prévia nem oferecer outra opção.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Bupropiona nunca pode ser usada.",
+          "body": "Adiar a cessação até que surja uma complicação clínica relacionada ao tabaco.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Combinar suporte comportamental e farmacológico aumenta abstinência sustentada.",
+      "explanation": "A combinação de apoio comportamental e farmacoterapia aumenta a probabilidade de cessação sustentada. O antecedente remoto de depressão, sem instabilidade psiquiátrica atual, não constitui por si só uma contraindicação absoluta à vareniclina; a escolha deve considerar história clínica, preferências e acompanhamento.",
       "status": "PREPARED_QA"
     },
     {
