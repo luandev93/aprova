@@ -2,22 +2,22 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_22_SOURCE_IDS_REVIEWED / 16_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_30_SOURCE_IDS_REVIEWED / 21_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após a varredura inicial de quase-duplicatas, comparei **22 IDs de origem** (os 11 pares prioritários) diretamente com os enunciados correspondentes no PDF original do Harrison 20e e com os lotes JSON ativos.
+Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original e, em seguida, conferi mais **8 IDs** de pares com scores elevados/tópicos repetidos. Total do piloto expandido: **30 IDs** comparados com o PDF e os lotes ativos.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **22**.
-- Itens re-alinhados à competência clínica de origem na branch: **16**.
-- Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **6**.
+- IDs de origem conferidos diretamente no PDF: **30**.
+- Itens re-alinhados à competência clínica de origem na branch: **21**.
+- Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
 - Importação/publicação: não realizada.
 
-As correções foram commitadas no branch na revisão `4356c73da1e81793e71a58865232439dd7c340e2`. A nova validação estrutural, o gerador integral de candidatos e o teste de importação em banco efêmero devem ser confirmados pelo CI antes de fechar este checkpoint.
+As correções iniciais foram commitadas em `4356c73da1e81793e71a58865232439dd7c340e2`; correções adicionais prosseguiram em commits posteriores da mesma branch, incluindo `e272a5582265edd7f59052f64dc6bc783e13fda1`, `d130c3b711e21a4937b8345fbfba0aaba22cd6df` e `5c8c94fd1bf0df861b984d86dcc34bb031c5316b`. A nova validação estrutural, o gerador integral de candidatos e o teste de importação em banco efêmero devem ser confirmados pelo CI do commit mais recente antes de fechar este checkpoint.
 
 ## 2. Divergências corrigidas
 
@@ -51,13 +51,32 @@ As correções foram commitadas no branch na revisão `4356c73da1e81793e71a58865
 | `III-136` | Mantém o reconhecimento do agente etiológico `Vibrio vulnificus` no cenário clínico original |
 | `X-51` | Mantém o foco no tratamento precoce da paralisia de Bell, diferentemente da identificação do nervo em `I-84` |
 
-## 4. O que essa auditoria ainda não prova
+## 4. Verificações adicionais de fidelidade fora dos 11 pares iniciais
 
-Esta é uma auditoria-piloto de fidelidade de fonte para 22 IDs selecionados a partir de 11 pares candidatos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
+Na inspeção de outros candidatos e grupos temáticos, foram conferidos mais oito IDs. Cinco estavam desalinhados com a competência original e foram reescritos; três foram mantidos com objetivos distintos.
+
+| ID | Objetivo original em resumo | Problema na versão anterior | Correção aplicada |
+|---|---|---|---|
+| `VI-35` | Identificar em qual causa de nefrite intersticial corticosteroides têm maior chance de melhorar recuperação renal a longo prazo | Perguntava uma regra geral sobre nefrite intersticial induzida por fármacos | Refeito para favorecer a indicação em nefrite intersticial associada à sarcoidose, distinguindo fibrose estabelecida e AIN alérgica |
+| `VI-36` | Reconhecer que nenhum dos achados listados confirma confiavelmente nefrite intersticial alérgica | Perguntava quando considerar corticoide | Refeito para explicar os limites de eosinofilia/eosinofilúria e de sedimento urinário como testes confirmatórios |
+| `III-31` | Caso de sepse com inflamação necrosante da parede torácica, sem infecção do parênquima pulmonar; identificar o agente | Retinha apenas a pergunta genérica sobre GAS na fasciíte necrosante, perdendo o cenário clínico e o contexto da CT | Refeito com textualização da CT original e escolha de *Streptococcus pyogenes* |
+| `III-23` | Identificar a afirmação falsa entre características de abscessos pulmonares primários | Perguntava apenas um princípio verdadeiro de tratamento, sobrepondo-se a `III-24` | Refeito para recuperar o formato “EXCETO” e a distinção sobre indicação cirúrgica |
+| `I-50` | Escolher qual paciente satisfaz os critérios clássicos de febre de origem indeterminada | Perguntava genericamente a definição de FOI | Refeito como questão clínica de aplicação dos critérios (febre documentada, duração prolongada e investigação inconclusiva) |
+
+IDs mantidos após esta verificação adicional:
+- `III-85`: cenário de fasciíte necrosante tipo II e agente GAS.
+- `III-24`: tratamento antimicrobiano de abscesso pulmonar por aspiração.
+- `I-51`: epidemiologia/prognóstico da febre de origem indeterminada.
+
+**Nota de controle:** a contagem de 30 IDs é a cobertura deste piloto ampliado, não uma auditoria integral das 1.281 questões. Outros IDs ainda podem apresentar deslocamento de competência; a fidelidade de fonte permanece um bloqueio de aprovação.
+
+## 5. O que essa auditoria ainda não prova
+
+Esta é uma auditoria-piloto expandida de fidelidade de fonte para **30 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
 
 Não se deve excluir uma questão somente por ela parecer duplicada. A política é preservar o ID e o objetivo original; quando necessário, reescrever o item para que as duas questões testem competências distintas. A modernização clínica pode alterar recomendações ou terminologia, mas deve manter a finalidade educacional do item original.
 
-## 5. Próximos passos
+## 6. Próximos passos
 
 1. Aguardar/inspecionar o CI do commit de correção `4356c73`: validação estrutural, dry-run dos 57 lotes, análise de candidatos e importação idempotente em PostgreSQL efêmero.
 2. Regenerar e inspecionar o relatório de quase-duplicatas, pois as métricas anteriores pertencem à versão anterior do conteúdo e não devem ser tratadas como atuais.
