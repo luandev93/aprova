@@ -17,6 +17,12 @@ O importador grava cada questão como `editorial_status=PREPARED_QA`, `review_st
 
 **Limitação desta etapa:** a migração, o binário e os testes ainda não foram executados. Não afirmar compilação, aprovação de testes, importação ou eficácia real das guardas até rodar os testes e inspecionar o destino de staging. A importação permanece bloqueada.
 
+## Verificação automatizada adicionada
+
+O workflow `.github/workflows/validate-harrison-import.yml` foi adicionado com escopo restrito a testes. Ele executa as migrações em um PostgreSQL efêmero, roda `go test ./...`, compila a CLI, valida os 57 lotes ativos em modo sem conexão e testa importação, reimportação idempotente e rejeição de conteúdo divergente em um curso descartável não publicado. O script `scripts/harrison_semantic_audit.py` gera um artefato reproduzível do corpus integral.
+
+Execução CI atual: [Harrison importer safety validation](https://github.com/luandev93/aprova/actions). No momento deste checkpoint, a execução ainda está em andamento; nenhum resultado final foi declarado.
+
 ## Decisão operacional
 
 **Não importar o corpus pelo endpoint administrativo atual de questões.** O endpoint é adequado ao CRUD comum, mas seu contrato não preserva todos os metadados Harrison e o schema aplica defaults que podem ativar uma questão. A importação exige migração e um adaptador dedicado, executável exclusivamente contra staging. Nenhuma escrita em banco foi feita.
