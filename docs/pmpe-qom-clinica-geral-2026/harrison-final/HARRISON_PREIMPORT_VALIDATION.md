@@ -32,13 +32,17 @@ Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, q
 
 Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`. A revisão do código confirmou que o endpoint administrativo comum não preserva todos os metadados editoriais e a coluna `is_active` tem default `true`; por isso, nenhuma importação deve usar esse endpoint. Ainda não existe importador dedicado executado/testado em staging.
 
-A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **10 grupos temáticos repetidos (20 questões; 10 pares temáticos possíveis)** e **1.575 pares candidatos lexicais**. Após a reescrita, III-24/III-150 tem score 0,174 e foi reclassificado como objetivos distintos; VI-24/IX-83 foi revalidado como dois objetivos diferentes após restaurar as questões ativas. VIII-40/VIII-45 e I-85/I-86 foram restaurados para os objetivos sequenciais originais. I-105/IV-11 foi diferenciado em resposta a manobras complementares (score 0,342, ante 0,445). VIII-77 e IX-92 foram também restauradas aos objetivos originais da fonte; I-134/VII-28 e IV-148/IX-28 seguem em revisão média. O piloto de fidelidade ao PDF alcança 59 IDs (50 realinhados), mas não representa auditoria integral. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
+A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **9 grupos temáticos repetidos (18 questões; 9 pares temáticos possíveis)** e **1.576 pares candidatos lexicais**. Após a reescrita, III-24/III-150 tem score 0,174 e foi reclassificado como objetivos distintos; VI-24/IX-83 foi revalidado como dois objetivos diferentes após restaurar as questões ativas. VIII-40/VIII-45 e I-85/I-86 foram restaurados para os objetivos sequenciais originais. I-105/IV-11 foi diferenciado em resposta a manobras complementares (score 0,342, ante 0,445). VIII-77 e IX-92 foram também restauradas aos objetivos originais da fonte; I-134/VII-28 e IV-148/IX-28 seguem em revisão média. O piloto de fidelidade ao PDF alcança 60 IDs (51 realinhados), mas não representa auditoria integral. Os 1.281 IDs de origem foram conferidos contra os intervalos sequenciais do PDF sem lacunas; isso não substitui a revisão do objetivo clínico de todos os enunciados. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
+
+## Cobertura dos IDs de origem
+
+A numeração de origem foi reconciliada entre PDF e lotes: I-1–I-156, II-1–II-95, III-1–III-286, IV-1–IV-171, V-1–V-95, VI-1–VI-46, VII-1–VII-118, VIII-1–VIII-95, IX-1–IX-123 e X-1–X-96. Total: **1.281/1.281 IDs presentes, sem lacunas**. A cobertura de IDs não comprova a fidelidade de conteúdo em cada questão; a auditoria-piloto atual registra 60 IDs revisados, 51 realinhados.
 
 ## Implementação e validação automatizada
 
 Foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import`, os testes unitários e o workflow `.github/workflows/validate-harrison-import.yml`. O modo padrão é dry-run sem conexão; a escrita exige allowlists explícitas para staging e um curso existente não publicado. A importação registra `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL`, preservando a proveniência Harrison.
 
-A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40134395710](https://github.com/luandev93/aprova/actions/runs/40134395710):
+A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40134395710](https://github.com/luandev93/aprova/actions/runs/40134978910):
 - migrations até `000028`: aprovadas;
 - teste unitário focado e compilação da CLI: aprovados;
 - dry-run dos 57 lotes ativos: aprovado;
@@ -55,5 +59,5 @@ A primeira tentativa de integração falhou antes de chamar o importador porque 
 
 - Validação estrutural dos lotes: **APROVADA**.
 - Deduplicação textual contra 344 questões versionadas no repositório: **sem candidatos exatos**.
-- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.575 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
+- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.576 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
 - Importação/publicação: **BLOQUEADA** até resolver mapeamento, revisão médica/editorial e QA em staging.
