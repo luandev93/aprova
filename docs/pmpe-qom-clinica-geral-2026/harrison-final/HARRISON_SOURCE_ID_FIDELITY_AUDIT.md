@@ -80,7 +80,7 @@ O texto original do Harrison 20e confirma três objetivos sequenciais diferentes
 | `IX-114` | Primeiro passo de rastreamento em pessoa assintomática com história familiar compatível | Perguntava diretamente sobre o gene HFE | Saturação de transferrina + ferritina como avaliação bioquímica inicial; genotipagem é considerada conforme o contexto |
 | `IX-115` | Identificar a causa provável num quadro clínico típico de sobrecarga sistêmica de ferro | Perguntava orientação de estilo de vida e tratamento | Mantém o quadro de hemocromatose e pergunta sobre a avaliação genética HFE após confirmação bioquímica da sobrecarga |
 
-A correção do item IX-113 foi conferida contra a diretriz EASL, que recomenda evitar suplementação de vitamina C, especialmente antes da depleção de ferro. <Cite refs={["turn685941search0","turn685941search1"]} />
+A correção do item IX-113 foi conferida contra as diretrizes EASL para hemocromatose, que recomendam evitar suplementos de vitamina C, especialmente antes da depleção de ferro. Referências: [EASL Clinical Practice Guidelines on haemochromatosis, Journal of Hepatology (2022)](https://www.journal-of-hepatology.eu/article/S0168-8278%2822%2900211-2/abstract) e [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/35662478/).
 
 ## 6. O que essa auditoria ainda não prova
 
