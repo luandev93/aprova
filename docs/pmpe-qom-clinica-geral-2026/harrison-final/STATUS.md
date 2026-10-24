@@ -21,6 +21,8 @@ Distribuição editorial canônica: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135
 **KEEP adaptados: 682/682 (100%). Corpus em `PREPARED_QA`: 1.281/1.281 (100%).** Todos os itens foram preservados e adaptados/revisados no fluxo editorial. `PREPARED_QA` não equivale a aprovação editorial final, integração no banco ativo ou publicação.
 
 ## Auditoria de figuras pendente
+Inventário consolidado criado em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md`: **119 rótulos explícitos** nas Seções I–IX; a Seção X ainda exige inspeção visual mesmo sem rótulos explícitos. O inventário está pronto, mas os 119 vínculos com os objetos JSON permanecem pendentes de revisão item a item. Também foi criado `medical-071/section-i-figures.md` para a Seção I.
+
 - Seção VIII: itens originalmente associados a figuras incluem `VIII-12`, `VIII-68`, `VIII-82` e `VIII-88`.
 - Seção IX: `IX-82` (retinopatia diabética) e `IX-109` (doença de Paget) eram associados a figuras no material original.
 - Outras seções também têm dependências de figuras catalogadas; consultar a auditoria por seção antes de consolidar os lotes.
