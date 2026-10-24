@@ -6,7 +6,7 @@ Branch: `content/pmpe-harrison-section-i-complete`
 
 Inventário reunido a partir dos catálogos de figuras por seção e da varredura do PDF original fornecido pelo usuário. Foram identificados **119 rótulos explícitos** de figuras nas questões das Seções I–IX. A Seção X não apresentou rótulos explícitos `FIGURE X-*`, mas ainda exige conferência visual das páginas de questões.
 
-**Status atual: INVENTÁRIO CONCLUÍDO; VÍNCULO COM O ARTEFATO APROVA PENDENTE.** Este documento não afirma que os arquivos de imagem já estejam associados aos objetos JSON nem que as substituições textuais tenham sido aprovadas item a item.
+**Status atual: INVENTÁRIO CONCLUÍDO; validação item a item em andamento.** Nesta revisão, 11/119 vínculos explícitos foram conferidos contra os lotes KEEP ativos e classificados como `TEXT_SUBSTITUTE_VALIDATED`; os demais permanecem pendentes. A Seção X ainda exige inspeção visual. Este documento não afirma que os arquivos de imagem já estejam associados aos objetos JSON nem que as substituições textuais tenham sido aprovadas item a item.
 
 Regra editorial: não copiar automaticamente figuras do Harrison para o produto. Para cada dependência, validar se a questão adaptada fica autossuficiente com uma descrição clínica original; quando o elemento visual for essencial, criar uma ilustração original ou obter autorização apropriada. Nenhum item deve ser importado/publicado com referência quebrada a uma figura.
 
@@ -132,25 +132,29 @@ Cada linha abaixo mapeia o rótulo da fonte ao ID da questão. Todos permanecem 
 | V | `FIGURE V-61` | `V-61` | `PENDING_REVIEW` |
 | V | `FIGURE V-81` | `V-81` | `PENDING_REVIEW` |
 | V | `FIGURE V-90` | `V-90` | `PENDING_REVIEW` |
-| VI | `FIGURE VI-15` | `VI-15` | `PENDING_REVIEW` |
-| VI | `FIGURE VI-28` | `VI-28` | `PENDING_REVIEW` |
-| VI | `FIGURE VI-43` | `VI-43` | `PENDING_REVIEW` |
-| VII | `FIGURE VII-12` | `VII-12` | `PENDING_REVIEW` |
+| VI | `FIGURE VI-15` | `VI-15` | `TEXT_SUBSTITUTE_VALIDATED` |
+| VI | `FIGURE VI-28` | `VI-28` | `TEXT_SUBSTITUTE_VALIDATED` |
+| VI | `FIGURE VI-43` | `VI-43` | `TEXT_SUBSTITUTE_VALIDATED` |
+| VII | `FIGURE VII-12` | `VII-12` | `TEXT_SUBSTITUTE_VALIDATED` |
 | VII | `FIGURE VII-14A` | `VII-14` | `PENDING_REVIEW` |
 | VII | `FIGURE VII-14B` | `VII-14` | `PENDING_REVIEW` |
 | VII | `FIGURE VII-15` | `VII-15` | `PENDING_REVIEW` |
 | VII | `FIGURE VII-42` | `VII-42` | `PENDING_REVIEW` |
-| VII | `FIGURE VII-43` | `VII-43` | `PENDING_REVIEW` |
+| VII | `FIGURE VII-43` | `VII-43` | `TEXT_SUBSTITUTE_VALIDATED` |
 | VIII | `FIGURE VIII-7` | `VIII-7` | `PENDING_REVIEW` |
-| VIII | `FIGURE VIII-12` | `VIII-12` | `PENDING_REVIEW` |
-| VIII | `FIGURE VIII-68` | `VIII-68` | `PENDING_REVIEW` |
+| VIII | `FIGURE VIII-12` | `VIII-12` | `TEXT_SUBSTITUTE_VALIDATED` |
+| VIII | `FIGURE VIII-68` | `VIII-68` | `TEXT_SUBSTITUTE_VALIDATED` |
 | VIII | `FIGURE VIII-73` | `VIII-73` | `PENDING_REVIEW` |
-| VIII | `FIGURE VIII-82A` | `VIII-82` | `PENDING_REVIEW` |
-| VIII | `FIGURE VIII-88` | `VIII-88` | `PENDING_REVIEW` |
+| VIII | `FIGURE VIII-82A` | `VIII-82` | `TEXT_SUBSTITUTE_VALIDATED` |
+| VIII | `FIGURE VIII-88` | `VIII-88` | `TEXT_SUBSTITUTE_VALIDATED` |
 | IX | `FIGURE IX-27` | `IX-27` | `PENDING_REVIEW` |
-| IX | `FIGURE IX-82` | `IX-82` | `PENDING_REVIEW` |
-| IX | `FIGURE IX-109` | `IX-109` | `PENDING_REVIEW` |
+| IX | `FIGURE IX-82` | `IX-82` | `TEXT_SUBSTITUTE_VALIDATED` |
+| IX | `FIGURE IX-109` | `IX-109` | `TEXT_SUBSTITUTE_VALIDATED` |
 | IX | `FIGURE IX-120` | `IX-120` | `PENDING_REVIEW` |
+
+## Validações textuais concluídas nesta rodada
+
+Foram conferidos os objetos ativos dos lotes KEEP das Seções VI–IX. Os seguintes itens descrevem no enunciado os achados necessários para responder sem consultar a figura original: `VI-15` (lesão cutânea dolorosa/necrose compatível com calcifilaxia), `VI-28` (padrão histológico de glomeruloesclerose segmentar e focal), `VI-43` (cálculo ureteral descrito na TC), `VII-12` (dilatação esofágica e estreitamento distal descritos), `VII-43` (alças dilatadas e ponto de transição descritos), `VIII-12` (quadro clínico e pergunta histopatológica textual), `VIII-68` (distribuição e morfologia das lesões cutâneas descritas), `VIII-82` (cristais e birrefringência descritos), `VIII-88` (achado clínico nomeado no enunciado), `IX-82` (neovascularização retiniana descrita) e `IX-109` (achados radiográficos ósseos descritos). Essa classificação confirma autonomia textual do item, não aprova o conteúdo médico nem substitui a revisão editorial final.
 
 ## Seção X — inspeção visual
 
