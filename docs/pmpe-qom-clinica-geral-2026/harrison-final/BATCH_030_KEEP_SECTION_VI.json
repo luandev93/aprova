@@ -1,10 +1,10 @@
 {
   "schema": "aprova.harrison-remediation.v1",
-  "batch": "030-KEEP-VI",
-  "status": "PREPARED_QA",
+  "batch": "030-KEEP-VI-SUPERSEDED",
+  "status": "SUPERSEDED_NOT_FOR_IMPORT",
   "counts": {
     "total": 29,
-    "keep_adapted": 29,
+    "keep_adapted": 0,
     "discarded": 0
   },
   "questions": [
@@ -40,7 +40,7 @@
         }
       ],
       "explanation": "O túbulo proximal reabsorve a maior parte do sódio e do cloreto filtrados, além de água e outros solutos.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-2",
@@ -74,7 +74,7 @@
         }
       ],
       "explanation": "Aminoglicosídeos podem causar lesão tubular aguda, frequentemente após vários dias de exposição. Monitorização renal e ajuste de dose são essenciais.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-3",
@@ -108,7 +108,7 @@
         }
       ],
       "explanation": "A lesão renal aguda pode cursar com distúrbios hidroeletrolíticos diversos, incluindo hiponatremia por retenção de água. Hipercalemia, hiperfosfatemia e acidose metabólica também podem ocorrer.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-4",
@@ -142,7 +142,7 @@
         }
       ],
       "explanation": "Cirurgia cardíaca, especialmente com circulação extracorpórea e instabilidade hemodinâmica, está associada a risco relevante de lesão renal aguda.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-5",
@@ -176,7 +176,7 @@
         }
       ],
       "explanation": "A lesão isquêmica combina alterações hemodinâmicas, disfunção endotelial, inflamação e lesão tubular. Mais de um mecanismo pode coexistir.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-7",
@@ -210,7 +210,7 @@
         }
       ],
       "explanation": "Tumores pélvicos avançados podem comprimir ambos os ureteres e causar lesão renal pós-renal com hidronefrose bilateral.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-8",
@@ -244,7 +244,7 @@
         }
       ],
       "explanation": "Diuréticos podem auxiliar no controle de volume, mas não revertem a lesão tubular nem melhoram por si só desfechos renais. Dopamina em baixa dose e IGF não são terapias protetoras comprovadas.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-9",
@@ -278,7 +278,7 @@
         }
       ],
       "explanation": "Em situações dependentes de prostaglandinas para manter a perfusão renal, AINEs podem reduzir a vasodilatação aferente e precipitar piora da filtração glomerular.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-15",
@@ -312,7 +312,7 @@
         }
       ],
       "explanation": "Calcifilaxia pode causar placas ou nódulos intensamente dolorosos, livedo e necrose cutânea em doença renal avançada, inclusive em pacientes em diálise. Requer avaliação urgente e abordagem multidisciplinar.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-16",
@@ -346,7 +346,7 @@
         }
       ],
       "explanation": "A hipotensão intradialítica é comum e pode relacionar-se à ultrafiltração, disfunção autonômica, ingestão alimentar e medicamentos. O manejo depende da causa e da estabilidade do paciente.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-17",
@@ -380,7 +380,7 @@
         }
       ],
       "explanation": "A absorção de glicose do dialisato pode piorar o controle glicêmico e contribuir para ganho de peso e alterações lipídicas.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-21",
@@ -414,7 +414,7 @@
         }
       ],
       "explanation": "Hipercalemia persistente exige revisão da dieta, medicamentos, adequação dialítica e concentração de potássio do dialisato, com monitorização cuidadosa para evitar mudanças excessivas.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-22",
@@ -448,7 +448,7 @@
         }
       ],
       "explanation": "O micofenolato inibe a inosina monofosfato desidrogenase e reduz a síntese de guanosina em linfócitos. Diarreia e outros efeitos gastrointestinais são comuns.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-25",
@@ -482,7 +482,7 @@
         }
       ],
       "explanation": "A investigação de membranosa secundária considera neoplasias, doenças autoimunes, fármacos e infecções. A relação com tuberculose é incomum; o contexto clínico deve orientar a investigação.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-27",
@@ -516,7 +516,7 @@
         }
       ],
       "explanation": "A glomerulonefrite pós-estreptocócica é uma síndrome nefrítica com hematúria, cilindros hemáticos, edema, hipertensão e redução variável da função renal.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-28",
@@ -550,7 +550,7 @@
         }
       ],
       "explanation": "A glomeruloesclerose segmentar e focal pode causar proteinúria nefrótica e associa-se a obesidade, hipertensão e outras condições. O diagnóstico depende da integração histológica e clínica.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-29",
@@ -584,7 +584,7 @@
         }
       ],
       "explanation": "Esclerose tuberosa e von Hippel-Lindau podem associar-se a lesões císticas e neoplasias renais; a vigilância depende da síndrome e do fenótipo.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-31",
@@ -618,7 +618,7 @@
         }
       ],
       "explanation": "A síndrome de Gitelman é uma tubulopatia hereditária que pode causar hipocalemia, alcalose metabólica e hipomagnesemia, com cloreto urinário elevado.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-32",
@@ -652,7 +652,7 @@
         }
       ],
       "explanation": "Refluxo vesicoureteral e infecções urinárias recorrentes na infância podem causar cicatrizes renais, rins pequenos e doença renal crônica.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-33",
@@ -686,7 +686,7 @@
         }
       ],
       "explanation": "A nefrite intersticial aguda pode ser causada por diversos medicamentos, incluindo AINEs, IBPs e antibióticos beta-lactâmicos. Hidromorfona não é uma causa clássica.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-34",
@@ -720,7 +720,7 @@
         }
       ],
       "explanation": "Na acidose tubular renal distal, o rim não consegue acidificar adequadamente a urina, resultando em acidose metabólica hiperclorêmica e frequentemente hipocalemia. Sjögren é uma associação reconhecida.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-37",
@@ -754,7 +754,7 @@
         }
       ],
       "explanation": "Eculizumabe é um anticorpo monoclonal contra C5 e inibe a ativação terminal do complemento. A indicação exige avaliação especializada e prevenção de infecção meningocócica.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-38",
@@ -788,7 +788,7 @@
         }
       ],
       "explanation": "Crise renal esclerodérmica requer controle urgente da pressão com inibidor da ECA. Corticoides em altas doses podem aumentar o risco e devem ser evitados quando possível.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-40",
@@ -822,7 +822,7 @@
         }
       ],
       "explanation": "Corticosteroides podem ser usados para maturação pulmonar fetal quando indicados, mas não são comprovadamente capazes de reduzir de forma consistente a morbimortalidade materna da síndrome HELLP. O manejo requer equipe obstétrica urgente.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-42",
@@ -856,7 +856,7 @@
         }
       ],
       "explanation": "A TC sem contraste tem alta sensibilidade para cálculos urinários em adultos não gestantes. Ultrassonografia é preferida em algumas situações, como gestação, e a escolha depende do contexto clínico.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-43",
@@ -890,7 +890,7 @@
         }
       ],
       "explanation": "Um foco hiperdenso no trajeto ureteral com dilatação a montante é compatível com cálculo ureteral. A imagem foi descrita em texto para eliminar dependência de figura.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-44",
@@ -924,7 +924,7 @@
         }
       ],
       "explanation": "Diurese pós-obstrutiva pode causar perda de água e eletrólitos, levando a hipovolemia, hipernatremia e outras alterações. A reposição deve ser individualizada e monitorada.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-45",
@@ -958,7 +958,7 @@
         }
       ],
       "explanation": "Ultrassonografia renal é um exame inicial útil para pesquisar hidronefrose e obstrução em lesão renal aguda. História de neoplasia e dor lombar aumentam a importância de excluir obstrução.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     },
     {
       "source_id": "VI-46",
@@ -992,7 +992,8 @@
         }
       ],
       "explanation": "AINEs reduzem a síntese de prostaglandinas e podem diminuir a pressão intrarrenal e a inflamação associadas à obstrução, além de fornecer analgesia. Devem ser usados com cautela em doença renal ou hipovolemia.",
-      "status": "PREPARED_QA"
+      "status": "SUPERSEDED_NOT_FOR_IMPORT"
     }
-  ]
+  ],
+  "note": "Arquivo legado de trabalho, mantido apenas para auditoria. Não importar. Os itens KEEP únicos estão divididos em BATCH_030_KEEP_SECTION_VI_PART1.json (14 itens) e BATCH_030_KEEP_SECTION_VI_PART2.json (15 itens). VI-18 é MODERNIZE e não pertence ao conjunto KEEP."
 }
