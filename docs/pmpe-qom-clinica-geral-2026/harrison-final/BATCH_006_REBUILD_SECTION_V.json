@@ -1,19 +1,386 @@
 {
-  "schema":"aprova.harrison-remediation.v1",
-  "batch":"006-REBUILD-V",
-  "status":"PREPARED_QA",
-  "counts":{"total":11,"rebuild_closed":11,"discarded":0},
-  "questions":[
-    {"source_id":"V-17","topic":"asma — reliever contendo ICS","statement":"Adulto com asma leve apresenta sintomas ocasionais e não usa controlador. Qual estratégia evita o paradigma desatualizado de SABA isolado?","options":[{"body":"Usar esquema contendo corticosteroide inalatório desde o início, preferencialmente ICS-formoterol em baixa dose conforme necessidade quando adequado ao Track 1.","is_correct":true,"position":1},{"body":"Usar apenas SABA sempre que houver sintomas, sem corticosteroide inalatório.","is_correct":false,"position":2},{"body":"Usar antibiótico diário como controlador.","is_correct":false,"position":3},{"body":"Reservar todo corticosteroide inalatório apenas para internação.","is_correct":false,"position":4},{"body":"Tratar apenas exacerbações graves com oxigênio, sem prevenção.","is_correct":false,"position":5}],"explanation":"GINA recomenda tratamento contendo ICS e evita SABA-only por maior risco de exacerbações. ICS-formoterol em baixa dose conforme necessidade é estratégia preferida em muitos adultos/adolescentes.","status":"PREPARED_QA"},
-    {"source_id":"V-32","topic":"DPOC — prevenção de exacerbações","statement":"Paciente com DPOC continua exacerbando apesar de terapia inalatória otimizada. Qual afirmação é correta sobre terapias adicionais?","options":[{"body":"Roflumilaste e macrolídeo podem ser considerados em fenótipos diferentes; a escolha depende de bronquite crônica, função pulmonar, tabagismo, exacerbações e riscos individuais.","is_correct":true,"position":1},{"body":"Roflumilaste e azitromicina são intercambiáveis e indicados para todo paciente.","is_correct":false,"position":2},{"body":"Macrolídeo crônico não possui risco de resistência, QT ou perda auditiva.","is_correct":false,"position":3},{"body":"Roflumilaste é broncodilatador de resgate.","is_correct":false,"position":4},{"body":"Terapia inalatória prévia não precisa ser revista antes de adicionar fármacos.","is_correct":false,"position":5}],"explanation":"Prevenção de exacerbações em DPOC é fenótipo-dirigida. Roflumilaste favorece bronquite crônica com obstrução grave/exacerbações; macrolídeo tem indicações e riscos próprios.","status":"PREPARED_QA"},
-    {"source_id":"V-34","topic":"oxigenoterapia domiciliar prolongada","statement":"Em qual situação a oxigenoterapia domiciliar prolongada tem benefício de sobrevida mais bem estabelecido na DPOC?","options":[{"body":"Hipoxemia crônica grave em repouso documentada em condição estável, conforme critérios de PaO2/SaO2.","is_correct":true,"position":1},{"body":"Dispneia isolada com saturação normal em repouso.","is_correct":false,"position":2},{"body":"Qualquer exacerbação, independentemente da oxigenação após recuperação.","is_correct":false,"position":3},{"body":"Tosse crônica sem hipoxemia.","is_correct":false,"position":4},{"body":"Tabagismo como único critério fisiológico.","is_correct":false,"position":5}],"explanation":"O benefício de sobrevida da LTOT está ligado à hipoxemia crônica grave documentada. Dispneia ou dessaturação transitória não bastam para assumir o mesmo benefício.","status":"PREPARED_QA"},
-    {"source_id":"V-44","topic":"pneumotórax espontâneo primário","statement":"Adulto jovem, estável, com primeiro pneumotórax espontâneo primário e poucos sintomas é avaliado. Qual princípio reflete o manejo atual?","options":[{"body":"Pacientes selecionados podem ser manejados conservadoramente ou de forma ambulatorial; aspiração/drenagem dependem de sintomas, tamanho, estabilidade e protocolo local.","is_correct":true,"position":1},{"body":"Todo pneumotórax primário exige dreno torácico de grande calibre.","is_correct":false,"position":2},{"body":"Nenhum paciente pode ser observado.","is_correct":false,"position":3},{"body":"Recorrência é impossível após o primeiro episódio.","is_correct":false,"position":4},{"body":"Oxigênio em alto fluxo é obrigatório mesmo com saturação normal.","is_correct":false,"position":5}],"explanation":"O tratamento tornou-se mais seletivo. Estabilidade, sintomas e características radiológicas orientam observação, aspiração, dispositivos ambulatoriais ou drenagem.","status":"PREPARED_QA"},
-    {"source_id":"V-65","topic":"ARDS — terapia adjuvante","statement":"Paciente com ARDS moderada a grave está em ventilação protetora. Qual medida tem indicação particularmente relevante em hipoxemia grave persistente, em vez de ser aplicada rotineiramente a todo ARDS?","options":[{"body":"Posicionamento prona prolongado em pacientes selecionados com ARDS moderada/grave.","is_correct":true,"position":1},{"body":"Volume corrente elevado para corrigir rapidamente a hipercapnia.","is_correct":false,"position":2},{"body":"Hiperventilação agressiva com pressão de platô alta.","is_correct":false,"position":3},{"body":"Bloqueio neuromuscular contínuo obrigatório em todo paciente independentemente da gravidade.","is_correct":false,"position":4},{"body":"Suspender PEEP em hipoxemia grave.","is_correct":false,"position":5}],"explanation":"Ventilação protetora é base. Prona tem forte papel em ARDS moderada/grave; corticosteroide, bloqueio neuromuscular e outras medidas dependem de gravidade, timing e contexto.","status":"PREPARED_QA"},
-    {"source_id":"V-66","topic":"HFNC/NIV na insuficiência respiratória hipoxêmica","statement":"Adulto com insuficiência respiratória hipoxêmica aguda está consciente e hemodinamicamente estável. Qual afirmação é correta sobre suporte não invasivo?","options":[{"body":"HFNC e, em pacientes selecionados, NIV podem ser tentados com monitorização muito próxima e intubação precoce se houver falha.","is_correct":true,"position":1},{"body":"NIV é absolutamente contraindicada em qualquer hipoxemia aguda.","is_correct":false,"position":2},{"body":"HFNC elimina a necessidade de avaliar trabalho respiratório.","is_correct":false,"position":3},{"body":"Falha de suporte não invasivo não piora desfechos mesmo quando a intubação é atrasada.","is_correct":false,"position":4},{"body":"NIV substitui ventilação invasiva em choque ou incapacidade de proteger via aérea.","is_correct":false,"position":5}],"explanation":"Suporte não invasivo pode ser apropriado em pacientes selecionados, mas exige vigilância para falha. Choque, alteração de consciência e incapacidade de proteger via aérea favorecem intubação.","status":"PREPARED_QA"},
-    {"source_id":"V-77","topic":"Sepsis-3","statement":"Qual definição está alinhada ao Sepsis-3?","options":[{"body":"Sepse é disfunção orgânica potencialmente fatal causada por resposta desregulada do hospedeiro à infecção; choque séptico é um subconjunto com anormalidades circulatórias/metabólicas mais profundas.","is_correct":true,"position":1},{"body":"Sepse grave é uma categoria obrigatória entre sepse e choque séptico.","is_correct":false,"position":2},{"body":"Bacteremia é necessária para diagnosticar sepse.","is_correct":false,"position":3},{"body":"Febre é obrigatória.","is_correct":false,"position":4},{"body":"Hipotensão é necessária para toda sepse.","is_correct":false,"position":5}],"explanation":"Sepsis-3 abandonou a categoria 'severe sepsis'. O diagnóstico é clínico e centrado em infecção + disfunção orgânica; choque séptico representa maior gravidade.","status":"PREPARED_QA"},
-    {"source_id":"V-78","topic":"neutropenia febril","statement":"Paciente oncológico com neutropenia febril de alto risco chega hemodinamicamente estável. Qual é a base do tratamento empírico inicial?","options":[{"body":"Beta-lactâmico IV antipseudomonas apropriado; vancomicina e antifúngico são adicionados apenas quando houver indicações específicas.","is_correct":true,"position":1},{"body":"Vancomicina + antifúngico para todos desde a primeira dose.","is_correct":false,"position":2},{"body":"Aguardar cultura positiva antes de iniciar antimicrobiano.","is_correct":false,"position":3},{"body":"Nitrofurantoína oral como monoterapia universal.","is_correct":false,"position":4},{"body":"Corticosteroide isolado.","is_correct":false,"position":5}],"explanation":"Neutropenia febril de alto risco requer antimicrobiano antipseudomonas precoce. Cobertura anti-MRSA e antifúngica dependem de foco, instabilidade, persistência de febre e outros fatores.","status":"PREPARED_QA"},
-    {"source_id":"V-80","topic":"edema agudo de pulmão","statement":"Paciente com edema agudo cardiogênico de pulmão e hipertensão apresenta dispneia intensa. Qual afirmação sobre morfina é correta?","options":[{"body":"Morfina não deve ser usada rotineiramente; manejo prioriza suporte ventilatório, nitratos quando apropriados, diurético se congesto e tratamento da causa.","is_correct":true,"position":1},{"body":"Morfina é intervenção obrigatória de primeira linha em todos os casos.","is_correct":false,"position":2},{"body":"Seu uso rotineiro reduz mortalidade comprovadamente.","is_correct":false,"position":3},{"body":"Não possui risco de hipotensão ou depressão respiratória.","is_correct":false,"position":4},{"body":"Substitui ventilação não invasiva quando indicada.","is_correct":false,"position":5}],"explanation":"Morfina de rotina não é recomendada no edema pulmonar agudo devido a riscos e ausência de benefício clínico estabelecido.","status":"PREPARED_QA"},
-    {"source_id":"V-87","topic":"controle de temperatura pós-ROSC","statement":"Adulto permanece sem obedecer comandos após retorno da circulação espontânea. Qual estratégia de temperatura é compatível com recomendações atuais?","options":[{"body":"Usar protocolo de controle ativo de temperatura dentro de faixa aproximada de 32°C a 37,5°C e prevenir febre, individualizando o alvo.","is_correct":true,"position":1},{"body":"Resfriar obrigatoriamente todos para 32–34°C por exatamente 24 horas.","is_correct":false,"position":2},{"body":"Permitir febre porque melhora recuperação neurológica.","is_correct":false,"position":3},{"body":"Controle de temperatura só tem papel se a parada ocorreu no hospital.","is_correct":false,"position":4},{"body":"Interromper sedação e suporte antes de estabilização para avaliar prognóstico imediatamente.","is_correct":false,"position":5}],"explanation":"AHA 2025 enfatiza controle de temperatura e prevenção de febre em pacientes comatosos após ROSC, sem obrigatoriedade de um único alvo hipotérmico.","status":"PREPARED_QA"},
-    {"source_id":"V-94","topic":"hiponatremia após HSA","statement":"Paciente com hemorragia subaracnóidea desenvolve hiponatremia e natriurese. Qual passo é essencial antes de rotular o quadro como cerebral salt wasting?","options":[{"body":"Avaliar estado volêmico, balanço hídrico, osmolaridade e sódio urinário e considerar SIADH e outras causas.","is_correct":true,"position":1},{"body":"Assumir cerebral salt wasting apenas pelo sódio sérico baixo.","is_correct":false,"position":2},{"body":"Restringir líquidos em todo caso antes de avaliar volume.","is_correct":false,"position":3},{"body":"Considerar SIADH impossível após HSA.","is_correct":false,"position":4},{"body":"Diagnosticar pela presença isolada de vasoespasmo angiográfico.","is_correct":false,"position":5}],"explanation":"Hiponatremia após HSA exige diferenciação entre SIADH, perda cerebral de sal e outras causas. O estado volêmico e os dados urinários mudam o tratamento.","status":"PREPARED_QA"}
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "006-REBUILD-V",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 11,
+    "rebuild_closed": 11,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "V-17",
+      "topic": "asma — reliever contendo ICS",
+      "statement": "Adulto com asma leve apresenta sintomas ocasionais e não usa controlador. Qual estratégia evita o paradigma desatualizado de SABA isolado?",
+      "options": [
+        {
+          "body": "Usar esquema contendo corticosteroide inalatório desde o início, preferencialmente ICS-formoterol em baixa dose conforme necessidade quando adequado ao Track 1.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar apenas SABA sempre que houver sintomas, sem corticosteroide inalatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar antibiótico diário como controlador.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Reservar todo corticosteroide inalatório apenas para internação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas exacerbações graves com oxigênio, sem prevenção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "GINA recomenda tratamento contendo ICS e evita SABA-only por maior risco de exacerbações. ICS-formoterol em baixa dose conforme necessidade é estratégia preferida em muitos adultos/adolescentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-32",
+      "topic": "DPOC — prevenção de exacerbações",
+      "statement": "Paciente com DPOC continua exacerbando apesar de terapia inalatória otimizada. Qual afirmação é correta sobre terapias adicionais?",
+      "options": [
+        {
+          "body": "Roflumilaste e macrolídeo podem ser considerados em fenótipos diferentes; a escolha depende de bronquite crônica, função pulmonar, tabagismo, exacerbações e riscos individuais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Roflumilaste e azitromicina são intercambiáveis e indicados para todo paciente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Macrolídeo crônico não possui risco de resistência, QT ou perda auditiva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Roflumilaste é broncodilatador de resgate.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Terapia inalatória prévia não precisa ser revista antes de adicionar fármacos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Prevenção de exacerbações em DPOC é fenótipo-dirigida. Roflumilaste favorece bronquite crônica com obstrução grave/exacerbações; macrolídeo tem indicações e riscos próprios.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-34",
+      "topic": "oxigenoterapia domiciliar prolongada",
+      "statement": "Em qual situação a oxigenoterapia domiciliar prolongada tem benefício de sobrevida mais bem estabelecido na DPOC?",
+      "options": [
+        {
+          "body": "Hipoxemia crônica grave em repouso documentada em condição estável, conforme critérios de PaO2/SaO2.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dispneia isolada com saturação normal em repouso.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Qualquer exacerbação, independentemente da oxigenação após recuperação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tosse crônica sem hipoxemia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tabagismo como único critério fisiológico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O benefício de sobrevida da LTOT está ligado à hipoxemia crônica grave documentada. Dispneia ou dessaturação transitória não bastam para assumir o mesmo benefício.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-44",
+      "topic": "pneumotórax espontâneo primário",
+      "statement": "Adulto jovem, estável, com primeiro pneumotórax espontâneo primário e poucos sintomas é avaliado. Qual princípio reflete o manejo atual?",
+      "options": [
+        {
+          "body": "Pacientes selecionados podem ser manejados conservadoramente ou de forma ambulatorial; aspiração/drenagem dependem de sintomas, tamanho, estabilidade e protocolo local.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo pneumotórax primário exige dreno torácico de grande calibre.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nenhum paciente pode ser observado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Recorrência é impossível após o primeiro episódio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Oxigênio em alto fluxo é obrigatório mesmo com saturação normal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O tratamento tornou-se mais seletivo. Estabilidade, sintomas e características radiológicas orientam observação, aspiração, dispositivos ambulatoriais ou drenagem.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-65",
+      "topic": "ARDS — terapia adjuvante",
+      "statement": "Paciente com ARDS moderada a grave está em ventilação protetora. Qual medida tem indicação particularmente relevante em hipoxemia grave persistente, em vez de ser aplicada rotineiramente a todo ARDS?",
+      "options": [
+        {
+          "body": "Posicionamento prona prolongado em pacientes selecionados com ARDS moderada/grave.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Volume corrente elevado para corrigir rapidamente a hipercapnia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hiperventilação agressiva com pressão de platô alta.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bloqueio neuromuscular contínuo obrigatório em todo paciente independentemente da gravidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suspender PEEP em hipoxemia grave.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ventilação protetora é base. Prona tem forte papel em ARDS moderada/grave; corticosteroide, bloqueio neuromuscular e outras medidas dependem de gravidade, timing e contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-66",
+      "topic": "HFNC/NIV na insuficiência respiratória hipoxêmica",
+      "statement": "Adulto com insuficiência respiratória hipoxêmica aguda está consciente e hemodinamicamente estável. Qual afirmação é correta sobre suporte não invasivo?",
+      "options": [
+        {
+          "body": "HFNC e, em pacientes selecionados, NIV podem ser tentados com monitorização muito próxima e intubação precoce se houver falha.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "NIV é absolutamente contraindicada em qualquer hipoxemia aguda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "HFNC elimina a necessidade de avaliar trabalho respiratório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Falha de suporte não invasivo não piora desfechos mesmo quando a intubação é atrasada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "NIV substitui ventilação invasiva em choque ou incapacidade de proteger via aérea.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Suporte não invasivo pode ser apropriado em pacientes selecionados, mas exige vigilância para falha. Choque, alteração de consciência e incapacidade de proteger via aérea favorecem intubação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-77",
+      "topic": "Sepsis-3",
+      "statement": "Qual definição está alinhada ao Sepsis-3?",
+      "options": [
+        {
+          "body": "Sepse é disfunção orgânica potencialmente fatal causada por resposta desregulada do hospedeiro à infecção; choque séptico é um subconjunto com anormalidades circulatórias/metabólicas mais profundas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sepse grave é uma categoria obrigatória entre sepse e choque séptico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bacteremia é necessária para diagnosticar sepse.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Febre é obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipotensão é necessária para toda sepse.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sepsis-3 abandonou a categoria 'severe sepsis'. O diagnóstico é clínico e centrado em infecção + disfunção orgânica; choque séptico representa maior gravidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-78",
+      "topic": "neutropenia febril — cobertura empírica com cateter central",
+      "statement": "Homem de 36 anos recebeu transplante alogênico de medula óssea por leucemia mieloide aguda e teve alta recente. Retorna ao pronto-socorro com febre de 39,5 °C, taquicardia e taquipneia; a pressão arterial é 125/75 mmHg, não há foco infeccioso evidente, e ele tem um cateter venoso central de inserção periférica (PICC) no braço direito, sem eritema ou secreção no local. A contagem absoluta de neutrófilos é 420/µL. Qual é o esquema antimicrobiano empírico inicial mais apropriado enquanto prossegue a investigação?",
+      "options": [
+        {
+          "body": "Beta-lactâmico IV antipseudomonas, como cefepima, associado inicialmente a vancomicina por possível infecção relacionada ao cateter, com reavaliação e descalonamento conforme culturas e evolução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vancomicina isolada, sem cobertura para bacilos gram-negativos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antifúngico empírico e aminoglicosídeo para todos os pacientes febris neutropênicos, independentemente de gravidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nitrofurantoína oral enquanto se aguardam culturas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aguardar culturas positivas antes de iniciar antibióticos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Febre neutropênica de alto risco exige antibioticoterapia IV precoce com cobertura antipseudomonas. Neste caso, o PICC torna razoável acrescentar vancomicina inicialmente por possível infecção relacionada ao cateter, mesmo sem sinais externos no local. Como o paciente não está em choque, antifúngico empírico e aminoglicosídeo não são necessários de rotina; a terapia deve ser revista com resultados microbiológicos e resposta clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-80",
+      "topic": "edema agudo de pulmão",
+      "statement": "Paciente com edema agudo cardiogênico de pulmão e hipertensão apresenta dispneia intensa. Qual afirmação sobre morfina é correta?",
+      "options": [
+        {
+          "body": "Morfina não deve ser usada rotineiramente; manejo prioriza suporte ventilatório, nitratos quando apropriados, diurético se congesto e tratamento da causa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Morfina é intervenção obrigatória de primeira linha em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Seu uso rotineiro reduz mortalidade comprovadamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não possui risco de hipotensão ou depressão respiratória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Substitui ventilação não invasiva quando indicada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Morfina de rotina não é recomendada no edema pulmonar agudo devido a riscos e ausência de benefício clínico estabelecido.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-87",
+      "topic": "controle de temperatura pós-ROSC",
+      "statement": "Adulto permanece sem obedecer comandos após retorno da circulação espontânea. Qual estratégia de temperatura é compatível com recomendações atuais?",
+      "options": [
+        {
+          "body": "Usar protocolo de controle ativo de temperatura dentro de faixa aproximada de 32°C a 37,5°C e prevenir febre, individualizando o alvo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Resfriar obrigatoriamente todos para 32–34°C por exatamente 24 horas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Permitir febre porque melhora recuperação neurológica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Controle de temperatura só tem papel se a parada ocorreu no hospital.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Interromper sedação e suporte antes de estabilização para avaliar prognóstico imediatamente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "AHA 2025 enfatiza controle de temperatura e prevenção de febre em pacientes comatosos após ROSC, sem obrigatoriedade de um único alvo hipotérmico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-94",
+      "topic": "hiponatremia após HSA",
+      "statement": "Paciente com hemorragia subaracnóidea desenvolve hiponatremia e natriurese. Qual passo é essencial antes de rotular o quadro como cerebral salt wasting?",
+      "options": [
+        {
+          "body": "Avaliar estado volêmico, balanço hídrico, osmolaridade e sódio urinário e considerar SIADH e outras causas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Assumir cerebral salt wasting apenas pelo sódio sérico baixo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Restringir líquidos em todo caso antes de avaliar volume.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Considerar SIADH impossível após HSA.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diagnosticar pela presença isolada de vasoespasmo angiográfico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hiponatremia após HSA exige diferenciação entre SIADH, perda cerebral de sal e outras causas. O estado volêmico e os dados urinários mudam o tratamento.",
+      "status": "PREPARED_QA"
+    }
   ]
 }
