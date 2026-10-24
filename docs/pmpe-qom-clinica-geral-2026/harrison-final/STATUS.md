@@ -40,6 +40,13 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 
 **Bloqueio de importação:** o endpoint CRUD comum continua incompatível com o lote e seu default de `is_active` é `true`. Uma implementação inicial foi adicionada na branch: migrações `000028`, CLI dedicado com dry-run por padrão, guardas explícitas de staging, checks editoriais no banco e testes unitários. **Ainda não foi compilada nem testada, a migração não foi aplicada e nenhuma importação foi executada.** Só avançar após executar testes, revisar migrations e validar o comportamento contra uma base de staging isolada. Nenhuma escrita no banco ou publicação ocorreu.
 
+### Automação de validação em andamento
+
+- Foi adicionada a CLI `apps/api/cmd/harrison-import`, sua migração `000028`, testes unitários e os alvos `harrison-dry-run` / `harrison-import-staging`.
+- O workflow `.github/workflows/validate-harrison-import.yml` usa PostgreSQL efêmero; não recebe secrets de produção nem possui etapas de deploy. O plano é testar todas as migrações, a suíte Go, dry-run dos 57 lotes ativos, inserção de 28 questões, reimportação sem duplicar e bloqueio de conteúdo divergente.
+- A varredura lexical completa foi automatizada em `scripts/harrison_semantic_audit.py`; o workflow produz um artefato para análise, sem editar os lotes.
+- **CI pendente:** a execução atual ainda não terminou. A implementação permanece `UNVERIFIED` até resultado verde e revisão dos logs/artefato. Nenhuma execução contra staging real ou produção foi feita.
+
 ## Próximas etapas obrigatórias
 
 1. Adjudicar primeiro os quatro pares de prioridade alta; ampliar a comparação lexical para os 799 itens ainda não varridos e revisar os demais candidatos; obter exportação somente-leitura do banco ativo para a deduplicação final. A conexão de produção não foi utilizada.
