@@ -29,14 +29,20 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 - Índice dos lotes Harrison ativos: **1.281 entradas, 1.281 IDs únicos**, sem hashes repetidos de enunciado ou de enunciado + alternativas.
 - Cruzamento textual com os **344 itens** dos nove arquivos de staging versionados: **0 candidatos exatos por hash normalizado**. A deduplicação semântica e contra todo o banco publicado de produção permanece pendente; esse resultado não autoriza importação.
 - Validação estrutural dos **57 lotes ativos / 1.281 objetos**: JSON e schema editorial `aprova.harrison-remediation.v1` válidos; campos obrigatórios presentes; cinco alternativas por questão; exatamente uma alternativa correta. Metadados de contagem corrigidos em `BATCH_018_MODERNIZE_SECTION_V.json` (30/30) e `BATCH_019_MODERNIZE_SECTION_VI.json` (14/14).
-- Relatórios: `harrison-final/HARRISON_DEDUP_AUDIT.md` e `harrison-final/HARRISON_PREIMPORT_VALIDATION.md`.
+- Relatórios: `harrison-final/HARRISON_DEDUP_AUDIT.md`, `harrison-final/HARRISON_PREIMPORT_VALIDATION.md`, `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`.
+
+### Pré-filtro de quase-duplicatas por tópico
+
+- Índice ativo: **1.281** itens e **1.252** tópicos distintos após normalização.
+- **28 grupos** possuem rótulo de tópico repetido, envolvendo **57 questões** e **30 comparações em pares** para revisão do enunciado, alternativas e explicação.
+- Esse filtro gera candidatos, não confirma duplicidade semântica; a revisão textual dos candidatos e a busca ampliada em todo o corpus seguem pendentes.
 
 **Bloqueio de importação:** o handler de API atual persiste enunciado, explicação e alternativas, mas não recebe/persiste todos os campos do lote (`source_id`, `topic`, `status` e proveniência Harrison). O mapeamento/importer precisa ser definido e testado em staging, sem classificar material `PREPARED_QA` como validado e sem perder proveniência. Não houve escrita no banco ou publicação.
 
 ## Próximas etapas obrigatórias
 
-1. Obter exportação somente-leitura do banco ativo para deduplicação final e fazer revisão de candidatos semânticos; a conexão de produção não foi utilizada.
-2. Definir e testar o adaptador/importer para mapear curso/disciplina/tópico, proveniência Harrison, status editorial, metadados e alternativas contra o contrato real da API.
+1. Revisar os 30 pares do pré-filtro de tópicos e ampliar a comparação de enunciado/alternativas/explicação para o corpus integral; obter exportação somente-leitura do banco ativo para a deduplicação final. A conexão de produção não foi utilizada.
+2. Implementar e testar o adaptador/importer dedicado conforme `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`, incluindo status `PREPARED_QA`, proveniência, idempotência e `is_active=false`.
 3. Reexecutar auditoria de regressão das figuras, deduplicar e executar QA/revisão médica-editorial em staging.
 4. Somente após aprovação: canário e smoke test; qualquer publicação em produção deve ser deliberada e manual.
 
