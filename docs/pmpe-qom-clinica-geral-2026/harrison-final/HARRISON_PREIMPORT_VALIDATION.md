@@ -40,6 +40,12 @@ Após a inspeção do contrato, foram versionados a migração `000028_harrison_
 
 Esses arquivos **ainda não foram compilados, testados nem aplicados a um banco**. A validação estrutural dos lotes é independente e não representa validação do importador. Não houve conexão de escrita em staging ou produção.
 
+## Resultado parcial da primeira execução de CI
+
+A migração `000028` e as anteriores aplicaram sem erro em PostgreSQL 16 efêmero. O comando `go test ./...` compilou e executou com sucesso o pacote `cmd/harrison-import`, mas terminou em falha no teste existente `TestMockExamAnswerAndSubmit` (`apps/api/internal/httpserver/mock_exams_test.go:398`): `correct_count` aparece antes de submeter uma prova tradicional. A causa ainda precisa ser investigada; essa falha não pode ser ignorada para declarar a suíte geral verde.
+
+O workflow foi ajustado para separar o teste focado do importador e não interromper os testes de lote/idempotência por essa falha de escopo mais amplo. Execução atual: [Harrison importer safety validation](https://github.com/luandev93/aprova/actions). A validação completa do importador permanece pendente até o pipeline atualizado terminar.
+
 ## Automação de QA criada
 
 A validação de importação agora possui workflow de CI dedicado em `.github/workflows/validate-harrison-import.yml`, usando apenas PostgreSQL efêmero. Ele cobre as migrações, compilação/testes Go, dry-run dos lotes ativos e invariantes de staging. O status da execução está pendente; até a conclusão, a nova CLI/migração não deve ser considerada validada.
