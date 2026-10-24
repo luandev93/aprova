@@ -29,16 +29,16 @@ Foi concluída uma verificação estrutural dos **57 lotes ativos**: JSON e sche
 
 Essa verificação não equivale a execução de um importador real. O handler de API atual persiste enunciado/explicação/alternativas, mas não recebe os metadados de lote como `source_id`, `topic` e `status`; é necessário definir o mapeamento de proveniência antes de qualquer importação.
 
-## Triagem lexical parcial
+## Varredura lexical integral do corpus
 
-A varredura de 20 arquivos de lote analisou 482 IDs únicos. Usando cosseno TF-IDF do enunciado, Jaccard de tokens no enunciado e no texto composto (enunciado + alternativas + explicação), 376 pares ultrapassaram limiares amplos para revisão. Esses candidatos incluem falsos positivos por construções semelhantes de prova e não representam 376 duplicatas.
+A execução de `scripts/harrison_semantic_audit.py` analisou os **1.281 IDs** em **57 arquivos ativos**, com reconciliação do conjunto de IDs contra o índice, e gerou **1.631 pares candidatos** para adjudicação. O filtro encontrou zero grupos de enunciado normalizado exatamente igual, zero grupos de enunciado + alternativas exatamente iguais e zero grupos de enunciado + alternativas + explicação exatamente iguais. Os 28 grupos de tópicos repetidos permanecem úteis para revisão, mas não são prova de duplicidade.
 
-A comparação inicial de texto completo identificou quatro pares de prioridade alta que não devem ser importados juntos sem decisão médica/editorial: `I-31/V-95` (cefaleia thunderclap/HSA), `I-89/III-107` (epiglotite/via aérea), `X-29/I-73` (terapia antiamiloide em Alzheimer inicial) e `I-35/I-38` (lombalgia aguda sem red flags). Outros pares requerem avaliação de diferença de objetivo clínico. Detalhes, métricas e limitações: `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`.
+Comparações de enunciado, alternativas e explicação identificaram 11 pares de prioridade alta no relatório `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`, incluindo `I-31/V-95`, `III-244/III-239`, `III-125/VII-18`, `III-124/VII-17`, `I-89/III-107`, `X-29/I-73`, `I-35/I-38`, `III-8/III-136`, `II-16/X-52`, `I-84/X-51` e `VI-6/X-4`. São candidatos para decisão humana, não exclusões confirmadas.
 
-A varredura ainda cobre apenas 482/1.281 questões; os demais 799 itens e a exportação somente-leitura do banco publicado continuam pendentes. Nenhuma questão foi excluída ou aprovada automaticamente.
+A auditoria integral do repositório está concluída; a adjudicação semântica final e a exportação somente-leitura do banco publicado continuam pendentes. Nenhuma questão foi excluída ou aprovada automaticamente.
 
 ## Limitações — não declarar deduplicação completa
 
 Este é um cruzamento de duplicidade textual contra os **344 itens de staging disponíveis no repositório**, não contra todo o banco de produção nem contra o conteúdo atualmente publicado no banco de dados. A verificação de similaridade semântica/near-duplicates também permanece pendente. Não importar nem publicar com base apenas neste resultado; é necessário obter exportação somente-leitura do banco ativo e executar revisão semântica dos candidatos.
 
-Estado: `REPOSITORY_EXACT_TEXT_CHECK_COMPLETE`; `TOPIC_PREFILTER_COMPLETE`; `PARTIAL_TEXT_SCAN_482_OF_1281`; `HIGH_PRIORITY_NEAR_DUPLICATES_PENDING_REVIEW`; `PRODUCTION_DB_DEDUP_PENDING`; `FULL_SEMANTIC_REVIEW_PENDING`.
+Estado: `REPOSITORY_EXACT_TEXT_CHECK_COMPLETE`; `FULL_CORPUS_PREFILTER_COMPLETE_1281_OF_1281`; `1631_LEXICAL_CANDIDATES`; `EDITORIAL_ADJUDICATION_PENDING`; `PRODUCTION_DB_DEDUP_PENDING`.
