@@ -18,12 +18,12 @@ Branch de continuidade: `content/pmpe-harrison-section-i-complete`
 - `VI-45` e `VI-46` recuperadas: Seção VI = 46.
 - Total inicial 1.278 corrigido para **1.281**.
 
-## Distribuição editorial corrigida
+## Distribuição editorial canônica
 
-Uma auditoria dos IDs explícitos constatou subcontagem de MODERNIZE nos resumos das Seções V–X. Correção canônica: `harrison-final/COUNT_AUDIT_CORRECTION.md`.
+A auditoria dos IDs explícitos corrigiu subcontagens de MODERNIZE nas Seções V–X e uma sobreposição de `VII-115`. Correção canônica: `harrison-final/COUNT_AUDIT_CORRECTION.md`.
 
-- **681 KEEP**
-- **444 MODERNIZE**
+- **682 KEEP**
+- **443 MODERNIZE**
 - **20 REPAIR**
 - **135 REBUILD**
 - **1 HISTORICAL_BONUS**
@@ -37,7 +37,7 @@ Uma auditoria dos IDs explícitos constatou subcontagem de MODERNIZE nos resumos
 - IV: 171 — 129 KEEP + 31 MODERNIZE + 11 REBUILD.
 - V: 95 — 54 KEEP + 30 MODERNIZE + 11 REBUILD.
 - VI: 46 — 29 KEEP + 14 MODERNIZE + 3 REBUILD.
-- VII: 118 — 52 KEEP + 52 MODERNIZE + 14 REBUILD.
+- VII: 118 — **53 KEEP + 51 MODERNIZE + 14 REBUILD**; `VII-115` prevalece como REBUILD.
 - VIII: 95 — 38 KEEP + 50 MODERNIZE + 7 REBUILD.
 - IX: 123 — 41 KEEP + 73 MODERNIZE + 9 REBUILD.
 - X: 96 — 56 KEEP + 29 MODERNIZE + 11 REBUILD.
@@ -46,11 +46,11 @@ Uma auditoria dos IDs explícitos constatou subcontagem de MODERNIZE nos resumos
 
 - **20/20 REPAIR** transformados em redação própria APROVA.
 - **135/135 REBUILD** reconstruídos em redação própria APROVA.
-- **444/444 MODERNIZE** atualizados e transformados em redação própria APROVA.
-- Total de intervenções obrigatórias: **599/599 (100%)**.
+- **443/443 MODERNIZE únicos** atualizados e transformados em redação própria APROVA.
+- Total de intervenções científicas/editoriais únicas: **598/598 (100%)**.
 - Estado: `PREPARED_QA`, não `APPROVED`.
 
-Os artefatos estão em `docs/pmpe-qom-clinica-geral-2026/harrison-final/`, batches 001–023, incluindo partes quando uma seção foi dividida.
+Os artefatos estão em `docs/pmpe-qom-clinica-geral-2026/harrison-final/`, batches 001–023. `VII-115` também aparece como variante adicional no Batch 020, mas essa variante não deve ser contada/importada separadamente.
 
 ## Regra inviolável
 
@@ -58,7 +58,7 @@ Nada é descartado. Todo item mantém rastreabilidade ao `source_id`. Destinos d
 
 ## Próxima ação exata
 
-1. Adaptar/copyedit dos **681 KEEP** em redação própria APROVA.
+1. Adaptar/copyedit dos **682 KEEP** em redação própria APROVA.
 2. Transformar `I-153` HISTORICAL_BONUS em item histórico/complementar.
 3. Auditar figuras e reconstruir como texto/asset próprio quando necessário.
 4. Deduplicar contra banco ativo.
