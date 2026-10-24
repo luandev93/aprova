@@ -1,30 +1,964 @@
-{"schema":"aprova.harrison-remediation.v1","batch":"027-KEEP-III-P3","status":"PREPARED_QA","counts":{"total":28,"keep_adapted":28,"discarded":0},"questions":[
-{"source_id":"III-90","topic":"endocardite por Enterococcus faecalis","statement":"Paciente com endocardite de valva nativa por Enterococcus faecalis suscetível à ampicilina necessita esquema bactericida. Qual opção é bem estabelecida?","options":[{"body":"Ampicilina associada a ceftriaxona.","is_correct":true,"position":1},{"body":"Ampicilina isolada em qualquer caso.","is_correct":false,"position":2},{"body":"Tigeciclina isolada.","is_correct":false,"position":3},{"body":"Azitromicina.","is_correct":false,"position":4},{"body":"Metronidazol.","is_correct":false,"position":5}],"explanation":"A combinação ampicilina-ceftriaxona explora sinergia em E. faecalis e evita nefrotoxicidade de aminoglicosídeo em muitos pacientes.","status":"PREPARED_QA"},
-{"source_id":"III-92","topic":"difteria","statement":"Imigrante não vacinada apresenta faringite com pseudomembrana cinza aderente que sangra à tentativa de remoção. Qual complicação sistêmica deve ser vigiada?","options":[{"body":"Miocardite.","is_correct":true,"position":1},{"body":"Epidural abscess como complicação típica.","is_correct":false,"position":2},{"body":"Hepatite fulminante como manifestação principal.","is_correct":false,"position":3},{"body":"Artrite séptica.","is_correct":false,"position":4},{"body":"Endocardite por toxina.","is_correct":false,"position":5}],"explanation":"A exotoxina diftérica pode causar miocardite e neuropatia. A figura foi substituída pela descrição da pseudomembrana.","status":"PREPARED_QA"},
-{"source_id":"III-93","topic":"listeriose na gestação","statement":"Gestante apresenta bacteremia por Listeria monocytogenes. Qual exposição alimentar é clássica?","options":[{"body":"Carnes frias/deli meats não reaquecidas adequadamente.","is_correct":true,"position":1},{"body":"Transmissão respiratória de colega.","is_correct":false,"position":2},{"body":"Transmissão sexual como via habitual.","is_correct":false,"position":3},{"body":"Picada de mosquito.","is_correct":false,"position":4},{"body":"Água de piscina tratada.","is_correct":false,"position":5}],"explanation":"Listeria é adquirida principalmente por alimentos contaminados, como laticínios não pasteurizados e carnes frias.","status":"PREPARED_QA"},
-{"source_id":"III-94","topic":"meningite por Listeria","statement":"Paciente de 50 anos com diabetes/DRC apresenta meningite bacteriana. Qual antibiótico deve integrar o esquema para cobrir Listeria?","options":[{"body":"Ampicilina.","is_correct":true,"position":1},{"body":"Cefazolina.","is_correct":false,"position":2},{"body":"Azitromicina.","is_correct":false,"position":3},{"body":"Ciprofloxacino como primeira linha.","is_correct":false,"position":4},{"body":"Moxifloxacino isolado.","is_correct":false,"position":5}],"explanation":"Listeria é intrinsecamente não coberta adequadamente por cefalosporinas; ampicilina é tratamento clássico.","status":"PREPARED_QA"},
-{"source_id":"III-96","topic":"tétano neonatal","statement":"Recém-nascido apresenta rigidez generalizada, espasmos e infecção do coto umbilical. Qual afirmação sobre Clostridium tetani é correta?","options":[{"body":"O diagnóstico é clínico e culturas podem ser negativas; a toxina interfere na liberação de neurotransmissores inibitórios.","is_correct":true,"position":1},{"body":"Hemocultura positiva é necessária para diagnóstico.","is_correct":false,"position":2},{"body":"A bactéria invade amplamente o SNC.","is_correct":false,"position":3},{"body":"A doença confere imunidade duradoura após recuperação.","is_correct":false,"position":4},{"body":"Vacinação materna não influencia risco neonatal.","is_correct":false,"position":5}],"explanation":"Tetanospasmina bloqueia liberação de GABA/glicina; doença não garante imunidade, por isso vacinação continua necessária.","status":"PREPARED_QA"},
-{"source_id":"III-99","topic":"Clostridium perfringens","statement":"Após consumo de carne contaminada, pacientes desenvolvem necrose intestinal grave por Clostridium perfringens. O mesmo organismo é causa clássica de qual condição?","options":[{"body":"Mionecrose/gangrena gasosa.","is_correct":true,"position":1},{"body":"Faringite estreptocócica.","is_correct":false,"position":2},{"body":"Meningite meningocócica.","is_correct":false,"position":3},{"body":"Pneumonia atípica.","is_correct":false,"position":4},{"body":"Celulite erisipeloide.","is_correct":false,"position":5}],"explanation":"C. perfringens produz toxinas responsáveis por mionecrose e também síndromes alimentares/enterite necrosante.","status":"PREPARED_QA"},
-{"source_id":"III-101","topic":"colonização por meningococo","statement":"Estudante assintomático tem Neisseria meningitidis detectada em cultura de nasofaringe feita apenas em pesquisa, sem contato recente com caso invasivo. Qual conduta é apropriada?","options":[{"body":"Não tratar apenas a colonização assintomática identificada incidentalmente.","is_correct":true,"position":1},{"body":"Internar para ceftriaxona IV por 14 dias.","is_correct":false,"position":2},{"body":"Mupirocina nasal.","is_correct":false,"position":3},{"body":"Ceftriaxona IM em dose terapêutica prolongada obrigatória.","is_correct":false,"position":4},{"body":"Amoxicilina por 10 dias para erradicar todo portador.","is_correct":false,"position":5}],"explanation":"Carreamento assintomático é relativamente comum e, fora de exposição indicada, não requer erradicação rotineira.","status":"PREPARED_QA"},
-{"source_id":"III-102","topic":"profilaxia de contatos de meningococo","statement":"Colega de dormitório tem meningite meningocócica. Qual conduta deve ser oferecida prontamente aos contatos íntimos elegíveis?","options":[{"body":"Quimioprofilaxia com agente apropriado, como ceftriaxona, rifampicina ou ciprofloxacino conforme cenário.","is_correct":true,"position":1},{"body":"Esperar cultura de nasofaringe antes de profilaxia.","is_correct":false,"position":2},{"body":"Apenas vacinação, sem quimioprofilaxia, independentemente do sorogrupo.","is_correct":false,"position":3},{"body":"Nenhuma medida se assintomáticos.","is_correct":false,"position":4},{"body":"Antibiótico somente se desenvolver febre.","is_correct":false,"position":5}],"explanation":"Contatos íntimos devem receber profilaxia rapidamente; vacinação pode ser indicada adicionalmente em surtos/sorogrupos específicos.","status":"PREPARED_QA"},
-{"source_id":"III-105","topic":"deficiência do complemento terminal","statement":"Adulto jovem apresenta episódios recorrentes de infecção disseminada por Neisseria. Qual deficiência imune deve ser investigada?","options":[{"body":"Deficiência da via terminal do complemento (C5–C9), avaliada inicialmente por atividade hemolítica total.","is_correct":true,"position":1},{"body":"Deficiência de mieloperoxidase como causa mais característica.","is_correct":false,"position":2},{"body":"Deficiência seletiva de IgA como causa típica de gonococcemia recorrente.","is_correct":false,"position":3},{"body":"Chédiak-Higashi em qualquer adulto com gonococemia.","is_correct":false,"position":4},{"body":"Neutropenia cíclica obrigatória.","is_correct":false,"position":5}],"explanation":"Deficiências C5–C9 aumentam fortemente risco de doença invasiva recorrente por Neisseria.","status":"PREPARED_QA"},
-{"source_id":"III-106","topic":"Moraxella catarrhalis","statement":"Qual afirmação sobre Moraxella catarrhalis é falsa?","options":[{"body":"A colonização nasofaríngea aumenta progressivamente com a idade adulta.","is_correct":true,"position":1},{"body":"É causa relevante de otite média infantil.","is_correct":false,"position":2},{"body":"Pode causar exacerbação de DPOC.","is_correct":false,"position":3},{"body":"Muitas cepas produzem beta-lactamase.","is_correct":false,"position":4},{"body":"Amoxicilina-clavulanato é opção frequente quando tratamento é necessário.","is_correct":false,"position":5}],"explanation":"Colonização é especialmente comum em crianças e tende a diminuir com a idade.","status":"PREPARED_QA"},
-{"source_id":"III-109","topic":"Capnocytophaga","statement":"Pessoa com alcoolismo desenvolve choque, CIVD e falência multiorgânica rapidamente após mordedura de cão. Qual agente é clássico?","options":[{"body":"Capnocytophaga canimorsus.","is_correct":true,"position":1},{"body":"Eikenella corrodens.","is_correct":false,"position":2},{"body":"Aeromonas hydrophila.","is_correct":false,"position":3},{"body":"Haemophilus influenzae.","is_correct":false,"position":4},{"body":"Staphylococcus epidermidis.","is_correct":false,"position":5}],"explanation":"Capnocytophaga pode causar sepse fulminante após mordedura, especialmente em asplenia, alcoolismo e imunossupressão.","status":"PREPARED_QA"},
-{"source_id":"III-110","topic":"Legionella — fonte","statement":"Surtos de legionelose são tipicamente associados a quê?","options":[{"body":"Reservatórios aquáticos artificiais contaminados, como sistemas de água e torres de resfriamento.","is_correct":true,"position":1},{"body":"Transmissão por cavalos.","is_correct":false,"position":2},{"body":"Feridas cirúrgicas como fonte habitual.","is_correct":false,"position":3},{"body":"Bioterrorismo como principal origem.","is_correct":false,"position":4},{"body":"Falta de vacinação populacional específica.","is_correct":false,"position":5}],"explanation":"Legionella prolifera em sistemas aquáticos e é transmitida por aerossóis de água contaminada, não tipicamente pessoa a pessoa.","status":"PREPARED_QA"},
-{"source_id":"III-111","topic":"legionelose — manifestações","statement":"Qual afirmação sobre pneumonia por Legionella é incorreta?","options":[{"body":"Seu prognóstico é sempre semelhante ao de pneumonias atípicas leves.","is_correct":true,"position":1},{"body":"Hiponatremia pode ocorrer.","is_correct":false,"position":2},{"body":"Sintomas gastrointestinais são relativamente frequentes.","is_correct":false,"position":3},{"body":"Febre é comum.","is_correct":false,"position":4},{"body":"Manifestações neurológicas podem ocorrer.","is_correct":false,"position":5}],"explanation":"Legionelose pode ser grave e requer tratamento apropriado, especialmente em idosos, fumantes e imunossuprimidos.","status":"PREPARED_QA"},
-{"source_id":"III-112","topic":"tratamento de Legionella","statement":"Qual antibiótico NÃO oferece cobertura adequada para Legionella pneumophila?","options":[{"body":"Aztreonam.","is_correct":true,"position":1},{"body":"Azitromicina.","is_correct":false,"position":2},{"body":"Levofloxacino.","is_correct":false,"position":3},{"body":"Doxiciclina.","is_correct":false,"position":4},{"body":"Agente com boa atividade intracelular apropriada.","is_correct":false,"position":5}],"explanation":"Legionella é intracelular; macrolídeos e fluoroquinolonas são opções clássicas, enquanto aztreonam não é terapia adequada.","status":"PREPARED_QA"},
-{"source_id":"III-115","topic":"coqueluche","statement":"Jovem com tosse paroxística, vômito pós-tosse e guincho inspiratório tem suspeita de coqueluche. Qual teste é mais útil na fase inicial?","options":[{"body":"PCR/NAAT em amostra de nasofaringe.","is_correct":true,"position":1},{"body":"Hemocultura.","is_correct":false,"position":2},{"body":"Urocultura.","is_correct":false,"position":3},{"body":"Sorologia isolada no primeiro dia como padrão.","is_correct":false,"position":4},{"body":"Radiografia normal exclui a doença.","is_correct":false,"position":5}],"explanation":"Bordetella pertussis é melhor detectada por PCR nas fases iniciais; vacinação não garante proteção vitalícia.","status":"PREPARED_QA"},
-{"source_id":"III-116","topic":"flora colônica","statement":"Qual bacilo gram-negativo aeróbio/facultativo é predominante entre os Enterobacterales da flora colônica humana?","options":[{"body":"Escherichia coli.","is_correct":true,"position":1},{"body":"Proteus mirabilis.","is_correct":false,"position":2},{"body":"Klebsiella pneumoniae.","is_correct":false,"position":3},{"body":"Staphylococcus aureus.","is_correct":false,"position":4},{"body":"Clostridium perfringens, que é anaeróbio gram-positivo.","is_correct":false,"position":5}],"explanation":"E. coli é o Enterobacterales facultativo mais abundante e importante reservatório para ITU e outras infecções endógenas.","status":"PREPARED_QA"},
-{"source_id":"III-118","topic":"pielonefrite","statement":"Mulher jovem com febre, dor em flanco, piúria e dor à punho-percussão lombar tem pielonefrite. Qual agente é mais comum?","options":[{"body":"Escherichia coli.","is_correct":true,"position":1},{"body":"Staphylococcus epidermidis.","is_correct":false,"position":2},{"body":"Candida albicans em mulher imunocompetente.","is_correct":false,"position":3},{"body":"Neisseria gonorrhoeae como principal causa de pielonefrite.","is_correct":false,"position":4},{"body":"Clostridioides difficile.","is_correct":false,"position":5}],"explanation":"E. coli uropatogênica é a causa dominante de cistite e pielonefrite adquiridas na comunidade.","status":"PREPARED_QA"},
-{"source_id":"III-119","topic":"E. coli produtora de toxina Shiga","statement":"Qual afirmação sobre E. coli produtora de toxina Shiga é correta?","options":[{"body":"Bovinos constituem importante reservatório.","is_correct":true,"position":1},{"body":"Febre alta intensa é obrigatória.","is_correct":false,"position":2},{"body":"Transmissão pessoa a pessoa não ocorre.","is_correct":false,"position":3},{"body":"É a causa bacteriana mais comum de toda diarreia nos EUA.","is_correct":false,"position":4},{"body":"Incubação é sempre <24 horas.","is_correct":false,"position":5}],"explanation":"STEC pode causar colite hemorrágica e SHU; bovinos são reservatório importante e transmissão fecal-oral pode ocorrer.","status":"PREPARED_QA"},
-{"source_id":"III-121","topic":"Acinetobacter baumannii","statement":"Qual afirmação sobre Acinetobacter baumannii é falsa?","options":[{"body":"É causa comum de pneumonia adquirida na comunidade em pessoas previamente saudáveis.","is_correct":true,"position":1},{"body":"Pode causar surtos hospitalares.","is_correct":false,"position":2},{"body":"Frequentemente apresenta multirresistência.","is_correct":false,"position":3},{"body":"É importante em pneumonia associada à ventilação.","is_correct":false,"position":4},{"body":"Pode persistir no ambiente hospitalar.","is_correct":false,"position":5}],"explanation":"A. baumannii é sobretudo patógeno relacionado à assistência, especialmente UTI e ventilação mecânica.","status":"PREPARED_QA"},
-{"source_id":"III-122","topic":"resistência de Acinetobacter","statement":"Por que Acinetobacter baumannii pode ser particularmente difícil de tratar em UTI?","options":[{"body":"Capacidade de adquirir/expressar múltiplos determinantes de resistência antimicrobiana.","is_correct":true,"position":1},{"body":"Porque não sobrevive no ambiente hospitalar.","is_correct":false,"position":2},{"body":"Porque é sempre sensível a ceftriaxona.","is_correct":false,"position":3},{"body":"Porque não forma biofilme.","is_correct":false,"position":4},{"body":"Porque resistência não ocorre nessa espécie.","is_correct":false,"position":5}],"explanation":"A. baumannii acumula carbapenemases, bombas de efluxo, alterações de permeabilidade e outros mecanismos, produzindo fenótipos MDR/XDR.","status":"PREPARED_QA"},
-{"source_id":"III-123","topic":"H. pylori — teste respiratório","statement":"Teste respiratório com ureia marcada é positivo para H. pylori. Qual consequência de longo prazo é aumentada?","options":[{"body":"Risco de adenocarcinoma gástrico e linfoma MALT.","is_correct":true,"position":1},{"body":"Risco de câncer de cólon como consequência direta típica.","is_correct":false,"position":2},{"body":"Proteção contra gastrite.","is_correct":false,"position":3},{"body":"Ausência de colonização ativa.","is_correct":false,"position":4},{"body":"Erradicação espontânea provável em um ano sem tratamento.","is_correct":false,"position":5}],"explanation":"Urease de H. pylori gera CO2 marcado; colonização crônica causa gastrite e aumenta risco de úlcera, adenocarcinoma e MALT.","status":"PREPARED_QA"},
-{"source_id":"III-128","topic":"Burkholderia cepacia na fibrose cística","statement":"Qual patógeno em pessoa com fibrose cística pode associar-se a declínio pulmonar rápido e pior prognóstico, inclusive 'cepacia syndrome'?","options":[{"body":"Burkholderia cepacia complex.","is_correct":true,"position":1},{"body":"Staphylococcus epidermidis.","is_correct":false,"position":2},{"body":"Moraxella catarrhalis.","is_correct":false,"position":3},{"body":"Streptococcus pyogenes.","is_correct":false,"position":4},{"body":"Neisseria meningitidis.","is_correct":false,"position":5}],"explanation":"B. cepacia complex é importante em CF por resistência, transmissão entre pacientes e potencial deterioração acelerada.","status":"PREPARED_QA"},
-{"source_id":"III-129","topic":"salmonelose não tifoide","statement":"Qual é a principal via de aquisição de salmonelose não tifoide?","options":[{"body":"Ingestão oral de alimento/água contaminados ou contato fecal-oral com animais.","is_correct":true,"position":1},{"body":"Gotículas respiratórias.","is_correct":false,"position":2},{"body":"Transmissão sexual como via principal.","is_correct":false,"position":3},{"body":"Picada de mosquito.","is_correct":false,"position":4},{"body":"Aerossol hospitalar.","is_correct":false,"position":5}],"explanation":"Salmonella é zoonótica e transmitida fecal-oral, frequentemente por alimentos ou contato com répteis/aves.","status":"PREPARED_QA"},
-{"source_id":"III-130","topic":"febre tifoide","statement":"Viajante da Ásia apresenta febre prolongada, bradicardia relativa e máculas rosadas discretas no tronco. Qual diagnóstico é mais provável?","options":[{"body":"Febre entérica por Salmonella Typhi/Paratyphi.","is_correct":true,"position":1},{"body":"Leptospirose.","is_correct":false,"position":2},{"body":"Dengue clássica obrigatória.","is_correct":false,"position":3},{"body":"Rickettsiose maculosa.","is_correct":false,"position":4},{"body":"Sarampo.","is_correct":false,"position":5}],"explanation":"Rose spots e dissociação pulso-temperatura podem ocorrer na febre tifoide; a figura original foi substituída por descrição.","status":"PREPARED_QA"},
-{"source_id":"III-131","topic":"Salmonella enteritidis — exposições","statement":"Quatro pessoas desenvolvem gastroenterite por Salmonella enteritidis. Qual exposição é MENOS típica como fonte comum?","options":[{"body":"Compartilhar o mesmo banheiro, sem evidência de transmissão fecal-oral direta, como fonte alimentar primária do surto.","is_correct":true,"position":1},{"body":"Ovos mal cozidos.","is_correct":false,"position":2},{"body":"Réptil de estimação, como tartaruga.","is_correct":false,"position":3},{"body":"Alimento vegetal contaminado.","is_correct":false,"position":4},{"body":"Produto alimentício contaminado, inclusive manteiga de amendoim em surtos documentados.","is_correct":false,"position":5}],"explanation":"Ovos, répteis e alimentos contaminados são fontes clássicas; transmissão pessoa a pessoa é possível, mas banheiro compartilhado não é a exposição típica primária descrita.","status":"PREPARED_QA"},
-{"source_id":"III-134","topic":"cólera — mecanismo","statement":"Como a toxina colérica causa diarreia aquosa profusa?","options":[{"body":"Ativação persistente de adenilato ciclase via proteína G, aumentando cAMP e secreção de cloro/água.","is_correct":true,"position":1},{"body":"Necrose invasiva do cólon por neutrófilos.","is_correct":false,"position":2},{"body":"Bloqueio da absorção de glicose, tornando reidratação oral ineficaz.","is_correct":false,"position":3},{"body":"Inibição de guanilato ciclase.","is_correct":false,"position":4},{"body":"Destruição direta de vilosidades por invasão bacteriana profunda.","is_correct":false,"position":5}],"explanation":"A toxina ADP-ribosila Gs, elevando cAMP; cotransporte glicose-sódio permanece funcional, base da terapia de reidratação oral.","status":"PREPARED_QA"},
-{"source_id":"III-136","topic":"Vibrio vulnificus","statement":"Homem com cirrose desenvolve choque e lesões cutâneas bolhosas após ingerir ostras cruas. Qual agente é mais provável?","options":[{"body":"Vibrio vulnificus.","is_correct":true,"position":1},{"body":"Campylobacter jejuni.","is_correct":false,"position":2},{"body":"E. coli O157:H7.","is_correct":false,"position":3},{"body":"Shigella flexneri.","is_correct":false,"position":4},{"body":"Salmonella enteritidis.","is_correct":false,"position":5}],"explanation":"V. vulnificus causa sepse fulminante associada a frutos do mar crus, especialmente em cirrose/sobrecarga de ferro.","status":"PREPARED_QA"},
-{"source_id":"III-137","topic":"brucelose","statement":"Ex-criador de porcos apresenta febre ondulante, artralgias e dor lombar; sorologia para Brucella é positiva. Qual afirmação é correta?","options":[{"body":"O tratamento exige combinação prolongada de antimicrobianos com atividade intracelular para reduzir recaída.","is_correct":true,"position":1},{"body":"Existe vacina humana amplamente disponível e segura.","is_correct":false,"position":2},{"body":"A doença é transmitida principalmente por gotículas entre pessoas.","is_correct":false,"position":3},{"body":"Brucella não causa osteoarticular disease.","is_correct":false,"position":4},{"body":"Um único dia de antibiótico é curativo.","is_correct":false,"position":5}],"explanation":"Brucelose é zoonose associada a animais/produtos não pasteurizados e pode causar espondilite; terapia combinada reduz recidiva.","status":"PREPARED_QA"}
-]}
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "027-KEEP-III-P3",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-90",
+      "topic": "endocardite por Enterococcus faecalis",
+      "statement": "Paciente com endocardite de valva nativa por Enterococcus faecalis suscetível à ampicilina necessita esquema bactericida. Qual opção é bem estabelecida?",
+      "options": [
+        {
+          "body": "Ampicilina associada a ceftriaxona.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ampicilina isolada em qualquer caso.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tigeciclina isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Azitromicina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Metronidazol.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A combinação ampicilina-ceftriaxona explora sinergia em E. faecalis e evita nefrotoxicidade de aminoglicosídeo em muitos pacientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-92",
+      "topic": "difteria",
+      "statement": "Imigrante não vacinada apresenta faringite com pseudomembrana cinza aderente que sangra à tentativa de remoção. Qual complicação sistêmica deve ser vigiada?",
+      "options": [
+        {
+          "body": "Miocardite.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Epidural abscess como complicação típica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hepatite fulminante como manifestação principal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artrite séptica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Endocardite por toxina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A exotoxina diftérica pode causar miocardite e neuropatia. A figura foi substituída pela descrição da pseudomembrana.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-93",
+      "topic": "listeriose na gestação",
+      "statement": "Gestante apresenta bacteremia por Listeria monocytogenes. Qual exposição alimentar é clássica?",
+      "options": [
+        {
+          "body": "Carnes frias/deli meats não reaquecidas adequadamente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Transmissão respiratória de colega.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transmissão sexual como via habitual.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Picada de mosquito.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Água de piscina tratada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Listeria é adquirida principalmente por alimentos contaminados, como laticínios não pasteurizados e carnes frias.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-94",
+      "topic": "meningite por Listeria",
+      "statement": "Paciente de 50 anos com diabetes/DRC apresenta meningite bacteriana. Qual antibiótico deve integrar o esquema para cobrir Listeria?",
+      "options": [
+        {
+          "body": "Ampicilina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cefazolina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Azitromicina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ciprofloxacino como primeira linha.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Moxifloxacino isolado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Listeria é intrinsecamente não coberta adequadamente por cefalosporinas; ampicilina é tratamento clássico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-96",
+      "topic": "tétano neonatal",
+      "statement": "Recém-nascido apresenta rigidez generalizada, espasmos e infecção do coto umbilical. Qual afirmação sobre Clostridium tetani é correta?",
+      "options": [
+        {
+          "body": "O diagnóstico é clínico e culturas podem ser negativas; a toxina interfere na liberação de neurotransmissores inibitórios.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hemocultura positiva é necessária para diagnóstico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A bactéria invade amplamente o SNC.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A doença confere imunidade duradoura após recuperação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vacinação materna não influencia risco neonatal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tetanospasmina bloqueia liberação de GABA/glicina; doença não garante imunidade, por isso vacinação continua necessária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-99",
+      "topic": "Clostridium perfringens",
+      "statement": "Após consumo de carne contaminada, pacientes desenvolvem necrose intestinal grave por Clostridium perfringens. O mesmo organismo é causa clássica de qual condição?",
+      "options": [
+        {
+          "body": "Mionecrose/gangrena gasosa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Faringite estreptocócica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Meningite meningocócica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumonia atípica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Celulite erisipeloide.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "C. perfringens produz toxinas responsáveis por mionecrose e também síndromes alimentares/enterite necrosante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-101",
+      "topic": "colonização por meningococo",
+      "statement": "Estudante assintomático tem Neisseria meningitidis detectada em cultura de nasofaringe feita apenas em pesquisa, sem contato recente com caso invasivo. Qual conduta é apropriada?",
+      "options": [
+        {
+          "body": "Não tratar apenas a colonização assintomática identificada incidentalmente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Internar para ceftriaxona IV por 14 dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mupirocina nasal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ceftriaxona IM em dose terapêutica prolongada obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Amoxicilina por 10 dias para erradicar todo portador.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Carreamento assintomático é relativamente comum e, fora de exposição indicada, não requer erradicação rotineira.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-102",
+      "topic": "profilaxia de contatos de meningococo",
+      "statement": "Colega de dormitório tem meningite meningocócica. Qual conduta deve ser oferecida prontamente aos contatos íntimos elegíveis?",
+      "options": [
+        {
+          "body": "Quimioprofilaxia com agente apropriado, como ceftriaxona, rifampicina ou ciprofloxacino conforme cenário.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Esperar cultura de nasofaringe antes de profilaxia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas vacinação, sem quimioprofilaxia, independentemente do sorogrupo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhuma medida se assintomáticos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibiótico somente se desenvolver febre.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Contatos íntimos devem receber profilaxia rapidamente; vacinação pode ser indicada adicionalmente em surtos/sorogrupos específicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-105",
+      "topic": "deficiência do complemento terminal",
+      "statement": "Adulto jovem apresenta episódios recorrentes de infecção disseminada por Neisseria. Qual deficiência imune deve ser investigada?",
+      "options": [
+        {
+          "body": "Deficiência da via terminal do complemento (C5–C9), avaliada inicialmente por atividade hemolítica total.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Deficiência de mieloperoxidase como causa mais característica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deficiência seletiva de IgA como causa típica de gonococcemia recorrente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Chédiak-Higashi em qualquer adulto com gonococemia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neutropenia cíclica obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Deficiências C5–C9 aumentam fortemente risco de doença invasiva recorrente por Neisseria.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-106",
+      "topic": "Moraxella catarrhalis",
+      "statement": "Qual afirmação sobre Moraxella catarrhalis é falsa?",
+      "options": [
+        {
+          "body": "A colonização nasofaríngea aumenta progressivamente com a idade adulta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É causa relevante de otite média infantil.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pode causar exacerbação de DPOC.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Muitas cepas produzem beta-lactamase.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Amoxicilina-clavulanato é opção frequente quando tratamento é necessário.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Colonização é especialmente comum em crianças e tende a diminuir com a idade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-109",
+      "topic": "Capnocytophaga",
+      "statement": "Pessoa com alcoolismo desenvolve choque, CIVD e falência multiorgânica rapidamente após mordedura de cão. Qual agente é clássico?",
+      "options": [
+        {
+          "body": "Capnocytophaga canimorsus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eikenella corrodens.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aeromonas hydrophila.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Haemophilus influenzae.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Capnocytophaga pode causar sepse fulminante após mordedura, especialmente em asplenia, alcoolismo e imunossupressão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-110",
+      "topic": "Legionella — fonte",
+      "statement": "Surtos de legionelose são tipicamente associados a quê?",
+      "options": [
+        {
+          "body": "Reservatórios aquáticos artificiais contaminados, como sistemas de água e torres de resfriamento.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Transmissão por cavalos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Feridas cirúrgicas como fonte habitual.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bioterrorismo como principal origem.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Falta de vacinação populacional específica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Legionella prolifera em sistemas aquáticos e é transmitida por aerossóis de água contaminada, não tipicamente pessoa a pessoa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-111",
+      "topic": "legionelose — manifestações",
+      "statement": "Qual afirmação sobre pneumonia por Legionella é incorreta?",
+      "options": [
+        {
+          "body": "Seu prognóstico é sempre semelhante ao de pneumonias atípicas leves.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hiponatremia pode ocorrer.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sintomas gastrointestinais são relativamente frequentes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Febre é comum.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Manifestações neurológicas podem ocorrer.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Legionelose pode ser grave e requer tratamento apropriado, especialmente em idosos, fumantes e imunossuprimidos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-112",
+      "topic": "tratamento de Legionella",
+      "statement": "Qual antibiótico NÃO oferece cobertura adequada para Legionella pneumophila?",
+      "options": [
+        {
+          "body": "Aztreonam.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Azitromicina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Levofloxacino.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doxiciclina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Agente com boa atividade intracelular apropriada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Legionella é intracelular; macrolídeos e fluoroquinolonas são opções clássicas, enquanto aztreonam não é terapia adequada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-115",
+      "topic": "coqueluche — diagnóstico por amostra nasofaríngea",
+      "statement": "Homem de 18 anos previamente saudável procura atendimento por tosse intensa. Há sete dias começou com sintomas de infecção de vias aéreas superiores, febre baixa, coriza e mal-estar. A coriza e a febre melhoraram, mas persiste tosse episódica, às vezes acompanhada de vômito e guincho inspiratório. Está afebril, tem exame pulmonar normal entre as crises e radiografia de tórax sem alterações. Qual afirmação sobre a provável doença é correta?",
+      "options": [
+        {
+          "body": "Uma fluoroquinolona é o tratamento de escolha para todos os casos.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "A presença de aglutininas frias é o achado diagnóstico mais esperado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O teste molecular para DNA em amostra nasofaríngea tem boa probabilidade de confirmar o diagnóstico nesta fase.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Pneumonia é uma complicação frequente na maioria dos adultos previamente saudáveis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O antígeno urinário permanece positivo por até três meses e é o método preferido.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A apresentação paroxística com vômito pós-tosse e guincho inspiratório sugere coqueluche. Na fase inicial da tosse, a PCR/NAAT em amostra nasofaríngea é útil; o tratamento e as medidas de controle devem considerar duração dos sintomas e risco de transmissão a contatos vulneráveis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-116",
+      "topic": "flora colônica",
+      "statement": "Qual bacilo gram-negativo aeróbio/facultativo é predominante entre os Enterobacterales da flora colônica humana?",
+      "options": [
+        {
+          "body": "Escherichia coli.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteus mirabilis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Klebsiella pneumoniae.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Staphylococcus aureus.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Clostridium perfringens, que é anaeróbio gram-positivo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "E. coli é o Enterobacterales facultativo mais abundante e importante reservatório para ITU e outras infecções endógenas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-118",
+      "topic": "pielonefrite",
+      "statement": "Mulher jovem com febre, dor em flanco, piúria e dor à punho-percussão lombar tem pielonefrite. Qual agente é mais comum?",
+      "options": [
+        {
+          "body": "Escherichia coli.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Candida albicans em mulher imunocompetente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Neisseria gonorrhoeae como principal causa de pielonefrite.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Clostridioides difficile.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "E. coli uropatogênica é a causa dominante de cistite e pielonefrite adquiridas na comunidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-119",
+      "topic": "E. coli produtora de toxina Shiga",
+      "statement": "Qual afirmação sobre E. coli produtora de toxina Shiga é correta?",
+      "options": [
+        {
+          "body": "Bovinos constituem importante reservatório.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Febre alta intensa é obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transmissão pessoa a pessoa não ocorre.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "É a causa bacteriana mais comum de toda diarreia nos EUA.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Incubação é sempre <24 horas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "STEC pode causar colite hemorrágica e SHU; bovinos são reservatório importante e transmissão fecal-oral pode ocorrer.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-121",
+      "topic": "Acinetobacter baumannii",
+      "statement": "Qual afirmação sobre Acinetobacter baumannii é falsa?",
+      "options": [
+        {
+          "body": "É causa comum de pneumonia adquirida na comunidade em pessoas previamente saudáveis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pode causar surtos hospitalares.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Frequentemente apresenta multirresistência.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "É importante em pneumonia associada à ventilação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pode persistir no ambiente hospitalar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A. baumannii é sobretudo patógeno relacionado à assistência, especialmente UTI e ventilação mecânica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-122",
+      "topic": "resistência de Acinetobacter",
+      "statement": "Por que Acinetobacter baumannii pode ser particularmente difícil de tratar em UTI?",
+      "options": [
+        {
+          "body": "Capacidade de adquirir/expressar múltiplos determinantes de resistência antimicrobiana.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Porque não sobrevive no ambiente hospitalar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Porque é sempre sensível a ceftriaxona.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Porque não forma biofilme.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Porque resistência não ocorre nessa espécie.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A. baumannii acumula carbapenemases, bombas de efluxo, alterações de permeabilidade e outros mecanismos, produzindo fenótipos MDR/XDR.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-123",
+      "topic": "H. pylori — teste respiratório",
+      "statement": "Teste respiratório com ureia marcada é positivo para H. pylori. Qual consequência de longo prazo é aumentada?",
+      "options": [
+        {
+          "body": "Risco de adenocarcinoma gástrico e linfoma MALT.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Risco de câncer de cólon como consequência direta típica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteção contra gastrite.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ausência de colonização ativa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Erradicação espontânea provável em um ano sem tratamento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Urease de H. pylori gera CO2 marcado; colonização crônica causa gastrite e aumenta risco de úlcera, adenocarcinoma e MALT.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-128",
+      "topic": "Burkholderia cepacia na fibrose cística",
+      "statement": "Qual patógeno em pessoa com fibrose cística pode associar-se a declínio pulmonar rápido e pior prognóstico, inclusive 'cepacia syndrome'?",
+      "options": [
+        {
+          "body": "Burkholderia cepacia complex.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Moraxella catarrhalis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Streptococcus pyogenes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neisseria meningitidis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "B. cepacia complex é importante em CF por resistência, transmissão entre pacientes e potencial deterioração acelerada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-129",
+      "topic": "salmonelose não tifoide",
+      "statement": "Qual é a principal via de aquisição de salmonelose não tifoide?",
+      "options": [
+        {
+          "body": "Ingestão oral de alimento/água contaminados ou contato fecal-oral com animais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Gotículas respiratórias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transmissão sexual como via principal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Picada de mosquito.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aerossol hospitalar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Salmonella é zoonótica e transmitida fecal-oral, frequentemente por alimentos ou contato com répteis/aves.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-130",
+      "topic": "febre tifoide",
+      "statement": "Viajante da Ásia apresenta febre prolongada, bradicardia relativa e máculas rosadas discretas no tronco. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Febre entérica por Salmonella Typhi/Paratyphi.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Leptospirose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dengue clássica obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Rickettsiose maculosa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sarampo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Rose spots e dissociação pulso-temperatura podem ocorrer na febre tifoide; a figura original foi substituída por descrição.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-131",
+      "topic": "Salmonella enteritidis — exposições",
+      "statement": "Quatro pessoas desenvolvem gastroenterite por Salmonella enteritidis. Qual exposição é MENOS típica como fonte comum?",
+      "options": [
+        {
+          "body": "Compartilhar o mesmo banheiro, sem evidência de transmissão fecal-oral direta, como fonte alimentar primária do surto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ovos mal cozidos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Réptil de estimação, como tartaruga.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alimento vegetal contaminado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Produto alimentício contaminado, inclusive manteiga de amendoim em surtos documentados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ovos, répteis e alimentos contaminados são fontes clássicas; transmissão pessoa a pessoa é possível, mas banheiro compartilhado não é a exposição típica primária descrita.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-134",
+      "topic": "cólera — mecanismo",
+      "statement": "Como a toxina colérica causa diarreia aquosa profusa?",
+      "options": [
+        {
+          "body": "Ativação persistente de adenilato ciclase via proteína G, aumentando cAMP e secreção de cloro/água.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Necrose invasiva do cólon por neutrófilos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bloqueio da absorção de glicose, tornando reidratação oral ineficaz.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Inibição de guanilato ciclase.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Destruição direta de vilosidades por invasão bacteriana profunda.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A toxina ADP-ribosila Gs, elevando cAMP; cotransporte glicose-sódio permanece funcional, base da terapia de reidratação oral.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-136",
+      "topic": "Vibrio vulnificus",
+      "statement": "Homem com cirrose desenvolve choque e lesões cutâneas bolhosas após ingerir ostras cruas. Qual agente é mais provável?",
+      "options": [
+        {
+          "body": "Vibrio vulnificus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Campylobacter jejuni.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "E. coli O157:H7.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Shigella flexneri.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Salmonella enteritidis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "V. vulnificus causa sepse fulminante associada a frutos do mar crus, especialmente em cirrose/sobrecarga de ferro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-137",
+      "topic": "brucelose",
+      "statement": "Ex-criador de porcos apresenta febre ondulante, artralgias e dor lombar; sorologia para Brucella é positiva. Qual afirmação é correta?",
+      "options": [
+        {
+          "body": "O tratamento exige combinação prolongada de antimicrobianos com atividade intracelular para reduzir recaída.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Existe vacina humana amplamente disponível e segura.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A doença é transmitida principalmente por gotículas entre pessoas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Brucella não causa osteoarticular disease.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Um único dia de antibiótico é curativo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Brucelose é zoonose associada a animais/produtos não pasteurizados e pode causar espondilite; terapia combinada reduz recidiva.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
