@@ -1,7 +1,7 @@
 # Harrison 20e — exportação somente-leitura e comparação com o banco publicado
 
 Branch: `content/pmpe-harrison-section-i-complete`  
-Status: `EXPORT_TOOLING_READY / REAL_PRODUCTION_EXPORT_PENDING`
+Status: `EXPORT_TOOLING_CI_TESTED / REAL_PRODUCTION_EXPORT_PENDING`
 
 ## Objetivo
 
@@ -14,6 +14,10 @@ A auditoria do repositório concluiu a comparação integral dos 1.281 itens Har
 - `scripts/test_harrison_compare_published_export.py`: testes com dados sintéticos para exact match, conflito de gabarito e exportação vazia.
 
 O comparador nunca apaga, altera, aprova ou publica perguntas.
+
+## Verificação automática do tooling
+
+Workflow [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927): **sucesso**. Os testes sintéticos do comparador foram aprovados para três situações: correspondência exata, texto/alternativas iguais com gabarito divergente e exportação vazia (rejeitada). O comparador continua sem conexão ao banco e só lê o CSV local.
 
 ## Procedimento em Cloud Shell
 
