@@ -32,13 +32,13 @@ Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, q
 
 Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`. A revisão do código confirmou que o endpoint administrativo comum não preserva todos os metadados editoriais e a coluna `is_active` tem default `true`; por isso, nenhuma importação deve usar esse endpoint. Ainda não existe importador dedicado executado/testado em staging.
 
-A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **20 grupos temáticos repetidos (40 questões; 20 pares temáticos possíveis)** e **1.587 pares candidatos lexicais**. Após a reescrita, III-24/III-150 tem score 0,174 e foi reclassificado como objetivos distintos; VI-24/IX-83 deixou de ser par candidato após restaurar os objetivos de origem. VIII-40/VIII-45 e I-85/I-86 foram restaurados para os objetivos sequenciais originais. I-105/IV-11 foi diferenciado em resposta a manobras complementares (score 0,342, ante 0,445). I-134/VII-28 segue em revisão média. O piloto de fidelidade ao PDF alcança 41 IDs (32 realinhados), mas não representa auditoria integral. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
+A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **20 grupos temáticos repetidos (40 questões; 20 pares temáticos possíveis)** e **1.589 pares candidatos lexicais**. Após a reescrita, III-24/III-150 tem score 0,174 e foi reclassificado como objetivos distintos; VI-24/IX-83 deixou de ser par candidato após restaurar os objetivos de origem. VIII-40/VIII-45 e I-85/I-86 foram restaurados para os objetivos sequenciais originais. I-105/IV-11 foi diferenciado em resposta a manobras complementares (score 0,342, ante 0,445). VIII-77 e IX-92 foram também restauradas aos objetivos originais da fonte; I-134/VII-28 segue em revisão média. O piloto de fidelidade ao PDF alcança 43 IDs (34 realinhados), mas não representa auditoria integral. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
 
 ## Implementação e validação automatizada
 
 Foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import`, os testes unitários e o workflow `.github/workflows/validate-harrison-import.yml`. O modo padrão é dry-run sem conexão; a escrita exige allowlists explícitas para staging e um curso existente não publicado. A importação registra `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL`, preservando a proveniência Harrison.
 
-A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40129159009](https://github.com/luandev93/aprova/actions/runs/40131202794):
+A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40129159009](https://github.com/luandev93/aprova/actions/runs/40131913017):
 - migrations até `000028`: aprovadas;
 - teste unitário focado e compilação da CLI: aprovados;
 - dry-run dos 57 lotes ativos: aprovado;
@@ -55,5 +55,5 @@ A primeira tentativa de integração falhou antes de chamar o importador porque 
 
 - Validação estrutural dos lotes: **APROVADA**.
 - Deduplicação textual contra 344 questões versionadas no repositório: **sem candidatos exatos**.
-- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.587 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
+- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.589 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
 - Importação/publicação: **BLOQUEADA** até resolver mapeamento, revisão médica/editorial e QA em staging.
