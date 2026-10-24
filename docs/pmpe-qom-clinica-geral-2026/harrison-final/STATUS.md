@@ -46,7 +46,7 @@ A comparação direta com o PDF original passou por **33 IDs** (11 pares priorit
 - **I-134/VII-28** foi rebaixado a prioridade média após corrigir I-134 com o contexto original de colite ulcerativa, TVP e varfarina e adicionar um distrator pertinente ao diferencial.
 - **VI-24/IX-83** deixou de ser par candidato depois da restauração dos objetivos originais.
 - **I-134/VII-28** segue em revisão média após recuperar no I-134 o contexto de colite ulcerativa, TVP recente e varfarina.
-- Candidatos para distinção/revisão: **VIII-40/VIII-45**, **III-8/III-136**, **IV-148/IX-28** e **I-85/I-86**.
+- Candidatos para distinção/revisão: **I-134/VII-28**, **III-8/III-136** e **IV-148/IX-28**. VIII-40/VIII-45 e I-85/I-86 foram restaurados para os objetivos originais; I-105/IV-11 foi diferenciado em manobras complementares.
 - Os antigos pares **I-31/V-95**, **I-89/III-107**, **X-29/I-73** e **I-35/I-38** foram reavaliados após correções de fidelidade de fonte e agora cobrem objetivos diferentes; removidos da lista de alta prioridade.
 - Relatórios: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_DEDUP_AUDIT.md`. Auditoria de source_id: 41/1.281 IDs em piloto, 32 realinhados; revisão integral ainda pendente. A exportação somente-leitura do banco publicado continua pendente.
 
