@@ -1,15 +1,250 @@
 {
-  "schema":"aprova.harrison-remediation.v1",
-  "batch":"009-REBUILD-VIII",
-  "status":"PREPARED_QA",
-  "counts":{"total":7,"rebuild_closed":7,"discarded":0},
-  "questions":[
-    {"source_id":"VIII-20","topic":"síndrome antifosfolípide","statement":"Puérpera apresenta trombose arterial, trombocitopenia e histórico de perdas gestacionais. Qual princípio é necessário para estabelecer síndrome antifosfolípide?","options":[{"body":"Integrar critério clínico compatível a positividade persistente de anticorpos antifosfolípides apropriados em testes repetidos no intervalo recomendado.","is_correct":true,"position":1},{"body":"Um anticardiolipina positivo isolado confirma definitivamente APS.","is_correct":false,"position":2},{"body":"A presença de trombocitopenia exclui APS.","is_correct":false,"position":3},{"body":"Lupus anticoagulant reduz o aPTT in vitro.","is_correct":false,"position":4},{"body":"Perdas gestacionais nunca entram no fenótipo clínico.","is_correct":false,"position":5}],"explanation":"APS não é confirmada por um único anticorpo isolado; exige contexto clínico e persistência laboratorial. Quadros graves pós-parto ainda pedem diferencial com CAPS e microangiopatias.","status":"PREPARED_QA"},
-    {"source_id":"VIII-21","topic":"anticoagulação na APS","statement":"Paciente com APS confirmada apresenta primeira trombose venosa proximal não provocada. Qual estratégia de anticoagulação é geralmente apropriada?","options":[{"body":"Anticoagulação prolongada com antagonista da vitamina K, frequentemente com alvo INR 2,0–3,0, individualizando duração e risco.","is_correct":true,"position":1},{"body":"INR 2,5–3,5 é obrigatório para toda trombose venosa por APS.","is_correct":false,"position":2},{"body":"Aspirina isolada substitui anticoagulação após DVT proximal.","is_correct":false,"position":3},{"body":"Anticoagulação por apenas 7 dias é suficiente.","is_correct":false,"position":4},{"body":"Rituximabe é tratamento antitrombótico padrão de primeira linha.","is_correct":false,"position":5}],"explanation":"Para APS trombótica venosa, VKA com INR 2–3 é estratégia padrão em muitos pacientes. Intensidade maior é reservada a situações específicas e recorrências selecionadas.","status":"PREPARED_QA"},
-    {"source_id":"VIII-40","topic":"artrite psoriásica","statement":"Paciente com artrite psoriásica ativa apresenta artrite periférica, psoríase extensa e doença inflamatória intestinal. Qual princípio terapêutico é mais correto?","options":[{"body":"Escolher terapia sistêmica por domínio clínico e comorbidades, entre classes como TNFi, IL-17/IL-23, JAK/TYK2 e outras, evitando uma resposta única histórica para todos.","is_correct":true,"position":1},{"body":"Rituximabe é obrigatório para toda artrite psoriásica.","is_correct":false,"position":2},{"body":"A pele não deve influenciar a escolha terapêutica.","is_correct":false,"position":3},{"body":"Doença inflamatória intestinal não modifica escolha de biológico.","is_correct":false,"position":4},{"body":"Somente AINE pode modificar progressão estrutural em doença ativa importante.","is_correct":false,"position":5}],"explanation":"PsA é tratada por domínios e comorbidades. A classe ideal varia conforme artrite, pele, entesite, doença axial, IBD/uveíte e perfil de segurança.","status":"PREPARED_QA"},
-    {"source_id":"VIII-58","topic":"Behçet","statement":"Sobre critérios contemporâneos para doença de Behçet, qual afirmação é correta?","options":[{"body":"Critérios classificatórios modernos são pontuados e não exigem obrigatoriamente úlcera oral recorrente em todos os pacientes.","is_correct":true,"position":1},{"body":"Úlcera oral é requisito absoluto universal para diagnóstico/classificação.","is_correct":false,"position":2},{"body":"Trombose vascular é incompatível com Behçet.","is_correct":false,"position":3},{"body":"Uveíte nunca participa do fenótipo.","is_correct":false,"position":4},{"body":"Pathergy positivo é obrigatório em todos os casos.","is_correct":false,"position":5}],"explanation":"ICBD usa sistema de pontos com manifestações orais, genitais, oculares, vasculares e outras. Nenhuma manifestação isolada é universalmente obrigatória.","status":"PREPARED_QA"},
-    {"source_id":"VIII-61","topic":"miopatias inflamatórias","statement":"Adulto com fraqueza proximal, CK elevada, autoanticorpos específicos e biópsia muscular necessita classificação de miopatia inflamatória. Qual abordagem é atual?","options":[{"body":"Classificar por fenótipo, autoanticorpos e patologia, distinguindo dermatomiosite, síndrome antissintetase, IMNM, inclusion body myositis e outras, em vez de usar 'polimiosite' como categoria ampla padrão.","is_correct":true,"position":1},{"body":"Todo caso sem rash deve ser chamado automaticamente de polimiosite.","is_correct":false,"position":2},{"body":"Autoanticorpos não têm utilidade na classificação.","is_correct":false,"position":3},{"body":"IBM responde tipicamente bem a corticosteroide.","is_correct":false,"position":4},{"body":"Biópsia muscular nunca tem papel.","is_correct":false,"position":5}],"explanation":"A classificação moderna reduziu muito a categoria de polimiosite. Fenótipo, anticorpos e histologia orientam diagnóstico, prognóstico e terapia.","status":"PREPARED_QA"},
-    {"source_id":"VIII-85","topic":"fibromialgia","statement":"Qual descrição está mais alinhada ao conceito contemporâneo de fibromialgia?","options":[{"body":"Síndrome de dor nociplástica difusa associada a fadiga, sono não reparador e sintomas cognitivos, diagnosticada clinicamente sem exigir tender points específicos.","is_correct":true,"position":1},{"body":"Artrite inflamatória erosiva com CRP obrigatoriamente alta.","is_correct":false,"position":2},{"body":"Doença exclusiva de mulheres em proporção fixa de 9:1.","is_correct":false,"position":3},{"body":"Condição diagnosticada apenas por biópsia muscular.","is_correct":false,"position":4},{"body":"Síndrome que exige ANA positivo.","is_correct":false,"position":5}],"explanation":"Critérios modernos não dependem de tender points e a diferença por sexo é menor do que estimativas históricas. Sintomas centrais incluem dor difusa, fadiga, sono e cognição.","status":"PREPARED_QA"},
-    {"source_id":"VIII-91","topic":"epicondilalgia lateral","statement":"Homem com epicondilalgia lateral relacionada a sobrecarga pergunta sobre tratamento. Qual abordagem tem melhor fundamento inicial?","options":[{"body":"Educação, modificação temporária de carga e programa de reabilitação/exercícios; AINE pode ser usado seletivamente para sintomas.","is_correct":true,"position":1},{"body":"Injeção de corticosteroide é obrigatória porque melhora desfechos de longo prazo.","is_correct":false,"position":2},{"body":"Cirurgia imediata é tratamento de primeira linha.","is_correct":false,"position":3},{"body":"Imobilização total por meses é recomendada rotineiramente.","is_correct":false,"position":4},{"body":"Biológico anti-TNF é terapia padrão.","is_correct":false,"position":5}],"explanation":"Corticosteroide local pode aliviar no curto prazo, mas se associa a recorrência e desfechos piores em horizontes maiores. Reabilitação e manejo de carga são centrais.","status":"PREPARED_QA"}
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "009-REBUILD-VIII",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 7,
+    "rebuild_closed": 7,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VIII-20",
+      "topic": "síndrome antifosfolípide",
+      "statement": "Puérpera apresenta trombose arterial, trombocitopenia e histórico de perdas gestacionais. Qual princípio é necessário para estabelecer síndrome antifosfolípide?",
+      "options": [
+        {
+          "body": "Integrar critério clínico compatível a positividade persistente de anticorpos antifosfolípides apropriados em testes repetidos no intervalo recomendado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Um anticardiolipina positivo isolado confirma definitivamente APS.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A presença de trombocitopenia exclui APS.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Lupus anticoagulant reduz o aPTT in vitro.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Perdas gestacionais nunca entram no fenótipo clínico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "APS não é confirmada por um único anticorpo isolado; exige contexto clínico e persistência laboratorial. Quadros graves pós-parto ainda pedem diferencial com CAPS e microangiopatias.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-21",
+      "topic": "anticoagulação na APS",
+      "statement": "Paciente com APS confirmada apresenta primeira trombose venosa proximal não provocada. Qual estratégia de anticoagulação é geralmente apropriada?",
+      "options": [
+        {
+          "body": "Anticoagulação prolongada com antagonista da vitamina K, frequentemente com alvo INR 2,0–3,0, individualizando duração e risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "INR 2,5–3,5 é obrigatório para toda trombose venosa por APS.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aspirina isolada substitui anticoagulação após DVT proximal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticoagulação por apenas 7 dias é suficiente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Rituximabe é tratamento antitrombótico padrão de primeira linha.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Para APS trombótica venosa, VKA com INR 2–3 é estratégia padrão em muitos pacientes. Intensidade maior é reservada a situações específicas e recorrências selecionadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-40",
+      "topic": "artrite psoriásica",
+      "statement": "Paciente com artrite psoriásica ativa apresenta artrite periférica, psoríase extensa e doença inflamatória intestinal. Qual princípio terapêutico é mais correto?",
+      "options": [
+        {
+          "body": "Escolher terapia sistêmica por domínio clínico e comorbidades, entre classes como TNFi, IL-17/IL-23, JAK/TYK2 e outras, evitando uma resposta única histórica para todos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Rituximabe é obrigatório para toda artrite psoriásica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A pele não deve influenciar a escolha terapêutica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença inflamatória intestinal não modifica escolha de biológico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Somente AINE pode modificar progressão estrutural em doença ativa importante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PsA é tratada por domínios e comorbidades. A classe ideal varia conforme artrite, pele, entesite, doença axial, IBD/uveíte e perfil de segurança.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-58",
+      "topic": "Behçet",
+      "statement": "Sobre critérios contemporâneos para doença de Behçet, qual afirmação é correta?",
+      "options": [
+        {
+          "body": "Critérios classificatórios modernos são pontuados e não exigem obrigatoriamente úlcera oral recorrente em todos os pacientes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Úlcera oral é requisito absoluto universal para diagnóstico/classificação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Trombose vascular é incompatível com Behçet.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Uveíte nunca participa do fenótipo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pathergy positivo é obrigatório em todos os casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ICBD usa sistema de pontos com manifestações orais, genitais, oculares, vasculares e outras. Nenhuma manifestação isolada é universalmente obrigatória.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-61",
+      "topic": "miopatias inflamatórias",
+      "statement": "Adulto com fraqueza proximal, CK elevada, autoanticorpos específicos e biópsia muscular necessita classificação de miopatia inflamatória. Qual abordagem é atual?",
+      "options": [
+        {
+          "body": "Classificar por fenótipo, autoanticorpos e patologia, distinguindo dermatomiosite, síndrome antissintetase, IMNM, inclusion body myositis e outras, em vez de usar 'polimiosite' como categoria ampla padrão.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo caso sem rash deve ser chamado automaticamente de polimiosite.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Autoanticorpos não têm utilidade na classificação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "IBM responde tipicamente bem a corticosteroide.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Biópsia muscular nunca tem papel.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A classificação moderna reduziu muito a categoria de polimiosite. Fenótipo, anticorpos e histologia orientam diagnóstico, prognóstico e terapia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-85",
+      "topic": "fibromialgia — características clínicas e epidemiologia",
+      "statement": "Mulher de 42 anos relata dor difusa acima e abaixo da cintura há seis meses, fadiga, sono não reparador e dificuldade de concentração. Não há sinovite objetiva. Todas as afirmações abaixo sobre fibromialgia são compatíveis com o quadro, EXCETO:",
+      "options": [
+        {
+          "body": "Ansiedade, depressão, sono perturbado e queixas cognitivas podem acompanhar a síndrome.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "A dor está associada a aumento da sensibilidade à dor evocada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A dor costuma ficar restrita a articulações específicas, sem envolvimento do esqueleto axial ou das extremidades.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "A dor costuma ser difusa e difícil de localizar, afetando regiões acima e abaixo da cintura.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A fibromialgia é mais frequente em pessoas com condições reumáticas degenerativas ou inflamatórias concomitantes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fibromialgia é uma síndrome de dor difusa associada a maior sensibilidade à dor evocada, fadiga, sono não reparador e sintomas neuropsicológicos. A dor não costuma ficar confinada a articulações isoladas. Embora tender points possam ser examinados, sua contagem não é requisito obrigatório dos critérios diagnósticos atuais; testes laboratoriais são direcionados à exclusão de diagnósticos alternativos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-91",
+      "topic": "epicondilalgia lateral",
+      "statement": "Homem com epicondilalgia lateral relacionada a sobrecarga pergunta sobre tratamento. Qual abordagem tem melhor fundamento inicial?",
+      "options": [
+        {
+          "body": "Educação, modificação temporária de carga e programa de reabilitação/exercícios; AINE pode ser usado seletivamente para sintomas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Injeção de corticosteroide é obrigatória porque melhora desfechos de longo prazo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cirurgia imediata é tratamento de primeira linha.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Imobilização total por meses é recomendada rotineiramente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Biológico anti-TNF é terapia padrão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Corticosteroide local pode aliviar no curto prazo, mas se associa a recorrência e desfechos piores em horizontes maiores. Reabilitação e manejo de carga são centrais.",
+      "status": "PREPARED_QA"
+    }
   ]
 }
