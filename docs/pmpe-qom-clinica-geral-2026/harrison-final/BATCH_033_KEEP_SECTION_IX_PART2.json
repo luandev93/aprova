@@ -1,0 +1,726 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "033-KEEP-IX-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 21,
+    "keep_adapted": 21,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IX-59",
+      "topic": "risco de diabetes tipo 2 — condições associadas",
+      "statement": "Mulher com síndrome dos ovários policísticos relata duas gestações anteriores complicadas por hipertensão gestacional. Quais condições aumentam seu risco futuro de diabetes tipo 2?",
+      "options": [
+        {
+          "body": "Somente história familiar de AVC.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Apenas hipotireoidismo, independentemente de outros fatores.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome dos ovários policísticos e antecedente de hipertensão gestacional.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Nenhuma, pois as gestações terminaram sem diabetes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas idade avançada, sem relação com o histórico reprodutivo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Síndrome dos ovários policísticos e antecedentes de distúrbios hipertensivos gestacionais se associam a maior risco cardiometabólico e justificam prevenção e rastreamento individualizados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-63",
+      "topic": "sintomas urinários masculinos — hiperplasia prostática",
+      "statement": "Homem idoso com próstata aumentada apresenta jato fraco e noctúria; toma hidroclorotiazida e costuma beber álcool antes de dormir. Qual orientação inicial é razoável?",
+      "options": [
+        {
+          "body": "Aumentar a ingestão de líquidos à noite.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Suspender todo tratamento anti-hipertensivo sem avaliação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar antibiótico de rotina, mesmo sem sinais de infecção.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Reduzir álcool no período noturno, ajustar o horário do diurético e considerar tratamento específico da hiperplasia conforme avaliação.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Iniciar testosterona para reduzir o volume prostático.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Medidas comportamentais incluem reduzir álcool e cafeína à noite, evitar excesso de líquidos antes de dormir e tomar diuréticos mais cedo. O tratamento farmacológico, como finasterida, depende do tamanho prostático e da avaliação clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-64",
+      "topic": "esteroides anabolizantes — sinais de uso",
+      "statement": "Homem com infertilidade após uso suspeito de esteroides anabolizantes é avaliado. Qual achado laboratorial deve aumentar a suspeita de uso dessas substâncias?",
+      "options": [
+        {
+          "body": "Hematócrito elevado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "TSH discretamente aumentado como achado específico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "C-peptídeo indetectável em todos os usuários.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipocalcemia como marcador diagnóstico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Supressão de hematopoiese com anemia como padrão obrigatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O uso de andrógenos pode aumentar a eritropoiese e elevar o hematócrito. Também pode suprimir LH/FSH e a espermatogênese, levando a infertilidade e redução do volume testicular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-66",
+      "topic": "saúde sexual — identidade de gênero",
+      "statement": "Qual definição descreve melhor a identidade de gênero de uma pessoa?",
+      "options": [
+        {
+          "body": "O sexo registrado ao nascimento, exclusivamente.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "A orientação sexual da pessoa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O padrão de atração afetiva ou sexual por outras pessoas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A expressão externa de gênero, isoladamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A percepção interna da própria pessoa sobre seu gênero.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Identidade de gênero é a experiência interna e individual do próprio gênero. Ela é distinta do sexo atribuído ao nascimento, da expressão de gênero e da orientação sexual.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-75",
+      "topic": "estado hiperglicêmico hiperosmolar — diferenciação",
+      "statement": "Qual achado laboratorial favorece estado hiperglicêmico hiperosmolar em vez de cetoacidose diabética típica?",
+      "options": [
+        {
+          "body": "Acidose metabólica intensa com pH abaixo de 7,0.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "pH arterial acima de 7,3, com cetose ausente ou discreta.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Cetonemia marcadamente elevada em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bicarbonato abaixo de 10 mEq/L como requisito diagnóstico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Osmolalidade efetiva invariavelmente abaixo de 300 mOsm/kg.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O estado hiperglicêmico hiperosmolar costuma apresentar hiperglicemia e hiperosmolalidade acentuadas, com pouca cetose e sem acidose importante. A cetoacidose se caracteriza por cetonemia e acidose metabólica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-80",
+      "topic": "diabetes — amiotrofia diabética",
+      "statement": "Homem com diabetes mal controlado desenvolve dor intensa na coxa e fraqueza proximal unilateral, com sensibilidade distal relativamente preservada e imagem lombar sem compressão radicular. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Polineuropatia distal simétrica típica.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Meralgia parestésica isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Amiotrofia diabética (radiculoplexopatia lombossacra diabética).",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Fratura vertebral oculta como hipótese obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Miastenia gravis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A amiotrofia diabética pode causar dor proximal intensa, fraqueza assimétrica e perda funcional, geralmente com evolução subaguda. O padrão difere da polineuropatia distal simétrica mais comum.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-81",
+      "topic": "diabetes — complicações microvasculares",
+      "statement": "Qual complicação do diabetes mellitus é classicamente atribuída à lesão microvascular?",
+      "options": [
+        {
+          "body": "Doença arterial periférica macrovascular.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Infecção urinária recorrente como única opção.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença coronariana aterosclerótica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Edema macular diabético.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Aneurisma de aorta abdominal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Retinopatia, incluindo edema macular, nefropatia e parte das neuropatias diabéticas estão entre as complicações microvasculares. Doença arterial periférica e coronariana são complicações macrovasculares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-82",
+      "topic": "retinopatia diabética — neovascularização",
+      "statement": "Pessoa com diabetes de longa duração apresenta hemorragias retinianas, exsudatos e vasos novos na papila óptica ao exame de fundo de olho. Qual estágio da retinopatia está presente?",
+      "options": [
+        {
+          "body": "Retinopatia diabética proliferativa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Retinopatia hipertensiva sem diabetes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Degeneração macular relacionada à idade como diagnóstico único.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Papiledema por hipertensão intracraniana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Descolamento total de retina como achado obrigatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A neovascularização caracteriza retinopatia diabética proliferativa e aumenta o risco de hemorragia vítrea e perda visual. O controle metabólico e a avaliação oftalmológica especializada são fundamentais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-84",
+      "topic": "diabetes — fatores de risco para hipoglicemia",
+      "statement": "Qual condição NÃO aumenta, por si só, o risco de hipoglicemia em pessoas com diabetes?",
+      "options": [
+        {
+          "body": "Doença arterial coronariana concomitante.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Neuropatia autonômica diabética.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Redução da função renal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Deficiência de insulina.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Metas glicêmicas intensivas em pacientes suscetíveis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doença renal, neuropatia autonômica e metas intensivas podem aumentar o risco de hipoglicemia. A deficiência de insulina, isoladamente, reduz a probabilidade de hipoglicemia, embora o tratamento e o contexto clínico sejam determinantes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-85",
+      "topic": "contrarregulação — resposta inicial à hipoglicemia",
+      "statement": "Quando a glicose plasmática começa a cair, qual resposta fisiológica ocorre primeiro para limitar a queda?",
+      "options": [
+        {
+          "body": "Aumento imediato do cortisol.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Aumento de GH antes de qualquer outra resposta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Elevação de epinefrina como primeiro mecanismo em todos os indivíduos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Supressão da secreção endógena de insulina.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Aumento de insulina para facilitar entrada de glicose nas células.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A primeira resposta contrarregulatória é a redução da secreção de insulina. Em níveis glicêmicos menores, aumentam glucagon e epinefrina, seguidos por outras respostas hormonais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-86",
+      "topic": "hipoglicemia recorrente — avaliação bioquímica",
+      "statement": "Paciente sem uso conhecido de antidiabéticos apresenta episódios documentados de hipoglicemia que melhoram após ingestão de carboidrato. Qual coleta é mais informativa para investigar a causa durante um episódio sintomático?",
+      "options": [
+        {
+          "body": "Insulina e C-peptídeo em jejum, semanas após os sintomas.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "IGF-1 isolado, sem medir glicose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cortisol aleatório como único exame confirmatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Glicemia capilar após o episódio já ter sido corrigido.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Glicose plasmática, insulina e C-peptídeo durante a hipoglicemia, antes de corrigir se for seguro.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A amostra crítica durante a hipoglicemia, incluindo glicose, insulina e C-peptídeo, ajuda a distinguir hiperinsulinismo endógeno, exposição a insulina exógena e outras causas. O tratamento da hipoglicemia não deve ser atrasado se houver risco clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-87",
+      "topic": "dislipidemia secundária — LDL baixo",
+      "statement": "Qual condição pode causar redução acentuada do colesterol total e LDL por diminuição da capacidade hepática de sintetizar lipoproteínas?",
+      "options": [
+        {
+          "body": "Hipotireoidismo não tratado.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Síndrome nefrótica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colestase.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hepatite grave ou insuficiência hepática.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Hipercolesterolemia familiar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hepatite grave e insuficiência hepática podem reduzir a síntese de lipoproteínas e diminuir colesterol total, LDL e triglicerídeos. Colestase, hipotireoidismo e síndrome nefrótica tendem a elevar LDL.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-93",
+      "topic": "osteoporose — RANKL e reabsorção óssea",
+      "statement": "Qual molécula estimula diretamente a diferenciação e ativação de osteoclastos e é alvo do denosumabe?",
+      "options": [
+        {
+          "body": "Colágeno tipo I.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Calcitonina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "RANK ligante (RANKL).",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Albumina sérica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tiroxina livre.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "RANKL promove diferenciação e ativação osteoclástica. Denosumabe é um anticorpo monoclonal que bloqueia RANKL e reduz a reabsorção óssea.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-94",
+      "topic": "hipomagnesemia — causas",
+      "statement": "Qual condição abaixo não é uma causa típica de hipomagnesemia?",
+      "options": [
+        {
+          "body": "Diarreia prolongada.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Consumo crônico excessivo de álcool.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipotireoidismo.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Má absorção intestinal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Deficiência de vitamina D em contextos associados a perdas minerais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diarreia, alcoolismo e má absorção podem reduzir magnésio. Hipotireoidismo não é uma causa típica isolada de hipomagnesemia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-95",
+      "topic": "hipofosfatemia grave — causas",
+      "statement": "Paciente com sepse, alcoolismo crônico e realimentação enteral desenvolve hipofosfatemia acentuada. Qual condição abaixo NÃO costuma explicar uma redução do fosfato sérico?",
+      "options": [
+        {
+          "body": "Lesão renal aguda com redução da excreção de fosfato.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Alcoolismo e desnutrição.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Insulina com deslocamento intracelular de fosfato.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sepse grave.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Realimentação após período de ingestão reduzida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Alcoolismo, desnutrição, sepse, realimentação e insulina podem contribuir para hipofosfatemia por mecanismos distintos. A lesão renal aguda tende a reduzir a excreção de fosfato e pode elevar sua concentração, embora o quadro global deva ser avaliado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-109",
+      "topic": "doença de Paget — dor e imagem óssea",
+      "statement": "Homem apresenta dor na região inguinal e radiografia com trabeculado grosseiro e espessamento cortical do fêmur, além de alteração degenerativa do quadril. Qual processo pode explicar o quadro?",
+      "options": [
+        {
+          "body": "Necrose avascular isolada sem remodelação óssea.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Fratura do colo femoral como causa obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bursite trocantérica sem alteração óssea.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença de Paget óssea com osteoartrite secundária.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Artrite séptica crônica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Paget altera a remodelação óssea e pode causar espessamento cortical e trabeculado grosseiro. A deformidade e a sobrecarga articular podem resultar em osteoartrite secundária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-110",
+      "topic": "síndrome de Ehlers-Danlos — diagnóstico diferencial",
+      "statement": "Qual achado não é característico dos diferentes subtipos de síndrome de Ehlers-Danlos e sugere considerar outras doenças do tecido conjuntivo?",
+      "options": [
+        {
+          "body": "Hipermobilidade articular.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Hiperextensibilidade cutânea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Luxação do cristalino.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Fragilidade tecidual em subtipos específicos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tendência a equimoses em determinados subtipos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipermobilidade, hiperextensibilidade cutânea e fragilidade tecidual são características de subtipos de Ehlers-Danlos. Luxação do cristalino é mais característica de condições como síndrome de Marfan ou homocistinúria.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-116",
+      "topic": "doença de Wilson — manifestações extra-hepáticas",
+      "statement": "Além de doença hepática, qual combinação pode ocorrer na doença de Wilson?",
+      "options": [
+        {
+          "body": "Hemólise e manifestações neuropsiquiátricas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente perda auditiva condutiva.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertireoidismo e hipercalcemia como manifestações obrigatórias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Insuficiência pancreática exócrina isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de manifestações neurológicas em todos os pacientes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Wilson pode causar anemia hemolítica, alterações comportamentais e sintomas neurológicos, além de hepatopatia. A apresentação é variável e exige integração clínica e laboratorial.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-119",
+      "topic": "porfiria aguda intermitente — investigação",
+      "statement": "Mulher apresenta crises recorrentes de dor abdominal intensa, vômitos, taquicardia, hipertensão e sintomas neurológicos, com urina que escurece durante os episódios. Qual achado laboratorial é esperado?",
+      "options": [
+        {
+          "body": "Ferritina baixa como marcador específico.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Redução de ceruloplasmina como diagnóstico confirmatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deficiência de alfa-1-antitripsina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bilirrubina conjugada elevada em todos os ataques.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Elevação de porfobilinogênio e porfirinas urinárias durante a crise.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Crises de porfiria aguda intermitente podem causar dor abdominal, disautonomia e neuropatia. A avaliação durante a crise inclui porfobilinogênio urinário e outros precursores de porfirinas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-121",
+      "topic": "doença de Gaucher tipo 1 — quadro sistêmico",
+      "statement": "Adulto jovem com ancestralidade judaica ashkenazi apresenta esplenomegalia, anemia e dor óssea, com necrose da cabeça femoral e fraturas vertebrais por fragilidade. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Doença de Tay-Sachs.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Doença de Gaucher tipo 1.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Fibrose cística.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença falciforme como única hipótese.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença de Fabry.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Gaucher tipo 1 pode causar hepatoesplenomegalia, citopenias e acometimento ósseo importante, incluindo crises dolorosas, osteonecrose e fraturas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-122",
+      "topic": "doença de Pompe — miopatia metabólica",
+      "statement": "Mulher adulta apresenta fraqueza proximal progressiva, ortopneia, elevação discreta de CK e biópsia muscular com vacúolos positivos para glicogênio. Qual deficiência enzimática explica melhor o quadro?",
+      "options": [
+        {
+          "body": "Distrofina.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Hexosaminidase A.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fenilalanina hidroxilase.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alfa-glicosidase ácida lisossômica.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Colágeno tipo I.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Pompe decorre de deficiência de alfa-glicosidase ácida lisossômica, com acúmulo de glicogênio no músculo. Formas tardias podem produzir miopatia proximal e insuficiência respiratória.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
