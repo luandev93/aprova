@@ -38,7 +38,7 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 - Comparação manual inicial: **4 pares de prioridade alta** — `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38` — devem ficar bloqueados para importação conjunta até adjudicação médica/editorial.
 - Relatório: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. A varredura integral dos demais **799 itens** e a exportação somente-leitura de produção continuam pendentes.
 
-**Bloqueio de importação:** o handler de API atual persiste enunciado, explicação e alternativas, mas não recebe/persiste todos os campos do lote (`source_id`, `topic`, `status` e proveniência Harrison). O mapeamento/importer precisa ser definido e testado em staging, sem classificar material `PREPARED_QA` como validado e sem perder proveniência. Não houve escrita no banco ou publicação.
+**Bloqueio de importação:** o handler de API atual persiste enunciado, explicação e alternativas, mas não recebe/persiste todos os campos do lote (`source_id`, `topic`, `status` e proveniência Harrison). O contrato de mapeamento está documentado em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`; ainda faltam migração compatível, importador dedicado, testes automatizados e integração exclusivamente em staging. O endpoint CRUD atual não deve ser usado para esse lote, pois o default de `is_active` é `true`. Não houve escrita no banco ou publicação.
 
 ## Próximas etapas obrigatórias
 
