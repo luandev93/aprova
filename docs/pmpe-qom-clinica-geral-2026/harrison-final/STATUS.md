@@ -1,34 +1,27 @@
-# Harrison 20e — fase final de remediação
+# Harrison 20e — status da remediação
 
 Branch: `content/pmpe-harrison-section-i-complete`
 
-## Baseline científico corrigido
-- Inventário/revisão científica: **1.281/1.281 (100%)**.
-- Distribuição canônica: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS = 1.281**.
-- Classificação de aderência: 917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS.
-- Perdidas/descartadas: 0.
-- Auditoria: `COUNT_AUDIT_CORRECTION.md`.
+## Baseline canônica
+- Inventário e revisão científica: **1.281/1.281**; itens perdidos/descartados: **0**.
+- Classificação de aderência: **917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS = 1.281**.
+- Distribuição editorial: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS = 1.281**.
+- Intervenções científicas/editoriais obrigatórias: **598/598 concluídas**; item histórico contabilizado à parte.
+- Produção intocada.
 
-## Fechamentos
-- REPAIR: **20/20 (100%)**.
-- REBUILD: **135/135 (100%)**.
-- MODERNIZE únicos: **443/443 (100%)**.
-- HISTORICAL_BONUS: **1/1 (100%)**.
+## KEEP adaptados em redação própria APROVA
+- Seção I: **76/76**.
+- Seção II: **38/38**.
+- Seção III: **168/168**, arquivos `BATCH_027_KEEP_SECTION_III_PART1.json` a `PART6.json`.
+- Seção IV: **129/129**, arquivos `BATCH_028_KEEP_SECTION_IV_PART1.json` a `PART5.json`; 129 IDs únicos, sem lacunas ou duplicatas.
+- Seção V: **28/54**, arquivo `BATCH_029_KEEP_SECTION_V_PART1.json`; 28 IDs esperados, todos únicos, 5 alternativas e exatamente uma correta por item.
+- KEEP global adaptado: **439/682 (64,4%)**; **243 restantes**.
 
-## KEEP / copyedit próprio APROVA
-- Seção I: **76/76** — BATCH_024 Parts 1–4.
-- Seção II: **38/38** — `BATCH_026_KEEP_SECTION_II_PART1.json` + `PART2.json`.
-- Seção III: **168/168 (100%)** — `BATCH_027_KEEP_SECTION_III_PART1.json` a `PART6.json`.
-- Seção IV: **129/129 (100%)** — `BATCH_028_KEEP_SECTION_IV_PART1.json` a `PART5.json`.
-  - Auditoria completa: 129 IDs esperados e encontrados, todos únicos; sem lacunas ou duplicatas; cinco alternativas e exatamente uma correta por questão.
-- KEEP global adaptado: **411/682 (60,3%)**; **271 restantes**.
-
-## Progresso do corpus transformado
-- Redação própria APROVA em `PREPARED_QA`: **1.010/1.281 (78,8%)**.
-- Restam **271 KEEP** para copyedit/adaptação.
-- `PREPARED_QA` não equivale a `APPROVED` nem a importação em produção.
+## Corpus transformado
+- Itens em `PREPARED_QA`: **1.038/1.281 (81,0%)**.
+- `PREPARED_QA` não significa `APPROVED` nem produção.
 
 ## Próximo lote
-**KEEP Seção V: 54 itens.**
+Concluir os **26 KEEP restantes da Seção V**; depois avançar Seções VI–X, auditar figuras, deduplicar, consolidar no schema do importador e validar em staging. Produção somente após QA, canário e smoke test.
 
-Depois: Seções V–X, auditoria consolidada de figuras, deduplicação contra o banco existente, consolidação no schema real de importação, QA, staging e canário/smoke. Produção permanece intocada.
+Arquivos de referência: `HARRISON_SOURCE_MANIFEST.md`, `HARRISON_SCIENTIFIC_REVIEW_FINAL.md`, `harrison-final/COUNT_AUDIT_CORRECTION.md`, revisões `medical-071` a `medical-080`.
