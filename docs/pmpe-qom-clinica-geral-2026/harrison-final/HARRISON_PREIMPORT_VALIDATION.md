@@ -1,0 +1,36 @@
+# Harrison 20e — validação estrutural pré-importação
+
+Data da conferência: 2026-10-24  
+Branch: `content/pmpe-harrison-section-i-complete`  
+Estado: `STRUCTURAL_QA_PASS / IMPORT_MAPPING_BLOCKED`
+
+## Escopo conferido
+
+- **57 arquivos de lote ativos** do conjunto de remediação; o agregado `BATCH_030_KEEP_SECTION_VI.json` foi excluído por `SUPERSEDED_NOT_FOR_IMPORT`.
+- **1.281 questões** no conjunto ativo.
+- Todos os lotes ativos analisados contêm JSON válido, schema editorial `aprova.harrison-remediation.v1`, raiz `PREPARED_QA`, contagem consistente com `questions.length`, campos obrigatórios e estado por questão consistente.
+- Em cada questão: `source_id`, `topic`, `statement` e `explanation` não vazios; cinco alternativas com texto e posição inteira; exatamente uma alternativa marcada `is_correct: true`.
+- Foi corrigida a contagem editorial stale em dois lotes: Seção V MODERNIZE tinha 30 objetos mas declarava 22; Seção VI MODERNIZE tinha 14 objetos mas declarava 12. Os metadados agora refletem 30/30 e 14/14.
+
+## Integridade de IDs e duplicidade textual
+
+- Índice dos lotes ativos: **1.281 entradas / 1.281 IDs de origem únicos**.
+- Hashes normalizados internos (FNV-1a 32-bit): **0 colisões/repetições** de enunciado e **0** de enunciado + alternativas no índice.
+- Foram recontadas as questões dos nove arquivos de staging versionados: `iaupe-2018-hp.json` (9), `ibfc-2023.json` (38), `incremental-061.json` (100), `incremental-062.json` (12), `incremental-063.json` (23), `incremental-064.json` (25), `incremental-065.json` (40), `pmgo-2022.json` (37) e `pmrn-2022.json` (60), totalizando **344**.
+- O cruzamento de hash do enunciado normalizado Harrison × staging encontrou **0 candidatos exatos**. A auditoria anterior também registra zero correspondências exatas de enunciado + alternativas.
+- Limitação importante: isto **não** comprova ausência de duplicatas semânticas e **não** cobre todo o banco publicado em produção. É necessária exportação somente-leitura do banco ativo e revisão de candidatos semânticos antes de importar.
+
+## Contrato de API — bloqueio de mapeamento
+
+O handler atual `apps/api/internal/httpserver/questions.go` aceita `statement`, `explanation` e `options[]` com `body`, `is_correct` e `position`, e recebe `subjectID` pela rota. A parte nuclear de questão/alternativas dos lotes está compatível com esse formato.
+
+Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, que o handler atual não persiste. A tabela `questions` tem colunas para `topic` e proveniência, mas `000007_question_bank.up.sql` limita `source_type` a `OFICIAL_IGEDUC`, `OFICIAL_OUTRA_BANCA` ou `INEDITA_APROVA_VALIDADA`. Não se deve marcar material `PREPARED_QA` como validado nem importar por um fluxo que perca a proveniência.
+
+**Ação antes de qualquer importação:** definir e testar um adaptador/importer explícito para o modelo de lote, mapear módulo/curso, disciplina e tópico, preservar proveniência Harrison e status editorial em campos compatíveis, e executar integração apenas em staging. Não houve acesso de escrita ao banco nem publicação.
+
+## Resultado
+
+- Validação estrutural dos lotes: **APROVADA**.
+- Deduplicação textual contra 344 questões versionadas no repositório: **sem candidatos exatos**.
+- Deduplicação semântica e contra o banco completo de produção: **PENDENTES**.
+- Importação/publicação: **BLOQUEADA** até resolver mapeamento, revisão médica/editorial e QA em staging.
