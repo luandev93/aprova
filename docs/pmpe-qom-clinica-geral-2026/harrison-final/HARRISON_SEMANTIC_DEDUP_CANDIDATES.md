@@ -18,9 +18,9 @@ O script versionado scripts/harrison_semantic_audit.py foi executado pelo workfl
 | Grupos de tópicos normalizados repetidos | 21 |
 | Questões dentro dos grupos de tópico repetido | 42 |
 | Pares possíveis dentro desses grupos | 21 |
-| Pares gerados pela triagem lexical | 1.599 |
+| Pares gerados pela triagem lexical | 1.597 |
 
-Esses 1.599 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.599 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
+Esses 1.597 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.597 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
 
 ## 2. Adjudicação editorial inicial dos candidatos mais relevantes
 
@@ -30,15 +30,15 @@ Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação
 
 | Par | Evidência no conteúdo atual | Decisão provisória |
 |---|---|---|
-| I-134 × VII-28 | Ambos descrevem uma pústula na perna que evolui para úlcera dolorosa/necrosada com borda violácea e perguntam o diagnóstico; em ambos a resposta é pioderma gangrenoso. VII-28 acrescenta colite ulcerativa, mas mantém praticamente o mesmo alvo diagnóstico. | Quase-duplicata provável. Bloquear a importação conjunta até decidir se um item deve focar explicitamente associação com doença inflamatória intestinal ou se a duplicação de objetivo é intencional. |
-| III-24 × III-150 | Dois cenários muito parecidos de abscesso pulmonar por aspiração, com etilismo, má higiene/dentição, halitose/escarro fétido e cavidade com nível hidroaéreo; ambos perguntam cobertura antimicrobiana e convergem para cobertura da flora oral anaeróbia com beta-lactâmico/inibidor de beta-lactamase, como ampicilina-sulbactam. | Quase-duplicata provável. Bloquear a importação conjunta até diferenciar materialmente o objetivo ou registrar uma justificativa editorial para manter ambos. |
+| III-24 × III-150 | Dois cenários muito parecidos de abscesso pulmonar por aspiração, com etilismo, má higiene/dentição, halitose/escarro fétido e cavidade com nível hidroaéreo; ambos perguntam cobertura antimicrobiana e convergem para cobertura da flora oral anaeróbia com beta-lactâmico/inibidor de beta-lactamase, como ampicilina-sulbactam. O score combinado da triagem é 0,346; cosseno 0,429; Jaccard do enunciado 0,259; texto composto 0,158. | **Quase-duplicata provável.** Bloquear a importação conjunta até diferenciar materialmente o objetivo ou registrar uma justificativa editorial para manter ambos. |
 
 ### Prioridade média — sobreposição relevante, sem veredito de duplicidade
 
 | Par | Evidência no conteúdo atual | Encaminhamento |
 |---|---|---|
-| VIII-40 × VIII-45 | Ambos avaliam a seleção de terapia sistêmica para artrite psoriásica considerando domínios clínicos e comorbidades. VIII-40 especifica artrite periférica, psoríase extensa e IBD; VIII-45 concentra-se na necessidade de terapia sistêmica por psoríase importante. | Revisar se ambos acrescentam uma decisão clínica distinta. Se ambos forem mantidos, explicitar o objetivo exclusivo de cada um. |
-| III-8 × III-136 | A vinheta de cirrose, choque e lesões bolhosas após ostras cruas é praticamente reutilizada; III-8 pergunta o esquema antimicrobiano, III-136 pergunta o agente etiológico Vibrio vulnificus. | Não são duplicatas diretas de resposta, mas a reutilização do mesmo cenário deve ser justificada ou uma vinheta deve ser diversificada. |
+| I-134 × VII-28 | Após reabrir a fonte, I-134 foi corrigida para restaurar colite ulcerativa, TVP recente e uso de varfarina, além de um distrator de necrose cutânea associada à varfarina. A similaridade atual caiu (score 0,260; cosseno 0,327; Jaccard do enunciado 0,176; texto composto 0,133). Ambos ainda reconhecem pioderma gangrenoso, mas o I-134 agora testa também o diferencial no contexto de anticoagulação. | **Rebaixado para prioridade média.** Manter provisoriamente distintos; revisar se o diferencial adicional é suficiente para justificar dois itens com morfologia semelhante. |
+| VIII-40 × VIII-45 | Ambos avaliam a seleção de terapia sistêmica para artrite psoriásica considerando domínios clínicos e comorbidades. VIII-40 especifica artrite periférica, psoríase extensa e IBD; VIII-45 concentra-se na necessidade de terapia sistêmica por psoríase importante. Score 0,375; Jaccard do texto composto 0,266. | Revisar se ambos acrescentam uma decisão clínica distinta. Se ambos forem mantidos, explicitar o objetivo exclusivo de cada um. |
+| III-8 × III-136 | A vinheta de cirrose, choque e lesões bolhosas após ostras cruas é praticamente reutilizada; III-8 pergunta o esquema antimicrobiano, III-136 pergunta o agente etiológico Vibrio vulnificus. Score 0,413. | Não são duplicatas diretas de resposta, mas a reutilização do mesmo cenário deve ser justificada ou uma vinheta deve ser diversificada. |
 | IV-148 × IX-28 | Ambos abordam síndromes hereditárias associadas a feocromocitoma. IV-148 pergunta a associação que NÃO é clássica (síndrome de Liddle); IX-28 pergunta a combinação de associações clássicas (MEN2 e von Hippel–Lindau). | Conteúdo parcialmente complementar; confirmar que a repetição do mesmo núcleo é desejada para revisão cruzada. Não excluir automaticamente. |
 | I-85 × I-86 | Ambos tratam de perda auditiva assimétrica/tinnitus unilateral e investigação retrococlear. I-85 já parte de assimetria sensorioneural confirmada; I-86 testa a sequência de audiometria seguida de RM quando indicada. | Manter provisoriamente como objetivos sequenciais distintos, documentando a diferença de etapa diagnóstica. |
 | VI-24 × IX-83 | Ambos abrangem doença renal diabética com albuminúria e proteção renal, incluindo SGLT2i. VI-24 é uma estratégia integrada; IX-83 destaca o benefício renal além do controle pressórico. | Revisão editorial recomendada para assegurar que o segundo item cobra uma decisão adicional, não apenas reformula a primeira. |
@@ -104,4 +104,4 @@ Portanto, score alto não basta. A revisão precisa confirmar se o mesmo racioc�
 4. Não excluir, fundir, aprovar ou publicar automaticamente nenhum item com base em tópico, hash ou score.
 5. A importação continua bloqueada até adjudicação, fidelidade de fonte, comparação com a produção e QA médico-editorial em staging.
 
-Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.599 candidatos lexicais; 21 grupos de tópico repetido; 2 quase-duplicatas prováveis aguardando decisão; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
+Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.597 candidatos lexicais; 21 grupos de tópico repetido; 1 quase-duplicata provável aguardando decisão e 5 grupos adicionais em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
