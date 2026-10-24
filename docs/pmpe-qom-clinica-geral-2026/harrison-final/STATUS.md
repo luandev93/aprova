@@ -4,7 +4,7 @@ Branch: `content/pmpe-harrison-section-i-complete`
 
 ## Baseline científico corrigido
 - Inventário/revisão científica: **1.281/1.281 (100%)**.
-- Distribuição canônica sem sobreposição: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS = 1.281**.
+- Distribuição canônica: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS = 1.281**.
 - Classificação de aderência: 917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS.
 - Perdidas/descartadas: 0.
 - Auditoria: `COUNT_AUDIT_CORRECTION.md`.
@@ -13,28 +13,21 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - REPAIR: **20/20 (100%)**.
 - REBUILD: **135/135 (100%)**.
 - MODERNIZE únicos: **443/443 (100%)**.
-  - I 46/46
-  - II 34/34
-  - III 85/85
-  - IV 31/31
-  - V 30/30
-  - VI 14/14
-  - VII **51/51** (`VII-115` permanece REBUILD; a segunda versão no Batch 020 é somente variante de QA)
-  - VIII 50/50
-  - IX 73/73
-  - X 29/29
+- HISTORICAL_BONUS: **1/1 (100%)** — `BATCH_025_HISTORICAL_BONUS_I153.json`.
 
-## Progresso da intervenção científica/editorial obrigatória
-- Intervenções únicas obrigatórias: **598/598 concluídas (100%)**.
-- Último artefato de modernização: `BATCH_023_MODERNIZE_SECTION_X.json`.
+## KEEP / copyedit próprio APROVA
+- Seção I: **76/76 concluídos (100%)**.
+  - Part1: 24
+  - Part2: 19
+  - Part3: 22
+  - Part4 figuras reconstruídas em texto: 11
+- KEEP global: **76/682 (11,1%)**; **606 restantes**.
 
-## Próxima fase
-1. Adaptar/copyedit dos **682 KEEP** em redação própria APROVA.
-2. Adaptar **1 HISTORICAL_BONUS**.
-3. Auditar figuras e substituir dependências problemáticas.
-4. Deduplicar contra banco ativo.
-5. Consolidar 1.281 itens no schema do importador.
-6. Validar integridade e staging.
-7. Canário + smoke test antes de produção.
+## Progresso do corpus transformado
+- Itens com redação própria APROVA em `PREPARED_QA`: **675/1.281 (52,7%)**.
+- Restam **606 KEEP** para adaptação.
 
-Produção permanece intocada; PREPARED_QA não equivale a APPROVED.
+## Próximo lote
+**KEEP Seção II: 38 itens.**
+
+Depois: figura audit consolidada, deduplicação, schema de importação, QA, staging, canário/smoke. Produção permanece intocada.
