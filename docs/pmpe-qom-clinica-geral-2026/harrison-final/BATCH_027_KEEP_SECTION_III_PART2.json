@@ -1,30 +1,964 @@
-{"schema":"aprova.harrison-remediation.v1","batch":"027-KEEP-III-P2","status":"PREPARED_QA","counts":{"total":28,"keep_adapted":28,"discarded":0},"questions":[
-{"source_id":"III-54","topic":"encefalite herpética","statement":"Jovem com febre, alteração comportamental, convulsão e líquor com pleocitose e hemácias tem suspeita de encefalite por HSV. Qual tratamento deve ser iniciado empiricamente?","options":[{"body":"Aciclovir IV.","is_correct":true,"position":1},{"body":"Ganciclovir como primeira escolha para HSV-1 encefálico.","is_correct":false,"position":2},{"body":"Ampicilina isolada.","is_correct":false,"position":3},{"body":"Aguardar PCR antes de tratar.","is_correct":false,"position":4},{"body":"Ceftriaxona isolada como terapia antiviral.","is_correct":false,"position":5}],"explanation":"Encefalite herpética é emergência e aciclovir IV deve ser iniciado sem aguardar confirmação quando a suspeita é relevante.","status":"PREPARED_QA"},
-{"source_id":"III-56","topic":"meningite pneumocócica — fatores de risco","statement":"Qual condição NÃO aumenta especificamente o risco de meningite pneumocócica?","options":[{"body":"Gestação isolada.","is_correct":true,"position":1},{"body":"Asplenia/esplenectomia.","is_correct":false,"position":2},{"body":"Alcoolismo.","is_correct":false,"position":3},{"body":"Sinusite pneumocócica.","is_correct":false,"position":4},{"body":"Pneumonia pneumocócica.","is_correct":false,"position":5}],"explanation":"Asplenia e focos pneumocócicos adjacentes aumentam risco; gestação, por si, não é fator clássico específico para meningite pneumocócica.","status":"PREPARED_QA"},
-{"source_id":"III-59","topic":"infecções por mordedura","statement":"Qual esquema é inadequado como cobertura empírica de rotina para mordedura de cão em paciente sem alergias?","options":[{"body":"Ciprofloxacino isolado.","is_correct":true,"position":1},{"body":"Amoxicilina-clavulanato para mordedura de gato.","is_correct":false,"position":2},{"body":"Ampicilina-sulbactam IV em mordedura humana grave.","is_correct":false,"position":3},{"body":"Penicilina para infecção típica associada a mordedura de rato quando apropriado ao agente.","is_correct":false,"position":4},{"body":"Cobertura de Pasteurella e anaeróbios em mordeduras de cão/gato.","is_correct":false,"position":5}],"explanation":"Mordeduras de cão/gato exigem cobertura para Pasteurella, estreptococos, estafilococos e anaeróbios; fluoroquinolona isolada não é esquema empírico ideal.","status":"PREPARED_QA"},
-{"source_id":"III-60","topic":"higiene das mãos e C. difficile","statement":"Ao sair do quarto de paciente com C. difficile, qual método de higiene das mãos deve ser priorizado quando há possibilidade de contaminação por esporos?","options":[{"body":"Água e sabão.","is_correct":true,"position":1},{"body":"Álcool gel como único método preferido em qualquer circunstância.","is_correct":false,"position":2},{"body":"Nenhuma higiene se houve uso de luvas.","is_correct":false,"position":3},{"body":"Clorexidina alcoólica elimina esporos de forma confiável.","is_correct":false,"position":4},{"body":"Apenas trocar o avental.","is_correct":false,"position":5}],"explanation":"Álcool tem atividade limitada contra esporos de C. difficile; água e sabão ajudam na remoção mecânica, além das precauções de contato.","status":"PREPARED_QA"},
-{"source_id":"III-61","topic":"infecções pós-transplante","statement":"Nas primeiras semanas após transplante de órgão sólido, que tipo de infecção tende a predominar?","options":[{"body":"Infecções relacionadas à cirurgia e assistência à saúde, como pneumonia, infecção de cateter e ITU.","is_correct":true,"position":1},{"body":"Pneumocistose como padrão dominante nos primeiros dias.","is_correct":false,"position":2},{"body":"Criptococose disseminada imediatamente após cirurgia como regra.","is_correct":false,"position":3},{"body":"Reativação de CMV como evento mais comum na primeira semana.","is_correct":false,"position":4},{"body":"Toxoplasmose cerebral como complicação universal inicial.","is_correct":false,"position":5}],"explanation":"No primeiro mês predominam infecções nosocomiais/cirúrgicas; infecções oportunistas tornam-se mais importantes em fases posteriores conforme imunossupressão.","status":"PREPARED_QA"},
-{"source_id":"III-62","topic":"CMV pós-transplante renal","statement":"Transplantado renal há 3 meses desenvolve febre, diarreia, leucopenia e disfunção do enxerto. Qual profilaxia poderia reduzir o risco de doença por CMV em paciente de risco?","options":[{"body":"Valganciclovir.","is_correct":true,"position":1},{"body":"Isoniazida.","is_correct":false,"position":2},{"body":"TMP-SMX como profilaxia específica de CMV.","is_correct":false,"position":3},{"body":"IVIg isolada para todos.","is_correct":false,"position":4},{"body":"Valaciclovir em qualquer dose como equivalente universal.","is_correct":false,"position":5}],"explanation":"Valganciclovir é usado em estratégias de profilaxia de CMV conforme sorologia doador/receptor e órgão transplantado.","status":"PREPARED_QA"},
-{"source_id":"III-63","topic":"toxoplasmose no transplante cardíaco","statement":"Qual infecção transmitida pelo órgão tem risco particularmente relevante no transplante cardíaco quando o doador é soropositivo e o receptor suscetível?","options":[{"body":"Toxoplasma gondii.","is_correct":true,"position":1},{"body":"Cryptococcus neoformans como risco exclusivo do coração doador.","is_correct":false,"position":2},{"body":"Pneumocystis jirovecii transmitido tipicamente pelo órgão.","is_correct":false,"position":3},{"body":"Staphylococcus aureus latente no miocárdio como regra.","is_correct":false,"position":4},{"body":"CMV apenas no transplante cardíaco.","is_correct":false,"position":5}],"explanation":"Cistos de Toxoplasma podem estar no miocárdio e causar doença grave no receptor soronegativo sem profilaxia adequada.","status":"PREPARED_QA"},
-{"source_id":"III-64","topic":"penicilina — mecanismo","statement":"Qual é o mecanismo principal da penicilina?","options":[{"body":"Ligação a PBPs/transpeptidases e inibição da síntese da parede bacteriana.","is_correct":true,"position":1},{"body":"Inibição da subunidade 30S.","is_correct":false,"position":2},{"body":"Inibição da subunidade 50S.","is_correct":false,"position":3},{"body":"Inibição de DNA girase.","is_correct":false,"position":4},{"body":"Bloqueio sequencial da síntese de folato.","is_correct":false,"position":5}],"explanation":"Beta-lactâmicos bloqueiam a transpeptidação do peptidoglicano ao se ligarem às proteínas ligadoras de penicilina.","status":"PREPARED_QA"},
-{"source_id":"III-65","topic":"claritromicina — mecanismo","statement":"Qual é o mecanismo principal da claritromicina?","options":[{"body":"Ligação à subunidade ribossomal 50S e inibição da síntese proteica.","is_correct":true,"position":1},{"body":"Ligação à subunidade 30S.","is_correct":false,"position":2},{"body":"Inibição de transpeptidase da parede celular.","is_correct":false,"position":3},{"body":"Inibição de DNA girase.","is_correct":false,"position":4},{"body":"Inibição de diidrofolato redutase bacteriana isoladamente.","is_correct":false,"position":5}],"explanation":"Macrolídeos ligam-se à subunidade 50S e interferem na translocação durante síntese proteica.","status":"PREPARED_QA"},
-{"source_id":"III-66","topic":"levofloxacino — mecanismo","statement":"Qual é o mecanismo principal do levofloxacino?","options":[{"body":"Inibição de DNA girase e topoisomerase IV.","is_correct":true,"position":1},{"body":"Bloqueio da subunidade 50S.","is_correct":false,"position":2},{"body":"Inibição de transpeptidase.","is_correct":false,"position":3},{"body":"Bloqueio sequencial de folato.","is_correct":false,"position":4},{"body":"Ligação à subunidade 30S como aminoglicosídeo.","is_correct":false,"position":5}],"explanation":"Fluoroquinolonas prejudicam replicação do DNA bacteriano ao bloquear topoisomerases.","status":"PREPARED_QA"},
-{"source_id":"III-67","topic":"gentamicina — mecanismo","statement":"Qual é o mecanismo principal da gentamicina?","options":[{"body":"Ligação irreversível à subunidade 30S com erro de leitura e inibição da síntese proteica.","is_correct":true,"position":1},{"body":"Ligação à 50S como macrolídeo.","is_correct":false,"position":2},{"body":"Inibição de DNA girase.","is_correct":false,"position":3},{"body":"Inibição da parede bacteriana.","is_correct":false,"position":4},{"body":"Inibição de folato em duas etapas.","is_correct":false,"position":5}],"explanation":"Aminoglicosídeos são bactericidas dependentes de concentração e atuam na subunidade 30S.","status":"PREPARED_QA"},
-{"source_id":"III-68","topic":"TMP-SMX — mecanismo","statement":"Como trimetoprim-sulfametoxazol interfere no metabolismo bacteriano?","options":[{"body":"Bloqueia sequencialmente duas etapas da síntese de folato.","is_correct":true,"position":1},{"body":"Inibe DNA girase.","is_correct":false,"position":2},{"body":"Liga-se à 50S.","is_correct":false,"position":3},{"body":"Liga-se a PBPs.","is_correct":false,"position":4},{"body":"Ativa síntese de ácido fólico.","is_correct":false,"position":5}],"explanation":"Sulfametoxazol inibe diidropteroato sintase e trimetoprim inibe diidrofolato redutase.","status":"PREPARED_QA"},
-{"source_id":"III-69","topic":"farmacodinâmica de antibióticos","statement":"Em beta-lactâmicos, qual parâmetro farmacodinâmico se relaciona melhor à eficácia?","options":[{"body":"Tempo em que a concentração permanece acima da MIC.","is_correct":true,"position":1},{"body":"Pico máximo isolado acima da MIC.","is_correct":false,"position":2},{"body":"Trough de aminoglicosídeo como marcador do beta-lactâmico.","is_correct":false,"position":3},{"body":"Meia-vida do hospedeiro apenas.","is_correct":false,"position":4},{"body":"Ligação proteica sem relação com concentração livre.","is_correct":false,"position":5}],"explanation":"Beta-lactâmicos têm atividade predominantemente tempo-dependente; aminoglicosídeos são mais concentração-dependentes.","status":"PREPARED_QA"},
-{"source_id":"III-71","topic":"toxicidade da nitrofurantoína","statement":"Qual antimicrobiano usado em ITU pode causar pneumonite e fibrose pulmonar em exposição prolongada?","options":[{"body":"Nitrofurantoína.","is_correct":true,"position":1},{"body":"Cefalexina.","is_correct":false,"position":2},{"body":"Cefaclor.","is_correct":false,"position":3},{"body":"Ciprofloxacino como causa clássica de fibrose crônica.","is_correct":false,"position":4},{"body":"Fosfomicina como associação típica.","is_correct":false,"position":5}],"explanation":"Nitrofurantoína pode causar toxicidade pulmonar aguda ou crônica, especialmente com uso prolongado.","status":"PREPARED_QA"},
-{"source_id":"III-72","topic":"ESBL","statement":"Qual afirmação sobre enterobactérias produtoras de ESBL é correta?","options":[{"body":"Podem hidrolisar muitas cefalosporinas de espectro ampliado e frequentemente carregam resistência adicional a outras classes.","is_correct":true,"position":1},{"body":"Continuam sempre sensíveis a ceftriaxona.","is_correct":false,"position":2},{"body":"ESBL ocorre apenas em Pseudomonas.","is_correct":false,"position":3},{"body":"Não há risco de disseminação hospitalar.","is_correct":false,"position":4},{"body":"A suscetibilidade a carbapenêmicos é irrelevante em doença invasiva.","is_correct":false,"position":5}],"explanation":"ESBLs conferem resistência a penicilinas/cefalosporinas selecionadas e são frequentes em E. coli/Klebsiella, muitas vezes com multirresistência.","status":"PREPARED_QA"},
-{"source_id":"III-74","topic":"pneumococo — colonização","statement":"Qual afirmação sobre Streptococcus pneumoniae é falsa?","options":[{"body":"Colonização assintomática da nasofaringe não ocorre.","is_correct":true,"position":1},{"body":"Crianças pequenas e idosos têm maior risco de doença invasiva.","is_correct":false,"position":2},{"body":"Vacinação modificou a epidemiologia dos sorotipos.","is_correct":false,"position":3},{"body":"Infecções virais respiratórias podem predispor pneumonia pneumocócica secundária.","is_correct":false,"position":4},{"body":"Pneumococo pode colonizar assintomaticamente a nasofaringe.","is_correct":false,"position":5}],"explanation":"Colonização assintomática é comum, especialmente em crianças, e constitui reservatório para transmissão/doença.","status":"PREPARED_QA"},
-{"source_id":"III-75","topic":"identificação do pneumococo","statement":"Coco gram-positivo em pares/cadeias, alfa-hemolítico, sensível à optoquina e com reação de Quellung positiva corresponde a qual bactéria?","options":[{"body":"Streptococcus pneumoniae.","is_correct":true,"position":1},{"body":"Staphylococcus aureus.","is_correct":false,"position":2},{"body":"Streptococcus pyogenes.","is_correct":false,"position":3},{"body":"Pseudomonas aeruginosa.","is_correct":false,"position":4},{"body":"Enterococcus faecalis.","is_correct":false,"position":5}],"explanation":"Sensibilidade à optoquina e cápsula demonstrada pela reação de Quellung são características clássicas do pneumococo. A figura original foi textualizada.","status":"PREPARED_QA"},
-{"source_id":"III-77","topic":"meningite pneumocócica","statement":"Qual esquema empírico é apropriado para adulto com suspeita de meningite bacteriana por pneumococo em local com resistência relevante?","options":[{"body":"Ceftriaxona associada a vancomicina, com ajustes conforme cultura/suscetibilidade.","is_correct":true,"position":1},{"body":"Azitromicina isolada.","is_correct":false,"position":2},{"body":"Amoxicilina oral em qualquer gravidade.","is_correct":false,"position":3},{"body":"Ciprofloxacino como monoterapia padrão.","is_correct":false,"position":4},{"body":"Nenhum antibiótico até cultura final.","is_correct":false,"position":5}],"explanation":"A terapia empírica deve cobrir pneumococo resistente até definição microbiológica; dexametasona pode ser indicada conforme cenário.","status":"PREPARED_QA"},
-{"source_id":"III-78","topic":"pneumonia pós-influenza","statement":"Paciente melhora de influenza e depois piora com febre, consolidação e cocos gram-positivos em cachos catalase/coagulase positivos. Qual agente é provável?","options":[{"body":"Staphylococcus aureus.","is_correct":true,"position":1},{"body":"Haemophilus influenzae.","is_correct":false,"position":2},{"body":"Pseudomonas aeruginosa.","is_correct":false,"position":3},{"body":"Staphylococcus epidermidis.","is_correct":false,"position":4},{"body":"Mycoplasma pneumoniae.","is_correct":false,"position":5}],"explanation":"S. aureus é causa clássica de pneumonia bacteriana secundária grave após influenza. A microscopia original foi convertida em texto.","status":"PREPARED_QA"},
-{"source_id":"III-79","topic":"colonização por S. aureus","statement":"Qual é um dos principais sítios de colonização por Staphylococcus aureus?","options":[{"body":"Narinas anteriores e orofaringe.","is_correct":true,"position":1},{"body":"Sangue periférico em pessoas saudáveis.","is_correct":false,"position":2},{"body":"Líquor em portadores assintomáticos.","is_correct":false,"position":3},{"body":"Urina estéril em todos os indivíduos.","is_correct":false,"position":4},{"body":"Peritônio como reservatório habitual.","is_correct":false,"position":5}],"explanation":"Colonização nasal/orofaríngea e cutânea é comum e pode preceder infecção por cepa endógena.","status":"PREPARED_QA"},
-{"source_id":"III-81","topic":"endocardite direita em uso de drogas injetáveis","statement":"Pessoa que injeta drogas apresenta bacteremia por cocos gram-positivos em cachos, sopro tricúspide, dor lombar e nódulos pulmonares periféricos cavitados. Qual diagnóstico explica melhor os achados pulmonares?","options":[{"body":"Êmbolos sépticos pulmonares por endocardite direita por S. aureus.","is_correct":true,"position":1},{"body":"Tuberculose miliar obrigatória.","is_correct":false,"position":2},{"body":"Metástases pulmonares sem relação com bacteremia.","is_correct":false,"position":3},{"body":"Embolia gordurosa.","is_correct":false,"position":4},{"body":"Pneumoconiose.","is_correct":false,"position":5}],"explanation":"Endocardite tricúspide por S. aureus em uso de drogas injetáveis pode embolizar para pulmões e causar nódulos/cavitações. A TC foi textualizada.","status":"PREPARED_QA"},
-{"source_id":"III-82","topic":"infecção de shunt ventricular","statement":"Qual bactéria é causa frequente de infecção de shunt para hidrocefalia por colonização de material protético?","options":[{"body":"Estafilococos, especialmente coagulase-negativos e também S. aureus.","is_correct":true,"position":1},{"body":"Corynebacterium diphtheriae como causa típica predominante.","is_correct":false,"position":2},{"body":"Bacteroides fragilis como agente mais comum.","is_correct":false,"position":3},{"body":"Vibrio vulnificus.","is_correct":false,"position":4},{"body":"Treponema pallidum.","is_correct":false,"position":5}],"explanation":"Biofilme por estafilococos é causa comum de infecção associada a dispositivos do SNC.","status":"PREPARED_QA"},
-{"source_id":"III-83","topic":"colonização por S. aureus — grupos de risco","statement":"Quem apresenta maior risco de colonização por Staphylococcus aureus?","options":[{"body":"Pessoas em hemodiálise, usuários de drogas injetáveis, diabéticos dependentes de insulina e indivíduos com lesões cutâneas.","is_correct":true,"position":1},{"body":"Somente crianças saudáveis.","is_correct":false,"position":2},{"body":"Somente gestantes.","is_correct":false,"position":3},{"body":"Somente pessoas sem contato com serviços de saúde.","is_correct":false,"position":4},{"body":"Nenhum grupo tem risco aumentado.","is_correct":false,"position":5}],"explanation":"Colonização aumenta com exposição à saúde, ruptura de barreira cutânea e algumas condições crônicas.","status":"PREPARED_QA"},
-{"source_id":"III-85","topic":"fasciite necrosante","statement":"Homem diabético apresenta dor desproporcional, rápida progressão, edema tenso, anestesia cutânea e inflamação de planos fasciais. Qual organismo é causa clássica de fasciite necrosante tipo II?","options":[{"body":"Streptococcus pyogenes.","is_correct":true,"position":1},{"body":"Mycoplasma genitalium.","is_correct":false,"position":2},{"body":"Clostridioides difficile.","is_correct":false,"position":3},{"body":"Bordetella pertussis.","is_correct":false,"position":4},{"body":"Helicobacter pylori.","is_correct":false,"position":5}],"explanation":"GAS pode causar fasciite necrosante rapidamente progressiva; cirurgia urgente é essencial além de antibiótico.","status":"PREPARED_QA"},
-{"source_id":"III-86","topic":"faringite viral versus estreptocócica","statement":"Adolescente apresenta dor de garganta, mas também tosse e coriza; teste rápido para estreptococo é negativo. Qual afirmação é mais adequada?","options":[{"body":"O conjunto favorece etiologia viral e, nesse contexto, antibiótico para GAS não é indicado sem evidência adicional.","is_correct":true,"position":1},{"body":"Azitromicina deve ser iniciada automaticamente.","is_correct":false,"position":2},{"body":"Tosse e coriza são típicas de GAS clássico.","is_correct":false,"position":3},{"body":"Todo adolescente com teste negativo deve receber antibiótico.","is_correct":false,"position":4},{"body":"Exsudato tonsilar confirma GAS independentemente de outros sintomas.","is_correct":false,"position":5}],"explanation":"Sintomas virais reduzem probabilidade de GAS. Estratégia de cultura após teste negativo depende da idade e guideline adotado.","status":"PREPARED_QA"},
-{"source_id":"III-87","topic":"profilaxia intraparto para GBS","statement":"Gestante em trabalho de parto tem antecedente de recém-nascido anterior com doença invasiva por estreptococo do grupo B. Qual conduta é indicada?","options":[{"body":"Iniciar profilaxia intraparto com penicilina G, independentemente de cultura atual ausente.","is_correct":true,"position":1},{"body":"Aguardar teste molecular antes de tratar.","is_correct":false,"position":2},{"body":"Não tratar se membranas íntegras.","is_correct":false,"position":3},{"body":"Usar apenas antisséptico vaginal.","is_correct":false,"position":4},{"body":"Tratar somente o recém-nascido após o parto.","is_correct":false,"position":5}],"explanation":"Antecedente de filho com doença invasiva por GBS é indicação para profilaxia intraparto.","status":"PREPARED_QA"},
-{"source_id":"III-88","topic":"Enterococcus faecalis","statement":"Qual afirmação sobre Enterococcus faecalis é correta?","options":[{"body":"Grande parte dos isolados permanece suscetível a beta-lactâmicos como ampicilina, embora resistência deva ser testada.","is_correct":true,"position":1},{"body":"Enterococos raramente causam infecção hospitalar.","is_correct":false,"position":2},{"body":"Colonização intestinal humana é rara.","is_correct":false,"position":3},{"body":"Vancomicina é sempre ativa contra E. faecium.","is_correct":false,"position":4},{"body":"Resistência antimicrobiana não influencia mortalidade.","is_correct":false,"position":5}],"explanation":"Enterococos são flora intestinal e importantes patógenos hospitalares; E. faecium tende a ser mais resistente que E. faecalis.","status":"PREPARED_QA"},
-{"source_id":"III-89","topic":"infecções enterocócicas","statement":"Qual síndrome infecciosa é frequentemente causada por enterococos em ambiente hospitalar?","options":[{"body":"Infecção de corrente sanguínea associada a cateter.","is_correct":true,"position":1},{"body":"Meningite comunitária como manifestação mais comum.","is_correct":false,"position":2},{"body":"Pneumonia lobar comunitária típica.","is_correct":false,"position":3},{"body":"Faringite estreptocócica.","is_correct":false,"position":4},{"body":"Celulite facial clássica.","is_correct":false,"position":5}],"explanation":"Enterococos são causas relevantes de bacteremia relacionada à assistência, ITU, endocardite e infecções intra-abdominais.","status":"PREPARED_QA"}
-]}
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "027-KEEP-III-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-54",
+      "topic": "encefalite herpética",
+      "statement": "Jovem com febre, alteração comportamental, convulsão e líquor com pleocitose e hemácias tem suspeita de encefalite por HSV. Qual tratamento deve ser iniciado empiricamente?",
+      "options": [
+        {
+          "body": "Aciclovir IV.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ganciclovir como primeira escolha para HSV-1 encefálico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ampicilina isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aguardar PCR antes de tratar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ceftriaxona isolada como terapia antiviral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Encefalite herpética é emergência e aciclovir IV deve ser iniciado sem aguardar confirmação quando a suspeita é relevante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-56",
+      "topic": "meningite pneumocócica — fatores de risco",
+      "statement": "Qual condição NÃO aumenta especificamente o risco de meningite pneumocócica?",
+      "options": [
+        {
+          "body": "Gestação isolada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Asplenia/esplenectomia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Alcoolismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sinusite pneumocócica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumonia pneumocócica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Asplenia e focos pneumocócicos adjacentes aumentam risco; gestação, por si, não é fator clássico específico para meningite pneumocócica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-59",
+      "topic": "infecções por mordedura",
+      "statement": "Qual esquema é inadequado como cobertura empírica de rotina para mordedura de cão em paciente sem alergias?",
+      "options": [
+        {
+          "body": "Ciprofloxacino isolado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Amoxicilina-clavulanato para mordedura de gato.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ampicilina-sulbactam IV em mordedura humana grave.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Penicilina para infecção típica associada a mordedura de rato quando apropriado ao agente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cobertura de Pasteurella e anaeróbios em mordeduras de cão/gato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mordeduras de cão/gato exigem cobertura para Pasteurella, estreptococos, estafilococos e anaeróbios; fluoroquinolona isolada não é esquema empírico ideal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-60",
+      "topic": "higiene das mãos e C. difficile",
+      "statement": "Ao sair do quarto de paciente com C. difficile, qual método de higiene das mãos deve ser priorizado quando há possibilidade de contaminação por esporos?",
+      "options": [
+        {
+          "body": "Água e sabão.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Álcool gel como único método preferido em qualquer circunstância.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nenhuma higiene se houve uso de luvas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Clorexidina alcoólica elimina esporos de forma confiável.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas trocar o avental.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Álcool tem atividade limitada contra esporos de C. difficile; água e sabão ajudam na remoção mecânica, além das precauções de contato.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-61",
+      "topic": "infecções pós-transplante",
+      "statement": "Nas primeiras semanas após transplante de órgão sólido, que tipo de infecção tende a predominar?",
+      "options": [
+        {
+          "body": "Infecções relacionadas à cirurgia e assistência à saúde, como pneumonia, infecção de cateter e ITU.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pneumocistose como padrão dominante nos primeiros dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Criptococose disseminada imediatamente após cirurgia como regra.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Reativação de CMV como evento mais comum na primeira semana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Toxoplasmose cerebral como complicação universal inicial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "No primeiro mês predominam infecções nosocomiais/cirúrgicas; infecções oportunistas tornam-se mais importantes em fases posteriores conforme imunossupressão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-62",
+      "topic": "CMV pós-transplante renal",
+      "statement": "Transplantado renal há 3 meses desenvolve febre, diarreia, leucopenia e disfunção do enxerto. Qual profilaxia poderia reduzir o risco de doença por CMV em paciente de risco?",
+      "options": [
+        {
+          "body": "Valganciclovir.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Isoniazida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TMP-SMX como profilaxia específica de CMV.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "IVIg isolada para todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Valaciclovir em qualquer dose como equivalente universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Valganciclovir é usado em estratégias de profilaxia de CMV conforme sorologia doador/receptor e órgão transplantado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-63",
+      "topic": "toxoplasmose no transplante cardíaco",
+      "statement": "Qual infecção transmitida pelo órgão tem risco particularmente relevante no transplante cardíaco quando o doador é soropositivo e o receptor suscetível?",
+      "options": [
+        {
+          "body": "Toxoplasma gondii.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cryptococcus neoformans como risco exclusivo do coração doador.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pneumocystis jirovecii transmitido tipicamente pelo órgão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Staphylococcus aureus latente no miocárdio como regra.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "CMV apenas no transplante cardíaco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cistos de Toxoplasma podem estar no miocárdio e causar doença grave no receptor soronegativo sem profilaxia adequada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-64",
+      "topic": "penicilina — mecanismo",
+      "statement": "Qual é o mecanismo principal da penicilina?",
+      "options": [
+        {
+          "body": "Ligação a PBPs/transpeptidases e inibição da síntese da parede bacteriana.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Inibição da subunidade 30S.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Inibição da subunidade 50S.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Inibição de DNA girase.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bloqueio sequencial da síntese de folato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Beta-lactâmicos bloqueiam a transpeptidação do peptidoglicano ao se ligarem às proteínas ligadoras de penicilina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-65",
+      "topic": "claritromicina — mecanismo",
+      "statement": "Qual é o mecanismo principal da claritromicina?",
+      "options": [
+        {
+          "body": "Ligação à subunidade ribossomal 50S e inibição da síntese proteica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ligação à subunidade 30S.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Inibição de transpeptidase da parede celular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Inibição de DNA girase.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Inibição de diidrofolato redutase bacteriana isoladamente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Macrolídeos ligam-se à subunidade 50S e interferem na translocação durante síntese proteica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-66",
+      "topic": "levofloxacino — mecanismo",
+      "statement": "Qual é o mecanismo principal do levofloxacino?",
+      "options": [
+        {
+          "body": "Inibição de DNA girase e topoisomerase IV.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bloqueio da subunidade 50S.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Inibição de transpeptidase.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bloqueio sequencial de folato.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ligação à subunidade 30S como aminoglicosídeo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fluoroquinolonas prejudicam replicação do DNA bacteriano ao bloquear topoisomerases.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-67",
+      "topic": "gentamicina — mecanismo",
+      "statement": "Qual é o mecanismo principal da gentamicina?",
+      "options": [
+        {
+          "body": "Ligação irreversível à subunidade 30S com erro de leitura e inibição da síntese proteica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ligação à 50S como macrolídeo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Inibição de DNA girase.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Inibição da parede bacteriana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Inibição de folato em duas etapas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aminoglicosídeos são bactericidas dependentes de concentração e atuam na subunidade 30S.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-68",
+      "topic": "TMP-SMX — mecanismo",
+      "statement": "Como trimetoprim-sulfametoxazol interfere no metabolismo bacteriano?",
+      "options": [
+        {
+          "body": "Bloqueia sequencialmente duas etapas da síntese de folato.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Inibe DNA girase.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Liga-se à 50S.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Liga-se a PBPs.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ativa síntese de ácido fólico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sulfametoxazol inibe diidropteroato sintase e trimetoprim inibe diidrofolato redutase.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-69",
+      "topic": "farmacodinâmica de antibióticos",
+      "statement": "Em beta-lactâmicos, qual parâmetro farmacodinâmico se relaciona melhor à eficácia?",
+      "options": [
+        {
+          "body": "Tempo em que a concentração permanece acima da MIC.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pico máximo isolado acima da MIC.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Trough de aminoglicosídeo como marcador do beta-lactâmico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Meia-vida do hospedeiro apenas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ligação proteica sem relação com concentração livre.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Beta-lactâmicos têm atividade predominantemente tempo-dependente; aminoglicosídeos são mais concentração-dependentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-71",
+      "topic": "toxicidade da nitrofurantoína",
+      "statement": "Qual antimicrobiano usado em ITU pode causar pneumonite e fibrose pulmonar em exposição prolongada?",
+      "options": [
+        {
+          "body": "Nitrofurantoína.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cefalexina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cefaclor.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ciprofloxacino como causa clássica de fibrose crônica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fosfomicina como associação típica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Nitrofurantoína pode causar toxicidade pulmonar aguda ou crônica, especialmente com uso prolongado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-72",
+      "topic": "ESBL — mecanismo de resistência e transmissão",
+      "statement": "Mulher de 48 anos permanece internada há 30 dias após trauma penetrante toracoabdominal, hemicolectomia e choque séptico. Após melhora inicial, desenvolve novo choque, infiltrado pulmonar e secreções traqueais purulentas. A UTI identificou vários casos por E. coli produtora de beta-lactamase de espectro estendido (ESBL). Qual afirmação sobre esse mecanismo de resistência é correta?",
+      "options": [
+        {
+          "body": "Organismos produtores de ESBL raramente causam infecção respiratória associada à ventilação.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "O mecanismo de resistência não favorece a transmissão entre bactérias no ambiente hospitalar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A resistência por ESBL é exclusivamente causada por mutação cromossômica transmitida apenas verticalmente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Os genes de ESBL podem ser mediados por plasmídeos e disseminar-se entre bactérias.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "A presença de ESBL preserva a suscetibilidade às cefalosporinas de terceira geração e ao aztreonam.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ESBLs são enzimas que hidrolisam várias penicilinas, cefalosporinas de espectro ampliado e aztreonam. Seus genes são frequentemente plasmidiais, o que facilita a disseminação horizontal entre bactérias e pode contribuir para surtos nosocomiais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-74",
+      "topic": "pneumococo — colonização",
+      "statement": "Qual afirmação sobre Streptococcus pneumoniae é falsa?",
+      "options": [
+        {
+          "body": "Colonização assintomática da nasofaringe não ocorre.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Crianças pequenas e idosos têm maior risco de doença invasiva.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacinação modificou a epidemiologia dos sorotipos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecções virais respiratórias podem predispor pneumonia pneumocócica secundária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumococo pode colonizar assintomaticamente a nasofaringe.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Colonização assintomática é comum, especialmente em crianças, e constitui reservatório para transmissão/doença.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-75",
+      "topic": "identificação do pneumococo",
+      "statement": "Coco gram-positivo em pares/cadeias, alfa-hemolítico, sensível à optoquina e com reação de Quellung positiva corresponde a qual bactéria?",
+      "options": [
+        {
+          "body": "Streptococcus pneumoniae.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Staphylococcus aureus.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Streptococcus pyogenes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pseudomonas aeruginosa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Enterococcus faecalis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sensibilidade à optoquina e cápsula demonstrada pela reação de Quellung são características clássicas do pneumococo. A figura original foi textualizada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-77",
+      "topic": "meningite pneumocócica",
+      "statement": "Qual esquema empírico é apropriado para adulto com suspeita de meningite bacteriana por pneumococo em local com resistência relevante?",
+      "options": [
+        {
+          "body": "Ceftriaxona associada a vancomicina, com ajustes conforme cultura/suscetibilidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Azitromicina isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Amoxicilina oral em qualquer gravidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ciprofloxacino como monoterapia padrão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum antibiótico até cultura final.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A terapia empírica deve cobrir pneumococo resistente até definição microbiológica; dexametasona pode ser indicada conforme cenário.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-78",
+      "topic": "pneumonia pós-influenza",
+      "statement": "Paciente melhora de influenza e depois piora com febre, consolidação e cocos gram-positivos em cachos catalase/coagulase positivos. Qual agente é provável?",
+      "options": [
+        {
+          "body": "Staphylococcus aureus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Haemophilus influenzae.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pseudomonas aeruginosa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mycoplasma pneumoniae.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "S. aureus é causa clássica de pneumonia bacteriana secundária grave após influenza. A microscopia original foi convertida em texto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-79",
+      "topic": "colonização por S. aureus",
+      "statement": "Qual é um dos principais sítios de colonização por Staphylococcus aureus?",
+      "options": [
+        {
+          "body": "Narinas anteriores e orofaringe.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sangue periférico em pessoas saudáveis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Líquor em portadores assintomáticos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Urina estéril em todos os indivíduos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Peritônio como reservatório habitual.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Colonização nasal/orofaríngea e cutânea é comum e pode preceder infecção por cepa endógena.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-81",
+      "topic": "endocardite direita em uso de drogas injetáveis",
+      "statement": "Pessoa que injeta drogas apresenta bacteremia por cocos gram-positivos em cachos, sopro tricúspide, dor lombar e nódulos pulmonares periféricos cavitados. Qual diagnóstico explica melhor os achados pulmonares?",
+      "options": [
+        {
+          "body": "Êmbolos sépticos pulmonares por endocardite direita por S. aureus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tuberculose miliar obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Metástases pulmonares sem relação com bacteremia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Embolia gordurosa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumoconiose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Endocardite tricúspide por S. aureus em uso de drogas injetáveis pode embolizar para pulmões e causar nódulos/cavitações. A TC foi textualizada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-82",
+      "topic": "infecção de shunt ventricular",
+      "statement": "Qual bactéria é causa frequente de infecção de shunt para hidrocefalia por colonização de material protético?",
+      "options": [
+        {
+          "body": "Estafilococos, especialmente coagulase-negativos e também S. aureus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Corynebacterium diphtheriae como causa típica predominante.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bacteroides fragilis como agente mais comum.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vibrio vulnificus.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Treponema pallidum.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Biofilme por estafilococos é causa comum de infecção associada a dispositivos do SNC.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-83",
+      "topic": "colonização por S. aureus — grupos de risco",
+      "statement": "Quem apresenta maior risco de colonização por Staphylococcus aureus?",
+      "options": [
+        {
+          "body": "Pessoas em hemodiálise, usuários de drogas injetáveis, diabéticos dependentes de insulina e indivíduos com lesões cutâneas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente crianças saudáveis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente gestantes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente pessoas sem contato com serviços de saúde.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum grupo tem risco aumentado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Colonização aumenta com exposição à saúde, ruptura de barreira cutânea e algumas condições crônicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-85",
+      "topic": "fasciite necrosante",
+      "statement": "Homem diabético apresenta dor desproporcional, rápida progressão, edema tenso, anestesia cutânea e inflamação de planos fasciais. Qual organismo é causa clássica de fasciite necrosante tipo II?",
+      "options": [
+        {
+          "body": "Streptococcus pyogenes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Mycoplasma genitalium.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Clostridioides difficile.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bordetella pertussis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Helicobacter pylori.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "GAS pode causar fasciite necrosante rapidamente progressiva; cirurgia urgente é essencial além de antibiótico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-86",
+      "topic": "faringite viral versus estreptocócica",
+      "statement": "Adolescente apresenta dor de garganta, mas também tosse e coriza; teste rápido para estreptococo é negativo. Qual afirmação é mais adequada?",
+      "options": [
+        {
+          "body": "O conjunto favorece etiologia viral e, nesse contexto, antibiótico para GAS não é indicado sem evidência adicional.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Azitromicina deve ser iniciada automaticamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tosse e coriza são típicas de GAS clássico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Todo adolescente com teste negativo deve receber antibiótico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Exsudato tonsilar confirma GAS independentemente de outros sintomas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sintomas virais reduzem probabilidade de GAS. Estratégia de cultura após teste negativo depende da idade e guideline adotado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-87",
+      "topic": "profilaxia intraparto para GBS",
+      "statement": "Gestante em trabalho de parto tem antecedente de recém-nascido anterior com doença invasiva por estreptococo do grupo B. Qual conduta é indicada?",
+      "options": [
+        {
+          "body": "Iniciar profilaxia intraparto com penicilina G, independentemente de cultura atual ausente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar teste molecular antes de tratar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não tratar se membranas íntegras.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar apenas antisséptico vaginal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar somente o recém-nascido após o parto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antecedente de filho com doença invasiva por GBS é indicação para profilaxia intraparto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-88",
+      "topic": "Enterococcus faecalis",
+      "statement": "Qual afirmação sobre Enterococcus faecalis é correta?",
+      "options": [
+        {
+          "body": "Grande parte dos isolados permanece suscetível a beta-lactâmicos como ampicilina, embora resistência deva ser testada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Enterococos raramente causam infecção hospitalar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colonização intestinal humana é rara.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vancomicina é sempre ativa contra E. faecium.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Resistência antimicrobiana não influencia mortalidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Enterococos são flora intestinal e importantes patógenos hospitalares; E. faecium tende a ser mais resistente que E. faecalis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-89",
+      "topic": "infecções enterocócicas",
+      "statement": "Qual síndrome infecciosa é frequentemente causada por enterococos em ambiente hospitalar?",
+      "options": [
+        {
+          "body": "Infecção de corrente sanguínea associada a cateter.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Meningite comunitária como manifestação mais comum.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pneumonia lobar comunitária típica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Faringite estreptocócica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Celulite facial clássica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Enterococos são causas relevantes de bacteremia relacionada à assistência, ITU, endocardite e infecções intra-abdominais.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
