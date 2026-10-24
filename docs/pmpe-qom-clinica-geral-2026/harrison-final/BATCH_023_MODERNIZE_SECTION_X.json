@@ -894,36 +894,36 @@
     },
     {
       "source_id": "X-94",
-      "topic": "tabagismo — epidemiologia",
-      "statement": "Como devem ser apresentadas estatísticas de prevalência de tabagismo?",
+      "topic": "tabagismo — riscos epidemiológicos",
+      "statement": "Qual das seguintes afirmações sobre o tabagismo é verdadeira?",
       "options": [
         {
-          "body": "Com ano, população e fonte, evitando percentuais históricos como permanentes.",
-          "is_correct": true,
+          "body": "Cerca de 75% dos fumantes morrerão prematuramente devido ao tabagismo se não conseguirem parar.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Como números universais fixos.",
-          "is_correct": false,
+          "body": "Aproximadamente 90% da doença vascular periférica em pessoas sem diabetes pode ser atribuída ao tabagismo.",
+          "is_correct": true,
           "position": 2
         },
         {
-          "body": "Sem distinguir cigarro, vape ou outros produtos.",
+          "body": "Inflamação das pequenas vias aéreas e destruição alveolar causam sintomas clínicos em cerca de 40% de todos os fumantes.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Sem considerar idade.",
+          "body": "Mais da metade dos fumantes tenta parar a cada ano, e um quarto deles permanece abstinente por seis meses ou mais.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Sem fonte.",
+          "body": "Duas em cada cinco mortes nos Estados Unidos são atribuíveis ao consumo de cigarros.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Padrões de uso de nicotina mudam rapidamente e exigem dados datados.",
+      "explanation": "O tabagismo é responsável por grande parte da doença vascular periférica, inclusive cerca de 90% dos casos na população não diabética. Também aumenta o risco de doença cardiovascular, doença pulmonar obstrutiva crônica e múltiplos cânceres; estimativas epidemiológicas devem preservar o denominador populacional correto.",
       "status": "PREPARED_QA"
     },
     {
