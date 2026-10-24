@@ -43,6 +43,9 @@ Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação
 
 
 
+
+**Correções individuais adicionadas no checkpoint atual:** VIII-77 voltou a testar a prevalência aproximada de osteoartrite sintomática do joelho em pessoas com 60 anos ou mais nos Estados Unidos (12%); IX-92 voltou a testar o aumento de risco cardiovascular associado à síndrome metabólica em pessoas com diabetes. Ambas foram comparadas com os objetivos originais no PDF e estão em `PREPARED_QA`; não alteram a contagem de IDs nem removem questões.
+
 ## 3. Pares examinados que devem permanecer distintos após a correção de fidelidade
 
 A auditoria piloto de fidelidade ao PDF original (43 IDs verificados; 34 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
