@@ -2,7 +2,7 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`
 
-Inventário/revisão científica: **1.281/1.281**. Perdidas/descartadas: **0**. Produção intocada.
+Inventário e QA estrutural: **1.281/1.281**; cobertura dos IDs de origem contra a numeração do Harrison 20e: **1.281/1.281, sem lacunas**. Fidelidade do conteúdo adaptado: piloto de **60 IDs revisados, 51 realinhados e nove mantidos**; auditoria de conteúdo completa ainda pendente. Perdidas/descartadas: **0**. Produção intocada.
 
 Distribuição editorial canônica: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135 REBUILD + 1 HISTORICAL_BONUS = 1.281**. Aderência: **917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS**. Intervenções científicas/editoriais obrigatórias: **598/598 concluídas**.
 
