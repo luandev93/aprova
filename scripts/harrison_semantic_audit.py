@@ -99,6 +99,7 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
                 "options": options,
                 "normalized_topic": normalize(topic),
                 "statement_norm": normalize(statement),
+                "statement_options_norm": normalize(statement_and_options),
                 "full_norm": normalize(all_text),
                 "statement_tokens": tokens(statement),
                 "full_tokens": tokens(all_text),
@@ -229,6 +230,7 @@ def run_audit(items: list[dict[str, Any]], inventory: dict[str, int]) -> dict[st
     repeated_topics.sort(key=lambda group: (-group["count"], group["topic_normalized"]))
 
     exact_statement = duplicate_groups(items, "statement_norm")
+    exact_statement_options = duplicate_groups(items, "statement_options_norm")
     exact_full = duplicate_groups(items, "full_norm")
     return {
         "schema": "aprova.harrison-semantic-audit.v1",
@@ -248,6 +250,7 @@ def run_audit(items: list[dict[str, Any]], inventory: dict[str, int]) -> dict[st
         "summary": {
             **inventory,
             "exact_statement_duplicate_groups": len(exact_statement),
+            "exact_statement_plus_options_duplicate_groups": len(exact_statement_options),
             "exact_full_text_duplicate_groups": len(exact_full),
             "repeated_topic_groups": len(repeated_topics),
             "questions_in_repeated_topic_groups": sum(group["count"] for group in repeated_topics),
@@ -255,6 +258,7 @@ def run_audit(items: list[dict[str, Any]], inventory: dict[str, int]) -> dict[st
             "lexical_candidate_pairs": len(candidates),
         },
         "exact_statement_duplicate_groups": exact_statement,
+        "exact_statement_plus_options_duplicate_groups": exact_statement_options,
         "exact_statement_plus_options_explanation_duplicate_groups": exact_full,
         "repeated_topic_groups": repeated_topics,
         "candidate_pairs": candidates,
