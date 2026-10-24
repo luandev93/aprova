@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "027-KEEP-III-P5",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-179",
+      "topic": "febre maculosa — tratamento empírico",
+      "statement": "Após trilha em área endêmica, paciente desenvolve febre, cefaleia intensa e exantema petequial progressivo, com alteração do estado mental. Qual conduta antimicrobiana é prioritária?",
+      "options": [
+        {
+          "body": "Iniciar doxiciclina imediatamente e internar para avaliação da gravidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar sorologia pareada antes de qualquer tratamento.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar apenas trimetoprima-sulfametoxazol.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar ambulatorialmente com antifúngico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Prescrever penicilina benzatina em dose única.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na suspeita de febre maculosa, a doxiciclina deve ser iniciada precocemente; exames confirmatórios não devem atrasar o tratamento, sobretudo com sinais neurológicos ou progressão rápida.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-180",
+      "topic": "pneumonia atípica — Mycoplasma pneumoniae",
+      "statement": "Vários estudantes de uma residência universitária apresentam tosse persistente, febre baixa e infiltrados intersticiais/peribrônquicos. Qual agente é uma causa clássica desse surto de pneumonia atípica?",
+      "options": [
+        {
+          "body": "Mycoplasma pneumoniae.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Streptococcus pneumoniae exclusivamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pseudomonas aeruginosa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Mycobacterium tuberculosis em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumocystis jirovecii em imunocompetentes como causa habitual.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "M. pneumoniae pode circular em comunidades fechadas e causar pneumonia atípica com tosse, sintomas de vias aéreas superiores e infiltrados intersticiais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-182",
+      "topic": "psitacose — exposição ocupacional a aves",
+      "statement": "Trabalhadora de unidade de processamento de aves apresenta pneumonia grave, febre, cefaleia e transaminases elevadas, após adoecimento de colegas. Qual exame pode apoiar a suspeita de psitacose?",
+      "options": [
+        {
+          "body": "Sorologia por microimunofluorescência para Chlamydia psittaci.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antígeno urinário de Legionella como teste específico para psitacose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Teste tuberculínico isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pesquisa de ovos e parasitas nas fezes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Anticorpo antiestreptolisina O.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "C. psittaci é associada a aves e pode causar pneumonia sistêmica. A história ocupacional é importante e a escolha do teste depende da disponibilidade e do momento da doença.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-183",
+      "topic": "linfogranuloma venéreo — proctite",
+      "statement": "Homem com exposição sexual anal apresenta proctite ulcerada dolorosa, secreção mucopurulenta, tenesmo e linfonodos inguinais dolorosos. O teste molecular para Chlamydia trachomatis é positivo. Qual síndrome deve ser considerada?",
+      "options": [
+        {
+          "body": "Linfogranuloma venéreo por sorovares invasivos de C. trachomatis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sífilis latente tardia sem manifestações locais.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Infecção por HPV como causa típica de proctite febril purulenta.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença de Crohn como única hipótese apesar do teste positivo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Herpes-zóster localizado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O linfogranuloma venéreo pode causar proctocolite inflamatória importante, sobretudo após exposição anal, e exige tratamento específico e avaliação de parceiros.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-185",
+      "topic": "vírus persistentes — hepatite B",
+      "statement": "Qual vírus abaixo pode estabelecer infecção crônica e contribuir para o desenvolvimento de carcinoma hepatocelular?",
+      "options": [
+        {
+          "body": "Vírus da hepatite B.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vírus da hepatite A, que causa infecção crônica habitual.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rinovírus, que integra o genoma humano de forma persistente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Norovírus, causa típica de hepatite crônica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vírus sincicial respiratório, causa habitual de hepatite crônica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O HBV pode persistir e causar hepatite crônica, cirrose e carcinoma hepatocelular. O HAV não causa hepatite crônica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-186",
+      "topic": "vírus oncogênicos — HHV-8",
+      "statement": "Qual associação entre vírus e neoplasia está correta?",
+      "options": [
+        {
+          "body": "HHV-8 está associado ao sarcoma de Kaposi e a alguns linfomas de efusão primária.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "HSV é causa estabelecida de melanoma.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hepatite B não tem relação com carcinoma hepatocelular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "HPV não está associado a câncer anal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "EBV não tem relação com carcinoma nasofaríngeo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HHV-8 está ligado ao sarcoma de Kaposi, linfoma de efusão primária e doença de Castleman multicêntrica associada ao vírus. Outros vírus também têm associações oncogênicas bem estabelecidas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-187",
+      "topic": "herpes simples — imunidade celular",
+      "statement": "Qual alteração imunológica está mais associada a formas graves, recorrentes ou disseminadas de infecção por herpes simples?",
+      "options": [
+        {
+          "body": "Deficiência da imunidade celular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Deficiência isolada de ferro.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ausência de eosinófilos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Excesso de resposta vacinal contra influenza.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Deficiência isolada de fator intrínseco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A resposta imune celular é fundamental no controle de HSV; imunossupressão celular aumenta o risco de doença extensa ou grave.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-188",
+      "topic": "herpes genital recorrente — terapia episódica",
+      "statement": "Paciente imunocompetente apresenta novo episódio de herpes genital confirmado previamente por PCR, com lesões dolorosas recentes. Qual opção é um esquema oral válido para tratamento episódico?",
+      "options": [
+        {
+          "body": "Valaciclovir 500 mg por via oral duas vezes ao dia por três dias.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ganciclovir oral por três semanas como primeira escolha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Valganciclovir em dose para retinite por CMV.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Penicilina benzatina em dose única.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum antiviral é eficaz para reduzir a duração dos episódios.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Valaciclovir é uma opção para terapia episódica do herpes genital recorrente; iniciar precocemente melhora o benefício. A escolha do esquema depende do cenário clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-189",
+      "topic": "encefalite por HSV — confirmação diagnóstica",
+      "statement": "Paciente com febre, alteração comportamental, convulsão e lesões temporais bilaterais na ressonância tem suspeita de encefalite herpética. Qual exame do líquor é mais útil para confirmar a etiologia?",
+      "options": [
+        {
+          "body": "PCR para herpes simples no líquido cefalorraquidiano.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pesquisa de bacilos álcool-ácido resistentes como teste principal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antígeno criptocócico sérico isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bandas oligoclonais como teste específico para HSV.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sorologia para sífilis isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PCR do líquor é o exame central para encefalite por HSV. O aciclovir intravenoso deve ser iniciado empiricamente quando a suspeita clínica é relevante, sem aguardar o resultado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-191",
+      "topic": "herpes-zóster — tratamento",
+      "statement": "Pessoa com HIV apresenta erupção dolorosa vesicular unilateral, restrita a um dermátomo, sem sinais de disseminação ou acometimento visceral. Qual tratamento antiviral oral é apropriado em doença localizada e clinicamente estável?",
+      "options": [
+        {
+          "body": "Valaciclovir, iniciado o mais cedo possível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ganciclovir oral como tratamento padrão do zóster localizado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Penicilina benzatina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vancomicina isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum antiviral deve ser considerado em pessoas com HIV.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antivirais como valaciclovir podem ser usados em zóster localizado e estável; doença disseminada, visceral, ocular ou grave pode exigir aciclovir intravenoso e avaliação especializada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-193",
+      "topic": "mononucleose por EBV — tratamento",
+      "statement": "Adulto jovem apresenta febre, faringite, linfadenopatia cervical e esplenomegalia compatíveis com mononucleose infecciosa não complicada. Qual é a conduta de rotina?",
+      "options": [
+        {
+          "body": "Tratamento de suporte, hidratação, analgesia e orientação para evitar esportes de contato durante o período de risco esplênico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aciclovir e prednisona para todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ganciclovir intravenoso por 14 dias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico de amplo espectro independentemente de coinfecção bacteriana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Corticoide sistêmico prolongado como tratamento curativo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A mononucleose não complicada é manejada com suporte. Corticoides são reservados para complicações específicas, e atividade física deve ser restringida devido ao risco de ruptura esplênica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-194",
+      "topic": "CMV em HIV avançado — retinite",
+      "statement": "Pessoa com HIV sem supressão viral e CD4 abaixo de 50 células/µL apresenta visão borrada e escotomas. Qual manifestação por citomegalovírus deve ser pesquisada com urgência?",
+      "options": [
+        {
+          "body": "Retinite por CMV.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "CMV como causa típica de artrite séptica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "CMV como causa exclusiva de meningite purulenta.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hepatite por CMV como explicação obrigatória de qualquer sintoma visual.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "CMV sem risco de doença de órgão-alvo em CD4 muito baixo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A retinite por CMV é uma doença oportunista importante em HIV avançado, especialmente com CD4 muito baixo, e requer avaliação oftalmológica urgente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-195",
+      "topic": "CMV pós-transplante — estratificação de risco",
+      "statement": "Qual combinação sorológica antes de transplante renal costuma corresponder ao menor risco de doença por CMV, embora o risco não seja absolutamente zero?",
+      "options": [
+        {
+          "body": "Doador CMV IgG negativo e receptor CMV IgG negativo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doador positivo e receptor negativo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doador positivo e receptor positivo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doador negativo e receptor positivo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A sorologia do doador e receptor nunca altera a estratificação de risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O cenário D−/R− tem menor risco de CMV transmitido pelo enxerto ou reativação; D+/R− é um dos cenários de maior risco e pode exigir profilaxia ou estratégia preventiva específica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-196",
+      "topic": "HTLV-1 — neoplasia associada",
+      "statement": "Qual vírus está classicamente associado à leucemia/linfoma de células T do adulto?",
+      "options": [
+        {
+          "body": "HTLV-1.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "HHV-8.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rinovírus.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vírus da hepatite A.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vírus sincicial respiratório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HTLV-1 pode causar leucemia/linfoma de células T do adulto e mielopatia associada ao HTLV. HHV-8 está ligado ao sarcoma de Kaposi e a outras doenças proliferativas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-197",
+      "topic": "molusco contagioso em imunossupressão",
+      "statement": "Pessoa com HIV e CD4 reduzido apresenta múltiplas pápulas pequenas, peroladas, com umbilicação central. Qual é o diagnóstico mais provável?",
+      "options": [
+        {
+          "body": "Molusco contagioso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Herpes simples como apresentação típica de pápulas umbilicadas persistentes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sífilis primária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Verrugas por HPV como causa de umbilicação central.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Herpes-zóster dermatomal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pápulas peroladas umbilicadas são típicas de molusco contagioso; em imunossupressão podem ser numerosas, extensas ou atípicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-198",
+      "topic": "parvovírus B19 — artralgia pós-exantema",
+      "statement": "Mulher jovem desenvolve poliartralgia simétrica após síndrome febril com exantema facial e padrão rendilhado nos membros. Qual exame sorológico apoia infecção recente por parvovírus B19?",
+      "options": [
+        {
+          "body": "IgM específica para parvovírus B19.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fator reumatoide isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticorpo antinuclear como confirmação específica de parvovírus.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Teste molecular urinário para Chlamydia trachomatis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pesquisa de cristais no líquido sinovial como teste etiológico principal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Parvovírus B19 pode causar exantema e artralgia/artrite, especialmente em adultos. IgM específica apoia infecção recente quando a apresentação clínica é compatível.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-201",
+      "topic": "síndrome do resfriado comum — etiologia",
+      "statement": "Qual vírus é a causa mais frequente da síndrome do resfriado comum em crianças e adultos?",
+      "options": [
+        {
+          "body": "Rinovírus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vírus da hepatite B.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vírus da raiva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vírus da febre amarela.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vírus da imunodeficiência humana.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Rinovírus é a causa mais comum do resfriado; coronavírus sazonais, adenovírus, enterovírus e outros vírus respiratórios também podem causar síndrome semelhante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-202",
+      "topic": "vírus respiratórios — associação clínica",
+      "statement": "Qual associação entre vírus e manifestação clínica está incorreta?",
+      "options": [
+        {
+          "body": "Adenovírus — causa típica de gengivoestomatite herpética.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vírus sincicial respiratório — bronquiolite em lactentes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Parainfluenza — crupe.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Rinovírus — resfriado comum.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Coronavírus específicos — síndromes respiratórias graves.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Gengivoestomatite herpética é classicamente associada ao HSV, não ao adenovírus. Adenovírus pode causar faringoconjuntivite e outras síndromes respiratórias.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-204",
+      "topic": "HTLV-1 — epidemiologia e manifestações",
+      "statement": "Paciente de origem brasileira apresenta mielopatia crônica progressiva com espasticidade e disfunção vesical; há história familiar de infecção por um retrovírus endêmico em algumas regiões do Brasil e do Japão. Qual agente é compatível?",
+      "options": [
+        {
+          "body": "HTLV-1.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "HIV-2 como causa típica de mielopatia tropical endêmica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vírus da hepatite A.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vírus influenza A.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Rinovírus.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HTLV-1 pode causar mielopatia associada ao HTLV/paraparesia espástica tropical e leucemia/linfoma de células T do adulto. A maioria das pessoas infectadas não desenvolve doença clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-205",
+      "topic": "HIV — vias de transmissão",
+      "statement": "Qual situação NÃO é uma via reconhecida de transmissão do HIV?",
+      "options": [
+        {
+          "body": "Picada de mosquito ou carrapato.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Exposição sexual a fluidos infectantes sem prevenção eficaz.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Compartilhamento de agulhas contaminadas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Transmissão vertical durante gestação, parto ou amamentação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Exposição ocupacional percutânea a sangue infectado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HIV não é transmitido por mosquitos ou carrapatos. O risco depende da via de exposição e de fatores como carga viral; supressão viral sustentada previne transmissão sexual.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-206",
+      "topic": "sarcoma de Kaposi em HIV avançado",
+      "statement": "Pessoa com HIV avançado apresenta nódulo cutâneo vermelho-arroxeado, indolor, sem sinais de infecção bacteriana local. Qual diagnóstico deve integrar o diferencial prioritário?",
+      "options": [
+        {
+          "body": "Sarcoma de Kaposi.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Celulite bacteriana como diagnóstico obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Herpes-zóster, que tipicamente forma nódulo único não doloroso.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Psoríase em placas como apresentação clássica nodular arroxeada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dermatite seborreica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O sarcoma de Kaposi é uma neoplasia vascular associada ao HHV-8 e pode apresentar lesões violáceas em pele ou mucosas, especialmente na imunossupressão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-209",
+      "topic": "CMV colite — confirmação tecidual",
+      "statement": "Paciente com AIDS apresenta diarreia prolongada, febre e perda ponderal. Há suspeita de colite por CMV. Qual abordagem confirma melhor doença invasiva intestinal?",
+      "options": [
+        {
+          "body": "Colonoscopia com biópsia e avaliação histopatológica/imuno-histoquímica conforme necessário.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "IgG sérica positiva isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "PCR sanguínea positiva, sem correlação clínica, como prova definitiva de colite.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antígeno de CMV nas fezes como único teste validado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cultura bacteriana de fezes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A demonstração de CMV em tecido intestinal no contexto clínico é central para confirmar colite invasiva; sorologia ou viremia isoladas não comprovam doença de órgão-alvo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-210",
+      "topic": "síndrome inflamatória de reconstituição imune — MAC",
+      "statement": "Paciente com AIDS e infecção disseminada por Mycobacterium avium inicia TARV. Duas semanas depois apresenta febre, linfonodos dolorosos que aumentam e lesões supurativas, apesar de tratamento antimicobacteriano. Qual explicação é mais provável?",
+      "options": [
+        {
+          "body": "Síndrome inflamatória de reconstituição imune associada ao MAC.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Reação alérgica imediata ao HIV.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Falha virológica comprovada apenas pelo início dos sintomas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecção por prion.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Efeito adverso típico de TMP-SMX sem necessidade de avaliação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A recuperação da resposta imune após início da TARV pode desencadear ou intensificar inflamação contra infecções oportunistas preexistentes, como MAC. É necessário excluir falha terapêutica e outras infecções.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-213",
+      "topic": "criptosporidiose em HIV",
+      "statement": "Em pessoa com HIV avançado, qual manifestação é mais característica da criptosporidiose clinicamente significativa?",
+      "options": [
+        {
+          "body": "Diarreia aquosa intensa e prolongada, potencialmente grave.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Úlcera genital indolor isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Endocardite subaguda como apresentação habitual.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artrite séptica purulenta como manifestação típica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumonia lobar cavitária como apresentação predominante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cryptosporidium causa diarreia aquosa e pode provocar doença prolongada e debilitante em imunossupressão avançada; restauração imune com TARV é parte central do manejo em pessoas com HIV.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-218",
+      "topic": "gastroenterite em surto — norovírus",
+      "statement": "Em um navio de cruzeiro, dezenas de pessoas desenvolvem em curto intervalo vômitos, cólicas e diarreia aquosa após refeições coletivas. Qual agente é uma causa comum de surtos gastrointestinais explosivos nesse cenário?",
+      "options": [
+        {
+          "body": "Norovírus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Mycobacterium tuberculosis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Treponema pallidum.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Plasmodium falciparum.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bartonella quintana.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Norovírus é altamente transmissível e causa surtos de gastroenterite aguda em ambientes fechados, incluindo navios, instituições e alojamentos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-226",
+      "topic": "Zika — complicações",
+      "statement": "Qual associação é reconhecida para infecção pelo vírus Zika durante a gestação?",
+      "options": [
+        {
+          "body": "Infecção congênita com risco de microcefalia e outras alterações neurológicas fetais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteção fetal universal contra malformações.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Carcinoma hepatocelular como consequência imediata habitual.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Endocardite por bactéria encapsulada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Imunidade cruzada permanente contra todos os flavivírus.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A infecção por Zika durante a gestação pode causar síndrome congênita com microcefalia e outras anomalias; a avaliação depende do momento da infecção e do acompanhamento obstétrico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-228",
+      "topic": "Pneumocystis jirovecii — pneumonia em imunossupressão",
+      "statement": "Paciente em uso recente de anti-TNF evolui com insuficiência respiratória hipoxêmica e infiltrados intersticiais bilaterais. A coloração por prata do lavado broncoalveolar demonstra cistos compatíveis com Pneumocystis. Qual é o agente etiológico?",
+      "options": [
+        {
+          "body": "Pneumocystis jirovecii.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aspergillus fumigatus.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Histoplasma capsulatum como identificação obrigatória desse padrão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Citomegalovírus como único agente possível.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mycobacterium tuberculosis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pneumocystis pode causar pneumonia hipoxêmica em pacientes com imunossupressão celular, inclusive sob terapias imunomoduladoras. A avaliação deve incluir gravidade e necessidade de tratamento adjuvante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-231",
+      "topic": "coccidioidomicose — pneumonia comunitária no sudoeste dos EUA",
+      "statement": "Após escavação arqueológica no Arizona, vários estudantes desenvolvem febre, tosse, artralgia e infiltrados pulmonares; alguns apresentam eosinofilia e eritema nodoso. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Coccidioidomicose pulmonar primária.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Legionelose transmitida por água contaminada como explicação obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mononucleose infecciosa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumonia estreptocócica típica em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tuberculose latente sem doença ativa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A inalação de artroconídios de Coccidioides em áreas endêmicas pode causar síndrome respiratória febril com artralgia, eritema nodoso e eosinofilia; o contexto geográfico e a exposição ao solo são relevantes.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
