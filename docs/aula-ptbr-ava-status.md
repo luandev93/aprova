@@ -1,6 +1,13 @@
 # Aula PT-BR — status da feature
 
-Atualizado em: 22/10/2026
+Atualizado em: 24/10/2026
+
+## Ajuste de nomenclatura e navegação (24/10/2026)
+
+- Nome apresentado aos alunos: **Gramática Essencial: O Guia Prático**.
+- Identificação da trilha: **Curso de português do APROVA**.
+- Removida a navegação/tela **Material-base**; permanecem Início, Módulos e Progresso.
+- Preservados a rota `/aula-ptbr`, os IDs das aulas e a chave local de progresso `aprova:ptbr-ava:v1:<firebase-uid>`.
 
 ## Estado
 
@@ -22,7 +29,7 @@ A referência funcional adotada é:
 - área central como proprietária do conteúdo;
 - sidebar dinâmica à direita para progresso e próximo passo;
 - módulos expansíveis como fluxo linear principal;
-- páginas internas de Início, Módulos, Progresso e Material-base;
+- páginas internas de Início, Módulos e Progresso;
 - aulas abertas como páginas do curso, em vez de cartões expansíveis no mesmo painel;
 - visual sóbrio, denso e operacional, com bordas simples e menor dependência de cards decorativos.
 
@@ -39,7 +46,7 @@ Adicionar ao APROVA uma experiência compartilhada de estudo de Língua Portugue
 - currículo organizado em 7 módulos e 20 aulas;
 - conteúdo-base adaptado do arquivo `BECHARA_37.md` fornecido pelo proprietário;
 - frontend reorganizado no padrão de curso inspirado no Canvas LMS;
-- navegação de curso: Início, Módulos, Progresso e Material-base;
+- navegação de curso: Início, Módulos e Progresso;
 - breadcrumbs de curso/aula;
 - módulos expansíveis com estado de conclusão;
 - busca por aula, módulo e objetivos;

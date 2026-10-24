@@ -578,22 +578,6 @@
   font-variant-numeric: tabular-nums;
 }
 
-.sourcePanel {
-  padding: 18px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.sourcePanel h3 {
-  margin: 0 0 8px;
-  font-size: 17px;
-}
-
-.sourcePanel p {
-  max-width: 74ch;
-  margin: 0;
-  color: var(--muted);
-  line-height: 1.7;
-}
 
 .courseSidebar {
   position: sticky;

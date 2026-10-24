@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { PtBrLearningWorkspace } from "@/components/ptbr-learning-workspace";
 
 export const metadata: Metadata = {
-  title: "Aula PT-BR | APROVA",
-  description: "Trilha compartilhada de Língua Portuguesa do APROVA.",
+  title: "Gramática Essencial: O Guia Prático | APROVA",
+  description: "Curso de português do APROVA: gramática essencial para concursos.",
 };
 
 export default function AulaPtBrPage() {

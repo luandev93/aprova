@@ -16,7 +16,7 @@ type SavedPtBrState = {
   readerScale: number;
 };
 
-type CourseView = "home" | "modules" | "lesson" | "progress" | "source";
+type CourseView = "home" | "modules" | "lesson" | "progress";
 
 const defaultLessonId = ptBrLessons[0]?.id ?? "";
 
@@ -99,7 +99,7 @@ export function PtBrLearningWorkspace() {
   }, [saved.ready, saved.selectedLessonId, view]);
 
   if (loading) return <LoadingScreen />;
-  if (!user) return <p className="p-8">Entre para acessar a Aula PT-BR.</p>;
+  if (!user) return <p className="p-8">Entre para acessar a Gramática Essencial: O Guia Prático.</p>;
   if (!saved.ready || !selectedLesson) return <AppShell user={user}><LoadingScreen inline /></AppShell>;
 
   function persist(next: SavedPtBrState) {
@@ -157,7 +157,6 @@ export function PtBrLearningWorkspace() {
     { id: "home", label: "Início" },
     { id: "modules", label: "Módulos" },
     { id: "progress", label: "Progresso" },
-    { id: "source", label: "Material-base" },
   ];
 
   return (
@@ -165,7 +164,7 @@ export function PtBrLearningWorkspace() {
       <section className={styles.canvasShell} aria-labelledby="course-title">
         <div className={styles.courseHeader}>
           <div className={styles.breadcrumbs} aria-label="Navegação estrutural">
-            <button type="button" onClick={() => setView("home")}>Aula PT-BR</button>
+            <button type="button" onClick={() => setView("home")}>Gramática Essencial: O Guia Prático</button>
             {view === "lesson" && (
               <>
                 <span aria-hidden="true">/</span>
@@ -189,7 +188,6 @@ export function PtBrLearningWorkspace() {
             <button type="button" className={view === "home" ? styles.courseNavActive : ""} onClick={() => setView("home")}>Início</button>
             <button type="button" className={view === "modules" || view === "lesson" ? styles.courseNavActive : ""} onClick={() => setView("modules")}>Módulos</button>
             <button type="button" className={view === "progress" ? styles.courseNavActive : ""} onClick={() => setView("progress")}>Progresso</button>
-            <button type="button" className={view === "source" ? styles.courseNavActive : ""} onClick={() => setView("source")}>Material-base</button>
           </aside>
 
           <main className={styles.contentArea}>
@@ -204,7 +202,7 @@ export function PtBrLearningWorkspace() {
                 </div>
 
                 <div className={styles.homeIntro}>
-                  <h3>Bem-vindo à Aula PT-BR</h3>
+                  <h3>Bem-vindo à Gramática Essencial: O Guia Prático</h3>
                   <p>O conteúdo está organizado em módulos sequenciais. Avance pelas aulas, faça a checagem rápida e marque cada etapa como concluída.</p>
                   <button type="button" className="btn-primary" onClick={continueStudy}>
                     {completedSet.size > 0 ? "Continuar curso" : "Começar curso"}
@@ -379,17 +377,6 @@ export function PtBrLearningWorkspace() {
               </section>
             )}
 
-            {view === "source" && (
-              <section aria-labelledby="source-title">
-                <div className={styles.contentHeading}>
-                  <div><h2 id="source-title">Material-base</h2><p>Origem editorial usada para estruturar esta trilha.</p></div>
-                </div>
-                <div className={styles.sourcePanel}>
-                  <h3>{ptBrCourse.sourceLabel}</h3>
-                  <p>O conteúdo foi reorganizado em módulos, objetivos e checagens para uso educacional dentro do APROVA. A adaptação não altera a fonte original nem substitui sua leitura integral.</p>
-                </div>
-              </section>
-            )}
           </main>
 
           <aside className={styles.courseSidebar} aria-label="Resumo do curso">

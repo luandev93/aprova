@@ -10,11 +10,11 @@ Branch: `feat/aula-ptbr-ava-aaa`
 
 Base: `hotfix/fox-on-current-prod` (`8e540845bd4a08b6a541e5a067d7ffed14215141`)
 
-A feature ainda **não foi publicada em produção**.
+A feature passou por canário funcional; a revisão retificada permanece isolada até a nova validação e promoção manual.
 
 ## Pedido do proprietário
 
-Criar uma feature nova e comum a todos os usuários do APROVA: **Aula de PT-BR**, usando o material `BECHARA_37.md` como base, preservando a produção ativa com usuários reais.
+Criar uma feature nova e comum a todos os usuários do APROVA: **Gramática Essencial: O Guia Prático**, usando o material `BECHARA_37.md` como base, preservando a produção ativa com usuários reais.
 
 Em 22/10/2026 o proprietário definiu explicitamente que **este novo ambiente deve seguir o padrão de frontend do Canvas LMS**.
 
@@ -37,7 +37,7 @@ Seguir no ambiente PT-BR:
 - sidebar contextual à direita;
 - módulos expansíveis e ordenados;
 - aula aberta como página própria do curso;
-- Início, Módulos, Progresso e Material-base como destinos funcionais;
+- Início, Módulos e Progresso como destinos funcionais;
 - densidade visual maior e menos cartões decorativos;
 - fluxo linear claro de estudo.
 
@@ -105,7 +105,7 @@ Foi ampliado com `fontScale?: number`, padrão `1`. O comportamento existente pe
 
 Novo item global:
 
-`Aula PT-BR` → `/aula-ptbr`
+`Gramática Essencial` → `/aula-ptbr`
 
 O AppShell funciona como a camada global do APROVA; a nova navegação interna da Aula PT-BR funciona como a Navegação do Curso no Canvas.
 

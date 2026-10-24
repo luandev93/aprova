@@ -15,7 +15,7 @@ const adminEmail = "luandev93@gmail.com";
 const nav = [
   { href: "/perfil", label: "Meu Perfil", icon: UserIcon },
   { href: "/", label: "Página Inicial", icon: ChartIcon },
-  { href: "/aula-ptbr", label: "Aula PT-BR", icon: BookIcon },
+  { href: "/aula-ptbr", label: "Gramática Essencial", icon: BookIcon },
   { href: "/courses", label: "Cursos", icon: BookIcon },
   { href: "/materias", label: "Matérias", icon: ListIcon },
   { href: "/simulados", label: "Simulados", icon: TargetIcon },

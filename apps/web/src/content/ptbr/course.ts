@@ -25,16 +25,14 @@ export type PtBrCourse = {
   id: string;
   title: string;
   description: string;
-  sourceLabel: string;
   modules: PtBrModule[];
 };
 
 export const ptBrCourse: PtBrCourse = {
   id: "aula-ptbr",
-  title: "Aula de Português — PT-BR",
+  title: "Gramática Essencial: O Guia Prático",
   description:
-    "Trilha geral de Língua Portuguesa do APROVA, organizada para estudo progressivo, revisão rápida e aplicação em provas.",
-  sourceLabel: "Conteúdo-base: material BECHARA_37.md enviado pelo proprietário da plataforma.",
+    "Curso de português do APROVA, organizado para estudo progressivo, revisão rápida e aplicação em provas.",
   modules: [
     {
       id: "fundamentos",
