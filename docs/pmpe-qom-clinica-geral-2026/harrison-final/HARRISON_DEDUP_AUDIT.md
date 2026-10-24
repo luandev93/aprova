@@ -15,17 +15,17 @@ Estado: FULL_TEXT_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPORT
 
 ## Varredura lexical integral
 
-O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 21 grupos de tópicos repetidos (42 questões; 21 pares possíveis) e 1.597 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
+O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 20 grupos de tópicos repetidos (40 questões; 20 pares possíveis) e 1.592 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
 
-Execução verde em https://github.com/luandev93/aprova/actions/runs/40128408157. O artefato harrison-semantic-audit fornece o JSON de auditoria reprodutível.
+Execução verde em https://github.com/luandev93/aprova/actions/runs/40130133395. O artefato harrison-semantic-audit fornece o JSON de auditoria reprodutível.
 
 ## Adjudicação editorial inicial
 
-Um par permanece como quase-duplicata provável após inspeção textual direta: III-24/III-150 (tratamento de abscesso pulmonar por aspiração com cenário e resposta antimicrobiana muito próximos). Deve permanecer bloqueado para importação conjunta até decisão editorial registrada. I-134/VII-28 foi rebaixado a revisão média após restaurar no I-134 o contexto de colite ulcerativa, TVP recente e varfarina, além de um distrator de necrose cutânea associada à varfarina; a diferença de objetivo agora é mais explícita. Nenhum item foi excluído, fundido ou aprovado automaticamente.
+III-24/III-150 foi reavaliado após a reescrita: III-24 agora testa a inadequação de metronidazol isolado; III-150 recupera o cenário clínico original e a decisão terapêutica empírica. O score caiu de 0,346 para 0,174 e os objetivos são distintos; o par não permanece como quase-duplicata provável nem exige bloqueio de importação conjunta. I-134/VII-28 permanece em revisão média após restaurar no I-134 o contexto de colite ulcerativa, TVP recente e varfarina, além de um distrator relevante ao diferencial. VI-24/IX-83 não aparece mais na fila como par candidato depois da restauração dos objetivos originais de cada ID. Nenhum item foi excluído, fundido ou aprovado automaticamente.
 
-Outros candidatos precisam de avaliação de sobreposição: VIII-40/VIII-45 (princípios de terapia sistêmica em artrite psoriásica), III-8/III-136 (vinheta quase igual, mas pergunta antibiótico versus agente etiológico), IV-148/IX-28 (associações hereditárias de feocromocitoma), I-85/I-86 (sequência da investigação auditiva) e VI-24/IX-83 (proteção renal na doença renal diabética). Esses casos não são classificados automaticamente como duplicatas.
+Outros candidatos precisam de avaliação de sobreposição: VIII-40/VIII-45 (princípios de terapia sistêmica em artrite psoriásica), III-8/III-136 (vinheta semelhante, mas tratamento versus agente etiológico), IV-148/IX-28 (síndromes hereditárias de feocromocitoma) e I-85/I-86 (etapas da investigação auditiva). Esses casos não são classificados automaticamente como duplicatas.
 
-A auditoria piloto de fidelidade de source_id (33 IDs comparados diretamente com o PDF; 24 itens realinhados) revelou que candidatos anteriores foram parcialmente criados por desvio de objetivo de aprendizagem. Os pares I-31/V-95, I-89/III-107, X-29/I-73 e I-35/I-38 não devem continuar na lista de alta prioridade após as correções: os objetivos atuais são diferentes. Relatório: HARRISON_SOURCE_ID_FIDELITY_AUDIT.md.
+A auditoria piloto de fidelidade de source_id (38 IDs comparados diretamente com o PDF; 29 itens realinhados) revelou que candidatos anteriores foram parcialmente criados por desvio de objetivo de aprendizagem. Os pares I-31/V-95, I-89/III-107, X-29/I-73 e I-35/I-38 não devem continuar na lista de alta prioridade após as correções: os objetivos atuais são diferentes. Relatório: HARRISON_SOURCE_ID_FIDELITY_AUDIT.md.
 
 ## Importação e produção
 
