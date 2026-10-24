@@ -6,7 +6,7 @@ Estado: FULL_CORPUS_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPO
 
 ## 1. Resultado da execução oficial do CI
 
-O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40131202794 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
+O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40131913017 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
 
 | Métrica | Resultado |
 |---|---:|
@@ -18,9 +18,9 @@ O script versionado scripts/harrison_semantic_audit.py foi executado pelo workfl
 | Grupos de tópicos normalizados repetidos | 20 |
 | Questões dentro dos grupos de tópico repetido | 40 |
 | Pares possíveis dentro desses grupos | 20 |
-| Pares gerados pela triagem lexical | 1.587 |
+| Pares gerados pela triagem lexical | 1.589 |
 
-Esses 1.587 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.587 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
+Esses 1.589 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.589 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
 
 ## 2. Adjudicação editorial inicial dos candidatos mais relevantes
 
@@ -45,7 +45,7 @@ Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação
 
 ## 3. Pares examinados que devem permanecer distintos após a correção de fidelidade
 
-A auditoria piloto de fidelidade ao PDF original (41 IDs verificados; 32 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
+A auditoria piloto de fidelidade ao PDF original (43 IDs verificados; 34 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
 
 | Par | Objetivos agora cobertos | Estado editorial |
 |---|---|---|
@@ -99,10 +99,10 @@ Portanto, score alto não basta. A revisão precisa confirmar se o mesmo racioc�
 
 ## 6. Bloqueios e próximos passos
 
-1. Continuar a adjudicação dos candidatos de prioridade média: I-134/VII-28, III-8/III-136 e IV-148/IX-28. VIII-40/VIII-45 e I-85/I-86 eram falsos positivos decorrentes de desvio de source_id e foram restaurados; VI-24/IX-83 saiu da fila após recuperar os objetivos originais. III-24/III-150 foi diferenciado, e I-105/IV-11 foi ajustado para cobrar respostas complementares às manobras de pré-carga.
+1. Continuar a adjudicação dos candidatos de prioridade média: I-134/VII-28, III-8/III-136 e IV-148/IX-28. VIII-40/VIII-45 e I-85/I-86 eram falsos positivos decorrentes de desvio de source_id e foram restaurados; VI-24/IX-83 saiu da fila após recuperar os objetivos originais. A revisão adicional corrigiu VIII-77 (prevalência sintomática de OA do joelho em maiores de 60 anos: 12%) e IX-92 (risco cardiovascular adicional da síndrome metabólica em pessoas com diabetes). III-24/III-150 foi diferenciado, e I-105/IV-11 foi ajustado para cobrar respostas complementares às manobras de pré-carga.
 2. Expandir a auditoria de fidelidade dos source_id além do piloto atual de 38 itens. O piloto encontrou desvios e não prova fidelidade integral de todos os 1.281 itens.
 3. Obter uma exportação somente-leitura autorizada do banco publicado e executar a comparação com o conteúdo ativo. Os 344 itens de staging versionados anteriormente não substituem essa exportação.
 4. Não excluir, fundir, aprovar ou publicar automaticamente nenhum item com base em tópico, hash ou score.
 5. A importação continua bloqueada até adjudicação, fidelidade de fonte, comparação com a produção e QA médico-editorial em staging.
 
-Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.587 candidatos lexicais; 20 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 3 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
+Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.589 candidatos lexicais; 20 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 3 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
