@@ -282,36 +282,36 @@
     },
     {
       "source_id": "III-150",
-      "topic": "abscesso pulmonar por aspiração",
-      "statement": "Paciente com etilismo, higiene oral precária, halitose e cavidade pulmonar com nível hidroaéreo apresenta quadro compatível com abscesso por aspiração. Após avaliação de gravidade e coleta indicada, qual cobertura empírica é apropriada?",
+      "topic": "abscesso pulmonar por aspiração — escolha empírica inicial",
+      "statement": "Homem de 68 anos em situação de rua, com etilismo crônico, várias semanas de febre, sudorese noturna, tosse produtiva, perda ponderal, halitose e dentição precária. A imagem mostra uma cavidade com nível hidroaéreo no lobo inferior direito. A investigação de tuberculose está em andamento; um IGRA negativo, isoladamente, não exclui doença ativa. Para o provável abscesso por aspiração, qual esquema antimicrobiano empírico é preferível?",
       "options": [
         {
-          "body": "Ampicilina-sulbactam, cobrindo flora oral e anaeróbios.",
+          "body": "Ampicilina-sulbactam intravenosa, com cobertura da flora oral mista e de anaeróbios.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "Aciclovir isolado.",
+          "body": "Metronidazol isolado, sem agente adicional contra estreptococos facultativos.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Azitromicina isolada para patógenos atípicos.",
+          "body": "Aztreonam isolado, sem cobertura específica da flora anaeróbia oral.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Fluconazol isolado.",
+          "body": "Micafungina isolada, dirigida a fungos.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Ausência de antimicrobiano, pois cavidades são sempre sequelas.",
+          "body": "Meropenem intravenoso como escolha obrigatória em todo abscesso, independentemente de gravidade ou fatores de risco.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Abscesso pulmonar por aspiração costuma ser polimicrobiano e requer cobertura para flora oral, incluindo anaeróbios. A possibilidade de tuberculose ou outras causas deve ser avaliada conforme epidemiologia e apresentação.",
+      "explanation": "A apresentação favorece abscesso pulmonar por aspiração, frequentemente polimicrobiano. Um beta-lactâmico associado a inibidor de beta-lactamase, como ampicilina-sulbactam, é opção empírica preferida; carbapenêmicos ficam para situações em que cobertura mais ampla se justifique. Metronidazol isolado é inadequado para a flora mista. O IGRA negativo não descarta tuberculose ativa: a investigação respiratória e eventuais precauções de isolamento devem seguir a suspeita clínica enquanto se trata o provável abscesso.",
       "status": "PREPARED_QA"
     },
     {
