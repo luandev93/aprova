@@ -6,7 +6,7 @@ Estado: FULL_CORPUS_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPO
 
 ## 1. Resultado da execução oficial do CI
 
-O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40134395710 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
+O script versionado scripts/harrison_semantic_audit.py foi executado pelo workflow de segurança do importador contra os lotes ativos do branch. A execução completa está registrada em https://github.com/luandev93/aprova/actions/runs/40134978910 e o JSON reprodutível está no artefato harrison-semantic-audit do workflow.
 
 | Métrica | Resultado |
 |---|---:|
