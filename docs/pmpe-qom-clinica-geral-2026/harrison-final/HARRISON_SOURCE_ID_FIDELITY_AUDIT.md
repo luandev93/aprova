@@ -19,6 +19,26 @@ O resultado revelou um problema mais crítico do que a semelhança textual: vár
 
 As correções iniciais foram commitadas em `4356c73da1e81793e71a58865232439dd7c340e2`; correções adicionais prosseguiram em commits posteriores da mesma branch, incluindo `e272a5582265edd7f59052f64dc6bc783e13fda1`, `d130c3b711e21a4937b8345fbfba0aaba22cd6df` e `5c8c94fd1bf0df861b984d86dcc34bb031c5316b`. A nova validação estrutural, o gerador integral de candidatos e o teste de importação em banco efêmero devem ser confirmados pelo CI do commit mais recente antes de fechar este checkpoint.
 
+### Cobertura integral dos identificadores de origem
+
+A extração do texto pesquisável do PDF original identificou **1.281 IDs únicos**, cobrindo sequencialmente todas as numerações de pergunta nas dez seções. O índice de lotes ativos tem exatamente os mesmos intervalos, sem lacunas ou IDs duplicados:
+
+| Seção | Intervalo no PDF e no índice | IDs cobertos |
+|---|---:|---:|
+| I | I-1 a I-156 | 156/156 |
+| II | II-1 a II-95 | 95/95 |
+| III | III-1 a III-286 | 286/286 |
+| IV | IV-1 a IV-171 | 171/171 |
+| V | V-1 a V-95 | 95/95 |
+| VI | VI-1 a VI-46 | 46/46 |
+| VII | VII-1 a VII-118 | 118/118 |
+| VIII | VIII-1 a VIII-95 | 95/95 |
+| IX | IX-1 a IX-123 | 123/123 |
+| X | X-1 a X-96 | 96/96 |
+| **Total** | **I-1–X-96, por seção** | **1.281/1.281** |
+
+**Limite importante:** a cobertura dos identificadores está completa, mas isso não comprova que cada enunciado adaptado mantém a competência clínica original. A comparação de conteúdo continua sendo piloto: **60/1.281 IDs revisados, 51 realinhados e nove mantidos**; a auditoria de fidelidade de conteúdo de todos os itens ainda está pendente.
+
 ## 2. Divergências corrigidas
 
 | ID | Objetivo original, em resumo | Desvio encontrado na versão anterior | Correção aplicada |
@@ -137,7 +157,7 @@ Não se deve excluir uma questão somente por ela parecer duplicada. A política
 
 ## 9. Próximos passos
 
-1. CI concluído com sucesso em [40134395710](https://github.com/luandev93/aprova/actions/runs/40134395710) após a restauração dos objetivos de IX-69 e X-94 e a reconciliação do índice. A varredura integral e os testes do importador em PostgreSQL efêmero passaram.
+1. CI concluído com sucesso em [40134978910](https://github.com/luandev93/aprova/actions/runs/40134978910) após restaurar V-78 e reconciliar seu índice; os 57 dry-runs, a auditoria integral e os testes de idempotência do importador em PostgreSQL efêmero passaram.
 2. Inspecionar os pares restantes de prioridade média, documentando quando a sobreposição é complementar e quando requer nova diferenciação. I-134/VII-28 segue em revisão média após a correção de contexto.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
