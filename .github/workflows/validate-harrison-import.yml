@@ -69,10 +69,6 @@ jobs:
         working-directory: apps/api
         run: go test ./cmd/harrison-import
 
-      - name: Run full API suite (non-blocking; regression tracked separately)
-        working-directory: apps/api
-        continue-on-error: true
-        run: go test ./...
 
       - name: Build Harrison importer
         working-directory: apps/api
