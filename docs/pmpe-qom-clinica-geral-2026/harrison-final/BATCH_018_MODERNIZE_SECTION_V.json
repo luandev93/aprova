@@ -1,38 +1,1032 @@
 {
-  "schema":"aprova.harrison-remediation.v1",
-  "batch":"018-MODERNIZE-V",
-  "status":"PREPARED_QA",
-  "counts":{"total":22,"modernize_closed":22,"discarded":0},
-  "questions":[
-    {"source_id":"V-13","topic":"asma — diagnóstico","statement":"Qual princípio é central para confirmar asma em adulto com sintomas episódicos?","options":[{"body":"Demonstrar limitação variável do fluxo expiratório por espirometria, broncodilatador, pico de fluxo ou teste apropriado.","is_correct":true,"position":1},{"body":"Diagnosticar apenas pela presença de sibilos.","is_correct":false,"position":2},{"body":"Exigir radiografia anormal.","is_correct":false,"position":3},{"body":"Usar eosinofilia isoladamente como confirmação.","is_correct":false,"position":4},{"body":"Considerar espirometria desnecessária em todo adulto.","is_correct":false,"position":5}],"explanation":"GINA enfatiza sintomas respiratórios variáveis associados a evidência objetiva de variabilidade do fluxo expiratório.","status":"PREPARED_QA"},
-    {"source_id":"V-15","topic":"asma — variabilidade","statement":"Paciente tem sintomas compatíveis com asma, mas espirometria normal fora das crises. Qual próximo passo pode ser útil?","options":[{"body":"Repetir teste durante sintomas ou avaliar variabilidade por pico de fluxo/teste de provocação conforme contexto.","is_correct":true,"position":1},{"body":"Excluir definitivamente asma.","is_correct":false,"position":2},{"body":"Solicitar broncoscopia obrigatória.","is_correct":false,"position":3},{"body":"Iniciar antibiótico crônico.","is_correct":false,"position":4},{"body":"Diagnosticar DPOC pela espirometria normal.","is_correct":false,"position":5}],"explanation":"Asma pode ter exame normal entre episódios; a demonstração de variabilidade pode exigir repetição ou testes adicionais.","status":"PREPARED_QA"},
-    {"source_id":"V-16","topic":"asma — epidemiologia e fatores de risco","statement":"Ao ensinar epidemiologia da asma, qual abordagem é mais adequada?","options":[{"body":"Usar dados datados e distinguir fatores associados de causalidade, considerando ambiente, atopia, exposições e contexto populacional.","is_correct":true,"position":1},{"body":"Tratar prevalências antigas como constantes universais.","is_correct":false,"position":2},{"body":"Atribuir asma a um único fator ambiental.","is_correct":false,"position":3},{"body":"Ignorar diferenças regionais.","is_correct":false,"position":4},{"body":"Usar sexo isoladamente como explicação causal.","is_correct":false,"position":5}],"explanation":"Epidemiologia respiratória muda por população e tempo; fatores de risco devem ser contextualizados.","status":"PREPARED_QA"},
-    {"source_id":"V-20","topic":"pneumonite por hipersensibilidade","statement":"Qual medida é fundamental no tratamento da pneumonite por hipersensibilidade?","options":[{"body":"Identificar e reduzir/remover a exposição ao antígeno; corticoide pode ser considerado conforme gravidade e fase.","is_correct":true,"position":1},{"body":"Corticoide obrigatório em todos os casos leves.","is_correct":false,"position":2},{"body":"Antibiótico de amplo espectro por tempo indeterminado.","is_correct":false,"position":3},{"body":"Manter exposição para desenvolver tolerância.","is_correct":false,"position":4},{"body":"Transplante pulmonar como primeira linha.","is_correct":false,"position":5}],"explanation":"Controle da exposição é pilar; terapia anti-inflamatória é individualizada.","status":"PREPARED_QA"},
-    {"source_id":"V-21","topic":"fibrose cística e ABPA","statement":"Em pessoa com fibrose cística e piora respiratória com suspeita de ABPA, qual abordagem é adequada?","options":[{"body":"Avaliar IgE, sensibilização a Aspergillus, imagem e função pulmonar, integrando o resultado ao uso de moduladores de CFTR e tratamento anti-inflamatório/antifúngico quando indicado.","is_correct":true,"position":1},{"body":"Diagnosticar apenas por cultura positiva de Aspergillus.","is_correct":false,"position":2},{"body":"Suspender modulador de CFTR automaticamente.","is_correct":false,"position":3},{"body":"Tratar toda colonização como ABPA.","is_correct":false,"position":4},{"body":"Não usar imagem na avaliação.","is_correct":false,"position":5}],"explanation":"ABPA exige integração clínica, imunológica e radiológica; manejo atual deve considerar terapias modernas da fibrose cística.","status":"PREPARED_QA"},
-    {"source_id":"V-30","topic":"exacerbação pulmonar na fibrose cística","statement":"Como deve ser escolhido o antibiótico na exacerbação pulmonar da fibrose cística?","options":[{"body":"Com base em gravidade, culturas e colonização prévia, susceptibilidade e histórico terapêutico.","is_correct":true,"position":1},{"body":"Usar sempre a mesma dupla de antibióticos para todos.","is_correct":false,"position":2},{"body":"Ignorar Pseudomonas previamente isolada.","is_correct":false,"position":3},{"body":"Tratar apenas com macrolídeo independentemente da cultura.","is_correct":false,"position":4},{"body":"Evitar cultura de escarro.","is_correct":false,"position":5}],"explanation":"O regime deve ser individualizado e guiado por microbiologia e gravidade clínica.","status":"PREPARED_QA"},
-    {"source_id":"V-38","topic":"fibrose pulmonar idiopática","statement":"Qual opção farmacológica pode retardar declínio funcional na fibrose pulmonar idiopática?","options":[{"body":"Nintedanibe ou pirfenidona em pacientes apropriados.","is_correct":true,"position":1},{"body":"Prednisona isolada crônica como padrão universal.","is_correct":false,"position":2},{"body":"Azatioprina associada a prednisona para todos.","is_correct":false,"position":3},{"body":"Antibiótico profilático contínuo.","is_correct":false,"position":4},{"body":"Broncodilatador como terapia modificadora da fibrose.","is_correct":false,"position":5}],"explanation":"Antifibróticos são pilares atuais, além de suporte, reabilitação e avaliação para transplante em casos elegíveis.","status":"PREPARED_QA"},
-    {"source_id":"V-42","topic":"empiema","statement":"Paciente com derrame pleural infectado loculado mantém drenagem inadequada após tubo torácico. Qual estratégia pode ser considerada?","options":[{"body":"tPA + DNase intrapleurais em caso selecionado, ou avaliação cirúrgica se drenagem continuar inadequada.","is_correct":true,"position":1},{"body":"Antibiótico oral isolado sempre é suficiente.","is_correct":false,"position":2},{"body":"Retirar o dreno imediatamente.","is_correct":false,"position":3},{"body":"Evitar imagem de controle.","is_correct":false,"position":4},{"body":"Corticosteroide intrapleural de rotina.","is_correct":false,"position":5}],"explanation":"Derrames complicados exigem drenagem adequada; fibrinolítico + DNase ou cirurgia podem ser necessários.","status":"PREPARED_QA"},
-    {"source_id":"V-43","topic":"pneumotórax hipertensivo","statement":"Em adulto com pneumotórax hipertensivo, qual princípio é correto?","options":[{"body":"Descompressão imediata sem esperar imagem, usando sítio/técnica apropriados ao protocolo e seguida de drenagem torácica.","is_correct":true,"position":1},{"body":"Aguardar TC antes de qualquer intervenção.","is_correct":false,"position":2},{"body":"Tratar apenas com oxigênio.","is_correct":false,"position":3},{"body":"Punção no 2º espaço é obrigatória em todos independentemente da anatomia.","is_correct":false,"position":4},{"body":"Não há indicação de dreno após descompressão.","is_correct":false,"position":5}],"explanation":"A prioridade é aliviar a pressão imediatamente; em muitos adultos o 4º/5º espaço intercostal na região axilar é preferido por protocolos atuais.","status":"PREPARED_QA"},
-    {"source_id":"V-45","topic":"derrame pleural e insuficiência cardíaca","statement":"Paciente com insuficiência cardíaca recebeu diurético e líquido pleural passa a preencher critérios de Light para exsudato. Qual avaliação adicional pode ajudar?","options":[{"body":"Gradiente soro-pleural de albumina/proteína para reconhecer pseudoexsudato após diurese.","is_correct":true,"position":1},{"body":"Classificar automaticamente como maligno.","is_correct":false,"position":2},{"body":"Ignorar o contexto de diurese.","is_correct":false,"position":3},{"body":"Usar apenas cor do líquido.","is_correct":false,"position":4},{"body":"Considerar Light inválido em qualquer paciente com IC.","is_correct":false,"position":5}],"explanation":"Diurese pode concentrar o líquido e gerar pseudoexsudato; gradientes adicionais ajudam na reclassificação.","status":"PREPARED_QA"},
-    {"source_id":"V-48","topic":"síndrome de hipoventilação da obesidade","statement":"Paciente com obesidade e OHS apresenta descompensação hipercápnica aguda. Qual suporte ventilatório costuma ser apropriado quando não há contraindicação?","options":[{"body":"Ventilação não invasiva, com monitorização de resposta e posterior definição de terapia crônica.","is_correct":true,"position":1},{"body":"CPAP domiciliar isolado é sempre suficiente na fase aguda.","is_correct":false,"position":2},{"body":"Oxigênio em alto fluxo isolado sem avaliar hipercapnia.","is_correct":false,"position":3},{"body":"Intubação obrigatória em todos.","is_correct":false,"position":4},{"body":"Nenhum suporte ventilatório é necessário.","is_correct":false,"position":5}],"explanation":"NIV é frequentemente útil na descompensação hipercápnica; CPAP tem papel crônico especialmente quando há OSA importante.","status":"PREPARED_QA"},
-    {"source_id":"V-49","topic":"ELA e ventilação não invasiva","statement":"Na ELA, qual combinação pode apoiar início de ventilação não invasiva?","options":[{"body":"Sintomas de hipoventilação com FVC/SNIP/MIP reduzidos, hipercapnia ou hipoventilação noturna.","is_correct":true,"position":1},{"body":"Apenas queda de saturação durante exercício intenso.","is_correct":false,"position":2},{"body":"Somente após intubação.","is_correct":false,"position":3},{"body":"Apenas quando FVC chega a zero.","is_correct":false,"position":4},{"body":"NIV é contraindicada em ELA.","is_correct":false,"position":5}],"explanation":"A decisão combina sintomas e medidas respiratórias, não um único limiar isolado.","status":"PREPARED_QA"},
-    {"source_id":"V-51","topic":"apneia obstrutiva do sono — diagnóstico","statement":"Em adulto não complicado com alta suspeita de apneia obstrutiva do sono, qual exame pode ser usado em cenário apropriado?","options":[{"body":"Teste domiciliar de apneia do sono validado.","is_correct":true,"position":1},{"body":"EEG isolado.","is_correct":false,"position":2},{"body":"Radiografia de tórax.","is_correct":false,"position":3},{"body":"Gasometria arterial como exame diagnóstico único.","is_correct":false,"position":4},{"body":"Ecocardiograma obrigatório antes do diagnóstico.","is_correct":false,"position":5}],"explanation":"HSAT pode ser adequado em adultos não complicados com alta probabilidade pré-teste; polissonografia continua indicada em vários cenários.","status":"PREPARED_QA"},
-    {"source_id":"V-53","topic":"apneia obstrutiva do sono — tratamento","statement":"Paciente com OSA leve a moderada não tolera CPAP. Qual alternativa pode ser apropriada?","options":[{"body":"Aparelho oral de avanço mandibular em paciente selecionado.","is_correct":true,"position":1},{"body":"Oxigênio isolado como terapia padrão.","is_correct":false,"position":2},{"body":"Sedativo hipnótico de rotina.","is_correct":false,"position":3},{"body":"Antibiótico contínuo.","is_correct":false,"position":4},{"body":"Nenhum tratamento é possível.","is_correct":false,"position":5}],"explanation":"Aparelhos orais são opção válida, especialmente quando CPAP não é tolerado, além de medidas de peso e posição quando pertinentes.","status":"PREPARED_QA"},
-    {"source_id":"V-56","topic":"transplante pulmonar e CLAD","statement":"Como é chamado atualmente o espectro de disfunção crônica do enxerto pulmonar que inclui bronchiolitis obliterans syndrome?","options":[{"body":"Chronic lung allograft dysfunction (CLAD).","is_correct":true,"position":1},{"body":"ARDS crônica.","is_correct":false,"position":2},{"body":"COPD do enxerto.","is_correct":false,"position":3},{"body":"Rejeição hiperaguda tardia.","is_correct":false,"position":4},{"body":"Pneumonia organizante obrigatória.","is_correct":false,"position":5}],"explanation":"CLAD engloba diferentes fenótipos de disfunção crônica, incluindo BOS e padrões restritivos.","status":"PREPARED_QA"},
-    {"source_id":"V-61","topic":"ARDS — definição","statement":"Na avaliação de ARDS, qual variável permanece essencial para graduar hipoxemia?","options":[{"body":"Relação PaO2/FiO2, interpretada junto ao nível de suporte/PEEP e contexto clínico.","is_correct":true,"position":1},{"body":"PaCO2 isolada.","is_correct":false,"position":2},{"body":"Hemoglobina isolada.","is_correct":false,"position":3},{"body":"Radiografia normal.","is_correct":false,"position":4},{"body":"Pressão arterial sistólica isolada.","is_correct":false,"position":5}],"explanation":"A gravidade da hipoxemia é central, mas deve ser interpretada dentro de definições contemporâneas e do suporte respiratório utilizado.","status":"PREPARED_QA"},
-    {"source_id":"V-63","topic":"ventilação protetora","statement":"Qual estratégia ventilatória reduz lesão induzida pelo ventilador em ARDS?","options":[{"body":"Volume corrente baixo baseado em peso predito e limitação de pressão de platô.","is_correct":true,"position":1},{"body":"Volume corrente alto para normalizar PaCO2.","is_correct":false,"position":2},{"body":"Peso real para definir sempre o volume corrente.","is_correct":false,"position":3},{"body":"Hiperventilação agressiva para evitar qualquer hipercapnia.","is_correct":false,"position":4},{"body":"Modo ventilatório específico é mais importante que limitar estresse pulmonar.","is_correct":false,"position":5}],"explanation":"A proteção pulmonar usa aproximadamente 6 mL/kg de peso predito e limita pressão de platô, aceitando hipercapnia permissiva quando apropriado.","status":"PREPARED_QA"},
-    {"source_id":"V-64","topic":"ventilação protetora e hipercapnia permissiva","statement":"Em ventilação protetora, elevação moderada de PaCO2 pode ser aceita quando necessária para evitar volumes/pressões excessivos. Como se chama essa estratégia?","options":[{"body":"Hipercapnia permissiva.","is_correct":true,"position":1},{"body":"Hiperventilação profilática.","is_correct":false,"position":2},{"body":"Ventilação apneica.","is_correct":false,"position":3},{"body":"Auto-PEEP terapêutica.","is_correct":false,"position":4},{"body":"Desmame imediato.","is_correct":false,"position":5}],"explanation":"A prioridade é reduzir volutrauma/barotrauma, desde que não haja contraindicação importante à hipercapnia.","status":"PREPARED_QA"},
-    {"source_id":"V-71","topic":"ventilação mecânica","statement":"Qual fator é mais importante que escolher um modo ventilatório específico para proteger o pulmão em ARDS?","options":[{"body":"Garantir volume corrente e pressões protetoras, sincronia adequada e oxigenação apropriada.","is_correct":true,"position":1},{"body":"Usar obrigatoriamente volume controlado em todos.","is_correct":false,"position":2},{"body":"Usar obrigatoriamente pressão controlada em todos.","is_correct":false,"position":3},{"body":"Eliminar PEEP.","is_correct":false,"position":4},{"body":"Normalizar PaCO2 a qualquer custo.","is_correct":false,"position":5}],"explanation":"O benefício depende da estratégia protetora aplicada, não de um único modo ventilatório.","status":"PREPARED_QA"},
-    {"source_id":"V-75","topic":"sepse — epidemiologia","statement":"Qual é a forma correta de usar dados epidemiológicos de sepse em material de prova?","options":[{"body":"Informar ano e população, evitando transformar incidência ou mortalidade histórica em constantes universais.","is_correct":true,"position":1},{"body":"Memorizar percentuais de 2021 como atuais indefinidamente.","is_correct":false,"position":2},{"body":"Desconsiderar diferenças de acesso e definição diagnóstica.","is_correct":false,"position":3},{"body":"Usar apenas mortalidade hospitalar de um único país.","is_correct":false,"position":4},{"body":"Assumir que terapias abandonadas continuam padrão.","is_correct":false,"position":5}],"explanation":"Definições, reconhecimento e cuidado mudam ao longo do tempo, alterando estimativas epidemiológicas.","status":"PREPARED_QA"},
-    {"source_id":"V-76","topic":"sepse — tratamento contemporâneo","statement":"Qual princípio atual é central no manejo inicial da sepse com hipoperfusão?","options":[{"body":"Reconhecimento precoce, antibiótico adequado, ressuscitação individualizada e controle de foco, com vasopressor quando necessário.","is_correct":true,"position":1},{"body":"Drotrecogina alfa ativada para todos.","is_correct":false,"position":2},{"body":"Corticosteroide em alta dose como rotina universal.","is_correct":false,"position":3},{"body":"Aguardar cultura positiva antes de antibiótico em choque.","is_correct":false,"position":4},{"body":"Evitar avaliar perfusão.","is_correct":false,"position":5}],"explanation":"Terapias abandonadas não devem permanecer como padrão; tratamento moderno prioriza tempo, foco e suporte hemodinâmico.","status":"PREPARED_QA"},
-    {"source_id":"V-82","topic":"morte encefálica","statement":"Antes de determinar morte por critérios neurológicos, qual requisito é obrigatório?","options":[{"body":"Excluir confundidores e garantir causa conhecida, temperatura/pressão adequadas e ausência de sedação/paralisia capazes de invalidar o exame.","is_correct":true,"position":1},{"body":"Realizar apneia sem verificar pré-requisitos.","is_correct":false,"position":2},{"body":"Diagnosticar apenas por EEG em todos.","is_correct":false,"position":3},{"body":"Ignorar intoxicação por sedativos.","is_correct":false,"position":4},{"body":"Considerar reflexos de tronco opcionais.","is_correct":false,"position":5}],"explanation":"O guideline unificado 2023 reforça pré-requisitos, exame neurológico completo e teste de apneia quando seguro.","status":"PREPARED_QA"},
-    {"source_id":"V-85","topic":"hipertensão intracraniana","statement":"Em elevação aguda da pressão intracraniana, qual medida pode ser usada como resgate temporário enquanto se trata a causa?","options":[{"body":"Hiperventilação breve em situação de herniação iminente, sem uso prolongado de rotina.","is_correct":true,"position":1},{"body":"Hiperventilação prolongada por dias em todos.","is_correct":false,"position":2},{"body":"Suspender osmoterapia em qualquer caso.","is_correct":false,"position":3},{"body":"Evitar drenagem de LCR mesmo quando indicada.","is_correct":false,"position":4},{"body":"Aumentar PaCO2 deliberadamente em herniação iminente.","is_correct":false,"position":5}],"explanation":"Hiperventilação reduz ICP rapidamente, mas pode comprometer fluxo cerebral se prolongada.","status":"PREPARED_QA"},
-    {"source_id":"V-86","topic":"neurocritical care — ICP/CPP","statement":"Qual abordagem é adequada para hipertensão intracraniana persistente?","options":[{"body":"Tratar causa, otimizar oxigenação/perfusão, considerar salina hipertônica/manitol e drenagem de LCR quando apropriada.","is_correct":true,"position":1},{"body":"Usar hiperventilação intensa de rotina como tratamento definitivo.","is_correct":false,"position":2},{"body":"Ignorar pressão arterial média.","is_correct":false,"position":3},{"body":"Administrar grandes volumes hipotônicos.","is_correct":false,"position":4},{"body":"Evitar qualquer monitorização neurológica.","is_correct":false,"position":5}],"explanation":"Manejo de ICP é multimodal e busca preservar perfusão cerebral enquanto reduz pressão e trata a etiologia.","status":"PREPARED_QA"},
-    {"source_id":"V-89","topic":"encefalopatia de Wernicke","statement":"Paciente com desnutrição e hipoglicemia tem suspeita de Wernicke. Qual conduta é correta?","options":[{"body":"Administrar tiamina parenteral prontamente e corrigir hipoglicemia sem atraso indevido.","is_correct":true,"position":1},{"body":"Aguardar horas pela tiamina antes de tratar hipoglicemia grave.","is_correct":false,"position":2},{"body":"Usar apenas glicose e omitir tiamina.","is_correct":false,"position":3},{"body":"Tiamina oral em baixa dose é suficiente em emergência.","is_correct":false,"position":4},{"body":"Wernicke não ocorre em desnutrição sem álcool.","is_correct":false,"position":5}],"explanation":"Tiamina deve ser dada rapidamente, mas hipoglicemia não deve permanecer sem correção por medo de atrasar a tiamina.","status":"PREPARED_QA"},
-    {"source_id":"V-90","topic":"PRES","statement":"Qual combinação é classicamente associada à síndrome de encefalopatia posterior reversível?","options":[{"body":"Hipertensão aguda, disfunção endotelial e exposição a calcineurínicos como tacrolimo podem contribuir.","is_correct":true,"position":1},{"body":"Apenas hipotensão crônica.","is_correct":false,"position":2},{"body":"Somente hipoglicemia.","is_correct":false,"position":3},{"body":"Nunca ocorre após transplante.","is_correct":false,"position":4},{"body":"Não se associa a alterações visuais ou convulsões.","is_correct":false,"position":5}],"explanation":"PRES é síndrome clinicorradiológica multifatorial; o item modernizado evita forçar um único mecanismo causal.","status":"PREPARED_QA"},
-    {"source_id":"V-91","topic":"fraqueza adquirida na UTI","statement":"Paciente crítico apresenta fraqueza difusa após longa permanência na UTI. Qual entidade deve ser considerada?","options":[{"body":"Critical illness polyneuropathy/myopathy, avaliadas clinicamente e, quando necessário, por estudos eletrofisiológicos.","is_correct":true,"position":1},{"body":"Thick-filament myopathy obrigatória em todos.","is_correct":false,"position":2},{"body":"AVC hemisférico como única causa possível.","is_correct":false,"position":3},{"body":"Esclerose lateral amiotrófica de início agudo obrigatória.","is_correct":false,"position":4},{"body":"Fraqueza da UTI não tem relação com imobilidade ou sepse.","is_correct":false,"position":5}],"explanation":"Fraqueza adquirida na UTI inclui polineuropatia e miopatia do doente crítico, frequentemente coexistentes.","status":"PREPARED_QA"},
-    {"source_id":"V-92","topic":"HSA e isquemia cerebral tardia","statement":"Após HSA aneurismática, qual fármaco é usado rotineiramente para reduzir risco de desfechos relacionados à isquemia cerebral tardia?","options":[{"body":"Nimodipina.","is_correct":true,"position":1},{"body":"Nifedipina sublingual.","is_correct":false,"position":2},{"body":"Morfina em infusão contínua.","is_correct":false,"position":3},{"body":"Warfarina.","is_correct":false,"position":4},{"body":"Digoxina.","is_correct":false,"position":5}],"explanation":"A nomenclatura moderna enfatiza delayed cerebral ischemia; nimodipina continua padrão após HSA aneurismática.","status":"PREPARED_QA"},
-    {"source_id":"V-93","topic":"HSA e DCI refratária","statement":"Paciente com HSA desenvolve déficit neurológico compatível com isquemia cerebral tardia apesar de nimodipina e correção de fatores sistêmicos. Qual estratégia pode ser considerada?","options":[{"body":"Indução cuidadosa de hipertensão em paciente selecionado e/ou terapia endovascular de resgate conforme causa e expertise.","is_correct":true,"position":1},{"body":"Hipotensão deliberada.","is_correct":false,"position":2},{"body":"Suspender nimodipina rotineiramente.","is_correct":false,"position":3},{"body":"Anticoagulação plena automática.","is_correct":false,"position":4},{"body":"Nenhuma intervenção é possível.","is_correct":false,"position":5}],"explanation":"DCI exige excluir outras causas e pode demandar escalonamento hemodinâmico/endovascular em casos refratários.","status":"PREPARED_QA"},
-    {"source_id":"V-95","topic":"cefaleia thunderclap e HSA","statement":"Paciente neurologicamente íntegro chega 4 horas após cefaleia thunderclap. Qual exame inicial é recomendado?","options":[{"body":"TC de crânio sem contraste; quando feita muito precocemente com técnica/leitura adequadas, pode ter alta sensibilidade para HSA, com investigação adicional conforme risco e timing.","is_correct":true,"position":1},{"body":"EEG como primeira escolha.","is_correct":false,"position":2},{"body":"Punção lombar antes de imagem em todos.","is_correct":false,"position":3},{"body":"Alta imediata se exame neurológico normal.","is_correct":false,"position":4},{"body":"Radiografia de crânio.","is_correct":false,"position":5}],"explanation":"O algoritmo depende da janela temporal, qualidade da TC e suspeita residual; LP/CTA podem ser necessários fora de cenários de exclusão segura.","status":"PREPARED_QA"}
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "018-MODERNIZE-V",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 30,
+    "modernize_closed": 30,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "V-13",
+      "topic": "asma — diagnóstico",
+      "statement": "Qual princípio é central para confirmar asma em adulto com sintomas episódicos?",
+      "options": [
+        {
+          "body": "Demonstrar limitação variável do fluxo expiratório por espirometria, broncodilatador, pico de fluxo ou teste apropriado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diagnosticar apenas pela presença de sibilos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Exigir radiografia anormal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar eosinofilia isoladamente como confirmação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Considerar espirometria desnecessária em todo adulto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "GINA enfatiza sintomas respiratórios variáveis associados a evidência objetiva de variabilidade do fluxo expiratório.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-15",
+      "topic": "asma — variabilidade",
+      "statement": "Paciente tem sintomas compatíveis com asma, mas espirometria normal fora das crises. Qual próximo passo pode ser útil?",
+      "options": [
+        {
+          "body": "Repetir teste durante sintomas ou avaliar variabilidade por pico de fluxo/teste de provocação conforme contexto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Excluir definitivamente asma.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Solicitar broncoscopia obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Iniciar antibiótico crônico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diagnosticar DPOC pela espirometria normal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Asma pode ter exame normal entre episódios; a demonstração de variabilidade pode exigir repetição ou testes adicionais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-16",
+      "topic": "asma — epidemiologia e fatores de risco",
+      "statement": "Ao ensinar epidemiologia da asma, qual abordagem é mais adequada?",
+      "options": [
+        {
+          "body": "Usar dados datados e distinguir fatores associados de causalidade, considerando ambiente, atopia, exposições e contexto populacional.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tratar prevalências antigas como constantes universais.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Atribuir asma a um único fator ambiental.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ignorar diferenças regionais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar sexo isoladamente como explicação causal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Epidemiologia respiratória muda por população e tempo; fatores de risco devem ser contextualizados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-20",
+      "topic": "pneumonite por hipersensibilidade",
+      "statement": "Qual medida é fundamental no tratamento da pneumonite por hipersensibilidade?",
+      "options": [
+        {
+          "body": "Identificar e reduzir/remover a exposição ao antígeno; corticoide pode ser considerado conforme gravidade e fase.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Corticoide obrigatório em todos os casos leves.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibiótico de amplo espectro por tempo indeterminado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Manter exposição para desenvolver tolerância.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Transplante pulmonar como primeira linha.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Controle da exposição é pilar; terapia anti-inflamatória é individualizada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-21",
+      "topic": "fibrose cística e ABPA",
+      "statement": "Em pessoa com fibrose cística e piora respiratória com suspeita de ABPA, qual abordagem é adequada?",
+      "options": [
+        {
+          "body": "Avaliar IgE, sensibilização a Aspergillus, imagem e função pulmonar, integrando o resultado ao uso de moduladores de CFTR e tratamento anti-inflamatório/antifúngico quando indicado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diagnosticar apenas por cultura positiva de Aspergillus.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Suspender modulador de CFTR automaticamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar toda colonização como ABPA.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não usar imagem na avaliação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ABPA exige integração clínica, imunológica e radiológica; manejo atual deve considerar terapias modernas da fibrose cística.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-30",
+      "topic": "exacerbação pulmonar na fibrose cística",
+      "statement": "Como deve ser escolhido o antibiótico na exacerbação pulmonar da fibrose cística?",
+      "options": [
+        {
+          "body": "Com base em gravidade, culturas e colonização prévia, susceptibilidade e histórico terapêutico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar sempre a mesma dupla de antibióticos para todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ignorar Pseudomonas previamente isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar apenas com macrolídeo independentemente da cultura.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Evitar cultura de escarro.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O regime deve ser individualizado e guiado por microbiologia e gravidade clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-38",
+      "topic": "fibrose pulmonar idiopática",
+      "statement": "Qual opção farmacológica pode retardar declínio funcional na fibrose pulmonar idiopática?",
+      "options": [
+        {
+          "body": "Nintedanibe ou pirfenidona em pacientes apropriados.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Prednisona isolada crônica como padrão universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Azatioprina associada a prednisona para todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico profilático contínuo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Broncodilatador como terapia modificadora da fibrose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antifibróticos são pilares atuais, além de suporte, reabilitação e avaliação para transplante em casos elegíveis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-42",
+      "topic": "empiema",
+      "statement": "Paciente com derrame pleural infectado loculado mantém drenagem inadequada após tubo torácico. Qual estratégia pode ser considerada?",
+      "options": [
+        {
+          "body": "tPA + DNase intrapleurais em caso selecionado, ou avaliação cirúrgica se drenagem continuar inadequada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico oral isolado sempre é suficiente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Retirar o dreno imediatamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Evitar imagem de controle.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Corticosteroide intrapleural de rotina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Derrames complicados exigem drenagem adequada; fibrinolítico + DNase ou cirurgia podem ser necessários.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-43",
+      "topic": "pneumotórax hipertensivo",
+      "statement": "Em adulto com pneumotórax hipertensivo, qual princípio é correto?",
+      "options": [
+        {
+          "body": "Descompressão imediata sem esperar imagem, usando sítio/técnica apropriados ao protocolo e seguida de drenagem torácica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar TC antes de qualquer intervenção.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tratar apenas com oxigênio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Punção no 2º espaço é obrigatória em todos independentemente da anatomia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não há indicação de dreno após descompressão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A prioridade é aliviar a pressão imediatamente; em muitos adultos o 4º/5º espaço intercostal na região axilar é preferido por protocolos atuais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-45",
+      "topic": "derrame pleural e insuficiência cardíaca",
+      "statement": "Paciente com insuficiência cardíaca recebeu diurético e líquido pleural passa a preencher critérios de Light para exsudato. Qual avaliação adicional pode ajudar?",
+      "options": [
+        {
+          "body": "Gradiente soro-pleural de albumina/proteína para reconhecer pseudoexsudato após diurese.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Classificar automaticamente como maligno.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ignorar o contexto de diurese.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar apenas cor do líquido.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Considerar Light inválido em qualquer paciente com IC.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diurese pode concentrar o líquido e gerar pseudoexsudato; gradientes adicionais ajudam na reclassificação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-48",
+      "topic": "síndrome de hipoventilação da obesidade",
+      "statement": "Paciente com obesidade e OHS apresenta descompensação hipercápnica aguda. Qual suporte ventilatório costuma ser apropriado quando não há contraindicação?",
+      "options": [
+        {
+          "body": "Ventilação não invasiva, com monitorização de resposta e posterior definição de terapia crônica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "CPAP domiciliar isolado é sempre suficiente na fase aguda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Oxigênio em alto fluxo isolado sem avaliar hipercapnia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Intubação obrigatória em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum suporte ventilatório é necessário.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "NIV é frequentemente útil na descompensação hipercápnica; CPAP tem papel crônico especialmente quando há OSA importante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-49",
+      "topic": "ELA e ventilação não invasiva",
+      "statement": "Na ELA, qual combinação pode apoiar início de ventilação não invasiva?",
+      "options": [
+        {
+          "body": "Sintomas de hipoventilação com FVC/SNIP/MIP reduzidos, hipercapnia ou hipoventilação noturna.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas queda de saturação durante exercício intenso.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente após intubação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apenas quando FVC chega a zero.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "NIV é contraindicada em ELA.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A decisão combina sintomas e medidas respiratórias, não um único limiar isolado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-51",
+      "topic": "apneia obstrutiva do sono — diagnóstico",
+      "statement": "Em adulto não complicado com alta suspeita de apneia obstrutiva do sono, qual exame pode ser usado em cenário apropriado?",
+      "options": [
+        {
+          "body": "Teste domiciliar de apneia do sono validado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "EEG isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia de tórax.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Gasometria arterial como exame diagnóstico único.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ecocardiograma obrigatório antes do diagnóstico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HSAT pode ser adequado em adultos não complicados com alta probabilidade pré-teste; polissonografia continua indicada em vários cenários.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-53",
+      "topic": "apneia obstrutiva do sono — tratamento",
+      "statement": "Paciente com OSA leve a moderada não tolera CPAP. Qual alternativa pode ser apropriada?",
+      "options": [
+        {
+          "body": "Aparelho oral de avanço mandibular em paciente selecionado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Oxigênio isolado como terapia padrão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sedativo hipnótico de rotina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico contínuo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tratamento é possível.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aparelhos orais são opção válida, especialmente quando CPAP não é tolerado, além de medidas de peso e posição quando pertinentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-56",
+      "topic": "transplante pulmonar e CLAD",
+      "statement": "Como é chamado atualmente o espectro de disfunção crônica do enxerto pulmonar que inclui bronchiolitis obliterans syndrome?",
+      "options": [
+        {
+          "body": "Chronic lung allograft dysfunction (CLAD).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "ARDS crônica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "COPD do enxerto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Rejeição hiperaguda tardia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumonia organizante obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "CLAD engloba diferentes fenótipos de disfunção crônica, incluindo BOS e padrões restritivos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-61",
+      "topic": "ARDS — definição",
+      "statement": "Na avaliação de ARDS, qual variável permanece essencial para graduar hipoxemia?",
+      "options": [
+        {
+          "body": "Relação PaO2/FiO2, interpretada junto ao nível de suporte/PEEP e contexto clínico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "PaCO2 isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hemoglobina isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Radiografia normal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão arterial sistólica isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A gravidade da hipoxemia é central, mas deve ser interpretada dentro de definições contemporâneas e do suporte respiratório utilizado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-63",
+      "topic": "ventilação protetora",
+      "statement": "Qual estratégia ventilatória reduz lesão induzida pelo ventilador em ARDS?",
+      "options": [
+        {
+          "body": "Volume corrente baixo baseado em peso predito e limitação de pressão de platô.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Volume corrente alto para normalizar PaCO2.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Peso real para definir sempre o volume corrente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hiperventilação agressiva para evitar qualquer hipercapnia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Modo ventilatório específico é mais importante que limitar estresse pulmonar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A proteção pulmonar usa aproximadamente 6 mL/kg de peso predito e limita pressão de platô, aceitando hipercapnia permissiva quando apropriado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-64",
+      "topic": "ventilação protetora e hipercapnia permissiva",
+      "statement": "Em ventilação protetora, elevação moderada de PaCO2 pode ser aceita quando necessária para evitar volumes/pressões excessivos. Como se chama essa estratégia?",
+      "options": [
+        {
+          "body": "Hipercapnia permissiva.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hiperventilação profilática.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ventilação apneica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Auto-PEEP terapêutica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Desmame imediato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A prioridade é reduzir volutrauma/barotrauma, desde que não haja contraindicação importante à hipercapnia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-71",
+      "topic": "ventilação mecânica",
+      "statement": "Qual fator é mais importante que escolher um modo ventilatório específico para proteger o pulmão em ARDS?",
+      "options": [
+        {
+          "body": "Garantir volume corrente e pressões protetoras, sincronia adequada e oxigenação apropriada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar obrigatoriamente volume controlado em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar obrigatoriamente pressão controlada em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Eliminar PEEP.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Normalizar PaCO2 a qualquer custo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O benefício depende da estratégia protetora aplicada, não de um único modo ventilatório.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-75",
+      "topic": "sepse — epidemiologia",
+      "statement": "Qual é a forma correta de usar dados epidemiológicos de sepse em material de prova?",
+      "options": [
+        {
+          "body": "Informar ano e população, evitando transformar incidência ou mortalidade histórica em constantes universais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Memorizar percentuais de 2021 como atuais indefinidamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Desconsiderar diferenças de acesso e definição diagnóstica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar apenas mortalidade hospitalar de um único país.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Assumir que terapias abandonadas continuam padrão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Definições, reconhecimento e cuidado mudam ao longo do tempo, alterando estimativas epidemiológicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-76",
+      "topic": "sepse — tratamento contemporâneo",
+      "statement": "Qual princípio atual é central no manejo inicial da sepse com hipoperfusão?",
+      "options": [
+        {
+          "body": "Reconhecimento precoce, antibiótico adequado, ressuscitação individualizada e controle de foco, com vasopressor quando necessário.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Drotrecogina alfa ativada para todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Corticosteroide em alta dose como rotina universal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aguardar cultura positiva antes de antibiótico em choque.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Evitar avaliar perfusão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Terapias abandonadas não devem permanecer como padrão; tratamento moderno prioriza tempo, foco e suporte hemodinâmico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-82",
+      "topic": "morte encefálica",
+      "statement": "Antes de determinar morte por critérios neurológicos, qual requisito é obrigatório?",
+      "options": [
+        {
+          "body": "Excluir confundidores e garantir causa conhecida, temperatura/pressão adequadas e ausência de sedação/paralisia capazes de invalidar o exame.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Realizar apneia sem verificar pré-requisitos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diagnosticar apenas por EEG em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ignorar intoxicação por sedativos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Considerar reflexos de tronco opcionais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O guideline unificado 2023 reforça pré-requisitos, exame neurológico completo e teste de apneia quando seguro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-85",
+      "topic": "hipertensão intracraniana",
+      "statement": "Em elevação aguda da pressão intracraniana, qual medida pode ser usada como resgate temporário enquanto se trata a causa?",
+      "options": [
+        {
+          "body": "Hiperventilação breve em situação de herniação iminente, sem uso prolongado de rotina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hiperventilação prolongada por dias em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Suspender osmoterapia em qualquer caso.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Evitar drenagem de LCR mesmo quando indicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumentar PaCO2 deliberadamente em herniação iminente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hiperventilação reduz ICP rapidamente, mas pode comprometer fluxo cerebral se prolongada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-86",
+      "topic": "neurocritical care — ICP/CPP",
+      "statement": "Qual abordagem é adequada para hipertensão intracraniana persistente?",
+      "options": [
+        {
+          "body": "Tratar causa, otimizar oxigenação/perfusão, considerar salina hipertônica/manitol e drenagem de LCR quando apropriada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar hiperventilação intensa de rotina como tratamento definitivo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ignorar pressão arterial média.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Administrar grandes volumes hipotônicos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Evitar qualquer monitorização neurológica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Manejo de ICP é multimodal e busca preservar perfusão cerebral enquanto reduz pressão e trata a etiologia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-89",
+      "topic": "encefalopatia de Wernicke",
+      "statement": "Paciente com desnutrição e hipoglicemia tem suspeita de Wernicke. Qual conduta é correta?",
+      "options": [
+        {
+          "body": "Administrar tiamina parenteral prontamente e corrigir hipoglicemia sem atraso indevido.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar horas pela tiamina antes de tratar hipoglicemia grave.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar apenas glicose e omitir tiamina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tiamina oral em baixa dose é suficiente em emergência.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Wernicke não ocorre em desnutrição sem álcool.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tiamina deve ser dada rapidamente, mas hipoglicemia não deve permanecer sem correção por medo de atrasar a tiamina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-90",
+      "topic": "PRES",
+      "statement": "Qual combinação é classicamente associada à síndrome de encefalopatia posterior reversível?",
+      "options": [
+        {
+          "body": "Hipertensão aguda, disfunção endotelial e exposição a calcineurínicos como tacrolimo podem contribuir.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas hipotensão crônica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente hipoglicemia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nunca ocorre após transplante.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não se associa a alterações visuais ou convulsões.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PRES é síndrome clinicorradiológica multifatorial; o item modernizado evita forçar um único mecanismo causal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-91",
+      "topic": "fraqueza adquirida na UTI",
+      "statement": "Paciente crítico apresenta fraqueza difusa após longa permanência na UTI. Qual entidade deve ser considerada?",
+      "options": [
+        {
+          "body": "Critical illness polyneuropathy/myopathy, avaliadas clinicamente e, quando necessário, por estudos eletrofisiológicos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Thick-filament myopathy obrigatória em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "AVC hemisférico como única causa possível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Esclerose lateral amiotrófica de início agudo obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fraqueza da UTI não tem relação com imobilidade ou sepse.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fraqueza adquirida na UTI inclui polineuropatia e miopatia do doente crítico, frequentemente coexistentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-92",
+      "topic": "HSA e isquemia cerebral tardia",
+      "statement": "Após HSA aneurismática, qual fármaco é usado rotineiramente para reduzir risco de desfechos relacionados à isquemia cerebral tardia?",
+      "options": [
+        {
+          "body": "Nimodipina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nifedipina sublingual.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Morfina em infusão contínua.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Warfarina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Digoxina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A nomenclatura moderna enfatiza delayed cerebral ischemia; nimodipina continua padrão após HSA aneurismática.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-93",
+      "topic": "HSA e DCI refratária",
+      "statement": "Paciente com HSA desenvolve déficit neurológico compatível com isquemia cerebral tardia apesar de nimodipina e correção de fatores sistêmicos. Qual estratégia pode ser considerada?",
+      "options": [
+        {
+          "body": "Indução cuidadosa de hipertensão em paciente selecionado e/ou terapia endovascular de resgate conforme causa e expertise.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipotensão deliberada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Suspender nimodipina rotineiramente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticoagulação plena automática.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma intervenção é possível.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "DCI exige excluir outras causas e pode demandar escalonamento hemodinâmico/endovascular em casos refratários.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-95",
+      "topic": "cefaleia thunderclap e HSA",
+      "statement": "Paciente neurologicamente íntegro chega 4 horas após cefaleia thunderclap. Qual exame inicial é recomendado?",
+      "options": [
+        {
+          "body": "TC de crânio sem contraste; quando feita muito precocemente com técnica/leitura adequadas, pode ter alta sensibilidade para HSA, com investigação adicional conforme risco e timing.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "EEG como primeira escolha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Punção lombar antes de imagem em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alta imediata se exame neurológico normal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Radiografia de crânio.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O algoritmo depende da janela temporal, qualidade da TC e suspeita residual; LP/CTA podem ser necessários fora de cenários de exclusão segura.",
+      "status": "PREPARED_QA"
+    }
   ]
 }
