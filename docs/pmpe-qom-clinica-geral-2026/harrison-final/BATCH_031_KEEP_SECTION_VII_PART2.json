@@ -3,8 +3,8 @@
   "batch": "031-KEEP-VII-P2",
   "status": "PREPARED_QA",
   "counts": {
-    "total": 24,
-    "keep_adapted": 24,
+    "total": 25,
+    "keep_adapted": 25,
     "discarded": 0
   },
   "questions": [
@@ -618,6 +618,40 @@
         }
       ],
       "explanation": "A imunidade celular é central na hepatite autoimune. Anticorpos ajudam na caracterização diagnóstica, mas não foram estabelecidos como causa direta principal da lesão hepatocelular; imunocomplexos contribuem sobretudo para manifestações extra-hepáticas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-94",
+      "topic": "colangite biliar primária — investigação sorológica",
+      "statement": "Mulher de 62 anos apresenta prurido persistente, fadiga e padrão bioquímico colestático, com imagem sem evidência de obstrução extra-hepática. Qual exame sorológico é mais útil na investigação inicial de colangite biliar primária?",
+      "options": [
+        {
+          "body": "Anticorpos antimitocondriais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Anticorpos anti-DNA de dupla fita como teste confirmatório específico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ceruloplasmina como exame confirmatório em qualquer faixa etária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticorpos contra o antígeno de superfície do HBV como marcador de autoimunidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dosagem isolada de amilase sérica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A colangite biliar primária costuma produzir colestase e prurido; os anticorpos antimitocondriais são um marcador sorológico importante. A avaliação deve integrar perfil bioquímico, exclusão de obstrução e contexto clínico.",
       "status": "PREPARED_QA"
     },
     {
