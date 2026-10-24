@@ -1,7 +1,7 @@
 {
   "schema": "aprova.harrison-dedup-index.v1",
   "branch": "content/pmpe-harrison-section-i-complete",
-  "method": "FNV-1a 32-bit over normalized statement and statement+options; hash matches require text-level confirmation",
+  "method": "FNV-1a 32-bit over normalized statement and statement+options; hash matches require text-level confirmation. batch_file and topic reconciled from all 57 active batch JSON files on 2026-10-24.",
   "scope": "all active Harrison remediation batches; excludes superseded aggregate VI batch",
   "entries": [
     {
@@ -1157,7 +1157,7 @@
       "batch_file": "BATCH_012_MODERNIZE_SECTION_I.json",
       "stem_hash": "b09d325a",
       "full_hash": "3479c6ae",
-      "topic": "cefaleia thunderclap e HSA"
+      "topic": "investigação de HSA após TC normal"
     },
     {
       "source_id": "I-33",
@@ -1171,7 +1171,7 @@
       "batch_file": "BATCH_012_MODERNIZE_SECTION_I.json",
       "stem_hash": "75d12786",
       "full_hash": "edae959e",
-      "topic": "lombalgia aguda inespecífica"
+      "topic": "lombalgia com radiculopatia — tratamento a evitar"
     },
     {
       "source_id": "I-37",
@@ -1255,7 +1255,7 @@
       "batch_file": "BATCH_012_MODERNIZE_SECTION_I.json",
       "stem_hash": "25fa8000",
       "full_hash": "1dc0a735",
-      "topic": "tratamento da doença de Alzheimer inicial"
+      "topic": "doença de Alzheimer — epidemiologia e apresentação"
     },
     {
       "source_id": "I-77",
@@ -1269,7 +1269,7 @@
       "batch_file": "BATCH_012_MODERNIZE_SECTION_I.json",
       "stem_hash": "d3642698",
       "full_hash": "141b1129",
-      "topic": "paralisia de Bell"
+      "topic": "paralisia facial periférica — nervo craniano VII"
     },
     {
       "source_id": "I-85",
@@ -1444,7 +1444,7 @@
       "batch_file": "BATCH_013_MODERNIZE_SECTION_II.json",
       "stem_hash": "8e0c05fe",
       "full_hash": "c1835eef",
-      "topic": "compressão medular metastática"
+      "topic": "compressão medular metastática — intervenção imediata"
     },
     {
       "source_id": "II-20",
@@ -1675,7 +1675,7 @@
       "batch_file": "BATCH_014_MODERNIZE_SECTION_III_PART1.json",
       "stem_hash": "4c3537b9",
       "full_hash": "3d6b5890",
-      "topic": "Vibrio vulnificus"
+      "topic": "Vibrio vulnificus — tratamento antimicrobiano"
     },
     {
       "source_id": "III-9",
@@ -1899,14 +1899,14 @@
       "batch_file": "BATCH_015_MODERNIZE_SECTION_III_PART2.json",
       "stem_hash": "e1825951",
       "full_hash": "32112c43",
-      "topic": "tratamento de Helicobacter pylori"
+      "topic": "H. pylori — suscetibilidade e resistência a fluoroquinolonas"
     },
     {
       "source_id": "III-125",
       "batch_file": "BATCH_015_MODERNIZE_SECTION_III_PART2.json",
       "stem_hash": "3c1c6c84",
       "full_hash": "37195f77",
-      "topic": "teste de cura do H. pylori"
+      "topic": "H. pylori — investigação de persistência após tratamento"
     },
     {
       "source_id": "III-127",
@@ -2669,14 +2669,14 @@
       "batch_file": "BATCH_018_MODERNIZE_SECTION_V.json",
       "stem_hash": "687fa1cb",
       "full_hash": "93b05fce",
-      "topic": "cefaleia thunderclap e HSA"
+      "topic": "HSA — xantocromia no LCR"
     },
     {
       "source_id": "VI-6",
       "batch_file": "BATCH_019_MODERNIZE_SECTION_VI.json",
       "stem_hash": "5dd486e5",
       "full_hash": "52b7b4d0",
-      "topic": "contrast-associated AKI"
+      "topic": "contrast-associated AKI — mecanismos e sedimento urinário"
     },
     {
       "source_id": "VI-10",
@@ -2746,14 +2746,14 @@
       "batch_file": "BATCH_019_MODERNIZE_SECTION_VI.json",
       "stem_hash": "c25838c4",
       "full_hash": "10a78f78",
-      "topic": "nefrite intersticial aguda"
+      "topic": "nefrite intersticial — indicação de corticosteroide e recuperação renal"
     },
     {
       "source_id": "VI-36",
       "batch_file": "BATCH_019_MODERNIZE_SECTION_VI.json",
       "stem_hash": "befeb1de",
       "full_hash": "66b269fe",
-      "topic": "nefrite intersticial aguda — corticoide"
+      "topic": "nefrite intersticial alérgica — limites dos achados diagnósticos"
     },
     {
       "source_id": "VI-39",
@@ -2816,14 +2816,14 @@
       "batch_file": "BATCH_020_MODERNIZE_SECTION_VII_PART1.json",
       "stem_hash": "26ba1857",
       "full_hash": "b4333143",
-      "topic": "H. pylori — tratamento"
+      "topic": "H. pylori — testes diagnósticos não invasivos"
     },
     {
       "source_id": "VII-18",
       "batch_file": "BATCH_020_MODERNIZE_SECTION_VII_PART1.json",
       "stem_hash": "e4bfda78",
       "full_hash": "1123b44c",
-      "topic": "H. pylori — teste de cura"
+      "topic": "H. pylori — tratamento inicial da úlcera péptica"
     },
     {
       "source_id": "VII-22",
@@ -3992,7 +3992,7 @@
       "batch_file": "BATCH_023_MODERNIZE_SECTION_X.json",
       "stem_hash": "0d4145f9",
       "full_hash": "39f263ca",
-      "topic": "contrast-associated AKI"
+      "topic": "contrast-associated AKI — fatores de risco"
     },
     {
       "source_id": "X-5",
@@ -4083,7 +4083,7 @@
       "batch_file": "BATCH_023_MODERNIZE_SECTION_X.json",
       "stem_hash": "b800370b",
       "full_hash": "766fc298",
-      "topic": "compressão medular metastática"
+      "topic": "compressão medular metastática — tratamento após confirmação por RM"
     },
     {
       "source_id": "X-55",
@@ -4678,7 +4678,7 @@
       "batch_file": "BATCH_024_KEEP_SECTION_I_PART4_FIGURE_REBUILT.json",
       "stem_hash": "05f85946",
       "full_hash": "ed38a4a0",
-      "topic": "epiglotite aguda"
+      "topic": "epiglotite — vacinação contra Hib"
     },
     {
       "source_id": "I-90",
@@ -5084,7 +5084,7 @@
       "batch_file": "BATCH_027_KEEP_SECTION_III_PART1.json",
       "stem_hash": "0c4835e7",
       "full_hash": "58e21aa7",
-      "topic": "fasciite necrosante"
+      "topic": "infecção necrosante da parede torácica — agente etiológico"
     },
     {
       "source_id": "III-32",
@@ -6008,7 +6008,7 @@
       "batch_file": "BATCH_027_KEEP_SECTION_III_PART6.json",
       "stem_hash": "39b230a2",
       "full_hash": "6e729263",
-      "topic": "aspergilose invasiva — terapia inicial"
+      "topic": "candidíase disseminada — escolha de antifúngico"
     },
     {
       "source_id": "III-242",
