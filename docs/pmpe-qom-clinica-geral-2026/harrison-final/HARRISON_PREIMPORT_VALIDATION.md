@@ -40,6 +40,10 @@ Após a inspeção do contrato, foram versionados a migração `000028_harrison_
 
 Esses arquivos **ainda não foram compilados, testados nem aplicados a um banco**. A validação estrutural dos lotes é independente e não representa validação do importador. Não houve conexão de escrita em staging ou produção.
 
+## Automação de QA criada
+
+A validação de importação agora possui workflow de CI dedicado em `.github/workflows/validate-harrison-import.yml`, usando apenas PostgreSQL efêmero. Ele cobre as migrações, compilação/testes Go, dry-run dos lotes ativos e invariantes de staging. O status da execução está pendente; até a conclusão, a nova CLI/migração não deve ser considerada validada.
+
 ## Resultado
 
 - Validação estrutural dos lotes: **APROVADA**.
