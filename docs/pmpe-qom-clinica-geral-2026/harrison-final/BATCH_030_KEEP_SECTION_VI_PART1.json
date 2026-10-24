@@ -2,18 +2,42 @@
   "schema": "aprova.harrison-remediation.v1",
   "batch": "030-KEEP-VI-P1",
   "status": "PREPARED_QA",
-  "counts": {"total": 15, "keep_adapted": 15, "discarded": 0},
+  "counts": {
+    "total": 14,
+    "keep_adapted": 14,
+    "discarded": 0
+  },
   "questions": [
     {
       "source_id": "VI-1",
       "topic": "fisiologia tubular — transporte de sódio",
       "statement": "Em condições fisiológicas, qual segmento do néfron reabsorve a maior fração do sódio filtrado e realiza cotransporte de diversos solutos?",
       "options": [
-        {"body": "Túbulo proximal.", "is_correct": true, "position": 1},
-        {"body": "Ducto coletor cortical.", "is_correct": false, "position": 2},
-        {"body": "Porção final do túbulo distal.", "is_correct": false, "position": 3},
-        {"body": "Ramo descendente fino da alça de Henle.", "is_correct": false, "position": 4},
-        {"body": "Cápsula de Bowman.", "is_correct": false, "position": 5}
+        {
+          "body": "Túbulo proximal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ducto coletor cortical.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Porção final do túbulo distal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ramo descendente fino da alça de Henle.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cápsula de Bowman.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "O túbulo proximal reabsorve aproximadamente dois terços do sódio e da água filtrados, além de glicose, aminoácidos, bicarbonato e outros solutos."
     },
@@ -22,11 +46,31 @@
       "topic": "lesão tubular aguda — aminoglicosídeos",
       "statement": "Paciente tratado com aminoglicosídeo desenvolve elevação progressiva da creatinina e cilindros granulosos no sedimento urinário. Qual mecanismo explica melhor a lesão renal?",
       "options": [
-        {"body": "Acúmulo do fármaco nas células tubulares proximais, com toxicidade celular.", "is_correct": true, "position": 1},
-        {"body": "Obstrução ureteral bilateral por cristais em todos os casos.", "is_correct": false, "position": 2},
-        {"body": "Deposição exclusiva de imunocomplexos nos glomérulos.", "is_correct": false, "position": 3},
-        {"body": "Vasodilatação aferente persistente como único mecanismo.", "is_correct": false, "position": 4},
-        {"body": "Redução da produção de creatinina pelo fígado.", "is_correct": false, "position": 5}
+        {
+          "body": "Acúmulo do fármaco nas células tubulares proximais, com toxicidade celular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obstrução ureteral bilateral por cristais em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deposição exclusiva de imunocomplexos nos glomérulos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vasodilatação aferente persistente como único mecanismo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Redução da produção de creatinina pelo fígado.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Aminoglicosídeos podem acumular-se no túbulo proximal e causar lesão tubular aguda. A prevenção inclui avaliação de indicação, ajuste de dose, monitorização e redução de exposições nefrotóxicas."
     },
@@ -35,11 +79,31 @@
       "topic": "lesão renal aguda — avaliação inicial",
       "statement": "Paciente internado apresenta aumento recente da creatinina. Qual conjunto de medidas é mais apropriado na avaliação inicial de lesão renal aguda?",
       "options": [
-        {"body": "Rever tendência da creatinina e diurese, estado volêmico, medicamentos e possíveis causas pré-renais, intrínsecas e obstrutivas.", "is_correct": true, "position": 1},
-        {"body": "Solicitar biópsia renal imediata em todos os casos.", "is_correct": false, "position": 2},
-        {"body": "Diagnosticar necrose tubular aguda apenas pelo valor isolado da creatinina.", "is_correct": false, "position": 3},
-        {"body": "Restringir a investigação à dosagem de ureia.", "is_correct": false, "position": 4},
-        {"body": "Iniciar diálise em todo paciente com aumento de creatinina, independentemente do quadro.", "is_correct": false, "position": 5}
+        {
+          "body": "Rever tendência da creatinina e diurese, estado volêmico, medicamentos e possíveis causas pré-renais, intrínsecas e obstrutivas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Solicitar biópsia renal imediata em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diagnosticar necrose tubular aguda apenas pelo valor isolado da creatinina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Restringir a investigação à dosagem de ureia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Iniciar diálise em todo paciente com aumento de creatinina, independentemente do quadro.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "A avaliação da lesão renal aguda integra cinética da creatinina, diurese, contexto hemodinâmico, exposição a fármacos, urina e investigação de obstrução quando indicada. Diálise depende de complicações e contexto clínico, não de creatinina isolada."
     },
@@ -48,11 +112,31 @@
       "topic": "lesão renal aguda — sedimento urinário",
       "statement": "Qual achado do sedimento urinário favorece lesão tubular aguda em vez de azotemia pré-renal isolada?",
       "options": [
-        {"body": "Cilindros granulosos pigmentados e células epiteliais tubulares.", "is_correct": true, "position": 1},
-        {"body": "Sedimento completamente inativo como achado obrigatório.", "is_correct": false, "position": 2},
-        {"body": "Cilindros hemáticos como padrão típico exclusivo.", "is_correct": false, "position": 3},
-        {"body": "Cristais de cistina em todos os pacientes.", "is_correct": false, "position": 4},
-        {"body": "Piúria estéril como achado definidor.", "is_correct": false, "position": 5}
+        {
+          "body": "Cilindros granulosos pigmentados e células epiteliais tubulares.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sedimento completamente inativo como achado obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cilindros hemáticos como padrão típico exclusivo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cristais de cistina em todos os pacientes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Piúria estéril como achado definidor.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Cilindros granulosos e células tubulares podem apoiar o diagnóstico de lesão tubular aguda, mas devem ser interpretados junto ao quadro clínico e não substituem a avaliação etiológica."
     },
@@ -61,11 +145,31 @@
       "topic": "lesão renal aguda — diagnóstico diferencial",
       "statement": "Paciente com lesão renal aguda mantém hipotensão após perdas gastrointestinais. Após correção hemodinâmica, a função renal não melhora e o sedimento mostra cilindros granulosos. Qual interpretação é mais provável?",
       "options": [
-        {"body": "A hipoperfusão pode ter evoluído para lesão tubular aguda.", "is_correct": true, "position": 1},
-        {"body": "A persistência da creatinina elevada comprova obstrução ureteral.", "is_correct": false, "position": 2},
-        {"body": "A resposta renal obrigatoriamente ocorre em minutos após qualquer reposição volêmica.", "is_correct": false, "position": 3},
-        {"body": "O quadro exclui lesão renal intrínseca.", "is_correct": false, "position": 4},
-        {"body": "A diálise é mandatória apenas pela ausência de melhora imediata.", "is_correct": false, "position": 5}
+        {
+          "body": "A hipoperfusão pode ter evoluído para lesão tubular aguda.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A persistência da creatinina elevada comprova obstrução ureteral.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A resposta renal obrigatoriamente ocorre em minutos após qualquer reposição volêmica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O quadro exclui lesão renal intrínseca.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A diálise é mandatória apenas pela ausência de melhora imediata.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Hipoperfusão prolongada pode causar lesão tubular. A resposta pode não ser imediata, e a conduta depende de reavaliação hemodinâmica, causas associadas e complicações."
     },
@@ -74,11 +178,31 @@
       "topic": "obstrução urinária — ultrassonografia",
       "statement": "Em paciente com suspeita de lesão renal aguda pós-renal, qual exame costuma ser útil como avaliação inicial para identificar hidronefrose?",
       "options": [
-        {"body": "Ultrassonografia dos rins e vias urinárias.", "is_correct": true, "position": 1},
-        {"body": "Cintilografia óssea.", "is_correct": false, "position": 2},
-        {"body": "Eletroencefalograma.", "is_correct": false, "position": 3},
-        {"body": "Radiografia simples de tórax.", "is_correct": false, "position": 4},
-        {"body": "Ecocardiograma transesofágico.", "is_correct": false, "position": 5}
+        {
+          "body": "Ultrassonografia dos rins e vias urinárias.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cintilografia óssea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Eletroencefalograma.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Radiografia simples de tórax.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ecocardiograma transesofágico.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "A ultrassonografia pode identificar dilatação do sistema coletor e orientar a investigação de obstrução. Um exame sem hidronefrose não exclui toda obstrução, especialmente em fases iniciais ou situações específicas."
     },
@@ -87,11 +211,31 @@
       "topic": "lesão tubular aguda — tratamento de suporte",
       "statement": "Qual estratégia representa o manejo central da lesão tubular aguda estabelecida, na ausência de indicação específica para outra intervenção?",
       "options": [
-        {"body": "Tratamento de suporte, correção da causa, ajuste de fármacos e manejo de volume e eletrólitos.", "is_correct": true, "position": 1},
-        {"body": "Corticoide em alta dose para todos os pacientes.", "is_correct": false, "position": 2},
-        {"body": "Diurético de alça para reverter obrigatoriamente a lesão celular.", "is_correct": false, "position": 3},
-        {"body": "Antibiótico de amplo espectro mesmo sem suspeita de infecção.", "is_correct": false, "position": 4},
-        {"body": "Diálise preventiva em todo caso, independentemente de complicações.", "is_correct": false, "position": 5}
+        {
+          "body": "Tratamento de suporte, correção da causa, ajuste de fármacos e manejo de volume e eletrólitos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Corticoide em alta dose para todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diurético de alça para reverter obrigatoriamente a lesão celular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico de amplo espectro mesmo sem suspeita de infecção.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diálise preventiva em todo caso, independentemente de complicações.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Não há fármaco universal comprovado que reverta a lesão tubular aguda. O manejo prioriza tratar a causa, evitar nefrotóxicos, ajustar doses e monitorar volume, eletrólitos e complicações."
     },
@@ -100,11 +244,31 @@
       "topic": "AINEs — hemodinâmica glomerular",
       "statement": "Paciente com doença renal crônica e hipovolemia usa anti-inflamatório não esteroidal e desenvolve piora da função renal. Qual mecanismo contribui para esse efeito?",
       "options": [
-        {"body": "Inibição de prostaglandinas renais, reduzindo a vasodilatação da arteríola aferente.", "is_correct": true, "position": 1},
-        {"body": "Bloqueio irreversível da aldosterona em todos os pacientes.", "is_correct": false, "position": 2},
-        {"body": "Vasodilatação aferente intensa causada diretamente pelo fármaco.", "is_correct": false, "position": 3},
-        {"body": "Aumento obrigatório da pressão intraglomerular por dilatação eferente.", "is_correct": false, "position": 4},
-        {"body": "Destruição imune dos podócitos como mecanismo universal.", "is_correct": false, "position": 5}
+        {
+          "body": "Inibição de prostaglandinas renais, reduzindo a vasodilatação da arteríola aferente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bloqueio irreversível da aldosterona em todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vasodilatação aferente intensa causada diretamente pelo fármaco.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento obrigatório da pressão intraglomerular por dilatação eferente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Destruição imune dos podócitos como mecanismo universal.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "A inibição de prostaglandinas pode comprometer a dilatação compensatória da arteríola aferente, sobretudo em hipovolemia, DRC, insuficiência cardíaca ou uso concomitante de fármacos que alteram a hemodinâmica renal."
     },
@@ -113,11 +277,31 @@
       "topic": "calcifilaxia",
       "statement": "Paciente em diálise apresenta dor cutânea intensa e placas retiformes que evoluem para necrose. Qual complicação deve ser considerada, especialmente diante de fatores de risco mineral-ósseos?",
       "options": [
-        {"body": "Calcifilaxia.", "is_correct": true, "position": 1},
-        {"body": "Dermatite de contato simples como explicação obrigatória.", "is_correct": false, "position": 2},
-        {"body": "Eritema infeccioso sem necessidade de diagnóstico diferencial.", "is_correct": false, "position": 3},
-        {"body": "Vitiligo.", "is_correct": false, "position": 4},
-        {"body": "Psoríase ungueal isolada.", "is_correct": false, "position": 5}
+        {
+          "body": "Calcifilaxia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dermatite de contato simples como explicação obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Eritema infeccioso sem necessidade de diagnóstico diferencial.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vitiligo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Psoríase ungueal isolada.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Calcifilaxia é uma complicação grave associada sobretudo à doença renal avançada, com calcificação e trombose de pequenos vasos. O diagnóstico é clínico e contextual, com avaliação especializada."
     },
@@ -126,11 +310,31 @@
       "topic": "hemodiálise — hipotensão intradialítica",
       "statement": "Durante hemodiálise, paciente apresenta náusea, tontura e queda da pressão arterial. Qual fator frequentemente contribui para hipotensão intradialítica?",
       "options": [
-        {"body": "Remoção de volume mais rápida do que a capacidade de reposição vascular.", "is_correct": true, "position": 1},
-        {"body": "Aumento constante do volume intravascular por ultrafiltração.", "is_correct": false, "position": 2},
-        {"body": "Elevação obrigatória da resistência vascular periférica por toda sessão.", "is_correct": false, "position": 3},
-        {"body": "Hipercalcemia como causa universal.", "is_correct": false, "position": 4},
-        {"body": "Aumento da produção de eritropoietina em minutos.", "is_correct": false, "position": 5}
+        {
+          "body": "Remoção de volume mais rápida do que a capacidade de reposição vascular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento constante do volume intravascular por ultrafiltração.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Elevação obrigatória da resistência vascular periférica por toda sessão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipercalcemia como causa universal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumento da produção de eritropoietina em minutos.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "A ultrafiltração pode exceder o reenchimento plasmático e reduzir o volume circulante efetivo. A abordagem inclui avaliar taxa de ultrafiltração, peso-alvo, temperatura do dialisato e fatores clínicos."
     },
@@ -139,37 +343,64 @@
       "topic": "diálise peritoneal — complicações",
       "statement": "Paciente em diálise peritoneal apresenta efluente turvo e dor abdominal. Qual conduta inicial é mais apropriada?",
       "options": [
-        {"body": "Suspeitar de peritonite, coletar efluente para contagem celular e culturas e iniciar tratamento empírico prontamente conforme protocolo.", "is_correct": true, "position": 1},
-        {"body": "Aguardar vários dias sem coleta porque o efluente turvo é esperado.", "is_correct": false, "position": 2},
-        {"body": "Administrar apenas analgésico e descartar infecção.", "is_correct": false, "position": 3},
-        {"body": "Retirar o cateter imediatamente em todos os casos, antes de avaliar a resposta.", "is_correct": false, "position": 4},
-        {"body": "Prescrever antifúngico para todos os episódios sem investigação.", "is_correct": false, "position": 5}
+        {
+          "body": "Suspeitar de peritonite, coletar efluente para contagem celular e culturas e iniciar tratamento empírico prontamente conforme protocolo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar vários dias sem coleta porque o efluente turvo é esperado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Administrar apenas analgésico e descartar infecção.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Retirar o cateter imediatamente em todos os casos, antes de avaliar a resposta.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Prescrever antifúngico para todos os episódios sem investigação.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Peritonite associada à diálise peritoneal exige coleta adequada e tratamento rápido. A escolha de antimicrobianos e a via de administração devem seguir recomendações atuais e o protocolo local."
-    },
-    {
-      "source_id": "VI-18",
-      "topic": "terapia renal substitutiva — início de diálise",
-      "statement": "Qual cenário favorece início urgente de terapia renal substitutiva em paciente com lesão renal aguda?",
-      "options": [
-        {"body": "Hipercalemia refratária com alterações eletrocardiográficas apesar de tratamento clínico apropriado.", "is_correct": true, "position": 1},
-        {"body": "Elevação isolada da ureia sem sintomas ou complicações.", "is_correct": false, "position": 2},
-        {"body": "Creatinina acima de um único valor fixo em todo paciente.", "is_correct": false, "position": 3},
-        {"body": "Proteinúria leve isolada.", "is_correct": false, "position": 4},
-        {"body": "Hematúria microscópica sem instabilidade ou outras complicações.", "is_correct": false, "position": 5}
-      ],
-      "explanation": "Indicações urgentes incluem distúrbios eletrolíticos ou ácido-base refratários, sobrecarga volêmica com repercussão, intoxicações selecionadas e complicações urêmicas. A decisão não deve se basear apenas em um número de creatinina ou ureia."
     },
     {
       "source_id": "VI-21",
       "topic": "hemodiálise — hipercalemia",
       "statement": "Paciente em hemodiálise apresenta hipercalemia grave. Além das medidas de estabilização e redistribuição quando indicadas, qual intervenção remove potássio de forma efetiva no paciente com insuficiência renal avançada?",
       "options": [
-        {"body": "Hemodiálise, quando clinicamente indicada e disponível.", "is_correct": true, "position": 1},
-        {"body": "Suplementação oral de potássio.", "is_correct": false, "position": 2},
-        {"body": "Restrição hídrica isolada como medida suficiente para remover potássio rapidamente.", "is_correct": false, "position": 3},
-        {"body": "Bicarbonato como tratamento definitivo universal, independentemente do estado ácido-base.", "is_correct": false, "position": 4},
-        {"body": "Suspender monitorização após a primeira dosagem.", "is_correct": false, "position": 5}
+        {
+          "body": "Hemodiálise, quando clinicamente indicada e disponível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Suplementação oral de potássio.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Restrição hídrica isolada como medida suficiente para remover potássio rapidamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bicarbonato como tratamento definitivo universal, independentemente do estado ácido-base.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suspender monitorização após a primeira dosagem.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Em hipercalemia grave, estabilização miocárdica e medidas temporizadoras são seguidas da remoção de potássio. Em insuficiência renal avançada, a hemodiálise pode ser necessária, com monitorização seriada."
     },
@@ -178,11 +409,31 @@
       "topic": "transplante renal — micofenolato",
       "statement": "Qual é o papel habitual do micofenolato em muitos esquemas de imunossupressão após transplante renal?",
       "options": [
-        {"body": "Agente antiproliferativo usado em combinação com outros imunossupressores para prevenir rejeição.", "is_correct": true, "position": 1},
-        {"body": "Antibiótico para profilaxia universal de infecção urinária.", "is_correct": false, "position": 2},
-        {"body": "Fármaco que substitui sozinho toda a imunossupressão em qualquer receptor.", "is_correct": false, "position": 3},
-        {"body": "Agente trombolítico para trombose da artéria renal.", "is_correct": false, "position": 4},
-        {"body": "Tratamento curativo da doença renal policística.", "is_correct": false, "position": 5}
+        {
+          "body": "Agente antiproliferativo usado em combinação com outros imunossupressores para prevenir rejeição.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico para profilaxia universal de infecção urinária.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fármaco que substitui sozinho toda a imunossupressão em qualquer receptor.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Agente trombolítico para trombose da artéria renal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratamento curativo da doença renal policística.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Micofenolato inibe a síntese de purinas em linfócitos e costuma integrar esquemas combinados. A escolha depende do risco imunológico, tolerabilidade, interações e protocolo do transplante."
     },
@@ -191,11 +442,31 @@
       "topic": "glomerulopatias — síndrome nefrítica",
       "statement": "Paciente apresenta edema, hipertensão, hematúria com cilindros hemáticos e redução da função renal. Qual síndrome clínica é mais compatível?",
       "options": [
-        {"body": "Síndrome nefrítica.", "is_correct": true, "position": 1},
-        {"body": "Síndrome nefrótica pura, sem inflamação glomerular.", "is_correct": false, "position": 2},
-        {"body": "Diabetes insípido central.", "is_correct": false, "position": 3},
-        {"body": "Síndrome de Fanconi isolada.", "is_correct": false, "position": 4},
-        {"body": "Obstrução uretral sem alteração glomerular.", "is_correct": false, "position": 5}
+        {
+          "body": "Síndrome nefrítica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome nefrótica pura, sem inflamação glomerular.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diabetes insípido central.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de Fanconi isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Obstrução uretral sem alteração glomerular.",
+          "is_correct": false,
+          "position": 5
+        }
       ],
       "explanation": "Hematúria glomerular, cilindros hemáticos, hipertensão, edema e redução da filtração são características de síndrome nefrítica. A etiologia requer avaliação adicional."
     }
