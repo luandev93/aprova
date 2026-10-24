@@ -8,6 +8,7 @@ on:
       - 'apps/api/cmd/harrison-import/**'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
+      - 'scripts/harrison_semantic_audit.py'
       - 'docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_*.json'
       - '.github/workflows/validate-harrison-import.yml'
   pull_request:
@@ -91,6 +92,18 @@ jobs:
           done
           test "$checked" -eq 57
           echo "Dry-run validated $checked active Harrison batches without database connection."
+
+      - name: Analyze the full 1,281-question semantic corpus
+        run: |
+          python3 scripts/harrison_semantic_audit.py --output "$RUNNER_TEMP/harrison-semantic-audit.json"
+
+      - name: Upload reproducible semantic audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-semantic-audit
+          path: ${{ runner.temp }}/harrison-semantic-audit.json
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Verify guarded import and idempotency in disposable database
         working-directory: apps/api
