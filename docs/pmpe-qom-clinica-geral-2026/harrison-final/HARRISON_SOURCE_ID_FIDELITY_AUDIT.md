@@ -2,16 +2,16 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_41_SOURCE_IDS_REVIEWED / 32_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_43_SOURCE_IDS_REVIEWED / 34_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose e a correção de fidelidade de I-134. Depois, comparei diretamente com o PDF os pares III-24/III-150 e VI-24/IX-83, que haviam aparecido na triagem semântica. Uma nova conferência do item VIII-45 confirmou outro desvio de mapeamento. A revisão dos itens I-85/I-86 confirmou um segundo par de objetivos deslocados. Total do piloto expandido: **41 IDs** comparados com o PDF e os lotes ativos.
+Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose e a correção de fidelidade de I-134. Depois, comparei diretamente com o PDF os pares III-24/III-150 e VI-24/IX-83, que haviam aparecido na triagem semântica. Uma nova conferência do item VIII-45 confirmou outro desvio de mapeamento. A revisão dos itens I-85/I-86 confirmou um segundo par de objetivos deslocados. A varredura completa identificou ainda que VIII-77 e IX-92 haviam sido transformadas em perguntas metalinguísticas, sem relação direta com os itens originais. Total do piloto expandido: **43 IDs** comparados com o PDF e os lotes ativos.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **41**.
-- Itens re-alinhados à competência clínica de origem na branch: **32**.
+- IDs de origem conferidos diretamente no PDF: **43**.
+- Itens re-alinhados à competência clínica de origem na branch: **34**.
 - Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
@@ -68,7 +68,7 @@ IDs mantidos após esta verificação adicional:
 - `III-24`: tratamento antimicrobiano de abscesso pulmonar por aspiração.
 - `I-51`: epidemiologia/prognóstico da febre de origem indeterminada.
 
-**Nota de controle:** as seções 3–4 inicialmente cobriam 30 IDs; a seção 5 acrescentou três IDs de hemocromatose, I-134 acrescentou um, e as verificações dos pares III-24/III-150 e VI-24/IX-83 acrescentaram quatro, VIII-45 acrescentou um e I-85/I-86 acrescentaram mais dois, totalizando 41. Isso não é uma auditoria de fidelidade das 1.281 questões; outros IDs podem apresentar deslocamento de competência.
+**Nota de controle:** as seções 3–4 inicialmente cobriam 30 IDs; a seção 5 acrescentou três IDs de hemocromatose, I-134 acrescentou um, e as verificações dos pares III-24/III-150 e VI-24/IX-83 acrescentaram quatro, VIII-45 acrescentou um e I-85/I-86 acrescentaram mais dois e VIII-77/IX-92 acrescentaram outros dois, totalizando 43. Isso não é uma auditoria de fidelidade das 1.281 questões; outros IDs podem apresentar deslocamento de competência.
 
 ## 5. Verificação adicional — hemocromatose (IX-113 a IX-115)
 
@@ -96,19 +96,22 @@ A triagem semântica indicou pares com potencial sobreposição. A comparação 
 | `VIII-45` | Identificar o agente entérico relacionado a artrite reativa após episódio de diarreia, com sintomas articulares e geniturinários subsequentes | Tinha sido transformada em uma questão de seleção de terapia-alvo para artrite psoriásica, duplicando tematicamente o objetivo de `VIII-40` e desviando-se da fonte | Refeito para a vinheta de artrite reativa pós-diarreia e escolha de `Shigella flexneri` como agente provável, mantendo cinco alternativas, um único gabarito e estado `PREPARED_QA`. A sobreposição lexical VIII-40/VIII-45 era, portanto, um falso positivo causado pelo desvio de origem. |
 | `IX-83` | Identificar em que paciente a albuminúria está confirmada a ponto de apoiar IECA/BRA | Tinha sido deslocado para proteção renal com SGLT2i, sem avaliar a confirmação do marcador | Refeito para exigir albuminúria persistente e contexto de diabetes com hipertensão. O critério editorial segue duas de três medidas de relação albumina/creatinina alteradas ao longo de 3–6 meses; hiperglicemia importante, febre/infecção e exercício podem elevar temporariamente o resultado. |
 
+| `VIII-77` | Estimar a prevalência de osteoartrite sintomática do joelho nos Estados Unidos em pessoas com 60 anos ou mais | Tinha sido convertida em orientação genérica sobre como apresentar números epidemiológicos, sem testar o fato solicitado na fonte | Refeito para perguntar a prevalência aproximada de osteoartrite sintomática do joelho em maiores de 60 anos; gabarito **12%**, conforme o Harrison 20e. |
+| `IX-92` | Reconhecer uma afirmação verdadeira sobre a epidemiologia da síndrome metabólica | Tinha sido convertida em uma pergunta genérica sobre como apresentar prevalência, removendo o objetivo epidemiológico original | Refeito para testar que a coexistência de síndrome metabólica em pessoas com diabetes está associada a maior prevalência de doença cardiovascular; distratores recuperam erros sobre sexo após 60 anos, IMC versus circunferência abdominal e comparações populacionais. |
+
 As questões permanecem em `PREPARED_QA`. Nenhuma delas foi importada, publicada ou ativada.
 
 **Verificação clínica atual:** os critérios de confirmação da albuminúria e a indicação de IECA/BRA foram conferidos nas *Standards of Care in Diabetes—2026* da ADA, seção de doença renal ([publicação oficial](https://doi.org/10.2337/dc26-S011)) e seção cardiovascular/hipertensão ([publicação oficial](https://doi.org/10.2337/dc26-s010)). A escolha empírica com beta-lactâmico/inibidor de beta-lactamase e a inadequação de metronidazol isolado foram verificadas no [MSD Manual Professional — Lung Abscess](https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess) e no material de referência clínica [AccessMedicine 2025 — Anaerobic Infections, Chest](https://accessmedicine.mhmedical.com/content.aspx?TopLevelContentDisplayName=Quick+Reference&bookid=3516&sectionid=289624597).
 
 ## 7. O que essa auditoria ainda não prova
 
-Esta é uma auditoria-piloto expandida de fidelidade de fonte para **41 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
+Esta é uma auditoria-piloto expandida de fidelidade de fonte para **43 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
 
 Não se deve excluir uma questão somente por ela parecer duplicada. A política é preservar o ID e o objetivo original; quando necessário, reescrever o item para que as duas questões testem competências distintas. A modernização clínica pode alterar recomendações ou terminologia, mas deve manter a finalidade educacional do item original.
 
 ## 8. Próximos passos
 
-1. CI concluído com sucesso em [40131202794](https://github.com/luandev93/aprova/actions/runs/40131202794) após as correções de VIII-45, I-85/I-86 e IV-11, além da reconciliação do índice; a varredura integral e os testes do importador em PostgreSQL efêmero passaram.
+1. Confirmar o CI após VIII-77 e IX-92 serem restauradas ao objetivo original e a reconciliação do índice; a validação anterior passou em [40131202794](https://github.com/luandev93/aprova/actions/runs/40131202794), mas não inclui essas duas últimas correções.
 2. Inspecionar os pares restantes de prioridade média, documentando quando a sobreposição é complementar e quando requer nova diferenciação. I-134/VII-28 segue em revisão média após a correção de contexto.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
