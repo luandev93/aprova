@@ -10,36 +10,36 @@
   "questions": [
     {
       "source_id": "VI-6",
-      "topic": "contrast-associated AKI",
-      "statement": "Qual terminologia e abordagem são mais adequadas para disfunção renal após contraste iodado?",
+      "topic": "contrast-associated AKI — mecanismos e sedimento urinário",
+      "statement": "Homem com diabetes e doença renal crônica desenvolve lesão renal aguda após cateterismo cardíaco com contraste iodado. Qual afirmação NÃO é compatível com esse quadro?",
       "options": [
         {
-          "body": "Usar contrast-associated AKI quando causalidade não é comprovada e avaliar risco, hidratação e indicação do contraste individualmente.",
-          "is_correct": true,
+          "body": "A creatinina pode começar a subir em 24–48 horas e atingir pico em cerca de 3–5 dias.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Todo aumento de creatinina após contraste prova nefrotoxicidade direta.",
+          "body": "Diabetes e doença renal crônica aumentam o risco de lesão renal aguda associada ao contraste.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Contraste é sempre contraindicado em DRC.",
+          "body": "Alterações da microcirculação e lesão tubular podem participar do mecanismo.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Hidratação nunca influencia risco.",
+          "body": "A fração de excreção de sódio pode estar baixa em fases iniciais.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Função renal não precisa ser avaliada.",
-          "is_correct": false,
+          "body": "Cilindros leucocitários abundantes são o achado típico do sedimento urinário.",
+          "is_correct": true,
           "position": 5
         }
       ],
-      "explanation": "O termo CA-AKI evita atribuir causalidade indevida; prevenção depende de risco e necessidade clínica.",
+      "explanation": "A lesão renal associada ao contraste pode envolver efeitos hemodinâmicos e lesão tubular. O sedimento costuma ser relativamente brando, sem cilindros leucocitários como achado típico; o risco é maior em pacientes com DRC e diabetes.",
       "status": "PREPARED_QA"
     },
     {

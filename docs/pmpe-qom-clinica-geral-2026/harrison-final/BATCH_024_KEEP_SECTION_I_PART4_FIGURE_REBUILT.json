@@ -1,15 +1,387 @@
 {
-  "schema":"aprova.harrison-remediation.v1","batch":"024-KEEP-I-P4-FIGURES","status":"PREPARED_QA","counts":{"total":11,"keep_adapted":11,"figure_dependencies_removed":11,"discarded":0},"questions":[
-    {"source_id":"I-47","topic":"doença de Lyme","statement":"Topógrafo que trabalha em área endêmica apresenta lesão anular eritematosa expansiva compatível com eritema migrans. Qual complicação cardíaca pode surgir na doença de Lyme?","options":[{"body":"Distúrbio de condução atrioventricular, podendo evoluir para bloqueio AV de alto grau.","is_correct":true,"position":1},{"body":"Insuficiência mitral crônica reumática.","is_correct":false,"position":2},{"body":"Aneurisma coronariano típico de Kawasaki.","is_correct":false,"position":3},{"body":"Pericardite constritiva como manifestação mais característica.","is_correct":false,"position":4},{"body":"Cardiomiopatia hipertrófica genética.","is_correct":false,"position":5}],"explanation":"Borrelia burgdorferi pode causar cardite com bloqueios de condução, além de manifestações neurológicas e articulares. A figura original foi substituída por descrição textual do eritema migrans.","status":"PREPARED_QA"},
-    {"source_id":"I-49","topic":"eritema nodoso","statement":"Paciente apresenta nódulos subcutâneos dolorosos e eritematosos nas faces anteriores das pernas, compatíveis com eritema nodoso. Qual condição NÃO é associação clássica?","options":[{"body":"Adenocarcinoma pulmonar como associação típica e frequente.","is_correct":true,"position":1},{"body":"Sarcoidose.","is_correct":false,"position":2},{"body":"Doença inflamatória intestinal.","is_correct":false,"position":3},{"body":"Infecções por estreptococo ou micobactérias.","is_correct":false,"position":4},{"body":"Uso de alguns medicamentos, como sulfonamidas ou anticoncepcionais.","is_correct":false,"position":5}],"explanation":"Eritema nodoso é paniculite associada a infecções, sarcoidose, IBD e fármacos; neoplasia pulmonar não é associação clássica de primeira linha. A imagem foi substituída por descrição clínica.","status":"PREPARED_QA"},
-    {"source_id":"I-60","topic":"localização da fraqueza","statement":"Homem de 40 anos apresenta dificuldade para pentear o cabelo e levantar-se da cama, fraqueza e discreta atrofia proximais, reflexos preservados e Babinski ausente. Qual origem da fraqueza é mais provável?","options":[{"body":"Miopatia.","is_correct":true,"position":1},{"body":"Lesão de neurônio motor superior.","is_correct":false,"position":2},{"body":"Lesão de neurônio motor inferior difusa como padrão típico.","is_correct":false,"position":3},{"body":"Transtorno sensitivo de fibras grandes.","is_correct":false,"position":4},{"body":"Síndrome cerebelar pura.","is_correct":false,"position":5}],"explanation":"Fraqueza proximal simétrica com reflexos inicialmente preservados e ausência de sinais piramidais favorece miopatia.","status":"PREPARED_QA"},
-    {"source_id":"I-75","topic":"heminegligência","statement":"Após AVC no hemisfério direito, paciente ignora estímulos e objetos do lado esquerdo do espaço mesmo podendo mover os olhos e a cabeça para esse lado. Qual síndrome melhor explica o achado?","options":[{"body":"Heminegligência espacial contralateral por disfunção da rede parietofrontal.","is_correct":true,"position":1},{"body":"Hemianopsia isolada obrigatória.","is_correct":false,"position":2},{"body":"Afasia de Broca.","is_correct":false,"position":3},{"body":"Apraxia ideomotora bilateral isolada.","is_correct":false,"position":4},{"body":"Neuropatia óptica bilateral.","is_correct":false,"position":5}],"explanation":"Lesões parietais direitas podem causar negligência do hemiespaço esquerdo. O teste visual original foi convertido em descrição textual para eliminar dependência da figura.","status":"PREPARED_QA"},
-    {"source_id":"I-89","topic":"epiglotite aguda","statement":"Adulto com febre alta, odinofagia intensa, incapacidade de engolir secreções, estridor e desconforto respiratório apresenta forte suspeita de epiglotite aguda. Qual prioridade é correta?","options":[{"body":"Avaliar e proteger a via aérea com equipe experiente, iniciando antimicrobiano IV apropriado sem manipulação desnecessária da orofaringe.","is_correct":true,"position":1},{"body":"Enviar para casa com analgésico oral.","is_correct":false,"position":2},{"body":"Forçar exame da orofaringe com abaixador de língua em qualquer ambiente.","is_correct":false,"position":3},{"body":"Aguardar cultura antes de qualquer manejo de via aérea.","is_correct":false,"position":4},{"body":"Tratar apenas com broncodilatador.","is_correct":false,"position":5}],"explanation":"Epiglotite pode obstruir rapidamente a via aérea. O clássico thumbprint sign da radiografia não é necessário para a questão adaptada.","status":"PREPARED_QA"},
-    {"source_id":"I-90","topic":"mastoidite aguda","statement":"Jovem com otite média evolui com febre, dor e edema sobre o processo mastoide e deslocamento do pavilhão auricular. Qual diagnóstico é mais provável?","options":[{"body":"Mastoidite aguda.","is_correct":true,"position":1},{"body":"Sinusite frontal isolada.","is_correct":false,"position":2},{"body":"Parotidite viral.","is_correct":false,"position":3},{"body":"Neuralgia do trigêmeo.","is_correct":false,"position":4},{"body":"Meningioma temporal.","is_correct":false,"position":5}],"explanation":"Mastoidite é complicação de otite média e pode mostrar opacificação/coleção nas células mastoideas na TC. A imagem original foi substituída por sinais clínicos.","status":"PREPARED_QA"},
-    {"source_id":"I-131","topic":"vitiligo","statement":"Paciente apresenta máculas acrômicas bem delimitadas e simétricas nas mãos. Qual exame simples pode acentuar e confirmar áreas de despigmentação compatíveis com vitiligo?","options":[{"body":"Lâmpada de Wood, na qual as áreas aparecem intensamente brancas.","is_correct":true,"position":1},{"body":"KOH demonstrando pseudohifas.","is_correct":false,"position":2},{"body":"Tzanck mostrando células gigantes multinucleadas.","is_correct":false,"position":3},{"body":"Diascopia com aspecto apple-jelly.","is_correct":false,"position":4},{"body":"Teste de Nikolsky como confirmação obrigatória.","is_correct":false,"position":5}],"explanation":"Vitiligo decorre de perda de melanócitos e é realçado pela luz de Wood. A foto original foi substituída por descrição clínica.","status":"PREPARED_QA"},
-    {"source_id":"I-136","topic":"lúpus cutâneo discoide","statement":"Paciente apresenta placas violáceas atróficas em face e couro cabeludo, com escama aderente, tamponamento folicular e cicatrização. Qual achado histológico é esperado?","options":[{"body":"Hiperqueratose, tamponamento folicular, degeneração basal e infiltrado mononuclear junto às membranas basais.","is_correct":true,"position":1},{"body":"Acantólise intraepidérmica típica de pênfigo vulgar.","is_correct":false,"position":2},{"body":"Bolha subepidérmica rica em eosinófilos como único achado.","is_correct":false,"position":3},{"body":"Microabscessos neutrofílicos nas papilas dérmicas típicos de dermatite herpetiforme.","is_correct":false,"position":4},{"body":"Ausência completa de alteração histológica.","is_correct":false,"position":5}],"explanation":"O quadro descreve lúpus cutâneo crônico/discoide. A imagem original foi substituída por características morfológicas suficientes.","status":"PREPARED_QA"},
-    {"source_id":"I-143","topic":"anemia megaloblástica","statement":"Esfregaço de sangue periférico mostra neutrófilos com cinco ou mais lóbulos nucleares em paciente com anemia macrocítica. Qual deficiência deve ser investigada?","options":[{"body":"Vitamina B12 e folato.","is_correct":true,"position":1},{"body":"Ferro exclusivamente.","is_correct":false,"position":2},{"body":"Vitamina K.","is_correct":false,"position":3},{"body":"Cobre apenas como causa típica desse achado.","is_correct":false,"position":4},{"body":"Vitamina C.","is_correct":false,"position":5}],"explanation":"Neutrófilos hipersegmentados são achado clássico de anemia megaloblástica por deficiência de B12 ou folato. A figura foi convertida em descrição textual.","status":"PREPARED_QA"},
-    {"source_id":"I-144","topic":"compensação na anemia ferropriva","statement":"Mulher com menorragia tem anemia microcítica hipocrômica ferropriva. Qual adaptação fisiológica favorece liberação de oxigênio aos tecidos na anemia crônica?","options":[{"body":"Aumento de 2,3-BPG eritrocitário com deslocamento da curva de dissociação da hemoglobina para a direita.","is_correct":true,"position":1},{"body":"Redução de eritropoietina.","is_correct":false,"position":2},{"body":"Redução de HIF-1α em hipóxia.","is_correct":false,"position":3},{"body":"Reticulocitose sempre exuberante apesar da falta de ferro.","is_correct":false,"position":4},{"body":"Deslocamento obrigatório da curva para a esquerda.","is_correct":false,"position":5}],"explanation":"Na anemia crônica o aumento de 2,3-BPG facilita descarga periférica de O2; deficiência de ferro limita a resposta reticulocitária adequada.","status":"PREPARED_QA"},
-    {"source_id":"I-147","topic":"síndrome de Chédiak-Higashi","statement":"Adolescente com albinismo oculocutâneo parcial e infecções bacterianas graves recorrentes apresenta neutrófilos com grandes grânulos citoplasmáticos. Qual diagnóstico é mais provável?","options":[{"body":"Síndrome de Chédiak-Higashi.","is_correct":true,"position":1},{"body":"Anomalia de Pelger-Huët.","is_correct":false,"position":2},{"body":"Neutropenia congênita grave de Kostmann.","is_correct":false,"position":3},{"body":"Leucemia mieloide aguda.","is_correct":false,"position":4},{"body":"Doença granulomatosa crônica como causa do albinismo.","is_correct":false,"position":5}],"explanation":"Defeito de LYST causa grânulos lisossomais gigantes, albinismo parcial, disfunção fagocitária/NK e infecções recorrentes. A figura foi substituída pela descrição do esfregaço.","status":"PREPARED_QA"}
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "024-KEEP-I-P4-FIGURES",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 11,
+    "keep_adapted": 11,
+    "figure_dependencies_removed": 11,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "I-47",
+      "topic": "doença de Lyme",
+      "statement": "Topógrafo que trabalha em área endêmica apresenta lesão anular eritematosa expansiva compatível com eritema migrans. Qual complicação cardíaca pode surgir na doença de Lyme?",
+      "options": [
+        {
+          "body": "Distúrbio de condução atrioventricular, podendo evoluir para bloqueio AV de alto grau.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Insuficiência mitral crônica reumática.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aneurisma coronariano típico de Kawasaki.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pericardite constritiva como manifestação mais característica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cardiomiopatia hipertrófica genética.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Borrelia burgdorferi pode causar cardite com bloqueios de condução, além de manifestações neurológicas e articulares. A figura original foi substituída por descrição textual do eritema migrans.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-49",
+      "topic": "eritema nodoso",
+      "statement": "Paciente apresenta nódulos subcutâneos dolorosos e eritematosos nas faces anteriores das pernas, compatíveis com eritema nodoso. Qual condição NÃO é associação clássica?",
+      "options": [
+        {
+          "body": "Adenocarcinoma pulmonar como associação típica e frequente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sarcoidose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença inflamatória intestinal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecções por estreptococo ou micobactérias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uso de alguns medicamentos, como sulfonamidas ou anticoncepcionais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Eritema nodoso é paniculite associada a infecções, sarcoidose, IBD e fármacos; neoplasia pulmonar não é associação clássica de primeira linha. A imagem foi substituída por descrição clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-60",
+      "topic": "localização da fraqueza",
+      "statement": "Homem de 40 anos apresenta dificuldade para pentear o cabelo e levantar-se da cama, fraqueza e discreta atrofia proximais, reflexos preservados e Babinski ausente. Qual origem da fraqueza é mais provável?",
+      "options": [
+        {
+          "body": "Miopatia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Lesão de neurônio motor superior.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Lesão de neurônio motor inferior difusa como padrão típico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Transtorno sensitivo de fibras grandes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome cerebelar pura.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fraqueza proximal simétrica com reflexos inicialmente preservados e ausência de sinais piramidais favorece miopatia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-75",
+      "topic": "heminegligência",
+      "statement": "Após AVC no hemisfério direito, paciente ignora estímulos e objetos do lado esquerdo do espaço mesmo podendo mover os olhos e a cabeça para esse lado. Qual síndrome melhor explica o achado?",
+      "options": [
+        {
+          "body": "Heminegligência espacial contralateral por disfunção da rede parietofrontal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hemianopsia isolada obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Afasia de Broca.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apraxia ideomotora bilateral isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neuropatia óptica bilateral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Lesões parietais direitas podem causar negligência do hemiespaço esquerdo. O teste visual original foi convertido em descrição textual para eliminar dependência da figura.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-89",
+      "topic": "epiglotite — vacinação contra Hib",
+      "statement": "Em criança com epiglotite, a imunização contra qual agente reduziu marcadamente a incidência da doença na população pediátrica?",
+      "options": [
+        {
+          "body": "Haemophilus influenzae tipo b (Hib).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vírus do sarampo, caxumba e rubéola (MMR).",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bordetella pertussis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Rotavírus.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vírus varicela-zóster.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A vacinação contra H. influenzae tipo b reduziu acentuadamente a epiglotite pediátrica causada por Hib. A doença ainda pode ocorrer por outros agentes e em adultos; sinais de obstrução de via aérea exigem atendimento emergencial.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-90",
+      "topic": "mastoidite aguda",
+      "statement": "Jovem com otite média evolui com febre, dor e edema sobre o processo mastoide e deslocamento do pavilhão auricular. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Mastoidite aguda.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sinusite frontal isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Parotidite viral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Neuralgia do trigêmeo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Meningioma temporal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mastoidite é complicação de otite média e pode mostrar opacificação/coleção nas células mastoideas na TC. A imagem original foi substituída por sinais clínicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-131",
+      "topic": "vitiligo",
+      "statement": "Paciente apresenta máculas acrômicas bem delimitadas e simétricas nas mãos. Qual exame simples pode acentuar e confirmar áreas de despigmentação compatíveis com vitiligo?",
+      "options": [
+        {
+          "body": "Lâmpada de Wood, na qual as áreas aparecem intensamente brancas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "KOH demonstrando pseudohifas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tzanck mostrando células gigantes multinucleadas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Diascopia com aspecto apple-jelly.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste de Nikolsky como confirmação obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Vitiligo decorre de perda de melanócitos e é realçado pela luz de Wood. A foto original foi substituída por descrição clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-136",
+      "topic": "lúpus cutâneo discoide",
+      "statement": "Paciente apresenta placas violáceas atróficas em face e couro cabeludo, com escama aderente, tamponamento folicular e cicatrização. Qual achado histológico é esperado?",
+      "options": [
+        {
+          "body": "Hiperqueratose, tamponamento folicular, degeneração basal e infiltrado mononuclear junto às membranas basais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Acantólise intraepidérmica típica de pênfigo vulgar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bolha subepidérmica rica em eosinófilos como único achado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Microabscessos neutrofílicos nas papilas dérmicas típicos de dermatite herpetiforme.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência completa de alteração histológica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O quadro descreve lúpus cutâneo crônico/discoide. A imagem original foi substituída por características morfológicas suficientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-143",
+      "topic": "anemia megaloblástica",
+      "statement": "Esfregaço de sangue periférico mostra neutrófilos com cinco ou mais lóbulos nucleares em paciente com anemia macrocítica. Qual deficiência deve ser investigada?",
+      "options": [
+        {
+          "body": "Vitamina B12 e folato.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ferro exclusivamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vitamina K.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cobre apenas como causa típica desse achado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vitamina C.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Neutrófilos hipersegmentados são achado clássico de anemia megaloblástica por deficiência de B12 ou folato. A figura foi convertida em descrição textual.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-144",
+      "topic": "compensação na anemia ferropriva",
+      "statement": "Mulher com menorragia tem anemia microcítica hipocrômica ferropriva. Qual adaptação fisiológica favorece liberação de oxigênio aos tecidos na anemia crônica?",
+      "options": [
+        {
+          "body": "Aumento de 2,3-BPG eritrocitário com deslocamento da curva de dissociação da hemoglobina para a direita.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Redução de eritropoietina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Redução de HIF-1α em hipóxia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Reticulocitose sempre exuberante apesar da falta de ferro.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Deslocamento obrigatório da curva para a esquerda.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na anemia crônica o aumento de 2,3-BPG facilita descarga periférica de O2; deficiência de ferro limita a resposta reticulocitária adequada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-147",
+      "topic": "síndrome de Chédiak-Higashi",
+      "statement": "Adolescente com albinismo oculocutâneo parcial e infecções bacterianas graves recorrentes apresenta neutrófilos com grandes grânulos citoplasmáticos. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Síndrome de Chédiak-Higashi.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Anomalia de Pelger-Huët.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neutropenia congênita grave de Kostmann.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Leucemia mieloide aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença granulomatosa crônica como causa do albinismo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Defeito de LYST causa grânulos lisossomais gigantes, albinismo parcial, disfunção fagocitária/NK e infecções recorrentes. A figura foi substituída pela descrição do esfregaço.",
+      "status": "PREPARED_QA"
+    }
   ]
 }

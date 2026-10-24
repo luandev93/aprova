@@ -996,36 +996,36 @@
     },
     {
       "source_id": "V-95",
-      "topic": "cefaleia thunderclap e HSA",
-      "statement": "Paciente neurologicamente íntegro chega 4 horas após cefaleia thunderclap. Qual exame inicial é recomendado?",
+      "topic": "HSA — xantocromia no LCR",
+      "statement": "Mulher de 75 anos desenvolve cefaleia abrupta intensa após esforço, com rigidez cervical e vômitos, sem déficit focal. Se a investigação complementar com punção lombar for indicada, qual achado apoiaria hemorragia subaracnoidea?",
       "options": [
         {
-          "body": "TC de crânio sem contraste; quando feita muito precocemente com técnica/leitura adequadas, pode ter alta sensibilidade para HSA, com investigação adicional conforme risco e timing.",
+          "body": "Xantocromia no líquido cefalorraquidiano.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "EEG como primeira escolha.",
+          "body": "Pressão arterial normal, que exclui causa vascular.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Punção lombar antes de imagem em todos.",
+          "body": "Ausência de hemácias em uma amostra isolada, que confirma HSA.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Alta imediata se exame neurológico normal.",
+          "body": "Hipoglicorraquia isolada como achado específico de HSA.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Radiografia de crânio.",
+          "body": "Ausência de déficit focal, que exclui ruptura aneurismática.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "O algoritmo depende da janela temporal, qualidade da TC e suspeita residual; LP/CTA podem ser necessários fora de cenários de exclusão segura.",
+      "explanation": "O início súbito, a rigidez cervical e os vômitos são sinais de alerta para HSA. Quando a punção lombar é indicada após avaliação clínica e de imagem, xantocromia no LCR é um achado que apoia o diagnóstico; sua interpretação depende do momento da coleta e do contexto clínico.",
       "status": "PREPARED_QA"
     }
   ]

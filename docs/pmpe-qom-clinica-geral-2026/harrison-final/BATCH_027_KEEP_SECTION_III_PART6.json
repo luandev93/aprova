@@ -146,36 +146,36 @@
     },
     {
       "source_id": "III-239",
-      "topic": "aspergilose invasiva — terapia inicial",
-      "statement": "Em paciente de alto risco com suspeita forte de aspergilose invasiva, qual antifúngico é uma opção de primeira linha, após avaliação de interações e contraindicações?",
+      "topic": "candidíase disseminada — escolha de antifúngico",
+      "statement": "Paciente neutropênico em quimioterapia desenvolve febre, mialgias intensas e múltiplas lesões cutâneas compatíveis com candidíase disseminada. Qual agente abaixo não deve ser usado isoladamente como terapia de rotina para candidíase invasiva?",
       "options": [
         {
-          "body": "Voriconazol.",
-          "is_correct": true,
+          "body": "Anfotericina B em formulação apropriada ao cenário clínico.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Fluconazol como tratamento padrão de Aspergillus invasivo.",
+          "body": "Uma equinocandina, como micafungina.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Metronidazol.",
+          "body": "Fluconazol em paciente selecionado, estável e com isolado suscetível.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Nistatina tópica isolada.",
-          "is_correct": false,
+          "body": "Flucitosina como monoterapia.",
+          "is_correct": true,
           "position": 4
         },
         {
-          "body": "Terbinafina tópica.",
+          "body": "Um azólico sistêmico selecionado conforme espécie e suscetibilidade.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Voriconazol é uma opção de primeira linha para aspergilose invasiva; isavuconazol e anfotericina lipossomal podem ser alternativas conforme cenário clínico, resistência, toxicidade e interações.",
+      "explanation": "A escolha do antifúngico depende da gravidade, espécie, suscetibilidade e exposições prévias. Flucitosina não é usada como monoterapia rotineira para candidíase invasiva, pois pode surgir resistência rapidamente; pode ter papel em combinações específicas.",
       "status": "PREPARED_QA"
     },
     {
