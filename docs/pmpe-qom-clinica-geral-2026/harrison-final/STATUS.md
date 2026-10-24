@@ -18,13 +18,14 @@ Branch: `content/pmpe-harrison-section-i-complete`
 ## KEEP / copyedit próprio APROVA
 - Seção I: **76/76**.
 - Seção II: **38/38** — `BATCH_026_KEEP_SECTION_II_PART1.json` + `PART2.json`.
-- KEEP global: **114/682 (16,7%)**; **568 restantes**.
+- Seção III: **28/168** — `BATCH_027_KEEP_SECTION_III_PART1.json`.
+- KEEP global: **142/682 (20,8%)**; **540 restantes**.
 
 ## Progresso do corpus transformado
-- Redação própria APROVA em `PREPARED_QA`: **713/1.281 (55,7%)**.
-- Restam **568 KEEP**.
+- Redação própria APROVA em `PREPARED_QA`: **741/1.281 (57,8%)**.
+- Restam **540 KEEP**.
 
 ## Próximo lote
-**KEEP Seção III: 168 itens.**
+**KEEP Seção III: continuar os 140 itens restantes em lotes menores, mantendo rastreabilidade e substituição textual de dependências de figura quando necessário.**
 
-Depois: IV–X, figura audit consolidada, deduplicação, schema real de importação, QA, staging e canário/smoke. Produção permanece intocada.
+Depois: IV–X, auditoria consolidada de figuras, deduplicação, schema real de importação, QA, staging e canário/smoke. Produção permanece intocada.
