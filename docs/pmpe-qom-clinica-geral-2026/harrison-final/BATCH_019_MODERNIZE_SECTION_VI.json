@@ -180,36 +180,36 @@
     },
     {
       "source_id": "VI-19",
-      "topic": "peritonite em diálise peritoneal",
-      "statement": "Em suspeita de peritonite na diálise peritoneal, qual conduta inicial é apropriada?",
+      "topic": "peritonite em diálise peritoneal — agente etiológico",
+      "statement": "Mulher de 35 anos com doença renal terminal está em diálise peritoneal há um ano. É trazida ao pronto-socorro com febre, alteração do estado mental, dor abdominal difusa e dialisato turvo. A análise do efluente revela 125 leucócitos/µL, dos quais 85% são neutrófilos. Qual organismo é mais provável na cultura do líquido peritoneal?",
       "options": [
         {
-          "body": "Coletar efluente para contagem/diferencial e cultura e iniciar terapia empírica adequada, geralmente por via intraperitoneal quando possível.",
-          "is_correct": true,
+          "body": "Candida albicans.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Esperar a cultura por vários dias antes de tratar.",
+          "body": "Escherichia coli.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Tratar apenas por via oral em todos.",
+          "body": "Mycobacterium tuberculosis.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Ignorar o aspecto turvo do efluente.",
+          "body": "Pseudomonas aeruginosa.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Retirar cateter imediatamente em qualquer primeiro episódio.",
-          "is_correct": false,
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": true,
           "position": 5
         }
       ],
-      "explanation": "O diagnóstico integra clínica e celularidade do efluente; antibiótico empírico precoce é recomendado.",
+      "explanation": "A peritonite associada à diálise peritoneal costuma ocorrer após falha da técnica estéril e é frequentemente causada por flora cutânea, especialmente espécies de Staphylococcus, incluindo S. epidermidis. Dialisato turvo, dor abdominal e efluente com mais de 100 leucócitos/µL e predomínio de neutrófilos sustentam o diagnóstico; culturas orientam o ajuste do tratamento.",
       "status": "PREPARED_QA"
     },
     {
