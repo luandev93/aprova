@@ -15,9 +15,9 @@ Estado: FULL_TEXT_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPORT
 
 ## Varredura lexical integral
 
-O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 20 grupos de tópicos repetidos (40 questões; 20 pares possíveis) e 1.587 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
+O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 20 grupos de tópicos repetidos (40 questões; 20 pares possíveis) e 1.589 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
 
-Execução verde em https://github.com/luandev93/aprova/actions/runs/40131202794. O artefato harrison-semantic-audit fornece o JSON de auditoria reprodutível.
+Execução verde em https://github.com/luandev93/aprova/actions/runs/40131913017. O artefato harrison-semantic-audit fornece o JSON de auditoria reprodutível.
 
 ## Adjudicação editorial inicial
 
@@ -25,7 +25,7 @@ III-24/III-150 foi reavaliado após a reescrita: III-24 agora testa a inadequaç
 
 Os candidatos que ainda exigem revisão clínica/editorial são III-8/III-136 (vinheta semelhante, mas tratamento versus agente etiológico), IV-148/IX-28 (síndromes hereditárias de feocromocitoma) e I-134/VII-28 (diagnóstico de pioderma gangrenoso em contextos clínicos diferentes). VIII-40/VIII-45 deixou de ser candidato depois que VIII-45 foi restaurado para a etiologia entérica da artrite reativa; I-85/I-86 voltou a cobrir os dois passos originais de avaliação auditiva; I-105/IV-11 agora testa manobras complementares do sopro de HCM. Não se classificam esses pares como duplicatas apenas pelo score.
 
-A auditoria piloto de fidelidade de source_id (41 IDs comparados diretamente com o PDF; 32 itens realinhados) revelou que candidatos anteriores foram parcialmente criados por desvio de objetivo de aprendizagem. Os pares I-31/V-95, I-89/III-107, X-29/I-73 e I-35/I-38 não devem continuar na lista de alta prioridade após as correções: os objetivos atuais são diferentes. Relatório: HARRISON_SOURCE_ID_FIDELITY_AUDIT.md.
+A auditoria piloto de fidelidade de source_id (43 IDs comparados diretamente com o PDF; 34 itens realinhados) revelou que candidatos anteriores foram parcialmente criados por desvio de objetivo de aprendizagem. Os pares I-31/V-95, I-89/III-107, X-29/I-73 e I-35/I-38 não devem continuar na lista de alta prioridade após as correções: os objetivos atuais são diferentes. Relatório: HARRISON_SOURCE_ID_FIDELITY_AUDIT.md.
 
 ## Importação e produção
 
