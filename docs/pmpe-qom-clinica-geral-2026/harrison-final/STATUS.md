@@ -37,23 +37,26 @@ A comparação direta com o PDF original passou por **33 IDs** (11 pares priorit
 
 **Importante:** a fidelidade de fonte de todos os 1.281 IDs ainda não foi auditada. A revisão integral deve continuar antes de qualquer importação integral/publicação; sem descartar questões, corrigir cada desvio e documentar os objetivos mantidos.
 
-### Triagem de quase-duplicatas
+### Triagem integral de quase-duplicatas
 
-- Pré-filtro integral por tópico: **1.281/1.281** itens, **28 grupos** repetidos, **57 questões** e **30 comparações em pares** possíveis.
-- Varredura lexical parcial: **482/1.281** questões em 20 arquivos de lote; **376 pares** atingiram limiares amplos de similaridade para revisão (não são duplicatas confirmadas).
-- Comparação manual inicial: **4 pares de prioridade alta** — `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38` — devem ficar bloqueados para importação conjunta até adjudicação médica/editorial.
-- Relatório: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Varredura integral do repositório concluída: **1.281/1.281**, zero grupos de duplicatas textuais exatas e **1.631 pares candidatos** para revisão editorial. A exportação somente-leitura do banco publicado continua pendente.
+- CI atual: **1.281/1.281 questões em 57 lotes**; zero grupos exatos de enunciado, enunciado + alternativas e texto completo.
+- Tópicos repetidos: **21 grupos**, envolvendo **42 questões** e **21 pares** possíveis.
+- Fila lexical integral: **1.599 candidatos** para adjudicação; são candidatos, não duplicatas confirmadas. Há falsos positivos por fórmulas de enunciado compartilhadas.
+- Dois pares de prioridade alta após inspeção direta do conteúdo atual: **I-134/VII-28** (pioderma gangrenoso) e **III-24/III-150** (tratamento de abscesso pulmonar por aspiração). Não importar juntos até decisão editorial registrada.
+- Candidatos para distinção/revisão: **VIII-40/VIII-45**, **III-8/III-136**, **IV-148/IX-28**, **I-85/I-86** e **VI-24/IX-83**.
+- Os antigos pares **I-31/V-95**, **I-89/III-107**, **X-29/I-73** e **I-35/I-38** foram reavaliados após correções de fidelidade de fonte e agora cobrem objetivos diferentes; removidos da lista de alta prioridade.
+- Relatórios: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_DEDUP_AUDIT.md`. Auditoria de source_id: 33/1.281 IDs em piloto, 24 realinhados; revisão integral ainda pendente. A exportação somente-leitura do banco publicado continua pendente.
 
 **Bloqueio de importação no ambiente real:** o endpoint CRUD comum continua incompatível com o lote e seu default de `is_active` é `true`. A CLI dedicada e a migração `000028` passaram pelo workflow de CI em PostgreSQL efêmero, incluindo dry-run dos 57 lotes e teste de inserção/idempotência. A implementação está validada em banco descartável, mas **nenhuma importação foi executada em staging real nem em produção**. A importação permanece bloqueada até adjudicação dos candidatos semânticos, exportação somente-leitura do banco publicado e revisão editorial/QA.
 
 ### Validação CI dedicada — aprovada em banco descartável
 
-Execução concluída com sucesso: [Harrison importer safety validation](https://github.com/luandev93/aprova/actions/runs/40125712834).
+Execução dedicada mais recente concluída com sucesso: [Harrison importer safety validation — corpus integral e importador seguro](https://github.com/luandev93/aprova/actions/runs/40128408157).
 
 - Migrações do projeto até `000028_harrison_editorial_import` aplicadas com sucesso em PostgreSQL 16 efêmero.
 - Testes unitários focados em `cmd/harrison-import` e compilação da CLI: aprovados.
 - Dry-run dos **57 lotes ativos** sem conexão ao banco: aprovado.
-- Auditoria reprodutível do corpus integral: **1.281 questões**, zero grupos de duplicatas textuais exatas, 28 grupos com tópico repetido e **1.631 candidatos lexicais**.
+- Auditoria reprodutível do corpus integral: **1.281 questões**, zero grupos de duplicatas textuais exatas, **21 grupos/42 questões com tópicos repetidos** e **1.599 candidatos lexicais**.
 - Teste em curso/discipлина descartáveis não publicados: primeira execução inseriu 28 questões; segunda execução não duplicou linhas (28 skips); as 28 permaneceram `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false`, `difficulty=NULL`; 140 alternativas e um gabarito correto por item; conteúdo divergente para um ID já existente foi rejeitado.
 - O script de CI teve uma falha de fixture ao capturar UUIDs por `psql`; o flag `-qAtc` corrigiu a captura e a execução subsequente ficou verde.
 
@@ -65,7 +68,7 @@ A CLI, a migração e a proteção de estado estão **validadas no ambiente efê
 
 ## Próximas etapas obrigatórias
 
-1. Regenerar o relatório integral de similaridade após as correções de fidelidade e expandir a auditoria de `source_id` para outras comparações com risco elevado. Não remover ou fundir automaticamente.
+1. Adjudicar I-134/VII-28 e III-24/III-150; revisar os demais candidatos relevantes sem excluir/fundir automaticamente e ampliar a auditoria de fidelidade de source_id além do piloto de 33 IDs.
 2. Obter exportação somente-leitura do banco ativo e executar deduplicação contra todo o conteúdo publicado.
 3. Confirmar identificadores existentes de curso/disciplina em um staging real isolado e executar a CLI somente após liberação editorial explícita, mantendo `PREPARED_QA`, `PENDENTE` e `is_active=false`.
 4. QA/revisão médica-editorial, auditoria de regressão de figuras e aceitação humana. Qualquer promoção/publicação em produção deve ser deliberada e manual.
