@@ -6,7 +6,7 @@ Branch: `content/pmpe-harrison-section-i-complete`
 
 Inventário reunido a partir dos catálogos de figuras por seção e da varredura do PDF original fornecido pelo usuário. Foram identificados **119 rótulos explícitos** de figuras nas questões das Seções I–IX. A Seção X não apresentou rótulos explícitos `FIGURE X-*`, mas ainda exige conferência visual das páginas de questões.
 
-**Status atual: VÍNCULOS TEXTUAIS EXPLÍCITOS CONFERIDOS — 119/119.** Todos os 119 rótulos de figura das Seções I–IX foram cruzados com o objeto ativo correspondente e validados para responder sem depender da figura original. Isso não significa validação médica/editorial integral dos itens. A inspeção visual das páginas da Seção X (667–681) permanece pendente, pois ausência de rótulo textual não exclui elemento gráfico relevante. Este documento não afirma que os arquivos de imagem já estejam associados aos objetos JSON nem que as substituições textuais tenham sido aprovadas item a item.
+**Status atual: AUDITORIA DE FIGURAS CONCLUÍDA.** Os 119/119 rótulos explícitos das Seções I–IX foram cruzados com os objetos ativos e validados para responder sem depender da figura original. A inspeção visual das 15 páginas impressas 667–681 da Seção X também foi concluída; não foram identificadas figuras clínicas, radiografias ou gráficos ligados às questões. A página de abertura contém somente um motivo decorativo, sem dependência de uma questão. Isso não equivale à aprovação médica/editorial integral do banco. Este documento não afirma que os arquivos de imagem já estejam associados aos objetos JSON nem que as substituições textuais tenham sido aprovadas item a item.
 
 Regra editorial: não copiar automaticamente figuras do Harrison para o produto. Para cada dependência, validar se a questão adaptada fica autossuficiente com uma descrição clínica original; quando o elemento visual for essencial, criar uma ilustração original ou obter autorização apropriada. Nenhum item deve ser importado/publicado com referência quebrada a uma figura.
 
@@ -156,13 +156,12 @@ Cada linha abaixo mapeia o rótulo da fonte ao ID da questão. Todos permanecem 
 
 Foram conferidos os objetos ativos dos lotes KEEP das Seções VI–IX. Os seguintes itens descrevem no enunciado os achados necessários para responder sem consultar a figura original: `VI-15` (lesão cutânea dolorosa/necrose compatível com calcifilaxia), `VI-28` (padrão histológico de glomeruloesclerose segmentar e focal), `VI-43` (cálculo ureteral descrito na TC), `VII-12` (dilatação esofágica e estreitamento distal descritos), `VII-43` (alças dilatadas e ponto de transição descritos), `VIII-12` (quadro clínico e pergunta histopatológica textual), `VIII-68` (distribuição e morfologia das lesões cutâneas descritas), `VIII-82` (cristais e birrefringência descritos), `VIII-88` (achado clínico nomeado no enunciado), `IX-82` (neovascularização retiniana descrita) e `IX-109` (achados radiográficos ósseos descritos). Essa classificação confirma autonomia textual do item, não aprova o conteúdo médico nem substitui a revisão editorial final.
 
-## Seção X — inspeção visual
+## Seção X — inspeção visual concluída
 
-O catálogo de origem não encontrou rótulos explícitos `FIGURE X-*` no bloco da Seção X. Ainda assim, a inspeção visual final das páginas impressas **667–681** permanece pendente; ausência de rótulo textual não comprova ausência de elemento gráfico relevante.
+O catálogo de origem não encontrou rótulos explícitos `FIGURE X-*`. Foram inspecionadas visualmente as 15 páginas impressas **667–681** (páginas físicas 677–691 do PDF). Não foram encontradas figuras clínicas, radiografias, lâminas ou gráficos associados às questões da Seção X. A página de abertura apresenta apenas um motivo gráfico decorativo, sem função de suporte à questão. A página final inicia o bloco `ANSWERS`; a revisão do escopo de questões não identificou dependência visual pendente.
 
 ## Próximos passos
 
-1. Inspecionar visualmente as páginas impressas 667–681 da Seção X, pois não foram encontrados rótulos explícitos `FIGURE X-*`.
-2. Após deduplicação, reexecutar a auditoria visual para garantir que nenhum item ativo volte a depender de figura.
-3. Se QA detectar item que realmente exige suporte visual, criar figura original e registrar asset aprovado; não reutilizar figura do livro sem autorização.
-4. Revisar a autonomia textual junto à revisão médica/editorial final, antes de staging/publicação.
+1. Após deduplicação, reexecutar uma conferência visual de regressão para garantir que nenhum item ativo volte a depender de figura.
+2. Se o QA detectar algum item que realmente exige suporte visual, criar figura original e registrar asset aprovado; não reutilizar figura do livro sem autorização.
+3. Revisar autonomia textual e conteúdo médico/editorial antes de staging/publicação.
