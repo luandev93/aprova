@@ -554,36 +554,36 @@
     },
     {
       "source_id": "I-50",
-      "topic": "febre de origem indeterminada",
-      "statement": "Qual característica é central no conceito moderno de febre de origem indeterminada clássica?",
+      "topic": "febre de origem indeterminada — aplicação dos critérios clínicos",
+      "statement": "Qual dos seguintes pacientes preenche melhor os critérios clássicos de febre de origem indeterminada (FOI), após avaliação clínica apropriada?",
       "options": [
         {
-          "body": "Febre documentada em múltiplas ocasiões, persistente por período prolongado, sem diagnóstico após avaliação clínica apropriada; definições atuais valorizam intensidade da investigação mais do que internação fixa por uma semana.",
-          "is_correct": true,
+          "body": "Homem com febre de 39,2 °C por uma semana há três semanas, acompanhada de faringite, que se recuperou completamente e agora está assintomático.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Qualquer febre por mais de 48 horas.",
+          "body": "Mulher com quatro semanas de febre, artrite, rash facial e úlceras orais, com investigação inicial sugerindo uma doença inflamatória sistêmica ainda em avaliação.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Necessidade obrigatória de 7 dias de internação para definir FUO.",
+          "body": "Homem que relata calafrios diários há um mês, mas nunca documentou febre; a temperatura máxima medida em consulta é 38,1 °C.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Febre sempre causada por infecção.",
+          "body": "Paciente imunocomprometido em tratamento oncológico com febre persistente, cuja avaliação deve seguir o algoritmo específico para hospedeiro imunocomprometido.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Temperatura subfebril isolada por duas semanas confirma FUO.",
-          "is_correct": false,
+          "body": "Adulto sem imunocomprometimento com temperatura documentada ≥38,3 °C em várias ocasiões por mais de três semanas, sem diagnóstico após história, exame físico e investigação apropriada.",
+          "is_correct": true,
           "position": 5
         }
       ],
-      "explanation": "O conceito histórico de três semanas permanece relevante, mas a avaliação moderna não depende rigidamente de uma semana de internação e reconhece múltiplas categorias etiológicas.",
+      "explanation": "A definição clássica de FOI exige febre documentada (tipicamente ≥38,3 °C em várias ocasiões), duração prolongada (classicamente ≥3 semanas) e diagnóstico ainda incerto após avaliação apropriada, em pessoa sem estado imunocomprometido conhecido. Febre resolvida, temperatura não documentada ou uma categoria especial de hospedeiro não satisfazem, por si, a definição clássica.",
       "status": "PREPARED_QA"
     },
     {
