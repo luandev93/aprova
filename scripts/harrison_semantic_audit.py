@@ -89,7 +89,8 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
             if not all(isinstance(v, str) and v.strip() for v in (statement, topic, explanation)):
                 raise RuntimeError(f"{path.name}/{sid}: empty statement/topic/explanation")
             option_text = "\n".join(o.get("body", "") for o in options)
-            all_text = "\n".join([statement, option_text, explanation])
+            statement_and_options = "\n".join([statement, option_text])
+            all_text = "\n".join([statement_and_options, explanation])
             items.append({
                 "source_id": sid,
                 "topic": topic,
