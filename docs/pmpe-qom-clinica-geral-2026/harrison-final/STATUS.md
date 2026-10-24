@@ -54,7 +54,7 @@ A comparação direta com o PDF original passou por **33 IDs** (11 pares priorit
 
 ### Validação CI dedicada — aprovada em banco descartável
 
-Execução dedicada mais recente concluída com sucesso: [Harrison importer safety validation — corpus integral e importador seguro](https://github.com/luandev93/aprova/actions/runs/40129159009).
+Execução dedicada mais recente concluída com sucesso: [Harrison importer safety validation — corpus integral e importador seguro](https://github.com/luandev93/aprova/actions/runs/40131202794).
 
 - Migrações do projeto até `000028_harrison_editorial_import` aplicadas com sucesso em PostgreSQL 16 efêmero.
 - Testes unitários focados em `cmd/harrison-import` e compilação da CLI: aprovados.
