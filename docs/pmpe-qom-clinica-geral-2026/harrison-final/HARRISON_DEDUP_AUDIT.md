@@ -15,13 +15,13 @@ Estado: FULL_TEXT_SCAN_PASS / EDITORIAL_ADJUDICATION_PENDING / PRODUCTION_EXPORT
 
 ## Varredura lexical integral
 
-O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 21 grupos de tópicos repetidos (42 questões; 21 pares possíveis) e 1.599 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
+O workflow de CI executou scripts/harrison_semantic_audit.py sobre os 1.281 itens ativos. Resultado completo: 21 grupos de tópicos repetidos (42 questões; 21 pares possíveis) e 1.597 pares na fila lexical ampla. A fila foi construída com TF-IDF/cosseno de enunciado, Jaccard de enunciado e Jaccard de texto composto, incluindo pares que compartilham tópico normalizado. O score não representa probabilidade de duplicação e o filtro gera falsos positivos por estruturas de pergunta reutilizadas.
 
 Execução verde em https://github.com/luandev93/aprova/actions/runs/40128408157. O artefato harrison-semantic-audit fornece o JSON de auditoria reprodutível.
 
 ## Adjudicação editorial inicial
 
-Dois pares foram identificados por inspeção textual direta como quase-duplicatas prováveis: I-134/VII-28 (diagnóstico de pioderma gangrenoso com cenário cutâneo muito próximo) e III-24/III-150 (tratamento de abscesso pulmonar por aspiração com cenário e resposta antimicrobiana muito próximos). Eles devem permanecer bloqueados para importação conjunta até decisão editorial registrada; nenhum item foi apagado, fundido ou aprovado automaticamente.
+Um par permanece como quase-duplicata provável após inspeção textual direta: III-24/III-150 (tratamento de abscesso pulmonar por aspiração com cenário e resposta antimicrobiana muito próximos). Deve permanecer bloqueado para importação conjunta até decisão editorial registrada. I-134/VII-28 foi rebaixado a revisão média após restaurar no I-134 o contexto de colite ulcerativa, TVP recente e varfarina, além de um distrator de necrose cutânea associada à varfarina; a diferença de objetivo agora é mais explícita. Nenhum item foi excluído, fundido ou aprovado automaticamente.
 
 Outros candidatos precisam de avaliação de sobreposição: VIII-40/VIII-45 (princípios de terapia sistêmica em artrite psoriásica), III-8/III-136 (vinheta quase igual, mas pergunta antibiótico versus agente etiológico), IV-148/IX-28 (associações hereditárias de feocromocitoma), I-85/I-86 (sequência da investigação auditiva) e VI-24/IX-83 (proteção renal na doença renal diabética). Esses casos não são classificados automaticamente como duplicatas.
 
