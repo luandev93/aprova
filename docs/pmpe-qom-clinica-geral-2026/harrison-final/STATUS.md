@@ -19,17 +19,17 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - Seção I: **76/76** — BATCH_024 Parts 1–4.
 - Seção II: **38/38** — `BATCH_026_KEEP_SECTION_II_PART1.json` + `PART2.json`.
 - Seção III: **168/168 (100%)** — `BATCH_027_KEEP_SECTION_III_PART1.json` a `PART6.json`.
-  - Partes 1–3: 84 itens preexistentes, recontados e validados neste checkpoint.
-  - Partes 4–6: 84 itens novos, adaptados em redação própria.
-  - Auditoria: 168 IDs únicos, sem duplicatas ou lacunas dentro do conjunto KEEP da Seção III; cada questão tem 5 alternativas e exatamente uma correta.
-- KEEP global adaptado: **282/682 (41,3%)**; **400 restantes**.
+  - Auditoria: 168 IDs únicos, sem duplicatas ou lacunas no conjunto KEEP da Seção III; cada questão tem 5 alternativas e exatamente uma correta.
+- Seção IV: **28/129** — `BATCH_028_KEEP_SECTION_IV_PART1.json`.
+  - Auditoria do lote: 28 IDs únicos; todas as questões têm 5 alternativas e exatamente uma correta.
+- KEEP global adaptado: **310/682 (45,5%)**; **372 restantes**.
 
 ## Progresso do corpus transformado
-- Redação própria APROVA em `PREPARED_QA`: **881/1.281 (68,8%)**.
-- Restam **400 KEEP** para copyedit/adaptação.
+- Redação própria APROVA em `PREPARED_QA`: **909/1.281 (71,0%)**.
+- Restam **372 KEEP** para copyedit/adaptação.
 - `PREPARED_QA` não equivale a `APPROVED` nem a importação em produção.
 
 ## Próximo lote
-**KEEP Seção IV: 129 itens.**
+**KEEP Seção IV: continuar os 101 itens restantes.**
 
 Depois: Seções V–X, auditoria consolidada de figuras, deduplicação contra o banco existente, consolidação no schema real de importação, QA, staging e canário/smoke. Produção permanece intocada.
