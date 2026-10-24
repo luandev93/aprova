@@ -13,6 +13,7 @@ on:
       - 'scripts/harrison_compare_published_export.py'
       - 'scripts/test_harrison_compare_published_export.py'
       - 'docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_*.json'
+      - 'docs/pmpe-qom-clinica-geral-2026/harrison-final/HARRISON_DEDUP_INDEX.json'
       - '.github/workflows/validate-harrison-import.yml'
   pull_request:
     paths:
