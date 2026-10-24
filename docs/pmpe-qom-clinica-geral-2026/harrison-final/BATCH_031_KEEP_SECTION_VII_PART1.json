@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "031-KEEP-VII-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VII-1",
+      "topic": "fisiologia gastrointestinal — funções intestinais",
+      "statement": "Qual afirmação sobre funções específicas do trato gastrointestinal é INCORRETA?",
+      "options": [
+        {
+          "body": "O íleo terminal é o principal local responsável por desidratar as fezes e reduzir seu volume diário.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O ácido gástrico ajuda a reduzir a carga microbiana ingerida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A maior parte da absorção de nutrientes ocorre no intestino delgado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O pâncreas secreta bicarbonato para neutralizar o quimo e favorecer a ação enzimática.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O estômago secreta fator intrínseco necessário à absorção de vitamina B12.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A maior parte da absorção de nutrientes ocorre no intestino delgado, mas a absorção de água e a formação de fezes dependem principalmente do cólon, não do íleo terminal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-2",
+      "topic": "secreção ácida gástrica — causas de hipersecreção",
+      "statement": "Qual condição está MENOS associada à hipersecreção de ácido gástrico?",
+      "options": [
+        {
+          "body": "Anemia perniciosa com gastrite atrófica e acloridria.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome de Zollinger-Ellison.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hiperplasia de células G.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome do antro retido após cirurgia gástrica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Úlcera duodenal associada a secreção ácida elevada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Anemia perniciosa associa-se a gastrite atrófica do corpo gástrico e redução da secreção ácida. Zollinger-Ellison e outras condições listadas podem aumentar a secreção de ácido.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-3",
+      "topic": "dor visceral gastrointestinal — úlcera péptica",
+      "statement": "Qual condição pode causar dor visceral epigástrica sem que um processo inflamatório transmural seja o mecanismo primário?",
+      "options": [
+        {
+          "body": "Úlcera péptica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Colecistite aguda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apendicite aguda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença inflamatória intestinal ativa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Isquemia mesentérica aguda.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A úlcera péptica pode produzir dor visceral por lesão mucosa e exposição ao ácido. Dor intensa ou súbita, sinais peritoneais ou instabilidade exigem investigação de complicações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-4",
+      "topic": "diarreia — mecanismos osmótico e secretor",
+      "statement": "Qual afirmação sobre os mecanismos de diarreia é correta?",
+      "options": [
+        {
+          "body": "Diarreia osmótica tende a melhorar com jejum, enquanto a diarreia secretora pode persistir mesmo sem ingestão oral.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diarreia secretora sempre cessa completamente durante o jejum.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diarreia por má absorção não pode causar esteatorreia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Diarreia osmótica é causada exclusivamente por inflamação intestinal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A presença de diarreia noturna confirma síndrome do intestino irritável.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Solutos não absorvidos atraem água e produzem diarreia osmótica, que costuma melhorar com jejum. A secreção intestinal ativa pode manter diarreia apesar da suspensão da ingestão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-9",
+      "topic": "disfagia — endoscopia versus radiografia contrastada",
+      "statement": "Qual é uma limitação da endoscopia digestiva alta em comparação com estudos radiográficos dinâmicos na avaliação da disfagia?",
+      "options": [
+        {
+          "body": "A endoscopia não avalia tão diretamente a função e a dinâmica da deglutição quanto exames radiográficos funcionais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A endoscopia não permite biópsias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A endoscopia não permite intervenções terapêuticas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A endoscopia é incapaz de detectar metaplasia de Barrett.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A endoscopia não visualiza a mucosa esofágica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A endoscopia permite visualização direta, biópsia e intervenção, mas estudos radiográficos funcionais podem caracterizar melhor a dinâmica da deglutição e algumas alterações anatômicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-10",
+      "topic": "disfagia para sólidos — anel de Schatzki",
+      "statement": "Homem relata episódios intermitentes de carne ficando presa no terço distal do tórax, sem perda ponderal ou disfagia para líquidos. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Anel de Schatzki.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Acalasia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Adenocarcinoma esofágico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Divertículo de Zenker.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome de Plummer-Vinson.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Anel de Schatzki pode causar disfagia intermitente para sólidos, especialmente carne, com episódios de impactação alimentar. Disfagia progressiva e perda de peso exigem investigação de malignidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-11",
+      "topic": "esofagite por CMV — tratamento",
+      "statement": "Paciente com AIDS avançada apresenta odinofagia e úlceras serpiginosas no esôfago distal. A biópsia demonstra inclusões virais em células endoteliais e fibroblastos, compatíveis com citomegalovírus. Qual tratamento é indicado?",
+      "options": [
+        {
+          "body": "Ganciclovir, geralmente intravenoso na doença grave, com ajuste conforme função renal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fluconazol.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Corticoide sistêmico isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Foscarnet como primeira escolha em todos os casos, independentemente de toxicidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Talidomida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Esofagite por CMV em imunossupressão avançada é tratada com ganciclovir; foscarnet pode ser alternativa em situações selecionadas, como resistência ou intolerância.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-12",
+      "topic": "acalasia — fisiopatologia",
+      "statement": "Paciente apresenta disfagia progressiva para líquidos e sólidos, regurgitação de alimento não digerido, perda ponderal e dilatação esofágica com estreitamento distal em ponta de lápis. Qual mecanismo explica melhor a acalasia primária?",
+      "options": [
+        {
+          "body": "Perda de neurônios inibitórios do plexo mioentérico, com relaxamento inadequado do esfíncter esofágico inferior.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipersecreção de ácido gástrico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Obstrução exclusiva por anel de Schatzki.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertonia isolada do esfíncter pilórico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Destruição dos vilos do intestino delgado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Acalasia primária decorre da perda de neurônios inibitórios do plexo mioentérico, causando aperistalse e relaxamento inadequado do esfíncter esofágico inferior. Doença de Chagas pode causar quadro secundário semelhante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-16",
+      "topic": "DRGE — medidas não farmacológicas",
+      "statement": "Qual intervenção tem evidência de melhorar sintomas de refluxo gastroesofágico em pacientes com sobrepeso ou obesidade?",
+      "options": [
+        {
+          "body": "Perda de peso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumentar refeições volumosas antes de dormir.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Suspender toda atividade física.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Trocar inibidor de bomba de prótons por antiácido em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumentar o consumo de álcool à noite.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Perda de peso em pessoas com sobrepeso ou obesidade pode melhorar sintomas de DRGE. Outras medidas incluem evitar refeições próximas ao sono e elevar a cabeceira quando há sintomas noturnos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-19",
+      "topic": "síndrome de Zollinger-Ellison — teste com secretina",
+      "statement": "Paciente apresenta úlceras duodenais múltiplas e recorrentes, pregas gástricas proeminentes, gastrina de jejum elevada e secreção ácida basal elevada. Qual teste é útil para confirmar síndrome de Zollinger-Ellison quando a interpretação inicial permanece incerta?",
+      "options": [
+        {
+          "body": "Teste de estímulo com secretina, avaliando a resposta da gastrina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste respiratório para Helicobacter pylori como confirmação de gastrinoma.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dosagem de gastrina após refeição como único teste confirmatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colonoscopia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pesquisa de sangue oculto nas fezes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na síndrome de Zollinger-Ellison, a secretina pode provocar aumento paradoxal da gastrina. A avaliação exige interpretar gastrina junto ao pH gástrico e revisar fármacos que interferem nos resultados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-21",
+      "topic": "secreção ácida gástrica — fase gástrica",
+      "statement": "Qual afirmação descreve corretamente a fase gástrica da secreção ácida?",
+      "options": [
+        {
+          "body": "A entrada de alimento no estômago e a presença de peptídeos/aminoácidos estimulam células G a liberar gastrina, aumentando a secreção ácida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A fase gástrica depende exclusivamente do nervo frênico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A distensão gástrica inibe sempre a secreção ácida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A secreção ácida é máxima apenas durante o sono profundo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A gastrina inibe diretamente as células parietais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A fase gástrica é estimulada pela distensão e por nutrientes no estômago, incluindo peptídeos e aminoácidos, que promovem liberação de gastrina e ativação das células parietais direta e indiretamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-23",
+      "topic": "doença de Whipple — biópsia intestinal",
+      "statement": "Homem apresenta diarreia gordurosa, perda de peso, artralgias migratórias, febre baixa e declínio cognitivo. Qual achado na biópsia do intestino delgado apoia doença de Whipple?",
+      "options": [
+        {
+          "body": "Macrófagos na lâmina própria com material PAS-positivo contendo Tropheryma whipplei.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Atrofia vilositária isolada com hiperplasia de criptas, sem macrófagos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dilatação linfática como único achado específico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Mucosa normal em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Inclusões por CMV em células endoteliais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doença de Whipple é uma infecção sistêmica por Tropheryma whipplei; a biópsia pode mostrar macrófagos PAS-positivos na lâmina própria. O diagnóstico requer correlação clínica e testes confirmatórios.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-25",
+      "topic": "epitélio intestinal — funções",
+      "statement": "Qual função NÃO é realizada diretamente pelo epitélio intestinal?",
+      "options": [
+        {
+          "body": "Secreção de ácidos biliares.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Barreira e defesa imune da mucosa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Absorção e secreção de água e eletrólitos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Produção de aminas e peptídeos bioativos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síntese e secreção de apolipoproteínas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Os ácidos biliares são sintetizados no fígado. O epitélio intestinal participa da barreira mucosa, transporte de água/eletrólitos e absorção de lipídios com formação de quilomícrons.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-26",
+      "topic": "insuficiência pancreática exócrina — esteatorreia",
+      "statement": "Paciente com pancreatite alcoólica recorrente desenvolve esteatorreia confirmada. Qual mecanismo explica melhor o aumento de gordura fecal?",
+      "options": [
+        {
+          "body": "Redução da hidrólise dos triglicerídeos por deficiência de enzimas pancreáticas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento da absorção de lipídios pela mucosa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Excesso de produção de sais biliares.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento da hidrólise de triglicerídeos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumento da ingestão de triglicerídeos de cadeia média como causa direta de má absorção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A insuficiência pancreática exócrina reduz a digestão de gorduras por deficiência de lipase e outras enzimas, causando esteatorreia. O tratamento pode incluir reposição de enzimas pancreáticas e suporte nutricional.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-28",
+      "topic": "pioderma gangrenoso — associação com DII",
+      "statement": "Paciente com colite ulcerativa em remissão apresenta pústula na perna que evolui para úlcera dolorosa, com necrose central e bordas violáceas. Qual é o diagnóstico mais provável?",
+      "options": [
+        {
+          "body": "Pioderma gangrenoso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eritema nodoso.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Psoríase em placas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Metástase cutânea de Crohn.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pioderma vegetante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pioderma gangrenoso é uma dermatoses neutrofílica associada a doenças inflamatórias, incluindo DII, e pode iniciar como pústula que ulcera com bordas violáceas. Evitar trauma local excessivo por risco de patergia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-36",
+      "topic": "hemorroidas — manejo conservador",
+      "statement": "Homem estável apresenta pequena quantidade de sangue vermelho vivo ao evacuar, esforço evacuatório e hemorroidas externas à anoscopia, sem anemia ou sangramento recorrente. Qual manejo inicial é apropriado?",
+      "options": [
+        {
+          "body": "Aumentar fibras e líquidos, reduzir esforço evacuatório e tratar sintomas localmente conforme necessidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hemorrhoidectomia imediata em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibiótico sistêmico de amplo espectro.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Endoscopia alta urgente sem avaliação adicional.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ligadura elástica de hemorroidas externas como primeira medida universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em hemorroidas não complicadas, medidas conservadoras como fibras, hidratação e evitar esforço são apropriadas. Sangramento persistente, anemia ou sinais de alarme exigem investigação adicional.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-37",
+      "topic": "idoso com isolamento social — avaliação clínica",
+      "statement": "Idosa que vive sozinha apresenta retraimento social, odor corporal forte, higiene prejudicada e queixa de hemorroidas, além de sinais de depressão. Qual é o próximo passo mais apropriado?",
+      "options": [
+        {
+          "body": "Realizar avaliação clínica completa, incluindo exame físico geral, geniturinário e retal, além de avaliar segurança e capacidade de autocuidado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Solicitar apenas tomografia de crânio.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Iniciar antidepressivo sem avaliação clínica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Rastrear malignidade sem história ou exame físico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas a queixa de hemorroidas e ignorar o contexto social.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em idosos com isolamento, higiene prejudicada e mudança de comportamento, é necessário avaliar causas médicas, saúde mental, autocuidado e possível negligência ou vulnerabilidade social.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-39",
+      "topic": "abscesso perianal — tratamento",
+      "statement": "Paciente diabético apresenta febre, dor perianal intensa e massa flutuante de 2 cm junto à margem anal. Qual é a conduta mais apropriada?",
+      "options": [
+        {
+          "body": "Incisão e drenagem do abscesso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico oral isolado e retorno em 48 horas, sem drenagem.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ligadura elástica de hemorroidas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Escleroterapia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Corticoide retal como tratamento definitivo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Abscesso perianal requer drenagem. Antibióticos são adicionados em cenários selecionados, como sepse, celulite extensa ou imunossupressão, mas não substituem o controle do foco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-40",
+      "topic": "isquemia mesentérica não oclusiva — choque",
+      "statement": "Paciente em UTI, após choque séptico tratado com vasopressores, desenvolve dor abdominal crescente, distensão e hematoquezia. O exame mostra abdome doloroso e ruídos diminuídos. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Isquemia mesentérica não oclusiva.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doença inflamatória intestinal de início súbito.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colite por C. difficile como única hipótese.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colecistite aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Trombose venosa mesentérica como causa obrigatória após vasopressores.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipoperfusão sistêmica e vasoconstrição durante choque podem causar isquemia mesentérica não oclusiva. Dor, distensão e sangramento intestinal após choque são sinais de alerta que exigem investigação e intervenção urgentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-43",
+      "topic": "obstrução do intestino delgado — quadro clínico",
+      "statement": "Paciente apresenta dor abdominal em cólicas, vômitos e distensão, com ruídos intestinais agudos e metálicos. A TC mostra alças delgadas dilatadas com ponto de transição. Qual diagnóstico explica melhor o quadro?",
+      "options": [
+        {
+          "body": "Obstrução do intestino delgado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Gastroenterite viral autolimitada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colecistite aguda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pancreatite aguda sem alterações pancreáticas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome do intestino irritável.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dor em cólicas, vômitos, distensão e alças dilatadas com ponto de transição favorecem obstrução do intestino delgado. Sinais de isquemia, peritonite ou instabilidade exigem avaliação cirúrgica urgente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-46",
+      "topic": "úlcera péptica perfurada — achados operatórios",
+      "statement": "Homem com meses de dor epigástrica pós-prandial e perda ponderal apresenta dor abdominal súbita, rigidez difusa e ar livre subdiafragmático. Qual achado é provável na cirurgia?",
+      "options": [
+        {
+          "body": "Úlcera gástrica perfurada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Necrose pancreática como consequência obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vesícula biliar perfurada em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Necrose intestinal por embolia mesentérica como única possibilidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diverticulite não complicada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dor crônica pior após refeições pode ocorrer em úlcera gástrica; perfuração causa início súbito, peritonite e pneumoperitônio, exigindo avaliação cirúrgica emergente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-47",
+      "topic": "apendicite pélvica — sintomas",
+      "statement": "Qual manifestação pode ocorrer com maior frequência quando o apêndice inflamado está em posição pélvica?",
+      "options": [
+        {
+          "body": "Disúria, aumento da frequência urinária, diarreia ou tenesmo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Icterícia obstrutiva como achado típico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hemoptise.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Disfagia progressiva.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Edema bilateral por síndrome nefrótica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A posição pélvica do apêndice pode irritar bexiga e reto, causando sintomas urinários ou tenesmo. A apresentação clínica varia e o diagnóstico integra exame, laboratório e imagem quando indicada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-48",
+      "topic": "nutrição — fonte de energia alimentar",
+      "statement": "Em uma dieta típica, qual macronutriente costuma fornecer a maior parcela das calorias totais?",
+      "options": [
+        {
+          "body": "Carboidratos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteínas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Álcool em todos os indivíduos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vitaminas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Minerais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em muitas dietas habituais, carboidratos fornecem a maior fração das calorias, embora a distribuição varie por cultura, preferências e condições clínicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-49",
+      "topic": "fisiologia gastrointestinal — perdas diárias de água",
+      "statement": "Em condições habituais, qual via representa uma das maiores perdas diárias de água do organismo?",
+      "options": [
+        {
+          "body": "Evaporação cutânea e exalação respiratória, em conjunto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fezes normais, sem diarreia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Perdas exclusivamente durante a gestação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sudorese febril em pessoa sem febre.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Urina em pessoa com dieta de soluto muito baixa, independentemente da ingestão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A perda insensível pela pele e pela respiração contribui de forma importante para o balanço hídrico diário; as perdas variam com temperatura, ventilação, febre e atividade física.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-51",
+      "topic": "deficiência de niacina — pelagra",
+      "statement": "Paciente com síndrome carcinoide tratada continua com diarreia, glossite dolorosa, fadiga e dermatite descamativa em áreas fotoexpostas. Qual deficiência nutricional é mais provável?",
+      "options": [
+        {
+          "body": "Niacina (vitamina B3).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cobre.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Riboflavina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vitamina C.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Zinco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Carcinoides podem desviar triptofano para produção de serotonina e contribuir para deficiência de niacina, causando pelagra: dermatite, diarreia e alterações neuropsiquiátricas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-52",
+      "topic": "deficiência de vitamina C — escorbuto",
+      "statement": "Homem com alcoolismo apresenta sangramento gengival, equimoses perifoliculares, fadiga e antecedente de hemartrose, com contagem plaquetária e INR normais. Qual tratamento corrige a causa provável?",
+      "options": [
+        {
+          "body": "Reposição de vitamina C.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vitamina K.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Niacina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tiamina como tratamento específico da fragilidade capilar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Folato isolado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Escorbuto por deficiência de vitamina C compromete a síntese de colágeno e pode causar sangramento gengival, púrpura perifolicular e hemorragias musculoesqueléticas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-53",
+      "topic": "isoniazida — deficiência de vitamina B6",
+      "statement": "Paciente em tratamento para infecção tuberculosa latente desenvolve parestesias simétricas nos pés após três meses de isoniazida. Qual suplemento previne e trata essa complicação?",
+      "options": [
+        {
+          "body": "Piridoxina (vitamina B6).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vitamina A.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Niacina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tiamina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vitamina B12 como suplemento específico para toxicidade por isoniazida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Isoniazida pode causar deficiência funcional de piridoxina e neuropatia periférica. Piridoxina é usada preventivamente em grupos de risco e para tratar sintomas compatíveis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-54",
+      "topic": "deficiência de vitamina A — manchas de Bitot",
+      "statement": "Criança de três anos recém-chegada de região com desnutrição apresenta placas esbranquiçadas espumosas na conjuntiva bulbar, compatíveis com manchas de Bitot. Qual tratamento é indicado?",
+      "options": [
+        {
+          "body": "Vitamina A oral em dose terapêutica nos dias 1, 2 e 15, conforme protocolo pediátrico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Biotina por sete dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Piridoxina por 14 dias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vitamina B12 diária por um mês.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vitamina C em baixa dose por sete dias.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Manchas de Bitot sugerem deficiência de vitamina A. A reposição deve seguir protocolo por idade e gravidade, com atenção a sinais de xeroftalmia e risco de comprometimento visual.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
