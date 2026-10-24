@@ -32,13 +32,13 @@ Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, q
 
 Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`. A revisão do código confirmou que o endpoint administrativo comum não preserva todos os metadados editoriais e a coluna `is_active` tem default `true`; por isso, nenhuma importação deve usar esse endpoint. Ainda não existe importador dedicado executado/testado em staging.
 
-A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), 28 grupos temáticos repetidos e **1.631 pares candidatos lexicais**. Onze pares foram priorizados para adjudicação humana; detalhes/métricas em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Isso não substitui a revisão médica/editorial nem a comparação com o banco publicado.
+A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), **21 grupos temáticos repetidos (42 questões; 21 pares temáticos possíveis)** e **1.599 pares candidatos lexicais**. Inspeção direta identificou dois quase-duplicados prováveis para adjudicação (I-134/VII-28 e III-24/III-150), além de sobreposições que exigem revisão. O piloto de fidelidade ao PDF já alcança 33 IDs (24 realinhados), mas não representa auditoria integral. Detalhes em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`; não substitui revisão médico-editorial nem comparação com o banco publicado.
 
 ## Implementação e validação automatizada
 
 Foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import`, os testes unitários e o workflow `.github/workflows/validate-harrison-import.yml`. O modo padrão é dry-run sem conexão; a escrita exige allowlists explícitas para staging e um curso existente não publicado. A importação registra `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL`, preservando a proveniência Harrison.
 
-A execução [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável:
+A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual também concluiu com sucesso em [40128408157](https://github.com/luandev93/aprova/actions/runs/40128408157):
 - migrations até `000028`: aprovadas;
 - teste unitário focado e compilação da CLI: aprovados;
 - dry-run dos 57 lotes ativos: aprovado;
@@ -55,5 +55,5 @@ A primeira tentativa de integração falhou antes de chamar o importador porque 
 
 - Validação estrutural dos lotes: **APROVADA**.
 - Deduplicação textual contra 344 questões versionadas no repositório: **sem candidatos exatos**.
-- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.631 pares a revisar). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
+- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.599 pares na fila lexical; adjudicação pendente). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
 - Importação/publicação: **BLOQUEADA** até resolver mapeamento, revisão médica/editorial e QA em staging.
