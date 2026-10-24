@@ -29,7 +29,7 @@ Inventário consolidado criado em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIG
 As redações adaptadas explicitam os achados clínicos em vários desses itens, mas a associação/preservação das figuras originais ainda precisa ser confirmada na auditoria consolidada. Não considerar a etapa de figuras concluída.
 
 ## Próximas etapas obrigatórias
-1. Concluir a auditoria de figuras: 61/119 vínculos validados; revisar os 58 restantes e inspecionar visualmente a Seção X.
+1. Inspecionar visualmente as páginas 667–681 da Seção X; depois da deduplicação, repetir a auditoria visual e revisar qualquer item que ainda dependa de imagem.
 2. Deduplicar contra o banco ativo e verificar equivalência com questões já publicadas.
 3. Executar validação real contra o schema de importação do APROVA, incluindo campos obrigatórios, alternativas, gabarito, metadados e proveniência.
 4. Executar revisão editorial/médica final e QA em staging.
