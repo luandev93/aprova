@@ -15,16 +15,17 @@ Branch: `content/pmpe-harrison-section-i-complete`
 - MODERNIZE II: **34/34**.
 - MODERNIZE III: **85/85** em três partes.
 - MODERNIZE IV: **31/31**.
-- MODERNIZE V: **22/22** — `BATCH_018_MODERNIZE_SECTION_V.json`.
+- MODERNIZE V: **22/22**.
+- MODERNIZE VI: **12/12** — `BATCH_019_MODERNIZE_SECTION_VI.json`.
 
 ## Progresso da intervenção
 - Intervenções obrigatórias: **478**.
-- Concluídas: **373/478 (78,0%)**.
-- MODERNIZE: **218/343**; **125 restantes**.
+- Concluídas: **385/478 (80,5%)**.
+- MODERNIZE: **230/343**; **113 restantes**.
 - KEEP aguardando adaptação/copyedit: 782.
 - HISTORICAL_BONUS: 1.
 
 ## Próximo lote
-**Batch 019 — MODERNIZE Seção VI: 12 itens.**
+**Batch 020 — MODERNIZE Seção VII: 32 itens.**
 
 Produção permanece intocada; nenhum item está APPROVED apenas por esta remediação.
