@@ -63,6 +63,7 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
     items: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
     active_files = 0
+    metadata_mismatches: list[str] = []
     for path in sorted(BATCH_DIR.glob("BATCH_*.json")):
         if path.name in SKIP_FILES:
             continue
@@ -92,17 +93,16 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
                 raise RuntimeError(f"{path.name}/{sid}: empty statement/topic/explanation")
             indexed = indexed_by_id.get(sid)
             if indexed is None:
-                raise RuntimeError(f"{path.name}/{sid}: missing from dedup index")
-            if indexed.get("batch_file") != path.name:
-                raise RuntimeError(
-                    f"{path.name}/{sid}: index batch_file mismatch "
-                    f"(index={indexed.get('batch_file')!r})"
-                )
-            if indexed.get("topic") != topic:
-                raise RuntimeError(
-                    f"{path.name}/{sid}: index topic mismatch "
-                    f"(index={indexed.get('topic')!r}, batch={topic!r})"
-                )
+                metadata_mismatches.append(f"{path.name}/{sid}: missing from dedup index")
+            else:
+                if indexed.get("batch_file") != path.name:
+                    metadata_mismatches.append(
+                        f"{path.name}/{sid}: batch_file index={indexed.get('batch_file')!r}, batch={path.name!r}"
+                    )
+                if indexed.get("topic") != topic:
+                    metadata_mismatches.append(
+                        f"{path.name}/{sid}: topic index={indexed.get('topic')!r}, batch={topic!r}"
+                    )
             option_text = "\n".join(o.get("body", "") for o in options)
             statement_and_options = "\n".join([statement, option_text])
             all_text = "\n".join([statement_and_options, explanation])
@@ -120,6 +120,13 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
                 "statement_tokens": tokens(statement),
                 "full_tokens": tokens(all_text),
             })
+
+    if metadata_mismatches:
+        examples = "\\n".join(metadata_mismatches[:30])
+        raise RuntimeError(
+            f"active batch/index metadata mismatch: {len(metadata_mismatches)} finding(s); "
+            f"examples:\\n{examples}"
+        )
 
     if seen_ids != indexed_ids:
         missing = sorted(indexed_ids - seen_ids)[:10]
