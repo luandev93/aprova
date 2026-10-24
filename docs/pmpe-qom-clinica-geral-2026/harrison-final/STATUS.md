@@ -21,7 +21,7 @@ Distribuição editorial canônica: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135
 **KEEP adaptados: 682/682 (100%). Corpus em `PREPARED_QA`: 1.281/1.281 (100%).** Todos os itens foram preservados e adaptados/revisados no fluxo editorial. `PREPARED_QA` não equivale a aprovação editorial final, integração no banco ativo ou publicação.
 
 ## Auditoria de figuras pendente
-Inventário consolidado criado em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md`: **119 rótulos explícitos** nas Seções I–IX; a Seção X ainda exige inspeção visual mesmo sem rótulos explícitos. O inventário está pronto. Na primeira rodada, **11/119 vínculos explícitos** foram conferidos contra os lotes KEEP e validados como substituições textuais autossuficientes; **108/119** ainda aguardam revisão item a item. A inspeção visual da Seção X (páginas impressas 667–681) também segue pendente. Também foi criado `medical-071/section-i-figures.md` para a Seção I.
+Inventário consolidado criado em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md`: **119 rótulos explícitos** nas Seções I–IX; a Seção X ainda exige inspeção visual mesmo sem rótulos explícitos. O inventário está pronto. Nas duas rodadas concluídas, **61/119 vínculos explícitos** foram conferidos contra lotes ativos e validados como substituições textuais autossuficientes; **58/119** ainda aguardam revisão item a item. A inspeção visual da Seção X (páginas impressas 667–681) também segue pendente. Também foi criado `medical-071/section-i-figures.md` para a Seção I.
 
 - Seção VIII: itens originalmente associados a figuras incluem `VIII-12`, `VIII-68`, `VIII-82` e `VIII-88`.
 - Seção IX: `IX-82` (retinopatia diabética) e `IX-109` (doença de Paget) eram associados a figuras no material original.
@@ -29,7 +29,7 @@ Inventário consolidado criado em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIG
 As redações adaptadas explicitam os achados clínicos em vários desses itens, mas a associação/preservação das figuras originais ainda precisa ser confirmada na auditoria consolidada. Não considerar a etapa de figuras concluída.
 
 ## Próximas etapas obrigatórias
-1. Concluir a auditoria de figuras: 11/119 vínculos validados nesta rodada; revisar os 108 restantes e inspecionar visualmente a Seção X.
+1. Concluir a auditoria de figuras: 61/119 vínculos validados; revisar os 58 restantes e inspecionar visualmente a Seção X.
 2. Deduplicar contra o banco ativo e verificar equivalência com questões já publicadas.
 3. Executar validação real contra o schema de importação do APROVA, incluindo campos obrigatórios, alternativas, gabarito, metadados e proveniência.
 4. Executar revisão editorial/médica final e QA em staging.
