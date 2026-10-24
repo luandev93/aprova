@@ -37,8 +37,12 @@ Comparações de enunciado, alternativas e explicação identificaram 11 pares d
 
 A auditoria integral do repositório está concluída; a adjudicação semântica final e a exportação somente-leitura do banco publicado continuam pendentes. Nenhuma questão foi excluída ou aprovada automaticamente.
 
+## Bloqueio de fidelidade de fonte descoberto posteriormente
+
+Uma revisão contra o PDF original mostrou que vários pares candidatos da versão anterior foram criados por itens cujo conteúdo não preservava o objetivo do `source_id`. Foram re-alinhados 16 IDs em 10 arquivos na revisão `4356c73da1e81793e71a58865232439dd7c340e2`. Portanto, as métricas desta seção são históricas; a análise precisa ser regenerada após o commit de correção. Relatório: `HARRISON_SOURCE_ID_FIDELITY_AUDIT.md`.
+
 ## Limitações — não declarar deduplicação completa
 
 Este é um cruzamento de duplicidade textual contra os **344 itens de staging disponíveis no repositório**, não contra todo o banco de produção nem contra o conteúdo atualmente publicado no banco de dados. A verificação de similaridade semântica/near-duplicates também permanece pendente. Não importar nem publicar com base apenas neste resultado; é necessário obter exportação somente-leitura do banco ativo e executar revisão semântica dos candidatos.
 
-Estado: `REPOSITORY_EXACT_TEXT_CHECK_COMPLETE`; `FULL_CORPUS_PREFILTER_COMPLETE_1281_OF_1281`; `1631_LEXICAL_CANDIDATES`; `EDITORIAL_ADJUDICATION_PENDING`; `PRODUCTION_DB_DEDUP_PENDING`.
+Estado: `PREVIOUS_REVISION_FULL_CORPUS_SCAN_COMPLETE`; `SOURCE_ID_FIDELITY_CORRECTIONS_COMMITTED`; `REGENERATED_FULL_CORPUS_SCAN_PENDING`; `PRODUCTION_DB_DEDUP_PENDING`.

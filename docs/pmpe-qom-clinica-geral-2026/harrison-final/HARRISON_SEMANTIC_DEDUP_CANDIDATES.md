@@ -6,6 +6,9 @@ Estado: `FULL_CORPUS_PREFILTER_COMPLETE / EDITORIAL_ADJUDICATION_PENDING / PRODU
 
 ## 1. Resultado integral do repositório
 
+> **Nota de controle de versão (24/10/2026):** a lista e os scores abaixo foram gerados antes da auditoria de fidelidade de `source_id`. Na revisão `4356c73da1e81793e71a58865232439dd7c340e2`, 16 itens de 10 lotes foram re-alinhados ao objetivo de origem. Assim, **os pares e métricas do snapshot anterior estão supersedidos** até a nova execução integral do CI. Consulte `HARRISON_SOURCE_ID_FIDELITY_AUDIT.md`. Não use esta tabela para remover ou excluir itens.
+
+
 A execução do script `scripts/harrison_semantic_audit.py` terminou com sucesso no CI para os lotes Harrison ativos.
 
 | Verificação | Resultado |
