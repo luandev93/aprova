@@ -170,7 +170,15 @@ def run_audit(items: list[dict[str, Any]], inventory: dict[str, int]) -> dict[st
             for j in postings[term]:
                 if j > i:
                     dots[j] += weight * vectors[j]["vector"][term]
-        for j, dot in dots.items():
+        same_topic_indices = {
+            j for j, other in enumerate(vectors)
+            if j > i
+            and left["item"]["normalized_topic"]
+            and left["item"]["normalized_topic"] == other["item"]["normalized_topic"]
+        }
+        candidate_indices = set(dots) | same_topic_indices
+        for j in candidate_indices:
+            dot = dots.get(j, 0.0)
             right = vectors[j]
             cosine = dot / (left["magnitude"] * right["magnitude"] or 1)
             statement_jaccard = set_jaccard(left["statement_set"], right["statement_set"])
