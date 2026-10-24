@@ -20,20 +20,25 @@ Distribuição editorial canônica: **682 KEEP + 443 MODERNIZE + 20 REPAIR + 135
 
 **KEEP adaptados: 682/682 (100%). Corpus em `PREPARED_QA`: 1.281/1.281 (100%).** Todos os itens foram preservados e adaptados/revisados no fluxo editorial. `PREPARED_QA` não equivale a aprovação editorial final, integração no banco ativo ou publicação.
 
-## Auditoria de figuras pendente
-Inventário consolidado criado em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md`: **119 rótulos explícitos** nas Seções I–IX; a Seção X ainda exige inspeção visual mesmo sem rótulos explícitos. O inventário está pronto. Nas duas rodadas concluídas, **61/119 vínculos explícitos** foram conferidos contra lotes ativos e validados como substituições textuais autossuficientes; **58/119** ainda aguardam revisão item a item. A inspeção visual da Seção X (páginas impressas 667–681) também segue pendente. Também foi criado `medical-071/section-i-figures.md` para a Seção I.
+## Auditoria de figuras concluída
 
-- Seção VIII: itens originalmente associados a figuras incluem `VIII-12`, `VIII-68`, `VIII-82` e `VIII-88`.
-- Seção IX: `IX-82` (retinopatia diabética) e `IX-109` (doença de Paget) eram associados a figuras no material original.
-- A auditoria consolidada registra as substituições textuais e mapeia os rótulos de origem aos IDs ativos.
-A validação confirma autonomia textual, não aprovação médica/editorial integral.
+Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md`. **119/119 vínculos explícitos** nas Seções I–IX cruzados com os objetos ativos e classificados como `TEXT_SUBSTITUTE_VALIDATED`. A inspeção visual das páginas impressas **667–681** da Seção X também foi concluída: não foram encontradas figuras clínicas, radiografias ou gráficos associados às questões; apenas um motivo decorativo na abertura. A conferência visual deverá ser repetida depois da deduplicação como teste de regressão. A autonomia textual não equivale a aprovação médica/editorial integral.
+
+## Deduplicação e validação estrutural
+
+- Índice dos lotes Harrison ativos: **1.281 entradas, 1.281 IDs únicos**, sem hashes repetidos de enunciado ou de enunciado + alternativas.
+- Cruzamento textual com os **344 itens** dos nove arquivos de staging versionados: **0 candidatos exatos por hash normalizado**. A deduplicação semântica e contra todo o banco publicado de produção permanece pendente; esse resultado não autoriza importação.
+- Validação estrutural dos **57 lotes ativos / 1.281 objetos**: JSON e schema editorial `aprova.harrison-remediation.v1` válidos; campos obrigatórios presentes; cinco alternativas por questão; exatamente uma alternativa correta. Metadados de contagem corrigidos em `BATCH_018_MODERNIZE_SECTION_V.json` (30/30) e `BATCH_019_MODERNIZE_SECTION_VI.json` (14/14).
+- Relatórios: `harrison-final/HARRISON_DEDUP_AUDIT.md` e `harrison-final/HARRISON_PREIMPORT_VALIDATION.md`.
+
+**Bloqueio de importação:** o handler de API atual persiste enunciado, explicação e alternativas, mas não recebe/persiste todos os campos do lote (`source_id`, `topic`, `status` e proveniência Harrison). O mapeamento/importer precisa ser definido e testado em staging, sem classificar material `PREPARED_QA` como validado e sem perder proveniência. Não houve escrita no banco ou publicação.
 
 ## Próximas etapas obrigatórias
-1. Deduplicar contra o banco ativo e, em seguida, executar conferência visual de regressão para garantir que nenhum item ativo volte a depender de figura.
-2. Deduplicar contra o banco ativo e verificar equivalência com questões já publicadas.
-3. Executar validação real contra o schema de importação do APROVA, incluindo campos obrigatórios, alternativas, gabarito, metadados e proveniência.
-4. Executar revisão editorial/médica final e QA em staging.
-5. Somente após aprovação: canário e smoke test; qualquer publicação em produção deve ser deliberada e manual.
+
+1. Obter exportação somente-leitura do banco ativo para deduplicação final e fazer revisão de candidatos semânticos; a conexão de produção não foi utilizada.
+2. Definir e testar o adaptador/importer para mapear curso/disciplina/tópico, proveniência Harrison, status editorial, metadados e alternativas contra o contrato real da API.
+3. Reexecutar auditoria de regressão das figuras, deduplicar e executar QA/revisão médica-editorial em staging.
+4. Somente após aprovação: canário e smoke test; qualquer publicação em produção deve ser deliberada e manual.
 
 ## Nota de contagem
 Para as Seções VIII, IX e X, os totais canônicos foram calculados pela expansão dos IDs individuais, não pela quantidade de linhas agrupadas nas revisões científicas. Cobertura validada contra os lotes KEEP, MODERNIZE e REBUILD: VIII **95/95**, IX **123/123**, X **96/96**, sem IDs ausentes ou duplicados.
