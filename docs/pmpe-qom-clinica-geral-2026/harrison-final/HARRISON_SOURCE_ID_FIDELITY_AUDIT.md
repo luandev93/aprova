@@ -2,16 +2,16 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_33_SOURCE_IDS_REVIEWED / 24_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_34_SOURCE_IDS_REVIEWED / 25_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose. Total do piloto expandido: **33 IDs** comparados com o PDF e os lotes ativos.
+Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose; após a varredura integral, acrescentei a correção de fidelidade de I-134. Total do piloto expandido: **34 IDs** comparados com o PDF e os lotes ativos.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **33**.
-- Itens re-alinhados à competência clínica de origem na branch: **24**.
+- IDs de origem conferidos diretamente no PDF: **34**.
+- Itens re-alinhados à competência clínica de origem na branch: **25**.
 - Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
@@ -68,7 +68,7 @@ IDs mantidos após esta verificação adicional:
 - `III-24`: tratamento antimicrobiano de abscesso pulmonar por aspiração.
 - `I-51`: epidemiologia/prognóstico da febre de origem indeterminada.
 
-**Nota de controle:** a contagem de 30 IDs é a cobertura deste piloto ampliado, não uma auditoria integral das 1.281 questões. Outros IDs ainda podem apresentar deslocamento de competência; a fidelidade de fonte permanece um bloqueio de aprovação.
+**Nota de controle:** as seções 3–4 inicialmente cobriam 30 IDs; a seção 5 acrescentou três IDs de hemocromatose e a verificação complementar de I-134 acrescenta mais um, totalizando 34. Isso não é uma auditoria de fidelidade das 1.281 questões; outros IDs podem apresentar deslocamento de competência.
 
 ## 5. Verificação adicional — hemocromatose (IX-113 a IX-115)
 
@@ -82,15 +82,15 @@ O texto original do Harrison 20e confirma três objetivos sequenciais diferentes
 
 A correção do item IX-113 foi conferida contra as diretrizes EASL para hemocromatose, que recomendam evitar suplementos de vitamina C, especialmente antes da depleção de ferro. Referências: [EASL Clinical Practice Guidelines on haemochromatosis, Journal of Hepatology (2022)](https://www.journal-of-hepatology.eu/article/S0168-8278%2822%2900211-2/abstract) e [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/35662478/).
 
-## 6. O que essa auditoria ainda não prova
+## 7. O que essa auditoria ainda não prova
 
-Esta é uma auditoria-piloto expandida de fidelidade de fonte para **30 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
+Esta é uma auditoria-piloto expandida de fidelidade de fonte para **34 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
 
 Não se deve excluir uma questão somente por ela parecer duplicada. A política é preservar o ID e o objetivo original; quando necessário, reescrever o item para que as duas questões testem competências distintas. A modernização clínica pode alterar recomendações ou terminologia, mas deve manter a finalidade educacional do item original.
 
-## 7. Próximos passos
+## 8. Próximos passos
 
-1. Aguardar/inspecionar o CI do commit de correção `4356c73`: validação estrutural, dry-run dos 57 lotes, análise de candidatos e importação idempotente em PostgreSQL efêmero.
-2. Regenerar e inspecionar o relatório de quase-duplicatas, pois as métricas anteriores pertencem à versão anterior do conteúdo e não devem ser tratadas como atuais.
+1. Confirmar o CI mais recente após a correção de I-134 e a regeneração do índice, incluindo contagens e invariantes do importador em PostgreSQL efêmero.
+2. Adjudicar III-24/III-150 e revisar os candidatos médios; I-134/VII-28 precisa de decisão documentada quanto à redundância residual após correção.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
