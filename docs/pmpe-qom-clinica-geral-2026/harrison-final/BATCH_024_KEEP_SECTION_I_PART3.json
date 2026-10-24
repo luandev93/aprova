@@ -1,26 +1,760 @@
 {
-  "schema":"aprova.harrison-remediation.v1","batch":"024-KEEP-I-P3","status":"PREPARED_QA","counts":{"total":22,"keep_adapted":22,"discarded":0},"questions":[
-    {"source_id":"I-97","topic":"hemoptise na fibrose cística","statement":"Jovem com fibrose cística apresenta hemoptise volumosa. Qual circulação é a fonte mais comum do sangramento pulmonar maciço?","options":[{"body":"Artérias brônquicas.","is_correct":true,"position":1},{"body":"Capilares alveolares.","is_correct":false,"position":2},{"body":"Veias pulmonares.","is_correct":false,"position":3},{"body":"Artéria pulmonar na maioria dos casos.","is_correct":false,"position":4},{"body":"Varizes gástricas como fonte intrapulmonar.","is_correct":false,"position":5}],"explanation":"A circulação brônquica sistêmica, de alta pressão, responde pela maioria dos episódios de hemoptise significativa, inclusive em bronquiectasias/fibrose cística.","status":"PREPARED_QA"},
-    {"source_id":"I-99","topic":"cianose central","statement":"Quando cianose é visível tanto na pele quanto nas mucosas, qual mecanismo deve ser considerado?","options":[{"body":"Cianose central por aumento de hemoglobina desoxigenada ou dis-hemoglobina na circulação arterial.","is_correct":true,"position":1},{"body":"Fenômeno de Raynaud isolado.","is_correct":false,"position":2},{"body":"Trombose venosa profunda unilateral.","is_correct":false,"position":3},{"body":"Exposição ao frio com vasoconstrição periférica isolada.","is_correct":false,"position":4},{"body":"Tromboflebite superficial localizada.","is_correct":false,"position":5}],"explanation":"Comprometimento de mucosas favorece cianose central; causas periféricas costumam poupar mucosas e ser localizadas.","status":"PREPARED_QA"},
-    {"source_id":"I-100","topic":"adaptação à hipóxia","statement":"Qual alteração NÃO é esperada como resposta fisiológica à hipóxia crônica?","options":[{"body":"Redução da pós-carga do ventrículo direito por vasodilatação pulmonar.","is_correct":true,"position":1},{"body":"Ativação de HIF-1.","is_correct":false,"position":2},{"body":"Aumento de expressão de VEGF.","is_correct":false,"position":3},{"body":"Vasodilatação de arteríolas sistêmicas em tecidos hipóxicos.","is_correct":false,"position":4},{"body":"Vasoconstrição pulmonar hipóxica com aumento potencial da carga do ventrículo direito.","is_correct":false,"position":5}],"explanation":"Hipóxia alveolar provoca vasoconstrição pulmonar, podendo aumentar resistência vascular pulmonar e pós-carga do VD.","status":"PREPARED_QA"},
-    {"source_id":"I-102","topic":"cianose e concentração de hemoglobina","statement":"Dois pacientes apresentam a mesma saturação arterial de oxigênio. Qual tende a parecer mais cianótico?","options":[{"body":"O paciente com maior concentração de hemoglobina total, pois terá maior quantidade absoluta de hemoglobina desoxigenada.","is_correct":true,"position":1},{"body":"O paciente mais anêmico, independentemente da saturação.","is_correct":false,"position":2},{"body":"Ambos sempre terão intensidade idêntica de cianose.","is_correct":false,"position":3},{"body":"A concentração de hemoglobina não influencia cianose clínica.","is_correct":false,"position":4},{"body":"Somente a pressão arterial determina a cor da pele.","is_correct":false,"position":5}],"explanation":"Cianose depende da quantidade absoluta de hemoglobina reduzida; policitemia facilita sua visualização e anemia pode mascará-la.","status":"PREPARED_QA"},
-    {"source_id":"I-104","topic":"insuficiência mitral aguda","statement":"Por que o sopro de insuficiência mitral aguda grave pode ser mais curto e menos intenso do que o de insuficiência mitral crônica?","options":[{"body":"A pressão atrial esquerda sobe rapidamente, reduzindo cedo o gradiente sistólico entre ventrículo e átrio.","is_correct":true,"position":1},{"body":"Porque não ocorre regurgitação durante a sístole.","is_correct":false,"position":2},{"body":"Porque o átrio esquerdo está sempre muito dilatado na forma aguda.","is_correct":false,"position":3},{"body":"Porque a válvula mitral fecha normalmente em toda a sístole.","is_correct":false,"position":4},{"body":"Porque edema pulmonar exclui insuficiência mitral.","is_correct":false,"position":5}],"explanation":"Na IM aguda o átrio pouco complacente equaliza pressões rapidamente, podendo produzir sopro decrescente/menos holossistólico apesar de regurgitação grave.","status":"PREPARED_QA"},
-    {"source_id":"I-105","topic":"HCM versus estenose aórtica","statement":"Qual manobra tende a aumentar o sopro da cardiomiopatia hipertrófica obstrutiva e, assim, ajudar a diferenciá-lo da estenose aórtica?","options":[{"body":"Manobra de Valsalva na fase de esforço.","is_correct":true,"position":1},{"body":"Agachamento, que aumenta pré-carga.","is_correct":false,"position":2},{"body":"Elevação passiva das pernas.","is_correct":false,"position":3},{"body":"Handgrip como manobra clássica de aumento do sopro obstrutivo.","is_correct":false,"position":4},{"body":"Expansão volêmica rápida.","is_correct":false,"position":5}],"explanation":"Redução da pré-carga, como no Valsalva ou ao ficar em pé, aumenta a obstrução dinâmica da HCM e intensifica o sopro.","status":"PREPARED_QA"},
-    {"source_id":"I-107","topic":"estenose mitral","statement":"Paciente com estenose mitral e fibrilação atrial apresenta ausculta típica. Qual achado NÃO é esperado?","options":[{"body":"Reforço pré-sistólico do sopro diastólico.","is_correct":true,"position":1},{"body":"Estalido de abertura após S2 quando a válvula ainda é móvel.","is_correct":false,"position":2},{"body":"Ruflar diastólico de baixa frequência no ápice.","is_correct":false,"position":3},{"body":"S1 hiperfonética em doença não calcificada selecionada.","is_correct":false,"position":4},{"body":"Melhor ausculta em decúbito lateral esquerdo.","is_correct":false,"position":5}],"explanation":"O reforço pré-sistólico depende de contração atrial organizada e desaparece na fibrilação atrial.","status":"PREPARED_QA"},
-    {"source_id":"I-109","topic":"disfagia orofaríngea","statement":"Paciente tosse e deixa alimento escapar da boca durante as refeições, com suspeita de aspiração. Qual exame avalia dinamicamente a fase orofaríngea da deglutição?","options":[{"body":"Videofluoroscopia da deglutição (modified barium swallow).","is_correct":true,"position":1},{"body":"Manometria esofágica como primeiro exame para a fase oral.","is_correct":false,"position":2},{"body":"Endoscopia digestiva alta como teste funcional principal da orofaringe.","is_correct":false,"position":3},{"body":"TC de tórax para medir coordenação da deglutição.","is_correct":false,"position":4},{"body":"Radiografia simples de abdome.","is_correct":false,"position":5}],"explanation":"A videofluoroscopia permite observar transferência do bolo, penetração/aspiração e estratégias compensatórias.","status":"PREPARED_QA"},
-    {"source_id":"I-112","topic":"carotenemia versus icterícia","statement":"Qual achado favorece carotenemia, e não hiperbilirrubinemia, em pessoa com coloração amarelada da pele?","options":[{"body":"Predomínio da coloração em palmas/plantas com escleras poupadas.","is_correct":true,"position":1},{"body":"Escleróticas amarelas.","is_correct":false,"position":2},{"body":"Urina escura por bilirrubina conjugada.","is_correct":false,"position":3},{"body":"Prurido colestático intenso.","is_correct":false,"position":4},{"body":"Fezes acólicas.","is_correct":false,"position":5}],"explanation":"Carotenemia pode amarelar pele, especialmente palmas/plantas, mas não costuma causar icterícia escleral.","status":"PREPARED_QA"},
-    {"source_id":"I-114","topic":"aerofagia","statement":"Pessoa que mastiga chiclete continuamente desenvolve distensão e eructações. Qual gás tende a predominar no ar deglutido?","options":[{"body":"Nitrogênio.","is_correct":true,"position":1},{"body":"Metano.","is_correct":false,"position":2},{"body":"Hidrogênio produzido exclusivamente no estômago.","is_correct":false,"position":3},{"body":"Monóxido de carbono.","is_correct":false,"position":4},{"body":"Óxido nítrico.","is_correct":false,"position":5}],"explanation":"Aerofagia introduz ar atmosférico, cujo componente predominante é nitrogênio.","status":"PREPARED_QA"},
-    {"source_id":"I-115","topic":"ascite por hipertensão portal","statement":"Ascite apresenta gradiente soro-ascite de albumina de 1,3 g/dL e proteína ascítica baixa. Qual etiologia é mais provável e qual tratamento inicial é típico?","options":[{"body":"Hipertensão portal por cirrose; restrição de sódio e diuréticos como espironolactona/furosemida conforme o caso.","is_correct":true,"position":1},{"body":"Carcinomatose peritoneal; antibiótico prolongado.","is_correct":false,"position":2},{"body":"Síndrome nefrótica; quimioterapia.","is_correct":false,"position":3},{"body":"Ascite cardíaca típica com proteína necessariamente baixa.","is_correct":false,"position":4},{"body":"Peritonite tuberculosa; diuréticos isolados como terapia etiológica.","is_correct":false,"position":5}],"explanation":"SAAG ≥1,1 sugere hipertensão portal. Proteína ascítica baixa é compatível com cirrose mais do que com ascite cardíaca.","status":"PREPARED_QA"},
-    {"source_id":"I-122","topic":"alcalose metabólica por vômitos","statement":"Paciente com vômitos, hipovolemia ortostática e alcalose metabólica apresenta resposta renal apropriada à depleção de volume. Qual achado urinário é esperado?","options":[{"body":"Cloro urinário baixo, geralmente <20–25 mEq/L.","is_correct":true,"position":1},{"body":"Cloro urinário persistentemente alto como regra.","is_correct":false,"position":2},{"body":"Urina obrigatoriamente diluída.","is_correct":false,"position":3},{"body":"Sódio urinário elevado como resposta à hipovolemia.","is_correct":false,"position":4},{"body":"Ausência de concentração urinária.","is_correct":false,"position":5}],"explanation":"Vômitos produzem alcalose metabólica responsiva a cloreto com retenção renal de sódio/cloro por hipovolemia.","status":"PREPARED_QA"},
-    {"source_id":"I-123","topic":"hiponatremia por polidipsia","statement":"Qual condição pode causar hiponatremia com supressão apropriada de vasopressina circulante?","options":[{"body":"Polidipsia primária/psicogênica com ingestão de água acima da capacidade renal de excreção.","is_correct":true,"position":1},{"body":"Insuficiência cardíaca descompensada.","is_correct":false,"position":2},{"body":"Cirrose com baixo volume arterial efetivo.","is_correct":false,"position":3},{"body":"Desidratação hipovolêmica.","is_correct":false,"position":4},{"body":"SIADH.","is_correct":false,"position":5}],"explanation":"Na polidipsia primária a AVP está suprimida e a urina tende a ser muito diluída, mas a ingestão excede a capacidade de depuração de água livre.","status":"PREPARED_QA"},
-    {"source_id":"I-129","topic":"alcalose metabólica","statement":"Paciente com obstrução intestinal apresenta vômitos persistentes, pH 7,50, bicarbonato 32 mEq/L e hipocalemia. Qual distúrbio ácido-base predomina?","options":[{"body":"Alcalose metabólica.","is_correct":true,"position":1},{"body":"Acidose metabólica.","is_correct":false,"position":2},{"body":"Acidose respiratória isolada.","is_correct":false,"position":3},{"body":"Alcalose respiratória isolada.","is_correct":false,"position":4},{"body":"Acidose metabólica com ânion gap obrigatória.","is_correct":false,"position":5}],"explanation":"Perda de ácido gástrico e contração volêmica causam alcalose metabólica, frequentemente acompanhada de hipocalemia.","status":"PREPARED_QA"},
-    {"source_id":"I-134","topic":"pioderma gangrenoso","statement":"Úlcera dolorosa de membro inferior inicia como pústula e evolui para necrose com borda violácea socavada. Qual diagnóstico é mais provável?","options":[{"body":"Pioderma gangrenoso.","is_correct":true,"position":1},{"body":"Ectima simples como única hipótese.","is_correct":false,"position":2},{"body":"Carcinoma basocelular.","is_correct":false,"position":3},{"body":"Herpes-zóster.","is_correct":false,"position":4},{"body":"Tínea corporis.","is_correct":false,"position":5}],"explanation":"Pioderma gangrenoso é dermatose neutrofílica ulcerativa com borda violácea, frequentemente associada a IBD, artrites e doenças hematológicas.","status":"PREPARED_QA"},
-    {"source_id":"I-135","topic":"eflúvio telógeno","statement":"Mulher apresenta queda difusa de cabelos iniciada alguns meses após hospitalização grave e cirurgia. Não há cicatriz nem fios quebrados. Qual conduta é mais adequada?","options":[{"body":"Explicar provável eflúvio telógeno e observar, corrigindo fatores precipitantes se persistirem.","is_correct":true,"position":1},{"body":"Terbinafina oral empírica.","is_correct":false,"position":2},{"body":"Corticosteroide intralesional obrigatório.","is_correct":false,"position":3},{"body":"Antibiótico sistêmico.","is_correct":false,"position":4},{"body":"Transplante capilar imediato.","is_correct":false,"position":5}],"explanation":"Eflúvio telógeno surge tipicamente 2–4 meses após estresse sistêmico e costuma resolver com remoção/recuperação do gatilho.","status":"PREPARED_QA"},
-    {"source_id":"I-137","topic":"penfigoide bolhoso","statement":"Idoso apresenta placas pruriginosas que evoluem para bolhas tensas, com pouca cicatriz após ruptura. Qual diagnóstico é mais provável?","options":[{"body":"Penfigoide bolhoso.","is_correct":true,"position":1},{"body":"Pênfigo vulgar, tipicamente com bolhas flácidas e maior acometimento mucoso.","is_correct":false,"position":2},{"body":"Dermatite herpetiforme.","is_correct":false,"position":3},{"body":"Impetigo bolhoso como doença crônica do idoso.","is_correct":false,"position":4},{"body":"Eritema nodoso.","is_correct":false,"position":5}],"explanation":"Bolhas tensas pruriginosas em idosos são características de penfigoide bolhoso, associado a autoanticorpos contra proteínas da membrana basal.","status":"PREPARED_QA"},
-    {"source_id":"I-139","topic":"farmacodermia","statement":"Qual é o padrão cutâneo mais comum entre reações medicamentosas exantemáticas?","options":[{"body":"Exantema morbiliforme/maculopapular difuso.","is_correct":true,"position":1},{"body":"Úlcera mucosa isolada.","is_correct":false,"position":2},{"body":"Pústulas foliculares em todos os casos.","is_correct":false,"position":3},{"body":"Necrose epidérmica extensa como apresentação mais comum.","is_correct":false,"position":4},{"body":"Vasculite necrosante como regra.","is_correct":false,"position":5}],"explanation":"Erupções morbiliformes são as farmacodermias mais frequentes; formas graves como SJS/TEN são muito menos comuns.","status":"PREPARED_QA"},
-    {"source_id":"I-140","topic":"fotossensibilidade","statement":"Qual exame é menos útil na investigação etiológica de fotossensibilidade cutânea?","options":[{"body":"25-hidroxivitamina D isolada.","is_correct":true,"position":1},{"body":"ANA em suspeita de doença autoimune.","is_correct":false,"position":2},{"body":"Anti-Ro/SSA.","is_correct":false,"position":3},{"body":"Anti-La/SSB em contexto apropriado.","is_correct":false,"position":4},{"body":"Porfirinas plasmáticas quando há suspeita de porfiria.","is_correct":false,"position":5}],"explanation":"Vitamina D não é exame etiológico padrão de fotodermatoses; investigação depende do fenótipo e pode incluir autoanticorpos e porfirinas.","status":"PREPARED_QA"},
-    {"source_id":"I-142","topic":"morfologia hematológica","statement":"O diâmetro de uma hemácia normal é aproximadamente semelhante ao de qual célula?","options":[{"body":"Núcleo de um pequeno linfócito maduro/linfócito normal.","is_correct":true,"position":1},{"body":"Plaqueta.","is_correct":false,"position":2},{"body":"Neutrófilo inteiro.","is_correct":false,"position":3},{"body":"Eosinófilo inteiro.","is_correct":false,"position":4},{"body":"Linfócito reativo grande.","is_correct":false,"position":5}],"explanation":"A comparação com um pequeno linfócito é referência morfológica tradicional para avaliar tamanho das hemácias no esfregaço.","status":"PREPARED_QA"},
-    {"source_id":"I-149","topic":"plaquetas — GP IIb/IIIa","statement":"Qual receptor plaquetário abundante medeia a etapa final de agregação por ligação ao fibrinogênio?","options":[{"body":"Glicoproteína IIb/IIIa (integrina αIIbβ3).","is_correct":true,"position":1},{"body":"Proteína C.","is_correct":false,"position":2},{"body":"Fator tecidual.","is_correct":false,"position":3},{"body":"Colágeno como receptor de membrana único.","is_correct":false,"position":4},{"body":"Fator VIII.","is_correct":false,"position":5}],"explanation":"GP IIb/IIIa liga fibrinogênio e conecta plaquetas ativadas; antagonistas dessa integrina são potentes antiagregantes.","status":"PREPARED_QA"},
-    {"source_id":"I-155","topic":"linfadenopatia","statement":"Qual achado em linfonodo cervical aumenta mais a preocupação com etiologia maligna e reduz a probabilidade de processo reativo benigno?","options":[{"body":"Tamanho dominante ≥2 cm, especialmente se persistente ou progressivo.","is_correct":true,"position":1},{"body":"Dor à palpação em quadro infeccioso agudo.","is_correct":false,"position":2},{"body":"Mobilidade do linfonodo.","is_correct":false,"position":3},{"body":"Paciente jovem.","is_correct":false,"position":4},{"body":"Múltiplos pequenos linfonodos cervicais durante faringite.","is_correct":false,"position":5}],"explanation":"Tamanho importante, consistência endurecida/fixa, localização supraclavicular, sintomas B e persistência aumentam preocupação; dor e mobilidade favorecem reação inflamatória.","status":"PREPARED_QA"}
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "024-KEEP-I-P3",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 22,
+    "keep_adapted": 22,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "I-97",
+      "topic": "hemoptise na fibrose cística",
+      "statement": "Jovem com fibrose cística apresenta hemoptise volumosa. Qual circulação é a fonte mais comum do sangramento pulmonar maciço?",
+      "options": [
+        {
+          "body": "Artérias brônquicas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Capilares alveolares.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Veias pulmonares.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artéria pulmonar na maioria dos casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Varizes gástricas como fonte intrapulmonar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A circulação brônquica sistêmica, de alta pressão, responde pela maioria dos episódios de hemoptise significativa, inclusive em bronquiectasias/fibrose cística.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-99",
+      "topic": "cianose central",
+      "statement": "Quando cianose é visível tanto na pele quanto nas mucosas, qual mecanismo deve ser considerado?",
+      "options": [
+        {
+          "body": "Cianose central por aumento de hemoglobina desoxigenada ou dis-hemoglobina na circulação arterial.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fenômeno de Raynaud isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Trombose venosa profunda unilateral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Exposição ao frio com vasoconstrição periférica isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tromboflebite superficial localizada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Comprometimento de mucosas favorece cianose central; causas periféricas costumam poupar mucosas e ser localizadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-100",
+      "topic": "adaptação à hipóxia",
+      "statement": "Qual alteração NÃO é esperada como resposta fisiológica à hipóxia crônica?",
+      "options": [
+        {
+          "body": "Redução da pós-carga do ventrículo direito por vasodilatação pulmonar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ativação de HIF-1.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento de expressão de VEGF.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vasodilatação de arteríolas sistêmicas em tecidos hipóxicos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vasoconstrição pulmonar hipóxica com aumento potencial da carga do ventrículo direito.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipóxia alveolar provoca vasoconstrição pulmonar, podendo aumentar resistência vascular pulmonar e pós-carga do VD.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-102",
+      "topic": "cianose e concentração de hemoglobina",
+      "statement": "Dois pacientes apresentam a mesma saturação arterial de oxigênio. Qual tende a parecer mais cianótico?",
+      "options": [
+        {
+          "body": "O paciente com maior concentração de hemoglobina total, pois terá maior quantidade absoluta de hemoglobina desoxigenada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O paciente mais anêmico, independentemente da saturação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ambos sempre terão intensidade idêntica de cianose.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A concentração de hemoglobina não influencia cianose clínica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Somente a pressão arterial determina a cor da pele.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cianose depende da quantidade absoluta de hemoglobina reduzida; policitemia facilita sua visualização e anemia pode mascará-la.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-104",
+      "topic": "insuficiência mitral aguda",
+      "statement": "Por que o sopro de insuficiência mitral aguda grave pode ser mais curto e menos intenso do que o de insuficiência mitral crônica?",
+      "options": [
+        {
+          "body": "A pressão atrial esquerda sobe rapidamente, reduzindo cedo o gradiente sistólico entre ventrículo e átrio.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Porque não ocorre regurgitação durante a sístole.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Porque o átrio esquerdo está sempre muito dilatado na forma aguda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Porque a válvula mitral fecha normalmente em toda a sístole.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Porque edema pulmonar exclui insuficiência mitral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na IM aguda o átrio pouco complacente equaliza pressões rapidamente, podendo produzir sopro decrescente/menos holossistólico apesar de regurgitação grave.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-105",
+      "topic": "HCM versus estenose aórtica",
+      "statement": "Qual manobra tende a aumentar o sopro da cardiomiopatia hipertrófica obstrutiva e, assim, ajudar a diferenciá-lo da estenose aórtica?",
+      "options": [
+        {
+          "body": "Manobra de Valsalva na fase de esforço.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Agachamento, que aumenta pré-carga.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Elevação passiva das pernas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Handgrip como manobra clássica de aumento do sopro obstrutivo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Expansão volêmica rápida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Redução da pré-carga, como no Valsalva ou ao ficar em pé, aumenta a obstrução dinâmica da HCM e intensifica o sopro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-107",
+      "topic": "estenose mitral",
+      "statement": "Paciente com estenose mitral e fibrilação atrial apresenta ausculta típica. Qual achado NÃO é esperado?",
+      "options": [
+        {
+          "body": "Reforço pré-sistólico do sopro diastólico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Estalido de abertura após S2 quando a válvula ainda é móvel.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ruflar diastólico de baixa frequência no ápice.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "S1 hiperfonética em doença não calcificada selecionada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Melhor ausculta em decúbito lateral esquerdo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O reforço pré-sistólico depende de contração atrial organizada e desaparece na fibrilação atrial.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-109",
+      "topic": "disfagia orofaríngea",
+      "statement": "Paciente tosse e deixa alimento escapar da boca durante as refeições, com suspeita de aspiração. Qual exame avalia dinamicamente a fase orofaríngea da deglutição?",
+      "options": [
+        {
+          "body": "Videofluoroscopia da deglutição (modified barium swallow).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Manometria esofágica como primeiro exame para a fase oral.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Endoscopia digestiva alta como teste funcional principal da orofaringe.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "TC de tórax para medir coordenação da deglutição.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Radiografia simples de abdome.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A videofluoroscopia permite observar transferência do bolo, penetração/aspiração e estratégias compensatórias.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-112",
+      "topic": "carotenemia versus icterícia",
+      "statement": "Qual achado favorece carotenemia, e não hiperbilirrubinemia, em pessoa com coloração amarelada da pele?",
+      "options": [
+        {
+          "body": "Predomínio da coloração em palmas/plantas com escleras poupadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Escleróticas amarelas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Urina escura por bilirrubina conjugada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Prurido colestático intenso.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fezes acólicas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Carotenemia pode amarelar pele, especialmente palmas/plantas, mas não costuma causar icterícia escleral.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-114",
+      "topic": "aerofagia",
+      "statement": "Pessoa que mastiga chiclete continuamente desenvolve distensão e eructações. Qual gás tende a predominar no ar deglutido?",
+      "options": [
+        {
+          "body": "Nitrogênio.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Metano.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hidrogênio produzido exclusivamente no estômago.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Monóxido de carbono.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Óxido nítrico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aerofagia introduz ar atmosférico, cujo componente predominante é nitrogênio.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-115",
+      "topic": "ascite por hipertensão portal",
+      "statement": "Ascite apresenta gradiente soro-ascite de albumina de 1,3 g/dL e proteína ascítica baixa. Qual etiologia é mais provável e qual tratamento inicial é típico?",
+      "options": [
+        {
+          "body": "Hipertensão portal por cirrose; restrição de sódio e diuréticos como espironolactona/furosemida conforme o caso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Carcinomatose peritoneal; antibiótico prolongado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome nefrótica; quimioterapia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ascite cardíaca típica com proteína necessariamente baixa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Peritonite tuberculosa; diuréticos isolados como terapia etiológica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "SAAG ≥1,1 sugere hipertensão portal. Proteína ascítica baixa é compatível com cirrose mais do que com ascite cardíaca.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-122",
+      "topic": "alcalose metabólica por vômitos",
+      "statement": "Paciente com vômitos, hipovolemia ortostática e alcalose metabólica apresenta resposta renal apropriada à depleção de volume. Qual achado urinário é esperado?",
+      "options": [
+        {
+          "body": "Cloro urinário baixo, geralmente <20–25 mEq/L.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cloro urinário persistentemente alto como regra.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Urina obrigatoriamente diluída.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sódio urinário elevado como resposta à hipovolemia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de concentração urinária.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Vômitos produzem alcalose metabólica responsiva a cloreto com retenção renal de sódio/cloro por hipovolemia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-123",
+      "topic": "hiponatremia por polidipsia",
+      "statement": "Qual condição pode causar hiponatremia com supressão apropriada de vasopressina circulante?",
+      "options": [
+        {
+          "body": "Polidipsia primária/psicogênica com ingestão de água acima da capacidade renal de excreção.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Insuficiência cardíaca descompensada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cirrose com baixo volume arterial efetivo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desidratação hipovolêmica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "SIADH.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na polidipsia primária a AVP está suprimida e a urina tende a ser muito diluída, mas a ingestão excede a capacidade de depuração de água livre.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-129",
+      "topic": "alcalose metabólica",
+      "statement": "Paciente com obstrução intestinal apresenta vômitos persistentes, pH 7,50, bicarbonato 32 mEq/L e hipocalemia. Qual distúrbio ácido-base predomina?",
+      "options": [
+        {
+          "body": "Alcalose metabólica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Acidose metabólica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Acidose respiratória isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alcalose respiratória isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Acidose metabólica com ânion gap obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Perda de ácido gástrico e contração volêmica causam alcalose metabólica, frequentemente acompanhada de hipocalemia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-134",
+      "topic": "pioderma gangrenoso",
+      "statement": "Mulher com colite ulcerativa e trombose venosa profunda recente, em uso de varfarina, desenvolve úlceras dolorosas nas pernas que começaram como pústulas e evoluíram para necrose com bordas violáceas socavadas e halo eritematoso. Qual diagnóstico explica melhor o padrão?",
+      "options": [
+        {
+          "body": "Pioderma gangrenoso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Necrose cutânea associada à varfarina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Embolização de colesterol.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Eritema multiforme.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Carcinoma espinocelular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Úlceras dolorosas que surgem a partir de pústulas e evoluem com borda violácea socavada favorecem pioderma gangrenoso, associado a doença inflamatória intestinal. A exposição à varfarina torna importante considerar necrose cutânea medicamentosa no diferencial, mas a morfologia descrita favorece pioderma gangrenoso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-135",
+      "topic": "eflúvio telógeno",
+      "statement": "Mulher apresenta queda difusa de cabelos iniciada alguns meses após hospitalização grave e cirurgia. Não há cicatriz nem fios quebrados. Qual conduta é mais adequada?",
+      "options": [
+        {
+          "body": "Explicar provável eflúvio telógeno e observar, corrigindo fatores precipitantes se persistirem.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Terbinafina oral empírica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Corticosteroide intralesional obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico sistêmico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Transplante capilar imediato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Eflúvio telógeno surge tipicamente 2–4 meses após estresse sistêmico e costuma resolver com remoção/recuperação do gatilho.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-137",
+      "topic": "penfigoide bolhoso",
+      "statement": "Idoso apresenta placas pruriginosas que evoluem para bolhas tensas, com pouca cicatriz após ruptura. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Penfigoide bolhoso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pênfigo vulgar, tipicamente com bolhas flácidas e maior acometimento mucoso.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dermatite herpetiforme.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Impetigo bolhoso como doença crônica do idoso.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Eritema nodoso.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Bolhas tensas pruriginosas em idosos são características de penfigoide bolhoso, associado a autoanticorpos contra proteínas da membrana basal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-139",
+      "topic": "farmacodermia",
+      "statement": "Qual é o padrão cutâneo mais comum entre reações medicamentosas exantemáticas?",
+      "options": [
+        {
+          "body": "Exantema morbiliforme/maculopapular difuso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Úlcera mucosa isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pústulas foliculares em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Necrose epidérmica extensa como apresentação mais comum.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vasculite necrosante como regra.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Erupções morbiliformes são as farmacodermias mais frequentes; formas graves como SJS/TEN são muito menos comuns.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-140",
+      "topic": "fotossensibilidade",
+      "statement": "Qual exame é menos útil na investigação etiológica de fotossensibilidade cutânea?",
+      "options": [
+        {
+          "body": "25-hidroxivitamina D isolada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "ANA em suspeita de doença autoimune.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anti-Ro/SSA.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anti-La/SSB em contexto apropriado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Porfirinas plasmáticas quando há suspeita de porfiria.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Vitamina D não é exame etiológico padrão de fotodermatoses; investigação depende do fenótipo e pode incluir autoanticorpos e porfirinas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-142",
+      "topic": "morfologia hematológica",
+      "statement": "O diâmetro de uma hemácia normal é aproximadamente semelhante ao de qual célula?",
+      "options": [
+        {
+          "body": "Núcleo de um pequeno linfócito maduro/linfócito normal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Plaqueta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neutrófilo inteiro.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Eosinófilo inteiro.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Linfócito reativo grande.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A comparação com um pequeno linfócito é referência morfológica tradicional para avaliar tamanho das hemácias no esfregaço.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-149",
+      "topic": "plaquetas — GP IIb/IIIa",
+      "statement": "Qual receptor plaquetário abundante medeia a etapa final de agregação por ligação ao fibrinogênio?",
+      "options": [
+        {
+          "body": "Glicoproteína IIb/IIIa (integrina αIIbβ3).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteína C.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fator tecidual.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colágeno como receptor de membrana único.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fator VIII.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "GP IIb/IIIa liga fibrinogênio e conecta plaquetas ativadas; antagonistas dessa integrina são potentes antiagregantes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-155",
+      "topic": "linfadenopatia",
+      "statement": "Qual achado em linfonodo cervical aumenta mais a preocupação com etiologia maligna e reduz a probabilidade de processo reativo benigno?",
+      "options": [
+        {
+          "body": "Tamanho dominante ≥2 cm, especialmente se persistente ou progressivo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dor à palpação em quadro infeccioso agudo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mobilidade do linfonodo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paciente jovem.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Múltiplos pequenos linfonodos cervicais durante faringite.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tamanho importante, consistência endurecida/fixa, localização supraclavicular, sintomas B e persistência aumentam preocupação; dor e mobilidade favorecem reação inflamatória.",
+      "status": "PREPARED_QA"
+    }
   ]
 }
