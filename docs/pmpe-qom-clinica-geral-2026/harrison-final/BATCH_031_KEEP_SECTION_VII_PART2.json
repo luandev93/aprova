@@ -1,0 +1,828 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "031-KEEP-VII-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 24,
+    "keep_adapted": 24,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VII-57",
+      "topic": "desnutrição — classificação etiológica",
+      "statement": "Paciente com depressão grave apresenta perda ponderal progressiva e ingestão muito reduzida, sem evidência de inflamação sistêmica ou doença orgânica ativa. Qual categoria melhor descreve o quadro nutricional?",
+      "options": [
+        {
+          "body": "Desnutrição associada à inanição",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Desnutrição associada à doença inflamatória aguda",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Caquexia inflamatória por neoplasia",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desnutrição associada a trauma grave",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sarcopenia isolada por envelhecimento",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A restrição crônica de ingestão sem inflamação é compatível com desnutrição associada à inanição. Doença crônica com inflamação leve/moderada e doença aguda grave correspondem a categorias distintas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-59",
+      "topic": "doença hepática — manifestações clínicas",
+      "statement": "Pessoa com hepatopatia crônica relata cansaço persistente, sem icterícia, prurido ou dor abdominal. Qual manifestação é frequente, porém pouco específica, na doença hepática?",
+      "options": [
+        {
+          "body": "Fadiga",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Icterícia intensa em todos os estágios",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Prurido obrigatório em doença hepatocelular",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dor no hipocôndrio direito como sintoma mais comum",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ascite como manifestação inicial universal",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fadiga é frequente na doença hepática, mas tem baixa especificidade. Icterícia, prurido e ascite podem ocorrer em contextos particulares e não estão presentes em todos os pacientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-60",
+      "topic": "uso de álcool — instrumento CAGE",
+      "statement": "Durante a anamnese, o profissional utiliza o questionário CAGE para rastrear problemas relacionados ao álcool. Qual pergunta não corresponde a um dos quatro itens clássicos do instrumento?",
+      "options": [
+        {
+          "body": "Você percebe que precisa beber mais do que outras pessoas para sentir o mesmo efeito?",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Já pensou que deveria reduzir o consumo?",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "As críticas de outras pessoas sobre sua bebida incomodaram você?",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Já sentiu culpa em relação ao modo como bebe?",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Já bebeu pela manhã para aliviar mal-estar ou ressaca?",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O CAGE aborda reduzir o consumo, incômodo com críticas, culpa e uso matinal para aliviar sintomas. Tolerância ao álcool é clinicamente relevante, mas não é um dos quatro itens clássicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-61",
+      "topic": "provas hepáticas — padrão hepatocelular",
+      "statement": "Paciente apresenta AST e ALT significativamente elevadas, fosfatase alcalina pouco alterada e bilirrubina quase normal. Qual padrão bioquímico predomina?",
+      "options": [
+        {
+          "body": "Lesão hepatocelular",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Colestase predominante",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Padrão exclusivamente hemolítico",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Insuficiência sintética isolada",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Padrão peritoneal",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Elevação predominante de aminotransferases sugere padrão hepatocelular. A colestase costuma apresentar maior contribuição de fosfatase alcalina e outros marcadores de alteração do fluxo biliar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-63",
+      "topic": "bilirrubina — interpretação laboratorial",
+      "statement": "Paciente apresenta bilirrubina indireta elevada, com enzimas hepáticas normais e sem bilirrubina detectável na urina. Qual explicação pode produzir esse padrão sem indicar, por si só, lesão hepatocelular primária?",
+      "options": [
+        {
+          "body": "Hemólise ou redução benigna da conjugação da bilirrubina",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obstrução completa do colédoco",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colangite com colestase grave",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Necrose hepatocelular extensa como causa obrigatória",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Insuficiência sintética hepática avançada em todos os casos",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A bilirrubina não conjugada pode aumentar por produção excessiva, como na hemólise, ou por conjugação reduzida, como na síndrome de Gilbert. Ela não é hidrossolúvel e não costuma ser excretada na urina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-64",
+      "topic": "aminotransferases — elevação muito acentuada",
+      "statement": "Paciente crítico sofre episódio de choque e, horas depois, apresenta AST e ALT acima de 1.000 UI/L. Qual diagnóstico é classicamente associado a elevações tão acentuadas nesse contexto?",
+      "options": [
+        {
+          "body": "Hepatite isquêmica",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Esteatose hepática simples",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colangite biliar primária estável",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de Gilbert",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hepatite autoimune leve sem atividade",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A hipoperfusão hepática pode provocar elevação abrupta e muito acentuada das aminotransferases. Toxicidade por paracetamol e outras causas graves também entram no diagnóstico diferencial conforme o contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-65",
+      "topic": "AST e ALT — padrões relativos",
+      "statement": "Em muitas hepatites agudas de padrão hepatocelular, qual relação entre aminotransferases é mais habitual?",
+      "options": [
+        {
+          "body": "ALT igual ou superior à AST",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "AST sempre mais de três vezes superior à ALT",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "AST invariavelmente normal",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ALT sempre normal quando a AST se eleva",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A relação entre AST e ALT não pode contribuir para o diagnóstico diferencial",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em várias lesões hepatocelulares agudas, ALT é igual ou superior à AST. Uma relação AST/ALT maior que 2 pode sugerir doença hepática associada ao álcool, embora deva ser interpretada no contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-66",
+      "topic": "provas bioquímicas hepáticas — especificidade",
+      "statement": "Qual afirmação sobre a gama-glutamiltransferase (GGT) é correta?",
+      "options": [
+        {
+          "body": "Sua elevação é inespecífica e pode ocorrer por álcool ou indução enzimática medicamentosa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É exclusiva de obstrução biliar completa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Uma GGT normal exclui qualquer doença hepática.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "É o melhor marcador isolado de gravidade de lesão hepatocelular aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Substitui a avaliação conjunta de fosfatase alcalina e aminotransferases.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A GGT pode apoiar a interpretação de alterações colestáticas, mas não é específica. Álcool, medicamentos e outras condições podem elevá-la; os resultados devem ser interpretados junto aos demais exames.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-67",
+      "topic": "hiperbilirrubinemia indireta — síndrome de Gilbert",
+      "statement": "Adulto jovem saudável apresenta episódios breves de icterícia discreta após jejum prolongado ou estresse. A bilirrubina indireta está elevada, enquanto hemograma e enzimas hepáticas são normais. Qual hipótese é mais provável?",
+      "options": [
+        {
+          "body": "Síndrome de Gilbert",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obstrução extra-hepática persistente",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hepatite viral aguda",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colangite esclerosante primária",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cirrose descompensada",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de Gilbert causa hiperbilirrubinemia não conjugada leve e intermitente, frequentemente desencadeada por jejum, doença intercorrente ou estresse, sem lesão hepática significativa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-68",
+      "topic": "hemólise intravascular — bilirrubina",
+      "statement": "Paciente com hemólise intravascular importante apresenta hiperbilirrubinemia. Qual achado deve levar à investigação de uma condição hepática ou biliar concomitante, em vez de ser atribuído automaticamente à hemólise isolada?",
+      "options": [
+        {
+          "body": "Bilirrubina total persistentemente acima de 4 mg/dL",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Predomínio exclusivo de bilirrubina indireta em elevação discreta",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reticulocitose acompanhada de haptoglobina reduzida",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "LDH elevada com sinais laboratoriais de hemólise",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bilirrubina indireta discretamente aumentada com enzimas hepáticas normais",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A hemólise costuma produzir predomínio de bilirrubina não conjugada e, isoladamente, elevações geralmente limitadas. Valores mais altos, especialmente acima de 4 mg/dL, justificam procurar disfunção hepática ou biliar associada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-69",
+      "topic": "hiperbilirrubinemia conjugada — diagnóstico diferencial",
+      "statement": "Gestante no primeiro trimestre apresenta bilirrubina predominantemente direta elevada, enzimas hepáticas normais e ausência de prurido ou sinais de obstrução. Qual condição hereditária benigna pode explicar esse padrão?",
+      "options": [
+        {
+          "body": "Síndrome de Dubin-Johnson",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome de Gilbert",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Crigler-Najjar tipo 2",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colestase intra-hepática da gestação como diagnóstico obrigatório",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hepatite isquêmica",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de Dubin-Johnson pode causar hiperbilirrubinemia conjugada benigna com enzimas hepáticas habitualmente normais. Gilbert e Crigler-Najjar cursam principalmente com bilirrubina não conjugada; colestase gestacional costuma envolver prurido e avaliação específica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-72",
+      "topic": "hepatite A — evolução clínica",
+      "statement": "Paciente melhora após episódio confirmado de hepatite A e, semanas depois, retorna com sintomas e elevação de aminotransferases. Qual evolução pode explicar o quadro sem pressupor nova infecção?",
+      "options": [
+        {
+          "body": "Recidiva da hepatite A",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Progressão inevitável para hepatite crônica",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reinfecção imediata como evolução habitual",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Falha de vacina como causa necessária",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Conversão habitual para hepatite autoimune",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Uma parcela dos pacientes pode apresentar recaída sintomática semanas ou meses após a melhora inicial da hepatite A. A doença permanece, em geral, autolimitada e não evolui para infecção crônica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-73",
+      "topic": "hepatite aguda — diagnóstico etiológico",
+      "statement": "Paciente apresenta icterícia, náuseas, mialgia e fatores de risco para diferentes infecções virais. Qual estratégia permite distinguir com segurança as principais etiologias de hepatite aguda?",
+      "options": [
+        {
+          "body": "Solicitar sorologias e testes virológicos orientados pelo contexto clínico e epidemiológico",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Definir o vírus apenas pela intensidade da icterícia",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar a presença de náusea para confirmar hepatite A",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Excluir hepatite C apenas porque o início foi agudo",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Assumir hepatite B com base apenas na idade",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "As manifestações clínicas se sobrepõem entre diferentes hepatites virais. A etiologia deve ser estabelecida com testes específicos, considerando exposição, epidemiologia e gravidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-74",
+      "topic": "hepatite B neonatal — tolerância imunológica",
+      "statement": "Por que a infecção pelo vírus da hepatite B adquirida no período perinatal tem maior probabilidade de se tornar crônica e pode causar pouca inflamação hepática inicial?",
+      "options": [
+        {
+          "body": "A exposição intrauterina a antígenos virais pode favorecer tolerância imunológica",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A infecção não alcança o fígado neonatal",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticorpos contra o antígeno core garantem imunidade esterilizante",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O vírus não atravessa a placenta em nenhuma circunstância",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A ausência de inflamação prova que o vírus foi eliminado",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A exposição muito precoce a antígenos do HBV pode prejudicar a montagem de uma resposta imune eficaz, favorecendo persistência viral. A ausência inicial de inflamação importante não significa eliminação do vírus.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-79",
+      "topic": "lesão hepática medicamentosa — toxicidade direta",
+      "statement": "Qual característica descreve melhor a lesão hepática por toxicidade medicamentosa direta, em contraste com reações idiossincráticas?",
+      "options": [
+        {
+          "body": "É geralmente previsível e relacionada à dose ou à exposição.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ocorre apenas após anos de uso em dose mínima",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não apresenta relação com a quantidade administrada",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "É sempre identificável por um padrão histológico exclusivo",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "É impossível em pessoas sem doença hepática prévia",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A toxicidade direta costuma ser dose-dependente e relativamente previsível. Reações idiossincráticas são menos previsíveis e não podem ser identificadas de forma confiável por um único padrão histológico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-80",
+      "topic": "hepatotoxicidade medicamentosa — valproato",
+      "statement": "Paciente em uso de valproato desenvolve lesão hepática e tem suspeita de doença mitocondrial subjacente. Qual medida pode ser considerada em intoxicação ou toxicidade selecionada, junto ao manejo especializado?",
+      "options": [
+        {
+          "body": "L-carnitina intravenosa",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Suspender toda avaliação laboratorial após retirar o fármaco",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Administrar álcool para induzir metabolismo hepático",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Iniciar corticoide em todos os casos, independentemente da causa",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Realizar colecistectomia para interromper a toxicidade",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A hepatotoxicidade por valproato é mais preocupante em pessoas com alterações mitocondriais; a L-carnitina intravenosa pode ser considerada em situações selecionadas. O manejo depende da gravidade e exige avaliação toxicológica/hepatológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-84",
+      "topic": "hepatite autoimune — perfil sorológico",
+      "statement": "Mulher jovem apresenta hepatite de padrão hepatocelular, hipergamaglobulinemia e autoanticorpos compatíveis com hepatite autoimune. Qual marcador é menos característico dessa doença e sugere considerar diagnósticos alternativos?",
+      "options": [
+        {
+          "body": "Anticorpo antimitocondrial",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Anticorpo antinuclear",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticorpo antimúsculo liso",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipergamaglobulinemia",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Anticorpo antimicrossomal fígado-rim",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Anticorpos antinucleares, antimúsculo liso e antimicrossomais podem aparecer na hepatite autoimune. Anticorpos antimitocondriais são mais associados à colangite biliar primária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-85",
+      "topic": "hepatite autoimune — mecanismo de lesão",
+      "statement": "Qual mecanismo imunológico é proposto na patogênese da hepatite autoimune?",
+      "options": [
+        {
+          "body": "Ativação de linfócitos T contra antígenos hepatocelulares, possivelmente por mimetismo molecular",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Lesão hepatocelular causada diretamente por anticorpos em todos os casos",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deposição de imunocomplexos como mecanismo primário exclusivo da lesão hepática",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Destruição hepatocelular causada exclusivamente por macrófagos",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de participação da imunidade celular",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A imunidade celular é central na hepatite autoimune. Anticorpos ajudam na caracterização diagnóstica, mas não foram estabelecidos como causa direta principal da lesão hepatocelular; imunocomplexos contribuem sobretudo para manifestações extra-hepáticas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-95",
+      "topic": "encefalopatia hepática — fatores precipitantes",
+      "statement": "Paciente com cirrose apresenta piora aguda da atenção e desorientação. Qual alteração é menos provável de precipitar encefalopatia hepática, em comparação com desidratação, hipocalemia, infecção ou falha de adesão terapêutica?",
+      "options": [
+        {
+          "body": "Hipercalemia",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Peritonite bacteriana espontânea",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Desidratação",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipocalemia",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Interrupção de medicamentos prescritos para prevenção de recorrência",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Infecções, desidratação, distúrbios eletrolíticos e interrupção de tratamento podem precipitar encefalopatia. A hipocalemia pode favorecer alcalose e aumentar a fração de amônia difusível; a hipercalemia não é um precipitante típico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-98",
+      "topic": "cirrose associada ao álcool — prognóstico",
+      "statement": "Qual intervenção comportamental tem impacto favorável importante no prognóstico de pacientes com cirrose relacionada ao álcool?",
+      "options": [
+        {
+          "body": "Abstinência sustentada de álcool",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Substituir álcool destilado por cerveja sem reduzir o consumo total",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar inibidor de TNF rotineiramente para todos os pacientes",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Manter consumo moderado para evitar abstinência",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suspender acompanhamento após normalização das aminotransferases",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A abstinência sustentada melhora a sobrevida e pode permitir regressão parcial da fibrose em alguns pacientes. O cuidado deve incluir suporte para transtorno por uso de álcool e manejo das complicações da cirrose.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-105",
+      "topic": "cálculos biliares — formação de cálculos de colesterol",
+      "statement": "Qual fator NÃO favorece tipicamente a formação de cálculos biliares de colesterol?",
+      "options": [
+        {
+          "body": "Ganho rápido de peso por dieta hipercalórica rica em gordura",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Supersaturação da bile por colesterol",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento da secreção biliar de colesterol",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipomotilidade da vesícula biliar",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nucleação de cristais de colesterol monoidratado",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A formação de cálculos de colesterol é favorecida por supersaturação biliar, nucleação de cristais e esvaziamento vesicular inadequado. A perda rápida de peso, especialmente com dietas muito restritivas, aumenta o risco; ganho de peso isolado não é o mecanismo descrito no item.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-108",
+      "topic": "amilase sérica — causas não pancreáticas",
+      "statement": "Na investigação de hiperamilasemia, qual condição, isoladamente, não costuma ser causa comum de elevação da amilase sérica?",
+      "options": [
+        {
+          "body": "Gravidez sem complicações",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obstrução intestinal",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Insuficiência renal",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Parotidite",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neoplasia esofágica",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A amilase pode elevar-se em doenças pancreáticas e em diversas condições extra-pancreáticas, incluindo obstrução intestinal, insuficiência renal e doença salivar. A gravidez por si só não é causa comum, embora complicações como gestação ectópica rota possam elevar a amilase.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-109",
+      "topic": "imagem pancreática — escolha do método",
+      "statement": "Paciente estável necessita investigação diagnóstica de doença pancreática e das vias pancreatobiliares. Qual abordagem geralmente evita usar um procedimento invasivo principalmente terapêutico como primeiro exame diagnóstico?",
+      "options": [
+        {
+          "body": "Ultrassonografia endoscópica e/ou colangiopancreatografia por ressonância magnética",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "CPRE diagnóstica de rotina em todo paciente",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia simples de abdome como método de escolha",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ultrassonografia transabdominal, independentemente da interferência de gás intestinal",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tomografia obrigatória em todos os casos antes de qualquer outro exame",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "EUS e MRCP permitem avaliação diagnóstica do pâncreas e das vias pancreatobiliares com menor risco de pancreatite pós-procedimento do que a CPRE. A CPRE é reservada principalmente a situações em que há indicação terapêutica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-110",
+      "topic": "fisiologia pancreática — secreção enzimática",
+      "statement": "Qual sinal neural participa da estimulação da secreção de enzimas pancreáticas?",
+      "options": [
+        {
+          "body": "Acetilcolina",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Secretina como único estímulo da secreção enzimática",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ativação de enterocinase diretamente dentro das células acinares",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Secreção de todas as proteases já na forma ativa",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Estimulação por receptores de CCK presentes diretamente nas células acinares humanas como mecanismo exclusivo",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A acetilcolina participa da estimulação neural da secreção pancreática. Muitas enzimas proteolíticas são secretadas como zimogênios inativos; a enteropeptidase duodenal ativa o tripsinogênio, e a tripsina ativa outros precursores.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
