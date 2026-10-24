@@ -78,36 +78,36 @@
     },
     {
       "source_id": "I-10",
-      "topic": "rastreamento de câncer de pulmão",
-      "statement": "Qual paciente corresponde ao perfil clássico de elegibilidade para rastreamento anual de câncer de pulmão por TC de baixa dose?",
+      "topic": "rastreamento de câncer de pulmão — benefícios e limitações",
+      "statement": "Homem de 60 anos com longa história de tabagismo pergunta sobre rastreamento de câncer de pulmão. Qual explicação é mais correta?",
       "options": [
         {
-          "body": "Adulto de 50 a 80 anos com pelo menos 20 maços-ano, fumante atual ou que parou há menos de 15 anos, se em condições de se beneficiar do rastreamento.",
+          "body": "A TC de baixa dose pode reduzir a mortalidade em pessoas de alto risco elegíveis, mas a decisão deve considerar também falsos positivos, exposição à radiação e possíveis exames invasivos subsequentes.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "Qualquer adulto acima de 40 anos que já fumou um cigarro.",
+          "body": "A radiografia anual de tórax é preferível porque a maioria dos cânceres detectados no rastreamento já é curável.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Adulto de 55 a 80 anos apenas se tiver 30 maços-ano, sem considerar atualizações de guideline.",
+          "body": "A TC de baixa dose não apresenta riscos relevantes, e qualquer resultado positivo confirma câncer.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Rastreamento anual com radiografia simples de tórax.",
+          "body": "A probabilidade de câncer após um resultado positivo é independente da história de tabagismo e do risco pré-teste.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "TC de baixa dose apenas após surgirem sintomas respiratórios.",
+          "body": "Não há evidência de benefício de rastreamento por qualquer método em pessoas com alto risco.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "O rastreamento deve ser dirigido a pessoas de maior risco e envolve decisão compartilhada sobre benefícios e falsos positivos. Radiografia não é método de rastreamento recomendado.",
+      "explanation": "A TC de baixa dose demonstrou benefício em populações de alto risco elegíveis. O aconselhamento deve incluir benefícios e danos potenciais, inclusive falsos positivos e investigação invasiva. A probabilidade pós-teste depende do risco pré-teste; a radiografia simples não é o método recomendado para rastreamento.",
       "status": "PREPARED_QA"
     },
     {
