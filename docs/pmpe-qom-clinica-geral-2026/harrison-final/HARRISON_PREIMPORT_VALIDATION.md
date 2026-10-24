@@ -42,7 +42,7 @@ A numeração de origem foi reconciliada entre PDF e lotes: I-1–I-156, II-1–
 
 Foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import`, os testes unitários e o workflow `.github/workflows/validate-harrison-import.yml`. O modo padrão é dry-run sem conexão; a escrita exige allowlists explícitas para staging e um curso existente não publicado. A importação registra `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL`, preservando a proveniência Harrison.
 
-A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40134395710](https://github.com/luandev93/aprova/actions/runs/40134978910):
+A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40134978910](https://github.com/luandev93/aprova/actions/runs/40134978910):
 - migrations até `000028`: aprovadas;
 - teste unitário focado e compilação da CLI: aprovados;
 - dry-run dos 57 lotes ativos: aprovado;
