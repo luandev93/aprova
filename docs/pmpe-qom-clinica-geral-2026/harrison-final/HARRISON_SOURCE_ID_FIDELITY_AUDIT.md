@@ -2,16 +2,16 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_34_SOURCE_IDS_REVIEWED / 25_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_38_SOURCE_IDS_REVIEWED / 29_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose; após a varredura integral, acrescentei a correção de fidelidade de I-134. Total do piloto expandido: **34 IDs** comparados com o PDF e os lotes ativos.
+Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose e a correção de fidelidade de I-134. Depois, comparei diretamente com o PDF os pares III-24/III-150 e VI-24/IX-83, que haviam aparecido na triagem semântica. Total do piloto expandido: **38 IDs** comparados com o PDF e os lotes ativos.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **34**.
-- Itens re-alinhados à competência clínica de origem na branch: **25**.
+- IDs de origem conferidos diretamente no PDF: **38**.
+- Itens re-alinhados à competência clínica de origem na branch: **29**.
 - Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
@@ -68,7 +68,7 @@ IDs mantidos após esta verificação adicional:
 - `III-24`: tratamento antimicrobiano de abscesso pulmonar por aspiração.
 - `I-51`: epidemiologia/prognóstico da febre de origem indeterminada.
 
-**Nota de controle:** as seções 3–4 inicialmente cobriam 30 IDs; a seção 5 acrescentou três IDs de hemocromatose e a verificação complementar de I-134 acrescenta mais um, totalizando 34. Isso não é uma auditoria de fidelidade das 1.281 questões; outros IDs podem apresentar deslocamento de competência.
+**Nota de controle:** as seções 3–4 inicialmente cobriam 30 IDs; a seção 5 acrescentou três IDs de hemocromatose, I-134 acrescentou um, e as verificações dos pares III-24/III-150 e VI-24/IX-83 acrescentaram quatro, totalizando 38. Isso não é uma auditoria de fidelidade das 1.281 questões; outros IDs podem apresentar deslocamento de competência.
 
 ## 5. Verificação adicional — hemocromatose (IX-113 a IX-115)
 
@@ -82,15 +82,30 @@ O texto original do Harrison 20e confirma três objetivos sequenciais diferentes
 
 A correção do item IX-113 foi conferida contra as diretrizes EASL para hemocromatose, que recomendam evitar suplementos de vitamina C, especialmente antes da depleção de ferro. Referências: [EASL Clinical Practice Guidelines on haemochromatosis, Journal of Hepatology (2022)](https://www.journal-of-hepatology.eu/article/S0168-8278%2822%2900211-2/abstract) e [registro PubMed](https://pubmed.ncbi.nlm.nih.gov/35662478/).
 
+## 6. Verificação de fidelidade — abscesso pulmonar e nefropatia diabética
+
+A triagem semântica sugeriu sobreposição entre III-24/III-150 e VI-24/IX-83. A comparação com o PDF original revelou que era necessário distinguir os objetivos e, em dois itens renais, corrigir deslocamentos de conteúdo.
+
+| ID | Objetivo do Harrison original | Desvio observado antes da correção | Correção aplicada |
+|---|---|---|---|
+| `III-24` | Seleção da terapia do abscesso pulmonar por aspiração e compreensão da cobertura da flora mista | A versão ativa já abordava cobertura anaeróbia, mas era redundante com III-150 ao usar praticamente o mesmo cenário/objetivo | Focado na inadequação de metronidazol isolado: embora tenha atividade contra anaeróbios, não cobre de forma adequada os estreptococos facultativos/microaerófilos que podem coexistir na flora mista. A questão permanece dentro do objetivo terapêutico da fonte e testa a razão farmacológica. |
+| `III-150` | Intervenção inicial no quadro de provável abscesso pulmonar em homem em situação de rua, com etilismo crônico, perda ponderal, sintomas respiratórios, halitose e cavidade com nível hidroaéreo | O cenário específico e o diferencial clínico da fonte tinham sido reduzidos a uma pergunta genérica sobre escolha empírica | Cenário clínico restaurado em redação própria; escolha empírica de ampicilina-sulbactam preservada. A explicação explicita que IGRA negativo isoladamente não exclui tuberculose ativa; investigação respiratória e precauções dependem da suspeita clínica. |
+| `VI-24` | Achado característico da nefropatia associada ao diabetes tipo 1 | Tinha sido transformado numa pergunta geral sobre estratégia moderna renoprotetora e SGLT2i | Refeito para avaliar a associação frequente com retinopatia diabética na nefropatia estabelecida do diabetes tipo 1; mantém retinopatia como gabarito e explica por que sua ausência deve levantar etiologias alternativas. |
+| `IX-83` | Identificar em que paciente a albuminúria está confirmada a ponto de apoiar IECA/BRA | Tinha sido deslocado para proteção renal com SGLT2i, sem avaliar a confirmação do marcador | Refeito para exigir albuminúria persistente e contexto de diabetes com hipertensão. O critério editorial segue duas de três medidas de relação albumina/creatinina alteradas ao longo de 3–6 meses; hiperglicemia importante, febre/infecção e exercício podem elevar temporariamente o resultado. |
+
+As questões permanecem em `PREPARED_QA`. Nenhuma delas foi importada, publicada ou ativada.
+
+**Verificação clínica atual:** os critérios de confirmação da albuminúria e a indicação de IECA/BRA foram conferidos nas *Standards of Care in Diabetes—2026* da ADA, seção de doença renal ([publicação oficial](https://doi.org/10.2337/dc26-S011)) e seção cardiovascular/hipertensão ([publicação oficial](https://doi.org/10.2337/dc26-s010)). A escolha empírica com beta-lactâmico/inibidor de beta-lactamase e a inadequação de metronidazol isolado foram verificadas no [MSD Manual Professional — Lung Abscess](https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess) e no material de referência clínica [AccessMedicine 2025 — Anaerobic Infections, Chest](https://accessmedicine.mhmedical.com/content.aspx?TopLevelContentDisplayName=Quick+Reference&bookid=3516&sectionid=289624597).
+
 ## 7. O que essa auditoria ainda não prova
 
-Esta é uma auditoria-piloto expandida de fidelidade de fonte para **34 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
+Esta é uma auditoria-piloto expandida de fidelidade de fonte para **38 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
 
 Não se deve excluir uma questão somente por ela parecer duplicada. A política é preservar o ID e o objetivo original; quando necessário, reescrever o item para que as duas questões testem competências distintas. A modernização clínica pode alterar recomendações ou terminologia, mas deve manter a finalidade educacional do item original.
 
 ## 8. Próximos passos
 
-1. CI atual concluído com sucesso em [40129159009](https://github.com/luandev93/aprova/actions/runs/40129159009) após a correção de I-134 e regeneração do índice; contagens e invariantes do importador em PostgreSQL efêmero passaram.
-2. Adjudicar III-24/III-150 e revisar os candidatos médios; I-134/VII-28 precisa de decisão documentada quanto à redundância residual após correção.
+1. Confirmar o CI após as correções de III-24/III-150 e VI-24/IX-83 e a reconciliação do índice; validar contagens e invariantes do importador em PostgreSQL efêmero.
+2. Inspecionar os pares restantes de prioridade média, documentando quando a sobreposição é complementar e quando requer nova diferenciação. I-134/VII-28 segue em revisão média após a correção de contexto.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
