@@ -724,36 +724,36 @@
     },
     {
       "source_id": "III-73",
-      "topic": "ESBL",
-      "statement": "Paciente com bacteremia por Enterobacterales produtora de ESBL necessita terapia definitiva. Qual princípio está atualizado?",
+      "topic": "ESBL — escolha do antibiótico empírico",
+      "statement": "Na paciente criticamente enferma descrita na questão sobre surto hospitalar de E. coli produtora de ESBL, é necessário iniciar antibiótico empírico antes do resultado final de sensibilidade. Qual opção tem maior probabilidade de atividade contra a infecção presumida por ESBL?",
       "options": [
         {
-          "body": "Carbapenêmico é referência para infecção invasiva grave por ESBL; opções para cistite não complicada podem diferir conforme suscetibilidade.",
-          "is_correct": true,
+          "body": "Aztreonam.",
+          "is_correct": false,
           "position": 1
         },
         {
-          "body": "Aztreonam é sempre confiável contra ESBL.",
+          "body": "Cefazolina.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Ceftriaxona é sempre adequada mesmo com resistência demonstrada.",
+          "body": "Cefepima.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Local do foco não influencia escolha.",
-          "is_correct": false,
+          "body": "Meropenem.",
+          "is_correct": true,
           "position": 4
         },
         {
-          "body": "Antibiograma não deve ser considerado.",
+          "body": "Nafcilina.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "A distinção entre bacteremia/infecção invasiva e cistite é central; resistência e foco guiam descalonamento.",
+      "explanation": "Em infecção invasiva grave por Enterobacterales produtoras de ESBL, um carbapenêmico, como meropenem, é uma escolha empírica geralmente confiável enquanto se aguardam cultura e antibiograma. O tratamento deve ser ajustado assim que houver identificação e sensibilidade do isolado.",
       "status": "PREPARED_QA"
     },
     {
