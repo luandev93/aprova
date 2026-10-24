@@ -2,7 +2,7 @@
 """Reproducible, conservative near-duplicate prefilter for Harrison remediation batches.
 
 This tool only creates candidates. It never edits source batches or approves/removes questions.
-Uses Python's standard library only.
+Uses Python's standard library only. Also fails closed if the dedup index's source batch or topic metadata drifts from active batch files.
 """
 from __future__ import annotations
 
@@ -54,9 +54,11 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
     if not INDEX_PATH.is_file():
         raise RuntimeError(f"dedup index not found: {INDEX_PATH}")
     index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
-    indexed_ids = {entry["source_id"] for entry in index.get("entries", [])}
-    if len(indexed_ids) != len(index.get("entries", [])):
+    index_entries = index.get("entries", [])
+    indexed_ids = {entry["source_id"] for entry in index_entries}
+    if len(indexed_ids) != len(index_entries):
         raise RuntimeError("dedup index has duplicate source IDs")
+    indexed_by_id = {entry["source_id"]: entry for entry in index_entries}
 
     items: list[dict[str, Any]] = []
     seen_ids: set[str] = set()
@@ -88,6 +90,19 @@ def load_corpus() -> tuple[list[dict[str, Any]], dict[str, int]]:
             explanation = q.get("explanation", "")
             if not all(isinstance(v, str) and v.strip() for v in (statement, topic, explanation)):
                 raise RuntimeError(f"{path.name}/{sid}: empty statement/topic/explanation")
+            indexed = indexed_by_id.get(sid)
+            if indexed is None:
+                raise RuntimeError(f"{path.name}/{sid}: missing from dedup index")
+            if indexed.get("batch_file") != path.name:
+                raise RuntimeError(
+                    f"{path.name}/{sid}: index batch_file mismatch "
+                    f"(index={indexed.get('batch_file')!r})"
+                )
+            if indexed.get("topic") != topic:
+                raise RuntimeError(
+                    f"{path.name}/{sid}: index topic mismatch "
+                    f"(index={indexed.get('topic')!r}, batch={topic!r})"
+                )
             option_text = "\n".join(o.get("body", "") for o in options)
             statement_and_options = "\n".join([statement, option_text])
             all_text = "\n".join([statement_and_options, explanation])
