@@ -2,40 +2,46 @@
 
 Data: 2026-10-23
 
-Durante a fase de remediação foi feita uma auditoria dos **IDs explicitamente listados** nos arquivos de revisão científica. Ela identificou que, nas Seções V–X, a contagem resumida de `MODERNIZE` havia considerado alguns grupos/ranges como um único item. Os IDs individuais estavam documentados, mas o subtotal estava menor do que o número real de questões marcadas para modernização.
+Durante a fase de remediação foi feita auditoria dos **IDs explicitamente listados** nos arquivos de revisão científica. Ela identificou dois problemas de contagem:
 
-Nenhuma questão foi perdida. A correção altera apenas os subtotais editoriais e o número de intervenções pendentes.
+1. nas Seções V–X, alguns grupos/ranges de `MODERNIZE` haviam sido contados como um único item no subtotal;
+2. `VII-115` aparecia simultaneamente em `REBUILD` e no range `VII-111–VII-117` de `MODERNIZE`. Para evitar dupla classificação, prevalece o estado mais restritivo: **REBUILD**.
 
-## Contagens corrigidas
+Nenhuma questão foi perdida. A correção altera apenas subtotais editoriais e a contagem de intervenções únicas.
 
-| Seção | Total | KEEP anterior | MODERNIZE anterior | KEEP corrigido | MODERNIZE corrigido | REBUILD | REPAIR/HIST |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| I | 156 | 76 | 46 | 76 | 46 | 16 | 17 REPAIR + 1 HIST |
-| II | 95 | 38 | 34 | 38 | 34 | 23 | 0 |
-| III | 286 | 168 | 85 | 168 | 85 | 30 | 3 REPAIR |
-| IV | 171 | 129 | 31 | 129 | 31 | 11 | 0 |
-| V | 95 | 62 | 22 | **54** | **30** | 11 | 0 |
-| VI | 46 | 31 | 12 | **29** | **14** | 3 | 0 |
-| VII | 118 | 72 | 32 | **52** | **52** | 14 | 0 |
-| VIII | 95 | 64 | 24 | **38** | **50** | 7 | 0 |
-| IX | 123 | 81 | 33 | **41** | **73** | 9 | 0 |
-| X | 96 | 61 | 24 | **56** | **29** | 11 | 0 |
+## Contagens corrigidas e sem sobreposição
 
-## Distribuição global corrigida
+| Seção | Total | KEEP corrigido | MODERNIZE corrigido | REPAIR | REBUILD | HISTORICAL_BONUS |
+|---|---:|---:|---:|---:|---:|---:|
+| I | 156 | 76 | 46 | 17 | 16 | 1 |
+| II | 95 | 38 | 34 | 0 | 23 | 0 |
+| III | 286 | 168 | 85 | 3 | 30 | 0 |
+| IV | 171 | 129 | 31 | 0 | 11 | 0 |
+| V | 95 | 54 | 30 | 0 | 11 | 0 |
+| VI | 46 | 29 | 14 | 0 | 3 | 0 |
+| VII | 118 | **53** | **51** | 0 | 14 | 0 |
+| VIII | 95 | 38 | 50 | 0 | 7 | 0 |
+| IX | 123 | 41 | 73 | 0 | 9 | 0 |
+| X | 96 | 56 | 29 | 0 | 11 | 0 |
+| **TOTAL** | **1.281** | **682** | **443** | **20** | **135** | **1** |
 
-- KEEP: **681**
-- MODERNIZE: **444**
+## Distribuição global canônica
+
+- KEEP: **682**
+- MODERNIZE: **443**
 - REPAIR: **20**
 - REBUILD: **135**
 - HISTORICAL_BONUS: **1**
 - TOTAL: **1.281**
 
-Intervenções obrigatórias antes do copyedit dos KEEP:
+Intervenções científicas/editoriais únicas antes do copyedit dos KEEP:
 
-- 444 MODERNIZE + 20 REPAIR + 135 REBUILD = **599**.
+- 443 MODERNIZE + 20 REPAIR + 135 REBUILD = **598**.
+
+`VII-115` foi transformada no lote REBUILD da Seção VII. A presença adicional em `BATCH_020_MODERNIZE_SECTION_VII_PART2.json` é tratada como uma **segunda redação de QA do mesmo source_id**, não como uma questão adicional e não deve ser contada/importada duas vezes.
 
 ## Integridade
 
-A classificação de aderência permanece: **917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS = 1.281**. A correção não altera destino EDITAL/BONUS nem inventário do PDF; corrige somente o estado editorial das questões explicitamente marcadas nos documentos de revisão.
+A classificação de aderência permanece: **917 EDITAL_CE + 13 TRANSVERSAL + 351 BONUS = 1.281**. A correção não altera destino EDITAL/BONUS nem inventário do PDF.
 
 Produção permanece intocada.
