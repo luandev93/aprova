@@ -792,36 +792,36 @@
     },
     {
       "source_id": "IX-83",
-      "topic": "diabetes e albuminúria — confirmação e bloqueio do SRAA",
-      "statement": "Em qual paciente a albuminúria está suficientemente confirmada para apoiar o uso de IECA ou BRA como parte do tratamento renal, considerando as indicações clínicas atuais?",
+      "topic": "nefropatia diabética — confirmação de albuminúria persistente",
+      "statement": "Em qual paciente com diabetes mellitus há evidência suficiente de albuminúria persistente para orientar tratamento renoprotetor com bloqueio do sistema renina-angiotensina, considerando também os fatores que podem elevar transitoriamente a excreção urinária de albumina?",
       "options": [
         {
-          "body": "Mulher de 24 anos com diabetes tipo 1 e duas medidas alteradas de relação albumina/creatinina realizadas com apenas uma semana de intervalo.",
+          "body": "Mulher de 24 anos com diabetes tipo 1 e dois testes urinários positivos realizados com apenas uma semana de intervalo.",
           "is_correct": false,
           "position": 1
         },
         {
-          "body": "Mulher de 32 anos com diabetes tipo 1, glicemia de 328 mg/dL e uma única medida alterada de relação albumina/creatinina.",
+          "body": "Mulher de 32 anos com diabetes tipo 1, glicemia de 328 mg/dL e um teste urinário positivo durante hiperglicemia grave.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Homem de 48 anos com diabetes tipo 2, uma medida alterada de relação albumina/creatinina feita no dia seguinte a exercício vigoroso.",
+          "body": "Homem de 48 anos com diabetes tipo 2 cujo teste positivo foi colhido logo após iniciar um programa vigoroso de exercícios.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Homem de 56 anos com diabetes tipo 2 e hipertensão, com relação albumina/creatinina elevada em pelo menos duas de três amostras coletadas ao longo de quatro meses.",
+          "body": "Homem de 56 anos com diabetes tipo 2 e dois testes urinários positivos realizados com intervalo de três meses, sem causas transitórias conhecidas para a elevação.",
           "is_correct": true,
           "position": 4
         },
         {
-          "body": "Pessoa de 62 anos com diabetes tipo 2 sem hipertensão, com uma única medida elevada durante infecção urinária febril.",
+          "body": "Homem de 62 anos com diabetes tipo 2, pressão arterial de 190/118 mmHg no dia da coleta e apenas um teste urinário positivo antes do controle pressórico.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "A albuminúria tem variabilidade biológica e deve ser confirmada: em geral, pelo menos duas de três medidas de relação albumina/creatinina devem estar alteradas dentro de 3–6 meses. Hiperglicemia importante, exercício vigoroso, febre e infecção podem elevar transitoriamente a relação. Em pessoa não grávida com diabetes, hipertensão e albuminúria persistente, IECA ou BRA é recomendado, com monitorização de creatinina e potássio; não se associa IECA com BRA.",
+      "explanation": "A albuminúria deve ser confirmada em amostras repetidas, geralmente separadas por três a seis meses. Infecção urinária, hematúria, insuficiência cardíaca, febre, hiperglicemia importante, hipertensão grave, gestação e exercício vigoroso podem elevar transitoriamente a excreção de albumina. A decisão terapêutica deve considerar persistência do achado, pressão arterial e recomendações clínicas atuais.",
       "status": "PREPARED_QA"
     }
   ]
