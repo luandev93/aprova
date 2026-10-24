@@ -1,512 +1,522 @@
-[
-  {
-    "source_id": "VI-27",
-    "topic": "glomerulonefrite pós-estreptocócica — urina",
-    "statement": "Adolescente desenvolve edema, hipertensão e hematúria após infecção estreptocócica recente. Qual achado urinário é compatível com glomerulonefrite pós-estreptocócica?",
-    "options": [
-      {
-        "body": "Hematúria microscópica com cilindros hemáticos e proteinúria geralmente subnefrótica.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Proteinúria nefrótica isolada sem hematúria.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Urocultura positiva para Streptococcus como requisito diagnóstico.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Piúria estéril sem proteinúria ou hematúria.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Urina invariavelmente normal.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "A glomerulonefrite pós-estreptocócica é uma síndrome nefrítica com hematúria, cilindros hemáticos, edema, hipertensão e redução variável da função renal.",
-    "status": "PREPARED_QA"
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "030-KEEP-VI-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 15,
+    "keep_adapted": 15,
+    "discarded": 0
   },
-  {
-    "source_id": "VI-28",
-    "topic": "glomeruloesclerose segmentar e focal — síndrome nefrótica",
-    "statement": "Paciente com obesidade, hipertensão leve, proteinúria nefrótica e creatinina relativamente preservada tem biópsia com cicatrização segmentar de parte dos glomérulos. Qual diagnóstico é mais provável?",
-    "options": [
-      {
-        "body": "Glomeruloesclerose segmentar e focal.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Doença de lesões mínimas como diagnóstico histológico obrigatório.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Nefroesclerose hipertensiva isolada.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Glomerulonefrite crescêntica.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Glomerulopatia membranosa sem lesão segmentar.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "A glomeruloesclerose segmentar e focal pode causar proteinúria nefrótica e associa-se a obesidade, hipertensão e outras condições. O diagnóstico depende da integração histológica e clínica.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-29",
-    "topic": "doenças genéticas císticas — risco de carcinoma renal",
-    "statement": "Qual doença genética pode produzir cistos renais bilaterais e aumentar o risco de carcinoma de células renais?",
-    "options": [
-      {
-        "body": "Esclerose tuberosa e doença de von Hippel-Lindau.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Rim esponjoso medular isolado.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Síndrome de Gilbert.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Síndrome de Marfan.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Doença de Wilson.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Esclerose tuberosa e von Hippel-Lindau podem associar-se a lesões císticas e neoplasias renais; a vigilância depende da síndrome e do fenótipo.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-31",
-    "topic": "síndrome de Gitelman — alcalose hipocalêmica",
-    "statement": "Homem jovem apresenta fadiga crônica, cãibras, potássio baixo, alcalose metabólica, magnésio normal ou reduzido e cloreto urinário elevado, sem uso de diuréticos. Qual diagnóstico é provável?",
-    "options": [
-      {
-        "body": "Síndrome de Gitelman.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Bulimia nervosa como explicação mais provável apesar do cloreto urinário elevado.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Síndrome de Liddle.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Pseudohipoaldosteronismo tipo 1.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Hiperaldosteronismo primário como única possibilidade.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "A síndrome de Gitelman é uma tubulopatia hereditária que pode causar hipocalemia, alcalose metabólica e hipomagnesemia, com cloreto urinário elevado.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-32",
-    "topic": "nefropatia do refluxo — infecções urinárias na infância",
-    "statement": "Adulto jovem apresenta creatinina discretamente elevada, proteinúria leve e rins pequenos com córtices adelgaçados e áreas de hipertrofia compensatória. Há história de infecções urinárias recorrentes na infância. Qual é a causa mais provável?",
-    "options": [
-      {
-        "body": "Nefropatia do refluxo.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Nefrite intersticial alérgica aguda.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Doença de Sjögren como causa típica de rins assimétricos com cicatrizes focais.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Nefropatia falciforme sem história clínica compatível.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Doença por IgG4 como causa obrigatória.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Refluxo vesicoureteral e infecções urinárias recorrentes na infância podem causar cicatrizes renais, rins pequenos e doença renal crônica.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-33",
-    "topic": "nefrite intersticial aguda — fármacos",
-    "statement": "Qual medicamento abaixo é menos associado à nefrite intersticial aguda em comparação com anti-inflamatórios, inibidores de bomba de prótons, penicilinas e alguns anticonvulsivantes?",
-    "options": [
-      {
-        "body": "Hidromorfona.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Celecoxibe.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Pantoprazol.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Penicilina.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Valproato.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "A nefrite intersticial aguda pode ser causada por diversos medicamentos, incluindo AINEs, IBPs e antibióticos beta-lactâmicos. Hidromorfona não é uma causa clássica.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-34",
-    "topic": "acidose tubular renal distal — síndrome de Sjögren",
-    "statement": "Paciente com síndrome de Sjögren apresenta potássio de 3,0 mEq/L, bicarbonato de 15 mEq/L, cloreto elevado e urina com pH 6,0 apesar de acidose sistêmica. Qual é o diagnóstico?",
-    "options": [
-      {
-        "body": "Acidose tubular renal distal (tipo I).",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Acidose tubular renal proximal (tipo II).",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Acidose tubular renal tipo IV.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Alcalose metabólica.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Diarreia como causa mais provável apesar da incapacidade de acidificar a urina.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Na acidose tubular renal distal, o rim não consegue acidificar adequadamente a urina, resultando em acidose metabólica hiperclorêmica e frequentemente hipocalemia. Sjögren é uma associação reconhecida.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-37",
-    "topic": "síndrome hemolítico-urêmica atípica — eculizumabe",
-    "statement": "Eculizumabe é utilizado em alguns casos de síndrome hemolítico-urêmica atípica. Qual alvo do complemento ele bloqueia?",
-    "options": [
-      {
-        "body": "Componente C5.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Fator V da coagulação.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Receptor de IL-6.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "IL-17.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "TNF-alfa.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Eculizumabe é um anticorpo monoclonal contra C5 e inibe a ativação terminal do complemento. A indicação exige avaliação especializada e prevenção de infecção meningocócica.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-38",
-    "topic": "crise renal esclerodérmica — tratamento inicial",
-    "statement": "Mulher com esclerose sistêmica difusa apresenta hipertensão grave, lesão renal aguda, anemia hemolítica microangiopática e trombocitopenia. Qual tratamento deve ser iniciado prontamente?",
-    "options": [
-      {
-        "body": "Captopril ou outro inibidor da ECA, com titulação cuidadosa mesmo diante da elevação inicial da creatinina.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Corticoide em altas doses como tratamento padrão da crise renal.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Heparina como terapia específica isolada.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Amlodipino isolado como substituto universal do bloqueio do sistema renina-angiotensina.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Plasmaférese em todos os casos antes de controlar a pressão.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Crise renal esclerodérmica requer controle urgente da pressão com inibidor da ECA. Corticoides em altas doses podem aumentar o risco e devem ser evitados quando possível.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-40",
-    "topic": "HELLP — manejo obstétrico",
-    "statement": "Gestante de 30 semanas apresenta hipertensão, queda rápida de hemoglobina e plaquetas, esquizócitos e suspeita de síndrome HELLP. Qual afirmação é INCORRETA?",
-    "options": [
-      {
-        "body": "Corticosteroides maternos são comprovadamente eficazes para reduzir a morbimortalidade materna em todos os casos.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "A condição pode associar-se a pré-eclâmpsia.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "As enzimas hepáticas podem estar elevadas.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "A lesão renal aguda pode ocorrer.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "O parto é parte central do manejo definitivo conforme estabilidade materno-fetal e idade gestacional.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Corticosteroides podem ser usados para maturação pulmonar fetal quando indicados, mas não são comprovadamente capazes de reduzir de forma consistente a morbimortalidade materna da síndrome HELLP. O manejo requer equipe obstétrica urgente.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-42",
-    "topic": "nefrolitíase — imagem inicial",
-    "statement": "Homem com fibrilação atrial apresenta dor súbita intensa no flanco irradiando para a virilha e hematúria, com função renal preservada. Qual exame de imagem é geralmente preferido para investigar cálculo ureteral em adulto não gestante?",
-    "options": [
-      {
-        "body": "Tomografia computadorizada abdominal sem contraste.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "TC com contraste como primeira escolha em todos os casos.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Cistoscopia.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Ressonância magnética como teste mais sensível para todos os cálculos.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Radiografia simples isolada.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "A TC sem contraste tem alta sensibilidade para cálculos urinários em adultos não gestantes. Ultrassonografia é preferida em algumas situações, como gestação, e a escolha depende do contexto clínico.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-43",
-    "topic": "nefrolitíase — diagnóstico por imagem",
-    "statement": "A TC sem contraste de paciente com cólica renal mostra foco hiperdenso no ureter distal esquerdo, associado a discreta dilatação a montante. Qual é o diagnóstico?",
-    "options": [
-      {
-        "body": "Ureterolitíase (cálculo ureteral).",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Carcinoma de células renais como diagnóstico obrigatório.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Pielonefrite sem evidência de infecção.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Apendicite.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Hematoma retroperitoneal.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Um foco hiperdenso no trajeto ureteral com dilatação a montante é compatível com cálculo ureteral. A imagem foi descrita em texto para eliminar dependência de figura.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-44",
-    "topic": "diurese pós-obstrutiva — complicações",
-    "statement": "Após alívio de obstrução urinária bilateral prolongada, paciente apresenta diurese de 6 litros em 24 horas. Quais complicações podem ocorrer se a reposição não acompanhar as perdas?",
-    "options": [
-      {
-        "body": "Hipovolemia e hipernatremia.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Hipervolemia e hipernatremia obrigatórias.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Hipercalcemia isolada.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Hipermagnesemia em todos os casos.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Nenhuma alteração hidroeletrolítica é possível após desobstrução.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Diurese pós-obstrutiva pode causar perda de água e eletrólitos, levando a hipovolemia, hipernatremia e outras alterações. A reposição deve ser individualizada e monitorada.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-45",
-    "topic": "lesão renal aguda — investigação de obstrução",
-    "statement": "Paciente com antecedente de câncer colorretal tratado apresenta creatinina elevada, dor lombar recente e uso de AINE. Além de suspender nefrotóxicos, qual exame inicial ajuda a investigar uma possível causa obstrutiva?",
-    "options": [
-      {
-        "body": "Ultrassonografia renal e das vias urinárias.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Excreção fracionada de sódio como único próximo exame.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "TC abdominal com contraste oral como primeira medida em todos os casos.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Cistoscopia imediata sem evidência de lesão vesical.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Urografia retrógrada como rastreamento inicial universal.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "Ultrassonografia renal é um exame inicial útil para pesquisar hidronefrose e obstrução em lesão renal aguda. História de neoplasia e dor lombar aumentam a importância de excluir obstrução.",
-    "status": "PREPARED_QA"
-  },
-  {
-    "source_id": "VI-46",
-    "topic": "cólica renal — prostaglandinas e pressão intrarrenal",
-    "statement": "Qual mecanismo ajuda a explicar por que anti-inflamatórios não esteroides podem aliviar a dor da cólica renal aguda?",
-    "options": [
-      {
-        "body": "Inibição da síntese de prostaglandinas, reduzindo a resposta hemodinâmica renal e a pressão associada à obstrução.",
-        "is_correct": true,
-        "position": 1
-      },
-      {
-        "body": "Aumento da síntese de prostaglandinas vasodilatadoras.",
-        "is_correct": false,
-        "position": 2
-      },
-      {
-        "body": "Aumento do peristaltismo ureteral como mecanismo analgésico principal.",
-        "is_correct": false,
-        "position": 3
-      },
-      {
-        "body": "Aumento da filtração glomerular em todos os pacientes.",
-        "is_correct": false,
-        "position": 4
-      },
-      {
-        "body": "Dissolução direta de qualquer cálculo urinário.",
-        "is_correct": false,
-        "position": 5
-      }
-    ],
-    "explanation": "AINEs reduzem a síntese de prostaglandinas e podem diminuir a pressão intrarrenal e a inflamação associadas à obstrução, além de fornecer analgesia. Devem ser usados com cautela em doença renal ou hipovolemia.",
-    "status": "PREPARED_QA"
-  }
-]
+  "questions": [
+    {
+      "source_id": "VI-27",
+      "topic": "glomerulonefrite pós-estreptocócica — urina",
+      "statement": "Adolescente desenvolve edema, hipertensão e hematúria após infecção estreptocócica recente. Qual achado urinário é compatível com glomerulonefrite pós-estreptocócica?",
+      "options": [
+        {
+          "body": "Hematúria microscópica com cilindros hemáticos e proteinúria geralmente subnefrótica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteinúria nefrótica isolada sem hematúria.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Urocultura positiva para Streptococcus como requisito diagnóstico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Piúria estéril sem proteinúria ou hematúria.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Urina invariavelmente normal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A glomerulonefrite pós-estreptocócica é uma síndrome nefrítica com hematúria, cilindros hemáticos, edema, hipertensão e redução variável da função renal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-28",
+      "topic": "glomeruloesclerose segmentar e focal — síndrome nefrótica",
+      "statement": "Paciente com obesidade, hipertensão leve, proteinúria nefrótica e creatinina relativamente preservada tem biópsia com cicatrização segmentar de parte dos glomérulos. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Glomeruloesclerose segmentar e focal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doença de lesões mínimas como diagnóstico histológico obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nefroesclerose hipertensiva isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Glomerulonefrite crescêntica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Glomerulopatia membranosa sem lesão segmentar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A glomeruloesclerose segmentar e focal pode causar proteinúria nefrótica e associa-se a obesidade, hipertensão e outras condições. O diagnóstico depende da integração histológica e clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-29",
+      "topic": "doenças genéticas císticas — risco de carcinoma renal",
+      "statement": "Qual doença genética pode produzir cistos renais bilaterais e aumentar o risco de carcinoma de células renais?",
+      "options": [
+        {
+          "body": "Esclerose tuberosa e doença de von Hippel-Lindau.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Rim esponjoso medular isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Gilbert.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de Marfan.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença de Wilson.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Esclerose tuberosa e von Hippel-Lindau podem associar-se a lesões císticas e neoplasias renais; a vigilância depende da síndrome e do fenótipo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-31",
+      "topic": "síndrome de Gitelman — alcalose hipocalêmica",
+      "statement": "Homem jovem apresenta fadiga crônica, cãibras, potássio baixo, alcalose metabólica, magnésio normal ou reduzido e cloreto urinário elevado, sem uso de diuréticos. Qual diagnóstico é provável?",
+      "options": [
+        {
+          "body": "Síndrome de Gitelman.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bulimia nervosa como explicação mais provável apesar do cloreto urinário elevado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Liddle.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pseudohipoaldosteronismo tipo 1.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hiperaldosteronismo primário como única possibilidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de Gitelman é uma tubulopatia hereditária que pode causar hipocalemia, alcalose metabólica e hipomagnesemia, com cloreto urinário elevado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-32",
+      "topic": "nefropatia do refluxo — infecções urinárias na infância",
+      "statement": "Adulto jovem apresenta creatinina discretamente elevada, proteinúria leve e rins pequenos com córtices adelgaçados e áreas de hipertrofia compensatória. Há história de infecções urinárias recorrentes na infância. Qual é a causa mais provável?",
+      "options": [
+        {
+          "body": "Nefropatia do refluxo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nefrite intersticial alérgica aguda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de Sjögren como causa típica de rins assimétricos com cicatrizes focais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nefropatia falciforme sem história clínica compatível.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença por IgG4 como causa obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Refluxo vesicoureteral e infecções urinárias recorrentes na infância podem causar cicatrizes renais, rins pequenos e doença renal crônica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-33",
+      "topic": "nefrite intersticial aguda — fármacos",
+      "statement": "Qual medicamento abaixo é menos associado à nefrite intersticial aguda em comparação com anti-inflamatórios, inibidores de bomba de prótons, penicilinas e alguns anticonvulsivantes?",
+      "options": [
+        {
+          "body": "Hidromorfona.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Celecoxibe.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pantoprazol.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Penicilina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Valproato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A nefrite intersticial aguda pode ser causada por diversos medicamentos, incluindo AINEs, IBPs e antibióticos beta-lactâmicos. Hidromorfona não é uma causa clássica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-34",
+      "topic": "acidose tubular renal distal — síndrome de Sjögren",
+      "statement": "Paciente com síndrome de Sjögren apresenta potássio de 3,0 mEq/L, bicarbonato de 15 mEq/L, cloreto elevado e urina com pH 6,0 apesar de acidose sistêmica. Qual é o diagnóstico?",
+      "options": [
+        {
+          "body": "Acidose tubular renal distal (tipo I).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Acidose tubular renal proximal (tipo II).",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Acidose tubular renal tipo IV.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alcalose metabólica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diarreia como causa mais provável apesar da incapacidade de acidificar a urina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na acidose tubular renal distal, o rim não consegue acidificar adequadamente a urina, resultando em acidose metabólica hiperclorêmica e frequentemente hipocalemia. Sjögren é uma associação reconhecida.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-37",
+      "topic": "síndrome hemolítico-urêmica atípica — eculizumabe",
+      "statement": "Eculizumabe é utilizado em alguns casos de síndrome hemolítico-urêmica atípica. Qual alvo do complemento ele bloqueia?",
+      "options": [
+        {
+          "body": "Componente C5.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fator V da coagulação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Receptor de IL-6.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "IL-17.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "TNF-alfa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Eculizumabe é um anticorpo monoclonal contra C5 e inibe a ativação terminal do complemento. A indicação exige avaliação especializada e prevenção de infecção meningocócica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-38",
+      "topic": "crise renal esclerodérmica — tratamento inicial",
+      "statement": "Mulher com esclerose sistêmica difusa apresenta hipertensão grave, lesão renal aguda, anemia hemolítica microangiopática e trombocitopenia. Qual tratamento deve ser iniciado prontamente?",
+      "options": [
+        {
+          "body": "Captopril ou outro inibidor da ECA, com titulação cuidadosa mesmo diante da elevação inicial da creatinina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Corticoide em altas doses como tratamento padrão da crise renal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Heparina como terapia específica isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Amlodipino isolado como substituto universal do bloqueio do sistema renina-angiotensina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Plasmaférese em todos os casos antes de controlar a pressão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Crise renal esclerodérmica requer controle urgente da pressão com inibidor da ECA. Corticoides em altas doses podem aumentar o risco e devem ser evitados quando possível.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-40",
+      "topic": "HELLP — manejo obstétrico",
+      "statement": "Gestante de 30 semanas apresenta hipertensão, queda rápida de hemoglobina e plaquetas, esquizócitos e suspeita de síndrome HELLP. Qual afirmação é INCORRETA?",
+      "options": [
+        {
+          "body": "Corticosteroides maternos são comprovadamente eficazes para reduzir a morbimortalidade materna em todos os casos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A condição pode associar-se a pré-eclâmpsia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "As enzimas hepáticas podem estar elevadas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A lesão renal aguda pode ocorrer.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O parto é parte central do manejo definitivo conforme estabilidade materno-fetal e idade gestacional.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Corticosteroides podem ser usados para maturação pulmonar fetal quando indicados, mas não são comprovadamente capazes de reduzir de forma consistente a morbimortalidade materna da síndrome HELLP. O manejo requer equipe obstétrica urgente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-42",
+      "topic": "nefrolitíase — imagem inicial",
+      "statement": "Homem com fibrilação atrial apresenta dor súbita intensa no flanco irradiando para a virilha e hematúria, com função renal preservada. Qual exame de imagem é geralmente preferido para investigar cálculo ureteral em adulto não gestante?",
+      "options": [
+        {
+          "body": "Tomografia computadorizada abdominal sem contraste.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "TC com contraste como primeira escolha em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cistoscopia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ressonância magnética como teste mais sensível para todos os cálculos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Radiografia simples isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A TC sem contraste tem alta sensibilidade para cálculos urinários em adultos não gestantes. Ultrassonografia é preferida em algumas situações, como gestação, e a escolha depende do contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-43",
+      "topic": "nefrolitíase — diagnóstico por imagem",
+      "statement": "A TC sem contraste de paciente com cólica renal mostra foco hiperdenso no ureter distal esquerdo, associado a discreta dilatação a montante. Qual é o diagnóstico?",
+      "options": [
+        {
+          "body": "Ureterolitíase (cálculo ureteral).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Carcinoma de células renais como diagnóstico obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pielonefrite sem evidência de infecção.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apendicite.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hematoma retroperitoneal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Um foco hiperdenso no trajeto ureteral com dilatação a montante é compatível com cálculo ureteral. A imagem foi descrita em texto para eliminar dependência de figura.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-44",
+      "topic": "diurese pós-obstrutiva — complicações",
+      "statement": "Após alívio de obstrução urinária bilateral prolongada, paciente apresenta diurese de 6 litros em 24 horas. Quais complicações podem ocorrer se a reposição não acompanhar as perdas?",
+      "options": [
+        {
+          "body": "Hipovolemia e hipernatremia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipervolemia e hipernatremia obrigatórias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipercalcemia isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipermagnesemia em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma alteração hidroeletrolítica é possível após desobstrução.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diurese pós-obstrutiva pode causar perda de água e eletrólitos, levando a hipovolemia, hipernatremia e outras alterações. A reposição deve ser individualizada e monitorada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-45",
+      "topic": "lesão renal aguda — investigação de obstrução",
+      "statement": "Paciente com antecedente de câncer colorretal tratado apresenta creatinina elevada, dor lombar recente e uso de AINE. Além de suspender nefrotóxicos, qual exame inicial ajuda a investigar uma possível causa obstrutiva?",
+      "options": [
+        {
+          "body": "Ultrassonografia renal e das vias urinárias.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Excreção fracionada de sódio como único próximo exame.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TC abdominal com contraste oral como primeira medida em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cistoscopia imediata sem evidência de lesão vesical.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Urografia retrógrada como rastreamento inicial universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ultrassonografia renal é um exame inicial útil para pesquisar hidronefrose e obstrução em lesão renal aguda. História de neoplasia e dor lombar aumentam a importância de excluir obstrução.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-46",
+      "topic": "cólica renal — prostaglandinas e pressão intrarrenal",
+      "statement": "Qual mecanismo ajuda a explicar por que anti-inflamatórios não esteroides podem aliviar a dor da cólica renal aguda?",
+      "options": [
+        {
+          "body": "Inibição da síntese de prostaglandinas, reduzindo a resposta hemodinâmica renal e a pressão associada à obstrução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento da síntese de prostaglandinas vasodilatadoras.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento do peristaltismo ureteral como mecanismo analgésico principal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento da filtração glomerular em todos os pacientes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dissolução direta de qualquer cálculo urinário.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "AINEs reduzem a síntese de prostaglandinas e podem diminuir a pressão intrarrenal e a inflamação associadas à obstrução, além de fornecer analgesia. Devem ser usados com cautela em doença renal ou hipovolemia.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
