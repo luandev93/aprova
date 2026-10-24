@@ -27,6 +27,7 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 ## Deduplicação e validação estrutural
 
 - Índice dos lotes Harrison ativos: **1.281 entradas, 1.281 IDs únicos**, sem hashes repetidos de enunciado ou de enunciado + alternativas.
+- Cobertura dos IDs contra a numeração do PDF original: **1.281/1.281**, sem lacunas nas dez seções. Isso valida a cobertura dos identificadores, não a fidelidade de cada enunciado adaptado.
 - Cruzamento textual com os **344 itens** dos nove arquivos de staging versionados: **0 candidatos exatos por hash normalizado**. A deduplicação semântica e contra todo o banco publicado de produção permanece pendente; esse resultado não autoriza importação.
 - Validação estrutural dos **57 lotes ativos / 1.281 objetos**: JSON e schema editorial `aprova.harrison-remediation.v1` válidos; campos obrigatórios presentes; cinco alternativas por questão; exatamente uma alternativa correta. Metadados de contagem corrigidos em `BATCH_018_MODERNIZE_SECTION_V.json` (30/30) e `BATCH_019_MODERNIZE_SECTION_VI.json` (14/14).
 - Relatórios: `harrison-final/HARRISON_DEDUP_AUDIT.md`, `harrison-final/HARRISON_PREIMPORT_VALIDATION.md`, `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md` e `harrison-final/HARRISON_PRODUCTION_DEDUP_HANDOFF.md`.
@@ -40,25 +41,25 @@ A comparação consolidada com o PDF original registra **59 IDs revisados**, dos
 ### Triagem integral de quase-duplicatas
 
 - CI atual: **1.281/1.281 questões em 57 lotes**; zero grupos exatos de enunciado, enunciado + alternativas e texto completo.
-- Tópicos repetidos: **10 grupos**, envolvendo **20 questões** e **10 pares** possíveis.
-- Fila lexical integral: **1.575 candidatos** para adjudicação; são candidatos, não duplicatas confirmadas. Há falsos positivos por fórmulas de enunciado compartilhadas.
+- Tópicos repetidos: **9 grupos**, envolvendo **18 questões** e **9 pares** possíveis.
+- Fila lexical integral: **1.576 candidatos** para adjudicação; são candidatos, não duplicatas confirmadas. Há falsos positivos por fórmulas de enunciado compartilhadas.
 - **III-24/III-150 foi diferenciado**: III-24 pergunta por que metronidazol isolado é inadequado; III-150 recupera a vinheta clínica original e cobra a escolha empírica. Score caiu de 0,346 para 0,174; não permanece como quase-duplicata provável.
 - **I-134/VII-28** foi rebaixado a prioridade média após corrigir I-134 com o contexto original de colite ulcerativa, TVP e varfarina e adicionar um distrator pertinente ao diferencial.
 - **VI-24/IX-83** foi revalidado: VI-24 cobra retinopatia associada à nefropatia estabelecida do diabetes tipo 1; IX-83 cobra confirmação de albuminúria persistente antes de IECA/BRA. Os objetivos são diferentes.
 - Candidatos para distinção/revisão: **I-134/VII-28** e **IV-148/IX-28**. **III-8/III-136** foi diferenciado com cenários e objetivos próprios. VIII-40/VIII-45 e I-85/I-86 foram restaurados aos objetivos originais; I-105/IV-11 foi diferenciado em manobras complementares.
 - Os antigos pares **I-31/V-95**, **I-89/III-107**, **X-29/I-73** e **I-35/I-38** foram reavaliados após correções de fidelidade de fonte e agora cobrem objetivos diferentes; removidos da lista de alta prioridade.
-- Relatórios: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_DEDUP_AUDIT.md`. Auditoria de source_id: 59/1.281 IDs revisados, 50 realinhados; revisão integral ainda pendente. A exportação somente-leitura do banco publicado continua pendente.
+- Relatórios: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_DEDUP_AUDIT.md`. Auditoria de source_id: 60/1.281 IDs revisados, 51 realinhados; revisão integral ainda pendente. A exportação somente-leitura do banco publicado continua pendente.
 
 **Bloqueio de importação no ambiente real:** o endpoint CRUD comum continua incompatível com o lote e seu default de `is_active` é `true`. A CLI dedicada e a migração `000028` passaram pelo workflow de CI em PostgreSQL efêmero, incluindo dry-run dos 57 lotes e teste de inserção/idempotência. A implementação está validada em banco descartável, mas **nenhuma importação foi executada em staging real nem em produção**. A importação permanece bloqueada até adjudicação dos candidatos semânticos, exportação somente-leitura do banco publicado e revisão editorial/QA.
 
 ### Validação CI dedicada — aprovada em banco descartável
 
-Execução dedicada mais recente concluída com sucesso: [Harrison importer safety validation — corpus integral e importador seguro](https://github.com/luandev93/aprova/actions/runs/40134395710).
+Execução dedicada mais recente concluída com sucesso: [Harrison importer safety validation — corpus integral e importador seguro](https://github.com/luandev93/aprova/actions/runs/40134978910).
 
 - Migrações do projeto até `000028_harrison_editorial_import` aplicadas com sucesso em PostgreSQL 16 efêmero.
 - Testes unitários focados em `cmd/harrison-import` e compilação da CLI: aprovados.
 - Dry-run dos **57 lotes ativos** sem conexão ao banco: aprovado.
-- Auditoria reprodutível do corpus integral: **1.281 questões**, zero grupos de duplicatas textuais exatas, **10 grupos/20 questões com tópicos repetidos** e **1.575 candidatos lexicais**.
+- Auditoria reprodutível do corpus integral: **1.281 questões**, zero grupos de duplicatas textuais exatas, **9 grupos/18 questões com tópicos repetidos** e **1.576 candidatos lexicais**.
 - Teste em curso/discipлина descartáveis não publicados: primeira execução inseriu 28 questões; segunda execução não duplicou linhas (28 skips); as 28 permaneceram `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false`, `difficulty=NULL`; 140 alternativas e um gabarito correto por item; conteúdo divergente para um ID já existente foi rejeitado.
 - O script de CI teve uma falha de fixture ao capturar UUIDs por `psql`; o flag `-qAtc` corrigiu a captura e a execução subsequente ficou verde.
 
