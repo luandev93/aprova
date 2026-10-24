@@ -111,7 +111,7 @@ Não se deve excluir uma questão somente por ela parecer duplicada. A política
 
 ## 8. Próximos passos
 
-1. Confirmar o CI após VIII-77 e IX-92 serem restauradas ao objetivo original e a reconciliação do índice; a validação anterior passou em [40131202794](https://github.com/luandev93/aprova/actions/runs/40131202794), mas não inclui essas duas últimas correções.
+1. CI concluído com sucesso em [40131913017](https://github.com/luandev93/aprova/actions/runs/40131913017) após VIII-77 e IX-92 serem restauradas ao objetivo original e o índice ser reconciliado. A varredura integral e os testes do importador em PostgreSQL efêmero passaram.
 2. Inspecionar os pares restantes de prioridade média, documentando quando a sobreposição é complementar e quando requer nova diferenciação. I-134/VII-28 segue em revisão média após a correção de contexto.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
