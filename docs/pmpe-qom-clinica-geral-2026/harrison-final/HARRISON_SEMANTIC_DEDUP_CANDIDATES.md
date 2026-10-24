@@ -76,6 +76,10 @@ A partir de `HARRISON_DEDUP_INDEX.json`: 1.281 entradas, 1.252 tópicos normaliz
 | Demência frontotemporal | `I-72`, `X-32` |
 | Cessação do tabagismo | `I-11`, `X-95` |
 
+## Varredura integral reprodutível adicionada
+
+O script `scripts/harrison_semantic_audit.py` é a próxima fonte reproduzível para o corpus inteiro. Lê os 57 lotes ativos, confere a lista de 1.281 IDs contra `HARRISON_DEDUP_INDEX.json`, valida schema/contagens/alternativas, mede cosseno TF-IDF e Jaccard e lista duplicatas textuais exatas, grupos de tópico repetido e candidatos de similaridade. Ele não exclui nem aprova itens. O workflow de CI deve anexar o JSON gerado como artefato; os resultados só serão consolidados neste relatório depois de a execução ser concluída e inspecionada.
+
 ## Bloqueios que permanecem
 
 1. A comparação lexical integral dos 1.281 itens ainda não foi executada; os outros 799 itens precisam entrar na próxima varredura.
