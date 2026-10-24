@@ -2,7 +2,7 @@
 
 Data da conferência: 2026-10-24  
 Branch: `content/pmpe-harrison-section-i-complete`  
-Estado: `STRUCTURAL_QA_PASS / IMPORT_MAPPING_BLOCKED`
+Estado: `STRUCTURAL_QA_PASS / CI_IMPORTER_VALIDATED_IN_DISPOSABLE_DB / IMPORT_BLOCKED`
 
 ## Escopo conferido
 
@@ -32,27 +32,28 @@ Entretanto, o payload de lote também contém `source_id`, `topic` e `status`, q
 
 Foi criado o contrato de mapeamento seguro em `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`. A revisão do código confirmou que o endpoint administrativo comum não preserva todos os metadados editoriais e a coluna `is_active` tem default `true`; por isso, nenhuma importação deve usar esse endpoint. Ainda não existe importador dedicado executado/testado em staging.
 
-A triagem semântica avançou: o pré-filtro por tópico completo encontrou 28 grupos repetidos (57 itens; 30 pares possíveis), e uma varredura lexical parcial analisou 482/1.281 questões, destacando quatro pares de prioridade alta para decisão humana: `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38`. Relatório: `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Isso **não** fecha a deduplicação semântica integral nem a comparação com o banco publicado.
+A triagem semântica integral de repositório analisou **1.281/1.281 itens**, com zero grupos exatos de duplicatas (enunciado, enunciado + alternativas, texto completo), 28 grupos temáticos repetidos e **1.631 pares candidatos lexicais**. Onze pares foram priorizados para adjudicação humana; detalhes/métricas em `HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. Isso não substitui a revisão médica/editorial nem a comparação com o banco publicado.
 
-## Implementação inicial de importação segura (não executada)
+## Implementação e validação automatizada
 
-Após a inspeção do contrato, foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import` (dry-run por padrão, guardas de staging, transação/idempotência e proveniência) e testes unitários de validação. O desenho inclui `PREPARED_QA` como estado editorial explícito, `review_status=PENDENTE`, `is_active=false` e dificuldade nula para não inventar metadados.
+Foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import`, os testes unitários e o workflow `.github/workflows/validate-harrison-import.yml`. O modo padrão é dry-run sem conexão; a escrita exige allowlists explícitas para staging e um curso existente não publicado. A importação registra `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL`, preservando a proveniência Harrison.
 
-Esses arquivos **ainda não foram compilados, testados nem aplicados a um banco**. A validação estrutural dos lotes é independente e não representa validação do importador. Não houve conexão de escrita em staging ou produção.
+A execução [40125712834](https://github.com/luandev93/aprova/actions/runs/40125712834) terminou **verde** em PostgreSQL 16 descartável:
+- migrations até `000028`: aprovadas;
+- teste unitário focado e compilação da CLI: aprovados;
+- dry-run dos 57 lotes ativos: aprovado;
+- análise semântica dos 1.281 itens: concluída, com artefato JSON anexado;
+- teste de importação controlada: **28 inseridos**; reimportação idêntica: **28 ignorados, zero novos registros**;
+- invariantes pós-importação: 28 questões `PREPARED_QA/PENDENTE/inactive`, dificuldade `NULL`, 140 alternativas, exatamente um gabarito correto por questão;
+- lote divergente para ID Harrison já existente: rejeitado como esperado.
 
-## Resultado parcial da primeira execução de CI
+A primeira tentativa de integração falhou antes de chamar o importador porque `psql` incluiu a etiqueta `INSERT 0 1` junto do UUID capturado. O teste foi corrigido com `-qAtc` e a execução subsequente ficou verde.
 
-A migração `000028` e as anteriores aplicaram sem erro em PostgreSQL 16 efêmero. O comando `go test ./...` compilou e executou com sucesso o pacote `cmd/harrison-import`, mas terminou em falha no teste existente `TestMockExamAnswerAndSubmit` (`apps/api/internal/httpserver/mock_exams_test.go:398`): `correct_count` aparece antes de submeter uma prova tradicional. A causa ainda precisa ser investigada; essa falha não pode ser ignorada para declarar a suíte geral verde.
-
-O workflow foi ajustado para separar o teste focado do importador e não interromper os testes de lote/idempotência por essa falha de escopo mais amplo. Execução atual: [Harrison importer safety validation](https://github.com/luandev93/aprova/actions). A validação completa do importador permanece pendente até o pipeline atualizado terminar.
-
-## Automação de QA criada
-
-A validação de importação agora possui workflow de CI dedicado em `.github/workflows/validate-harrison-import.yml`, usando apenas PostgreSQL efêmero. Ele cobre as migrações, compilação/testes Go, dry-run dos lotes ativos e invariantes de staging. O status da execução está pendente; até a conclusão, a nova CLI/migração não deve ser considerada validada.
+**Escopo da validação:** banco efêmero no CI, não um staging real. A CLI/migração está verificada em ambiente descartável, mas importação integral, migração em staging real, adjudicação editorial e publicação permanecem bloqueadas.
 
 ## Resultado
 
 - Validação estrutural dos lotes: **APROVADA**.
 - Deduplicação textual contra 344 questões versionadas no repositório: **sem candidatos exatos**.
-- Deduplicação semântica e contra o banco completo de produção: **PENDENTES**.
+- Geração integral de candidatos semânticos no repositório: **CONCLUÍDA** (1.631 pares a revisar). Adjudicação editorial e comparação contra o banco publicado: **PENDENTES**.
 - Importação/publicação: **BLOQUEADA** até resolver mapeamento, revisão médica/editorial e QA em staging.
