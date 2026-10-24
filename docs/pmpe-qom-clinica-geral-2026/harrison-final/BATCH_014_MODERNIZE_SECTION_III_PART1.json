@@ -78,36 +78,36 @@
     },
     {
       "source_id": "III-5",
-      "topic": "asplenia e sepse",
-      "statement": "Adulto esplenectomizado há anos retorna sem acompanhamento e com vacinação incerta. Qual medida preventiva é prioritária?",
+      "topic": "sepse pós-esplenectomia — antibioticoterapia empírica",
+      "statement": "Homem de 42 anos, esplenectomizado após trauma há duas décadas, sem acompanhamento médico recente, chega ao pronto-socorro com febre de 39,1 °C, pressão arterial de 70/40 mmHg, taquicardia e taquipneia. Há suspeita de sepse fulminante pós-esplenectomia. Qual antibioticoterapia empírica intravenosa deve ser iniciada imediatamente?",
       "options": [
         {
-          "body": "Revisar e atualizar vacinas contra pneumococo, meningococo e Hib, além de orientar busca urgente por atendimento em caso de febre.",
+          "body": "Ceftriaxona associada a vancomicina.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "Não revacinar porque vacinas pós-esplenectomia valem por toda a vida.",
+          "body": "Ceftriaxona, ampicilina e vancomicina de rotina, sem considerar suspeita de meningite.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Evitar vacina pneumocócica em asplenia.",
+          "body": "Ceftriaxona, vancomicina e anfotericina B.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Usar apenas vacina influenza.",
+          "body": "Clindamicina, gentamicina e vancomicina.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Febre em asplênico pode ser observada em casa por 72 horas.",
+          "body": "Clindamicina e quinina.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Asplenia aumenta risco de sepse fulminante por encapsulados; vacinação, educação e plano de emergência são essenciais.",
+      "explanation": "A asplenia aumenta o risco de sepse fulminante por bactérias encapsuladas. Em um paciente em choque, a cobertura empírica deve ser iniciada sem atraso; ceftriaxona associada a vancomicina é uma opção inicial apropriada, com ajuste posterior conforme culturas, epidemiologia local e suspeita de meningite ou outros focos.",
       "status": "PREPARED_QA"
     },
     {
