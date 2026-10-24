@@ -1,18 +1,488 @@
 {
-  "schema":"aprova.harrison-remediation.v1","batch":"019-MODERNIZE-VI","status":"PREPARED_QA","counts":{"total":12,"modernize_closed":12,"discarded":0},"questions":[
-    {"source_id":"VI-6","topic":"contrast-associated AKI","statement":"Qual terminologia e abordagem são mais adequadas para disfunção renal após contraste iodado?","options":[{"body":"Usar contrast-associated AKI quando causalidade não é comprovada e avaliar risco, hidratação e indicação do contraste individualmente.","is_correct":true,"position":1},{"body":"Todo aumento de creatinina após contraste prova nefrotoxicidade direta.","is_correct":false,"position":2},{"body":"Contraste é sempre contraindicado em DRC.","is_correct":false,"position":3},{"body":"Hidratação nunca influencia risco.","is_correct":false,"position":4},{"body":"Função renal não precisa ser avaliada.","is_correct":false,"position":5}],"explanation":"O termo CA-AKI evita atribuir causalidade indevida; prevenção depende de risco e necessidade clínica.","status":"PREPARED_QA"},
-    {"source_id":"VI-10","topic":"CKD — epidemiologia","statement":"Ao afirmar que diabetes é importante causa de DRC, qual cuidado editorial é correto?","options":[{"body":"Contextualizar a epidemiologia por país e período, mantendo diabetes e hipertensão como causas frequentes sem transformar percentuais antigos em universais.","is_correct":true,"position":1},{"body":"Usar prevalência fixa de qualquer edição antiga.","is_correct":false,"position":2},{"body":"Excluir hipertensão como causa relevante.","is_correct":false,"position":3},{"body":"Desconsiderar envelhecimento populacional.","is_correct":false,"position":4},{"body":"Assumir que etiologia independe do território.","is_correct":false,"position":5}],"explanation":"A carga etiológica da DRC varia por população e tempo.","status":"PREPARED_QA"},
-    {"source_id":"VI-12","topic":"CKD — classificação","statement":"Como deve ser classificada a DRC atualmente?","options":[{"body":"Por causa, categoria de TFG G1–G5 e albuminúria A1–A3, integrando risco prognóstico.","is_correct":true,"position":1},{"body":"Somente pela creatinina sérica.","is_correct":false,"position":2},{"body":"Apenas por proteinúria de 24 horas.","is_correct":false,"position":3},{"body":"Sem considerar albuminúria.","is_correct":false,"position":4},{"body":"Somente pela idade.","is_correct":false,"position":5}],"explanation":"KDIGO combina TFG e albuminúria para estratificar risco e orientar seguimento.","status":"PREPARED_QA"},
-    {"source_id":"VI-13","topic":"CKD — prognóstico","statement":"Dois pacientes têm eGFR semelhante, mas albuminúria muito diferente. Qual conclusão é correta?","options":[{"body":"Maior albuminúria aumenta risco renal e cardiovascular, mesmo com eGFR semelhante.","is_correct":true,"position":1},{"body":"Albuminúria não altera prognóstico.","is_correct":false,"position":2},{"body":"Somente creatinina determina risco.","is_correct":false,"position":3},{"body":"Albuminúria só importa em síndrome nefrótica.","is_correct":false,"position":4},{"body":"A1 e A3 têm o mesmo risco.","is_correct":false,"position":5}],"explanation":"A matriz KDIGO combina categorias G e A para risco de progressão e eventos cardiovasculares.","status":"PREPARED_QA"},
-    {"source_id":"VI-18","topic":"indicação de diálise","statement":"Qual é uma indicação clássica de terapia renal substitutiva em AKI/DRC avançada?","options":[{"body":"Hipercalemia, acidose, sobrecarga volêmica ou sintomas urêmicos refratários ao tratamento clínico.","is_correct":true,"position":1},{"body":"Creatinina acima de um valor fixo isoladamente.","is_correct":false,"position":2},{"body":"BUN acima de um número fixo em todo paciente assintomático.","is_correct":false,"position":3},{"body":"Qualquer queda transitória de eGFR.","is_correct":false,"position":4},{"body":"Proteinúria isolada sem complicações.","is_correct":false,"position":5}],"explanation":"A decisão é guiada por complicações e sintomas, não por limiares isolados de ureia/creatinina.","status":"PREPARED_QA"},
-    {"source_id":"VI-19","topic":"peritonite em diálise peritoneal","statement":"Em suspeita de peritonite na diálise peritoneal, qual conduta inicial é apropriada?","options":[{"body":"Coletar efluente para contagem/diferencial e cultura e iniciar terapia empírica adequada, geralmente por via intraperitoneal quando possível.","is_correct":true,"position":1},{"body":"Esperar a cultura por vários dias antes de tratar.","is_correct":false,"position":2},{"body":"Tratar apenas por via oral em todos.","is_correct":false,"position":3},{"body":"Ignorar o aspecto turvo do efluente.","is_correct":false,"position":4},{"body":"Retirar cateter imediatamente em qualquer primeiro episódio.","is_correct":false,"position":5}],"explanation":"O diagnóstico integra clínica e celularidade do efluente; antibiótico empírico precoce é recomendado.","status":"PREPARED_QA"},
-    {"source_id":"VI-20","topic":"mortalidade em diálise","statement":"Ao ensinar causas de morte em pacientes em diálise, qual formulação é adequada?","options":[{"body":"Risco cardiovascular e infeccioso permanece elevado, mas proporções variam por coorte, época e modalidade.","is_correct":true,"position":1},{"body":"Existe uma única causa com percentual fixo universal.","is_correct":false,"position":2},{"body":"Infecção não contribui para mortalidade.","is_correct":false,"position":3},{"body":"Doença cardiovascular deixa de ser relevante após iniciar diálise.","is_correct":false,"position":4},{"body":"Modalidade de diálise nunca influencia perfil de risco.","is_correct":false,"position":5}],"explanation":"Dados epidemiológicos devem ser datados e contextualizados.","status":"PREPARED_QA"},
-    {"source_id":"VI-24","topic":"doença renal diabética","statement":"Qual estratégia é contemporânea para doença renal diabética com albuminúria?","options":[{"body":"Controle pressórico e glicêmico, bloqueio de SRAA quando indicado e SGLT2i em pacientes elegíveis, além de terapias adicionais conforme risco.","is_correct":true,"position":1},{"body":"Usar apenas insulina independentemente de comorbidades.","is_correct":false,"position":2},{"body":"Retinopatia é obrigatória para diagnóstico.","is_correct":false,"position":3},{"body":"SGLT2i não tem benefício renal.","is_correct":false,"position":4},{"body":"Albuminúria não deve ser monitorada.","is_correct":false,"position":5}],"explanation":"Manejo moderno integra proteção renal e cardiovascular; retinopatia apoia, mas não é requisito absoluto.","status":"PREPARED_QA"},
-    {"source_id":"VI-26","topic":"TTP","statement":"Qual achado laboratorial é altamente sugestivo de TTP imune?","options":[{"body":"Atividade de ADAMTS13 inferior a 10% no contexto clínico apropriado.","is_correct":true,"position":1},{"body":"INR elevado isoladamente.","is_correct":false,"position":2},{"body":"Fibrinogênio sempre ausente.","is_correct":false,"position":3},{"body":"Plaquetas normais.","is_correct":false,"position":4},{"body":"Creatinina isolada confirma o diagnóstico.","is_correct":false,"position":5}],"explanation":"ADAMTS13 muito reduzida apoia fortemente TTP; tratamento contemporâneo inclui plasmaférese, imunossupressão e caplacizumabe em iTTP aguda.","status":"PREPARED_QA"},
-    {"source_id":"VI-30","topic":"ADPKD e aneurisma intracraniano","statement":"Em ADPKD, quem mais se beneficia de discussão sobre rastreamento de aneurisma intracraniano?","options":[{"body":"Pacientes com história pessoal/familiar relevante, ocupações de maior consequência, sintomas ou preferência informada após discussão de risco.","is_correct":true,"position":1},{"body":"Todos obrigatoriamente todo ano.","is_correct":false,"position":2},{"body":"Ninguém, pois ADPKD não se associa a aneurisma.","is_correct":false,"position":3},{"body":"Somente após ruptura.","is_correct":false,"position":4},{"body":"Apenas pacientes em diálise.","is_correct":false,"position":5}],"explanation":"KDIGO 2025 favorece abordagem baseada em risco e decisão compartilhada.","status":"PREPARED_QA"},
-    {"source_id":"VI-35","topic":"nefrite intersticial aguda","statement":"Qual afirmação é correta sobre nefrite intersticial aguda induzida por fármacos?","options":[{"body":"Retirar o agente causal é fundamental; biópsia pode ser necessária quando o diagnóstico é incerto e eosinofilúria não confirma a doença.","is_correct":true,"position":1},{"body":"Eosinofilia confirma o diagnóstico em todos.","is_correct":false,"position":2},{"body":"Biópsia nunca é necessária.","is_correct":false,"position":3},{"body":"Corticoide é obrigatório em toda apresentação leve.","is_correct":false,"position":4},{"body":"Continuar o fármaco causal acelera recuperação.","is_correct":false,"position":5}],"explanation":"A evidência para corticoide é majoritariamente observacional e seu uso é selecionado após retirada do agente causal.","status":"PREPARED_QA"},
-    {"source_id":"VI-36","topic":"nefrite intersticial aguda — corticoide","statement":"Quando corticosteroide pode ser considerado na nefrite intersticial aguda por fármacos?","options":[{"body":"Em casos selecionados com disfunção renal persistente após retirada do agente e forte suspeita/confirmacão, idealmente de forma precoce.","is_correct":true,"position":1},{"body":"Obrigatoriamente antes de suspender o fármaco.","is_correct":false,"position":2},{"body":"Nunca deve ser usado.","is_correct":false,"position":3},{"body":"Somente quando eosinofilúria é positiva.","is_correct":false,"position":4},{"body":"É tratamento de primeira linha para qualquer AKI.","is_correct":false,"position":5}],"explanation":"O benefício potencial é maior em casos selecionados; retirar o agente causal continua sendo a medida principal.","status":"PREPARED_QA"},
-    {"source_id":"VI-39","topic":"trombose de veia renal","statement":"Qual método pode confirmar trombose de veia renal em adulto conforme função renal e contexto?","options":[{"body":"Angio-TC ou angio-RM, com Doppler como método complementar em situações selecionadas.","is_correct":true,"position":1},{"body":"Radiografia simples.","is_correct":false,"position":2},{"body":"Proteinúria isolada.","is_correct":false,"position":3},{"body":"ECG.","is_correct":false,"position":4},{"body":"Dosagem de renina.","is_correct":false,"position":5}],"explanation":"A escolha da imagem depende de função renal, disponibilidade e probabilidade clínica.","status":"PREPARED_QA"},
-    {"source_id":"VI-41","topic":"prevenção de nefrolitíase cálcica","statement":"Qual orientação reduz recorrência de cálculos de cálcio na maioria dos pacientes?","options":[{"body":"Aumentar ingestão hídrica, reduzir sódio e manter cálcio dietético normal, individualizando tiazídico/citrato conforme perfil metabólico.","is_correct":true,"position":1},{"body":"Eliminar cálcio da dieta.","is_correct":false,"position":2},{"body":"Restringir água.","is_correct":false,"position":3},{"body":"Aumentar sódio para elevar diurese.","is_correct":false,"position":4},{"body":"Usar antibiótico crônico.","is_correct":false,"position":5}],"explanation":"Baixo cálcio dietético pode aumentar oxalato; prevenção deve ser guiada pelo tipo de cálculo e avaliação metabólica.","status":"PREPARED_QA"}
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "019-MODERNIZE-VI",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 14,
+    "modernize_closed": 14,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VI-6",
+      "topic": "contrast-associated AKI",
+      "statement": "Qual terminologia e abordagem são mais adequadas para disfunção renal após contraste iodado?",
+      "options": [
+        {
+          "body": "Usar contrast-associated AKI quando causalidade não é comprovada e avaliar risco, hidratação e indicação do contraste individualmente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo aumento de creatinina após contraste prova nefrotoxicidade direta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Contraste é sempre contraindicado em DRC.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hidratação nunca influencia risco.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Função renal não precisa ser avaliada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O termo CA-AKI evita atribuir causalidade indevida; prevenção depende de risco e necessidade clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-10",
+      "topic": "CKD — epidemiologia",
+      "statement": "Ao afirmar que diabetes é importante causa de DRC, qual cuidado editorial é correto?",
+      "options": [
+        {
+          "body": "Contextualizar a epidemiologia por país e período, mantendo diabetes e hipertensão como causas frequentes sem transformar percentuais antigos em universais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar prevalência fixa de qualquer edição antiga.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Excluir hipertensão como causa relevante.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desconsiderar envelhecimento populacional.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Assumir que etiologia independe do território.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A carga etiológica da DRC varia por população e tempo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-12",
+      "topic": "CKD — classificação",
+      "statement": "Como deve ser classificada a DRC atualmente?",
+      "options": [
+        {
+          "body": "Por causa, categoria de TFG G1–G5 e albuminúria A1–A3, integrando risco prognóstico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente pela creatinina sérica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas por proteinúria de 24 horas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sem considerar albuminúria.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Somente pela idade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "KDIGO combina TFG e albuminúria para estratificar risco e orientar seguimento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-13",
+      "topic": "CKD — prognóstico",
+      "statement": "Dois pacientes têm eGFR semelhante, mas albuminúria muito diferente. Qual conclusão é correta?",
+      "options": [
+        {
+          "body": "Maior albuminúria aumenta risco renal e cardiovascular, mesmo com eGFR semelhante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Albuminúria não altera prognóstico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente creatinina determina risco.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Albuminúria só importa em síndrome nefrótica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A1 e A3 têm o mesmo risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A matriz KDIGO combina categorias G e A para risco de progressão e eventos cardiovasculares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-18",
+      "topic": "indicação de diálise",
+      "statement": "Qual é uma indicação clássica de terapia renal substitutiva em AKI/DRC avançada?",
+      "options": [
+        {
+          "body": "Hipercalemia, acidose, sobrecarga volêmica ou sintomas urêmicos refratários ao tratamento clínico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Creatinina acima de um valor fixo isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "BUN acima de um número fixo em todo paciente assintomático.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Qualquer queda transitória de eGFR.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Proteinúria isolada sem complicações.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A decisão é guiada por complicações e sintomas, não por limiares isolados de ureia/creatinina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-19",
+      "topic": "peritonite em diálise peritoneal",
+      "statement": "Em suspeita de peritonite na diálise peritoneal, qual conduta inicial é apropriada?",
+      "options": [
+        {
+          "body": "Coletar efluente para contagem/diferencial e cultura e iniciar terapia empírica adequada, geralmente por via intraperitoneal quando possível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Esperar a cultura por vários dias antes de tratar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tratar apenas por via oral em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ignorar o aspecto turvo do efluente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Retirar cateter imediatamente em qualquer primeiro episódio.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O diagnóstico integra clínica e celularidade do efluente; antibiótico empírico precoce é recomendado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-20",
+      "topic": "mortalidade em diálise",
+      "statement": "Ao ensinar causas de morte em pacientes em diálise, qual formulação é adequada?",
+      "options": [
+        {
+          "body": "Risco cardiovascular e infeccioso permanece elevado, mas proporções variam por coorte, época e modalidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Existe uma única causa com percentual fixo universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Infecção não contribui para mortalidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença cardiovascular deixa de ser relevante após iniciar diálise.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Modalidade de diálise nunca influencia perfil de risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dados epidemiológicos devem ser datados e contextualizados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-24",
+      "topic": "doença renal diabética",
+      "statement": "Qual estratégia é contemporânea para doença renal diabética com albuminúria?",
+      "options": [
+        {
+          "body": "Controle pressórico e glicêmico, bloqueio de SRAA quando indicado e SGLT2i em pacientes elegíveis, além de terapias adicionais conforme risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar apenas insulina independentemente de comorbidades.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Retinopatia é obrigatória para diagnóstico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "SGLT2i não tem benefício renal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Albuminúria não deve ser monitorada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Manejo moderno integra proteção renal e cardiovascular; retinopatia apoia, mas não é requisito absoluto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-26",
+      "topic": "TTP",
+      "statement": "Qual achado laboratorial é altamente sugestivo de TTP imune?",
+      "options": [
+        {
+          "body": "Atividade de ADAMTS13 inferior a 10% no contexto clínico apropriado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "INR elevado isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrinogênio sempre ausente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Plaquetas normais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Creatinina isolada confirma o diagnóstico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ADAMTS13 muito reduzida apoia fortemente TTP; tratamento contemporâneo inclui plasmaférese, imunossupressão e caplacizumabe em iTTP aguda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-30",
+      "topic": "ADPKD e aneurisma intracraniano",
+      "statement": "Em ADPKD, quem mais se beneficia de discussão sobre rastreamento de aneurisma intracraniano?",
+      "options": [
+        {
+          "body": "Pacientes com história pessoal/familiar relevante, ocupações de maior consequência, sintomas ou preferência informada após discussão de risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todos obrigatoriamente todo ano.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ninguém, pois ADPKD não se associa a aneurisma.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente após ruptura.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas pacientes em diálise.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "KDIGO 2025 favorece abordagem baseada em risco e decisão compartilhada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-35",
+      "topic": "nefrite intersticial aguda",
+      "statement": "Qual afirmação é correta sobre nefrite intersticial aguda induzida por fármacos?",
+      "options": [
+        {
+          "body": "Retirar o agente causal é fundamental; biópsia pode ser necessária quando o diagnóstico é incerto e eosinofilúria não confirma a doença.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eosinofilia confirma o diagnóstico em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Biópsia nunca é necessária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticoide é obrigatório em toda apresentação leve.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Continuar o fármaco causal acelera recuperação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A evidência para corticoide é majoritariamente observacional e seu uso é selecionado após retirada do agente causal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-36",
+      "topic": "nefrite intersticial aguda — corticoide",
+      "statement": "Quando corticosteroide pode ser considerado na nefrite intersticial aguda por fármacos?",
+      "options": [
+        {
+          "body": "Em casos selecionados com disfunção renal persistente após retirada do agente e forte suspeita/confirmacão, idealmente de forma precoce.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obrigatoriamente antes de suspender o fármaco.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nunca deve ser usado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente quando eosinofilúria é positiva.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "É tratamento de primeira linha para qualquer AKI.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O benefício potencial é maior em casos selecionados; retirar o agente causal continua sendo a medida principal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-39",
+      "topic": "trombose de veia renal",
+      "statement": "Qual método pode confirmar trombose de veia renal em adulto conforme função renal e contexto?",
+      "options": [
+        {
+          "body": "Angio-TC ou angio-RM, com Doppler como método complementar em situações selecionadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia simples.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteinúria isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ECG.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dosagem de renina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A escolha da imagem depende de função renal, disponibilidade e probabilidade clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-41",
+      "topic": "prevenção de nefrolitíase cálcica",
+      "statement": "Qual orientação reduz recorrência de cálculos de cálcio na maioria dos pacientes?",
+      "options": [
+        {
+          "body": "Aumentar ingestão hídrica, reduzir sódio e manter cálcio dietético normal, individualizando tiazídico/citrato conforme perfil metabólico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eliminar cálcio da dieta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Restringir água.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumentar sódio para elevar diurese.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar antibiótico crônico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Baixo cálcio dietético pode aumentar oxalato; prevenção deve ser guiada pelo tipo de cálculo e avaliação metabólica.",
+      "status": "PREPARED_QA"
+    }
   ]
 }
