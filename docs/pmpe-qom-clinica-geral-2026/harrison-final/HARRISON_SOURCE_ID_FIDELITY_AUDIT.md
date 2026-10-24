@@ -2,16 +2,16 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_30_SOURCE_IDS_REVIEWED / 21_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_33_SOURCE_IDS_REVIEWED / 24_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original e, em seguida, conferi mais **8 IDs** de pares com scores elevados/tópicos repetidos. Total do piloto expandido: **30 IDs** comparados com o PDF e os lotes ativos.
+Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose. Total do piloto expandido: **33 IDs** comparados com o PDF e os lotes ativos.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **30**.
-- Itens re-alinhados à competência clínica de origem na branch: **21**.
+- IDs de origem conferidos diretamente no PDF: **33**.
+- Itens re-alinhados à competência clínica de origem na branch: **24**.
 - Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
@@ -70,13 +70,25 @@ IDs mantidos após esta verificação adicional:
 
 **Nota de controle:** a contagem de 30 IDs é a cobertura deste piloto ampliado, não uma auditoria integral das 1.281 questões. Outros IDs ainda podem apresentar deslocamento de competência; a fidelidade de fonte permanece um bloqueio de aprovação.
 
-## 5. O que essa auditoria ainda não prova
+## 5. Verificação adicional — hemocromatose (IX-113 a IX-115)
+
+O texto original do Harrison 20e confirma três objetivos sequenciais diferentes, que estavam deslocados nos lotes ativos e foram corrigidos em `BATCH_022_MODERNIZE_SECTION_IX_PART3.json`:
+
+| ID | Objetivo original | Desvio antes da correção | Versão corrigida |
+|---|---|---|---|
+| `IX-113` | Qual medida NÃO deve ser parte do tratamento de hemocromatose | Perguntava os exames bioquímicos iniciais | Questão “EXCETO” sobre o tratamento, com suplementação de vitamina C em altas doses como resposta incorreta na sobrecarga de ferro |
+| `IX-114` | Primeiro passo de rastreamento em pessoa assintomática com história familiar compatível | Perguntava diretamente sobre o gene HFE | Saturação de transferrina + ferritina como avaliação bioquímica inicial; genotipagem é considerada conforme o contexto |
+| `IX-115` | Identificar a causa provável num quadro clínico típico de sobrecarga sistêmica de ferro | Perguntava orientação de estilo de vida e tratamento | Mantém o quadro de hemocromatose e pergunta sobre a avaliação genética HFE após confirmação bioquímica da sobrecarga |
+
+A correção do item IX-113 foi conferida contra a diretriz EASL, que recomenda evitar suplementação de vitamina C, especialmente antes da depleção de ferro. <Cite refs={["turn685941search0","turn685941search1"]} />
+
+## 6. O que essa auditoria ainda não prova
 
 Esta é uma auditoria-piloto expandida de fidelidade de fonte para **30 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
 
 Não se deve excluir uma questão somente por ela parecer duplicada. A política é preservar o ID e o objetivo original; quando necessário, reescrever o item para que as duas questões testem competências distintas. A modernização clínica pode alterar recomendações ou terminologia, mas deve manter a finalidade educacional do item original.
 
-## 6. Próximos passos
+## 7. Próximos passos
 
 1. Aguardar/inspecionar o CI do commit de correção `4356c73`: validação estrutural, dry-run dos 57 lotes, análise de candidatos e importação idempotente em PostgreSQL efêmero.
 2. Regenerar e inspecionar o relatório de quase-duplicatas, pois as métricas anteriores pertencem à versão anterior do conteúdo e não devem ser tratadas como atuais.
