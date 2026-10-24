@@ -33,9 +33,9 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 
 ### Auditoria-piloto de fidelidade dos IDs de origem
 
-A comparação direta com o PDF original revelou **16 desvios de objetivo de aprendizagem entre 22 IDs amostrados** a partir de 11 pares candidatos. Para não eliminar conteúdo, os itens foram re-alinhados ao objetivo de origem e continuam `PREPARED_QA`. As alterações abrangem cefaleia/HSA (`I-31/V-95`), H. pylori (`III-124/III-125/VII-17/VII-18`), candidíase (`III-239`), prevenção de epiglotite (`I-89`), epidemiologia de Alzheimer (`I-73`), lombalgia (`I-35`), V. vulnificus (`III-8`), paralisia facial (`I-84`), AKI por contraste (`VI-6/X-4`) e compressão medular metastática (`II-16/X-52`). Relatório: `HARRISON_SOURCE_ID_FIDELITY_AUDIT.md`.
+A comparação direta com o PDF original passou por **33 IDs** (11 pares prioritários iniciais + oito IDs de outras sobreposições + três itens consecutivos de hemocromatose). **24 itens foram re-alinhados ao objetivo de origem** e continuam `PREPARED_QA`; nove foram mantidos porque suas tarefas originais são distintas ou a adaptação é defensável. As correções cobrem cefaleia/HSA, H. pylori, candidíase, epiglotite, Alzheimer, lombalgia, `V. vulnificus`, compressão medular, paralisia facial, lesão renal associada a contraste, nefrite intersticial, abscesso pulmonar, FOI e hemocromatose. Relatório: `HARRISON_SOURCE_ID_FIDELITY_AUDIT.md`.
 
-**Importante:** os 1.631 pares e a tabela da varredura anterior pertencem à revisão de conteúdo anterior; o novo CI precisa recalcular a lista após as correções. A auditoria de fidelidade de todos os 1.281 IDs ainda não está concluída.
+**Importante:** a fidelidade de fonte de todos os 1.281 IDs ainda não foi auditada. A revisão integral deve continuar antes de qualquer importação integral/publicação; sem descartar questões, corrigir cada desvio e documentar os objetivos mantidos.
 
 ### Triagem de quase-duplicatas
 
