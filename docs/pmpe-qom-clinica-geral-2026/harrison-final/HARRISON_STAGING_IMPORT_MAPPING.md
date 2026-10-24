@@ -17,6 +17,10 @@ O importador grava cada questão como `editorial_status=PREPARED_QA`, `review_st
 
 **Limitação desta etapa:** a migração, o binário e os testes ainda não foram executados. Não afirmar compilação, aprovação de testes, importação ou eficácia real das guardas até rodar os testes e inspecionar o destino de staging. A importação permanece bloqueada.
 
+## Observação sobre a suíte global
+
+Na primeira execução, o comando `go test ./...` falhou em `TestMockExamAnswerAndSubmit` (`mock_exams_test.go:398`), porque `correct_count` foi retornado antes da submissão da prova tradicional. A linha do log confirmou que o pacote `cmd/harrison-import` passou. O workflow agora separa o teste focal do importador e mantém a falha global visível como aviso; ela necessita investigação própria antes de considerar a suíte integral do backend aprovada.
+
 ## Verificação automatizada adicionada
 
 O workflow `.github/workflows/validate-harrison-import.yml` foi adicionado com escopo restrito a testes. Ele executa as migrações em um PostgreSQL efêmero, roda `go test ./...`, compila a CLI, valida os 57 lotes ativos em modo sem conexão e testa importação, reimportação idempotente e rejeição de conteúdo divergente em um curso descartável não publicado. O script `scripts/harrison_semantic_audit.py` gera um artefato reproduzível do corpus integral.
