@@ -2,16 +2,16 @@
 
 Branch: `content/pmpe-harrison-section-i-complete`  
 Data: 2026-10-24  
-Estado: `PILOT_43_SOURCE_IDS_REVIEWED / 34_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
+Estado: `PILOT_59_SOURCE_IDS_REVIEWED / 50_REALIGNED / FULL_CORPUS_SOURCE_FIDELITY_AUDIT_PENDING`
 
 ## 1. Resultado
 
-Após a varredura inicial de quase-duplicatas, comparei primeiro **22 IDs de origem** (os 11 pares prioritários) diretamente com o PDF original; depois conferi oito IDs de pares com scores elevados/tópicos repetidos e, em seguida, três IDs consecutivos do bloco de hemocromatose e a correção de fidelidade de I-134. Depois, comparei diretamente com o PDF os pares III-24/III-150 e VI-24/IX-83, que haviam aparecido na triagem semântica. Uma nova conferência do item VIII-45 confirmou outro desvio de mapeamento. A revisão dos itens I-85/I-86 confirmou um segundo par de objetivos deslocados. A varredura completa identificou ainda que VIII-77 e IX-92 haviam sido transformadas em perguntas metalinguísticas, sem relação direta com os itens originais. Total do piloto expandido: **43 IDs** comparados com o PDF e os lotes ativos.
+Após o piloto inicial de 43 IDs, foram revisados diretamente no material de origem mais 16 IDs distintos que haviam sido deslocados em adaptações posteriores: III-5, III-35, VI-19, VIII-85, VIII-86, III-91, I-10, X-95, I-143, II-62, III-72, III-73, III-114, III-115, IX-69 e X-94. Isso eleva o registro consolidado a **59 IDs de origem revisados**. Os itens VI-24 e IX-83 também foram rechecados e restaurados porque as versões ativas haviam regredido, mas eles já constavam do piloto anterior e não entram novamente na contagem.
 
 O resultado revelou um problema mais crítico do que a semelhança textual: vários itens do lote cobriam um objetivo clínico diferente do identificado pelo próprio `source_id`. Isso criou candidatos a duplicata que eram, em parte, artefatos de desvio de conteúdo na adaptação.
 
-- IDs de origem conferidos diretamente no PDF: **43**.
-- Itens re-alinhados à competência clínica de origem na branch: **34**.
+- IDs de origem conferidos diretamente no PDF: **59**.
+- Itens re-alinhados à competência clínica de origem na branch: **50**.
 - Itens mantidos por estarem alinhados ou por constituírem modernização defensável: **9**.
 - Questões removidas/apagadas: **0**.
 - Estado editorial dos itens modificados: continua `PREPARED_QA`.
@@ -68,7 +68,7 @@ IDs mantidos após esta verificação adicional:
 - `III-24`: tratamento antimicrobiano de abscesso pulmonar por aspiração.
 - `I-51`: epidemiologia/prognóstico da febre de origem indeterminada.
 
-**Nota de controle:** as seções 3–4 inicialmente cobriam 30 IDs; a seção 5 acrescentou três IDs de hemocromatose, I-134 acrescentou um, e as verificações dos pares III-24/III-150 e VI-24/IX-83 acrescentaram quatro, VIII-45 acrescentou um e I-85/I-86 acrescentaram mais dois e VIII-77/IX-92 acrescentaram outros dois, totalizando 43. Isso não é uma auditoria de fidelidade das 1.281 questões; outros IDs podem apresentar deslocamento de competência.
+**Nota de controle:** o piloto consolidado registra 59 IDs revisados, 50 realinhados e nove mantidos; a auditoria de fonte ainda não cobre todos os 1.281 itens. Há revisões adicionais em lotes que já estavam representados no piloto e que, por isso, não foram contadas novamente. Outros IDs ainda podem apresentar deslocamento de competência.
 
 ## 5. Verificação adicional — hemocromatose (IX-113 a IX-115)
 
@@ -103,15 +103,40 @@ As questões permanecem em `PREPARED_QA`. Nenhuma delas foi importada, publicada
 
 **Verificação clínica atual:** os critérios de confirmação da albuminúria e a indicação de IECA/BRA foram conferidos nas *Standards of Care in Diabetes—2026* da ADA, seção de doença renal ([publicação oficial](https://doi.org/10.2337/dc26-S011)) e seção cardiovascular/hipertensão ([publicação oficial](https://doi.org/10.2337/dc26-s010)). A escolha empírica com beta-lactâmico/inibidor de beta-lactamase e a inadequação de metronidazol isolado foram verificadas no [MSD Manual Professional — Lung Abscess](https://www.merckmanuals.com/professional/pulmonary-disorders/lung-abscess/lung-abscess) e no material de referência clínica [AccessMedicine 2025 — Anaerobic Infections, Chest](https://accessmedicine.mhmedical.com/content.aspx?TopLevelContentDisplayName=Quick+Reference&bookid=3516&sectionid=289624597).
 
-## 7. O que essa auditoria ainda não prova
+## 7. Verificações adicionais após o piloto de 43 IDs
+
+Após a conciliação do piloto anterior, foram corrigidos mais 16 IDs distintos, mantendo todos em `PREPARED_QA` e sem publicação:
+
+| ID | Objetivo restabelecido a partir do Harrison 20e | Correção aplicada |
+|---|---|---|
+| `III-5` | Antibioticoterapia empírica imediata para sepse fulminante pós-esplenectomia | Restaurada ceftriaxona associada a vancomicina no cenário de choque |
+| `III-35` | Apresentação/diagnóstico de peritonite bacteriana espontânea | Recuperado o achado de febre e esclarecido o cálculo de PMN absoluto no líquido ascítico |
+| `VI-19` | Agente mais provável na peritonite associada à diálise peritoneal | Restaurada a flora cutânea, especialmente `Staphylococcus epidermidis` |
+| `VIII-85` | Características clínicas da fibromialgia — afirmação EXCETO | Restabelecida a dor difusa como característica, não dor restrita a articulações específicas |
+| `VIII-86` | Tratamento da fibromialgia — terapia que não deve ser usada rotineiramente | Restabelecida a rejeição de opioides fortes crônicos, como oxicodona, como terapia rotineira |
+| `III-91` | Epidemiologia/fatores de risco para difteria adulta | Restaurado o alcoolismo como fator de risco e corrigidos os distratores sobre reservatório e imunidade |
+| `I-10` | Comunicação de benefícios e riscos do rastreamento de câncer de pulmão | Restaurado o balanço da TC de baixa dose: benefício em alto risco, falsos positivos, radiação e exames invasivos |
+| `X-95` | Escolha de suporte para cessação do tabagismo após tentativas anteriores | Restaurada a recomendação de aconselhamento/seguimento combinado a farmacoterapia apropriada |
+| `I-143` | Tratamento específico após confirmação de deficiência de B12 | Separado o objetivo de reposição da vitamina do diagnóstico etiológico de anemia perniciosa |
+| `II-62` | Diagnóstico provável de anemia perniciosa em macrocitose com esfregaço megaloblástico | Restaurada a vinheta clínica original e o diagnóstico provável |
+| `III-72` | Mecanismo e transmissão de resistência por ESBL | Restaurada a transmissão horizontal mediada por plasmídeo no contexto de surto em UTI |
+| `III-73` | Antibiótico empírico com maior probabilidade de atividade contra ESBL | Restaurado meropenem como opção empírica no cenário grave descrito |
+| `III-114` | Epidemiologia da coqueluche | Restaurada a taxa de ataque de pelo menos 80% entre contatos domiciliares não imunizados |
+| `III-115` | Diagnóstico da coqueluche em paciente com tosse paroxística | Restaurada a utilidade de teste molecular em amostra nasofaríngea |
+| `IX-69` | Epidemiologia mundial do diabetes mellitus | Restaurada a afirmação de que a prevalência dos tipos 1 e 2 está aumentando mundialmente |
+| `X-94` | Riscos epidemiológicos do tabagismo | Restaurada a estimativa aproximada de 90% da doença vascular periférica em não diabéticos atribuível ao tabagismo |
+
+**Revalidação de itens já contabilizados:** `VI-24` voltou a cobrar o achado característico da nefropatia do diabetes tipo 1 (associação frequente com retinopatia), e `IX-83` voltou a cobrar confirmação de albuminúria persistente antes de orientar bloqueio do SRAA. Ambos já constavam do piloto anterior; foram corrigidos novamente porque o conteúdo ativo havia regredido, sem duplicar a contagem consolidada.
+
+## 8. O que essa auditoria ainda não prova
 
 Esta é uma auditoria-piloto expandida de fidelidade de fonte para **43 IDs** selecionados a partir de pares candidatos e tópicos repetidos. **Não é uma auditoria de fidelidade para todas as 1.281 questões.** A frequência de desvios encontrados é suficiente para manter o bloqueio de importação até expandir a verificação a outras áreas do corpus, priorizando pares lexicalmente similares e IDs cujos tópicos parecem não corresponder ao conteúdo da fonte.
 
 Não se deve excluir uma questão somente por ela parecer duplicada. A política é preservar o ID e o objetivo original; quando necessário, reescrever o item para que as duas questões testem competências distintas. A modernização clínica pode alterar recomendações ou terminologia, mas deve manter a finalidade educacional do item original.
 
-## 8. Próximos passos
+## 9. Próximos passos
 
-1. CI concluído com sucesso em [40131913017](https://github.com/luandev93/aprova/actions/runs/40131913017) após VIII-77 e IX-92 serem restauradas ao objetivo original e o índice ser reconciliado. A varredura integral e os testes do importador em PostgreSQL efêmero passaram.
+1. CI concluído com sucesso em [40134395710](https://github.com/luandev93/aprova/actions/runs/40134395710) após VIII-77 e IX-92 serem restauradas ao objetivo original e o índice ser reconciliado. A varredura integral e os testes do importador em PostgreSQL efêmero passaram.
 2. Inspecionar os pares restantes de prioridade média, documentando quando a sobreposição é complementar e quando requer nova diferenciação. I-134/VII-28 segue em revisão média após a correção de contexto.
 3. Expandir a auditoria de fidelidade de `source_id` às outras comparações de maior similaridade antes de aprovar qualquer lote.
 4. Executar a comparação com o banco publicado apenas depois de gerar a exportação somente-leitura por procedimento autorizado.
