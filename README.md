@@ -27,6 +27,23 @@ Monorepo com backend em Go, frontend em Next.js e infraestrutura principal no Go
 
 O status operacional detalhado está em [`docs/visual-refresh-release-status.md`](docs/visual-refresh-release-status.md).
 
+## Frente paralela — Aula PT-BR / AVA
+
+Branch isolada: `feat/aula-ptbr-ava-aaa`.
+
+Objetivo: criar uma experiência comum de estudo de Língua Portuguesa para todos os alunos autenticados, sem acoplar a feature a um preparatório específico.
+
+Direção visual definida pelo proprietário em 22/10/2026:
+
+- usar o **Canvas LMS como referência de frontend e arquitetura de informação**;
+- manter a identidade visual e a marca do APROVA;
+- AppShell permanece como navegação global;
+- o ambiente PT-BR possui navegação própria do curso, breadcrumbs, área central, sidebar contextual e módulos expansíveis;
+- aulas abrem como páginas do curso, com fluxo anterior/próxima;
+- visual mais denso e operacional, com menos cartões decorativos.
+
+A feature está em PR DRAFT e **não está publicada em produção**. Status e handoff: `docs/aula-ptbr-ava-status.md` e `docs/aula-ptbr-ava-handoff.md`.
+
 ## Hotfix mais recente
 
 Publicado em 13/10/2026:
