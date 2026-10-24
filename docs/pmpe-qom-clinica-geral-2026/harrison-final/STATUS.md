@@ -31,17 +31,18 @@ Inventário consolidado: `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT
 - Validação estrutural dos **57 lotes ativos / 1.281 objetos**: JSON e schema editorial `aprova.harrison-remediation.v1` válidos; campos obrigatórios presentes; cinco alternativas por questão; exatamente uma alternativa correta. Metadados de contagem corrigidos em `BATCH_018_MODERNIZE_SECTION_V.json` (30/30) e `BATCH_019_MODERNIZE_SECTION_VI.json` (14/14).
 - Relatórios: `harrison-final/HARRISON_DEDUP_AUDIT.md`, `harrison-final/HARRISON_PREIMPORT_VALIDATION.md`, `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md` e `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`.
 
-### Pré-filtro de quase-duplicatas por tópico
+### Triagem de quase-duplicatas
 
-- Índice ativo: **1.281** itens e **1.252** tópicos distintos após normalização.
-- **28 grupos** possuem rótulo de tópico repetido, envolvendo **57 questões** e **30 comparações em pares** para revisão do enunciado, alternativas e explicação.
-- Esse filtro gera candidatos, não confirma duplicidade semântica; a revisão textual dos candidatos e a busca ampliada em todo o corpus seguem pendentes.
+- Pré-filtro integral por tópico: **1.281/1.281** itens, **28 grupos** repetidos, **57 questões** e **30 comparações em pares** possíveis.
+- Varredura lexical parcial: **482/1.281** questões em 20 arquivos de lote; **376 pares** atingiram limiares amplos de similaridade para revisão (não são duplicatas confirmadas).
+- Comparação manual inicial: **4 pares de prioridade alta** — `I-31/V-95`, `I-89/III-107`, `X-29/I-73` e `I-35/I-38` — devem ficar bloqueados para importação conjunta até adjudicação médica/editorial.
+- Relatório: `harrison-final/HARRISON_SEMANTIC_DEDUP_CANDIDATES.md`. A varredura integral dos demais **799 itens** e a exportação somente-leitura de produção continuam pendentes.
 
 **Bloqueio de importação:** o handler de API atual persiste enunciado, explicação e alternativas, mas não recebe/persiste todos os campos do lote (`source_id`, `topic`, `status` e proveniência Harrison). O mapeamento/importer precisa ser definido e testado em staging, sem classificar material `PREPARED_QA` como validado e sem perder proveniência. Não houve escrita no banco ou publicação.
 
 ## Próximas etapas obrigatórias
 
-1. Revisar os 30 pares do pré-filtro de tópicos e ampliar a comparação de enunciado/alternativas/explicação para o corpus integral; obter exportação somente-leitura do banco ativo para a deduplicação final. A conexão de produção não foi utilizada.
+1. Adjudicar primeiro os quatro pares de prioridade alta; ampliar a comparação lexical para os 799 itens ainda não varridos e revisar os demais candidatos; obter exportação somente-leitura do banco ativo para a deduplicação final. A conexão de produção não foi utilizada.
 2. Implementar e testar o adaptador/importer dedicado conforme `harrison-final/HARRISON_STAGING_IMPORT_MAPPING.md`, incluindo status `PREPARED_QA`, proveniência, idempotência e `is_active=false`.
 3. Reexecutar auditoria de regressão das figuras, deduplicar e executar QA/revisão médica-editorial em staging.
 4. Somente após aprovação: canário e smoke test; qualquer publicação em produção deve ser deliberada e manual.
