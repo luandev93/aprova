@@ -894,70 +894,70 @@
     },
     {
       "source_id": "I-85",
-      "topic": "perda auditiva sensorioneural assimétrica",
-      "statement": "Paciente apresenta perda auditiva sensorioneural assimétrica confirmada por audiometria. Qual investigação é apropriada?",
+      "topic": "perda auditiva por ruído — exame com diapasão",
+      "statement": "Homem de 64 anos relata perda auditiva gradual, pior à esquerda, dificuldade para compreender conversas e tinnitus contínuo mais intenso no ouvido esquerdo. Trabalhou por décadas em fábrica de peças de avião, com máquinas predominantemente à esquerda. Suspeita-se de perda auditiva sensorioneural induzida por ruído. Qual achado seria esperado no teste de Weber?",
       "options": [
         {
-          "body": "RM dos condutos auditivos internos/ângulo pontocerebelar para excluir schwannoma vestibular e outras causas retrococleares.",
+          "body": "O som é percebido com maior intensidade no ouvido direito, menos afetado.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "Nenhuma imagem é necessária em assimetria persistente.",
+          "body": "O som é percebido com maior intensidade no ouvido esquerdo por ser o mais afetado por perda sensorioneural.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Tomografia de seios da face como exame definitivo.",
+          "body": "A condução óssea supera a condução aérea nos dois ouvidos, de forma típica de perda sensorioneural.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Tratamento empírico com antibiótico por meses.",
+          "body": "A membrana timpânica apresenta necessariamente bolsa de retração profunda na pars flaccida.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Apenas repetir audiometria em 10 anos.",
+          "body": "O teste de Weber permanece sempre centralizado em toda perda auditiva unilateral.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Assimetria sensorioneural ou tinnitus unilateral exige avaliação retrococlear. Audiometria define o padrão e RM é o exame de escolha em muitos casos.",
+      "explanation": "Na perda auditiva sensorioneural assimétrica, o Weber tende a lateralizar para o ouvido com melhor audição. Na perda condutiva, em contraste, o som tende a lateralizar para o ouvido afetado; o padrão de Rinne e a audiometria ajudam a caracterizar o tipo de perda.",
       "status": "PREPARED_QA"
     },
     {
       "source_id": "I-86",
-      "topic": "tinnitus unilateral",
-      "statement": "Adulto com tinnitus unilateral persistente e perda auditiva assimétrica deve inicialmente realizar:",
+      "topic": "perda auditiva — exame diagnóstico inicial",
+      "statement": "No paciente descrito em I-85, qual é o próximo exame mais apropriado para estabelecer a gravidade, o tipo e a lateralidade da perda auditiva antes de decidir por estudos de imagem?",
       "options": [
         {
-          "body": "Audiometria completa e, se confirmada assimetria sensorioneural, avaliação por RM dos condutos auditivos internos.",
+          "body": "Audiometria tonal e vocal completas.",
           "is_correct": true,
           "position": 1
         },
         {
-          "body": "Nenhuma avaliação porque tinnitus é sempre benigno.",
+          "body": "Tomografia computadorizada da cabeça como teste inicial obrigatório.",
           "is_correct": false,
           "position": 2
         },
         {
-          "body": "Anticoagulação plena.",
+          "body": "Ressonância magnética cerebral com gadolínio antes de caracterizar a perda auditiva.",
           "is_correct": false,
           "position": 3
         },
         {
-          "body": "Biópsia de ouvido médio.",
+          "body": "Teste de Schirmer para quantificar a produção lacrimal.",
           "is_correct": false,
           "position": 4
         },
         {
-          "body": "Teste de esforço cardíaco como único exame.",
+          "body": "Timpanometria isolada como substituto da audiometria.",
           "is_correct": false,
           "position": 5
         }
       ],
-      "explanation": "Tinnitus unilateral com perda auditiva assimétrica é red flag para patologia retrococlear e merece avaliação audiológica e imagem apropriada.",
+      "explanation": "A audiometria tonal estabelece os limiares por frequência e ajuda a determinar gravidade, tipo e lateralidade da perda; a audiometria vocal complementa a avaliação da compreensão da fala. Timpanometria avalia a mecânica da orelha média. TC ou RM são escolhidas conforme os achados e a suspeita anatômica, sendo a RM superior para muitas causas retrococleares.",
       "status": "PREPARED_QA"
     },
     {
