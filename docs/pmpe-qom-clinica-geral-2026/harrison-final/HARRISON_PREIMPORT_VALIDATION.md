@@ -38,7 +38,7 @@ A triagem semântica integral de repositório analisou **1.281/1.281 itens**, co
 
 Foram versionados a migração `000028_harrison_editorial_import`, a CLI `apps/api/cmd/harrison-import`, os testes unitários e o workflow `.github/workflows/validate-harrison-import.yml`. O modo padrão é dry-run sem conexão; a escrita exige allowlists explícitas para staging e um curso existente não publicado. A importação registra `PREPARED_QA`, `review_status=PENDENTE`, `is_active=false` e `difficulty=NULL`, preservando a proveniência Harrison.
 
-A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual também concluiu com sucesso em [40128408157](https://github.com/luandev93/aprova/actions/runs/40128408157):
+A execução anterior [40126374927](https://github.com/luandev93/aprova/actions/runs/40126374927) terminou **verde** em PostgreSQL 16 descartável; a validação integral atual concluiu com sucesso em [40129159009](https://github.com/luandev93/aprova/actions/runs/40129159009):
 - migrations até `000028`: aprovadas;
 - teste unitário focado e compilação da CLI: aprovados;
 - dry-run dos 57 lotes ativos: aprovado;
