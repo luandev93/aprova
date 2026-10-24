@@ -18,9 +18,9 @@ O script versionado scripts/harrison_semantic_audit.py foi executado pelo workfl
 | Grupos de tópicos normalizados repetidos | 20 |
 | Questões dentro dos grupos de tópico repetido | 40 |
 | Pares possíveis dentro desses grupos | 20 |
-| Pares gerados pela triagem lexical | 1.575 |
+| Pares gerados pela triagem lexical | 1.576 |
 
-Esses 1.575 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.575 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
+Esses 1.576 pares são uma fila ampla de candidatos, não duplicatas confirmadas nem 1.576 decisões de exclusão. O método aceita um par quando há cosseno TF-IDF do enunciado ≥ 0,20, Jaccard do enunciado ≥ 0,18, Jaccard do texto composto ≥ 0,18 ou tópico normalizado igual. O score combina essas métricas e dá um pequeno bônus ao tópico igual; não é probabilidade de duplicação.
 
 ## 2. Adjudicação editorial inicial dos candidatos mais relevantes
 
@@ -52,7 +52,7 @@ Esta leitura comparou diretamente enunciado, gabarito, distratores, explicação
 
 ## 3. Pares examinados que devem permanecer distintos após a correção de fidelidade
 
-A auditoria piloto de fidelidade ao PDF original (59 IDs verificados; 50 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
+A auditoria piloto de fidelidade ao PDF original (60 IDs verificados; 51 itens realinhados) corrigiu objetivos que antes haviam produzido falsos positivos. Os pares abaixo não devem continuar rotulados como prioridades de duplicidade apenas por terem aparecido no relatório antigo:
 
 | Par | Objetivos agora cobertos | Estado editorial |
 |---|---|---|
@@ -69,7 +69,7 @@ A auditoria piloto de fidelidade ao PDF original (59 IDs verificados; 50 itens r
 
 ## 4. Tópicos repetidos no corpus inteiro
 
-O CI identificou 10 grupos de tópico normalizado repetido, envolvendo 20 questões e 10 pares possíveis. São uma fila simples de conferência, não uma lista de duplicatas confirmadas.
+O CI identificou 9 grupos de tópico normalizado repetido, envolvendo 18 questões e 9 pares possíveis. São uma fila simples de conferência, não uma lista de duplicatas confirmadas.
 
 | Tópico | IDs |
 |---|---|
@@ -79,7 +79,6 @@ O CI identificou 10 grupos de tópico normalizado repetido, envolvendo 20 quest�
 | Fasciíte necrosante | III-85, III-9 |
 | Listeriose na gestação | III-93, III-95 |
 | ME/CFS | I-57, X-73 |
-| Neutropenia febril | II-12, V-78 |
 | Pneumonia associada à ventilação | III-127, III-20 |
 | Quimioprofilaxia da malária | III-15, III-258 |
 | Síndrome de lise tumoral | II-17, II-18 |
@@ -101,4 +100,4 @@ Portanto, score alto não basta. A revisão precisa confirmar se o mesmo racioc�
 4. Não excluir, fundir, aprovar ou publicar automaticamente nenhum item com base em tópico, hash ou score.
 5. A importação continua bloqueada até adjudicação, fidelidade de fonte, comparação com a produção e QA médico-editorial em staging.
 
-Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.575 candidatos lexicais; 10 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 2 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
+Estado: FULL_CORPUS_SCAN_PASS; 1.281/1.281 analisadas; 1.576 candidatos lexicais; 9 grupos de tópico repetido; nenhum par permanece como quase-duplicata provável de alta prioridade e 2 pares seguem em revisão média; EDITORIAL_ADJUDICATION_PENDING; FULL_SOURCE_FIDELITY_AUDIT_PENDING; PRODUCTION_DB_DEDUP_PENDING; IMPORT_BLOCKED.
