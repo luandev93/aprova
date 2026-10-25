@@ -2,68 +2,61 @@
 ## Status persistente do projeto
 
 Última atualização: 2026-10-25  
-Branch de trabalho: `content/medicina-harrison-brightspace`  
+Branch: `content/medicina-harrison-brightspace`  
 Repositório: `luandev93/aprova`  
-Status geral: **Inventário das 20 partes e índice dos capítulos em validação**  
-Produção: **intocada; nenhum deploy autorizado ou executado**
-
-## Objetivo
-Criar o módulo independente **Medicina Harrison**, na mesma área de navegação do APROVA onde aparece a Gramática Simplificada, sem misturar conteúdos. A entrada e o conteúdo dependerão de autorização explícita do administrador. Frontend inspirado no D2L Brightspace.
+Status: **Inventário estrutural das 20 partes e índice de capítulos extraído; auditoria de títulos pendente**  
+Produção: **intocada; nenhum deploy executado ou autorizado**
 
 ## Fonte canônica
 - `Harrison’s Principles of Internal Medicine 22E.pdf`, 22ª edição (2025), 4.273 páginas físicas.
-- Sumário impresso nas páginas físicas 7–18 do PDF.
-- 20 partes identificadas; intervalos por parte em `content/medicina-harrison/manifest.json`.
-- Índice de capítulos em `content/medicina-harrison/chapter-index.json`.
-- Validação do índice nesta revisão: 362/505 capítulos capturados; 143 capítulos ausentes; 0 sem página impressa. A extração ainda tem lacunas e precisa ser corrigida antes de tratar o índice como completo.
-- Páginas impressas e páginas físicas do PDF são campos distintos.
-- Conteúdo suplementar online, atlas e vídeos permanecem fora do escopo das 20 partes impressas até decisão explícita.
+- Sumário impresso: páginas físicas 7–18 do PDF.
+- 20 partes identificadas; `content/medicina-harrison/manifest.json` mapeia IDs MH-01 a MH-20 e faixas de capítulos.
+- `content/medicina-harrison/chapter-index.json` contém 505 capítulos do sumário. Validação atual: 0 capítulos ausentes; 0 sem página impressa. Sequência 1–505 completa na extração automática; ainda é necessária auditoria amostral dos títulos.
+- Os campos `printed_page` e `toc_pdf_page` são distintos. O primeiro é a página impressa do capítulo; o segundo é a página física do PDF onde o item aparece no sumário.
+- Atlas, vídeos e conteúdo online suplementar foram listados separadamente no PDF e não estão automaticamente incluídos nas 20 partes impressas.
 
-## Barra de progresso
-- [x] Branch exclusiva criada.
-- [x] Confirmar as 20 partes.
-- [x] Mapear intervalos de capítulos das 20 unidades.
-- [ ] Extrair índice de 505 capítulos e páginas impressas.
-- [ ] Revisar títulos e hierarquia do sumário.
-- [ ] Catalogar seções internas, figuras e tabelas com páginas físicas.
-- [ ] Definir e testar pipeline de extração/limpeza.
-- [ ] Criar aulas autorais e revisar terminologia médica PT-BR.
-- [ ] Implementar módulo e navegação independentes.
-- [ ] Integrar e testar autorização administrativa.
-- [ ] Executar auditoria de conteúdo, imagens, acessibilidade, responsividade e regressões.
-- [ ] Aguardar autorização expressa para release manual.
+## Progresso
+- [x] Branch exclusiva.
+- [x] Identificação das 20 partes.
+- [x] Mapeamento das faixas de capítulos por parte.
+- [x] Extração dos 505 capítulos do sumário.
+- [ ] Auditar títulos e hierarquia do índice.
+- [ ] Inventariar seções internas, figuras, tabelas e páginas físicas.
+- [ ] Pipeline de extração e limpeza.
+- [ ] Material didático original e revisão médica/linguística.
+- [ ] Módulo independente e navegação.
+- [ ] Controle de acesso administrativo e testes.
+- [ ] Auditoria de conteúdo, imagens, responsividade, segurança e regressões.
+- [ ] Autorização expressa para release manual.
 
-**Progresso: 3 de 11 marcos de preparação concluídos (27%).** Não representa páginas ou aulas finalizadas. Nenhuma aula contabilizada como pronta.
+**Marcos concluídos: 4 de 11 (36%).** Indicador de marcos, não de páginas ou aulas prontas. Nenhuma aula foi contabilizada como concluída.
 
-## Estrutura das 20 partes
-Consulte `content/medicina-harrison/manifest.json` para IDs MH-01 a MH-20 e intervalos de capítulos.
+## Auditoria inicial do APROVA
+- Catálogo de estudo: `apps/web/src/app/courses/page.tsx`.
+- Painel de liberação por módulo/aluno: `apps/web/src/app/admin/access/page.tsx`.
+- Navegação principal: `apps/web/src/components/app-shell.tsx`.
+- API de cursos: `apps/api/internal/httpserver/courses.go`.
+- Cliente de administração: `apps/web/src/lib/admin-api.ts`.
+- Antes de integrar, rastrear a autorização no endpoint de cursos publicados e nas rotas de estudo; ocultar links na UI não é controle de segurança suficiente.
+- Nenhum arquivo de frontend, API ou banco foi alterado.
 
-## Auditoria inicial da implementação APROVA
-- `apps/web/src/app/courses/page.tsx`: catálogo de cursos para o aluno.
-- `apps/web/src/app/admin/access/page.tsx`: painel existente de liberação de acesso por módulo e usuário.
-- `apps/web/src/components/app-shell.tsx`: navegação principal.
-- `apps/api/internal/httpserver/courses.go` e `apps/web/src/lib/admin-api.ts`: catálogo de cursos e vínculo curso-módulo.
-- Antes de integrar, rastrear o endpoint de catálogo publicado e a verificação de acesso do lado do servidor. Não confiar apenas em ocultar links na interface.
-- Nenhum arquivo de frontend, API ou banco foi alterado até este checkpoint.
+## Plano e restrições
+1. Auditar o índice e mapear capítulos, seções e páginas.
+2. Catalogar imagens e tabelas com contexto e localização.
+3. Limpar paginação/OCR sem apagar números clinicamente significativos.
+4. Produzir sínteses e aulas autorais em português brasileiro, distinguindo fonte original de atualizações externas.
+5. Reutilizar imagens somente após verificar qualidade, contexto e direitos/licenças.
+6. Integrar “Medicina Harrison” como módulo separado no menu existente, fechado por padrão.
+7. Testar acesso autorizado e negado, responsividade e regressões.
+8. Não alterar produção nem fazer deploy automático; release somente após autorização expressa.
 
-## Regras de execução
-1. Validar índice e títulos do sumário.
-2. Catalogar seções internas, figuras e tabelas por capítulo e página física.
-3. Limpar números de página e cabeçalhos/rodapés sem apagar doses, valores, unidades ou classificações clínicas.
-4. Criar sínteses didáticas originais e atividades próprias; distinguir o livro de eventuais atualizações externas.
-5. Reutilizar imagens apenas após verificar qualidade, contexto e direitos/licença.
-6. Integrar “Medicina Harrison” como módulo independente no menu existente, fechado por padrão.
-7. Testar permissões, responsividade, conteúdo e regressões.
-8. Fazer release apenas manualmente, após autorização expressa.
-
-## Continuidade e isolamento
+## Continuidade
 - Todas as alterações Harrison ficam em `content/medicina-harrison-brightspace`.
-- `content/livro-enfermagem-brightspace` é outro projeto e não deve ser alterada.
-- Produção intocada; sem deploy automático.
-- Cada commit deste projeto atualiza este status.
-- Ao retomar em outro chat, ler este arquivo, `manifest.json`, `chapter-index.json` e o histórico da branch.
+- `content/livro-enfermagem-brightspace` é outro projeto; não alterar.
+- Cada commit deste projeto atualiza este arquivo.
+- Ao retomar, ler este status, `manifest.json`, `chapter-index.json` e o histórico da branch.
 
-## Registro de commits
-- 2026-10-25 — Plano persistente inicial.
-- 2026-10-25 — Mapeamento das 20 partes e manifesto MH-01 a MH-20.
-- 2026-10-25 — Revisão do parser do sumário: índice de capítulos gerado; validação automática 362/505, 143 ausentes e 0 sem página impressa. Próximo passo: revisar títulos/hierarquia e rastrear gate de acesso completo.
+## Registro
+- 2026-10-25 — Plano inicial persistente.
+- 2026-10-25 — Mapeamento das 20 partes.
+- 2026-10-25 — Índice extraído das páginas físicas 7–18 do sumário; validação atual 505/505, 0 ausentes. Próximo passo: auditoria dos títulos e rastreamento do gate de acesso.
