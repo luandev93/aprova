@@ -11,7 +11,8 @@
     "chapter_title": "The Practice of Medicine",
     "printed_pages": "1–7",
     "pdf_physical_start_page": 44,
-    "source_material": "user-provided PDF"
+    "source_material": "user-provided PDF",
+    "pdf_physical_end_page": 50
   },
   "lessons": [
     {
@@ -28,7 +29,16 @@
       "source_verification": "pending",
       "medical_review": "pending",
       "copyright_review": "pending",
-      "publication_allowed": false
+      "publication_allowed": false,
+      "source": {
+        "book": "Harrison’s Principles of Internal Medicine",
+        "edition": 22,
+        "part": 1,
+        "chapter": 1,
+        "chapter_title": "The Practice of Medicine",
+        "printed_pages": "1–7",
+        "pdf_physical_pages": "44–50"
+      }
     },
     {
       "id": "MH-01-CH002",
@@ -45,7 +55,16 @@
       "medical_review": "pending",
       "guideline_currency_review": "required",
       "copyright_review": "pending",
-      "publication_allowed": false
+      "publication_allowed": false,
+      "source": {
+        "book": "Harrison’s Principles of Internal Medicine",
+        "edition": 22,
+        "part": 1,
+        "chapter": 2,
+        "chapter_title": "Promoting Good Health",
+        "printed_pages": "8–13",
+        "pdf_physical_pages": "51–56"
+      }
     }
   ],
   "rules": {
