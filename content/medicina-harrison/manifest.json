@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "project": "Medicina Harrison",
+  "source": {
+    "filename": "Harrison’s Principles of Internal Medicine 22E.pdf",
+    "edition": "22nd edition",
+    "publication_year": 2025,
+    "physical_pdf_pages": 4273,
+    "table_of_contents_pdf_pages": "7–18",
+    "note": "Chapter ranges below are mapped from the printed table of contents. They are not PDF page ranges."
+  },
+  "editorial_structure": "The book's contents list 20 PARTS, which likely correspond to the user's 20 requested sections. Preserve each part's original hierarchy of sections and chapters when building the learning units.",
+  "units": [
+    {
+      "id": "MH-01",
+      "part": 1,
+      "title": "The Profession of Medicine",
+      "chapters": {
+        "from": 1,
+        "to": 13
+      }
+    },
+    {
+      "id": "MH-02",
+      "part": 2,
+      "title": "Cardinal Manifestations and Presentation of Diseases",
+      "chapters": {
+        "from": 14,
+        "to": 70
+      }
+    },
+    {
+      "id": "MH-03",
+      "part": 3,
+      "title": "Pharmacology",
+      "chapters": {
+        "from": 71,
+        "to": 72
+      }
+    },
+    {
+      "id": "MH-04",
+      "part": 4,
+      "title": "Oncology and Hematology",
+      "chapters": {
+        "from": 73,
+        "to": 123
+      }
+    },
+    {
+      "id": "MH-05",
+      "part": 5,
+      "title": "Infectious Diseases",
+      "chapters": {
+        "from": 124,
+        "to": 242
+      }
+    },
+    {
+      "id": "MH-06",
+      "part": 6,
+      "title": "Disorders of the Cardiovascular System",
+      "chapters": {
+        "from": 243,
+        "to": 294
+      }
+    },
+    {
+      "id": "MH-07",
+      "part": 7,
+      "title": "Disorders of the Respiratory System",
+      "chapters": {
+        "from": 295,
+        "to": 310
+      }
+    },
+    {
+      "id": "MH-08",
+      "part": 8,
+      "title": "Critical Care Medicine",
+      "chapters": {
+        "from": 311,
+        "to": 318
+      }
+    },
+    {
+      "id": "MH-09",
+      "part": 9,
+      "title": "Disorders of the Kidney and Urinary Tract",
+      "chapters": {
+        "from": 319,
+        "to": 331
+      }
+    },
+    {
+      "id": "MH-10",
+      "part": 10,
+      "title": "Disorders of the Gastrointestinal System",
+      "chapters": {
+        "from": 332,
+        "to": 359
+      }
+    },
+    {
+      "id": "MH-11",
+      "part": 11,
+      "title": "Immune-Mediated, Inflammatory, and Rheumatologic Disorders",
+      "chapters": {
+        "from": 360,
+        "to": 387
+      }
+    },
+    {
+      "id": "MH-12",
+      "part": 12,
+      "title": "Endocrinology and Metabolism",
+      "chapters": {
+        "from": 388,
+        "to": 432
+      }
+    },
+    {
+      "id": "MH-13",
+      "part": 13,
+      "title": "Neurologic Disorders",
+      "chapters": {
+        "from": 433,
+        "to": 468
+      }
+    },
+    {
+      "id": "MH-14",
+      "part": 14,
+      "title": "Poisoning, Drug Overdose, and Envenomation",
+      "chapters": {
+        "from": 469,
+        "to": 472
+      }
+    },
+    {
+      "id": "MH-15",
+      "part": 15,
+      "title": "Disorders Associated with Environmental Exposures",
+      "chapters": {
+        "from": 473,
+        "to": 478
+      }
+    },
+    {
+      "id": "MH-16",
+      "part": 16,
+      "title": "Genes, the Environment, and Disease",
+      "chapters": {
+        "from": 479,
+        "to": 484
+      }
+    },
+    {
+      "id": "MH-17",
+      "part": 17,
+      "title": "Global Medicine",
+      "chapters": {
+        "from": 485,
+        "to": 487
+      }
+    },
+    {
+      "id": "MH-18",
+      "part": 18,
+      "title": "Aging",
+      "chapters": {
+        "from": 488,
+        "to": 489
+      }
+    },
+    {
+      "id": "MH-19",
+      "part": 19,
+      "title": "Consultative Medicine",
+      "chapters": {
+        "from": 490,
+        "to": 492
+      }
+    },
+    {
+      "id": "MH-20",
+      "part": 20,
+      "title": "Emerging Topics in Clinical Medicine",
+      "chapters": {
+        "from": 493,
+        "to": 505
+      }
+    }
+  ],
+  "processing_status": "inventory_mapped",
+  "next_steps": [
+    "Expand chapter-level inventory with original headings and printed page starts.",
+    "Record figures and tables by PDF page and source chapter before any reuse.",
+    "Define original lesson structure and editorial acceptance checks.",
+    "Confirm existing APROVA menu and admin entitlement implementation before frontend changes."
+  ]
+}

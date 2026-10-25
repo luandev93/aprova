@@ -4,49 +4,79 @@
 Última atualização: 2026-10-25  
 Branch de trabalho: `content/medicina-harrison-brightspace`  
 Repositório: `luandev93/aprova`  
-Status geral: **Fase 1 — inventário e planejamento**  
+Status geral: **Fase 1 concluída: inventário das 20 partes do livro mapeado**  
 Produção: **intocada; nenhum deploy autorizado ou executado**
 
 ## Objetivo
-Criar um módulo independente chamado **Medicina Harrison**, dentro da mesma área de navegação do APROVA em que aparece a Gramática Simplificada, mas sem misturar conteúdos ou lógica pedagógica. A entrada e o conteúdo devem depender de autorização explícita do administrador. O frontend terá inspiração no D2L Brightspace.
+Criar um módulo independente chamado **Medicina Harrison**, na mesma área de navegação do APROVA em que aparece a Gramática Simplificada, sem misturar os conteúdos. A entrada e o conteúdo devem depender de autorização explícita do administrador. O frontend terá inspiração no D2L Brightspace.
 
 ## Fonte recebida
 - Arquivo: `Harrison’s Principles of Internal Medicine 22E.pdf`
-- Edição: 22ª, 2025
-- Extensão inspecionada: 4.273 páginas; aproximadamente 281,8 MB.
-- O sumário possui hierarquia de partes, seções e capítulos. A referência do usuário a “20 seções” precisa ser mapeada para a estrutura pretendida; não presumir 20 seções editoriais equivalentes sem conferir.
-- O PDF é a fonte canônica para o escopo editorial autorizado. Não inventar páginas, dados, doses, referências ou recomendações.
+- Edição: 22ª, 2025.
+- Extensão: 4.273 páginas físicas do PDF.
+- O sumário impresso está nas páginas físicas 7–18 do PDF.
+- **Resultado do inventário:** o sumário contém exatamente 20 partes (`PART 1` a `PART 20`), alinhando-se à referência do usuário a 20 seções/unidades.
+- Mapeamento de intervalos de capítulos registrado em `content/medicina-harrison/manifest.json`. Os intervalos são números de capítulos do livro, não páginas físicas do PDF.
+- O livro também lista conteúdo online suplementar, atlas e vídeos; isso não foi automaticamente incluído nas 20 partes impressas.
 
-## Barra de progresso por etapas
-- [x] Branch específica criada.
-- [ ] Inventariar o sumário completo e mapear a estrutura das 20 unidades pretendidas.
-- [ ] Definir manifesto editorial e convenção de IDs/ordem.
-- [ ] Preparar pipeline de extração, limpeza de cabeçalhos/rodapés/números de página e identificação de imagens/tabelas.
-- [ ] Elaborar e revisar conteúdo didático autoral em português brasileiro, com terminologia médica consistente e validação clínica.
-- [ ] Implementar módulo independente e navegação no frontend.
-- [ ] Integrar o gate de acesso administrativo existente e testar acesso autorizado/negado.
-- [ ] Auditar conteúdo, imagens, responsividade, segurança, permissões e regressões.
+## Barra de progresso
+- [x] Criar branch específica do projeto.
+- [x] Inspecionar o PDF e mapear as 20 partes e seus intervalos de capítulos.
+- [x] Criar manifesto inicial versionado com IDs estáveis MH-01 a MH-20.
+- [ ] Expandir o inventário para todos os capítulos, títulos originais e páginas impressas.
+- [ ] Catalogar figuras, tabelas e páginas físicas do PDF.
+- [ ] Definir pipeline de extração e limpeza por lotes.
+- [ ] Produzir material didático original em português brasileiro e revisar terminologia médica.
+- [ ] Implementar módulo independente, navegação e experiência AVA.
+- [ ] Integrar e testar autorização administrativa existente.
+- [ ] Auditar conteúdo, imagens, responsividade, segurança e regressões.
 - [ ] Aguardar autorização expressa antes de qualquer release manual.
 
-Progresso inicial: 1 de 8 etapas de preparação iniciada/concluída parcialmente; nenhuma aula contabilizada como pronta. O percentual exibido na conversa é um indicador de etapas, não de páginas ou capítulos processados.
+**Progresso atual: 3 de 11 marcos concluídos (27%).** Percentual de marcos de preparação, não percentual de páginas, capítulos ou aulas finalizados. Nenhuma aula está contabilizada como pronta.
+
+## Estrutura das 20 partes
+| ID | Parte | Capítulos |
+|---|---|---:|
+| MH-01 | The Profession of Medicine | 1–13 |
+| MH-02 | Cardinal Manifestations and Presentation of Diseases | 14–70 |
+| MH-03 | Pharmacology | 71–72 |
+| MH-04 | Oncology and Hematology | 73–123 |
+| MH-05 | Infectious Diseases | 124–242 |
+| MH-06 | Disorders of the Cardiovascular System | 243–294 |
+| MH-07 | Disorders of the Respiratory System | 295–310 |
+| MH-08 | Critical Care Medicine | 311–318 |
+| MH-09 | Disorders of the Kidney and Urinary Tract | 319–331 |
+| MH-10 | Disorders of the Gastrointestinal System | 332–359 |
+| MH-11 | Immune-Mediated, Inflammatory, and Rheumatologic Disorders | 360–387 |
+| MH-12 | Endocrinology and Metabolism | 388–432 |
+| MH-13 | Neurologic Disorders | 433–468 |
+| MH-14 | Poisoning, Drug Overdose, and Envenomation | 469–472 |
+| MH-15 | Disorders Associated with Environmental Exposures | 473–478 |
+| MH-16 | Genes, the Environment, and Disease | 479–484 |
+| MH-17 | Global Medicine | 485–487 |
+| MH-18 | Aging | 488–489 |
+| MH-19 | Consultative Medicine | 490–492 |
+| MH-20 | Emerging Topics in Clinical Medicine | 493–505 |
 
 ## Plano de execução
-1. **Inventário:** extrair sumário completo, identificar partes/seções/capítulos e esclarecer como isso se organiza nas 20 unidades desejadas.
-2. **Manifesto:** registrar unidade, capítulos de origem, páginas do PDF, tópicos, figuras/tabelas associadas e estado editorial.
-3. **Extração:** processar por lotes; remover números de página isolados, cabeçalhos/rodapés repetidos e resíduos de OCR. Não apagar números que tenham significado clínico, matemático, farmacológico ou de classificação.
-4. **Edição didática:** construir explicações e sínteses originais, objetivos de aprendizagem, estrutura por tópicos, tabelas de comparação e questões autorais quando adequadas. Preservar o significado científico e distinguir conteúdo do livro de eventuais atualizações externas.
-5. **Imagens:** catalogar figuras, diagramas e tabelas, com página de origem, legenda, relação com a aula e verificação de qualidade. Não redistribuir integralmente o livro ou suas figuras sem confirmação dos direitos/licença necessários.
-6. **Integração:** módulo isolado chamado “Medicina Harrison”, dentro do menu existente, com acesso fechado por padrão e autorização do admin. Reutilizar mecanismos de permissão já existentes; confirmar a implementação antes de alterá-la.
-7. **Validação:** comparar cada lote com o PDF de origem, revisar terminologia médica PT-BR, valores/unidades/doses, figuras e referências internas; executar testes de acesso e regressão.
-8. **Release:** sempre manual, após autorização explícita do usuário. Não executar deploy automaticamente.
+1. **Inventário detalhado:** conferir todos os capítulos, títulos, seções internas e páginas impressas; manter separadas página impressa e página física do PDF.
+2. **Manifesto editorial:** registrar unidade, capítulo, origem, páginas físicas, figuras/tabelas associadas, estado editorial e checagens.
+3. **Extração:** processar em lotes; remover números de página soltos, cabeçalhos/rodapés repetidos e artefatos de OCR. Não remover números com significado clínico, farmacológico, matemático ou classificatório.
+4. **Edição didática:** criar explicações e sínteses originais, objetivos de aprendizagem, quadros comparativos e atividades próprias. Distinguir conteúdo da fonte de atualizações externas.
+5. **Imagens:** catalogar figuras, diagramas e tabelas com localização e contexto. Não redistribuir o livro integralmente ou suas imagens sem verificar os direitos/licenças necessários.
+6. **Integração:** módulo isolado “Medicina Harrison”, no menu existente, acesso fechado por padrão e autorização do administrador. Reutilizar a implementação de permissões existente depois de inspecioná-la.
+7. **Validação:** confrontar cada lote com o PDF, revisar terminologia PT-BR, números/unidades/doses, figuras e coerência clínica; testar permissões e regressões.
+8. **Release:** somente manual, após autorização expressa do usuário. Não executar deploy automaticamente.
 
 ## Regras de segurança e continuidade
-- Todas as alterações deste trabalho ficam na branch `content/medicina-harrison-brightspace`.
-- Não alterar a branch de produção nem executar deploy sem autorização explícita.
-- Não conceder acesso por padrão; testar usuários sem permissão e com permissão.
-- Cada commit deste trabalho deve atualizar este arquivo com data, etapa concluída, artefatos criados, verificações executadas, pendências e próximo passo.
-- Não marcar conteúdo como concluído sem artefato verificável e revisão.
-- Ao retomar em outro chat, ler primeiro este arquivo e conferir o histórico de commits da branch.
+- Todas as alterações deste trabalho ficam em `content/medicina-harrison-brightspace`.
+- A branch `content/livro-enfermagem-brightspace` é outro projeto e não deve ser usada nem modificada neste trabalho.
+- Não alterar a produção nem executar deploy sem autorização expressa.
+- Não conceder acesso por padrão; testar cenários com e sem permissão.
+- Cada commit deste projeto deve atualizar este arquivo com data, artefatos, verificações, pendências e próximo passo.
+- Não marcar conteúdo como concluído sem artefato verificável.
+- Ao retomar em outro chat, ler primeiro este arquivo e o manifesto, depois conferir o histórico da branch.
 
 ## Registro de commits
-- 2026-10-25 — Inicialização do handoff persistente e plano de execução. O trabalho editorial e a integração ainda não foram executados.
+- 2026-10-25 — Inicialização do plano persistente. Nenhum conteúdo de aula foi contabilizado.
+- 2026-10-25 — Inventário estrutural concluído: 20 partes identificadas no sumário; manifesto MH-01 a MH-20 adicionado. Próximo passo: inventário detalhado de capítulos, títulos e páginas.
