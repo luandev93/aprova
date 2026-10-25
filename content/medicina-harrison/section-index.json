@@ -1,0 +1,800 @@
+{
+  "schema_version": 1,
+  "project": "Medicina Harrison",
+  "source": "Harrison’s Principles of Internal Medicine, 22nd edition (2025)",
+  "extraction": {
+    "pdf_pages": [
+      7,
+      18
+    ],
+    "note": "Section headings and chapter-to-section relationships extracted from the printed contents. Automated extraction requires editorial spot-check before publication."
+  },
+  "part_count": 20,
+  "section_count": 58,
+  "parts": [
+    {
+      "part": 1,
+      "id": "MH-01",
+      "title": "The Profession of Medicine",
+      "chapter_from": 1,
+      "chapter_to": 13,
+      "chapters_assigned": 13,
+      "toc_title_extracted": "The Profession of Medicine",
+      "toc_pdf_page": 7
+    },
+    {
+      "part": 2,
+      "id": "MH-02",
+      "title": "Cardinal Manifestations and Presentation of Diseases",
+      "chapter_from": 14,
+      "chapter_to": 70,
+      "chapters_assigned": 57,
+      "toc_title_extracted": "Cardinal Manifestations and Presentation of Diseases",
+      "toc_pdf_page": 7
+    },
+    {
+      "part": 3,
+      "id": "MH-03",
+      "title": "Pharmacology",
+      "chapter_from": 71,
+      "chapter_to": 72,
+      "chapters_assigned": 2,
+      "toc_title_extracted": "Pharmacology",
+      "toc_pdf_page": 8
+    },
+    {
+      "part": 4,
+      "id": "MH-04",
+      "title": "Oncology and Hematology",
+      "chapter_from": 73,
+      "chapter_to": 123,
+      "chapters_assigned": 51,
+      "toc_title_extracted": "Oncology and Hematology",
+      "toc_pdf_page": 8
+    },
+    {
+      "part": 5,
+      "id": "MH-05",
+      "title": "Infectious Diseases",
+      "chapter_from": 124,
+      "chapter_to": 242,
+      "chapters_assigned": 119,
+      "toc_title_extracted": "Infectious Diseases",
+      "toc_pdf_page": 9
+    },
+    {
+      "part": 6,
+      "id": "MH-06",
+      "title": "Disorders of the Cardiovascular System",
+      "chapter_from": 243,
+      "chapter_to": 294,
+      "chapters_assigned": 52,
+      "toc_title_extracted": "Disorders of the Cardiovascular System",
+      "toc_pdf_page": 12
+    },
+    {
+      "part": 7,
+      "id": "MH-07",
+      "title": "Disorders of the Respiratory System",
+      "chapter_from": 295,
+      "chapter_to": 310,
+      "chapters_assigned": 16,
+      "toc_title_extracted": "Disorders of the Respiratory System",
+      "toc_pdf_page": 13
+    },
+    {
+      "part": 8,
+      "id": "MH-08",
+      "title": "Critical Care Medicine",
+      "chapter_from": 311,
+      "chapter_to": 318,
+      "chapters_assigned": 8,
+      "toc_title_extracted": "Critical Care Medicine",
+      "toc_pdf_page": 13
+    },
+    {
+      "part": 9,
+      "id": "MH-09",
+      "title": "Disorders of the Kidney and Urinary Tract",
+      "chapter_from": 319,
+      "chapter_to": 331,
+      "chapters_assigned": 13,
+      "toc_title_extracted": "Disorders of the Kidney and Urinary Tract",
+      "toc_pdf_page": 14
+    },
+    {
+      "part": 10,
+      "id": "MH-10",
+      "title": "Disorders of the Gastrointestinal System",
+      "chapter_from": 332,
+      "chapter_to": 359,
+      "chapters_assigned": 28,
+      "toc_title_extracted": "Disorders of the Gastrointestinal System",
+      "toc_pdf_page": 14
+    },
+    {
+      "part": 11,
+      "id": "MH-11",
+      "title": "Immune-Mediated, Inflammatory, and Rheumatologic Disorders",
+      "chapter_from": 360,
+      "chapter_to": 387,
+      "chapters_assigned": 28,
+      "toc_title_extracted": "Immune-Mediated, Inflammatory, and Rheumatologic Disorders",
+      "toc_pdf_page": 14
+    },
+    {
+      "part": 12,
+      "id": "MH-12",
+      "title": "Endocrinology and Metabolism",
+      "chapter_from": 388,
+      "chapter_to": 432,
+      "chapters_assigned": 45,
+      "toc_title_extracted": "Endocrinology and Metabolism",
+      "toc_pdf_page": 15
+    },
+    {
+      "part": 13,
+      "id": "MH-13",
+      "title": "Neurologic Disorders",
+      "chapter_from": 433,
+      "chapter_to": 468,
+      "chapters_assigned": 36,
+      "toc_title_extracted": "Neurologic Disorders",
+      "toc_pdf_page": 16
+    },
+    {
+      "part": 14,
+      "id": "MH-14",
+      "title": "Poisoning, Drug Overdose, and Envenomation",
+      "chapter_from": 469,
+      "chapter_to": 472,
+      "chapters_assigned": 4,
+      "toc_title_extracted": "Poisoning, Drug Overdose, and Envenomation",
+      "toc_pdf_page": 17
+    },
+    {
+      "part": 15,
+      "id": "MH-15",
+      "title": "Disorders Associated with Environmental Exposures",
+      "chapter_from": 473,
+      "chapter_to": 478,
+      "chapters_assigned": 6,
+      "toc_title_extracted": "Disorders Associated with Environmental Exposures",
+      "toc_pdf_page": 17
+    },
+    {
+      "part": 16,
+      "id": "MH-16",
+      "title": "Genes, the Environment, and Disease",
+      "chapter_from": 479,
+      "chapter_to": 484,
+      "chapters_assigned": 6,
+      "toc_title_extracted": "Genes, the Environment, and Disease",
+      "toc_pdf_page": 17
+    },
+    {
+      "part": 17,
+      "id": "MH-17",
+      "title": "Global Medicine",
+      "chapter_from": 485,
+      "chapter_to": 487,
+      "chapters_assigned": 3,
+      "toc_title_extracted": "Global Medicine",
+      "toc_pdf_page": 17
+    },
+    {
+      "part": 18,
+      "id": "MH-18",
+      "title": "Aging",
+      "chapter_from": 488,
+      "chapter_to": 489,
+      "chapters_assigned": 2,
+      "toc_title_extracted": "Aging",
+      "toc_pdf_page": 17
+    },
+    {
+      "part": 19,
+      "id": "MH-19",
+      "title": "Consultative Medicine",
+      "chapter_from": 490,
+      "chapter_to": 492,
+      "chapters_assigned": 3,
+      "toc_title_extracted": "Consultative Medicine",
+      "toc_pdf_page": 17
+    },
+    {
+      "part": 20,
+      "id": "MH-20",
+      "title": "Emerging Topics in Clinical Medicine",
+      "chapter_from": 493,
+      "chapter_to": 505,
+      "chapters_assigned": 13,
+      "toc_title_extracted": "Emerging Topics in Clinical Medicine",
+      "toc_pdf_page": 17
+    }
+  ],
+  "sections": [
+    {
+      "id": "MH-02-S01",
+      "part": 2,
+      "number": 1,
+      "title": "Pain",
+      "toc_pdf_page": 7,
+      "first_chapter": 14,
+      "last_chapter": 19,
+      "chapter_count": 6
+    },
+    {
+      "id": "MH-02-S02",
+      "part": 2,
+      "number": 2,
+      "title": "Alterations in Body Temperature",
+      "toc_pdf_page": 7,
+      "first_chapter": 20,
+      "last_chapter": 22,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-02-S03",
+      "part": 2,
+      "number": 3,
+      "title": "Nervous System Dysfunction",
+      "toc_pdf_page": 7,
+      "first_chapter": 23,
+      "last_chapter": 33,
+      "chapter_count": 11
+    },
+    {
+      "id": "MH-02-S04",
+      "part": 2,
+      "number": 4,
+      "title": "Disorders of Eyes, Ears, Nose, and Throat",
+      "toc_pdf_page": 7,
+      "first_chapter": 34,
+      "last_chapter": 38,
+      "chapter_count": 5
+    },
+    {
+      "id": "MH-02-S05",
+      "part": 2,
+      "number": 5,
+      "title": "Alterations in Circulatory and Respiratory Functions",
+      "toc_pdf_page": 7,
+      "first_chapter": 39,
+      "last_chapter": 46,
+      "chapter_count": 8
+    },
+    {
+      "id": "MH-02-S06",
+      "part": 2,
+      "number": 6,
+      "title": "Alterations in Gastrointestinal Function",
+      "toc_pdf_page": 8,
+      "first_chapter": 47,
+      "last_chapter": 53,
+      "chapter_count": 7
+    },
+    {
+      "id": "MH-02-S07",
+      "part": 2,
+      "number": 7,
+      "title": "Alterations in Renal and Urinary Tract Function",
+      "toc_pdf_page": 8,
+      "first_chapter": 54,
+      "last_chapter": 58,
+      "chapter_count": 5
+    },
+    {
+      "id": "MH-02-S08",
+      "part": 2,
+      "number": 8,
+      "title": "Alterations in the Skin",
+      "toc_pdf_page": 8,
+      "first_chapter": 59,
+      "last_chapter": 64,
+      "chapter_count": 6
+    },
+    {
+      "id": "MH-02-S09",
+      "part": 2,
+      "number": 9,
+      "title": "Hematologic Alterations",
+      "toc_pdf_page": 8,
+      "first_chapter": 65,
+      "last_chapter": 70,
+      "chapter_count": 6
+    },
+    {
+      "id": "MH-04-S01",
+      "part": 4,
+      "number": 1,
+      "title": "Neoplastic Disorders",
+      "toc_pdf_page": 8,
+      "first_chapter": 73,
+      "last_chapter": 100,
+      "chapter_count": 28
+    },
+    {
+      "id": "MH-04-S02",
+      "part": 4,
+      "number": 2,
+      "title": "Hematopoietic Disorders",
+      "toc_pdf_page": 9,
+      "first_chapter": 101,
+      "last_chapter": 119,
+      "chapter_count": 19
+    },
+    {
+      "id": "MH-04-S03",
+      "part": 4,
+      "number": 3,
+      "title": "Disorders of Hemostasis",
+      "toc_pdf_page": 9,
+      "first_chapter": 120,
+      "last_chapter": 123,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-05-S01",
+      "part": 5,
+      "number": 1,
+      "title": "Basic Considerations in Infectious Diseases",
+      "toc_pdf_page": 9,
+      "first_chapter": 124,
+      "last_chapter": 130,
+      "chapter_count": 7
+    },
+    {
+      "id": "MH-05-S02",
+      "part": 5,
+      "number": 2,
+      "title": "Clinical Syndromes: Community-Acquired Infections",
+      "toc_pdf_page": 9,
+      "first_chapter": 131,
+      "last_chapter": 146,
+      "chapter_count": 16
+    },
+    {
+      "id": "MH-05-S03",
+      "part": 5,
+      "number": 3,
+      "title": "Clinical Syndromes: Health Care–Associated Infections",
+      "toc_pdf_page": 10,
+      "first_chapter": 147,
+      "last_chapter": 148,
+      "chapter_count": 2
+    },
+    {
+      "id": "MH-05-S04",
+      "part": 5,
+      "number": 4,
+      "title": "Therapy for Bacterial Diseases",
+      "toc_pdf_page": 10,
+      "first_chapter": 149,
+      "last_chapter": 150,
+      "chapter_count": 2
+    },
+    {
+      "id": "MH-05-S05",
+      "part": 5,
+      "number": 5,
+      "title": "Diseases Caused by Gram-Positive Bacteria",
+      "toc_pdf_page": 10,
+      "first_chapter": 151,
+      "last_chapter": 159,
+      "chapter_count": 9
+    },
+    {
+      "id": "MH-05-S06",
+      "part": 5,
+      "number": 6,
+      "title": "Diseases Caused by Gram-Negative Bacteria",
+      "toc_pdf_page": 10,
+      "first_chapter": 160,
+      "last_chapter": 178,
+      "chapter_count": 19
+    },
+    {
+      "id": "MH-05-S07",
+      "part": 5,
+      "number": 7,
+      "title": "Miscellaneous Bacterial Infections",
+      "toc_pdf_page": 10,
+      "first_chapter": 179,
+      "last_chapter": 182,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-05-S08",
+      "part": 5,
+      "number": 8,
+      "title": "Mycobacterial Diseases",
+      "toc_pdf_page": 10,
+      "first_chapter": 183,
+      "last_chapter": 186,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-05-S09",
+      "part": 5,
+      "number": 9,
+      "title": "Spirochetal Diseases",
+      "toc_pdf_page": 10,
+      "first_chapter": 187,
+      "last_chapter": 191,
+      "chapter_count": 5
+    },
+    {
+      "id": "MH-05-S10",
+      "part": 5,
+      "number": 10,
+      "title": "Diseases Caused by Rickettsiae, Mycoplasmas, and Chlamydiae",
+      "toc_pdf_page": 11,
+      "first_chapter": 192,
+      "last_chapter": 194,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-05-S11",
+      "part": 5,
+      "number": 11,
+      "title": "Viral Diseases: General Considerations",
+      "toc_pdf_page": 11,
+      "first_chapter": 195,
+      "last_chapter": 196,
+      "chapter_count": 2
+    },
+    {
+      "id": "MH-05-S12",
+      "part": 5,
+      "number": 12,
+      "title": "Infections Due to DNA Viruses",
+      "toc_pdf_page": 11,
+      "first_chapter": 197,
+      "last_chapter": 203,
+      "chapter_count": 7
+    },
+    {
+      "id": "MH-05-S13",
+      "part": 5,
+      "number": 13,
+      "title": "Infections Due to DNA and RNA Respiratory Viruses",
+      "toc_pdf_page": 11,
+      "first_chapter": 204,
+      "last_chapter": 206,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-05-S14",
+      "part": 5,
+      "number": 14,
+      "title": "Infections Due to Human Immunodeficiency Virus and Other Human Retroviruses",
+      "toc_pdf_page": 11,
+      "first_chapter": 207,
+      "last_chapter": 208,
+      "chapter_count": 2
+    },
+    {
+      "id": "MH-05-S15",
+      "part": 5,
+      "number": 15,
+      "title": "Infections Due to RNA Viruses",
+      "toc_pdf_page": 11,
+      "first_chapter": 209,
+      "last_chapter": 216,
+      "chapter_count": 8
+    },
+    {
+      "id": "MH-05-S16",
+      "part": 5,
+      "number": 16,
+      "title": "Fungal Infections",
+      "toc_pdf_page": 11,
+      "first_chapter": 217,
+      "last_chapter": 227,
+      "chapter_count": 11
+    },
+    {
+      "id": "MH-05-S17",
+      "part": 5,
+      "number": 17,
+      "title": "Protozoal and Helminthic Infections: General Considerations",
+      "toc_pdf_page": 11,
+      "first_chapter": 228,
+      "last_chapter": 229,
+      "chapter_count": 2
+    },
+    {
+      "id": "MH-05-S18",
+      "part": 5,
+      "number": 18,
+      "title": "Protozoal Infections",
+      "toc_pdf_page": 11,
+      "first_chapter": 230,
+      "last_chapter": 236,
+      "chapter_count": 7
+    },
+    {
+      "id": "MH-05-S19",
+      "part": 5,
+      "number": 19,
+      "title": "Helminthic Infections",
+      "toc_pdf_page": 12,
+      "first_chapter": 237,
+      "last_chapter": 242,
+      "chapter_count": 6
+    },
+    {
+      "id": "MH-06-S01",
+      "part": 6,
+      "number": 1,
+      "title": "Introduction to Cardiovascular Disorders",
+      "toc_pdf_page": 12,
+      "first_chapter": 243,
+      "last_chapter": 245,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-06-S02",
+      "part": 6,
+      "number": 2,
+      "title": "Diagnosis of Cardiovascular Disorders",
+      "toc_pdf_page": 12,
+      "first_chapter": 246,
+      "last_chapter": 249,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-06-S03",
+      "part": 6,
+      "number": 3,
+      "title": "Disorders of Rhythm",
+      "toc_pdf_page": 12,
+      "first_chapter": 250,
+      "last_chapter": 263,
+      "chapter_count": 14
+    },
+    {
+      "id": "MH-06-S04",
+      "part": 6,
+      "number": 4,
+      "title": "Disorders of the Heart, Muscles, Valves, and Pericardium",
+      "toc_pdf_page": 12,
+      "first_chapter": 264,
+      "last_chapter": 283,
+      "chapter_count": 20
+    },
+    {
+      "id": "MH-06-S05",
+      "part": 6,
+      "number": 5,
+      "title": "Coronary and Peripheral Vascular Disease",
+      "toc_pdf_page": 13,
+      "first_chapter": 284,
+      "last_chapter": 294,
+      "chapter_count": 11
+    },
+    {
+      "id": "MH-07-S01",
+      "part": 7,
+      "number": 1,
+      "title": "Diagnosis of Respiratory Disorders",
+      "toc_pdf_page": 13,
+      "first_chapter": 295,
+      "last_chapter": 297,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-07-S02",
+      "part": 7,
+      "number": 2,
+      "title": "Diseases of the Respiratory System",
+      "toc_pdf_page": 13,
+      "first_chapter": 298,
+      "last_chapter": 310,
+      "chapter_count": 13
+    },
+    {
+      "id": "MH-08-S01",
+      "part": 8,
+      "number": 1,
+      "title": "Respiratory Critical Care",
+      "toc_pdf_page": 13,
+      "first_chapter": 311,
+      "last_chapter": 313,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-08-S02",
+      "part": 8,
+      "number": 2,
+      "title": "Shock and Cardiac Arrest",
+      "toc_pdf_page": 13,
+      "first_chapter": 314,
+      "last_chapter": 317,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-08-S03",
+      "part": 8,
+      "number": 3,
+      "title": "Neurologic Critical Care",
+      "toc_pdf_page": 13,
+      "first_chapter": 318,
+      "last_chapter": 318,
+      "chapter_count": 1
+    },
+    {
+      "id": "MH-10-S01",
+      "part": 10,
+      "number": 1,
+      "title": "Disorders of the Alimentary Tract",
+      "toc_pdf_page": 14,
+      "first_chapter": 332,
+      "last_chapter": 342,
+      "chapter_count": 11
+    },
+    {
+      "id": "MH-10-S02",
+      "part": 10,
+      "number": 2,
+      "title": "Nutrition",
+      "toc_pdf_page": 14,
+      "first_chapter": 343,
+      "last_chapter": 346,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-10-S03",
+      "part": 10,
+      "number": 3,
+      "title": "Liver and Biliary Tract Disease",
+      "toc_pdf_page": 14,
+      "first_chapter": 347,
+      "last_chapter": 357,
+      "chapter_count": 11
+    },
+    {
+      "id": "MH-10-S04",
+      "part": 10,
+      "number": 4,
+      "title": "Disorders of the Pancreas",
+      "toc_pdf_page": 14,
+      "first_chapter": 358,
+      "last_chapter": 359,
+      "chapter_count": 2
+    },
+    {
+      "id": "MH-11-S01",
+      "part": 11,
+      "number": 1,
+      "title": "The Immune System in Health and Disease",
+      "toc_pdf_page": 14,
+      "first_chapter": 360,
+      "last_chapter": 362,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-11-S02",
+      "part": 11,
+      "number": 2,
+      "title": "Disorders of Immune-Mediated Injury",
+      "toc_pdf_page": 15,
+      "first_chapter": 363,
+      "last_chapter": 381,
+      "chapter_count": 19
+    },
+    {
+      "id": "MH-11-S03",
+      "part": 11,
+      "number": 3,
+      "title": "Disorders of the Joints and Adjacent Tissues",
+      "toc_pdf_page": 15,
+      "first_chapter": 382,
+      "last_chapter": 387,
+      "chapter_count": 6
+    },
+    {
+      "id": "MH-12-S01",
+      "part": 12,
+      "number": 1,
+      "title": "Endocrinology",
+      "toc_pdf_page": 15,
+      "first_chapter": 388,
+      "last_chapter": 401,
+      "chapter_count": 14
+    },
+    {
+      "id": "MH-12-S02",
+      "part": 12,
+      "number": 2,
+      "title": "Sex- and Gender-Based Medicine",
+      "toc_pdf_page": 15,
+      "first_chapter": 402,
+      "last_chapter": 412,
+      "chapter_count": 11
+    },
+    {
+      "id": "MH-12-S03",
+      "part": 12,
+      "number": 3,
+      "title": "Obesity, Diabetes Mellitus, and Metabolic Syndrome",
+      "toc_pdf_page": 16,
+      "first_chapter": 413,
+      "last_chapter": 420,
+      "chapter_count": 8
+    },
+    {
+      "id": "MH-12-S04",
+      "part": 12,
+      "number": 4,
+      "title": "Disorders of Bone and Mineral Metabolism",
+      "toc_pdf_page": 16,
+      "first_chapter": 421,
+      "last_chapter": 424,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-12-S05",
+      "part": 12,
+      "number": 5,
+      "title": "Disorders of Intermediary Metabolism",
+      "toc_pdf_page": 16,
+      "first_chapter": 425,
+      "last_chapter": 432,
+      "chapter_count": 8
+    },
+    {
+      "id": "MH-13-S01",
+      "part": 13,
+      "number": 1,
+      "title": "Diagnosis of Neurologic Disorders",
+      "toc_pdf_page": 16,
+      "first_chapter": 433,
+      "last_chapter": 435,
+      "chapter_count": 3
+    },
+    {
+      "id": "MH-13-S02",
+      "part": 13,
+      "number": 2,
+      "title": "Diseases of the Central Nervous System",
+      "toc_pdf_page": 16,
+      "first_chapter": 436,
+      "last_chapter": 456,
+      "chapter_count": 21
+    },
+    {
+      "id": "MH-13-S03",
+      "part": 13,
+      "number": 3,
+      "title": "Nerve and Muscle Disorders",
+      "toc_pdf_page": 17,
+      "first_chapter": 457,
+      "last_chapter": 460,
+      "chapter_count": 4
+    },
+    {
+      "id": "MH-13-S04",
+      "part": 13,
+      "number": 4,
+      "title": "Syndromes Associated with Chronic Fatigue",
+      "toc_pdf_page": 17,
+      "first_chapter": 461,
+      "last_chapter": 461,
+      "chapter_count": 1
+    },
+    {
+      "id": "MH-13-S05",
+      "part": 13,
+      "number": 5,
+      "title": "Psychiatric and Addiction Disorders",
+      "toc_pdf_page": 17,
+      "first_chapter": 462,
+      "last_chapter": 468,
+      "chapter_count": 7
+    }
+  ],
+  "chapter_assignment_count": 505,
+  "chapters_without_part_or_section": []
+}

@@ -18,7 +18,9 @@
       "chapters": {
         "from": 1,
         "to": 13
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 13
     },
     {
       "id": "MH-02",
@@ -27,7 +29,9 @@
       "chapters": {
         "from": 14,
         "to": 70
-      }
+      },
+      "section_count": 9,
+      "chapter_count": 57
     },
     {
       "id": "MH-03",
@@ -36,7 +40,9 @@
       "chapters": {
         "from": 71,
         "to": 72
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 2
     },
     {
       "id": "MH-04",
@@ -45,7 +51,9 @@
       "chapters": {
         "from": 73,
         "to": 123
-      }
+      },
+      "section_count": 3,
+      "chapter_count": 51
     },
     {
       "id": "MH-05",
@@ -54,7 +62,9 @@
       "chapters": {
         "from": 124,
         "to": 242
-      }
+      },
+      "section_count": 19,
+      "chapter_count": 119
     },
     {
       "id": "MH-06",
@@ -63,7 +73,9 @@
       "chapters": {
         "from": 243,
         "to": 294
-      }
+      },
+      "section_count": 5,
+      "chapter_count": 52
     },
     {
       "id": "MH-07",
@@ -72,7 +84,9 @@
       "chapters": {
         "from": 295,
         "to": 310
-      }
+      },
+      "section_count": 2,
+      "chapter_count": 16
     },
     {
       "id": "MH-08",
@@ -81,7 +95,9 @@
       "chapters": {
         "from": 311,
         "to": 318
-      }
+      },
+      "section_count": 3,
+      "chapter_count": 8
     },
     {
       "id": "MH-09",
@@ -90,7 +106,9 @@
       "chapters": {
         "from": 319,
         "to": 331
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 13
     },
     {
       "id": "MH-10",
@@ -99,7 +117,9 @@
       "chapters": {
         "from": 332,
         "to": 359
-      }
+      },
+      "section_count": 4,
+      "chapter_count": 28
     },
     {
       "id": "MH-11",
@@ -108,7 +128,9 @@
       "chapters": {
         "from": 360,
         "to": 387
-      }
+      },
+      "section_count": 3,
+      "chapter_count": 28
     },
     {
       "id": "MH-12",
@@ -117,7 +139,9 @@
       "chapters": {
         "from": 388,
         "to": 432
-      }
+      },
+      "section_count": 5,
+      "chapter_count": 45
     },
     {
       "id": "MH-13",
@@ -126,7 +150,9 @@
       "chapters": {
         "from": 433,
         "to": 468
-      }
+      },
+      "section_count": 5,
+      "chapter_count": 36
     },
     {
       "id": "MH-14",
@@ -135,7 +161,9 @@
       "chapters": {
         "from": 469,
         "to": 472
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 4
     },
     {
       "id": "MH-15",
@@ -144,7 +172,9 @@
       "chapters": {
         "from": 473,
         "to": 478
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 6
     },
     {
       "id": "MH-16",
@@ -153,7 +183,9 @@
       "chapters": {
         "from": 479,
         "to": 484
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 6
     },
     {
       "id": "MH-17",
@@ -162,7 +194,9 @@
       "chapters": {
         "from": 485,
         "to": 487
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 3
     },
     {
       "id": "MH-18",
@@ -171,7 +205,9 @@
       "chapters": {
         "from": 488,
         "to": 489
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 2
     },
     {
       "id": "MH-19",
@@ -180,7 +216,9 @@
       "chapters": {
         "from": 490,
         "to": 492
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 3
     },
     {
       "id": "MH-20",
@@ -189,7 +227,9 @@
       "chapters": {
         "from": 493,
         "to": 505
-      }
+      },
+      "section_count": 0,
+      "chapter_count": 13
     }
   ],
   "processing_status": "inventory_mapped",
@@ -198,5 +238,9 @@
     "Record figures and tables by PDF page and source chapter before any reuse.",
     "Define original lesson structure and editorial acceptance checks.",
     "Confirm existing APROVA menu and admin entitlement implementation before frontend changes."
-  ]
+  ],
+  "structure_files": {
+    "chapter_index": "content/medicina-harrison/chapter-index.json",
+    "section_index": "content/medicina-harrison/section-index.json"
+  }
 }
