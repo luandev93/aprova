@@ -4,64 +4,66 @@
 Última atualização: 2026-10-25  
 Branch: `content/medicina-harrison-brightspace`  
 Repositório: `luandev93/aprova`  
-Status: **Inventário estrutural hierárquico concluído; auditoria editorial de títulos pendente**  
+Status: **Estrutura hierárquica indexada; primeira aula-piloto redigida para revisão**  
 Produção: **intocada; nenhum deploy executado ou autorizado**
 
-## Fonte e inventário
+## Inventário da fonte
 - Fonte canônica: `Harrison’s Principles of Internal Medicine 22E.pdf`, 22ª edição (2025), 4.273 páginas físicas.
-- Sumário impresso: páginas físicas 7–18 do PDF.
+- Sumário: páginas físicas 7–18.
 - 20 partes e 505 capítulos indexados.
-- `content/medicina-harrison/manifest.json`: mapa das 20 partes e faixas de capítulos.
-- `content/medicina-harrison/chapter-index.json`: títulos originais, páginas impressas, página do sumário no PDF e atribuição por parte/seção.
-- `content/medicina-harrison/section-index.json`: 58 seções identificadas, com ID estável e intervalo de capítulos.
-- Validação automática desta etapa: 505/505 capítulos associados a uma parte; 58 seções extraídas; 65 capítulos sem seção explícita no sumário (esperado em partes sem subdivisão ou itens não agrupados). Nenhum capítulo ausente na sequência 1–505.
-- A extração é estrutural, não uma revisão editorial final; títulos de seções e capítulos ainda requerem conferência amostral contra o PDF.
+- 58 seções extraídas e associadas aos intervalos de capítulos; 505/505 capítulos associados a uma parte. 65 capítulos não têm seção explícita associada no sumário, em geral por pertencerem a partes sem subdivisão detectada; a hierarquia extraída ainda exige revisão amostral.
+- Arquivos: `manifest.json`, `chapter-index.json`, `section-index.json`.
+
+## Aula-piloto editorial
+- Arquivo: `content/medicina-harrison/lessons/MH-01-CH001-pratica-da-medicina.md`.
+- Unidade: MH-01 — The Profession of Medicine.
+- Capítulo 1: “The Practice of Medicine”.
+- Conteúdo: objetivos de aprendizagem, síntese autoral, competências clínicas, gestão do cuidado, relação profissional–paciente, tecnologia, resumo e 5 questões próprias com alternativas A–E e justificativas.
+- Estado: **rascunho para revisão**. Não importado, não publicado e não disponibilizado a alunos.
+- Referência física inicial confirmada: o capítulo começa na página física 44 do PDF e corresponde à página impressa 1; a faixa final de páginas impressas precisa ser conferida antes de fechar a referência bibliográfica.
+- Manifesto editorial: `content/medicina-harrison/lesson-manifest.json`.
 
 ## Progresso
-- [x] Branch exclusiva criada.
-- [x] Identificar 20 partes.
-- [x] Mapear intervalos de capítulos.
-- [x] Extrair e validar sequência dos 505 capítulos.
+- [x] Branch exclusiva.
+- [x] Mapear as 20 partes.
+- [x] Indexar 505 capítulos.
+- [x] Extrair 58 seções e relacionar capítulos à hierarquia.
 - [x] Auditar arquitetura inicial de catálogo e permissões.
-- [x] Preparar migração isolada para registrar o módulo (não executada).
-- [x] Extrair 58 seções e relacionar capítulos à hierarquia do sumário.
-- [ ] Auditar títulos, limites e hierarquia contra o PDF.
-- [ ] Catalogar figuras e tabelas por capítulo/página física.
-- [ ] Definir e testar pipeline de extração e limpeza.
-- [ ] Produzir aulas originais e revisar terminologia médica PT-BR.
+- [x] Preparar migração isolada do módulo (não executada).
+- [x] Redigir primeira aula-piloto autoral com 5 questões.
+- [ ] Auditar títulos e hierarquia do índice contra o PDF.
+- [ ] Conferir referência e limites de páginas da aula-piloto.
+- [ ] Revisar cientificamente a aula e gabaritos.
+- [ ] Catalogar figuras/tabelas com página física e direitos/licença.
+- [ ] Definir e testar pipeline de extração/limpeza por lotes.
 - [ ] Integrar frontend e validar acesso autorizado/negado.
-- [ ] Auditar conteúdo, imagens, responsividade, segurança e regressões.
-- [ ] Aguardar autorização expressa para release manual.
+- [ ] Auditoria final e autorização expressa para release manual.
 
-**Progresso: 7 de 13 marcos (54%).** Percentual dos marcos de preparação/infraestrutura, não de páginas ou aulas concluídas. Nenhuma aula foi contabilizada como pronta.
+**Progresso: 7 de 13 marcos de preparação/editorial (54%).** A aula-piloto é um rascunho, não conteúdo concluído ou pronto para publicação.
 
-## Arquitetura de acesso verificada
-- Catálogo de cursos: `apps/web/src/app/courses/page.tsx`.
-- Painel de liberação por módulo/usuário: `apps/web/src/app/admin/access/page.tsx`.
-- Navegação principal: `apps/web/src/components/app-shell.tsx`.
-- `apps/api/internal/httpserver/student_modules.go` lista somente módulos ativos concedidos via `user_modules`.
-- `apps/api/internal/httpserver/course_study.go` restringe listagem/leitura por módulo, concessão ao usuário e publicação do curso.
-- Migração proposta: `apps/api/db/migrations/000021_medicina_harrison_module.up.sql` e `.down.sql`. Apenas registra o módulo; não foi executada, não cria curso/aulas e não concede acesso a ninguém.
-- Nenhuma alteração de frontend, handler de API ou banco foi aplicada; nenhum deploy foi executado.
+## Controle de acesso e implantação
+- Catálogo: `apps/web/src/app/courses/page.tsx`.
+- Painel de liberação por módulo: `apps/web/src/app/admin/access/page.tsx`.
+- Navegação: `apps/web/src/components/app-shell.tsx`.
+- Gate do servidor: `apps/api/internal/httpserver/student_modules.go` e `course_study.go` exigem módulo ativo, concessão em `user_modules` e curso publicado.
+- Migração preparada: `apps/api/db/migrations/000021_medicina_harrison_module.up.sql` e `.down.sql`; não executada.
+- Nenhuma mudança de frontend, handler de API, banco ou produção foi aplicada.
 
 ## Próximas etapas
-1. Conferir por amostragem os títulos de capítulos e seções e corrigir qualquer artefato de extração.
-2. Catalogar figuras/tabelas e localizar suas páginas físicas por capítulo; não presumir que toda imagem do livro possa ser redistribuída.
-3. Criar pipeline de extração em lotes, limpando paginação e cabeçalhos sem remover números clínicos, doses ou unidades.
-4. Produzir material didático autoral em português brasileiro, objetivos, quadros comparativos e exercícios próprios.
-5. Integrar ao catálogo existente quando o primeiro lote editorial estiver validado, com acesso fechado por padrão.
-6. Testar autorização no servidor, navegação, responsividade e regressões.
-7. Release manual somente com autorização expressa.
+1. Validar o índice e a referência bibliográfica da aula-piloto.
+2. Fazer revisão científica/editorial da aula e das questões.
+3. Criar checklist de extração, limpeza, verificação de páginas e tratamento de tabelas/figuras.
+4. Avançar para os capítulos seguintes em lotes com checkpoints verificáveis.
+5. Só integrar/publicar após revisão e autorização expressa.
 
-## Regras de continuidade
+## Restrições permanentes
 - Trabalhar exclusivamente em `content/medicina-harrison-brightspace`.
-- `content/livro-enfermagem-brightspace` é outro projeto e não deve ser alterada.
-- Produção intocada; sem deploy automático.
-- Cada commit Harrison atualiza este arquivo.
-- Ao retomar, ler este status, os três arquivos de inventário e o histórico da branch.
+- Não tocar em `content/livro-enfermagem-brightspace`.
+- Não executar deploy ou migração no banco sem autorização.
+- Manter o módulo fechado por padrão e usar autorização explícita do admin.
+- Cada commit atualiza este status; nenhuma aula recebe status de concluída sem revisão.
 
 ## Registro
-- 2026-10-25 — Plano persistente e manifesto inicial.
-- 2026-10-25 — Índice dos 505 capítulos extraído do sumário.
-- 2026-10-25 — Auditoria inicial da navegação, catálogo e gate de acesso.
-- 2026-10-25 — Hierarquia do sumário enriquecida: 58 seções extraídas e capítulo associado a parte/seção; pendente revisão editorial dos títulos.
+- 2026-10-25 — Inventário das 20 partes e 505 capítulos.
+- 2026-10-25 — Hierarquia de 58 seções extraída e associada aos capítulos.
+- 2026-10-25 — Aula-piloto do Capítulo 1 redigida para revisão; 5 questões próprias incluídas.

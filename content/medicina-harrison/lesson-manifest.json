@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "project": "Medicina Harrison",
+  "status": "draft_review_required",
+  "language": "pt-BR",
+  "source": {
+    "book": "Harrison’s Principles of Internal Medicine",
+    "edition": 22,
+    "part": 1,
+    "chapter": 1,
+    "chapter_title": "The Practice of Medicine",
+    "printed_pages": "1–7",
+    "pdf_physical_start_page": 44,
+    "source_material": "user-provided PDF"
+  },
+  "lessons": [
+    {
+      "id": "MH-01-CH001",
+      "unit_id": "MH-01",
+      "chapter": 1,
+      "title": "A prática da medicina",
+      "file": "content/medicina-harrison/lessons/MH-01-CH001-pratica-da-medicina.md",
+      "status": "draft_review_required",
+      "learning_objectives": 5,
+      "assessment_questions": 5,
+      "options_per_question": 5,
+      "answer_key_included": true,
+      "source_verification": "pending",
+      "medical_review": "pending",
+      "copyright_review": "pending",
+      "publication_allowed": false
+    }
+  ],
+  "rules": {
+    "publish_only_after_admin_authorization": true,
+    "never_publish_draft_automatically": true,
+    "source_page_numbers_must_be_verified": true,
+    "content_must_be_originally_synthesized": true
+  }
+}
