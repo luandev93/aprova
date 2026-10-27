@@ -178,3 +178,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 013 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-013.md`; linhas 1285–1321 (394 palavras-fonte). Nomes oficiais `Healthy U.S.-Style Dietary Pattern`, `Dietary Approaches to Stop Hypertension (DASH)`, `Healthy Mediterranean-Style Dietary Pattern` e `Healthy Vegetarian Dietary Pattern` foram mantidos no original e descritos em português. Commit: `64e762008367a8fa2b74f6cabcaecc10a292f572`.
 - Contagem cumulativa aproximada: 12.910 palavras-fonte traduzidas nos blocos 001–013. Próxima sequência: Parte_01.md a partir da linha 1323 (`Physical Activity`).
+
+
+- 2026-10-27 — Bloco 014 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-014.md`; linhas 1323–1392 (711 palavras-fonte). Traduz atividade física, risco de morte súbita durante exercício, atividades de resistência extrema e recomendações por idade; manteve os nomes oficiais `Physical Activity Guidelines for Americans` e `U.S. Department of Health and Human Services`. Commit: `73a73011d5602037b0fb4f98abf4170bef62494f`.
+- Contagem cumulativa aproximada: 13.621 palavras-fonte em staging. Próximo trecho: linhas 1395–1409, higiene do sono.
