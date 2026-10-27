@@ -1849,3 +1849,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 241:** linhas 22439–22514; motilidade colônica após refeições, tônus, defecação, mecanismo de evacuação e Figura 49-2. Caminho preservado: `imagens/parte_02/figure-112-49-2-p0347.png`. Commit: `013ea4fc132bbe30dbc62ae0fca16feab431e80f`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 22517 em diante — seção “Diarreia: definição”.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 243)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 54,6%` — linha 22.720 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,3%` — linha equivalente 32.512 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 242–243
+- **Bloco 242:** linhas 22517–22624; definição de diarreia, pseudodiarreia, incontinência fecal, causas infecciosas agudas e cinco grupos de risco. Commit: `1e1bcd104e9619a4f4db79421464e966b2bf61a4`.
+- **Bloco 243:** linhas 22614–22720; manifestações clínicas das infecções, Tabela 49-2 traduzida em tabela Markdown, causas não infecciosas da diarreia aguda e início da abordagem ao paciente. Caminho preservado: `imagens/parte_02/table-087-49-2-p0349.png`. Commit: `f78eaa6a8b3468cb71e081cdc56b6ec17d11170d`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 22721 em diante — critérios diagnósticos e tratamento da diarreia aguda.
