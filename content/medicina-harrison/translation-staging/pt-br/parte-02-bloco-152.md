@@ -56,3 +56,6 @@ Lesões da rede da linguagem provocam afasias. A afasia deve ser diagnosticada a
 O exame clínico da linguagem deve incluir a avaliação
 
 **Fim do trecho-fonte deste bloco (linhas 11201–11360).** A frase introdutória da Figura 32-1 está incompleta no Markdown; a lacuna foi assinalada sem reconstrução a partir do PDF.
+
+
+> **Nota editorial separada — disponibilidade no Brasil:** a referência à aprovação pela FDA diz respeito aos Estados Unidos e não confirma registro ou disponibilidade comercial no Brasil. O status brasileiro de brexpiprazol, aducanumabe, lecanemabe e donanemabe não foi verificado nesta etapa; antes da publicação, consultar fontes oficiais da Anvisa e identificar cada produto como “disponibilidade no Brasil confirmada”, “não localizado” ou “não autorizado”, conforme evidência atual. Esta nota não altera a tradução da fonte.
