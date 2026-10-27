@@ -626,3 +626,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 086: `afd285b37faf686f74432fe593e560f99b8f57b2`.
 - Próxima etapa: traduzir a seção de dispneia e fadiga a partir da página física 126, seguindo a sequência do original.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 087 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-087.md`, com base nas páginas físicas 126–127 do PDF Harrison 22e.
+- Traduzidas as seções sobre dispneia (frequência, avaliação e intervenções), Tabela 13-6 em Markdown, fadiga (frequência, etiologia, avaliação e intervenções) e sedação paliativa.
+- Nomes de escalas e entidades mantidos; dados farmacológicos traduzidos da fonte e sinalizados como não validados para prescrição atual. Sedação paliativa marcada como procedimento especializado, proporcional e dependente de consentimento/protocolo.
+- O bloco termina antes da seção de sintomas psicológicos/depressão, que continua na página física 127. Tabela 13-6 em texto; PNG original não anexado.
+- Commit do bloco 087: `be406a5b339c8cf20ef7f57c56c0c89d1f914d08`.
+- Próxima etapa: continuar a seção sobre depressão e outros sintomas psicológicos, respeitando o texto-fonte.
+- Produção, deploy e migrações permanecem intocados.
