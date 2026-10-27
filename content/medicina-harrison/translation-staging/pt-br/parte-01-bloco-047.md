@@ -30,7 +30,3 @@ Fonte: Reproduzido com permissão de *The basic principles of screening populati
 Além dos avanços na previsão de risco, há várias outras razões pelas quais o rastreamento e a prevenção provavelmente ganharão importância na assistência médica em curto prazo. Novas modalidades de imagem estão sendo desenvolvidas para detectar alterações nos níveis celular e subcelular, aumentando substancialmente a possibilidade de que a detecção precoce melhore os desfechos. A compreensão cada vez maior das vias biológicas que fundamentam o início e a progressão de muitas doenças comuns pode transformar o desenvolvimento de intervenções preventivas, incluindo a quimioprevenção. Além disso, o rastreamento e a prevenção prometem melhorar a saúde e evitar os custos do tratamento de doenças — questão que continuará ganhando importância enquanto os custos da assistência nos Estados Unidos forem uma preocupação para pacientes, órgãos governamentais e seguradoras.
 
 Este capítulo revisa os princípios básicos do rastreamento e da prevenção no contexto da atenção primária. Recomendações para condições específicas, como doença cardiovascular, diabetes e câncer, são apresentadas nos capítulos dedicados a esses temas.
-
-- **PRINCÍPIOS BÁSICOS DO RASTREAMENTO**
-
-Os princípios básicos do rastreamento de doenças em populações foram publicados pela *World Health Organization* em 1968 **(Tabela 6-1)**.
