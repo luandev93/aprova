@@ -2022,3 +2022,21 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 274:** linhas 25449–25554; Tabela 55-1 traduzida e limitações das fórmulas MDRD/CKD-EPI. A fórmula histórica e o ajuste racial foram mantidos como aparecem na edição, com nota de que a transcrição não substitui diretrizes clínicas atuais. Caminho da tabela preservado: `imagens/parte_02/table-099-55-1-p0381.png`. Commit: `0353f415d7ae70bed533f08c0e802cb13747c1db`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 25555 em diante — continuação das ressalvas à estimativa da TFG e seção “Azotemia”.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 275)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[████████████░░░░░░░░] 61,6%` — linha 25.720 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,0%` — linha equivalente 35.512 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 272–275
+- **Bloco 272:** linhas 25311–25336; lacuna de extração da seção IC/BPS, referências às Tabelas 54-1/54-2 e Figuras 54/54-1 e tradução do fragmento final disponível. Commit: `808e66317560fc21c4e7973733cc06c318be0d9f`.
+- **Bloco 273:** linhas 25339–25455; introdução às síndromes renais, azotemia, TFG e fórmulas de depuração da creatinina; cabeçalho completo do capítulo ausente na extração. Commit: `26673864b44a8da32b8691cd18a6c0fa4ac3eab0`.
+- **Bloco 274:** linhas 25449–25554; Tabela 55-1 traduzida e limitações da estimativa da TFG, incluindo a fórmula histórica conforme apresentada na edição. Caminho preservado: `imagens/parte_02/table-099-55-1-p0381.png`. Commit: `0353f415d7ae70bed533f08c0e802cb13747c1db`.
+- **Bloco 275:** linhas 25555–25720; limitações adicionais da TFG estimada, cistatina C, Figura 55-1 e abordagem à azotemia, incluindo início da insuficiência pré-renal. Caminho preservado: `imagens/parte_02/figure-126-55-1-p0382.png`. Commit: `91de4d012673852a43f997f2c0f8197ebbc0beb4`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 25721 em diante — continuação da fisiopatologia e avaliação da insuficiência pré-renal.
