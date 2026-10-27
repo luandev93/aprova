@@ -45,4 +45,6 @@ A estimulação térmica, ou “calórica”, do aparelho vestibular (resposta o
 
 água fria, a fim de induzir correntes de convecção nos labirintos. Após uma breve latência, ocorre desvio tônico dos dois olhos para o lado irrigado com água fria. Em pacientes comatosos, pode não ocorrer nistagmo na direção oposta. O acrônimo “COWS” tem sido usado para lembrar aos estudantes de medicina a direção do nistagmo — *Cold Opposite, Warm Same* (frio, lado oposto; quente, mesmo lado) —, mas, como o nistagmo frequentemente está ausente na direção oposta devido à disfunção do lobo frontal no coma, essa regra mnemônica muitas vezes não se aplica nessa situação.
 
-**Fim do trecho-fonte deste bloco (linhas 10071–10230).** As interrupções e fragmentos presentes no Markdown foram mantidos como lacunas editoriais; não foram completados com o PDF.
+O reflexo corneano, provocado pelo toque da córnea com um chumaço de
+
+**Fim do trecho-fonte deste bloco (linhas 10071–10230).** A frase do reflexo corneano continua na próxima faixa do Markdown original. As interrupções e fragmentos presentes na fonte não foram completados com o PDF.
