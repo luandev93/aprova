@@ -26,10 +26,12 @@ A intensidade do sopro cardíaco é graduada em uma escala de 1 a 6 (ou I a VI).
 
 ## Localização e irradiação
 
-Reconhecer a localização e a irradiação do sopro ajuda a identificá-lo corretamente **(Fig. 44-2)**. Sons adicionais, como um clique sistólico ou um estalido diastólico, ou alterações de B1 ou B2 podem fornecer pistas complementares. A atenção cuidadosa às características do sopro e das demais bulhas durante o ciclo respiratório, assim como a realização de manobras simples à beira do leito, completa o exame auscultatório. Esses aspectos, juntamente com as recomendações para exames adicionais, são discutidos a seguir no contexto de sopros sistólicos, diastólicos e contínuos específicos **(Tabela 44-1)**.
+Reconhecer a localização e a irradiação do sopro ajuda a identificá-lo corretamente **(Fig. 44-2)**. Sons adicionais, como um clique sistólico ou um estalido diastólico, ou alterações de B1 ou B2 podem fornecer pistas complementares. A atenção cuidadosa às características do sopro e das demais bulhas durante o ciclo respiratório e a realização de
 
 ![FIGURA 44-2](imagens/parte_02/figure-098-44-2-p0327.png)
 
 **FIGURA 44-2 Localização de intensidade máxima e irradiação de seis sopros sistólicos isolados.** Aórtico, estenose aórtica; HCM, cardiomiopatia hipertrófica obstrutiva; RM, regurgitação mitral; Pulm, estenose pulmonar; DSV, defeito do septo ventricular. (De JB Barlow: *Perspectives on the Mitral Valve*. Filadélfia, FA Davis, 1987, p. 140.)
+
+manobras simples à beira do leito completa o exame auscultatório. Esses aspectos, juntamente com as recomendações para exames adicionais, são discutidos a seguir no contexto de sopros sistólicos, diastólicos e contínuos específicos **(Tabela 44-1)**.
 
 **Fim do trecho-fonte deste bloco (linhas 19818–19967).** A sequência continua com os sopros cardíacos sistólicos precoces, na linha 19970.
