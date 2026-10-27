@@ -286,3 +286,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 039 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-039.md`; linhas 3327–3389. Preserva a referência ao PNG da Tabela 4-2, legenda em português, tabela textual acessível e pontuação da regra clínica de Wells. Mantidos os nomes oficiais `American College of Cardiology/American Heart Association` e `CHA₂DS₂-VASc`. Commit: `97aa4ec9a93baa0f002e61c31c370513a7ae7bfe`.
 - Próximo trecho: linhas 3392 em diante, ferramentas formais de apoio à decisão, sistemas de apoio à decisão e inteligência artificial.
+
+
+- 2026-10-27 — Bloco 040 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-040.md`; linhas 3392–3468. Traduz ferramentas formais de apoio à decisão, redes neurais, machine learning/deep learning, IA generativa/LLMs e análise de decisões; preserva `GPT-4`, `CISNET`, `National Cancer Institute` e valores do exemplo de rastreamento mamográfico. Commit: `a027210d3a44ebd0eb259ff2401c49b75598f921`.
+- Próximo trecho: linhas 3471 em diante, diagnóstico como elemento da qualidade do cuidado e início de medicina baseada em evidências (MBE/EBM).
