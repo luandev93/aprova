@@ -174,3 +174,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 012 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-012.md`; linhas 1216–1283 (1.027 palavras-fonte). Inclui comportamentos/estilos de vida, padrões alimentares e Tabela 2-1: caminho da imagem preservado, legenda traduzida, tabela textual traduzida para acessibilidade e fonte/URL mantidas. Títulos oficiais `Dietary Guidelines for Americans` e `Physical Activity Guidelines for Americans`, além de nomes de órgãos, foram preservados. Commit: `eb259c8b6361dc8f29b5c95ce07961f62cdce5a4`.
 - Contagem acumulada de fonte coberta pelos blocos 001–012: aproximadamente 12.516 palavras. Trechos traduzidos ainda permanecem em staging separado; a sobrescrita final de `Parte_01.md` depende da montagem de todos os blocos sequenciais e da sincronização dos arquivos de imagem.
+
+
+- 2026-10-27 — Bloco 013 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-013.md`; linhas 1285–1321 (394 palavras-fonte). Nomes oficiais `Healthy U.S.-Style Dietary Pattern`, `Dietary Approaches to Stop Hypertension (DASH)`, `Healthy Mediterranean-Style Dietary Pattern` e `Healthy Vegetarian Dietary Pattern` foram mantidos no original e descritos em português. Commit: `64e762008367a8fa2b74f6cabcaecc10a292f572`.
+- Contagem cumulativa aproximada: 12.910 palavras-fonte traduzidas nos blocos 001–013. Próxima sequência: Parte_01.md a partir da linha 1323 (`Physical Activity`).
