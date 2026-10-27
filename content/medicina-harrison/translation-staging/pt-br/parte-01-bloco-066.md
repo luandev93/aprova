@@ -26,3 +26,8 @@ Quando bem executado, o exame físico preserva a sensação de identidade do pac
 - **CONCLUSÃO**
 
 O exame físico do paciente continua sendo um componente crítico tanto do diagnóstico quanto da avaliação contínua da condição clínica. A história clínica gera hipóteses que são posteriormente confirmadas por manobras de exame físico úteis e baseadas em evidências; esses achados, então, permitem solicitar exames diagnósticos adicionais com critério. O ritual representa a arte e a ciência da medicina e, por si só, é uma forma importante de atender à necessidade do paciente de sentir-se cuidado de maneira singularmente humana e pessoal. Médicos que cultivam, ao longo da vida, a habilidade de “ler o corpo” consideram sua prática mais gratificante, inspiram aqueles que aprendem sob sua orientação e transmitem esse aspecto importante da medicina à geração seguinte.
+
+
+**Agradecimento**
+
+Os autores agradecem a George Verghese, PhD, pela leitura cuidadosa e pelas contribuições inestimáveis.
