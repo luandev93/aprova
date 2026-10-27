@@ -22,6 +22,8 @@ Em um dia típico, cerca de 9 L de líquido entram no trato gastrointestinal; ap
 
 No intestino delgado e no cólon, a absorção de sódio é predominantemente eletrogênica (isto é, pode ser medida como corrente iônica através da membrana, pois não ocorre perda equivalente de outro cátion pela célula). A captação ocorre na membrana apical e é compensada pela atividade de exportação da bomba de sódio basolateral. Várias proteínas de transporte ativo estão presentes na membrana apical, especialmente no intestino delgado, onde a entrada de sódio é acoplada à de monossacarídeos — por exemplo, glicose pelo transportador SGLT1 ou frutose pelo GLUT-5. A glicose sai pela membrana basal por meio do transportador GLUT-2, criando um gradiente de concentração de glicose e um gradiente osmótico entre o lúmen e o espaço intercelular, que atraem passivamente água e eletrólitos para fora do lúmen. Vários canais medeiam a secreção de íons cloreto nas doenças diarreicas ou em resposta a medicamentos usados para tratar constipação. Os diversos canais iônicos — canais de cloreto e regulador da condutância transmembrana da fibrose cística (CFTR) —, transportadores (SGLT1 e GLUT-2) e receptores, como o receptor da guanilato ciclase C, estão resumidos na **Fig. 49-1**.
 
+![FIGURA 49-1](imagens/parte_02/figure-111-49-1-p0347.png)
+
 Vários mediadores neurais e não neurais regulam o equilíbrio de líquidos e eletrólitos no cólon, incluindo mediadores colinérgicos, adrenérgicos e serotoninérgicos. A angiotensina e a aldosterona também influenciam a absorção colônica, refletindo o desenvolvimento embriológico comum entre o epitélio do cólon distal e os túbulos renais.
 
 ## Motilidade do intestino delgado
