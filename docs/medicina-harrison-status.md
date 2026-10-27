@@ -369,3 +369,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 055 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-055.md`; linhas 4545–4586. Traduz checklists, CPOE e apoio à decisão clínica, leitura de códigos de barras, registros eletrônicos de administração e bombas inteligentes; mantém as métricas 55%, mais de 95%, um terço/dois terços e meia diária de internação. Commit: `e5542ab1a18a3e5e4112200eedf2eb714fb9a3f6`.
 - Próximo trecho: linhas 4590 em diante, panorama nacional de segurança, medição da segurança e métodos de detecção de erros/eventos adversos.
+
+
+- 2026-10-27 — Bloco 056 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-056.md`; linhas 4590–4694. Traduz panorama nacional de segurança, notificação/medição de eventos adversos, conclusão de segurança, teoria de estrutura-processo-desfecho e melhoria contínua. Figura 7-2 foi mantida com a legenda traduzida; `Plan-Do-Check-Act` foi preservado junto de PDCA/Planejar–Executar–Verificar–Agir. Commit: `a7bb0cd23489be657f9c97c678ea5771d62b3728`.
+- Próximo trecho: linhas 4697 em diante, fatores que afetam qualidade, dados sobre qualidade nos EUA e estratégias de melhoria de desempenho.
