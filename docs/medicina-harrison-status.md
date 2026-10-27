@@ -1638,3 +1638,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit: `67b2a69ab6e80386d5d84b288ab7f9189fd21e8a`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20442 em diante — sopro mesossistólico associado à regurgitação aórtica e continuação dos sopros diastólicos.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 220)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 49,3%` — linha 20.552 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,7%` — linha equivalente 30.344 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 220
+- **Bloco 220:** linhas 20442–20552; sopro mesossistólico na RA grave, sinais periféricos da RA, distinção entre RA aguda e crônica, regurgitação pulmonar e indicação de ETT. Figura 44-6 e legenda traduzidas; caminho preservado: `imagens/parte_02/figure-103-44-6-p0330.png`.
+- A frase interrompida pela extração em linhas 20442–20443 foi completada somente com o texto recuperado em linhas 20518–20520 da própria fonte.
+- Commit: `8da385f2949fabe9a8581f835c44abdd82ac60b4`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20555 em diante — sopros mesodiastólicos.
