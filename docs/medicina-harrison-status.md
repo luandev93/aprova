@@ -1060,3 +1060,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 134: `e72c42859b06be0ca80c7c15bca74475824078c7`.
 - Próxima etapa: iniciar o capítulo 27, “Dormência, formigamento e perda sensorial”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 135 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-135.md`.
+- Fonte: páginas físicas 215–218 do PDF Harrison 22e (páginas impressas 172–175); início do capítulo 27, “Dormência, formigamento e perda sensorial”.
+- Conteúdo traduzido: sintomas sensitivos positivos/negativos, terminologia, anatomia das vias sensitivas, exame clínico, sensibilidade primária e cortical, teste sensitivo quantitativo, estudos eletrodiagnósticos e localização das alterações sensitivas.
+- A Tabela 27-1 foi reconstruída em Markdown e as legendas das Figuras 27-1, 27-2 e 27-3 foram traduzidas. **As imagens originais não foram transferidas nem recriadas**; seu envio e a vinculação aos caminhos reais continuam pendentes de Git LFS.
+- O arquivo tem 3.139 palavras incluindo títulos e notas de revisão; permanece em staging, sem revisão médica/editorial concluída e sem autorização de publicação.
+- Commit do bloco: `c086362ad8c86a0236b874f8ebb3ae3bfdd6dbdf`.
+- Próximo trecho exato: continuação de “Nerve and Root”, a partir de mononeuropatias múltiplas, no PDF físico p. 218 (página impressa 175), seguindo para as demais localizações sensitivas.
+- Produção, deploy e migrações permanecem intocados.
