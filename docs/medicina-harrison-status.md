@@ -939,3 +939,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Os critérios e percentuais são atribuídos à edição consultada e não foram apresentados como diretriz clínica atual independente.
 - Commit do bloco 120: `296bd9ea4aa5c87514eef89ecdeaf8a5778cb866`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 121 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-121.md`, com base nas páginas físicas 194–195 do PDF Harrison 22e (páginas impressas 151–152).
+- Traduzidos o diagnóstico diferencial da FOI e a primeira parte da Tabela 22-2: infecções bacterianas inespecíficas/específicas, fúngicas, parasitárias e virais, além de doenças reumáticas/autoimunes, vasculites, granulomatoses e síndromes autoinflamatórias.
+- A Tabela 22-2 foi dividida por categoria etiológica; as causas listadas na fonte foram mantidas sem atualização clínica independente.
+- Commit do bloco 121: `120fd0342117297dd64fb64a9a43cf17d52d69a6`.
+- Produção, deploy e migrações permanecem intocados.
