@@ -1241,3 +1241,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminho original preservado: `imagens/parte_02/figure-052-30-3-p0233.png`.
 - O Markdown-fonte contém fragmentos interrompidos e texto isolado (“neurons”), que foram documentados sem completar pelo PDF.
 - Próxima faixa-fonte: `Parte_02.md`, linha 10231 em diante. Revisão médica/editorial pendente; imagens binárias ainda não transferidas para o repositório; produção não alterada.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 146 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-146.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 10231–10390. Commit: `03c397822351d13694ea25e4402f6ad438f2e34f`.
+- Conteúdo: reflexo corneano; padrões respiratórios; exames laboratoriais e de imagem; diagnóstico diferencial do coma; Tabela 30-1 reconstruída a partir do texto Markdown; avaliação de coma cerebrovascular e início da seção sobre hidrocefalia aguda.
+- Caminho original da tabela preservado: `imagens/parte_02/table-050-30-1-p0234.png`.
+- O início deste bloco completa a frase interrompida sobre o reflexo corneano ao fim do bloco 145. A faixa termina com outra frase incompleta sobre hidrocefalia, mantida para continuação no próximo bloco.
+- Próxima faixa-fonte: `Parte_02.md`, linha 10391 em diante. Revisão médica/editorial pendente; transferência binária das imagens ainda não concluída.
