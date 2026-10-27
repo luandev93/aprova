@@ -194,3 +194,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 017 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-017.md`; linhas 1445–1469 (299 palavras-fonte), concluindo recomendações de higiene do sono e abordando distúrbios do sono. Em revisão terminológica, os nomes completos `Epworth Sleepiness Scale`, `STOP Questionnaire` e `STOP-Bang Questionnaire` foram mantidos no original com explicação em português quando útil. Commit final do bloco: `9570440345f89318e5364592760c5a9560e05dba`.
 - Contagem cumulativa em staging: aproximadamente 14.720 palavras-fonte cobertas. Próxima sequência: Parte_01.md a partir da linha 1473 (`Weight Management`).
+
+
+- 2026-10-27 — Bloco 018 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-018.md`; linhas 1473–1535 (696 palavras-fonte), sobre controle de peso e cessação do tabagismo. Mantidos os termos farmacológicos `GLP-1` e referências de capítulos; sem alterar nomes de moléculas. Commit: `3be8fe4183c14fdb4779ffccf0a4533752620fe6`.
+- Contagem acumulada aproximada de texto-fonte em staging: 15.416 palavras. Próximo trecho: linhas 1538–1602, vacinação, saúde mental/adição, álcool/opioides, acidentes/suicídio e abordagem ao paciente.
