@@ -258,3 +258,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 032 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-032.md`; linhas 2614–2665. Traduz organização do conhecimento clínico, exemplares, protótipos, `illness scripts` e prática deliberada; manteve o termo `metacognition` junto de `metacognição`. Commit inicial: `f9db1f75a0808b193757e2665e952c8d6c34ba35`; revisão terminológica: `fc12bb3a381516a63c6587c2f25bb86a63eb1ae6`.
 - Próximo trecho: linhas 2668–2709, decisão clínica personalizada, decisão compartilhada e uso de evidências terapêuticas.
+
+
+- 2026-10-27 — Bloco 033 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-033.md`; linhas 2668–2721. Traduz tomada de decisão personalizada, precisão/decisão compartilhada, raciocínio contrafactual e evidência clínica para tratamento; mantém `ACE inhibitors` como nome técnico em inglês junto da explicação em português. Commit: `d107fb5a00a3e4d00fd7b234ce7f2413bee8262d`.
+- Próximo trecho: linhas 2724 em diante, influências não clínicas sobre decisões médicas e estilos de prática.
