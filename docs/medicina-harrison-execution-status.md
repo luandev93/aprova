@@ -99,5 +99,5 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Cobertura: aproximadamente linhas 325–760 da fonte.
 - Inclui: diagnóstico, estadiamento TNM, Figuras 73-2 e 73-3, Tabelas 73-2 e 73-3 (com transcrição dos dados), Figura 73-4 e planejamento terapêutico/paliativo.
 - A célula de mortalidade por câncer de pulmão em homens hispânicos aparece incompleta como “21.-” no quadro-fonte; mantida sem inferência. A imagem original está incluída para conferência.
-- Commit SHA: a sincronizar imediatamente após a gravação.
+- Commit: `43ee944644af55981b6467ff23a6b099083f8623`.
 - Próximo trecho: continuação de “Making a Treatment Plan”, logo após a linha 760 da fonte.
