@@ -182,3 +182,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 014 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-014.md`; linhas 1323–1392 (711 palavras-fonte). Traduz atividade física, risco de morte súbita durante exercício, atividades de resistência extrema e recomendações por idade; manteve os nomes oficiais `Physical Activity Guidelines for Americans` e `U.S. Department of Health and Human Services`. Commit: `73a73011d5602037b0fb4f98abf4170bef62494f`.
 - Contagem cumulativa aproximada: 13.621 palavras-fonte em staging. Próximo trecho: linhas 1395–1409, higiene do sono.
+
+
+- 2026-10-27 — Bloco 015 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-015.md`; linhas 1395–1409 (162 palavras-fonte), sobre higiene do sono. Commit: `65347d4ee20212bf0c9bae945889b366d29ada50`.
+- Contagem cumulativa em staging: aproximadamente 13.783 palavras-fonte. Próximo trecho: linhas 1413–1441, Tabela 2-2 com imagem, título, recomendações por idade, definições e fonte.
