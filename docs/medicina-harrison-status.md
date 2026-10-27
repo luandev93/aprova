@@ -373,3 +373,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 056 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-056.md`; linhas 4590–4694. Traduz panorama nacional de segurança, notificação/medição de eventos adversos, conclusão de segurança, teoria de estrutura-processo-desfecho e melhoria contínua. Figura 7-2 foi mantida com a legenda traduzida; `Plan-Do-Check-Act` foi preservado junto de PDCA/Planejar–Executar–Verificar–Agir. Commit: `a7bb0cd23489be657f9c97c678ea5771d62b3728`.
 - Próximo trecho: linhas 4697 em diante, fatores que afetam qualidade, dados sobre qualidade nos EUA e estratégias de melhoria de desempenho.
+
+
+- 2026-10-27 — Bloco 057 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-057.md`; linhas 4697–4801. Traduz fatores de qualidade, dados RAND (55% de cuidados recomendados; 54% preventivo/agudo e 56% crônico), estratégias de melhoria, SCAMPs e o Chronic Care Model. Figura 7-3 mantida no ponto de uso com legenda traduzida e crédito de Wagner et al. preservado. Commit: `f5ee262ebe2f479b8c90b99b6840fd047883e9e8`.
+- Próximo trecho: linhas 4804 em diante, mensuração nacional da qualidade, divulgação pública, pagamento por desempenho e fechamento do capítulo.
