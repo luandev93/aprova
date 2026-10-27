@@ -152,3 +152,9 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 
 - 2026-10-27 — Revisão terminológica dos blocos 005 e 006: ajustada a tradução de `palliation` para manter o termo clínico com explicação; restituído `COVID-19` como aparece na fonte, sem substituir por outra denominação. Commits: `b48874908fdb2782226241518b400310594b2d2a`, `9af70c99114d5d7d403aad53546a79b04b7fb243`.
+
+
+- 2026-10-27 — Bloco 007 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-007.md`; linhas 782–829 (533 palavras-fonte), sobre globalização da medicina e uso da Internet. Commit: `79bf3f674f63f102f47bc72bbeedb9509d36943f`.
+- 2026-10-27 — Bloco 006 corrigido para incluir o cabeçalho de seção `EXPANDING FRONTIERS IN MEDICAL PRACTICE` em português, evitando omissão estrutural. Commit: `111d5b68cbd181797eb07374a2d2189dea97b0ce`.
+- 2026-10-27 — Bloco 008 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-008.md`; linhas 831–969 (1.229 palavras-fonte), sobre responsabilização, ética tecnológica, educação médica, aprendizagem permanente, papel cívico, pesquisa e ensino. Nomes de entidades, documento Flexner e autores foram mantidos conforme a fonte. Commit: `aef9072eac16f33b60712741a7f708a728fceb5d`.
+- Contagem acumulada de texto-fonte coberto nos blocos 001–008: aproximadamente 9.381 palavras, descontadas apenas linhas vazias e marcadores estruturais sem tradução literal. Trechos traduzidos estão em arquivos de staging separados; ainda não há arquivo completo `Parte_01.md` traduzido nem substituição integral executada.
