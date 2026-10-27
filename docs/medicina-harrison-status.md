@@ -357,3 +357,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 053 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-053.md`; linhas 4390–4487. Inicia o capítulo de David W. Bates sobre segurança e qualidade, traduz teoria da segurança/sistemas, lapsos versus enganos e fatores de risco sistêmicos. Figura 7-1 está vinculada ao PNG original com legenda traduzida e rótulos internos explicados. A repetição da Tabela 6-7 nas linhas 4374–4387 não foi reintroduzida, pois já está transcrita no bloco 052. Commit: `91b3f98013243a62da37f7a1c5287e97981464e4`.
 - Próximo trecho: linhas 4490–4525, frequência de eventos adversos na assistência e resultados do Harvard Medical Practice Study; preservar percentuais e categorias.
+
+
+- 2026-10-27 — Bloco 054 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-054.md`; linhas 4490–4542. Traduz frequência de eventos adversos, resultados do `Harvard Medical Practice Study`, categorias de erro, detecção de ADEs e dados de internação/ambulatório/pós-alta. Percentuais e denominadores preservados. Commit: `d374e54df62ee180cc73bcdfc0d74d8dc88c5b7b`.
+- Próximo trecho: linhas 4545–4586, estratégias de prevenção de eventos adversos, checklists, CPOE e segurança de medicamentos.
