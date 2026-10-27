@@ -1483,3 +1483,28 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Bloco 197: linhas 17671–17790; abscessos da cabeça e pescoço, epiglotite e laringite. Commit `3f199bdbcd90931bdeb896f09e1ef53899b44c6e`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 17792 em diante — continuação da laringite.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 208)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%`. Isso conta seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████░░░░░░░░░░░] 45.9%` — linha 19134 de 41716 em `Parte_02.md`.
+- Posição sequencial ponderada nas 20 partes: `[█░░░░░░░░░░░░░░░░░░░] 7.4%` — linha equivalente 28926 de 392726 no pacote completo.
+- **Importante:** esses percentuais representam posição no arquivo-fonte, não tradução aprovada. A Parte 01 ainda exige auditoria equivalente. Os blocos 094–118 permanecem em quarentena de fidelidade. A revisão médica/editorial e a transferência binária dos PNGs seguem pendentes.
+
+### Checkpoints — blocos 198–208
+- Bloco 198: linhas 17792–17970; conclusão da laringite, doenças dentárias/periodontais e referências às tabelas de doenças da mucosa oral. Commit atual `169ef638ebbb2b86f8ac4b11b8b331da2ce74e99`.
+- Bloco 199: linhas 17971–18085; introdução às doenças da mucosa oral e primeira imagem da Tabela 38-1 preservada: `imagens/parte_02/table-069-38-1-p0305.png`. Commit `1d87beb5d08f8ae217b369d27cc87669cd7bb59a`.
+- Bloco 200: linhas 18089–18201; continuação da Tabela 38-1, doenças dermatológicas, doenças da língua e Tabela 38-2. Caminhos preservados: `table-070-38-1-p0306.png` e `table-072-38-2-p0307.png`. Commit `f32b56c80e909f5655fa0951b55bfbcb3a86a745`.
+- Bloco 201: linhas 18202–18335; Tabelas 38-2 e 38-3, além de conteúdo textual da Tabela 38-4 que aparece antes da imagem dela na fonte. Caminhos: `table-072-38-2-p0307.png`, `table-071-38-3-p0307.png`. Commit `ab3677e5334e9bc2ac956121547f042b4cda39e6`.
+- Bloco 202: linhas 18338–18430; dor oral não odontológica e HIV/AIDS, Tabelas 38-5 e 38-4 nos pontos da fonte. Caminhos: `table-074-38-5-p0308.png`, `table-073-38-4-p0308.png`. Commit `4b1a9ebd9c146de175eef629475ccfb3ff45efdc`.
+- Bloco 203: linhas 18430–18520; doenças das glândulas salivares e início dos cuidados odontológicos em pacientes clinicamente complexos. Commit `6057976a94e1eb9162e4d1ca03dc4e2b4e6c3a91`.
+- Bloco 204: linhas 18521–18605; cuidados odontológicos complexos, halitose e saúde oral no envelhecimento. Commit `7e6d2543a5c7c7e07c8673bcb4ba864538cf9d63`.
+- Bloco 205: linhas 18608–18785; início de dispneia, mecanismos, avaliação e Tabela 39-1; caminhos preservados para `figure-092-39-1-p0311.png`, `table-075-39-1-p0311.png` e `table-076-39-2-p0312.png`. Commit `8d2e9580cb3a78be2894a81a75ca64f8a6713c85`.
+- Bloco 206: linhas 18785–18950; diagnóstico diferencial, Tabela 39-2 reconstruída em Markdown a partir da extração e Figura 39-2 preservada (`figure-093-39-2-p0313.png`). Commit `7dc251d8b158ef8964ec6675256428aff110b282`.
+- Bloco 207: linhas 18952–19030; história clínica e exame físico na dispneia. Commit `6baada3621e215d1cbafa009bc849ac9660b0697`.
+- Bloco 208: linhas 19032–19134; imagem torácica, exames laboratoriais, diferenciação cardiopulmonar e tratamento da dispneia. Commit `c25c1fc9093937b3f49ce67911b99c38bb66b04f`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19136 em diante.
