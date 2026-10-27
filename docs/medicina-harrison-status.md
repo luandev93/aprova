@@ -210,3 +210,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 021 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-021.md`, isolando a Tabela 3-1 (linhas 1731–1752). Mantém a referência à imagem original `imagens/parte_01/table-003-3-1-p0058.png`, a legenda traduzida, as 12 linhas de dados, as contagens/percentuais e os nomes oficiais `Centers for Disease Control and Prevention` e `Public Health Agency of Canada`. Commit: `4f1b631e24a13566025b52a2fe20a0ca418d5070`.
 - Contagem cumulativa aproximada de texto-fonte em staging após o bloco 021: 17.900 palavras. Próximo trecho: linhas 1760–1780, definição SAGE/WHO e características/continuum da hesitação vacinal; verificar figura 3-1 na sequência.
+
+
+- 2026-10-27 — Bloco 022 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-022.md`; linhas 1760–1842. Mantém a Figura 3-1 no ponto de referência, caminho relativo original e legenda com os autores, periódicos e obra em sua forma oficial. Traduz as definições SAGE de hesitação vacinal, complacência, conveniência e confiança. Commit: `6528ecd6989338da4c34ec4dfc572ddaf3df99f5`.
+- A contagem acumulada aproximada de texto-fonte está acima de 18.000 palavras; o status de tradução continua **parcial e em staging**, não integrado como arquivo único. Próximo trecho: linhas 1845–1900, tendências sociais/culturais, mídias tradicionais e início de Internet/redes sociais.
