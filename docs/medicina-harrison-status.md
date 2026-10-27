@@ -947,3 +947,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A Tabela 22-2 foi dividida por categoria etiológica; as causas listadas na fonte foram mantidas sem atualização clínica independente.
 - Commit do bloco 121: `120fd0342117297dd64fb64a9a43cf17d52d69a6`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 122 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-122.md`, com base nas páginas físicas 194–196 do PDF Harrison 22e (páginas impressas 151–153).
+- Concluída a Tabela 22-2 em suas categorias restantes: neoplasias, causas diversas e distúrbios termorregulatórios.
+- Traduzida a abordagem diagnóstica estruturada da FOI, incluindo critérios de pesquisa, uso de pistas potencialmente diagnósticas, limitações de exames e a descrição textual da Figura 22-1.
+- A tabela/figura foram reconstruídas em texto; o fluxograma gráfico original não foi anexado nem recriado.
+- Commit do bloco 122: `d9d841014b71c0eac64b8842ed0958d5a05e55c1`.
+- Produção, deploy e migrações permanecem intocados.
