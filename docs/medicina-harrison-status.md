@@ -554,3 +554,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Bloco 078 concluído textualmente e registrado no commit `17f036bc4d07efcac3d991542b129367ac61d283`; checkpoint de status atualizado no commit `8d1166d43700d0604c882ac4299317b162626082`.
 - Progresso global permanece sem porcentagem de tradução integral: blocos variam de tamanho; Parte 01 ainda não foi consolidada em um único arquivo validado. Imagens originais: 0/3.516 transferências confirmadas no GitHub.
 - Produção/deploy/migrações: intocados.
+
+
+### Checkpoint de tradução — continuação do capítulo 12 (2026-10-27)
+- Bloco 079 ampliado com a sequência verificada da fonte sobre atendimento de emergência sem consentimento quando cabível, limites do respeito às escolhas, avaliação de capacidade decisória, representantes, confidencialidade e início da beneficência.
+- Commit da atualização do bloco 079: `bcdf280c385f28c85ceac358988cc9e121bd73f7`.
+- Criado bloco 080 com tradução baseada nas páginas físicas 114–116: beneficência, acessibilidade econômica de medicamentos, políticas institucionais, justiça distributiva e alocação de recursos, ética das virtudes, juramentos/códigos, valores pessoais, objeções de consciência, médico como responsável pelo acesso a serviços e riscos ocupacionais.
+- O bloco 080 termina com marcador de continuidade após “Riscos e encargos ocupacionais”; o trecho seguinte da fonte é “Moral Distress and Well-Being”, seguido de conflitos de interesse e demais questões profissionais. Portanto, o bloco 080 ainda não está completo.
+- Arquivo: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-080.md`.
+- Commit do bloco 080: `794b18e8a15a8a694b189c9cadf1f0a57d1ee305`.
+- Imagens originais: nenhuma transferência binária nova confirmada; contagem global continua 0/3.516 PNGs enviados ao GitHub.
+- Produção, migrações e deploy permanecem intocados.
