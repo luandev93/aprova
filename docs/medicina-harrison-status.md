@@ -816,3 +816,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O capítulo 17 está concluído conforme as páginas consultadas.
 - Commit do bloco 106: `2a08775e1b657435ae4e3e0d251808cb54ceb3ff`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 107 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-107.md`, com base nas páginas físicas 161–163 do PDF Harrison 22e (páginas impressas 118–120).
+- Iniciado o capítulo 18, “Dor lombar”: epidemiologia, classificação nociceptiva/neuropática/nociplástica, Tabela 18-1, evolução natural e etiologias nociceptivas (miofascial, discogênica, facetária e sacroilíaca).
+- Figura 18-1 foi descrita em texto. A tabela foi reconstruída em Markdown; os arquivos gráficos originais não foram anexados nem recriados.
+- O bloco termina na continuação dos testes provocativos para dor sacroilíaca, mantendo a sequência com a fonte.
+- Commit do bloco 107: `922b7f40dc3ba7fde4804b346f679ec9af93404a`.
+- Produção, deploy e migrações permanecem intocados.
