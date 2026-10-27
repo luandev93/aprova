@@ -1688,3 +1688,18 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 224:** linhas 20798–20909; resposta do sopro ao batimento pós-extrassístole, contexto clínico e indicações/limitações da ecocardiografia. Commit: `11c454ad8557a45b76139137e13b28521627a4e4`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20914 em diante — outros exames cardíacos e abordagem integrada.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 226)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 50,4%` — linha 21.038 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,9%` — linha equivalente 30.830 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 226
+- **Bloco 226:** linhas 20950–21038; início do capítulo 45, “Palpitações”, definição, causas, avaliação de risco, métodos de documentação de arritmias e conduta geral. Commit: `8f71f7c2a4103889bb0c2a43415be5d789cc62a9`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21042 em diante — figuras 46-1/46-2 e início do capítulo sobre disfagia.
