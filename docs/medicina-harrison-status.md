@@ -1735,3 +1735,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 228:** linhas 21104–21187; controle neuromuscular do esôfago e fisiopatologia da disfagia. Trechos redundantes causados pela extração intercalada de colunas foram excluídos para evitar duplicação. A frase final, truncada na fonte extraída, foi marcada como pendente. Commit: `30ad562e988029d35666f1e68341d6d09842cd90`.
 
 **Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 21188 em diante — continuar a fisiopatologia da disfagia e conferir o trecho final truncado no arquivo-fonte.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 229)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 51,1%` — linha 21.319 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,9%` — linha equivalente 31.111 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 229
+- **Bloco 229:** linhas 21224–21319; legenda anatômica fragmentária recuperada, disfagia orofaríngea, divertículo de Zenker, barra cricofaríngea e disfagia esofágica. Caminho da Figura 47-1 preservado: `imagens/parte_02/figure-108-47-1-p0337.png`.
+- Commit: `eab8a610bde4b74d8b0724a2a644c63902968d52`.
+- Atualização relacionada: a frase sobre cronicidade da disfunção motora no bloco 228 foi completada com a continuação localizada na fonte (linhas 21231–21232), commit `72a46bc2ba87914eeef3ed0c74c4f4adf219bca0`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21322 em diante — abordagem ao paciente com disfagia, começando pelo algoritmo e pela história clínica.
