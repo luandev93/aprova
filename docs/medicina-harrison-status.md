@@ -1604,3 +1604,21 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit inicial do bloco: `ef3273c0d3d263099e1a11672271299cb2ecf4a8`; ajuste de posição da Figura 44-2: `14f14eee474ace0f23ca0ce637c395bb74ef7069`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19970 em diante — sopros cardíacos sistólicos precoces.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 218)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 48,7%` — linha 20.325 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,7%` — linha equivalente 30.117 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 215–218
+- **Bloco 215:** linhas 19970–20049; sopros sistólicos precoces, regurgitação mitral aguda, DSV e RT. Referência da Tabela 44-1 preservada: `imagens/parte_02/table-081-44-1-p0327.png`. Commit: `0b545a237f1b2f7b8c8a32b235f072225de5efab`.
+- **Bloco 216:** linhas 20052–20119; sopros mesossistólicos, estenose aórtica, CMHO e Figura 44-3 sobre manobras posturais. Caminho preservado: `imagens/parte_02/figure-099-44-3-p0328.png`. Commit: `5d578934add8cb708b430906a2d869d3a6c93da6`.
+- **Bloco 217:** linhas 20121–20190; estenose pulmonar, DSA e segmento sobre PVM. O trecho-fonte tem uma frase interrompida pela extração e continuada em linhas posteriores; o bloco seguinte registra a continuação recuperada. Caminho preservado: `imagens/parte_02/figure-100-44-p0328.png`. Commit do bloco: `c35ef7338ee0d46677b348983613efa87eb71b59`; nota de fidelidade atualizada em `0f9c53908686e336c4292b37bf0cbd84a62b6fab`.
+- **Bloco 218:** linhas 20192–20325, incluindo continuação localizada na linha 20300; sopros sistólicos tardios e holossistólicos, RM, RT, Figura 44-4 e continuação dos sopros de DSA. Caminho preservado: `imagens/parte_02/figure-101-44-4-p0329.png`. Commit: `d13395d24674b10327c73f307ab535dfa726efd6`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20328 em diante — sopros sistólicos tardios.
