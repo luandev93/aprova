@@ -463,3 +463,25 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 - 2026-10-27 — Bloco 076 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-076.md`; Figuras 11-8/11-9 com legendas, fontes e dados de comunicação por raça/etnia; commit `81af984f04d6b54ab739d4434911891f187492b8`.
 - 2026-10-27 — Bloco 077 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-077.md`; tomada de decisão clínica, incerteza, estereótipos/vieses implícitos, confiança no sistema de saúde e Figura 11-10 com transcrição acessível (42% dos médicos; 62% em emergência; pesquisa com 3.884 pessoas e percentuais 15/35/36 e 22/65/58). Commit: `c09dad9cafd1df18379436ded5bebcc0469e8397`.
 - Próximo trecho: continuar fatores do paciente após confiança no sistema de saúde; depois fatores do sistema/profissional, recomendações para reduzir disparidades, resumo e referências do capítulo. Preservar a ordem da fonte e continuar anexando os PNGs originais junto das legendas.
+
+
+## Painel visual de progresso — checkpoint 2026-10-27
+> Percentuais separados por etapa para não confundir blocos preparados com uma parte completa, validada ou pronta para publicação.
+
+| Etapa | Progresso verificável | Barra |
+|---|---:|---|
+| Inventário estrutural da fonte | 20/20 partes e 505/505 capítulos indexados | `100% ██████████` |
+| Blocos de tradução localizados e registrados no histórico desta branch | até o bloco 077 | `77 blocos; percentual global não calculado` |
+| Parte 01 integralmente montada e validada como um único arquivo | 0/1 | `0% ░░░░░░░░░░` |
+| Partes integralmente traduzidas e validadas | 0/20 confirmadas | `0% ░░░░░░░░░░` |
+| PNGs originais transferidos para o GitHub | 0/3.516 registrados como transferidos no inventário | `0% ░░░░░░░░░░` |
+| Revisão médica/editorial final aprovada | 0 partes aprovadas | `0% ░░░░░░░░░░` |
+| Publicação em produção | não autorizada/não executada | `BLOQUEADA` |
+
+**Como interpretar:** o bloco 077 é o último bloco de tradução encontrado nesta branch e cobre a discussão sobre tomada de decisão clínica, confiança no sistema de saúde e Figura 11-10. O número de blocos não é uma porcentagem confiável do livro: os blocos variam de tamanho, e ainda é necessário consolidar a cobertura exata contra os arquivos-fonte. Por isso, não declarar “77% concluído”.
+
+### Continuidade imediata
+- Próximo trecho editorial identificado no checkpoint: “Key Recommendations to Address Racial/Ethnic Disparities in Health Care”.
+- Antes de traduzir o bloco 078, recuperar/abrir o trecho original correspondente e conferir sua continuidade com o final do bloco 077. Não reconstruir o original de memória.
+- Conferir o PNG original de Figura 11-10 e demais assets referenciados; a presença de um caminho Markdown não comprova que o binário esteja versionado no GitHub.
+- Manter todo o trabalho nesta branch. Sem sobrescrita integral, publicação, migração ou deploy até validação e autorização expressa.
