@@ -27,7 +27,7 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 - 3.516 PNG, total de 1.840.313.260 bytes.
 - 43 JSON de manifesto/índice/cache.
 - Extração local concluída. Todos os 3.516 PNG passaram pelo teste de integridade da biblioteca de imagens, sem erros.
-- Referências dos PNG no Markdown usam `imagens/parte_XX/`. Para os rascunhos em `staging/`, os caminhos relativos foram prefixados com `../imagens/`.
+- Referências dos PNG no Markdown usam `imagens/parte_XX/`. Para rascunhos em `staging/`, os caminhos relativos foram prefixados com `../imagens/`.
 - **As imagens ainda não foram enviadas à branch.** Os links só ficarão funcionais quando os arquivos binários estiverem em `content/medicina-harrison/imagens/parte_XX/`.
 
 ## Plano incremental
@@ -35,7 +35,7 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 1. **Baseline e estrutura:** ler o HEAD atual da branch, preservar os arquivos existentes e desenvolver em `content/medicina-harrison/staging/`; manter os índices e as duas aulas autorais existentes.
 2. **Traduzir uma parte por vez:** trabalhar em blocos identificados por arquivo e intervalo de linhas/seções. Preservar cabeçalhos, listas, tabelas, ordem do texto, referências cruzadas, rótulos e legendas.
 3. **Checkpoint GitHub por bloco:** versionar o rascunho traduzido e atualizar este status num mesmo commit. Ao completar uma parte inteira, consolidar em `content/medicina-harrison/partes/Parte_XX.md` e validar links.
-4. **Assets por lotes:** colocar os PNGs originais em `content/medicina-harrison/imagens/parte_XX/`; utilizar Git LFS e enviar por lotes. Verificar cada lote por nome, tamanho e quantidade.
+4. **Assets por lotes:** usar o script `scripts/harrison-upload-assets.sh` para copiar até 50 PNGs ordenados por lote para `content/medicina-harrison/imagens/parte_XX/`, controlar os PNG com Git LFS e enviar. O script verifica o branch, a contagem do manifesto, compara cópias e acrescenta um registro ao histórico de lotes deste arquivo.
 5. **Validação:** assegurar que todos os links de imagens resolvam, que cada figura/tabela mantenha legenda e ordem, e que os manifests correspondam ao conjunto enviado.
 6. **Revisão e liberação:** revisão médica/editorial e de direitos autorais; publicação somente depois de autorização administrativa explícita. Nenhum deploy automático.
 
@@ -53,25 +53,40 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 - Status: rascunho parcial; não é a Parte 03 completa nem publicável.
 
 ### 3 — Parte 03, bloco 02
-- Commit: preencher após a gravação deste checkpoint.
+- Commit: `81598f6b26ea416ec7bc3f8fb6c5928c282edc2f`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-02.pt-BR.md`
 - Cobertura fonte: aproximadamente linhas 266–418.
 - Inclui: metabolismo dos fármacos, Tabela 71-1 traduzida, implicações de biodisponibilidade reduzida, meia-vida plasmática, estado de equilíbrio e legenda da Figura 71-4.
 - Status: rascunho parcial; manter em staging até consolidar e revisar toda a parte.
-- Próximo trecho fonte: **Drug Distribution / Distribuição dos fármacos**, aproximadamente linha 421.
-- Links das imagens estão prontos, mas os PNGs correspondentes não estão na branch ainda.
+
+### 4 — Parte 03, bloco 03
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-03.pt-BR.md`
+- Cobertura fonte: aproximadamente linhas 421–561.
+- Inclui: distribuição, doses de ataque, velocidade de administração IV, ligação a proteínas, eliminação/depuração, pró-fármacos, farmacocinética de alto risco e princípios da farmacodinâmica.
+- Status: rascunho parcial; o SHA deste checkpoint será registrado no próximo commit de sincronização do status.
+- Próximo trecho fonte: **Principles of Dose Selection / Princípios de seleção da dose**, aproximadamente linha 564.
+
+### Upload gradual de imagens
+- Script: `scripts/harrison-upload-assets.sh`.
+- Uso a partir da raiz do clone, na branch correta: `bash scripts/harrison-upload-assets.sh /caminho/para/harrison_S 03 1`.
+- Cada execução envia até 50 PNGs da parte solicitada, após verificar o manifesto e as cópias locais, e faz push do commit via Git LFS.
+- **Nenhum PNG foi enviado ainda.** O script foi preparado para ser executado num computador/Termux autenticado no GitHub.
 
 ## Bloqueios técnicos conhecidos
 
 - A conexão GitHub disponível permite criar blobs de texto, árvores e commits, mas não oferece upload em lote do filesystem local para os 1,84 GB de PNGs.
 - `git ls-remote https://github.com/luandev93/aprova.git` dentro do ambiente falhou com erro DNS (`Could not resolve host: github.com`). Portanto, não afirmar que o envio binário foi concluído.
-- A transferência dos PNGs precisa de Git LFS em ambiente com acesso de rede ao GitHub, ou de outro canal de upload binário. Até lá, só commits de texto e metadados podem ser verificados na branch.
+- O envio binário precisa ser executado por Git LFS em ambiente com acesso à rede e autenticação do GitHub, usando o script acima, ou por um canal de upload binário equivalente.
 
 ## Instruções de retomada para outro chat
 
 1. Leia este arquivo primeiro e consulte o HEAD atual da branch; nunca assuma que o SHA anterior ainda é o mais recente.
-2. Leia os rascunhos dos blocos 01 e 02 da Parte 03 para evitar repetição.
-3. Continue a Parte 03 a partir de **Drug Distribution** (aproximadamente linha 421 da fonte).
-4. Ao salvar o próximo bloco, atualize o rascunho e este status num único commit; anote o intervalo fonte exato e o SHA do commit.
-5. Só depois de completar e revisar a parte inteira, consolidar `content/medicina-harrison/partes/Parte_03.md` e iniciar a parte seguinte.
-6. Para assets, manter um procedimento Git LFS reproduzível; não marcar PNGs como enviados sem verificá-los na árvore da branch.
+2. Leia os blocos 01–03 antes de continuar. Não repetir o conteúdo já traduzido.
+3. Continue a Parte 03 a partir de **Principles of Dose Selection** (aproximadamente linha 564 da fonte).
+4. Ao salvar o próximo bloco, inclua o rascunho e a atualização deste status no mesmo commit; registre o intervalo fonte exato e o SHA no checkpoint de sincronização seguinte.
+5. Só depois de completar e revisar a Parte 03 inteira, consolidar em `content/medicina-harrison/partes/Parte_03.md` e iniciar a parte seguinte.
+6. Para assets, executar o script em lote a partir de um clone autenticado. Nunca marcar PNGs como enviados sem verificá-los na árvore do GitHub.
+
+## Histórico de lotes de imagens (Git LFS)
+
+_Nenhum lote enviado até o momento._
