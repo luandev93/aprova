@@ -1025,3 +1025,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O próximo bloco seguirá com gravidez, síndromes de causa pouco clara, história/exame físico e investigação laboratorial.
 - Commit do bloco 130: `470ff920be65fa33507aa86354b2803b0243e636`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 131 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-131.md`, com base nas páginas físicas 210–211 do PDF Harrison 22e (páginas impressas 167–168).
+- Traduzidos gravidez e síndromes de causa pouco clara, abordagem clínica à fadiga, história/exame físico, investigação laboratorial e tratamento, incluindo limitações e ressalvas de estratégias terapêuticas.
+- O bloco termina antes do prognóstico e das leituras adicionais, que serão registrados em seguida.
+- Commit do bloco 131: `fee457e161a9d58a000f2e2ea3bc6019ba08da9c`.
+- Produção, deploy e migrações permanecem intocados.
