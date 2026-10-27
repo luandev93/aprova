@@ -97,7 +97,7 @@ _Nenhum lote enviado até o momento._
 ### 5 — Parte 03, bloco 04
 - Commit original: `5b7e2099db38ef7dffa6ff9756811955ba0b5a33`; correção de ordem: `5b3c536139ba41cf124ccd8718a1eacf7c2f240e`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-04.pt-BR.md`
-- Cobertura fonte efetiva: linhas 564–728 e 735–751. O parágrafo de posologia pediátrica que aparece fora de ordem no texto extraído foi removido deste bloco e reposicionado no bloco 06.
+- Cobertura fonte efetiva: linhas 564–728 e 735–751. Correção de ordem registrada no commit `5b3c536139ba41cf124ccd8718a1eacf7c2f240e`: o parágrafo de posologia pediátrica foi removido deste bloco e reposicionado no bloco 06.
 - Inclui: princípios de seleção de dose, monitorização terapêutica, falha de eficácia, legenda da Figura 71-5 e interações medicamentosas.
 - Status: rascunho parcial; commit SHA será adicionado no próximo checkpoint de sincronização.
 - Próximo trecho fonte: **Adverse Drug Reactions / Reações adversas a medicamentos**, aproximadamente linha 754.
@@ -119,3 +119,11 @@ _Nenhum lote enviado até o momento._
 - Inclui: doença hepática, insuficiência cardíaca/choque, uso de medicamentos em idosos e crianças, dimensão das RAMs, toxicidade por paracetamol, reações imunológicas e Tabelas de interações farmacocinéticas/farmacodinâmicas, incluindo a imagem original da Tabela 71-2.
 - Status: rascunho parcial; SHA será sincronizado no próximo checkpoint.
 - Próximo trecho: sequência do Capítulo 71 a partir de aproximadamente linha 1001 da fonte.
+
+
+### 8 — Parte 03, bloco 07
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-07.pt-BR.md`
+- Cobertura fonte: aproximadamente linhas 1001–1179.
+- Inclui: diagnóstico/tratamento de RAMs, desenvolvimento de medicamentos, resumo de farmacologia clínica, legendas das duas partes da Tabela e72-1 e da Figura 72-1, e resumo de farmacogenômica.
+- Status: rascunho parcial; o SHA será registrado após o commit.
+- Depois deste bloco: conferir cobertura de todo o arquivo fonte, consolidar `Parte_03.md` em um único arquivo e revisar links/legendas antes de começar a Parte 04.

@@ -82,4 +82,6 @@ Os medicamentos também podem desencadear respostas imunes mediadas por células
 
 ![TABELA 71-2](../imagens/parte_03/table-002-71-2-p0532.png)
 
+**Tabela 71-2 — Interações medicamentosas.**
+
 <!-- FIM DO BLOCO 06. Próximo trecho começa após a Tabela 71-2, na sequência do Capítulo 71, aproximadamente linha 1001 da fonte. -->
