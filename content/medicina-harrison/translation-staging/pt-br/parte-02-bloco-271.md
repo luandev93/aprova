@@ -1,0 +1,19 @@
+# Parte 02 — Bloco 271
+**Fonte:** `harrison_S/Parte_02.md`, linhas 25254–25307  
+**Estado:** tradução em staging; revisão médica/editorial pendente.
+
+## Complicações da ascite
+
+A peritonite bacteriana espontânea (PBE; **Cap. 137**) é uma complicação comum e potencialmente fatal da ascite cirrótica. Ocasionalmente, também complica a ascite causada por síndrome nefrótica, insuficiência cardíaca, hepatite aguda e insuficiência hepática aguda, mas é rara na ascite maligna. Pacientes com PBE geralmente percebem aumento do perímetro abdominal; contudo, sensibilidade abdominal está presente em apenas 40% dos casos, e dor à descompressão brusca é incomum. Os pacientes podem apresentar febre, náuseas, vômitos ou início recente ou piora de encefalopatia hepática preexistente.
+
+Em pacientes hospitalizados com ascite, a paracentese realizada nas primeiras 12 horas após a admissão reduz a mortalidade por permitir a detecção precoce da PBE. A PBE é definida por contagem de neutrófilos polimorfonucleares (PMN) no líquido ascítico ≥250/μL. A cultura do líquido ascítico deve ser realizada em frascos de hemocultura e geralmente revela um único patógeno bacteriano. A presença de múltiplos patógenos quando a contagem de PMN está elevada sugere peritonite secundária por víscera perfurada ou abscesso **(Cap. 137)**. A presença de múltiplos patógenos sem elevação da contagem de PMN sugere perfuração intestinal provocada pela agulha de paracentese. A PBE geralmente resulta da translocação de bactérias entéricas através da parede intestinal edemaciada. Os patógenos mais comuns são bacilos gram-negativos, incluindo *Escherichia coli* e *Klebsiella*, além de estreptococos e enterococos.
+
+O tratamento tradicional da PBE é feito com cefalosporina de terceira geração, como cefotaxima intravenosa, 2 g a cada 12 horas, geralmente eficaz contra bactérias aeróbias gram-negativas e gram-positivas. Um curso de cinco dias é suficiente se houver melhora clínica. Recomenda-se repetir a paracentese após 48 horas de antibioticoterapia para confirmar que a contagem de PMN no líquido ascítico diminuiu pelo menos 25% em relação ao valor inicial. Cada vez mais, a PBE — em especial quando nosocomial ou associada à assistência à saúde — é causada por bactérias multirresistentes; portanto, a escolha inicial do antibiótico deve considerar a epidemiologia bacteriana local. O uso inicial de carbapenêmico costuma ser considerado em pacientes com PBE nosocomial ou em estado crítico.
+
+Pacientes com cirrose e histórico de PBE, concentração de proteína total no líquido ascítico inferior a 1 g/dL ou sangramento gastrointestinal ativo devem receber antibióticos profiláticos para prevenir PBE. É comum utilizar ciprofloxacino oral diário ou, onde disponível, norfloxacino. Ceftriaxona intravenosa pode ser usada em pacientes hospitalizados. A diurese aumenta a atividade das opsoninas presentes na proteína do líquido ascítico e pode reduzir o risco de PBE.
+
+O hidrotórax hepático ocorre quando a ascite, frequentemente decorrente de cirrose, atravessa fenestrações do diafragma e alcança a cavidade pleural. Gradiente de albumina soro–líquido pleural ≥1,1 g/dL sugere hidrotórax hepático. Essa condição pode provocar falta de ar, hipóxia e infecção (empiema bacteriano espontâneo). O tratamento é semelhante ao da ascite cirrótica e inclui restrição de sódio, diuréticos e, quando necessário, toracocentese ou colocação de TIPS. Deve-se evitar a colocação de dreno torácico.
+
+Hérnias da parede abdominal e inguinais são comuns em pacientes com cirrose e ascite. A síndrome hepatorrenal é uma complicação potencial da ascite cirrótica **(Cap. 355)**.
+
+**Fim do trecho-fonte deste bloco (linhas 25254–25307).** Em seguida, a extração salta para imagens de tabelas/figuras de outros capítulos e depois para um trecho renal, sem incluir os cabeçalhos intermediários; não se devem juntar esses materiais à seção de ascite sem uma auditoria estrutural da fonte.
