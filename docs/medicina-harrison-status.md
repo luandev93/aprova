@@ -1966,3 +1966,23 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 260:** linhas 24116–24208; icterícia, diagnóstico diferencial de coloração amarela, bilirrubinúria e produção/metabolismo da bilirrubina. O título/numeração do capítulo não foi recuperado e foi tratado como título descritivo. Commit: `ca417a5b8ee8e14c41b66c7abbc216b80c368475`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 24210 em diante — medição da bilirrubina sérica.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 266)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[████████████░░░░░░░░] 59,7%` — linha 24.903 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,8%` — linha equivalente 34.695 de 392.726.
+- Esses percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 261–266
+- **Bloco 261:** linhas 24210–24330; medição da bilirrubina, bilirrubina urinária e abordagem inicial da icterícia; Figura 52-1 referenciada em `imagens/parte_02/figure-118-52-1-p0365.png`. Commit: `21c9c6a1654218b01c9bba7ab50805a3b4a27c33`.
+- **Bloco 262:** linhas 24333–24496; hiperbilirrubinemia isolada, Tabela 52-1 e síndromes hereditárias de Crigler-Najjar, Gilbert, Dubin-Johnson e Rotor; caminho `imagens/parte_02/table-094-52-1-p0366.png`. Commit: `dcd863ca871c63111339beb6497066bc1a4c3a7e`.
+- **Bloco 263:** linhas 24499–24591; história, exame físico e exames laboratoriais na icterícia. Commit: `59d07293547f7240112a5de0dfa1385d40b93e93`.
+- **Bloco 264:** linhas 24592–24671; condições hepatocelulares e Tabela 52-2; caminho `imagens/parte_02/table-095-52-2-p0367.png`. Commit: `194d4ec76c4dd7fe88840bc505f8c7cdc841895d`.
+- **Bloco 265:** linhas 24674–24788; diagnóstico diferencial da colestase intra/extra-hepática e Tabela 52-3 traduzida a partir da extração; referências `imagens/parte_02/figure-119-52-p0367.png` e `imagens/parte_02/table-096-52-3-p0368.png`. A frase interrompida pela quebra da extração foi marcada para continuação. Commit: `caa0e29c0bab1c143670490bc460279fd3eb3485`.
+- **Bloco 266:** linhas 24790–24903; continuação das causas intra e extra-hepáticas, colangiopatia associada à AIDS, considerações globais e alerta para avaliação urgente de insuficiência hepática aguda. Commit: `d29ba364213d05e46d009de2ebab5a23dfb87e2e`.
+
+**Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 24905 em diante — a extração começa no meio de uma frase sobre distensão abdominal e não fornece o título/cabeçalho completo dessa seção.
