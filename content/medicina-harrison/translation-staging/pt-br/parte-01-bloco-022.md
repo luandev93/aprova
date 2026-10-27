@@ -4,10 +4,6 @@ Bloco parcial; não é ainda a sobrescrita integral da Parte 01.
 A Figura 3-1 e a legenda foram mantidas juntas.
 -->
 
-... daqueles que precisam de ajuda para acessar o sistema de saúde e completar a vacinação. Para isso, é necessário compreender a hesitação vacinal e seus determinantes.
-
-O *WHO’s SAGE Working Group on Vaccine Hesitancy* define a hesitação e a oposição vacinal como “adiamento da aceitação ou recusa de vacinas apesar da disponibilidade de serviços de vacinação”. O grupo SAGE descreve a hesitação vacinal como “complexa e específica ao contexto, variando conforme o tempo, o local e as vacinas”.
-
 **Características**
 
 É útil representar a aceitação das vacinas como uma pirâmide contínua, na qual a demanda ativa por todas as vacinas constitui o maior grupo, na base da pirâmide, e a recusa total de todas as vacinas corresponde ao menor grupo, no topo. No meio está a hesitação vacinal, em que o grau de demanda e aceitação das vacinas varia. Felizmente, para os esforços de controle de doenças, a maioria das pessoas se encontra na categoria de demanda ativa ou, mesmo quando hesitante, ainda aceita todas as vacinas. A hesitação pode ser influenciada pela complacência, pela conveniência e pela confiança **(Fig. 3-1)**.
