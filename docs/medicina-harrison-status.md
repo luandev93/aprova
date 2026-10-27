@@ -636,3 +636,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 087: `be406a5b339c8cf20ef7f57c56c0c89d1f914d08`.
 - Próxima etapa: continuar a seção sobre depressão e outros sintomas psicológicos, respeitando o texto-fonte.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 088 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-088.md`, com base nas páginas físicas 128–129 do PDF Harrison 22e (páginas impressas 85–86).
+- Traduzidas as intervenções para depressão em pacientes no fim da vida e o início da seção de delirium: frequência, etiologia, avaliação e primeiras intervenções.
+- Mantida a sequência do original; os esquemas farmacológicos presentes na fonte foram identificados como conteúdo não validado para prescrição atual no Brasil e sujeitos a revisão médica/regulatória.
+- O bloco termina no aviso à família diante dos primeiros sinais de delirium. A continuação do manejo do delirium, insônia e necessidades sociais/financeiras fica para o bloco seguinte.
+- PNGs originais não foram anexados nesta etapa; nenhuma imagem foi recriada ou declarada como transferida.
+- Commit do bloco 088: `5122b77c029c4a351a78642ee0146507bd52b03c`.
+- Próxima etapa: continuar a partir da página física 129, com manejo do delirium, insônia e necessidades sociais.
+- Produção, deploy e migrações permanecem intocados.
