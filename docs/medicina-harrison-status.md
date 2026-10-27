@@ -141,3 +141,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 004 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-004.md`; trecho das linhas 440–605. Inclui medicina de precisão, avaliação de desfechos, erros assistenciais, prontuários eletrônicos, relação paciente–médico e consentimento informado. Nomes institucionais e de instrumentos oficiais foram preservados em inglês. Commit: `66c05d33d22e887094baed8b17db0b7436363c12`.
 - Contagem cumulativa conferida no original: linhas 1–605 = 5.843 palavras-fonte abrangidas pelos quatro blocos sequenciais. A tradução continua parcial; Parte 01 ainda não foi montada/sobrescrita em arquivo único, e a mídia binária ainda não foi transferida ao GitHub.
+
+
+- 2026-10-27 — Bloco 005 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-005.md`; trecho das linhas 606–701 (937 palavras-fonte). Inclui prognósticos graves/fim de vida e preservação do humanismo/profissionalismo. Foram mantidos em inglês os nomes oficiais das organizações e da `Charter on Medical Professionalism`; `Primum succurrere` foi preservado em latim com tradução explicativa. Commit: `c56542c659d1f516d68fdeed84b5d41f90f7020d`.
+- Contagem cumulativa confirmada na fonte: linhas 1–701 = 6.780 palavras. Cinco blocos sequenciais traduzidos em staging; a Parte 01 completa tem 83.267 palavras e ainda não foi sobrescrita como arquivo único.
