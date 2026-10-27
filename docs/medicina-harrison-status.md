@@ -1865,3 +1865,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 243:** linhas 22614–22720; manifestações clínicas das infecções, Tabela 49-2 traduzida em tabela Markdown, causas não infecciosas da diarreia aguda e início da abordagem ao paciente. Caminho preservado: `imagens/parte_02/table-087-49-2-p0349.png`. Commit: `f78eaa6a8b3468cb71e081cdc56b6ec17d11170d`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 22721 em diante — critérios diagnósticos e tratamento da diarreia aguda.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 246)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 55,2%` — linha 23.010 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,4%` — linha equivalente 32.802 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 244–246
+- **Bloco 244:** linhas 22711–22812; critérios de investigação da diarreia aguda, métodos microbiológicos, Figura 49-3 e avaliação da diarreia persistente. Caminho preservado: `imagens/parte_02/figure-113-49-3-p0350.png`. Commit: `b0916fbd125c0aa51c8b187aa44b850f6cf18513`.
+- **Bloco 245:** linhas 22813–22856; reposição hídrica e eletrolítica, agentes sintomáticos, antibióticos e profilaxia em viajantes. Commit: `0a76c674e3b2abaff5ed726f40b2b4d98126793d`.
+- **Bloco 246:** linhas 22859–23010; introdução à diarreia crônica, causas secretórias e Tabela 49-3 traduzida a partir do conteúdo textual legível. Caminho preservado: `imagens/parte_02/table-088-49-3-p0351.png`. A extração interrompe a frase sobre enteropatia semelhante à celíaca; essa limitação está marcada. Commit: `f3df3d8dcc14bd966e41d23e714f8ccb571d2be5`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23011 em diante — continuação de causas de diarreia crônica e causas osmóticas.
