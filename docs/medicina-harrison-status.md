@@ -1267,3 +1267,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminhos originais preservados: `imagens/parte_02/table-051-31-1-p0237.png` e `imagens/parte_02/table-052-31-2-p0238.png`.
 - A frase de fatores de risco termina incompleta em “Improved” no Markdown; o ponto foi anotado sem completar pelo PDF.
 - Próxima faixa-fonte: `Parte_02.md`, linha 10715 em diante. Revisão médica/editorial pendente; não houve publicação, deploy ou alteração de produção.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 149 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-149.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 10715–10870. Commit: `48d38049d61f71711fa8cdf775af011028e0cd73`.
+- Conteúdo: tabela textual da base molecular das demências; início da abordagem do paciente com demência; Tabelas 31-3 e 31-4 reconstruídas em Markdown, com as imagens originais nos pontos de uso; início do diagnóstico diferencial por idade de início.
+- Caminhos preservados: `imagens/parte_02/table-053-31-3-p0238.png` e `imagens/parte_02/table-054-31-4-p0239.png`.
+- O trecho-fonte termina no meio da frase sobre demência de início tardio; a continuação segue no próximo bloco.
+- Próxima faixa-fonte: `Parte_02.md`, linha 10871 em diante. Revisão médica/editorial pendente; PNGs ainda não transferidos ao repositório; produção intacta.
