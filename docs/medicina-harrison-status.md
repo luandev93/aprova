@@ -170,3 +170,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 011 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-011.md`; linhas 1162–1213 (417 palavras-fonte), sobre avaliações periódicas de saúde. O nome oficial `U.S. Preventive Services Task Force` e o título `Guide to Clinical Preventive Services` foram preservados. Commit: `b09935a81f3c5e6f13b649cd804ffaac69cba627`.
 - Contagem acumulada nos blocos 001–011: aproximadamente 11.489 palavras-fonte. Próximo trecho: linhas 1216–1283, incluindo a Tabela 2-1 (imagem, legenda, tabela textual acessível e citação da fonte); ela deve ser mantida como figura e tabela, não substituída por apenas uma delas.
+
+
+- 2026-10-27 — Bloco 012 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-012.md`; linhas 1216–1283 (1.027 palavras-fonte). Inclui comportamentos/estilos de vida, padrões alimentares e Tabela 2-1: caminho da imagem preservado, legenda traduzida, tabela textual traduzida para acessibilidade e fonte/URL mantidas. Títulos oficiais `Dietary Guidelines for Americans` e `Physical Activity Guidelines for Americans`, além de nomes de órgãos, foram preservados. Commit: `eb259c8b6361dc8f29b5c95ce07961f62cdce5a4`.
+- Contagem acumulada de fonte coberta pelos blocos 001–012: aproximadamente 12.516 palavras. Trechos traduzidos ainda permanecem em staging separado; a sobrescrita final de `Parte_01.md` depende da montagem de todos os blocos sequenciais e da sincronização dos arquivos de imagem.
