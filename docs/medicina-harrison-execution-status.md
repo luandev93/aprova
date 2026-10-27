@@ -83,12 +83,21 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 5. Continuar por arquivo até `Parte_20.md`; manter produção sem alterações.
 
 
-## Checkpoint C — Parte 04, bloco 01 (em progresso)
+## Checkpoint C — Parte 04, bloco 01
 
 - Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-01.pt-BR.md`.
 - Cobertura da fonte: linhas 1–324 de `Parte_04.md`.
 - Conteúdo: introdução ao impacto do diagnóstico de câncer, Tabela 73-1 com transcrição em português e imagem original, incidência/mortalidade, risco associado à idade, Figura 73-1 com legenda, câncer no mundo e manejo inicial do paciente.
 - Imagens referenciadas neste bloco: `table-001-73-1-p0540.png` e `figure-001-73-1-p0541.png`, ambas sob `imagens/parte_04/` na estrutura final.
 - As estatísticas e grafias numéricas do quadro foram mantidas como no arquivo-fonte, inclusive aparentes inconsistências de transcrição. A imagem original da tabela permanece como referência visual; não corrigir números sem validação editorial.
-- SHA do commit do bloco: será registrado no próximo sincronismo de status.
+- Commit: `307e4b2a1751840da219bc987f6a110fa2bd32c2`.
 - Próximo trecho da fonte: continuação da seção “Defining the Extent of Disease and the Prognosis”, após a linha 324.
+
+
+### Parte 04, bloco 02 — pronto para commit
+- Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-02.pt-BR.md`.
+- Cobertura: aproximadamente linhas 325–760 da fonte.
+- Inclui: diagnóstico, estadiamento TNM, Figuras 73-2 e 73-3, Tabelas 73-2 e 73-3 (com transcrição dos dados), Figura 73-4 e planejamento terapêutico/paliativo.
+- A célula de mortalidade por câncer de pulmão em homens hispânicos aparece incompleta como “21.-” no quadro-fonte; mantida sem inferência. A imagem original está incluída para conferência.
+- Commit SHA: a sincronizar imediatamente após a gravação.
+- Próximo trecho: continuação de “Making a Treatment Plan”, logo após a linha 760 da fonte.
