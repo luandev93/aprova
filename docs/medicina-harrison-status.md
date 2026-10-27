@@ -565,3 +565,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 080: `794b18e8a15a8a694b189c9cadf1f0a57d1ee305`.
 - Imagens originais: nenhuma transferência binária nova confirmada; contagem global continua 0/3.516 PNGs enviados ao GitHub.
 - Produção, migrações e deploy permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 081 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-081.md`, com base direta nas páginas físicas 116–117 do PDF Harrison 22e.
+- Conclui o capítulo 12 a partir de “Moral Distress and Well-Being”: sofrimento moral, conflitos de interesse, incentivos financeiros, relações com empresas farmacêuticas, formação de habilidades clínicas, resposta a erros médicos, comprometimento da capacidade profissional e ética em pesquisa.
+- Inclui a continuação da seção de pesquisa clínica, tecnologias emergentes (terapias celulares/gênicas, IA e LLMs), pesquisa internacional, experiências clínicas internacionais, conclusão e leituras adicionais.
+- O limite foi conferido contra a fonte: o capítulo 12 termina nas leituras adicionais da página física 117; o capítulo 13 começa em seguida e foi explicitamente excluído do bloco.
+- Commit do bloco 081: `24209d3dc331b5ca271d3ca5ddb68d7f47f725c3`.
+- Próxima etapa: abrir o bloco 081 no GitHub para conferência editorial e iniciar o capítulo 13 a partir da página física 117, mantendo a separação de capítulos. Ainda não há validação médica final.
+- Imagens: nenhum PNG binário foi transferido nesta etapa; total confirmado no GitHub continua em 0/3.516.
+- Produção, deploy e migrações permanecem intocados.
