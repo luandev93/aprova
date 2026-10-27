@@ -290,3 +290,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 040 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-040.md`; linhas 3392–3468. Traduz ferramentas formais de apoio à decisão, redes neurais, machine learning/deep learning, IA generativa/LLMs e análise de decisões; preserva `GPT-4`, `CISNET`, `National Cancer Institute` e valores do exemplo de rastreamento mamográfico. Commit: `a027210d3a44ebd0eb259ff2401c49b75598f921`.
 - Próximo trecho: linhas 3471 em diante, diagnóstico como elemento da qualidade do cuidado e início de medicina baseada em evidências (MBE/EBM).
+
+
+- 2026-10-27 — Bloco 041 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-041.md`; linhas 3471–3539. Traduz diagnóstico como qualidade do cuidado, introdução à MBE/EBM, as quatro etapas do método e uso/limitações de revisões sistemáticas. Preserva `Cochrane Database of Systematic Reviews` e `McMaster University`. Commit: `72faabd0c9f14dd87bbd8dc0ecc081635941bcc7`.
+- Próximo trecho: linhas 3542–3610, fontes de evidência — ensaios clínicos e registros — com exemplos da pandemia de COVID-19 e vantagens/limitações de dados observacionais.
