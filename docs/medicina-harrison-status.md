@@ -1816,3 +1816,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit: `ca7b890fc95493f6f9b2a46885dd386b7c36ecd4`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 22031 em diante — abordagem clínica da indigestão.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 238)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 53,3%` — linha 22.246 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,2%` — linha equivalente 32.038 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 237–238
+- **Bloco 237:** linhas 22031–22125; história/exame físico da indigestão, sinais de alerta, investigação diagnóstica de DRGE e dispepsia e Tabela 48-3. Caminho preservado: `imagens/parte_02/table-085-48-3-p0344.png`. Commit: `707d46499f9bbf3c625b723524a8b4ef0f439d76`.
+- **Bloco 238:** linhas 22128–22246; tratamento da indigestão, dieta, supressão ácida, erradicação de `H. pylori`, agentes de motilidade, neuromoduladores, opções complementares e cirurgia antirrefluxo. Commit: `aaf7ac01d5e59677100566fa9a00adb70365a2e2`.
+
+**Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 22248 em diante — diagrama/legenda sobre motilidade colônica e continuação da fisiologia intestinal; a extração intercala fragmentos de figuras com texto de colunas.
