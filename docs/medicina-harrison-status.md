@@ -1832,3 +1832,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 238:** linhas 22128–22246; tratamento da indigestão, dieta, supressão ácida, erradicação de `H. pylori`, agentes de motilidade, neuromoduladores, opções complementares e cirurgia antirrefluxo. Commit: `aaf7ac01d5e59677100566fa9a00adb70365a2e2`.
 
 **Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 22248 em diante — diagrama/legenda sobre motilidade colônica e continuação da fisiologia intestinal; a extração intercala fragmentos de figuras com texto de colunas.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 241)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 53,9%` — linha 22.514 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,2%` — linha equivalente 32.306 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 239–241
+- **Bloco 239:** linhas 22248–22330; rótulos diagramáticos sobre a função do cólon, inervação, absorção e secreção de líquidos, motilidade do intestino delgado e armazenamento ileocólico. O fragmento de frase no início foi sinalizado como incompleto. Figura 49-1 posicionada junto à referência textual, caminho `imagens/parte_02/figure-111-49-1-p0347.png`; atualização de posicionamento commit `be1a3073d76d89a2835bae1ede696ca3247f045b`. Commit inicial do bloco: `aa8190d130251620782848df7d52da999fec1572`.
+- **Bloco 240:** linhas 22331–22434; continuação sobre microbiota e função de reservatório colônico, notas de fidelidade para extração incompleta da Tabela 49-1 e abreviaturas recuperadas. Caminho da tabela preservado: `imagens/parte_02/table-086-49-1-p0346.png`. Commit: `4f65bc6f4c66b3420a34da595527e78a5a44110d`.
+- **Bloco 241:** linhas 22439–22514; motilidade colônica após refeições, tônus, defecação, mecanismo de evacuação e Figura 49-2. Caminho preservado: `imagens/parte_02/figure-112-49-2-p0347.png`. Commit: `013ea4fc132bbe30dbc62ae0fca16feab431e80f`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 22517 em diante — seção “Diarreia: definição”.
