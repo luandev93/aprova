@@ -266,3 +266,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 034 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-034.md`; linhas 2725–2790. Traduz estilo de prática, medicina defensiva, ambiente de trabalho e sistemas de remuneração; preserva termos `EBM`, `MRI`, `pay for performance` e o conceito de “reflexo oculostenótico”. Commit: `1b36f0f044258047ab73518736caca8025fe8e4b`.
 - Próximo trecho: linhas 2793–2838, desempenho/acurácia de exames diagnósticos e Tabela 4-1; manter a imagem original e a tabela textual acessível com TP/FP/FN/TN.
+
+
+- 2026-10-27 — Bloco 035 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-035.md`; linhas 2793–2894. Inclui a referência à imagem original da Tabela 4-1, tabela textual acessível e fórmulas de sensibilidade/especificidade, TP/FP/FN/TN, SnNout/SpPin e curva ROC. Correção posterior de marcação da referência Fig. 4-1 commitada: `b83f468f1df27b611219ca5d2b1d1878f0269ce0`. Commit inicial do bloco: `3eeef32a982ca2324db809bebcc114c47cd57f60`.
+- Próximo trecho: linhas 2896 em diante, probabilidades pré-teste/pós-teste e regra de Bayes. Manter fórmulas e referências de tabelas/figuras como elementos estruturados.
