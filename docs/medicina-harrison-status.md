@@ -1703,3 +1703,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 226:** linhas 20950–21038; início do capítulo 45, “Palpitações”, definição, causas, avaliação de risco, métodos de documentação de arritmias e conduta geral. Commit: `8f71f7c2a4103889bb0c2a43415be5d789cc62a9`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21042 em diante — figuras 46-1/46-2 e início do capítulo sobre disfagia.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 227)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 50,6%` — linha 21.103 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,9%` — linha equivalente 30.895 de 392.726.
+- Os percentuais são posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens continuam pendentes.
+
+### Checkpoint — bloco 227
+- **Bloco 227:** linhas 21042–21103; início do capítulo 46, “Disfagia”, terminologia e fisiologia inicial da deglutição. Caminhos preservados: `imagens/parte_02/figure-106-46-1-p0335.png` e `imagens/parte_02/figure-107-46-2-p0335.png`.
+- Commit: `0b2a2179b5a00f7efa594835cd50efed19366a86`.
+- A extração fica fragmentada após esse ponto e intercala conteúdo de colunas distintas; a sequência seguinte será tratada sem duplicar parágrafos repetidos.
+
+**Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 21104 em diante — continuação da fisiologia e fisiopatologia da disfagia, com extração intercalada.
