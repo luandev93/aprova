@@ -531,3 +531,15 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Limite de integridade: o bloco termina com marcador explícito de continuidade pendente; ainda não está certificado como bloco completo. Próxima ação é recuperar a continuação exata da fonte e concluir as intervenções restantes sem inferir texto ausente.
 - Imagens: este trecho recuperado não exigiu nova figura identificada; o PNG da Figura 11-10 segue referenciado no bloco 077, mas a transferência dos binários originais ao GitHub ainda não está confirmada. Não marcar upload de imagem como concluído.
 - Produção/deploy: nenhum executado.
+
+
+### Checkpoint de tradução — bloco 078 concluído (2026-10-27)
+- A continuação da fonte foi recuperada diretamente do PDF, páginas físicas 111–113: intervenções para profissionais e pacientes, recomendações gerais, implicações para a prática clínica, conclusão e leituras adicionais do capítulo 11.
+- O bloco 078 foi atualizado para incluir a sequência até o fim da seção de disparidades raciais/étnicas; a próxima seção da fonte inicia o capítulo 12, “Ethical Issues in Clinical Medicine”.
+- Conteúdo adicionado: educação intercultural; impacto de raça/etnia/cultura na decisão clínica; participação dos pacientes; conscientização e pesquisa; competência cultural, prevenção de estereótipos e construção de confiança; conclusão e oito referências de leitura adicional.
+- O bloco 078 agora não contém marcador de continuação pendente. Isso confirma o fechamento textual deste trecho, mas não significa que a Parte 01 esteja integralmente montada, revisada ou aprovada.
+- Arquivo: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-078.md`.
+- Commit do bloco concluído: `17f036bc4d07efcac3d991542b129367ac61d283`.
+- Figuras/imagens: não foi adicionada nova figura neste trecho. O upload binário dos 3.516 PNGs originais continua sem confirmação no GitHub; não marcar como concluído.
+- Produção, migrações e deploy: intocados; sem autorização de release.
+- Próximo trabalho: conferir o bloco 078 contra a extração completa para detalhes de fidelidade, depois avançar para o capítulo 12 a partir do texto-fonte, mantendo blocos sequenciais e referências verificáveis.
