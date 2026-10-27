@@ -1327,3 +1327,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminhos das imagens preservados: `imagens/parte_02/figure-057-32-2-p0247.png` e `imagens/parte_02/figure-058-32-3-p0248.png`. As legendas foram traduzidas e mantidas após cada imagem.
 - A frase do exame clínico termina no meio do período no fim desta faixa, para continuação no próximo bloco.
 - Próxima faixa-fonte: `Parte_02.md`, linha 11851 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 156 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-156.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 11851–12010. Commit: `bfa623af4500fa390e459a1de1ef8120c5f83eb0`.
+- Conteúdo: avaliação clínica da negligência hemispatial, síndrome de Bálint, simultanagnosia, apraxias espacial/construtiva, atrofia cortical posterior, prosopagnosia/agnosia visual, demência semântica e início da rede límbica.
+- Caminho original preservado: `imagens/parte_02/figure-059-32-4-p0249.png`; legenda traduzida na posição original, no meio da frase fragmentada sobre reconhecimento de objetos por sons.
+- A última frase sobre funções do sistema límbico foi interrompida no final do intervalo e será continuada no próximo bloco.
+- Próxima faixa-fonte: `Parte_02.md`, linha 12011 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
