@@ -218,3 +218,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Revisão de continuidade entre blocos: removida duplicação do parágrafo final sobre SAGE/hesitação vacinal que já constava no bloco 020. O bloco 022 agora começa em `Characteristics` e mantém a Figura 3-1/caption no ponto adequado. Commit da correção: `59a9dc8d75cff4db3e09bd039b4a486fefafcc66`.
 - Correção de intervalo do bloco 020: embora o cabeçalho registre 1613–1729 para o corpo principal e a tabela 3-1 tenha sido separada no bloco 021, o bloco 020 também inclui a continuação 1760–1767 da definição SAGE para fechar o parágrafo da hesitação vacinal. Isso explica a sobreposição de linhas documentada antes da remoção da duplicação no bloco 022.
+
+
+- 2026-10-27 — Bloco 023 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-023.md`; linhas 1845–1957 (aprox. 1.612 palavras-fonte). Traduz tendências sociais/culturais, cuidado individualizado, parentalidade, mídia tradicional, Internet e redes sociais; manteve `MMR`, `WHO EARS`, `WHO`, `CDC`, nomes de plataformas e as distinções entre `misinformation` e `disinformation`. Commit: `9309bc959130ea28ede7886f27529dd60bde560c`.
+- Contagem cumulativa aproximada em staging: 19.500 palavras-fonte. Próximo trecho: linhas 1960–2005, abordagem ao paciente e fatores para recomendações eficazes; seguir com blocos menores para preservar continuidade.
