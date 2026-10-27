@@ -46,7 +46,7 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 ## Checkpoint B — Parte 03 traduzida e consolidada
 
 - Arquivo principal: `content/medicina-harrison/Parte_03.md`.
-- Commit de consolidação: será registrado neste checkpoint, após a gravação.
+- Commit de consolidação: `b1f2fb59fad636b3765c2175fad13e7a9d4fb030`.
 - Foram reunidos os blocos 01–07 em ordem; comentários temporários de staging foram removidos; caminhos relativos foram ajustados ao arquivo final.
 - Cobertura: Capítulo 71 (Princípios de Farmacologia Clínica) e trecho de farmacogenômica do Capítulo 72 presente na fonte Parte_03.md.
 - Contagem aproximada no arquivo de trabalho: 9377 palavras.
@@ -64,6 +64,7 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Bloco 06: `5b3c536139ba41cf124ccd8718a1eacf7c2f240e` — doença hepática/cardiovascular, idosos/crianças, RAMs e tabelas de interações; parágrafo pediátrico reposicionado.
 - Bloco 07: `7fb2f201d97d715cfc871193291543d4afaa048f` — diagnóstico e tratamento de RAMs, desenvolvimento de medicamentos e trecho de farmacogenômica.
 - Último HEAD antes da consolidação: `7fb2f201d97d715cfc871193291543d4afaa048f`.
+- HEAD após consolidar a Parte 03: `b1f2fb59fad636b3765c2175fad13e7a9d4fb030`.
 
 ## Estado do envio de imagens
 
