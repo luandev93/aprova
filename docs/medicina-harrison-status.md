@@ -310,3 +310,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 045 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-045.md`. Recuperadas do manifesto as legendas ausentes no fluxo de `Parte_01.md` para Figuras 5-1 a 5-4, com os PNGs originais referenciados junto das legendas traduzidas. Créditos, autores, títulos de artigos, periódicos, Copyright © e abreviações HELLP/HUS/TTP preservados. Commit: `bb6ababd54e7a4038f01f002cec6c115fd011bb5`.
 - Próximo trecho sequencial de prosa: `Parte_01.md` linhas 3797–3843, continuação da medicina de precisão até a Figura 5-8. A legenda da Figura 5-7 já está no original; recuperar/alinhar a legenda da Figura 5-8 pelo manifesto antes de anexá-la. Não tratar as quatro figuras 5-1 a 5-4 como legendas de Parte 01/Caps. anteriores: são do Capítulo 5.
+
+
+- 2026-10-27 — Bloco 046 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-046.md`; linhas 3787–3843, com as legendas recuperadas do manifesto para Figuras 5-7 e 5-8 e os PNGs originais no mesmo bloco. Preservados os créditos de E. Antman/J. Loscalzo, o periódico `Nature Reviews Cardiology` e o autor Gary J. Martin. O começo do trecho de prosa vem truncado na extração; a elipse informa que não foi inventado o início ausente. Commit: `9b0a0968f16d291ad17d75826685b821a4842b58`.
+- Próximo trecho: linhas 3847 em diante, início do capítulo de rastreamento/prevenção, autoria Gary J. Martin; manter as referências às figuras 5-7/5-8 já traduzidas e seguir em ordem.
