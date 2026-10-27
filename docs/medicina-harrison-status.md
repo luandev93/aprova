@@ -1200,3 +1200,18 @@ Caminhos de imagens preservados no Markdown:
 **Limite de conclusão:** os textos foram refeitos a partir do Markdown; ainda não houve revisão médica/editorial final. Os caminhos relativos das imagens estão preservados, mas a transferência binária dos 3.516 PNGs para o repositório/armazenamento de publicação continua pendente. Não houve deploy, publicação nem alteração da produção.
 
 Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, mantendo a ordem do arquivo e registrando qualquer mistura estrutural encontrada.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 142 (2026-10-27)
+- Arquivo: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-142.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 9688–9767.
+- Tradução feita na ordem literal do Markdown. O trecho inclui início do conteúdo sobre coma, checklist de delirium, Figura 29-1 e manejo agudo do delirium; o próprio Markdown intercala esses conteúdos e interrompe a frase sobre estado vegetativo. A mistura foi mantida e documentada, sem reordenar ou completar com o PDF.
+- Caminho original preservado: `imagens/parte_02/figure-049-29-1-p0229.png`.
+- Commit: `b7919409777b31bea67abe743e87ca08f4c84d11`.
+- Próxima faixa-fonte: `Parte_02.md`, linha 9768 em diante. Revisão médica/editorial continua pendente.
+
+### Estado atual da recuperação
+- Blocos 135–142 foram agora gravados a partir de intervalos identificados do Markdown original; os rascunhos antigos derivados do PDF foram substituídos nos blocos 135–141.
+- A ordem e os caminhos das imagens presentes no Markdown foram preservados. O conteúdo de texto embutido nas imagens originais Tabela 29-1 e Tabela 29-2 permanece apenas nas imagens, pois a fonte Markdown não traz transcrição textual desses quadros.
+- O pacote original contém 3.516 PNGs válidos, mas **a transferência binária desses arquivos para o repositório/armazenamento de publicação continua pendente**. Preservar o caminho Markdown não significa que a imagem já esteja hospedada na branch.
+- Nenhum deploy, publicação ou alteração de produção foi executado.
