@@ -117,5 +117,14 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Cobertura: aproximadamente linhas 1011–1360 da fonte.
 - Inclui: acompanhamento tardio, cuidados de suporte, apoio psicossocial, decisões no fim da vida, Figura 74-1, Tabelas 74-1 e 74-2 com transcrição em português, manejo de dispneia, fogachos e vestibulite nasal; início do Capítulo 75 sobre prevenção, tabagismo, atividade física e dieta.
 - As imagens originais 74-1 e tabelas 74-1/74-2 são mantidas com legenda e transcrição; os links ainda dependem do upload Git LFS.
-- Commit: `10f3cde8e8904344457b3557c51728659cbea22d`.
+- Commit: `10f3cde8e8904344457b3557c51728659cbea22d`; status synchronization: `a00474aa55ffb84c867a85fa84d24a275350da40`.
 - Próximo trecho: continuação de “Diet Modification”, aproximadamente linha 1360 da fonte.
+
+
+### Parte 04, bloco 05 — tradução criada
+- Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-05.pt-BR.md`.
+- Cobertura fonte: aproximadamente linhas 1361–1654 de `Parte_04.md`.
+- Inclui: evidência sobre dieta/fibra/gordura, balanço energético, exposição solar, introdução de quimioprevenção, Tabela 75-1 com imagem original e transcrição traduzida, prevenção de câncer do trato aerodigestivo superior e de pulmão (ATBC/CARET), câncer colorretal, mama e próstata (PCPT/REDUCE).
+- Imagem associada: `../imagens/parte_04/table-009-75-1-p0555.png`, com legenda e transcrição em português no mesmo arquivo.
+- Status: rascunho para revisão; commit será registrado após a gravação.
+- Próximo trecho: continuação da quimioprevenção de próstata, aproximadamente linha 1656 da fonte.
