@@ -234,3 +234,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 026 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-026.md`; linhas 2192–2242. Traduz oportunidades perdidas, uso de cada atendimento para vacinação, recomendações antecipadas, encaminhamento para vacinação e plataformas `mRNA`, `DNA` e vetor viral. Mantida a definição atribuída à WHO e as siglas clínicas. Commit: `751e1d36e7600d3cdf03107f75f18a91adcfcdf6`.
 - Próximo trecho: linhas 2245–2323, eventos adversos após vacinação, equidade no acesso, cuidado culturalmente seguro, recusa vacinal e conclusão do capítulo.
+
+
+- 2026-10-27 — Bloco 027 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-027.md`; linhas 2245–2323, abordando eventos adversos, desigualdade no acesso, cuidado culturalmente seguro, recusa vacinal e conclusão do capítulo. Nomes oficiais `U.S. Vaccine Adverse Event Reporting System`, `Canadian Adverse Event Following Immunization Surveillance System`, `Vaccines for Children Program` e `Tuskegee Syphilis Study` foram preservados. Commit inicial: `4aa7ea25fd46777948c4d20241edcb00a87ee11f`.
+- 2026-10-27 — Controle de continuidade: removido de bloco 027 o crédito de autoria `Daniel B. Mark, John B. Wong`, pois pertence ao capítulo seguinte. Correção commitada: `692b5f237089abec0c4962bf7a1db411c343b761`. O próximo bloco deve começar com esse crédito e o texto na linha 2334, sem omitir a autoria.
