@@ -1250,3 +1250,11 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminho original da tabela preservado: `imagens/parte_02/table-050-30-1-p0234.png`.
 - O início deste bloco completa a frase interrompida sobre o reflexo corneano ao fim do bloco 145. A faixa termina com outra frase incompleta sobre hidrocefalia, mantida para continuação no próximo bloco.
 - Próxima faixa-fonte: `Parte_02.md`, linha 10391 em diante. Revisão médica/editorial pendente; transferência binária das imagens ainda não concluída.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 147 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-147.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 10391–10540. Commit: `d6272431dbce44400c8aeef63b9425fe12a29b5d`.
+- Conteúdo: continuação da hidrocefalia aguda; critérios de morte encefálica; tratamento e prognóstico do coma; início da introdução ao capítulo/seção de demência conforme a sequência literal do Markdown.
+- Nenhuma nova imagem está referenciada nesta faixa. A ordem original, inclusive a transição para demência, foi mantida.
+- Próxima faixa-fonte: `Parte_02.md`, linha 10541 em diante. Revisão médica/editorial pendente; transferência binária das imagens ainda não concluída.
