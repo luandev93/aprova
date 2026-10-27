@@ -1,0 +1,19 @@
+# Parte 02 — Bloco 254
+**Fonte:** `harrison_S/Parte_02.md`, linhas 23573–23668  
+**Estado:** tradução em staging; revisão médica/editorial pendente.
+
+## Abordagem ao paciente: constipação
+
+A história clínica cuidadosa deve explorar os sintomas e confirmar se há constipação com base na frequência — por exemplo, menos de três evacuações por semana —, consistência (grumosa ou dura), esforço excessivo, tempo prolongado para evacuar ou necessidade de sustentar o períneo ou introduzir os dedos no anorreto para facilitar a eliminação das fezes. Esses últimos achados sugerem distúrbio da evacuação retal. Na grande maioria dos casos, provavelmente mais de 90%, não há causa subjacente — como câncer, depressão ou hipotireoidismo — e a constipação responde a hidratação adequada, exercício e suplementação de fibras alimentares (15–25 g/dia). São fundamentais uma boa história alimentar e medicamentosa e atenção aos fatores psicossociais. O exame físico, especialmente o toque retal, é obrigatório e deve excluir impactação fecal e a maioria das doenças importantes que se apresentam com constipação. Também pode revelar sinais sugestivos de distúrbio evacuatório, como tônus elevado do esfíncter anal, ausência de descida do períneo ou contração paradoxal ou sensibilidade do puborretal durante esforço que simule a evacuação.
+
+A presença de perda de peso, sangramento retal ou anemia associada à constipação exige sigmoidoscopia flexível com enema opaco ou colonoscopia isolada para excluir doença estrutural, como câncer colorretal (CCR) ou estenoses. O rastreamento deve começar mais cedo em pacientes com síndrome hereditária predisponente ao CCR conhecida ou suspeita e/ou história familiar de CCR. A colonoscopia isolada é mais custo-efetiva nesse contexto, pois permite biopsiar lesões mucosas, realizar polipectomia ou dilatar estenoses. O enema opaco tem vantagens sobre a colonoscopia no paciente com constipação isolada por ser menos caro e identificar dilatação colônica e lesões mucosas ou estenoses significativas que provavelmente se manifestariam como constipação. Melanose coli, ou pigmentação da mucosa do cólon, indica uso de laxantes antraquinônicos, como cáscara ou sene. Um distúrbio inesperado, como megacólon ou cólon catártico, também pode ser detectado em radiografias do cólon. A dosagem sérica de cálcio, potássio e hormônio estimulante da tireoide (TSH) identifica os poucos pacientes com distúrbios metabólicos.
+
+![FIGURA 49-5](imagens/parte_02/figure-115-49-5-p0356.png)
+
+**FIGURA 49-5 Algoritmo para o manejo da constipação.** abd, abdominal; Tx, tratamento.
+
+Pacientes com constipação mais incômoda podem não responder apenas às fibras e podem se beneficiar de um programa de treinamento intestinal, que inclui uso de laxante osmótico (por exemplo, polietilenoglicol, sais de magnésio, lactulose ou sorbitol) e evacuação com enema ou supositório (por exemplo, glicerina ou bisacodil), conforme necessário. Recomenda-se reservar 15–20 minutos sem distrações no banheiro após o café da manhã, sem fazer esforço excessivo. A posição de cócoras pode ajudar. O esforço excessivo pode levar ao desenvolvimento de hemorroidas e, se houver fraqueza do assoalho pélvico ou lesão do nervo pudendo, pode resultar em obstrução evacuatória por síndrome do períneo descendente anos mais tarde. Os poucos pacientes que não se beneficiam das medidas simples acima, que necessitam de tratamento prolongado ou que não respondem a laxantes potentes devem ser submetidos a investigação adicional **(Fig. 49-5)**.
+
+Também estão disponíveis novos agentes que induzem secreção: lubiprostona, ativadora de canais de cloreto; linaclotida e plecanatida, agonistas do receptor da guanilato ciclase C que ativam a secreção de cloreto; e tenapanor, inibidor do trocador NHE3.
+
+**Fim do trecho-fonte deste bloco (linhas 23573–23668).** A próxima faixa trata da investigação da constipação grave e dos testes do trânsito colônico.
