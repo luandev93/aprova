@@ -254,3 +254,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 031 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-031.md`; linhas 2534–2613. Traduz heurística da ancoragem, navalha de Occam, modelo hipotético-dedutivo, achados negativos e imperativos diagnósticos; preserva Bayes, DAC/CAD, IM, referências ao Cap. 291 e nomes dos métodos diagnósticos. Commit: `6f19645dbd86e3ffb18f158e2d898bb2be9a2282`.
 - Próximo trecho: linhas 2614–2690, organização do conhecimento (exemplares, protótipos, illness scripts) e início dos métodos para medir probabilidade de doença.
+
+
+- 2026-10-27 — Bloco 032 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-032.md`; linhas 2614–2665. Traduz organização do conhecimento clínico, exemplares, protótipos, `illness scripts` e prática deliberada; manteve o termo `metacognition` junto de `metacognição`. Commit inicial: `f9db1f75a0808b193757e2665e952c8d6c34ba35`; revisão terminológica: `fc12bb3a381516a63c6587c2f25bb86a63eb1ae6`.
+- Próximo trecho: linhas 2668–2709, decisão clínica personalizada, decisão compartilhada e uso de evidências terapêuticas.
