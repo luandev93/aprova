@@ -861,3 +861,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - As tabelas foram reconstruídas em Markdown; as Figuras 19-1 e demais imagens originais não foram anexadas nem recriadas.
 - Commit do bloco 111: `f5da752ad7029174955f54cd47f92dee8aa3a13d`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 112 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-112.md`, com base nas páginas físicas 174–175 do PDF Harrison 22e (páginas impressas 131–132).
+- Traduzidas causas neoplásicas, infecciosas, vasculares, congênitas, autoimunes/inflamatórias, endócrinas/metabólicas, traumáticas e miofasciais da dor cervical, além do tratamento da dor cervical sem e com radiculopatia.
+- Figuras 19-1 e 19-2 foram descritas textualmente; os ativos gráficos originais não foram anexados ou recriados.
+- O bloco termina no tratamento cirúrgico da radiculopatia cervical; a continuação da seção de tratamento e as referências ficam para o próximo bloco.
+- Commit do bloco 112: `172c8730975fd52be28c76bf6e5e59ebc70b65d8`.
+- Produção, deploy e migrações permanecem intocados.
