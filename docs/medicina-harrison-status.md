@@ -543,3 +543,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Figuras/imagens: não foi adicionada nova figura neste trecho. O upload binário dos 3.516 PNGs originais continua sem confirmação no GitHub; não marcar como concluído.
 - Produção, migrações e deploy: intocados; sem autorização de release.
 - Próximo trabalho: conferir o bloco 078 contra a extração completa para detalhes de fidelidade, depois avançar para o capítulo 12 a partir do texto-fonte, mantendo blocos sequenciais e referências verificáveis.
+
+
+### Checkpoint de tradução — bloco 079 iniciado (2026-10-27)
+- Iniciado o capítulo 12, “Ethical Issues in Clinical Medicine”, com autoria de Christine Grady e Bernard Lo, a partir das páginas físicas 113–114 do PDF.
+- Traduzidos a introdução do capítulo, abordagens para problemas éticos e os princípios de respeito ao paciente, decisões sobre tratamento, tomada de decisão compartilhada e consentimento informado.
+- O bloco termina deliberadamente com marcador de continuidade: o texto-fonte segue para exceções ao consentimento em emergências e outros princípios éticos, que ainda precisam ser recuperados e traduzidos.
+- Arquivo: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-079.md`.
+- Commit: `2942c2a553265b45e3f452b3a65b4d114067128b`.
+- Bloco 078 concluído textualmente e registrado no commit `17f036bc4d07efcac3d991542b129367ac61d283`; checkpoint de status atualizado no commit `8d1166d43700d0604c882ac4299317b162626082`.
+- Progresso global permanece sem porcentagem de tradução integral: blocos variam de tamanho; Parte 01 ainda não foi consolidada em um único arquivo validado. Imagens originais: 0/3.516 transferências confirmadas no GitHub.
+- Produção/deploy/migrações: intocados.
