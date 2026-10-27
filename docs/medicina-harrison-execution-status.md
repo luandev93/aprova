@@ -99,5 +99,14 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Cobertura: aproximadamente linhas 325–760 da fonte.
 - Inclui: diagnóstico, estadiamento TNM, Figuras 73-2 e 73-3, Tabelas 73-2 e 73-3 (com transcrição dos dados), Figura 73-4 e planejamento terapêutico/paliativo.
 - A célula de mortalidade por câncer de pulmão em homens hispânicos aparece incompleta como “21.-” no quadro-fonte; mantida sem inferência. A imagem original está incluída para conferência.
-- Commit: `43ee944644af55981b6467ff23a6b099083f8623`.
+- Commit: `43ee944644af55981b6467ff23a6b099083f8623`; status synchronization: `324ab25ba2cb139580040ee884b3b1905c770f31`.
 - Próximo trecho: continuação de “Making a Treatment Plan”, logo após a linha 760 da fonte.
+
+
+### Parte 04, bloco 03 — em progresso
+- Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-03.pt-BR.md`.
+- Cobertura: aproximadamente linhas 761–1009 de `Parte_04.md`.
+- Inclui: complicações da doença e do tratamento, Figura 73-5, Tabelas 73-4/73-5 (com escalas transcritas), critérios de resposta ao tratamento, doença residual mínima, Tabela 73-6 de marcadores tumorais, depressão e cautela com terapias não comprovadas.
+- Nota visual: o recorte nomeado `table-005-73-4-p0546.png` é uma captura composta que inclui Figura 73-5 e parte da Tabela 73-5; foi mantido conforme fornecido, mesmo havendo assets separados para esses elementos.
+- Commit do bloco: a sincronizar após gravação.
+- Próximo trecho: “Long-term Follow-up/Late Complications”, aproximadamente linha 1011.
