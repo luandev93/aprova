@@ -1396,3 +1396,27 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Bloco 164: linhas 13253–13449 — medicamentos para insônia, síndrome das pernas inquietas, movimento periódico dos membros e início das parassonias. Commit `d935adcbc5a5c5c34ca9a777dbbedf162b0b90d1`.
 
 **Próximo intervalo exato:** `harrison_S/Parte_02.md`, linha 13450 em diante — transtorno comportamental do sono REM.
+
+
+## Barra de progresso — atualização em 2026-10-27
+
+**Seção ativa: 2/20 — `Parte_02.md`.**
+
+`Parte_02.md` tem 41.716 linhas; a tradução direta avançou até a linha 14.433.
+
+- **Seções visitadas:** `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` (seções iniciadas, não seções aprovadas).
+- **Posição dentro da seção 2:** `[███████░░░░░░░░░░░░░] 34,6%` (linha 14.433 de 41.716).
+- **Posição sequencial ponderada nos 20 arquivos:** `[█░░░░░░░░░░░░░░░░░░░] 6,2%` (linhas de `Parte_01.md` mais posição atual em `Parte_02.md`, divididas pelas 392.726 linhas totais).
+- Estes são indicadores de posição na fonte, **não** percentuais de tradução aprovada. Parte 01 ainda precisa de auditoria de fidelidade; blocos 094–118 continuam em quarentena e não contam como conteúdo aprovado.
+
+### Blocos acrescentados desde a última atualização
+- Bloco 165: `Parte_02.md` linhas 13450–13645; transtorno comportamental do sono REM e distúrbios circadianos. Commit `445a6a0770f8dbaac1bd827a51a6b8c6bdeaface`.
+- Bloco 166: linhas 13646–13722; tratamento do trabalho em turnos, jet lag e implicações médicas da ritmicidade circadiana. Commit `8ada461ae70d3dab3d6f7cb8fa0c18e02eaa1a1d`.
+- Bloco 167: linhas 13723–13870; sistema visual e parte da avaliação visual; sequência de trechos misturada no Markdown foi mantida e documentada. Commit `7f0a87e4914672b51e4f58900c3c806ba9d3b07a`.
+- Bloco 168: linhas 13871–14064; pupilas, movimentos oculares, estereopsia, visão de cores e campos visuais. Commit `32dd4454e2c2125022da33e553b595668ffae8df`.
+- Bloco 169: linhas 14064–14145; abrasões da córnea, Figura 34-1 e hemorragia subconjuntival. Commit `acb3bbd957a07a8fa9656c801903f52db0de3543`.
+- Bloco 170: linhas 14147–14224; pinguécula, blefarite, dacriocistite, conjuntivite e olho seco. Commit `f59d1b174f459b400c47110ac6caed35407dd8a1`.
+- Bloco 171: linhas 14226–14343; ceratite, herpes, episclerite/esclerite, uveítes e glaucoma agudo de ângulo fechado. Commit `25efde1c4f1958782c5f848842a1f64d7a5744ab`.
+- Bloco 172: linhas 14346–14433; endoftalmite, amaurose fugaz, Figuras 34-2 e 34-3. Commit `6491a13dd1b14582d21b7c79f350d774f5467485`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 14434 — início da Figura 34-4, após a frase sobre oclusão venosa retiniana.
