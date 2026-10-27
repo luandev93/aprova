@@ -966,3 +966,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 123: `214885ad4cf3d349aa20545c56a79941ff7f9396`.
 - Próxima etapa: iniciar o capítulo 23, “Síncope”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 124 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-124.md`, com base nas páginas físicas 198–200 do PDF Harrison 22e (páginas impressas 155–157).
+- Iniciado o capítulo 23, “Síncope”: definição, epidemiologia, Tabela 23-1 de características de alto risco, fisiopatologia, padrões de EEG e início da classificação de síncope mediada neuralmente.
+- Figuras 23-1 e 23-2 foram descritas textualmente; seus gráficos originais não foram anexados nem recriados.
+- Commit do bloco 124: `8e307dd6168e767fcc7e47ed64552967d982534d`.
+- Produção, deploy e migrações permanecem intocados.
