@@ -270,3 +270,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 035 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-035.md`; linhas 2793–2894. Inclui a referência à imagem original da Tabela 4-1, tabela textual acessível e fórmulas de sensibilidade/especificidade, TP/FP/FN/TN, SnNout/SpPin e curva ROC. Correção posterior de marcação da referência Fig. 4-1 commitada: `b83f468f1df27b611219ca5d2b1d1878f0269ce0`. Commit inicial do bloco: `3eeef32a982ca2324db809bebcc114c47cd57f60`.
 - Próximo trecho: linhas 2896 em diante, probabilidades pré-teste/pós-teste e regra de Bayes. Manter fórmulas e referências de tabelas/figuras como elementos estruturados.
+
+
+- 2026-10-27 — Bloco 036 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-036.md`; linhas 2896–2994. Mantém a Figura 4-1 com legenda traduzida, a fórmula de Bayes e o exemplo numérico (0,50; sensibilidade/especificidade 0,90; pós-teste 0,90); inicia a definição de razão de verossimilhança. Commit: `82911fec7ccec2e6bedf14be5d042dc00c524ce0`.
+- Próximo trecho: linhas 2990–3020 em diante, Figura 4-2 (nomograma da regra de Bayes) e início das aplicações em doença arterial coronariana (CAD/DAC). Preservar imagem e legenda no mesmo lote.
