@@ -128,3 +128,12 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Imagem associada: `../imagens/parte_04/table-009-75-1-p0555.png`, com legenda e transcrição em português no mesmo arquivo.
 - Status: rascunho para revisão; commit será registrado após a gravação.
 - Próximo trecho: continuação da quimioprevenção de próstata e vacinação, aproximadamente linha 1656 da fonte.
+
+
+### Parte 04, bloco 06 — tradução criada
+- Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-06.pt-BR.md`.
+- Cobertura: aproximadamente linhas 1656–1899 de `Parte_04.md`.
+- Inclui: SELECT, vacinas contra hepatite B/HPV, prevenção cirúrgica, fundamentos do rastreamento, sensibilidade/especificidade, VPP/VPN, fórmula do VPP, vieses, danos do rastreamento e critérios de evidência.
+- Imagem original e transcrição traduzida da Tabela 75-2 estão juntas no bloco; caminho `../imagens/parte_04/table-010-75-2-p0557.png`.
+- Status: rascunho para revisão; commit será registrado após a gravação.
+- Próximo trecho: rastreamento específico de câncer de mama, aproximadamente linha 1900, incluindo Tabela 75-3.
