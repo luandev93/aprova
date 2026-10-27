@@ -6,7 +6,7 @@ A estenose pulmonar congênita (EP; **Cap. 280**) produz um sopro mesossistólic
 
 Um desvio intracardíaco significativo da esquerda para a direita por um defeito do septo atrial (DSA) **(Cap. 280)** aumenta o fluxo sanguíneo pulmonar e causa um sopro mesossistólico de grau 2–3 na porção média a superior da borda esternal esquerda. O sopro decorre do aumento do fluxo através da válvula pulmonar e acompanha-se de desdobramento fixo de B2. Os defeitos do tipo *ostium secundum* são a causa mais comum de
 
-**Nota de fidelidade:** a extração-fonte interrompe a frase após “causa mais comum de”. O trecho seguinte aparece separado por elementos gráficos e começa com outro referente não explícito. Os fragmentos foram mantidos separados, sem completar a frase interrompida nem inferir a ligação entre colunas.
+**Nota de fidelidade:** a extração-fonte interrompe a frase após “causa mais comum de”. A continuação literal aparece mais adiante, na linha 20300, após elementos gráficos. Ela é registrada no bloco 218, onde a frase é recomposta apenas com as palavras recuperadas da fonte.
 
 **Rótulos identificados junto à figura na extração:** “Em decúbito dorsal”, “Em pé”, “Agachamento”, “B1”, “Estenose pulmonar” e “Tetralogia de Fallot”.
 
