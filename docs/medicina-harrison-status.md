@@ -657,3 +657,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 089: `54ba1d5f7e491698d1cf38524d370fde77384148`.
 - Próxima etapa: continuar a seção de serviços paliativos, encaminhamento precoce e suspensão/não início de tratamentos de suporte à vida, a partir da página física 131.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 090 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-090.md`, com base nas páginas físicas 131–132 do PDF Harrison 22e (páginas impressas 88–89).
+- Traduzidos a continuação dos serviços de cuidados paliativos e do encaminhamento precoce; aspectos legais e critérios de decisão sobre não iniciar/suspender intervenções de suporte à vida; práticas de retirada de ventilação mecânica; e a discussão sobre cuidados considerados fúteis.
+- Dados do Medicare/hospice e referências jurídicas são explicitamente contextualizados como norte-americanos, sem extrapolação para o SUS ou para o direito brasileiro.
+- Doses e condutas farmacológicas sobre retirada ventilatória foram identificadas como conteúdo da fonte que exige revisão especializada e não constitui protocolo validado para uso atual no Brasil.
+- Commit do bloco 090: `b81d54c2922990f1cae22d66690c1a2af169ba63`.
+- Próxima etapa: traduzir a seção subsequente sobre eutanásia e suicídio assistido por médico, preservando a distinção entre transcrição editorial e orientação jurídica.
+- Produção, deploy e migrações permanecem intocados.
