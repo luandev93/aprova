@@ -1,4 +1,7 @@
 # Harrison 22e — tradução de trabalho para pt-BR
+
+> **QUARENTENA EDITORIAL — NÃO USAR COMO TRADUÇÃO FIEL DA FONTE.** Este rascunho foi produzido a partir do PDF, não traduzido e conferido linha a linha contra o arquivo original `harrison_S/Parte_02.md` enviado em Markdown. Portanto, não confirma fidelidade integral, ordem/estrutura exata nem associação de todas as imagens originais. Não consolidar, publicar ou usar como versão definitiva. Reprocessar a partir do `.md` fonte e validar os caminhos das imagens no manifesto original.
+
 ## Parte 2 · Bloco 141
 **Fonte:** *Harrison’s Principles of Internal Medicine*, 22ª edição, capítulo 29, páginas impressas 183–185 (PDF físico pp. 226–228).
 **Estado:** tradução de trabalho; revisão médica/editorial pendente.
