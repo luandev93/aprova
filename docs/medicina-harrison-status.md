@@ -485,3 +485,39 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 - Antes de traduzir o bloco 078, recuperar/abrir o trecho original correspondente e conferir sua continuidade com o final do bloco 077. Não reconstruir o original de memória.
 - Conferir o PNG original de Figura 11-10 e demais assets referenciados; a presença de um caminho Markdown não comprova que o binário esteja versionado no GitHub.
 - Manter todo o trabalho nesta branch. Sem sobrescrita integral, publicação, migração ou deploy até validação e autorização expressa.
+
+
+## Política editorial — medicamentos sem disponibilidade confirmada no Brasil (2026-10-27)
+
+### Objetivo
+Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou “corrigir” silenciosamente o texto traduzido do Harrison. A nota deve ficar visualmente separada do texto original/traduzido, junto à primeira menção relevante do medicamento ou no ponto clínico em que ele é discutido.
+
+### Modelo de nota no AVA
+> **Nota para o contexto brasileiro — situação regulatória/comercial**
+> - **Medicamento/princípio ativo:** [nome conforme a fonte]
+> - **Situação verificada:** [sem registro localizado na Anvisa / registro inativo ou cancelado / registrado, mas comercialização não confirmada / descontinuação notificada / indisponibilidade temporária relatada]
+> - **Verificado em:** [AAAA-MM-DD]
+> - **Fonte oficial:** [link direto para a consulta da Anvisa ou aviso oficial]
+> - **Contexto clínico:** O texto original descreve o uso no contexto de sua fonte. Esta nota informa a situação brasileira e não constitui recomendação individual de prescrição, substituição ou importação.
+
+### Regras para evitar afirmações incorretas
+1. Não usar “não existe no Brasil” apenas porque uma busca por marca comercial não retornou resultado. Pesquisar princípio ativo, nome internacional, marca, apresentação e fabricante.
+2. Distinguir ausência de registro, registro cancelado/inativo, registro válido sem comercialização confirmada, descontinuação comunicada e falta temporária/distribuição local. São situações diferentes.
+3. Consultar primeiro a base oficial de medicamentos da Anvisa e, quando pertinente, a lista oficial de descontinuação. Guardar URL e data da consulta.
+4. Se não for possível confirmar a disponibilidade comercial, escrever “disponibilidade comercial no Brasil não confirmada nesta consulta”, nunca “indisponível” como fato.
+5. Não sugerir automaticamente substitutos terapêuticos. Se houver alternativa brasileira relevante, registrar somente após validação clínica e regulatória, deixando claro que a escolha depende de indicação, apresentação, dose, contraindicações e avaliação profissional.
+6. Não mudar a tradução do Harrison nem inserir a nota dentro de uma citação do autor. A nota é uma camada editorial adicional, identificada como tal.
+7. Reavaliar as notas antes da publicação e datar a verificação; registro e disponibilidade podem mudar.
+
+### Fontes oficiais de referência
+- Consulta de medicamentos da Anvisa: https://consultas.anvisa.gov.br/#/medicamentos/
+- Sistema de Consultas da Anvisa: https://www.gov.br/anvisa/pt-br/sistemas/sistema-de-consultas
+- Descontinuação de medicamentos: https://www.gov.br/anvisa/pt-br/assuntos/fiscalizacao-e-monitoramento/mercado/descontinuacao-de-medicamentos
+
+### Estado de implementação
+- [x] Padrão editorial definido e registrado.
+- [ ] Criar componente visual de nota no AVA (callout independente do texto-fonte).
+- [ ] Definir campos estruturados para medicamento, status, data e fonte.
+- [ ] Aplicar somente aos medicamentos identificados e verificados; não inserir avisos genéricos sem evidência.
+- [ ] Validar renderização e acessibilidade em desktop/mobile.
+- [ ] Revisar as notas antes de qualquer publicação; nenhuma publicação autorizada por este registro.
