@@ -1986,3 +1986,22 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 266:** linhas 24790–24903; continuação das causas intra e extra-hepáticas, colangiopatia associada à AIDS, considerações globais e alerta para avaliação urgente de insuficiência hepática aguda. Commit: `d29ba364213d05e46d009de2ebab5a23dfb87e2e`.
 
 **Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 24905 em diante — a extração começa no meio de uma frase sobre distensão abdominal e não fornece o título/cabeçalho completo dessa seção.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 271)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[████████████░░░░░░░░] 60,7%` — linha 25.307 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,9%` — linha equivalente 35.099 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 267–271
+- **Bloco 267:** linhas 24905–25008; distensão abdominal, história, exame físico e exames de imagem/laboratoriais. Caminho preservado: `imagens/parte_02/figure-120-53-1-p0370.png`. O fragmento inicial começa no meio da frase e foi sinalizado. Commit: `4c92a73ec615948e2016137de3703d0ea828bf75`.
+- **Bloco 268:** linhas 25010–25142; ascite, patogênese com/sem cirrose, causas, paracentese e interpretação inicial do GASA; Figura 53-2 preservada em `imagens/parte_02/figure-121-53-2-p0371.png`. Commit: `fcdac3c04c4f77562eb20ec434c92cffde3466b4`.
+- **Bloco 269:** linhas 25117–25202; interpretação do GASA com proteína ascítica, exames adicionais, avaliação de peritonite tuberculosa e Figura 53-3. Caminho preservado: `imagens/parte_02/figure-122-53-3-p0372.png`. Commit: `3d08c10a49c37a968d1002b9529e46ffb10b9d1b`.
+- **Bloco 270:** linhas 25205–25251; tratamento da ascite cirrótica, refratária, maligna e tuberculosa. Commit: `9ec851b54ee7e1415adfa0c71ca266c0e190f5ea`.
+- **Bloco 271:** linhas 25254–25307; complicações da ascite, peritonite bacteriana espontânea, hidrotórax hepático, hérnias e síndrome hepatorrenal. Commit: `4771f19105d3d1489a2ae93155ea3537c5b17017`.
+
+**Próximo ponto de auditoria:** após a linha 25307, a extração salta para referências gráficas do capítulo 54, um fragmento final sobre síndrome da dor vesical/cistite intersticial e depois o início de um capítulo renal. Os títulos e o texto intermediário não estão presentes nesse trecho extraído e precisam permanecer sinalizados, não reconstruídos por suposição.
