@@ -63,11 +63,12 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-03.pt-BR.md`
 - Cobertura fonte: aproximadamente linhas 421–561.
 - Inclui: distribuição, doses de ataque, velocidade de administração IV, ligação a proteínas, eliminação/depuração, pró-fármacos, farmacocinética de alto risco e princípios da farmacodinâmica.
-- Status: rascunho parcial; o SHA deste checkpoint será registrado no próximo commit de sincronização do status.
+- Commit: `f1b1106e599107737c2be875e22572bc717a67c1`
+- Status: rascunho parcial; não é a Parte 03 completa nem publicável.
 - Próximo trecho fonte: **Principles of Dose Selection / Princípios de seleção da dose**, aproximadamente linha 564.
 
 ### Upload gradual de imagens
-- Script: `scripts/harrison-upload-assets.sh`.
+- Script: `scripts/harrison-upload-assets.sh` (commit `f1b1106e599107737c2be875e22572bc717a67c1`).
 - Uso a partir da raiz do clone, na branch correta: `bash scripts/harrison-upload-assets.sh /caminho/para/harrison_S 03 1`.
 - Cada execução envia até 50 PNGs da parte solicitada, após verificar o manifesto e as cópias locais, e faz push do commit via Git LFS.
 - **Nenhum PNG foi enviado ainda.** O script foi preparado para ser executado num computador/Termux autenticado no GitHub.
