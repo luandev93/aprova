@@ -1172,3 +1172,31 @@ O checkpoint editorial válido de continuidade para uma nova tradução deve ser
 - Lacunas presentes no próprio Markdown foram sinalizadas no texto, sem preenchimento a partir do PDF ou por inferência.
 - **Blocos 138–141 permanecem em quarentena** até serem substituídos por tradução direta das linhas correspondentes do Markdown.
 - Próxima faixa de origem: `Parte_02.md`, linha 9077 em diante.
+
+
+### Checkpoint de recuperação — blocos 135–141 refeitos a partir de Parte_02.md (2026-10-27)
+O aviso anterior de quarentena para os blocos 135–141 fica **superado para os arquivos atuais**: cada um foi substituído por tradução direta de um intervalo identificado de `harrison_S/Parte_02.md`. Os rascunhos anteriores derivados do PDF não foram usados como texto-fonte.
+
+| Bloco atual | Fonte Markdown | Commit mais recente do conteúdo |
+|---|---|---|
+| 135 | linhas 8445–8661 | `413a2fedb3e64be9d3194ab09550a74b7ec569e6` |
+| 136 | linhas 8662–8975 | `dc93f842d31dee136cd4c8fda0b606c748b839bc` |
+| 137 | linhas 8976–9076 | `bd421acd56276d3285fd572f62e087ab052862d5` |
+| 138 | linhas 9077–9245 | `842a9b5fa9281c56ae85c8f63bb34406eb77a3a8` |
+| 139 | linhas 9248–9351 | `388d1ad848a916458bc6518ac24e4316b366a9cb` |
+| 140 | linhas 9353–9588 | `4f14fde19cca9c123e3b1d2c78c20953c1c6a522` |
+| 141 | linhas 9589–9687 | `31518cd115afabe86d3eca525cc0418559c5711b` |
+
+Caminhos de imagens preservados no Markdown:
+- Bloco 135: `imagens/parte_02/figure-046-27-1-p0216.png`.
+- Bloco 136: `imagens/parte_02/table-044-27-1-p0217.png`, `figure-047-27-2-p0217.png`, `figure-048-27-3-p0218.png`.
+- Bloco 137: `imagens/parte_02/table-045-28-1-p0220.png`.
+- Bloco 138: `imagens/parte_02/table-046-28-2-p0222.png`.
+- Bloco 140: `imagens/parte_02/table-047-28-3-p0223.png`.
+- Bloco 141: `imagens/parte_02/table-048-29-1-p0227.png` e `table-049-29-2-p0228.png`.
+
+**Problemas encontrados no próprio Markdown-fonte:** há trechos cortados ou misturados na seção de terminologia do capítulo 27 (linhas 8505–8510), na transição de texto próxima à Tabela 28-1 (linha 9018) e na organização de conteúdo do capítulo 29. As lacunas foram sinalizadas e não foram reconstruídas usando o PDF. A sequência após a linha 9687 passa para o início de “Coma” e insere mais adiante a Figura 29-1; esse ordenamento foi documentado, não corrigido silenciosamente.
+
+**Limite de conclusão:** os textos foram refeitos a partir do Markdown; ainda não houve revisão médica/editorial final. Os caminhos relativos das imagens estão preservados, mas a transferência binária dos 3.516 PNGs para o repositório/armazenamento de publicação continua pendente. Não houve deploy, publicação nem alteração da produção.
+
+Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, mantendo a ordem do arquivo e registrando qualquer mistura estrutural encontrada.
