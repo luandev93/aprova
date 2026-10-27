@@ -39,6 +39,28 @@ O *Social Vulnerability Index* (SVI) do *Centers for Disease Control and Prevent
 
 Estudos recentes que utilizam bancos de dados nacionais demonstraram forte concentração geográfica de fatores negativos por condado e região dos Estados Unidos. Estados no tercil mais alto de vulnerabilidade social tinham predominantemente adultos negros e hispânicos, menor escolaridade, menor renda e maiores taxas de desemprego e uso de substâncias. Essas populações também apresentavam taxas mais altas de hipertensão, diabetes, hiperlipidemia, doença renal crônica, tabagismo e doença cardiovascular aterosclerótica, em comparação com pessoas que viviam em condados no primeiro tercil do SVI. Há também um aumento graduado da mortalidade por câncer, doenças cardiovasculares e comorbidade de câncer e doença cardiovascular nos condados com os piores valores de SVI.
 
+
+
+![FIGURA 11-7](imagens/parte_01/figure-025-11-7-p0108.png)
+
+**FIGURA 11-7 Mortalidade prematura por todas as causas e razões de risco (HR) em adultos dos Estados Unidos de 20–74 anos, segundo o número de determinantes sociais da saúde (SDoH) desfavoráveis.** As curvas de Kaplan–Meier mostram a mortalidade cumulativa por idade e pelo número de SDoH desfavoráveis. O gráfico de barras mostra HRs de mortalidade prematura por todas as causas associadas ao número de SDoH desfavoráveis, ajustadas por idade, gênero e raça/etnia; as barras de erro representam intervalos de confiança de 95%. (Reproduzido com permissão de J. D. Bundy et al.: “Social determinants of health and premature death among adults in the USA from 1999 to 2018: A national cohort study”. *Lancet Public Health* 8:e422, 2023.)
+
+**Rótulos e dados acessíveis da Figura 11-7**
+
+- Eixo das curvas: idade (20–74 anos); eixo vertical: mortalidade cumulativa (%); teste log-rank, p<0,0001.
+- No gráfico inserido, a razão de risco (HR, IC de 95%) aumenta com o número de SDoH desfavoráveis. As barras mostram, aproximadamente, HR próximo de 1,9 para 1 SDoH, 2,2 para 2, 3,9 para 3, 5,0 para 4, 6,0 para 5 e 7,8 para 6 ou mais. Os valores de altura são aproximações visuais, pois o gráfico não imprime rótulos numéricos sobre as barras.
+- **Número em risco nas idades mostradas (aproximadamente 20, 30, 40, 50, 60 e 70 anos):**
+
+|NÚMERO DE SDoH DESFAVORÁVEIS|20|30|40|50|60|70|
+|---|---:|---:|---:|---:|---:|---:|
+|Nenhum|106|503|1.405|1.810|1.862|1.386|
+|Um|158|826|1.488|1.560|1.387|1.333|
+|Dois|183|1.055|1.422|1.263|1.056|1.128|
+|Três|319|1.337|1.360|1.123|898|937|
+|Quatro|353|1.369|1.312|1.125|939|859|
+|Cinco|312|1.189|1.173|981|838|681|
+|Seis ou mais|336|1.164|1.146|959|803|616|
+
 Além de raça e racismo, o relatório *Unequal Treatment* identificou um conjunto de causas fundamentais que inclui fatores do sistema de saúde, dos profissionais e dos pacientes.
 
 **Fatores do sistema de saúde — complexidade do sistema de saúde.** Mesmo pessoas com seguro, escolaridade e alto letramento em saúde podem considerar complicado e confuso navegar pelo sistema de saúde dos Estados Unidos. Algumas pessoas correm maior risco de receber cuidados abaixo do padrão devido à dificuldade de navegar por essa complexidade. Entre elas estão pessoas de culturas pouco familiarizadas com o modelo ocidental de prestação de cuidados, pessoas com proficiência limitada em inglês, pessoas com baixo letramento em saúde e pessoas que desconfiam do sistema. Essas pessoas podem ter dificuldade para descobrir como e onde obter encaminhamento a um especialista, como se preparar para um procedimento como colonoscopia ou como acompanhar um resultado anormal de exame, como mamografia. Como pessoas de cor estão desproporcionalmente representadas entre esses grupos, a complexidade inerente à navegação do sistema é considerada uma causa fundamental das disparidades raciais/étnicas na assistência.
