@@ -647,3 +647,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 088: `5122b77c029c4a351a78642ee0146507bd52b03c`.
 - Próxima etapa: continuar a partir da página física 129, com manejo do delirium, insônia e necessidades sociais.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 089 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-089.md`, baseado nas páginas físicas 129–131 do PDF Harrison 22e (páginas impressas 86–88).
+- Traduzidos o restante do manejo de delirium, Tabela 13-7 em texto Markdown, insônia, encargos financeiros, relacionamentos, cuidadores familiares, necessidades existenciais e início da organização dos serviços de cuidados paliativos/hospice.
+- Dados e políticas do Medicare, FMLA e hospice permanecem explicitamente identificados como contexto dos EUA, sem equivalência presumida com SUS ou legislação brasileira.
+- Doses e recomendações clínicas da fonte estão marcadas como não validadas para uso atual no Brasil. As tabelas foram transcritas em texto; os PNGs originais não foram anexados nem declarados como transferidos.
+- Commit do bloco 089: `54ba1d5f7e491698d1cf38524d370fde77384148`.
+- Próxima etapa: continuar a seção de serviços paliativos, encaminhamento precoce e suspensão/não início de tratamentos de suporte à vida, a partir da página física 131.
+- Produção, deploy e migrações permanecem intocados.
