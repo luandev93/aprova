@@ -1303,3 +1303,9 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminho original preservado: `imagens/parte_02/figure-056-32-1-p0243.png`. A introdução/legenda dessa figura não aparece no trecho do Markdown e foi assinalada como lacuna, sem reconstrução.
 - Acrescentada uma nota editorial separada para verificar na Anvisa a situação brasileira dos fármacos mencionados junto a aprovações da FDA (brexpiprazol, aducanumabe, lecanemabe e donanemabe); nenhuma disponibilidade foi presumida.
 - Próxima faixa-fonte: `Parte_02.md`, linha 11361 em diante. Revisão médica/editorial pendente, imagens binárias ainda não transferidas ao repositório e produção sem alterações.
+
+
+### Correção de posição da imagem — bloco 153
+- O bloco `parte-02-bloco-153.md` foi ajustado para manter a Tabela 32-1 no ponto exato da fonte: inserida dentro do parágrafo sobre afasia de Wernicke, após “A produção da linguagem é fluente, mas bastante” e antes da continuação “parafásica e circunlocutória”.
+- Caminho preservado: `imagens/parte_02/table-055-32-1-p0244.png`.
+- Commit de correção: `b452b89234d22586e6eb0af9f9de0b9fc0158dd1`.
