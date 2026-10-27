@@ -1137,3 +1137,19 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `a300a8689279eeee1c2409ae0b4d91678b9f794e`.
 - Próximo trecho: tratamento e prevenção do delirium, a partir do final da página física 228 (página impressa 185); próximo bloco 142.
 - Produção, deploy e migrações permanecem intocados.
+
+
+## CORREÇÃO DE PROCEDIMENTO — 2026-10-27 (prioridade máxima)
+
+A fonte obrigatória de tradução deste trabalho é o pacote enviado em Markdown: `harrison_S/Parte_01.md` a `Parte_20.md`, junto a `harrison_S/imagens/parte_01/` … `parte_20/` e seus manifestos. O pacote foi validado: 20 Markdown UTF-8, 3.516 PNG íntegros, 3.516 referências de imagem encontradas e nenhuma referência ausente (ver `harrison-source-validation.md` e `harrison-source-manifest.csv` na Library).
+
+**Importante:** os blocos `parte-02-bloco-135.md` até `parte-02-bloco-141.md` foram redigidos com base no PDF, e não foram comparados linha a linha com `Parte_02.md`. Foram marcados com aviso de QUARENTENA EDITORIAL e não podem ser tratados como tradução fiel, consolidados, importados ou publicados. Preservam-se apenas como rascunhos de referência; devem ser substituídos por tradução realizada diretamente do Markdown-fonte.
+
+A partir desta correção:
+1. Usar `Parte_02.md` como única fonte textual do próximo trecho; não reconstruir texto a partir do PDF.
+2. Preservar literalmente a ordem e os caminhos Markdown das imagens. Relacionar cada legenda à imagem indicada no próprio arquivo e validar com `harrison-ava-assets-manifest.csv`.
+3. Não inventar, recriar ou substituir imagens originais. A transferência binária de PNGs para o armazenamento de destino permanece uma etapa própria e pendente.
+4. Traduzir em lotes sequenciais, mantendo tabelas, listas, links, legendas, nomes próprios, referências e estrutura; comparar o início/fim de cada lote com o arquivo-fonte antes de registrá-lo como concluído.
+5. Nunca declarar um bloco como fiel ou pronto antes da comparação direta com o Markdown original.
+
+O checkpoint editorial válido de continuidade para uma nova tradução deve ser reestabelecido lendo `Parte_02.md` do pacote enviado e identificando o próximo segmento textual exato. O avanço dos blocos 135–141 não conta como cobertura fiel do original.
