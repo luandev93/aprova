@@ -990,3 +990,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Tabela 23-2 e figuras já descritas em blocos anteriores; nenhum arquivo gráfico original foi anexado ou recriado.
 - Commit do bloco 126: `1e61d7add94e0f97434e330d53b0291b5ffd7b1f`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 127 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-127.md`, com base na página física 205 do PDF Harrison 22e (página impressa 162).
+- Traduzidas as referências bibliográficas e encerrado o capítulo 23, “Síncope”, conforme as páginas consultadas.
+- As figuras e tabelas do capítulo foram descritas/reconstruídas em texto nos blocos anteriores; os arquivos gráficos originais não foram anexados nem recriados.
+- Commit do bloco 127: `a221427047050d8f1abd13e338dd6d853c03c0c0`.
+- Próxima etapa: iniciar o capítulo 24, “Tontura e vertigem”.
+- Produção, deploy e migrações permanecem intocados.
