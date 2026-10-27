@@ -1671,3 +1671,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit: `a1a008987119a173adaa1595fb4ed29aa931010c`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20630 em diante — sopros contínuos não patológicos.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 224)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 50,1%` — linha 20.909 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,8%` — linha equivalente 30.701 de 392.726.
+- Os percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 222–224
+- **Bloco 222:** linhas 20630–20707; sopros contínuos não patológicos, sopro venoso e mamário, Figura 44-7 e Tabela 44-2. Caminhos preservados: `imagens/parte_02/figure-104-44-7-p0331.png` e `imagens/parte_02/table-082-44-2-p0332.png`. Commit: `8879d4661df5c1386008248bf499fbb3ab45964e`.
+- **Bloco 223:** linhas 20710–20795; ausculta dinâmica, respiração, resistência vascular sistêmica, retorno venoso e Figura 44-8. Caminho preservado: `imagens/parte_02/figure-105-44-8-p0332.png`. Commit: `0c4e734a77d6c3ba3d9e7f0b3bf446103103dcad`.
+- **Bloco 224:** linhas 20798–20909; resposta do sopro ao batimento pós-extrassístole, contexto clínico e indicações/limitações da ecocardiografia. Commit: `11c454ad8557a45b76139137e13b28521627a4e4`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20914 em diante — outros exames cardíacos e abordagem integrada.
