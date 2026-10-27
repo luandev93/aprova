@@ -1752,3 +1752,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Atualização relacionada: a frase sobre cronicidade da disfunção motora no bloco 228 foi completada com a continuação localizada na fonte (linhas 21231–21232), commit `72a46bc2ba87914eeef3ed0c74c4f4adf219bca0`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21322 em diante — abordagem ao paciente com disfagia, começando pelo algoritmo e pela história clínica.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 231)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 51,6%` — linha 21.521 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,0%` — linha equivalente 31.313 de 392.726.
+- Esses percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 230–231
+- **Bloco 230:** linhas 21322–21445; algoritmo/figura de abordagem à disfagia, história clínica e exame físico. As duas partes da Figura 47-2 foram preservadas: `imagens/parte_02/figure-109-47-2-p0338.png` e `imagens/parte_02/figure-110-47-2-p0338.png`. Commit: `450c662f562de42ee4c2035e31b42d6b8db7fb82`.
+- **Bloco 231:** linhas 21448–21521; procedimentos diagnósticos e tratamento da disfagia oral, faríngea e esofágica. Commit: `a09faafa9c5eed99aba4588a302cad717ebe00ae`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21523 em diante — fim do capítulo de disfagia e início do capítulo sobre náuseas e vômitos.
