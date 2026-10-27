@@ -1,12 +1,8 @@
 <!-- STAGING DE TRADUÇÃO — Harrison 22e
-Fonte: Parte_01.md, linhas 4390–4487.
+Fonte: Parte_01.md, linhas 4394–4487.
 A representação textual das linhas 4374–4387 repete a Tabela 6-7, já transcrita no bloco 052; por isso, não é duplicada novamente aqui.
 O bloco inicia o capítulo seguinte e mantém a Figura 7-1 junto da legenda original traduzida.
 -->
-
-**Agradecimento**
-
-O autor agradece à Dra. Katrina A. Armstrong pelas contribuições a este capítulo em edições anteriores de *Harrison’s*.
 
 **David W. Bates**
 
