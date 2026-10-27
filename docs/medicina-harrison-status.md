@@ -1126,3 +1126,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `7b60977c6a7212266247a4c0600c7296fecc7db5`.
 - Próximo trecho: continuação do exame neurológico e investigação etiológica/manejo de delirium, a partir do PDF físico p. 226 (página impressa 183); próximo bloco 141.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 141 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-141.md`.
+- Fonte: páginas físicas 226–228 do PDF Harrison 22e (páginas impressas 183–185), continuação da avaliação clínica do delirium.
+- Conteúdo: achados do exame neurológico; Tabela 29-1 (diagnóstico diferencial); etiologias medicamentosas/tóxicas, metabólicas, infecciosas e cerebrovasculares; causas epilépticas e delirium no fim da vida; Tabela 29-2 (avaliação escalonada); investigação laboratorial e por neuroimagem, punção lombar e EEG.
+- Contagem do arquivo: 1.913 palavras, incluindo títulos e notas editoriais. As tabelas foram reconstruídas em Markdown a partir da extração textual.
+- Nenhuma imagem original foi transferida ou recriada. Conteúdo em staging, sem revisão médica/editorial e sem autorização de publicação.
+- Commit do bloco: `a300a8689279eeee1c2409ae0b4d91678b9f794e`.
+- Próximo trecho: tratamento e prevenção do delirium, a partir do final da página física 228 (página impressa 185); próximo bloco 142.
+- Produção, deploy e migrações permanecem intocados.
