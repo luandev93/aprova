@@ -1,0 +1,51 @@
+# Harrison 22e — tradução de trabalho para pt-BR
+## Parte 1 · Bloco 088
+**Fonte:** *Harrison’s Principles of Internal Medicine*, 22ª edição, cap. 13, p. impressas 85–86 (PDF físico pp. 128–129).
+**Estado:** tradução de trabalho; revisão médica/editorial pendente.
+**Fidelidade:** tradução do trecho-fonte, sem atualização silenciosa de recomendações. Doses e condutas reproduzidas do livro não constituem orientação clínica validada para uso no Brasil.
+
+## Depressão — intervenções
+
+Infelizmente, há poucos ensaios randomizados que orientem essas intervenções. Assim, o tratamento geralmente segue aquele utilizado para pacientes com depressão que não estão em fase terminal.
+
+Na ausência de ensaios clínicos randomizados, intervenções não farmacológicas — incluindo aconselhamento psicológico individual ou em grupo e terapias comportamentais, como relaxamento e visualização guiada — podem ser úteis, especialmente quando combinadas com farmacoterapia.
+
+As intervenções farmacológicas continuam no centro do tratamento. Para pacientes em fase terminal, utilizam-se os mesmos medicamentos empregados no tratamento da depressão em pacientes que não estão em fase terminal. Psicoestimulantes podem ser preferíveis em pacientes com prognóstico reservado ou com fadiga ou sonolência induzida por opioides. Seu início de ação é relativamente rápido: ocorre em poucos dias, em vez das semanas necessárias para os inibidores seletivos da recaptação de serotonina (ISRS).
+
+O texto-fonte descreve início de dextroanfetamina ou metilfenidato com 2,5–5,0 mg pela manhã e ao meio-dia, com possibilidade de aumento posterior até 15 mg duas vezes ao dia. A modafinila é descrita com início de 100 mg uma vez ao dia, podendo ser aumentada para 200 mg se não houver efeito na dose menor. A pemolina é descrita como psicoestimulante não anfetamínico, com baixo potencial de abuso, iniciada em 18,75 mg pela manhã e ao meio-dia. Como pode ser absorvida pela mucosa bucal, o livro a apresenta como opção para pacientes com obstrução intestinal ou disfagia. Se utilizada por períodos prolongados, recomenda monitoramento da função hepática. Os psicoestimulantes também podem ser associados a antidepressivos tradicionais enquanto se aguarda o início do efeito destes, sendo depois reduzidos gradualmente, se necessário. Os efeitos adversos dos psicoestimulantes incluem sobretudo ansiedade inicial, insônia e, muito raramente, paranoia, podendo exigir redução da dose ou suspensão.
+
+A mirtazapina, antagonista dos receptores serotoninérgicos pós-sinápticos, é apresentada como opção promissora. O texto descreve início com 7,5 mg ao deitar e titulação não mais frequente que a cada 1–2 semanas, até a dose máxima de 45 mg/dia. Tem propriedades sedativas, antieméticas e ansiolíticas e poucas interações medicamentosas. O ganho de peso, um de seus efeitos adversos, pode ser benéfico em pacientes gravemente enfermos; há formulação em comprimidos de desintegração oral.
+
+Para pacientes com prognóstico de vários meses ou mais, o texto aponta ISRS — fluoxetina, sertralina, paroxetina, escitalopram e citalopram — e inibidores da recaptação de serotonina e noradrenalina, como venlafaxina e duloxetina, como tratamentos preferenciais, devido à eficácia e ao número comparativamente baixo de efeitos adversos. Como doses baixas podem ser eficazes em pacientes gravemente enfermos, o livro recomenda utilizar metade da dose inicial habitual de adultos saudáveis. A dose inicial descrita para fluoxetina é de 10 mg uma vez ao dia. Em geral, é possível administrar esses medicamentos uma vez ao dia. A escolha do ISRS deve considerar a resposta prévia do paciente ao fármaco específico e o perfil de efeitos adversos mais favorável. Por exemplo, quando a fadiga é um sintoma importante, o texto cita a fluoxetina, mais ativadora; quando predominam ansiedade e insônia, cita a paroxetina, mais sedativa. É importante observar que esses medicamentos podem levar até quatro semanas para produzir efeito.
+
+Antidepressivos atípicos são recomendados apenas em circunstâncias selecionadas, geralmente com apoio de consulta especializada. A trazodona pode ser eficaz, mas é sedativa e pode causar hipotensão ortostática e, ocasionalmente, priapismo. Por isso, o texto sugere administrá-la ao deitar e apenas quando se deseja o efeito sedativo; é frequentemente utilizada em pacientes com insônia, começando com 25 mg. A bupropiona também pode ser utilizada. Além do efeito antidepressivo, é estimulante e pode ser útil em pacientes deprimidos com fadiga. Entretanto, pode causar convulsões, o que impede seu uso em pacientes com risco de neoplasias do sistema nervoso central ou delirium terminal. Por fim, o texto descreve o alprazolam, um benzodiazepínico, com início em 0,25–1,0 mg três vezes ao dia, para pacientes gravemente enfermos com combinação de ansiedade e depressão. Embora potente e de ação rápida, apresenta muitas interações medicamentosas e pode causar delirium, especialmente em pacientes muito enfermos, devido à forte ligação ao complexo receptor benzodiazepínico–ácido gama-aminobutírico (GABA).
+
+Antidepressivos tricíclicos não são recomendados, exceto quando utilizados como adjuvantes no tratamento da dor. Embora possam ser eficazes, sua janela terapêutica estreita e os efeitos adversos graves normalmente limitam sua utilidade. Da mesma forma, os inibidores da monoaminoxidase (IMAO) não são recomendados por seus efeitos adversos e interações medicamentosas perigosas.
+
+Drogas psicodélicas, como a psilocibina, foram testadas em pacientes com câncer e transtorno depressivo maior, com resultados promissores. Em estudos menores, uma dose única de 25 mg de psilocibina foi associada à eficácia em até 70% dos pacientes. O texto relata início relativamente rápido do alívio dos sintomas depressivos — em uma semana —, com efeito que pode durar meses. À época da publicação, a psilocibina não havia sido aprovada pela Administração de Alimentos e Medicamentos dos Estados Unidos (FDA) para uso clínico geral, embora houvesse diversos ensaios clínicos potencialmente disponíveis aos pacientes.
+
+> **Nota de revisão clínica e regulatória:** os medicamentos, doses, indicações e afirmações acima foram traduzidos do texto-fonte. Não foram verificados quanto à atualidade, segurança ou disponibilidade regulatória no Brasil; exigem revisão especializada antes de qualquer utilização clínica.
+
+## Delirium — frequência e etiologia
+
+Nas semanas ou meses que antecedem a morte, o delirium é incomum, embora possa ser consideravelmente subdiagnosticado. Torna-se relativamente frequente nos dias e horas imediatamente anteriores à morte. Até 85% dos pacientes que morrem de câncer podem apresentar delirium terminal.
+
+O delirium é uma disfunção cerebral global caracterizada por alterações da cognição e da consciência. Frequentemente é precedido por ansiedade, mudanças no padrão de sono — especialmente inversão do ciclo dia-noite — e redução da atenção. Diferentemente da demência, tem início agudo, caracteriza-se por consciência flutuante e desatenção e é reversível, embora, em pacientes próximos da morte, essa reversibilidade possa ser mais teórica do que real. O delirium pode ocorrer em pessoas com demência; de fato, pacientes com demência são mais vulneráveis a desenvolvê-lo.
+
+Entre as causas estão encefalopatia metabólica decorrente de insuficiência hepática ou renal, hipoxemia ou infecção; distúrbios eletrolíticos, como hipercalcemia; síndromes paraneoplásicas; desidratação; tumores cerebrais primários, metástases cerebrais ou disseminação leptomeníngea do tumor. Em pacientes próximos da morte, o delirium é frequentemente causado por efeitos adversos de tratamentos, incluindo radioterapia para metástases cerebrais e medicamentos como opioides, glicocorticoides, anticolinérgicos, anti-histamínicos, antieméticos, benzodiazepínicos e agentes quimioterápicos. A etiologia pode ser multifatorial; por exemplo, a desidratação pode agravar o delirium induzido por opioides.
+
+## Delirium — avaliação
+
+Deve-se suspeitar de delirium em qualquer paciente em fase terminal que apresente início recente de desorientação, comprometimento cognitivo, sonolência, flutuação do nível de consciência ou delírios, com ou sem agitação. É necessário diferenciá-lo de ansiedade aguda, depressão e demência. A principal característica distintiva é a alteração da consciência, geralmente ausente na ansiedade, na depressão e na demência.
+
+Embora o delirium “hiperativo”, marcado por confusão evidente e agitação, provavelmente seja mais comum, também é necessário avaliar o delirium “hipoativo”, caracterizado pela inversão do ciclo sono-vigília e diminuição do estado de alerta.
+
+Em alguns casos, instrumentos formais, como o Mini-Exame do Estado Mental — que não diferencia delirium de demência — e a Delirium Rating Scale — que faz essa distinção — podem ajudar a diferenciar o delirium de outros quadros. A lista de medicamentos do paciente deve ser avaliada cuidadosamente. Ainda assim, encontra-se um fator etiológico reversível em menos da metade dos pacientes em fase terminal com delirium. Como muitos desses pacientes estão muito próximos da morte e frequentemente permanecem em casa, investigações diagnósticas extensas, como punção lombar e exames neurorradiológicos, são inadequadas segundo o texto-fonte.
+
+## Delirium — intervenções: início
+
+Um dos objetivos mais importantes dos cuidados terminais é permitir que os pacientes tenham lucidez suficiente para se despedir das pessoas que amam. O delirium, especialmente quando acompanhado de agitação nos últimos dias, causa sofrimento à família e aos cuidadores. Presenciar uma morte difícil é um fator importante associado a dificuldades no luto. Por isso, o texto-fonte recomenda tratar de forma ativa o delirium terminal.
+
+Ao primeiro sinal de delirium — por exemplo, inversão do ciclo dia-noite acompanhada de pequenas alterações do estado mental —, o médico deve avisar os familiares de que é o momento de garantir que tudo o que desejam dizer ao paciente já tenha sido dito. A família deve ser informada de que o delirium é comum pouco antes da morte.
+
+**Continua no bloco seguinte:** manejo do delirium, insônia e necessidades sociais/financeiras.
