@@ -377,3 +377,6 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 057 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-057.md`; linhas 4697–4801. Traduz fatores de qualidade, dados RAND (55% de cuidados recomendados; 54% preventivo/agudo e 56% crônico), estratégias de melhoria, SCAMPs e o Chronic Care Model. Figura 7-3 mantida no ponto de uso com legenda traduzida e crédito de Wagner et al. preservado. Commit: `f5ee262ebe2f479b8c90b99b6840fd047883e9e8`.
 - Próximo trecho: linhas 4804 em diante, mensuração nacional da qualidade, divulgação pública, pagamento por desempenho e fechamento do capítulo.
+
+
+- 2026-10-27 — Bloco 057 conferido: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-057.md` (blob SHA `554bb204a2b5f7d28b4e81ac7bfaa7208b370ccf`), cobrindo linhas 4697–4801. Traduz fatores e dados de qualidade, estratégias individuais/sistêmicas, SCAMPs e estudos de HbA1c; inclui a Figura 7-3 junto da legenda traduzida, mantendo `Chronic Care Model`, `SCAMPs`, `RAND Corporation`, `Dartmouth Atlas of Health Care` e os créditos da figura. Próximo trecho: linhas 4804–4890, medição nacional da qualidade, divulgação pública, remuneração por desempenho e conclusões do capítulo.
