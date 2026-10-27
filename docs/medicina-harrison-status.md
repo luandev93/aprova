@@ -246,3 +246,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 029 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-029.md`; linhas 2387–2459. Traduz estudo do raciocínio clínico, modelo de processo dual (Sistema 1/Sistema 2), reconhecimento de padrões e três cenários de hemoptise; conserva nomenclatura clínica e indica que a heurística exemplificada é apenas ilustrativa. Commit: `b5953dde20a87faf7adc83ee81d7ccd2a7dcb446`.
 - Próximo trecho sequencial: linhas 2460–2530, caso de encerramento prematuro, risco de ancoragem e início da seção sobre análise deliberada.
+
+
+- 2026-10-27 — Bloco 030 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-030.md`; linhas 2460–2533. Traduz caso de encerramento prematuro do raciocínio e heurísticas de representatividade/disponibilidade, preservando IM, IVAS/URI, ED, feocromocitoma, sarcoidose e osteossarcoma. Commit: `cc279fdba8a6867540179b8057f18eb16209488d`.
+- Próximo trecho: linhas 2534–2608, heurísticas de ancoragem/simplicidade, estratégia de análise deliberada e início das medidas de probabilidade diagnóstica.
