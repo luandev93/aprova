@@ -1336,3 +1336,16 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminho original preservado: `imagens/parte_02/figure-059-32-4-p0249.png`; legenda traduzida na posição original, no meio da frase fragmentada sobre reconhecimento de objetos por sons.
 - A última frase sobre funções do sistema límbico foi interrompida no final do intervalo e será continuada no próximo bloco.
 - Próxima faixa-fonte: `Parte_02.md`, linha 12011 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
+
+
+## ALERTA DE FIDELIDADE — checkpoints anteriores ao bloco 135 (2026-10-27)
+
+A recuperação direta do Markdown nesta sessão cobre atualmente os blocos 135–156 da Parte 02, cada um ligado a intervalos de linhas de `harrison_S/Parte_02.md`. **Isso não valida automaticamente os blocos 001–134.** Vários checkpoints anteriores descrevem sua fonte apenas por páginas físicas do PDF, e a fidelidade de sua transcrição, ordem e posicionamento de imagens ainda não foi confirmada contra o Markdown enviado.
+
+Até concluir essa auditoria:
+- Não tratar os blocos 001–134 como tradução fiel aprovada.
+- Não consolidar/importar/publicar esses blocos.
+- Auditar cada um contra seu intervalo real em `Parte_02.md`, preservar cada caminho de imagem e legenda no ponto de uso e substituir o rascunho se houver derivação do PDF, resumo, texto reconstruído ou imagem descrita em vez de mantida.
+- A tradução e a presença dos binários de imagem são critérios separados: um caminho Markdown correto não significa que o PNG já foi carregado no destino.
+
+A produção continua intocada. Nenhum deploy ou publicação foi executado.
