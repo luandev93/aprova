@@ -878,3 +878,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O capítulo 19 está concluído conforme as páginas consultadas. As figuras originais não foram transferidas nem recriadas.
 - Commit do bloco 113: `9d9a82831e001207e2e5f669dc94a4013d3bd38e`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 114 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-114.md`, com base nas páginas físicas 176–179 do PDF Harrison 22e (páginas impressas 133–136).
+- Traduzidos o capítulo 20, “Febre”: temperaturas corporais normais, febre versus hipertermia, pirógenos e citocinas pirogênicas, mecanismos hipotalâmicos, avaliação clínica/laboratorial, febre em pacientes sob terapia anticitocina, tratamento e leituras adicionais.
+- Tabela 20-1 foi reconstruída em Markdown e a Figura 20-1 foi descrita em texto; o ativo gráfico original não foi anexado nem recriado.
+- Os valores e conceitos refletem o trecho da edição consultada e requerem revisão médica/editorial antes de eventual uso clínico.
+- Commit do bloco 114: `d6408c36df639cf671ac18000016b4d08340094f`.
+- Próxima etapa: iniciar o capítulo 21, “Febre e exantema”.
+- Produção, deploy e migrações permanecem intocados.
