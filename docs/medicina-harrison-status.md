@@ -1082,3 +1082,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `34594728d36ced3f166e4c34bb443639160dac7f`.
 - O capítulo 27 está traduzido em rascunho nos blocos 135–136. Próxima etapa: iniciar o capítulo 28, “Distúrbios da marcha, desequilíbrio e quedas”, a partir do PDF físico p. 220 (página impressa 177), bloco 137.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 137 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-137.md`.
+- Fonte: páginas físicas 220–221 do PDF Harrison 22e (páginas impressas 177–178), início do capítulo 28, “Distúrbios da marcha, desequilíbrio e quedas”.
+- Conteúdo: prevalência, anatomia e fisiologia da marcha, classificação geral, Tabela 28-1 reconstruída em Markdown, marcha cautelosa, marcha espástica/de pernas rígidas, parkinsonismo e congelamento da marcha, outros distúrbios do movimento e distúrbio frontal da marcha/hidrocefalia de pressão normal.
+- Contagem do arquivo: 2.614 palavras, incluindo títulos e notas editoriais. Estatísticas da fonte foram mantidas sem validação independente.
+- A Tabela 28-1 foi reconstruída a partir do texto extraído; as figuras/imagens originais não foram anexadas nem recriadas. O bloco permanece em staging, sem revisão médica/editorial concluída e sem autorização de publicação.
+- Commit do bloco: `330ca86af37b66543d9dd921d1c222981f1aa377`.
+- Próximo trecho exato: seção “Cerebellar Gait Ataxia” / “Ataxia da marcha de origem cerebelar”, continuação no PDF físico p. 221–222 (páginas impressas 178–179); próximo bloco 138.
+- Produção, deploy e migrações permanecem intocados.
