@@ -332,3 +332,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 049 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-049.md`; linhas 4004–4090. Traduz métodos de mensuração do benefício, viés de antecipação diagnóstica e de duração, comparações de incidência/mortalidade e NNT de rastreamento. Tabela 6-3 está preservada em PNG e transcrita em Markdown, com todos os intervalos de aumento médio de expectativa de vida. Commit: `dabc8c83b19378669c54537f55212057182d36e2`.
 - Próximo trecho: linhas 4092–4150, danos do rastreamento/prevenção e introdução à ponderação entre benefícios, danos e custos.
+
+
+- 2026-10-27 — Bloco 050 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-050.md`; linhas 4092–4170. Traduz danos do rastreamento/prevenção, falsos positivos, sobrediagnóstico, risco de radiação, custo-efetividade e QALY; preserva estimativas 15–40% e 15–37%, limite US$ 50.000–100.000/QALY e nome oficial `U.S. Preventive Services Task Force (USPSTF)`. Commit: `3e8aa3977c79200a688b1e7802aa0921c5e3b65c`.
+- Próximo trecho: linhas 4178 em diante, Tabelas 6-4 e 6-5 de recomendações preventivas; as imagens são originais, mas a transcrição acessível precisa ser recuperada do conteúdo textual/manifesto antes de importar.
