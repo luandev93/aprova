@@ -788,3 +788,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Mantida a continuidade do capítulo 16, sem completar trechos por inferência. Não havia novos ativos gráficos a transferir neste bloco.
 - Commit do bloco 103: `dcba1768764698f5d4368fbf610c2c2281821d81`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 104 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-104.md`, com base nas páginas físicas 155–156 do PDF Harrison 22e (páginas impressas 112–113).
+- Concluídos os mecanismos de dor abdominal, diagnósticos diferenciais por localização (Tabela 16-3), abordagem clínica, exame físico, exames laboratoriais e de imagem, agradecimento e leituras adicionais.
+- Tabela 16-3 reconstruída em Markdown; nenhum ativo gráfico original foi anexado ou recriado neste bloco.
+- O capítulo 16 está concluído conforme as páginas extraídas.
+- Commit do bloco 104: `ec86036ea93fa4010baef7d4cc94750938f6be54`.
+- Produção, deploy e migrações permanecem intocados.
