@@ -576,3 +576,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Próxima etapa: abrir o bloco 081 no GitHub para conferência editorial e iniciar o capítulo 13 a partir da página física 117, mantendo a separação de capítulos. Ainda não há validação médica final.
 - Imagens: nenhum PNG binário foi transferido nesta etapa; total confirmado no GitHub continua em 0/3.516.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 082 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-082.md`, com base nas páginas físicas 118–119 do PDF Harrison 22e.
+- Inicia o capítulo 13, “Palliative and End-of-Life Care”, com autoria preservada, epidemiologia/causas de morte, Tabela 13-1 transcrita em tabela Markdown acessível, seção sobre local da morte, hospice, estrutura dos cuidados paliativos, avaliação abrangente, domínios físico/psicológico/social/espiritual e comunicação de más notícias.
+- Foram preservados números, anos, denominadores, nomes oficiais de instrumentos e instituições, referências e URL. A Figura 13-1 tem legenda e fonte traduzidas, mas o PNG original não foi anexado nesta gravação; a transferência binária global permanece sem confirmação.
+- O bloco termina com marcador de continuidade após o último parágrafo recuperado da página física 119; não foi marcado como capítulo completo.
+- Commit do bloco 082: `8273fa305346960e80d7be1186d8272d6b111d69`.
+- Próxima etapa: recuperar o parágrafo seguinte da fonte e continuar o capítulo 13 sequencialmente, preservando a terminologia e sem inferir trechos ausentes.
+- Produção, deploy e migrações permanecem intocados.
