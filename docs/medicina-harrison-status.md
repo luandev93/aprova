@@ -214,3 +214,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 022 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-022.md`; linhas 1760–1842. Mantém a Figura 3-1 no ponto de referência, caminho relativo original e legenda com os autores, periódicos e obra em sua forma oficial. Traduz as definições SAGE de hesitação vacinal, complacência, conveniência e confiança. Commit: `6528ecd6989338da4c34ec4dfc572ddaf3df99f5`.
 - A contagem acumulada aproximada de texto-fonte está acima de 18.000 palavras; o status de tradução continua **parcial e em staging**, não integrado como arquivo único. Próximo trecho: linhas 1845–1900, tendências sociais/culturais, mídias tradicionais e início de Internet/redes sociais.
+
+
+- 2026-10-27 — Revisão de continuidade entre blocos: removida duplicação do parágrafo final sobre SAGE/hesitação vacinal que já constava no bloco 020. O bloco 022 agora começa em `Characteristics` e mantém a Figura 3-1/caption no ponto adequado. Commit da correção: `59a9dc8d75cff4db3e09bd039b4a486fefafcc66`.
+- Correção de intervalo do bloco 020: embora o cabeçalho registre 1613–1729 para o corpo principal e a tabela 3-1 tenha sido separada no bloco 021, o bloco 020 também inclui a continuação 1760–1767 da definição SAGE para fechar o parágrafo da hesitação vacinal. Isso explica a sobreposição de linhas documentada antes da remoção da duplicação no bloco 022.
