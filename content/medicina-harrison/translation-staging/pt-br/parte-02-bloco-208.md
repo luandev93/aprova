@@ -1,0 +1,35 @@
+# Harrison 22e — tradução de trabalho para pt-BR
+## Parte 2 · Bloco 208
+**Fonte textual obrigatória:** `harrison_S/Parte_02.md`, linhas 19032–19134.
+**Método:** tradução direta do Markdown enviado. Nenhuma referência inline a imagem neste intervalo. Revisão médica/editorial pendente.
+
+**IMAGEM DO TÓRAX**
+
+Após obter a história clínica e realizar o exame físico, deve-se solicitar radiografia de tórax se o diagnóstico continuar incerto. Os volumes pulmonares devem ser avaliados: hiperinsuflação é compatível com doença pulmonar obstrutiva, enquanto volumes baixos sugerem edema ou fibrose intersticial, disfunção diafragmática ou comprometimento dos movimentos da parede torácica. O parênquima pulmonar deve ser examinado em busca de evidências de doença intersticial, infiltrados e enfisema. Vasculatura pulmonar proeminente nas regiões superiores indica hipertensão venosa pulmonar, enquanto artérias pulmonares centrais aumentadas podem sugerir hipertensão arterial pulmonar. A silhueta cardíaca aumentada pode indicar cardiomiopatia dilatada ou doença valvar. Derrames pleurais bilaterais são típicos de insuficiência cardíaca congestiva (ICC) e de algumas formas de doença do tecido conjuntivo. Derrames unilaterais levantam a possibilidade de carcinoma e embolia pulmonar, mas também podem ocorrer na insuficiência cardíaca ou em derrame parapneumônico. A tomografia computadorizada (TC) do tórax geralmente é reservada para avaliação adicional do parênquima pulmonar (por exemplo, doença pulmonar intersticial) e de possível embolia pulmonar (por angiotomografia) quando persiste incerteza diagnóstica.
+
+**EXAMES LABORATORIAIS**
+
+A avaliação laboratorial inicial deve incluir hematócrito para excluir anemia oculta como causa de redução da capacidade de transporte de oxigênio que contribua para a dispneia. Um painel metabólico básico pode ajudar a excluir acidose metabólica significativa; por outro lado, bicarbonato elevado pode indicar retenção de dióxido de carbono, como ocorre na insuficiência respiratória crônica — nesse contexto, gasometria arterial pode fornecer informações adicionais úteis.
+
+Os exames complementares devem incluir eletrocardiograma para procurar evidências de hipertrofia ventricular e infarto do miocárdio prévio, além de espirometria, que pode diagnosticar um defeito ventilatório obstrutivo e sugerir um defeito restritivo (que pode exigir provas de função pulmonar adicionais, incluindo volumes pulmonares, capacidade de difusão e possíveis testes da função neuromuscular). O ecocardiograma é indicado quando há suspeita de disfunção sistólica, hipertensão pulmonar ou doença valvar. Testes de broncoprovocação e/ou monitorização domiciliar do pico de fluxo podem ser úteis em pacientes com sintomas intermitentes sugestivos de asma, mas com exame físico e espirometria normais; até um terço dos pacientes com diagnóstico clínico de asma não apresenta doença reativa das vias aéreas quando submetido a testes formais. A dosagem sérica do peptídeo natriurético tipo B é cada vez mais utilizada para avaliar ICC em pacientes com dispneia aguda, embora também possa estar elevada na presença de sobrecarga do ventrículo direito.
+
+- **DIFERENCIAÇÃO ENTRE DISPNEIA CARDIOVASCULAR E RESPIRATÓRIA**
+
+Se o paciente apresentar evidências de doença pulmonar e cardíaca que não respondam ao tratamento, ou se não estiver claro quais fatores são os principais responsáveis pela dispneia, pode ser realizado teste de exercício cardiopulmonar (TECP) para determinar qual sistema limita o exercício. O TECP inclui exercício progressivo limitado pelos sintomas (bicicleta ou esteira), com medidas da ventilação e das trocas gasosas pulmonares e, em alguns casos, medidas não invasivas e invasivas das pressões vasculares pulmonares e do débito cardíaco.
+
+Se, no pico do exercício, o paciente atingir a ventilação máxima prevista, apresentar aumento do espaço morto ou hipoxemia, ou desenvolver broncoespasmo, o sistema respiratório pode ser a causa do problema. Alternativamente, se a frequência cardíaca ultrapassar 85% do máximo previsto, o limiar anaeróbio ocorrer precocemente, a pressão arterial ficar excessivamente elevada ou diminuir durante o exercício, o pulso de O₂ (consumo de O₂/frequência cardíaca, indicador do volume sistólico) cair ou surgirem alterações isquêmicas no eletrocardiograma, é provável que uma anormalidade do sistema cardiovascular explique o desconforto respiratório. Além disso, o TECP pode ajudar a apontar para um déficit de extração periférica ou doença metabólica/neuromuscular como processo subjacente à dispneia.
+
+~~**TRATAMENTO**~~
+Dispneia
+
+O primeiro objetivo é corrigir a(s) condição(ões) subjacente(s) que provocam a dispneia e abordar causas potencialmente reversíveis com o tratamento adequado à condição específica. Podem ser necessárias diversas intervenções, pois a dispneia frequentemente tem causas multifatoriais. Se não for possível aliviar completamente a dispneia tratando a(s) condição(ões) subjacente(s), procura-se diminuir a intensidade do sintoma e seu impacto na qualidade de vida do paciente.
+
+Trabalhos mais recentes em conferências de consenso têm procurado definir uma entidade identificável de dispneia persistente para desenvolver uma abordagem que melhore o manejo dos sintomas. Em 2017, um grupo internacional de especialistas definiu a **síndrome de falta de ar crônica** como “a experiência de falta de ar que persiste apesar do tratamento ideal da fisiopatologia subjacente e resulta em incapacidade para o paciente”. Apesar do maior conhecimento dos mecanismos subjacentes à dispneia, houve progresso limitado nas estratégias de tratamento.
+
+Oxigênio suplementar deve ser administrado se a saturação em repouso for igual ou inferior a 88%, ou se a saturação do paciente cair para esses níveis durante atividade ou sono. Em particular, em pacientes com DPOC, demonstrou-se que oxigênio suplementar para quem apresenta hipoxemia melhora a mortalidade; programas de reabilitação pulmonar (incluindo alguns programas domiciliares e comunitários de exercício, como ioga e tai chi) demonstraram efeitos positivos sobre dispneia, capacidade de exercício e taxas de hospitalização. Estudos mais recentes sugerem que programas supervisionados de exercício também melhoraram desfechos em condições pós-COVID.
+
+Em alguns estudos, opioides reduziram os sintomas de dispneia, principalmente por diminuir a fome de ar, provavelmente suprimindo o impulso respiratório e influenciando a atividade cortical. Entretanto, um estudo recente não encontrou benefício com duas doses diferentes de morfina de liberação prolongada em baixa dose diária para DPOC; por isso, opioides devem ser considerados individualmente, pesando riscos e benefícios quanto à depressão respiratória. Estudos sobre ansiolíticos para dispneia não demonstraram benefício consistente.
+
+**Bruce D. Levy**
+
+**Fim do trecho-fonte deste bloco (linhas 19032–19134).** O próximo ponto do Markdown é o fim do capítulo sobre dispneia e o início da seção seguinte.
