@@ -1655,3 +1655,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit: `8da385f2949fabe9a8581f835c44abdd82ac60b4`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20555 em diante — sopros mesodiastólicos.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 221)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 49,5%` — linha 20.628 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,7%` — linha equivalente 30.420 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 221
+- **Bloco 221:** linhas 20555–20628; sopros mesodiastólicos, estenose mitral/tricúspide, mixoma atrial, sopro de Carey-Coombs e início dos sopros contínuos. Referências cruzadas preservadas para Figuras 44-1, 44-6 e 44-7.
+- Commit: `a1a008987119a173adaa1595fb4ed29aa931010c`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20630 em diante — sopros contínuos não patológicos.
