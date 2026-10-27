@@ -1800,3 +1800,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 235:** linhas 21852–21907; manejo de distúrbios motores refratários, segurança dos medicamentos antieméticos/pró-cinéticos e contextos clínicos especiais. Commit: `f3e9c33419d2513d2c33377627e344a564f9c5f4`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21910 em diante — indigestão.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 236)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 52,8%` — linha 22.029 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,1%` — linha equivalente 31.821 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 236
+- **Bloco 236:** linhas 21910–22029; mecanismos da indigestão, refluxo gastroesofágico, disfunção motora gástrica, hipersensibilidade visceral, ativação imune e diagnóstico diferencial, incluindo dispepsia funcional, úlcera e malignidade.
+- Commit: `ca7b890fc95493f6f9b2a46885dd386b7c36ecd4`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 22031 em diante — abordagem clínica da indigestão.
