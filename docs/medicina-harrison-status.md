@@ -870,3 +870,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina no tratamento cirúrgico da radiculopatia cervical; a continuação da seção de tratamento e as referências ficam para o próximo bloco.
 - Commit do bloco 112: `172c8730975fd52be28c76bf6e5e59ebc70b65d8`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 113 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-113.md`, com base na página física 176 do PDF Harrison 22e (página impressa 133).
+- Concluídos os diagnósticos diferenciais de dor originada no ombro/região cervicobraquial: síndromes do desfiladeiro torácico, plexo braquial e nervos periféricos, dor mecânica do ombro e leituras adicionais.
+- O capítulo 19 está concluído conforme as páginas consultadas. As figuras originais não foram transferidas nem recriadas.
+- Commit do bloco 113: `9d9a82831e001207e2e5f669dc94a4013d3bd38e`.
+- Produção, deploy e migrações permanecem intocados.
