@@ -30,9 +30,7 @@ Quando um paciente apresenta problemas clínicos complexos, um médico eficaz pr
 
 - **COMPETÊNCIAS CLÍNICAS**
 
-**Anamnese** A história clínica registrada deve incluir todos os fatos de importância médica na vida do paciente. Deve-se dar maior atenção aos acontecimentos recentes. Em algum momento inicial, deve-se permitir que os pacientes contem a própria história da doença sem interrupções frequentes e, quando apropriado, que recebam do médico demonstrações de interesse, incentivo e empatia. Qualquer acontecimento relatado pelo paciente, por mais trivial ou aparentemente irrelevante que pareça, pode fornecer a chave para resolver o problema clínico. Uma revisão sistemática dos sistemas do organismo é importante para identificar manifestações de uma doença subjacente que talvez não sejam mencionadas espontaneamente pelo paciente.
-
-**2**
+**Anamnese** A história clínica registrada deve incluir todos os fatos de importância médica na vida do paciente. Deve-se dar maior atenção aos acontecimentos recentes. Em algum momento inicial, deve-se permitir que os pacientes contem a própria história da doença sem interrupções frequentes e, quando apropriado, que recebam do médico demonstrações de interesse, incentivo e empatia. Qualquer acontecimento relatado pelo paciente, por mais trivial ou aparentemente irrelevante que pareça, pode fornecer a chave para resolver o problema clínico. Uma revisão sistemática dos sistemas do organismo é importante para identificar manifestações de uma <!-- início da página impressa 2 no original --> doença subjacente que talvez não sejam mencionadas espontaneamente pelo paciente.
 
 Em geral, pacientes que se sentem à vontade com o médico fornecem informações mais completas; assim, deixá-los confortáveis contribui substancialmente para obter uma história clínica adequada.
 
