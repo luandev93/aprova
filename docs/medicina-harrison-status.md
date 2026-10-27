@@ -1294,3 +1294,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminhos de imagens preservados: `imagens/parte_02/figure-053-31-1-p0241.png`, `figure-054-31-2-p0241.png` e `figure-055-31-3-p0241.png`.
 - O texto-fonte interrompe a frase sobre tratamento com levetiracetam no final deste bloco; a continuação será mantida no próximo arquivo.
 - Próxima faixa-fonte: `Parte_02.md`, linha 11201 em diante. Revisão médica/editorial pendente; a transferência binária das imagens ainda não foi concluída.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 152 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-152.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 11201–11360. Último commit: `c63837a64324e87176be3e44ee6fc0f04cd10a88`.
+- Conteúdo: tratamento farmacológico e não farmacológico da demência; segurança e apoio a cuidadores; início do capítulo sobre redes neurais, rede perissilviana, áreas de Broca/Wernicke e afasias.
+- Caminho original preservado: `imagens/parte_02/figure-056-32-1-p0243.png`. A introdução/legenda dessa figura não aparece no trecho do Markdown e foi assinalada como lacuna, sem reconstrução.
+- Acrescentada uma nota editorial separada para verificar na Anvisa a situação brasileira dos fármacos mencionados junto a aprovações da FDA (brexpiprazol, aducanumabe, lecanemabe e donanemabe); nenhuma disponibilidade foi presumida.
+- Próxima faixa-fonte: `Parte_02.md`, linha 11361 em diante. Revisão médica/editorial pendente, imagens binárias ainda não transferidas ao repositório e produção sem alterações.
