@@ -904,3 +904,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A tabela continua nas páginas seguintes; os itens foram separados por categoria para facilitar revisão e preservar dados da fonte.
 - Commit do bloco 116: `a9fef449a01214214b14ab0675bdfdaaa7a64620`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 117 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-117.md`, com base nas páginas físicas 185–186 do PDF Harrison 22e (páginas impressas 142–143).
+- Ampliada a Tabela 21-1 em Markdown: DRESS, SSJ/NET, varicela, mpox, HSV, infecções disseminadas, rickettsiose variceliforme, pustulose exantemática, infecções bacterianas graves, RIME e vasculite urticariforme.
+- A tabela continua nas páginas seguintes; as descrições e associações permanecem atribuídas à edição consultada, sem adicionar conclusões clínicas por inferência.
+- Commit do bloco 117: `9916fad929a26fa75ea60f1caaa85cb880dcf81a`.
+- Produção, deploy e migrações permanecem intocados.
