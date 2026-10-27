@@ -1007,3 +1007,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Tabela 24-1 reconstruída em Markdown e Figura 24-1 descrita textualmente; os arquivos gráficos originais não foram anexados nem recriados.
 - Commit do bloco 128: `ee1eb4ad4e4b039163c208db08bd7225fac02f5c`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 129 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-129.md`, com base nas páginas físicas 207–208 do PDF Harrison 22e (páginas impressas 164–165).
+- Traduzidas enxaqueca vestibular, doença de Ménière, schwannoma vestibular, hipofunção vestibular bilateral, distúrbios vestibulares centrais e tontura funcional.
+- Concluídos o tratamento geral da vertigem, a Tabela 24-2 e as leituras adicionais.
+- A Tabela 24-2 foi reconstruída em Markdown; o ativo gráfico da Figura 24-1 foi apenas descrito no bloco 128, não anexado nem recriado.
+- Commit do bloco 129: `487275b7e556a9df576294c6e66bd01cd1e724be`.
+- O capítulo 24 está concluído conforme as páginas consultadas. Próxima etapa: capítulo 25, “Fadiga”.
+- Produção, deploy e migrações permanecem intocados.
