@@ -1258,3 +1258,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Conteúdo: continuação da hidrocefalia aguda; critérios de morte encefálica; tratamento e prognóstico do coma; início da introdução ao capítulo/seção de demência conforme a sequência literal do Markdown.
 - Nenhuma nova imagem está referenciada nesta faixa. A ordem original, inclusive a transição para demência, foi mantida.
 - Próxima faixa-fonte: `Parte_02.md`, linha 10541 em diante. Revisão médica/editorial pendente; transferência binária das imagens ainda não concluída.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 148 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-148.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 10541–10714. Commit: `7e29073f53d50a8fd4aefd220ab916081b160b0a`.
+- Conteúdo: continuação da introdução à demência; anatomia funcional; causas; fatores de risco e condições potencialmente reversíveis; CCL, CCBL e demência rapidamente progressiva; bases moleculares das demências degenerativas.
+- Caminhos originais preservados: `imagens/parte_02/table-051-31-1-p0237.png` e `imagens/parte_02/table-052-31-2-p0238.png`.
+- A frase de fatores de risco termina incompleta em “Improved” no Markdown; o ponto foi anotado sem completar pelo PDF.
+- Próxima faixa-fonte: `Parte_02.md`, linha 10715 em diante. Revisão médica/editorial pendente; não houve publicação, deploy ou alteração de produção.
