@@ -763,3 +763,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina em uma frase aberta no limite da página-fonte, a ser continuada sem completar por inferência.
 - Commit do bloco 100: `8b5e90c7b269127d4be1a5010a69b74817df8680`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 101 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-101.md`, com base nas páginas físicas 151–152 do PDF Harrison 22e (páginas impressas 108–109).
+- Concluídos os testes de imagem sob estresse, ECG de esforço, ecocardiografia, ressonância magnética, avaliação ambulatorial e leituras adicionais do capítulo 15.
+- O capítulo 15 está concluído conforme as páginas consultadas. Referências foram mantidas e traduzidas; imagens originais não foram transferidas.
+- Commit do bloco 101: `8cf1c2b81be9227dc8fbf883b6586c0ab2bcdd4f`.
+- Próxima etapa: iniciar o capítulo 16, “Dor abdominal”.
+- Produção, deploy e migrações permanecem intocados.
