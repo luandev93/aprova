@@ -74,3 +74,47 @@ Ambas as aulas estão em `draft_review_required`: não importadas, não publicad
 - 2026-10-25 — Inventário das 20 partes e 505 capítulos.
 - 2026-10-25 — Hierarquia de 58 seções extraída.
 - 2026-10-25 — Duas aulas-piloto redigidas; 10 questões autorais incluídas, revisão pendente.
+
+## Handoff — tradução fiel e integração das 20 partes (2026-10-27)
+
+### Estado verificado nesta sessão
+- Pacote fonte reconstruído localmente a partir dos volumes 7z recebidos; o ZIP interno passou no teste de integridade.
+- Diretório de trabalho desta sessão: `/tmp/harrison_work/harrison_S/` (pode não persistir entre sessões).
+- Fonte: 20 arquivos `Parte_01.md` a `Parte_20.md`; manifesto de assets `manifest.json`; imagens em `imagens/parte_01/` … `imagens/parte_20/`.
+- Inventário: 20 Markdown, 3.516 imagens PNG, 43 JSON, 3.579 arquivos no total.
+- As referências relativas às imagens nos Markdown foram conferidas contra os arquivos extraídos: 3.516 referências/arquivos correspondentes, sem referências de imagem ausentes.
+- Os Markdown já contêm figuras/tabelas no ponto de uso e legendas próximas à imagem. Deve-se preservar a ordem imagem → legenda, além das referências cruzadas no texto.
+- Volume textual estimado: aproximadamente 2,97 milhões de palavras. É um trabalho extenso; executar em lotes e registrar cada lote, não declarar concluída uma parte antes de conferir o arquivo traduzido inteiro.
+- **Tradução para pt-BR concluída: 0/20 partes. Arquivos fonte sobrescritos na branch: 0/20. Imagens binárias enviadas para o GitHub: 0/3.516.** Nenhum commit de conteúdo traduzido feito nesta etapa.
+- Produção, deploy e migrações permanecem intocados.
+
+### Objetivo editorial
+Traduzir integralmente as partes fonte para português brasileiro com fidelidade semântica e técnica, sem resumir, reescrever ou omitir conteúdo. Sobrescrever os arquivos de destino somente depois que cada parte estiver integralmente traduzida e validada. Não substituir as duas aulas-piloto autorais existentes por tradução parcial.
+
+### Regras obrigatórias de terminologia médica
+1. Não traduzir nomes próprios, títulos oficiais de obras, autores, instituições, marcas, nomes de ensaios clínicos, siglas oficiais, nomes de escalas e nomes de softwares.
+2. Manter símbolos oficiais de genes/proteínas, nomenclatura molecular, unidades, fórmulas, nomes químicos e denominações genéricas/comerciais de fármacos conforme a fonte; não “aportuguesar” nem expandir siglas por suposição.
+3. Preservar epônimos e nomes próprios em doenças, sinais, síndromes, testes e classificações. Usar tradução consagrada em pt-BR apenas para o termo clínico ao redor, sem alterar o nome oficial.
+4. Quando não houver equivalente técnico inequívoco, manter o termo em inglês e adicionar tradução explicativa entre parênteses na primeira ocorrência, sem inventar equivalência.
+5. Manter os nomes e números de figuras/tabelas e a ordem dos parágrafos. Traduzir legendas e texto de tabela, não os nomes próprios ou fontes citadas. Preservar os caminhos relativos das imagens exatamente.
+6. Conservar referências bibliográficas, DOI/URL, citações, valores, intervalos, doses, unidades e símbolos. Não atualizar recomendações clínicas silenciosamente; registrar itens que precisem revisão de atualidade.
+7. Marcar cada parte como concluída somente após inspeção de estrutura, busca de resíduos extensos em inglês, validação de todos os caminhos de imagem e comparação de contagem de figuras/tabelas com o original.
+
+### Plano de execução por lotes
+- [x] Reunir os sete volumes e reconstruir o pacote.
+- [x] Testar a integridade do ZIP interno.
+- [x] Inventariar as 20 partes e 3.516 imagens.
+- [x] Validar correspondência dos caminhos de imagem.
+- [ ] Criar área de staging na branch, sem sobrescrever as duas aulas-piloto.
+- [ ] Traduzir e validar Parte 01 por blocos sequenciais; unir os blocos em um arquivo completo.
+- [ ] Commit da Parte 01 completa mais status e manifesto de validação; conferir no GitHub.
+- [ ] Repetir para Partes 02–20, com checkpoint após cada parte concluída.
+- [ ] Integrar/associar as 3.516 imagens ao AVA com suas legendas e referências cruzadas; validar acessibilidade e caminhos.
+- [ ] Rodar validação final: hashes/contagens, Markdown, links, figuras/tabelas, nomenclatura e resíduos de inglês.
+- [ ] Confirmar controle de acesso por autorização do administrador; sem release ou deploy sem autorização expressa.
+
+### Procedimento de atualização de status para qualquer chat de continuidade
+Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC; parte e bloco; linhas/páginas de origem; arquivo de staging/resultado; contagem traduzida; figuras/tabelas preservadas; verificações executadas; SHA do commit e link no GitHub; próximo bloco exato. Nunca registrar porcentagens estimadas como trabalho concluído.
+
+### Registro da sessão
+- 2026-10-27 — Reconstrução e integridade confirmadas; inventário estrutural local verificado. Tradução e sobrescrita de conteúdo ainda não iniciadas. Este registro é um checkpoint de handoff, não uma afirmação de tradução concluída.
