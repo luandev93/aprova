@@ -128,3 +128,8 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 - Validação manual feita para preservar a sequência e evitar duplicação causada por quebra de página. A contagem de linhas deve ser comparada ao arquivo fonte ao unir o bloco.
 - Commit do bloco corrigido: `72f9d7de7f115bf8e41dff3c3d990be3f6d69714`.
 - Estado atual: 1 bloco parcial de Parte 01 traduzido em staging; **Parte 01 ainda não está completa, não foi sobrescrita como arquivo inteiro e não está pronta para publicação**.
+
+
+- 2026-10-27 — Segundo bloco de Parte 01 traduzido em `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-002.md`; aproximadamente 1.306 palavras da fonte, cobrindo exame físico, estudos diagnósticos e cuidado baseado em equipe. Commit: `0f68fae73c7732f9e53b1f233ee9c8c5d0a1e3a5`.
+- 2026-10-27 — Ajustado o bloco 001 para preservar o limite da página impressa 2 como comentário HTML invisível, sem deixar o número de página interromper a frase traduzida. Commit: `909f59b7510a4c9547ad8c32cfb87fc0a465a38d`.
+- Progresso acumulado de tradução em staging: 2 blocos sequenciais de Parte 01; o total exato de palavras será recalculado ao unir os blocos. A Parte 01 inteira ainda não foi montada nem sobrescrita; importação definitiva das imagens segue pendente.
