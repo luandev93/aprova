@@ -250,3 +250,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 030 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-030.md`; linhas 2460–2533. Traduz caso de encerramento prematuro do raciocínio e heurísticas de representatividade/disponibilidade, preservando IM, IVAS/URI, ED, feocromocitoma, sarcoidose e osteossarcoma. Commit: `cc279fdba8a6867540179b8057f18eb16209488d`.
 - Próximo trecho: linhas 2534–2608, heurísticas de ancoragem/simplicidade, estratégia de análise deliberada e início das medidas de probabilidade diagnóstica.
+
+
+- 2026-10-27 — Bloco 031 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-031.md`; linhas 2534–2613. Traduz heurística da ancoragem, navalha de Occam, modelo hipotético-dedutivo, achados negativos e imperativos diagnósticos; preserva Bayes, DAC/CAD, IM, referências ao Cap. 291 e nomes dos métodos diagnósticos. Commit: `6f19645dbd86e3ffb18f158e2d898bb2be9a2282`.
+- Próximo trecho: linhas 2614–2690, organização do conhecimento (exemplares, protótipos, illness scripts) e início dos métodos para medir probabilidade de doença.
