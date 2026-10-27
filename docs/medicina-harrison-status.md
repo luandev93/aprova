@@ -1232,3 +1232,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Conteúdo: coma devido a alterações metabólicas, medicamentos e toxinas; coma epiléptico; dano estrutural bilateral difuso; abordagem inicial, história clínica, exame físico geral e início do exame neurológico.
 - O texto foi traduzido na ordem do Markdown, inclusive a interrupção da seção de posturas de decorticação/descerebração no final do intervalo. Nenhuma lacuna foi completada pelo PDF.
 - Próxima faixa-fonte: `Parte_02.md`, linha 10071 em diante. Revisão médica/editorial pendente. As imagens binárias continuam sem transferência ao repositório; não houve deploy nem publicação.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 145 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-145.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 10071–10230. Commit: `7cd98e6d902182544ca4df774a2458687e4425a3`.
+- Conteúdo: nível de despertar; reflexos do tronco encefálico; sinais pupilares; movimentos oculares; reflexos oculocefálico e oculovestibular.
+- Caminho original preservado: `imagens/parte_02/figure-052-30-3-p0233.png`.
+- O Markdown-fonte contém fragmentos interrompidos e texto isolado (“neurons”), que foram documentados sem completar pelo PDF.
+- Próxima faixa-fonte: `Parte_02.md`, linha 10231 em diante. Revisão médica/editorial pendente; imagens binárias ainda não transferidas para o repositório; produção não alterada.
