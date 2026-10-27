@@ -298,3 +298,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 042 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-042.md`; trecho efetivo ampliado para linhas 3542–3628, para concluir o parágrafo de controles contemporâneos/históricos e incluir princípios de ensaios clínicos randomizados, validade interna/externa e exigências regulatórias da `U.S. Food and Drug Administration`. Commit inicial: `1124a2a7c770370ff95c256847d34121243d06a3`; correção que completa o trecho: `7309a1a62d8d463f5f56530e941c0f3ec6c0b538`.
 - Próximo trecho: linhas 3631–3673, metanálise, redução absoluta do risco (ARR) e número necessário para tratar (NNT), preservando fórmulas e números do exemplo.
+
+
+- 2026-10-27 — Bloco 043 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-043.md`; linhas 3631–3673. Traduz metanálise, viés de publicação, ARR e NNT, mantendo o aviso de que o NNT não deve ser interpretado literalmente como causalidade e os valores do exemplo (mortalidade 12%→8%, ARR 4%, NNT 25; população de menor risco, ARR 2%, NNT 50). Commit: `b352f1d523adba2a07d280638bb07065f2bc991a`.
+- Próximo trecho: linhas 3676 em diante, diretrizes de prática clínica e sua aplicação, preservando a definição oficial do Institute of Medicine e as referências de capítulos.
