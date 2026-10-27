@@ -1224,3 +1224,11 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminhos originais preservados: `imagens/parte_02/figure-050-30-1-p0230.png` e `imagens/parte_02/figure-051-30-2-p0231.png`. O Markdown-fonte não fornece legenda textual da Figura 30-1; isso foi explicitado, sem inventar legenda.
 - A lacuna no texto original após “The” e o fragmento “and (D) foraminal.” foram anotados, sem completar a partir do PDF.
 - Próxima faixa-fonte: `Parte_02.md`, linha 9910 em diante. Revisão médica/editorial permanece pendente; a transferência binária das imagens continua pendente.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 144 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-144.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 9910–10070. Commit: `73871f6dff768cb8e3b4701d44e8110421df472c`.
+- Conteúdo: coma devido a alterações metabólicas, medicamentos e toxinas; coma epiléptico; dano estrutural bilateral difuso; abordagem inicial, história clínica, exame físico geral e início do exame neurológico.
+- O texto foi traduzido na ordem do Markdown, inclusive a interrupção da seção de posturas de decorticação/descerebração no final do intervalo. Nenhuma lacuna foi completada pelo PDF.
+- Próxima faixa-fonte: `Parte_02.md`, linha 10071 em diante. Revisão médica/editorial pendente. As imagens binárias continuam sem transferência ao repositório; não houve deploy nem publicação.
