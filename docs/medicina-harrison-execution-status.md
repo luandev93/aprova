@@ -117,5 +117,5 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Cobertura: aproximadamente linhas 1011–1360 da fonte.
 - Inclui: acompanhamento tardio, cuidados de suporte, apoio psicossocial, decisões no fim da vida, Figura 74-1, Tabelas 74-1 e 74-2 com transcrição em português, manejo de dispneia, fogachos e vestibulite nasal; início do Capítulo 75 sobre prevenção, tabagismo, atividade física e dieta.
 - As imagens originais 74-1 e tabelas 74-1/74-2 são mantidas com legenda e transcrição; os links ainda dependem do upload Git LFS.
-- Commit do bloco: a sincronizar imediatamente após a gravação.
+- Commit: `10f3cde8e8904344457b3557c51728659cbea22d`.
 - Próximo trecho: continuação de “Diet Modification”, aproximadamente linha 1360 da fonte.
