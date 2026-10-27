@@ -110,3 +110,12 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Nota visual: o recorte nomeado `table-005-73-4-p0546.png` é uma captura composta que inclui Figura 73-5 e parte da Tabela 73-5; foi mantido conforme fornecido, mesmo havendo assets separados para esses elementos.
 - Commit: `e0696e1b5c2b8aeded789478c2fc8fb6e5797558`.
 - Próximo trecho: “Long-term Follow-up/Late Complications”, aproximadamente linha 1011.
+
+
+### Parte 04, bloco 04 — em progresso
+- Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-04.pt-BR.md`.
+- Cobertura: aproximadamente linhas 1011–1360 da fonte.
+- Inclui: acompanhamento tardio, cuidados de suporte, apoio psicossocial, decisões no fim da vida, Figura 74-1, Tabelas 74-1 e 74-2 com transcrição em português, manejo de dispneia, fogachos e vestibulite nasal; início do Capítulo 75 sobre prevenção, tabagismo, atividade física e dieta.
+- As imagens originais 74-1 e tabelas 74-1/74-2 são mantidas com legenda e transcrição; os links ainda dependem do upload Git LFS.
+- Commit do bloco: a sincronizar imediatamente após a gravação.
+- Próximo trecho: continuação de “Diet Modification”, aproximadamente linha 1360 da fonte.
