@@ -708,3 +708,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina na discussão de inibidores de COX-2, em continuidade com a página-fonte seguinte. O gráfico/tabela original não foi anexado ou recriado.
 - Commit do bloco 094: `a16ea08c3ec8e20e21b0afb062b164d1528f368e`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 095 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-095.md`, com base na página física 141 do PDF Harrison 22e (página impressa 98), em continuidade ao manejo farmacológico da dor aguda.
+- Traduzidas as recomendações relativas aos inibidores seletivos de COX-2, opioides, efeitos adversos e monitoramento, PCA, vias alternativas, antagonistas opioides periféricos e associação de opioides com inibidores da COX.
+- Esquemas de dose e afirmações sobre segurança permanecem marcados como transcrição da edição, não validados para prescrição atual.
+- Commit do bloco 095: `6a9ecb7b67426fcc4993ed183cb0ba1f45858509`.
+- Próxima etapa: seção de dor crônica, avaliação e tratamento multimodal.
+- Produção, deploy e migrações permanecem intocados.
