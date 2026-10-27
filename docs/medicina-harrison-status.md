@@ -282,3 +282,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 038 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-038.md`; linhas 3273–3292 e 3302–3324. Traduz as razões de verossimilhança positiva/negativa com fórmulas e exemplos, além das limitações da regra de Bayes, independência condicional e variação da sensibilidade conforme gravidade da doença. A definição geral da razão de verossimilhança não foi repetida. Commit: `d123ed659e33ad1d1c76b87d074cf3d4502e8436`.
 - Próximo trecho: linhas 3327–3389, modelos de predição de risco e Tabela 4-2 (Wells Clinical Prediction Rule for Pulmonary Embolism), cuja imagem, legenda e tabela textual devem permanecer juntas.
+
+
+- 2026-10-27 — Bloco 039 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-039.md`; linhas 3327–3389. Preserva a referência ao PNG da Tabela 4-2, legenda em português, tabela textual acessível e pontuação da regra clínica de Wells. Mantidos os nomes oficiais `American College of Cardiology/American Heart Association` e `CHA₂DS₂-VASc`. Commit: `97aa4ec9a93baa0f002e61c31c370513a7ae7bfe`.
+- Próximo trecho: linhas 3392 em diante, ferramentas formais de apoio à decisão, sistemas de apoio à decisão e inteligência artificial.
