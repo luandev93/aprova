@@ -844,3 +844,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 109: `36bcf1ba0fb61127a320d824455b6970863b9d0a`.
 - Próxima etapa: manejo multimodal/interdisciplinar, farmacoterapia e terapias psicológicas da dor lombar.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 110 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-110.md`, com base nas páginas físicas 169–171 do PDF Harrison 22e (páginas impressas 126–128).
+- Traduzidos tratamento multimodal/interdisciplinar, farmacoterapia, terapias psicológicas/físicas/integrativas, procedimentos intervencionistas, injeções epidurais, cirurgia e leituras adicionais.
+- O capítulo 18 está concluído conforme as páginas consultadas. Recomendações terapêuticas são identificadas como conteúdo da edição, não como protocolo clínico individualizado.
+- Commit do bloco 110: `5765472b6dee9393c2737a3be71ef69f92592889`.
+- Produção, deploy e migrações permanecem intocados.
