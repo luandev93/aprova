@@ -1443,3 +1443,23 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Bloco 185: linhas 15921–16086; doença de Ménière, perda auditiva central, trauma e zumbido. Figura 36-2 preservada: `figure-089-36-2-p0289.png`. Commit `e4b06fd1e8aa5318b3807c60f05f395e2f0038fe`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 16087 — “Causas genéticas da perda auditiva”.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 191)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções iniciadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` (seções visitadas, não aprovadas).
+- Posição dentro de `Parte_02.md`: `[████████░░░░░░░░░░░░] 40.9%` — até a linha 17044 de 41716.
+- Posição sequencial ponderada do pacote completo: `[█░░░░░░░░░░░░░░░░░░░] 6.8%` — posição equivalente 26836 de 392726 linhas nos 20 arquivos.
+- Esses percentuais medem posição na fonte, **não** tradução aprovada. Os blocos 094–118 permanecem em quarentena de fidelidade; a Parte 01 e os blocos recentes ainda exigem revisão editorial e validação final. A transferência binária dos PNGs para o armazenamento de publicação continua pendente.
+
+### Checkpoints adicionais
+- Bloco 186: `Parte_02.md` linhas 16087–16252; causas genéticas da perda auditiva, avaliação clínica e testes de Rinne/Weber. Tabela 36-2 preservada em `imagens/parte_02/table-061-36-2-p0291.png`. Commit `402a9c0122794589d6f16014f41c640ed19d80e4`.
+- Bloco 187: linhas 16253–16423; avaliação audiológica, audiometria, Figura 36-3, timpanometria, respostas evocadas e exames de imagem. Figura preservada em `imagens/parte_02/figure-090-36-3-p0292.png`. Commit `101952c9abd3d1b3358b41c9f164ef3a61f2f275`.
+- Bloco 188: linhas 16426–16567; tratamento da perda auditiva, dispositivos de amplificação, implantes cocleares e terapias moleculares. Figura 36-4 preservada em `imagens/parte_02/figure-091-36-4-p0294.png`. Commit `b76c81a94256b425f161259440c535b67a45baa3`.
+- Bloco 189: linhas 16571–16678; zumbido, prevenção da perda auditiva, Tabelas 36-3 e 36-4 preservadas. Commit `ac5f1e469abff6378efa885cc8f13e47958b900a`.
+- Bloco 190: linhas 16682–16848; infecções do trato respiratório superior, uso ambulatorial de antibióticos e resfriado comum. Fragmentos truncados do Markdown foram explicitamente marcados. Commit `a1fccb957394b1c490f1ac0e6ff50a66a4a45459`.
+- Bloco 191: linhas 16851–17044; dor de ouvido, otite externa e otite média aguda. Tabela 37-1 preservada em `imagens/parte_02/table-064-37-1-p0297.png`. Commit `30faf810c739bf1053749573850148651291b882`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 17047 — otite média com efusão.
