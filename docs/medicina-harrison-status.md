@@ -825,3 +825,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina na continuação dos testes provocativos para dor sacroilíaca, mantendo a sequência com a fonte.
 - Commit do bloco 107: `922b7f40dc3ba7fde4804b346f679ec9af93404a`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 108 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-108.md`, com base nas páginas físicas 163–165 do PDF Harrison 22e (páginas impressas 120–122).
+- Traduzidas hérnia de disco, estenose espinal, história/exame físico, Tabela 18-2 com manobras de exame físico, introdução aos sinais de alerta e imagem complementar.
+- Figuras 18-2 a 18-4 descritas textualmente, sem anexar ou recriar arquivos gráficos. A tabela foi reconstruída em Markdown.
+- O bloco termina na introdução dos sinais de alerta; a Tabela 18-4 e a continuação da avaliação seguem no próximo bloco.
+- Commit do bloco 108: `24e2d11ade76aac357bfdcf4219405f40b1bb5f0`.
+- Produção, deploy e migrações permanecem intocados.
