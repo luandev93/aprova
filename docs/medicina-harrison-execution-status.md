@@ -104,6 +104,7 @@ _Nenhum lote enviado até o momento._
 
 
 ### 6 — Parte 03, bloco 05
+- Commit: `fbc68491291c1e5832ce6f7ce2b3e0eeaa4d56c4`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-05.pt-BR.md`
 - Cobertura fonte: aproximadamente linhas 754–820.
 - Inclui: classificação das RAMs, limites dos ensaios pré-comercialização, notificação de suspeitas de RAM e doença renal.
