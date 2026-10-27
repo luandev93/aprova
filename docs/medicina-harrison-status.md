@@ -921,3 +921,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Figuras citadas permanecem apenas descritas por referência; os arquivos gráficos originais não foram anexados nem recriados.
 - Commit do bloco 118: `9a987965263b6354e79c255c521dac5ebec538a4`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 119 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-119.md`, com base nas páginas físicas 190–191 do PDF Harrison 22e (páginas impressas 147–148).
+- Concluída a discussão clínica do capítulo 21 para as erupções eritematosas/descamativas, vesiculobolhosas/pustulosas, urticariformes, nodulares, purpúricas e com úlceras/escaras.
+- Traduzidas as legendas das Figuras 21-3 a 21-8 e as leituras adicionais. Os arquivos gráficos originais não foram anexados nem recriados.
+- O capítulo 21 está concluído conforme as páginas consultadas. A Tabela 21-1 foi reconstruída em Markdown distribuída nos blocos 115–118.
+- Commit do bloco 119: `b3be9905b8829b7395419e7d4d150231e27e8310`.
+- Próxima etapa: iniciar o capítulo 22, “Febre de origem indeterminada”.
+- Produção, deploy e migrações permanecem intocados.
