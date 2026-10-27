@@ -1071,3 +1071,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `c086362ad8c86a0236b874f8ebb3ae3bfdd6dbdf`.
 - Próximo trecho exato: continuação de “Nerve and Root”, a partir de mononeuropatias múltiplas, no PDF físico p. 218 (página impressa 175), seguindo para as demais localizações sensitivas.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 136 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-136.md`.
+- Fonte: páginas físicas 218–219 do PDF Harrison 22e (páginas impressas 175–176), continuação e encerramento do capítulo 27.
+- Conteúdo: mononeuropatias múltiplas e polineuropatias; neuronopatia sensitiva; localização em medula espinal, tronco encefálico, tálamo e córtex; crises sensitivas focais; sintomas psicogênicos; tratamento e leituras adicionais.
+- As doses de medicamentos foram mantidas conforme a edição, acompanhadas de nota explícita de que não constituem prescrição e exigem revisão de atualidade, segurança e disponibilidade no Brasil.
+- O arquivo contém 1.569 palavras incluindo títulos e notas editoriais. Continua em staging, sem aprovação médica/editorial e sem autorização de publicação.
+- Commit do bloco: `34594728d36ced3f166e4c34bb443639160dac7f`.
+- O capítulo 27 está traduzido em rascunho nos blocos 135–136. Próxima etapa: iniciar o capítulo 28, “Distúrbios da marcha, desequilíbrio e quedas”, a partir do PDF físico p. 220 (página impressa 177), bloco 137.
+- Produção, deploy e migrações permanecem intocados.
