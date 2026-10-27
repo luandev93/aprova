@@ -780,3 +780,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A Tabela 16-1 está marcada como parcial, pois continua na fonte; o bloco termina em frase interrompida pelo limite da página, sem completar por inferência.
 - Commit do bloco 102: `6d82f1890c63afea6789678d488d843ee3818188`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 103 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-103.md`, com base nas páginas físicas 153–154 do PDF Harrison 22e (páginas impressas 110–111).
+- Traduzidos os distúrbios vasculares, dor da parede abdominal, dor referida de origem torácica/espinal/genital, crises metabólicas, imunocomprometimento e início das causas neurogênicas.
+- Mantida a continuidade do capítulo 16, sem completar trechos por inferência. Não havia novos ativos gráficos a transferir neste bloco.
+- Commit do bloco 103: `dcba1768764698f5d4368fbf610c2c2281821d81`.
+- Produção, deploy e migrações permanecem intocados.
