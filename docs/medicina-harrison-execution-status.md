@@ -136,4 +136,5 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Inclui: SELECT, vacinas contra hepatite B/HPV, prevenção cirúrgica, fundamentos do rastreamento, sensibilidade/especificidade, VPP/VPN, fórmula do VPP, vieses, danos do rastreamento e critérios de evidência.
 - Imagem original e transcrição traduzida da Tabela 75-2 estão juntas no bloco; caminho `../imagens/parte_04/table-010-75-2-p0557.png`.
 - Status: rascunho para revisão; commit será registrado após a gravação.
+- Commit do bloco: `990358347f3449f54aa3f8cba4624ec23d3b3b76`.
 - Próximo trecho: rastreamento específico de câncer de mama, aproximadamente linha 1900, incluindo Tabela 75-3.
