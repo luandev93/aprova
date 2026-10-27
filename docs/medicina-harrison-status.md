@@ -1622,3 +1622,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 218:** linhas 20192–20325, incluindo continuação localizada na linha 20300; sopros sistólicos tardios e holossistólicos, RM, RT, Figura 44-4 e continuação dos sopros de DSA. Caminho preservado: `imagens/parte_02/figure-101-44-4-p0329.png`. Commit: `d13395d24674b10327c73f307ab535dfa726efd6`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20328 em diante — sopros sistólicos tardios.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 219)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 49,0%` — linha 20.440 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,7%` — linha equivalente 30.232 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 219
+- **Bloco 219:** linhas 20328–20440; sopros sistólicos tardios e holossistólicos, Figura 44-5, continuação sobre cabos de dispositivos cardíacos implantáveis, DSV e início dos sopros diastólicos precoces/RA. Caminho da figura preservado: `imagens/parte_02/figure-102-44-5-p0330.png`.
+- Commit: `67b2a69ab6e80386d5d84b288ab7f9189fd21e8a`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 20442 em diante — sopro mesossistólico associado à regurgitação aórtica e continuação dos sopros diastólicos.
