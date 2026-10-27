@@ -1917,3 +1917,20 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 253:** linhas 23525–23571; causas da constipação e Tabela 49-5 em Markdown. Caminho preservado: `imagens/parte_02/table-090-49-5-p0355.png`. Commit: `b864935d4cecd0c9a7266753df31b510e0c7a62e`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23573 em diante — abordagem clínica da constipação.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 256)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 57,1%` — linha 23.839 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,6%` — linha equivalente 33.631 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 254–256
+- **Bloco 254:** linhas 23573–23668; abordagem clínica da constipação, sinais de alerta, Figura 49-5 e novos agentes secretores. Caminho preservado: `imagens/parte_02/figure-115-49-5-p0356.png`. Commit: `5e2b143517a8841dd981682556cf6506957fa001`.
+- **Bloco 255:** linhas 23671–23791; investigação da constipação grave, trânsito colônico, testes anorretais/assoalho pélvico, defecografia e avaliação neurológica. Commit: `3259ee883e846c60e5daef8743661647a17832ce`.
+- **Bloco 256:** linhas 23794–23839; tratamento da constipação por mecanismo, laxantes, biofeedback e indicações/limitações cirúrgicas. Commit: `9976c680237fb343e1463976bc7868efe0c4d81e`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23841 em diante — início do capítulo sobre perda de peso involuntária.
