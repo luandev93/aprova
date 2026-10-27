@@ -1050,3 +1050,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A tabela foi reconstruída em Markdown e as figuras descritas em texto; os arquivos gráficos originais não foram anexados nem recriados.
 - Commit do bloco 133: `16748138d4f00408ac76b4c3f459548edc355ca8`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 134 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-134.md`, com base nas páginas físicas 213–215 do PDF Harrison 22e (páginas impressas 170–172).
+- Traduzidos padrões de fraqueza por distribuição corporal (hemiparesia, paraparesia, quadriparesia, monoparesia, fraqueza distal/proximal e restrita), Tabela 26-2 de causas de fraqueza episódica, algoritmo de investigação inicial e referências.
+- Figura 26-3 foi descrita textualmente; os arquivos gráficos originais não foram anexados nem recriados.
+- O capítulo 26 está concluído conforme as páginas consultadas.
+- Commit do bloco 134: `e72c42859b06be0ca80c7c15bca74475824078c7`.
+- Próxima etapa: iniciar o capítulo 27, “Dormência, formigamento e perda sensorial”.
+- Produção, deploy e migrações permanecem intocados.
