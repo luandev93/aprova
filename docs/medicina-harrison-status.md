@@ -336,3 +336,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 050 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-050.md`; linhas 4092–4170. Traduz danos do rastreamento/prevenção, falsos positivos, sobrediagnóstico, risco de radiação, custo-efetividade e QALY; preserva estimativas 15–40% e 15–37%, limite US$ 50.000–100.000/QALY e nome oficial `U.S. Preventive Services Task Force (USPSTF)`. Commit: `3e8aa3977c79200a688b1e7802aa0921c5e3b65c`.
 - Próximo trecho: linhas 4178 em diante, Tabelas 6-4 e 6-5 de recomendações preventivas; as imagens são originais, mas a transcrição acessível precisa ser recuperada do conteúdo textual/manifesto antes de importar.
+
+
+- 2026-10-27 — Bloco 051 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-051.md`; linhas 4178–4282. Mantém os PNGs originais das Tabelas 6-4 e 6-5, legendas em português, versão textual acessível, frequências, faixas etárias, referências de capítulo e URL da USPSTF. Como a extração da Tabela 6-5 contém células vazias/desalinhadas, os campos ambíguos foram marcados como não especificados e foi adicionada uma nota para conferir a imagem original, sem completar recomendações com suposições. Também traduz decisão compartilhada e comparações de métodos de rastreamento colorretal. Commit: `2faa84482c940d88c64c4dfa25e56c828648d59b`.
+- Próximo trecho: linhas 4285–4318, aconselhamento sobre comportamentos saudáveis e implementação de estratégias de prevenção/rastreamento.
