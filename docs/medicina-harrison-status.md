@@ -294,3 +294,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 041 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-041.md`; linhas 3471–3539. Traduz diagnóstico como qualidade do cuidado, introdução à MBE/EBM, as quatro etapas do método e uso/limitações de revisões sistemáticas. Preserva `Cochrane Database of Systematic Reviews` e `McMaster University`. Commit: `72faabd0c9f14dd87bbd8dc0ecc081635941bcc7`.
 - Próximo trecho: linhas 3542–3610, fontes de evidência — ensaios clínicos e registros — com exemplos da pandemia de COVID-19 e vantagens/limitações de dados observacionais.
+
+
+- 2026-10-27 — Bloco 042 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-042.md`; trecho efetivo ampliado para linhas 3542–3628, para concluir o parágrafo de controles contemporâneos/históricos e incluir princípios de ensaios clínicos randomizados, validade interna/externa e exigências regulatórias da `U.S. Food and Drug Administration`. Commit inicial: `1124a2a7c770370ff95c256847d34121243d06a3`; correção que completa o trecho: `7309a1a62d8d463f5f56530e941c0f3ec6c0b538`.
+- Próximo trecho: linhas 3631–3673, metanálise, redução absoluta do risco (ARR) e número necessário para tratar (NNT), preservando fórmulas e números do exemplo.
