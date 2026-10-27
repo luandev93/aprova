@@ -1042,3 +1042,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 132: `28a14f17718a86a2d335b6d0498df3837640dbbd`.
 - Próxima etapa: capítulo 26, “Causas neurológicas de fraqueza e paralisia”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 133 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-133.md`, com base nas páginas físicas 211–213 do PDF Harrison 22e (páginas impressas 168–170).
+- Iniciado o capítulo 26, “Causas neurológicas de fraqueza e paralisia”: definição, distinções clínicas, Tabela 26-1, sinais de neurônio motor superior/inferior, mecanismos de fraqueza e descrição textual das Figuras 26-1 e 26-2.
+- A tabela foi reconstruída em Markdown e as figuras descritas em texto; os arquivos gráficos originais não foram anexados nem recriados.
+- Commit do bloco 133: `16748138d4f00408ac76b4c3f459548edc355ca8`.
+- Produção, deploy e migrações permanecem intocados.
