@@ -149,3 +149,6 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 006 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-006.md`; linhas 707–779 (833 palavras-fonte). Termos internacionais foram tratados com cautela: `omics`, `epigenetics`, `proteomics`, `microbiomics`, `metagenomics`, `metabolomics`, `exposomics`, `systems biology` e `network medicine` mantidos ou acompanhados do original quando útil; H1N1 e SARS-CoV-2 preservados. Commit: `56563716b4fa976751698cfc7d21afeac68d60a4`.
 - Contagem cumulativa da fonte agora abrange as linhas 1–779, aproximadamente 7.613 palavras. A Parte 01 continua parcial; blocos ainda não montados em arquivo único.
+
+
+- 2026-10-27 — Revisão terminológica dos blocos 005 e 006: ajustada a tradução de `palliation` para manter o termo clínico com explicação; restituído `COVID-19` como aparece na fonte, sem substituir por outra denominação. Commits: `b48874908fdb2782226241518b400310594b2d2a`, `9af70c99114d5d7d403aad53546a79b04b7fb243`.
