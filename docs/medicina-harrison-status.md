@@ -1420,3 +1420,26 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Bloco 172: linhas 14346–14433; endoftalmite, amaurose fugaz, Figuras 34-2 e 34-3. Commit `6491a13dd1b14582d21b7c79f350d774f5467485`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 14434 — início da Figura 34-4, após a frase sobre oclusão venosa retiniana.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 185)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções iniciadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%`. Isto conta seções visitadas, não seções aprovadas.
+- Posição dentro de `Parte_02.md`: `[████████░░░░░░░░░░░░] 38.6%` — até a linha 16086 de 41716.
+- Posição sequencial ponderada nos 20 Markdown: `[█░░░░░░░░░░░░░░░░░░░] 6.6%` — linha equivalente 25878 de 392726 no pacote completo.
+- Estes percentuais indicam apenas posição no arquivo-fonte, não tradução aprovada. Os blocos 094–118 permanecem em quarentena de fidelidade; a auditoria da Parte 01 e a revisão médica/editorial continuam pendentes.
+
+### Checkpoints novos — blocos 177–185
+- Bloco 177: linhas 14994–15117; tumores oculares, abordagem da perda visual e proptose. Figura 34-18 preservada: `figure-080-34-18-p0276.png`. Commit `5829d4a806cacc32244ca1f705d93043ef677446`; cabeçalho “Proptose” corrigido no commit `92e1189ae1fb0facb528b0162bef74a3facd5187`.
+- Bloco 178: linhas 15118–15238; ptose e trecho intercalado de diplopia, na ordem original. Commit `3ee0f34199ae891d65f98bc988aa905daf681313`.
+- Bloco 179: linhas 15239–15368; diplopia e paresias dos nervos motores oculares. Commit `60828610d23d52cbaa43c78a4ea81fc6df548dcf`.
+- Bloco 180: linhas 15369–15483; distúrbios supranucleares do olhar, oftalmoplegia internuclear, Parinaud e nistagmo. Figura 34-19 preservada: `figure-081-34-19-p0279.png`. Commit `217c076bda21907845ee62a80dd1ccdcc3342977`.
+- Bloco 181: linhas 15484–15534; nistagmo e sequência de imagens do capítulo seguinte. Foram preservados seis caminhos de figuras (35-1 a 35-6) e a Tabela 35-1, exatamente onde aparecem no Markdown. Commit `637ce15566c7a533c7dbfb02dd7dce3cf7606b25`.
+- Bloco 182: linhas 15535–15620; fragmento sobre perda de olfato/paladar e fisiologia da audição. Commit `95781d7729922b635cf180b756d5c5ca30e9e88d`.
+- Bloco 183: linhas 15621–15760; perda auditiva condutiva e terceira janela. Figura 36-1 preservada: `figure-088-36-1-p0288.png`. Commit `aa2ddca9cfb29b3ee4e18b982928db92ca9af260`.
+- Bloco 184: linhas 15761–15920; Tabela 36-1, perda auditiva neurossensorial, presbiacusia e doença de Ménière. Tabela original preservada: `table-060-36-1-p0289.png`. Commit `11db2e740aae865d8f60d75ae3cd30f7bd30eb19`.
+- Bloco 185: linhas 15921–16086; doença de Ménière, perda auditiva central, trauma e zumbido. Figura 36-2 preservada: `figure-089-36-2-p0289.png`. Commit `e4b06fd1e8aa5318b3807c60f05f395e2f0038fe`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 16087 — “Causas genéticas da perda auditiva”.
