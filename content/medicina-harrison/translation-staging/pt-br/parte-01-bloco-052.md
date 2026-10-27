@@ -41,3 +41,7 @@ Muitos pacientes consultam médicos para acompanhamento contínuo de doenças cr
 **Nota:** os números entre parênteses referem-se às causas de mortalidade na coluna central que podem ser afetadas pela intervenção correspondente.
 
 **Abreviações:** AAA, aneurisma da aorta abdominal; ATV, veículo todo-terreno (*all-terrain vehicle*); HPV, papilomavírus humano; MMR, sarampo-caxumba-rubéola; PSA, antígeno prostático específico; IST, infecção sexualmente transmissível; UV, ultravioleta.
+
+**Agradecimento**
+
+O autor agradece à Dra. Katrina A. Armstrong pelas contribuições a este capítulo em edições anteriores de *Harrison’s*.
