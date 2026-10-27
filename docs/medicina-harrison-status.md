@@ -667,3 +667,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 090: `b81d54c2922990f1cae22d66690c1a2af169ba63`.
 - Próxima etapa: traduzir a seção subsequente sobre eutanásia e suicídio assistido por médico, preservando a distinção entre transcrição editorial e orientação jurídica.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 091 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-091.md`, com base nas páginas físicas 132–133 do PDF Harrison 22e (páginas impressas 89–90).
+- Traduzida a seção sobre eutanásia e suicídio assistido por médico, incluindo a Tabela 13-8, terminologia, aspectos legais segundo a edição, dados de práticas e complicações relatadas, e abordagem clínica diante de pedidos.
+- As definições e tabelas foram convertidas para Markdown. Os dados legais/estatísticos são identificados como descrições históricas da edição e não como orientação jurídica atual ou descrição da legislação brasileira.
+- Commit do bloco 091: `6afda59dd5e2afb949db69d4cd1c9da671eac1cb`.
+- Próxima etapa: cuidados nas últimas horas de vida, Tabela 13-9 e referências finais do capítulo 13.
+- Produção, deploy e migrações permanecem intocados.
