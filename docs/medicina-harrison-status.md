@@ -1285,3 +1285,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Não há referências novas a imagens Markdown explícitas neste intervalo. As referências cruzadas às Figuras 31-1, 31-2 e 31-3 permanecem no texto, conforme a fonte.
 - A última frase sobre o padrão FDG-PET da DCL fica interrompida em “while” no Markdown e será continuada no próximo bloco.
 - Próxima faixa-fonte: `Parte_02.md`, linha 11041 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 151 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-151.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 11041–11200. Commit: `68233be8584b4577a1a4df9641371ca20c2488f2`.
+- Conteúdo: biomarcadores de DA e DCL; PET com amiloide e tau; marcadores de LCR e sangue; considerações globais; início do tratamento da demência.
+- Caminhos de imagens preservados: `imagens/parte_02/figure-053-31-1-p0241.png`, `figure-054-31-2-p0241.png` e `figure-055-31-3-p0241.png`.
+- O texto-fonte interrompe a frase sobre tratamento com levetiracetam no final deste bloco; a continuação será mantida no próximo arquivo.
+- Próxima faixa-fonte: `Parte_02.md`, linha 11201 em diante. Revisão médica/editorial pendente; a transferência binária das imagens ainda não foi concluída.
