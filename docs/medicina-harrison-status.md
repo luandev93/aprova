@@ -999,3 +999,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 127: `a221427047050d8f1abd13e338dd6d853c03c0c0`.
 - Próxima etapa: iniciar o capítulo 24, “Tontura e vertigem”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 128 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-128.md`, com base nas páginas físicas 205–207 do PDF Harrison 22e (páginas impressas 162–164).
+- Iniciado o capítulo 24, “Tontura e vertigem”: definição e tipos de tontura, história clínica, exame ocular/vestibular, teste do impulso cefálico, manobra de Dix–Hallpike, acuidade visual dinâmica, exames complementares, neurite vestibular e VPPB.
+- Tabela 24-1 reconstruída em Markdown e Figura 24-1 descrita textualmente; os arquivos gráficos originais não foram anexados nem recriados.
+- Commit do bloco 128: `ee1eb4ad4e4b039163c208db08bd7225fac02f5c`.
+- Produção, deploy e migrações permanecem intocados.
