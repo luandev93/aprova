@@ -834,3 +834,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina na introdução dos sinais de alerta; a Tabela 18-4 e a continuação da avaliação seguem no próximo bloco.
 - Commit do bloco 108: `24e2d11ade76aac357bfdcf4219405f40b1bb5f0`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 109 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-109.md`, com base nas páginas físicas 166–169 do PDF Harrison 22e (páginas impressas 123–126).
+- Reconstruídas em Markdown as Tabelas 18-3 (etiologias, fatores de risco, apresentação, exame, diagnóstico e tratamento) e 18-4 (sinais de alerta e patologias associadas).
+- Traduzidos ainda os testes eletrodiagnósticos e os bloqueios seletivos de raiz nervosa.
+- A tabela terapêutica é conteúdo da edição e não um protocolo individualizado; exige revisão clínica atual. Imagens originais não foram anexadas nem recriadas.
+- Commit do bloco 109: `36bcf1ba0fb61127a320d824455b6970863b9d0a`.
+- Próxima etapa: manejo multimodal/interdisciplinar, farmacoterapia e terapias psicológicas da dor lombar.
+- Produção, deploy e migrações permanecem intocados.
