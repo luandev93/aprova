@@ -1318,3 +1318,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Não há novos caminhos de imagem nesta faixa. Referências cruzadas aos capítulos e Tabela 32-1 foram mantidas.
 - A seção termina no meio da definição de pragmática; a continuação seguirá no próximo bloco.
 - Próxima faixa-fonte: `Parte_02.md`, linha 11691 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 155 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-155.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 11691–11850. Commit: `e132ba72bbc065400b0cb7913dffd3e8ec5ba67c`.
+- Conteúdo: pragmática e prosódia; APP e subtipos; rede parietofrontal para orientação espacial; negligência hemispatial e início do exame clínico.
+- Caminhos das imagens preservados: `imagens/parte_02/figure-057-32-2-p0247.png` e `imagens/parte_02/figure-058-32-3-p0248.png`. As legendas foram traduzidas e mantidas após cada imagem.
+- A frase do exame clínico termina no meio do período no fim desta faixa, para continuação no próximo bloco.
+- Próxima faixa-fonte: `Parte_02.md`, linha 11851 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
