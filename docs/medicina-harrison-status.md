@@ -1768,3 +1768,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 231:** linhas 21448–21521; procedimentos diagnósticos e tratamento da disfagia oral, faríngea e esofágica. Commit: `a09faafa9c5eed99aba4588a302cad717ebe00ae`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21523 em diante — fim do capítulo de disfagia e início do capítulo sobre náuseas e vômitos.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 233)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 52,1%` — linha 21.750 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,0%` — linha equivalente 31.542 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 232–233
+- **Bloco 232:** linhas 21523–21633; introdução a náuseas e vômitos, mecanismos, diagnóstico diferencial, Tabela 48-1 e causas motoras/sensoriais gastrointestinais. Caminho da tabela preservado: `imagens/parte_02/table-083-48-1-p0340.png`. Commit: `0bc4a68e920f679a30e5afb4048b5f3a2905fa1a`.
+- **Bloco 233:** linhas 21645–21750; síndromes de interação intestino-cérebro, causas extra-abdominais e metabólicas, história/exame físico e exames diagnósticos. Commit: `4e11b12a416d941523f61ff901d6ce068a7bbbea`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21753 em diante — tratamento de náuseas e vômitos.
