@@ -717,3 +717,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 095: `6a9ecb7b67426fcc4993ed183cb0ba1f45858509`.
 - Próxima etapa: seção de dor crônica, avaliação e tratamento multimodal.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 096 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-096.md`, com base nas páginas físicas 142–143 do PDF Harrison 22e (páginas impressas 99–100).
+- Traduzidos a avaliação e o tratamento da dor crônica, antidepressivos, anticonvulsivantes, canabinoides e uso crônico de opioides. A Tabela 14-2 foi reconstruída em Markdown.
+- Recomendações e menções às diretrizes norte-americanas permanecem atribuídas à edição consultada e não foram tratadas como orientações atuais do Brasil.
+- O bloco introduz a seção sobre tratamento da dor neuropática, cuja continuação está no trecho seguinte.
+- Commit do bloco 096: `1e3e9a3c6f56623c5daa5dd484d22cc9e55ce9d6`.
+- Produção, deploy e migrações permanecem intocados.
