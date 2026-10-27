@@ -2040,3 +2040,21 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 275:** linhas 25555–25720; limitações adicionais da TFG estimada, cistatina C, Figura 55-1 e abordagem à azotemia, incluindo início da insuficiência pré-renal. Caminho preservado: `imagens/parte_02/figure-126-55-1-p0382.png`. Commit: `91de4d012673852a43f997f2c0f8197ebbc0beb4`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 25721 em diante — continuação da fisiopatologia e avaliação da insuficiência pré-renal.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 279)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 62,9%` — linha 26.238 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,2%` — linha equivalente 36.030 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 276–279
+- **Bloco 276:** linhas 25721–25818; efeitos hemodinâmicos de AINEs/IECA/BRA, distinção entre azotemia pré-renal e NTA, Tabela 55-2 e azotemia pós-renal. Caminho preservado: `imagens/parte_02/table-100-55-2-p0383.png`. Commit: `bcaf1665778c24e1b502b8886c6c777ef7f9fe88`.
+- **Bloco 277:** linhas 25821–25930; doença renal intrínseca, NTA, causas vasculares, doença glomerular, oligúria/anúria e Figura 55-2. Caminho preservado: `imagens/parte_02/figure-127-55-2-p0384.png`. Commit: `8b14c3aa82e420ac8c08a9cd9a03aef210c0565b`.
+- **Bloco 278:** linhas 25931–26090; proteinúria, medição de albumina e proteína urinária, mecanismos glomerulares/tubulares e síndrome nefrótica, Figura 55-3 preservada em `imagens/parte_02/figure-130-55-3-p0385.png`. Commit: `a3a2c1a770e7a8e6878a0fc4e0c5f3b73b843923`.
+- **Bloco 279:** linhas 26092–26238; hematúria, piúria, cilindros, poliúria e Figura 55-4. Referências gráficas preservadas: `figure-128-55-p0385.png`, `figure-129-55-p0385.png` (legendas não recuperadas) e `figure-131-55-4-p0386.png`. Commit: `cbb2c76d61415e962bac8139ca55cd05b14127e8`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26241 em diante — seção “Sódio e água”.
