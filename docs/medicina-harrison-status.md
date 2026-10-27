@@ -521,3 +521,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - [ ] Aplicar somente aos medicamentos identificados e verificados; não inserir avisos genéricos sem evidência.
 - [ ] Validar renderização e acessibilidade em desktop/mobile.
 - [ ] Revisar as notas antes de qualquer publicação; nenhuma publicação autorizada por este registro.
+
+
+### Checkpoint de tradução — bloco 078 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-078.md`, a partir do trecho da fonte recuperado no PDF de Harrison 22e sobre recomendações para enfrentar disparidades raciais/étnicas na assistência.
+- Conteúdo traduzido: coleta/monitoramento de dados de raça, etnia e idioma; dados de determinantes sociais da saúde (SDOH); fontes nacionais de monitoramento; cobertura de seguro e acesso; diretrizes baseadas em evidências; interpretação linguística; representatividade da força de trabalho em saúde.
+- Estatísticas e fontes citadas no trecho foram mantidas, incluindo 98/95/94%, 45/40/38%, cobertura ACA 16,3% → 8,8% → 7,7%, e composição da força de trabalho médica de 2021.
+- Commit do bloco: `8132c809ef99e3de1e83465f95f8f62c9362e7cd`.
+- Limite de integridade: o bloco termina com marcador explícito de continuidade pendente; ainda não está certificado como bloco completo. Próxima ação é recuperar a continuação exata da fonte e concluir as intervenções restantes sem inferir texto ausente.
+- Imagens: este trecho recuperado não exigiu nova figura identificada; o PNG da Figura 11-10 segue referenciado no bloco 077, mas a transferência dos binários originais ao GitHub ainda não está confirmada. Não marcar upload de imagem como concluído.
+- Produção/deploy: nenhum executado.
