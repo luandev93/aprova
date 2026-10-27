@@ -242,3 +242,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 028 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-028.md`; linhas 2331–2385, abertura do capítulo de raciocínio clínico. O crédito `Daniel B. Mark, John B. Wong` foi mantido com o capítulo correto; preservados Sir William Osler, a citação, `MBE/EBM` e termos médicos. Commit: `493b26a3ada384762d29a47dec2d3592572b4717`.
 - Próximo trecho: linhas 2387–2459, métodos para estudar raciocínio clínico, modelo de dois processos, reconhecimento de padrões e cenários de hemoptise.
+
+
+- 2026-10-27 — Bloco 029 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-029.md`; linhas 2387–2459. Traduz estudo do raciocínio clínico, modelo de processo dual (Sistema 1/Sistema 2), reconhecimento de padrões e três cenários de hemoptise; conserva nomenclatura clínica e indica que a heurística exemplificada é apenas ilustrativa. Commit: `b5953dde20a87faf7adc83ee81d7ccd2a7dcb446`.
+- Próximo trecho sequencial: linhas 2460–2530, caso de encerramento prematuro, risco de ancoragem e início da seção sobre análise deliberada.
