@@ -186,3 +186,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 015 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-015.md`; linhas 1395–1409 (162 palavras-fonte), sobre higiene do sono. Commit: `65347d4ee20212bf0c9bae945889b366d29ada50`.
 - Contagem cumulativa em staging: aproximadamente 13.783 palavras-fonte. Próximo trecho: linhas 1413–1441, Tabela 2-2 com imagem, título, recomendações por idade, definições e fonte.
+
+
+- 2026-10-27 — Bloco 016 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-016.md`; linhas 1413–1441 (638 palavras-fonte). A Tabela 2-2 contém o PNG original referenciado, legenda traduzida, tabela textual acessível traduzida, definições e URL da fonte. O título oficial `Physical Activity Guidelines for Americans` e o órgão emissor permanecem no original. Commit: `9110ecad03b12e3b94c6cc0d3a82a1196b113634`.
+- Contagem cumulativa aproximada de texto-fonte coberto: 14.421 palavras. Próximo trecho: linhas 1445–1469, conclusão de higiene do sono e distúrbios do sono.
