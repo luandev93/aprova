@@ -1276,3 +1276,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - Caminhos preservados: `imagens/parte_02/table-053-31-3-p0238.png` e `imagens/parte_02/table-054-31-4-p0239.png`.
 - O trecho-fonte termina no meio da frase sobre demência de início tardio; a continuação segue no próximo bloco.
 - Próxima faixa-fonte: `Parte_02.md`, linha 10871 em diante. Revisão médica/editorial pendente; PNGs ainda não transferidos ao repositório; produção intacta.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 150 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-150.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 10871–11040. Commit: `105c72ebf73a61f197c64add28c35f833d1cc1e8`.
+- Conteúdo: diagnóstico diferencial por idade de início; investigação de RPD e causas tratáveis; exame físico/neurológico; avaliação cognitiva, funcional e neuropsiquiátrica; início dos exames laboratoriais e padrões de neuroimagem.
+- Não há referências novas a imagens Markdown explícitas neste intervalo. As referências cruzadas às Figuras 31-1, 31-2 e 31-3 permanecem no texto, conforme a fonte.
+- A última frase sobre o padrão FDG-PET da DCL fica interrompida em “while” no Markdown e será continuada no próximo bloco.
+- Próxima faixa-fonte: `Parte_02.md`, linha 11041 em diante. Revisão médica/editorial pendente; nenhuma publicação ou alteração de produção.
