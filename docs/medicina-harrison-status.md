@@ -1508,3 +1508,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Bloco 208: linhas 19032–19134; imagem torácica, exames laboratoriais, diferenciação cardiopulmonar e tratamento da dispneia. Commit `c25c1fc9093937b3f49ce67911b99c38bb66b04f`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19136 em diante.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 209)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 46,4%` — linha 19.345 de 41.716.
+- Posição sequencial estimada no pacote completo: `[█░░░░░░░░░░░░░░░░░░░] 7,5%` — linha equivalente 29.137 de 392.726.
+- Esses percentuais são posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e transferência binária das imagens continuam pendentes.
+
+### Checkpoint — bloco 209
+- **Bloco 209:** linhas 19136–19345; início do capítulo de tosse, mecanismo do reflexo, tosse prejudicada, tosse sintomática e avaliação da tosse crônica. Caminhos preservados: `imagens/parte_02/figure-094-40-1-p0315.png` e `imagens/parte_02/table-077-40-1-p0315.png`.
+- Commit: `045304a5bafbdd10bcb42d5e88f272b028d4f5ce`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19346 em diante — continuação de “Tosse crônica com radiografia de tórax normal”.
