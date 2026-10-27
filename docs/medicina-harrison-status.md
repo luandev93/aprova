@@ -262,3 +262,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 033 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-033.md`; linhas 2668–2721. Traduz tomada de decisão personalizada, precisão/decisão compartilhada, raciocínio contrafactual e evidência clínica para tratamento; mantém `ACE inhibitors` como nome técnico em inglês junto da explicação em português. Commit: `d107fb5a00a3e4d00fd7b234ce7f2413bee8262d`.
 - Próximo trecho: linhas 2724 em diante, influências não clínicas sobre decisões médicas e estilos de prática.
+
+
+- 2026-10-27 — Bloco 034 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-034.md`; linhas 2725–2790. Traduz estilo de prática, medicina defensiva, ambiente de trabalho e sistemas de remuneração; preserva termos `EBM`, `MRI`, `pay for performance` e o conceito de “reflexo oculostenótico”. Commit: `1b36f0f044258047ab73518736caca8025fe8e4b`.
+- Próximo trecho: linhas 2793–2838, desempenho/acurácia de exames diagnósticos e Tabela 4-1; manter a imagem original e a tabela textual acessível com TP/FP/FN/TN.
