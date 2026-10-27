@@ -1898,3 +1898,22 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 248:** linhas 23121–23255; esteatorreia, má digestão intraluminal, má absorção mucosa, obstrução linfática pós-mucosa, causas inflamatórias, dismotilidade e diarreia factícia. Commit: `87e21a46cf0de905b5b9fa3857e62a2cde7cb9d3`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23257 em diante — abordagem clínica da diarreia crônica.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 253)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 56,5%` — linha 23.571 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,5%` — linha equivalente 33.363 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 249–253
+- **Bloco 249:** linhas 23257–23402; abordagem clínica da diarreia crônica, história/exame físico, testes iniciais e algoritmo. Figura 49-4 preservada em `imagens/parte_02/figure-114-49-4-p0353.png`. Commit: `d7ef47e7091ad15930f9b6de53d9348e91b3f3f0`.
+- **Bloco 250:** linhas 23404–23452; investigação adicional por tipo de diarreia e exames dirigidos. Commit: `8a1e9d21ea1475a6755452d88ca55415a5335712`.
+- **Bloco 251:** linhas 23455–23492; tratamento curativo, supressivo e empírico da diarreia crônica. Commit: `e47acf28541424819b2fd8d904ddf75d65612e37`.
+- **Bloco 252:** linhas 23495–23522; definição da constipação, consistência fecal e fatores psicossociais/culturais. Commit: `c688f40e2439c7c66038d5cc82d9c262a305bf3e`.
+- **Bloco 253:** linhas 23525–23571; causas da constipação e Tabela 49-5 em Markdown. Caminho preservado: `imagens/parte_02/table-090-49-5-p0355.png`. Commit: `b864935d4cecd0c9a7266753df31b510e0c7a62e`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23573 em diante — abordagem clínica da constipação.
