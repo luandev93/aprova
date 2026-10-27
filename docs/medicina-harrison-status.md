@@ -274,3 +274,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 036 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-036.md`; linhas 2896–2994. Mantém a Figura 4-1 com legenda traduzida, a fórmula de Bayes e o exemplo numérico (0,50; sensibilidade/especificidade 0,90; pós-teste 0,90); inicia a definição de razão de verossimilhança. Commit: `82911fec7ccec2e6bedf14be5d042dc00c524ce0`.
 - Próximo trecho: linhas 2990–3020 em diante, Figura 4-2 (nomograma da regra de Bayes) e início das aplicações em doença arterial coronariana (CAD/DAC). Preservar imagem e legenda no mesmo lote.
+
+
+- 2026-10-27 — Bloco 037 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-037.md`; reúne as aplicações da regra de Bayes em CAD/DAC com a Figura 4-2 e sua legenda, preservando probabilidades, sensibilidades/especificidades, razões de verossimilhança, URL e nome `Centre for Evidence-Based Medicine`. O conteúdo foi organizado na sequência lógica de leitura porque a extração do PDF havia separado a figura e o parágrafo. Commit: `2ff6732ca9a0729cfc41d37dfd67e17d3cc0eb71`.
+- Próximo trecho: Parte_01.md a partir da linha 3269 (definição operacional da razão de verossimilhança positiva/negativa, com a parte introdutória da definição já incorporada ao bloco 036) e linhas 3302 em diante, simplificações e limitações da regra de Bayes. Evitar repetir a definição já consolidada nos blocos 036/037.
