@@ -1524,3 +1524,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit: `045304a5bafbdd10bcb42d5e88f272b028d4f5ce`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19346 em diante — continuação de “Tosse crônica com radiografia de tórax normal”.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 210)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████░░░░░░░░░░░] 46,7%` — linha 19.502 de 41.716.
+- Posição sequencial estimada no pacote completo: `[█░░░░░░░░░░░░░░░░░░░] 7,5%` — linha equivalente 29.294 de 392.726.
+- Esses percentuais indicam posição na fonte, não taxa de tradução aprovada. A revisão médica/editorial, a auditoria de fidelidade e a transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 210
+- **Bloco 210:** linhas 19346–19502; causas de tosse crônica com radiografia normal, inibidores da ECA, drenagem pós-nasal, refluxo gastroesofágico, asma variante da tosse, bronquite eosinofílica, tratamento, considerações globais e antitussígenos. Caminho da imagem preservado: `imagens/parte_02/figure-095-41-1-p0318.png`.
+- Commit do bloco: `ff1996cefa2981d070f442e0ac15c961d03cafa2`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19503 em diante — “Estudos diagnósticos”.
