@@ -222,3 +222,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 023 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-023.md`; linhas 1845–1957 (aprox. 1.612 palavras-fonte). Traduz tendências sociais/culturais, cuidado individualizado, parentalidade, mídia tradicional, Internet e redes sociais; manteve `MMR`, `WHO EARS`, `WHO`, `CDC`, nomes de plataformas e as distinções entre `misinformation` e `disinformation`. Commit: `9309bc959130ea28ede7886f27529dd60bde560c`.
 - Contagem cumulativa aproximada em staging: 19.500 palavras-fonte. Próximo trecho: linhas 1960–2005, abordagem ao paciente e fatores para recomendações eficazes; seguir com blocos menores para preservar continuidade.
+
+
+- 2026-10-27 — Bloco 024 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-024.md`; linhas 1960–2036. Traduz abordagem ao paciente e fatores para recomendações vacinais eficazes; preserva `MMR`, `HCP`, a referência à Fig. 3-1 e a distinção entre abordagens presuntiva/diretiva e participativa/orientadora. Commit: `1f14cd6dd755344131fff2bed78ae083d748fa44`.
+- A tradução segue em staging: os blocos 001–024 são conteúdo parcial, não um `Parte_01.md` completo. Próximo trecho: linhas 2039–2070, transparência e precisão, Vaccine Information Statement e autoridades regulatórias, com os nomes oficiais mantidos.
