@@ -25,7 +25,7 @@ Os fatores de risco podem ser intrínsecos (por exemplo, distúrbios da marcha e
 
 A abordagem mais produtiva consiste em identificar prospectivamente o paciente de alto risco, antes que ocorra uma lesão grave. Todos os adultos que vivem na comunidade devem ser questionados anualmente sobre quedas e sobre se o medo de cair limita suas atividades diárias. O teste *Timed Up and Go* (TUG) consiste em cronometrar o tempo necessário para que o paciente se levante de uma cadeira, caminhe 10 pés, vire-se e volte a sentar. Pacientes com histórico de quedas ou que levam mais de 12 segundos para concluir o TUG são considerados de alto risco e devem passar por avaliação adicional.
 
-**História clínica** A história relacionada a uma queda frequentemente é problemática ou incompleta, e pode ser difícil determinar retrospectivamente o mecanismo ou a causa.
+**História clínica** A história relacionada a uma queda frequentemente é problemática ou incompleta, e o mecanismo ou a causa subjacente pode ser difícil
 
 ![TABELA 28-3](imagens/parte_02/table-047-28-3-p0223.png)
 
@@ -53,7 +53,7 @@ Medicamentos
 
 - Polifarmácia e uso de antipsicóticos, antidepressivos, benzodiazepínicos, anticolinérgicos, anti-hipertensivos e diuréticos
 
-O relato de uma testemunha atenta pode ser muito valioso. Se houver descrição de queda súbita, sem provocação, deve aumentar a suspeita de síncope, crise epiléptica ou outro evento neurológico. Congelamento e festinação da marcha devem levantar suspeita de parkinsonismo. Cair após levantar-se de uma cadeira ou após uma pequena perturbação pode sugerir problema de força muscular. Quedas em situações com mudança do apoio dos pés ou em locais mal iluminados sugerem déficits somatossensitivos, visuais ou vestibulares.
+de estabelecer retrospectivamente. O relato de uma testemunha atenta pode ser muito valioso. Se houver descrição de queda súbita, sem provocação, deve aumentar a suspeita de síncope, crise epiléptica ou outro evento neurológico. Congelamento e festinação da marcha devem levantar suspeita de parkinsonismo. Cair após levantar-se de uma cadeira ou após uma pequena perturbação pode sugerir problema de força muscular. Quedas em situações com mudança do apoio dos pés ou em locais mal iluminados sugerem déficits somatossensitivos, visuais ou vestibulares.
 
 O paciente deve ser questionado sobre fatores desencadeantes (incluindo virar a cabeça, ficar em pé ou carregar um objeto) e sintomas prodrômicos, como tontura, vertigem, sintomas de pré-síncope ou fraqueza focal. Deve-se obter a história da mobilidade basal e das comorbidades clínicas. Pacientes com maior risco incluem aqueles com alterações do estado mental ou demência. Os medicamentos devem ser revistos, com atenção especial a benzodiazepínicos, opioides, antipsicóticos, antiepilépticos, antidepressivos, antiarrítmicos e diuréticos, todos associados a risco aumentado de quedas. É igualmente importante distinguir quedas mecânicas (causadas por tropeço ou escorregão) decorrentes apenas de fatores externos ou ambientais daquelas em que contribui um fator intrínseco potencialmente modificável. Quedas recorrentes sugerem distúrbio subjacente da marcha ou do equilíbrio. Quedas associadas à perda de consciência (síncope ou crise epiléptica) podem exigir avaliação e intervenção cardíaca **(Cap. 243)** ou neurológica **(Caps. 23 e 436)**, embora o relato do paciente sobre uma alteração da consciência possa não ser confiável.
 
