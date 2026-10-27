@@ -1093,3 +1093,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `330ca86af37b66543d9dd921d1c222981f1aa377`.
 - Próximo trecho exato: seção “Cerebellar Gait Ataxia” / “Ataxia da marcha de origem cerebelar”, continuação no PDF físico p. 221–222 (páginas impressas 178–179); próximo bloco 138.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 138 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-138.md`.
+- Fonte: páginas físicas 221–223 do PDF Harrison 22e (páginas impressas 178–180), continuação do capítulo 28.
+- Conteúdo: ataxia cerebelar da marcha; Tabela 28-2 reconstruída em Markdown; ataxia sensitiva; doença neuromuscular; distúrbios tóxicos/metabólicos; distúrbio funcional da marcha; abordagem da marcha lentamente progressiva; definição e mecanismos do equilíbrio.
+- Contagem do arquivo: 1.416 palavras, incluindo títulos e notas. A extração textual da Tabela 28-2 não explica integralmente os símbolos “+”; isso foi documentado como pendência, sem inferir significado adicional.
+- Nenhum gráfico original foi anexado/recriado. Conteúdo em staging, sem aprovação médica/editorial e sem autorização de publicação.
+- Commit do bloco: `d4f078d96f03f674fed5f7fd2217689c15942599`.
+- Próximo trecho: continuação de “Disorders of Balance”, incluindo Tabela 28-3 e avaliação de risco de quedas, a partir do PDF físico p. 223 (página impressa 180); próximo bloco 139.
+- Produção, deploy e migrações permanecem intocados.
