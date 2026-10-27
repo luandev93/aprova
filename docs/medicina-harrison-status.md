@@ -699,3 +699,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina com uma frase interrompida pelo limite da página-fonte; a tradução continuará na página seguinte, sem completar por inferência.
 - Commit do bloco 093: `6c79109595537f4aa37eb0964cac9c01bd0437ce`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 094 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-094.md`, com base nas páginas físicas 139–140 do PDF Harrison 22e (páginas impressas 96–97).
+- Traduzidas a continuação da modulação da dor, dor neuropática, dor mantida pelo sistema simpático, tratamento da dor aguda, aspectos de ácido acetilsalicílico/paracetamol/AINEs e inibidores seletivos de COX-2.
+- Tabela 14-1 reconstruída em Markdown, incluindo analgésicos não opioides, opioides, antidepressivos e adjuvantes anticonvulsivantes. As doses e observações são explicitamente identificadas como reprodução de uma edição que requer revisão e não devem ser usadas como guia de prescrição.
+- O bloco termina na discussão de inibidores de COX-2, em continuidade com a página-fonte seguinte. O gráfico/tabela original não foi anexado ou recriado.
+- Commit do bloco 094: `a16ea08c3ec8e20e21b0afb062b164d1528f368e`.
+- Produção, deploy e migrações permanecem intocados.
