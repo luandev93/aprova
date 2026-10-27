@@ -1162,3 +1162,13 @@ O checkpoint editorial válido de continuidade para uma nova tradução deve ser
 - A origem contém um trecho truncado/misturado na seção de terminologia. A lacuna foi explicitamente sinalizada; não foi preenchida consultando o PDF nem por inferência.
 - **Blocos 136–141 continuam em quarentena** até serem refeitos diretamente das linhas correspondentes de `Parte_02.md`, preservando todas as referências às imagens e a ordem original.
 - Próxima faixa-fonte: `Parte_02.md`, a partir da linha 8662.
+
+
+### Retomada corrigida — novos checkpoints diretos do Markdown
+- **Bloco 136 refeito e retirado da quarentena:** `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-136.md`; fonte `Parte_02.md`, linhas 8662–8975; commit `2be1de2bc8d1097adc4e653dafefb291ce3cff4e`.
+  - Caminhos originais preservados: `imagens/parte_02/table-044-27-1-p0217.png`, `figure-047-27-2-p0217.png`, `figure-048-27-3-p0218.png`.
+- **Bloco 137 refeito e retirado da quarentena:** `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-137.md`; fonte `Parte_02.md`, linhas 8976–9076; commit `bd421acd56276d3285fd572f62e087ab052862d5`.
+  - Caminho original preservado: `imagens/parte_02/table-045-28-1-p0220.png`.
+- Lacunas presentes no próprio Markdown foram sinalizadas no texto, sem preenchimento a partir do PDF ou por inferência.
+- **Blocos 138–141 permanecem em quarentena** até serem substituídos por tradução direta das linhas correspondentes do Markdown.
+- Próxima faixa de origem: `Parte_02.md`, linha 9077 em diante.
