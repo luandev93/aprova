@@ -1784,3 +1784,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 233:** linhas 21645–21750; síndromes de interação intestino-cérebro, causas extra-abdominais e metabólicas, história/exame físico e exames diagnósticos. Commit: `4e11b12a416d941523f61ff901d6ce068a7bbbea`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21753 em diante — tratamento de náuseas e vômitos.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 235)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 52,5%` — linha 21.907 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,1%` — linha equivalente 31.699 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens continuam pendentes.
+
+### Checkpoints — blocos 234–235
+- **Bloco 234:** linhas 21753–21850; princípios gerais, antieméticos, Tabela 48-2 e estimulantes da motilidade gastrointestinal. Caminho preservado: `imagens/parte_02/table-084-48-2-p0342.png`. Commit: `71cd76ffd4f8e3da1b0a93876be6483a75aeaf73`.
+- **Bloco 235:** linhas 21852–21907; manejo de distúrbios motores refratários, segurança dos medicamentos antieméticos/pró-cinéticos e contextos clínicos especiais. Commit: `f3e9c33419d2513d2c33377627e344a564f9c5f4`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 21910 em diante — indigestão.
