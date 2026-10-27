@@ -1373,3 +1373,26 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Não considerar esses rascunhos como tradução fiel ou postagem pronta até que cada trecho seja conferido contra o Markdown original e as imagens sejam reinseridas exatamente nos pontos de origem.
 - Próxima faixa de origem: `harrison_S/Parte_02.md`, linha 12191 em diante.
 - Revisão médica/editorial ainda pendente. A transferência binária dos PNGs para o armazenamento de publicação permanece separada e não foi concluída. Produção, deploy e migrações permanecem intocados.
+
+
+## Barra de progresso — 2026-10-27
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+`Parte_01.md` tem 9.792 linhas; `Parte_02.md` tem 41.716 linhas. O ponteiro de trabalho avançou até a linha 13.449 de `Parte_02.md`.
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 (10%)` — isso mede apenas quantas seções foram iniciadas, não quantas foram concluídas/aprovadas.
+- Posição interna na seção ativa: `[██████░░░░░░░░░░░░░░] 32,2%` — posição aproximada por linhas, até 13.449/41.716.
+- Posição ponderada no total dos 20 Markdown: `[█░░░░░░░░░░░░░░░░░░░] 5,9%` — posição sequencial estimada somando as linhas de `Parte_01.md` e o ponto atual de `Parte_02.md`, sobre 392.726 linhas no pacote.
+- **Esses percentuais são indicadores de posição no material-fonte, não de tradução aprovada.** Os blocos 094–118 permanecem em quarentena de fidelidade até comparação/reconstrução direta. A Parte 01 ainda precisa de auditoria equivalente antes de ser declarada fiel e aprovada.
+
+### Novos blocos traduzidos diretamente de `Parte_02.md`
+- Bloco 158: linhas 12191–12464 — conclusão da rede pré-frontal e início do capítulo de sono e vigília. Commit `a1a1c0d47dbb482d7cda249dee3796793f0436d1`.
+- Bloco 159: linhas 12465–12568 — arquitetura do sono, Figuras 33-1 e 33-2; caminhos originais preservados. Commit `bbf42338b533942de97203bc094fb1ee0d85a4ce`.
+- Bloco 160: linhas 12569–12733 — ciclos sono–vigília, homeostase e ritmicidade circadiana. Commit `77070f0604f10b4482741ba65d8d0de33b395b52`.
+- Bloco 161: linhas 12734–12903 — avaliação da sonolência diurna, sono insuficiente, apneia do sono e Tabela 33-1. Caminho `imagens/parte_02/table-056-33-1-p0256.png` preservado. Commit `a8feb80b93dc99a6f705bfadaa7c3b8e03e5c079`.
+- Bloco 162: linhas 12904–13069 — narcolepsia e tratamento; caminho `imagens/parte_02/figure-062-33-3-p0257.png` preservado. Commit `72d121e65e458a5886dc62ff4a8d11fd53eb89ad`.
+- Bloco 163: linhas 13070–13252 — avaliação/tratamento da insônia e Tabela 33-2; caminhos `table-057-33-2-p0259.png` e `table-058-33-2-p0259.png` preservados. Commit `7d0ad585429c2171711db96c56b83827ed0c159b`.
+- Bloco 164: linhas 13253–13449 — medicamentos para insônia, síndrome das pernas inquietas, movimento periódico dos membros e início das parassonias. Commit `d935adcbc5a5c5c34ca9a777dbbedf162b0b90d1`.
+
+**Próximo intervalo exato:** `harrison_S/Parte_02.md`, linha 13450 em diante — transtorno comportamental do sono REM.
