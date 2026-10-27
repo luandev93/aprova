@@ -912,3 +912,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A tabela continua nas páginas seguintes; as descrições e associações permanecem atribuídas à edição consultada, sem adicionar conclusões clínicas por inferência.
 - Commit do bloco 117: `9916fad929a26fa75ea60f1caaa85cb880dcf81a`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 118 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-118.md`, com base nas páginas físicas 187–190 do PDF Harrison 22e (páginas impressas 144–147).
+- Concluídas em Markdown as categorias nodulares, purpúricas e com úlceras/escaras da Tabela 21-1.
+- Traduzida a discussão clínica sobre exantemas maculopapulares de distribuição central e iniciada a seção sobre erupções periféricas.
+- Figuras citadas permanecem apenas descritas por referência; os arquivos gráficos originais não foram anexados nem recriados.
+- Commit do bloco 118: `9a987965263b6354e79c255c521dac5ebec538a4`.
+- Produção, deploy e migrações permanecem intocados.
