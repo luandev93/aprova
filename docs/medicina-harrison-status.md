@@ -806,3 +806,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina na redução ambulatorial de analgésicos, em continuidade com a página seguinte.
 - Commit do bloco 105: `7f6d9f1d2fe1d341bbf293f236a58c4aacc5edff`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 106 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-106.md`, com base nas páginas físicas 159–160 do PDF Harrison 22e (páginas impressas 116–117).
+- Traduzidos o manejo hospitalar da cefaleia por uso excessivo de medicamentos, a cefaleia diária persistente de início recente, cefaleias por baixo ou alto volume/pressão de LCR, cefaleia pós-traumática, atenção primária e referências finais do capítulo 17.
+- Tabela 17-4 reconstruída em Markdown; Figura 17-1 descrita em texto, sem anexar ou recriar o arquivo gráfico.
+- Doses e procedimentos são marcados como conteúdo da edição a validar antes de qualquer uso clínico.
+- O capítulo 17 está concluído conforme as páginas consultadas.
+- Commit do bloco 106: `2a08775e1b657435ae4e3e0d251808cb54ceb3ff`.
+- Produção, deploy e migrações permanecem intocados.
