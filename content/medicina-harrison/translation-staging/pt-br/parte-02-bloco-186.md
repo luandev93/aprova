@@ -1,0 +1,47 @@
+# Harrison 22e — tradução de trabalho para pt-BR
+## Parte 2 · Bloco 186
+**Fonte textual obrigatória:** `harrison_S/Parte_02.md`, linhas 16087–16252.
+**Método:** tradução direta do Markdown enviado. Caminho original da Tabela 36-2 preservado exatamente. Revisão médica/editorial pendente.
+
+- **CAUSAS GENÉTICAS DA PERDA AUDITIVA**
+
+Acredita-se que mais da metade dos casos de deficiência auditiva na infância seja hereditária; a deficiência auditiva hereditária (DAH) também pode manifestar-se mais tarde na vida. A DAH pode ser classificada como não sindrômica, quando a perda auditiva é a única anormalidade clínica, ou sindrômica, quando está associada a anomalias de outros sistemas orgânicos. Quase dois terços dos casos de DAH são não sindrômicos. Entre 70% e 80% da DAH não sindrômica é herdada de forma autossômica recessiva e designada DFNB; outros 15–20% são autossômicos dominantes (DFNA). Menos de 5% são ligados ao X (DFNX) ou herdados por via materna através das mitocôndrias.
+
+Mais de 150 loci que contêm genes associados à DAH não sindrômica foram mapeados, com loci recessivos em número superior aos dominantes; numerosos genes já foram identificados **(eTabela 36-1: disponível em accessmedicine.com/harrisons)**. Os genes auditivos pertencem às categorias de proteínas estruturais (MYH9, MYO7A, MYO15, TECTA, DIAPH1), fatores de transcrição (POU3F4, POU4F3), canais iônicos (KCNQ4, SLC26A4) e proteínas de junções comunicantes (GJB2, GJB3, GJB6). Vários desses genes, incluindo GJB2, TECTA e TMC1, causam formas autossômicas dominantes e recessivas de DAH não sindrômica. Em geral, a perda auditiva associada a genes dominantes começa na adolescência ou idade adulta, varia em gravidade e progride com a idade, enquanto a perda associada à herança recessiva é congênita e profunda. A conexina 26, produto do gene GJB2, é especialmente importante porque responde por quase 20% de todos os casos de surdez infantil; metade da surdez genética em crianças está relacionada ao GJB2. Duas mutações de deslocamento do quadro de leitura, 35delG e 167delT, são responsáveis por mais de 50% dos casos; contudo, rastrear apenas essas duas mutações é insuficiente, sendo necessário sequenciar todo o gene para identificar plenamente a surdez recessiva relacionada ao GJB2.
+
+**247**
+
+**248**
+
+A mutação 167delT é altamente prevalente entre judeus asquenazes; cerca de 1 em cada 1.765 indivíduos dessa população é homozigoto e afetado. A perda auditiva associada ao GJB2 também pode variar entre membros da mesma família, sugerindo que outros genes ou fatores influenciam o fenótipo auditivo. Uma mutação no GJB2 combinada a uma mutação no GJB6 (conexina 30) também pode causar perda auditiva e constitui exemplo de herança digênica.
+
+Além do GJB2, vários outros genes não sindrômicos estão associados à perda auditiva progressiva com a idade. A contribuição genética para a presbiacusia também está sendo mais bem compreendida e provavelmente reflete uma combinação de suscetibilidade genética com exposição ambiental ao som. A sensibilidade à ototoxicidade dos aminoglicosídeos pode ser transmitida pela linhagem materna através de mutação mitocondrial. A suscetibilidade à perda auditiva induzida por ruído também pode ser determinada geneticamente.
+
+Existem mais de 400 formas sindrômicas de perda auditiva. Entre elas estão a síndrome de Usher (retinite pigmentosa e perda auditiva), síndrome de Waardenburg (anomalia pigmentar e perda auditiva), síndrome de Pendred (defeito de organificação da tireoide e perda auditiva), síndrome de Alport (doença renal e perda auditiva), síndrome de Jervell e Lange-Nielsen (intervalo QT prolongado e perda auditiva), neurofibromatose tipo 2 (schwannoma vestibular bilateral) e doenças mitocondriais — encefalopatia mitocondrial, acidose láctica e episódios semelhantes a acidente vascular cerebral (MELAS); epilepsia mioclônica e fibras vermelhas irregulares (MERRF); e oftalmoplegia externa progressiva (OEP) — **(eTabela 36-2: disponível em accessmedicine.com/harrisons)**.
+
+~~**ABORDAGEM AO PACIENTE**~~
+Distúrbios do sentido da audição
+
+O objetivo da avaliação de um paciente com queixas auditivas é determinar: (1) a natureza do comprometimento auditivo (condutivo, neurossensorial ou misto); (2) a gravidade (leve, moderada, grave ou profunda); (3) a localização anatômica (ouvido externo, ouvido médio, ouvido interno ou via auditiva central); e (4) a etiologia. Deve-se identificar a presença de sinais e sintomas associados à perda auditiva **(Tabela 36-2)**. A história clínica deve esclarecer as características da perda auditiva, incluindo duração da surdez, comprometimento unilateral ou bilateral, modo de início (súbito ou insidioso) e velocidade de progressão (rápida ou lenta). Devem ser registrados sintomas de zumbido, vertigem, desequilíbrio, plenitude auricular, otorreia, cefaleia, disfunção do nervo facial e parestesias na cabeça e no pescoço. Informações sobre trauma craniano, exposição a substâncias ototóxicas, exposição ocupacional ou recreativa a ruído e história familiar de comprometimento auditivo também podem ser importantes. O início súbito de perda auditiva unilateral, com ou sem zumbido, pode representar infecção viral do ouvido interno, schwannoma vestibular ou acidente vascular cerebral. Pacientes com perda auditiva unilateral (sensorial ou condutiva) geralmente se queixam de audição reduzida, dificuldade para localizar sons e dificuldade para ouvir com clareza na presença de ruído de fundo. A progressão gradual do déficit auditivo é comum na otosclerose, perda auditiva induzida por ruído, schwannoma vestibular ou doença de Ménière. Schwannomas vestibulares pequenos geralmente se apresentam com comprometimento auditivo assimétrico, zumbido e desequilíbrio (raramente vertigem); neuropatia craniana, particularmente dos nervos trigêmeo ou facial, pode acompanhar tumores maiores.
+
+![TABELA 36-2](imagens/parte_02/table-061-36-2-p0291.png)
+
+**TABELA 36-2 Sinais e sintomas sugestivos de perda auditiva**
+
+- Perguntar frequentemente “hã?”
+- Redução da clareza auditiva
+- Dificuldade para compreender conversas em ambientes ruidosos
+- Familiares queixam-se da perda auditiva
+- Zumbido
+- Aumentar o volume do rádio ou da televisão
+- Sensibilidade a sons
+- Sensação de plenitude no ouvido
+- Evitar situações sociais
+
+Além da perda auditiva, a doença de Ménière pode estar associada a vertigem episódica, zumbido e plenitude auricular. Vertigem induzida por sons, autofonia e capacidade de ouvir os próprios movimentos do pescoço ou dos olhos são altamente sugestivas de síndrome de deiscência do canal semicircular superior. Perda auditiva com otorreia provavelmente decorre de otite média crônica ou colesteatoma.
+
+O exame deve incluir a aurícula, o canal auditivo externo e a membrana timpânica. Em idosos, o canal auditivo externo frequentemente é seco e frágil; é preferível remover cerúmen com aspiração de parede ou curetas e evitar irrigação. A irrigação também deve ser evitada quando há perfuração timpânica ou quando não é possível confirmar a integridade do tímpano. Ao examinar a membrana timpânica, sua topografia é mais importante do que a presença ou ausência do reflexo luminoso. Além da pars tensa (os dois terços inferiores da membrana timpânica), deve-se examinar a pars flaccida (terço superior), acima do processo curto do martelo, em busca de bolsas de retração que possam indicar disfunção crônica da tuba auditiva ou colesteatoma. A insuflação do canal auditivo é necessária para avaliar a mobilidade e a complacência da membrana timpânica. É importante inspecionar cuidadosamente o nariz, a nasofaringe e o trato respiratório superior. Derrame seroso unilateral ou otalgia inexplicada deve motivar exame endoscópico por fibra óptica da nasofaringe e da laringe para excluir neoplasias. Os nervos cranianos devem ser avaliados com atenção especial aos nervos facial e trigêmeo, frequentemente afetados por tumores do ângulo pontocerebelar.
+
+Os testes com diapasão de Rinne e Weber, usando um diapasão de 512 Hz, são utilizados para rastrear perda auditiva, diferenciar perda condutiva de neurossensorial e confirmar os achados da avaliação audiológica. O teste de Rinne compara a capacidade de ouvir por condução aérea com a capacidade de ouvir por condução óssea. As hastes de um diapasão vibratório são mantidas próximo à abertura do canal auditivo externo e, em seguida, a haste é colocada sobre o processo mastoide; para contato direto, também pode ser colocada nos dentes ou na prótese dentária. Pede-se ao paciente que indique se o tom é mais alto por condução aérea ou óssea. Normalmente, e na presença de perda auditiva neurossensorial, o tom é ouvido mais alto por condução aérea do que por condução óssea; porém, na perda auditiva condutiva de 30 dB ou mais (ver “Avaliação audiológica”, adiante), o estímulo por condução óssea é percebido como mais alto que o estímulo por condução aérea. No teste de Weber, a haste do diapasão vibratório é colocada na linha média da cabeça e pergunta-se ao paciente se o tom é ouvido igualmente nos dois ouvidos ou mais alto em um deles. Na perda auditiva condutiva unilateral, o tom é percebido no ouvido afetado. Na perda auditiva neurossensorial unilateral, o tom é percebido no ouvido não afetado. É necessária uma diferença auditiva de 5 dB entre os ouvidos para ocorrer lateralização.
+
+**Fim do trecho-fonte deste bloco (linhas 16087–16252).** A próxima faixa inicia a avaliação laboratorial da audição.
