@@ -1,5 +1,8 @@
 # Harrison 22e — tradução de trabalho para pt-BR
 ## Parte 2 · Bloco 117
+> **QUARENTENA DE FIDELIDADE — NÃO PUBLICAR.** Este bloco foi elaborado com referência às páginas do PDF e ainda não foi validado frase a frase contra `harrison_S/Parte_02.md`. O arquivo atual não contém referências Markdown `![...](imagens/...)`; portanto, a preservação das imagens originais não está demonstrada. Revisar diretamente a faixa correspondente de `Parte_02.md`, restaurar exatamente a ordem e os caminhos originais das imagens/legendas e só então retirar este aviso.
+
+
 **Fonte:** *Harrison’s Principles of Internal Medicine*, 22ª edição, cap. 21, páginas impressas 142–143 (PDF físico pp. 185–186).
 **Estado:** tradução de trabalho; revisão médica/editorial pendente.
 **Fidelidade:** continuação da Tabela 21-1, reconstruída em Markdown a partir das páginas consultadas. Nenhuma imagem original foi anexada nem recriada.
