@@ -1349,3 +1349,27 @@ Até concluir essa auditoria:
 - A tradução e a presença dos binários de imagem são critérios separados: um caminho Markdown correto não significa que o PNG já foi carregado no destino.
 
 A produção continua intocada. Nenhum deploy ou publicação foi executado.
+
+
+### Continuação e correção de sequência — 2026-10-27
+
+#### Correção de sobreposição
+- O bloco 146 cobre `Parte_02.md`, linhas 10231–10520.
+- O bloco 147 foi corrigido para cobrir somente as linhas 10521–10539 (início do capítulo de demência); commit `eec618e2b4dc1f1bc1bbf91b89077a4de11d1809`.
+- O bloco 148 teve o início ajustado para a linha 10540, eliminando a duplicação da frase de transição; commit `18f9bd6bf2d8fb82a4171ae90e9b77d870a22883`.
+
+#### Blocos seguintes confirmados na fonte Markdown
+- Bloco 150: `Parte_02.md`, linhas 10871–11040; tradução já existente, com os intervalos e texto de origem registrados.
+- Bloco 151: linhas 11041–11200; três referências de imagem originais preservadas: `figure-053-31-1-p0241.png`, `figure-054-31-2-p0241.png`, `figure-055-31-3-p0241.png`.
+- Bloco 152: linhas 11201–11360; referência `imagens/parte_02/figure-056-32-1-p0243.png` preservada.
+- Bloco 153: linhas 11361–11520; referência `imagens/parte_02/table-055-32-1-p0244.png` preservada.
+- Bloco 154: linhas 11521–11690; sem nova referência inline de imagem no intervalo.
+- Bloco 155: linhas 11691–11850; caminhos das Figuras 32-2 e 32-3 preservados.
+- Bloco 156: linhas 11851–12010; caminho `imagens/parte_02/figure-059-32-4-p0249.png` preservado.
+- Bloco 157: criado a partir de `Parte_02.md`, linhas 12011–12190; commit `f77cba2a3a5fa6bd9a92d8c6d0fa995de50c8a52`. A frase final incompleta no Markdown foi sinalizada, sem reconstrução.
+
+#### Auditoria 094–118
+- Os 25 blocos seguem em quarentena. Relatório: `docs/medicina-harrison-auditoria-blocos-094-118.md`.
+- Não considerar esses rascunhos como tradução fiel ou postagem pronta até que cada trecho seja conferido contra o Markdown original e as imagens sejam reinseridas exatamente nos pontos de origem.
+- Próxima faixa de origem: `harrison_S/Parte_02.md`, linha 12191 em diante.
+- Revisão médica/editorial ainda pendente. A transferência binária dos PNGs para o armazenamento de publicação permanece separada e não foi concluída. Produção, deploy e migrações permanecem intocados.
