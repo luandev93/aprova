@@ -226,3 +226,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 024 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-024.md`; linhas 1960–2036. Traduz abordagem ao paciente e fatores para recomendações vacinais eficazes; preserva `MMR`, `HCP`, a referência à Fig. 3-1 e a distinção entre abordagens presuntiva/diretiva e participativa/orientadora. Commit: `1f14cd6dd755344131fff2bed78ae083d748fa44`.
 - A tradução segue em staging: os blocos 001–024 são conteúdo parcial, não um `Parte_01.md` completo. Próximo trecho: linhas 2039–2070, transparência e precisão, Vaccine Information Statement e autoridades regulatórias, com os nomes oficiais mantidos.
+
+
+- 2026-10-27 — Bloco 025 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-025.md`; cobre transparência e precisão, fontes acessíveis, reforço de recomendações e a Tabela 3-2 completa. Imagem original `imagens/parte_01/table-004-3-2-p0061.png` preservada, legenda traduzida e 12 falas-modelo traduzidas por categoria; órgãos reguladores, siglas e organizações oficiais mantidos em inglês. Como a extração do PDF espalhava os exemplos por várias colunas, o conteúdo da tabela foi reunido num bloco lógico junto à imagem. Commit: `41af39cfa85fd4a0756da16ea1073de7c599a37e`.
+- Próximo trecho: linhas 2192 em diante, oportunidades perdidas de vacinação e o restante da seção clínica. O mapa do conteúdo da Tabela 3-2 fica no bloco 025; evitar repetir esses diálogos nos blocos seguintes.
