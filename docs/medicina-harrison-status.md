@@ -596,3 +596,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 083: `fcf12411b0507abc16d8fd5608561d9e91b46b4f`.
 - Próxima etapa: recuperar as páginas físicas seguintes e continuar o capítulo 13 após a Tabela 13-2.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 084 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-084.md`, com base nas páginas físicas 121–122 do PDF Harrison 22e.
+- Conteúdo: continuação da definição de objetivos de cuidado; planejamento antecipado, estatísticas de prevalência, seis etapas, Tabela 13-3 transcrita em Markdown, tipos de diretivas, aspectos legais norte-americanos, reembolso e início das intervenções sobre sintomas físicos.
+- Tabelas 13-3 e 13-4 foram representadas em formato textual acessível. Nomes oficiais, percentuais, códigos de faturamento e URLs foram mantidos; incluída ressalva de que regras legais dos EUA não devem ser presumidas equivalentes à legislação brasileira.
+- O trecho termina após a Tabela 13-4, cuja lista está transcrita; o capítulo 13 continua. PNGs originais não foram transferidos nesta etapa.
+- Commit do bloco 084: `60d3fbf684df8d59cff827052b535311b7a7d963`.
+- Próxima etapa: recuperar as páginas físicas seguintes e continuar o manejo dos sintomas físicos, sem extrapolar recomendações ou doses.
+- Produção, deploy e migrações permanecem intocados.
