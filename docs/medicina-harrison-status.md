@@ -956,3 +956,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A tabela/figura foram reconstruídas em texto; o fluxograma gráfico original não foi anexado nem recriado.
 - Commit do bloco 122: `d9d841014b71c0eac64b8842ed0958d5a05e55c1`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 123 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-123.md`, com base nas páginas físicas 196–198 do PDF Harrison 22e (páginas impressas 153–155).
+- Concluídos o manejo da PET/TC e de alternativas de imagem, exames tardios e segunda opinião especializada, tratamento (antibióticos/tuberculostáticos, colchicina, AINEs, glicocorticoides e inibição de IL-1), prognóstico e leituras adicionais do capítulo 22.
+- A Figura 22-2 foi preservada apenas como referência/descrição textual; o ativo gráfico original não foi anexado nem recriado.
+- O capítulo 22 está concluído conforme as páginas consultadas.
+- Commit do bloco 123: `214885ad4cf3d349aa20545c56a79941ff7f9396`.
+- Próxima etapa: iniciar o capítulo 23, “Síncope”.
+- Produção, deploy e migrações permanecem intocados.
