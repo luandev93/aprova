@@ -162,3 +162,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 009 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-009.md`; linhas 974–1115 (1.168 palavras-fonte), começando o conteúdo sobre prevenção e promoção da saúde. Figura 2-1 está posicionada no ponto correspondente, com caminho relativo original preservado e legenda traduzida; os rótulos numéricos/eixo do gráfico foram mantidos e `Age` traduzido como `Idade`. Commit: `1119aa24035d4e28a66eb4ddc71d1b487f581da0`.
 - Contagem cumulativa em staging: blocos 001–009 cobrem agora cerca de 10.549 palavras-fonte (linhas 1–701, 704–779, 782–829, 831–969 e 974–1115). O arquivo integral `Parte_01.md` contém 83.267 palavras; ainda não está completo nem sobrescrito. A imagem citada foi validada localmente, mas o PNG ainda não foi transferido ao repositório.
+
+
+- 2026-10-27 — Bloco 010 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-010.md`; linhas 1119–1159 (523 palavras-fonte), sobre priorização das estratégias de prevenção secundária/primária e entrevista motivacional. Commit: `0ba0a0e67a87f849615495fc8c17548230c7a433`.
+- Contagem acumulada atual em staging: aproximadamente 11.072 palavras-fonte cobertas pelos blocos 001–010. Próximo trecho sequencial: linhas 1162–1213, avaliação periódica de saúde.
