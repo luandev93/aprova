@@ -1572,3 +1572,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit do bloco: `4b518503aee62e88c7113e1c916fae820114b990`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19660 em diante — Figura 43-1, Tabela 43-1 e continuação sobre edema.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 213)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████░░░░░░░░░░░] 47,5%` — linha 19.814 de 41.716.
+- Posição sequencial estimada no pacote completo: `[█░░░░░░░░░░░░░░░░░░░] 7,5%` — linha equivalente 29.606 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 213
+- **Bloco 213:** linhas 19660–19814; sequência sobre edema, edema medicamentoso e nutricional, edema localizado, distribuição e abordagem clínica. Referências preservadas e alinhadas à ordem da fonte: `figure-096-43-1-p0323.png`, `table-079-43-1-p0324.png` e `table-080-43-2-p0325.png`. A extração começa um parágrafo no meio da frase; o fragmento ausente não foi reconstruído.
+- Commit inicial do bloco: `750d9d37a1c1696499618053210b2540681d5ce`; ajuste da posição da Tabela 43-2: `e5a341385c445166c9a743ab6dfaea2d1441689c`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19818 em diante — introdução aos sopros cardíacos.
