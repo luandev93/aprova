@@ -278,3 +278,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 037 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-037.md`; reúne as aplicações da regra de Bayes em CAD/DAC com a Figura 4-2 e sua legenda, preservando probabilidades, sensibilidades/especificidades, razões de verossimilhança, URL e nome `Centre for Evidence-Based Medicine`. O conteúdo foi organizado na sequência lógica de leitura porque a extração do PDF havia separado a figura e o parágrafo. Commit: `2ff6732ca9a0729cfc41d37dfd67e17d3cc0eb71`.
 - Próximo trecho: Parte_01.md a partir da linha 3269 (definição operacional da razão de verossimilhança positiva/negativa, com a parte introdutória da definição já incorporada ao bloco 036) e linhas 3302 em diante, simplificações e limitações da regra de Bayes. Evitar repetir a definição já consolidada nos blocos 036/037.
+
+
+- 2026-10-27 — Bloco 038 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-038.md`; linhas 3273–3292 e 3302–3324. Traduz as razões de verossimilhança positiva/negativa com fórmulas e exemplos, além das limitações da regra de Bayes, independência condicional e variação da sensibilidade conforme gravidade da doença. A definição geral da razão de verossimilhança não foi repetida. Commit: `d123ed659e33ad1d1c76b87d074cf3d4502e8436`.
+- Próximo trecho: linhas 3327–3389, modelos de predição de risco e Tabela 4-2 (Wells Clinical Prediction Rule for Pulmonary Embolism), cuja imagem, legenda e tabela textual devem permanecer juntas.
