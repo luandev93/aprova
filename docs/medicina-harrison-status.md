@@ -1215,3 +1215,12 @@ Próxima faixa-fonte exata: `harrison_S/Parte_02.md`, a partir da linha 9688, ma
 - A ordem e os caminhos das imagens presentes no Markdown foram preservados. O conteúdo de texto embutido nas imagens originais Tabela 29-1 e Tabela 29-2 permanece apenas nas imagens, pois a fonte Markdown não traz transcrição textual desses quadros.
 - O pacote original contém 3.516 PNGs válidos, mas **a transferência binária desses arquivos para o repositório/armazenamento de publicação continua pendente**. Preservar o caminho Markdown não significa que a imagem já esteja hospedada na branch.
 - Nenhum deploy, publicação ou alteração de produção foi executado.
+
+
+### Checkpoint de tradução direta do Markdown — bloco 143 (2026-10-27)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-143.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 9768–9909. Commit: `3d4d92dcaf4140bf26a6ad6ff42f2d37b9de11df`.
+- Conteúdo: prognóstico dos estados vegetativo e de consciência mínima; mutismo acinético, abulia, catatonia e estado de encarceramento; anatomia e fisiologia do coma; herniações transtentoriais.
+- Caminhos originais preservados: `imagens/parte_02/figure-050-30-1-p0230.png` e `imagens/parte_02/figure-051-30-2-p0231.png`. O Markdown-fonte não fornece legenda textual da Figura 30-1; isso foi explicitado, sem inventar legenda.
+- A lacuna no texto original após “The” e o fragmento “and (D) foraminal.” foram anotados, sem completar a partir do PDF.
+- Próxima faixa-fonte: `Parte_02.md`, linha 9910 em diante. Revisão médica/editorial permanece pendente; a transferência binária das imagens continua pendente.
