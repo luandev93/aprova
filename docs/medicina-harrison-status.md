@@ -318,3 +318,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 047 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-047.md`; linhas 3847–3944. Traduz abertura do capítulo de rastreamento/prevenção, dados genômicos/BRCA, biomarcadores “ômicos”, dados de imagem e princípios de rastreamento. Tabela 6-1 preservada em PNG e transcrita em Markdown acessível; fonte WHO de 1968 mantida. Commit: `4f8105cb03356c49dfb9ac56b96a57f8db7fdd8f`.
 - Próximo trecho: linhas 3945–4001, princípios básicos de rastreamento, Tabela 6-2 de risco cumulativo ao longo da vida e limitações do rastreamento para diferentes doenças.
+
+
+- 2026-10-27 — Bloco 048 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-048.md`; linhas 3945–4001. Traduz princípios básicos de rastreamento, compara limitações de detecção precoce por doença e preserva a Tabela 6-2 como PNG mais tabela textual acessível, com todos os cinco riscos cumulativos e nota sobre população sem rastreamento/vacinação HPV. Commit: `9b006262914eb777a661ea8c5c28ae9de780ba64`.
+- Próximo trecho: linhas 4004–4090, métodos de medir benefícios de saúde e Tabela 6-3; preservar métricas, duração de acompanhamento e valores da tabela.
