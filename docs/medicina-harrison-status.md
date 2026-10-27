@@ -1950,3 +1950,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 258:** linhas 23978–24037; avaliação e tratamento da perda de peso involuntária. Tabela 50-2 preservada por referência: `imagens/parte_02/table-092-50-2-p0359.png`. A extração textual não recupera o conteúdo das células; isso foi sinalizado. Commit: `f69c6021d98e48317ed1d14bb0f0f095f534b9e5`.
 
 **Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 24041 em diante — figuras do capítulo sobre sangramento gastrointestinal; conferir o título/autoria e o texto a seguir antes de iniciar a tradução.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 260)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[████████████░░░░░░░░] 58,0%` — linha 24.208 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,7%` — linha equivalente 34.000 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 259–260
+- **Bloco 259:** linhas 24041–24113; fragmentos finais sobre sangramento gastrointestinal inferior e sangramento do intestino delgado/de origem obscura, além de pesquisa positiva de sangue oculto. Referências preservadas: `figure-116-51-1-p0360.png`, `figure-117-51-2-p0362.png` e `table-093-51-1-p0362.png`. O fragmento inicial começa no meio da frase; a limitação foi sinalizada. Commit: `339a56eb1740024cd8fdd08f5f1b2f8c0d941222`.
+- **Bloco 260:** linhas 24116–24208; icterícia, diagnóstico diferencial de coloração amarela, bilirrubinúria e produção/metabolismo da bilirrubina. O título/numeração do capítulo não foi recuperado e foi tratado como título descritivo. Commit: `ca417a5b8ee8e14c41b66c7abbc216b80c368475`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 24210 em diante — medição da bilirrubina sérica.
