@@ -982,3 +982,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Tabela 23-2 e Figura 23-3 foram reconstruídas/descrevidas em texto; os arquivos gráficos originais não foram anexados nem recriados.
 - Commit do bloco 125: `c40810adc6faddacd4b1078d5a38e6eb09bd399e`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 126 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-126.md`, com base nas páginas físicas 202–204 do PDF Harrison 22e (páginas impressas 159–161).
+- Traduzidos tratamento da hipotensão ortostática, síncope cardíaca, diagnóstico diferencial e avaliação inicial, incluindo testes autonômicos, monitorização cardíaca e avaliação psiquiátrica.
+- Tabela 23-2 e figuras já descritas em blocos anteriores; nenhum arquivo gráfico original foi anexado ou recriado.
+- Commit do bloco 126: `1e61d7add94e0f97434e330d53b0291b5ffd7b1f`.
+- Produção, deploy e migrações permanecem intocados.
