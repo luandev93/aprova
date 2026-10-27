@@ -133,3 +133,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 - 2026-10-27 — Segundo bloco de Parte 01 traduzido em `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-002.md`; aproximadamente 1.306 palavras da fonte, cobrindo exame físico, estudos diagnósticos e cuidado baseado em equipe. Commit: `0f68fae73c7732f9e53b1f233ee9c8c5d0a1e3a5`.
 - 2026-10-27 — Ajustado o bloco 001 para preservar o limite da página impressa 2 como comentário HTML invisível, sem deixar o número de página interromper a frase traduzida. Commit: `909f59b7510a4c9547ad8c32cfb87fc0a465a38d`.
 - Progresso acumulado de tradução em staging: 2 blocos sequenciais de Parte 01; o total exato de palavras será recalculado ao unir os blocos. A Parte 01 inteira ainda não foi montada nem sobrescrita; importação definitiva das imagens segue pendente.
+
+
+- 2026-10-27 — Bloco 003 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-003.md`; trecho original correspondente às linhas 281–439, aproximadamente 1.519 palavras. Preservados termos oficiais como `medical home` (mantido com explicação), `Bayes`, `PSA`, `ICU` e os títulos/nomenclatura do sistema norte-americano quando relevantes. Commit: `55f7cbe7c0bdbc29d384e8ef008a29564821347b`.
+- Contagem cumulativa conferida diretamente no arquivo de origem: linhas 1–439 = 4.180 palavras. Blocos 001–003 estão em staging, mas a Parte 01 ainda não foi montada como arquivo contínuo nem sobrescrita.
