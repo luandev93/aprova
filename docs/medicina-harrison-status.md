@@ -302,3 +302,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 043 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-043.md`; linhas 3631–3673. Traduz metanálise, viés de publicação, ARR e NNT, mantendo o aviso de que o NNT não deve ser interpretado literalmente como causalidade e os valores do exemplo (mortalidade 12%→8%, ARR 4%, NNT 25; população de menor risco, ARR 2%, NNT 50). Commit: `b352f1d523adba2a07d280638bb07065f2bc991a`.
 - Próximo trecho: linhas 3676 em diante, diretrizes de prática clínica e sua aplicação, preservando a definição oficial do Institute of Medicine e as referências de capítulos.
+
+
+- 2026-10-27 — Bloco 044 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-044.md`; linhas 3676–3733. Traduz diretrizes de prática clínica e conclusão da seção, preservando a definição do `Institute of Medicine`, MBE/EBM e `ACE inhibitor`. Commit: `2eb305a4e585b0dfea91e3d89eeeed2f6005f851`.
+- Próximo trecho: a partir da linha 3737 aparecem figuras identificadas como 5-1 a 5-4 e, mais adiante, 5-7 com legenda. Antes de publicar as figuras iniciais, localizar suas legendas correspondentes no material original e anexá-las corretamente.
