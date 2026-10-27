@@ -616,3 +616,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 085: `1865f5c77c129371339182593d8bfc29877dd648`.
 - Próxima etapa: recuperar a continuação da gabapentina e os adjuvantes para dor neuropática, seguindo a fonte sem atualizar silenciosamente os esquemas.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 086 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-086.md`, com base nas páginas físicas 125–126 do PDF Harrison 22e.
+- Continuação dos adjuvantes para dor neuropática; constipação (frequência, etiologia, avaliação e intervenção); Tabela 13-5 convertida para Markdown; início da seção sobre náusea (frequência, etiologia e intervenção).
+- Nomes de instrumentos, fármacos e receptores foram mantidos; doses que aparecem no texto-fonte estão explicitamente identificadas como tradução não validada para uso clínico atual no Brasil. Requer revisão médica/regulatória.
+- O bloco termina antes da seção sobre dispneia; não encerra a parte de sintomas físicos. Tabela em formato textual, sem PNG original anexado.
+- Commit do bloco 086: `afd285b37faf686f74432fe593e560f99b8f57b2`.
+- Próxima etapa: traduzir a seção de dispneia e fadiga a partir da página física 126, seguindo a sequência do original.
+- Produção, deploy e migrações permanecem intocados.
