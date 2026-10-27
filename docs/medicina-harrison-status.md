@@ -606,3 +606,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 084: `60d3fbf684df8d59cff827052b535311b7a7d963`.
 - Próxima etapa: recuperar as páginas físicas seguintes e continuar o manejo dos sintomas físicos, sem extrapolar recomendações ou doses.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 085 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-085.md`, com base nas páginas físicas 123–124 do PDF Harrison 22e.
+- Traduzidas a avaliação geral dos sintomas, frequência/tipos/avaliação da dor, intervenções farmacológicas e não farmacológicas, princípios gerais de analgesia com opioides, efeitos adversos, constipação, sonolência, risco de uso inadequado e início dos adjuvantes para dor neuropática.
+- Figura 13-2 foi descrita textualmente no bloco; seu PNG original não foi anexado. Doses e afirmações farmacológicas foram mantidas como tradução da fonte, com nota explícita de que não são orientação de prescrição e requerem revisão médica/regulatória atual antes de uso no Brasil.
+- O bloco termina no início da descrição posológica da gabapentina, pois a fonte continua na página seguinte; não foi marcado como seção completa.
+- Commit do bloco 085: `1865f5c77c129371339182593d8bfc29877dd648`.
+- Próxima etapa: recuperar a continuação da gabapentina e os adjuvantes para dor neuropática, seguindo a fonte sem atualizar silenciosamente os esquemas.
+- Produção, deploy e migrações permanecem intocados.
