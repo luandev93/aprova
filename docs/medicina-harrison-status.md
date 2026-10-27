@@ -896,3 +896,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - A tabela está explicitamente marcada como parcial, pois continua nas páginas seguintes. Imagens de referência não foram anexadas nem recriadas.
 - Commit do bloco 115: `c8e7aa30601583184410ff76aef7f4154cc1e663`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 116 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-116.md`, com base nas páginas físicas 183–184 do PDF Harrison 22e (páginas impressas 140–141).
+- Continuação da Tabela 21-1 em Markdown: erupções periféricas e eritemas confluentes/descamativos, incluindo febres riquetsiais, doença de Lyme, dengue, febre tifoide, doença mão-pé-boca, eritema multiforme, endocardite e exantemas associados à COVID-19.
+- A tabela continua nas páginas seguintes; os itens foram separados por categoria para facilitar revisão e preservar dados da fonte.
+- Commit do bloco 116: `a9fef449a01214214b14ab0675bdfdaaa7a64620`.
+- Produção, deploy e migrações permanecem intocados.
