@@ -26,8 +26,6 @@ Quando for necessário aumentar a dose, em geral é preferível aumentar a quant
 
 **Figura 71-5 — A concentração de um medicamento em tecidos específicos nem sempre acompanha a concentração plasmática.** Por exemplo, a bomba de efluxo glicoproteína P impede a entrada de medicamentos no endotélio dos capilares cerebrais e, assim, constitui um componente essencial da barreira hematoencefálica. A redução da função da glicoproteína P — por exemplo, devido a interações medicamentosas — pode aumentar a penetração de fármacos substratos no cérebro mesmo quando as concentrações plasmáticas permanecem inalteradas.
 
-A função de diferentes órgãos muda durante o desenvolvimento. Entretanto, há poucos estudos com evidências sólidas para orientar a dose pediátrica. Por isso, na prática, as doses são ajustadas inicialmente pelo tamanho corporal — peso ou superfície corporal —, a menos que existam dados específicos para a idade.
-
 ## Interações entre medicamentos
 
 As interações medicamentosas podem complicar o tratamento ao aumentar ou diminuir a ação de um fármaco. Podem ocorrer por mudanças na disposição do medicamento ou por alterações da resposta farmacológica sem mudança das concentrações (**Tabela 71-2**). As interações devem ser consideradas no diagnóstico diferencial de qualquer resposta incomum que surja durante o tratamento.
@@ -36,4 +34,4 @@ Os prescritores precisam reconhecer que os pacientes frequentemente chegam à co
 
 Há listas de interações disponíveis em diversas fontes eletrônicas. Embora não seja realista esperar que o profissional memorize todas elas, certos medicamentos apresentam risco recorrente de interação, muitas vezes por inibir ou induzir vias específicas de eliminação. Entre elas estão os inibidores de CYP2D6, CYP3A e glicoproteína P (**Tabela 71-1**), assim como os indutores de CYP3A/glicoproteína P (**Tabela 71-2**). Portanto, ao iniciar ou suspender esses medicamentos, o prescritor deve estar especialmente atento à possibilidade de interações.
 
-<!-- FIM DO BLOCO 04. Próximo trecho começa em “Adverse Drug Reactions” (aproximadamente linha 754 da fonte). -->
+<!-- FIM DO BLOCO 04. O parágrafo sobre posologia pediátrica foi movido para o bloco 06, na subseção correta. Próximo conteúdo textual: reações adversas a medicamentos (aproximadamente linha 754 da fonte). -->

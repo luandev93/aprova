@@ -97,7 +97,7 @@ _Nenhum lote enviado até o momento._
 ### 5 — Parte 03, bloco 04
 - Commit: `5b7e2099db38ef7dffa6ff9756811955ba0b5a33`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-04.pt-BR.md`
-- Cobertura fonte: aproximadamente linhas 564–751.
+- Cobertura fonte efetiva: linhas 564–728 e 735–751. O parágrafo de posologia pediátrica que aparece fora de ordem no texto extraído foi removido deste bloco e reposicionado no bloco 06.
 - Inclui: princípios de seleção de dose, monitorização terapêutica, falha de eficácia, legenda da Figura 71-5 e interações medicamentosas.
 - Status: rascunho parcial; commit SHA será adicionado no próximo checkpoint de sincronização.
 - Próximo trecho fonte: **Adverse Drug Reactions / Reações adversas a medicamentos**, aproximadamente linha 754.
@@ -106,7 +106,15 @@ _Nenhum lote enviado até o momento._
 ### 6 — Parte 03, bloco 05
 - Commit: `fbc68491291c1e5832ce6f7ce2b3e0eeaa4d56c4`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-05.pt-BR.md`
-- Cobertura fonte: aproximadamente linhas 754–820.
+- Cobertura fonte: aproximadamente linhas 754–827 (inclui o parágrafo de ajuste de dose na insuficiência renal).
 - Inclui: classificação das RAMs, limites dos ensaios pré-comercialização, notificação de suspeitas de RAM e doença renal.
 - Status: rascunho parcial; SHA será registrado em checkpoint de sincronização após a gravação.
 - Próximo trecho: `Liver Disease / Doença hepática`, aproximadamente linha 830.
+
+
+### 7 — Parte 03, bloco 06
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-06.pt-BR.md`
+- Cobertura fonte: trechos extraídos aproximadamente das linhas 729–732 e 830–999. O segmento 729–732 foi reposicionado sob “Uso de medicamentos em crianças”, onde dá continuidade ao parágrafo que foi interrompido na extração.
+- Inclui: doença hepática, insuficiência cardíaca/choque, uso de medicamentos em idosos e crianças, dimensão das RAMs, toxicidade por paracetamol, reações imunológicas e Tabelas de interações farmacocinéticas/farmacodinâmicas, incluindo a imagem original da Tabela 71-2.
+- Status: rascunho parcial; SHA será sincronizado no próximo checkpoint.
+- Próximo trecho: sequência do Capítulo 71 a partir de aproximadamente linha 1001 da fonte.
