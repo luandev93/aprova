@@ -1104,3 +1104,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `d4f078d96f03f674fed5f7fd2217689c15942599`.
 - Próximo trecho: continuação de “Disorders of Balance”, incluindo Tabela 28-3 e avaliação de risco de quedas, a partir do PDF físico p. 223 (página impressa 180); próximo bloco 139.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 139 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-139.md`.
+- Fonte: páginas físicas 223–224 do PDF Harrison 22e (páginas impressas 180–181), continuação e encerramento do capítulo 28.
+- Conteúdo: avaliação de distúrbios do equilíbrio, quedas, fatores de risco, Tabela 28-3 reconstruída em Markdown, avaliação clínica e exame físico, padrões de queda, medidas de prevenção/reabilitação e leituras adicionais.
+- Contagem do arquivo: 2.582 palavras, incluindo títulos e notas editoriais. Dados e limites foram mantidos conforme a edição; recomendações de prevenção precisam ser confrontadas com diretrizes brasileiras atuais antes de uso clínico.
+- Nenhuma imagem original foi anexada ou recriada. O capítulo 28 está traduzido em rascunho nos blocos 137–139; todos continuam em staging, sem aprovação médica/editorial e sem autorização de publicação.
+- Commit do bloco: `c113d3635e51847b1fd9290e1e68cd5179c05211`.
+- Próximo trecho: iniciar o capítulo 29, “Confusão e delirium”, a partir do PDF físico p. 224 (página impressa 181), bloco 140.
+- Produção, deploy e migrações permanecem intocados.
