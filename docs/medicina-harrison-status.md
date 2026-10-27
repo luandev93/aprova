@@ -1720,3 +1720,18 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - A extração fica fragmentada após esse ponto e intercala conteúdo de colunas distintas; a sequência seguinte será tratada sem duplicar parágrafos repetidos.
 
 **Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 21104 em diante — continuação da fisiologia e fisiopatologia da disfagia, com extração intercalada.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 228)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 50,8%` — linha 21.187 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,9%` — linha equivalente 30.979 de 392.726.
+- Os percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 228
+- **Bloco 228:** linhas 21104–21187; controle neuromuscular do esôfago e fisiopatologia da disfagia. Trechos redundantes causados pela extração intercalada de colunas foram excluídos para evitar duplicação. A frase final, truncada na fonte extraída, foi marcada como pendente. Commit: `30ad562e988029d35666f1e68341d6d09842cd90`.
+
+**Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 21188 em diante — continuar a fisiopatologia da disfagia e conferir o trecho final truncado no arquivo-fonte.
