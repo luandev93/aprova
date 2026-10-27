@@ -726,3 +726,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco introduz a seção sobre tratamento da dor neuropática, cuja continuação está no trecho seguinte.
 - Commit do bloco 096: `1e3e9a3c6f56623c5daa5dd484d22cc9e55ce9d6`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 097 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-097.md`, com base na página física 144 do PDF Harrison 22e (página impressa 101).
+- Traduzidas as Tabelas 14-3 e 14-4 sobre seleção, consentimento, monitoramento e checklist de terapia opioide crônica; continuado o tratamento da dor neuropática e incluídas as leituras adicionais do capítulo.
+- As tabelas foram reconstruídas em Markdown e identificadas como conteúdo da edição consultada. A Tabela 14-3 cita uma diretriz de 2009 e a Tabela 14-4 conserva as orientações e os limiares apresentados pela fonte; ambos requerem conferência com diretrizes oficiais atuais antes de eventual aplicação.
+- O bloco encerra o capítulo 14 conforme as páginas consultadas. Os gráficos/tabelas originais não foram anexados ou recriados.
+- Commit do bloco 097: `fc1d2d00fa13e11693ca87c0178c2ac3e8630211`.
+- Produção, deploy e migrações permanecem intocados.
