@@ -95,8 +95,17 @@ _Nenhum lote enviado até o momento._
 
 
 ### 5 — Parte 03, bloco 04
+- Commit: `5b7e2099db38ef7dffa6ff9756811955ba0b5a33`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-04.pt-BR.md`
 - Cobertura fonte: aproximadamente linhas 564–751.
 - Inclui: princípios de seleção de dose, monitorização terapêutica, falha de eficácia, legenda da Figura 71-5 e interações medicamentosas.
 - Status: rascunho parcial; commit SHA será adicionado no próximo checkpoint de sincronização.
 - Próximo trecho fonte: **Adverse Drug Reactions / Reações adversas a medicamentos**, aproximadamente linha 754.
+
+
+### 6 — Parte 03, bloco 05
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-05.pt-BR.md`
+- Cobertura fonte: aproximadamente linhas 754–820.
+- Inclui: classificação das RAMs, limites dos ensaios pré-comercialização, notificação de suspeitas de RAM e doença renal.
+- Status: rascunho parcial; SHA será registrado em checkpoint de sincronização após a gravação.
+- Próximo trecho: `Liver Disease / Doença hepática`, aproximadamente linha 830.
