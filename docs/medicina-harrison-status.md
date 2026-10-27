@@ -754,3 +754,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina na avaliação abdominal; o exame físico e as etapas diagnósticas continuam na página-fonte seguinte.
 - Commit do bloco 099: `88a423bbb5136a026f363c55bdc78e50a305db6c`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 100 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-100.md`, com base nas páginas físicas 150–151 do PDF Harrison 22e (páginas impressas 107–108).
+- Traduzidos exame físico (continuação), ECG, radiografia de tórax, biomarcadores cardíacos, ferramentas integradas de apoio à decisão, descrição das Figuras 15-3 e 15-4 e início da imagem coronariana/testes de estresse.
+- As figuras 15-3 e 15-4 foram representadas textualmente; os arquivos gráficos originais não foram anexados ou recriados. Tabelas de escores foram reconstruídas em Markdown e mantidas como conteúdo da edição, não como protocolo validado.
+- O bloco termina em uma frase aberta no limite da página-fonte, a ser continuada sem completar por inferência.
+- Commit do bloco 100: `8b5e90c7b269127d4be1a5010a69b74817df8680`.
+- Produção, deploy e migrações permanecem intocados.
