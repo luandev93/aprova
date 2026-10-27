@@ -690,3 +690,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Corrigida a formulação editorial sobre *benztropine* no bloco 089, eliminando uma pergunta provisória e mantendo o nome original junto da tradução para posterior validação no Brasil. Commit de correção: `e89a2f4e3cb2a6a8483cf0c27845d6b1950a89f6`.
 - Removido do início do bloco 090 o parágrafo sobre MCCM/VBID já incluído no final do bloco 089, eliminando duplicação entre os blocos. Commit de correção: `8b8079c315db5d63c097cce2c54c847da9817134`.
 - O próximo trabalho de tradução é o capítulo subsequente da Parte 1. Antes de declarar qualquer capítulo como pronto para publicação, ainda é necessária revisão editorial/médica e validação da preservação dos ativos gráficos originais.
+
+
+### Checkpoint de tradução — bloco 093 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-093.md`, iniciando o capítulo 14, “Dor: fisiopatologia e manejo”, nas páginas físicas 136–138 do PDF Harrison 22e (páginas impressas 93–95).
+- Traduzidos a introdução, o sistema sensorial da dor, nociceptores periféricos, sensibilização periférica e central, inflamação induzida por nociceptores, mecanismos centrais, dor referida, trato espinotalâmico e início da modulação da dor.
+- Figuras 14-1 a 14-4 descritas textualmente e legendas/elementos da Figura 14-5 iniciados em texto; os gráficos originais não foram anexados ou recriados.
+- O bloco termina com uma frase interrompida pelo limite da página-fonte; a tradução continuará na página seguinte, sem completar por inferência.
+- Commit do bloco 093: `6c79109595537f4aa37eb0964cac9c01bd0437ce`.
+- Produção, deploy e migrações permanecem intocados.
