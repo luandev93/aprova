@@ -1,6 +1,6 @@
 # Harrison 22e — tradução de trabalho para pt-BR
 ## Parte 2 · Bloco 148
-**Fonte textual obrigatória:** `harrison_S/Parte_02.md`, linhas 10541–10714.
+**Fonte textual obrigatória:** `harrison_S/Parte_02.md`, linhas 10540–10714.
 **Método:** tradução direta do Markdown enviado. Caminhos das imagens preservados literalmente. Revisão médica/editorial pendente.
 
 Quando a demência é causada por uma doença neurodegenerativa progressiva, ela é precedida por uma fase clínica prodrômica denominada **comprometimento cognitivo leve (CCL)**, na qual as pessoas apresentam declínio cognitivo, mas permanecem independentes na maioria das atividades diárias. Cada vez mais, reconhece-se uma fase pré-clínica da doença de Alzheimer (DA) e de outras doenças demenciais, na qual a patologia cerebral está presente, mas os sintomas clínicos ainda não se manifestaram.
