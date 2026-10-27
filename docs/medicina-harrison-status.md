@@ -931,3 +931,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 119: `b3be9905b8829b7395419e7d4d150231e27e8310`.
 - Próxima etapa: iniciar o capítulo 22, “Febre de origem indeterminada”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 120 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-120.md`, com base nas páginas físicas 192–193 do PDF Harrison 22e (páginas impressas 149–150).
+- Iniciado o capítulo 22, “Febre de origem indeterminada”: definição contemporânea da FOI conforme a edição, definição relacionada de inflamação de origem indeterminada, etiologia/epidemiologia, Tabela 22-1 reconstruída em Markdown e padrões regionais da investigação.
+- Os critérios e percentuais são atribuídos à edição consultada e não foram apresentados como diretriz clínica atual independente.
+- Commit do bloco 120: `296bd9ea4aa5c87514eef89ecdeaf8a5778cb866`.
+- Produção, deploy e migrações permanecem intocados.
