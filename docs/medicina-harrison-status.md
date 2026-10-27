@@ -852,3 +852,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O capítulo 18 está concluído conforme as páginas consultadas. Recomendações terapêuticas são identificadas como conteúdo da edição, não como protocolo clínico individualizado.
 - Commit do bloco 110: `5765472b6dee9393c2737a3be71ef69f92592889`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 111 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-111.md`, iniciando o capítulo 19, “Dor cervical”, com base nas páginas físicas 172–173 do PDF Harrison 22e (páginas impressas 129–130).
+- Traduzidas a introdução, a abordagem clínica, testes físicos para radiculopatia/mielopatia, orientações sobre exames, Tabela 19-1 de características neurológicas por raiz e Tabela 19-2 de sinais para investigação adicional.
+- Iniciada a discussão das causas degenerativas, incluindo radiculopatia e mielopatia cervical degenerativa.
+- As tabelas foram reconstruídas em Markdown; as Figuras 19-1 e demais imagens originais não foram anexadas nem recriadas.
+- Commit do bloco 111: `f5da752ad7029174955f54cd47f92dee8aa3a13d`.
+- Produção, deploy e migrações permanecem intocados.
