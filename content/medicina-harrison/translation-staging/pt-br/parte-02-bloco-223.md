@@ -1,0 +1,29 @@
+# Parte 02 — Bloco 223
+**Fonte:** `harrison_S/Parte_02.md`, linhas 20710–20795  
+**Estado:** tradução em staging; revisão médica/editorial pendente.
+
+## Ausculta dinâmica
+
+**(Ver Tabelas 44-2 e 246-1)** A observação cuidadosa do comportamento dos sopros cardíacos durante manobras simples que alteram a hemodinâmica pode oferecer pistas importantes sobre sua causa e significado.
+
+### Respiração
+
+A ausculta deve ser realizada durante a respiração tranquila ou com aumento moderado do esforço inspiratório, pois movimentos torácicos mais vigorosos tendem a encobrir as bulhas cardíacas. Sopros do lado esquerdo podem ser mais bem ouvidos ao final da expiração, quando o volume pulmonar é mínimo e o coração e os grandes vasos ficam mais próximos da parede torácica. Esse fenômeno é característico do sopro da regurgitação aórtica (RA). Sopros de origem direita, como os da regurgitação tricúspide ou pulmonar, aumentam de intensidade durante a inspiração. A intensidade dos sopros do lado esquerdo permanece constante ou diminui com a inspiração.
+
+A avaliação à beira do leito também deve examinar o comportamento de B2 com a respiração e a relação dinâmica entre as componentes aórtica e pulmonar **(Fig. 44-8)**. O desdobramento reverso pode ocorrer na EAo grave, na CMHO, no bloqueio de ramo esquerdo, durante estimulação ventricular direita ou na isquemia miocárdica aguda. O desdobramento fixo de B2 na presença de sopro mesossistólico de grau 2 ou 3 na porção média ou superior da borda esternal esquerda indica DSA. O desdobramento fisiológico amplo durante o ciclo respiratório sugere fechamento prematuro da válvula aórtica, como pode ocorrer na RM grave, ou atraso no fechamento da válvula pulmonar devido à estenose pulmonar ou ao bloqueio de ramo direito.
+
+![FIGURA 44-8](imagens/parte_02/figure-105-44-8-p0332.png)
+
+**FIGURA 44-8.** **Parte superior.** Desdobramento fisiológico normal da segunda bulha. Durante a expiração, as componentes aórtica (A2) e pulmonar (P2) da segunda bulha estão separadas por menos de 30 ms e são percebidas como um único som. Durante a inspiração, o intervalo de desdobramento aumenta, e A2 e P2 são claramente percebidas como dois sons distintos. **Parte inferior.** Desdobramento expiratório audível. O desdobramento fisiológico amplo é causado pelo atraso de P2 — por exemplo, no bloqueio de ramo direito — ou pelo fechamento precoce da válvula aórtica (A2), como na RM grave. O desdobramento reverso é causado por atraso de A2, que produz movimento paradoxal: durante a inspiração, P2 se aproxima de A2 e o intervalo de desdobramento diminui. O desdobramento fisiológico estreito ocorre na hipertensão pulmonar; A2 e P2 são ouvidas durante a expiração com pequeno intervalo de separação devido à maior intensidade e à composição de alta frequência de P2. (Reimpresso com permissão de *Examination of the Heart, Part IV: Auscultation of the Heart*, © American Heart Association, Inc.)
+
+### Alterações da resistência vascular sistêmica
+
+Os sopros podem mudar de características após manobras que alteram a resistência vascular sistêmica e a pós-carga do ventrículo esquerdo. Os sopros sistólicos da RM e do DSV tornam-se mais altos durante preensão manual sustentada, insuflação simultânea de manguitos de pressão arterial nos dois membros superiores até 20–40 mmHg acima da pressão sistólica por 20 segundos, ou infusão de um agente vasopressor. Os sopros associados à EAo ou à CMHO ficam mais suaves ou permanecem inalterados com essas manobras. O sopro diastólico da RA aumenta em resposta a intervenções que elevam a resistência vascular sistêmica.
+
+Alterações opostas nos sopros sistólicos e diastólicos podem ocorrer com agentes farmacológicos que reduzem a resistência vascular sistêmica. O nitrito de amila inalado raramente é usado hoje para esse fim, mas pode ajudar a diferenciar, quando necessário, os sopros da EAo ou da CMHO daqueles da RM ou do DSV. Os dois primeiros aumentam de intensidade, enquanto os dois últimos ficam mais suaves após a exposição ao nitrito de amila. Como observado anteriormente, o sopro de Austin Flint da RA grave fica mais suave, mas o ruflar mesodiastólico da EM fica mais alto, em resposta à redução abrupta da resistência vascular sistêmica pelo nitrito de amila e ao aumento do fluxo através da válvula mitral.
+
+### Alterações do retorno venoso
+
+A manobra de Valsalva aumenta a pressão intratorácica, seguida por redução do retorno venoso, do enchimento ventricular e do débito cardíaco. A maioria dos sopros diminui de intensidade durante a fase de esforço da manobra. Duas exceções importantes são os sopros associados ao PVM e à CMHO, que se tornam mais altos durante a manobra de Valsalva. O sopro do PVM também pode se prolongar porque o prolapso do folheto ocorre mais cedo na sístole, quando os volumes ventriculares são menores. Esses sopros respondem de modo semelhante e paralelo ao ato de ficar em pé. O clique e o sopro do PVM se aproximam temporalmente de B1 quando o paciente se levanta rapidamente após estar agachado **(Fig. 44-3)**. O aumento da intensidade do sopro da CMHO depende do aumento do gradiente dinâmico da via de saída do ventrículo esquerdo causado pela redução do enchimento ventricular. O agachamento aumenta abruptamente o retorno venoso (pré-carga) e a pós-carga ventricular esquerda, elevando o volume ventricular; essas alterações reduzem previsivelmente a intensidade e a duração dos sopros associados ao PVM e à CMHO, e o clique e o sopro do PVM se afastam de B1. A elevação passiva das pernas pode aumentar o retorno venoso em pacientes incapazes de alternar entre agachamento e posição em pé. Essa manobra pode diminuir a intensidade do sopro da CMHO, mas tem menos efeito em pacientes com PVM.
+
+**Fim do trecho-fonte deste bloco (linhas 20710–20795).** A próxima faixa aborda a resposta do sopro ao batimento após uma extrassístole ventricular.
