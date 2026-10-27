@@ -1588,3 +1588,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit inicial do bloco: `750d9d37a1c1696499618053210b2540681d5ce`; ajuste da posição da Tabela 43-2: `e5a341385c445166c9a743ab6dfaea2d1441689c`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19818 em diante — introdução aos sopros cardíacos.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 214)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[██████████░░░░░░░░░░] 47,9%` — linha 19.967 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 7,6%` — linha equivalente 29.759 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoint — bloco 214
+- **Bloco 214:** linhas 19818–19967; avaliação dos sopros cardíacos, mecanismos de formação, timing, duração, caráter, intensidade, localização e irradiação. Caminhos originais preservados para `imagens/parte_02/figure-097-44-1-p0326.png` e `imagens/parte_02/figure-098-44-2-p0327.png`. A Figura 44-2 foi posicionada no ponto correspondente da sequência extraída.
+- Commit inicial do bloco: `ef3273c0d3d263099e1a11672271299cb2ecf4a8`; ajuste de posição da Figura 44-2: `14f14eee474ace0f23ca0ce637c395bb74ef7069`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19970 em diante — sopros cardíacos sistólicos precoces.
