@@ -1153,3 +1153,12 @@ A partir desta correção:
 5. Nunca declarar um bloco como fiel ou pronto antes da comparação direta com o Markdown original.
 
 O checkpoint editorial válido de continuidade para uma nova tradução deve ser reestabelecido lendo `Parte_02.md` do pacote enviado e identificando o próximo segmento textual exato. O avanço dos blocos 135–141 não conta como cobertura fiel do original.
+
+
+### Retomada corrigida diretamente do Markdown-fonte — 2026-10-27
+- **Bloco 135 refeito e retirado da quarentena:** `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-135.md`.
+- Fonte direta: `harrison_S/Parte_02.md`, linhas 8445–8661. Commit: `413a2fedb3e64be9d3194ab09550a74b7ec569e6`.
+- Caminho da imagem original preservado literalmente: `imagens/parte_02/figure-046-27-1-p0216.png`; legenda traduzida após a imagem no mesmo ponto do Markdown.
+- A origem contém um trecho truncado/misturado na seção de terminologia. A lacuna foi explicitamente sinalizada; não foi preenchida consultando o PDF nem por inferência.
+- **Blocos 136–141 continuam em quarentena** até serem refeitos diretamente das linhas correspondentes de `Parte_02.md`, preservando todas as referências às imagens e a ordem original.
+- Próxima faixa-fonte: `Parte_02.md`, a partir da linha 8662.
