@@ -37,4 +37,31 @@ O jargão médico, explicações desnecessariamente complicadas ou o forneciment
 
 O consentimento informado vai além da obtenção de assinaturas em formulários: envolve revelar informações honestas e compreensíveis para promover entendimento e escolha. Pacientes competentes e informados podem recusar intervenções recomendadas e escolher entre alternativas razoáveis.
 
-<!-- Continuidade pendente: a fonte prossegue com exceções ao consentimento informado em emergências e outros princípios éticos. Não considerar este bloco completo até recuperar e traduzir a sequência. -->
+
+A assistência de emergência pode ser prestada sem consentimento informado quando o paciente não consegue consentir por si próprio e o atraso para contatar representantes poderia colocar sua vida ou saúde em risco. Presume-se que as pessoas desejem receber esse atendimento de emergência, a menos que tenham indicado previamente o contrário, por exemplo, por meio de uma ordem portátil de tratamento de suporte à vida (*portable order for life-sustaining treatment*, POLST).
+
+Respeitar os pacientes não significa que eles possam exigir qualquer cuidado ou tratamento que desejem. Os médicos não são obrigados a oferecer intervenções sem justificativa fisiológica, que já tenham falhado ou que contrariem recomendações de práticas baseadas em evidências ou o bom julgamento clínico. Políticas públicas e leis também determinam certas decisões, como a alocação de recursos médicos escassos durante crises de saúde pública — por exemplo, a pandemia de COVID-19 —, o uso de órgãos de doadores falecidos para transplante e a resposta a pedidos de auxílio médico para morrer.
+
+### Cuidar de pacientes sem capacidade para tomar decisões
+
+Pacientes com capacidade decisória conseguem expressar suas escolhas e compreender sua situação médica, a natureza, os riscos e os benefícios dos cuidados propostos e as consequências de cada alternativa. As escolhas devem ser coerentes com seus valores e não decorrer de delírios, alucinações ou informações incorretas.
+
+Os médicos devem utilizar instrumentos de avaliação disponíveis e validados, recursos como avaliação psiquiátrica ou consulta de ética e julgamento clínico para determinar se a pessoa tem capacidade para tomar decisões por si mesma. Alguns pacientes não conseguem tomar decisões informadas devido a inconsciência, demência avançada, delirium ou outras condições médicas que comprometem a cognição.
+
+Os tribunais têm autoridade legal para determinar que um paciente é juridicamente incapaz; entretanto, em geral, os médicos determinam quando o paciente não possui capacidade para decisões específicas de saúde e organizam a participação de representantes autorizados, sem necessidade de recorrer aos tribunais. Não se deve presumir que pacientes que discordam das recomendações ou recusam tratamento sejam incapazes. Essas decisões devem ser exploradas para garantir que não se baseiem em mal-entendidos e que o paciente tenha capacidade para decidir de forma informada. Quando as alterações da capacidade são flutuantes ou reversíveis, as decisões devem ser adiadas, se possível, e reavaliadas após a recuperação da capacidade decisória.
+
+Para pacientes sem capacidade decisória, os médicos devem identificar um representante apropriado. O paciente pode designar um representante para decisões de saúde por meio de uma POLST ou de uma diretiva antecipada; essas escolhas devem ser respeitadas (ver Capítulo 13). Quando o paciente não tem capacidade e não designou previamente um representante, os familiares geralmente assumem esse papel. As leis da maioria dos estados norte-americanos estabelecem uma ordem de prioridade entre parentes para a tomada de decisões médicas.
+
+Para pacientes sem representação, sem familiares ou amigos localizáveis e sem representante previamente designado, a tomada de decisões apresenta dilemas difíceis e deve seguir um processo institucional ou jurídico justo e cuidadoso. Quando conhecidas, as preferências previamente expressas, os valores e os objetivos do paciente devem orientar as decisões do representante. Contudo, os melhores interesses atuais do paciente podem, em algumas situações, justificar que preferências anteriores não sejam seguidas — por exemplo, quando uma intervenção provavelmente trará benefício significativo, quando declarações anteriores não se ajustam bem à situação atual ou quando o paciente concedeu margem de decisão ao representante.
+
+### Manter a confidencialidade
+
+Manter a confidencialidade é essencial para respeitar a autonomia e a privacidade dos pacientes; também os incentiva a procurar tratamento e a discutir problemas com franqueza. Entretanto, a confidencialidade pode ser sobreposta para prevenir danos graves a terceiros ou ao próprio paciente.
+
+As exceções à confidencialidade justificam-se quando o risco é grave e provável, não existem medidas menos restritivas capazes de evitá-lo e os efeitos adversos da quebra de confidencialidade são minimizados e considerados aceitáveis pela sociedade. Por exemplo, leis exigem que os médicos notifiquem casos de tuberculose, infecções sexualmente transmissíveis, abuso de idosos ou crianças e violência doméstica.
+
+### Beneficência ou agir no melhor interesse dos pacientes
+
+O princípio da beneficência exige que os médicos atuem em benefício do paciente. Em geral, os pacientes não possuem conhecimento médico especializado, e a doença frequentemente os torna vulneráveis. Eles confiam nos médicos para receber atendimento compassivo e recomendações e tratamentos sólidos, destinados a promover seu bem-estar.
+
+<!-- Continuidade pendente: recuperar a sequência exata da seção sobre beneficência e os princípios éticos seguintes antes de fechar o bloco. -->
