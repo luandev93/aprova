@@ -380,3 +380,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 
 - 2026-10-27 — Bloco 057 conferido: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-057.md` (blob SHA `554bb204a2b5f7d28b4e81ac7bfaa7208b370ccf`), cobrindo linhas 4697–4801. Traduz fatores e dados de qualidade, estratégias individuais/sistêmicas, SCAMPs e estudos de HbA1c; inclui a Figura 7-3 junto da legenda traduzida, mantendo `Chronic Care Model`, `SCAMPs`, `RAND Corporation`, `Dartmouth Atlas of Health Care` e os créditos da figura. Próximo trecho: linhas 4804–4890, medição nacional da qualidade, divulgação pública, remuneração por desempenho e conclusões do capítulo.
+
+
+- 2026-10-27 — Bloco 058 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-058.md`; linhas 4804–4894. Traduz mensuração nacional da qualidade, divulgação pública, remuneração por desempenho e conclusão do capítulo; preserva `National Quality Forum`, `The Joint Commission`, `Agency for Healthcare Research and Quality`, `Centers for Medicare and Medicaid Services`, as eCQMs e os valores 20 medidas, 1–2% e 40%. Commit: `ce8018dfbe8b1e607ae5b067baf10ae0b60174e5`.
+- Próximo trecho: linhas 4896 em diante, autores Abraham Verghese e Steven McGee e início do capítulo sobre evolução histórica do exame físico; preservar nomes próprios e títulos latinos históricos.
