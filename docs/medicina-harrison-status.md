@@ -1033,3 +1033,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco termina antes do prognóstico e das leituras adicionais, que serão registrados em seguida.
 - Commit do bloco 131: `fee457e161a9d58a000f2e2ea3bc6019ba08da9c`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 132 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-132.md`, com base na página física 211 do PDF Harrison 22e (página impressa 168).
+- Traduzidos prognóstico e referências adicionais do capítulo 25.
+- O capítulo 25, “Fadiga”, está concluído conforme as páginas consultadas.
+- Commit do bloco 132: `28a14f17718a86a2d335b6d0498df3837640dbbd`.
+- Próxima etapa: capítulo 26, “Causas neurológicas de fraqueza e paralisia”.
+- Produção, deploy e migrações permanecem intocados.
