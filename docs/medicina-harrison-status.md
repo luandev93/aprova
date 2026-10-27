@@ -118,3 +118,13 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 ### Registro da sessão
 - 2026-10-27 — Reconstrução e integridade confirmadas; inventário estrutural local verificado. Tradução e sobrescrita de conteúdo ainda não iniciadas. Este registro é um checkpoint de handoff, não uma afirmação de tradução concluída.
+
+
+### Checkpoint de tradução — 2026-10-27
+- Bloco concluído em staging: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-001.md`.
+- Fonte: início de `Parte_01.md`, linhas 1–140 do arquivo extraído; aproximadamente 1.245 palavras da fonte.
+- Inclui a imagem Figura 1-1 com o caminho original preservado e a legenda traduzida; o título da pintura `The Doctor`, o nome Luke Fildes e a fonte de crédito foram mantidos sem tradução.
+- Nomes oficiais e termos incertos foram mantidos; `clinical pathophenotypes` fica no original com explicação em português na primeira ocorrência.
+- Validação manual feita para preservar a sequência e evitar duplicação causada por quebra de página. A contagem de linhas deve ser comparada ao arquivo fonte ao unir o bloco.
+- Commit do bloco corrigido: `72f9d7de7f115bf8e41dff3c3d990be3f6d69714`.
+- Estado atual: 1 bloco parcial de Parte 01 traduzido em staging; **Parte 01 ainda não está completa, não foi sobrescrita como arquivo inteiro e não está pronta para publicação**.
