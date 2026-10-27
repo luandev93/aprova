@@ -974,3 +974,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Figuras 23-1 e 23-2 foram descritas textualmente; seus gráficos originais não foram anexados nem recriados.
 - Commit do bloco 124: `8e307dd6168e767fcc7e47ed64552967d982534d`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 125 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-125.md`, com base nas páginas físicas 201–202 do PDF Harrison 22e (páginas impressas 158–159).
+- Traduzidos subtipos e características clínicas da síncope mediada neuralmente, tratamento, Tabela 23-2 (causas de síncope) e início da hipotensão ortostática, incluindo sintomas e etiologias neurogênicas.
+- Tabela 23-2 e Figura 23-3 foram reconstruídas/descrevidas em texto; os arquivos gráficos originais não foram anexados nem recriados.
+- Commit do bloco 125: `c40810adc6faddacd4b1078d5a38e6eb09bd399e`.
+- Produção, deploy e migrações permanecem intocados.
