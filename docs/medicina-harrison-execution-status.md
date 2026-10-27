@@ -60,6 +60,7 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 - Status: rascunho parcial; manter em staging até consolidar e revisar toda a parte.
 
 ### 4 — Parte 03, bloco 03
+- Commit: `f1b1106e599107737c2be875e22572bc717a67c1`
 - Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-03.pt-BR.md`
 - Cobertura fonte: aproximadamente linhas 421–561.
 - Inclui: distribuição, doses de ataque, velocidade de administração IV, ligação a proteínas, eliminação/depuração, pró-fármacos, farmacocinética de alto risco e princípios da farmacodinâmica.
@@ -91,3 +92,11 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 ## Histórico de lotes de imagens (Git LFS)
 
 _Nenhum lote enviado até o momento._
+
+
+### 5 — Parte 03, bloco 04
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-04.pt-BR.md`
+- Cobertura fonte: aproximadamente linhas 564–751.
+- Inclui: princípios de seleção de dose, monitorização terapêutica, falha de eficácia, legenda da Figura 71-5 e interações medicamentosas.
+- Status: rascunho parcial; commit SHA será adicionado no próximo checkpoint de sincronização.
+- Próximo trecho fonte: **Adverse Drug Reactions / Reações adversas a medicamentos**, aproximadamente linha 754.
