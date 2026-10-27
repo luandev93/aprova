@@ -1882,3 +1882,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 246:** linhas 22859–23010; introdução à diarreia crônica, causas secretórias e Tabela 49-3 traduzida a partir do conteúdo textual legível. Caminho preservado: `imagens/parte_02/table-088-49-3-p0351.png`. A extração interrompe a frase sobre enteropatia semelhante à celíaca; essa limitação está marcada. Commit: `f3df3d8dcc14bd966e41d23e714f8ccb571d2be5`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23011 em diante — continuação de causas de diarreia crônica e causas osmóticas.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 248)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[███████████░░░░░░░░░] 55,8%` — linha 23.255 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,4%` — linha equivalente 33.047 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 247–248
+- **Bloco 247:** linhas 23011–23120; complemento das causas iatrogênicas, causas secretórias hormonais, defeitos congênitos de absorção de íons, diarreia osmótica e intolerância a FODMAPs/trigo. Commit: `210d34812961469052cc77b6f5fbc3037edecb75`.
+- **Bloco 248:** linhas 23121–23255; esteatorreia, má digestão intraluminal, má absorção mucosa, obstrução linfática pós-mucosa, causas inflamatórias, dismotilidade e diarreia factícia. Commit: `87e21a46cf0de905b5b9fa3857e62a2cde7cb9d3`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23257 em diante — abordagem clínica da diarreia crônica.
