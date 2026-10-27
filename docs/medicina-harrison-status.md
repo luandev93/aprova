@@ -1017,3 +1017,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 129: `487275b7e556a9df576294c6e66bd01cd1e724be`.
 - O capítulo 24 está concluído conforme as páginas consultadas. Próxima etapa: capítulo 25, “Fadiga”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 130 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-130.md`, com base nas páginas físicas 208–210 do PDF Harrison 22e (páginas impressas 165–167).
+- Iniciado o capítulo 25, “Fadiga”: definição e distinções clínicas, epidemiologia, e diagnóstico diferencial psiquiátrico, neurológico, do sono, endócrino, hepatorrenal, metabólico/nutricional, infeccioso, medicamentoso, cardiovascular/pulmonar, oncológico, hematológico e imunomediado.
+- O próximo bloco seguirá com gravidez, síndromes de causa pouco clara, história/exame físico e investigação laboratorial.
+- Commit do bloco 130: `470ff920be65fa33507aa86354b2803b0243e636`.
+- Produção, deploy e migrações permanecem intocados.
