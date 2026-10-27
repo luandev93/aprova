@@ -108,5 +108,5 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Cobertura: aproximadamente linhas 761–1009 de `Parte_04.md`.
 - Inclui: complicações da doença e do tratamento, Figura 73-5, Tabelas 73-4/73-5 (com escalas transcritas), critérios de resposta ao tratamento, doença residual mínima, Tabela 73-6 de marcadores tumorais, depressão e cautela com terapias não comprovadas.
 - Nota visual: o recorte nomeado `table-005-73-4-p0546.png` é uma captura composta que inclui Figura 73-5 e parte da Tabela 73-5; foi mantido conforme fornecido, mesmo havendo assets separados para esses elementos.
-- Commit do bloco: a sincronizar após gravação.
+- Commit: `e0696e1b5c2b8aeded789478c2fc8fb6e5797558`.
 - Próximo trecho: “Long-term Follow-up/Late Complications”, aproximadamente linha 1011.
