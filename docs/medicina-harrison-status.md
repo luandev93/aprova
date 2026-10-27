@@ -735,3 +735,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O bloco encerra o capítulo 14 conforme as páginas consultadas. Os gráficos/tabelas originais não foram anexados ou recriados.
 - Commit do bloco 097: `fc1d2d00fa13e11693ca87c0178c2ac3e8630211`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 098 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-098.md`, iniciando o capítulo 15, “Desconforto torácico”, com base nas páginas físicas 145–146 do PDF Harrison 22e (páginas impressas 102–103).
+- Traduzidas a introdução, epidemiologia, classificação de causas, isquemia/lesão miocárdica, características do desconforto isquêmico e Tabela 15-1 em Markdown.
+- A Figura 15-1 foi descrita textualmente; o ativo gráfico original não foi anexado ou recriado. Percentuais da figura permanecem identificados como dados da fonte.
+- Incluída nota de que o bloco é conteúdo didático, não instrumento de autodiagnóstico; a produção continua intocada.
+- Commit do bloco 098: `cd095ca81f1ba7085b11ebd6fcdf75f16afdbaed`.
+- Próxima etapa: continuar a etiologia do desconforto torácico e a abordagem do paciente.
+- Produção, deploy e migrações permanecem intocados.
