@@ -1463,3 +1463,23 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Bloco 191: linhas 16851–17044; dor de ouvido, otite externa e otite média aguda. Tabela 37-1 preservada em `imagens/parte_02/table-064-37-1-p0297.png`. Commit `30faf810c739bf1053749573850148651291b882`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 17047 — otite média com efusão.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 197)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%`; isso não significa que 2 seções estejam concluídas ou aprovadas.
+- Posição dentro de `Parte_02.md`: `[█████████░░░░░░░░░░░] 42.6%` — até a linha 17790 de 41716.
+- Posição sequencial ponderada nos 20 Markdown: `[█░░░░░░░░░░░░░░░░░░░] 7%` — equivalente à linha 27582 de 392726 no pacote completo.
+- Percentuais representam posição por linhas na fonte, não percentuais de tradução aprovada. Os blocos 094–118 continuam em quarentena de fidelidade. Revisão médica/editorial e transferência binária das imagens ainda pendentes.
+
+### Checkpoints — blocos 192–197
+- Bloco 192: linhas 17047–17147; otite média com efusão e mastoidite aguda. Commit `b88bcba87336e6231e892e5a9efadf039082e3ce`.
+- Bloco 193: linhas 17148–17230; sintomas sinusais e início da sinusite aguda. Commit `9b373b6f054fd3a1580aa4a22a36e4f527796d24`.
+- Bloco 194: linhas 17230–17385; tratamento da sinusite aguda/crônica e início de dor de garganta. Tabelas 37-2 e 37-3 preservadas nos caminhos originais. Commit `a5f86b221cb7eee36cbfff3514eae3950395bba5`.
+- Bloco 195: linhas 17389–17590; tabela diferencial da faringite, critérios de Centor, testes e tratamento da faringite estreptocócica. Tabela 37-4 preservada. Commit `8b281309baec264fb26a5e0b8cbc6010033729b7`.
+- Bloco 196: linhas 17591–17670; doses da Tabela 37-5 e faringites não estreptocócicas, síndrome de Lemierre, gonococo, difteria e HIV agudo. Tabela 37-5 preservada. Commit `825ae53f623cbceada3786f13e5f24e88f6e1a73`.
+- Bloco 197: linhas 17671–17790; abscessos da cabeça e pescoço, epiglotite e laringite. Commit `3f199bdbcd90931bdeb896f09e1ef53899b44c6e`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 17792 em diante — continuação da laringite.
