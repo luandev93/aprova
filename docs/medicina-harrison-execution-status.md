@@ -2,7 +2,7 @@
 
 Atualizado em: 2026-10-27 (UTC-03)
 Branch: `content/medicina-harrison-brightspace`
-Último checkpoint: tradução parcial da Parte 03, bloco 01.
+Estado: tradução incremental em staging; não publicado.
 
 ## Objetivo
 
@@ -14,10 +14,9 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 - Não alterar produção, não executar deploy ou migrações e não publicar aulas.
 - Preservar uma cópia de referência do material fonte no ambiente de trabalho.
 - Não remover figuras, tabelas, notas, referências cruzadas, numeração, nomes de genes, doses ou unidades. Traduzir texto e legendas sem reinterpretar o conteúdo.
-- Manter a imagem e sua legenda juntas no Markdown. Não traduzir pixels de imagens originais sem necessidade/autorização; preservar os PNGs fonte.
-- Não marcar aulas como publicáveis sem revisão de tradução, médica, visual e de direitos autorais.
+- Manter a imagem e sua legenda juntas no Markdown. Preservar os PNGs originais.
+- Arquivos em `content/medicina-harrison/staging/` são rascunhos parciais; não são versões finais de aulas.
 - Atualizar este arquivo a cada checkpoint: commit SHA, arquivo e intervalo concluídos, verificações, problemas conhecidos e próximo trecho.
-- Arquivos em `content/medicina-harrison/staging/` são rascunhos parciais; não são a versão final da aula.
 
 ## Inventário confirmado do pacote
 
@@ -28,44 +27,51 @@ Preparar o conteúdo-fonte Harrison 22E enviado pelo usuário para o AVA APROVA,
 - 3.516 PNG, total de 1.840.313.260 bytes.
 - 43 JSON de manifesto/índice/cache.
 - Extração local concluída. Todos os 3.516 PNG passaram pelo teste de integridade da biblioteca de imagens, sem erros.
-- A referência dos PNG no Markdown e as legendas ficam sob `imagens/parte_XX/`; ao colocar Markdown na pasta `staging/`, os links relativos foram prefixados com `../imagens/`.
-- **As imagens ainda não foram enviadas à branch.** As referências na versão de rascunho só ficarão navegáveis depois que os arquivos binários chegarem ao caminho correspondente no repositório.
+- Referências dos PNG no Markdown usam `imagens/parte_XX/`. Para os rascunhos em `staging/`, os caminhos relativos foram prefixados com `../imagens/`.
+- **As imagens ainda não foram enviadas à branch.** Os links só ficarão funcionais quando os arquivos binários estiverem em `content/medicina-harrison/imagens/parte_XX/`.
 
 ## Plano incremental
 
-1. **Baseline e estrutura:** ler o HEAD atual da branch, preservar os arquivos atuais e desenvolver em `content/medicina-harrison/staging/`; manter os índices e as duas aulas autorais existentes.
+1. **Baseline e estrutura:** ler o HEAD atual da branch, preservar os arquivos existentes e desenvolver em `content/medicina-harrison/staging/`; manter os índices e as duas aulas autorais existentes.
 2. **Traduzir uma parte por vez:** trabalhar em blocos identificados por arquivo e intervalo de linhas/seções. Preservar cabeçalhos, listas, tabelas, ordem do texto, referências cruzadas, rótulos e legendas.
 3. **Checkpoint GitHub por bloco:** versionar o rascunho traduzido e atualizar este status num mesmo commit. Ao completar uma parte inteira, consolidar em `content/medicina-harrison/partes/Parte_XX.md` e validar links.
-4. **Assets por lotes:** colocar os PNGs originais em `content/medicina-harrison/imagens/parte_XX/`; para evitar limite/volume excessivo, utilizar Git LFS e enviar por lotes. Verificar cada lote por nome, tamanho e quantidade.
+4. **Assets por lotes:** colocar os PNGs originais em `content/medicina-harrison/imagens/parte_XX/`; utilizar Git LFS e enviar por lotes. Verificar cada lote por nome, tamanho e quantidade.
 5. **Validação:** assegurar que todos os links de imagens resolvam, que cada figura/tabela mantenha legenda e ordem, e que os manifests correspondam ao conjunto enviado.
 6. **Revisão e liberação:** revisão médica/editorial e de direitos autorais; publicação somente depois de autorização administrativa explícita. Nenhum deploy automático.
 
 ## Checkpoints
 
-### Checkpoint 1 — plano registrado
+### 1 — plano registrado
 - Commit: `491b010b145e1c201fa638dba3d6e7cd5069d9a9`
 - Documento: `docs/medicina-harrison-execution-status.md`
 
-### Checkpoint 2 — tradução parcial da Parte 03
-- Arquivo de staging: `content/medicina-harrison/staging/Parte_03-bloco-01.pt-BR.md`
-- Cobertura: início do Capítulo 71 até o primeiro bloco sobre transporte de fármacos, fonte linhas 1–260 (final da legenda da Figura 71-3 e continuação do parágrafo de transporte).
-- Inclui: conceitos de farmacologia clínica, biologia de sistemas, risco/benefício, efeitos adversos, índice terapêutico, biodisponibilidade, primeira passagem e legendas das Figuras 71-1, 71-2 e 71-3.
-- Status: rascunho parcial, precisa conferência de fidelidade e de elementos tabulares/gráficos; não é uma aula completa nem publicável.
-- Commit deste checkpoint: preencher após a gravação.
-- Próximo trecho fonte: título **Drug Metabolism**, começando aproximadamente na linha 266 da fonte, e a Tabela 71-1 (linha 291).
-- Imagens associadas: links relativos preparados; os PNGs correspondentes não estão na branch ainda.
+### 2 — Parte 03, bloco 01
+- Commit: `934c15254fc122ad6a547a86d9f67974f1faec80`
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-01.pt-BR.md`
+- Cobertura fonte: linhas 1–260, início do Capítulo 71 até o trecho sobre transporte de fármacos.
+- Inclui: farmacologia clínica, biologia de sistemas, risco/benefício, efeitos adversos, índice terapêutico, absorção, biodisponibilidade, primeira passagem e legendas das Figuras 71-1, 71-2 e 71-3.
+- Status: rascunho parcial; não é a Parte 03 completa nem publicável.
+
+### 3 — Parte 03, bloco 02
+- Commit: preencher após a gravação deste checkpoint.
+- Arquivo: `content/medicina-harrison/staging/Parte_03-bloco-02.pt-BR.md`
+- Cobertura fonte: aproximadamente linhas 266–418.
+- Inclui: metabolismo dos fármacos, Tabela 71-1 traduzida, implicações de biodisponibilidade reduzida, meia-vida plasmática, estado de equilíbrio e legenda da Figura 71-4.
+- Status: rascunho parcial; manter em staging até consolidar e revisar toda a parte.
+- Próximo trecho fonte: **Drug Distribution / Distribuição dos fármacos**, aproximadamente linha 421.
+- Links das imagens estão prontos, mas os PNGs correspondentes não estão na branch ainda.
 
 ## Bloqueios técnicos conhecidos
 
-- O acesso GitHub via ferramenta conectada grava blobs de texto, árvores e commits, mas não oferece upload em lote do filesystem local para 1,84 GB de PNGs.
+- A conexão GitHub disponível permite criar blobs de texto, árvores e commits, mas não oferece upload em lote do filesystem local para os 1,84 GB de PNGs.
 - `git ls-remote https://github.com/luandev93/aprova.git` dentro do ambiente falhou com erro DNS (`Could not resolve host: github.com`). Portanto, não afirmar que o envio binário foi concluído.
-- A transferência dos PNGs precisa de Git LFS executado num ambiente com acesso de rede ao GitHub, ou de uma via de upload binário equivalente. Até lá, só commits de texto e metadados podem ser verificados na branch.
+- A transferência dos PNGs precisa de Git LFS em ambiente com acesso de rede ao GitHub, ou de outro canal de upload binário. Até lá, só commits de texto e metadados podem ser verificados na branch.
 
 ## Instruções de retomada para outro chat
 
 1. Leia este arquivo primeiro e consulte o HEAD atual da branch; nunca assuma que o SHA anterior ainda é o mais recente.
-2. Leia o rascunho `content/medicina-harrison/staging/Parte_03-bloco-01.pt-BR.md` para continuar do último parágrafo traduzido.
-3. Continue a Parte 03 a partir de **Drug Metabolism** (aproximadamente linha 266 da fonte). Não repetir o material traduzido.
-4. Ao salvar o próximo bloco, atualize o rascunho e este status num único commit; anote os intervalos fonte exatos e o SHA do commit.
-5. Só depois de completar e revisar uma parte, consolidar o arquivo final e passar para a parte seguinte.
-6. Para assets, primeiro disponibilize um procedimento Git LFS reproduzível; faça commit de script/documentação se necessário, mas não marque imagens como enviadas sem verificá-las na árvore da branch.
+2. Leia os rascunhos dos blocos 01 e 02 da Parte 03 para evitar repetição.
+3. Continue a Parte 03 a partir de **Drug Distribution** (aproximadamente linha 421 da fonte).
+4. Ao salvar o próximo bloco, atualize o rascunho e este status num único commit; anote o intervalo fonte exato e o SHA do commit.
+5. Só depois de completar e revisar a parte inteira, consolidar `content/medicina-harrison/partes/Parte_03.md` e iniciar a parte seguinte.
+6. Para assets, manter um procedimento Git LFS reproduzível; não marcar PNGs como enviados sem verificá-los na árvore da branch.
