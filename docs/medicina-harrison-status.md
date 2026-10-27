@@ -1540,3 +1540,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit do bloco: `ff1996cefa2981d070f442e0ac15c961d03cafa2`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19503 em diante — “Estudos diagnósticos”.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 211)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████░░░░░░░░░░░] 46,9%` — linha 19.585 de 41.716.
+- Posição sequencial estimada no pacote completo: `[█░░░░░░░░░░░░░░░░░░░] 7,5%` — linha equivalente 29.377 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. A revisão médica/editorial e a transferência binária das imagens continuam pendentes.
+
+### Checkpoint — bloco 211
+- **Bloco 211:** linhas 19503–19585; estudos diagnósticos e intervenções na hemoptise com risco de morte, broncoscopia, controle do sangramento, embolização das artérias brônquicas e agradecimento. Caminho da tabela preservado: `imagens/parte_02/table-078-42-1-p0321.png`.
+- Commit do bloco: `e22bf44235a7824f6155a2ab5a47551e67070368`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19589 em diante — cianose e baqueteamento digital.
