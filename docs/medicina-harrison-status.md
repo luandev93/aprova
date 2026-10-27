@@ -190,3 +190,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 016 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-016.md`; linhas 1413–1441 (638 palavras-fonte). A Tabela 2-2 contém o PNG original referenciado, legenda traduzida, tabela textual acessível traduzida, definições e URL da fonte. O título oficial `Physical Activity Guidelines for Americans` e o órgão emissor permanecem no original. Commit: `9110ecad03b12e3b94c6cc0d3a82a1196b113634`.
 - Contagem cumulativa aproximada de texto-fonte coberto: 14.421 palavras. Próximo trecho: linhas 1445–1469, conclusão de higiene do sono e distúrbios do sono.
+
+
+- 2026-10-27 — Bloco 017 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-017.md`; linhas 1445–1469 (299 palavras-fonte), concluindo recomendações de higiene do sono e abordando distúrbios do sono. Em revisão terminológica, os nomes completos `Epworth Sleepiness Scale`, `STOP Questionnaire` e `STOP-Bang Questionnaire` foram mantidos no original com explicação em português quando útil. Commit final do bloco: `9570440345f89318e5364592760c5a9560e05dba`.
+- Contagem cumulativa em staging: aproximadamente 14.720 palavras-fonte cobertas. Próxima sequência: Parte_01.md a partir da linha 1473 (`Weight Management`).
