@@ -888,3 +888,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 114: `d6408c36df639cf671ac18000016b4d08340094f`.
 - Próxima etapa: iniciar o capítulo 21, “Febre e exantema”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 115 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-115.md`, com base nas páginas físicas 180–182 do PDF Harrison 22e (páginas impressas 137–139).
+- Iniciado o capítulo 21, “Febre e exantema”: abordagem clínica, morfologia das lesões, classificação dos exantemas e linhas iniciais da Tabela 21-1, reconstruídas em Markdown.
+- A tabela está explicitamente marcada como parcial, pois continua nas páginas seguintes. Imagens de referência não foram anexadas nem recriadas.
+- Commit do bloco 115: `c8e7aa30601583184410ff76aef7f4154cc1e663`.
+- Produção, deploy e migrações permanecem intocados.
