@@ -365,3 +365,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 053 corrigido e verificado: `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-053.md` cobre as linhas 4394–4487, inicia o capítulo de segurança/qualidade com `David W. Bates`, e preserva a Figura 7-1 junto da legenda traduzida e dos créditos de James Reason. Os rótulos internos do diagrama foram transcritos em português para acessibilidade, sem alterar o PNG original. Removido o agradecimento a Katrina A. Armstrong deste bloco, pois já consta no fim do capítulo anterior/bloco 052. Commit: `d938882dc3663633e100f31e5847c5a2a91aa042`.
 - Verificado também o bloco 054 já existente na branch: linhas 4490–4542, sobre frequência dos eventos adversos, com percentuais e estudos preservados. Próximo trecho ainda sem bloco próprio: `Parte_01.md` linhas 4545–4587, estratégias de prevenção de eventos adversos, checklists, CPOE, código de barras e bombas inteligentes.
+
+
+- 2026-10-27 — Bloco 055 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-055.md`; linhas 4545–4586. Traduz checklists, CPOE e apoio à decisão clínica, leitura de códigos de barras, registros eletrônicos de administração e bombas inteligentes; mantém as métricas 55%, mais de 95%, um terço/dois terços e meia diária de internação. Commit: `e5542ab1a18a3e5e4112200eedf2eb714fb9a3f6`.
+- Próximo trecho: linhas 4590 em diante, panorama nacional de segurança, medição da segurança e métodos de detecção de erros/eventos adversos.
