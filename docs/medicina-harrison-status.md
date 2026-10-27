@@ -198,3 +198,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 018 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-018.md`; linhas 1473–1535 (696 palavras-fonte), sobre controle de peso e cessação do tabagismo. Mantidos os termos farmacológicos `GLP-1` e referências de capítulos; sem alterar nomes de moléculas. Commit: `3be8fe4183c14fdb4779ffccf0a4533752620fe6`.
 - Contagem acumulada aproximada de texto-fonte em staging: 15.416 palavras. Próximo trecho: linhas 1538–1602, vacinação, saúde mental/adição, álcool/opioides, acidentes/suicídio e abordagem ao paciente.
+
+
+- 2026-10-27 — Bloco 019 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-019.md`; linhas 1538–1611 (655 palavras-fonte), cobrindo vacinação, saúde mental/adição, álcool/opioides, acidentes/suicídio e abordagem ao paciente. Os nomes oficiais `General Practitioner Assessment of Cognition`, `Mini-Cog`, `CAGE` e `U.S. Preventive Services Task Force` permanecem no original. Commit: `c120436253cce14e0ed2cd800e2ec1f25843e44f`.
+- Contagem cumulativa aproximada em staging: 16.071 palavras-fonte. Próximo trecho: `Parte_01.md` a partir da linha 1613; preservar os nomes dos autores exatamente como aparecem e continuar em ordem.
