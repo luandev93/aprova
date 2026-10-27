@@ -1556,3 +1556,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - Commit do bloco: `e22bf44235a7824f6155a2ab5a47551e67070368`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19589 em diante — cianose e baqueteamento digital.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 212)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████░░░░░░░░░░░] 47,1%` — linha 19.656 de 41.716.
+- Posição sequencial estimada no pacote completo: `[█░░░░░░░░░░░░░░░░░░░] 7,5%` — linha equivalente 29.448 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e transferência binária das imagens continuam pendentes.
+
+### Checkpoint — bloco 212
+- **Bloco 212:** linhas 19589–19656; causas de cianose, avaliação diferencial da cianose central/periférica, baqueteamento digital e osteoartropatia hipertrófica. As referências de figuras/tabelas que pertencem à sequência seguinte são mantidas nos blocos correspondentes.
+- Commit do bloco: `4b518503aee62e88c7113e1c916fae820114b990`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 19660 em diante — Figura 43-1, Tabela 43-1 e continuação sobre edema.
