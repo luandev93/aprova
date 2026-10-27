@@ -306,3 +306,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 044 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-044.md`; linhas 3676–3733. Traduz diretrizes de prática clínica e conclusão da seção, preservando a definição do `Institute of Medicine`, MBE/EBM e `ACE inhibitor`. Commit: `2eb305a4e585b0dfea91e3d89eeeed2f6005f851`.
 - Próximo trecho: a partir da linha 3737 aparecem figuras identificadas como 5-1 a 5-4 e, mais adiante, 5-7 com legenda. Antes de publicar as figuras iniciais, localizar suas legendas correspondentes no material original e anexá-las corretamente.
+
+
+- 2026-10-27 — Bloco 045 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-045.md`. Recuperadas do manifesto as legendas ausentes no fluxo de `Parte_01.md` para Figuras 5-1 a 5-4, com os PNGs originais referenciados junto das legendas traduzidas. Créditos, autores, títulos de artigos, periódicos, Copyright © e abreviações HELLP/HUS/TTP preservados. Commit: `bb6ababd54e7a4038f01f002cec6c115fd011bb5`.
+- Próximo trecho sequencial de prosa: `Parte_01.md` linhas 3797–3843, continuação da medicina de precisão até a Figura 5-8. A legenda da Figura 5-7 já está no original; recuperar/alinhar a legenda da Figura 5-8 pelo manifesto antes de anexá-la. Não tratar as quatro figuras 5-1 a 5-4 como legendas de Parte 01/Caps. anteriores: são do Capítulo 5.
