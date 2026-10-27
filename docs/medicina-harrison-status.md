@@ -586,3 +586,13 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 082: `8273fa305346960e80d7be1186d8272d6b111d69`.
 - Próxima etapa: recuperar o parágrafo seguinte da fonte e continuar o capítulo 13 sequencialmente, preservando a terminologia e sem inferir trechos ausentes.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 083 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-083.md`, com base na página física 120 do PDF Harrison 22e.
+- Continuação do capítulo 13: estruturas de comunicação para doenças graves (SPIKES, GUIDE, BREAKS, SHARE, ABCDE e Serious Illness Conversation Guide), avaliação contínua dos objetivos de cuidado e protocolo de sete etapas.
+- Tabela 13-2 traduzida para formato Markdown acessível, com as seis etapas P-SPIKES, objetivos, perguntas/frases possíveis e fonte bibliográfica preservada.
+- Limite do trecho registrado: a fonte continua após a Tabela 13-2; o bloco não encerra o capítulo. Não foi adicionado PNG da tabela nesta etapa, e o upload de mídia original permanece sem confirmação.
+- Commit do bloco 083: `fcf12411b0507abc16d8fd5608561d9e91b46b4f`.
+- Próxima etapa: recuperar as páginas físicas seguintes e continuar o capítulo 13 após a Tabela 13-2.
+- Produção, deploy e migrações permanecem intocados.
