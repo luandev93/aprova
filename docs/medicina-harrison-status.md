@@ -772,3 +772,11 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 101: `8cf1c2b81be9227dc8fbf883b6586c0ab2bcdd4f`.
 - Próxima etapa: iniciar o capítulo 16, “Dor abdominal”.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 102 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-102.md`, iniciando o capítulo 16, “Dor abdominal”, com base nas páginas físicas 152–153 do PDF Harrison 22e (páginas impressas 109–110).
+- Traduzidas a introdução, os itens visíveis da Tabela 16-1, a classificação da Tabela 16-2 em Markdown e os mecanismos de dor por inflamação peritoneal e obstrução de vísceras ocas.
+- A Tabela 16-1 está marcada como parcial, pois continua na fonte; o bloco termina em frase interrompida pelo limite da página, sem completar por inferência.
+- Commit do bloco 102: `6d82f1890c63afea6789678d488d843ee3818188`.
+- Produção, deploy e migrações permanecem intocados.
