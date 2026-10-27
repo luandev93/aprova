@@ -21,5 +21,3 @@ Dependendo do contexto e do paciente, algumas vacinas recomendadas podem não es
 Em resumo, a hesitação vacinal é complexa e específica ao contexto. Varia conforme o tempo, o local, o paciente e a vacina. Os HCPs estão bem posicionados para enfrentar a hesitação vacinal e devem desenvolver habilidades, conhecimentos e confiança para fazer recomendações firmes de vacinação aos pacientes.
 
 [1] O *Tuskegee Syphilis Study* é o exemplo mais notório de experimentação médica em comunidades negras nos Estados Unidos. (Consulte Brandt [1978] para detalhes.)
-
-**Daniel B. Mark, John B. Wong**
