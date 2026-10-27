@@ -1934,3 +1934,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 256:** linhas 23794–23839; tratamento da constipação por mecanismo, laxantes, biofeedback e indicações/limitações cirúrgicas. Commit: `9976c680237fb343e1463976bc7868efe0c4d81e`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 23841 em diante — início do capítulo sobre perda de peso involuntária.
+
+
+## Barra de progresso — atualização em 2026-10-27 (bloco 258)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[████████████░░░░░░░░] 57,6%` — linha 24.037 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 8,6%` — linha equivalente 33.829 de 392.726.
+- Esses percentuais representam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial, auditoria de fidelidade e transferência binária das imagens seguem pendentes.
+
+### Checkpoints — blocos 257–258
+- **Bloco 257:** linhas 23841–23977; perda de peso involuntária, fisiologia do envelhecimento, causas neoplásicas, gastrointestinais, infecciosas, neurológicas, psicossociais e medicamentosas. Tabela 50-1 preservada por referência: `imagens/parte_02/table-091-50-1-p0358.png`. Commit: `de80f134b4011b3e74af138c3af80f99041e78e6`.
+- **Bloco 258:** linhas 23978–24037; avaliação e tratamento da perda de peso involuntária. Tabela 50-2 preservada por referência: `imagens/parte_02/table-092-50-2-p0359.png`. A extração textual não recupera o conteúdo das células; isso foi sinalizado. Commit: `f69c6021d98e48317ed1d14bb0f0f095f534b9e5`.
+
+**Próximo ponto de auditoria:** `harrison_S/Parte_02.md`, linha 24041 em diante — figuras do capítulo sobre sangramento gastrointestinal; conferir o título/autoria e o texto a seguir antes de iniciar a tradução.
