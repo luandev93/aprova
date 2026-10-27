@@ -47,6 +47,7 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 
 - Arquivo principal: `content/medicina-harrison/Parte_03.md`.
 - Commit de consolidação: `b1f2fb59fad636b3765c2175fad13e7a9d4fb030`.
+- Confirmação do status/retomada: commit `3a24e2d23d7dcef6d949b55b0d0987d708b85664`.
 - Foram reunidos os blocos 01–07 em ordem; comentários temporários de staging foram removidos; caminhos relativos foram ajustados ao arquivo final.
 - Cobertura: Capítulo 71 (Princípios de Farmacologia Clínica) e trecho de farmacogenômica do Capítulo 72 presente na fonte Parte_03.md.
 - Contagem aproximada no arquivo de trabalho: 9377 palavras.
@@ -80,3 +81,14 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 3. Executar upload de imagens da Parte 03 em lotes de 50 usando Git LFS em ambiente com rede.
 4. Depois de resolver as imagens e revisar captions, começar `Parte_04.md` e gravar o próximo checkpoint aqui.
 5. Continuar por arquivo até `Parte_20.md`; manter produção sem alterações.
+
+
+## Checkpoint C — Parte 04, bloco 01 (em progresso)
+
+- Arquivo: `content/medicina-harrison/staging/Parte_04-bloco-01.pt-BR.md`.
+- Cobertura da fonte: linhas 1–324 de `Parte_04.md`.
+- Conteúdo: introdução ao impacto do diagnóstico de câncer, Tabela 73-1 com transcrição em português e imagem original, incidência/mortalidade, risco associado à idade, Figura 73-1 com legenda, câncer no mundo e manejo inicial do paciente.
+- Imagens referenciadas neste bloco: `table-001-73-1-p0540.png` e `figure-001-73-1-p0541.png`, ambas sob `imagens/parte_04/` na estrutura final.
+- As estatísticas e grafias numéricas do quadro foram mantidas como no arquivo-fonte, inclusive aparentes inconsistências de transcrição. A imagem original da tabela permanece como referência visual; não corrigir números sem validação editorial.
+- SHA do commit do bloco: será registrado no próximo sincronismo de status.
+- Próximo trecho da fonte: continuação da seção “Defining the Extent of Disease and the Prognosis”, após a linha 324.
