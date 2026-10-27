@@ -137,3 +137,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 003 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-003.md`; trecho original correspondente às linhas 281–439, aproximadamente 1.519 palavras. Preservados termos oficiais como `medical home` (mantido com explicação), `Bayes`, `PSA`, `ICU` e os títulos/nomenclatura do sistema norte-americano quando relevantes. Commit: `55f7cbe7c0bdbc29d384e8ef008a29564821347b`.
 - Contagem cumulativa conferida diretamente no arquivo de origem: linhas 1–439 = 4.180 palavras. Blocos 001–003 estão em staging, mas a Parte 01 ainda não foi montada como arquivo contínuo nem sobrescrita.
+
+
+- 2026-10-27 — Bloco 004 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-004.md`; trecho das linhas 440–605. Inclui medicina de precisão, avaliação de desfechos, erros assistenciais, prontuários eletrônicos, relação paciente–médico e consentimento informado. Nomes institucionais e de instrumentos oficiais foram preservados em inglês. Commit: `66c05d33d22e887094baed8b17db0b7436363c12`.
+- Contagem cumulativa conferida no original: linhas 1–605 = 5.843 palavras-fonte abrangidas pelos quatro blocos sequenciais. A tradução continua parcial; Parte 01 ainda não foi montada/sobrescrita em arquivo único, e a mídia binária ainda não foi transferida ao GitHub.
