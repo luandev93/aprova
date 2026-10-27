@@ -745,3 +745,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 098: `cd095ca81f1ba7085b11ebd6fcdf75f16afdbaed`.
 - Próxima etapa: continuar a etiologia do desconforto torácico e a abordagem do paciente.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 099 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-099.md`, com base nas páginas físicas 147–149 do PDF Harrison 22e (páginas impressas 104–106).
+- Traduzidas as outras causas cardiopulmonares e não cardiopulmonares, o começo da abordagem do paciente, Tabela 15-2, a história clínica e o início do exame físico.
+- A Tabela 15-2 foi reconstruída em Markdown; a Figura 15-2 foi descrita com as características listadas no texto extraído, sem inventar razões de verossimilhança que não aparecem numericamente no texto. O PNG original não foi anexado.
+- O bloco termina na avaliação abdominal; o exame físico e as etapas diagnósticas continuam na página-fonte seguinte.
+- Commit do bloco 099: `88a423bbb5136a026f363c55bdc78e50a305db6c`.
+- Produção, deploy e migrações permanecem intocados.
