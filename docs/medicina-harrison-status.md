@@ -676,3 +676,17 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco 091: `6afda59dd5e2afb949db69d4cd1c9da671eac1cb`.
 - Próxima etapa: cuidados nas últimas horas de vida, Tabela 13-9 e referências finais do capítulo 13.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 092 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-092.md`, com base nas páginas físicas 134–135 do PDF Harrison 22e (páginas impressas 91–92).
+- Traduzidos os cuidados nas últimas horas de vida e a Tabela 13-9 em Markdown, além das referências bibliográficas e dos sites listados pela edição no encerramento do capítulo 13.
+- Doses e condutas da tabela são sinalizadas como transcrição não validada para uso clínico atual no Brasil. URLs foram mantidas como referências da edição, sem afirmação de que continuam ativas.
+- O bloco conclui o capítulo 13 conforme as páginas lidas. A tabela foi reconstruída em texto; o PNG original não foi anexado nem recriado.
+- Commit do bloco 092: `cb968ecc35a453d2fb36fffb80d58da9e11a4455`.
+- Produção, deploy e migrações permanecem intocados.
+
+### Revisão de continuidade — blocos 089–090 (2026-10-27)
+- Corrigida a formulação editorial sobre *benztropine* no bloco 089, eliminando uma pergunta provisória e mantendo o nome original junto da tradução para posterior validação no Brasil. Commit de correção: `e89a2f4e3cb2a6a8483cf0c27845d6b1950a89f6`.
+- Removido do início do bloco 090 o parágrafo sobre MCCM/VBID já incluído no final do bloco 089, eliminando duplicação entre os blocos. Commit de correção: `8b8079c315db5d63c097cce2c54c847da9817134`.
+- O próximo trabalho de tradução é o capítulo subsequente da Parte 1. Antes de declarar qualquer capítulo como pronto para publicação, ainda é necessária revisão editorial/médica e validação da preservação dos ativos gráficos originais.
