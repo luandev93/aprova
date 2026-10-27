@@ -797,3 +797,12 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - O capítulo 16 está concluído conforme as páginas extraídas.
 - Commit do bloco 104: `ec86036ea93fa4010baef7d4cc94750938f6be54`.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 105 (2026-10-27)
+- Criado `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-105.md`, com base nas páginas físicas 156–158 do PDF Harrison 22e (páginas impressas 113–115).
+- Traduzidas a introdução do capítulo 17, anatomia/fisiologia da cefaleia, avaliação de cefaleia aguda de início recente, Tabela 17-2, causas secundárias selecionadas, cefaleia diária crônica, Tabela 17-3, opções de prevenção e introdução ao manejo do uso excessivo de analgésicos.
+- Tabelas 17-1 a 17-3 reconstruídas em Markdown a partir dos elementos da fonte; os esquemas farmacológicos foram identificados como conteúdo da edição a revisar antes de eventual uso clínico atual.
+- O bloco termina na redução ambulatorial de analgésicos, em continuidade com a página seguinte.
+- Commit do bloco 105: `7f6d9f1d2fe1d341bbf293f236a58c4aacc5edff`.
+- Produção, deploy e migrações permanecem intocados.
