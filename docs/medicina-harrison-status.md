@@ -145,3 +145,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 005 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-005.md`; trecho das linhas 606–701 (937 palavras-fonte). Inclui prognósticos graves/fim de vida e preservação do humanismo/profissionalismo. Foram mantidos em inglês os nomes oficiais das organizações e da `Charter on Medical Professionalism`; `Primum succurrere` foi preservado em latim com tradução explicativa. Commit: `c56542c659d1f516d68fdeed84b5d41f90f7020d`.
 - Contagem cumulativa confirmada na fonte: linhas 1–701 = 6.780 palavras. Cinco blocos sequenciais traduzidos em staging; a Parte 01 completa tem 83.267 palavras e ainda não foi sobrescrita como arquivo único.
+
+
+- 2026-10-27 — Bloco 006 de Parte 01 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-006.md`; linhas 707–779 (833 palavras-fonte). Termos internacionais foram tratados com cautela: `omics`, `epigenetics`, `proteomics`, `microbiomics`, `metagenomics`, `metabolomics`, `exposomics`, `systems biology` e `network medicine` mantidos ou acompanhados do original quando útil; H1N1 e SARS-CoV-2 preservados. Commit: `56563716b4fa976751698cfc7d21afeac68d60a4`.
+- Contagem cumulativa da fonte agora abrange as linhas 1–779, aproximadamente 7.613 palavras. A Parte 01 continua parcial; blocos ainda não montados em arquivo único.
