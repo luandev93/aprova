@@ -1115,3 +1115,14 @@ Adicionar notas contextuais para estudantes brasileiros sem alterar, resumir ou 
 - Commit do bloco: `c113d3635e51847b1fd9290e1e68cd5179c05211`.
 - Próximo trecho: iniciar o capítulo 29, “Confusão e delirium”, a partir do PDF físico p. 224 (página impressa 181), bloco 140.
 - Produção, deploy e migrações permanecem intocados.
+
+
+### Checkpoint de tradução — bloco 140 (2026-10-27, UTC-03)
+- Arquivo criado: `content/medicina-harrison/translation-staging/pt-br/parte-02-bloco-140.md`.
+- Fonte: páginas físicas 224–226 do PDF Harrison 22e (páginas impressas 181–183), início do capítulo 29, “Confusão e delirium”.
+- Conteúdo: apresentação e características clínicas; subtipos hiperativo/hipoativo; fatores de risco; epidemiologia e patogênese; abordagem clínica, critérios CAM; história, medicamentos e exame físico inicial.
+- Contagem do arquivo: 2.700 palavras, incluindo títulos e notas. Percentuais históricos da edição foram preservados, sem recalcular ou atualizar silenciosamente.
+- Nenhuma imagem original foi anexada ou recriada. O bloco permanece em staging, sem revisão médica/editorial e sem autorização de publicação.
+- Commit do bloco: `7b60977c6a7212266247a4c0600c7296fecc7db5`.
+- Próximo trecho: continuação do exame neurológico e investigação etiológica/manejo de delirium, a partir do PDF físico p. 226 (página impressa 183); próximo bloco 141.
+- Produção, deploy e migrações permanecem intocados.
