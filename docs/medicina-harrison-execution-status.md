@@ -127,4 +127,4 @@ Traduzir fielmente para português brasileiro os arquivos de conteúdo enviados 
 - Inclui: evidência sobre dieta/fibra/gordura, balanço energético, exposição solar, introdução de quimioprevenção, Tabela 75-1 com imagem original e transcrição traduzida, prevenção de câncer do trato aerodigestivo superior e de pulmão (ATBC/CARET), câncer colorretal, mama e próstata (PCPT/REDUCE).
 - Imagem associada: `../imagens/parte_04/table-009-75-1-p0555.png`, com legenda e transcrição em português no mesmo arquivo.
 - Status: rascunho para revisão; commit será registrado após a gravação.
-- Próximo trecho: continuação da quimioprevenção de próstata, aproximadamente linha 1656 da fonte.
+- Próximo trecho: continuação da quimioprevenção de próstata e vacinação, aproximadamente linha 1656 da fonte.
