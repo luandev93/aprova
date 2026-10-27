@@ -238,3 +238,7 @@ Após cada avanço real, atualizar esta seção neste arquivo com: data/hora UTC
 
 - 2026-10-27 — Bloco 027 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-027.md`; linhas 2245–2323, abordando eventos adversos, desigualdade no acesso, cuidado culturalmente seguro, recusa vacinal e conclusão do capítulo. Nomes oficiais `U.S. Vaccine Adverse Event Reporting System`, `Canadian Adverse Event Following Immunization Surveillance System`, `Vaccines for Children Program` e `Tuskegee Syphilis Study` foram preservados. Commit inicial: `4aa7ea25fd46777948c4d20241edcb00a87ee11f`.
 - 2026-10-27 — Controle de continuidade: removido de bloco 027 o crédito de autoria `Daniel B. Mark, John B. Wong`, pois pertence ao capítulo seguinte. Correção commitada: `692b5f237089abec0c4962bf7a1db411c343b761`. O próximo bloco deve começar com esse crédito e o texto na linha 2334, sem omitir a autoria.
+
+
+- 2026-10-27 — Bloco 028 enviado a `content/medicina-harrison/translation-staging/pt-br/parte-01-bloco-028.md`; linhas 2331–2385, abertura do capítulo de raciocínio clínico. O crédito `Daniel B. Mark, John B. Wong` foi mantido com o capítulo correto; preservados Sir William Osler, a citação, `MBE/EBM` e termos médicos. Commit: `493b26a3ada384762d29a47dec2d3592572b4717`.
+- Próximo trecho: linhas 2387–2459, métodos para estudar raciocínio clínico, modelo de dois processos, reconhecimento de padrões e cenários de hemoptise.
