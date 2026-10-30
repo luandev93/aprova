@@ -2134,3 +2134,18 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26709 — início da seção “Distúrbios do sódio”.
 
+## Barra de progresso — atualização em 2026-10-30 (bloco 285)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 64,4%` — linha 26.849 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,4%` — linha equivalente 36.641 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
+
+### Checkpoint — bloco 285
+
+- **Bloco 285:** linhas 26709–26849; introdução aos distúrbios do sódio, classificação da hiponatremia e causas de hiponatremia hipovolêmica, com Figura 56-5 preservada em `imagens/parte_02/figure-136-56-5-p0391.png` e legenda traduzida. Fragmentos de OCR do diagrama não foram convertidos em tabela inventada. Commit: `8f0bf0ac9bda8d0e22cafec94dfdcfaf352b2f7a`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26851 — início da seção “Hiponatremia hipervolêmica”.
+
