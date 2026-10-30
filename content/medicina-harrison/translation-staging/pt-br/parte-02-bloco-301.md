@@ -3,7 +3,7 @@
 **Seção:** Hipocalemia — definição, causas e mecanismos  
 **Estado:** tradução em staging; revisão médica/editorial pendente.
 
-## HIPOCALemia
+## HIPOCALEMIA
 
 A hipocalemia, definida como concentração plasmática de K [+] <3,5 mM, ocorre em até 20% dos pacientes hospitalizados. A hipocalemia está associada a aumento de dez vezes na mortalidade hospitalar, devido aos efeitos adversos sobre o ritmo cardíaco, a pressão arterial e a morbidade cardiovascular. Do ponto de vista mecanístico, a hipocalemia pode ser causada pela redistribuição do K [+] entre os tecidos e o líquido extracelular (LEC), ou pela perda renal e não renal de K [+] **(Tabela 56-4)**. A hipomagnesemia sistêmica também pode causar hipocalemia resistente ao tratamento, devido à combinação de redução da captação celular de K [+] e aumento exagerado da secreção renal. A hipocalemia espúria, ou “pseudohipocalemia”, pode ocasionalmente resultar da captação celular de K [+] *in vitro* após a venopunção, por exemplo, em razão de leucocitose acentuada na leucemia aguda.
 
