@@ -2074,3 +2074,18 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26367 — “Maintenance of Arterial Circulatory Integrity”.
 
+## Barra de progresso — atualização em 2026-10-30 (bloco 281)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 63,5%` — linha 26.475 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,2%` — linha equivalente 36.267 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
+
+### Checkpoint — bloco 281
+
+- **Bloco 281:** linhas 26367–26475; manutenção da integridade circulatória arterial, distribuição e filtração do sódio, reabsorção tubular, transporte de NaCl e mecanismos de concentração urinária. Figuras 56-2 e 56-3 preservadas em `imagens/parte_02/figure-133-56-2-p0388.png` e `imagens/parte_02/figure-134-56-3-p0388.png`; legendas traduzidas. Fragmentos de OCR internos ao diagrama não foram transformados em tabela inventada. Commit: `97b9723d006aecd1c30f4a5fe84401d634666070`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26477 — reabsorção tubular de sódio no néfron proximal e na alça de Henle.
+
