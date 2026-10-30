@@ -2094,8 +2094,8 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 **Seção ativa: 2 de 20 — `Parte_02.md`.**
 
 - Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
-- Posição na seção ativa: `[█████████████░░░░░░░] 63,5%` — linha 26.568 de 41.716.
-- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,2%` — linha equivalente 36.360 de 392.726.
+- Posição na seção ativa: `[█████████████░░░░░░░] 63,7%` — linha 26.568 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,3%` — linha equivalente 36.360 de 392.726.
 - Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
 
 ### Checkpoint — bloco 282
@@ -2103,4 +2103,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 282:** linhas 26492–26568; regulação hormonal da reabsorção tubular de sódio e cloreto, papel da inervação simpática renal e da aldosterona, transporte de sódio/água/potássio e respostas neuro-humorais de defesa da perfusão arterial. Figura 56-4 preservada em `imagens/parte_02/figure-135-56-4-p0389.png`, com legenda traduzida. Commit: `dc1cd546336e5e015e7d29f24f65ec74af23cced`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26571 — início da seção “Hipovolemia”.
+
+## Barra de progresso — atualização em 2026-10-30 (bloco 283)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 63,9%` — linha 26.639 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,3%` — linha equivalente 36.431 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
+
+### Checkpoint — bloco 283
+
+- **Bloco 283:** linhas 26571–26639; definição e etiologia da hipovolemia, causas renais e extrarrenais, perdas gastrointestinais e insensíveis, terceiro espaço e hemorragia. Commit: `55873d26cd46849eacd109003180064a471f2a33`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26641 — continuação da seção “Hipovolemia”.
 
