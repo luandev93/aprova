@@ -2119,3 +2119,18 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26641 — continuação da seção “Hipovolemia”.
 
+## Barra de progresso — atualização em 2026-10-30 (bloco 284)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 64,0%` — linha 26.706 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,3%` — linha equivalente 36.498 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
+
+### Checkpoint — bloco 284
+
+- **Bloco 284:** linhas 26641–26706; avaliação diagnóstica da hipovolemia, sinais clínicos e laboratoriais, interpretação dos eletrólitos urinários e tratamento da hipovolemia. Commit: `7ac83f6de115e2b723a1f203a50e1b5664ab0761`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26709 — início da seção “Distúrbios do sódio”.
+
