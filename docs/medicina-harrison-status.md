@@ -2170,3 +2170,26 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 27204 — tratamento farmacológico da hiponatremia.
 
+## Barra de progresso — atualização em 2026-10-30 (bloco 294)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 65,5%` — linha 27.317 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,5%` — linha equivalente 37.109 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
+
+### Checkpoints — blocos 286 a 294
+
+- **Bloco 286:** linhas 26851–26917; hiponatremia hipervolêmica e euvolêmica, padrões de secreção de AVP e SIAD. Commit: `95b9fd75a057f71bf9fb8f4f75582caa1914b059`.
+- **Bloco 287:** linhas 26918–26973; baixa ingestão de solutos e potomania da cerveja; Tabela 56-1 referenciada. Commit: `d1c8a670e3c8785c90360ef18c34ca4f5953026e`.
+- **Tabela 56-1:** versão textual traduzida em arquivo separado; imagem original preservada. Commit: `c37ed63fa2c4a1390e57d0520c6df4a30127e1fc`.
+- **Bloco 289:** linhas 26976–27048; manifestações clínicas da hiponatremia e causas agudas, com Tabela 56-2 preservada. Commit: `7c6d5412209deba2965e1821bb4d3ed10d9a61ad`.
+- **Bloco 290:** linhas 27050–27079; risco de correção rápida e síndrome de desmielinização osmótica. Commit: `2dda0a574ca1f354db08fe431988b97ab5098156`.
+- **Bloco 291:** linhas 27082–27145; abordagem diagnóstica e exames séricos/urinários. Correção terminológica aplicada.
+- **Bloco 292:** linhas 27148–27202; princípios de tratamento, correção da causa e restrição hídrica. Commit: `533856868768e8b271d00a0dbb83a7a3c9c6efba`.
+- **Bloco 293:** linhas 27204–27248; furosemida, demeclociclina e ureia oral. Commit: `facb1aa9410bf37b7f05a88f395e354582575e19`.
+- **Bloco 294:** linhas 27250–27317; vaptanos, tratamento da hiponatremia aguda e limites de correção na forma crônica; Tabela 56-3 preservada como imagem. Commit: `50f4ad56fa6da6ed1cbcf323197d77cb61e2fba8`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 27319 — início da seção “Hipernatremia”.
+
