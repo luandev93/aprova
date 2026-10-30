@@ -1,0 +1,20 @@
+# Parte 02 — Bloco 302
+**Fonte:** `harrison_S/Parte_02.md`, linhas 27694–27733  
+**Seção:** Hipocalemia — redistribuição do potássio  
+**Estado:** tradução em staging; revisão médica/editorial pendente.
+
+### Redistribuição e hipocalemia
+
+A insulina, a atividade β2-adrenérgica, o hormônio tireoidiano e a alcalose promovem a captação celular de K [+] mediada pela Na [+]/K [+]-ATPase, levando à hipocalemia. A inibição do efluxo passivo de K [+] também pode causar hipocalemia, embora raramente; isso costuma ocorrer no contexto de inibição sistêmica dos canais de K [+] por íons tóxicos de bário. A insulina exógena pode causar hipocalemia iatrogênica, particularmente durante o tratamento de estados de deficiência de K [+], como a cetoacidose diabética. Alternativamente, a estimulação da insulina endógena pode provocar hipocalemia, hipomagnesemia e/ou hipofosfatemia em pacientes desnutridos que recebem uma carga de carboidratos.
+
+Alterações na atividade do sistema nervoso simpático endógeno podem causar hipocalemia em várias situações, incluindo abstinência alcoólica, hipertireoidismo, infarto agudo do miocárdio e traumatismo craniano grave. Agonistas β2, incluindo broncodilatadores e tocolíticos (ritodrina), são potentes ativadores da captação celular de K [+]; simpaticomiméticos “ocultos”, como pseudoefedrina e efedrina presentes em xaropes para tosse ou produtos para emagrecimento, também podem causar hipocalemia inesperada. Por fim, a ativação da sinalização dependente de AMPc por xantinas, a jusante do receptor β2, pode levar à hipocalemia, geralmente em situações de superdosagem (teofilina) ou ingestão excessiva acentuada (cafeína alimentar).
+
+A hipocalemia por redistribuição também pode ocorrer no hipertireoidismo, com episódios periódicos de paralisia hipocalêmica (paralisia periódica tireotóxica [PPT]). Episódios semelhantes de fraqueza hipocalêmica, na ausência de alterações tireoidianas, ocorrem na paralisia periódica hipocalêmica familiar, geralmente causada por mutações missense nos domínios sensores de voltagem da subunidade α1 dos canais de cálcio tipo L ou do canal de Na [+] do músculo esquelético; essas mutações geram uma corrente anormal através do poro de ativação, desencadeada pela hiperpolarização.
+
+A PPT se desenvolve com maior frequência em pessoas de origem asiática ou latino-americana; essa predisposição compartilhada foi relacionada à variação genética em Kir2.6, um canal de K [+] específico do músculo e responsivo ao hormônio tireoidiano. Estudos de associação genômica ampla também implicaram variações no gene KCNJ2, que codifica um canal de K [+] muscular relacionado, Kir2.1, na predisposição à PPT.
+
+Pacientes com PPT geralmente apresentam fraqueza das extremidades e das cinturas dos membros, com episódios paralíticos que ocorrem mais frequentemente entre 1h e 6h da manhã. Os sinais e sintomas de hipertireoidismo nem sempre estão presentes. A hipocalemia costuma ser profunda e quase invariavelmente acompanhada de hipofosfatemia e hipomagnesemia. A hipocalemia na PPT também é atribuída à ativação direta e indireta da Na [+]/K [+]-ATPase, resultando em aumento da captação de K [+] pelos músculos e outros tecidos. O aumento da atividade β-adrenérgica desempenha papel importante: propranolol em dose elevada (3 mg/kg) reverte rapidamente a hipocalemia, a hipofosfatemia e a paralisia associadas.
+
+A corrente de K [+] retificadora de entrada direcionada para fora, mediada pelos canais KIR (principalmente tetrâmeros Kir2.1 e Kir2.2), também está reduzida nos músculos esqueléticos de pacientes com PPT, fornecendo um mecanismo adicional para a hipocalemia. Em conjunto com o aumento da atividade da Na [+]/K [+]-ATPase e da insulina circulante, essa redução da corrente KIR pode desencadear um ciclo de “retroalimentação positiva” de hipocalemia, levando à inativação dos canais musculares de Na [+], despolarização paradoxal e paralisia.
+
+**Fim do bloco 302.** Próximo ponto da fonte: linha 27735 — perda não renal de potássio.
