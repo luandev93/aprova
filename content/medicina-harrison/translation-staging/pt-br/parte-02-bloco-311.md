@@ -1,0 +1,20 @@
+# Parte 02 — Bloco 311
+**Fonte:** `harrison_S/Parte_02.md`, linhas 27926–27971  
+**Seção:** Hipocalemia — abordagem diagnóstica  
+**Estado:** tradução em staging; revisão médica/editorial pendente.
+
+### Abordagem diagnóstica
+
+A causa da hipocalemia geralmente é evidente a partir da história clínica, do exame físico e/ou de exames laboratoriais básicos. A anamnese deve se concentrar nos medicamentos (por exemplo, laxantes, diuréticos e antibióticos), na dieta e nos hábitos alimentares (por exemplo, consumo de alcaçuz) e/ou em sintomas que sugiram uma causa específica (por exemplo, fraqueza periódica e diarreia). O exame físico deve dar atenção especial à pressão arterial, ao estado volêmico e a sinais sugestivos de distúrbios hipocalêmicos específicos, como hipertireoidismo e síndrome de Cushing.
+
+A avaliação laboratorial inicial deve incluir eletrólitos, BUN, creatinina, osmolaridade sérica, Mg [2+], Ca [2+], hemograma completo e pH, osmolaridade, creatinina e eletrólitos urinários **(Fig. 56-7)**. A presença de acidose sem hiato aniônico sugere acidose tubular renal distal hipocalêmica ou diarreia; o cálculo do hiato aniônico urinário pode ajudar a diferenciar esses dois diagnósticos. A excreção renal de K [+] pode ser avaliada por coleta de urina de 24 horas; uma excreção de K [+] em 24 horas <15 mmol indica uma causa extrarrenal de hipocalemia (Fig. 56-7).
+
+Se estiver disponível apenas uma amostra isolada de urina, a osmolaridade sérica e urinária pode ser utilizada para calcular o gradiente transtubular de K [+] (GTTK), que deve ser <3 na presença de hipocalemia (ver também “Hipercalemia”). Alternativamente, uma relação urinária K [+]/creatinina >13 mmol/g de creatinina (>1,5 mmol/mmol de creatinina) é compatível com excreção renal excessiva de K [+]. O Cl [–] urinário geralmente está reduzido em pacientes com hipocalemia decorrente de um ânion não reabsorvível, como antibióticos ou HCO3–.
+
+As causas mais comuns de alcalose hipocalêmica crônica são vômitos ocultos, abuso de diuréticos e síndrome de Gitelman (SG); essas condições podem ser diferenciadas pelo padrão dos eletrólitos urinários. Assim, pacientes hipocalêmicos com vômitos decorrentes de bulimia geralmente apresentam Cl [–] urinário <10 mmol/L; Na [+], K [+] e Cl [–] urinários permanecem persistentemente elevados na SG, devido à perda de função do cotransportador Na [+]-Cl [–] sensível aos tiazídicos, mas são menos elevados no abuso de diuréticos e apresentam maior variabilidade. Pode ser necessário realizar triagem urinária para diuréticos de alça e tiazídicos para excluir melhor o abuso de diuréticos.
+
+Outros exames, como Ca [2+] urinário, testes de função tireoidiana e/ou dosagens de ARP e aldosterona, também podem ser apropriados em casos específicos. Uma relação aldosterona:ARP plasmática >50, devido à supressão da renina circulante e à elevação da aldosterona circulante, é sugestiva de hiperaldosteronismo. Pacientes com hiperaldosteronismo ou excesso aparente de mineralocorticoides podem necessitar de investigação adicional, por exemplo, amostragem das veias adrenais **(Cap. 398)** ou testes clinicamente disponíveis para causas genéticas específicas (por exemplo, HF-I, SEAM e síndrome de Liddle).
+
+Pacientes com aldosteronismo primário devem ser testados para o gene quimérico HF-I/GRA (ver acima) se tiverem menos de 20 anos ou histórico familiar de aldosteronismo primário ou acidente vascular cerebral em idade jovem (<40 anos). A diferenciação preliminar entre síndrome de Liddle, decorrente de canais ENaC mutantes, e SEAM, decorrente de 11βHSD-2 mutante (ver acima), ambas causadoras de hipocalemia e hipertensão com supressão da aldosterona, pode ser feita clinicamente e depois confirmada por análise genética; pacientes com síndrome de Liddle devem responder à amilorida (inibição do ENaC), mas não à espironolactona, enquanto pacientes com SEAM responderão à espironolactona.
+
+**Fim do bloco 311.** Próximo ponto da fonte: linha 27974 — tratamento da hipocalemia.
