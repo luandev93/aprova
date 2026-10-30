@@ -2058,3 +2058,19 @@ A produção continua intocada. Nenhum deploy ou publicação foi executado.
 - **Bloco 279:** linhas 26092–26238; hematúria, piúria, cilindros, poliúria e Figura 55-4. Referências gráficas preservadas: `figure-128-55-p0385.png`, `figure-129-55-p0385.png` (legendas não recuperadas) e `figure-131-55-4-p0386.png`. Commit: `cbb2c76d61415e962bac8139ca55cd05b14127e8`.
 
 **Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26241 em diante — seção “Sódio e água”.
+
+## Barra de progresso — atualização em 2026-10-30 (bloco 280)
+
+**Seção ativa: 2 de 20 — `Parte_02.md`.**
+
+- Seções visitadas: `[██░░░░░░░░░░░░░░░░░░] 2/20 = 10%` — seções iniciadas, não concluídas.
+- Posição na seção ativa: `[█████████████░░░░░░░] 63,2%` — linha 26.365 de 41.716.
+- Posição sequencial estimada no pacote completo: `[██░░░░░░░░░░░░░░░░░░] 9,2%` — linha equivalente 36.157 de 392.726.
+- Os percentuais indicam posição na fonte, não taxa de tradução aprovada. Revisão médica/editorial e auditoria final de fidelidade permanecem pendentes. Produção permanece intocada.
+
+### Checkpoint — bloco 280
+
+- **Bloco 280:** linhas 26241–26365; início da seção “Sódio e água”: composição dos líquidos corporais, osmolaridade, tonicidade, balanço hídrico, regulação da AVP e mecanismo renal de concentração urinária. Figura 56-1 preservada em `imagens/parte_02/figure-132-56-1-p0387.png`; referências à Figura 56-2 e à Figura 56-3 mantidas no texto sem inventar caminho de imagem ausente neste intervalo. Commit: `4061c09d3182d92d37a6cf9ace1ac50045411ff6`.
+
+**Próximo ponto exato:** `harrison_S/Parte_02.md`, linha 26367 — “Maintenance of Arterial Circulatory Integrity”.
+
