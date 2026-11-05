@@ -1,0 +1,27 @@
+# Parte 02 — Bloco 328
+**Fonte:** linhas 29.165–29.244 de `Parte_02(1).md`.
+**Continuação:** etiologia, manifestações clínicas, diagnóstico e início do tratamento da hipocalcemia.
+
+A hipomagnesemia associada à hipocalcemia pode decorrer de perda renal induzida por medicamentos ou outras exposições, incluindo abuso crônico de álcool, agentes antineoplásicos (cisplatina, anticorpos contra o fator de crescimento epidérmico [EGF]), inibidores da bomba de prótons ou, raramente, autoimunidade que provoca nefrite tubulointersticial com inibição da claudina-16. Como o magnésio extracelular pode ligar-se ao receptor sensor de cálcio (CaSR) com afinidade de aproximadamente um terço daquela do cálcio, a hipermagnesemia grave decorrente de infusões obstétricas de magnésio para pré-eclâmpsia ou trabalho de parto prematuro também pode suprimir a liberação de PTH. Raramente, isso provoca hipoparatireoidismo sintomático, que deve ser tratado até a suspensão da infusão de magnésio.
+
+A deficiência de vitamina D, a produção prejudicada de 1,25(OH)₂D em razão de insuficiência renal crônica ou a resistência à vitamina D também causam hipocalcemia. Entretanto, o grau de hipocalcemia nesses distúrbios geralmente não é tão acentuado quanto no hipoparatireoidismo, pois as paratireoides conseguem aumentar compensatoriamente a secreção de PTH, atenuando a hipocalcemia à custa do tecido ósseo. Por aumentar a ligação do cálcio à albumina, tanto a alcalose respiratória (p. ex., hiperventilação) quanto a metabólica (p. ex., vômitos incoercíveis) também podem causar hipocalcemia. Quando ocorre tetania associada à alcalose, frequentemente existe outra causa de alteração da homeostase do cálcio. A hipocalcemia também pode ocorrer em condições acompanhadas de lesão tecidual grave, como queimaduras, rabdomiólise, lise tumoral ou pancreatite. Nesses contextos, sua causa pode envolver uma combinação de hiperfosfatemia, deposição tecidual de cálcio e secreção prejudicada de PTH.
+
+- **MANIFESTAÇÕES CLÍNICAS**
+
+Pacientes com hipocalcemia podem permanecer assintomáticos quando a redução do cálcio sérico é relativamente leve e crônica, ou apresentar complicações potencialmente fatais. A hipocalcemia moderada a grave associa-se a parestesias, geralmente nos dedos das mãos e dos pés e na região perioral, causadas por aumento da irritabilidade neuromuscular. No exame físico, pode-se observar o sinal de Chvostek (contração dos músculos levantadores periorais e zigomáticos ipsilaterais após percussão suave do nervo facial, imediatamente à frente da orelha ou entre o canto da boca e o arco zigomático), embora também esteja presente em aproximadamente 10% dos indivíduos normais. Como sinal mais específico de irritabilidade neuromuscular e tetania iminente, pode-se induzir espasmo carpal insuflando um manguito de pressão arterial no braço até 20 mmHg acima da pressão sistólica por 3 minutos (sinal de Trousseau: adução do polegar ipsilateral com flexão do punho). Na insuficiência profunda de vitamina D ou na hipomagnesemia, é frequente a miopatia proximal, manifestada por dificuldade de levantar-se de uma cadeira com os braços cruzados sobre o tórax. A hipocalcemia grave pode provocar convulsões, espasmo carpopedal, broncoespasmo, laringoespasmo e prolongamento do intervalo QTc, com risco de taquiarritmia ventricular (torsades de pointes) e morte súbita.
+
+- **ABORDAGEM DIAGNÓSTICA**
+
+Além da dosagem do cálcio sérico, é importante determinar as concentrações de albumina, fósforo e magnésio. Assim como na avaliação da hipercalcemia, a dosagem de PTH é central para investigar a hipocalcemia. Uma concentração de PTH suprimida (ou “inapropriadamente baixa”) na presença de hipocalcemia estabelece a secreção deficiente de PTH (hipoparatireoidismo) como causa. A anamnese frequentemente revela a etiologia subjacente (p. ex., cirurgia cervical prévia com destruição das paratireoides). Em contrapartida, PTH elevado (hiperparatireoidismo secundário, resposta compensatória ao cálcio baixo) deve direcionar a investigação para o eixo da vitamina D ou doença primária do intestino delgado (p. ex., síndrome do intestino curto após cirurgia bariátrica em Y de Roux). Esses pacientes apresentam grande risco de hipocalcemia mesmo com hipoparatireoidismo discreto após cirurgia cervical e podem ser muito difíceis de tratar.
+
+**366**
+
+A deficiência nutricional de vitamina D é mais bem avaliada pela concentração sérica de 25(OH)D, que reflete as reservas de vitamina D. A excreção urinária de cálcio em coleta de 24 horas é baixa tanto na deficiência de vitamina D quanto nas doenças intestinais primárias que causam má absorção grave de cálcio. No raquitismo não nutricional, quando se suspeita de resistência à vitamina D, a concentração sérica de 1,25(OH)₂D é informativa.
+
+~~**TRATAMENTO**~~
+
+Hipocalcemia
+
+A abordagem terapêutica depende da gravidade da hipocalcemia, da rapidez de instalação e das complicações associadas (p. ex., tetania, convulsões e prolongamento do QTc). A hipocalcemia aguda sintomática é inicialmente tratada com gluconato de cálcio: uma ampola de 10 mL a 10% peso/volume (90 mg ou 2,2 mmol), diluída em 50 mL de dextrose a 5% ou cloreto de sódio a 0,9%, administrada por via intravenosa durante 5–10 minutos, com monitorização telemétrica. Após a administração de uma ou duas ampolas adicionais, em intervalos de 10–60 minutos, conforme necessário para
+
+> **Nota editorial:** a frase final continua na linha 29.245 do arquivo-fonte; não foi completada por inferência.
