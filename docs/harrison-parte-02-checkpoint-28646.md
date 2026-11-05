@@ -9,10 +9,10 @@
 
 ## Progresso confirmado
 
-- **Último bloco gravado:** `parte-02-bloco-355.md`.
-- **Última posição física percorrida:** linha **32207** de **41716** (**77,21%** da extensão do texto-fonte).
-- **Posição inicial deste lote:** após a linha 31.299.
-- **Novo intervalo percorrido:** linhas **31.302–32.207**; foram removidas duplicações óbvias da extração e preservadas/assinaladas lacunas. Há quebras e blocos de imagem intercalados.
+- **Último bloco gravado:** `parte-02-bloco-363.md`.
+- **Última posição física percorrida:** linha **32900** de **41716** (**78,87%** da extensão do texto-fonte).
+- **Posição inicial deste lote:** após a linha 32.207.
+- **Novo intervalo percorrido:** linhas **32.210–32.900**, com fragmentos deslocados reunidos e lacunas explicitamente assinaladas.
 - **Estado editorial:** tradução preliminar em andamento, não homologada nem pronta para publicação. O avanço por linha não representa cobertura integral reconciliada.
 - **Produção:** nenhum deploy, merge ou alteração realizados.
 
@@ -37,6 +37,22 @@
 | 354 | 32.036–32.102 | Eczema das mãos, eczema numular e asteatótico; Figura 60-2 | `d01a4d0b4c5d862b71d506fde9f44af3cbedf10b` |
 | 355 | 32.105–32.207 | Dermatite de estase, ulcerações e dermatite seborreica; Figuras 60-3 e 60-4 | `3ff174bf67a485228a4e44106d152f85125721ec` |
 
+
+### Lote 356–363 — gravações confirmadas
+
+| Bloco | Linhas-fonte aproximadas | Conteúdo | Commit |
+|---|---|---|---|
+| 356 | 32.210–32.291; 32.327–32.330 | Psoríase e Tabela 60-2 | `401f647d0ad5d6e67722a01cffc165c406e87871` |
+| 357 | 32.293–32.352 | Tabela 60-3 e fototerapia | `1b60fc4cb3ce431e28cf83ad8375015d3af552e9` |
+| 358 | 32.355–32.427 | Biológicos e Tabela 60-4 | `cfcb7efaef838425f7310a8b5d530d01613ba31e` |
+| 359 | 32.416–32.479 | Líquen plano, pitiríase rósea e figuras | `9677da4c8c861954f9bde7b173c5ba362b05df60` |
+| 360 | 32.480–32.554 | Infecções bacterianas; Tabela 60-5 parcial | `b727eb4c55ca70d7d991a8150585a242d7866899` |
+| 361 | 32.555–32.641 | Dermatofitose e pitiríase versicolor | `3bbc254916ae58a417da0c715fe6037bc6523d9e` |
+| 362 | 32.644–32.755 | Candidíase e verrugas | `02ebf235510ec1099b0f09714fa236da96cc95c9` |
+| 363 | 32.766–32.900 | Acne vulgar e rosácea | `e0a6478fce8cda15ce12d4d4594f3c246beca478` |
+
+Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi copiado ou validado fisicamente neste lote. A posição por linha não representa porcentagem de tradução reconciliada nem aprovação clínica.
+
 ## Pendências de qualidade — ainda abertas
 
 - **P1 — Potássio:** linhas 28.099–28.122 do original, reposição IV de potássio incompleta; revisão necessária.
@@ -58,13 +74,19 @@
 - **P17 — Imagens do lote:** caminhos relativos foram preservados nos blocos 347–355; os PNGs **não foram encontrados nas três localizações testadas no GitHub** para a imagem `table-116-59-1-p0420.png`: `imagens/parte_02/`, `content/medicina-harrison/imagens/parte_02/` e `content/medicina-harrison/translation-staging/pt-br/imagens/parte_02/`. Localizar armazenamento real e assegurar renderização; não anunciar imagens copiadas ou validadas.
 - **P18 — Informações clínicas históricas:** aprovações FDA, porcentagens epidemiológicas e esquemas terapêuticos do Cap. 60 não devem ser tratados automaticamente como atualização de diretrizes brasileiras.
 
+
+- **P19 — Tabela 60-3:** cabeçalhos de frequência e eventos adversos aparecem duplicados na extração; conferir na imagem original.
+- **P20 — Tabela 60-4:** validar distribuição dos agentes, indicações e frequências por grupos terapêuticos.
+- **P21 — Tabela 60-5:** células deslocadas; a quarta indicação terapêutica não foi recuperada com segurança. Não completar sem imagem original.
+- **P22 — Capítulo 60:** revisar posologias, segurança, aprovações FDA e imagens das Tabelas 60-2 a 60-5 e Figuras 60-5 a 60-8.
+
 ## Próxima retomada operacional
 
-1. Confirmar os nove arquivos 347–355, respectivos SHAs e este checkpoint no GitHub.
-2. Iniciar **bloco 356**, a partir da linha **32.210** do `Parte_02.md`, subseção **PAPULOSQUAMOUS DISORDERS / PSORIASIS**; a Tabela 60-2 aparece aproximadamente na linha 32.227 (`imagens/parte_02/table-122-60-2-p0429.png`).
-3. Conferir se a Tabela 60-2 tem texto recuperável ou depende de imagem. Não completar sem evidência.
+1. Confirmar os oito arquivos 356–363, respectivos SHAs e este checkpoint no GitHub.
+2. Iniciar **bloco 364** em torno da linha **32.904** do `Parte_02.md`, abertura do **Capítulo 61 — Skin Manifestations of Internal Disease**, de Irwin M. Braverman, conforme o índice do repositório.
+3. Conferir posteriormente as Tabelas 60-3 a 60-5 na imagem original, especialmente a célula ausente da Tabela 60-5.
 4. Continuar em blocos consecutivos preservando parágrafos, unidades, figuras/tabelas e referências. Gravar cada bloco na branch e registrar commits.
-5. Revisar posteriormente lacunas P1–P18 em procedimento editorial próprio, sem bloquear a tradução contínua.
+5. Revisar posteriormente as pendências P1–P22 em procedimento editorial próprio, sem interromper a tradução contínua.
 6. **Não publicar em produção sem autorização explícita.**
 
 ## Critério de conclusão
