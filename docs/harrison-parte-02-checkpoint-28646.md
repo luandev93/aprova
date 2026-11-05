@@ -9,10 +9,10 @@
 
 ## Progresso confirmado
 
-- **Último bloco gravado:** `parte-02-bloco-363.md`.
-- **Última posição física percorrida:** linha **32900** de **41716** (**78,87%** da extensão do texto-fonte).
-- **Posição inicial deste lote:** após a linha 32.207.
-- **Novo intervalo percorrido:** linhas **32.210–32.900**, com fragmentos deslocados reunidos e lacunas explicitamente assinaladas.
+- **Último bloco gravado:** `parte-02-bloco-375.md`.
+- **Última posição física percorrida:** linha **33800** de **41716** (**81,02%** da extensão do texto-fonte; não é percentual de tradução revisada).
+- **Posição inicial deste lote:** após a linha 32.900.
+- **Novo intervalo percorrido:** linhas **32.904–33.800**, com reorganização de trechos intercalados de tabelas e de duas colunas. A tradução avançou no Cap. 61 até a abertura da hiperpigmentação.
 - **Estado editorial:** tradução preliminar em andamento, não homologada nem pronta para publicação. O avanço por linha não representa cobertura integral reconciliada.
 - **Produção:** nenhum deploy, merge ou alteração realizados.
 
@@ -53,6 +53,28 @@
 
 Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi copiado ou validado fisicamente neste lote. A posição por linha não representa porcentagem de tradução reconciliada nem aprovação clínica.
 
+### Lote mais recente — Capítulo 61 (blocos 364–375)
+
+| Bloco | Linhas-fonte (partes intercaladas) | Conteúdo | Commit |
+|---|---|---|---|
+| 364 | 32.904–33.007 | Introdução Cap. 61; lesões papuloescamosas e Tabela 61-1 | `3184080d0cc914ecb134881061bc90ac205807e7` |
+| 365 | 33.010–33.074; 33.186–33.191 | Eritrodermia; Tabela 61-2; continuação do parágrafo | `ae90128e49639094fbe2010a9287e8009ff49a04` |
+| 366 | 33.075–33.119 | Tabela 61-3 completa em português | `8e9861fb6eb8b65fe565c9010faac25f7cda0ac0` |
+| 367 | 33.125–33.216 | Tabela 61-4 e introdução às alopecias | `e0e5fa64226089f2f649b39ff6caf7f3bb333692` |
+| 368 | 33.218–33.244; 33.275–33.306 | Alopecias e Tabela 61-5 | `a49c9505e34bc78f8b46903492bdc64672c1293a` |
+| 369 | 33.247–33.273; 33.319–33.363 | Lesões figuradas e Tabela 61-6 | `4f30e671b177c25d320fad5d90b7e5f9c13104ba` |
+| 370 | 33.310–33.318; 33.367–33.419 | Acne, pústulas e Tabela 61-7 | `15e9e2a5a9e584d74ed5f2fd1c701c36941f8246` |
+| 371 | 33.422–33.536 | Telangiectasias e Tabela 61-8 | `69a890dae6e20b577eefdb94f3d60cec8acd9336` |
+| 372 | 33.539–33.640 | Hipopigmentação; Tabela 61-9 | `373bac6a2feb19f2ecd430694b0a13e15e351b0a` |
+| 373 | 33.643–33.714 | Síndromes e manifestações sistêmicas da hipopigmentação | `60f37953ba1dfee393a80e6e6548d64ecb39f792` |
+| 374 | 33.731–33.776 | Tabela 61-10 de hipopigmentação | `1ff752eaf7c09421cb21e4240b98175027e9a7d1` |
+| 375 | 33.717–33.726; 33.780–33.800 | Início da hiperpigmentação | `ae92cc6ccb7cef2874ee56a4540ee31b245056a7` |
+
+- **Verificação:** 12/12 arquivos `364.md`–`375.md` lidos novamente do GitHub após a criação, com conteúdo e cabeçalho correspondentes; cerca de **58.154 caracteres** de texto gravado neste lote.
+- A reconstrução de colunas foi documentada nos arquivos. Não houve atualização científica não identificada nem modificação da produção.
+- Figuras e tabelas da fonte foram referenciadas pelo caminho relativo `imagens/parte_02/...`, porém **não se verificou a presença física dos PNGs**; não afirmar que as imagens foram copiadas, publicadas ou validadas.
+- A Tabela 61-1 possui notas de rodapé parcialmente ausentes na extração; a Tabela 61-3 exigiu reconstrução de colunas; a Tabela 61-10 foi corretamente vinculada à hipopigmentação, apesar da intercalação no original extraído.
+
 ## Pendências de qualidade — ainda abertas
 
 - **P1 — Potássio:** linhas 28.099–28.122 do original, reposição IV de potássio incompleta; revisão necessária.
@@ -80,13 +102,20 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 - **P21 — Tabela 60-5:** células deslocadas; a quarta indicação terapêutica não foi recuperada com segurança. Não completar sem imagem original.
 - **P22 — Capítulo 60:** revisar posologias, segurança, aprovações FDA e imagens das Tabelas 60-2 a 60-5 e Figuras 60-5 a 60-8.
 
+- **P23 — Tabela 61-1:** notas [a], [b], [c] e início da nota subsequente não recuperados. Conferir na página original; não completar por suposição.
+- **P24 — Tabela 61-3:** verificar alinhamento das seis colunas, classificação de dermatites e terapias, incluindo nota SAPHO, por inspeção visual.
+- **P25 — Tabelas 61-4 a 61-8:** verificar individualmente imagens, referências e transcrição de doenças, modalidades terapêuticas e intervalos.
+- **P26 — Tabela 61-5:** revisar com cuidado o esquema de prednisona em pulso de 300 mg descrito no original, sem tratá-lo como recomendação atual.
+- **P27 — Tabelas 61-9 e 61-10:** confirmar nomenclatura genética (OCA2, PAX3, MITF, SOX10, MTOR, KIT e BLOC) e vínculo real com os PNGs.
+- **P28 — Cap. 61:** não declarar imagem validada, revisão clínica concluída ou cobertura perfeita de colunas até inspeção das páginas 393–398.
+
 ## Próxima retomada operacional
 
-1. Confirmar os oito arquivos 356–363, respectivos SHAs e este checkpoint no GitHub.
-2. Iniciar **bloco 364** em torno da linha **32.904** do `Parte_02.md`, abertura do **Capítulo 61 — Skin Manifestations of Internal Disease**, de Irwin M. Braverman, conforme o índice do repositório.
-3. Conferir posteriormente as Tabelas 60-3 a 60-5 na imagem original, especialmente a célula ausente da Tabela 60-5.
+1. Confirmar os 12 arquivos 364–375 e respectivos SHAs; todos já foram lidos novamente após a gravação, mas revalidar caso haja alterações concorrentes.
+2. Iniciar **bloco 376** na **Tabela 61-11** (linhas ~33.806 em diante, `imagens/parte_02/table-136-61-11-p0442.png`) e continuar o parágrafo de hiperpigmentação após a tabela. Observar que o trecho sobre Peutz–Jeghers termina incompleto no bloco 375 e prossegue depois da tabela.
+3. Prosseguir traduzindo o Capítulo 61 por blocos consecutivos; em revisão separada, conferir as pendências de imagens e tabelas anteriores.
 4. Continuar em blocos consecutivos preservando parágrafos, unidades, figuras/tabelas e referências. Gravar cada bloco na branch e registrar commits.
-5. Revisar posteriormente as pendências P1–P22 em procedimento editorial próprio, sem interromper a tradução contínua.
+5. Revisar posteriormente as pendências P1–P28 em procedimento editorial próprio; registrar descobertas e correções sem descaracterizar a fonte.
 6. **Não publicar em produção sem autorização explícita.**
 
 ## Critério de conclusão
