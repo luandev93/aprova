@@ -1,26 +1,59 @@
-# Harrison 20e — checkpoint Parte 02
+# Harrison — checkpoint Parte 02 (tradução PT-BR em staging)
 
-Data: 2026-10-31  
-Repositório: luandev93/aprova  
-Branch: `content/medicina-harrison-brightspace`  
-Fonte de trabalho: `Parte_02(1).md` (41.716 linhas)  
-Fonte de referência no projeto: `harrison_S/Parte_02.md`
+**Atualizado:** 2026-11-05  
+**Repositório:** `luandev93/aprova`  
+**Branch:** `content/medicina-harrison-brightspace`  
+**Diretório:** `content/medicina-harrison/translation-staging/pt-br/`  
+**Fonte declarada no handoff:** `Parte_02(1).md` (41.716 linhas).  
+**Cópia efetivamente consultada nesta sessão:** arquivo `Parte_02.md` no Google Drive do usuário, também com 41.716 linhas (ID `1H--X-nrOHkrAoRdxqyrwQ8byjqrbsfv-`). A correspondência de bytes com a variante `Parte_02(1).md` **não foi verificada**; a continuidade de conteúdo foi confirmada no entorno da Tabela 58-5.
 
-## Progresso registrado em staging
-- Última linha de fonte traduzida e registrada: 28.960 de 41.716 (69,4% da extensão do arquivo).
-- Bloco 323: continuação dos distúrbios do cálcio, Figura 57-1 e Tabela 57-1.
-- Bloco 324: Tabela 57-2 — causas de hipocalcemia.
-- Bloco 325: continuação da etiologia da hipercalcemia.
-- Arquivos gravados em `content/medicina-harrison/translation-staging/pt-br/`.
-- Produção: intocada; nenhuma publicação ou deploy realizado.
-- Revisão médica/editorial: pendente.
+## Estado confirmado no GitHub
 
-## Pendências
-- Linhas 28.099–28.122: trecho sobre reposição intravenosa de potássio ainda precisa de revisão e tratamento específico; não considerar concluído.
-- No início da introdução aos distúrbios do cálcio, a extração interrompe uma frase após “impact of chronic”; a interrupção foi sinalizada e não reconstruída por inferência.
+- Último bloco gravado: **345**.
+- Trecho original percorrido nesta sessão: aproximadamente **30.499–31.124**, com fragmentos deslocados recompostos pela sequência editorial (parágrafos da alcalose metabólica e tabelas 58-6 e 58-7).
+- Posição alcançada no arquivo: **31.124 / 41.716 linhas = 74,61%** da extensão física. **Não representa porcentagem revisada, completa ou publicada.**
+- Branch de staging apenas: **sem deploy e sem alteração de produção**.
+- A reconciliação histórica das linhas anteriores permanece separada da progressão de posição.
+
+| Bloco | Assunto | Linhas-fonte (incluem fragmentos reordenados) | Commit |
+| --- | --- | --- | --- |
+| 339 | Acidose sem aumento de ânion gap; ATR; Tabela 58-5 | Até 30.497 aprox. | `4e72cedf377d6e5c28d1542835331e77d9865a17` |
+| 340 | Hipoaldosteronismo hiporreninêmico e tratamento de acidose sem aumento de AG | 30.499–30.592 | `dfc8851523ec9c64b1e6fa27a7db22dc5b3bff10` |
+| 341 | Alcalose metabólica: definição, patogênese, diagnóstico diferencial e álcalis | 30.520–30.671, trechos intercalados | `829b467caf792377ea80e786f71aaf7050fb76c4` |
+| 342 | Tabela 58-6; alcalose por depleção volêmica; origens gastrointestinal e diurética | 30.676–30.888, trechos intercalados | `f21f423d506a047883e6478133250f14f6c86972` |
+| 343 | Síndromes com perda de solutos; Mg e K; rebote e pós-hipercapnia | 30.771–30.842, trechos intercalados | `5258c1d87083dee49c074c866e19a683602751d8` |
+| 344 | Excesso de mineralocorticoides, síndrome de Liddle, sintomas e tratamento da alcalose | 30.889–30.951 | `e099bab3f0a02f9297dfeecc0b73a718cacc4e1c` |
+| 345 | Acidose respiratória; Tabela 58-7; tratamento | 30.955–31.124 | `a5a8d21b218b73251c5b48fd374d64d602600b1b` |
+
+## Integridade editorial desta sessão
+
+1. Os blocos 340–345 mantêm terminologia médica, dados numéricos, unidades, relações ácido-básicas e remissões a capítulos.
+2. Links de imagens extraídos preservados no texto: `imagens/parte_02/table-114-58-6-p0417.png` e `imagens/parte_02/table-115-58-7-p0418.png`. **A existência dos arquivos de imagem no repositório não foi validada**; não foram criadas cópias nem substitutos.
+3. A extração de duas colunas gerou trechos interrompidos/deslocados, principalmente em torno das linhas 30.520–30.960; a ordem foi recomposta por títulos e continuidade sintática, mas carece de conferência visual por página.
+4. Algumas doses e condutas da edição-fonte podem não refletir protocolos atuais; não atualizar sem separar claramente comentário científico da tradução.
+5. Correção editorial pontual no bloco 340: `15 g of power` foi interpretado como `15 g de pó` pela expressão “prepared as an oral solution”; requer validação no original.
+6. A Tabela 58-7 foi apresentada integralmente em português e ligada ao caminho de imagem que consta do original; imagens ainda carecem de conferência.
+
+## Pendências anteriores, ainda abertas
+
+- **P1** — Conferir reposição IV de potássio nas linhas 28.099–28.122, que não devem ser tratadas como concluídas.
+- **P2** — Corrigir texto truncado na introdução dos distúrbios do cálcio (bloco 323), após “impact of chronic”.
+- **P3** — Restaurar com conferência visual a representação íntegra da equação de Henderson–Hasselbalch (bloco 330).
+- **P4** — Conferir legendas e vínculos das Tabelas 58-1 a 58-5 e Figura 58-1, e agora também das Tabelas 58-6 e 58-7.
+- **P5** — Verificar a divergência 90% versus 95% na Figura 58-1 sem correção por hipótese.
+- **P6** — Conferir nomenclatura genética/proteica da ATR hereditária na Tabela 58-5.
+- **P7** — Revisão médica/editorial integral, unidades, referências, duplicações e sequência editorial ainda não efetuada.
+- **P8** — Este checkpoint foi atualizado nesta sessão; deverá ser atualizado a cada lote gravado.
+- **P9** — Reconciliação dos intervalos e possíveis duplicações dos blocos 298–322, preservando traduções válidas.
+- **P10** — Confirmar identidade da fonte do Drive `Parte_02.md` com `Parte_02(1).md` e existência dos caminhos originais de imagens no destino.
+- **P11** — Conferir visualmente a ordem das colunas e as expressões dos blocos 340–345, com especial atenção à terapia e à tabulação.
 
 ## Próxima retomada
-- Linha 28.961: início de “Manifestações clínicas” da hipercalcemia.
-- Seguir a numeração dos blocos a partir do 326.
-- Preservar os caminhos originais das figuras e tabelas.
-- Manter todas as alterações somente nesta branch; não publicar automaticamente.
+
+1. Conferir que o GitHub contém os blocos até **345** e este checkpoint.
+2. Prosseguir no **bloco 346**, a partir da seção **RESPIRATORY ALKALOSIS**, que aparece deslocada entre aproximadamente as linhas 31.128–31.220 e se prolonga adiante; reordenar pelo sentido e sequência das colunas, sem traduzir novamente material da acidose respiratória.
+3. Preservar imagens, tabelas, equações, doses e referências.
+4. Gravar os próximos blocos na mesma branch, confirmar os SHAs e atualizar este arquivo.
+5. A produção do APROVA somente pode ser alterada por autorização expressa.
+
+**Critério de conclusão da Parte 02:** todas as 41.716 linhas contabilizadas sem lacunas, duplicações reconciliadas, figuras/tabelas/fórmulas revisadas, sequência preservada e revisão editorial concluída.
