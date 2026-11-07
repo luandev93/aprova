@@ -115,6 +115,8 @@ jobs:
         working-directory: apps/web
         run: |
           npm ci --no-audit --no-fund
+          # Next.js 16 defines PageProps/LayoutProps in generated .next/types.
+          npx next typegen
           npx tsc --noEmit
 
       - name: Ensure historic question difficulty default survives Harrison migration
