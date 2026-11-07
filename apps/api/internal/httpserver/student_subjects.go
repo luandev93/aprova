@@ -29,8 +29,8 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
         JOIN user_modules um ON um.module_id=m.id
         JOIN users u ON u.id=um.user_id
         LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id
-        JOIN lesson_questions lq ON lq.lesson_id=l.id
-        JOIN questions q ON q.id=lq.question_id AND q.is_active=true
+        LEFT JOIN lesson_questions lq ON lq.lesson_id=l.id
+        LEFT JOIN questions q ON q.id=lq.question_id AND q.is_active=true
         LEFT JOIN question_sources qsrc ON qsrc.id=q.source_id
         LEFT JOIN LATERAL (
             SELECT position FROM question_options WHERE question_id=q.id AND is_correct=true LIMIT 1
@@ -40,15 +40,18 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
             WHERE user_id=u.id AND question_id=q.id
             ORDER BY answered_at DESC LIMIT 1
         ) latest ON true
-        JOIN question_options qo ON qo.question_id=q.id
+        LEFT JOIN question_options qo ON qo.question_id=q.id
         WHERE s.id=$1 AND u.firebase_uid=$2
         ORDER BY l.position,l.created_at,lq.position,qo.position`,subjectID,user.UID)
     if err != nil { writeError(w,http.StatusInternalServerError,"list subject content"); return }; defer rows.Close()
     lessonIdx := map[uuid.UUID]int{}
     for rows.Next(){
-        var lid,qid,oid uuid.UUID
-        var lt,content,statement,explanation,body string
-        var lp,op int32
+        var lid uuid.UUID
+        var qid,oid *uuid.UUID
+        var lt,content string
+        var statement,explanation,body *string
+        var lp int32
+        var op *int32
         var completed bool
         var sourceType,sourceBoard,sourceOrg,sourceRef *string
         var sourceYear *int32
@@ -56,17 +59,18 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
         var latestIsCorrect *bool
         if err:=rows.Scan(&lid,&lt,&lp,&content,&completed,&qid,&statement,&explanation,&sourceType,&sourceBoard,&sourceOrg,&sourceYear,&sourceRef,&correctOptionPosition,&latestSelectedPosition,&latestIsCorrect,&oid,&body,&op);err!=nil{writeError(w,http.StatusInternalServerError,"decode subject content");return}
         li,exists:=lessonIdx[lid];if !exists{out.Lessons=append(out.Lessons,lesson{ID:lid,Title:lt,Position:lp,ContentMarkdown:content,Completed:completed,Questions:[]question{}});li=len(out.Lessons)-1;lessonIdx[lid]=li}
-        qi:=-1;for i:=range out.Lessons[li].Questions{if out.Lessons[li].Questions[i].ID==qid{qi=i;break}}
+        if qid==nil || oid==nil || statement==nil || explanation==nil || body==nil || op==nil {continue}
+        qi:=-1;for i:=range out.Lessons[li].Questions{if out.Lessons[li].Questions[i].ID==*qid{qi=i;break}}
         if qi<0{
             var source *studyQuestionSource
             if sourceType!=nil{source=&studyQuestionSource{Type:*sourceType,Board:sourceBoard,Organization:sourceOrg,Year:sourceYear,Ref:sourceRef}}
             var answer *studyAnswerResponse
             if latestSelectedPosition!=nil && correctOptionPosition!=nil {
-                answer=&studyAnswerResponse{Correct: latestIsCorrect!=nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: explanation}
+                answer=&studyAnswerResponse{Correct: latestIsCorrect!=nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: *explanation}
             }
-            out.Lessons[li].Questions=append(out.Lessons[li].Questions,question{ID:qid,Statement:statement,Options:[]option{},Source:source,Answer:answer});qi=len(out.Lessons[li].Questions)-1
+            out.Lessons[li].Questions=append(out.Lessons[li].Questions,question{ID:*qid,Statement:*statement,Options:[]option{},Source:source,Answer:answer});qi=len(out.Lessons[li].Questions)-1
         }
-        out.Lessons[li].Questions[qi].Options=append(out.Lessons[li].Questions[qi].Options,option{ID:oid,Body:body,Position:op})
+        out.Lessons[li].Questions[qi].Options=append(out.Lessons[li].Questions[qi].Options,option{ID:*oid,Body:*body,Position:*op})
     }
     if err:=rows.Err();err!=nil{writeError(w,http.StatusInternalServerError,"iterate subject content");return};writeJSON(w,http.StatusOK,out)
   }
