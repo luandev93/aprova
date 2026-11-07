@@ -16,6 +16,8 @@ func TestHarrisonFigureAccessRequiresEnrollmentApprovalAndPublication(t *testing
  if _,err:=pool.Exec(ctx,`UPDATE questions SET source_type='MATERIAL_REFERENCIA_ADAPTADO',
   source_question_ref='HARRISON20E:I-43', editorial_status='APPROVED',
   review_status='VALIDADA', is_active=true WHERE id=$1`,fx.questionID);err!=nil{t.Fatal(err)}
+ source,err:=authorizedHarrisonSource(ctx,pool,fx.firebaseUID,fx.courseID,fx.questionID)
+ if err!=nil || source!="HARRISON20E:I-43" {t.Fatalf("seeded authorized source: %q, %v",source,err)}
  r:=courseStudyRouter(pool)
  url:="/"+fx.courseID.String()+"/questions/"+fx.questionID.String()+"/figures/"
  code,out:=doAuthedJSONAs(t,r,fx.firebaseUID,http.MethodGet,url,nil)
