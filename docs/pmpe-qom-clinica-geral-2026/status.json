@@ -3,7 +3,7 @@
   "branch": "content/pmpe-qom-clinica-geral-2026",
   "base_commit": "5f2e24a433a014fe30b86ebb00a7071363b424c1",
   "latest_commit": "SELF: git log -1 --format=%H -- docs/pmpe-qom-clinica-geral-2026/STATUS.md",
-  "updated_at": "2026-10-22",
+  "updated_at": "2026-11-07",
   "past_questions_found": 586,
   "past_questions_verified": 0,
   "past_questions_publishable": 0,
@@ -290,5 +290,21 @@
     "remaining_to_approve": 1000,
     "report_path": "docs/pmpe-qom-clinica-geral-2026/medical-068/README.md",
     "active_scope": "MEDICAL_ONLY_USER_REQUEST_2026_10_22"
+  },
+  "harrison20_release_preparation": {
+    "display_name": "Harrison's 20th",
+    "source": "Self-Assessment and Board Review, 20th Edition",
+    "branch": "prep/pmpe-harrisons-20th-2026-11-07",
+    "pull_request": "https://github.com/luandev93/aprova/pull/7",
+    "target_course_slug": "pmpe-qom-clinica-geral-2026",
+    "audience": "Médico PMPE QOM cargo 402 — somente com liberação administrativa",
+    "source_items_prepared_qa": 1281,
+    "batches": 57,
+    "image_references_mapped": 119,
+    "actual_image_assets_approved": 0,
+    "imported_to_real_staging": false,
+    "production_published": false,
+    "release_status": "NOT_READY",
+    "readiness_document": "harrison-final/HARRISONS_20TH_RELEASE_READINESS.md"
   }
 }

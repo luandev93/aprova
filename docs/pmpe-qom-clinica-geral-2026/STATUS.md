@@ -1,5 +1,12 @@
 # Status — PMPE QOM · Clínica Geral
 
+## Atualização Harrison's 20th — 07/11/2026
+
+Preparação técnica isolada no PR #7, sem alteração de curso publicado, usuários, progresso, simulados ou banco real. Nome previsto **Harrison's 20th** (Self-Assessment and Board Review, 20e), exclusivo para **PMPE QOM — Médico (402)** mediante autorização administrativa. Corpus fonte: **57 lotes ativos / 1.281 questões / 10 seções** em `PREPARED_QA`; não somar ao total vigente de **344 questões em preparação do curso** até haver importação e revisão válida. Figura→questão: **119 vínculos** mapeados, mas **0 binários de figuras da 20ª edição aprovados ou confirmados em público**. A obra teórica da 22ª edição é distinta.
+
+Foi adicionada validação de pré-release somente leitura, testes e proteção do default legado de dificuldade na migração 000028. O PR mantém gates de liberação desativados e não implementa, por si só, entitlement na API/UI. Fonte de continuidade: [Harrison's 20th — release readiness](harrison-final/HARRISONS_20TH_RELEASE_READINESS.md). Gate clínico, jurídico, duplicidades contra produção e E2E continuam pendentes.
+
+
 ## Estado vigente — foco médico068
 
 Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.

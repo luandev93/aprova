@@ -1,5 +1,13 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## Ponto de retomada (07/11/2026) — Harrison's 20th, PR #7
+
+Branch: `prep/pmpe-harrisons-20th-2026-11-07` → base `content/pmpe-harrison-section-i-complete`, PR **draft**. A preparação isolou o Harrison 20e (Self-Assessment), sem reutilizar a tradução da 22ª edição. O inventário ativo tem 1.281 IDs em 57 lotes. O mapa de 119 referências visuais agora existe em `content/pmpe-qom-clinica-geral-2026/harrisons-20th/figure-media-map.json`; o mapa não contém PNGs e não autoriza redistribuição de figuras protegidas. Todos os gates de publicação são falsos.
+
+**Próximo trabalho material:** resolver fidelidade dos source_ids (apenas 60/1.281 no piloto), comparar com banco publicado por exportação somente leitura, registrar decisão do par I-134/VII-28, comprovar permissões/licenças e imagens, implementar UI de aula vinculada somente à matrícula PMPE, testar staging real. `HARRISONS_20TH_RELEASE_READINESS.md` documenta as verificações reprodutíveis. Não importar em produção, publicar, migrar dados reais nem mexer em progresso de aluno. A contagem original do curso permanece 344 em preparação e 0 aprovadas: o corpus Harrison não foi incorporado.
+
+
+
 ## NOVO PONTO DE RETOMADA — Harrison / questões em Markdown
 
 Em 23/10/2026 o usuário iniciou uma nova fonte editorial: **Harrison's Principles of Internal Medicine – Self-Assessment and Board Review (20ª edição)**, enviando no chat a **Seção I – Manifestações Cardinais de Doença**, questões **I-1 a I-156** com respostas/comentários.
