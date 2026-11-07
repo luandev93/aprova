@@ -4,7 +4,7 @@ import { ApiError } from "@/lib/errors";
 export type Me = { uid: string; email: string };
 export type Course = { id: string; title: string; slug: string; description: string; is_published: boolean; created_at: string; updated_at: string };
 export type StudyQuestionOption = { id: string; body: string; position: number };
-export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL";
+export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL" | "MATERIAL_REFERENCIA_ADAPTADO";
 export type QuestionSource = {
   type: QuestionSourceType;
   board: string | null;
