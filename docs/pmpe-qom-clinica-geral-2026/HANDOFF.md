@@ -148,3 +148,8 @@ No commit `e44f6da9b835aa7f8a9a6a42da8e98386022abfc`, o workflow de homologaçã
 Criado particionador determinístico dos 57 lotes em 10 arquivos staging `SECTION_I.json` … `SECTION_X.json`, conferindo os 1.281 IDs, as quantidades oficiais por seção e rejeitando duplicidades, itens não pendentes e totais divergentes. O CI também valida o particionamento e preserva lotes originais. São **arquivos para homologação**, não uma importação real; nenhuma publicação, imagem ou progresso do aluno foi alterado.
 
 Comando de preparação somente offline: `python3 scripts/harrison_sectionize.py --output-dir /tmp/harrison-section-batches`. Não executar importação real sem autenticação e allowlist de homologação.
+
+
+### Ensaio das dez seções no PostgreSQL descartável
+
+O workflow foi preparado para testar **10 disciplinas e 10 aulas**, uma por seção I–X, com 1.281 questões, 6.405 alternativas, zero tentativas, recusa de conteúdo divergente e reimportação idempotente. Este passo não cria curso na homologação real e não publica nada. Registrar resultado somente depois da execução do CI.
