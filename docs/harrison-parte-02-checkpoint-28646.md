@@ -9,10 +9,10 @@
 
 ## Progresso confirmado
 
-- **Último bloco gravado:** `parte-02-bloco-387.md`.
-- **Última posição física percorrida:** linha **34736** de **41716** (**83,27%** da extensão do texto-fonte; não é percentual de tradução revisada).
-- **Posição inicial deste lote:** após a linha 33.800.
-- **Novo intervalo percorrido:** linhas **33.806–34.736**, abrangendo Tabelas 61-11 a 61-15, hiperpigmentação, vesículas/bolhas, exantemas, urticária e início das lesões papulonodulares.
+- **Último bloco gravado:** `parte-02-bloco-397.md`.
+- **Última posição física percorrida:** linha **35495** de **41716** (**85,09%** da extensão do texto-fonte; não é percentual de tradução revisada).
+- **Posição inicial deste lote:** após a linha 34.736.
+- **Novo intervalo percorrido:** linhas **34.738–35.495** (≈757 linhas físicas do arquivo). Conclusão preliminar do Cap. 61 no bloco 395, início do Cap. 62 nos blocos 396–397, incluindo Tabelas 61-16, 61-17 e 62-1 e Figura 62-1.
 - **Estado editorial:** tradução preliminar em andamento, não homologada nem pronta para publicação. O avanço por linha não representa cobertura integral reconciliada.
 - **Produção:** nenhum deploy, merge ou alteração realizados.
 
@@ -94,6 +94,25 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 
 **Verificação:** os 12 arquivos 376–387 foram relidos individualmente do GitHub após cada criação, com 12 cabeçalhos corretos e cerca de **56.089 caracteres** gravados. O avanço por posição não indica conclusão editorial. O conteúdo contém tratamento e informação médica da edição-fonte, não orientação clínica atual.
 
+### Lote 388–397 — Capítulos 61/62 (sessão de 2026-11-07)
+
+| Bloco | Linhas-fonte aproximadas | Conteúdo | Commit |
+|---|---|---|---|
+| 388 | 34.738–34.829 | Lesões vermelhas, lúpus, linfomas | `ea0e76b56d7847081bf3cee73854acac5052bb7d` |
+| 389 | 34.831–34.901 | Síndrome de Sweet, paniculites e vasculites | `36e9f5326a034a6bc8b4258f283d02c9d4988e11` |
+| 390 | 34.904–34.997 | Lesões por cores e metástases cutâneas | `655fff4ad3948c5ee939de55c63159f06cb3b736` |
+| 391 | 35.000–35.078 | Tabela 61-16: causas de púrpura | `35da7a7eb6270c8e72586c786d5b161df89769bb` |
+| 392 | 35.080–35.140 | Púrpura e coagulopatias | `043cd0dac253246b911d9f55d915a189cb3af8a7` |
+| 393 | 35.141–35.224 | Púrpura, vasculite e êmbolos | `8ef36fd4fa9283a69a1ba6caa8d17b4d1b03f323` |
+| 394 | 35.227–35.314 | Úlceras e Tabela 61-17 | `93a552eba4c93c98dd1fee266b5a3cc515b6d24f` |
+| 395 | 35.315–35.352 | Pioderma gangrenoso, febre e erupção; fim do Cap. 61 | `341abf2fbe09a2203e46fa98120cad850002ace0` |
+| 396 | 35.352–35.423 | Abertura Cap. 62, Tabela 62-1 e PV recuperável | `e82460714da21ec2e246ed6cb9759898637aed13` |
+| 397 | 35.428–35.495 | Pênfigo foliáceo e Figura 62-1 | `1c10aebf922263064d392b6e12c000dd64bf2719` |
+
+**Conferência de gravação:** 10/10 arquivos relidos do GitHub depois de criados; cabeçalhos `# Parte 02 — Bloco N` corretos; **52.566 caracteres** gravados. O avanço corresponde a **757 linhas físicas da fonte / 10 blocos = 75,7 linhas por bloco**, média deste lote; tabelas, quebras e reordenação de parágrafos tornam a extensão dos textos traduzidos variável.
+
+**Qualidade:** tradução preliminar, não revisada nem publicada. Nenhuma imagem PNG foi comprovadamente transferida. O índice do repositório confirma o título do Capítulo 62, mas o Markdown-fonte não contém a abertura e a introdução do pênfigo vulgar antes da Tabela 62-1; não foram inventadas.
+
 ## Pendências de qualidade — ainda abertas
 
 - **P1 — Potássio:** linhas 28.099–28.122 do original, reposição IV de potássio incompleta; revisão necessária.
@@ -132,13 +151,19 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 - **P30 — Cap. 61 (intervalo 33.800–34.736):** revisar nomes de síndromes, genes, referências a capítulos, percentuais e classificações de SSJ/NET. Verificar cruzamento dos parágrafos da Tabela 61-11 e continuidade após tabelas.
 - **P31 — Verificação global das partes:** a referência do projeto menciona 20 partes de origem; confirmar o inventário integral dos arquivos antes de declarar partes 03–20 recebidas, revisadas ou concluídas. Nenhuma outra parte foi traduzida nesta sessão.
 
+- **P32 — Cap. 61 (Tabelas 61-16 e 61-17):** conferir referências, layout, notas e imagens reais, especialmente quando a extração intercala textos de púrpura e úlceras.
+- **P33 — Cap. 62, abertura e PV:** o arquivo-fonte salta do autor Thomas J. Lawley para a Tabela 62-1 e para um parágrafo de estudos anti-Dsg sem introdução do PV. Recuperar texto ausente de fonte fornecida ou páginas originais; não preencher por suposição.
+- **P34 — Tabela 62-1:** conferir visualmente alinhamento das nove doenças, autoantígenos Dsg1/Dsg3, BPAG1/BPAG2, IgA, C3, colágeno VII e laminina-332 antes de validar.
+- **P35 — Bloco 397:** verificar na imagem a grafia inglesa do flebotomíneo (na extração “longipalis”, traduzido como *L. longipalpis*) e a forma “fogo salvagem” (normalizada para “fogo selvagem”).
+- **P36 — Terapias e prognósticos:** percentuais, dose de prednisona, plasmaférese e imunossupressão no bloco 396 exigem revisão clínica e regulatória antes de uso prático.
+
 ## Próxima retomada operacional
 
-1. Confirmar os 12 arquivos **376–387**, cujo readback do GitHub foi bem-sucedido nesta sessão, e este checkpoint atualizado.
-2. Iniciar **bloco 388** pela linha **34.738**, subseção **RED LESIONS / LESÕES VERMELHAS**, no Capítulo 61. A Tabela 61-15 foi integralmente transcrita no bloco 385; prosseguir sem duplicação.
+1. Confirmar os dez arquivos **388–397**, seus SHAs e este checkpoint; os dez já foram relidos e validados quanto à gravação.
+2. Iniciar **bloco 398** a partir da linha **35.500**, subseção **PARANEOPLASTIC PEMPHIGUS** do Capítulo 62; na sequência, **BULLOUS PEMPHIGOID** e Figura 62-2. Evitar duplicar Figura 62-1 e Tabela 62-1.
 3. Prosseguir traduzindo o Capítulo 61 por blocos consecutivos; em revisão separada, conferir as pendências de imagens e tabelas anteriores.
 4. Continuar em blocos consecutivos preservando parágrafos, unidades, figuras/tabelas e referências. Gravar cada bloco na branch e registrar commits.
-5. Revisar posteriormente as pendências **P1–P31** em procedimento editorial específico, sem interromper a tradução contínua.
+5. Revisar posteriormente as pendências **P1–P36** em procedimento editorial próprio, sem interromper a tradução contínua.
 6. **Não publicar em produção sem autorização explícita.**
 
 ## Critério de conclusão
