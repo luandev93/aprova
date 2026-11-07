@@ -52,6 +52,25 @@ class HarrisonPreflightTests(unittest.TestCase):
             for i in range(1, module.EXPECTED_FIGURES + 1)
         ))
 
+        media_map_file = self.root / self.profile["source_of_truth"]["figure_media_map"]
+        media_map_file.parent.mkdir(parents=True, exist_ok=True)
+        media_map_file.write_text(json.dumps({
+            "schema": "aprova.harrison20th.figure-map.v1",
+            "edition": "20th Edition",
+            "course_slug": "pmpe-qom-clinica-geral-2026",
+            "figures": [
+                {
+                    "section": "I",
+                    "source_label": f"FIGURE I-{i}",
+                    "question_source_id": f"I-{i}",
+                    "status": "TEXT_SUBSTITUTE_VALIDATED",
+                    "display_mode": "text_substitute",
+                    "asset_path": None,
+                }
+                for i in range(1, module.EXPECTED_FIGURES + 1)
+            ],
+        }))
+
     def tearDown(self):
         self.temp.cleanup()
 
@@ -60,6 +79,8 @@ class HarrisonPreflightTests(unittest.TestCase):
         self.assertEqual(report["structural_status"], "PASS", report["problems"][:5])
         self.assertEqual(report["source_ids"], 1281)
         self.assertEqual(report["figure_references_checked"], 119)
+        self.assertEqual(report["media_map_references"], 119)
+        self.assertEqual(report["physical_figure_assets"], 0)
         self.assertFalse(report["publication_approved"])
 
     def test_missing_source_id_fails(self):
@@ -80,6 +101,13 @@ class HarrisonPreflightTests(unittest.TestCase):
         report = module.scan(self.root, self.profile)
         self.assertEqual(report["structural_status"], "FAIL")
         self.assertIn("https://example.com/missing.png", report["unresolved_image_paths"])
+
+    def test_missing_media_map_is_rejected(self):
+        media_map = self.root / self.profile["source_of_truth"]["figure_media_map"]
+        media_map.unlink()
+        report = module.scan(self.root, self.profile)
+        self.assertEqual(report["structural_status"], "FAIL")
+        self.assertTrue(any("media map" in err.lower() for err in report["problems"]))
 
     def test_wrong_edition_and_public_visibility_are_rejected(self):
         profile = deepcopy(self.profile)
