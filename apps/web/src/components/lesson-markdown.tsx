@@ -16,7 +16,7 @@ import { useState } from "react";
 // asset directory is intentionally separate from GitHub's translation staging.
 function LessonFigure({ label, relativePath }: { label: string; relativePath: string }) {
   const [failed, setFailed] = useState(false);
-  const validPath = /^imagens\\/parte_\\d{2}\\/[a-z0-9_.-]+\\.png$/i.test(relativePath);
+  const validPath = /^imagens\/parte_\d{2}\/[a-z0-9_.-]+\.png$/i.test(relativePath);
   return (
     <figure style={{ margin: 0, maxWidth: "100%" }}>
       {validPath && !failed ? (
@@ -100,7 +100,7 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
       continue;
     }
 
-    const imageMatch = /^!\\[([^\\]]*)\\]\\(([^)]+)\\)$/.exec(line);
+    const imageMatch = /^!\[([^\]]*)\]\(([^)]+)\)$/.exec(line);
     if (imageMatch) {
       flushParagraph(); flushList(); flushTable();
       elements.push(<LessonFigure key={key++} label={imageMatch[1]} relativePath={imageMatch[2]} />);
@@ -110,7 +110,7 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
     // A Markdown table has pipes at both ends; delimiter rows are structural.
     if (line.startsWith("|") && line.endsWith("|") && line.split("|").length >= 4) {
       flushParagraph(); flushList();
-      const cells = line.slice(1, -1).split("|").map((cell) => cell.trim().replace(/<br\\s*\\/?\\s*>/gi, " · "));
+      const cells = line.slice(1, -1).split("|").map((cell) => cell.trim().replace(/<br\s*\/?\s*>/gi, " · "));
       if (!cells.every((cell) => /^:?-{3,}:?$/.test(cell))) tableRows.push(cells);
       continue;
     }
