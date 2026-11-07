@@ -92,9 +92,9 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		var out studyCourseResponse
 		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
 		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL,
-				q.id, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
+				COALESCE(q.id, '00000000-0000-0000-0000-000000000000'::uuid), COALESCE(q.statement, ''), COALESCE(q.explanation, ''), qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
 				correct_opt.position, latest.selected_position, latest.is_correct,
-				qo.id, qo.body, qo.position
+				COALESCE(qo.id, '00000000-0000-0000-0000-000000000000'::uuid), COALESCE(qo.body, ''), COALESCE(qo.position, 0)
 			FROM subjects s
 			JOIN courses c ON c.id = s.course_id
 			JOIN modules m ON m.id = c.module_id AND m.is_active = true
@@ -102,8 +102,8 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
 			JOIN lessons l ON l.subject_id = s.id
 			LEFT JOIN user_lesson_progress ulp ON ulp.user_id = u.id AND ulp.lesson_id = l.id
-			JOIN lesson_questions lq ON lq.lesson_id = l.id
-			JOIN questions q ON q.id = lq.question_id AND q.is_active = true
+			LEFT JOIN lesson_questions lq ON lq.lesson_id = l.id
+			LEFT JOIN questions q ON q.id = lq.question_id AND q.is_active = true
 			LEFT JOIN question_sources qsrc ON qsrc.id = q.source_id
 			LEFT JOIN LATERAL (
 				SELECT position FROM question_options WHERE question_id = q.id AND is_correct = true LIMIT 1
@@ -113,7 +113,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 				WHERE user_id = u.id AND question_id = q.id
 				ORDER BY answered_at DESC LIMIT 1
 			) latest ON true
-			JOIN question_options qo ON qo.question_id = q.id
+			LEFT JOIN question_options qo ON qo.question_id = q.id
 			WHERE s.course_id = $2 AND c.is_published = true
 			ORDER BY s.position ASC, s.created_at ASC, l.position ASC, l.created_at ASC, lq.position ASC, qo.position ASC`, user.UID, courseID)
 		if err != nil { writeError(w, http.StatusInternalServerError, "list course content"); return }; defer rows.Close()
@@ -130,6 +130,8 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionStatement, &explanation, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &correctOptionPosition, &latestSelectedPosition, &latestIsCorrect, &optionID, &optionBody, &optionPosition); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
 			si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
 			li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Completed: completed, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
+			// LEFT JOIN preserves lessons without assessments; no placeholder question.
+			if questionID == uuid.Nil || optionID == uuid.Nil { continue }
 			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == questionID { qi=i; break } }
 			if qi == -1 {
 				var source *studyQuestionSource
