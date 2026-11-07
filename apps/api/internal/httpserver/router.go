@@ -43,6 +43,7 @@ func adminRouter(pool *pgxpool.Pool, q *sqlc.Queries, verifier *auth.Verifier) c
 	r.Mount("/users/{userID}/subscription", userSubscriptionRouter(q))
 	r.Mount("/access", accessRouter(pool, verifier))
 	r.Mount("/students", adminStudentsRouter(pool))
+	r.Mount("/harrison-22e", harrison22ePreviewRouter(pool))
 	return r
 }
 
