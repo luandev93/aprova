@@ -23,6 +23,17 @@ CANONICAL_SECTIONS = {
 EXPECTED_BATCHES = 57
 EXPECTED_FIGURES = 119
 EXPECTED_SCHEMA = "aprova.harrison-remediation.v1"
+REQUIRED_GATES = {
+    "publication_authorized",
+    "copyright_and_distribution_rights_verified",
+    "full_source_id_fidelity_verified",
+    "semantic_dedup_adjudicated",
+    "published_bank_readonly_comparison_passed",
+    "staging_import_and_e2e_passed",
+    "medical_editorial_approval",
+    "figure_and_asset_regression_passed",
+    "pmpe_course_access_enforced_and_tested",
+}
 PROFILE_SCHEMA = "aprova.harrisons-20th.release-preflight.v1"
 FIGURE_ROW = re.compile(
     r"^\|\s*(I|II|III|IV|V|VI|VII|VIII|IX|X)\s*\|\s*"
@@ -50,6 +61,8 @@ def validate_profile(profile: dict[str, Any], problems: list[str]) -> None:
     check(expected.get("sections") == CANONICAL_SECTIONS, "Canonical section inventory changed", problems)
     check(expected.get("figure_references") == EXPECTED_FIGURES, "Figure inventory changed", problems)
     check(isinstance(profile.get("publication_gates"), dict), "Publication gates missing", problems)
+    check(set(profile.get("publication_gates", {})) == REQUIRED_GATES,
+          "Required publication gates are incomplete or unexpected", problems)
 
 
 def collect_images(value: Any, paths: list[str]) -> None:
@@ -202,7 +215,7 @@ def scan(root: Path, profile: dict[str, Any]) -> dict[str, Any]:
     if unresolved:
         problems.append(f"Missing/unsafe referenced image assets: {unresolved[:15]}")
     gates = profile.get("publication_gates", {})
-    approved = bool(gates) and all(value is True for value in gates.values())
+    approved = set(gates) == REQUIRED_GATES and all(value is True for value in gates.values())
     check(not (profile.get("student_visible") and not approved), "Unapproved student-facing content", problems)
     return {
         "title": profile.get("display_name"),
