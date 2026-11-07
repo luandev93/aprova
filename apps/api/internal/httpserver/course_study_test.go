@@ -178,3 +178,36 @@ func TestCourseStudyNoAnswerIsNil(t *testing.T) {
 		t.Fatalf("want answer: null for an unanswered question, got %v", questions[0].(map[string]any)["answer"])
 	}
 }
+
+// A theory-only lesson must remain in GET /courses/{id}. Earlier inner
+// joins dropped the whole lesson if no lesson_questions row existed.
+func TestCourseStudyPreservesTheoryOnlyLesson(t *testing.T) {
+	pool := testPool(t)
+	fx := seedStudyFixture(t, pool)
+	ctx := context.Background()
+	if _, err := pool.Exec(ctx, `DELETE FROM lesson_questions WHERE lesson_id = $1`, fx.lessonID); err != nil {
+		t.Fatalf("remove assessment link: %v", err)
+	}
+
+	router := courseStudyRouter(pool)
+	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, "/"+fx.courseID.String(), nil)
+	if code != http.StatusOK {
+		t.Fatalf("get course: want 200, got %d (%v)", code, out)
+	}
+	subjects, _ := out["subjects"].([]any)
+	if len(subjects) != 1 {
+		t.Fatalf("want 1 subject, got %d", len(subjects))
+	}
+	lessons, _ := subjects[0].(map[string]any)["lessons"].([]any)
+	if len(lessons) != 1 {
+		t.Fatalf("want preserved theory lesson, got %d", len(lessons))
+	}
+	lesson := lessons[0].(map[string]any)
+	if lesson["id"] != fx.lessonID.String() {
+		t.Fatalf("returned wrong lesson: %v", lesson["id"])
+	}
+	questions, ok := lesson["questions"].([]any)
+	if !ok || len(questions) != 0 {
+		t.Fatalf("expected empty questions array, got %v", lesson["questions"])
+	}
+}
