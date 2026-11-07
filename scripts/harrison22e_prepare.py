@@ -16,7 +16,7 @@ import zipfile
 from collections import Counter
 from pathlib import Path, PurePosixPath
 
-CHAPTER = re.compile(r'^- \*\*Cap[ií]tulo (\d+)\*\*\s+—\s+(.+?)\s+_\(p\.\s*(\d+)\)_\s*
+CHAPTER = re.compile(r'^- \*\*Cap[ií]tulo (\d+)\*\*\s+—\s+(.+?)\s+_\(p\.\s*(\d+)\)_\s*$', re.M | re.I)
 IMAGE = re.compile(r'!\[([^\]]*)\]\(([^)]+)\)')
 PART = re.compile(r'^Parte_(\d\d)\.md$')
 VALID_EXTENSION = {'.md', '.png', '.txt'}
