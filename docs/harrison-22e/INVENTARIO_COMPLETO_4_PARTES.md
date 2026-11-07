@@ -49,6 +49,7 @@ Data de auditoria: 2026-11-07. Material recebido do usuário; **somente prepara�
 - Nenhuma entrada de questão ou gabarito foi encontrada/validada para liberação, portanto o importador cria **zero questões**.
 - Os títulos de capítulo são entradas de sumário, mas os limites textuais entre capítulos **não foram validados**; não declarar 505 aulas completas nem dividir por heurística.
 - A correspondência **visual/semântica** de cada figura e legenda, além da qualidade médica/editorial da tradução, ainda precisa ser revisada.
+- Triagem de legendas em **1.926 imagens**: **1.818** têm referência textual no padrão `**FIGURA N**` no respectivo Markdown; **108** não têm correspondência exata nesse formato. Isso **não comprova legenda ausente**: conferir formatações alternativas e associação real antes da liberação. A checagem é reproduzível com `scripts/harrison22e_caption_audit.py`.
 - Os ZIPs originais não são copiados para o GitHub. Somente hashes, inventário, código e documentação são versionados.
 
 ## Integração atual
