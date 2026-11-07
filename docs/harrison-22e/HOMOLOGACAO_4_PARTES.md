@@ -1,0 +1,78 @@
+# Harrison 22E — execução reproduzível somente em homologação
+
+**Segurança:** nenhuma etapa deste roteiro autoriza implantação ou migration de produção. A migração 000029 só foi exercitada em PostgreSQL descartável do CI. Verifique host, base e ambiente antes de quaisquer comandos `--apply`.
+
+## Insumos necessários
+
+Quatro arquivos particulares recebidos do usuário, preservados sem renomear:
+
+```text
+Harrison_22E_PTBR_parte1_de_4.zip
+Harrison_22E_PTBR_parte2_de_4.zip
+Harrison_22E_PTBR_parte3_de_4.zip
+Harrison_22E_PTBR_parte4_de_4.zip
+```
+
+São **20 partes, 505 capítulos indexados e 1.926 PNGs**. A origem de capítulos e mídias não está distribuída neste repositório por proteção editorial e direitos autorais.
+
+## Fase 1 — auditoria local sem banco (executável imediatamente)
+
+```bash
+ROOT=/caminho/privado/com/os/quatro-zips
+python3 scripts/harrison22e_bundle_audit.py --root "$ROOT" --out /tmp/harrison22e-bundle.json
+
+for n in 1 2 3 4; do
+  python3 scripts/harrison22e_import_staging.py \
+    --zip "$ROOT/Harrison_22E_PTBR_parte${n}_de_4.zip"
+done
+
+python3 scripts/harrison22e_caption_audit.py \
+  --root "$ROOT" --out /tmp/harrison22e-caption-triage.csv
+```
+
+Todos os comandos acima são **read-only**, não consultam banco, não publicam conteúdo e não geram questões. Os relatórios não devem sobrescrever versões prévias.
+
+## Fase 2 — staging institucional, após confirmação do destino
+
+1. Provisionar banco PostgreSQL **vazio e exclusivo de homologação**, aplicar migrations da API até `000029`. Não usar dados, credenciais ou branches de produção.
+2. Confirmar `modules.slug=harrison-22e` com `is_active=false`; `courses.slug=harrison-22e-medicina` com `is_published=false`; nenhuma linha em `user_modules` para esse módulo.
+3. Definir `DATABASE_URL` do staging, `APROVA_IMPORT_TARGET=staging`, `APROVA_STAGING_DATABASE_HOSTS`, `APROVA_STAGING_DATABASE_NAMES` e `APROVA_PRODUCTION_DATABASE_HOSTS` com denylist explícita. Nunca armazenar credenciais no Git.
+4. Capturar contagens/identificadores de `users`, `user_modules`, `courses` preexistentes, `questions`, `user_lesson_progress` e `user_question_attempts`.
+5. Executar uma parte original de cada vez; interromper se algum pacote falhar, sem sobrescrever material:
+
+```bash
+ROOT=/caminho/privado/com/os/quatro-zips
+
+for n in 1 2 3 4; do
+  python3 scripts/harrison22e_import_staging.py \
+    --zip "$ROOT/Harrison_22E_PTBR_parte${n}_de_4.zip" \
+    --apply --target staging || exit 1
+done
+```
+
+6. Repetir a mesma execução: resultado esperado é `unchanged_parts`, sem gravação nova. Simular conteúdo divergente apenas com arquivo de **teste**, confirmar rejeição transacional.
+7. Comparar contagens anteriores e posteriores. Esperado: 20 disciplinas/partes e 20 leituras integrais exclusivas do Harrison, zero questões artificiais, zero alteração de respostas, usuários e progresso dos demais cursos.
+8. **Não** conceder acesso de estudante nem ativar o módulo/curso; são operações distintas que dependem de autorização expressa.
+
+## Fase 3 — mídias e interface privada
+
+Montar os quatro ZIPs **read-only** na API de homologação, em um diretório privado, e definir:
+
+```text
+APROVA_HARRISON22E_ZIP_DIR=/montagem/privada/arquivos
+```
+
+O backend relaciona de maneira explícita cada parte ao pacote certo. A variável legada `APROVA_HARRISON22E_ZIP_PATH` é fallback **apenas** para a primeira remessa. Não copiar as figuras para `apps/web/public`.
+
+Abrir `/admin/harrison-22e` com usuário administrador **na homologação**. Testar: 20 partes, busca, paginação, imagens, legendas, tabelas, responsividade, navegação; acesso negado a não administradores e estudante sem módulo. A barra da prévia é **posição local de leitura**, não é progresso persistido do aluno.
+
+## Critérios antes de uma disponibilização
+
+- A separação em 505 aulas/capítulos necessita limites textuais verificados; os 505 títulos em sumário **não** são 505 aulas já prontas. A importação conservadora preserva uma leitura integral por parte.
+- Há 108 figuras sem correspondência no **padrão estrito** de legenda em negrito; não assumir que estejam sem legenda, revisar manualmente.
+- Revisão médica, editorial, das figuras e das permissões de direitos autorais. A McGraw Hill exige consentimento para reprodução/distribuição de conteúdo protegido: https://www.mheducation.com/about-us/policy-center/permissions.html
+- Nenhuma liberação de alunos, deploy, migration em produção ou disponibilização de conteúdo antes da autorização escrita.
+
+## Evidências
+
+Verificar o workflow desta branch em `https://github.com/luandev93/aprova/actions` e o inventário consolidado `docs/harrison-22e/INVENTARIO_COMPLETO_4_PARTES.md`.
