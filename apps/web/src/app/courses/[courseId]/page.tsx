@@ -10,7 +10,7 @@ import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components
 import { QuestionCarousel } from "@/components/question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
-import { completeLesson, getStudyCourse, resetLessonAnswers, submitStudyAnswer, uncompleteLesson, type MockExamAnswer, type StudyCourse } from "@/lib/student-api";
+import { completeLesson, getStudyCourse, resetLessonAnswers, submitStudyAnswer, uncompleteLesson, getStudyLessonContent, type MockExamAnswer, type StudyCourse } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
@@ -18,6 +18,7 @@ type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
 function LessonCard({
   courseId,
   lesson,
+  lazyContent,
   number,
   open,
   completed,
@@ -31,6 +32,7 @@ function LessonCard({
 }: {
   courseId: string;
   lesson: StudyLesson;
+  lazyContent: boolean;
   number: number;
   open: boolean;
   completed: boolean;
@@ -43,6 +45,17 @@ function LessonCard({
   onNavigateNext?: () => void;
 }) {
   const [saving, setSaving] = useState(false);
+  const [fetchedContent, setFetchedContent] = useState<string | null>(null);
+  const [contentError, setContentError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!open || !lazyContent || fetchedContent !== null || contentError !== null) return;
+    let cancelled = false;
+    getStudyLessonContent(courseId, lesson.id)
+      .then((result) => { if (!cancelled) setFetchedContent(result.content_markdown); })
+      .catch((err) => { if (!cancelled) setContentError(toUserMessage(err)); });
+    return () => { cancelled = true; };
+  }, [open, lazyContent, courseId, lesson.id, fetchedContent, contentError]);
 
   async function toggleDone(event: React.MouseEvent) {
     event.stopPropagation();
@@ -133,7 +146,13 @@ function LessonCard({
               {saving ? "Salvando..." : completed ? "Concluída" : "Concluir aula"}
             </button>
           </div>
-          <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+          {lazyContent && fetchedContent === null ? (
+            <p role={contentError ? "alert" : "status"} style={{ fontSize: 13, color: "var(--muted)" }}>
+              {contentError ?? "Carregando conteúdo da aula..."}
+            </p>
+          ) : (
+            <LessonMarkdown content={lazyContent ? fetchedContent ?? "" : lesson.content_markdown} skipLeadingTitle={lesson.title} />
+          )}
           {lesson.questions.length > 0 && (
           <div style={{ marginTop: 20 }}>
             {visibleQuestions.length === 0 ? (
@@ -333,6 +352,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         key={lesson.id}
                         courseId={courseId}
                         lesson={lesson}
+                        lazyContent={course.slug === "medicina-harrison"}
                         number={number}
                         completed={completedIds.has(lesson.id)}
                         hideAnswered={hideAnswered}
