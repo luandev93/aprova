@@ -42,6 +42,7 @@ export function HarrisonQuestionFigures({ courseId, questionId }: { courseId: st
           loaded.push({ ...f, blobUrl });
         }
         if (!cancelled) setItems(loaded);
+        else created.forEach((url) => URL.revokeObjectURL(url));
       } catch {
         if (!cancelled) setError("Figura indisponível no momento.");
       }
