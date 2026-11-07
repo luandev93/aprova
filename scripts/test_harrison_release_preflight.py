@@ -109,6 +109,14 @@ class HarrisonPreflightTests(unittest.TestCase):
         self.assertEqual(report["structural_status"], "FAIL")
         self.assertTrue(any("media map" in err.lower() for err in report["problems"]))
 
+    def test_missing_publication_gate_can_never_approve(self):
+        profile = deepcopy(self.profile)
+        profile["publication_gates"] = {"publication_authorized": True}
+        profile["course_access_verified"] = True
+        report = module.scan(self.root, profile)
+        self.assertEqual(report["structural_status"], "FAIL")
+        self.assertFalse(report["publication_approved"])
+
     def test_wrong_edition_and_public_visibility_are_rejected(self):
         profile = deepcopy(self.profile)
         profile["source_edition"] = "22nd Edition"
