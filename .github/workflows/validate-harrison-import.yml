@@ -19,6 +19,8 @@ on:
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_semantic_audit.py'
+      - 'scripts/harrison_sectionize.py'
+      - 'scripts/test_harrison_sectionize.py'
       - 'scripts/harrison_release_preflight.py'
       - 'scripts/test_harrison_release_preflight.py'
       - 'content/pmpe-qom-clinica-geral-2026/harrisons-20th/**'
@@ -43,6 +45,8 @@ on:
       - 'apps/web/src/lib/student-api.ts'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
+      - 'scripts/harrison_sectionize.py'
+      - 'scripts/test_harrison_sectionize.py'
       - 'scripts/harrison_release_preflight.py'
       - 'scripts/test_harrison_release_preflight.py'
       - 'content/pmpe-qom-clinica-geral-2026/harrisons-20th/**'
@@ -176,6 +180,13 @@ jobs:
           path: ${{ runner.temp }}/harrison-semantic-audit.json
           if-no-files-found: error
           retention-days: 14
+
+      - name: Partition 57 batches into 10 strictly validated staging sections
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_harrison_sectionize.py' -v
+          python3 scripts/harrison_sectionize.py --output-dir "$RUNNER_TEMP/harrison-section-batches" > "$RUNNER_TEMP/section-manifest.json"
+          test "$(find "$RUNNER_TEMP/harrison-section-batches" -name 'SECTION_*.json' | wc -l)" -eq 10
+          jq -e '.source_batches==57 and .source_question_count==1281 and (.sections|length)==10' "$RUNNER_TEMP/section-manifest.json"
 
       - name: Import all 1,281 Harrison items and verify replay in disposable DB
         working-directory: apps/api

@@ -141,3 +141,10 @@ Criado teste de CI que importa os 57 lotes e as 1.281 questões na base PostgreS
 ### Resultado comprovado — ensaio integral 1.281/1.281
 
 No commit `e44f6da9b835aa7f8a9a6a42da8e98386022abfc`, o workflow de homologação **descartável** [42424110461](https://github.com/luandev93/aprova/actions/runs/42424110461) concluiu **SUCCESS**: 57 lotes, 1.281 questões inativas PREPARED_QA, 6.405 alternativas, 1.281 vínculos com aula sintética, reimportação 1.281/1.281 sem duplicar, tentativas de aluno 0 e recusa de conteúdo alterado. Não houve importação real em GCP, upload de imagens ou promoção a produção.
+
+
+## Preparação das 10 seções do Harrison 20e (07/11/2026)
+
+Criado particionador determinístico dos 57 lotes em 10 arquivos staging `SECTION_I.json` … `SECTION_X.json`, conferindo os 1.281 IDs, as quantidades oficiais por seção e rejeitando duplicidades, itens não pendentes e totais divergentes. O CI também valida o particionamento e preserva lotes originais. São **arquivos para homologação**, não uma importação real; nenhuma publicação, imagem ou progresso do aluno foi alterado.
+
+Comando de preparação somente offline: `python3 scripts/harrison_sectionize.py --output-dir /tmp/harrison-section-batches`. Não executar importação real sem autenticação e allowlist de homologação.
