@@ -211,3 +211,43 @@ func TestCourseStudyPreservesTheoryOnlyLesson(t *testing.T) {
 		t.Fatalf("expected empty questions array, got %v", lesson["questions"])
 	}
 }
+
+// Test the lazy-loaded lesson endpoint: only a granted, published course
+// may reveal its large Markdown body; a missing grant must not leak it.
+func TestCourseStudyLazyLessonRequiresModuleGrant(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	fx := seedStudyFixture(t, pool)
+	router := courseStudyRouter(pool)
+	url := "/" + fx.courseID.String() + "/lessons/" + fx.lessonID.String()
+
+	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, url, nil)
+	if code != http.StatusOK || out["content_markdown"] != "conteúdo" {
+		t.Fatalf("granted lesson expected 200 and body, got %d %v", code, out)
+	}
+
+	if _, err := pool.Exec(ctx, `DELETE FROM user_modules WHERE user_id = $1`, fx.userID); err != nil {
+		t.Fatalf("revoke module: %v", err)
+	}
+	code, _ = doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, url, nil)
+	if code != http.StatusNotFound {
+		t.Fatalf("revoked module must deny lesson; got %d", code)
+	}
+}
+
+// The /materias page also must not erase theory-only lessons through INNER JOINs.
+func TestStudentSubjectPreservesTheoryOnlyLesson(t *testing.T) {
+	pool := testPool(t)
+	fx := seedStudyFixture(t, pool)
+	if _, err := pool.Exec(context.Background(), `DELETE FROM lesson_questions WHERE lesson_id=$1`, fx.lessonID); err != nil {
+		t.Fatalf("remove assessment link: %v", err)
+	}
+	r := chi.NewRouter()
+	r.Get("/{subjectID}", studentSubjectHandler(pool))
+	code, out := doAuthedJSONAs(t, r, fx.firebaseUID, http.MethodGet, "/"+fx.subjectID.String(), nil)
+	if code != http.StatusOK { t.Fatalf("get subject: %d %v", code, out) }
+	lessons, _ := out["lessons"].([]any)
+	if len(lessons) != 1 { t.Fatalf("theory lesson not returned: %v", lessons) }
+	qs, _ := lessons[0].(map[string]any)["questions"].([]any)
+	if len(qs) != 0 { t.Fatalf("unexpected phantom question: %v", qs) }
+}
