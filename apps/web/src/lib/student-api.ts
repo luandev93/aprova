@@ -71,6 +71,8 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 export const getMe = () => request<Me>("/api/me");
 export const getCourses = () => request<Course[]>("/api/courses");
 export const getStudyCourse = (courseId: string) => request<StudyCourse>(`/api/courses/${courseId}`);
+export const getStudyLessonContent = (courseId: string, lessonId: string) =>
+  request<{ content_markdown: string }>(`/api/courses/${courseId}/lessons/${lessonId}`);
 export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) => request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 // moduleId scopes the figures to one module — an account with more than one
 // module must always pass it (see components/module-selector.tsx), or
