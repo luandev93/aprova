@@ -40,6 +40,15 @@ export default function AdminHomePage() {
             Gerencie cursos, disciplinas e questões.
           </p>
         </Link>
+        <Link
+          href="/admin/harrison-22e"
+          className="rounded border border-black/10 p-5 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
+        >
+          <h3 className="font-semibold">Harrison 22E — revisão</h3>
+          <p className="mt-1 text-sm opacity-70">
+            Consulte o conteúdo ainda não publicado em homologação.
+          </p>
+        </Link>
       </div>
     </div>
   );
