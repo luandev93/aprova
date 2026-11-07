@@ -190,7 +190,9 @@ func Validate(payload Payload) error {
 					return fmt.Errorf("duplicate lesson position %d in %s", lesson.Position, prefix)
 				}
 				lessonPositions[lesson.Position] = struct{}{}
-				if len(lesson.Questions) == 0 {
+				// Theory-only lessons are allowed for the Harrison medical library.
+				// Keep the existing assessment requirement for all other courses.
+				if len(lesson.Questions) == 0 && payload.Course.ModuleSlug != "medicina-harrison" {
 					return fmt.Errorf("%s must contain at least one question", lpref)
 				}
 				if payload.SchemaVersion == 3 {
