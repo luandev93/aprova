@@ -9,10 +9,10 @@
 
 ## Progresso confirmado
 
-- **Último bloco gravado:** `parte-02-bloco-397.md`.
-- **Última posição física percorrida:** linha **35495** de **41716** (**85,09%** da extensão do texto-fonte; não é percentual de tradução revisada).
-- **Posição inicial deste lote:** após a linha 34.736.
-- **Novo intervalo percorrido:** linhas **34.738–35.495** (≈757 linhas físicas do arquivo). Conclusão preliminar do Cap. 61 no bloco 395, início do Cap. 62 nos blocos 396–397, incluindo Tabelas 61-16, 61-17 e 62-1 e Figura 62-1.
+- **Último bloco gravado:** `parte-02-bloco-404.md`.
+- **Última posição física percorrida:** linha **36060** de **41716** (**86,44%** da extensão do texto-fonte; não é percentual de tradução revisada).
+- **Posição inicial deste lote:** após a linha 35.495.
+- **Novo intervalo percorrido:** linhas **35.500–36.060** (561 linhas físicas; sete blocos 398–404). Capítulo 62 concluído preliminarmente, com oito referências visuais nas figuras 62-2 a 62-8, sem validação física dos PNGs.
 - **Estado editorial:** tradução preliminar em andamento, não homologada nem pronta para publicação. O avanço por linha não representa cobertura integral reconciliada.
 - **Produção:** nenhum deploy, merge ou alteração realizados.
 
@@ -113,6 +113,21 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 
 **Qualidade:** tradução preliminar, não revisada nem publicada. Nenhuma imagem PNG foi comprovadamente transferida. O índice do repositório confirma o título do Capítulo 62, mas o Markdown-fonte não contém a abertura e a introdução do pênfigo vulgar antes da Tabela 62-1; não foram inventadas.
 
+
+### Continuação — blocos 398–404 (2026-11-07)
+
+| Bloco | Linhas da fonte | Conteúdo | Commit |
+|---|---|---|---|
+| 398 | 35.500–35.588 | Pênfigo paraneoplásico; penfigoide bolhoso e Figura 62-2 | `d5cef1cd8eed8551499554052ebeb5fd2c47bd1b` |
+| 399 | 35.591–35.690 | Penfigoide gestacional; dermatite herpetiforme | `011bd0fa972e0c600ceff645c5d592be0e3893e3` |
+| 400 | 35.693–35.748 | Doença por IgA linear; epidermólise bolhosa adquirida | `ff2fb7fbcdc264f26016e422d8a2f5b4dc596ad4` |
+| 401 | 35.751–35.793 | Penfigoide das membranas mucosas | `809c16a696125878ffa078420e6cad54c2779710` |
+| 402 | 35.793–35.869 | Dermatomiosite; Figuras 62-3 e 62-4 | `e87d858b1abb0458a035c9d83acbaf408fcb6c91` |
+| 403 | 35.872–35.970 | Lúpus eritematoso agudo, subagudo e discoide; Figuras 62-5 e 62-6 | `29c0cf768a1c27977e37b35d19c97022e44b10ae` |
+| 404 | 35.973–36.060 | Esclerodermia, morfeia, fasciite eosinofílica; Figuras 62-7 e 62-8 | `def08bf9813c5d9ae75bc29c476e7fcefcfb5f38` |
+
+Os sete arquivos foram relidos do GitHub, com extensão e cabeçalhos corretos. **P37 — Capítulo 63:** a fonte Drive salta da linha 36.060 para uma sequência de referências de 1 tabela e 17 figuras do Capítulo 63 e só retoma texto na linha 36.128 (fragmento final de dessensibilização); falta o corpo do capítulo nesta extração. Não inferir nem declarar tradução integral deste capítulo. Registrar fragmentos recuperados e solicitar fonte diagramada para reconciliação posterior. O Capítulo seguinte começa com os autores Alexander G. Marneros e David R. Bickers, na linha 36.146.
+
 ## Pendências de qualidade — ainda abertas
 
 - **P1 — Potássio:** linhas 28.099–28.122 do original, reposição IV de potássio incompleta; revisão necessária.
@@ -159,13 +174,6 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 
 ## Próxima retomada operacional
 
-1. Confirmar os dez arquivos **388–397**, seus SHAs e este checkpoint; os dez já foram relidos e validados quanto à gravação.
-2. Iniciar **bloco 398** a partir da linha **35.500**, subseção **PARANEOPLASTIC PEMPHIGUS** do Capítulo 62; na sequência, **BULLOUS PEMPHIGOID** e Figura 62-2. Evitar duplicar Figura 62-1 e Tabela 62-1.
-3. Prosseguir traduzindo o Capítulo 61 por blocos consecutivos; em revisão separada, conferir as pendências de imagens e tabelas anteriores.
-4. Continuar em blocos consecutivos preservando parágrafos, unidades, figuras/tabelas e referências. Gravar cada bloco na branch e registrar commits.
-5. Revisar posteriormente as pendências **P1–P36** em procedimento editorial próprio, sem interromper a tradução contínua.
-6. **Não publicar em produção sem autorização explícita.**
-
-## Critério de conclusão
-
-Contabilizar as 41.716 linhas, reconciliar lacunas e duplicações, validar todas as imagens/tabelas/equações, preservar sequência de capítulos e completar revisão médica/editorial. Somente após essa verificação a Parte 02 poderá ser classificada como totalmente traduzida.
+- **Próximo bloco:** `parte-02-bloco-405.md`.
+- **Retomar:** linha **36.061**; registrar em bloco próprio as referências do Capítulo 63 e o fragmento textual 36.128–36.144; **não inventar corpo ausente**. Prosseguir pela seção “Radiação solar” a partir da linha 36.146.
+- Após cada lote, reler arquivos e atualizar posição; manter produção intacta. Recompor lacunas e validar imagens, tradução e direitos autorais antes de publicar.
