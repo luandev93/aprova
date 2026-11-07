@@ -46,10 +46,10 @@ class ZIPAuditTest(unittest.TestCase):
             root = Path(d)
             archive = root / 'source.zip'
             text = (SOURCE +
-                    '- **Capitulo 170** — 170 Infecções por Espécies Pseudomonas _(p. 1350)_\\n')
+                    '- **Capitulo 170** — 170 Infecções por Espécies Pseudomonas _(p. 1350)_\n')
             with zipfile.ZipFile(archive, 'w') as z:
                 z.writestr('Parte_01.md', text)
-                z.writestr('imagens_parte_01/fig_1-1_p44.png', b'\\x89PNG\\r\\n\\x1a\\n')
+                z.writestr('imagens_parte_01/fig_1-1_p44.png', b'\x89PNG\r\n\x1a\n')
             report = scan_archive(archive, extract_to=None)
             self.assertIn(170, [c['number'] for c in report['parts'][0]['chapter_index']])
 
