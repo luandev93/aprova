@@ -9,7 +9,7 @@
   "published": false,
   "editorial_status": "UNREVIEWED",
   "chapter_segmentation": "index_only",
-  "chapters_indexed": 156,
+  "chapters_indexed": 157,
   "figures_png": 467,
   "referenced_png_resolved": 467,
   "figure_file_signatures_verified": 467,
@@ -23,7 +23,7 @@
     },
     {
       "number": 5,
-      "chapters": 118,
+      "chapters": 119,
       "png": 348,
       "md_sha256": "d09dd65cad053e176ebe13d4f0ee28a71a1607eaa451eab7b518ed713e999a97"
     },
@@ -46,12 +46,6 @@
       "md_sha256": "ab95490932108b22140f6df9ece317d86bccdc824f9137b5ebc4c7167cca93bf"
     }
   ],
-  "editorial_issues": [
-    {
-      "part": 5,
-      "kind": "sumario_lacuna",
-      "chapter_number": 170,
-      "meaning": "capitulo nao listado no indice; texto nao auditado"
-    }
-  ]
+  "editorial_issues": [],
+  "correction": "Item 170 exists; source heading uses Capitulo without diacritic. See packages-01-04-ledger.json."
 }
