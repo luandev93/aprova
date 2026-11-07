@@ -57,8 +57,38 @@ jobs:
       - name: Build API and execute no-question regression in PostgreSQL
         working-directory: apps/api
         run: |
-          go test ./internal/httpserver -run '^TestTheoryLessonWithoutQuestionBank$' -v -count=1
+          go test ./internal/httpserver -run '^TestTheoryLessonWithoutQuestionBank
+
+  frontend-types:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: apps/web
+        run: npm ci --no-audit --no-fund
+      - name: Generate Next.js route types and type-check frontend
+        working-directory: apps/web
+        run: |
+          npx next typegen
+          npx tsc --noEmit
+ -v -count=1
           go build ./cmd/api
+      - name: Validate idempotent synthetic staging import and unchanged user data
+        env:
+          APROVA_HARRISON22E_TEST_DB: ephemeral-ci
+          APROVA_IMPORT_TARGET: staging
+          APROVA_STAGING_DATABASE_HOSTS: 127.0.0.1
+          APROVA_STAGING_DATABASE_NAMES: aprova_staging
+          APROVA_PRODUCTION_DATABASE_HOSTS: aprova-db
+        run: |
+          python3 -m pip install "psycopg[binary]"
+          python3 -m unittest discover -s scripts -p 'test_harrison22e_staging_integration.py' -v
 
   frontend-types:
     runs-on: ubuntu-latest
