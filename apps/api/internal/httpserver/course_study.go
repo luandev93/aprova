@@ -91,7 +91,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
 		var out studyCourseResponse
 		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
-		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL,
+		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, CASE WHEN m.slug = 'medicina-harrison' THEN '' ELSE l.content_markdown END, ulp.lesson_id IS NOT NULL,
 				COALESCE(q.id, '00000000-0000-0000-0000-000000000000'::uuid), COALESCE(q.statement, ''), COALESCE(q.explanation, ''), qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
 				correct_opt.position, latest.selected_position, latest.is_correct,
 				COALESCE(qo.id, '00000000-0000-0000-0000-000000000000'::uuid), COALESCE(qo.body, ''), COALESCE(qo.position, 0)
@@ -151,6 +151,34 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			WHERE s.course_id = $1 AND ct.parent_id IS NULL AND ct.priority = 'OFICIAL'
 		`, courseID).Scan(&out.OfficialTopics); err != nil { writeError(w, http.StatusInternalServerError, "count official topics"); return }
 		writeJSON(w, http.StatusOK, out)
+	})
+
+	// Harrison has very large theory lessons. The course index omits their body;
+	// fetch only the selected lesson and apply the same published/grant checks.
+	r.Get("/{courseID}/lessons/{lessonID}", func(w http.ResponseWriter, req *http.Request) {
+		courseID, err := uuid.Parse(chi.URLParam(req, "courseID"))
+		if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return }
+		lessonID, err := uuid.Parse(chi.URLParam(req, "lessonID"))
+		if err != nil { writeError(w, http.StatusBadRequest, "invalid lesson id"); return }
+		user, ok := auth.UserFromContext(req.Context())
+		if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
+		var content string
+		err = pool.QueryRow(req.Context(), `
+			SELECT l.content_markdown
+			FROM lessons l
+			JOIN subjects s ON s.id = l.subject_id
+			JOIN courses c ON c.id = s.course_id AND c.is_published = true
+			JOIN modules m ON m.id = c.module_id AND m.is_active = true
+			JOIN user_modules um ON um.module_id = m.id
+			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $3
+			WHERE c.id = $1 AND l.id = $2
+		`, courseID, lessonID, user.UID).Scan(&content)
+		if err != nil {
+			if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "lesson not found"); return }
+			writeError(w, http.StatusInternalServerError, "get lesson content")
+			return
+		}
+		writeJSON(w, http.StatusOK, map[string]string{"content_markdown": content})
 	})
 
 	r.Post("/{courseID}/questions/{questionID}/answer", func(w http.ResponseWriter, r *http.Request) {
