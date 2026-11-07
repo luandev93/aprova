@@ -68,10 +68,12 @@ ALTER TABLE questions
         OR review_status = 'VALIDADA'
     );
 
--- Harrison batch files do not establish difficulty. Permit NULL instead of
--- silently inheriting the historic MEDIO default for newly imported material.
+-- Harrison batch files do not establish difficulty. Permit NULL while
+-- preserving the existing MEDIO default for legacy question creation flows.
+-- The dedicated importer explicitly INSERTs difficulty=NULL, so it does not
+-- silently inherit the default. Removing the default globally would regress
+-- unrelated APROVA course creation paths.
 ALTER TABLE questions
-    ALTER COLUMN difficulty DROP DEFAULT,
     ALTER COLUMN difficulty DROP NOT NULL;
 
 -- Stable source identity prevents duplicate Harrison source IDs on re-import.
