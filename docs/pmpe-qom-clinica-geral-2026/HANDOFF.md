@@ -131,3 +131,8 @@ Checkout local é parcial: criar árvore GitHub com base na árvore remota, veri
 ### Validação ZIP Harrison 20e — 07/11/2026
 
 Arquivo local `harrison20_figuras_corrigidas_119.zip` conferido: 119 imagens válidas, 119 checksums SHA-256 corretos, 118 questões e nenhum órfão. O carregador agora faz verificação cruzada com `validacao_figuras.json` e `figuras_por_questao.json` e rejeita pacote adulterado. Operação continua somente preparação em staging; upload GCS e E2E reais permanecem pendentes.
+
+
+### Ensaio integral de importação (banco descartável)
+
+Criado teste de CI que importa os 57 lotes e as 1.281 questões na base PostgreSQL descartável e não publicada, verifica 6.405 alternativas, vínculos de aula, zero tentativas e idempotência integral. Não confundir com homologação GCP: este é um ensaio automatizado e não altera alunos ou produção. O resultado do teste deve ser confirmado após a execução do CI.

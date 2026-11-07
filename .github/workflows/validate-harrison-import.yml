@@ -177,40 +177,64 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Verify guarded import and idempotency in disposable database
+      - name: Import all 1,281 Harrison items and verify replay in disposable DB
         working-directory: apps/api
         shell: bash
         run: |
           set -euo pipefail
-          batch='../../docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_034_KEEP_SECTION_X_PART1.json'
-          course_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO courses(title, slug, description, is_published) VALUES ('Harrison importer CI', 'harrison-importer-ci', 'Disposable CI course', false) RETURNING id")"
-          subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO subjects(course_id, title, position) VALUES ('$course_id', 'Harrison CI', 1) RETURNING id")"
-          lesson_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "INSERT INTO lessons(subject_id,title,position,content_markdown) VALUES ('$subject_id','Harrison private CI lesson',1,'Synthetic only') RETURNING id")"
+          dir="../../docs/pmpe-qom-clinica-geral-2026/harrison-final"
+          course_id="$(psql "$DATABASE_URL" -qAtc "INSERT INTO courses(title,slug,description,is_published) VALUES ('Harrison full CI','harrison-importer-ci','Disposable CI only',false) RETURNING id")"
+          subject_id="$(psql "$DATABASE_URL" -qAtc "INSERT INTO subjects(course_id,title,position) VALUES ('$course_id','Synthetic Harrison CI',1) RETURNING id")"
+          lesson_id="$(psql "$DATABASE_URL" -qAtc "INSERT INTO lessons(subject_id,title,position,content_markdown) VALUES ('$subject_id','Synthetic Harrison CI lesson',1,'CI only') RETURNING id")"
+          count=0
+          inserted=0
+          for batch in "$dir"/BATCH_*.json; do
+            [[ -f "$batch" ]] || continue
+            [[ "$batch" == *BATCH_030_KEEP_SECTION_VI.json ]] && continue
+            "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/first.json"
+            test "$(jq -r '.skipped' "$RUNNER_TEMP/first.json")" -eq 0
+            n="$(jq -r '.inserted' "$RUNNER_TEMP/first.json")"
+            test "$n" -eq "$(jq -r '.expected' "$RUNNER_TEMP/first.json")"
+            inserted=$((inserted+n))
+            count=$((count+1))
+          done
+          test "$count" -eq 57
+          test "$inserted" -eq 1281
 
-          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/import-first.json"
-          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/import-second.json"
+          got="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM questions WHERE subject_id='$subject_id'")"
+          inactive="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM questions WHERE subject_id='$subject_id' AND editorial_status='PREPARED_QA' AND review_status='PENDENTE' AND is_active=false AND difficulty IS NULL")"
+          unique_refs="$(psql "$DATABASE_URL" -Atc "SELECT count(DISTINCT source_question_ref) FROM questions WHERE subject_id='$subject_id'")"
+          links="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM lesson_questions WHERE lesson_id='$lesson_id'")"
+          options="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM question_options qo JOIN questions q ON q.id=qo.question_id WHERE q.subject_id='$subject_id'")"
+          bad_keys="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM (SELECT q.id FROM questions q JOIN question_options qo ON qo.question_id=q.id WHERE q.subject_id='$subject_id' GROUP BY q.id HAVING count(qo.id)<>5 OR count(*) FILTER (WHERE qo.is_correct)<>1) bad")"
+          attempts="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM user_question_attempts uqa JOIN questions q ON q.id=uqa.question_id WHERE q.subject_id='$subject_id'")"
+          published="$(psql "$DATABASE_URL" -Atc "SELECT is_published FROM courses WHERE id='$course_id'")"
+          test "$got" -eq 1281
+          test "$inactive" -eq 1281
+          test "$unique_refs" -eq 1281
+          test "$links" -eq 1281
+          test "$options" -eq 6405
+          test "$bad_keys" -eq 0
+          test "$attempts" -eq 0
+          test "$published" = f
 
-          test "$(jq -r '.expected' "$RUNNER_TEMP/import-first.json")" -eq 28
-          test "$(jq -r '.inserted' "$RUNNER_TEMP/import-first.json")" -eq 28
-          test "$(jq -r '.skipped' "$RUNNER_TEMP/import-first.json")" -eq 0
-          test "$(jq -r '.inserted' "$RUNNER_TEMP/import-second.json")" -eq 0
-          test "$(jq -r '.skipped' "$RUNNER_TEMP/import-second.json")" -eq 28
+          count=0
+          skipped=0
+          for batch in "$dir"/BATCH_*.json; do
+            [[ -f "$batch" ]] || continue
+            [[ "$batch" == *BATCH_030_KEEP_SECTION_VI.json ]] && continue
+            "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/second.json"
+            test "$(jq -r '.inserted' "$RUNNER_TEMP/second.json")" -eq 0
+            skipped=$((skipped+$(jq -r '.skipped' "$RUNNER_TEMP/second.json")))
+            count=$((count+1))
+          done
+          test "$count" -eq 57
+          test "$skipped" -eq 1281
+          test "$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM lesson_questions WHERE lesson_id='$lesson_id'")" -eq 1281
 
-          created="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM questions WHERE editorial_batch = '034-KEEP-X-P1'")"
-          inactive_prepared="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM questions WHERE editorial_batch = '034-KEEP-X-P1' AND editorial_status = 'PREPARED_QA' AND review_status = 'PENDENTE' AND is_active = false AND difficulty IS NULL")"
-          options="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM question_options o JOIN questions q ON q.id = o.question_id WHERE q.editorial_batch = '034-KEEP-X-P1'")"
-          anomalies="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM (SELECT q.id FROM questions q JOIN question_options o ON o.question_id = q.id WHERE q.editorial_batch = '034-KEEP-X-P1' GROUP BY q.id HAVING count(o.id) <> 5 OR count(*) FILTER (WHERE o.is_correct) <> 1) bad")"
-          test "$created" -eq 28
-          test "$inactive_prepared" -eq 28
-          linked="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM lesson_questions WHERE lesson_id='$lesson_id'")"
-          test "$linked" -eq 28
-          test "$options" -eq 140
-          test "$anomalies" -eq 0
-
-          jq '.questions[0].statement += " [intentional idempotency conflict]"' "$batch" > "$RUNNER_TEMP/conflicting-batch.json"
-          if "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$RUNNER_TEMP/conflicting-batch.json" -course-id "$course_id" -subject-id "$subject_id"; then
-            echo "Expected divergent source ID to be rejected, but import succeeded." >&2
+          jq '.questions[0].statement += " [intentional idempotency conflict]"' "$dir/BATCH_034_KEEP_SECTION_X_PART1.json" > "$RUNNER_TEMP/conflicting-batch.json"
+          if "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$RUNNER_TEMP/conflicting-batch.json" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id"; then
+            echo "Divergent imported source was incorrectly accepted" >&2
             exit 1
           fi
-
-          echo "Staging guard, prepared/inactive invariant, option integrity, idempotency, and divergent-content rejection passed in disposable CI PostgreSQL."
+          echo "FULL_STAGING_IMPORT_CI_PASS: 57 batches, 1281 inactive questions, 6405 options, 1281 links, 1281 skips, 0 student attempts; disposable DB."

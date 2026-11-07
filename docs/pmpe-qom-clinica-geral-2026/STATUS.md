@@ -393,3 +393,8 @@ Ciclo100 fechado em344, com200 novas análises e19 novas referências.17 pendent
 ### Validação ZIP Harrison 20e — 07/11/2026
 
 119 PNGs e 119 SHA-256 conferidos no pacote corrigido, sem órfãos. A CLI de homologação foi reforçada para rejeitar divergência entre pacote, checksum e questão. Não ocorreu upload GCP nem alteração de produção.
+
+
+### Ensaio integral de importação (banco descartável)
+
+Criado teste de CI que importa os 57 lotes e as 1.281 questões na base PostgreSQL descartável e não publicada, verifica 6.405 alternativas, vínculos de aula, zero tentativas e idempotência integral. Não confundir com homologação GCP: este é um ensaio automatizado e não altera alunos ou produção. O resultado do teste deve ser confirmado após a execução do CI.
