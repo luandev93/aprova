@@ -26,6 +26,8 @@ function LessonCard({
   onToggle,
   onComplete,
   onRequestReset,
+  onNavigatePrev,
+  onNavigateNext,
 }: {
   courseId: string;
   lesson: StudyLesson;
@@ -37,6 +39,8 @@ function LessonCard({
   onToggle: () => void;
   onComplete: (completed: boolean) => void;
   onRequestReset: () => void;
+  onNavigatePrev?: () => void;
+  onNavigateNext?: () => void;
 }) {
   const [saving, setSaving] = useState(false);
 
@@ -130,6 +134,7 @@ function LessonCard({
             </button>
           </div>
           <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+          {lesson.questions.length > 0 && (
           <div style={{ marginTop: 20 }}>
             {visibleQuestions.length === 0 ? (
               <div className="panel">Todas as questões desta aula já foram respondidas.</div>
@@ -142,6 +147,13 @@ function LessonCard({
               />
             )}
           </div>
+          )}
+          {(onNavigatePrev || onNavigateNext) && (
+            <nav aria-label="Navegação entre aulas" style={{ display: "flex", justifyContent: "space-between", gap: 12, marginTop: 22 }}>
+              {onNavigatePrev ? <button className="btn-secondary" type="button" onClick={onNavigatePrev}>← Anterior</button> : <span />}
+              {onNavigateNext ? <button className="btn-primary" type="button" onClick={onNavigateNext}>Próxima →</button> : <span />}
+            </nav>
+          )}
         </div>
       )}
     </article>
@@ -186,6 +198,9 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
 
   const activeSubject = course.subjects.find((s) => s.id === activeSubjectId) ?? course.subjects[0];
   const visibleLessons = activeSubject ? activeSubject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id)) : [];
+  const totalLessons = course.subjects.reduce((sum, subject) => sum + subject.lessons.length, 0);
+  const doneLessons = course.subjects.reduce((sum, subject) => sum + subject.lessons.filter((lesson) => completedIds.has(lesson.id)).length, 0);
+  const completionPercent = totalLessons ? Math.round((doneLessons * 100) / totalLessons) : 0;
 
   function selectSubject(id: string, firstLessonId: string) {
     setActiveSubjectId(id);
@@ -233,6 +248,15 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
         <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{course.description}</p>
+        <div style={{ marginTop: 18, maxWidth: 760 }}>
+          <div style={{ display: "flex", justifyContent: "space-between", gap: 12, fontSize: 12, color: "var(--muted)", marginBottom: 6 }}>
+            <span>Progresso do curso</span>
+            <span>{doneLessons}/{totalLessons} aulas · {completionPercent}%</span>
+          </div>
+          <div role="progressbar" aria-label="Progresso do curso" aria-valuemin={0} aria-valuemax={100} aria-valuenow={completionPercent} style={{ background: "var(--primary-soft)", height: 8, overflow: "hidden", borderRadius: 999 }}>
+            <div style={{ width: `${completionPercent}%`, height: "100%", background: "var(--primary)", borderRadius: 999, transition: "width 180ms ease" }} />
+          </div>
+        </div>
         {course.official_topics > 0 && (
           <span
             style={{
@@ -287,10 +311,12 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                     <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
                     Ocultar aulas já concluídas
                   </label>
-                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
-                    <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
-                    Ocultar questões já respondidas
-                  </label>
+                  {activeSubject.lessons.some((l) => l.questions.length > 0) && (
+                    <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
+                      <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
+                      Ocultar questões já respondidas
+                    </label>
+                  )}
                 </div>
               )}
 
@@ -315,6 +341,8 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         onToggle={() => setOpenLessonId((current) => (current === lesson.id ? "" : lesson.id))}
                         onComplete={(completed) => setLessonCompleted(lesson.id, completed)}
                         onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
+                        onNavigatePrev={visibleLessons.findIndex((candidate) => candidate.id === lesson.id) > 0 ? () => setOpenLessonId(visibleLessons[visibleLessons.findIndex((candidate) => candidate.id === lesson.id) - 1].id) : undefined}
+                        onNavigateNext={visibleLessons.findIndex((candidate) => candidate.id === lesson.id) < visibleLessons.length - 1 ? () => setOpenLessonId(visibleLessons[visibleLessons.findIndex((candidate) => candidate.id === lesson.id) + 1].id) : undefined}
                       />
                     );
                   })
