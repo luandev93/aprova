@@ -159,6 +159,27 @@ func TestValidateRejectsLessonWithoutQuestions(t *testing.T) {
 	}
 }
 
+// Harrison is an editorial library: importing source lessons must not require
+// fabricated question banks. All other courses retain the original policy.
+func TestValidateHarrisonTheoryOnlyLesson(t *testing.T) {
+	payload := validPayload()
+	payload.Course.ModuleSlug = "medicina-harrison"
+	payload.Course.IsPublished = false
+	payload.Subjects[0].Lessons[0].Questions = nil
+	if err := Validate(payload); err != nil {
+		t.Fatalf("theory-only Harrison lesson rejected: %v", err)
+	}
+}
+
+func TestValidateOtherModuleStillRejectsTheoryOnly(t *testing.T) {
+	payload := validPayload()
+	payload.Course.ModuleSlug = "outro-modulo"
+	payload.Subjects[0].Lessons[0].Questions = nil
+	if err := Validate(payload); err == nil {
+		t.Fatal("ordinary course must still require assessment questions")
+	}
+}
+
 func TestValidateV3RejectsUnknownQuestionTopic(t *testing.T) {
 	payload := validPayload()
 	payload.Subjects[0].Lessons[0].Questions[0].TopicKeys = []string{"inexistente"}
