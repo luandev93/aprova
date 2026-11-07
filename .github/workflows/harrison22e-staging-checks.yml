@@ -59,6 +59,7 @@ jobs:
         working-directory: apps/api
         run: |
           go test ./internal/httpserver -run TestTheoryLessonWithoutQuestionBank -v -count=1
+          go test ./internal/httpserver -run TestHarrison22E -v -count=1
           go build ./cmd/api
       - name: Validate synthetic staging import idempotency and unchanged user data
         env:
