@@ -84,6 +84,7 @@ func run() error {
 	batchPath := flags.String("batch", "", "path to a single Harrison remediation JSON batch")
 	courseID := flags.String("course-id", "", "existing unpublished staging course UUID")
 	subjectID := flags.String("subject-id", "", "existing staging subject UUID within that course")
+	lessonID := flags.String("lesson-id", "", "optional existing unpublished staging lesson ID to attach questions, preserving answer history")
 	target := flags.String("target", "", "must be staging when -apply is supplied")
 	apply := flags.Bool("apply", false, "write to an explicitly allowlisted staging database; default is validation-only")
 	if err := flags.Parse(os.Args[1:]); err != nil {
@@ -166,6 +167,14 @@ func run() error {
 	if coursePublished {
 		return errors.New("refusing write: target course is published; the importer requires an unpublished staging course")
 	}
+	if *lessonID != "" {
+		var belongs bool
+		err = pool.QueryRow(ctx, `SELECT EXISTS (
+			SELECT 1 FROM lessons l JOIN subjects s ON s.id=l.subject_id
+			WHERE l.id=$1::uuid AND s.id=$2::uuid AND s.course_id=$3::uuid
+		)`, *lessonID, *subjectID, *courseID).Scan(&belongs)
+		if err != nil || !belongs {return errors.New("refusing write: lesson does not belong to supplied course and subject")}
+	}
 
 	tx, err := pool.Begin(ctx)
 	if err != nil {
@@ -180,6 +189,13 @@ func run() error {
 			return fmt.Errorf("source %s: %w", question.SourceID, err)
 		}
 		if existing {
+			if *lessonID != "" {
+				var currentID string
+				err=tx.QueryRow(ctx, "SELECT id::text FROM questions WHERE source_type=$1 AND source_question_ref=$2",
+					sourceType,sourceWork+":"+question.SourceID).Scan(&currentID)
+				if err!=nil{return fmt.Errorf("resolve existing %s: %w",question.SourceID,err)}
+				if err=ensureLessonLink(ctx,tx,*lessonID,currentID);err!=nil{return fmt.Errorf("link existing %s: %w",question.SourceID,err)}
+			}
 			skipped++
 			continue
 		}
@@ -213,6 +229,9 @@ func run() error {
 				return fmt.Errorf("insert option for %s: %w", question.SourceID, err)
 			}
 		}
+		if *lessonID!="" {
+			if err=ensureLessonLink(ctx,tx,*lessonID,questionDBID);err!=nil{return fmt.Errorf("link %s: %w",question.SourceID,err)}
+		}
 		inserted++
 	}
 
@@ -239,6 +258,22 @@ func run() error {
 		Skipped:    skipped,
 		Database:   dbName,
 	})
+}
+
+// Link an unpublished, inactive question to an existing staging lesson.
+// Existing links are preserved; a conflicting lesson is not silently replaced.
+func ensureLessonLink(ctx context.Context, tx pgx.Tx, lessonID, questionID string) error {
+	var attachedTo *string
+	err:=tx.QueryRow(ctx,"SELECT lesson_id::text FROM lesson_questions WHERE question_id=$1::uuid",questionID).Scan(&attachedTo)
+	if err==nil {
+		if attachedTo!=nil && *attachedTo==lessonID{return nil}
+		return errors.New("question already linked to another lesson; refusing reassignment")
+	}
+	if !errors.Is(err,pgx.ErrNoRows){return err}
+	var next int
+	if err=tx.QueryRow(ctx,"SELECT COALESCE(MAX(position),0)+1 FROM lesson_questions WHERE lesson_id=$1::uuid",lessonID).Scan(&next);err!=nil{return err}
+	_,err=tx.Exec(ctx,"INSERT INTO lesson_questions(lesson_id,question_id,position) VALUES ($1::uuid,$2::uuid,$3)",lessonID,questionID,next)
+	return err
 }
 
 func validateBatch(batch Batch) error {
