@@ -3,6 +3,7 @@
 import { useState, type CSSProperties, type ReactNode } from "react";
 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
+import { HarrisonQuestionFigures } from "@/components/harrison-question-figures";
 import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
@@ -68,6 +69,8 @@ function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAn
 
 export type QuestionCarouselProps = {
   questions: StudyQuestion[];
+  /** Course scope is required for protected Harrison images; used for lessons and mock exams. */
+  courseId?: string;
   /** Grades or records one answer server-side — the carousel never decides correctness itself. */
   onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer | DeferredMockExamAnswer>;
   /** Panel heading — "Questões da aula" by default, override for other contexts (e.g. a simulado). */
@@ -93,7 +96,7 @@ export type QuestionCarouselProps = {
  * different endpoints), and a confirmed answer locks: it can't be silently
  * changed after correction.
  */
-export function QuestionCarousel({ questions, onAnswer, title = "Questões da aula", onComplete, initialAnswers, summaryAction }: QuestionCarouselProps) {
+export function QuestionCarousel({ questions, courseId, onAnswer, title = "Questões da aula", onComplete, initialAnswers, summaryAction }: QuestionCarouselProps) {
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions, initialAnswers));
   const [pending, setPending] = useState<number | null>(null);
@@ -226,6 +229,9 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
           );
         })()}
         <p style={{ fontWeight: 700, fontSize: 14, margin: "10px 0 12px" }}>{question.statement}</p>
+        {courseId && question.source?.ref?.startsWith("HARRISON20E:") && (
+          <HarrisonQuestionFigures key={question.id} courseId={courseId} questionId={question.id} />
+        )}
 
         <fieldset style={{ display: "grid", gap: 8, border: 0, padding: 0, margin: 0 }} disabled={submitting}>
           <legend className="sr-only">Alternativas</legend>
