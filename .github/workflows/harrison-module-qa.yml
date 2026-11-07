@@ -1,0 +1,63 @@
+name: Harrison module QA (no deployment)
+
+on:
+  push:
+    branches:
+      - content/medicina-harrison-brightspace
+    paths:
+      - .github/workflows/harrison-module-qa.yml
+      - apps/api/internal/contentimport/**
+      - apps/api/internal/httpserver/**
+      - apps/web/src/**
+      - scripts/build_harrison_module.py
+      - scripts/test_build_harrison_module.py
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mapping:
+    name: Verify 10x15 mapping builder
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python3 -m unittest discover -s scripts -p 'test_build_harrison_module.py' -v
+
+  backend:
+    name: Go tests (no production DB)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: apps/api/go.mod
+          cache-dependency-path: apps/api/go.sum
+      - run: go test ./internal/contentimport ./internal/httpserver -count=1
+        env:
+          DATABASE_URL: ''
+
+  frontend:
+    name: Typecheck Next.js
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - run: npm ci
+      - run: npx next typegen
+      - run: npx tsc --noEmit
