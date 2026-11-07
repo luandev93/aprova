@@ -1,0 +1,301 @@
+{
+  "schema": "aprova.harrison22e.package-ledger.v2",
+  "source_edition": "22E",
+  "status": "source_integrity_validated_not_editorially_approved",
+  "published": false,
+  "chapters_segmented": false,
+  "packages": [
+    {
+      "number": 1,
+      "file": "Harrison_22E_PTBR_parte1_de_4.zip",
+      "sha256": "cdfa14f9a44621b55ff91da713cde6a10086c4b911c7c942b343973c30a29db6",
+      "parts": [
+        1,
+        5,
+        7,
+        15,
+        17
+      ]
+    },
+    {
+      "number": 2,
+      "file": "Harrison_22E_PTBR_parte2_de_4.zip",
+      "sha256": "1117afaebf99e4a07f97383f0aa33e6a21685c71a084f77e7cd38d69c2b2cbcd",
+      "parts": [
+        3,
+        6,
+        12,
+        14,
+        20
+      ]
+    },
+    {
+      "number": 3,
+      "file": "Harrison_22E_PTBR_parte3_de_4.zip",
+      "sha256": "a5f641b1bab2fcd3534b9cc0555269daa9b01f80d2e09c1cbf1220498ee43d68",
+      "parts": [
+        2,
+        8,
+        9,
+        13,
+        16,
+        18,
+        19
+      ]
+    },
+    {
+      "number": 4,
+      "file": "Harrison_22E_PTBR_parte4_de_4.zip",
+      "sha256": "29b0be160fda5f0cf866c1cc57e6a099e5aed35296d250581834a2c7a285a606",
+      "parts": [
+        4,
+        10,
+        11
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "number": 1,
+      "markdown_file": "Parte_01.md",
+      "markdown_sha256": "ee6a0304f73d4a179a9474e6b5b261c471f11df1da59a1d29806b1466503423c",
+      "chapter_from": 1,
+      "chapter_to": 13,
+      "chapter_count": 13,
+      "images": 32,
+      "package_number": 1,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 2,
+      "markdown_file": "Parte_02.md",
+      "markdown_sha256": "3c876ae0b7ff50f891e29ac3343a412da7cee304972537f5a597a79afa8106a8",
+      "chapter_from": 14,
+      "chapter_to": 70,
+      "chapter_count": 57,
+      "images": 234,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 3,
+      "markdown_file": "Parte_03.md",
+      "markdown_sha256": "56e6e41c4608672a4e1c69728b049f91a47105d6d54c6cd1daec3bc931f18849",
+      "chapter_from": 71,
+      "chapter_to": 72,
+      "chapter_count": 2,
+      "images": 6,
+      "package_number": 2,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 4,
+      "markdown_file": "Parte_04.md",
+      "markdown_sha256": "ae026e8c431ed96c6c8b4b61e84aa8d66d4a740f14fe219dc7becba238e32bab",
+      "chapter_from": 73,
+      "chapter_to": 123,
+      "chapter_count": 51,
+      "images": 179,
+      "package_number": 4,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 5,
+      "markdown_file": "Parte_05.md",
+      "markdown_sha256": "d09dd65cad053e176ebe13d4f0ee28a71a1607eaa451eab7b518ed713e999a97",
+      "chapter_from": 124,
+      "chapter_to": 242,
+      "chapter_count": 119,
+      "images": 348,
+      "package_number": 1,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 6,
+      "markdown_file": "Parte_06.md",
+      "markdown_sha256": "27ebcbe0a6c1752f19222b7786f938a10807eb01b947df68adf63cf06db29c8e",
+      "chapter_from": 243,
+      "chapter_to": 294,
+      "chapter_count": 52,
+      "images": 301,
+      "package_number": 2,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 7,
+      "markdown_file": "Parte_07.md",
+      "markdown_sha256": "cb7b3912142280af55664e95814ed787f64520a23604a8a08d9bba3a57ac3eaa",
+      "chapter_from": 295,
+      "chapter_to": 310,
+      "chapter_count": 16,
+      "images": 46,
+      "package_number": 1,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 8,
+      "markdown_file": "Parte_08.md",
+      "markdown_sha256": "364dd3a3d0d2e65bcc187a05ebf1f00094953d54365130c4c6a48ba83e88d4e2",
+      "chapter_from": 311,
+      "chapter_to": 318,
+      "chapter_count": 8,
+      "images": 29,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 9,
+      "markdown_file": "Parte_09.md",
+      "markdown_sha256": "dfec13119db0b57efcc367406d99666e09461b0f2b15a551730fa13dd715abc9",
+      "chapter_from": 319,
+      "chapter_to": 331,
+      "chapter_count": 13,
+      "images": 35,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 10,
+      "markdown_file": "Parte_10.md",
+      "markdown_sha256": "b836449840d374ddc99fffeda718d5c66d0347f469641352ac5763447eef9fb8",
+      "chapter_from": 332,
+      "chapter_to": 359,
+      "chapter_count": 28,
+      "images": 163,
+      "package_number": 4,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 11,
+      "markdown_file": "Parte_11.md",
+      "markdown_sha256": "87648c8f99e59ee170caa8a5c85060d5ee7a38c3fdc7ef0af61d9d0e85c6827c",
+      "chapter_from": 360,
+      "chapter_to": 387,
+      "chapter_count": 28,
+      "images": 109,
+      "package_number": 4,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 12,
+      "markdown_file": "Parte_12.md",
+      "markdown_sha256": "b6956d45d410f6b4dcc61a71be45712aad04a94431cfee04d12ae80762132e14",
+      "chapter_from": 388,
+      "chapter_to": 432,
+      "chapter_count": 45,
+      "images": 169,
+      "package_number": 2,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 13,
+      "markdown_file": "Parte_13.md",
+      "markdown_sha256": "a9ec5eb9179ba87e88f311f85642560ad7c21c8037bd90ffffe9da6dab913ba0",
+      "chapter_from": 433,
+      "chapter_to": 468,
+      "chapter_count": 36,
+      "images": 114,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 14,
+      "markdown_file": "Parte_14.md",
+      "markdown_sha256": "c69ce10fbdc4ef6172f6a220953768483102f5c2abfe8f13201c8a4b0aa91622",
+      "chapter_from": 469,
+      "chapter_to": 472,
+      "chapter_count": 4,
+      "images": 12,
+      "package_number": 2,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 15,
+      "markdown_file": "Parte_15.md",
+      "markdown_sha256": "28cf2fed441cce905c60bc7a4722123318cf9d4590783ccb36cb70bf80b48b64",
+      "chapter_from": 473,
+      "chapter_to": 478,
+      "chapter_count": 6,
+      "images": 26,
+      "package_number": 1,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 16,
+      "markdown_file": "Parte_16.md",
+      "markdown_sha256": "050ab89a79ba96f3a3d00420c963a5574d93e69de2f11cd0e65dc6decbcdd155",
+      "chapter_from": 479,
+      "chapter_to": 484,
+      "chapter_count": 6,
+      "images": 41,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 17,
+      "markdown_file": "Parte_17.md",
+      "markdown_sha256": "ab95490932108b22140f6df9ece317d86bccdc824f9137b5ebc4c7167cca93bf",
+      "chapter_from": 485,
+      "chapter_to": 487,
+      "chapter_count": 3,
+      "images": 15,
+      "package_number": 1,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 18,
+      "markdown_file": "Parte_18.md",
+      "markdown_sha256": "4f907a92faddfd23f25c45980bd209be64d68c6aae08d5c450afa40dcc97fcee",
+      "chapter_from": 488,
+      "chapter_to": 489,
+      "chapter_count": 2,
+      "images": 18,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 19,
+      "markdown_file": "Parte_19.md",
+      "markdown_sha256": "f1b6bb6847d090fd929fd4e3ccc11ff19dffef199e7f3347a8059490a48fcd9b",
+      "chapter_from": 490,
+      "chapter_to": 492,
+      "chapter_count": 3,
+      "images": 2,
+      "package_number": 3,
+      "editorial_status": "UNREVIEWED"
+    },
+    {
+      "number": 20,
+      "markdown_file": "Parte_20.md",
+      "markdown_sha256": "5aba1b1d0ea2b439e2e801d8100c44b701eaa344612312899c870dcf3b95c6ba",
+      "chapter_from": 493,
+      "chapter_to": 505,
+      "chapter_count": 13,
+      "images": 47,
+      "package_number": 2,
+      "editorial_status": "UNREVIEWED"
+    }
+  ],
+  "totals": {
+    "packages": 4,
+    "parts": 20,
+    "chapters_indexed": 505,
+    "figures": 1926,
+    "media_references_resolved": 1926,
+    "png_signatures_verified": 1926,
+    "duplicate_image_sha256": 0,
+    "duplicate_chapter_numbers": 0
+  },
+  "corrections": [
+    {
+      "chapter": 170,
+      "problem": "Capitulo without accent",
+      "resolution": "auditor supports accented/unaccented spelling"
+    },
+    {
+      "image": "imagens_parte_02/fig_22-1_p195_2.png",
+      "problem": "alternate PNG name suffix",
+      "resolution": "private viewer permits optional _number before .png"
+    }
+  ]
+}
