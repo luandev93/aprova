@@ -388,3 +388,8 @@ Meta revisada pelo usuário: **2.200 questões** — Português 500, História P
 ## Checkpoint065
 
 Ciclo100 fechado em344, com200 novas análises e19 novas referências.17 pendentes064retidas; críticaM66Q53fora do manifesto. Nove builders; sem importação/publicação.
+
+
+### Validação ZIP Harrison 20e — 07/11/2026
+
+119 PNGs e 119 SHA-256 conferidos no pacote corrigido, sem órfãos. A CLI de homologação foi reforçada para rejeitar divergência entre pacote, checksum e questão. Não ocorreu upload GCP nem alteração de produção.

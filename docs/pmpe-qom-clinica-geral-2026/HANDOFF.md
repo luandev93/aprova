@@ -126,3 +126,8 @@ Sem importação no banco ou publicação. Schema v3; conservar fontes/hashes/si
 Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os nove builders e pmpe_review_cycle_test.py (8 testes). Executar também pmpe_exu_reuse.py --check. Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos nove manifestos, sem banco; Go não está disponível localmente.
 
 Checkout local é parcial: criar árvore GitHub com base na árvore remota, verificar nenhuma exclusão e somente paths planejados, conferir hashes dos arquivos locais, atualizar ref com expected_sha. Nunca substituir toda a árvore remota pela pasta local. Não incluir __pycache__. A execução continua apenas na sessão ativa.
+
+
+### Validação ZIP Harrison 20e — 07/11/2026
+
+Arquivo local `harrison20_figuras_corrigidas_119.zip` conferido: 119 imagens válidas, 119 checksums SHA-256 corretos, 118 questões e nenhum órfão. O carregador agora faz verificação cruzada com `validacao_figuras.json` e `figuras_por_questao.json` e rejeita pacote adulterado. Operação continua somente preparação em staging; upload GCS e E2E reais permanecem pendentes.

@@ -29,8 +29,36 @@ type imageFile struct {
  SHA256 string
 }
 
+// Validate both the corrected-ZIP SHA manifest and the exact figure-to-question
+// mapping before opening a GCS connection or uploading any bytes.
+func archiveJSON(archive *zip.ReadCloser, name string, limit int64, output any) error {
+ var found *zip.File
+ for _,file:=range archive.File {
+  if file.Name==name {
+   if found!=nil{return fmt.Errorf("duplicate required metadata %s",name)}
+   found=file
+  }
+ }
+ if found==nil || found.UncompressedSize64==0 || found.UncompressedSize64>uint64(limit) {return fmt.Errorf("missing or invalid metadata %s",name)}
+ stream,err:=found.Open();if err!=nil{return err};defer stream.Close()
+ data,err:=io.ReadAll(io.LimitReader(stream,limit+1))
+ if err!=nil || len(data)==0 || int64(len(data))>limit{return fmt.Errorf("invalid metadata %s",name)}
+ return json.Unmarshal(data,output)
+}
+
 func validatedArchive(archive *zip.ReadCloser) ([]imageFile,error) {
  figures,err:=harrisonmedia.All();if err!=nil{return nil,err}
+ var manifest struct {
+  Schema string `json:"schema"`
+  SHA256ByFigure map[string]string `json:"sha256_by_figure"`
+ }
+ if err=archiveJSON(archive,"validacao_figuras.json",262144,&manifest);err!=nil{return nil,err}
+ if manifest.Schema!="aprova.harrison20e.figure-package-qa.v2" || len(manifest.SHA256ByFigure)!=119 {
+  return nil,errors.New("incorrect corrected figure SHA-256 manifest")
+ }
+ var figureMapping map[string][]string
+ if err=archiveJSON(archive,"figuras_por_questao.json",65536,&figureMapping);err!=nil{return nil,err}
+ if len(figureMapping)!=118{return nil,fmt.Errorf("figure-to-question map incomplete: %d/118",len(figureMapping))}
  expected:=make(map[string]harrisonmedia.Figure,len(figures))
  for _,f:=range figures {expected["imagens/"+f.ID+".png"]=f}
  seen:=make(map[string]bool)
@@ -54,9 +82,30 @@ func validatedArchive(archive *zip.ReadCloser) ([]imageFile,error) {
    return nil,fmt.Errorf("invalid PNG dimensions/format: %s",f.Name)
   }
   hash:=sha256.Sum256(data)
-  out=append(out,imageFile{Figure:figure,Data:data,SHA256:hex.EncodeToString(hash[:])})
+  digest:=hex.EncodeToString(hash[:])
+  if manifest.SHA256ByFigure[figure.ID]!=digest {
+   return nil,fmt.Errorf("SHA-256 mismatch on figure %s",figure.ID)
+  }
+  matched:=false
+  for _,asset:=range figureMapping[figure.SourceID] {
+   if asset==f.Name {matched=true;break}
+  }
+  if !matched{return nil,fmt.Errorf("question/figure association mismatch: %s -> %s",figure.SourceID,figure.ID)}
+  out=append(out,imageFile{Figure:figure,Data:data,SHA256:digest})
  }
  if len(out)!=119 || len(seen)!=119{return nil,fmt.Errorf("incomplete figure package: %d/119",len(out))}
+ expectedBySource:=make(map[string]map[string]bool)
+ for _,figure:=range figures {
+  if expectedBySource[figure.SourceID]==nil {expectedBySource[figure.SourceID]=map[string]bool{}}
+  expectedBySource[figure.SourceID]["imagens/"+figure.ID+".png"]=true
+ }
+ for source,expectedNames:=range expectedBySource {
+  actual:=figureMapping[source]
+  if len(actual)!=len(expectedNames) {return nil,fmt.Errorf("incomplete figure association %s",source)}
+  for _,path:=range actual {
+   if !expectedNames[path] {return nil,fmt.Errorf("foreign figure linked to %s: %s",source,path)}
+  }
+ }
  return out,nil
 }
 

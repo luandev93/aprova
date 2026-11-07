@@ -2,6 +2,10 @@ package main
 
 import (
  "archive/zip"
+ "crypto/sha256"
+ "encoding/hex"
+ "encoding/json"
+ "bytes"
  "image"
  "image/color"
  "image/png"
@@ -12,18 +16,34 @@ import (
  "github.com/luandev93/aprova/apps/api/internal/harrisonmedia"
 )
 
-func writeZip(t *testing.T, corrupt bool) string {
+func writeZip(t *testing.T, corrupt bool, badHash bool) string {
  t.Helper()
  path:=filepath.Join(t.TempDir(),"figures.zip")
  dst,err:=os.Create(path);if err!=nil{t.Fatal(err)}
  writer:=zip.NewWriter(dst)
  figs,err:=harrisonmedia.All();if err!=nil{t.Fatal(err)}
+ hashes:=map[string]string{}
+ links:=map[string][]string{}
  for i,f:=range figs {
   entry,err:=writer.Create("imagens/"+f.ID+".png");if err!=nil{t.Fatal(err)}
-  if corrupt && i==0 {if _,err=entry.Write([]byte("not an image"));err!=nil{t.Fatal(err)};continue}
-  img:=image.NewRGBA(image.Rect(0,0,40,40))
-  img.Set(1,1,color.RGBA{R:44,G:77,B:170,A:255})
-  if err=png.Encode(entry,img);err!=nil{t.Fatal(err)}
+  var data []byte
+  if corrupt && i==0 {data=[]byte("not an image")} else {
+   img:=image.NewRGBA(image.Rect(0,0,40,40))
+   img.Set(1,1,color.RGBA{R:44,G:77,B:170,A:255})
+   var buf bytes.Buffer
+   if err=png.Encode(&buf,img);err!=nil{t.Fatal(err)}
+   data=buf.Bytes()
+  }
+  if _,err=entry.Write(data);err!=nil{t.Fatal(err)}
+  sum:=sha256.Sum256(data)
+  hashes[f.ID]=hex.EncodeToString(sum[:])
+  links[f.SourceID]=append(links[f.SourceID],"imagens/"+f.ID+".png")
+ }
+ if badHash {hashes[figs[0].ID]="0000000000000000000000000000000000000000000000000000000000000000"}
+ manifest:=map[string]any{"schema":"aprova.harrison20e.figure-package-qa.v2","sha256_by_figure":hashes}
+ for name,value:=range map[string]any{"validacao_figuras.json":manifest,"figuras_por_questao.json":links} {
+  metadata,err:=writer.Create(name);if err!=nil{t.Fatal(err)}
+  if err=json.NewEncoder(metadata).Encode(value);err!=nil{t.Fatal(err)}
  }
  if err=writer.Close();err!=nil{t.Fatal(err)}
  if err=dst.Close();err!=nil{t.Fatal(err)}
@@ -31,16 +51,22 @@ func writeZip(t *testing.T, corrupt bool) string {
 }
 
 func TestDryRunValidatesExactly119PNG(t *testing.T) {
- p:=writeZip(t,false)
+ p:=writeZip(t,false,false)
  z,err:=zip.OpenReader(p);if err!=nil{t.Fatal(err)};defer z.Close()
  figs,err:=validatedArchive(z);if err!=nil{t.Fatal(err)}
  if len(figs)!=119{t.Fatalf("want 119 got %d",len(figs))}
 }
 
 func TestRejectsNonPNG(t *testing.T) {
- p:=writeZip(t,true)
+ p:=writeZip(t,true,false)
  z,err:=zip.OpenReader(p);if err!=nil{t.Fatal(err)};defer z.Close()
  if _,err=validatedArchive(z);err==nil{t.Fatal("corrupt media ZIP accepted")}
+}
+
+func TestRejectsChecksumMismatchDespiteValidPNG(t *testing.T) {
+ p:=writeZip(t,false,true)
+ z,err:=zip.OpenReader(p);if err!=nil{t.Fatal(err)};defer z.Close()
+ if _,err=validatedArchive(z);err==nil{t.Fatal("tampered checksum accepted")}
 }
 
 func TestStagingAllowlistExactMatch(t *testing.T) {

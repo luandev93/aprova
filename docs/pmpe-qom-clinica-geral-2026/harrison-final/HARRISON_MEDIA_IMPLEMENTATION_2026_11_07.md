@@ -37,3 +37,8 @@ go run ./cmd/harrison-media-upload -zip /caminho/harrison20_figuras_corrigidas_1
 ## Limites atuais
 
 **Não há binários PNG no GitHub nem no backend publicado.** O ZIP original e o corrigido foram entregues na conversa, mas não carregados automaticamente para o GCS; a CLI requer credenciais e bucket privado configurado. A branch foi preparada para funcionar após homologação; não constitui implantação concluída. O release-profile permanece com todas as aprovações falsas, e a produção segue intocada.
+
+
+### Verificação dos arquivos locais — 07/11/2026
+
+Nesta sessão, o ZIP corrigido foi inspecionado: **119/119 PNGs válidos**, **119/119 SHA-256 do manifesto conferidos**, **119 vínculos para 118 questões**, sem arquivos faltantes ou órfãos. O carregador foi reforçado para comparar os hashes e o mapa `figuras_por_questao.json` antes de qualquer conexão ou gravação no GCS. O teste sintético rejeita PNG com checksum alterado. **Nenhum upload real foi executado nesta sessão**: credenciais ADC do GCP e bucket de homologação não estão disponíveis. Os controles de direitos de uso e publicação não mudam.
