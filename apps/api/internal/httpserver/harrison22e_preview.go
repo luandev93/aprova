@@ -6,6 +6,7 @@ import (
     "io"
     "net/http"
     "os"
+    "path/filepath"
     "regexp"
 
     "github.com/go-chi/chi/v5"
@@ -15,7 +16,28 @@ import (
 )
 
 var harrison22ePartPattern = regexp.MustCompile("^[0-9]{2}$")
-var harrison22eFigurePattern = regexp.MustCompile("^fig_[A-Za-z0-9_-]+_p[0-9]+[.]png$")
+var harrison22eFigurePattern = regexp.MustCompile("^fig_[A-Za-z0-9_-]+_p[0-9]+(?:_[0-9]+)?[.]png$")
+
+// Source packages arrived in four non-sequential sets. Explicit mapping prevents
+// arbitrary file reads and ensures each image is loaded from the correct ZIP.
+var harrison22ePartPackages = map[string]int{
+    "01":1, "05":1, "07":1, "15":1, "17":1,
+    "03":2, "06":2, "12":2, "14":2, "20":2,
+    "02":3, "08":3, "09":3, "13":3, "16":3, "18":3, "19":3,
+    "04":4, "10":4, "11":4,
+}
+
+// harrison22eArchiveForPart accepts only the twenty source parts. The
+// directory contains the original four packages, mounted read-only in staging.
+func harrison22eArchiveForPart(partNo string) string {
+    packageNo, ok := harrison22ePartPackages[partNo]
+    if !ok { return "" }
+    if directory := os.Getenv("APROVA_HARRISON22E_ZIP_DIR"); directory != "" {
+        return filepath.Join(directory, fmt.Sprintf("Harrison_22E_PTBR_parte%d_de_4.zip", packageNo))
+    }
+    if packageNo == 1 { return os.Getenv("APROVA_HARRISON22E_ZIP_PATH") }
+    return ""
+}
 
 // harrison22ePreviewRouter is mounted exclusively below /api/admin,
 // protected by the existing Firebase and adminOnly middleware.
@@ -126,7 +148,7 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
             writeError(w, http.StatusBadRequest, "invalid asset path")
             return
         }
-        archive := os.Getenv("APROVA_HARRISON22E_ZIP_PATH")
+        archive := harrison22eArchiveForPart(partNo)
         if archive == "" {
             writeError(w, http.StatusServiceUnavailable, "editorial media not mounted")
             return
