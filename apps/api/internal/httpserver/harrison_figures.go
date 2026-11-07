@@ -72,9 +72,9 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
  r.Get("/{figureID}",func(w http.ResponseWriter,req *http.Request){
   figs,ok:=locate(w,req);if !ok{return}
   figureID:=chi.URLParam(req,"figureID")
-  permitted:=false
-  for _,f:=range figs {if f.ID==figureID {permitted=true;break}}
-  if !permitted {http.NotFound(w,req);return}
+  var selected *harrisonmedia.Figure
+  for i:=range figs {if figs[i].ID==figureID {selected=&figs[i];break}}
+  if selected==nil {http.NotFound(w,req);return}
   bucket:=strings.TrimSpace(os.Getenv("HARRISON_MEDIA_BUCKET"))
   if bucket=="" {writeError(w,http.StatusServiceUnavailable,"private media not configured");return}
   client,err:=storage.NewClient(req.Context())
@@ -84,6 +84,10 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
   attrs,err:=object.Attrs(req.Context())
   if errors.Is(err,storage.ErrObjectNotExist){http.NotFound(w,req);return}
   if err!=nil {writeError(w,http.StatusServiceUnavailable,"private media unavailable");return}
+  if attrs.Metadata["source_id"]!="HARRISON20E:"+selected.SourceID ||
+     attrs.Metadata["figure_id"]!=selected.ID || attrs.Metadata["edition"]!="20th" {
+   writeError(w,http.StatusServiceUnavailable,"media identity mismatch");return
+  }
   if attrs.Size<=0 || attrs.Size>8<<20 || attrs.ContentType!="image/png" {
    writeError(w,http.StatusServiceUnavailable,"invalid media object");return
   }
