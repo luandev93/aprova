@@ -1,0 +1,78 @@
+name: Harrison 22E isolated staging checks
+
+on:
+  push:
+    branches: [feat/harrison-22e-ava-staging-2026-11-07]
+  pull_request:
+    paths:
+      - 'scripts/harrison22e_*'
+      - 'apps/api/internal/httpserver/**'
+      - 'apps/api/db/migrations/000029_harrison22e_module.*'
+      - 'apps/web/src/app/admin/harrison-22e/**'
+      - '.github/workflows/harrison22e-staging-checks.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  audit-and-api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: aprova
+          POSTGRES_PASSWORD: aprova
+          POSTGRES_DB: aprova_staging
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U aprova -d aprova_staging"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://aprova:aprova@127.0.0.1:5432/aprova_staging?sslmode=disable
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: ZIP audit/guard tests (synthetic source)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_prepare.py' -v
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: apps/api/go.mod
+          cache-dependency-path: apps/api/go.sum
+      - name: Install migration CLI
+        run: |
+          go install -tags 'postgres' github.com/golang-migrate/migrate/v4/cmd/migrate@v4.18.3
+          echo "$HOME/go/bin" >> "$GITHUB_PATH"
+      - name: Apply full schema in disposable PostgreSQL
+        working-directory: apps/api
+        run: migrate -path db/migrations -database "$DATABASE_URL" up
+      - name: Confirm inactive unpublished seed in disposable database
+        run: |
+          test "$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM courses c JOIN modules m ON m.id=c.module_id WHERE c.slug='harrison-22e-medicina' AND m.slug='harrison-22e' AND NOT c.is_published AND NOT m.is_active")" -eq 1
+      - name: Build API and execute no-question regression in PostgreSQL
+        working-directory: apps/api
+        run: |
+          go test ./internal/httpserver -run '^TestTheoryLessonWithoutQuestionBank$' -v -count=1
+          go build ./cmd/api
+
+  frontend-types:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: apps/web
+        run: npm ci --no-audit --no-fund
+      - name: Type-check updated editorial page
+        working-directory: apps/web
+        run: npx tsc --noEmit
