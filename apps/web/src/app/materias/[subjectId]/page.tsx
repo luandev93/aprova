@@ -30,7 +30,7 @@ type Lesson = {
   completed: boolean;
   questions: { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer: StudyAnswer | null }[];
 };
-type Subject = { id: string; course_id: string; title: string; lessons: Lesson[] };
+type Subject = { id: string; course_id: string; title: string; is_harrison?: boolean; lessons: Lesson[] };
 
 export default function SubjectStudyPage({ params }: PageProps<"/materias/[subjectId]">) {
   const { subjectId } = use(params);
@@ -111,14 +111,20 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
           <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Matéria</p>
           <h1 style={{ fontSize: 30, fontWeight: 900, margin: "5px 0" }}>{subject.title}</h1>
 
-          {subject.lessons.length > 0 && (
+          {subject.is_harrison && (
+            <div className="panel" style={{ marginTop: 20 }}>
+              <p>O conteúdo completo desta seção é apresentado na trilha de Medicina Harrison.</p>
+              <Link className="btn-primary" href={`/courses/${subject.course_id}`} style={{ display: "inline-flex", marginTop: 12 }}>Abrir trilha de aulas</Link>
+            </div>
+          )}
+          {!subject.is_harrison && subject.lessons.length > 0 && (
             <label style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 12, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
               <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
               Ocultar questões já respondidas
             </label>
           )}
 
-          <div style={{ display: "grid", gap: 18, marginTop: 20 }}>
+          {!subject.is_harrison && <div style={{ display: "grid", gap: 18, marginTop: 20 }}>
             {subject.lessons.map((lesson, i) => {
               const done = completedIds.has(lesson.id);
               const visibleQuestions = hideAnswered ? lesson.questions.filter((q) => !q.answer) : lesson.questions;
@@ -153,7 +159,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                   <div style={{ marginTop: 16 }}>
                     <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
                   </div>
-                  {visibleQuestions.length === 0 ? (
+                  {lesson.questions.length === 0 ? null : visibleQuestions.length === 0 ? (
                     <div className="panel" style={{ marginTop: 16 }}>Todas as questões desta aula já foram respondidas.</div>
                   ) : (
                     <QuestionCarousel
@@ -166,7 +172,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                 </article>
               );
             })}
-          </div>
+          </div>}
         </>
       )}
 
