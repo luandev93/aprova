@@ -67,6 +67,11 @@ func csvContains(list,value string) bool{
 
 func upload(ctx context.Context, bucket string, imgs []imageFile) error {
  client,err:=storage.NewClient(ctx);if err!=nil{return err};defer client.Close()
+ attrs,err:=client.Bucket(bucket).Attrs(ctx)
+ if err!=nil{return fmt.Errorf("verify media bucket: %w",err)}
+ if !attrs.UniformBucketLevelAccess.Enabled || attrs.PublicAccessPrevention!=storage.PublicAccessPreventionEnforced {
+  return errors.New("refusing upload: bucket must enforce Uniform Bucket Level Access and Public Access Prevention")
+ }
  inserted,skipped:=0,0
  for _,img:=range imgs {
   object:=client.Bucket(bucket).Object(harrisonmedia.ObjectName(img.Figure.ID))
