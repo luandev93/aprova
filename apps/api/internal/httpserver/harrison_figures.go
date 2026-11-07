@@ -48,7 +48,7 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
   return http.HandlerFunc(func(w http.ResponseWriter,req *http.Request){
    w.Header().Set("Cache-Control","private, no-store")
    w.Header().Set("X-Content-Type-Options","nosniff")
-   if os.Getenv("HARRISON_MEDIA_ENABLED")!="true" {http.NotFound(w,req);return}
+   if os.Getenv("HARRISON_MEDIA_ENABLED")!="true" {writeError(w,http.StatusNotFound,"figure not found");return}
    next.ServeHTTP(w,req)
   })
  })
@@ -57,11 +57,11 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
   courseID,err:=uuid.Parse(chi.URLParam(req,"courseID"));if err!=nil {writeError(w,http.StatusBadRequest,"invalid course id");return nil,false}
   questionID,err:=uuid.Parse(chi.URLParam(req,"questionID"));if err!=nil {writeError(w,http.StatusBadRequest,"invalid question id");return nil,false}
   source,err:=authorizedHarrisonSource(req.Context(),pool,user.UID,courseID,questionID)
-  if errors.Is(err,pgx.ErrNoRows){http.NotFound(w,req);return nil,false}
+  if errors.Is(err,pgx.ErrNoRows){writeError(w,http.StatusNotFound,"figure not found");return nil,false}
   if err!=nil {writeError(w,http.StatusInternalServerError,"figure authorization failed");return nil,false}
   figs,err:=harrisonmedia.ForSource(source)
   if err!=nil {writeError(w,http.StatusInternalServerError,"figure catalog unavailable");return nil,false}
-  if len(figs)==0 {http.NotFound(w,req);return nil,false}
+  if len(figs)==0 {writeError(w,http.StatusNotFound,"figure not found");return nil,false}
   return figs,true
  }
  r.Get("/",func(w http.ResponseWriter,req *http.Request){
@@ -74,7 +74,7 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
   figureID:=chi.URLParam(req,"figureID")
   var selected *harrisonmedia.Figure
   for i:=range figs {if figs[i].ID==figureID {selected=&figs[i];break}}
-  if selected==nil {http.NotFound(w,req);return}
+  if selected==nil {writeError(w,http.StatusNotFound,"figure not found");return}
   bucket:=strings.TrimSpace(os.Getenv("HARRISON_MEDIA_BUCKET"))
   if bucket=="" {writeError(w,http.StatusServiceUnavailable,"private media not configured");return}
   client,err:=storage.NewClient(req.Context())
@@ -82,7 +82,7 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
   defer client.Close()
   object:=client.Bucket(bucket).Object(harrisonmedia.ObjectName(figureID))
   attrs,err:=object.Attrs(req.Context())
-  if errors.Is(err,storage.ErrObjectNotExist){http.NotFound(w,req);return}
+  if errors.Is(err,storage.ErrObjectNotExist){writeError(w,http.StatusNotFound,"figure not found");return}
   if err!=nil {writeError(w,http.StatusServiceUnavailable,"private media unavailable");return}
   if attrs.Metadata["source_id"]!="HARRISON20E:"+selected.SourceID ||
      attrs.Metadata["figure_id"]!=selected.ID || attrs.Metadata["edition"]!="20th" {
@@ -92,7 +92,7 @@ func harrisonFiguresRouter(pool *pgxpool.Pool) chi.Router {
    writeError(w,http.StatusServiceUnavailable,"invalid media object");return
   }
   reader,err:=object.NewReader(req.Context())
-  if errors.Is(err,storage.ErrObjectNotExist){http.NotFound(w,req);return}
+  if errors.Is(err,storage.ErrObjectNotExist){writeError(w,http.StatusNotFound,"figure not found");return}
   if err!=nil {writeError(w,http.StatusServiceUnavailable,"private media unavailable");return}
   defer reader.Close()
   w.Header().Set("Content-Type","image/png")
