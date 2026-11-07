@@ -1,5 +1,10 @@
 # Status — PMPE QOM · Clínica Geral
 
+## Harrison's 20th — API e visualização de imagens protegidas (07/11/2026)
+
+Implementada **somente na branch de preparação** a visualização de imagens PNG em aulas e simulados, via API autenticada que confere matrícula no módulo, curso PMPE publicado e aprovação editorial individual da questão. Os 119 vínculos de figura estão registrados no catálogo embutido; o carregador valida o ZIP corrigido e pode enviar os 119 arquivos para **bucket privado de homologação** com prevenção obrigatória de acesso público. A CLI de importação aceita `-lesson-id` para associar questões inativas a aulas em staging, sem apagar tentativas. **Nenhuma imagem foi enviada ao bucket, nenhum acesso foi ativado e nenhum deploy ocorreu.** O conteúdo continua PREPARED_QA e fora da produção. [Operação e testes](harrison-final/HARRISON_MEDIA_IMPLEMENTATION_2026_11_07.md).
+
+
 ## Figuras do Harrison 20e — ZIP recebido e saneado (07/11/2026)
 
 Foram recebidos 119 PNGs de 118 questões. Auditoria local dos arquivos contra o PDF: 119 nomes e vínculos presentes, 94 imagens idênticas a objetos do PDF; 10 recortes incorretos reparados no arquivo corrigido anexado à conversa. A correspondência dos arquivos no ZIP foi registrada no mapa, porém os PNGs **não foram enviados ao repositório nem estão ligados à API/UI**, portanto não há imagens exibidas pelo APROVA. Distribuição de imagens da obra depende de autorização; curso PMPE segue sem ativação. [Relatório](harrison-final/FIGURES_ZIP_REVIEW_2026_11_07.md).

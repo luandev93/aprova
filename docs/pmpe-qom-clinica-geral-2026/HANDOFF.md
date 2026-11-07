@@ -1,5 +1,10 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## Harrison's 20th — API e visualização de imagens protegidas (07/11/2026)
+
+Arquitetura implementada: catálogo `apps/api/internal/harrisonmedia/figures.json` (119 figuras, 118 source IDs); `apps/api/internal/httpserver/harrison_figures.go` (dois endpoints GET com Firebase e `user_modules`, restrição de slug PMPE, curso ativo/publicado, `APPROVED` + `VALIDADA` + `is_active`); UI `apps/web/src/components/harrison-question-figures.tsx` (token Firebase, blob URL, limpeza da memória) em aulas e simulados; `apps/api/cmd/harrison-media-upload` valida ZIP e faz upload exclusivo para bucket privado de staging. `harrison-import -lesson-id` vincula questões ao registro de aula existente em staging de forma idempotente. Perfil mantém `course_access_verified=false` e todos os gates de publicação falsos. Nenhum upload/deploy foi feito. Documentação e comandos em [HARRISON_MEDIA_IMPLEMENTATION_2026_11_07.md](harrison-final/HARRISON_MEDIA_IMPLEMENTATION_2026_11_07.md). Antes de liberar: confirmar direitos, carregar ZIP em storage privado, preparar aula/curso/identidades de staging, executar E2E com dois perfis, revisão integral da fonte e autorização expressa.
+
+
 ## Figuras do Harrison 20e — ZIP recebido e saneado (07/11/2026)
 
 Pacote recebido nesta conversa: `solucao_figuras_harrison20.zip`. Pacote corrigido produzido: `harrison20_figuras_corrigidas_119.zip`, com 119 imagens, 118 IDs, 10 correções (I-77, III-81, III-84, III-221, IV-33, IV-37, IV-42, IV-63A, IV-66, V-3A). O mapa de 119 fontes no GitHub contém agora `user_supplied_zip_path`, mas mantém `asset_path:null`: **nenhum PNG foi incluído no GitHub nem publicado**. A próxima integração requer verificar direitos de distribuição, disponibilizar binários, adicionar vínculos persistidos na API e renderização no frontend, validar o acesso do aluno PMPE em staging. Produção não tocada. [Evidência](harrison-final/FIGURES_ZIP_REVIEW_2026_11_07.md).

@@ -42,5 +42,13 @@
     "medical_editorial_approval": false,
     "figure_and_asset_regression_passed": false,
     "pmpe_course_access_enforced_and_tested": false
+  },
+  "integration_implementation": {
+    "protected_api_routes_implemented": true,
+    "client_blob_renderer_implemented": true,
+    "media_staging_uploader_implemented": true,
+    "staging_lesson_link_supported": true,
+    "real_staging_assets_uploaded": false,
+    "live_access_smoke_passed": false
   }
 }
