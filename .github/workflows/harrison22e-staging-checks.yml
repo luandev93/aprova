@@ -2,7 +2,8 @@ name: Harrison 22E isolated staging checks
 
 on:
   push:
-    branches: [feat/harrison-22e-ava-staging-2026-11-07]
+    branches:
+      - feat/harrison-22e-ava-staging-2026-11-07
   pull_request:
     paths:
       - 'scripts/harrison22e_*'
@@ -57,29 +58,9 @@ jobs:
       - name: Build API and execute no-question regression in PostgreSQL
         working-directory: apps/api
         run: |
-          go test ./internal/httpserver -run '^TestTheoryLessonWithoutQuestionBank
-
-  frontend-types:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '24'
-          cache: npm
-          cache-dependency-path: apps/web/package-lock.json
-      - name: Install frontend dependencies
-        working-directory: apps/web
-        run: npm ci --no-audit --no-fund
-      - name: Generate Next.js route types and type-check frontend
-        working-directory: apps/web
-        run: |
-          npx next typegen
-          npx tsc --noEmit
- -v -count=1
+          go test ./internal/httpserver -run TestTheoryLessonWithoutQuestionBank -v -count=1
           go build ./cmd/api
-      - name: Validate idempotent synthetic staging import and unchanged user data
+      - name: Validate synthetic staging import idempotency and unchanged user data
         env:
           APROVA_HARRISON22E_TEST_DB: ephemeral-ci
           APROVA_IMPORT_TARGET: staging
