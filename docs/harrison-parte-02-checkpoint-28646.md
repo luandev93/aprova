@@ -1,6 +1,6 @@
 # Harrison — checkpoint Parte 02 (tradução PT-BR, staging)
 
-**Data:** 2026-11-05  
+**Data:** 2026-11-07  
 **Repositório:** `luandev93/aprova`  
 **Branch:** `content/medicina-harrison-brightspace`  
 **Destino:** `content/medicina-harrison/translation-staging/pt-br/`  
@@ -9,10 +9,10 @@
 
 ## Progresso confirmado
 
-- **Último bloco gravado:** `parte-02-bloco-375.md`.
-- **Última posição física percorrida:** linha **33800** de **41716** (**81,02%** da extensão do texto-fonte; não é percentual de tradução revisada).
-- **Posição inicial deste lote:** após a linha 32.900.
-- **Novo intervalo percorrido:** linhas **32.904–33.800**, com reorganização de trechos intercalados de tabelas e de duas colunas. A tradução avançou no Cap. 61 até a abertura da hiperpigmentação.
+- **Último bloco gravado:** `parte-02-bloco-387.md`.
+- **Última posição física percorrida:** linha **34736** de **41716** (**83,27%** da extensão do texto-fonte; não é percentual de tradução revisada).
+- **Posição inicial deste lote:** após a linha 33.800.
+- **Novo intervalo percorrido:** linhas **33.806–34.736**, abrangendo Tabelas 61-11 a 61-15, hiperpigmentação, vesículas/bolhas, exantemas, urticária e início das lesões papulonodulares.
 - **Estado editorial:** tradução preliminar em andamento, não homologada nem pronta para publicação. O avanço por linha não representa cobertura integral reconciliada.
 - **Produção:** nenhum deploy, merge ou alteração realizados.
 
@@ -75,6 +75,25 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 - Figuras e tabelas da fonte foram referenciadas pelo caminho relativo `imagens/parte_02/...`, porém **não se verificou a presença física dos PNGs**; não afirmar que as imagens foram copiadas, publicadas ou validadas.
 - A Tabela 61-1 possui notas de rodapé parcialmente ausentes na extração; a Tabela 61-3 exigiu reconstrução de colunas; a Tabela 61-10 foi corretamente vinculada à hipopigmentação, apesar da intercalação no original extraído.
 
+### Lote 376–387 — Capítulo 61 (sessão de 2026-11-07)
+
+| Bloco | Intervalo aproximado no arquivo-fonte | Conteúdo | Commit |
+|---|---|---|---|
+| 376 | 33.806–33.889 | Tabela 61-11: causas de hiperpigmentação | `01864d2bc80cef925bf995c9f160494bdcd74eb6` |
+| 377 | 33.893–33.948 | Síndromes e hiperpigmentação localizada | `e62f0da8335218bbaa15f7d96014005b902ebe6f` |
+| 378 | 33.950–34.016 | Hiperpigmentação difusa e mecanismos sistêmicos | `bba0b25bc3097e2ea19043f07118b7f4a21878f8` |
+| 379 | 34.019–34.113 | Tabela 61-12: causas de vesículas/bolhas | `54222a88c425bf6f8d33060c6140e81947c7dc25` |
+| 380 | 34.114–34.222 | Diagnóstico diferencial de vesículas/bolhas | `acd0ff3d822c7bee34ef92b24f067c62643d6e63` |
+| 381 | 34.225–34.272 | Exantemas e Tabela 61-13 | `f7a7cb66b448ef491ce8a0cf1ae625dc707ed62f` |
+| 382 | 34.282–34.358 | Exantemas virais, bacterianos e sistêmicos | `0d1dff901893683d861bb6800c3604dca3311929` |
+| 383 | 34.361–34.442 | Urticária, angioedema e Tabela 61-14 | `dade07404740672369a0beb1f794a53b853ad063` |
+| 384 | 34.444–34.487 | Lesões papulonodulares brancas e da cor da pele | `de7e8a1a4168cb77c796ae41cf0c4ef120b445e8` |
+| 385 | 34.491–34.594 | Tabela 61-15 por grupos de cor | `ae1f5f07290235b5b0e423fd55f4c19a72e00c95` |
+| 386 | 34.604–34.677 | Angiofibromas, neuromas, tumores anexiais e amiloidose | `994bdbce2884a0e30d29b2ffa326841433c7dee7` |
+| 387 | 34.680–34.736 | Lesões amarelas: xantomas, gota, PXE e Muir–Torre | `04a98ef0079f48f6e5e492cabe24b49c3f74712e` |
+
+**Verificação:** os 12 arquivos 376–387 foram relidos individualmente do GitHub após cada criação, com 12 cabeçalhos corretos e cerca de **56.089 caracteres** gravados. O avanço por posição não indica conclusão editorial. O conteúdo contém tratamento e informação médica da edição-fonte, não orientação clínica atual.
+
 ## Pendências de qualidade — ainda abertas
 
 - **P1 — Potássio:** linhas 28.099–28.122 do original, reposição IV de potássio incompleta; revisão necessária.
@@ -109,13 +128,17 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 - **P27 — Tabelas 61-9 e 61-10:** confirmar nomenclatura genética (OCA2, PAX3, MITF, SOX10, MTOR, KIT e BLOC) e vínculo real com os PNGs.
 - **P28 — Cap. 61:** não declarar imagem validada, revisão clínica concluída ou cobertura perfeita de colunas até inspeção das páginas 393–398.
 
+- **P29 — Tabelas 61-11 a 61-15:** conferir todas as imagens PNG em fonte diagramada e no destino; os Markdown preservam apenas caminhos relativos, sem garantia de arquivos físicos. A Tabela 61-15 tem categoria de lesões castanho-escuras/negras sem itens subordinados no texto extraído.
+- **P30 — Cap. 61 (intervalo 33.800–34.736):** revisar nomes de síndromes, genes, referências a capítulos, percentuais e classificações de SSJ/NET. Verificar cruzamento dos parágrafos da Tabela 61-11 e continuidade após tabelas.
+- **P31 — Verificação global das partes:** a referência do projeto menciona 20 partes de origem; confirmar o inventário integral dos arquivos antes de declarar partes 03–20 recebidas, revisadas ou concluídas. Nenhuma outra parte foi traduzida nesta sessão.
+
 ## Próxima retomada operacional
 
-1. Confirmar os 12 arquivos 364–375 e respectivos SHAs; todos já foram lidos novamente após a gravação, mas revalidar caso haja alterações concorrentes.
-2. Iniciar **bloco 376** na **Tabela 61-11** (linhas ~33.806 em diante, `imagens/parte_02/table-136-61-11-p0442.png`) e continuar o parágrafo de hiperpigmentação após a tabela. Observar que o trecho sobre Peutz–Jeghers termina incompleto no bloco 375 e prossegue depois da tabela.
+1. Confirmar os 12 arquivos **376–387**, cujo readback do GitHub foi bem-sucedido nesta sessão, e este checkpoint atualizado.
+2. Iniciar **bloco 388** pela linha **34.738**, subseção **RED LESIONS / LESÕES VERMELHAS**, no Capítulo 61. A Tabela 61-15 foi integralmente transcrita no bloco 385; prosseguir sem duplicação.
 3. Prosseguir traduzindo o Capítulo 61 por blocos consecutivos; em revisão separada, conferir as pendências de imagens e tabelas anteriores.
 4. Continuar em blocos consecutivos preservando parágrafos, unidades, figuras/tabelas e referências. Gravar cada bloco na branch e registrar commits.
-5. Revisar posteriormente as pendências P1–P28 em procedimento editorial próprio; registrar descobertas e correções sem descaracterizar a fonte.
+5. Revisar posteriormente as pendências **P1–P31** em procedimento editorial específico, sem interromper a tradução contínua.
 6. **Não publicar em produção sem autorização explícita.**
 
 ## Critério de conclusão
