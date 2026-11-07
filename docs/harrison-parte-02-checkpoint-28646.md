@@ -9,10 +9,10 @@
 
 ## Progresso confirmado
 
-- **Último bloco gravado:** `parte-02-bloco-404.md`.
-- **Última posição física percorrida:** linha **36060** de **41716** (**86,44%** da extensão do texto-fonte; não é percentual de tradução revisada).
+- **Último bloco gravado:** `parte-02-bloco-413.md`.
+- **Última posição física percorrida:** linha **36935** de **41716** (**88,54%** da extensão do texto-fonte; não é percentual de tradução revisada).
 - **Posição inicial deste lote:** após a linha 35.495.
-- **Novo intervalo percorrido:** linhas **35.500–36.060** (561 linhas físicas; sete blocos 398–404). Capítulo 62 concluído preliminarmente, com oito referências visuais nas figuras 62-2 a 62-8, sem validação física dos PNGs.
+- **Novo intervalo percorrido:** linhas **35.500–36.935**. Blocos 398–413 gravados; Capítulo 62 preliminarmente percorrido; fragmentos e recursos do Capítulo 63 identificados; Capítulo 64 traduzido até porfirias e pseudoporfiria. **O Capítulo 63 contém extensa lacuna de texto na fonte extraída.**
 - **Estado editorial:** tradução preliminar em andamento, não homologada nem pronta para publicação. O avanço por linha não representa cobertura integral reconciliada.
 - **Produção:** nenhum deploy, merge ou alteração realizados.
 
@@ -128,6 +128,23 @@ Os caminhos relativos das figuras e tabelas foram preservados; nenhum PNG foi co
 
 Os sete arquivos foram relidos do GitHub, com extensão e cabeçalhos corretos. **P37 — Capítulo 63:** a fonte Drive salta da linha 36.060 para uma sequência de referências de 1 tabela e 17 figuras do Capítulo 63 e só retoma texto na linha 36.128 (fragmento final de dessensibilização); falta o corpo do capítulo nesta extração. Não inferir nem declarar tradução integral deste capítulo. Registrar fragmentos recuperados e solicitar fonte diagramada para reconciliação posterior. O Capítulo seguinte começa com os autores Alexander G. Marneros e David R. Bickers, na linha 36.146.
 
+
+### Continuação — blocos 405–413 (2026-11-07)
+
+| Bloco | Linhas-fonte | Conteúdo | Commit |
+|---|---|---|---|
+| 405 | 36.061–36.144 | Referências visuais e texto final recuperado do Cap. 63 | `ca5bf92035f1458dad9102d51ba5c85a2cfc6919` |
+| 406 | 36.146–36.241 | Radiação solar e danos moleculares | `c4103d998d8968bb0666f6de5f5d49aecebec4eb` |
+| 407 | 36.247–36.335 | Cromóforos, fototoxicidade e queimadura solar | `ba6ea6c364ff06d4f75b630dea2cf28cbde559fa` |
+| 408 | 36.338–36.405 | Tabela 64-1, vitamina D e fotoenvelhecimento | `77c301148d45bac32e73467c380ac234fd89bd45` |
+| 409 | 36.408–36.527 | Carcinogênese cutânea e tumores | `c77d0ed8efcf1b8c76909b4cbc3e8d98b35e697d` |
+| 410 | 36.528–36.641 | Melanoma e fotoimunologia | `58b0ffeada70c611d59d9e1128c23e9b8728d36b` |
+| 411 | 36.644–36.742 | Tabela 64-2, doenças de fotossensibilidade | `f590fbe18d4f244a2f83bcc9431f274f43f63389` |
+| 412 | 36.744–36.861 | Fototoxicidade/fotoalergia, Tabelas 64-3 e 64-4 | `f5942e5fc0fdcd19b5dd289bd3957a045b9d989c` |
+| 413 | 36.863–36.935 | Porfirias, porfiria cutânea tardia e pseudoporfiria | `bdefffa1d51fac8337a18fd9ea2b3cc590a6d710` |
+
+**Verificação:** os nove arquivos foram relidos do GitHub com cabeçalhos e extensão conferidos. Não houve importação no banco nem publicação. A extração do Capítulo 63 perdeu o corpo textual; as legendas identificadas no manifesto de recursos não substituem essa lacuna. 
+
 ## Pendências de qualidade — ainda abertas
 
 - **P1 — Potássio:** linhas 28.099–28.122 do original, reposição IV de potássio incompleta; revisão necessária.
@@ -174,6 +191,6 @@ Os sete arquivos foram relidos do GitHub, com extensão e cabeçalhos corretos. 
 
 ## Próxima retomada operacional
 
-- **Próximo bloco:** `parte-02-bloco-405.md`.
-- **Retomar:** linha **36.061**; registrar em bloco próprio as referências do Capítulo 63 e o fragmento textual 36.128–36.144; **não inventar corpo ausente**. Prosseguir pela seção “Radiação solar” a partir da linha 36.146.
-- Após cada lote, reler arquivos e atualizar posição; manter produção intacta. Recompor lacunas e validar imagens, tradução e direitos autorais antes de publicar.
+- **Próximo arquivo:** `parte-02-bloco-414.md`; fonte a partir da linha **36.937**.
+- Continuar o Cap. 64 (protoporfiria eritropoiética, fotoproteção, Figura 64-1, Tabela 64-5), depois fototerapia e Cap. 65.
+- Confirmar lacuna do Cap. 63 pela fonte diagramada; não inventar texto ausente. Preservar os blocos 001–413 e não publicar antes da conferência final.
