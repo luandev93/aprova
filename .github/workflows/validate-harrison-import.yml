@@ -7,6 +7,15 @@ on:
       - prep/pmpe-harrisons-20th-2026-11-07
     paths:
       - 'apps/api/cmd/harrison-import/**'
+      - 'apps/api/cmd/harrison-media-upload/**'
+      - 'apps/api/internal/harrisonmedia/**'
+      - 'apps/api/internal/httpserver/harrison_figures.go'
+      - 'apps/api/internal/httpserver/course_study.go'
+      - 'apps/web/src/components/harrison-question-figures.tsx'
+      - 'apps/web/src/components/question-carousel.tsx'
+      - 'apps/web/src/components/lesson-question-carousel.tsx'
+      - 'apps/web/src/app/simulados/**'
+      - 'apps/web/src/lib/student-api.ts'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_semantic_audit.py'
@@ -23,6 +32,15 @@ on:
   pull_request:
     paths:
       - 'apps/api/cmd/harrison-import/**'
+      - 'apps/api/cmd/harrison-media-upload/**'
+      - 'apps/api/internal/harrisonmedia/**'
+      - 'apps/api/internal/httpserver/harrison_figures.go'
+      - 'apps/api/internal/httpserver/course_study.go'
+      - 'apps/web/src/components/harrison-question-figures.tsx'
+      - 'apps/web/src/components/question-carousel.tsx'
+      - 'apps/web/src/components/lesson-question-carousel.tsx'
+      - 'apps/web/src/app/simulados/**'
+      - 'apps/web/src/lib/student-api.ts'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_release_preflight.py'
@@ -82,9 +100,18 @@ jobs:
         working-directory: apps/api
         run: migrate -path db/migrations -database "$DATABASE_URL" up
 
-      - name: Run focused Harrison importer unit tests
+      - name: Run Harrison importer, media catalog and protected API checks
         working-directory: apps/api
-        run: go test ./cmd/harrison-import
+        run: |
+          go test ./cmd/harrison-import ./cmd/harrison-media-upload ./internal/harrisonmedia ./internal/httpserver
+          go build -o "$RUNNER_TEMP/harrison-api" ./cmd/api
+          go build -o "$RUNNER_TEMP/harrison-media-upload" ./cmd/harrison-media-upload
+
+      - name: Type-check authenticated figure rendering in the Next.js client
+        working-directory: apps/web
+        run: |
+          npm ci --no-audit --no-fund
+          npx tsc --noEmit
 
       - name: Ensure historic question difficulty default survives Harrison migration
         run: |
@@ -152,9 +179,10 @@ jobs:
           batch='../../docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_034_KEEP_SECTION_X_PART1.json'
           course_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO courses(title, slug, description, is_published) VALUES ('Harrison importer CI', 'harrison-importer-ci', 'Disposable CI course', false) RETURNING id")"
           subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO subjects(course_id, title, position) VALUES ('$course_id', 'Harrison CI', 1) RETURNING id")"
+          lesson_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "INSERT INTO lessons(subject_id,title,position,content_markdown) VALUES ('$subject_id','Harrison private CI lesson',1,'Synthetic only') RETURNING id")"
 
-          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" > "$RUNNER_TEMP/import-first.json"
-          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" > "$RUNNER_TEMP/import-second.json"
+          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/import-first.json"
+          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/import-second.json"
 
           test "$(jq -r '.expected' "$RUNNER_TEMP/import-first.json")" -eq 28
           test "$(jq -r '.inserted' "$RUNNER_TEMP/import-first.json")" -eq 28
@@ -168,6 +196,8 @@ jobs:
           anomalies="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM (SELECT q.id FROM questions q JOIN question_options o ON o.question_id = q.id WHERE q.editorial_batch = '034-KEEP-X-P1' GROUP BY q.id HAVING count(o.id) <> 5 OR count(*) FILTER (WHERE o.is_correct) <> 1) bad")"
           test "$created" -eq 28
           test "$inactive_prepared" -eq 28
+          linked="$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM lesson_questions WHERE lesson_id='$lesson_id'")"
+          test "$linked" -eq 28
           test "$options" -eq 140
           test "$anomalies" -eq 0
 
