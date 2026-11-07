@@ -155,6 +155,49 @@ def scan(root: Path, profile: dict[str, Any]) -> dict[str, Any]:
     for label, sid, status in figure_rows:
         check(sid in seen, f"Figure {label} linked to absent source ID {sid}", problems)
         check(status == "TEXT_SUBSTITUTE_VALIDATED", f"Figure {label} needs text fallback review", problems)
+    # Cross-check the machine-readable media map against the human figure audit.
+    # A text substitute is not a claim that the protected original image exists.
+    media_map_file = root / provenance.get("figure_media_map", "__missing__")
+    map_figures: list[dict[str, Any]] = []
+    physical_figure_assets = 0
+    if media_map_file.is_file():
+        try:
+            media_map = json.loads(media_map_file.read_text(encoding="utf-8"))
+            check(media_map.get("schema") == "aprova.harrison20th.figure-map.v1",
+                  "Media map schema mismatch", problems)
+            check(media_map.get("edition") == "20th Edition", "Media map edition mismatch", problems)
+            check(media_map.get("course_slug") == "pmpe-qom-clinica-geral-2026",
+                  "Media map course mismatch", problems)
+            map_figures = media_map.get("figures", [])
+            if not isinstance(map_figures, list):
+                problems.append("Media map figures must be an array")
+                map_figures = []
+        except (ValueError, OSError) as exc:
+            problems.append(f"Media map unreadable: {exc}")
+    else:
+        problems.append("Canonical Harrison 20th media map is missing")
+    check(len(map_figures) == EXPECTED_FIGURES,
+          f"Expected {EXPECTED_FIGURES} media map references, found {len(map_figures)}", problems)
+    mapped = []
+    for item in map_figures:
+        if not isinstance(item, dict):
+            problems.append("Media map contains a non-object entry")
+            continue
+        sid, label, status = (item.get("question_source_id"), item.get("source_label"), item.get("status"))
+        mapped.append((label, sid, status))
+        asset_path = item.get("asset_path")
+        if asset_path:
+            physical_figure_assets += 1
+            check(item.get("display_mode") == "image", f"{label}: image display mode mismatch", problems)
+            check(item.get("license_status") in ("original", "licensed"),
+                  f"{label}: image not cleared for distribution", problems)
+            check(isinstance(asset_path, str) and verify_image_path(root, asset_path),
+                  f"{label}: image path unresolved or unsafe", problems)
+        else:
+            check(item.get("display_mode") == "text_substitute",
+                  f"{label}: missing image lacks explicit text substitute", problems)
+    check(sorted(mapped) == sorted(figure_rows),
+          "Figure media map differs from canonical figure-to-source audit", problems)
     unresolved = sorted({p for p in image_paths if not verify_image_path(root, p)})
     if unresolved:
         problems.append(f"Missing/unsafe referenced image assets: {unresolved[:15]}")
@@ -169,6 +212,8 @@ def scan(root: Path, profile: dict[str, Any]) -> dict[str, Any]:
         "source_ids": len(seen),
         "sections": dict(sorted(sections.items())),
         "figure_references_checked": len(figure_rows),
+        "media_map_references": len(map_figures),
+        "physical_figure_assets": physical_figure_assets,
         "explicit_image_paths": len(image_paths),
         "unresolved_image_paths": unresolved,
         "publication_approved": approved and not problems and bool(profile.get("course_access_verified")),
