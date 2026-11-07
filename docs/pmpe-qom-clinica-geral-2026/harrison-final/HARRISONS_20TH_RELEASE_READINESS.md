@@ -23,7 +23,7 @@ Branch de trabalho: `prep/pmpe-harrisons-20th-2026-11-07`
 ## Figuras e imagens: preservar o vínculo, sem inventar arquivos
 
 - A auditoria da **20ª edição** contém **119 referências explícitas a figuras** nas seções I–IX. O banco adaptado foi avaliado quanto à autossuficiência de descrições textuais (`TEXT_SUBSTITUTE_VALIDATED`). A seção X foi conferida separadamente.
-- O vínculo figura→ID está em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md`. Não confundir esse inventário com o pacote `imagens/parte_XX` da **22ª edição**, que pertence a outra branch e outra obra.
+- O vínculo figura→ID está em `docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md` e agora no mapa estruturado `content/pmpe-qom-clinica-geral-2026/harrisons-20th/figure-media-map.json` (119 entradas, caminhos de binários nulos até verificação/licença). Não confundir esse inventário com o pacote `imagens/parte_XX` da **22ª edição**, que pertence a outra branch e outra obra.
 - Não há confirmação de binários de figuras da **20ª edição** já publicados em `apps/web/public` nesta branch. Não declarar que as imagens carregam no aplicativo por existir uma menção no Markdown.
 - Nenhuma imagem original protegida deve ser distribuída sem autorização pertinente. Para figuras indispensáveis, providenciar ilustração original aprovada ou licença, registrar caminho e associação ao source_id, então testar carregamento real e texto alternativo.
 - O preflight rejeita referências explícitas a imagens externas, ausentes ou fora de `apps/web/public/`. O relatório de `explicit_image_paths` igual a zero **não prova** que as imagens visuais estejam no produto; apenas informa que os lotes atuais não têm caminhos de mídia embutidos.
@@ -51,11 +51,12 @@ O sucesso do preflight normal indica somente **consistência estrutural** e **n�
 
 1. Concluir a revisão de fidelidade de conteúdo contra a fonte original: o piloto documentado cobre apenas **60/1.281 IDs**; revisar os restantes, rastreando qualquer correção.
 2. Julgar e registrar os candidatos semânticos, incluindo os pares pendentes `I-134/VII-28` e `IV-148/IX-28`, sem exclusões automáticas.
-3. Obter exportação **somente-leitura** do banco publicado, comparar o corpus para evitar duplicações em cursos existentes, e guardar apenas métricas/resultados apropriados fora do Git.
-4. Definir e verificar no banco de homologação os IDs reais de curso/disciplinas e o vínculo de acesso ao cargo PMPE. Implementar e testar a tela de aula e a autorização por matrícula/administrador; o perfil editorial **não torna o conteúdo visível automaticamente**.
-5. Validar cada mídia que venha a ser associada às questões, conferindo direitos, integridade, correspondência clínica, carregamento, legendas e ausência de links quebrados.
-6. Após autorização editorial, executar a CLI segura **somente em staging** para um curso não publicado; testar repetição idempotente, índices, gabaritos, filtros, navegação e controles de acesso. Não usar endpoint CRUD comum, `-replace` nem migrar dados reais sem plano compatível.
-7. Checar CI completo e investigar a falha relatada em `TestMockExamAnswerAndSubmit` antes de afirmar que o produto como um todo está pronto.
-8. Só promover **após aprovação explícita de release**, com backup/restauração verificados, canário, smoke e preservação integral de matrículas, progressos, tentativas e conteúdos anteriores.
+3. Consultar `HARRISON_PAIR_REVIEW_2026_11_07.md`: o par I-134/VII-28 ainda tem objetivo clínico sobreposto; IV-148/IX-28 tem operações de reconhecimento distintas, com revisão de fonte ainda necessária.
+4. Obter exportação **somente-leitura** do banco publicado, comparar o corpus para evitar duplicações em cursos existentes, e guardar apenas métricas/resultados apropriados fora do Git.
+5. Definir e verificar no banco de homologação os IDs reais de curso/disciplinas e o vínculo de acesso ao cargo PMPE. Implementar e testar a tela de aula e a autorização por matrícula/administrador; o perfil editorial **não torna o conteúdo visível automaticamente**.
+6. Validar cada mídia que venha a ser associada às questões, conferindo direitos, integridade, correspondência clínica, carregamento, legendas e ausência de links quebrados.
+7. Após autorização editorial, executar a CLI segura **somente em staging** para um curso não publicado; testar repetição idempotente, índices, gabaritos, filtros, navegação e controles de acesso. Não usar endpoint CRUD comum, `-replace` nem migrar dados reais sem plano compatível.
+8. Checar CI completo e investigar a falha relatada em `TestMockExamAnswerAndSubmit` antes de afirmar que o produto como um todo está pronto.
+9. Só promover **após aprovação explícita de release**, com backup/restauração verificados, canário, smoke e preservação integral de matrículas, progressos, tentativas e conteúdos anteriores.
 
 **Não executar publicação, deploy, migração em produção ou ativação de questões apenas por este documento.**
