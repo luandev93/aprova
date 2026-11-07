@@ -9,7 +9,7 @@ type Catalog = { module_active: boolean; course_published: boolean; parts: Part[
 type Article = { id: string; title: string; content_markdown: string };
 
 const CHUNK_LINES = 450;
-const IMAGE = /^!\[([^\]]*)\]\(imagens_parte_(\d{2})\/(fig_[\w-]+_p\d+\.png)\)$/;
+const IMAGE = /^!\[([^\]]*)\]\(imagens_parte_(\d{2})\/(fig_[\w-]+_p\d+(?:_\d+)?\.png)\)$/;
 
 function Inline({ value }: { value: string }) {
   return <>{value.split(/(\*\*[^*]+\*\*)/g).map((s, i) =>
