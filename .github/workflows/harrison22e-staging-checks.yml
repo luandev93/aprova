@@ -73,6 +73,8 @@ jobs:
       - name: Install frontend dependencies
         working-directory: apps/web
         run: npm ci --no-audit --no-fund
-      - name: Type-check updated editorial page
+      - name: Generate Next.js route types and type-check frontend
         working-directory: apps/web
-        run: npx tsc --noEmit
+        run: |
+          npx next typegen
+          npx tsc --noEmit
