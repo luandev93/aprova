@@ -4,11 +4,16 @@ on:
   push:
     branches:
       - content/pmpe-harrison-section-i-complete
+      - prep/pmpe-harrisons-20th-2026-11-07
     paths:
       - 'apps/api/cmd/harrison-import/**'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_semantic_audit.py'
+      - 'scripts/harrison_release_preflight.py'
+      - 'scripts/test_harrison_release_preflight.py'
+      - 'content/pmpe-qom-clinica-geral-2026/harrisons-20th/**'
+      - 'docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md'
       - 'scripts/harrison_export_published_questions.sql'
       - 'scripts/harrison_compare_published_export.py'
       - 'scripts/test_harrison_compare_published_export.py'
@@ -20,6 +25,10 @@ on:
       - 'apps/api/cmd/harrison-import/**'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
+      - 'scripts/harrison_release_preflight.py'
+      - 'scripts/test_harrison_release_preflight.py'
+      - 'content/pmpe-qom-clinica-geral-2026/harrisons-20th/**'
+      - 'docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md'
       - 'docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_*.json'
       - '.github/workflows/validate-harrison-import.yml'
 
@@ -76,6 +85,24 @@ jobs:
       - name: Run focused Harrison importer unit tests
         working-directory: apps/api
         run: go test ./cmd/harrison-import
+
+      - name: Ensure historic question difficulty default survives Harrison migration
+        run: |
+          observed="$(psql "$DATABASE_URL" -Atc "SELECT COALESCE(column_default, '') LIKE '%MEDIO%' FROM information_schema.columns WHERE table_schema='public' AND table_name='questions' AND column_name='difficulty'")"
+          test "$observed" = "t"
+
+      - name: Validate Harrison's 20th PMPE release candidate without publishing
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_harrison_release_preflight.py' -v
+          python3 scripts/harrison_release_preflight.py --output "$RUNNER_TEMP/harrison-release-preflight.json"
+
+      - name: Upload 20th release preflight report
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-20th-preflight
+          path: ${{ runner.temp }}/harrison-release-preflight.json
+          if-no-files-found: error
+          retention-days: 14
 
 
       - name: Build Harrison importer
