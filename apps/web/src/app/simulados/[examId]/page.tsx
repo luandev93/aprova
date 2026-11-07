@@ -79,6 +79,7 @@ export default function MockExamPage({ params }: PageProps<"/simulados/[examId]"
           ) : (
             <>
               <QuestionCarousel
+                courseId={exam.course_id}
                 questions={exam.questions}
                 initialAnswers={exam.answers}
                 title="Questões do simulado"
