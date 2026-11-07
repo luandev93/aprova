@@ -136,3 +136,8 @@ Arquivo local `harrison20_figuras_corrigidas_119.zip` conferido: 119 imagens vá
 ### Ensaio integral de importação (banco descartável)
 
 Criado teste de CI que importa os 57 lotes e as 1.281 questões na base PostgreSQL descartável e não publicada, verifica 6.405 alternativas, vínculos de aula, zero tentativas e idempotência integral. Não confundir com homologação GCP: este é um ensaio automatizado e não altera alunos ou produção. O resultado do teste deve ser confirmado após a execução do CI.
+
+
+### Resultado comprovado — ensaio integral 1.281/1.281
+
+No commit `e44f6da9b835aa7f8a9a6a42da8e98386022abfc`, o workflow de homologação **descartável** [42424110461](https://github.com/luandev93/aprova/actions/runs/42424110461) concluiu **SUCCESS**: 57 lotes, 1.281 questões inativas PREPARED_QA, 6.405 alternativas, 1.281 vínculos com aula sintética, reimportação 1.281/1.281 sem duplicar, tentativas de aluno 0 e recusa de conteúdo alterado. Não houve importação real em GCP, upload de imagens ou promoção a produção.

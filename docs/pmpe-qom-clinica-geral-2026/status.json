@@ -330,7 +330,11 @@
     "gcp_staging_auth_available_to_assistant": false,
     "real_private_media_e2e_passed": false,
     "full_1281_disposable_ci_test_implemented": true,
-    "full_1281_disposable_ci_passed": false,
-    "real_staging_import_completed": false
+    "full_1281_disposable_ci_passed": true,
+    "real_staging_import_completed": false,
+    "full_1281_disposable_ci_run_id": 42424110461,
+    "full_1281_disposable_ci_commit": "e44f6da9b835aa7f8a9a6a42da8e98386022abfc",
+    "full_1281_disposable_ci_imported_count": 1281,
+    "full_1281_disposable_ci_replayed_without_duplicates": 1281
   }
 }
