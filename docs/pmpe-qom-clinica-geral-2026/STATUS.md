@@ -1,5 +1,10 @@
 # Status — PMPE QOM · Clínica Geral
 
+## Figuras do Harrison 20e — ZIP recebido e saneado (07/11/2026)
+
+Foram recebidos 119 PNGs de 118 questões. Auditoria local dos arquivos contra o PDF: 119 nomes e vínculos presentes, 94 imagens idênticas a objetos do PDF; 10 recortes incorretos reparados no arquivo corrigido anexado à conversa. A correspondência dos arquivos no ZIP foi registrada no mapa, porém os PNGs **não foram enviados ao repositório nem estão ligados à API/UI**, portanto não há imagens exibidas pelo APROVA. Distribuição de imagens da obra depende de autorização; curso PMPE segue sem ativação. [Relatório](harrison-final/FIGURES_ZIP_REVIEW_2026_11_07.md).
+
+
 ## Atualização Harrison's 20th — 07/11/2026
 
 Preparação técnica isolada no PR #7, sem alteração de curso publicado, usuários, progresso, simulados ou banco real. Nome previsto **Harrison's 20th** (Self-Assessment and Board Review, 20e), exclusivo para **PMPE QOM — Médico (402)** mediante autorização administrativa. Corpus fonte: **57 lotes ativos / 1.281 questões / 10 seções** em `PREPARED_QA`; não somar ao total vigente de **344 questões em preparação do curso** até haver importação e revisão válida. Figura→questão: **119 vínculos** mapeados, mas **0 binários de figuras da 20ª edição aprovados ou confirmados em público**. A obra teórica da 22ª edição é distinta.

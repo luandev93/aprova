@@ -1,5 +1,10 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## Figuras do Harrison 20e — ZIP recebido e saneado (07/11/2026)
+
+Pacote recebido nesta conversa: `solucao_figuras_harrison20.zip`. Pacote corrigido produzido: `harrison20_figuras_corrigidas_119.zip`, com 119 imagens, 118 IDs, 10 correções (I-77, III-81, III-84, III-221, IV-33, IV-37, IV-42, IV-63A, IV-66, V-3A). O mapa de 119 fontes no GitHub contém agora `user_supplied_zip_path`, mas mantém `asset_path:null`: **nenhum PNG foi incluído no GitHub nem publicado**. A próxima integração requer verificar direitos de distribuição, disponibilizar binários, adicionar vínculos persistidos na API e renderização no frontend, validar o acesso do aluno PMPE em staging. Produção não tocada. [Evidência](harrison-final/FIGURES_ZIP_REVIEW_2026_11_07.md).
+
+
 ## Ponto de retomada (07/11/2026) — Harrison's 20th, PR #7
 
 Branch: `prep/pmpe-harrisons-20th-2026-11-07` → base `content/pmpe-harrison-section-i-complete`, PR **draft**. A preparação isolou o Harrison 20e (Self-Assessment), sem reutilizar a tradução da 22ª edição. O inventário ativo tem 1.281 IDs em 57 lotes. O mapa de 119 referências visuais agora existe em `content/pmpe-qom-clinica-geral-2026/harrisons-20th/figure-media-map.json`; o mapa não contém PNGs e não autoriza redistribuição de figuras protegidas. Todos os gates de publicação são falsos.
