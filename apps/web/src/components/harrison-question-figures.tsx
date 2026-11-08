@@ -14,7 +14,7 @@ export function HarrisonQuestionFigures({ courseId, questionId }: { courseId: st
     let cancelled = false;
     const created: string[] = [];
     const endpoint = "/api/courses/" + encodeURIComponent(courseId) + "/questions/" +
-      encodeURIComponent(questionId) + "/figures";
+      encodeURIComponent(questionId) + "/figures/";
     async function load() {
       setItems([]);
       setError("");
@@ -31,7 +31,7 @@ export function HarrisonQuestionFigures({ courseId, questionId }: { courseId: st
         const loaded: Loaded[] = [];
         for (const f of data.figures) {
           if (!/^[IVX]+-[1-9][0-9]*[AB]?$/.test(f.id)) throw new Error("figura inválida");
-          const response = await apiFetch(endpoint + "/" + encodeURIComponent(f.id));
+          const response = await apiFetch(endpoint + encodeURIComponent(f.id));
           if (!response.ok) throw new Error("imagem indisponível");
           const blob = await response.blob();
           if (blob.type !== "image/png" || blob.size === 0 || blob.size > 8 * 1024 * 1024) {

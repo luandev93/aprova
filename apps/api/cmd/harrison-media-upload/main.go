@@ -126,7 +126,11 @@ func upload(ctx context.Context, bucket string, imgs []imageFile) error {
   object:=client.Bucket(bucket).Object(harrisonmedia.ObjectName(img.Figure.ID))
   attrs,err:=object.Attrs(ctx)
   if err==nil {
-   if attrs.ContentType!="image/png" || attrs.Metadata["sha256"]!=img.SHA256 {
+   if attrs.ContentType!="image/png" || attrs.Size!=int64(len(img.Data)) ||
+    attrs.Metadata["sha256"]!=img.SHA256 ||
+    attrs.Metadata["source_id"]!="HARRISON20E:"+img.Figure.SourceID ||
+    attrs.Metadata["figure_id"]!=img.Figure.ID ||
+    attrs.Metadata["edition"]!="20th" {
     return fmt.Errorf("existing object differs; refuse overwrite: %s",img.Figure.ID)
    }
    skipped++;continue
