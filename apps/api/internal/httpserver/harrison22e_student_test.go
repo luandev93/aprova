@@ -2,11 +2,17 @@ package httpserver
 
 import (
     "context"
+    "archive/zip"
+    "bytes"
+    "os"
+    "path/filepath"
+    "net/http/httptest"
     "net/http"
     "strings"
     "testing"
 
     "github.com/google/uuid"
+    "github.com/luandev93/aprova/apps/api/internal/auth"
     "github.com/go-chi/chi/v5"
 )
 
@@ -104,6 +110,38 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     }
     code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?page=999",nil)
     if code!=http.StatusBadRequest {t.Fatalf("out-of-bound page: %d",code)}
+
+    // Test the private media route end-to-end using a synthetic ZIP.
+    // The original licensed PNGs never enter this test or GitHub.
+    zipDir := t.TempDir()
+    zipPath := filepath.Join(zipDir, "Harrison_22E_PTBR_parte2_de_4.zip")
+    file, err := os.Create(zipPath)
+    if err != nil { t.Fatal(err) }
+    writer := zip.NewWriter(file)
+    entry, err := writer.Create("imagens_parte_20/fig_501-1_p3904.png")
+    if err != nil { t.Fatal(err) }
+    pngData := []byte{137, 80, 78, 71, 13, 10, 26, 10, 1, 2, 3, 4}
+    if _,err := entry.Write(pngData);err != nil {t.Fatal(err)}
+    if err := writer.Close();err != nil {t.Fatal(err)}
+    if err := file.Close();err != nil {t.Fatal(err)}
+    t.Setenv("APROVA_HARRISON22E_ZIP_DIR", zipDir)
+    mediaPath := "/assets/20/fig_501-1_p3904.png"
+    code,_=doAuthedJSONAs(t,router,"unassigned-synthetic-user",http.MethodGet,mediaPath,nil)
+    if code!=http.StatusNotFound {t.Fatalf("private media exposed to unassigned student: %d",code)}
+    mediaReq := httptest.NewRequest(http.MethodGet,mediaPath,nil)
+    mediaReq=mediaReq.WithContext(auth.WithUser(mediaReq.Context(),auth.User{
+        UID:fixture.firebaseUID,Email:"synthetic@example.com",
+    }))
+    mediaRes := httptest.NewRecorder()
+    router.ServeHTTP(mediaRes,mediaReq)
+    if mediaRes.Code!=http.StatusOK || !bytes.Equal(mediaRes.Body.Bytes(),pngData) {
+        t.Fatalf("authorized private PNG not streamed correctly: status=%d",mediaRes.Code)
+    }
+    if mediaRes.Header().Get("Cache-Control")!="private, no-store" ||
+       mediaRes.Header().Get("X-Content-Type-Options")!="nosniff" ||
+       mediaRes.Header().Get("Content-Type")!="image/png" {
+        t.Fatalf("private image response headers unsafe: %v",mediaRes.Header())
+    }
 
     // Neither a published non-Harrison course nor an arbitrary UUID should
     // be accepted as a Harrison-specific reading lesson.
