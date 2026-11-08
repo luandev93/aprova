@@ -76,13 +76,26 @@ class BundleAtomicTest(unittest.TestCase):
                     users_before = cur.fetchone()[0]
                     cur.execute("SELECT count(*) FROM user_question_attempts")
                     attempts_before = cur.fetchone()[0]
-            inserted = apply_bundle(root, dsn)
+            # Direct function calls must fail before a database connection
+            # when staging target/allowlist confirmation is missing.
+            before_target = os.environ.get("APROVA_IMPORT_TARGET")
+            try:
+                os.environ["APROVA_IMPORT_TARGET"] = "not-staging"
+                with self.assertRaisesRegex(ValueError, "staging"):
+                    apply_bundle(root, dsn, ledger)
+            finally:
+                if before_target is None:
+                    os.environ.pop("APROVA_IMPORT_TARGET", None)
+                else:
+                    os.environ["APROVA_IMPORT_TARGET"] = before_target
+
+            inserted = apply_bundle(root, dsn, ledger)
             self.assertEqual(inserted["parts"], 20)
             self.assertEqual(inserted["readings"], 20)
             self.assertEqual(inserted["chapters_indexed_only"], 505)
             self.assertEqual(sum(len(r["inserted_parts"]) for r in inserted["archive_results"]), 20)
             self.assertEqual(sum(r["indexed_chapters"] for r in inserted["archive_results"]), 505)
-            repeat = apply_bundle(root, dsn)
+            repeat = apply_bundle(root, dsn, ledger)
             self.assertEqual(sum(len(r["unchanged_parts"]) for r in repeat["archive_results"]), 20)
             self.assertEqual(sum(r["unchanged_chapters"] for r in repeat["archive_results"]), 505)
             with psycopg.connect(dsn) as conn:
