@@ -79,17 +79,31 @@ def audit(root: Path) -> dict:
                     best=candidates[0] if candidates else (0,None,None)
                     second=candidates[1][0] if len(candidates)>1 else None
                     score=best[0]
+                    # A unique short numbered heading immediately after a
+                    # paragraph break can be offered for editorial inspection
+                    # even when its title was shortened by PDF extraction.
+                    fallback=False
+                    if 35<=score<70 and len(candidates)==1 and best[1]:
+                        line_index=best[1]-1
+                        heading=lines[line_index].strip()
+                        prior=lines[line_index-1].strip() if line_index else ''
+                        following=(lines[line_index+1].strip()
+                                   if line_index+1<len(lines) else '')
+                        fallback=(len(heading)<100 and not prior and
+                                  (not following or following.startswith('**')) and
+                                  bool(re.match(r'^'+str(number)+r'\s+[A-Za-zÀ-ÿ]',heading)))
                     tier=('HIGH_CANDIDATE' if score>=85 and
                           (second is None or score-second>=5) else
-                          'REVIEW_CANDIDATE' if score>=70 else 'NOT_LOCATED')
+                          'REVIEW_CANDIDATE' if score>=70 else
+                          'NUMBERED_HEADER_REVIEW' if fallback else 'NOT_LOCATED')
                     rows.append({
                         'chapter_number':number,'part_number':part,
                         'source_zip_number':package,'source_markdown':name,
                         'title_index_only':title,'source_pdf_page':page,
-                        'candidate_start_line':best[1] if score>=70 else None,
+                        'candidate_start_line':best[1] if score>=70 or fallback else None,
                         'candidate_score':score,
                         'other_numeric_candidates':len(candidates)-1 if candidates else 0,
-                        'candidate_first_line_sha256':best[2] if score>=70 else None,
+                        'candidate_first_line_sha256':best[2] if score>=70 or fallback else None,
                         'tier':tier,'body_boundary_verified':False,'published':False,
                     })
     rows.sort(key=lambda v:v['chapter_number'])
