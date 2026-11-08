@@ -1,6 +1,6 @@
 # Harrison 22E — execução reproduzível somente em homologação
 
-**Segurança:** nenhuma etapa deste roteiro autoriza implantação ou migration de produção. A migração 000029 só foi exercitada em PostgreSQL descartável do CI. Verifique host, base e ambiente antes de quaisquer comandos `--apply`.
+**Segurança:** nenhuma etapa deste roteiro autoriza implantação ou migration de produção. As migrations 000029–000031 só podem ser aplicadas no banco descartável de CI ou em homologação isolada autorizada. Verifique host, base e ambiente antes de quaisquer comandos `--apply`.
 
 ## Insumos necessários
 
@@ -21,10 +21,7 @@ São **20 partes, 505 capítulos indexados e 1.926 PNGs**. A origem de capítulo
 ROOT=/caminho/privado/com/os/quatro-zips
 python3 scripts/harrison22e_bundle_audit.py --root "$ROOT" --out /tmp/harrison22e-bundle.json
 
-for n in 1 2 3 4; do
-  python3 scripts/harrison22e_import_staging.py \
-    --zip "$ROOT/Harrison_22E_PTBR_parte${n}_de_4.zip"
-done
+python3 scripts/harrison22e_import_bundle_staging.py --root "$ROOT"
 
 python3 scripts/harrison22e_caption_audit.py \
   --root "$ROOT" --out /tmp/harrison22e-caption-triage.csv
@@ -34,25 +31,24 @@ Todos os comandos acima são **read-only**, não consultam banco, não publicam 
 
 ## Fase 2 — staging institucional, após confirmação do destino
 
-1. Provisionar banco PostgreSQL **vazio e exclusivo de homologação**, aplicar migrations da API até `000030`. Não usar dados, credenciais ou branches de produção.
+1. Provisionar banco PostgreSQL **vazio e exclusivo de homologação**, aplicar migrations da API até `000031`. Não usar dados, credenciais ou branches de produção.
 2. Confirmar `modules.slug=harrison-22e` com `is_active=false`; `courses.slug=harrison-22e-medicina` com `is_published=false`; nenhuma linha em `user_modules` para esse módulo.
 3. Definir `DATABASE_URL` do staging, `APROVA_IMPORT_TARGET=staging`, `APROVA_STAGING_DATABASE_HOSTS`, `APROVA_STAGING_DATABASE_NAMES` e `APROVA_PRODUCTION_DATABASE_HOSTS` com denylist explícita. Nunca armazenar credenciais no Git.
 4. Capturar contagens/identificadores de `users`, `user_modules`, `courses` preexistentes, `questions`, `user_lesson_progress` e `user_question_attempts`.
-5. Executar uma parte original de cada vez; interromper se algum pacote falhar, sem sobrescrever material:
+5. Executar a importação **atômica das quatro remessas**, após conferência dos hashes e de todos os caminhos de mídia. Se uma escrita falhar, a transação inteira é desfeita; nenhum pacote parcial fica gravado:
 
 ```bash
 ROOT=/caminho/privado/com/os/quatro-zips
 
-for n in 1 2 3 4; do
-  python3 scripts/harrison22e_import_staging.py \
-    --zip "$ROOT/Harrison_22E_PTBR_parte${n}_de_4.zip" \
-    --apply --target staging || exit 1
-done
+python3 scripts/harrison22e_import_bundle_staging.py \
+  --root "$ROOT" --apply --target staging
 ```
 
 6. Repetir a mesma execução: resultado esperado é `unchanged_parts`, sem gravação nova. Simular conteúdo divergente apenas com arquivo de **teste**, confirmar rejeição transacional.
-7. Comparar contagens anteriores e posteriores. Esperado: 20 disciplinas/partes e 20 leituras integrais exclusivas do Harrison, zero questões artificiais, zero alteração de respostas, usuários e progresso dos demais cursos.
+7. Comparar contagens anteriores e posteriores. Esperado: 20 disciplinas/partes, 20 leituras integrais e 505 registros de sumário **não segmentados** exclusivos do Harrison, zero questões artificiais, zero alteração de respostas, usuários e progresso dos demais cursos.
 8. **Não** conceder acesso de estudante nem ativar o módulo/curso; são operações distintas que dependem de autorização expressa.
+
+O script valida o manifesto SHA-256 em `content/harrison-22e/manifests/packages-01-04-ledger.json` **antes** de conectar ao banco. O teste integrado usa outro PostgreSQL descartável com material **inteiramente sintético** e verifica reversão da transação, repetição idempotente e permanência de curso não publicado. Os 505 capítulos ainda são **índice bibliográfico**, não 505 aulas concluídas.
 
 ## Fase 3 — validação do leitor do estudante
 
