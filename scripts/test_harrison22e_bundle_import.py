@@ -48,7 +48,7 @@ def synthetic_bundle(root: Path) -> Path:
         raise AssertionError("synthetic bundle construction failed: " + repr(audit["issues"]))
     ledger = {"packages": [{
         "number": entry["number"], "sha256": entry["sha256"],
-        "parts": entry["parts"],
+        "parts": sorted(p["number"] for p in audit["parts"] if p["package"] == entry["number"]),
     } for entry in audit["packages"]]}
     path = root / "synthetic-ledger.json"
     path.write_text(json.dumps(ledger), encoding="utf8")
@@ -67,7 +67,7 @@ class BundleAtomicTest(unittest.TestCase):
             root = Path(tmp)
             ledger = synthetic_bundle(root)
             validated = audited_bundle(root, ledger)
-            self.assertEqual(validated["totals"]["indexed_chapters"], 505)
+            self.assertEqual(validated["totals"]["chapters"], 505)
             self.assertEqual(validated["totals"]["figures"], 1926)
             self.assertEqual(validated["totals"]["parts"], 20)
             with psycopg.connect(dsn) as conn:
