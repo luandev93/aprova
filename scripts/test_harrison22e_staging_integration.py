@@ -71,7 +71,9 @@ class StagingImportIntegration(unittest.TestCase):
                 first = import_parts(dsn, report["parts"], z)
                 second = import_parts(dsn, report["parts"], z)
             self.assertEqual(first["inserted_parts"], [1])
+            self.assertEqual(first["indexed_chapters"], 1)
             self.assertEqual(second["unchanged_parts"], [1])
+            self.assertEqual(second["unchanged_chapters"], 1)
 
             with zipfile.ZipFile(archive) as z:
                 contents = {"Parte_01.md":md + "\nREVISÃO DIVERGENTE\n",
@@ -96,6 +98,11 @@ class StagingImportIntegration(unittest.TestCase):
                                    JOIN courses c ON c.id=s.course_id
                                    WHERE c.slug='harrison-22e-medicina'""")
                     self.assertEqual(cur.fetchone()[0], 1)
+                    cur.execute("""SELECT count(*), bool_and(NOT body_span_verified),
+                                          bool_and(editorial_status='UNREVIEWED')
+                                   FROM harrison22e_chapter_index WHERE course_id=
+                                        (SELECT id FROM courses WHERE slug='harrison-22e-medicina')""")
+                    self.assertEqual(cur.fetchone(), (1, True, True))
                     for table, before in [
                         ("users", users_before), ("user_lesson_progress", progress_before),
                         ("user_question_attempts", answers_before), ("questions", questions_before)
