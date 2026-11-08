@@ -41,6 +41,8 @@ jobs:
           python-version: '3.13'
       - name: ZIP audit/guard tests (synthetic source)
         run: python -m unittest discover -s scripts -p 'test_harrison22e_prepare.py' -v
+      - name: Figure-caption review regression (synthetic source)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_caption_review.py' -v
       - uses: actions/setup-go@v5
         with:
           go-version-file: apps/api/go.mod
