@@ -11,7 +11,9 @@ function Inline({ value }: { value: string }) {
   )}</>;
 }
 
-function SecureFigure({ caption, part, filename, mediaBasePath }: { caption: string; part: string; filename: string; mediaBasePath: string }) {
+function SecureFigure({ caption, description, part, filename, mediaBasePath }: {
+  caption: string; description?: string; part: string; filename: string; mediaBasePath: string;
+}) {
   const [src, setSrc] = useState("");
   const [unavailable, setUnavailable] = useState(false);
   useEffect(() => {
@@ -32,8 +34,31 @@ function SecureFigure({ caption, part, filename, mediaBasePath }: { caption: str
       : <p className="py-8 text-center text-sm text-slate-500" role="status">
           {unavailable ? "Figura preservada no pacote; arquivo indisponível neste ambiente." : "Carregando figura..."}
         </p>}
-    <figcaption className="mt-2 text-center text-xs text-slate-500">{caption}</figcaption>
+    <figcaption className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{description ? <Inline value={description} /> : caption}</figcaption>
   </figure>;
+}
+
+
+/** Link only high-confidence adjacent captions to their figures.
+ * Never infer captions from unrelated paragraphs or move source text.
+ * If a caption spans a page boundary, keep the original text unchanged.
+ */
+function adjacentFigureCaption(lines: string[], imageLine: number, label: string) {
+  let at = imageLine + 1;
+  while (at < Math.min(imageLine + 4, lines.length) && !lines[at].trim()) at++;
+  const prefix = "**" + label.trim().toLocaleUpperCase("pt-BR") + "**";
+  if (at >= lines.length || !lines[at].trim().toLocaleUpperCase("pt-BR").startsWith(prefix)) return null;
+  const start = at;
+  const collected: string[] = [];
+  while (at < lines.length && at - start < 25 && lines[at].trim()) {
+    const current = lines[at].trim();
+    if (at !== start && (/^(!\[|#{1,6}\s|\|)/.test(current) || current === "---")) return null;
+    collected.push(current);
+    at++;
+  }
+  // An unbounded paragraph is not safe to reinterpret as a caption.
+  if (at - start >= 25 && at < lines.length && lines[at].trim()) return null;
+  return { description: collected.join(" "), nextIndex: at };
 }
 
 function Reading({ lines, mediaBasePath }: { lines: string[]; mediaBasePath: string }) {
@@ -44,8 +69,11 @@ function Reading({ lines, mediaBasePath }: { lines: string[]; mediaBasePath: str
     if (!line) { i++; continue; }
     const image = IMAGE.exec(line);
     if (image) {
-      out.push(<SecureFigure key={i} caption={image[1]} part={image[2]} filename={image[3]} mediaBasePath={mediaBasePath} />);
-      i++; continue;
+      const linked = adjacentFigureCaption(lines, i, image[1]);
+      out.push(<SecureFigure key={i} caption={image[1]} description={linked?.description}
+        part={image[2]} filename={image[3]} mediaBasePath={mediaBasePath} />);
+      i = linked ? linked.nextIndex : i + 1;
+      continue;
     }
     const heading = /^(#{1,6})\s+(.+)$/.exec(line);
     if (heading) {
