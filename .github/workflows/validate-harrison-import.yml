@@ -190,6 +190,14 @@ jobs:
           test "$(find "$RUNNER_TEMP/harrison-section-batches" -name 'SECTION_*.json' | wc -l)" -eq 10
           jq -e '.source_batches==57 and .source_question_count==1281 and (.sections|length)==10' "$RUNNER_TEMP/section-manifest.json"
 
+      - name: Preserve the ten private staging-only section batches
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-20th-staging-ten-sections
+          path: ${{ runner.temp }}/harrison-section-batches/
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Verify the real 10-section hierarchy in disposable PostgreSQL
         working-directory: apps/api
         shell: bash
