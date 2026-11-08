@@ -7,7 +7,7 @@ import { Harrison22EReading } from "@/components/harrison22e-reading";
 type LessonIndex = { id: string; title: string };
 type Part = { id: string; title: string; position: number; lessons: LessonIndex[] };
 type Catalog = { module_active: boolean; course_published: boolean; parts: Part[] };
-type Article = { id: string; title: string; content_markdown: string; page: number; total_pages: number; total_lines: number };
+type Article = { id: string; title: string; content_markdown: string; page: number; total_pages: number; total_lines: number; figure_captions?: Record<string, string> };
 
 async function load<T>(url: string): Promise<T> {
   const response = await apiFetch(url);
@@ -111,7 +111,7 @@ export default function Harrison22EPreview() {
               className="min-w-0 flex-1 rounded-md border bg-transparent px-3 py-2 text-sm" />
             <button type="button" onClick={findText} className="rounded-md border px-3 py-2 text-sm">Localizar</button>
           </div>
-          <Harrison22EReading content={detail.content_markdown} mediaBasePath="/api/admin/harrison-22e/assets" />
+          <Harrison22EReading content={detail.content_markdown} mediaBasePath="/api/admin/harrison-22e/assets" figureCaptions={detail.figure_captions ?? {}} />
           <nav aria-label="Paginação da prévia" className="mt-5 flex justify-between border-t pt-4">
             <button type="button" disabled={page === 0 && selectedIndex <= 0}
               className="rounded-md border px-3 py-2 text-sm disabled:opacity-40"
