@@ -15,6 +15,7 @@ type Catalog = { course_id: string; title: string; parts: Part[] };
 type ReadingPage = {
   id: string; title: string; content_markdown: string;
   page: number; total_pages: number; total_lines: number;
+  figure_captions?: Record<string, string>;
 };
 type Position = { id: string; page: number };
 const BASE = "/api/student/harrison-22e";
@@ -201,7 +202,7 @@ export default function Harrison22EStudy() {
                 className="rounded-md border px-3 py-2 text-sm">Buscar</button>
             </div>
             <Harrison22EReading content={reading.content_markdown}
-              mediaBasePath="/api/student/harrison-22e/assets"/>
+              mediaBasePath="/api/student/harrison-22e/assets" figureCaptions={reading.figure_captions ?? {}}/>
             <div className="mt-5 flex items-center justify-between gap-3 border-t pt-4">
               <span className="text-xs text-slate-500">
                 {completedIds.has(position.id) ? "Leitura desta parte concluída" : "Leitura desta parte em andamento"}
