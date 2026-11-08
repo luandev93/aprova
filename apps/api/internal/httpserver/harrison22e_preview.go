@@ -8,6 +8,7 @@ import (
     "os"
     "path/filepath"
     "regexp"
+    "strconv"
 
     "github.com/go-chi/chi/v5"
     "github.com/google/uuid"
@@ -134,8 +135,36 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
             writeError(w, http.StatusInternalServerError, "load lesson")
             return
         }
+        if req.URL.Query().Has("find") {
+            term := req.URL.Query().Get("find")
+            if len([]rune(term)) > harrison22eMaxSearchCharacters {
+                writeError(w, http.StatusBadRequest, "search term too long")
+                return
+            }
+            line := harrison22eFindLine(content, term)
+            destination := -1
+            if line >= 0 { destination = line / harrison22eDefaultPageLines }
+            writeJSON(w, http.StatusOK, map[string]any{
+                "line_index":line, "page":destination,
+            })
+            return
+        }
+        page := 0
+        if raw := req.URL.Query().Get("page"); raw != "" {
+            parsed, err := strconv.Atoi(raw)
+            if err != nil { writeError(w, http.StatusBadRequest, "invalid page"); return }
+            page = parsed
+        }
+        reading, err := harrison22ePaginate(content, page)
+        if err != nil {
+            writeError(w, http.StatusBadRequest, "page out of bounds")
+            return
+        }
+        w.Header().Set("Cache-Control", "private, no-store")
         writeJSON(w, http.StatusOK, map[string]any{
-            "id":id, "title":title, "content_markdown":content,
+            "id":id, "title":title, "content_markdown":reading.ContentMarkdown,
+            "page":reading.Page, "total_pages":reading.TotalPages,
+            "total_lines":reading.TotalLines, "next_page":reading.NextPage,
             "media_access":"not_published_assets_staged_separately",
         })
     })
