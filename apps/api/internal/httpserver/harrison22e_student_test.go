@@ -38,7 +38,18 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     if err:=pool.QueryRow(ctx,
         "INSERT INTO subjects(course_id,title,position) VALUES ($1,'Synthetic part',998) RETURNING id",courseID).
         Scan(&subjectID);err!=nil{t.Fatal(err)}
-    t.Cleanup(func(){_,_=pool.Exec(context.Background(),"DELETE FROM subjects WHERE id=$1",subjectID)})
+    t.Cleanup(func(){
+        // The source-index FK intentionally prevents accidental subject deletion.
+        // Remove synthetic chapter metadata explicitly before the synthetic subject.
+        if _,err:=pool.Exec(context.Background(),
+            "DELETE FROM harrison22e_chapter_index WHERE subject_id=$1",subjectID);err!=nil {
+            t.Errorf("delete synthetic chapter metadata: %v",err)
+        }
+        if _,err:=pool.Exec(context.Background(),
+            "DELETE FROM subjects WHERE id=$1",subjectID);err!=nil {
+            t.Errorf("delete synthetic subject: %v",err)
+        }
+    })
     lines:=make([]string,950)
     for i:=range lines {lines[i]="Private synthetic chapter"}
     lines[901]="Unique target 901"
