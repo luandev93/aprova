@@ -94,7 +94,7 @@ export default function Harrison22EPreview() {
                     (selected === item.id ? "bg-blue-100 font-semibold text-blue-900" : "hover:bg-slate-100 dark:hover:bg-slate-800")}>
                   {item.title}
                 </button>)}
-              {part.chapter_index.length > 0 && <details className="mt-2 border-l pl-2 text-xs text-slate-600 dark:text-slate-300">
+              {part.chapter_index.length > 0 && <details open={Boolean(query)} className="mt-2 border-l pl-2 text-xs text-slate-600 dark:text-slate-300">
                 <summary className="cursor-pointer py-1 font-medium">
                   Capítulos no índice ({part.chapter_index.length})
                 </summary>
