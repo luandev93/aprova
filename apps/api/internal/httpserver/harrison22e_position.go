@@ -41,6 +41,16 @@ func harrison22eReaderAccess(ctx context.Context, pool *pgxpool.Pool, firebaseUI
     return userID, lineCount, err
 }
 
+// harrison22eLessonPageCount computes bookmarks using the exact same Markdown
+// boundaries used by lesson responses. This read occurs only after the caller
+// has passed the strict Harrison-specific access check.
+func harrison22eLessonPageCount(ctx context.Context, pool *pgxpool.Pool, lessonID uuid.UUID) (int, error) {
+    var markdown string
+    err := pool.QueryRow(ctx,"SELECT content_markdown FROM lessons WHERE id=$1",lessonID).Scan(&markdown)
+    if err!=nil { return 0,err }
+    return harrison22ePageCount(markdown),nil
+}
+
 // Mounted under authenticated /api/student/harrison-22e/positions. The
 // table is isolated and does not change completion or question history.
 func harrison22ePositionRouter(pool *pgxpool.Pool) chi.Router {
@@ -50,11 +60,11 @@ func harrison22ePositionRouter(pool *pgxpool.Pool) chi.Router {
         if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
         lessonID, err := uuid.Parse(chi.URLParam(req, "lessonID"))
         if err != nil { writeError(w, http.StatusBadRequest, "invalid lesson id"); return }
-        userID, totalLines, err := harrison22eReaderAccess(req.Context(), pool, user.UID, lessonID)
+        userID, _, err := harrison22eReaderAccess(req.Context(), pool, user.UID, lessonID)
         if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "lesson unavailable"); return }
         if err != nil { writeError(w, http.StatusInternalServerError, "reading access failed"); return }
-        pages := (totalLines + harrison22eDefaultPageLines - 1) / harrison22eDefaultPageLines
-        if pages < 1 { pages = 1 }
+        pages, err := harrison22eLessonPageCount(req.Context(), pool, lessonID)
+        if err != nil { writeError(w, http.StatusInternalServerError, "read lesson page count"); return }
         var saved int
         err = pool.QueryRow(req.Context(),
             "SELECT page_index FROM harrison22e_reading_positions WHERE user_id=$1 AND lesson_id=$2",
@@ -75,11 +85,11 @@ func harrison22ePositionRouter(pool *pgxpool.Pool) chi.Router {
         if err := decodeJSON(req, &input); err != nil {
             writeError(w, http.StatusBadRequest, "invalid body"); return
         }
-        userID, totalLines, err := harrison22eReaderAccess(req.Context(), pool, user.UID, lessonID)
+        userID, _, err := harrison22eReaderAccess(req.Context(), pool, user.UID, lessonID)
         if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "lesson unavailable"); return }
         if err != nil { writeError(w, http.StatusInternalServerError, "reading access failed"); return }
-        totalPages := (totalLines + harrison22eDefaultPageLines - 1) / harrison22eDefaultPageLines
-        if totalPages < 1 { totalPages = 1 }
+        totalPages, err := harrison22eLessonPageCount(req.Context(), pool, lessonID)
+        if err != nil { writeError(w, http.StatusInternalServerError, "read lesson page count"); return }
         if input.Page < 0 || input.Page >= totalPages {
             writeError(w, http.StatusBadRequest, "reading page out of bounds"); return
         }
