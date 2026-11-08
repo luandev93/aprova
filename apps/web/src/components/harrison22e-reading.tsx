@@ -46,8 +46,14 @@ function SecureFigure({ caption, description, part, filename, mediaBasePath }: {
 function adjacentFigureCaption(lines: string[], imageLine: number, label: string) {
   let at = imageLine + 1;
   while (at < Math.min(imageLine + 4, lines.length) && !lines[at].trim()) at++;
-  const prefix = "**" + label.trim().toLocaleUpperCase("pt-BR") + "**";
-  if (at >= lines.length || !lines[at].trim().toLocaleUpperCase("pt-BR").startsWith(prefix)) return null;
+  const prefix = "**" + label.trim().toLocaleUpperCase("pt-BR");
+  if (at >= lines.length) return null;
+  const heading = lines[at].trim().toLocaleUpperCase("pt-BR");
+  if (!heading.startsWith(prefix)) return null;
+  // The next character must close the bold label or begin its original title.
+  // Prevents matching FIGURA 1-1 against FIGURA 1-10.
+  const continuation = heading.slice(prefix.length);
+  if (!/^(\s|\*\*)/.test(continuation)) return null;
   const start = at;
   const collected: string[] = [];
   while (at < lines.length && at - start < 25 && lines[at].trim()) {
@@ -56,8 +62,10 @@ function adjacentFigureCaption(lines: string[], imageLine: number, label: string
     collected.push(current);
     at++;
   }
-  // An unbounded paragraph is not safe to reinterpret as a caption.
-  if (at - start >= 25 && at < lines.length && lines[at].trim()) return null;
+  // A complete paragraph must end at a real blank line on this page.
+  // If it crosses a page boundary, the server's source-verified caption map
+  // can still render it while the original text remains untouched.
+  if (at >= lines.length || lines[at].trim() || !collected.length) return null;
   return { description: collected.join(" "), nextIndex: at };
 }
 
