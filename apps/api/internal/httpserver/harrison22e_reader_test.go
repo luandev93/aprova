@@ -126,3 +126,25 @@ func TestHarrison22ESafePaginationProtectsTableAndImageCaption(t *testing.T) {
         t.Fatalf("search result mapped to wrong page %d",pg)
     }
 }
+
+func TestHarrison22EAdaptivePageCountNotFixedLineCeiling(t *testing.T) {
+    // An explicit paragraph boundary after line 450 can reduce the number
+    // of pages. Saved positions must never use ceil(lines/450).
+    lines:=make([]string,901)
+    for i:=range lines {lines[i]="Continuous synthetic paragraph"}
+    lines[460]=""
+    lines[461]="Second safe paragraph"
+    content:=strings.Join(lines,string(rune(10)))
+    if fixed:=(len(lines)+harrison22eDefaultPageLines-1)/harrison22eDefaultPageLines;fixed!=3 {
+        t.Fatalf("unexpected fixed ceiling %d",fixed)
+    }
+    if count:=harrison22ePageCount(content);count!=2 {
+        t.Fatalf("expected two adaptive pages, got %d",count)
+    }
+    if page:=harrison22ePageForLine(content,900);page!=1 {
+        t.Fatalf("last line must map to last actual page, got %d",page)
+    }
+    if _,err:=harrison22ePaginate(content,2);err==nil {
+        t.Fatal("out-of-range page accepted using obsolete fixed ceiling")
+    }
+}
