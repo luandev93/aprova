@@ -38,7 +38,8 @@ class Harrison22ECaptionReviewTest(unittest.TestCase):
             self.assertEqual(summary["strict_caption_matches"], 1)
             self.assertEqual(summary["needs_manual_review"], 4)
             counts = Counter(row["next_content_type"] for row in rows)
-            self.assertEqual(counts["marcador_ou_texto_curto_apos_figura"], 2)
+            self.assertEqual(counts["marcador_ou_texto_curto_apos_figura"], 1)
+            self.assertEqual(counts["sem_texto_posterior_na_janela"], 1)
             self.assertEqual(counts["outra_imagem_em_sequencia"], 1)
             self.assertEqual(counts["texto_corrido_apos_figura"], 1)
             for package_no in range(1, 5):
