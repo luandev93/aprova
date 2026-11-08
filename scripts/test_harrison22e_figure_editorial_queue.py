@@ -19,6 +19,15 @@ class EditorialQueueTest(unittest.TestCase):
         statuses = [r["status"] for r in scan_markdown(source, 1)]
         self.assertEqual(statuses, ["adjacent_verified", "distant_verified"])
 
+    def test_dotted_heading_qualifies_exact_figure(self):
+        source = (
+            "![FIGURA 179-1](imagens_parte_05/fig_179-1_p1411.png)\n\n"
+            "**FIGURA 179-1. Título sintético.** Descrição sintética.\n\n"
+        )
+        rows = scan_markdown(source, 5)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["status"], "adjacent_verified")
+
     def test_ambiguity_and_missing_caption_never_get_qualified(self):
         source = (
             "![FIGURA 3-1](imagens_parte_01/fig_3-1_p49.png)\n"
