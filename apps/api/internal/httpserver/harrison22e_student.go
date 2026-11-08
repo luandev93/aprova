@@ -22,21 +22,22 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
     r.Get("/catalog",func(w http.ResponseWriter, req *http.Request) {
         user, ok := auth.UserFromContext(req.Context())
         if !ok { writeError(w,http.StatusUnauthorized,"unauthenticated");return }
-        var courseID uuid.UUID
+        var courseID, readerUserID uuid.UUID
         var courseTitle string
         err := pool.QueryRow(req.Context(),
-            "SELECT c.id,c.title FROM courses c " +
+            "SELECT c.id,c.title,u.id FROM courses c " +
             "JOIN modules m ON m.id=c.module_id AND m.slug='harrison-22e' AND m.is_active=true " +
             "JOIN user_modules um ON um.module_id=m.id " +
             "JOIN users u ON u.id=um.user_id AND u.firebase_uid=$1 AND u.is_active=true " +
             "WHERE c.slug='harrison-22e-medicina' AND c.is_published=true",
-            user.UID).Scan(&courseID,&courseTitle)
+            user.UID).Scan(&courseID,&courseTitle,&readerUserID)
         if err==pgx.ErrNoRows {writeError(w,http.StatusNotFound,"course unavailable");return}
         if err!=nil {writeError(w,http.StatusInternalServerError,"load student course");return}
 
         type lesson struct {
             ID string `json:"id"`
             Title string `json:"title"`
+            Completed bool `json:"completed"`
         }
         type part struct {
             ID string `json:"id"`
@@ -45,10 +46,11 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
             Lessons []lesson `json:"lessons"`
         }
         rows,err:=pool.Query(req.Context(),
-            "SELECT s.id::text,s.title,s.position,l.id::text,l.title " +
+            "SELECT s.id::text,s.title,s.position,l.id::text,l.title,(ulp.lesson_id IS NOT NULL) " +
             "FROM subjects s LEFT JOIN lessons l ON l.subject_id=s.id " +
+            "LEFT JOIN user_lesson_progress ulp ON ulp.lesson_id=l.id AND ulp.user_id=$2 " +
             "WHERE s.course_id=$1 ORDER BY s.position,l.position",
-            courseID)
+            courseID,readerUserID)
         if err!=nil {writeError(w,http.StatusInternalServerError,"load student parts");return}
         defer rows.Close()
         parts:=[]part{}
@@ -57,7 +59,8 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
             var id,title string
             var position int
             var lid,ltitle *string
-            if err:=rows.Scan(&id,&title,&position,&lid,&ltitle);err!=nil {
+            var completed bool
+            if err:=rows.Scan(&id,&title,&position,&lid,&ltitle,&completed);err!=nil {
                 writeError(w,http.StatusInternalServerError,"decode student parts");return
             }
             idx,exists:=byID[id]
@@ -67,7 +70,7 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
                 byID[id]=idx
             }
             if lid!=nil && ltitle!=nil {
-                parts[idx].Lessons=append(parts[idx].Lessons,lesson{ID:*lid,Title:*ltitle})
+                parts[idx].Lessons=append(parts[idx].Lessons,lesson{ID:*lid,Title:*ltitle,Completed:completed})
             }
         }
         if err:=rows.Err();err!=nil {writeError(w,http.StatusInternalServerError,"iterate student parts");return}
@@ -118,6 +121,9 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
         })
     })
 
+    r.Put("/lessons/{lessonID}/complete", harrison22eCompletionHandler(pool, true))
+    r.Delete("/lessons/{lessonID}/complete", harrison22eCompletionHandler(pool, false))
+
     r.Get("/assets/{part}/{image}",func(w http.ResponseWriter,req *http.Request) {
         user,ok:=auth.UserFromContext(req.Context())
         if !ok {writeError(w,http.StatusUnauthorized,"unauthenticated");return}
@@ -137,3 +143,30 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
     })
     return r
 }
+
+ // harrison22eCompletionHandler reuses existing user_lesson_progress rows,
+ // with stricter Harrison-specific publication and access checks.
+ func harrison22eCompletionHandler(pool *pgxpool.Pool, completed bool) http.HandlerFunc {
+     return func(w http.ResponseWriter, req *http.Request) {
+         user, ok := auth.UserFromContext(req.Context())
+         if !ok { writeError(w,http.StatusUnauthorized,"unauthenticated"); return }
+         lessonID, err := uuid.Parse(chi.URLParam(req,"lessonID"))
+         if err != nil { writeError(w,http.StatusBadRequest,"invalid lesson id"); return }
+         userID, _, err := harrison22eReaderAccess(req.Context(),pool,user.UID,lessonID)
+         if err == pgx.ErrNoRows { writeError(w,http.StatusNotFound,"lesson unavailable"); return }
+         if err != nil { writeError(w,http.StatusInternalServerError,"lesson access check"); return }
+         if completed {
+             _, err=pool.Exec(req.Context(),
+                 "INSERT INTO user_lesson_progress(user_id,lesson_id) VALUES ($1,$2) " +
+                 "ON CONFLICT (user_id,lesson_id) DO UPDATE SET updated_at=now()",
+                 userID,lessonID)
+         } else {
+             _, err=pool.Exec(req.Context(),
+                 "DELETE FROM user_lesson_progress WHERE user_id=$1 AND lesson_id=$2",
+                 userID,lessonID)
+         }
+         if err != nil { writeError(w,http.StatusInternalServerError,"update Harrison lesson completion"); return }
+         w.Header().Set("Cache-Control","private, no-store")
+         writeJSON(w,http.StatusOK,map[string]bool{"completed":completed})
+     }
+ }
