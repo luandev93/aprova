@@ -13,8 +13,8 @@ import re
 import zipfile
 from pathlib import Path
 
-CHAPTER = re.compile(r'^- \\*\\*Cap[ií]tulo\\s+(\\d+)\\*\\*\\s+—\\s+(.+?)\\s+_\\(p\\.\\s*(\\d+)\\)_\\s*$', re.I)
-PART = re.compile(r'^Parte_(\\d\\d)\\.md$')
+CHAPTER = re.compile(r'^- \*\*Cap[ií]tulo\s+(\d+)\*\*\s+—\s+(.+?)\s+_\(p\.\s*(\d+)\)_\s*$', re.I)
+PART = re.compile(r'^Parte_(\d\d)\.md$')
 
 def export(root: Path) -> dict:
     chapters, parts = [], []
@@ -38,7 +38,7 @@ def export(root: Path) -> dict:
                     number_str, title, source_page = m.groups()
                     chapters.append({
                         'chapter_number': int(number_str),
-                        'title_pt_br_unreviewed': re.sub(r'^\\s*'+number_str+r'\\s+', '', title).strip(),
+                        'title_pt_br_unreviewed': re.sub(r'^\s*'+number_str+r'\s+', '', title).strip(),
                         'source_pdf_page': int(source_page), 'part_number':part,
                         'source_zip_number':number, 'source_markdown':name,
                         'source_markdown_sha256':hashlib.sha256(raw).hexdigest(),
@@ -68,7 +68,7 @@ def main():
     report = export(a.root)
     a.out_json.parent.mkdir(parents=True,exist_ok=True)
     with a.out_json.open('x',encoding='utf-8') as f:
-        json.dump(report,f,indent=2,ensure_ascii=False); f.write('\\n')
+        json.dump(report,f,indent=2,ensure_ascii=False); f.write('\n')
     if a.out_csv:
         columns = ['chapter_number','title_pt_br_unreviewed','source_pdf_page',
                    'part_number','source_zip_number','source_markdown','chapter_segmentation_verified']
