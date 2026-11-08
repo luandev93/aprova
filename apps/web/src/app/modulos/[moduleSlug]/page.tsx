@@ -45,7 +45,7 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
 
     {module && <section style={{ marginTop: 22 }}>
       <div className="panel-title"><h2>Cursos</h2><span>{module.courses.length}</span></div>
-      {module.courses.length === 0 ? <div className="panel">Este módulo ainda não possui curso publicado.</div> : <div className="course-grid">{module.courses.map((course) => <Link key={course.id} href={`/courses/${course.id}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{course.title}</h3><p>{course.description || "Aulas seguidas de questões."}</p><div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Entrar no curso <ChevronRightIcon size={15}/></div></Link>)}</div>}
+      {module.courses.length === 0 ? <div className="panel">Este módulo ainda não possui curso publicado.</div> : <div className="course-grid">{module.courses.map((course) => <Link key={course.id} href={moduleSlug === "harrison-22e" ? "/harrison-22e" : `/courses/${course.id}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{course.title}</h3><p>{course.description || "Aulas seguidas de questões."}</p><div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Entrar no curso <ChevronRightIcon size={15}/></div></Link>)}</div>}
     </section>}
   </AppShell>;
 }
