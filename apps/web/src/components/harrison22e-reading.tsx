@@ -53,7 +53,7 @@ function adjacentFigureCaption(lines: string[], imageLine: number, label: string
   // The next character must close the bold label or begin its original title.
   // Prevents matching FIGURA 1-1 against FIGURA 1-10.
   const continuation = heading.slice(prefix.length);
-  if (!/^(\s|\*\*)/.test(continuation)) return null;
+  if (!/^(\s|\*\*|\.)/.test(continuation)) return null;
   const start = at;
   const collected: string[] = [];
   while (at < lines.length && at - start < 25 && lines[at].trim()) {
