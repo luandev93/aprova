@@ -9,7 +9,7 @@ import { Harrison22EReading } from "@/components/harrison22e-reading";
 import { apiFetch } from "@/lib/api";
 import { getHarrison22EReadingPosition, saveHarrison22EReadingPosition } from "@/lib/student-api";
 
-type LessonIndex = { id: string; title: string };
+type LessonIndex = { id: string; title: string; completed: boolean };
 type Part = { id: string; title: string; position: number; lessons: LessonIndex[] };
 type Catalog = { course_id: string; title: string; parts: Part[] };
 type ReadingPage = {
@@ -37,6 +37,8 @@ export default function Harrison22EStudy() {
   const [expanded, setExpanded] = useState(true);
   const [error, setError] = useState("");
   const [saveStatus, setSaveStatus] = useState("");
+  const [completedIds, setCompletedIds] = useState<Set<string>>(() => new Set());
+  const [completionBusy, setCompletionBusy] = useState(false);
   const allLessons = useMemo(() => catalog?.parts.flatMap((p) => p.lessons) ?? [], [catalog]);
   const currentIndex = allLessons.findIndex((x) => x.id === position?.id);
 
@@ -59,6 +61,7 @@ export default function Harrison22EStudy() {
       .then(async (data) => {
         if (!live) return;
         setCatalog(data);
+        setCompletedIds(new Set(data.parts.flatMap((p) => p.lessons).filter((lesson) => lesson.completed).map((lesson) => lesson.id)));
         const first = data.parts.flatMap((p) => p.lessons)[0];
         if (first) {
           const saved = await getHarrison22EReadingPosition(first.id);
@@ -103,6 +106,24 @@ export default function Harrison22EStudy() {
     } catch (err) { setError(String(err)); }
   }
 
+  async function setReadingComplete(completed: boolean) {
+    if (!position || completionBusy) return;
+    const id = position.id;
+    setCompletionBusy(true);
+    setError("");
+    try {
+      const response = await apiFetch(BASE + "/lessons/" + id + "/complete", { method: completed ? "PUT" : "DELETE" });
+      if (!response.ok) throw new Error("Não foi possível atualizar a conclusão da leitura.");
+      setCompletedIds((prev) => {
+        const next = new Set(prev);
+        if (completed) next.add(id);
+        else next.delete(id);
+        return next;
+      });
+    } catch (err) { setError(String(err)); }
+    finally { setCompletionBusy(false); }
+  }
+
   if (authLoading) return <LoadingScreen />;
   if (!user) return <div className="p-8 text-sm">Entre na sua conta para estudar.</div>;
 
@@ -118,6 +139,16 @@ export default function Harrison22EStudy() {
       </header>
       {error && <p role="alert" className="rounded-md border border-red-300 p-3 text-sm text-red-700">{error}</p>}
       {!catalog && !error && <p className="text-sm text-slate-500">Carregando curso...</p>}
+      {catalog && allLessons.length > 0 && <div>
+        <div className="mb-1 flex justify-between text-xs text-slate-500">
+          <span>Leituras de partes concluídas</span>
+          <span>{completedIds.size} de {allLessons.length}</span>
+        </div>
+        <div className="h-2 overflow-hidden rounded-full bg-slate-200" role="progressbar"
+          aria-label="Leituras concluídas" aria-valuemin={0} aria-valuemax={allLessons.length} aria-valuenow={completedIds.size}>
+          <div className="h-full bg-blue-600" style={{ width: (100 * completedIds.size / allLessons.length) + "%" }} />
+        </div>
+      </div>}
       {catalog && <div className="grid min-w-0 gap-4 md:grid-cols-[265px_minmax(0,1fr)]">
         <aside className="min-w-0 rounded-xl border p-3 dark:border-slate-700">
           <button type="button" onClick={() => setExpanded((x) => !x)}
@@ -140,7 +171,10 @@ export default function Harrison22EStudy() {
                     className={"my-1 block w-full rounded px-2 py-2 text-left text-sm " +
                     (position?.id === lesson.id ? "bg-blue-100 font-semibold text-blue-900" :
                       "hover:bg-slate-100 dark:hover:bg-slate-800")}>
-                    {lesson.title}
+                    <span className="flex items-center justify-between gap-2">
+                      <span>{lesson.title}</span>
+                      {completedIds.has(lesson.id) && <span aria-label="Leitura concluída" className="text-blue-700">✓</span>}
+                    </span>
                   </button>)}
               </section>;
             })}
@@ -168,6 +202,16 @@ export default function Harrison22EStudy() {
             </div>
             <Harrison22EReading content={reading.content_markdown}
               mediaBasePath="/api/student/harrison-22e/assets"/>
+            <div className="mt-5 flex items-center justify-between gap-3 border-t pt-4">
+              <span className="text-xs text-slate-500">
+                {completedIds.has(position.id) ? "Leitura desta parte concluída" : "Leitura desta parte em andamento"}
+              </span>
+              <button type="button" disabled={completionBusy}
+                onClick={() => void setReadingComplete(!completedIds.has(position.id))}
+                className="rounded-md border border-blue-600 px-3 py-2 text-sm font-medium text-blue-700 disabled:opacity-40">
+                {completedIds.has(position.id) ? "Desfazer conclusão" : "Marcar como concluída"}
+              </button>
+            </div>
             <nav className="mt-5 flex justify-between gap-2 border-t pt-4" aria-label="Navegação de estudo">
               <button type="button" disabled={position.page===0 && currentIndex<=0}
                 className="rounded-md border px-3 py-2 text-sm disabled:opacity-40"
