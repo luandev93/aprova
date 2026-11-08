@@ -46,4 +46,9 @@ Nesta sessão, o ZIP corrigido foi inspecionado: **119/119 PNGs válidos**, **11
 
 ### Pinagem SHA-256 dos 119 PNGs do ZIP corrigido
 
-O importador em `apps/api/cmd/harrison-media-upload` agora valida o SHA-256 da coleção inteira de 119 arquivos contra a assinatura confiável `f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf`, calculada a partir do pacote corrigido recebido. A comparação inclui os IDs ordenados e hashes de cada PNG. Impede substituir imagens e manifestos conjuntamente sem validação explícita. O usuário não perde progresso; arquivo visual nenhum foi publicado. A integridade do ZIP não implica direitos autorais liberados.
+O importador em `apps/api/cmd/harrison-media-upload` agora valida o SHA-256 da coleção inteira de 119 arquivos contra a assinatura confiável `484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1`, calculada a partir do pacote corrigido recebido. A comparação inclui os IDs ordenados e hashes de cada PNG. Impede substituir imagens e manifestos conjuntamente sem validação explícita. O usuário não perde progresso; arquivo visual nenhum foi publicado. A integridade do ZIP não implica direitos autorais liberados.
+
+
+### Correção factual de SHA-256 do pacote validado (07/11/2026)
+
+Conferência independente dos PNGs do ZIP `harrison20_figuras_corrigidas_119.zip`, com 119 arquivos, 118 chaves de questão e ausência de divergências entre os 119 hashes do manifesto e os bytes, identificou que a antiga raiz `f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf` estava **incorreta**. A raiz canônica válida é **`484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1`** (linhas `ID:SHA256\\n` em ordenação lexical). SHA-256 do próprio ZIP: `de75fd2ccac3b1f552a54824d9fae34f66f3fd4602fe6e2b196677e6ca875350`. O importador foi atualizado: manter a assinatura antiga teria impedido qualquer upload de pacote correto. Não houve upload ou deploy.

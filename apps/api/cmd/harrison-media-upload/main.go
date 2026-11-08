@@ -111,10 +111,10 @@ func validatedArchive(archive *zip.ReadCloser) ([]imageFile,error) {
 }
 
 // This checksum pins the 119 exact corrected PNGs supplied by the user.
-// Canonical input: ASCII lines '<figure-id>:<image-sha256>\\n', sorted by ID.
+// Canonical input: ASCII lines '<figure-id>:<image-sha256>\n', sorted by ID.
 // ZIP's self-reported SHA-256 values alone cannot protect against replacement
 // of both an image and its JSON manifest.
-const expectedHarrison20FigureCorpusRoot = "f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf"
+const expectedHarrison20FigureCorpusRoot = "484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1"
 
 func figureCorpusRoot(imgs []imageFile) string {
  lines:=make([]string,0,len(imgs))
