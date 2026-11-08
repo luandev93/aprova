@@ -20,6 +20,8 @@ on:
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_semantic_audit.py'
+      - 'scripts/harrison_figure_corpus_audit.py'
+      - 'scripts/test_harrison_figure_corpus_audit.py'
       - 'scripts/harrison_sectionize.py'
       - 'scripts/test_harrison_sectionize.py'
       - 'scripts/harrison_release_preflight.py'
@@ -47,6 +49,8 @@ on:
       - 'apps/web/src/lib/student-api.ts'
       - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
       - 'apps/api/Makefile'
+      - 'scripts/harrison_figure_corpus_audit.py'
+      - 'scripts/test_harrison_figure_corpus_audit.py'
       - 'scripts/harrison_sectionize.py'
       - 'scripts/test_harrison_sectionize.py'
       - 'scripts/harrison_release_preflight.py'
@@ -170,6 +174,20 @@ jobs:
 
       - name: Test local read-only export comparator with synthetic fixtures
         run: python3 -m unittest discover -s scripts -p 'test_harrison_compare_published_export.py'
+
+      - name: Verify that all 119 figures refer to real Harrison 20th questions
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_harrison_figure_corpus_audit.py' -v
+          python3 scripts/harrison_figure_corpus_audit.py --output "$RUNNER_TEMP/harrison-figure-corpus-audit.json"
+          jq -e '.status=="PASS" and .orphan_figures==0 and .figure_assets==119 and .linked_question_ids==118 and .question_ids==1281' "$RUNNER_TEMP/harrison-figure-corpus-audit.json"
+
+      - name: Preserve figure-to-question corpus audit evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-20th-figure-corpus-audit
+          path: ${{ runner.temp }}/harrison-figure-corpus-audit.json
+          retention-days: 14
+          if-no-files-found: error
 
       - name: Analyze the full 1,281-question semantic corpus
         run: |
