@@ -9,7 +9,7 @@ import (
 // source. A caption is linked if and only if its figure label has exactly one
 // standalone bold heading in that same part. Ambiguous cases remain unchanged.
 var harrison22eImageHeading = regexp.MustCompile("(?i)^!\\[(FIGURA[[:space:]]+[^]]+)\\]\\([^\\r\\n]+\\)[[:space:]]*$")
-var harrison22eCaptionHeading = regexp.MustCompile("(?i)^\\*\\*(FIGURA[[:space:]]+[0-9]+-[0-9]+)\\*\\*")
+var harrison22eCaptionHeading = regexp.MustCompile("(?i)^\\*\\*(FIGURA[[:space:]]+[0-9]+-[0-9]+)(?:[[:space:]]|\\*\\*)")
 
 func harrison22eNormalizeFigureLabel(label string) string {
     return strings.ToUpper(strings.Join(strings.Fields(label), " "))
