@@ -36,6 +36,9 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     lines:=make([]string,950)
     for i:=range lines {lines[i]="Private synthetic chapter"}
     lines[901]="Unique target 901"
+    lines[10]="**FIGURA 501-1** Legenda sintética distante da imagem."
+    lines[11]=""
+    lines[910]="![FIGURA 501-1](imagens_parte_20/fig_501-1_p3904.png)"
     if err:=pool.QueryRow(ctx,
         "INSERT INTO lessons(subject_id,title,content_markdown,position) VALUES ($1,'Synthetic lecture',$2,1) RETURNING id",
         subjectID,strings.Join(lines,"\n")).Scan(&lessonID);err!=nil{t.Fatal(err)}
@@ -90,6 +93,10 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     }
     if !strings.Contains(reading["content_markdown"].(string),"Unique target 901") {
         t.Fatal("target text missing from last page")
+    }
+    captions, ok := reading["figure_captions"].(map[string]any)
+    if !ok || !strings.Contains(captions["FIGURA 501-1"].(string), "Legenda sintética distante") {
+        t.Fatalf("distant caption not associated with page's image: %v",reading["figure_captions"])
     }
     code,found:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?find=Unique+target+901",nil)
     if code!=http.StatusOK || found["page"]!=float64(2) || found["line_index"]!=float64(901) {
