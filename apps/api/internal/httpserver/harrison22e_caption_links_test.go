@@ -39,6 +39,15 @@ func TestHarrison22ECaptionsOnlyLinkUniqueExactSource(t *testing.T) {
         t.Fatalf("real-world inline bold figure title was missed: %v", alt)
     }
 
+    // Original files also include a period directly after the number.
+    dotted := "![FIGURA 179-1](imagens_parte_05/fig_179-1_p1411.png)\n\n" +
+        "**FIGURA 179-1. Título de figura sintético.** Descrição sintética.\n\n"
+    dottedMap := harrison22eCaptionsForPage(dotted,
+        "![FIGURA 179-1](imagens_parte_05/fig_179-1_p1411.png)")
+    if !strings.Contains(dottedMap["FIGURA 179-1"], "Título de figura") {
+        t.Fatalf("dotted figure heading was not recognized: %v", dottedMap)
+    }
+
     // A caption for FIGURA 1-10 must never be misidentified as FIGURA 1-1.
     prefixCase := "![FIGURA 1-1](imagens_parte_01/fig_1-1_p44.png)\n\n" +
         "**FIGURA 1-10** Outro identificador.\n\n"
