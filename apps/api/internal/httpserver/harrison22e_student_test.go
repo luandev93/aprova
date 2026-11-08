@@ -1,0 +1,74 @@
+package httpserver
+
+import (
+    "context"
+    "net/http"
+    "strings"
+    "testing"
+
+    "github.com/google/uuid"
+)
+
+func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
+    pool:=testPool(t)
+    ctx:=context.Background()
+    fixture:=seedStudyFixture(t,pool)
+    router:=harrison22eStudentRouter(pool)
+    for _,endpoint:=range []string{
+        "/catalog",
+        "/lessons/"+fixture.lessonID.String(),
+        "/assets/05/fig_170-1_p1351.png",
+    } {
+        code,_:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,endpoint,nil)
+        if code!=http.StatusNotFound {t.Fatalf("ungranted reader endpoint %s returned %d",endpoint,code)}
+    }
+
+    var moduleID,courseID uuid.UUID
+    if err:=pool.QueryRow(ctx,"SELECT id FROM modules WHERE slug='harrison-22e'").Scan(&moduleID);err!=nil{t.Fatal(err)}
+    if err:=pool.QueryRow(ctx,"SELECT id FROM courses WHERE slug='harrison-22e-medicina'").Scan(&courseID);err!=nil{t.Fatal(err)}
+    if _,err:=pool.Exec(ctx,"INSERT INTO user_modules(user_id,module_id) VALUES($1,$2)",fixture.userID,moduleID);err!=nil{t.Fatal(err)}
+    var subjectID,lessonID uuid.UUID
+    if err:=pool.QueryRow(ctx,
+        "INSERT INTO subjects(course_id,title,position) VALUES ($1,'Synthetic part',998) RETURNING id",courseID).
+        Scan(&subjectID);err!=nil{t.Fatal(err)}
+    t.Cleanup(func(){_,_=pool.Exec(context.Background(),"DELETE FROM subjects WHERE id=$1",subjectID)})
+    lines:=make([]string,950)
+    for i:=range lines {lines[i]="Private synthetic chapter"}
+    lines[901]="Unique target 901"
+    if err:=pool.QueryRow(ctx,
+        "INSERT INTO lessons(subject_id,title,content_markdown,position) VALUES ($1,'Synthetic lecture',$2,1) RETURNING id",
+        subjectID,strings.Join(lines,"\n")).Scan(&lessonID);err!=nil{t.Fatal(err)}
+    path:="/lessons/"+lessonID.String()
+    code,_:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
+    if code!=http.StatusNotFound {t.Fatalf("unpublished lesson accessible: %d",code)}
+    if _,err:=pool.Exec(ctx,"UPDATE modules SET is_active=true WHERE id=$1",moduleID);err!=nil{t.Fatal(err)}
+    t.Cleanup(func(){_,_=pool.Exec(context.Background(),"UPDATE modules SET is_active=false WHERE id=$1",moduleID)})
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
+    if code!=http.StatusNotFound {t.Fatalf("inactive publication gate failed: %d",code)}
+    if _,err:=pool.Exec(ctx,"UPDATE courses SET is_published=true WHERE id=$1",courseID);err!=nil{t.Fatal(err)}
+    t.Cleanup(func(){_,_=pool.Exec(context.Background(),"UPDATE courses SET is_published=false WHERE id=$1",courseID)})
+
+    code,catalog:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,"/catalog",nil)
+    if code!=http.StatusOK {t.Fatalf("authorized catalog: %d %v",code,catalog)}
+    parts,ok:=catalog["parts"].([]any)
+    if !ok || len(parts)!=1 {t.Fatalf("expected synthetic part, got %v",parts)}
+    code,reading:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?page=2",nil)
+    if code!=http.StatusOK || reading["page"]!=float64(2) || reading["total_pages"]!=float64(3) {
+        t.Fatalf("page 2: %d %v",code,reading)
+    }
+    if !strings.Contains(reading["content_markdown"].(string),"Unique target 901") {
+        t.Fatal("target text missing from last page")
+    }
+    code,found:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?find=Unique+target+901",nil)
+    if code!=http.StatusOK || found["page"]!=float64(2) || found["line_index"]!=float64(901) {
+        t.Fatalf("full-text search: %d %v",code,found)
+    }
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?page=999",nil)
+    if code!=http.StatusBadRequest {t.Fatalf("out-of-bound page: %d",code)}
+
+    // Neither a published non-Harrison course nor an arbitrary UUID should
+    // be accepted as a Harrison-specific reading lesson.
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,
+        "/lessons/"+fixture.lessonID.String(),nil)
+    if code!=http.StatusNotFound {t.Fatalf("foreign lesson accessible: %d",code)}
+}
