@@ -1,5 +1,23 @@
 # Handoff — PMPE QOM · Clínica Geral
 
+## Harrison's 20th — API e visualização de imagens protegidas (07/11/2026)
+
+Arquitetura implementada: catálogo `apps/api/internal/harrisonmedia/figures.json` (119 figuras, 118 source IDs); `apps/api/internal/httpserver/harrison_figures.go` (dois endpoints GET com Firebase e `user_modules`, restrição de slug PMPE, curso ativo/publicado, `APPROVED` + `VALIDADA` + `is_active`); UI `apps/web/src/components/harrison-question-figures.tsx` (token Firebase, blob URL, limpeza da memória) em aulas e simulados; `apps/api/cmd/harrison-media-upload` valida ZIP e faz upload exclusivo para bucket privado de staging. `harrison-import -lesson-id` vincula questões ao registro de aula existente em staging de forma idempotente. Perfil mantém `course_access_verified=false` e todos os gates de publicação falsos. Nenhum upload/deploy foi feito. Documentação e comandos em [HARRISON_MEDIA_IMPLEMENTATION_2026_11_07.md](harrison-final/HARRISON_MEDIA_IMPLEMENTATION_2026_11_07.md). Antes de liberar: confirmar direitos, carregar ZIP em storage privado, preparar aula/curso/identidades de staging, executar E2E com dois perfis, revisão integral da fonte e autorização expressa.
+
+
+## Figuras do Harrison 20e — ZIP recebido e saneado (07/11/2026)
+
+Pacote recebido nesta conversa: `solucao_figuras_harrison20.zip`. Pacote corrigido produzido: `harrison20_figuras_corrigidas_119.zip`, com 119 imagens, 118 IDs, 10 correções (I-77, III-81, III-84, III-221, IV-33, IV-37, IV-42, IV-63A, IV-66, V-3A). O mapa de 119 fontes no GitHub contém agora `user_supplied_zip_path`, mas mantém `asset_path:null`: **nenhum PNG foi incluído no GitHub nem publicado**. A próxima integração requer verificar direitos de distribuição, disponibilizar binários, adicionar vínculos persistidos na API e renderização no frontend, validar o acesso do aluno PMPE em staging. Produção não tocada. [Evidência](harrison-final/FIGURES_ZIP_REVIEW_2026_11_07.md).
+
+
+## Ponto de retomada (07/11/2026) — Harrison's 20th, PR #7
+
+Branch: `prep/pmpe-harrisons-20th-2026-11-07` → base `content/pmpe-harrison-section-i-complete`, PR **draft**. A preparação isolou o Harrison 20e (Self-Assessment), sem reutilizar a tradução da 22ª edição. O inventário ativo tem 1.281 IDs em 57 lotes. O mapa de 119 referências visuais agora existe em `content/pmpe-qom-clinica-geral-2026/harrisons-20th/figure-media-map.json`; o mapa não contém PNGs e não autoriza redistribuição de figuras protegidas. Todos os gates de publicação são falsos.
+
+**Próximo trabalho material:** resolver fidelidade dos source_ids (apenas 60/1.281 no piloto), comparar com banco publicado por exportação somente leitura, registrar decisão do par I-134/VII-28, comprovar permissões/licenças e imagens, implementar UI de aula vinculada somente à matrícula PMPE, testar staging real. `HARRISONS_20TH_RELEASE_READINESS.md` documenta as verificações reprodutíveis. Não importar em produção, publicar, migrar dados reais nem mexer em progresso de aluno. A contagem original do curso permanece 344 em preparação e 0 aprovadas: o corpus Harrison não foi incorporado.
+
+
+
 ## NOVO PONTO DE RETOMADA — Harrison / questões em Markdown
 
 Em 23/10/2026 o usuário iniciou uma nova fonte editorial: **Harrison's Principles of Internal Medicine – Self-Assessment and Board Review (20ª edição)**, enviando no chat a **Seção I – Manifestações Cardinais de Doença**, questões **I-1 a I-156** com respostas/comentários.
@@ -108,3 +126,45 @@ Sem importação no banco ou publicação. Schema v3; conservar fontes/hashes/si
 Executar pmpe_checkpoint.py, pmpe_corpus_test.py (55 testes), os nove builders e pmpe_review_cycle_test.py (8 testes). Executar também pmpe_exu_reuse.py --check. Regenerar coverage/progress quando os registros mudarem. CI executa importador Go em dry-run nos nove manifestos, sem banco; Go não está disponível localmente.
 
 Checkout local é parcial: criar árvore GitHub com base na árvore remota, verificar nenhuma exclusão e somente paths planejados, conferir hashes dos arquivos locais, atualizar ref com expected_sha. Nunca substituir toda a árvore remota pela pasta local. Não incluir __pycache__. A execução continua apenas na sessão ativa.
+
+
+### Validação ZIP Harrison 20e — 07/11/2026
+
+Arquivo local `harrison20_figuras_corrigidas_119.zip` conferido: 119 imagens válidas, 119 checksums SHA-256 corretos, 118 questões e nenhum órfão. O carregador agora faz verificação cruzada com `validacao_figuras.json` e `figuras_por_questao.json` e rejeita pacote adulterado. Operação continua somente preparação em staging; upload GCS e E2E reais permanecem pendentes.
+
+
+### Ensaio integral de importação (banco descartável)
+
+Criado teste de CI que importa os 57 lotes e as 1.281 questões na base PostgreSQL descartável e não publicada, verifica 6.405 alternativas, vínculos de aula, zero tentativas e idempotência integral. Não confundir com homologação GCP: este é um ensaio automatizado e não altera alunos ou produção. O resultado do teste deve ser confirmado após a execução do CI.
+
+
+### Resultado comprovado — ensaio integral 1.281/1.281
+
+No commit `e44f6da9b835aa7f8a9a6a42da8e98386022abfc`, o workflow de homologação **descartável** [42424110461](https://github.com/luandev93/aprova/actions/runs/42424110461) concluiu **SUCCESS**: 57 lotes, 1.281 questões inativas PREPARED_QA, 6.405 alternativas, 1.281 vínculos com aula sintética, reimportação 1.281/1.281 sem duplicar, tentativas de aluno 0 e recusa de conteúdo alterado. Não houve importação real em GCP, upload de imagens ou promoção a produção.
+
+
+## Preparação das 10 seções do Harrison 20e (07/11/2026)
+
+Criado particionador determinístico dos 57 lotes em 10 arquivos staging `SECTION_I.json` … `SECTION_X.json`, conferindo os 1.281 IDs, as quantidades oficiais por seção e rejeitando duplicidades, itens não pendentes e totais divergentes. O CI também valida o particionamento e preserva lotes originais. São **arquivos para homologação**, não uma importação real; nenhuma publicação, imagem ou progresso do aluno foi alterado.
+
+Comando de preparação somente offline: `python3 scripts/harrison_sectionize.py --output-dir /tmp/harrison-section-batches`. Não executar importação real sem autenticação e allowlist de homologação.
+
+
+### Ensaio das dez seções no PostgreSQL descartável
+
+O workflow foi preparado para testar **10 disciplinas e 10 aulas**, uma por seção I–X, com 1.281 questões, 6.405 alternativas, zero tentativas, recusa de conteúdo divergente e reimportação idempotente. Este passo não cria curso na homologação real e não publica nada. Registrar resultado somente depois da execução do CI.
+
+
+### Resultado PASS — dez seções no banco descartável
+
+O workflow [42426135420](https://github.com/luandev93/aprova/actions/runs/42426135420) concluiu com **SUCCESS** no commit `08c3859a08b0d71325f22abf01c03632b11ca456`. O CI particionou 57 lotes em 10 seções validadas e criou **10 disciplinas + 10 aulas** em PostgreSQL de teste, com 1.281 questões, 6.405 alternativas, nenhuma questão aprovada/publicada, nenhuma tentativa de aluno e 1.281 reimportações idempotentes; alteração divergente foi recusada. Nenhum dado foi enviado à homologação real, Cloud Storage ou produção. [Relatório](harrison-final/HARRISON_TEN_SECTION_CI_2026_11_07.md).
+
+
+### Pinagem SHA-256 dos 119 PNGs do ZIP corrigido
+
+O importador em `apps/api/cmd/harrison-media-upload` agora valida o SHA-256 da coleção inteira de 119 arquivos contra a assinatura confiável `484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1`, calculada a partir do pacote corrigido recebido. A comparação inclui os IDs ordenados e hashes de cada PNG. Impede substituir imagens e manifestos conjuntamente sem validação explícita. O usuário não perde progresso; arquivo visual nenhum foi publicado. A integridade do ZIP não implica direitos autorais liberados.
+
+
+### Correção factual de SHA-256 do pacote validado (07/11/2026)
+
+Conferência independente dos PNGs do ZIP `harrison20_figuras_corrigidas_119.zip`, com 119 arquivos, 118 chaves de questão e ausência de divergências entre os 119 hashes do manifesto e os bytes, identificou que a antiga raiz `f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf` estava **incorreta**. A raiz canônica válida é **`484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1`** (linhas `ID:SHA256\\n` em ordenação lexical). SHA-256 do próprio ZIP: `de75fd2ccac3b1f552a54824d9fae34f66f3fd4602fe6e2b196677e6ca875350`. O importador foi atualizado: manter a assinatura antiga teria impedido qualquer upload de pacote correto. Não houve upload ou deploy.
