@@ -5,7 +5,8 @@ import { apiFetch } from "@/lib/api";
 import { Harrison22EReading } from "@/components/harrison22e-reading";
 
 type LessonIndex = { id: string; title: string };
-type Part = { id: string; title: string; position: number; lessons: LessonIndex[] };
+type ChapterRef = { number: number; title: string; source_page: number; body_verified: boolean };
+type Part = { id: string; title: string; position: number; lessons: LessonIndex[]; chapter_index: ChapterRef[] };
 type Catalog = { module_active: boolean; course_published: boolean; parts: Part[] };
 type Article = { id: string; title: string; content_markdown: string; page: number; total_pages: number; total_lines: number; figure_captions?: Record<string, string> };
 
@@ -79,7 +80,10 @@ export default function Harrison22EPreview() {
             placeholder="Filtrar partes" className="mb-3 w-full rounded-md border bg-transparent px-3 py-2 text-sm" />
           {catalog.parts.map((part) => {
             const query = indexQuery.toLocaleLowerCase("pt-BR");
-            if (!part.title.toLocaleLowerCase("pt-BR").includes(query) &&
+            const matchesPart = part.title.toLocaleLowerCase("pt-BR").includes(query);
+            const matchesChapters = part.chapter_index.filter((ch) =>
+              String(ch.number).includes(query) || ch.title.toLocaleLowerCase("pt-BR").includes(query));
+            if (query && !matchesPart && matchesChapters.length === 0 &&
                 !part.lessons.some((l) => l.title.toLocaleLowerCase("pt-BR").includes(query))) return null;
             return <section key={part.id} className="mb-3">
               <h3 className="text-xs font-semibold text-slate-500">{part.title}</h3>
@@ -90,6 +94,18 @@ export default function Harrison22EPreview() {
                     (selected === item.id ? "bg-blue-100 font-semibold text-blue-900" : "hover:bg-slate-100 dark:hover:bg-slate-800")}>
                   {item.title}
                 </button>)}
+              {part.chapter_index.length > 0 && <details className="mt-2 border-l pl-2 text-xs text-slate-600 dark:text-slate-300">
+                <summary className="cursor-pointer py-1 font-medium">
+                  Capítulos no índice ({part.chapter_index.length})
+                </summary>
+                <p className="py-1 text-[11px] opacity-70">Índice bibliográfico: capítulos ainda não segmentados em aulas.</p>
+                <ol className="max-h-64 space-y-1 overflow-y-auto">
+                  {(query && !matchesPart ? matchesChapters : part.chapter_index).map((ch) =>
+                    <li key={ch.number} className="py-1">
+                      {ch.number}. {ch.title} <span className="opacity-60">(p. {ch.source_page})</span>
+                    </li>)}
+                </ol>
+              </details>}
             </section>;
           })}
         </>}
