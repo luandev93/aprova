@@ -8,6 +8,8 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from unittest.mock import patch
+from harrison22e_prepare import scan_archive as original_scan_archive
 import tempfile
 import unittest
 import zipfile
@@ -88,6 +90,32 @@ class BundleAtomicTest(unittest.TestCase):
                     os.environ.pop("APROVA_IMPORT_TARGET", None)
                 else:
                     os.environ["APROVA_IMPORT_TARGET"] = before_target
+
+            # Simulate a ZIP changing after preflight, when the first two
+            # packages may already have written rows in the same transaction.
+            # An internal digest mismatch MUST undo the entire transaction.
+            def changed_at_third_package(path, *, extract_to):
+                scan = original_scan_archive(path, extract_to=extract_to)
+                if path.name == "Harrison_22E_PTBR_parte3_de_4.zip":
+                    scan["archive_sha256"] = "0" * 64
+                return scan
+
+            with patch("harrison22e_import_bundle_staging.scan_archive",
+                       side_effect=changed_at_third_package):
+                with self.assertRaisesRegex(ValueError, "rollback integral"):
+                    apply_bundle(root, dsn, ledger)
+            with psycopg.connect(dsn) as conn:
+                with conn.cursor() as cur:
+                    cur.execute("""
+                        SELECT count(*) FROM subjects s
+                        JOIN courses c ON c.id=s.course_id
+                        WHERE c.slug='harrison-22e-medicina'
+                    """)
+                    self.assertEqual(cur.fetchone()[0], 0,
+                        "transaction left partially imported subjects")
+                    cur.execute("SELECT count(*) FROM harrison22e_chapter_index")
+                    self.assertEqual(cur.fetchone()[0], 0,
+                        "transaction left partially imported chapters")
 
             inserted = apply_bundle(root, dsn, ledger)
             self.assertEqual(inserted["parts"], 20)
