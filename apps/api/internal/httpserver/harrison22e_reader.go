@@ -19,10 +19,7 @@ type harrison22eReadingPage struct {
 }
 
 func harrison22eNormalizeLines(content string) []string {
-    return strings.Split(strings.ReplaceAll(content, "
-", "
-"), "
-")
+    return strings.Split(strings.ReplaceAll(content, "\r\n", "\n"), "\n")
 }
 
 // A boundary follows a blank line and begins at nonblank text. Do not leave a
@@ -100,8 +97,7 @@ func harrison22ePaginate(content string, page int) (harrison22eReadingPage, erro
         return harrison22eReadingPage{},fmt.Errorf("page must be between 0 and %d",pages-1)
     }
     out := harrison22eReadingPage{
-        ContentMarkdown:strings.Join(lines[bounds[page]:bounds[page+1]],"
-"),
+        ContentMarkdown:strings.Join(lines[bounds[page]:bounds[page+1]],"\n"),
         Page:page, TotalPages:pages, TotalLines:len(lines),
     }
     if page+1<pages { next:=page+1; out.NextPage=&next }
@@ -113,11 +109,8 @@ func harrison22eFindLine(content, phrase string) int {
     if phrase == "" || len([]rune(phrase)) > harrison22eMaxSearchCharacters {
         return -1
     }
-    normalized := strings.ReplaceAll(content, "
-", "
-")
+    normalized := strings.ReplaceAll(content, "\r\n", "\n")
     where := strings.Index(strings.ToLower(normalized), strings.ToLower(phrase))
     if where < 0 { return -1 }
-    return strings.Count(normalized[:where], "
-")
+    return strings.Count(normalized[:where], "\n")
 }
