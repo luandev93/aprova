@@ -48,6 +48,10 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     if err:=pool.QueryRow(ctx,
         "INSERT INTO lessons(subject_id,title,content_markdown,position) VALUES ($1,'Synthetic lecture',$2,1) RETURNING id",
         subjectID,strings.Join(lines,"\n")).Scan(&lessonID);err!=nil{t.Fatal(err)}
+    // Editorial TOC metadata is visible, but no chapter body is marked segmented.
+    if _,err:=pool.Exec(ctx,
+        "INSERT INTO harrison22e_chapter_index(course_id,subject_id,chapter_number,title,source_pdf_page,source_markdown_sha256) VALUES($1,$2,501,'Synthetic source chapter',3904,$3)",
+        courseID,subjectID,strings.Repeat("a",64));err!=nil{t.Fatal(err)}
     path:="/lessons/"+lessonID.String()
     code,_:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
     if code!=http.StatusNotFound {t.Fatalf("unpublished lesson accessible: %d",code)}
@@ -64,6 +68,13 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     if code!=http.StatusOK {t.Fatalf("authorized catalog: %d %v",code,catalog)}
     parts,ok:=catalog["parts"].([]any)
     if !ok || len(parts)!=1 {t.Fatalf("expected synthetic part, got %v",parts)}
+    toc,ok:=parts[0].(map[string]any)["chapter_index"].([]any)
+    if !ok || len(toc)!=1 {t.Fatalf("expected 1 unsegmented chapter index entry: %v",toc)}
+    row:=toc[0].(map[string]any)
+    if row["number"]!=float64(501) || row["source_page"]!=float64(3904) ||
+       row["title"]!="Synthetic source chapter" || row["body_verified"]!=false {
+        t.Fatalf("chapter metadata corrupted or incorrectly marked verified: %v",row)
+    }
     firstPart,ok:=parts[0].(map[string]any)
     if !ok {t.Fatalf("malformed part: %v",parts)}
     lessons,ok:=firstPart["lessons"].([]any)
