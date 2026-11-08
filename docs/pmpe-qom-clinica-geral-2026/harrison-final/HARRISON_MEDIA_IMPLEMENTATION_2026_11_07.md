@@ -42,3 +42,8 @@ go run ./cmd/harrison-media-upload -zip /caminho/harrison20_figuras_corrigidas_1
 ### Verificação dos arquivos locais — 07/11/2026
 
 Nesta sessão, o ZIP corrigido foi inspecionado: **119/119 PNGs válidos**, **119/119 SHA-256 do manifesto conferidos**, **119 vínculos para 118 questões**, sem arquivos faltantes ou órfãos. O carregador foi reforçado para comparar os hashes e o mapa `figuras_por_questao.json` antes de qualquer conexão ou gravação no GCS. O teste sintético rejeita PNG com checksum alterado. **Nenhum upload real foi executado nesta sessão**: credenciais ADC do GCP e bucket de homologação não estão disponíveis. Os controles de direitos de uso e publicação não mudam.
+
+
+### Pinagem SHA-256 dos 119 PNGs do ZIP corrigido
+
+O importador em `apps/api/cmd/harrison-media-upload` agora valida o SHA-256 da coleção inteira de 119 arquivos contra a assinatura confiável `f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf`, calculada a partir do pacote corrigido recebido. A comparação inclui os IDs ordenados e hashes de cada PNG. Impede substituir imagens e manifestos conjuntamente sem validação explícita. O usuário não perde progresso; arquivo visual nenhum foi publicado. A integridade do ZIP não implica direitos autorais liberados.

@@ -69,6 +69,27 @@ func TestRejectsChecksumMismatchDespiteValidPNG(t *testing.T) {
  if _,err=validatedArchive(z);err==nil{t.Fatal("tampered checksum accepted")}
 }
 
+func TestCorrectedFigureCorpusCannotBeSubstitutedWithSyntheticPNG(t *testing.T) {
+ p:=writeZip(t,false,false)
+ z,err:=zip.OpenReader(p);if err!=nil{t.Fatal(err)};defer z.Close()
+ imgs,err:=validatedArchive(z);if err!=nil{t.Fatal(err)}
+ if err:=verifyTrustedFigureCorpus(imgs);err==nil {
+  t.Fatal("synthetic 119-PNG package should fail pinned trusted corpus root")
+ }
+}
+
+func TestFigureCorpusRootIsOrderIndependentAndContentSensitive(t *testing.T) {
+ imgs:=[]imageFile{
+  {Figure:harrisonmedia.Figure{ID:"I-47"},SHA256:"bbb"},
+  {Figure:harrisonmedia.Figure{ID:"I-43"},SHA256:"aaa"},
+ }
+ original:=figureCorpusRoot(imgs)
+ imgs[0],imgs[1]=imgs[1],imgs[0]
+ if figureCorpusRoot(imgs)!=original {t.Fatal("root must be sorted by figure ID")}
+ imgs[1].SHA256="modified"
+ if figureCorpusRoot(imgs)==original {t.Fatal("changed content must alter corpus root")}
+}
+
 func TestStagingAllowlistExactMatch(t *testing.T) {
  if !csvContains("study-1,study-2","study-2") {t.Fatal("valid staging bucket rejected")}
  if csvContains("study-1,study-2","study") {t.Fatal("substring bucket was accepted")}

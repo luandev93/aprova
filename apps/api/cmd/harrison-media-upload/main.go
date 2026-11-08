@@ -16,6 +16,7 @@ import (
  _ "image/png"
  "io"
  "os"
+ "sort"
  "strings"
  "time"
 
@@ -109,6 +110,29 @@ func validatedArchive(archive *zip.ReadCloser) ([]imageFile,error) {
  return out,nil
 }
 
+// This checksum pins the 119 exact corrected PNGs supplied by the user.
+// Canonical input: ASCII lines '<figure-id>:<image-sha256>\\n', sorted by ID.
+// ZIP's self-reported SHA-256 values alone cannot protect against replacement
+// of both an image and its JSON manifest.
+const expectedHarrison20FigureCorpusRoot = "f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf"
+
+func figureCorpusRoot(imgs []imageFile) string {
+ lines:=make([]string,0,len(imgs))
+ for _,f:=range imgs {
+  lines=append(lines,f.Figure.ID+":"+f.SHA256+"\n")
+ }
+ sort.Strings(lines)
+ digest:=sha256.Sum256([]byte(strings.Join(lines,"")))
+ return hex.EncodeToString(digest[:])
+}
+
+func verifyTrustedFigureCorpus(imgs []imageFile) error {
+ if len(imgs)!=119 || figureCorpusRoot(imgs)!=expectedHarrison20FigureCorpusRoot {
+  return errors.New("figure package differs from the 119 reviewed PNGs; refusing storage upload")
+ }
+ return nil
+}
+
 func csvContains(list,value string) bool{
  for _,v:=range strings.Split(list,","){if strings.TrimSpace(v)==value && value!="" {return true}}
  return false
@@ -160,6 +184,7 @@ func run() error {
  if *path=="" {return errors.New("-zip is required")}
  reader,err:=zip.OpenReader(*path);if err!=nil{return err};defer reader.Close()
  imgs,err:=validatedArchive(reader);if err!=nil{return err}
+ if err:=verifyTrustedFigureCorpus(imgs);err!=nil{return err}
  size:=0
  for _,img:=range imgs{size+=len(img.Data)}
  fmt.Println("VALIDATED: 119 PNGs, 118 question IDs, ",size,"image bytes; package remains private")

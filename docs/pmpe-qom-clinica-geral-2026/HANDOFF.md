@@ -158,3 +158,8 @@ O workflow foi preparado para testar **10 disciplinas e 10 aulas**, uma por seç
 ### Resultado PASS — dez seções no banco descartável
 
 O workflow [42426135420](https://github.com/luandev93/aprova/actions/runs/42426135420) concluiu com **SUCCESS** no commit `08c3859a08b0d71325f22abf01c03632b11ca456`. O CI particionou 57 lotes em 10 seções validadas e criou **10 disciplinas + 10 aulas** em PostgreSQL de teste, com 1.281 questões, 6.405 alternativas, nenhuma questão aprovada/publicada, nenhuma tentativa de aluno e 1.281 reimportações idempotentes; alteração divergente foi recusada. Nenhum dado foi enviado à homologação real, Cloud Storage ou produção. [Relatório](harrison-final/HARRISON_TEN_SECTION_CI_2026_11_07.md).
+
+
+### Pinagem SHA-256 dos 119 PNGs do ZIP corrigido
+
+O importador em `apps/api/cmd/harrison-media-upload` agora valida o SHA-256 da coleção inteira de 119 arquivos contra a assinatura confiável `f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf`, calculada a partir do pacote corrigido recebido. A comparação inclui os IDs ordenados e hashes de cada PNG. Impede substituir imagens e manifestos conjuntamente sem validação explícita. O usuário não perde progresso; arquivo visual nenhum foi publicado. A integridade do ZIP não implica direitos autorais liberados.
