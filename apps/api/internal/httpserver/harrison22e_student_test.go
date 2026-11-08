@@ -7,6 +7,7 @@ import (
     "testing"
 
     "github.com/google/uuid"
+    "github.com/go-chi/chi/v5"
 )
 
 func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
@@ -71,4 +72,15 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,
         "/lessons/"+fixture.lessonID.String(),nil)
     if code!=http.StatusNotFound {t.Fatalf("foreign lesson accessible: %d",code)}
+}
+
+func TestHarrison22EMountPrecedence(t *testing.T) {
+    pool := testPool(t)
+    r := chi.NewRouter()
+    r.Mount("/student/harrison-22e",harrison22eStudentRouter(pool))
+    r.Mount("/student",studentExperienceRouter(pool))
+    code,_ := doJSON(t,r,http.MethodGet,"/student/harrison-22e/catalog",nil)
+    if code != http.StatusUnauthorized {
+        t.Fatalf("specific student reader route was shadowed by the general student router: %d",code)
+    }
 }
