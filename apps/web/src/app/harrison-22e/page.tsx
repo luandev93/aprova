@@ -181,7 +181,7 @@ export default function Harrison22EStudy() {
                       {completedIds.has(lesson.id) && <span aria-label="Leitura concluída" className="text-blue-700">✓</span>}
                     </span>
                   </button>)}
-                {part.chapter_index.length > 0 && <details className="mt-2 text-xs text-slate-600 dark:text-slate-300">
+                {part.chapter_index.length > 0 && <details open={Boolean(needle)} className="mt-2 text-xs text-slate-600 dark:text-slate-300">
                   <summary className="cursor-pointer py-1 font-medium">
                     Índice dos capítulos ({part.chapter_index.length})
                   </summary>
