@@ -34,7 +34,7 @@ Todos os comandos acima são **read-only**, não consultam banco, não publicam 
 
 ## Fase 2 — staging institucional, após confirmação do destino
 
-1. Provisionar banco PostgreSQL **vazio e exclusivo de homologação**, aplicar migrations da API até `000029`. Não usar dados, credenciais ou branches de produção.
+1. Provisionar banco PostgreSQL **vazio e exclusivo de homologação**, aplicar migrations da API até `000030`. Não usar dados, credenciais ou branches de produção.
 2. Confirmar `modules.slug=harrison-22e` com `is_active=false`; `courses.slug=harrison-22e-medicina` com `is_published=false`; nenhuma linha em `user_modules` para esse módulo.
 3. Definir `DATABASE_URL` do staging, `APROVA_IMPORT_TARGET=staging`, `APROVA_STAGING_DATABASE_HOSTS`, `APROVA_STAGING_DATABASE_NAMES` e `APROVA_PRODUCTION_DATABASE_HOSTS` com denylist explícita. Nunca armazenar credenciais no Git.
 4. Capturar contagens/identificadores de `users`, `user_modules`, `courses` preexistentes, `questions`, `user_lesson_progress` e `user_question_attempts`.
@@ -54,7 +54,21 @@ done
 7. Comparar contagens anteriores e posteriores. Esperado: 20 disciplinas/partes e 20 leituras integrais exclusivas do Harrison, zero questões artificiais, zero alteração de respostas, usuários e progresso dos demais cursos.
 8. **Não** conceder acesso de estudante nem ativar o módulo/curso; são operações distintas que dependem de autorização expressa.
 
-## Fase 3 — mídias e interface privada
+## Fase 3 — validação do leitor do estudante
+
+Os endpoints `/api/student/harrison-22e/*` só respondem para usuários com acesso explícito ao módulo ativo e curso publicado. A aplicação mantém o Harrison **inativo/não publicado**; a verificação positiva de acesso deve ocorrer **exclusivamente** no PostgreSQL descartável ou em staging sintético com autorização operacional apropriada.
+
+Cobertura de testes sintéticos no CI:
+- Catálogo `/api/student/harrison-22e/catalog` condicionado à matrícula.
+- Leitura paginada `/api/student/harrison-22e/lessons/{lessonID}?page=N`; pesquisa `?find=termo`.
+- Figuras `/api/student/harrison-22e/assets/{part}/{file}` exigem liberação.
+- `GET/PUT /api/student/harrison-22e/positions/{lessonID}` mantém a última página no PostgreSQL, sem alterar respostas e conclusões de outros cursos.
+- A interface `/harrison-22e` reutiliza o AppShell e o leitor privado com figuras/tabelas; os links em Cursos e Módulos só a expõem após o catálogo publicar um Harrison acessível.
+- Com publicação desligada, usuário comum deve receber 404; a tela administrativa `/admin/harrison-22e` permanece a única via de revisão do conteúdo em staging.
+
+O teste automatizado **não** substitui homologação com os quatro ZIPs reais, navegador e usuário médico sintético; registrar isso como pendente.
+
+## Fase 4 — mídias e interface privada
 
 Montar os quatro ZIPs **read-only** na API de homologação, em um diretório privado, e definir:
 
