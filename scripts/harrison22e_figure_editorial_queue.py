@@ -16,7 +16,7 @@ import re
 import zipfile
 
 FIGURE = re.compile(r"^!\[([^\]]+)\]\((imagens_parte_\d{2}/[^)]+\.png)\)\s*$", re.I)
-CAPTION = re.compile(r"^\*\*(FIGURA\s+\d+[-–]\d+)(?:\*\*|\s)", re.I)
+CAPTION = re.compile(r"^\*\*(FIGURA\s+\d+[-–]\d+)(?:\*\*|\s|\.)", re.I)
 PART = re.compile(r"Parte_\d{2}\.md$")
 STABLE = {"adjacent_verified", "adjacent_duplicated_label", "distant_verified"}
 
