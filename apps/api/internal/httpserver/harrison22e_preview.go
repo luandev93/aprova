@@ -49,11 +49,18 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
         ID string `json:"id"`
         Title string `json:"title"`
     }
+    type chapterRef struct {
+        Number int `json:"number"`
+        Title string `json:"title"`
+        SourcePage int `json:"source_page"`
+        BodyVerified bool `json:"body_verified"`
+    }
     type part struct {
         ID string `json:"id"`
         Title string `json:"title"`
         Position int32 `json:"position"`
         Lessons []lesson `json:"lessons"`
+        ChapterIndex []chapterRef `json:"chapter_index"`
     }
     r.Get("/", func(w http.ResponseWriter, req *http.Request) {
         var courseID uuid.UUID
@@ -93,7 +100,7 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
             index, exists := indexes[id]
             if !exists {
                 index = len(parts)
-                parts = append(parts, part{ID:id, Title:title, Position:pos, Lessons:[]lesson{}})
+                parts = append(parts, part{ID:id, Title:title, Position:pos, Lessons:[]lesson{}, ChapterIndex:[]chapterRef{}})
                 indexes[id] = index
             }
             if lessonID != nil && lessonTitle != nil {
@@ -104,6 +111,23 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
             writeError(w, http.StatusInternalServerError, "iterate preview")
             return
         }
+        chapters, err := pool.Query(req.Context(),
+            "SELECT subject_id::text, chapter_number, title, source_pdf_page, body_span_verified " +
+            "FROM harrison22e_chapter_index WHERE course_id=$1 ORDER BY chapter_number",courseID)
+        if err != nil {writeError(w,http.StatusInternalServerError,"load editorial chapter index");return}
+        defer chapters.Close()
+        for chapters.Next() {
+            var subjectID string
+            var entry chapterRef
+            if err:=chapters.Scan(&subjectID,&entry.Number,&entry.Title,&entry.SourcePage,&entry.BodyVerified);err!=nil {
+                writeError(w,http.StatusInternalServerError,"decode editorial chapter index");return
+            }
+            if idx,found:=indexes[subjectID];found {
+                parts[idx].ChapterIndex=append(parts[idx].ChapterIndex,entry)
+            }
+        }
+        if err:=chapters.Err();err!=nil {writeError(w,http.StatusInternalServerError,"iterate editorial chapters");return}
+        w.Header().Set("Cache-Control","private, no-store")
         writeJSON(w, http.StatusOK, map[string]any{
             "course_id":courseID, "slug":slug,
             "module_active":active, "course_published":published,
