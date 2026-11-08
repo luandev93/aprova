@@ -1,7 +1,7 @@
 -- Harrison 22E source table of contents. Index metadata only, not 505 lesson bodies.
 -- This migration is additive, does not touch any existing student record,
 -- and must be exercised in isolated staging before any production authorization.
-CREATE TABLE harrison22e_chapter_index (
+CREATE TABLE IF NOT EXISTS harrison22e_chapter_index (
     course_id UUID NOT NULL REFERENCES courses(id) ON DELETE RESTRICT,
     subject_id UUID NOT NULL REFERENCES subjects(id) ON DELETE RESTRICT,
     chapter_number SMALLINT NOT NULL CHECK (chapter_number BETWEEN 1 AND 505),
@@ -16,5 +16,5 @@ CREATE TABLE harrison22e_chapter_index (
     UNIQUE (subject_id, chapter_number)
 );
 
-CREATE INDEX harrison22e_chapter_index_subject_order_idx
+CREATE INDEX IF NOT EXISTS harrison22e_chapter_index_subject_order_idx
     ON harrison22e_chapter_index(subject_id, chapter_number);
