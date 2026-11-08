@@ -62,3 +62,67 @@ func TestHarrison22EReaderSearchAndBoundaries(t *testing.T) {
         t.Fatalf("one-line source not preserved: %+v, %v", result, err)
     }
 }
+
+
+func TestHarrison22ESafePaginationProtectsTableAndImageCaption(t *testing.T) {
+    lines := make([]string,1110)
+    for i:=range lines {
+        lines[i]="Synthetic paragraph"
+        if i%11==0 {lines[i]=""}
+    }
+    lines[439]=""
+    for i:=440;i<480;i++ {lines[i]="| Synthetic col A | Synthetic col B |"}
+    lines[440]="| Column | Value |"
+    lines[441]="| --- | --- |"
+    lines[480]=""
+    lines[881]="![FIGURA 10-1](imagens_parte_10/fig_10-1_p99.png)"
+    lines[882]=""
+    lines[883]="**FIGURA 10-1** Synthetic description."
+    lines[884]=""
+    content := strings.Join(lines,"\n")
+    count := harrison22ePageCount(content)
+    if count<2 {t.Fatalf("expected multiple pages, got %d",count)}
+    var actual []string
+    for page:=0;page<count;page++ {
+        result,err:=harrison22ePaginate(content,page)
+        if err!=nil {t.Fatal(err)}
+        if result.TotalPages!=count || result.TotalLines!=len(lines) {
+            t.Fatalf("pagination metadata inconsistent on page %d: %+v",page,result)
+        }
+        pageLines:=strings.Split(result.ContentMarkdown,"\n")
+        if len(pageLines)>harrison22eDefaultPageLines+harrison22eBoundarySearchLines {
+            t.Fatalf("page %d unbounded: %d lines",page,len(pageLines))
+        }
+        actual=append(actual,pageLines...)
+    }
+    if strings.Join(actual,"\n")!=content {
+        t.Fatal("adaptive pagination reordered, removed or duplicated source text")
+    }
+    tablePage:=harrison22ePageForLine(content,440)
+    if harrison22ePageForLine(content,479)!=tablePage {
+        t.Fatal("table split across two pages")
+    }
+    figurePage:=harrison22ePageForLine(content,881)
+    if harrison22ePageForLine(content,883)!=figurePage {
+        t.Fatal("source image and adjacent caption split across pages")
+    }
+    for _,line:=range []int{0,439,440,450,479,480,881,882,883,1099} {
+        page:=harrison22ePageForLine(content,line)
+        if page<0 || page>=count {t.Fatalf("line %d mapped outside pages: %d",line,page)}
+        result,err:=harrison22ePaginate(content,page)
+        if err!=nil {t.Fatal(err)}
+        // Find the expected original line within the returned page window.
+        if lines[line]!="Synthetic paragraph" && lines[line]!="" &&
+            !strings.Contains(result.ContentMarkdown,lines[line]) {
+            t.Fatalf("line %d not found within mapped page %d",line,page)
+        }
+    }
+    if got:=harrison22ePageForLine(content,-1);got!=-1 {t.Fatalf("invalid line: %d",got)}
+    if got:=harrison22ePageForLine(content,len(lines));got!=-1 {t.Fatalf("invalid line: %d",got)}
+    if found:=harrison22eFindLine(content,"FIGURA 10-1");found!=881 {
+        t.Fatalf("full-text lookup returned line %d",found)
+    }
+    if pg:=harrison22ePageForLine(content,881);pg!=figurePage {
+        t.Fatalf("search result mapped to wrong page %d",pg)
+    }
+}
