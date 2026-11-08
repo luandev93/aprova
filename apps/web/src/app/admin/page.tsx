@@ -1,8 +1,36 @@
+import Link from "next/link";
+
 export default function AdminHomePage() {
   return (
-    <p>
-      Painel administrativo. CRUDs de domínio (cursos, questões, planos) vivem
-      aqui, consumindo o mesmo backend Go via <code>/api/*</code>.
-    </p>
+    <div className="space-y-6">
+      <div>
+        <h2 className="text-xl font-semibold">Painel administrativo</h2>
+        <p className="mt-1 text-sm opacity-70">
+          Controle de cursos e liberação de módulos para os alunos.
+        </p>
+      </div>
+
+      <div className="grid max-w-2xl gap-4 sm:grid-cols-2">
+        <Link
+          href="/admin/access"
+          className="rounded border border-black/10 p-5 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
+        >
+          <h3 className="font-semibold">Acesso dos alunos</h3>
+          <p className="mt-1 text-sm opacity-70">
+            Escolha o usuário e marque os módulos que ele pode acessar.
+          </p>
+        </Link>
+
+        <Link
+          href="/admin/courses"
+          className="rounded border border-black/10 p-5 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
+        >
+          <h3 className="font-semibold">Cursos</h3>
+          <p className="mt-1 text-sm opacity-70">
+            Gerencie cursos, disciplinas e questões.
+          </p>
+        </Link>
+      </div>
+    </div>
   );
 }

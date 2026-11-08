@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Educação em saúde",
+    "position": 4,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão conceitual identificado, sem anexar ID ou gabarito não confirmado de modo inequívoco.",
+  "normative_references": [
+    {
+      "title": "Política Nacional de Atenção Básica",
+      "url": "https://www.gov.br/saude/pt-br/composicao/saps/esf/consultorio-na-rua/arquivos/2012/politica-nacional-de-atencao-basica-pnab.pdf"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 4 — Educação em saúde",
+    "objective": "Dominar educação em saúde no SUS e em situações objetivas de prova.",
+    "content_markdown": "# Aula 4 — Educação em saúde\n\n## 1. Finalidade\nEducação em saúde desenvolve capacidades para compreender problemas, decidir e agir sobre a saúde. Não é simples transmissão de ordens. Informação correta é necessária, mas ganha sentido quando dialoga com experiências, necessidades e possibilidades do público.\n\n## 2. Modelo tradicional e dialógico\nNo modelo vertical, o profissional fala e o usuário recebe passivamente. A abordagem dialógica problematiza a realidade, valoriza saberes populares e constrói soluções. Valorizar saber local não significa aceitar informação falsa ou abandonar evidência científica.\n\n## 3. Educação Popular em Saúde\nParticipação, diálogo, amorosidade, problematização, construção compartilhada e compromisso com democracia orientam a prática. O objetivo é autonomia e protagonismo, sem culpabilizar pessoas por condições que também dependem de determinantes sociais.\n\n## 4. Diagnóstico educativo\nAntes da ação, identifique público, linguagem, conhecimentos prévios, dúvidas, risco, barreiras e contexto cultural. Dados do território e escuta definem prioridade. Tema escolhido apenas por conveniência profissional pode ser irrelevante.\n\n## 5. Planejamento\nDefina objetivo observável, conteúdo essencial, método, recursos, acessibilidade, responsáveis, tempo e avaliação. Roda de conversa, demonstração e estudo de situação podem ser combinados. Método deve corresponder ao público e ao objetivo.\n\n## 6. Comunicação de risco\nExplique o que se sabe, incertezas, prevenção e onde buscar ajuda. Evite terror, falsa segurança e promessa. Boatos são enfrentados com escuta respeitosa e fonte oficial, não com humilhação.\n\n## 7. Inclusão\nAdapte linguagem, fonte, contraste, áudio, local e horário. Baixa alfabetização não autoriza infantilizar. Pessoas com deficiência ou barreiras linguísticas precisam de recursos que garantam participação efetiva.\n\n## 8. Ética\nAtividade coletiva não autoriza exposição de diagnóstico ou lista nominal. Consentimento, privacidade e respeito permanecem. A educação apoia escolha informada; coerção só se justifica quando prevista em lei e não se confunde com educação.\n\n## 9. Avaliação\nAvalie compreensão, habilidade, mudança possível, acesso e barreiras, não apenas presença ou folhetos. Pedir ao participante que explique com suas palavras verifica entendimento melhor que “entendeu?”.\n\n## 10. Prova\nPrefira diálogo, autonomia, território, planejamento, acessibilidade e avaliação. Rejeite palestra como única técnica, culpabilização, linguagem tecnicista, exposição e informação sem fonte.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-EDU-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A educação dialógica:",
+        "options": [
+          {
+            "position": 1,
+            "body": "impõe condutas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "constrói conhecimento com participação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa evidência.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "expõe usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "proíbe perguntas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diálogo reconhece sujeitos e contexto.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Diálogo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Autonomia significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "abandono.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "capacidade apoiada de decidir.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "obediência cega.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "diagnóstico próprio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "recusa de ciência.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Educação fortalece decisão informada.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Autonomia"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Antes da atividade deve-se:",
+        "options": [
+          {
+            "position": 1,
+            "body": "improvisar.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "conhecer público e necessidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "escolher tema comercial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "ignorar barreiras.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "divulgar nomes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Diagnóstico educativo orienta pertinência.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Planejamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Objetivo observável é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "falar de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ensinar participantes a reconhecer sinais e fluxo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "usar slides.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "reunir pessoas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "distribuir papel.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Objetivo descreve resultado esperado.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Objetivo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Boato deve ser enfrentado com:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ridicularização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "escuta e fonte confiável.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "ameaça.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "repetição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "silêncio sempre.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Respeito e evidência preservam confiança.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Desinformação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Baixa alfabetização exige:",
+        "options": [
+          {
+            "position": 1,
+            "body": "infantilização.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "linguagem clara e verificação de compreensão.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "exclusão.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "mais jargão.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "assinatura sem explicar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Acessibilidade preserva dignidade.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Inclusão"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em grupo aberto é inadequado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "usar exemplo fictício.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "revelar diagnóstico nominal.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "explicar prevenção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "responder dúvidas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "avaliar compreensão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sigilo continua obrigatório.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Ética"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Avaliar apenas presença é insuficiente porque:",
+        "options": [
+          {
+            "position": 1,
+            "body": "presença não existe.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "não mede compreensão ou efeito.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "avaliação é proibida.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "folheto basta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "número é sigiloso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Avaliação deve alcançar resultados.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Avaliação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Valorizar saber popular:",
+        "options": [
+          {
+            "position": 1,
+            "body": "aceita toda afirmação.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permite diálogo crítico com evidências.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dispensa profissional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "autoriza risco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "elimina protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Reconhecimento não equivale a validar erro.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Educação popular"
+        ]
+      },
+      {
+        "id": "APROVA-SP-EDU-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "A melhor ação combina:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ordem e punição.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "território, participação, clareza e avaliação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "improviso.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exposição.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "material sem objetivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Esses elementos promovem aprendizagem real.",
+        "topic_tags": [
+          "Educação em saúde",
+          "Síntese"
+        ]
+      }
+    ]
+  }
+}

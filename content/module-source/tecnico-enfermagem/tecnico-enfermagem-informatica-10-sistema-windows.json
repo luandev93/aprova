@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Sistema operacional Windows",
+    "position": 10,
+    "source_section": "Anexo — Informática",
+    "course_slug": "tecnico-enfermagem-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 10 — Sistema operacional Windows",
+    "objective": "Reconhecer os elementos básicos de navegação e organização no sistema operacional Windows.",
+    "content_markdown": "# Aula 10 — Sistema operacional Windows\n\n## 1. O que é um sistema operacional\nO sistema operacional é o software base que gerencia os recursos do computador (processador, memória, armazenamento) e permite que outros programas sejam executados. O Windows é um dos sistemas operacionais mais utilizados no mundo.\n\n## 2. Área de trabalho e ícones\nA área de trabalho (desktop) é a tela inicial do Windows, onde ficam ícones de atalho para programas e pastas, permitindo acesso rápido aos itens mais usados.\n\n## 3. Barra de tarefas\nA barra de tarefas, geralmente na parte inferior da tela, mostra os programas abertos, permite acessar o menu iniciar e exibe informações como data, hora e status da conexão de rede.\n\n## 4. Explorador de arquivos\nO Explorador de Arquivos é o programa usado para navegar entre pastas e arquivos armazenados no computador, permitindo copiar, mover, renomear e excluir itens.\n\n## 5. Lixeira\nArquivos excluídos normalmente vão para a Lixeira antes de serem apagados definitivamente, permitindo recuperá-los caso a exclusão tenha sido feita por engano — até que a Lixeira seja esvaziada.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-TEC-INFO-WIN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O sistema operacional de um computador tem como função:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Gerenciar os recursos do computador e permitir a execução de outros programas",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Ser exclusivamente um editor de texto",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Ser exclusivamente um navegador de internet",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ser um tipo de vírus de computador",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ser exclusivamente um serviço de armazenamento em nuvem",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sistema operacional gerencia os recursos do computador e permite a execução de outros programas.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A área de trabalho (desktop) do Windows é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A tela inicial onde ficam ícones de atalho para programas e pastas",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Um tipo de arquivo de texto",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Um serviço de armazenamento em nuvem",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Um tipo específico de navegador de internet",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Um programa de edição de planilhas",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A área de trabalho é a tela inicial do Windows, com ícones de atalho para programas e pastas.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A barra de tarefas do Windows, geralmente localizada na parte inferior da tela, tem como função:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Mostrar programas abertos, permitir acesso ao menu iniciar e exibir informações como data e hora",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Excluir permanentemente arquivos do computador",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Editar diretamente o conteúdo de documentos de texto",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Compactar automaticamente arquivos grandes",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Substituir a necessidade de um navegador de internet",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A barra de tarefas mostra programas abertos, dá acesso ao menu iniciar e exibe informações como data e hora.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O Explorador de Arquivos do Windows é utilizado, principalmente, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Navegar entre pastas e arquivos, permitindo copiar, mover, renomear e excluir itens",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Exclusivamente editar planilhas eletrônicas",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Navegar em páginas da internet",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Enviar e receber e-mails",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Executar exclusivamente apresentações de slides",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Explorador de Arquivos permite navegar entre pastas e arquivos, copiando, movendo, renomeando e excluindo itens.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ao excluir um arquivo no Windows, ele normalmente é enviado:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Para a Lixeira, permitindo recuperação até que ela seja esvaziada",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Diretamente para exclusão definitiva, sem qualquer possibilidade de recuperação",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Automaticamente para um serviço de nuvem externo",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Para a barra de tarefas do sistema",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Para o menu iniciar do sistema operacional",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Arquivos excluídos normalmente vão para a Lixeira, podendo ser recuperados até que ela seja esvaziada.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Esvaziar a Lixeira do Windows tem como consequência:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Tornar a recuperação dos arquivos excluídos consideravelmente mais difícil, por meios comuns do sistema",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Restaurar automaticamente todos os arquivos excluídos",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Aumentar o espaço de armazenamento sem qualquer efeito sobre os arquivos",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Impedir a exclusão de novos arquivos no futuro",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Criar automaticamente um backup dos arquivos excluídos",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Esvaziar a Lixeira torna a recuperação dos arquivos consideravelmente mais difícil pelos meios comuns do sistema.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Ícones de atalho na área de trabalho do Windows servem, principalmente, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Permitir acesso rápido a programas e pastas usados com frequência",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Armazenar permanentemente todos os dados do computador",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Substituir a necessidade do Explorador de Arquivos",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Excluir permanentemente arquivos do sistema",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Conectar o computador à internet",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ícones de atalho permitem acesso rápido a programas e pastas usados com frequência.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O Windows é classificado como um exemplo de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Software de sistema (sistema operacional)",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Software de aplicação exclusivamente",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Hardware do computador",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Periférico de entrada de dados",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Um tipo de navegador de internet",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Windows é um exemplo de software de sistema (sistema operacional).",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Copiar um arquivo de uma pasta para outra, usando o Explorador de Arquivos, é uma operação que:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Mantém o arquivo original e cria uma cópia idêntica no destino",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Sempre exclui o arquivo original da pasta de origem",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Altera automaticamente o conteúdo do arquivo copiado",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Só pode ser feita através de um navegador de internet",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Requer necessariamente uma conexão com a internet",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Copiar um arquivo mantém o original na pasta de origem e cria uma cópia idêntica no destino (diferente de \"mover\", que remove da origem).",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-WIN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O conhecimento básico de navegação no sistema operacional Windows é relevante, entre outros contextos, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A organização e o acesso eficiente a documentos e registros no exercício profissional",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Uma finalidade exclusivamente de entretenimento",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Situações restritas ao uso doméstico",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Contextos sem qualquer relação com o trabalho de campo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas atividades de lazer digital",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conhecimento básico do Windows é relevante para organizar e acessar documentos de forma eficiente no trabalho.",
+        "topic_tags": [
+          "Sistema operacional Windows"
+        ]
+      }
+    ]
+  }
+}

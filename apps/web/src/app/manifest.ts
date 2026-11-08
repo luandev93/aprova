@@ -2,14 +2,16 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "APROVA",
+    name: "APROVA — Preparação para concursos",
     short_name: "APROVA",
-    description: "Plataforma de preparação para concursos",
+    description: "Estudo orientado, metas, progresso e questões em um único lugar.",
     start_url: "/",
     display: "standalone",
-    background_color: "#0f172a",
-    theme_color: "#0f172a",
-    // TODO: replace with real 192x192 / 512x512 PNG app icons before launch.
-    icons: [{ src: "/next.svg", sizes: "any", type: "image/svg+xml" }],
+    background_color: "#08111f",
+    theme_color: "#0b4f9c",
+    icons: [
+      { src: "/icon-192.svg", sizes: "192x192", type: "image/svg+xml", purpose: "maskable" },
+      { src: "/icon-512.svg", sizes: "512x512", type: "image/svg+xml", purpose: "maskable" },
+    ],
   };
 }

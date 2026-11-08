@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Participação e controle social na saúde",
+    "position": 7,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; cobrança conceitual analisada, sem anexar ID ou gabarito não confirmado inequivocamente.",
+  "normative_references": [
+    {
+      "title": "Lei nº 8.142/1990",
+      "url": "https://www.gov.br/saude/pt-br/sus/legislacao/lei-no-8-142-de-28-de-dezembro-de-1990"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 7 — Participação e controle social na saúde",
+    "objective": "Dominar participação e controle social na saúde no SUS, distinguindo conceitos próximos e aplicações práticas.",
+    "content_markdown": "# Aula 7 — Participação e controle social na saúde\n\n## 1. Democracia sanitária\nParticipação da comunidade é diretriz do SUS. Controle social é a atuação organizada da sociedade na formulação, acompanhamento e fiscalização da política pública, inclusive nos aspectos econômicos e financeiros. Não se confunde com controle estatal sobre cidadãos.\n\n## 2. Lei nº 8.142/1990\nA lei disciplina participação por Conferências e Conselhos de Saúde e transferências intergovernamentais. As duas instâncias existem em cada esfera, com organização definida em regimento, e não substituem eleições, Legislativo, ouvidorias ou atuação cotidiana da comunidade.\n\n## 3. Conselho de Saúde\nÉ órgão colegiado permanente e deliberativo. Reúne governo, prestadores, trabalhadores e usuários, atua na formulação de estratégias e no controle da execução da política. Suas decisões são homologadas pelo chefe do poder legalmente constituído na esfera correspondente.\n\n## 4. Paridade\nA representação dos usuários é paritária em relação ao conjunto dos demais segmentos. Em referência usual: 50% usuários, 25% trabalhadores e 25% governo/prestadores. Paridade não significa 25% para cada um dos quatro segmentos.\n\n## 5. Conferência de Saúde\nReúne-se ordinariamente a cada quatro anos, com representação dos segmentos sociais, para avaliar a situação de saúde e propor diretrizes. Pode haver convocação extraordinária. Conferência não é permanente nem executa rotineiramente a política.\n\n## 6. Diferenças essenciais\nConselho: permanente, deliberativo, acompanhamento contínuo. Conferência: periódica, avaliação ampla e proposição de diretrizes. Ambos têm participação social e representação de usuários paritária em relação aos demais segmentos.\n\n## 7. Transparência e informação\nParticipação efetiva exige linguagem acessível, dados de orçamento, metas, indicadores, atas e retorno sobre decisões. Publicar grande volume de dados incompreensíveis não garante transparência; informação pessoal continua protegida.\n\n## 8. Papel da comunidade e do ACS\nO ACS informa sobre canais legítimos, escuta demandas e favorece participação sem dirigir voto, falar em nome da comunidade inteira ou usar cadastros para mobilização político-partidária.\n\n## 9. Outras formas\nOuvidorias, audiências, consultas, associações e movimentos complementam as instâncias legais. Ouvidoria recebe manifestações e produz informação para gestão, mas não substitui Conselho ou Conferência.\n\n## 10. Prova\nMemorize: Conselho permanente e deliberativo; Conferência a cada quatro anos; usuários paritários perante os demais juntos. Rejeite que conselho seja consultivo apenas ou que conferência administre serviços.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-PCS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O Conselho de Saúde é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "temporário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "permanente e deliberativo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "executivo hospitalar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "privado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas consultivo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 8.142 define seu caráter permanente e deliberativo.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conselho"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A Conferência ocorre ordinariamente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "mensalmente.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a cada quatro anos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "a cada dez anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente por ordem judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "diariamente.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A periodicidade legal é quadrienal.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conferência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Usuários possuem representação:",
+        "options": [
+          {
+            "position": 1,
+            "body": "facultativa.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "paritária perante os demais segmentos juntos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "exclusiva.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "inferior a todos.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "sem voto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A paridade protege protagonismo dos usuários.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Paridade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "O Conselho atua:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apenas em campanhas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "na formulação e controle da execução da política.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "executando consultas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "prescrevendo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "substituindo gestor.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Sua competência alcança estratégia e fiscalização.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Competência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A Conferência tem como foco:",
+        "options": [
+          {
+            "position": 1,
+            "body": "gestão diária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "avaliar situação e propor diretrizes.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "autorizar receitas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "julgar profissionais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "controlar prontuários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É espaço periódico de avaliação e proposição.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Finalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Controle social significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Estado controlar usuários.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "sociedade participar e fiscalizar política pública.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "polícia sanitária.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "auditoria privada apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "censura.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O sentido é democrático e participativo.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Conceito"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "50% usuários, 25% trabalhadores e 25% governo/prestadores expressa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "unanimidade.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "paridade dos usuários.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "maioria governamental.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "consulta pública.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "voto censitário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Usuários equivalem ao conjunto dos demais.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Composição"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Ouvidoria:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substitui Conselho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "complementa participação por manifestações.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "delibera orçamento sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "é conferência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "expõe denunciantes.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É canal complementar, não substitutivo.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Ouvidoria"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Transparência efetiva requer:",
+        "options": [
+          {
+            "position": 1,
+            "body": "dados brutos apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "informação acessível e retorno sobre decisões.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "dados pessoais abertos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "sigilo de orçamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ausência de atas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Compreensão e prestação de contas viabilizam controle.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Transparência"
+        ]
+      },
+      {
+        "id": "APROVA-SP-PCS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O ACS deve:",
+        "options": [
+          {
+            "position": 1,
+            "body": "orientar voto partidário.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "informar canais e favorecer participação com neutralidade.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "usar cadastro eleitoralmente.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "representar todos sem consulta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "prometer decisão.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A função é facilitar acesso democrático sem instrumentalização.",
+        "topic_tags": [
+          "Participação e controle social na saúde",
+          "Papel do ACS"
+        ]
+      }
+    ]
+  }
+}

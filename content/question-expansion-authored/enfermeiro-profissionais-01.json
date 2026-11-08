@@ -1,0 +1,1607 @@
+{
+  "version": 1,
+  "course_slug": "enfermeiro-trindade-pe-2026",
+  "subject_title": "Conhecimentos Profissionais — Enfermagem",
+  "batches": [
+    {
+      "topic_title": "Atendimento de enfermagem aos usuários da Atenção Básica",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma pessoa procura a unidade apenas para renovar receita, mas relata dispneia recente aos pequenos esforços e piora progressiva há dois dias. A agenda está lotada. Qual conduta melhor expressa o atendimento de enfermagem na Atenção Básica?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Recusar o atendimento por ausência de vaga e orientar retorno em outro dia.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar a necessidade clínica e o risco antes de decidir o fluxo, sem limitar a resposta ao pedido administrativo inicial.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Renovar autonomamente qualquer prescrição e dispensar avaliação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Encaminhar diretamente ao hospital sem qualquer avaliação ou comunicação.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Solicitar que a pessoa espere até o fim do expediente, independentemente da evolução clínica.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Demandas administrativas podem ocultar necessidades clínicas. A equipe deve acolher, avaliar risco e organizar resposta proporcional, mesmo diante de agenda cheia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-01"
+          ]
+        },
+        {
+          "statement": "No acompanhamento de pessoa com múltiplas condições crônicas, o enfermeiro formula como meta apenas 'melhorar a saúde'. Qual reformulação fortalece o planejamento assistencial?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Definir resultado mensurável, prazo, intervenções pactuadas e critérios de reavaliação.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Manter a meta genérica para evitar qualquer compromisso temporal.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Substituir o plano por lista de procedimentos sem relação com necessidades.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Registrar apenas o diagnóstico médico e dispensar objetivos de enfermagem.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Definir metas exclusivamente pela disponibilidade da agenda.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Planejamento de enfermagem precisa de resultados observáveis e intervenções coerentes com prioridades e condições reais, permitindo evolução e ajuste do plano.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-01"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Acolhimento, escuta qualificada e classificação das necessidades",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Uma usuária chega acompanhada por parceiro que responde a todas as perguntas, impede contato visual e não permite que ela fale sozinha. Não há lesão evidente. A conduta mais segura é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Confrontar o acompanhante em público e acusá-lo de violência.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Criar oportunidade de escuta privativa, avaliar risco e vulnerabilidade e seguir o fluxo de proteção quando indicado.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Considerar o relato do acompanhante suficiente e encerrar a avaliação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Ignorar a dinâmica por não haver lesão visível.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Exigir denúncia formal como condição para oferecer cuidado.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Escuta qualificada e abordagem de vulnerabilidade exigem privacidade, segurança e fluxo protetivo, evitando confronto que possa aumentar risco ou afastar a usuária.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        },
+        {
+          "statement": "Dois usuários chegam simultaneamente: um com dor lombar crônica estável e outro com início súbito de confusão e fraqueza em um lado do corpo. Qual princípio deve orientar a classificação das necessidades?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Atender primeiro quem chegou alguns segundos antes.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Priorizar risco, gravidade e possibilidade de deterioração, e não apenas ordem de chegada.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Atender primeiro quem possui doença mais antiga.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Usar somente idade como critério de prioridade.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Solicitar que ambos aguardem consulta agendada para evitar diferença de tratamento.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Classificação deve refletir necessidade clínica, risco e vulnerabilidade. Sinais neurológicos agudos exigem resposta prioritária.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Consulta de enfermagem e avaliação das condições de saúde",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Durante consulta, um usuário com cefaleia habitual passa a apresentar fala arrastada e assimetria facial. O enfermeiro deve:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Concluir a anamnese completa antes de qualquer intervenção.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Interromper a rotina, realizar avaliação imediata, iniciar medidas cabíveis e acionar o fluxo de urgência.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Prescrever analgésico e aguardar melhora por duas horas.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Agendar retorno para o dia seguinte por ser usuário conhecido.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Registrar apenas a cefaleia, pois os novos sinais surgiram durante a consulta.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Déficit neurológico focal súbito é sinal de alarme. A consulta deve ser redirecionada imediatamente para avaliação e resposta urgente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Uma pessoa com baixa escolaridade afirma ter entendido um plano complexo, mas responde de modo contraditório quando questionada. Qual estratégia melhor verifica compreensão sem constrangê-la?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Pedir que explique, com suas próprias palavras, como realizará o cuidado e corrigir lacunas identificadas.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Repetir exatamente o mesmo texto em voz mais alta.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Entregar material técnico e evitar novas perguntas.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Pedir apenas que assine termo de ciência.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Transferir toda orientação ao acompanhante, mesmo com usuário capaz.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A técnica de retorno da informação permite confirmar compreensão real e adaptar a comunicação sem culpabilizar o usuário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Em consulta, a pressão arterial está muito elevada, mas foi medida imediatamente após esforço, com manguito inadequado e enquanto o usuário falava. Ele está sem sinais de emergência. A melhor conduta é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Definir diagnóstico e alterar tratamento com base na medida isolada.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Corrigir técnica e condições, repetir a medida e integrar o resultado ao quadro clínico antes de decidir a conduta.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Desprezar qualquer valor elevado quando não há sintomas.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Apagar o primeiro valor para que não conste do registro.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Usar o mesmo manguito para manter comparabilidade, mesmo inadequado.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Dados clínicos precisam ser validados. Técnica inadequada pode distorcer a medida, mas valores relevantes também não devem ser simplesmente ignorados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Qual registro melhor demonstra o raciocínio clínico da consulta de enfermagem?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Dados relevantes, julgamento/diagnósticos de enfermagem, prioridades, plano, intervenções, resposta e continuidade prevista.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Apenas a frase 'paciente bem'.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Somente os procedimentos realizados, sem avaliação ou plano.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Opiniões pessoais sobre comportamento sem dados observáveis.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Apenas o diagnóstico médico copiado de atendimento anterior.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O registro deve tornar rastreável o processo de avaliação, decisão, cuidado executado e seguimento, evitando generalidades ou juízos pessoais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Antes do exame físico, o usuário demonstra desconforto com exposição corporal e pede explicações. A conduta adequada é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Explicar finalidade e etapas, preservar privacidade, obter concordância e expor apenas o necessário.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Prosseguir rapidamente para evitar que a pessoa recuse.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Dispensar identificação do usuário porque ele já está dentro do consultório.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Manter portas abertas para facilitar circulação da equipe.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Solicitar ao acompanhante autorização em lugar do usuário capaz.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Segurança e respeito incluem identificação, informação, privacidade, consentimento/concordância e exposição proporcional ao exame necessário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Planejamento e execução da assistência na unidade básica",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Uma pessoa não alcança a meta de cuidado porque não consegue adquirir insumo essencial. Qual decisão de enfermagem é mais adequada?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Classificar como não aderente e manter o plano inalterado.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Reavaliar a barreira, adaptar intervenções e articular recursos possíveis, mantendo objetivo clinicamente pertinente.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Encerrar o acompanhamento por inviabilidade financeira.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Registrar a meta como alcançada para evitar replanejamento.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Substituir o insumo por qualquer alternativa sem avaliação.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A evolução deve identificar barreiras reais e retroalimentar o plano. Determinantes sociais podem exigir adaptação e articulação de recursos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        },
+        {
+          "statement": "Durante a implementação de intervenção planejada surge reação adversa importante. Qual é a prioridade?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Continuar até concluir o plano original para manter fidelidade ao planejamento.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Interromper ou ajustar a ação conforme segurança, avaliar a pessoa, tratar/acionar suporte e revisar o plano.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Registrar apenas ao final do mês.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Ignorar a reação se a intervenção tiver sido prescrita.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Repetir a intervenção para confirmar causalidade.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Planejamento não é rígido diante de risco. Segurança imediata e reavaliação do plano precedem continuidade automática.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        },
+        {
+          "statement": "Uma meta foi apenas parcialmente atingida. Qual evolução é mais tecnicamente adequada?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Comparar indicadores, investigar fatores associados e decidir de forma fundamentada se o plano será mantido, ajustado ou substituído.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Classificar automaticamente todo o plano como fracassado.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Manter intervenções indefinidamente sem reavaliar resultados.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Apagar a meta inicial para evitar discrepância.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Mudar todos os diagnósticos sem nova avaliação.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A evolução compara resultados e causas, retroalimentando avaliação, diagnósticos, planejamento e implementação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        },
+        {
+          "statement": "Ao priorizar intervenções para cinco usuários em acompanhamento, qual combinação de critérios é mais adequada?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Gravidade, risco, vulnerabilidade, possibilidade de benefício, preferências e recursos disponíveis.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Somente ordem alfabética dos nomes.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Apenas facilidade de execução para a equipe.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Exclusivamente idade cronológica.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Somente quantidade de consultas anteriores.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Priorização clínica e assistencial é multidimensional e precisa considerar risco, necessidade, valores e viabilidade, não critérios burocráticos isolados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        },
+        {
+          "statement": "Um indicador de resultado melhora, mas o usuário relata efeitos indesejáveis relevantes provocados pela intervenção. Como o enfermeiro deve interpretar a evolução?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Considerar sucesso absoluto porque um indicador melhorou.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Avaliar benefício e dano em conjunto e reconsiderar o plano conforme segurança e objetivos pactuados.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Ignorar o relato por ser subjetivo.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Manter a intervenção indefinidamente porque já foi planejada.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Encerrar todo acompanhamento sem alternativa.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Avaliação de resultado deve considerar eficácia, segurança, experiência do usuário e objetivos, permitindo ajuste responsável do cuidado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Procedimentos de enfermagem na Atenção Básica",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Durante um procedimento, uma leitura do equipamento é incompatível com o estado clínico e muda drasticamente quando o sensor é reposicionado. A conduta adequada é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Aceitar automaticamente o primeiro valor porque foi o primeiro registrado.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Verificar técnica e equipamento, repetir a medida quando indicado e integrar os dados ao quadro clínico.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Desconsiderar qualquer dado objetivo quando houver dúvida.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Alterar manualmente o resultado para um valor esperado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Substituir avaliação por opinião de outro usuário.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Dados precisam ser validados e interpretados em contexto; falhas técnicas devem ser corrigidas sem negligenciar sinais clínicos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-05"
+          ]
+        },
+        {
+          "statement": "Ao delegar procedimento a membro da equipe de enfermagem, o enfermeiro deve considerar principalmente:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Competência legal, capacitação, complexidade do cuidado, estabilidade do usuário, orientação e supervisão necessárias.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Apenas quem está livre naquele momento.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Que qualquer atividade privativa pode ser transferida se houver alta demanda.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Somente a preferência do profissional delegado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A antiguidade na instituição, independentemente de competência.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Delegação segura respeita atribuições profissionais, competência, condições clínicas e responsabilidade de supervisão; atividades privativas não se tornam delegáveis por conveniência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-05"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Administração de medicamentos e respostas ao tratamento",
+      "required_new_hard_questions": 8,
+      "questions": [
+        {
+          "statement": "Após administrar um medicamento, o usuário desenvolve urticária difusa, dispneia e hipotensão. A prioridade de enfermagem é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Reconhecer possível anafilaxia, acionar resposta emergencial e executar o protocolo de suporte/tratamento previsto.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Aguardar espontaneamente por trinta minutos antes de reavaliar.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Administrar outra dose do mesmo fármaco para confirmar relação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Registrar apenas após resolução completa sem comunicar a equipe.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Considerar reação leve porque começou pela pele.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Comprometimento multissistêmico após exposição pode indicar anafilaxia e exige reconhecimento e resposta imediatos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Na conciliação medicamentosa, qual fonte deve ser considerada?",
+          "options": [
+            {
+              "position": 1,
+              "body": "O que a pessoa realmente usa, incluindo prescritos, medicamentos isentos, fitoterápicos e automedicação, comparado às prescrições e mudanças recentes.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Somente a prescrição mais recente, sem perguntar sobre uso real.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Apenas medicamentos fornecidos pela unidade.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Somente informações do acompanhante, mesmo quando o usuário é capaz.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Excluir produtos sem receita porque nunca interferem no tratamento.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Conciliação busca discrepâncias entre uso real e plano terapêutico, incluindo diferentes fontes e produtos relevantes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Uma prescrição contém abreviação ambígua e dose que pode ser interpretada de duas formas. O enfermeiro deve:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Escolher a interpretação mais comum e administrar.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Interromper o processo e esclarecer a prescrição pelo fluxo responsável antes da administração.",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "Administrar metade de cada interpretação possível.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Pedir ao usuário para decidir a dose.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Apagar a prescrição e escrever uma nova em nome do prescritor.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Ambiguidade é barreira de segurança. A medicação não deve ser administrada por adivinhação ou compensações improvisadas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Um frasco possui mesma substância prescrita, porém concentração diferente da apresentação habitual. A dose está correta em miligramas. Antes de administrar, é necessário:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Calcular o volume correspondente à concentração disponível e aplicar checagens previstas, inclusive dupla checagem quando indicada.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Usar o mesmo volume habitual, independentemente da concentração.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Alterar a dose prescrita para coincidir com o volume conhecido.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Descartar qualquer apresentação cuja concentração seja diferente da usual.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Perguntar ao paciente qual volume prefere receber.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Concentração determina volume. Cálculo e checagens independentes reduzem risco de erro de dose.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Após erro de administração, o paciente ainda está assintomático. Qual conduta é mais segura?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Avaliar o paciente, comunicar imediatamente, instituir medidas de redução de dano e registrar/notificar conforme protocolo.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Ocultar o erro se não houver sintoma imediato.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Esperar sinais clínicos antes de informar.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Alterar retroativamente a prescrição para fazê-la coincidir com o que foi administrado.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Comunicar apenas no fechamento mensal do setor.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Ausência inicial de sintomas não elimina risco. Transparência, avaliação e mitigação precoce protegem o paciente e permitem resposta adequada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Uma prescrição determina a infusão de 1.000 mL de solução fisiológica em 8 horas. A bomba de infusão está indisponível e o enfermeiro precisa controlar o gotejamento com equipo macrogotas, cujo fator de gotejamento é de 20 gotas por mililitro. Considerando o cálculo necessário e as boas práticas de administração, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O gotejamento deve ser ajustado em aproximadamente 21 gotas por minuto, resultado da divisão do volume total pelo tempo em minutos.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "O gotejamento não pode ser calculado sem que a prescrição médica informe expressamente o número de gotas por minuto desejado.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O gotejamento deve ser ajustado em aproximadamente 42 gotas por minuto, e a conferência da prescrição antes do preparo integra a responsabilidade de quem administra.",
+              "is_correct": true
+            },
+            {
+              "position": 4,
+              "body": "O gotejamento deve ser ajustado em aproximadamente 63 gotas por minuto, dobrando-se o resultado obtido para compensar a ausência da bomba de infusão.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O gotejamento deve ser ajustado em aproximadamente 125 gotas por minuto, valor que corresponde ao volume a ser infundido em cada hora.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com equipo macrogotas, o número de gotas por minuto equivale ao volume total dividido pelo tempo em horas e pelo fator 3: 1.000 ÷ (8 × 3) ≈ 42 gotas por minuto. O valor 125 é o volume horário em mililitros, não o gotejamento, e 21 resultaria de dividir o volume horário por 6. Não há previsão de dobrar o gotejamento por indisponibilidade de bomba, e o cálculo é atribuição de quem administra, assim como a conferência prévia da prescrição.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Ao preparar a aplicação de insulina em um usuário com esquema de insulina regular e NPH no mesmo horário, a enfermeira orienta a técnica para a equipe. Considerando a segurança no preparo e na administração de insulinas, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A insulina NPH deve ser agitada vigorosamente antes do preparo para garantir a homogeneização da suspensão.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A rotação dos locais de aplicação é desnecessária quando se utiliza a região abdominal.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Deve-se aspirar primeiro a insulina NPH e depois a regular, para evitar a turvação do frasco de NPH.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Deve-se aspirar primeiro a insulina regular e depois a NPH, evitando a contaminação do frasco de insulina regular com a suspensão de ação intermediária.",
+              "is_correct": true
+            },
+            {
+              "position": 5,
+              "body": "As duas insulinas nunca podem ser aspiradas na mesma seringa, exigindo sempre duas aplicações distintas.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Aspira-se primeiro a insulina regular (límpida) e depois a NPH (suspensão), para não levar suspensão ao frasco da regular e alterar seu perfil de ação. A NPH é homogeneizada por movimentos suaves, não por agitação vigorosa, e a rotação dos locais é necessária inclusive dentro da mesma região, para prevenir lipodistrofia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Durante a supervisão do preparo e da administração de medicamentos em uma unidade básica, a enfermeira responsável observa o cumprimento das boas práticas de segurança do paciente. Analise as afirmativas a seguir.\n\nI. A identificação do usuário deve ser confirmada com pelo menos dois identificadores antes da administração, ainda que a equipe o reconheça pessoalmente.\nII. A ocorrência de erro de medicação sem dano ao usuário deve ser notificada, pois a notificação sustenta a análise das causas e a prevenção de novos eventos.\nIII. Medicamentos com nomes semelhantes devem ser armazenados lado a lado, para facilitar a conferência visual pela equipe.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "apenas I e II",
+              "is_correct": true
+            }
+          ],
+          "explanation": "A dupla identificação vale mesmo com usuário conhecido, porque o erro decorre do processo e não do desconhecimento (I), e a notificação de quase-erro é insumo de melhoria, não instrumento punitivo (II). O item III é falso: medicamentos com nomes ou embalagens semelhantes devem ser separados e sinalizados justamente para reduzir a troca.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Curativos, cuidados com feridas e evolução do paciente",
+      "required_new_hard_questions": 8,
+      "questions": [
+        {
+          "statement": "Uma úlcera de membro inferior não melhora apesar de curativos frequentes. A avaliação mais adequada antes de apenas trocar a cobertura é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Reavaliar etiologia, perfusão, pressão, infecção, edema, glicemia, nutrição e outros fatores locais e sistêmicos.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Aumentar automaticamente a frequência do mesmo curativo.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Considerar qualquer ausência de melhora como falta de adesão.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Usar antibiótico tópico em todas as feridas crônicas.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Ignorar perfusão porque curativos atuam apenas localmente.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Falha de cicatrização exige reavaliação causal abrangente. Cobertura inadequada pode ser apenas uma entre várias razões possíveis.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Ao avaliar ferida com tecido desvitalizado, qual afirmação sobre desbridamento é correta?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Método e indicação dependem de perfusão, tipo de tecido, risco, objetivo e competência profissional; não é medida automática.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Toda ferida deve ser desbridada agressivamente em qualquer contexto.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Perfusão não influencia decisão de desbridar.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Qualquer profissional pode executar qualquer método sem capacitação.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Tecido desvitalizado sempre indica infecção sistêmica.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Desbridamento precisa de avaliação da etiologia, perfusão, riscos, técnica disponível e competência do profissional responsável.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Qual evolução permite comparar objetivamente o estado de uma ferida ao longo do tempo?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Dimensões, leito/tecidos, exsudato, bordas, pele perilesional, dor, intervenção realizada e resposta observada.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Apenas 'ferida melhor'.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Somente o nome da cobertura utilizada.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A opinião de que o paciente cuida mal da lesão.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Fotografia sem identificação temporal, medida ou descrição.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Evolução estruturada permite verificar trajetória, fundamentar mudanças no plano e diferenciar observação de julgamento subjetivo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Uma ferida passa a apresentar dor crescente, eritema expandindo e mudança importante do exsudato. A melhor resposta de enfermagem é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Reavaliar clinicamente, documentar os achados e organizar resposta/encaminhamento conforme risco, em vez de apenas manter o curativo habitual.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Considerar toda mudança normal do processo de cicatrização.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Trocar a cobertura sem registrar as alterações.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Iniciar antibiótico sistêmico sem avaliação ou prescrição aplicável.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Aguardar obrigatoriamente uma semana antes de reavaliar.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Mudanças clínicas podem indicar complicação e exigem reavaliação, documentação e resposta proporcional, não manutenção automática do plano anterior.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Em ferida com exsudato abundante, a escolha da cobertura deve considerar também a pele perilesional porque:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Umidade excessiva pode causar maceração e ampliar dano, exigindo manejo do exsudato e proteção da pele ao redor.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A pele ao redor nunca interfere na evolução da ferida.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Toda pele perilesional deve permanecer permanentemente úmida.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Exsudato é irrelevante na seleção de cobertura.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Macerar a pele é objetivo terapêutico em qualquer lesão.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O controle de umidade precisa equilibrar ambiente favorável à cicatrização e prevenção de maceração, vazamento e dano perilesional.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Em visita domiciliar, a enfermeira avalia uma lesão na região sacral de usuário acamado. A lesão apresenta perda parcial da espessura da pele com exposição da derme, leito viável, róseo e úmido, sem tecido de granulação, esfacelo ou escara. Considerando a classificação vigente de lesão por pressão, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Trata-se de lesão por pressão estágio 2, caracterizada por perda parcial da espessura da pele com exposição da derme.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Trata-se de lesão por pressão estágio 3, dada a exposição da derme.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Trata-se de lesão tissular profunda, em razão do leito róseo e úmido.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Trata-se de lesão por pressão não classificável, pela ausência de tecido de granulação.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Trata-se de lesão por pressão estágio 1, pois não há solução de continuidade da pele.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Estágio 1 é eritema que não embranquece com pele intacta. O quadro descrito — perda parcial da espessura com derme exposta, leito viável e róseo, sem esfacelo ou escara — define o estágio 2. Estágio 3 implica perda total da espessura com tecido adiposo visível; lesão não classificável tem o leito obscurecido; e lesão tissular profunda apresenta descoloração vermelho-escura, marrom ou púrpura persistente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Ao planejar o cuidado de uma úlcera de perna com exsudato moderado e bordas maceradas, a equipe discute os princípios do tratamento de feridas e da avaliação sistematizada. Analise as afirmativas a seguir.\n\nI. A manutenção do leito da ferida úmido, com controle do excesso de exsudato, favorece a cicatrização e protege as bordas da maceração.\nII. A avaliação deve registrar localização, dimensões, tipo de tecido do leito, características do exsudato, condição das bordas e presença de dor, permitindo comparação ao longo do tempo.\nIII. O uso rotineiro de antisséptico em ferida limpa e em processo de granulação acelera a cicatrização e deve ser prescrito em todos os curativos.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "apenas I",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Ambiente úmido com exsudato controlado é o princípio do cuidado moderno de feridas (I), e o registro padronizado é o que permite avaliar evolução (II). O item III é falso: antissépticos em leito limpo e granulando são citotóxicos para as células de reparo e não têm indicação rotineira.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Após dez dias de acompanhamento, uma ferida que apresentava tecido de granulação passou a exibir aumento do exsudato, odor fétido, dor crescente e eritema perilesional em expansão, acompanhados de febre. A técnica de enfermagem propõe manter a conduta anterior até a próxima consulta agendada. Considerando a avaliação da evolução e a conduta indicada, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A conduta deve limitar-se a aumentar a frequência das trocas de curativo, sem necessidade de reavaliação clínica.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "Como há febre, o caso deixa de ser de competência da equipe de Atenção Básica e deve ser encaminhado sem qualquer avaliação ou registro.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O conjunto de sinais sugere infecção da ferida com repercussão sistêmica, exigindo reavaliação imediata, registro da evolução e articulação com a equipe para definição de conduta, sem aguardar a data agendada.",
+              "is_correct": true
+            },
+            {
+              "position": 4,
+              "body": "A presença de dor crescente é indicador isolado de melhora, por sinalizar reinervação do leito da ferida.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A conduta proposta é adequada, pois alteração de exsudato e odor são esperados no processo de granulação.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Aumento de exsudato, odor fétido, dor progressiva, eritema em expansão e febre compõem quadro sugestivo de infecção com repercussão sistêmica. A resposta é reavaliação imediata com registro e decisão compartilhada — encaminhar, quando indicado, é parte do cuidado coordenado, não sua dispensa.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coleta de materiais para exames e testes rápidos",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Dois tubos coletados de pacientes diferentes chegam sem identificação inequívoca, e a equipe acredita reconhecer cada um pela posição na bandeja. A conduta correta é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Tratar como não conformidade e recolher novamente quando indicado, sem presumir identidade pela posição.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Identificar pela memória para evitar desconforto de nova coleta.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Misturar e redistribuir as amostras em novos tubos.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Enviar ao laboratório e deixar que ele decida pela aparência.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Atribuir os tubos por ordem alfabética dos pacientes.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Rastreabilidade da amostra é requisito crítico. Suposições podem gerar troca de identidade e dano grave.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-08"
+          ]
+        },
+        {
+          "statement": "Um teste rápido não reagente foi realizado muito cedo após exposição de alto risco. Qual interpretação é mais adequada?",
+          "options": [
+            {
+              "position": 1,
+              "body": "O resultado deve ser interpretado considerando janela diagnóstica, risco e necessidade de repetição ou outras medidas previstas no protocolo.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Resultado não reagente sempre exclui infecção, independentemente do tempo da exposição.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Todo teste realizado cedo é automaticamente reagente.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "O momento da coleta não interfere em nenhum teste diagnóstico.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A exposição deixa de ser relevante após o primeiro teste.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Janela diagnóstica pode limitar a capacidade de detecção precoce; risco e tempo da exposição orientam seguimento conforme protocolo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-08"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Acompanhamento de gestantes no pré-natal de baixo risco",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Gestante inicialmente classificada como baixo risco passa a apresentar dispneia importante e piora do estado geral. A conduta correta é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Reavaliar imediatamente o risco, estabilizar dentro da capacidade do serviço e articular referência sem romper o acompanhamento da APS.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Manter a classificação inicial até o fim da gestação.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Aguardar a próxima consulta programada por ser pré-natal de baixo risco.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Encaminhar sem qualquer avaliação porque toda dispneia exige internação automática.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Suspender definitivamente o seguimento na Atenção Básica após encaminhamento.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Risco gestacional é dinâmico. Novos sinais podem exigir reclassificação e referência, mantendo coordenação e continuidade pela APS.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        },
+        {
+          "statement": "Uma gestante de 26 semanas, em pré-natal de baixo risco, comparece à consulta de enfermagem. A equipe revisa os parâmetros de acompanhamento e as ações mínimas recomendadas para o período. Analise as afirmativas a seguir.\n\nI. A verificação da pressão arterial e a avaliação de edema e de queixas em cada consulta compõem a triagem de distúrbios hipertensivos da gestação.\nII. A testagem para sífilis e HIV é recomendada no primeiro e no terceiro trimestres da gestação, além da situação de exposição.\nIII. A vacina dTpa é contraindicada durante toda a gestação, devendo ser aplicada somente no puerpério.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 5,
+              "body": "apenas I e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Medir a pressão e avaliar edema e queixas em cada consulta é a base do rastreio de pré-eclâmpsia (I), e a testagem para sífilis e HIV é recomendada no primeiro e no terceiro trimestres (II). O item III é falso: a dTpa é recomendada na gestação a partir da vigésima semana, justamente para proteger o recém-nascido pela transferência de anticorpos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        },
+        {
+          "statement": "Durante consulta de enfermagem, uma gestante de 32 semanas relata cefaleia persistente e escotomas, e a aferição mostra pressão arterial de 150/100 mmHg, confirmada em nova medida após repouso. Ela pergunta se pode aguardar a consulta médica agendada para a semana seguinte. Considerando a condução do pré-natal na Atenção Básica, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Pode aguardar, pois níveis de 150/100 mmHg são esperados no terceiro trimestre em razão do aumento do volume plasmático.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "A conduta correta é prescrever anti-hipertensivo na consulta de enfermagem e manter o acompanhamento de rotina.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Como se trata de pré-natal de baixo risco, o caso não admite reclassificação de risco antes do parto.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Deve-se apenas orientar redução de sal na dieta e retorno em sete dias para nova aferição.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O quadro caracteriza sinal de alerta compatível com distúrbio hipertensivo da gestação e exige avaliação imediata e encaminhamento conforme o protocolo, não sendo adequado aguardar a consulta agendada.",
+              "is_correct": true
+            }
+          ],
+          "explanation": "Pressão arterial elevada confirmada, associada a cefaleia persistente e alterações visuais, compõe sinal de alerta para pré-eclâmpsia — condição de avaliação imediata. A classificação de risco no pré-natal é dinâmica e deve ser revista sempre que surgirem sinais como esses; a prescrição de anti-hipertensivo não integra a consulta de enfermagem.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-09"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Atendimento e acompanhamento de crianças",
+      "required_new_hard_questions": 7,
+      "questions": [
+        {
+          "statement": "Criança apresenta dificuldade respiratória, sonolência e baixa interação com o cuidador. A prioridade é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Avaliação imediata, medidas de suporte disponíveis e encaminhamento responsável conforme gravidade.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Agendar retorno em uma semana para observar evolução.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Realizar apenas pesagem e liberar.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Orientar que durma em casa e retorne se piorar.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Aguardar resultado de exame laboratorial antes de avaliar gravidade.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Alteração respiratória associada a redução de consciência/interação é sinal de gravidade e requer resposta urgente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "Em três avaliações sucessivas, a criança cruza para baixo canais de crescimento no peso. Qual conduta é mais adequada?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Confirmar qualidade das medidas e investigar alimentação, doença, contexto e outros fatores, estabelecendo seguimento.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Desconsiderar porque apenas uma medida isolada importa.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Classificar automaticamente como negligência familiar.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Prescrever suplemento sem avaliar causa.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Esperar um ano para nova mensuração.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Trajetória de crescimento é mais informativa que valor isolado; mudança persistente exige validação das medidas e investigação multidimensional.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "O cuidador relata que a criança deixou de realizar habilidade que já dominava há meses. Esse achado deve ser interpretado como:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Sinal de alerta para regressão do desenvolvimento, exigindo avaliação oportuna.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Variação normal que nunca precisa ser investigada.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Prova definitiva de uma única doença específica.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Motivo para interromper acompanhamento da criança.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Informação irrelevante se o peso estiver adequado.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Perda de habilidade previamente adquirida é sinal de alerta e deve ser avaliada sem diagnóstico automático ou demora indevida.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "Há suspeita de violência contra criança, mas o relato é incompleto e contraditório. A conduta da equipe deve priorizar:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Proteção, avaliação clínica, registro objetivo e acionamento dos fluxos assistenciais e legais aplicáveis.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Confrontar agressivamente o possível autor na frente da criança.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Esperar confissão formal antes de qualquer medida de proteção.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Registrar apenas opiniões sobre a família.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Divulgar o caso em grupo comunitário para obter testemunhas.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Suspeita exige proteção e fluxos adequados; registros devem separar achados e relatos de interpretações, evitando exposição e revitimização.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "Uma criança com vacinação atrasada comparece por motivo não relacionado. Para reduzir oportunidade perdida, a equipe deve:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Verificar a situação vacinal e atualizar o que estiver indicado e seguro conforme o calendário vigente.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Ignorar vacinação porque a consulta tinha outro motivo.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Reiniciar automaticamente todo esquema, independentemente de doses válidas anteriores.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Aplicar todas as vacinas disponíveis sem conferir histórico ou contraindicações.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Adiar obrigatoriamente vacinação até a adolescência.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Todo contato pertinente pode ser oportunidade para revisar vacinação; em regra, doses válidas são consideradas e o esquema é atualizado conforme norma.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "Em consulta de puericultura, a enfermeira avalia lactente de 4 meses em aleitamento materno exclusivo, com ganho de peso adequado e marcos de desenvolvimento compatíveis com a idade. A mãe relata pressão familiar para introduzir água e chá, sob o argumento de que o leite materno não hidrata o bebê nos dias quentes. Considerando as recomendações vigentes, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O aleitamento materno exclusivo é recomendado até os seis meses de vida, dispensando água e chás, pois o leite materno supre as necessidades hídricas e nutricionais nesse período.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A alimentação complementar deve ser iniciada aos quatro meses, mantendo-se o leite materno até um ano de idade.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A introdução de água e chá é recomendada a partir do terceiro mês em regiões de clima quente.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Como o ganho de peso está adequado, a orientação sobre alimentação complementar é dispensável nessa consulta.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A introdução de chá é indicada por favorecer a hidratação sem interferir na oferta de leite materno.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A recomendação é aleitamento materno exclusivo até os seis meses e complementado até dois anos ou mais. Antes dos seis meses, água e chás deslocam a oferta de leite, reduzem a ingestão calórica e aumentam o risco de contaminação. Ganho de peso adequado não dispensa a orientação — é justamente o momento de sustentá-la.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        },
+        {
+          "statement": "Ao organizar o acompanhamento do crescimento e do desenvolvimento das crianças do território, a equipe define o uso dos instrumentos disponíveis e os parâmetros de avaliação. Analise as afirmativas a seguir.\n\nI. O registro em curvas de crescimento permite avaliar a tendência individual ao longo do tempo, e não apenas a posição em um único atendimento.\nII. A avaliação do desenvolvimento deve verificar os marcos esperados para a faixa etária, com atenção à perda de habilidade previamente adquirida.\nIII. Uma criança situada em percentil baixo, mas com curva ascendente e paralela à referência, deve ser automaticamente classificada como desnutrida.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas II e III",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "I, II e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O valor da curva está na tendência, não no ponto isolado (I), e a perda de marco já adquirido é sinal de alerta relevante na avaliação do desenvolvimento (II). O item III é falso: percentil baixo com curva ascendente e paralela à referência sugere criança constitucionalmente menor em crescimento adequado; o que preocupa é o achatamento ou a queda da curva.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-10"
+          ]
+        }
+      ]
+    }
+  ]
+}

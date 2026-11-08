@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "subject_title": "Conhecimentos Profissionais — Farmácia",
+  "batches": [
+    {
+      "topic_title": "Identificação de perdas, vencimentos e divergências no estoque",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Em três inventários consecutivos, o mesmo medicamento apresenta saldo físico menor que o registrado, sem vencimento ou transferência documentada. Qual conduta é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Tratar a repetição como sinal de falha de processo, investigar movimentações e causas, documentar a divergência e implementar medida corretiva.", "is_correct": true},
+            {"position": 2, "body": "Ajustar o saldo silenciosamente em cada inventário e considerar o problema resolvido.", "is_correct": false},
+            {"position": 3, "body": "Registrar uma entrada fictícia para igualar os números.", "is_correct": false},
+            {"position": 4, "body": "Excluir o item do inventário futuro.", "is_correct": false},
+            {"position": 5, "body": "Alterar o lote para impedir comparação histórica.", "is_correct": false}
+          ],
+          "explanation": "Divergência recorrente exige análise de causa. Ajustar números sem investigar mascara perdas, erros de registro ou falhas de movimentação e impede prevenção.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Registro e atualização das movimentações nos sistemas de controle farmacêutico",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Uma saída de medicamento foi realizada fisicamente, mas o registro eletrônico ficou para o dia seguinte. Nesse intervalo, outro profissional consultou o sistema e tomou decisão de reposição com base no saldo desatualizado. Qual falha é evidenciada?",
+          "options": [
+            {"position": 1, "body": "Atraso de registro compromete a confiabilidade do saldo e pode induzir decisões erradas de abastecimento e dispensação.", "is_correct": true},
+            {"position": 2, "body": "Nenhuma, porque sistemas de estoque não precisam refletir movimentações reais.", "is_correct": false},
+            {"position": 3, "body": "Somente o horário de trabalho do profissional fica incorreto.", "is_correct": false},
+            {"position": 4, "body": "O atraso melhora a acurácia ao reduzir quantidade de lançamentos.", "is_correct": false},
+            {"position": 5, "body": "A solução é registrar quantidade aproximada em vez da real.", "is_correct": false}
+          ],
+          "explanation": "Movimentações devem ser registradas de forma oportuna e fiel. Defasagem entre estoque físico e sistema prejudica disponibilidade aparente, planejamento e rastreabilidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Separação e distribuição de medicamentos para os setores e unidades de saúde",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Uma unidade solicita 50 ampolas, mas a separação identifica apenas 40 disponíveis e outra apresentação semelhante com concentração diferente. Qual conduta é mais segura?",
+          "options": [
+            {"position": 1, "body": "Separar apenas a apresentação correta disponível, registrar o atendimento parcial e tratar a falta pelo fluxo de abastecimento, sem completar com concentração diferente por semelhança.", "is_correct": true},
+            {"position": 2, "body": "Completar as 50 unidades com a concentração diferente e não informar o setor.", "is_correct": false},
+            {"position": 3, "body": "Alterar a solicitação para coincidir com o estoque sem registro.", "is_correct": false},
+            {"position": 4, "body": "Enviar qualquer produto com embalagem parecida.", "is_correct": false},
+            {"position": 5, "body": "Cancelar toda a distribuição, inclusive das 40 unidades corretas, sem avaliação da necessidade.", "is_correct": false}
+          ],
+          "explanation": "Distribuição segura exige correspondência entre item solicitado e item separado, além de registro de atendimento parcial e da falta. Concentração diferente não deve ser usada como complemento automático.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Acompanhamento da utilização de medicamentos pelos usuários",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Em acompanhamento, um usuário afirma estar usando metade da dose prescrita para fazer o medicamento durar mais e relata piora do controle da condição. Qual abordagem é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Identificar a barreira de acesso ou adesão, orientar sobre o risco da alteração não pactuada e articular solução com a equipe responsável, registrando o problema.", "is_correct": true},
+            {"position": 2, "body": "Aprovar a redução porque economiza medicamento.", "is_correct": false},
+            {"position": 3, "body": "Ignorar o relato porque ocorreu fora da farmácia.", "is_correct": false},
+            {"position": 4, "body": "Mandar dobrar a dose seguinte para compensar.", "is_correct": false},
+            {"position": 5, "body": "Suspender todos os medicamentos sem avaliação.", "is_correct": false}
+          ],
+          "explanation": "Acompanhamento deve reconhecer uso real, barreiras e resultados. Alterações não orientadas podem reduzir efetividade; a solução deve ser construída de forma segura e integrada com a equipe.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Participação em ações de educação em saúde e uso racional de medicamentos",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Em atividade educativa, participantes relatam que guardam antibióticos restantes para reutilizar em sintomas semelhantes no futuro. Qual mensagem melhor promove uso racional?",
+          "options": [
+            {"position": 1, "body": "Medicamentos não devem ser reutilizados por conta própria com base apenas em sintomas semelhantes; tratamento, duração e necessidade dependem de avaliação apropriada, e sobras devem ter destinação adequada.", "is_correct": true},
+            {"position": 2, "body": "Guardar sobras é recomendado porque toda infecção futura exige o mesmo antibiótico.", "is_correct": false},
+            {"position": 3, "body": "Interromper o tratamento assim que houver melhora é a forma mais racional de economizar.", "is_correct": false},
+            {"position": 4, "body": "Compartilhar antibióticos com familiares reduz resistência.", "is_correct": false},
+            {"position": 5, "body": "Dose e duração não interferem na efetividade ou segurança.", "is_correct": false}
+          ],
+          "explanation": "Uso racional exige medicamento apropriado, dose e duração adequadas e orientação segura. Reutilização de sobras e automedicação podem produzir falha terapêutica e riscos coletivos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Orientação sobre armazenamento e descarte adequado de medicamentos",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Uma família guarda medicamentos no banheiro e descarta sobras no vaso sanitário. Qual orientação é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Orientar armazenamento conforme condições previstas para cada produto, protegido de umidade e acesso indevido, e descarte pelos pontos ou fluxos apropriados, evitando esgoto e lixo comum quando houver coleta específica.", "is_correct": true},
+            {"position": 2, "body": "Banheiro é sempre o local ideal por ser de fácil acesso.", "is_correct": false},
+            {"position": 3, "body": "Todo medicamento deve ser descartado no vaso sanitário para evitar reutilização.", "is_correct": false},
+            {"position": 4, "body": "Condições de armazenamento são irrelevantes enquanto a embalagem estiver fechada.", "is_correct": false},
+            {"position": 5, "body": "Retirar rótulos e misturar produtos facilita o descarte seguro.", "is_correct": false}
+          ],
+          "explanation": "Umidade, temperatura, luz e acesso por crianças podem comprometer segurança. Descarte deve seguir fluxo apropriado para reduzir exposição e impacto ambiental.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-16"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Controle e organização de medicamentos sujeitos a controle especial",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Durante conferência de medicamento sujeito a controle especial, o saldo físico não coincide com o registro. Qual princípio deve orientar a resposta imediata?",
+          "options": [
+            {"position": 1, "body": "Preservar rastreabilidade, interromper qualquer ajuste informal, conferir documentos e movimentações e tratar a divergência pelo procedimento específico aplicável.", "is_correct": true},
+            {"position": 2, "body": "Criar uma saída fictícia para igualar o sistema.", "is_correct": false},
+            {"position": 3, "body": "Apagar o histórico de movimentação para reiniciar o controle.", "is_correct": false},
+            {"position": 4, "body": "Misturar o item com medicamentos de livre controle para reduzir diferenças.", "is_correct": false},
+            {"position": 5, "body": "Considerar a divergência irrelevante por se tratar de poucas unidades.", "is_correct": false}
+          ],
+          "explanation": "Medicamentos sujeitos a controle especial exigem rigor de registro e rastreabilidade. Divergências não devem ser corrigidas informalmente; precisam ser investigadas e documentadas conforme normas e rotinas aplicáveis.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-17"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Elaboração e organização de relatórios e documentos relacionados à assistência farmacêutica",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Um relatório mensal informa apenas o total de unidades dispensadas, sem período, unidade responsável, identificação do item ou fonte dos dados. Qual limitação principal isso produz?",
+          "options": [
+            {"position": 1, "body": "Reduz a rastreabilidade e impede interpretar adequadamente consumo, comparar períodos e verificar a origem da informação.", "is_correct": true},
+            {"position": 2, "body": "Melhora a qualidade por eliminar contexto desnecessário.", "is_correct": false},
+            {"position": 3, "body": "Torna o relatório automaticamente auditável.", "is_correct": false},
+            {"position": 4, "body": "Dispensa qualquer conferência porque existe um número total.", "is_correct": false},
+            {"position": 5, "body": "Permite identificar lote e validade sem que esses dados estejam registrados.", "is_correct": false}
+          ],
+          "explanation": "Relatórios úteis precisam de contexto mínimo, fonte e identificação suficientes para reproduzir e interpretar os resultados. Totais isolados podem induzir conclusões equivocadas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-18"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Manutenção da organização, higiene e segurança do ambiente da farmácia",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Uma área de armazenamento apresenta infiltração próxima às prateleiras, embora nenhum medicamento esteja visivelmente molhado. Qual conduta é mais adequada?",
+          "options": [
+            {"position": 1, "body": "Tratar a infiltração como risco ao armazenamento, proteger ou realocar os produtos afetáveis e avaliar as condições do ambiente antes de manter o uso da área.", "is_correct": true},
+            {"position": 2, "body": "Ignorar até que as caixas fiquem molhadas.", "is_correct": false},
+            {"position": 3, "body": "Encostar as caixas na parede para verificar se absorvem umidade.", "is_correct": false},
+            {"position": 4, "body": "Desligar qualquer monitoramento ambiental para evitar alarmes.", "is_correct": false},
+            {"position": 5, "body": "Cobrir os rótulos para protegê-los visualmente.", "is_correct": false}
+          ],
+          "explanation": "Higiene e segurança incluem condições estruturais do ambiente. Umidade pode comprometer produtos e favorecer deterioração mesmo antes de dano visível.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        },
+        {
+          "statement": "Materiais de limpeza são armazenados na mesma prateleira e misturados a medicamentos. Qual problema de segurança está presente?",
+          "options": [
+            {"position": 1, "body": "Risco de contaminação, troca e exposição indevida, exigindo segregação e organização compatíveis com a natureza dos produtos.", "is_correct": true},
+            {"position": 2, "body": "Nenhum, pois produtos de limpeza melhoram a conservação dos medicamentos.", "is_correct": false},
+            {"position": 3, "body": "Apenas problema estético sem efeito sobre segurança.", "is_correct": false},
+            {"position": 4, "body": "O armazenamento conjunto é recomendado para economizar espaço.", "is_correct": false},
+            {"position": 5, "body": "A solução é remover os rótulos de ambos os grupos.", "is_correct": false}
+          ],
+          "explanation": "Produtos incompatíveis devem ser organizados e segregados de modo a evitar contaminação, confusão e acidentes. Economia de espaço não justifica mistura insegura.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        },
+        {
+          "statement": "Uma rota de circulação interna fica parcialmente bloqueada por caixas recebidas que aguardam conferência. Qual risco operacional deve ser considerado?",
+          "options": [
+            {"position": 1, "body": "Bloqueio pode dificultar circulação, limpeza e resposta a emergências; os volumes devem ser organizados em área apropriada de recebimento ou quarentena.", "is_correct": true},
+            {"position": 2, "body": "Nenhum, desde que as caixas contenham medicamentos.", "is_correct": false},
+            {"position": 3, "body": "O bloqueio aumenta a segurança porque reduz movimentação de pessoas.", "is_correct": false},
+            {"position": 4, "body": "A única solução é incorporar os itens ao estoque sem conferência.", "is_correct": false},
+            {"position": 5, "body": "Rotas de circulação não fazem parte da segurança do ambiente.", "is_correct": false}
+          ],
+          "explanation": "Organização física precisa preservar fluxo seguro, limpeza e acesso a áreas e equipamentos. Recebimento não deve transformar corredores em armazenamento improvisado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        },
+        {
+          "statement": "Um derramamento ocorre no ambiente da farmácia e o produto envolvido é desconhecido. Qual resposta inicial é mais segura?",
+          "options": [
+            {"position": 1, "body": "Isolar a área, identificar o material e seguir o procedimento de limpeza e proteção correspondente, evitando manipulação improvisada.", "is_correct": true},
+            {"position": 2, "body": "Limpar imediatamente com as mãos desprotegidas para liberar o espaço.", "is_correct": false},
+            {"position": 3, "body": "Misturar outro produto químico para neutralizar sem saber a composição.", "is_correct": false},
+            {"position": 4, "body": "Espalhar o líquido para secar mais rápido.", "is_correct": false},
+            {"position": 5, "body": "Ignorar o derramamento se não houver odor forte.", "is_correct": false}
+          ],
+          "explanation": "Resposta a derramamento depende da substância e do risco. Isolamento, identificação e uso do procedimento e proteção adequados evitam ampliar exposição e contaminação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        },
+        {
+          "statement": "Por que rotina de limpeza do ambiente deve ser compatível com a organização do estoque e não apenas realizada 'quando parecer sujo'?",
+          "options": [
+            {"position": 1, "body": "Porque limpeza planejada reduz acúmulo de sujidade, facilita inspeção e integra as barreiras de conservação e segurança do ambiente.", "is_correct": true},
+            {"position": 2, "body": "Porque medicamentos exigem ambiente estéril em qualquer tipo de farmácia.", "is_correct": false},
+            {"position": 3, "body": "Porque a limpeza substitui controle de temperatura e validade.", "is_correct": false},
+            {"position": 4, "body": "Porque toda limpeza deve ocorrer durante a dispensação, com produtos abertos.", "is_correct": false},
+            {"position": 5, "body": "Porque organização e higiene são atividades sem relação com qualidade.", "is_correct": false}
+          ],
+          "explanation": "Higiene é processo preventivo e planejado. Ela complementa, sem substituir, controles de conservação, organização, pragas, umidade e segurança.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-19"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Trabalho integrado com médicos, enfermeiros e demais profissionais da equipe de saúde",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "O farmacêutico identifica possível interação relevante e dificuldade de adesão em usuário acompanhado por equipe multiprofissional. Qual conduta melhor expressa trabalho integrado?",
+          "options": [
+            {"position": 1, "body": "Compartilhar de forma objetiva as informações necessárias com a equipe, propor avaliação do problema e construir conduta conjunta, preservando responsabilidades profissionais e sigilo.", "is_correct": true},
+            {"position": 2, "body": "Alterar toda a terapêutica sozinho e apenas informar posteriormente.", "is_correct": false},
+            {"position": 3, "body": "Evitar comunicação para preservar autonomia profissional.", "is_correct": false},
+            {"position": 4, "body": "Divulgar o caso em grupo aberto sem relação assistencial.", "is_correct": false},
+            {"position": 5, "body": "Transferir integralmente a responsabilidade ao prescritor e deixar de acompanhar o usuário.", "is_correct": false}
+          ],
+          "explanation": "Integração multiprofissional combina informações e competências sem eliminar responsabilidades próprias. Comunicação direcionada e sigilosa permite avaliar riscos e construir cuidado coordenado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-20"]
+        }
+      ]
+    }
+  ]
+}

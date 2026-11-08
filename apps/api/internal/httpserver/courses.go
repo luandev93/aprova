@@ -20,6 +20,9 @@ func coursesRouter(pool *pgxpool.Pool, q *sqlc.Queries) chi.Router {
 			writeError(w, http.StatusInternalServerError, "list courses")
 			return
 		}
+		if courses == nil {
+			courses = []sqlc.Course{}
+		}
 		writeJSON(w, http.StatusOK, courses)
 	})
 

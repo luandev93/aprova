@@ -1,0 +1,99 @@
+import { apiFetch } from "@/lib/api";
+import { ApiError } from "@/lib/errors";
+
+export type Me = { uid: string; email: string };
+export type Course = { id: string; title: string; slug: string; description: string; is_published: boolean; created_at: string; updated_at: string };
+export type StudyQuestionOption = { id: string; body: string; position: number };
+export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL";
+export type QuestionSource = {
+  type: QuestionSourceType;
+  board: string | null;
+  organization: string | null;
+  year: number | null;
+  ref: string | null;
+};
+export type StudyAnswer = { correct: boolean; selected_position: number; correct_option_position: number; explanation: string };
+// answer is optional (not just nullable) because QuestionCarouselProps.questions
+// also accepts MockExamQuestion[], which never carries per-question answers —
+// a mock exam rehydrates via the separate initialAnswers prop instead.
+export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
+export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[] };
+export type StudySubject = { id: string; title: string; position: number; lessons: StudyLesson[] };
+export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[]; official_topics: number };
+export type DashboardStats = {
+  total_lessons: number; completed_lessons: number; total_questions: number; answered_questions: number; correct_answers: number;
+  progress_percent: number; remaining_lessons: number; remaining_questions: number; days_until_exam: number | null; exam_date: string | null;
+  daily_lesson_goal: number; daily_question_goal: number;
+};
+export type SubjectProgress = {
+  id: string; title: string; position: number; exam_weight_percent: number | null;
+  total_lessons: number; completed_lessons: number; remaining_lessons: number; total_questions: number;
+  correct_answers: number; wrong_answers: number;
+};
+export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
+export type StudyTimeDay = { date: string; seconds: number };
+export type StudyTime = { total_seconds: number; by_day: StudyTimeDay[] };
+export type TopicPerformanceItem = { subject_title: string; topic_title: string; count: number };
+export type TopicPerformance = { correct: TopicPerformanceItem[]; wrong: TopicPerformanceItem[] };
+
+export type MockExamMode = "complete" | "subject" | "wrong";
+export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
+export type MockExamQuestion = { id: string; subject_id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null };
+export type MockExamAnswer = {
+  question_id: string; selected_position: number; correct: boolean;
+  correct_option_position: number; explanation: string;
+};
+export type MockExamSubjectResult = { subject_id: string; subject_title: string; total: number; correct: number; wrong: number };
+export type MockExamResult = { total: number; correct: number; wrong: number; unanswered: number; by_subject: MockExamSubjectResult[] };
+export type MockExam = {
+  id: string; course_id: string; mode: MockExamMode; question_count: number;
+  duration_minutes: number | null; submitted_at: string | null;
+  questions: MockExamQuestion[]; answers: MockExamAnswer[]; result: MockExamResult | null;
+};
+export type MockExamListItem = {
+  id: string; course_id: string; course_title: string; mode: MockExamMode;
+  question_count: number; answered_count: number; correct_count: number;
+  created_at: string; submitted_at: string | null;
+};
+export type CreateMockExamInput = {
+  course_id: string; mode: MockExamMode; subject_id?: string; difficulty?: Difficulty;
+  quantity: number; duration_minutes?: number; repeat_answered?: boolean;
+};
+
+async function request<T>(path: string, init?: RequestInit): Promise<T> {
+  const res = await apiFetch(path, init);
+  if (!res.ok) {
+    const body = await res.json().catch(() => ({}));
+    throw new ApiError(res.status, body.error ?? `request failed: ${res.status}`);
+  }
+  return res.json() as Promise<T>;
+}
+export const getMe = () => request<Me>("/api/me");
+export const getCourses = () => request<Course[]>("/api/courses");
+export const getStudyCourse = (courseId: string) => request<StudyCourse>(`/api/courses/${courseId}`);
+export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) => request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
+// moduleId scopes the figures to one module — an account with more than one
+// module must always pass it (see components/module-selector.tsx), or
+// lesson/question totals and exam dates get summed/mixed across modules.
+export const getDashboard = (moduleId?: string) => request<DashboardStats>(`/api/student/dashboard${moduleId ? `?module_id=${moduleId}` : ""}`);
+export const getSubjectProgress = (moduleId?: string) => request<SubjectProgress[]>(`/api/student/progress${moduleId ? `?module_id=${moduleId}` : ""}`);
+export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
+export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
+export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
+/** Clears only this lesson's answered questions — narrower than resetAllAnswers, which wipes the whole account. */
+export const resetLessonAnswers = (lessonId: string) => request<{ attempts_deleted: number }>(`/api/student/lessons/${lessonId}/answers`, { method: "DELETE" });
+export const getStudyTime = () => request<StudyTime>("/api/student/study-time");
+/** Sends an accumulated chunk of active-study seconds (see components/study-time-tracker.tsx). Best-effort: a failed heartbeat just loses that chunk, nothing to retry or surface to the student. */
+export const sendStudyHeartbeat = (seconds: number) =>
+  request<{ ok: boolean }>("/api/student/study-time/heartbeat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ seconds }) });
+export const getPreferences = () => request<Preferences>("/api/student/preferences");
+export const savePreferences = (input: Preferences) => request<Preferences>("/api/student/preferences", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
+
+export const createMockExam = (input: CreateMockExamInput) =>
+  request<MockExam>("/api/student/mock-exams", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(input) });
+export const getMockExam = (examId: string) => request<MockExam>(`/api/student/mock-exams/${examId}`);
+export const listMockExams = () => request<MockExamListItem[]>("/api/student/mock-exams");
+export const submitMockExamAnswer = (examId: string, questionId: string, optionPosition: number) =>
+  request<StudyAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
+export const submitMockExam = (examId: string) =>
+  request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });

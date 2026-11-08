@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "course_slug": "acs-trindade-pe-2026",
+  "policy": {
+    "official_first": true,
+    "generated_questions_allowed_only_when_no_adequate_official_question_exists": true,
+    "generated_questions_require_validation": true,
+    "labels": ["OFICIAL_IGEDUC", "OFICIAL_OUTRA_BANCA", "INEDITA_APROVA_VALIDADA"]
+  },
+  "official_sources": [
+    {
+      "board": "IGEDUC",
+      "exam": "Prefeitura de Salgueiro - PE",
+      "cargo": "Agente Comunitário de Saúde",
+      "year": 2026,
+      "selection": "Edital nº 002/2026",
+      "question_booklet_url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/163/anexos/e6111d57-d082-40cd-b733-4ee5711117ab.pdf",
+      "definitive_answer_key_url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/163/anexos/957503b5-bd3c-4677-82d6-55dd7cc7bfdd.pdf",
+      "answer_key_status": "definitive"
+    }
+  ],
+  "questions": [
+    {"number": 1, "discipline": "Língua Portuguesa", "topic": "Acentuação gráfica", "type": "OFICIAL_IGEDUC", "answer": "D", "source_page": 2, "skill": "identificar a grafia acentuada conforme as regras ortográficas"},
+    {"number": 2, "discipline": "Língua Portuguesa", "topic": "Análise e interpretação de textos", "type": "OFICIAL_IGEDUC", "answer": "E", "source_page": 2, "skill": "identificar o elemento diretamente relacionado à ideia principal"},
+    {"number": 3, "discipline": "Língua Portuguesa", "topic": "Concordância nominal", "type": "OFICIAL_IGEDUC", "answer": "B", "source_page": 2, "skill": "aplicar concordância nominal em construção frasal"},
+    {"number": 4, "discipline": "Língua Portuguesa", "topic": "Tipos e gêneros textuais", "type": "OFICIAL_IGEDUC", "answer": "B", "source_page": 2, "skill": "reconhecer característica do gênero artigo de opinião"},
+    {"number": 5, "discipline": "Língua Portuguesa", "topic": "Pontuação", "type": "OFICIAL_IGEDUC", "answer": "E", "source_page": 2, "skill": "reconhecer emprego adequado da vírgula"},
+    {"number": 6, "discipline": "Língua Portuguesa", "topic": "Ortografia oficial", "type": "OFICIAL_IGEDUC", "answer": "C", "source_page": 2, "skill": "identificar grafias conforme a ortografia oficial"},
+    {"number": 7, "discipline": "Língua Portuguesa", "topic": "Uso e colocação dos pronomes", "type": "OFICIAL_IGEDUC", "answer": "C", "source_page": 2, "skill": "reconhecer colocação pronominal adequada"},
+    {"number": 8, "discipline": "Língua Portuguesa", "topic": "Coerência textual", "type": "OFICIAL_IGEDUC", "answer": "B", "source_page": 3, "skill": "avaliar relação lógica e coerente entre informações"},
+    {"number": 9, "discipline": "Língua Portuguesa", "topic": "Significação das palavras (sinônimos, antônimos, homônimos e parônimos)", "type": "OFICIAL_IGEDUC", "answer": "E", "source_page": 3, "skill": "identificar relação de sinonímia"},
+    {"number": 10, "discipline": "Língua Portuguesa", "topic": "Regência nominal", "type": "OFICIAL_IGEDUC", "answer": "A", "source_page": 3, "skill": "identificar regência nominal adequada"}
+  ]
+}

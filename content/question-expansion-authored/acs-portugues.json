@@ -1,0 +1,577 @@
+{
+  "version": 1,
+  "course_slug": "acs-trindade-pe-2026",
+  "subject_title": "Língua Portuguesa",
+  "batches": [
+    {
+      "topic_title": "Acentuação gráfica",
+      "lesson_title": "Aula 01 — Acentuação gráfica",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "No trecho \"A saída dos usuários evitou prejuízos à rotina da unidade\", as palavras \"saída\" e \"prejuízos\" recebem acento gráfico por uma característica comum. Qual alternativa identifica corretamente essa característica?",
+          "options": [
+            {"position": 1, "body": "São proparoxítonas e, por isso, sempre recebem acento.", "is_correct": false},
+            {"position": 2, "body": "São oxítonas terminadas em vogal seguida de s.", "is_correct": false},
+            {"position": 3, "body": "Apresentam vogal tônica i em hiato, nas condições previstas pela regra de acentuação.", "is_correct": true},
+            {"position": 4, "body": "Contêm ditongo aberto tônico em palavra paroxítona.", "is_correct": false},
+            {"position": 5, "body": "Recebem acento exclusivamente para distinguir palavras homógrafas.", "is_correct": false}
+          ],
+          "explanation": "Em saída e prejuízos, o i é tônico e integra hiato, enquadrando-se na regra de acentuação de i/u tônicos em hiato. As demais justificativas não descrevem a estrutura dessas palavras.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Uma nota interna registra: \"Ontem o coordenador pode rever o procedimento; hoje ele pôde apenas comunicar a decisão.\" Considerando o valor temporal das formas verbais, qual correção é necessária?",
+          "options": [
+            {"position": 1, "body": "Retirar o acento de pôde, pois formas verbais nunca admitem acento diferencial.", "is_correct": false},
+            {"position": 2, "body": "Manter a frase como está, porque pode indica passado e pôde indica presente.", "is_correct": false},
+            {"position": 3, "body": "Acentuar também pode, pois toda forma do verbo poder é acentuada quando tônica.", "is_correct": false},
+            {"position": 4, "body": "Trocar as formas: \"Ontem o coordenador pôde rever o procedimento; hoje ele pode apenas comunicar a decisão.\"", "is_correct": true},
+            {"position": 5, "body": "Substituir ambas por pôde, porque o contexto temporal é suficiente para eliminar a distinção gráfica.", "is_correct": false}
+          ],
+          "explanation": "Pôde, com acento diferencial, é forma do pretérito perfeito; pode, sem acento, é forma do presente. Os marcadores ontem e hoje exigem, respectivamente, pôde e pode.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Após as alterações ortográficas vigentes, um servidor revisou cinco palavras: ideia, heroico, voo, enjoo e céu. Qual avaliação está correta?",
+          "options": [
+            {"position": 1, "body": "Apenas céu permanece acentuada; ideia, heroico, voo e enjoo são grafadas sem os antigos acentos.", "is_correct": true},
+            {"position": 2, "body": "Ideia e heroico conservam acento por apresentarem ditongo aberto, assim como céu.", "is_correct": false},
+            {"position": 3, "body": "Voo e enjoo devem receber circunflexo porque apresentam vogais idênticas consecutivas.", "is_correct": false},
+            {"position": 4, "body": "Todas perderam o acento, inclusive céu, em razão da supressão dos ditongos abertos.", "is_correct": false},
+            {"position": 5, "body": "Somente ideia perdeu o acento; as outras quatro formas permanecem acentuadas.", "is_correct": false}
+          ],
+          "explanation": "Paroxítonas com ditongos abertos ei/oi, como ideia e heroico, perderam o acento; sequências oo em voo e enjoo também não levam circunflexo. Céu, monossílabo tônico com ditongo aberto, continua acentuado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Em um relatório aparecem as formas do singular e do plural dos verbos manter e intervir. Qual alternativa respeita simultaneamente a acentuação e a concordância?",
+          "options": [
+            {"position": 1, "body": "Ele mantêm o cadastro; eles mantém o cadastro; ele intervêm; eles intervém.", "is_correct": false},
+            {"position": 2, "body": "Ele mantém o cadastro; eles mantêm os cadastros; ele intervém; eles intervêm.", "is_correct": true},
+            {"position": 3, "body": "Ele mantem o cadastro; eles mantém os cadastros; ele intervem; eles intervêm.", "is_correct": false},
+            {"position": 4, "body": "Ele mantém o cadastro; eles mantém os cadastros; ele intervém; eles intervém.", "is_correct": false},
+            {"position": 5, "body": "Ele mantêm o cadastro; eles mantêm os cadastros; ele intervêm; eles intervêm.", "is_correct": false}
+          ],
+          "explanation": "No singular, mantém e intervém levam agudo; no plural, mantêm e intervêm levam circunflexo. A distinção acompanha o padrão de ter/vir e de seus derivados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        },
+        {
+          "statement": "Analise a justificativa de acentuação de três palavras: saúde, também e história. Qual alternativa associa corretamente cada palavra à sua regra predominante?",
+          "options": [
+            {"position": 1, "body": "saúde — proparoxítona; também — hiato; história — oxítona terminada em a.", "is_correct": false},
+            {"position": 2, "body": "saúde — oxítona terminada em e; também — paroxítona terminada em em; história — hiato.", "is_correct": false},
+            {"position": 3, "body": "saúde — ditongo aberto; também — acento diferencial; história — proparoxítona obrigatória.", "is_correct": false},
+            {"position": 4, "body": "saúde — hiato; também — proparoxítona; história — monossílabo tônico.", "is_correct": false},
+            {"position": 5, "body": "saúde — u tônico em hiato; também — oxítona terminada em em; história — paroxítona terminada em ditongo.", "is_correct": true}
+          ],
+          "explanation": "Saúde recebe acento pelo u tônico em hiato; também é oxítona terminada em em; história é tradicionalmente classificada como paroxítona terminada em ditongo, hipótese que justifica o acento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-01"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Análise e interpretação de textos",
+      "lesson_title": "Aula 02 — Análise e interpretação de textos",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Leia: \"A unidade ampliou o horário de atendimento. Nas semanas seguintes, a procura cresceu, mas o tempo médio de espera permaneceu estável. A equipe concluiu que parte da demanda antes invisível passou a acessar o serviço.\" Qual inferência é sustentada pelo texto?",
+          "options": [
+            {"position": 1, "body": "A ampliação do horário necessariamente piorou a eficiência da unidade.", "is_correct": false},
+            {"position": 2, "body": "O aumento da procura prova que surgiram novos problemas de saúde na comunidade.", "is_correct": false},
+            {"position": 3, "body": "A estabilidade da espera demonstra que a demanda anterior era inexistente.", "is_correct": false},
+            {"position": 4, "body": "A mudança de horário pode ter revelado uma procura que antes encontrava barreiras de acesso.", "is_correct": true},
+            {"position": 5, "body": "O texto permite concluir que todos os usuários preferem atendimento fora do horário anterior.", "is_correct": false}
+          ],
+          "explanation": "A conclusão da equipe relaciona a ampliação do horário ao acesso de uma demanda que antes não aparecia. O texto não autoriza afirmar piora de eficiência, surgimento de doenças nem preferência universal dos usuários.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Leia: \"Somente depois da visita domiciliar a equipe percebeu que o endereço registrado estava correto, mas o morador trabalhava fora durante todo o horário de funcionamento da unidade.\" A informação central para explicar a ausência do morador é:",
+          "options": [
+            {"position": 1, "body": "a incompatibilidade entre o horário de trabalho do morador e o funcionamento da unidade.", "is_correct": true},
+            {"position": 2, "body": "a existência de erro no endereço cadastrado.", "is_correct": false},
+            {"position": 3, "body": "a recusa do morador em receber a equipe no domicílio.", "is_correct": false},
+            {"position": 4, "body": "a inexistência de visita anterior por parte da equipe.", "is_correct": false},
+            {"position": 5, "body": "a conclusão de que o cadastro deveria ser excluído imediatamente.", "is_correct": false}
+          ],
+          "explanation": "O próprio trecho afasta o erro de endereço e oferece uma explicação concreta: o morador está fora durante todo o período de funcionamento. As demais alternativas acrescentam fatos não informados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "No período \"Embora a cobertura tenha aumentado, ainda existem áreas com baixa adesão\", a relação estabelecida entre as duas informações indica que:",
+          "options": [
+            {"position": 1, "body": "a segunda informação explica a causa direta do aumento da cobertura.", "is_correct": false},
+            {"position": 2, "body": "o aumento da cobertura é apresentado como condição suficiente para eliminar a baixa adesão.", "is_correct": false},
+            {"position": 3, "body": "o autor contrapõe um avanço geral à permanência de uma limitação específica.", "is_correct": true},
+            {"position": 4, "body": "as duas informações são equivalentes e poderiam ser trocadas sem mudança de sentido.", "is_correct": false},
+            {"position": 5, "body": "a existência de baixa adesão é apresentada como consequência inevitável da cobertura maior.", "is_correct": false}
+          ],
+          "explanation": "Embora introduz valor concessivo: reconhece-se um avanço, mas esse avanço não elimina o fato contrastante de ainda haver áreas com baixa adesão.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Leia: \"O agente registrou as recusas no mesmo dia. Esse cuidado permitiu à equipe diferenciar quem ainda precisava ser localizado de quem já havia sido abordado.\" A expressão \"Esse cuidado\" retoma, no contexto:",
+          "options": [
+            {"position": 1, "body": "a decisão de procurar novamente todos os moradores, sem distinção.", "is_correct": false},
+            {"position": 2, "body": "o registro das recusas realizado no mesmo dia.", "is_correct": true},
+            {"position": 3, "body": "a recusa dos moradores em fornecer qualquer informação.", "is_correct": false},
+            {"position": 4, "body": "a localização imediata de todas as pessoas ainda não abordadas.", "is_correct": false},
+            {"position": 5, "body": "a substituição do cadastro por um novo sistema de busca.", "is_correct": false}
+          ],
+          "explanation": "A expressão demonstrativa retoma a ação mencionada imediatamente antes — registrar as recusas no mesmo dia — e o texto atribui a essa ação a possibilidade de distinguir os dois grupos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        },
+        {
+          "statement": "Uma equipe acompanhou 40 usuários que haviam faltado. Após uma nova tentativa de contato, 26 compareceram e 14 continuaram ausentes. Qual conclusão respeita estritamente os dados apresentados?",
+          "options": [
+            {"position": 1, "body": "A nova tentativa de contato garantiu o comparecimento de todos os usuários localizados.", "is_correct": false},
+            {"position": 2, "body": "Os 14 ausentes recusaram expressamente o atendimento.", "is_correct": false},
+            {"position": 3, "body": "O resultado permite afirmar que a mesma proporção ocorrerá em qualquer território.", "is_correct": false},
+            {"position": 4, "body": "A tentativa de contato foi a única causa possível do comparecimento dos 26 usuários.", "is_correct": false},
+            {"position": 5, "body": "Nesse grupo acompanhado, mais da metade compareceu após a nova tentativa de contato, sem que o dado isolado prove causalidade exclusiva.", "is_correct": true}
+          ],
+          "explanation": "Vinte e seis de quarenta representam maioria. Entretanto, a sequência temporal não basta para provar causa exclusiva, e o texto não informa recusa dos demais nem permite generalização para outros territórios.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-02"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coerência textual",
+      "lesson_title": "Aula 03 — Coerência textual",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Considere o trecho: \"A revisão mostrou que nenhum cadastro precisava de atualização. Por isso, a equipe reservou a manhã seguinte para corrigir os dados desatualizados de metade das famílias.\" O principal problema de coerência decorre de:",
+          "options": [
+            {"position": 1, "body": "uso de linguagem formal em uma situação cotidiana.", "is_correct": false},
+            {"position": 2, "body": "repetição intencional do campo semântico de cadastro.", "is_correct": false},
+            {"position": 3, "body": "contradição entre a inexistência de cadastros a atualizar e a afirmação de que metade deles contém dados desatualizados.", "is_correct": true},
+            {"position": 4, "body": "ausência de um pronome que retome a palavra equipe.", "is_correct": false},
+            {"position": 5, "body": "emprego obrigatório de uma conjunção adversativa no início do primeiro período.", "is_correct": false}
+          ],
+          "explanation": "As duas proposições não podem ser verdadeiras simultaneamente no mesmo recorte: primeiro se afirma que nenhum cadastro exige atualização e depois que metade contém dados desatualizados a corrigir.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-03"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coesão textual",
+      "lesson_title": "Aula 04 — Coesão textual",
+      "required_new_hard_questions": 6,
+      "questions": [
+        {
+          "statement": "Leia: \"A equipe reorganizou as visitas por microárea e passou a registrar os retornos no mesmo formulário. Isso reduziu a perda de informações entre os turnos.\" O pronome \"Isso\" recupera:",
+          "options": [
+            {"position": 1, "body": "somente o substantivo microárea.", "is_correct": false},
+            {"position": 2, "body": "o conjunto das duas medidas descritas no período anterior.", "is_correct": true},
+            {"position": 3, "body": "apenas a perda de informações entre os turnos.", "is_correct": false},
+            {"position": 4, "body": "um fato que será apresentado apenas no período seguinte.", "is_correct": false},
+            {"position": 5, "body": "exclusivamente o formulário, sem relação com a reorganização das visitas.", "is_correct": false}
+          ],
+          "explanation": "O pronome demonstrativo resume anaforicamente o conjunto de ações anteriores — reorganizar visitas e registrar retornos no mesmo formulário —, às quais se atribui o efeito descrito.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "No período \"Os avisos foram enviados com antecedência; contudo, parte dos moradores não os recebeu\", qual substituição mantém a relação de sentido estabelecida por \"contudo\"?",
+          "options": [
+            {"position": 1, "body": "portanto", "is_correct": false},
+            {"position": 2, "body": "por conseguinte", "is_correct": false},
+            {"position": 3, "body": "assim", "is_correct": false},
+            {"position": 4, "body": "entretanto", "is_correct": true},
+            {"position": 5, "body": "porque", "is_correct": false}
+          ],
+          "explanation": "Contudo e entretanto introduzem contraste/adversidade. Portanto, por conseguinte e assim expressam conclusão; porque tende a introduzir causa ou explicação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Observe: \"Foi criado um novo roteiro para as visitas. A medida será avaliada ao fim do mês.\" A expressão \"A medida\" contribui para a coesão porque:",
+          "options": [
+            {"position": 1, "body": "retoma o novo roteiro por substituição lexical, evitando repetição desnecessária.", "is_correct": true},
+            {"position": 2, "body": "introduz um referente totalmente novo e sem ligação com o primeiro período.", "is_correct": false},
+            {"position": 3, "body": "elimina a necessidade de qualquer relação semântica entre os períodos.", "is_correct": false},
+            {"position": 4, "body": "funciona como conjunção conclusiva entre duas orações coordenadas.", "is_correct": false},
+            {"position": 5, "body": "antecipa uma informação que só será identificada fora do texto.", "is_correct": false}
+          ],
+          "explanation": "A expressão nominal A medida recategoriza o referente já apresentado como novo roteiro, mantendo a continuidade referencial sem repetição literal.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Em \"Alguns moradores atualizaram o cadastro pela manhã; outros, à tarde\", a ausência do verbo no segundo segmento não prejudica a coesão porque:",
+          "options": [
+            {"position": 1, "body": "o verbo foi substituído por um pronome relativo.", "is_correct": false},
+            {"position": 2, "body": "a pontuação transforma o segundo segmento em oração sem relação com o primeiro.", "is_correct": false},
+            {"position": 3, "body": "o verbo atualizaram é recuperável pelo contexto, configurando elipse.", "is_correct": true},
+            {"position": 4, "body": "o substantivo moradores passa automaticamente a exercer função verbal.", "is_correct": false},
+            {"position": 5, "body": "a expressão à tarde equivale sintaticamente ao verbo omitido.", "is_correct": false}
+          ],
+          "explanation": "O segundo segmento omite uma forma verbal facilmente recuperável do primeiro: outros [atualizaram o cadastro] à tarde. Esse mecanismo de elipse preserva a continuidade textual.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "A frase \"A enfermeira falou com a agente quando ela chegou à unidade\" pode gerar dúvida sobre o referente de \"ela\". Qual reescrita elimina essa ambiguidade sem acrescentar informação não disponível?",
+          "options": [
+            {"position": 1, "body": "Quando chegou à unidade, certamente a agente falou com a enfermeira.", "is_correct": false},
+            {"position": 2, "body": "A enfermeira falou com a agente, e ambas chegaram juntas à unidade.", "is_correct": false},
+            {"position": 3, "body": "A agente, que sempre chega cedo, falou com a enfermeira na unidade.", "is_correct": false},
+            {"position": 4, "body": "A enfermeira falou com a agente quando alguém chegou à unidade.", "is_correct": false},
+            {"position": 5, "body": "É preciso explicitar o referente: \"A enfermeira falou com a agente quando a agente chegou à unidade\" ou \"... quando a enfermeira chegou à unidade\", conforme o sentido pretendido.", "is_correct": true}
+          ],
+          "explanation": "O texto original não informa qual das duas pessoas chegou. A única solução fiel é explicitar o referente conforme o sentido pretendido, sem inventar simultaneidade, hábito ou identidade do sujeito.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        },
+        {
+          "statement": "Na frase \"Ainda que a equipe tivesse pouco tempo, concluiu a atualização dos registros\", a locução \"ainda que\" articula os segmentos por uma relação de:",
+          "options": [
+            {"position": 1, "body": "causa, pois o pouco tempo produziu a conclusão do trabalho.", "is_correct": false},
+            {"position": 2, "body": "concessão, pois apresenta uma circunstância que poderia dificultar o resultado, mas não o impediu.", "is_correct": true},
+            {"position": 3, "body": "conclusão, pois resume logicamente a informação anterior.", "is_correct": false},
+            {"position": 4, "body": "finalidade, pois indica o objetivo de haver pouco tempo.", "is_correct": false},
+            {"position": 5, "body": "proporção, pois relaciona quantitativamente tempo e registros.", "is_correct": false}
+          ],
+          "explanation": "Ainda que é locução concessiva: introduz um obstáculo ou circunstância contrária à expectativa, sem impedir a realização expressa na oração principal.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-04"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Concordância nominal",
+      "lesson_title": "Aula 05 — Concordância nominal",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Qual frase emprega corretamente \"bastante\" em seus dois usos, considerando a classe gramatical assumida em cada contexto?",
+          "options": [
+            {"position": 1, "body": "Havia bastante motivos, e as equipes estavam bastantes preocupadas.", "is_correct": false},
+            {"position": 2, "body": "Havia bastantes motivos, e as equipes estavam bastantes preocupadas.", "is_correct": false},
+            {"position": 3, "body": "Havia bastante motivos, e as equipes estavam bastante preocupadas.", "is_correct": false},
+            {"position": 4, "body": "Havia bastantes motivos, e as equipes estavam bastante preocupadas.", "is_correct": true},
+            {"position": 5, "body": "Havia bastantes motivo, e as equipes estavam bastante preocupada.", "is_correct": false}
+          ],
+          "explanation": "Diante do substantivo motivos, bastante equivale a muitos e varia: bastantes motivos. Intensificando o adjetivo preocupadas, é advérbio e permanece invariável: bastante preocupadas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Complete corretamente: \"Depois de caminhar por duas horas, as agentes estavam ___ cansadas; cada uma bebeu ___ garrafa de água.\"",
+          "options": [
+            {"position": 1, "body": "meias / meio", "is_correct": false},
+            {"position": 2, "body": "meia / meio", "is_correct": false},
+            {"position": 3, "body": "meio / meia", "is_correct": true},
+            {"position": 4, "body": "meios / meia", "is_correct": false},
+            {"position": 5, "body": "meio / meio", "is_correct": false}
+          ],
+          "explanation": "Em meio cansadas, meio é advérbio com sentido de um pouco e não varia. Em meia garrafa, meia é numeral/adjetivo referente ao substantivo feminino garrafa e concorda com ele.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Ao encaminhar documentos, qual redação apresenta concordância nominal adequada em todos os termos destacados?",
+          "options": [
+            {"position": 1, "body": "Seguem anexo as planilhas e incluso os relatórios solicitados.", "is_correct": false},
+            {"position": 2, "body": "Segue anexas as planilhas e inclusos os relatórios solicitados.", "is_correct": false},
+            {"position": 3, "body": "Seguem anexos as planilhas e inclusas os relatórios solicitados.", "is_correct": false},
+            {"position": 4, "body": "Segue anexo as planilhas e incluso os relatórios solicitados.", "is_correct": false},
+            {"position": 5, "body": "Seguem anexas as planilhas e inclusos os relatórios solicitados.", "is_correct": true}
+          ],
+          "explanation": "Anexas concorda com planilhas, feminino plural; inclusos concorda com relatórios, masculino plural. O verbo seguem também acompanha o sujeito plural no contexto apresentado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Compare: I. \"É proibida a entrada de pessoas não autorizadas.\" II. \"É proibido entrada sem identificação.\" À luz da concordância nominal, a análise correta é:",
+          "options": [
+            {"position": 1, "body": "As duas construções podem estar corretas: com determinante, o predicativo concorda; sem determinante, a expressão pode permanecer no masculino singular.", "is_correct": true},
+            {"position": 2, "body": "Apenas a segunda está correta, porque proibido é sempre invariável.", "is_correct": false},
+            {"position": 3, "body": "Apenas a primeira está correta, porque proibido deve sempre concordar com um substantivo feminino.", "is_correct": false},
+            {"position": 4, "body": "As duas estão erradas; o correto seria \"são proibidas\" em ambos os casos.", "is_correct": false},
+            {"position": 5, "body": "A primeira só seria correta se o artigo a fosse retirado.", "is_correct": false}
+          ],
+          "explanation": "Em é proibida a entrada, o substantivo vem determinado e o predicativo concorda com ele. Em construções genéricas sem determinante, como é proibido entrada, é admitida a forma invariável no masculino singular.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        },
+        {
+          "statement": "Assinale a alternativa em que \"mesmo\", \"só\" e seus correspondentes estão empregados de acordo com a concordância exigida pelo sentido.",
+          "options": [
+            {"position": 1, "body": "As agentes mesmo revisaram os dados e permaneceram só na sala.", "is_correct": false},
+            {"position": 2, "body": "As agentes mesmas revisaram os dados e permaneceram sós na sala.", "is_correct": true},
+            {"position": 3, "body": "As agentes mesmos revisaram os dados e permaneceram sós na sala.", "is_correct": false},
+            {"position": 4, "body": "As agentes mesma revisaram os dados e permaneceram sós na sala.", "is_correct": false},
+            {"position": 5, "body": "As agentes mesmas revisaram os dados e permaneceram só na sala, necessariamente com o sentido de desacompanhadas.", "is_correct": false}
+          ],
+          "explanation": "Mesmo com valor de próprio concorda: as agentes mesmas. Só com sentido de desacompanhado é adjetivo e também varia: permaneceram sós. A forma só invariável teria valor de somente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-05"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Concordância verbal",
+      "lesson_title": "Aula 06 — Concordância verbal",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Qual alternativa respeita a impessoalidade dos verbos haver e fazer nos sentidos apresentados?",
+          "options": [
+            {"position": 1, "body": "Haviam três pendências e faziam dois meses que a equipe aguardava resposta.", "is_correct": false},
+            {"position": 2, "body": "Havia três pendências e faziam dois meses que a equipe aguardava resposta.", "is_correct": false},
+            {"position": 3, "body": "Haviam três pendências e fazia dois meses que a equipe aguardava resposta.", "is_correct": false},
+            {"position": 4, "body": "Havia três pendências e fazia dois meses que a equipe aguardava resposta.", "is_correct": true},
+            {"position": 5, "body": "Houveram três pendências e fizeram dois meses desde a última resposta.", "is_correct": false}
+          ],
+          "explanation": "Haver com sentido de existir e fazer indicando tempo decorrido são impessoais e permanecem na terceira pessoa do singular: havia e fazia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Considere duas placas: I. \"Divulgaram-se os novos horários.\" II. \"Precisa-se de profissionais para a ação.\" Por que a flexão verbal é diferente?",
+          "options": [
+            {"position": 1, "body": "Em I, o se forma voz passiva sintética e o verbo concorda com o sujeito paciente; em II, indetermina-se o sujeito e o verbo fica no singular.", "is_correct": true},
+            {"position": 2, "body": "Em I e II há sujeito paciente plural, mas o segundo verbo ficou no singular por exceção facultativa.", "is_correct": false},
+            {"position": 3, "body": "Em I, se é conjunção; em II, é pronome reflexivo.", "is_correct": false},
+            {"position": 4, "body": "A diferença ocorre apenas porque horários é concreto e profissionais designa pessoas.", "is_correct": false},
+            {"position": 5, "body": "As duas frases deveriam ter o verbo no plural, pois todo termo plural posterior ao verbo determina a concordância.", "is_correct": false}
+          ],
+          "explanation": "Divulgar é transitivo direto e permite passiva sintética: os novos horários são divulgados, daí divulgaram-se. Em precisa-se de profissionais, a preposição de impede essa análise; o se indetermina o sujeito e o verbo permanece singular.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Em qual alternativa a concordância com o pronome relativo \"que\" está adequada?",
+          "options": [
+            {"position": 1, "body": "Fui eu que atualizou os registros finais.", "is_correct": false},
+            {"position": 2, "body": "Fomos nós que atualizou os registros finais.", "is_correct": false},
+            {"position": 3, "body": "Fui eu que atualizei os registros finais.", "is_correct": true},
+            {"position": 4, "body": "Foram eles que atualizei os registros finais.", "is_correct": false},
+            {"position": 5, "body": "Foste tu que atualizou os registros finais.", "is_correct": false}
+          ],
+          "explanation": "Com o relativo que exercendo função de sujeito, o verbo da oração relativa concorda com o antecedente: eu que atualizei, nós que atualizamos, eles que atualizaram, tu que atualizaste.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Assinale a redação correta quanto à concordância, observando a diferença entre haver e existir.",
+          "options": [
+            {"position": 1, "body": "Houveram problemas no cadastro, mas existe soluções disponíveis.", "is_correct": false},
+            {"position": 2, "body": "Houve problemas no cadastro, mas existem soluções disponíveis.", "is_correct": true},
+            {"position": 3, "body": "Houveram problemas no cadastro, mas existem soluções disponível.", "is_correct": false},
+            {"position": 4, "body": "Houve problemas no cadastro, mas existe soluções disponíveis.", "is_correct": false},
+            {"position": 5, "body": "Houveram problema no cadastro, mas existiram solução disponível.", "is_correct": false}
+          ],
+          "explanation": "Haver no sentido de existir é impessoal: houve problemas. Existir, porém, é pessoal e concorda com seu sujeito plural: existem soluções.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        },
+        {
+          "statement": "Qual combinação está correta quando haver e existir aparecem em locuções verbais?",
+          "options": [
+            {"position": 1, "body": "Devem haver alternativas e deve existir soluções.", "is_correct": false},
+            {"position": 2, "body": "Devem haver alternativas e devem existir soluções.", "is_correct": false},
+            {"position": 3, "body": "Deve haver alternativas e deve existir soluções.", "is_correct": false},
+            {"position": 4, "body": "Devem haver alternativa e deve existirem soluções.", "is_correct": false},
+            {"position": 5, "body": "Deve haver alternativas e devem existir soluções.", "is_correct": true}
+          ],
+          "explanation": "A impessoalidade de haver transmite-se ao auxiliar: deve haver alternativas. Existir tem sujeito e flexiona normalmente; com sujeito plural, devem existir soluções.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-06"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Emprego da crase",
+      "lesson_title": "Aula 07 — Emprego da crase",
+      "required_new_hard_questions": 6,
+      "questions": [
+        {
+          "statement": "Na frase \"O relatório fez referência àquela visita realizada em maio\", o acento grave resulta de:",
+          "options": [
+            {"position": 1, "body": "contração da preposição a, exigida por referência, com o a inicial do demonstrativo aquela.", "is_correct": true},
+            {"position": 2, "body": "presença obrigatória de crase antes de qualquer pronome demonstrativo.", "is_correct": false},
+            {"position": 3, "body": "acentuação tônica da primeira sílaba de aquela.", "is_correct": false},
+            {"position": 4, "body": "contração do artigo a com outro artigo a, sem participação de preposição.", "is_correct": false},
+            {"position": 5, "body": "regra segundo a qual todo substantivo feminino exige acento grave no termo anterior.", "is_correct": false}
+          ],
+          "explanation": "A expressão fazer referência rege a preposição a. Diante de aquela, essa preposição funde-se ao a inicial do demonstrativo, formando àquela.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Considere o teste de regência com nomes de lugar. Qual par está de acordo com o uso consagrado do artigo e, por consequência, com a crase?",
+          "options": [
+            {"position": 1, "body": "Vou à Brasília e volto da Brasília.", "is_correct": false},
+            {"position": 2, "body": "Vou a Bahia e volto de Bahia.", "is_correct": false},
+            {"position": 3, "body": "Vou à Bahia e volto da Bahia; vou a Brasília e volto de Brasília.", "is_correct": true},
+            {"position": 4, "body": "Vou à Brasília e volto de Brasília; vou a Bahia e volto da Bahia.", "is_correct": false},
+            {"position": 5, "body": "Todo nome de lugar feminino exige crase, independentemente do artigo.", "is_correct": false}
+          ],
+          "explanation": "O teste voltar da indica presença de artigo e favorece vou à Bahia. Em Brasília, o uso comum é voltar de Brasília, sem artigo, portanto vou a Brasília.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Em qual alternativa todas as locuções femininas estão corretamente marcadas com acento grave?",
+          "options": [
+            {"position": 1, "body": "a medida que, as vezes, à tarde", "is_correct": false},
+            {"position": 2, "body": "à medida que, às vezes, à tarde", "is_correct": true},
+            {"position": 3, "body": "à medida que, as vezes, a tarde", "is_correct": false},
+            {"position": 4, "body": "a medida que, às vezes, a tarde", "is_correct": false},
+            {"position": 5, "body": "à medida que, às vezes, a partir de", "is_correct": false}
+          ],
+          "explanation": "À medida que, às vezes e à tarde são locuções femininas que recebem crase. Já a partir de não recebe acento grave.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Em \"A equipe entregou o relatório a sua supervisora\", a redação também pode aparecer como \"... à sua supervisora\" em contextos que admitem artigo antes do possessivo. O que explica essa variação?",
+          "options": [
+            {"position": 1, "body": "O verbo entregar nunca exige preposição, por isso o acento é apenas estilístico.", "is_correct": false},
+            {"position": 2, "body": "A crase é proibida diante de possessivo feminino, mas tolerada em textos informais.", "is_correct": false},
+            {"position": 3, "body": "A presença da preposição é opcional e a do artigo é obrigatória.", "is_correct": false},
+            {"position": 4, "body": "A preposição a é exigida pelo verbo; diante de possessivo feminino singular, o artigo pode ser empregado ou omitido, tornando a crase possível ou não.", "is_correct": true},
+            {"position": 5, "body": "O acento grave depende apenas da tonicidade da palavra supervisora.", "is_correct": false}
+          ],
+          "explanation": "Entregar algo a alguém exige preposição a. Antes de pronome possessivo feminino singular, o artigo pode ser facultativo em muitos contextos: a sua supervisora ou à sua supervisora.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Qual frase está inteiramente correta quanto aos casos em que não se emprega crase?",
+          "options": [
+            {"position": 1, "body": "A equipe ficou frente à frente e retornará daqui à duas horas.", "is_correct": false},
+            {"position": 2, "body": "A equipe ficou frente a frente e iniciará à partir das oito horas.", "is_correct": false},
+            {"position": 3, "body": "A equipe ficou frente à frente e iniciará a partir das oito horas.", "is_correct": false},
+            {"position": 4, "body": "A equipe ficou frente a frente e retornará daqui à duas horas.", "is_correct": false},
+            {"position": 5, "body": "A equipe ficou frente a frente e iniciará a partir das oito horas.", "is_correct": true}
+          ],
+          "explanation": "Não se usa crase em expressões com palavras repetidas, como frente a frente, nem na locução a partir de. Em indicação de tempo futuro, também se escreve daqui a duas horas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "O verbo assistir, no sentido de ver ou presenciar, rege preposição a na norma-padrão. Qual redação aplica essa regência com paralelismo adequado?",
+          "options": [
+            {"position": 1, "body": "Os agentes assistiram a reunião e a apresentação final.", "is_correct": false},
+            {"position": 2, "body": "Os agentes assistiram à reunião e apresentação final, sem necessidade de artigo no segundo termo.", "is_correct": false},
+            {"position": 3, "body": "Os agentes assistiram à reunião e à apresentação final.", "is_correct": true},
+            {"position": 4, "body": "Os agentes assistiram a à reunião e à apresentação final.", "is_correct": false},
+            {"position": 5, "body": "Os agentes assistiram na reunião e na apresentação final, única regência aceita.", "is_correct": false}
+          ],
+          "explanation": "No sentido de presenciar, assistir rege a preposição a. Como reunião e apresentação admitem artigo feminino, formam-se à reunião e à apresentação, preservando o paralelismo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Ortografia oficial",
+      "lesson_title": "Aula 08 — Ortografia oficial",
+      "required_new_hard_questions": 5,
+      "questions": [
+        {
+          "statement": "Complete as quatro lacunas: \"Ninguém explicou ___ o sistema falhou. O relatório mostra o ___ da falha, mas ainda pergunta: ___ a correção demorou? A equipe demorou ___ dependia de autorização externa.\"",
+          "options": [
+            {"position": 1, "body": "por que / porquê / por que / porque", "is_correct": true},
+            {"position": 2, "body": "porque / por que / por quê / porquê", "is_correct": false},
+            {"position": 3, "body": "por quê / porque / por que / porquê", "is_correct": false},
+            {"position": 4, "body": "por que / porque / porquê / por quê", "is_correct": false},
+            {"position": 5, "body": "porquê / por quê / porque / por que", "is_correct": false}
+          ],
+          "explanation": "Por que introduz pergunta direta ou indireta; porquê é substantivo precedido de artigo; porque introduz causa ou explicação. Assim, a sequência correta é por que, porquê, por que, porque.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Assinale a alternativa que completa corretamente: \"A última atualização ocorreu ___ três dias; a próxima está prevista para daqui ___ uma semana.\"",
+          "options": [
+            {"position": 1, "body": "a / há", "is_correct": false},
+            {"position": 2, "body": "há / há", "is_correct": false},
+            {"position": 3, "body": "à / a", "is_correct": false},
+            {"position": 4, "body": "há / a", "is_correct": true},
+            {"position": 5, "body": "a / a", "is_correct": false}
+          ],
+          "explanation": "Há expressa tempo decorrido: ocorreu há três dias. Para tempo futuro, usa-se a: daqui a uma semana.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Qual alternativa emprega corretamente \"mal\" e \"mau\"?",
+          "options": [
+            {"position": 1, "body": "O mau preenchimento gerou um mal-entendido, e os dados foram mal interpretados.", "is_correct": true},
+            {"position": 2, "body": "O mal preenchimento gerou um mau-entendido, e os dados foram mau interpretados.", "is_correct": false},
+            {"position": 3, "body": "O mau preenchimento gerou um mau-entendido, e os dados foram mal interpretados.", "is_correct": false},
+            {"position": 4, "body": "O mal preenchimento gerou um mal-entendido, e os dados foram mau interpretados.", "is_correct": false},
+            {"position": 5, "body": "O mau preenchimento gerou um mal entendido, e os dados foram mau interpretados.", "is_correct": false}
+          ],
+          "explanation": "Mau é adjetivo oposto de bom: mau preenchimento. Mal pode ser substantivo ou advérbio, oposto de bem: mal-entendido e mal interpretados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Escolha a frase em que \"senão\" e \"se não\" estão empregados de acordo com o sentido.",
+          "options": [
+            {"position": 1, "body": "Se não houver autorização, ninguém senão o coordenador poderá liberar o acesso.", "is_correct": true},
+            {"position": 2, "body": "Senão houver autorização, ninguém se não o coordenador poderá liberar o acesso.", "is_correct": false},
+            {"position": 3, "body": "Se não houver autorização, ninguém se não o coordenador poderá liberar o acesso.", "is_correct": false},
+            {"position": 4, "body": "Senão houver autorização, ninguém senão o coordenador poderá liberar o acesso.", "is_correct": false},
+            {"position": 5, "body": "Se não houver autorização, ninguém senão o coordenador poderá liberar o acesso, mas as duas grafias são sempre intercambiáveis.", "is_correct": false}
+          ],
+          "explanation": "Se não corresponde à conjunção condicional se seguida de não: caso não haja autorização. Senão, no segundo trecho, equivale a exceto/a não ser.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        },
+        {
+          "statement": "Segundo as regras atuais de emprego do hífen com prefixos, qual conjunto está integralmente grafado de forma correta?",
+          "options": [
+            {"position": 1, "body": "antiinflamatório, microondas, auto-escola, semi-aberto", "is_correct": false},
+            {"position": 2, "body": "anti-inflamatório, micro-ondas, autoescola, semiaberto", "is_correct": true},
+            {"position": 3, "body": "anti-inflamatório, microondas, auto-escola, semiaberto", "is_correct": false},
+            {"position": 4, "body": "antiinflamatório, micro-ondas, autoescola, semi-aberto", "is_correct": false},
+            {"position": 5, "body": "anti-inflamatório, micro-ondas, auto-escola, semi-aberto", "is_correct": false}
+          ],
+          "explanation": "Usa-se hífen quando o prefixo termina na mesma vogal que inicia o segundo elemento: anti-inflamatório e micro-ondas. Com vogais diferentes, ocorre aglutinação: autoescola e semiaberto.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-08"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Pontuação",
+      "lesson_title": "Aula 09 — Pontuação",
+      "required_new_hard_questions": 1,
+      "questions": [
+        {
+          "statement": "Compare: I. \"Os moradores que atualizaram o cadastro receberam confirmação.\" II. \"Os moradores, que atualizaram o cadastro, receberam confirmação.\" A diferença de pontuação permite concluir que:",
+          "options": [
+            {"position": 1, "body": "as vírgulas de II são apenas opcionais e não interferem na interpretação do grupo referido.", "is_correct": false},
+            {"position": 2, "body": "I apresenta oração explicativa e II apresenta oração restritiva.", "is_correct": false},
+            {"position": 3, "body": "em I, a oração tende a restringir o conjunto aos moradores que atualizaram o cadastro; em II, a oração é apresentada como explicação relativa ao conjunto mencionado.", "is_correct": true},
+            {"position": 4, "body": "II indica necessariamente que apenas parte dos moradores atualizou o cadastro.", "is_correct": false},
+            {"position": 5, "body": "I e II são incorretas, pois orações introduzidas por que devem sempre ser isoladas por vírgulas.", "is_correct": false}
+          ],
+          "explanation": "Sem vírgulas, a oração adjetiva é restritiva e delimita o referente. Entre vírgulas, assume valor explicativo, apresentando a informação como característica do conjunto já identificado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        }
+      ]
+    }
+  ]
+}

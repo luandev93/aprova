@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "course_slug": "farmaceutico-trindade-pe-2026",
+  "subject_title": "Legislação em Saúde",
+  "batches": [
+    {
+      "topic_title": "Carta dos Direitos e Deveres dos Usuários da Saúde — Portaria GM/MS nº 1.820/2009",
+      "required_new_hard_questions": 8,
+      "questions": [
+        {
+          "statement": "Em uma unidade, todos são atendidos estritamente por ordem de chegada, inclusive quando há pessoa com maior gravidade, risco ou prioridade legal. À luz da Carta dos Direitos e Deveres dos Usuários da Saúde, qual análise é correta?",
+          "options": [
+            {"position": 1, "body": "A ordem de chegada não é absoluta; necessidade, gravidade, risco, vulnerabilidade e prioridades legais devem orientar o atendimento.", "is_correct": true},
+            {"position": 2, "body": "A ordem de chegada deve prevalecer em qualquer situação.", "is_correct": false},
+            {"position": 3, "body": "Somente capacidade de pagamento pode alterar a ordem.", "is_correct": false},
+            {"position": 4, "body": "A Carta proíbe qualquer classificação de risco.", "is_correct": false},
+            {"position": 5, "body": "Urgências devem aguardar o mesmo fluxo administrativo das situações eletivas.", "is_correct": false}
+          ],
+          "explanation": "A Carta vincula o atendimento à necessidade de saúde e aos critérios de gravidade, risco, vulnerabilidade e prioridades legalmente reconhecidas. A ordem cronológica não é critério absoluto.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Um serviço não consegue realizar determinado procedimento e simplesmente orienta o usuário a 'procurar outro lugar', sem informação, encaminhamento ou registro. Qual direito fica mais diretamente comprometido?",
+          "options": [
+            {"position": 1, "body": "Continuidade do cuidado e encaminhamento responsável dentro da rede.", "is_correct": true},
+            {"position": 2, "body": "Direito de exigir qualquer tecnologia sem indicação.", "is_correct": false},
+            {"position": 3, "body": "Direito de retirar o prontuário original do serviço.", "is_correct": false},
+            {"position": 4, "body": "Direito de alterar unilateralmente a prescrição profissional.", "is_correct": false},
+            {"position": 5, "body": "Direito de dispensar identificação dos profissionais envolvidos.", "is_correct": false}
+          ],
+          "explanation": "Quando um ponto da rede não resolve a necessidade, deve orientar e encaminhar de forma responsável, garantindo informação suficiente para continuidade do cuidado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Durante orientação farmacêutica, o profissional entrega um termo técnico extenso e considera que a informação foi prestada, embora o usuário demonstre não compreender o conteúdo. Segundo a Carta, a conduta é insuficiente porque:",
+          "options": [
+            {"position": 1, "body": "A informação deve ser clara, objetiva e adequada à capacidade de compreensão, com apoio para esclarecimento de dúvidas.", "is_correct": true},
+            {"position": 2, "body": "Basta entregar qualquer documento escrito, independentemente da compreensão.", "is_correct": false},
+            {"position": 3, "body": "Informação em saúde só deve ser prestada se o usuário usar linguagem técnica.", "is_correct": false},
+            {"position": 4, "body": "A Carta dispensa acessibilidade e comunicação alternativa.", "is_correct": false},
+            {"position": 5, "body": "O profissional deve evitar explicar riscos e alternativas.", "is_correct": false}
+          ],
+          "explanation": "Informação adequada não se reduz à entrega de papel. A Carta exige comunicação compreensível e compatível com as necessidades da pessoa usuária.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Uma pessoa capaz, após receber explicações sobre benefícios, riscos e alternativas, recusa um procedimento. Qual conduta é mais compatível com autonomia e corresponsabilidade?",
+          "options": [
+            {"position": 1, "body": "Respeitar a recusa nos limites legais, registrar a decisão, esclarecer consequências e manter alternativas e acompanhamento possíveis.", "is_correct": true},
+            {"position": 2, "body": "Encerrar imediatamente qualquer vínculo assistencial como punição.", "is_correct": false},
+            {"position": 3, "body": "Realizar o procedimento à força em qualquer circunstância.", "is_correct": false},
+            {"position": 4, "body": "Ocultar riscos para induzir aceitação.", "is_correct": false},
+            {"position": 5, "body": "Apagar a recusa do prontuário para evitar registro.", "is_correct": false}
+          ],
+          "explanation": "Autonomia inclui possibilidade de recusa informada, respeitadas exceções legais e situações emergenciais. Recusa não autoriza abandono do usuário.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Profissionais discutem diagnóstico e tratamento de um usuário em corredor movimentado, diante de pessoas sem relação com o cuidado. Qual direito está diretamente violado?",
+          "options": [
+            {"position": 1, "body": "Privacidade, confidencialidade e sigilo das informações de saúde.", "is_correct": true},
+            {"position": 2, "body": "Somente direito ao acompanhante.", "is_correct": false},
+            {"position": 3, "body": "Apenas direito de escolher qualquer medicamento.", "is_correct": false},
+            {"position": 4, "body": "Exclusivamente o direito ao transporte sanitário.", "is_correct": false},
+            {"position": 5, "body": "Nenhum, pois informações clínicas podem ser compartilhadas livremente em área assistencial.", "is_correct": false}
+          ],
+          "explanation": "Informações de saúde devem ser protegidas e compartilhadas apenas com finalidade legítima e acesso limitado ao necessário. Exposição pública desnecessária viola intimidade e confidencialidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Um usuário solicita acesso às informações registradas sobre sua própria saúde. A unidade responde que prontuários pertencem exclusivamente ao serviço e que o paciente nunca pode conhecer seu conteúdo. Qual avaliação é correta?",
+          "options": [
+            {"position": 1, "body": "A resposta é inadequada; a pessoa tem direito de acesso às informações sobre sua saúde, observadas regras de guarda, representação e proteção de terceiros.", "is_correct": true},
+            {"position": 2, "body": "A resposta é correta porque nenhum usuário pode obter cópia ou informação do prontuário.", "is_correct": false},
+            {"position": 3, "body": "O usuário só pode conhecer informações se retirar definitivamente o original.", "is_correct": false},
+            {"position": 4, "body": "Acesso ao prontuário autoriza modificar registros profissionais anteriores.", "is_correct": false},
+            {"position": 5, "body": "Acesso é permitido somente quando não houver qualquer dado clínico.", "is_correct": false}
+          ],
+          "explanation": "A Carta reconhece o direito de acesso às informações de saúde. Isso não significa retirar ou adulterar o original; a instituição deve observar procedimentos de guarda e proteção de terceiros.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Uma unidade proíbe acompanhantes de forma automática para todos os usuários e situações, sem considerar idade, condição clínica ou direitos específicos. Qual é o problema principal?",
+          "options": [
+            {"position": 1, "body": "Restrições a acompanhante precisam considerar direitos legais, condição clínica, segurança e proporcionalidade, não uma vedação absoluta e indiferenciada.", "is_correct": true},
+            {"position": 2, "body": "A Carta determina acompanhante irrestrito em qualquer ambiente e procedimento, sem exceções.", "is_correct": false},
+            {"position": 3, "body": "Acompanhantes nunca possuem relação com humanização ou segurança.", "is_correct": false},
+            {"position": 4, "body": "A única regra possível é a vontade do profissional de plantão.", "is_correct": false},
+            {"position": 5, "body": "A proibição automática é obrigatória em todos os serviços do SUS.", "is_correct": false}
+          ],
+          "explanation": "A presença de acompanhante deve considerar direitos específicos e condições assistenciais. Restrições podem existir, mas precisam ter fundamento e não podem ser meramente automáticas.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        },
+        {
+          "statement": "Um gestor afixa a Carta dos Direitos e Deveres na parede, mas mantém fluxos discriminatórios, ausência de informação e falta de canais de manifestação. Qual conclusão melhor traduz a responsabilidade da gestão?",
+          "options": [
+            {"position": 1, "body": "Divulgar a Carta é insuficiente; a gestão deve organizar condições, processos e canais que tornem os direitos efetivos na prática.", "is_correct": true},
+            {"position": 2, "body": "A afixação do documento, sozinha, extingue qualquer outra responsabilidade de gestão.", "is_correct": false},
+            {"position": 3, "body": "Direitos do usuário independem da organização do serviço.", "is_correct": false},
+            {"position": 4, "body": "Ouvidorias e espaços de participação são incompatíveis com a Carta.", "is_correct": false},
+            {"position": 5, "body": "A gestão deve impedir reclamações para preservar a imagem da unidade.", "is_correct": false}
+          ],
+          "explanation": "A efetivação dos direitos exige acesso, informação, fluxos seguros, pessoal, insumos, canais de manifestação e avaliação. A mera exposição do texto não substitui implementação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-07"]
+        }
+      ]
+    }
+  ]
+}

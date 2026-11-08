@@ -29,3 +29,11 @@ output "artifact_registry_repository" {
 output "assets_bucket_name" {
   value = google_storage_bucket.aprova_assets.name
 }
+
+output "api_url" {
+  value = google_cloud_run_v2_service.api.uri
+}
+
+output "web_url" {
+  value = google_cloud_run_v2_service.web.uri
+}

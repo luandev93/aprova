@@ -1,0 +1,965 @@
+{
+  "version": 1,
+  "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+  "subject_title": "Língua Portuguesa",
+  "batches": [
+    {
+      "topic_title": "Acentuação gráfica",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas segundo a norma vigente.",
+          "options": [
+            {
+              "position": 1,
+              "body": "saída, baú, herói, pôde",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "idéia, assembléia, heróico, vôo",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "feiura, saude, juíz, heroi",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "pêlo, para, enjôo, assembléia",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "raíz, baiúca, idéia, vôo",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Saída e baú recebem acento pela regra do hiato; herói é oxítona com ditongo aberto; pôde mantém acento diferencial em relação a pode. Formas como ideia, assembleia, heroico e voo perderam acento pelo Acordo Ortográfico.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-01"
+          ]
+        },
+        {
+          "statement": "Considere as palavras 'juízes', 'feiura', 'Piauí' e 'baiuca'. Em qual alternativa a justificativa está correta?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Juízes e Piauí exemplificam situações em que i tônico em hiato recebe acento; feiura e baiuca permanecem sem acento pelas regras atuais.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Todas devem receber acento por apresentarem hiato.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Nenhuma recebe acento porque o i nunca pode ser tônico em hiato.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Feiura recebe acento obrigatório por ser proparoxítona.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Baiuca recebe acento pela mesma regra de baú.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A acentuação do i/u tônicos em hiato depende da estrutura silábica e das exceções atuais. Juízes e Piauí são acentuados; feiura e baiuca não.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-01"
+          ]
+        },
+        {
+          "statement": "Em 'Ele não pôde comparecer ontem, mas pode vir hoje', o acento em 'pôde' cumpre qual função?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Distinguir a forma do pretérito perfeito da forma presente 'pode'.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Marcar toda forma verbal no passado.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Indicar que a palavra é proparoxítona.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Substituir a necessidade de contexto temporal.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Representar uma diferença apenas fonética sem valor distintivo.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O acento diferencial em pôde distingue o pretérito perfeito de pode, forma do presente. É um dos acentos diferenciais mantidos pela norma atual.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-01"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Análise e interpretação de textos",
+      "required_new_hard_questions": 6,
+      "questions": [
+        {
+          "statement": "Leia: 'A escola ampliou a biblioteca, mas o empréstimo de livros pouco mudou. Após rodas de leitura conduzidas pelas turmas, a procura cresceu.' A inferência mais sustentada é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "A disponibilidade física, sozinha, não foi suficiente; ações de mediação contribuíram para ampliar o uso da biblioteca.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A biblioteca deixou de emprestar livros antes das rodas de leitura.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Os alunos rejeitavam qualquer atividade de leitura.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A ampliação física causou queda definitiva do interesse.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "As rodas de leitura tornaram a biblioteca desnecessária.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O texto relaciona aumento da procura à mediação realizada pelas turmas, permitindo inferir que infraestrutura e ação pedagógica tiveram efeitos diferentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        },
+        {
+          "statement": "Em um artigo, o autor apresenta dados de evasão, analisa causas econômicas e conclui defendendo políticas de permanência. A ideia principal é melhor identificada por:",
+          "options": [
+            {
+              "position": 1,
+              "body": "articular os dados e a análise causal à defesa de medidas de permanência escolar.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "selecionar apenas o primeiro dado numérico citado.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "substituir a conclusão pela opinião pessoal do leitor.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "considerar tema e ideia principal sempre equivalentes.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "ignorar a progressão argumentativa e buscar somente palavras repetidas.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A ideia principal emerge da organização global do texto e de sua conclusão, não de um detalhe isolado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        },
+        {
+          "statement": "Um texto afirma explicitamente que 'a reunião foi adiada por falta de quórum'. Qual alternativa apresenta inferência inválida?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Todos os ausentes boicotaram deliberadamente a reunião.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A reunião não ocorreu na data inicialmente prevista.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O número de presentes foi insuficiente para realização regular do encontro.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Uma nova data pode ser necessária.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A falta de quórum foi apresentada como causa do adiamento.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A intenção deliberada dos ausentes não está sustentada pelo texto. Inferência válida precisa decorrer de pistas textuais sem contrariar ou inventar informações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        },
+        {
+          "statement": "Leia o texto a seguir.\n\n\"Há uma diferença silenciosa entre corrigir e ensinar. Quando devolvo ao aluno um texto coberto de marcas vermelhas, informo-lhe apenas onde ele falhou; quando escrevo uma pergunta na margem, convido-o a voltar ao próprio raciocínio. A primeira atitude encerra o trabalho; a segunda o reabre. Não defendo que se abandone a correção — defendo que ela deixe de ser o último gesto da aula e volte a ser o primeiro gesto da aprendizagem.\"\n\nConsiderando as ideias e a construção do texto, assinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "O autor contrapõe duas atitudes docentes e defende que a correção deixe de encerrar o processo para passar a iniciá-lo, sem propor seu abandono.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "O autor sustenta que as marcas vermelhas e as perguntas na margem produzem o mesmo efeito sobre o aluno.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O autor propõe a eliminação da correção, substituindo-a integralmente por perguntas dirigidas ao aluno.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "O autor critica a prática de escrever perguntas na margem, por considerá-la menos objetiva que a correção tradicional.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "O autor defende que a aprendizagem se conclui no momento em que o professor aponta os erros do texto.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O trecho \"Não defendo que se abandone a correção\" afasta a leitura de supressão, e o fecho \"deixe de ser o último gesto da aula e volte a ser o primeiro gesto da aprendizagem\" explicita a tese: deslocar a função da correção. As duas atitudes são contrapostas justamente por produzirem efeitos distintos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        },
+        {
+          "statement": "Leia o texto a seguir.\n\n\"Há uma diferença silenciosa entre corrigir e ensinar. Quando devolvo ao aluno um texto coberto de marcas vermelhas, informo-lhe apenas onde ele falhou; quando escrevo uma pergunta na margem, convido-o a voltar ao próprio raciocínio. A primeira atitude encerra o trabalho; a segunda o reabre. Não defendo que se abandone a correção — defendo que ela deixe de ser o último gesto da aula e volte a ser o primeiro gesto da aprendizagem.\"\n\nSobre os recursos linguísticos empregados no texto, analise as afirmativas a seguir.\n\nI. O paralelismo entre \"A primeira atitude encerra o trabalho\" e \"a segunda o reabre\" reforça a contraposição construída no período anterior.\nII. O travessão empregado no último período introduz uma ressalva que precisa a posição do autor, delimitando o alcance da concessão feita antes dele.\nIII. A expressão \"diferença silenciosa\", no primeiro período, é empregada em sentido literal, indicando ausência de som na sala de aula.\n\nAssinale a alternativa correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "apenas I",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "apenas I e II",
+              "is_correct": true
+            },
+            {
+              "position": 3,
+              "body": "apenas I e III",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "I, II e III",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "apenas II e III",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O paralelismo sintático das duas orações reforça o contraste (I), e o travessão introduz a ressalva que delimita a concessão \"Não defendo que se abandone a correção\" (II). O item III é falso: \"diferença silenciosa\" é emprego figurado, indicando distinção que passa despercebida, não ausência de som.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        },
+        {
+          "statement": "Leia o texto a seguir.\n\n\"Há uma diferença silenciosa entre corrigir e ensinar. Quando devolvo ao aluno um texto coberto de marcas vermelhas, informo-lhe apenas onde ele falhou; quando escrevo uma pergunta na margem, convido-o a voltar ao próprio raciocínio. A primeira atitude encerra o trabalho; a segunda o reabre. Não defendo que se abandone a correção — defendo que ela deixe de ser o último gesto da aula e volte a ser o primeiro gesto da aprendizagem.\"\n\nNo período \"Quando devolvo ao aluno um texto coberto de marcas vermelhas, informo-lhe apenas onde ele falhou\", o pronome \"lhe\" e a oração iniciada por \"Quando\" desempenham, respectivamente, as funções de",
+          "options": [
+            {
+              "position": 1,
+              "body": "sujeito da oração principal e oração subordinada substantiva objetiva direta.",
+              "is_correct": false
+            },
+            {
+              "position": 2,
+              "body": "complemento nominal e oração coordenada sindética adversativa.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "objeto indireto, retomando \"o aluno\", e oração subordinada adverbial temporal.",
+              "is_correct": true
+            },
+            {
+              "position": 4,
+              "body": "objeto direto e oração subordinada adverbial causal.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "adjunto adnominal e oração subordinada adjetiva restritiva.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O pronome \"lhe\" é oblíquo de objeto indireto e retoma \"o aluno\", complemento exigido por \"informar\" na construção apresentada. A oração iniciada por \"Quando\" expressa circunstância de tempo, caracterizando subordinada adverbial temporal — não há relação causal, adversativa nem valor substantivo ou adjetivo nessa oração.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-02"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coerência textual",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Qual trecho apresenta problema de coerência interna?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A escola decidiu manter a biblioteca aberta em horário ampliado; por isso, reduziu o atendimento para apenas duas horas semanais.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A chuva aumentou durante a tarde; por isso, algumas atividades externas foram transferidas para o ginásio.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "O projeto começou com poucas turmas e foi ampliado após avaliação positiva.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Os estudantes revisaram o texto antes de publicá-lo.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A direção informou a mudança e explicou seus motivos à comunidade.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Há contradição entre 'horário ampliado' e redução para apenas duas horas semanais, sem contexto que resolva essa incompatibilidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Um texto repete em cinco parágrafos a mesma afirmação sem acrescentar exemplos, causas, consequências ou novas relações. O principal problema é de:",
+          "options": [
+            {
+              "position": 1,
+              "body": "progressão temática, porque não há desenvolvimento informacional.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "ortografia, porque repetição é sempre erro gráfico.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "regência verbal, independentemente das construções usadas.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "acentuação, porque todo parágrafo deve conter palavra acentuada.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "concordância nominal, porque textos longos não podem repetir palavras.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Coerência também depende de progressão: o texto precisa avançar e desenvolver seu tema, não apenas reiterar o mesmo conteúdo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        },
+        {
+          "statement": "Assinale a afirmação correta sobre coerência e coesão.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Um texto pode apresentar mecanismos coesivos e ainda ser incoerente se as ideias forem contraditórias ou incompatíveis.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Coesão garante automaticamente coerência.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Coerência depende apenas da pontuação.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Coesão e coerência são nomes distintos para o mesmo fenômeno.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Conhecimento de mundo pode sempre substituir informações do texto.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Coesão organiza ligações linguísticas; coerência envolve unidade de sentido e compatibilidade global. Um texto pode ser formalmente coeso e semanticamente incoerente.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-03"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Coesão textual",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "No período 'A professora entregou os livros aos alunos e pediu que os guardassem', o pronome 'os' retoma:",
+          "options": [
+            {
+              "position": 1,
+              "body": "os livros.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "os alunos.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "a professora.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "a entrega.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "o pedido.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A referenciação pronominal deve ser recuperável pelo contexto. 'Os' funciona como objeto de guardar e retoma 'livros'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        },
+        {
+          "statement": "Em 'O projeto era relevante; contudo, não recebeu recursos suficientes', o conectivo 'contudo' estabelece relação de:",
+          "options": [
+            {
+              "position": 1,
+              "body": "oposição ou contraste.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "causa.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "conclusão.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "adição neutra.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "explicação equivalente.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O conectivo adversativo introduz contraste entre relevância do projeto e ausência de recursos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        },
+        {
+          "statement": "Qual reescrita evita repetição excessiva sem perder o referente de 'a escola'?",
+          "options": [
+            {
+              "position": 1,
+              "body": "A escola iniciou o projeto. A instituição acompanhará os resultados ao longo do ano.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A escola iniciou o projeto. Eles acompanhará os resultados.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A escola iniciou o projeto. Isso acompanharão os resultados.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "A escola iniciou o projeto. O projeto acompanhará a escola.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "A escola iniciou o projeto. Nenhum referente acompanhará os resultados.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Substituição lexical por expressão equivalente pode manter coesão referencial sem repetição literal, desde que a identidade do referente permaneça clara.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-04"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Concordância nominal",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Assinale a frase adequada à norma-padrão.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Seguem anexas as planilhas solicitadas.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Segue anexo as planilhas solicitadas.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Seguem anexo a planilha e os relatórios.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Segue anexas os documentos.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Seguem anexo as fichas e a ata.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Quando 'anexo' funciona como adjetivo, concorda em gênero e número com o substantivo a que se refere: 'planilhas' → 'anexas'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-05"
+          ]
+        },
+        {
+          "statement": "Compare: I. Havia bastantes razões para a mudança. II. As equipes estavam bastante preocupadas. A análise correta é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "Em I, 'bastantes' varia por acompanhar substantivo; em II, 'bastante' é advérbio e permanece invariável.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Em ambos os casos a palavra deve ficar no plural.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Em ambos os casos a palavra é adjetivo.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Em I a forma correta seria 'bastante razões'.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Em II a forma correta seria 'bastantes preocupadas'.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "'Bastante' varia quando equivale a muitos/muitas e acompanha substantivo; como intensificador de adjetivo, é advérbio invariável.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-05"
+          ]
+        },
+        {
+          "statement": "Na frase 'É proibida a entrada de pessoas sem identificação', por que ocorre flexão em 'proibida'?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Porque 'entrada' está determinada pelo artigo 'a', favorecendo a concordância do predicativo com o substantivo.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Porque toda expressão com 'é proibido' deve ficar no feminino.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Porque 'pessoas' é o núcleo do sujeito.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Porque predicativos são sempre variáveis, independentemente da estrutura.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Porque o verbo ser exige adjetivo feminino.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com substantivo determinado, o predicativo concorda: 'a entrada' → 'é proibida'. Em construções sem determinante, pode ocorrer invariabilidade: 'É proibido entrada'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-05"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Concordância verbal",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Assinale a frase correta.",
+          "options": [
+            {
+              "position": 1,
+              "body": "Faz três anos que a escola iniciou o projeto.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Fazem três anos que a escola iniciou o projeto.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Houveram muitas mudanças desde então.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Existiu muitos problemas no início.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Devem haver novas reuniões amanhã.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Fazer indicando tempo decorrido é impessoal e permanece no singular. Haver com sentido de existir também é impessoal.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Em 'Fui eu que organizei os materiais', a concordância de 'organizei' ocorre porque:",
+          "options": [
+            {
+              "position": 1,
+              "body": "o pronome relativo 'que' retoma 'eu', e o verbo concorda com esse antecedente.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "todo verbo após 'que' fica obrigatoriamente na primeira pessoa.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "o sujeito é 'materiais'.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "o verbo deveria estar no plural por causa de 'materiais'.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "não há relação entre antecedente e concordância verbal.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com 'que' exercendo função de sujeito, o verbo tende a concordar com o antecedente do pronome relativo.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Qual construção está correta quanto à concordância?",
+          "options": [
+            {
+              "position": 1,
+              "body": "Mais de um estudante apresentou a mesma dúvida.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "Mais de um estudante apresentaram a mesma dúvida, obrigatoriamente.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "A maioria dos alunos compareceu, sendo impossível qualquer concordância no plural em contexto algum.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "Vossa Excelência deveis encaminhar o documento.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Haviam duas alternativas corretas na questão.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Com a expressão 'mais de um', a concordância usual é no singular, salvo contextos específicos como reciprocidade ou repetição da expressão.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        },
+        {
+          "statement": "Na frase 'A maioria dos candidatos acertou a questão', o singular é justificável porque:",
+          "options": [
+            {
+              "position": 1,
+              "body": "o núcleo do sujeito é o coletivo singular 'maioria'.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "o verbo concorda obrigatoriamente com 'questão'.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "todo sujeito preposicionado exige verbo no singular.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "a presença de 'dos candidatos' elimina qualquer sujeito.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "verbos transitivos nunca variam em número.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "O núcleo é 'maioria'. Em certas estruturas com coletivos partitivos, também pode ocorrer concordância com o especificador plural conforme a norma e o contexto, mas o singular é plenamente justificável.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-06"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Emprego da crase",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Assinale a frase em que o emprego da crase está correto.",
+          "options": [
+            {
+              "position": 1,
+              "body": "A reunião começará às oito horas.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "A professora começou à explicar a atividade.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "Entregou o material à Pedro.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "O projeto atende à alunos do primeiro ano.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "Chegou à pé à escola.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Na indicação de horas determinadas, ocorre crase: às oito horas. Não há crase antes de verbo, nome masculino ou em 'a pé'.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        },
+        {
+          "statement": "Em 'A coordenadora referiu-se à proposta aprovada', a crase resulta da combinação entre:",
+          "options": [
+            {
+              "position": 1,
+              "body": "a preposição exigida por 'referir-se' e o artigo feminino que acompanha 'proposta'.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "qualquer verbo pronominal e qualquer substantivo feminino.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "um acento agudo e uma vogal tônica.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "a presença de palavra feminina, independentemente da regência.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "dois artigos femininos consecutivos.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A crase ocorre pela fusão de dois 'a': preposição exigida pelo termo regente e artigo feminino admitido pelo termo regido.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-07"
+          ]
+        }
+      ]
+    },
+    {
+      "topic_title": "Figuras de linguagem",
+      "required_new_hard_questions": 2,
+      "questions": [
+        {
+          "statement": "Na frase 'A cidade acordou nervosa depois da tempestade', ocorre predominantemente:",
+          "options": [
+            {
+              "position": 1,
+              "body": "personificação, por atribuir estado humano à cidade.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "metonímia obrigatoriamente, sem qualquer traço de personificação.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "eufemismo, por suavizar a tempestade.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "pleonasmo vicioso.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "onomatopeia.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "Atribuir à cidade o ato/estado humano de 'acordar nervosa' caracteriza personificação ou prosopopeia.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-08"
+          ]
+        },
+        {
+          "statement": "Em 'Li Machado de Assis durante as férias', a figura presente é:",
+          "options": [
+            {
+              "position": 1,
+              "body": "metonímia, pois o autor é empregado pela obra.",
+              "is_correct": true
+            },
+            {
+              "position": 2,
+              "body": "hipérbole, pois há exagero numérico.",
+              "is_correct": false
+            },
+            {
+              "position": 3,
+              "body": "antítese, pois há ideias opostas.",
+              "is_correct": false
+            },
+            {
+              "position": 4,
+              "body": "paradoxo, pois a frase é logicamente impossível.",
+              "is_correct": false
+            },
+            {
+              "position": 5,
+              "body": "eufemismo, pois a leitura foi suavizada.",
+              "is_correct": false
+            }
+          ],
+          "explanation": "A relação autor pela obra é caso clássico de metonímia, baseada em contiguidade entre elementos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": [
+            "edital-08"
+          ]
+        }
+      ]
+    }
+  ]
+}

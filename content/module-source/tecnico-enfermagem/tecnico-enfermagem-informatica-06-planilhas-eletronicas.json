@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Ferramentas de planilhas eletrônicas",
+    "position": 6,
+    "source_section": "Anexo — Informática",
+    "course_slug": "tecnico-enfermagem-trindade-pe-2026"
+  },
+  "lesson": {
+    "title": "Aula 06 — Ferramentas de planilhas eletrônicas",
+    "objective": "Reconhecer os conceitos básicos de planilhas eletrônicas: células, fórmulas simples e organização de dados.",
+    "content_markdown": "# Aula 06 — Ferramentas de planilhas eletrônicas\n\n## 1. O que é uma planilha eletrônica\nUma planilha eletrônica (como Microsoft Excel, LibreOffice Calc ou Google Sheets) organiza dados em uma grade de linhas e colunas, formando células, permitindo cálculos, organização e análise de dados numéricos e textuais.\n\n## 2. Células, linhas e colunas\nCada célula é identificada pela combinação de coluna (letra) e linha (número), como \"A1\" ou \"B3\". Esse endereçamento é usado para referenciar dados em fórmulas.\n\n## 3. Fórmulas básicas\nFórmulas permitem realizar cálculos automáticos: soma (\"=SOMA(A1:A10)\"), média (\"=MÉDIA(A1:A10)\"), contagem de itens (\"=CONT.SE\"), entre outras — todas começam com o sinal de igual (=).\n\n## 4. Organização e filtros de dados\nPlanilhas permitem ordenar dados (crescente/decrescente), aplicar filtros para exibir apenas linhas que atendem a determinado critério, e criar gráficos a partir dos dados organizados.\n\n## 5. Uso prático em registros de campo\nPlanilhas são úteis para organizar dados de visitas, inspeções e ocorrências: cada linha pode representar um registro (um imóvel visitado, por exemplo), e cada coluna, uma informação sobre esse registro (data, endereço, resultado da inspeção).",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-TEC-INFO-PLAN-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Uma planilha eletrônica organiza dados em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Uma grade de linhas e colunas, formando células",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Um único bloco contínuo de texto, sem qualquer divisão",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas slides de apresentação",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exclusivamente páginas de um documento de texto",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uma sequência de e-mails organizados por data",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Uma planilha eletrônica organiza dados em uma grade de linhas e colunas, formando células.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A célula identificada como \"B3\" em uma planilha corresponde a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A interseção da coluna B com a linha 3",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A interseção da linha B com a coluna 3",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Um comando exclusivo de fórmula de soma",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Um tipo específico de gráfico",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Uma referência inválida em planilhas eletrônicas",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O endereçamento de célula combina coluna (letra) e linha (número): \"B3\" é coluna B, linha 3.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Toda fórmula em uma planilha eletrônica começa, tipicamente, com o sinal:",
+        "options": [
+          {
+            "position": 1,
+            "body": "De igual (=)",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "De arroba (@)",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "De cerquilha (#)",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "De porcentagem (%)",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "De asterisco (*)",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Fórmulas em planilhas eletrônicas começam tipicamente com o sinal de igual (=).",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A fórmula \"=SOMA(A1:A10)\" tem como função:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Somar os valores contidos nas células de A1 até A10",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Calcular a média dos valores de A1 até A10",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Contar quantas células estão vazias entre A1 e A10",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Excluir os valores contidos entre A1 e A10",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ordenar os valores de A1 até A10 em ordem crescente",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A fórmula \"=SOMA(A1:A10)\" soma os valores contidos no intervalo de células A1 até A10.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Aplicar um filtro em uma planilha permite:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Exibir apenas as linhas que atendem a um determinado critério",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Excluir permanentemente linhas da planilha",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Criar automaticamente novas colunas",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Impedir qualquer edição futura da planilha",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Converter a planilha em um documento de texto",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Aplicar um filtro permite exibir apenas as linhas que atendem a um determinado critério, sem excluir dados.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Para organizar registros de visitas domiciliares em uma planilha, uma boa prática é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Usar cada linha para um registro (um imóvel visitado) e cada coluna para uma informação sobre ele",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Registrar todas as informações em uma única célula, sem qualquer divisão",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Evitar qualquer organização estruturada dos dados",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Usar apenas uma coluna para todos os dados coletados",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Misturar aleatoriamente os dados de diferentes visitas em uma mesma linha",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Organizar cada registro em uma linha e cada informação em uma coluna facilita análise e organização dos dados.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A fórmula \"=MÉDIA(A1:A10)\" tem como função:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Calcular a média aritmética dos valores contidos nas células de A1 até A10",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Somar os valores contidos nas células de A1 até A10",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Contar quantas células possuem valores entre A1 e A10",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Excluir automaticamente os valores extremos do intervalo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Converter os valores em texto",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A fórmula \"=MÉDIA(A1:A10)\" calcula a média aritmética dos valores do intervalo indicado.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "São exemplos de aplicativos de planilha eletrônica amplamente utilizados:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Microsoft Excel, LibreOffice Calc e Google Sheets",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Exclusivamente editores de texto",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas navegadores de internet",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Somente softwares de apresentação de slides",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Exclusivamente sistemas operacionais",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Microsoft Excel, LibreOffice Calc e Google Sheets são exemplos comuns de planilhas eletrônicas.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A criação de gráficos a partir de dados organizados em uma planilha tem como principal finalidade:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Facilitar a visualização e a interpretação dos dados",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Excluir automaticamente dados considerados irrelevantes",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Substituir a necessidade de fórmulas na planilha",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Converter automaticamente a planilha em um documento de texto",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Impedir a edição futura dos dados",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A criação de gráficos facilita a visualização e interpretação dos dados organizados na planilha.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      },
+      {
+        "id": "APROVA-TEC-INFO-PLAN-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "O conhecimento básico sobre planilhas eletrônicas é relevante, entre outros contextos, para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "A organização e análise de registros de campo no exercício profissional",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Uma finalidade exclusivamente de entretenimento",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Situações restritas ao uso doméstico",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Contextos sem qualquer relação com o trabalho de campo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas atividades de lazer digital",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O conhecimento sobre planilhas é relevante para organizar e analisar registros de campo no exercício profissional.",
+        "topic_tags": [
+          "Ferramentas de planilhas eletrônicas"
+        ]
+      }
+    ]
+  }
+}

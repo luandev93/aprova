@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "course_slug": "acs-trindade-pe-2026",
+  "taxonomy": {
+    "rule": "Every question must be classified by at least one exact edital topic and linked to the lesson when presented in a lesson.",
+    "multiple_topics_allowed": true,
+    "topic_source": "content/acs-trindade-pe-2026-curriculum.json",
+    "granularity": "topic_do_edital"
+  },
+  "question_sources": {
+    "priority": [
+      "OFICIAL_IGEDUC",
+      "OFICIAL_OUTRA_BANCA",
+      "INEDITA_APROVA_VALIDADA",
+      "LEGADO_NAO_OFICIAL"
+    ],
+    "official_rule": "Never label an adapted or generated question as official.",
+    "generated_rule": "Only create INEDITA_APROVA_VALIDADA when no adequate official question is available and after independent validation of statement, alternatives, answer and explanation."
+  },
+  "study_behavior": {
+    "question_pool": "Questions are selected from topic-linked pools, not from the lesson alone.",
+    "skip": "Skipping does not count as an error.",
+    "next": "Next question can be another question from the same topic or the selected revision pool.",
+    "revision": "Revision must be able to avoid questions already seen in the current revision cycle.",
+    "simulation": "Simulados draw from the same tagged question bank using filters such as module, subject, topic, source, difficulty and quantity."
+  },
+  "official_question_example": {
+    "source_type": "OFICIAL_IGEDUC",
+    "board": "IGEDUC",
+    "exam_title": "Prefeitura de Salgueiro (PE) — Agente Comunitário de Saúde — 2026",
+    "question_ref": "Q4231869",
+    "topic": "Acentuação gráfica",
+    "definitive_answer": "D",
+    "source_url": "https://www.qconcursos.com/questoes-de-concursos/questoes/ccd53439-96"
+  }
+}

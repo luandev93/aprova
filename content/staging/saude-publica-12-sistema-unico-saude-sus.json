@@ -1,0 +1,1043 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Saúde Pública",
+    "topic": "Sistema Único de Saúde (SUS)",
+    "position": 12,
+    "source_section": "II.I",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa IGEDUC atualizada realizada; padrão conceitual analisado, sem anexar ID ou gabarito não confirmado inequivocamente.",
+  "normative_references": [
+    {
+      "title": "Sistema Único de Saúde — Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/sus"
+    },
+    {
+      "title": "Lei nº 8.080/1990",
+      "url": "https://www.gov.br/saude/pt-br/sus/legislacao/lei-no-8-080-de-19-de-setembro-de-1990"
+    },
+    {
+      "title": "Lei nº 8.142/1990",
+      "url": "https://www.gov.br/saude/pt-br/sus/legislacao/lei-no-8-142-de-28-de-dezembro-de-1990"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 12 — Sistema Único de Saúde (SUS)",
+    "objective": "Dominar sistema único de saúde (sus) no SUS e resolver distinções recorrentes de prova.",
+    "content_markdown": "# Aula 12 — Sistema Único de Saúde (SUS)\n\n## 1. Direito constitucional\nA Constituição de 1988 afirma saúde como direito de todos e dever do Estado, garantido por políticas sociais e econômicas que reduzam riscos e assegurem acesso universal e igualitário. O SUS não se limita a assistência médica nem apenas a pessoas sem renda.\n\n## 2. Relevância pública\nAções e serviços de saúde são de relevância pública. Cabe ao poder público regulamentar, fiscalizar e controlar, podendo a execução ocorrer diretamente ou por terceiros. Participação privada no SUS é complementar e segue suas diretrizes.\n\n## 3. Universalidade\nTodas as pessoas têm direito de acesso em todos os níveis, sem contribuição prévia ou discriminação. Universalidade não significa que todo procedimento seja prestado em qualquer unidade, mas que a rede organize acesso conforme necessidade.\n\n## 4. Integralidade\nÉ conjunto articulado e contínuo de ações preventivas e curativas, individuais e coletivas, em todos os níveis. Considera a pessoa amplamente e coordena respostas, sem prometer disponibilidade ilimitada fora de critérios técnicos.\n\n## 5. Equidade e igualdade\nA Lei 8.080 prevê igualdade sem preconceitos ou privilégios. Equidade orienta respostas proporcionais às necessidades para enfrentar desigualdades injustas. Tratar desigualmente necessidades diferentes pode concretizar justiça.\n\n## 6. Diretrizes organizativas\nDescentralização distribui responsabilidades com direção única em cada esfera. Regionalização integra municípios e serviços; hierarquização organiza níveis e fluxos por complexidade; participação comunitária ocorre especialmente por conselhos e conferências.\n\n## 7. Competências\nUnião coordena nacionalmente; estados coordenam redes e apoiam municípios; municípios executam grande parte das ações locais. Competências são comuns, específicas e complementares — descentralizar não significa abandonar financiamento ou cooperação.\n\n## 8. Campo de atuação\nO SUS atua em vigilância sanitária, epidemiológica, saúde do trabalhador, assistência terapêutica e farmacêutica, formação de recursos humanos, saneamento e controle de produtos, entre outros campos legais.\n\n## 9. Leis orgânicas\nA Lei 8.080 organiza condições, princípios, direção e competências. A Lei 8.142 trata participação da comunidade e transferências intergovernamentais. Ambas complementam os arts. 196 a 200 da Constituição.\n\n## 10. Prova\nMemorize direito universal; integralidade articulada; descentralização com direção única; regionalização/hierarquização; participação social. Rejeite SUS restrito a pobres, gratuidade condicionada à contribuição ou iniciativa privada substituindo responsabilidade estatal.",
+    "question_pool_policy": {
+      "minimum_target": 26,
+      "baseline_preserved": 10,
+      "added_hard_layer": 16,
+      "banca_alignment": "Camada aditiva: enunciados completos com comando de prova, distratores plausíveis e situações-problema, conforme o item 3.1.7 do Edital 001/2026 (IGEDUC). A baseline anterior foi integralmente preservada."
+    },
+    "questions": [
+      {
+        "id": "APROVA-SP-SUS-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Saúde é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "benefício contributivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "direito de todos e dever do Estado.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "favor municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "serviço para pobres.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "produto privado apenas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição estabelece direito universal.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Constituição"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Universalidade garante:",
+        "options": [
+          {
+            "position": 1,
+            "body": "acesso a quem contribui.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "acesso de todas as pessoas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "somente APS.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas urgência.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "procedimento em qualquer local.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O direito independe de contribuição.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Universalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Integralidade é:",
+        "options": [
+          {
+            "position": 1,
+            "body": "somente cura.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "ações articuladas preventivas e curativas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "tudo em uma UBS.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "apenas hospital.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ausência de critérios.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Abrange continuidade e níveis diversos.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Integralidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Descentralização mantém:",
+        "options": [
+          {
+            "position": 1,
+            "body": "ausência de direção.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "direção única em cada esfera.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "comando privado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fim da União.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "isolamento municipal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A direção é única por nível de governo.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Descentralização"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Regionalização organiza:",
+        "options": [
+          {
+            "position": 1,
+            "body": "serviços isolados.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "rede e responsabilidades entre territórios.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "apenas hospitais federais.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "competição municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "fim da APS.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A região amplia acesso e escala.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Regionalização"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A iniciativa privada participa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "substituindo o SUS.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "de forma complementar e sob regras públicas.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "sem fiscalização.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "com direção exclusiva.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "negando universalidade.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Constituição admite participação complementar.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Setor privado"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Lei 8.142 trata especialmente de:",
+        "options": [
+          {
+            "position": 1,
+            "body": "vigilância sanitária.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "participação e transferências.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "prescrição.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "saúde suplementar apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "registro civil.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Conselhos, conferências e repasses são seus eixos.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Lei 8.142"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Equidade busca:",
+        "options": [
+          {
+            "position": 1,
+            "body": "privilégio.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "responder a necessidades diferentes com justiça.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "negar igualdade.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "atender por amizade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "excluir grupos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Equidade reduz desigualdades injustas.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Equidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O SUS atua em:",
+        "options": [
+          {
+            "position": 1,
+            "body": "assistência médica apenas.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "assistência, vigilâncias e saúde do trabalhador, entre outros.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "seguro contributivo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "somente hospitais.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas vacinação.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Seu campo legal é amplo.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Campo de atuação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Descentralização significa:",
+        "options": [
+          {
+            "position": 1,
+            "body": "abandono federal.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "responsabilidades distribuídas com cooperação.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "cada município isolado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "fim do financiamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "ausência de normas nacionais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Os entes mantêm responsabilidades articuladas.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Federalismo"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-101",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Conforme o art. 196 da Constituição Federal, assinale a alternativa que descreve corretamente o direito à saúde no Brasil.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e ao acesso universal e igualitário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Direito assegurado exclusivamente aos trabalhadores que contribuem para a previdência social, conforme o tempo de contribuição.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Direito assegurado às pessoas de baixa renda previamente cadastradas em programas sociais do município.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Dever exclusivo dos municípios, cabendo à União apenas a definição de diretrizes gerais sem responsabilidade de execução.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Serviço público prestado mediante cobrança de taxa proporcional à renda do usuário, com isenção apenas para idosos.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 196 da CF define saúde como direito de todos e dever do Estado, com acesso universal e igualitário. As demais alternativas reproduzem erros clássicos: condicionar o acesso a contribuição prévia (lógica previdenciária, não do SUS), restringir o SUS a pessoas pobres, atribuir o dever a um único ente federado ou admitir cobrança do usuário.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Constituição Federal",
+          "Universalidade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-102",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "A direção do SUS é única em cada esfera de governo. Assinale a alternativa que indica corretamente quem a exerce.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ministério da Saúde na União; Secretaria de Saúde ou órgão equivalente nos Estados, no Distrito Federal e nos Municípios.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Ministério da Saúde em todas as esferas, cabendo aos Estados e Municípios apenas executar ordens federais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Conselho Nacional de Saúde na União e conselhos locais de saúde nos Estados e Municípios.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Secretaria Estadual de Saúde, que responde pela direção nos Municípios de seu território.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Comissão Intergestores Tripartite, órgão que substitui a direção em cada esfera de governo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 9º da Lei 8.080/1990 fixa a direção única: Ministério da Saúde na União e Secretaria de Saúde (ou órgão equivalente) nos Estados, DF e Municípios. Direção única não significa comando nacional sobre as demais esferas: cada ente dirige o SUS em seu âmbito. Conselhos são instâncias de participação e controle social, e as comissões intergestores são espaços de pactuação — nenhum deles substitui a direção.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Descentralização",
+          "Direção única"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-103",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Sobre as instâncias colegiadas do SUS previstas na Lei 8.142/1990, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O Conselho de Saúde tem caráter permanente e deliberativo e atua na formulação de estratégias e no controle da execução da política de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O Conselho de Saúde tem caráter temporário e consultivo, sendo convocado apenas quando há denúncia de irregularidade.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A Conferência de Saúde é permanente e o Conselho de Saúde reúne-se a cada quatro anos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O Conselho de Saúde é composto exclusivamente por gestores e profissionais de saúde da esfera correspondente.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As decisões do Conselho de Saúde têm natureza meramente opinativa e não vinculam o gestor em nenhuma hipótese.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 8.142/1990 (art. 1º, § 2º) define o Conselho de Saúde como órgão colegiado de caráter permanente e deliberativo. A Conferência é que se reúne a cada quatro anos (§ 1º) — a alternativa que inverte as duas é a pegadinha mais comum. O conselho também não é composto só por gestores e profissionais: inclui prestadores de serviço e usuários.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Lei 8.142/1990",
+          "Controle social"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-104",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Uma unidade básica organiza ações de prevenção, acompanhamento de doenças crônicas e encaminhamento para serviços especializados, articulando esses níveis de forma contínua para o mesmo usuário. Esse arranjo expressa principalmente qual princípio do SUS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Integralidade, entendida como conjunto articulado e contínuo de ações preventivas e curativas, individuais e coletivas, em todos os níveis de complexidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Universalidade, entendida como garantia de que todo procedimento esteja disponível em qualquer unidade de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Equidade, entendida como oferta idêntica de serviços a todos os usuários, sem qualquer diferenciação.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Descentralização, entendida como transferência integral da responsabilidade sanitária para a unidade executora.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Hierarquização, entendida como proibição de que a atenção básica acompanhe casos já encaminhados ao especialista.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A articulação contínua entre prevenção, acompanhamento e níveis especializados para a mesma pessoa é a definição de integralidade. Universalidade trata de quem tem direito de acessar, não de disponibilizar todo procedimento em qualquer ponto. Equidade não é oferta idêntica, e sim resposta proporcional à necessidade. Hierarquização organiza fluxos por complexidade, mas não rompe o vínculo da atenção básica com o usuário.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Integralidade",
+          "Princípios doutrinários"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-105",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Sobre a participação da iniciativa privada no Sistema Único de Saúde, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "As instituições privadas podem participar de forma complementar, mediante contrato de direito público ou convênio, com preferência para entidades filantrópicas e sem fins lucrativos.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "As instituições privadas participam de forma substitutiva, assumindo integralmente os serviços que o poder público deixar de prestar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É vedada qualquer participação de instituições privadas no SUS, mesmo em caráter complementar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A participação privada independe de contrato ou convênio, bastando o credenciamento informal junto à unidade de saúde local.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "As instituições privadas com fins lucrativos têm preferência sobre as filantrópicas, por critério de eficiência econômica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 199, § 1º, da Constituição admite participação privada apenas de forma complementar, por contrato de direito público ou convênio, com preferência às entidades filantrópicas e sem fins lucrativos. A palavra-chave cobrada é complementar — nunca substitutiva. Também é errado dizer que a participação é vedada ou que dispensa formalização.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Constituição Federal",
+          "Participação complementar"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-106",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A respeito do campo de atuação do SUS definido na Lei 8.080/1990, assinale a alternativa correta quanto ao saneamento básico.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Cabe ao SUS participar da formulação da política e da execução das ações de saneamento básico.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Cabe ao SUS executar diretamente e com exclusividade todas as obras de saneamento básico do município.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O saneamento básico está inteiramente fora do campo de atuação do SUS, por ser matéria ambiental.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cabe ao SUS apenas fiscalizar obras de saneamento, sendo vedada sua participação na formulação da política.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O SUS só atua em saneamento básico durante situações formalmente declaradas de emergência epidemiológica.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 8.080/1990 inclui no campo de atuação do SUS a participação na formulação da política e na execução das ações de saneamento básico. O verbo cobrado é participar: a alternativa que troca por executar com exclusividade é a pegadinha, pois saneamento tem titularidade e execução próprias. Também é errado excluir totalmente o tema do SUS ou condicioná-lo a emergência.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Lei 8.080/1990",
+          "Campo de atuação"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-107",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em um município de pequeno porte, procedimentos de maior complexidade são ofertados em um serviço de referência situado em município-polo, mediante pactuação regional. Essa organização corresponde a qual diretriz do SUS?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Regionalização e hierarquização, que organizam a rede por território e por níveis de complexidade.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Universalidade, que obriga cada município a ofertar todos os níveis de complexidade em seu território.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Autonomia municipal plena, que dispensa pactuação com outros entes federados.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Centralização federal, pela qual a União assume a execução direta dos serviços especializados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Subsidiariedade, que transfere ao usuário a responsabilidade de contratar o serviço especializado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Distribuir a oferta por território e complexidade, com pactuação entre municípios, é exatamente regionalização e hierarquização (CF, art. 198). A alternativa sobre universalidade explora o erro de achar que todo município deve ofertar tudo — universalidade garante acesso, e a rede é que organiza onde cada serviço é prestado.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Regionalização",
+          "Hierarquização"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-108",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Segundo a Lei 8.142/1990, a representação dos usuários nos Conselhos e Conferências de Saúde observa qual critério?",
+        "options": [
+          {
+            "position": 1,
+            "body": "É paritária em relação ao conjunto dos demais segmentos representados.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Corresponde a um terço do total de assentos, igual à dos gestores e à dos profissionais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "É definida livremente por ato do gestor de cada esfera, sem parâmetro legal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "É minoritária, por se tratar de segmento sem vínculo técnico com o setor saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Corresponde a dois terços do total, garantindo maioria qualificada aos usuários.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 1º, § 4º, da Lei 8.142/1990 estabelece paridade dos usuários em relação ao conjunto dos demais segmentos — na prática, metade dos assentos. A alternativa de um terço confunde com a composição por segmentos (governo, prestadores, profissionais, usuários), e a de dois terços extrapola o texto legal.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Lei 8.142/1990",
+          "Controle social"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-109",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A assistência terapêutica integral, inclusive farmacêutica, no âmbito do campo de atuação do SUS, deve ser compreendida como:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Ação incluída no campo de atuação do SUS pela Lei 8.080/1990, abrangendo o acesso a medicamentos conforme protocolos e listas oficiais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Serviço restrito a usuários internados em unidades hospitalares públicas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Benefício condicionado à comprovação de renda familiar per capita inferior a um salário mínimo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Atribuição exclusiva da iniciativa privada conveniada, vedada a dispensação direta pelo poder público.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Garantia de fornecimento de qualquer medicamento solicitado pelo usuário, independentemente de prescrição ou protocolo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 8.080/1990 inclui a assistência terapêutica integral, inclusive farmacêutica, no campo de atuação do SUS. O erro mais sedutor é o último: integralidade não significa fornecer qualquer medicamento a pedido, pois o acesso segue prescrição e protocolos — mas também não se restringe a internados nem depende de comprovação de renda.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Lei 8.080/1990",
+          "Assistência farmacêutica"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-110",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Uma equipe amplia o número de visitas domiciliares em um território com maior concentração de famílias em situação de vulnerabilidade, mantendo a rotina padrão nas demais áreas. Um morador alega que a conduta fere o princípio da igualdade. À luz dos princípios do SUS, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A conduta é compatível com o SUS: a igualdade da assistência veda privilégios e preconceitos, e a equidade justifica respostas proporcionais a necessidades desiguais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A conduta é irregular, pois a igualdade da assistência exige rigorosa identidade de oferta a todos os territórios.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A conduta é irregular, pois a priorização de grupos vulneráveis só é admitida mediante autorização judicial.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A conduta é compatível, mas apenas porque a equidade revogou o princípio da igualdade previsto na Lei 8.080/1990.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A conduta é indiferente aos princípios do SUS, por se tratar de mera decisão administrativa de escala de trabalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A Lei 8.080/1990 assegura igualdade da assistência sem preconceitos ou privilégios — o que proíbe é discriminação arbitrária, não a priorização técnica por necessidade. A equidade opera junto com a igualdade, orientando resposta proporcional ao risco; ela não revoga a igualdade (erro da quarta alternativa) nem exige autorização judicial. A segunda alternativa confunde igualdade com identidade absoluta de oferta.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Equidade",
+          "Igualdade"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-111",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "O art. 197 da Constituição Federal afirma que as ações e serviços de saúde são de relevância pública. Assinale a alternativa que extrai corretamente a consequência jurídica dessa definição.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Cabe ao poder público dispor sobre regulamentação, fiscalização e controle, podendo a execução ser feita diretamente ou por terceiros, inclusive por pessoa de direito privado.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A execução dos serviços de saúde torna-se monopólio estatal, vedada a atuação de pessoa jurídica de direito privado.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A relevância pública transfere ao Ministério Público a gestão administrativa dos serviços de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A relevância pública dispensa o poder público de fiscalizar serviços prestados por particulares mediante convênio.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A relevância pública restringe-se às ações de vigilância, não alcançando os serviços assistenciais.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 197 combina duas ideias: o poder público regulamenta, fiscaliza e controla, e a execução pode ser direta ou por terceiros, inclusive privados. Reconhecer relevância pública não cria monopólio estatal (segunda alternativa) nem afasta o dever de fiscalizar (quarta) — ao contrário, é justamente o fundamento desse dever.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Constituição Federal",
+          "Relevância pública"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-112",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Sobre a descentralização político-administrativa com direção única em cada esfera, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Implica ênfase na municipalização dos serviços, sem afastar a responsabilidade de financiamento e cooperação técnica das demais esferas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Transfere ao município a responsabilidade integral pelo financiamento das ações e serviços executados em seu território.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Autoriza cada esfera a definir princípios próprios do SUS, diferentes dos previstos em lei federal.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Exige que cada município mantenha, isoladamente, todos os níveis de complexidade da rede assistencial.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Significa que União, Estados e Municípios exercem simultaneamente a direção do SUS no âmbito municipal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Descentralizar com direção única significa que cada esfera dirige o SUS em seu âmbito, com ênfase na execução municipal, mas as responsabilidades continuam compartilhadas — inclusive o financiamento tripartite e a cooperação técnica. As alternativas erradas exploram três exageros: municipalizar o custeio, permitir princípios locais divergentes da lei federal e exigir que cada município tenha toda a rede. A última contradiz a própria ideia de direção única.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Descentralização",
+          "Financiamento"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-113",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um usuário procura uma unidade de saúde em município onde está temporariamente a trabalho e o atendimento é recusado sob o argumento de que ele não reside ali nem consta no cadastro local. Considerando os princípios do SUS, assinale a alternativa correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A recusa é indevida: a universalidade garante acesso às ações e serviços independentemente de residência, cadastro prévio ou contribuição.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A recusa é correta, pois a descentralização restringe o atendimento aos residentes cadastrados no município.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A recusa é correta, desde que o usuário seja orientado a retornar ao município de origem para qualquer atendimento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A recusa é indevida apenas se houver risco iminente de morte; nos demais casos o cadastro prévio é exigível.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A recusa é indevida, mas o município poderá cobrar do usuário o custo do atendimento prestado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Universalidade significa acesso a todos, sem condicionar a residência, cadastro ou contribuição prévia. Descentralização organiza responsabilidades entre entes, mas não autoriza barreira de acesso ao cidadão (segunda e terceira alternativas). Restringir a garantia a risco de morte reduz indevidamente o princípio, e a cobrança do usuário é vedada no SUS.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Universalidade",
+          "Acesso"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-114",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a alternativa que classifica corretamente os princípios e diretrizes do SUS.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Universalidade, integralidade e equidade são princípios doutrinários; descentralização, regionalização, hierarquização e participação da comunidade são diretrizes organizativas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Universalidade, descentralização e hierarquização são princípios doutrinários; integralidade e equidade são diretrizes organizativas.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Todos os princípios do SUS são doutrinários, não havendo diretrizes de organização previstas em lei.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Participação da comunidade é princípio doutrinário e integralidade é diretriz organizativa de competência exclusiva dos Estados.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Equidade é diretriz organizativa e descentralização é princípio doutrinário, conforme a Constituição Federal.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A divisão clássica separa os princípios doutrinários, que dizem o que o sistema deve garantir ao cidadão (universalidade, integralidade, equidade), das diretrizes organizativas, que dizem como o sistema se estrutura (descentralização com direção única, regionalização, hierarquização e participação da comunidade). As demais alternativas trocam elementos entre os dois grupos — erro frequente em prova.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Princípios doutrinários",
+          "Diretrizes organizativas"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-115",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "A Conferência de Saúde, prevista na Lei 8.142/1990, caracteriza-se por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "Reunir-se a cada quatro anos, com representação dos vários segmentos sociais, para avaliar a situação de saúde e propor diretrizes para a política de saúde.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Reunir-se mensalmente para deliberar sobre a execução orçamentária da secretaria de saúde.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Substituir o Conselho de Saúde durante o intervalo entre as suas edições.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Ser convocada exclusivamente pelo Ministério da Saúde, mesmo nas esferas estadual e municipal.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Ter composição restrita a gestores e prestadores de serviços de saúde.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 1º, § 1º, da Lei 8.142/1990 prevê a Conferência a cada quatro anos, com vários segmentos sociais, para avaliar a situação de saúde e propor diretrizes. Ela não substitui o Conselho, que é permanente, nem tem composição restrita a gestores e prestadores. A convocação cabe ao Poder Executivo da esfera correspondente ou, extraordinariamente, ao Conselho de Saúde.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Lei 8.142/1990",
+          "Conferência de Saúde"
+        ]
+      },
+      {
+        "id": "APROVA-SP-SUS-116",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando as diretrizes do art. 198 da Constituição Federal, assinale a alternativa correta sobre o atendimento integral.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O atendimento integral prioriza as atividades preventivas, sem prejuízo dos serviços assistenciais.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O atendimento integral prioriza os serviços assistenciais, deixando as ações preventivas para campanhas eventuais.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O atendimento integral obriga o sistema a ofertar qualquer tecnologia solicitada pelo usuário, sem avaliação técnica.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O atendimento integral aplica-se apenas à atenção hospitalar, por concentrar os casos de maior complexidade.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O atendimento integral foi substituído pela lógica de programas verticais por doença, conforme a Lei 8.080/1990.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O art. 198, II, da CF determina atendimento integral com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais — a expressão final é decisiva: priorizar prevenção não é abandonar a assistência. As demais alternativas invertem a prioridade, confundem integralidade com oferta ilimitada sem critério técnico ou restringem o princípio ao hospital.",
+        "topic_tags": [
+          "Sistema Único de Saúde (SUS)",
+          "Constituição Federal",
+          "Integralidade"
+        ]
+      }
+    ]
+  }
+}

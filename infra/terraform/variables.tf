@@ -34,6 +34,33 @@ variable "db_disk_size_gb" {
   default     = 30
 }
 
+variable "api_image" {
+  description = <<-EOT
+    Container image for the aprova-api Cloud Run service. Defaults to a
+    public placeholder so `terraform apply` succeeds before Cloud Build has
+    published a real image to Artifact Registry. Real value looks like
+    us-central1-docker.pkg.dev/aprova-33/aprova/api:<tag>.
+  EOT
+  type    = string
+  default = "us-docker.pkg.dev/cloudrun/container/hello"
+}
+
+variable "web_image" {
+  description = <<-EOT
+    Container image for the aprova-web Cloud Run service. Same placeholder
+    default as api_image; real value looks like
+    us-central1-docker.pkg.dev/aprova-33/aprova/web:<tag>.
+  EOT
+  type    = string
+  default = "us-docker.pkg.dev/cloudrun/container/hello"
+}
+
+variable "cloud_run_max_instances" {
+  description = "Upper bound on Cloud Run instances per service, kept low as a cost guardrail."
+  type        = number
+  default     = 2
+}
+
 variable "labels" {
   description = "Common labels applied to resources that support them."
   type        = map(string)

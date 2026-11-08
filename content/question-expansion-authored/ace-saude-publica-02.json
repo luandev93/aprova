@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "course_slug": "agente-endemias-trindade-pe-2026",
+  "subject_title": "Saúde Pública",
+  "batches": [
+    {
+      "topic_title": "Prevenção e promoção da saúde",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Uma equipe realiza vacinação, orienta atividade física, articula melhoria de espaços públicos e acompanha pessoas com fatores de risco. Qual interpretação distingue corretamente prevenção de promoção da saúde?",
+          "options": [
+            {"position": 1, "body": "Prevenção atua mais diretamente sobre riscos e agravos específicos; promoção amplia condições e capacidades favoráveis à saúde, podendo envolver ações sociais e intersetoriais.", "is_correct": true},
+            {"position": 2, "body": "Promoção da saúde é sinônimo exclusivo de tratamento medicamentoso.", "is_correct": false},
+            {"position": 3, "body": "Prevenção só ocorre após incapacidade permanente.", "is_correct": false},
+            {"position": 4, "body": "Promoção e prevenção são conceitos idênticos em qualquer situação.", "is_correct": false},
+            {"position": 5, "body": "Nenhuma das duas pode envolver ações coletivas.", "is_correct": false}
+          ],
+          "explanation": "Prevenção costuma dirigir-se a riscos e agravos definidos; promoção trabalha condições de vida, autonomia e ambientes favoráveis. Elas se complementam e podem coexistir na mesma política.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Uma ação reduz exposição a um fator de risco antes do surgimento da doença. Em termos de prevenção, a situação se aproxima mais de:",
+          "options": [
+            {"position": 1, "body": "Prevenção primária.", "is_correct": true},
+            {"position": 2, "body": "Prevenção terciária exclusivamente.", "is_correct": false},
+            {"position": 3, "body": "Reabilitação após sequela estabelecida.", "is_correct": false},
+            {"position": 4, "body": "Cuidados paliativos como única estratégia.", "is_correct": false},
+            {"position": 5, "body": "Notificação administrativa sem relação com risco.", "is_correct": false}
+          ],
+          "explanation": "Prevenção primária atua antes do adoecimento, reduzindo exposição ou aumentando proteção. Níveis secundário e terciário lidam, em linhas gerais, com detecção precoce e redução de consequências de doença já instalada.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Uma campanha orienta hábitos saudáveis, mas o território não oferece condições mínimas de segurança e acesso a espaços de lazer. Qual limite fica evidente?",
+          "options": [
+            {"position": 1, "body": "Promoção da saúde não depende apenas de decisão individual; ambientes e políticas públicas também influenciam a possibilidade de escolhas saudáveis.", "is_correct": true},
+            {"position": 2, "body": "Toda promoção pode ser resolvida por aconselhamento individual, independentemente do contexto.", "is_correct": false},
+            {"position": 3, "body": "Condições urbanas nunca interferem na saúde.", "is_correct": false},
+            {"position": 4, "body": "A única resposta possível é suspender qualquer orientação.", "is_correct": false},
+            {"position": 5, "body": "Ambientes favoráveis são irrelevantes para políticas de promoção.", "is_correct": false}
+          ],
+          "explanation": "Promoção da saúde combina capacidades individuais com condições coletivas. Quando faltam condições materiais, ações intersetoriais e políticas públicas tornam-se parte relevante da resposta.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        },
+        {
+          "statement": "Uma pessoa sem sintomas realiza rastreamento para detectar precocemente uma doença em grupo de risco definido. Essa ação se aproxima de qual nível de prevenção?",
+          "options": [
+            {"position": 1, "body": "Prevenção secundária.", "is_correct": true},
+            {"position": 2, "body": "Prevenção primária, exclusivamente por ocorrer antes de sintomas.", "is_correct": false},
+            {"position": 3, "body": "Prevenção terciária, porque todo rastreamento é reabilitação.", "is_correct": false},
+            {"position": 4, "body": "Promoção sem qualquer componente preventivo.", "is_correct": false},
+            {"position": 5, "body": "Vigilância sanitária de produtos.", "is_correct": false}
+          ],
+          "explanation": "Prevenção secundária inclui detecção precoce e intervenção em estágios iniciais, frequentemente por rastreamento quando indicado. Não se confunde com prevenção primária nem reabilitação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-09"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Programas de saúde pública",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Um programa amplia muito o número de atividades realizadas, mas não define população-alvo nem indicadores de resultado. Qual problema de gestão se torna mais provável?",
+          "options": [
+            {"position": 1, "body": "Dificuldade para avaliar cobertura, alcance e efetividade do programa.", "is_correct": true},
+            {"position": 2, "body": "Impossibilidade de registrar qualquer atividade administrativa.", "is_correct": false},
+            {"position": 3, "body": "Garantia de que todos os objetivos serão atingidos.", "is_correct": false},
+            {"position": 4, "body": "Eliminação automática de desigualdades territoriais.", "is_correct": false},
+            {"position": 5, "body": "Transformação do programa em serviço hospitalar.", "is_correct": false}
+          ],
+          "explanation": "Sem população-alvo e indicadores, não é possível saber com clareza quem deveria ser alcançado, quanto foi coberto nem se o problema que motivou o programa mudou.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Dois municípios executam o mesmo programa nacional, mas apresentam perfis epidemiológicos e barreiras de acesso diferentes. Qual adaptação é mais coerente?",
+          "options": [
+            {"position": 1, "body": "Preservar objetivos e diretrizes do programa, ajustando estratégias operacionais ao contexto local quando permitido.", "is_correct": true},
+            {"position": 2, "body": "Ignorar completamente as necessidades locais para manter execução idêntica em qualquer território.", "is_correct": false},
+            {"position": 3, "body": "Modificar arbitrariamente os objetivos centrais sem justificativa.", "is_correct": false},
+            {"position": 4, "body": "Suspender o programa onde houver maior vulnerabilidade.", "is_correct": false},
+            {"position": 5, "body": "Avaliar somente o número de formulários preenchidos.", "is_correct": false}
+          ],
+          "explanation": "Programas podem exigir padronização de princípios e metas, mas a implementação precisa considerar território e barreiras locais para produzir resultados comparáveis e efetivos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Um programa alcança 95% da população em um bairro e apenas 40% em outro, embora a necessidade seja semelhante. Qual análise deve ser priorizada?",
+          "options": [
+            {"position": 1, "body": "Investigar barreiras de acesso e execução no bairro de menor cobertura e ajustar estratégias para reduzir a desigualdade.", "is_correct": true},
+            {"position": 2, "body": "Calcular apenas a média municipal e ignorar a diferença territorial.", "is_correct": false},
+            {"position": 3, "body": "Concluir que o programa é igualmente acessível em toda a cidade.", "is_correct": false},
+            {"position": 4, "body": "Reduzir a oferta no bairro de maior cobertura para igualar os percentuais por baixo.", "is_correct": false},
+            {"position": 5, "body": "Excluir do denominador os moradores ainda não alcançados.", "is_correct": false}
+          ],
+          "explanation": "Cobertura média pode ocultar desigualdades. Analisar subgrupos e territórios permite identificar barreiras e aplicar equidade na execução do programa.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        },
+        {
+          "statement": "Qual combinação permite avaliar melhor um programa de saúde pública?",
+          "options": [
+            {"position": 1, "body": "Indicadores de processo, cobertura e resultados, analisados à luz do contexto e dos objetivos definidos.", "is_correct": true},
+            {"position": 2, "body": "Somente número de reuniões realizadas.", "is_correct": false},
+            {"position": 3, "body": "Apenas opinião da equipe responsável, sem dados.", "is_correct": false},
+            {"position": 4, "body": "Somente custos, independentemente de resultados.", "is_correct": false},
+            {"position": 5, "body": "Exclusivamente quantidade de material impresso.", "is_correct": false}
+          ],
+          "explanation": "Avaliação robusta combina execução, alcance e efeitos. Nenhum indicador isolado representa sozinho desempenho e efetividade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-10"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Rede de atenção à saúde",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Um usuário passa por unidade básica, serviço especializado e hospital, mas cada ponto desconhece os atendimentos anteriores. Qual problema da rede está mais evidente?",
+          "options": [
+            {"position": 1, "body": "Fragmentação e falha de coordenação do cuidado.", "is_correct": true},
+            {"position": 2, "body": "Excesso de integração entre os pontos.", "is_correct": false},
+            {"position": 3, "body": "Universalidade plenamente realizada apenas pelo número de serviços.", "is_correct": false},
+            {"position": 4, "body": "Ausência exclusiva de vigilância sanitária.", "is_correct": false},
+            {"position": 5, "body": "Atenção primária com longitudinalidade perfeita.", "is_correct": false}
+          ],
+          "explanation": "Rede de atenção pressupõe articulação entre pontos. Quando cada serviço atua isoladamente, há descontinuidade e repetição de informações e procedimentos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Qual papel é mais compatível com a atenção primária em uma rede organizada?",
+          "options": [
+            {"position": 1, "body": "Atuar como ponto de cuidado próximo da população e coordenar o percurso do usuário entre diferentes serviços quando necessário.", "is_correct": true},
+            {"position": 2, "body": "Substituir obrigatoriamente todos os serviços de média e alta complexidade.", "is_correct": false},
+            {"position": 3, "body": "Encerrar responsabilidade pelo usuário sempre que houver encaminhamento.", "is_correct": false},
+            {"position": 4, "body": "Receber apenas pessoas sem condições crônicas.", "is_correct": false},
+            {"position": 5, "body": "Impedir contrarreferência de serviços especializados.", "is_correct": false}
+          ],
+          "explanation": "A APS coordena e acompanha, articulando diferentes pontos da rede. Coordenação não significa executar todos os procedimentos nem perder vínculo após encaminhamento.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Um serviço especializado devolve o usuário à unidade de origem com informações sobre diagnóstico e conduta. Essa comunicação contribui principalmente para:",
+          "options": [
+            {"position": 1, "body": "Continuidade e coordenação do cuidado por meio de contrarreferência ou comunicação equivalente.", "is_correct": true},
+            {"position": 2, "body": "Eliminar a necessidade de qualquer acompanhamento futuro.", "is_correct": false},
+            {"position": 3, "body": "Transformar o serviço especializado em porta exclusiva de entrada.", "is_correct": false},
+            {"position": 4, "body": "Impedir que a APS conheça a evolução do caso.", "is_correct": false},
+            {"position": 5, "body": "Reduzir a rede a um único nível de atenção.", "is_correct": false}
+          ],
+          "explanation": "Fluxo de informação de volta à origem permite continuidade e evita que o usuário recomece o cuidado sem conexão com atendimentos anteriores.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        },
+        {
+          "statement": "Por que uma rede não pode ser avaliada apenas pelo número de estabelecimentos existentes?",
+          "options": [
+            {"position": 1, "body": "Porque também importam acesso, distribuição territorial, comunicação, fluxos e capacidade de resolver necessidades em conjunto.", "is_correct": true},
+            {"position": 2, "body": "Porque quantidade de serviços nunca tem qualquer importância.", "is_correct": false},
+            {"position": 3, "body": "Porque rede é sinônimo de hospital de referência.", "is_correct": false},
+            {"position": 4, "body": "Porque serviços não precisam se comunicar.", "is_correct": false},
+            {"position": 5, "body": "Porque apenas o tamanho físico dos prédios define uma rede.", "is_correct": false}
+          ],
+          "explanation": "Rede é relação funcional entre pontos, não simples soma de prédios. Acesso e integração determinam se a estrutura consegue produzir continuidade e integralidade.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-11"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Sistema Único de Saúde (SUS)",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Um município decide restringir serviço público essencial apenas a pessoas que contribuíram financeiramente para determinado fundo local. Qual princípio do SUS é diretamente tensionado?",
+          "options": [
+            {"position": 1, "body": "Universalidade de acesso.", "is_correct": true},
+            {"position": 2, "body": "Descentralização, exclusivamente.", "is_correct": false},
+            {"position": 3, "body": "Regionalização, exclusivamente.", "is_correct": false},
+            {"position": 4, "body": "Participação social, sem relação com acesso.", "is_correct": false},
+            {"position": 5, "body": "Hierarquização como impedimento ao atendimento público.", "is_correct": false}
+          ],
+          "explanation": "Universalidade significa que o acesso às ações e serviços de saúde não depende de contribuição individual prévia como condição geral de pertencimento ao sistema.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "Uma equipe oferece exatamente o mesmo número de visitas a duas áreas, embora uma delas concentre população muito maior e risco sanitário superior. Qual princípio ajuda a justificar distribuição diferenciada de recursos?",
+          "options": [
+            {"position": 1, "body": "Equidade.", "is_correct": true},
+            {"position": 2, "body": "Universalidade entendida como oferta numericamente idêntica em qualquer situação.", "is_correct": false},
+            {"position": 3, "body": "Fragmentação assistencial.", "is_correct": false},
+            {"position": 4, "body": "Centralização absoluta.", "is_correct": false},
+            {"position": 5, "body": "Ausência de planejamento territorial.", "is_correct": false}
+          ],
+          "explanation": "Equidade orienta respostas proporcionais às necessidades. Tratar igualmente situações desiguais pode perpetuar desigualdade de acesso ou resultado.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "Um usuário recebe atendimento para uma queixa imediata, mas suas outras necessidades relevantes e riscos conhecidos não são considerados nem encaminhados. Qual princípio assistencial fica prejudicado?",
+          "options": [
+            {"position": 1, "body": "Integralidade.", "is_correct": true},
+            {"position": 2, "body": "Exclusivamente publicidade administrativa.", "is_correct": false},
+            {"position": 3, "body": "Somente territorialização cartográfica.", "is_correct": false},
+            {"position": 4, "body": "Apenas controle de estoque.", "is_correct": false},
+            {"position": 5, "body": "Nenhum princípio, pois o SUS deve tratar somente a queixa principal.", "is_correct": false}
+          ],
+          "explanation": "Integralidade envolve reconhecer necessidades de forma ampla e articular promoção, prevenção, tratamento e reabilitação, conforme a situação e os recursos da rede.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        },
+        {
+          "statement": "A organização do SUS distribui responsabilidades entre diferentes entes federativos e níveis de gestão. Qual conceito melhor expressa essa característica?",
+          "options": [
+            {"position": 1, "body": "Descentralização político-administrativa com responsabilidades compartilhadas.", "is_correct": true},
+            {"position": 2, "body": "Concentração de toda decisão operacional em uma única unidade hospitalar.", "is_correct": false},
+            {"position": 3, "body": "Eliminação da gestão municipal.", "is_correct": false},
+            {"position": 4, "body": "Privatização obrigatória das ações básicas.", "is_correct": false},
+            {"position": 5, "body": "Ausência de coordenação entre níveis de governo.", "is_correct": false}
+          ],
+          "explanation": "O SUS é descentralizado, com competências distribuídas e cooperação entre União, estados e municípios. Descentralização não significa ausência de coordenação.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-12"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Vigilância ambiental em saúde",
+      "required_new_hard_questions": 4,
+      "questions": [
+        {
+          "statement": "Uma equipe identifica aumento de doença associado à presença de vetor e condições de armazenamento de água no território. Qual contribuição é típica da vigilância ambiental em saúde?",
+          "options": [
+            {"position": 1, "body": "Monitorar fatores ambientais relacionados ao risco e orientar intervenções sobre vetores, água, ambiente e exposição.", "is_correct": true},
+            {"position": 2, "body": "Limitar-se ao diagnóstico clínico individual.", "is_correct": false},
+            {"position": 3, "body": "Atuar somente sobre contratos administrativos de hospitais.", "is_correct": false},
+            {"position": 4, "body": "Desconsiderar condições do território.", "is_correct": false},
+            {"position": 5, "body": "Substituir todas as demais vigilâncias.", "is_correct": false}
+          ],
+          "explanation": "Vigilância ambiental observa fatores do ambiente que interferem na saúde e subsidia ações sobre riscos como vetores, água, contaminantes e outras exposições.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Um risco ambiental está distribuído de forma desigual entre bairros. Qual é a utilidade de mapear essa distribuição?",
+          "options": [
+            {"position": 1, "body": "Identificar áreas prioritárias, orientar monitoramento e direcionar ações conforme intensidade e população exposta.", "is_correct": true},
+            {"position": 2, "body": "Provar que todos os moradores têm exatamente a mesma exposição.", "is_correct": false},
+            {"position": 3, "body": "Eliminar a necessidade de visitas e coleta de dados.", "is_correct": false},
+            {"position": 4, "body": "Substituir qualquer análise epidemiológica.", "is_correct": false},
+            {"position": 5, "body": "Usar mapas apenas para fins estéticos.", "is_correct": false}
+          ],
+          "explanation": "A distribuição espacial ajuda a reconhecer concentração de risco e vulnerabilidade. Isso qualifica prioridade e planejamento, mas não dispensa investigação e atualização de dados.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Após eliminar um foco ambiental, a equipe encerra todo acompanhamento, embora a condição estrutural que o produziu permaneça. Qual fragilidade existe?",
+          "options": [
+            {"position": 1, "body": "A intervenção pode ser temporária, pois o determinante ambiental continua capaz de recriar o risco.", "is_correct": true},
+            {"position": 2, "body": "Nenhuma, porque um foco eliminado nunca retorna.", "is_correct": false},
+            {"position": 3, "body": "A vigilância ambiental deve atuar somente depois de doença confirmada.", "is_correct": false},
+            {"position": 4, "body": "Condições estruturais são irrelevantes para o monitoramento.", "is_correct": false},
+            {"position": 5, "body": "O único indicador válido é o número de agentes envolvidos.", "is_correct": false}
+          ],
+          "explanation": "Vigilância ambiental precisa acompanhar fontes e condições que sustentam a exposição. Remover um foco sem controlar sua causa pode produzir recorrência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        },
+        {
+          "statement": "Uma situação ambiental exige atuação conjunta de saúde, limpeza urbana e saneamento. Qual princípio operacional é mais adequado?",
+          "options": [
+            {"position": 1, "body": "Intersetorialidade, articulando competências complementares para enfrentar causas que ultrapassam o setor saúde.", "is_correct": true},
+            {"position": 2, "body": "Isolamento completo da vigilância ambiental.", "is_correct": false},
+            {"position": 3, "body": "Transferência integral da responsabilidade aos moradores.", "is_correct": false},
+            {"position": 4, "body": "Exclusão de dados ambientais da tomada de decisão.", "is_correct": false},
+            {"position": 5, "body": "Concentração de todas as atividades em atendimento hospitalar.", "is_correct": false}
+          ],
+          "explanation": "Muitos riscos ambientais dependem de infraestrutura e serviços externos à saúde. Articulação intersetorial amplia capacidade de agir sobre causas estruturais.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-13"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Vigilância epidemiológica",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Uma equipe percebe aumento inesperado de casos em curto período numa área delimitada. Qual é a resposta epidemiológica inicial mais coerente?",
+          "options": [
+            {"position": 1, "body": "Verificar a consistência dos dados, caracterizar tempo, lugar e pessoas afetadas e investigar o possível aumento para orientar medidas.", "is_correct": true},
+            {"position": 2, "body": "Concluir imediatamente que há epidemia sem conferir registros.", "is_correct": false},
+            {"position": 3, "body": "Apagar casos antigos para facilitar a comparação.", "is_correct": false},
+            {"position": 4, "body": "Aguardar o encerramento do ano para qualquer análise.", "is_correct": false},
+            {"position": 5, "body": "Considerar irrelevante a distribuição territorial dos casos.", "is_correct": false}
+          ],
+          "explanation": "Sinais de aumento exigem validação e descrição epidemiológica. Caracterizar tempo, lugar e pessoas ajuda a confirmar padrão e direcionar investigação e controle.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        },
+        {
+          "statement": "Por que a oportunidade da notificação e da investigação é importante em agravos de interesse da vigilância?",
+          "options": [
+            {"position": 1, "body": "Porque informação tardia pode atrasar medidas de prevenção e controle quando o risco ainda está ativo.", "is_correct": true},
+            {"position": 2, "body": "Porque notificações antigas deixam automaticamente de possuir valor histórico.", "is_correct": false},
+            {"position": 3, "body": "Porque somente casos graves devem ser registrados.", "is_correct": false},
+            {"position": 4, "body": "Porque investigação deve ocorrer apenas após publicação em relatório anual.", "is_correct": false},
+            {"position": 5, "body": "Porque oportunidade elimina a necessidade de qualidade do dado.", "is_correct": false}
+          ],
+          "explanation": "Vigilância depende de detectar eventos a tempo de intervir. Velocidade, porém, não substitui completude e consistência das informações.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        },
+        {
+          "statement": "Uma doença mantém número esperado de casos ao longo do tempo em determinada região. O termo mais compatível com essa situação é:",
+          "options": [
+            {"position": 1, "body": "Endemia, quando a ocorrência permanece dentro de padrão habitual em área definida.", "is_correct": true},
+            {"position": 2, "body": "Pandemia, obrigatoriamente.", "is_correct": false},
+            {"position": 3, "body": "Erradicação.", "is_correct": false},
+            {"position": 4, "body": "Evento sentinela, necessariamente.", "is_correct": false},
+            {"position": 5, "body": "Ausência completa de transmissão.", "is_correct": false}
+          ],
+          "explanation": "Endemia descreve ocorrência habitual ou esperada em determinada área ou população. Epidemia envolve ocorrência acima do esperado; pandemia envolve ampla disseminação entre países ou continentes.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-14"]
+        }
+      ]
+    },
+    {
+      "topic_title": "Vigilância sanitária",
+      "required_new_hard_questions": 3,
+      "questions": [
+        {
+          "statement": "Um estabelecimento comercializa produto sujeito a controle sanitário em condições que podem representar risco ao consumidor. Qual campo de atuação é mais diretamente relacionado à avaliação desse risco?",
+          "options": [
+            {"position": 1, "body": "Vigilância sanitária.", "is_correct": true},
+            {"position": 2, "body": "Somente vigilância epidemiológica de casos humanos.", "is_correct": false},
+            {"position": 3, "body": "Exclusivamente assistência hospitalar.", "is_correct": false},
+            {"position": 4, "body": "Apenas educação escolar.", "is_correct": false},
+            {"position": 5, "body": "Somente gestão de transporte urbano.", "is_correct": false}
+          ],
+          "explanation": "Vigilância sanitária atua sobre riscos relacionados a produtos, serviços, ambientes e processos de interesse da saúde, utilizando ações regulatórias, fiscalização e orientação conforme competência.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        },
+        {
+          "statement": "Uma inspeção sanitária identifica irregularidade com risco potencial, mas a equipe limita-se a registrar o fato sem qualquer medida ou encaminhamento previsto. Qual princípio de vigilância fica comprometido?",
+          "options": [
+            {"position": 1, "body": "A capacidade de intervir sobre o risco identificado, dentro das competências e procedimentos aplicáveis.", "is_correct": true},
+            {"position": 2, "body": "A necessidade de ignorar riscos até ocorrer dano comprovado.", "is_correct": false},
+            {"position": 3, "body": "A obrigação de transformar toda irregularidade em crime automaticamente.", "is_correct": false},
+            {"position": 4, "body": "A substituição da vigilância por atendimento clínico.", "is_correct": false},
+            {"position": 5, "body": "A regra de nunca orientar estabelecimentos.", "is_correct": false}
+          ],
+          "explanation": "Vigilância sanitária não é mera coleta de dados; ela busca reduzir ou prevenir riscos com instrumentos adequados à gravidade e à competência institucional.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        },
+        {
+          "statement": "Qual situação melhor demonstra complementaridade entre vigilância sanitária e epidemiológica?",
+          "options": [
+            {"position": 1, "body": "Casos de agravo são detectados epidemiologicamente e a investigação aponta possível produto ou serviço irregular, exigindo ação sanitária sobre a fonte de risco.", "is_correct": true},
+            {"position": 2, "body": "Cada vigilância mantém informações isoladas e evita qualquer troca.", "is_correct": false},
+            {"position": 3, "body": "Vigilância sanitária confirma diagnóstico clínico individual como sua função exclusiva.", "is_correct": false},
+            {"position": 4, "body": "Vigilância epidemiológica substitui toda inspeção de produtos e serviços.", "is_correct": false},
+            {"position": 5, "body": "As duas áreas atuam sobre objetos idênticos e nunca precisam se articular.", "is_correct": false}
+          ],
+          "explanation": "Riscos podem atravessar diferentes áreas da vigilância. Dados epidemiológicos podem sinalizar fontes sanitárias e, inversamente, achados sanitários podem demandar monitoramento de agravos.",
+          "difficulty": "DIFICIL",
+          "topic_keys": ["edital-15"]
+        }
+      ]
+    }
+  ]
+}

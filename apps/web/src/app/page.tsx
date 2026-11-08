@@ -1,22 +1,23 @@
 "use client";
 
-import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
 
 import { useAuth } from "@/components/auth-provider";
+import { Dashboard } from "@/components/dashboard";
+import { LoadingScreen } from "@/components/loading-screen";
 
 export default function Home() {
   const { user, loading } = useAuth();
+  const router = useRouter();
 
-  return (
-    <main className="flex flex-1 flex-col items-center justify-center gap-4 p-8 text-center">
-      <h1 className="text-2xl font-semibold">APROVA</h1>
-      <p>Plataforma de preparação para concursos.</p>
-      {!loading && !user && (
-        <Link href="/login" className="underline">
-          Entrar
-        </Link>
-      )}
-      {!loading && user && <p>Logado como {user.email}</p>}
-    </main>
-  );
+  useEffect(() => {
+    if (!loading && !user) router.replace("/login");
+  }, [loading, user, router]);
+
+  if (user) {
+    return <Dashboard user={user} />;
+  }
+
+  return <LoadingScreen />;
 }

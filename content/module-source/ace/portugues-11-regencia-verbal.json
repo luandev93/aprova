@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Língua Portuguesa",
+    "topic": "Regência verbal",
+    "position": 11,
+    "source_section": "II.F",
+    "course_slug": "acs-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "A busca confirmou cobrança integrada de regência em itens de crase da IGEDUC; não foi registrado ID ACS isolado de regência verbal sem confirmação inequívoca.",
+  "complementary_source_map": {
+    "provider": "Estrategia Concursos",
+    "source_url": "https://www.estrategiaconcursos.com.br/curso/curso-basico-para-agente-comunitario-de-saude/",
+    "usage": "Aprofundamento complementar; o edital de Trindade permanece a fonte principal."
+  },
+  "lesson": {
+    "title": "Aula 11 — Regência verbal",
+    "objective": "Dominar regência verbal conforme a norma-padrão e o padrão de prova objetiva.",
+    "content_markdown": "# Aula 11 — Regência verbal\n\n## 1. Conceito\nRegência verbal é a relação entre o verbo e seus complementos. O verbo pode ligar-se diretamente ou exigir preposição.\n\n## 2. Verbos essenciais\nAssistir, no sentido de ver, rege a; obedecer e desobedecer regem a; preferir pede a estrutura 'preferir X a Y'; aspirar, no sentido de desejar, rege a; visar, no sentido de almejar, rege a.\n\n## 3. Mudança de sentido\nAssistir alguém é prestar assistência; assistir a algo é presenciar. Aspirar o ar é sorver; aspirar a um cargo é desejar. Visar o documento é rubricar; visar a um objetivo é almejar.\n\n## 4. Informar e lembrar\nPode-se informar algo a alguém ou informar alguém de/sobre algo. Lembrar algo dispensa preposição; lembrar-se de algo exige de.\n\n## 5. Chegar e ir\nNa norma-padrão, chegar e ir regem a: chegar à unidade, ir ao posto.\n\n## 6. Estratégia\nDefina primeiro o sentido do verbo; depois determine a preposição e verifique eventual crase.\n\n## 7. Verbos com mais de uma regência\nA mudança de preposição pode mudar o sentido. “Assistir o paciente” significa prestar assistência; “assistir ao debate” significa presenciar. “Aspirar o ar” é sorver; “aspirar ao cargo” é desejar. “Visar o documento” é pôr visto; “visar ao resultado” é ter como objetivo.\n\n## 8. Implicar, proceder e esquecer\nImplicar, no sentido de acarretar, é transitivo direto: a falha implicou atraso. No sentido de antipatizar, constrói-se com “com”. Proceder pode significar ter fundamento, originar-se de ou executar, e cada uso pede estrutura própria. Esquecer algo e lembrar algo são construções diretas; esquecer-se de e lembrar-se de exigem preposição.\n\n## 9. Verbos de movimento e comunicação\nNa norma formal, ir e chegar selecionam a preposição a para destino. Informar admite “informar algo a alguém” e “informar alguém de/sobre algo”. Pagar e perdoar normalmente recebem a coisa como objeto direto e a pessoa como indireto: pagar a taxa ao órgão.\n\n## 10. Regência, pronome e crase\nAo substituir o complemento, preserve a função: obedecer às regras → obedecer-lhes; assistir ao curso → assistir a ele. Antes de aplicar crase, confirme que o verbo exige a e que o termo seguinte aceita artigo feminino.\n\n## 11. Método de prova\nDetermine o sentido contextual do verbo, classifique o complemento e teste a preposição. Elimine construções com reforços condenados, como “preferir mais X do que Y”. Na releitura, confirme se a substituição pronominal preservaria a mesma relação sintática.",
+    "question_pool_policy": {
+      "minimum_target": 10,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-PORT-REGV-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a regência adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O agente assistiu ao treinamento.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "O agente assistiu o treinamento, no sentido de ver.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "O agente assistiu no treinamento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O agente assistiu pelo treinamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O agente assistiu do treinamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Assistir, no sentido de presenciar, rege a.",
+        "topic_tags": [
+          "Regência verbal",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Complete: “Os usuários obedeceram ___ orientações.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "as",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "às",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "com as",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pelas",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "das",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Obedecer rege a; a + as = às.",
+        "topic_tags": [
+          "Regência verbal",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Assinale a construção correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Prefiro prevenção do que tratamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Prefiro mais prevenção a tratamento.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Prefiro prevenção a tratamento.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Prefiro prevenção que tratamento.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Prefiro antes prevenção do que tratamento.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Preferir se constrói com X a Y, sem mais nem antes.",
+        "topic_tags": [
+          "Regência verbal",
+          "Fundamentos"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Em qual frase “aspirar” significa desejar?",
+        "options": [
+          {
+            "position": 1,
+            "body": "O profissional aspirou o medicamento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O candidato aspirava ao cargo.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O aparelho aspirou o ar.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A equipe aspirou a poeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O técnico aspirou a secreção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "No sentido de desejar, aspirar rege a.",
+        "topic_tags": [
+          "Regência verbal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a frase correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "A campanha visa à prevenção.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "A campanha visa a prevenção, obrigatoriamente sem artigo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "A campanha visa na prevenção.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "A campanha visa pela prevenção.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "A campanha visa com a prevenção.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Visar, no sentido de almejar, rege a; com artigo, ocorre crase.",
+        "topic_tags": [
+          "Regência verbal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Assinale a construção adequada.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Informei o resultado ao usuário.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Informei ao resultado o usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Informei do usuário ao resultado.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Informei com o resultado o usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Informei no resultado ao usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É correta a estrutura informar algo a alguém.",
+        "topic_tags": [
+          "Regência verbal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Complete: “O servidor lembrou-se ___ compromisso.”",
+        "options": [
+          {
+            "position": 1,
+            "body": "ao",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "do",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "no",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "pelo",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "com o",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O verbo pronominal lembrar-se rege de.",
+        "topic_tags": [
+          "Regência verbal",
+          "Aplicação"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a frase conforme a norma-padrão.",
+        "options": [
+          {
+            "position": 1,
+            "body": "Cheguei na unidade às oito.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Cheguei à unidade às oito.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Cheguei da unidade às oito, no sentido de destino.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Cheguei pela unidade às oito, no sentido de destino.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Cheguei com a unidade às oito.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Na norma-padrão, chegar ao destino rege a.",
+        "topic_tags": [
+          "Regência verbal",
+          "Análise"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Assinale a regência correta.",
+        "options": [
+          {
+            "position": 1,
+            "body": "O agente simpatizou o projeto.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "O agente simpatizou com o projeto.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "O agente simpatizou ao projeto.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "O agente simpatizou do projeto.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "O agente simpatizou no projeto.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Simpatizar rege com.",
+        "topic_tags": [
+          "Regência verbal",
+          "Análise"
+        ]
+      },
+      {
+        "id": "APROVA-PORT-REGV-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em “O usuário pagou a taxa ao órgão”, os complementos indicam:",
+        "options": [
+          {
+            "position": 1,
+            "body": "coisa paga e destinatário, respectivamente.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "destinatário e coisa paga, respectivamente.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "dois sujeitos.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "dois adjuntos sem relação com o verbo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "apenas circunstâncias de tempo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Paga-se algo a alguém: a taxa é a coisa paga; ao órgão, o destinatário.",
+        "topic_tags": [
+          "Regência verbal",
+          "Análise"
+        ]
+      }
+    ]
+  }
+}

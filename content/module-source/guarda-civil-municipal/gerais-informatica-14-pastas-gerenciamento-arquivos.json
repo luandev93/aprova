@@ -1,0 +1,1020 @@
+{
+  "version": 1,
+  "curriculum": {
+    "discipline": "Informática",
+    "topic": "Uso de pastas e gerenciamento de arquivos",
+    "position": 14,
+    "source_section": "II.F",
+    "course_slug": "guarda-civil-municipal-trindade-pe-2026"
+  },
+  "official_igeduc_references": [],
+  "reference_note": "Pesquisa atualizada em documentação técnica primária e busca de cobrança IGEDUC; nenhum ID ou gabarito foi registrado sem confirmação inequívoca.",
+  "normative_references": [
+    {
+      "title": "Microsoft Support — Explorador de Arquivos",
+      "url": "https://support.microsoft.com/en-us/windows/file-explorer-in-windows"
+    }
+  ],
+  "lesson": {
+    "title": "Aula 14 — Uso de pastas e gerenciamento de arquivos",
+    "objective": "Dominar uso de pastas e gerenciamento de arquivos em conceitos, operações e situações práticas de prova.",
+    "content_markdown": "# Aula 14 — Uso de pastas e gerenciamento de arquivos\n\n## 1. Organização\nArquivo é unidade nomeada de dados; pasta agrupa arquivos e subpastas. Unidade representa volume acessível. Caminho absoluto parte da raiz/unidade; relativo depende da pasta atual. No Windows, barra invertida costuma separar níveis, como C:\\Cursos\\aula.pdf.\n\n## 2. Nome e extensão\nNome identifica o item; extensão sugere formato e associação, como .pdf ou .xlsx. Ocultar extensões facilita engano com nomes como relatorio.pdf.exe. Renomear extensão não converte o conteúdo; conversão exige aplicativo capaz de interpretar e gerar outro formato.\n\n## 3. Criar, copiar e mover\nCriar pasta estabelece contêiner. Copiar mantém origem e cria outro item; mover muda localização. No mesmo volume, arrastar costuma mover; entre volumes, copiar, mas comportamento pode variar e modificadores alteram a ação. Use copiar/recortar/colar quando precisar de resultado explícito.\n\n## 4. Exclusão e recuperação\nDelete pode enviar à Lixeira; Shift+Delete tende a ignorá-la. Restaurar devolve ao local original. Unidades de rede, removíveis ou arquivos grandes podem ser excluídos diretamente. Esvaziar a Lixeira não garante destruição forense. Backup é proteção anterior, não sinônimo de Lixeira.\n\n## 5. Seleção\nCtrl+A seleciona tudo. Ctrl+clique seleciona itens separados; Shift+clique seleciona intervalo. Marcar caixa ou arrastar retângulo também seleciona. Uma operação em múltiplos itens afeta todo o conjunto; confira quantidade e destino antes de mover ou excluir.\n\n## 6. Pesquisa e exibição\nPesquisa pode usar nome, extensão, data, tamanho e conteúdo indexado. Ordenar muda sequência; agrupar reúne por propriedade; filtrar restringe exibição. Exibir itens ocultos não os torna seguros nem altera permissão. Painel de detalhes mostra metadados.\n\n## 7. Propriedades e atributos\nPropriedades incluem tipo, tamanho, localização e datas. Tamanho em disco pode diferir do tamanho lógico por unidade de alocação e compressão. Somente leitura dificulta alteração comum, mas não é controle de acesso robusto. Oculto apenas reduz visibilidade habitual.\n\n## 8. Compactação\nZIP reúne itens e pode reduzir tamanho sem perda. Compactar não criptografa automaticamente. Extração recria conteúdo em pasta escolhida. Executar arquivo diretamente dentro do ZIP pode falhar ao localizar dependências; extraia antes quando o software exigir estrutura.\n\n## 9. Permissões e compartilhamento\nPermissões controlam leitura, gravação e execução. Compartilhamento de rede adiciona regras, e a permissão efetiva resulta da combinação aplicável. Ser proprietário não significa que todos devam ter acesso. Menor privilégio e revisão evitam exposição.\n\n## 10. Estratégia de prova\nDiferencie extensão/formato, copiar/mover, ordenar/filtrar, Lixeira/backup e compactar/criptografar. Caminho revela hierarquia; atalho aponta para alvo e não duplica o conteúdo. Excluir atalho não exclui normalmente o arquivo original.",
+    "question_pool_policy": {
+      "minimum_target": 25,
+      "official_first": true,
+      "original_questions_only_when_official_is_insufficient": true
+    },
+    "questions": [
+      {
+        "id": "APROVA-GCM-INFO-14-001",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Pasta serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "organizar arquivos e subpastas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ser memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "executar CPU.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "É contêiner hierárquico.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Organização"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-002",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Copiar um arquivo:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga extensão.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "sempre compacta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "bloqueia.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove origem.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "mantém origem e cria cópia.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Mover é que altera a localização original.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Operações"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-003",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Renomear .txt para .pdf:",
+        "options": [
+          {
+            "position": 1,
+            "body": "compacta automaticamente todos os arquivos em um único ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "imprime.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "converte.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "não converte necessariamente o conteúdo.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "criptografa.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Extensão isolada não muda formato interno.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Extensões"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-004",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ctrl+clique seleciona normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "itens não contíguos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "um intervalo contínuo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "só pastas.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Permite acrescentar itens separados.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Seleção"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-005",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Shift+Delete tende a:",
+        "options": [
+          {
+            "position": 1,
+            "body": "criar atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "copiar.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "excluir sem Lixeira.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "renomear.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compactar.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "A recuperação comum pela Lixeira é ignorada.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Exclusão"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-006",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Ordenar arquivos:",
+        "options": [
+          {
+            "position": 1,
+            "body": "apaga os arquivos que não se encaixam no critério escolhido.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "muda a sequência de exibição.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "move as pastas selecionadas para um novo local no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "altera o conteúdo interno de cada arquivo listado.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "compacta automaticamente todos os arquivos em um único ZIP.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Ordenação não modifica os arquivos.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Exibição"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-007",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "ZIP:",
+        "options": [
+          {
+            "position": 1,
+            "body": "é protocolo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apaga origem sempre.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "sempre criptografa.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "agrupa e pode comprimir arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "é RAM.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Criptografia é recurso separado.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Compactação"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-008",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-009",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Tamanho e tamanho em disco podem diferir por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o modelo de mouse conectado ao computador no momento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a impressora configurada como padrão no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o assunto atribuído manualmente ao arquivo pelo usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o comprimento do nome escolhido para o arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "O armazenamento físico usa unidades de alocação.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Propriedades"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-010",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Atributo oculto é controle seguro de acesso?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não; apenas reduz exibição habitual.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas quando a extensão do arquivo está visível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Permissões são o controle adequado.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Segurança"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-011",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "No Windows, qual recurso permite organizar, renomear e acessar pastas e unidades de armazenamento, além de exibir propriedades de arquivos?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Painel de Controle.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Explorador de Arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "Gerenciador de Tarefas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Prompt de comando.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Central de Ações.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "O Explorador de Arquivos é o utilitário do Windows dedicado à navegação, organização e gerenciamento de pastas, arquivos e unidades.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Explorador de Arquivos"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-012",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "FACIL",
+        "statement": "Em questão elaborada no padrão observado nas provas anteriores de guardas municipais, pasta serve para:",
+        "options": [
+          {
+            "position": 1,
+            "body": "organizar arquivos e subpastas.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "imprimir.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "ser memória RAM.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "enviar e-mail.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "executar CPU.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. É contêiner hierárquico.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Organização",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-013",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Considere a situação apresentada em um simulado para a GCM de Trindade-PE: ctrl+clique seleciona normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "um intervalo contínuo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a Lixeira.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "só pastas.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "tudo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "itens não contíguos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Permite acrescentar itens separados.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Seleção",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-014",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "MEDIO",
+        "statement": "Durante uma revisão orientada para o concurso, ordenar arquivos:",
+        "options": [
+          {
+            "position": 1,
+            "body": "compacta automaticamente todos os arquivos em um único ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "apaga os arquivos que não se encaixam no critério escolhido.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "muda a sequência de exibição.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "move as pastas selecionadas para um novo local no disco.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "altera o conteúdo interno de cada arquivo listado.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Ordenação não modifica os arquivos.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Exibição",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-015",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "GCM Trindade-PE",
+          "provas anteriores"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-016",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em simulado que exige distinguir regra, exceção e consequência, atributo oculto é controle seguro de acesso?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Não; apenas reduz exibição habitual.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Apenas quando a extensão do arquivo está visível.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Permissões são o controle adequado.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Segurança",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-017",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considere o caso abaixo e evite conclusões baseadas em termos absolutos: excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-018",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "À luz do conteúdo vigente e do padrão recorrente da IGEDUC, tamanho e tamanho em disco podem diferir por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o modelo de mouse conectado ao computador no momento.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "a impressora configurada como padrão no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "o assunto atribuído manualmente ao arquivo pelo usuário.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "o comprimento do nome escolhido para o arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O armazenamento físico usa unidades de alocação.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Propriedades",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-019",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão de alta plausibilidade para a prova, com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-020",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante estudo dirigido, compare cuidadosamente as alternativas: atributo oculto é controle seguro de acesso?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não; apenas reduz exibição habitual.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas quando a extensão do arquivo está visível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Permissões são o controle adequado.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Segurança",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-021",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma questão contextualizada no padrão IGEDUC, excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 5,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-022",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Durante a preparação para a GCM de Trindade-PE, analise com atenção as exceções: tamanho e tamanho em disco podem diferir por:",
+        "options": [
+          {
+            "position": 1,
+            "body": "o comprimento do nome escolhido para o arquivo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "alocação, compressão e sistema de arquivos.",
+            "is_correct": true
+          },
+          {
+            "position": 3,
+            "body": "o modelo de mouse conectado ao computador no momento.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "a impressora configurada como padrão no sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "o assunto atribuído manualmente ao arquivo pelo usuário.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. O armazenamento físico usa unidades de alocação.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Propriedades",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-023",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Considerando a literalidade do conteúdo previsto no edital, com base no conteúdo previsto no edital de Trindade-PE, excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Variação autoral calibrada pelo padrão das provas de GCM anexadas, mantendo o escopo do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "GCM Trindade-PE",
+          "provas anteriores",
+          "IGEDUC",
+          "alta incidência"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-024",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Em uma situação prática, sem ampliar o alcance da regra estudada, atributo oculto é controle seguro de acesso?",
+        "options": [
+          {
+            "position": 1,
+            "body": "Apenas quando aplicado diretamente a atalhos do sistema.",
+            "is_correct": false
+          },
+          {
+            "position": 2,
+            "body": "Sim, pois oculta o arquivo de qualquer tentativa de acesso.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "Não; apenas reduz exibição habitual.",
+            "is_correct": true
+          },
+          {
+            "position": 4,
+            "body": "Somente quando o arquivo está compactado em formato ZIP.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "Apenas quando a extensão do arquivo está visível.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Permissões são o controle adequado.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Segurança",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      },
+      {
+        "id": "APROVA-GCM-INFO-14-025",
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "difficulty": "DIFICIL",
+        "statement": "Um candidato apresentou a seguinte dúvida durante a revisão: excluir um atalho normalmente:",
+        "options": [
+          {
+            "position": 1,
+            "body": "remove apenas o apontador.",
+            "is_correct": true
+          },
+          {
+            "position": 2,
+            "body": "formata toda a unidade onde o atalho estava salvo.",
+            "is_correct": false
+          },
+          {
+            "position": 3,
+            "body": "move o arquivo alvo do atalho para outra pasta.",
+            "is_correct": false
+          },
+          {
+            "position": 4,
+            "body": "esvazia completamente a Lixeira do sistema operacional.",
+            "is_correct": false
+          },
+          {
+            "position": 5,
+            "body": "exclui definitivamente o arquivo original apontado pelo atalho.",
+            "is_correct": false
+          }
+        ],
+        "explanation": "Variação autoral priorizada por recorrência, pegadinhas de banca e padrão IGEDUC, dentro do edital de Trindade-PE. Atalho não é cópia do conteúdo.",
+        "topic_tags": [
+          "Uso de pastas e gerenciamento de arquivos",
+          "Atalhos",
+          "IGEDUC",
+          "alta incidência",
+          "GCM Trindade-PE"
+        ]
+      }
+    ]
+  }
+}

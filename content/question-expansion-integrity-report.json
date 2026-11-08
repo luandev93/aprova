@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "scope": "Integridade editorial da expansão difícil >=30%",
+  "marker": "[EXPANSAO_DIFICIL_30]",
+  "status": "PASS",
+  "invariants": {
+    "no_baseline_statement_copy": true,
+    "no_multi_fragment_answer_copy_into_statement": true,
+    "no_public_generation_meta_language": true,
+    "no_duplicate_expansion_statement": true,
+    "minimum_stem_diversity": true,
+    "dominant_stem_family_at_most_15_percent": true
+  },
+  "modules": [
+    {
+      "course_slug": "acs-trindade-pe-2026",
+      "expansion_questions": 196,
+      "direct_statement_reuse_questions": 0,
+      "copied_answer_fragment_questions": 0,
+      "public_meta_language_questions": 0,
+      "duplicate_expansion_statements": 0,
+      "distinct_stem_families": 196,
+      "minimum_stem_families": 6,
+      "dominant_stem_share_percent": 0.51,
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "course_slug": "enfermeiro-trindade-pe-2026",
+      "expansion_questions": 237,
+      "direct_statement_reuse_questions": 0,
+      "copied_answer_fragment_questions": 0,
+      "public_meta_language_questions": 0,
+      "duplicate_expansion_statements": 0,
+      "distinct_stem_families": 235,
+      "minimum_stem_families": 6,
+      "dominant_stem_share_percent": 1.27,
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "course_slug": "professor-i-anos-iniciais-trindade-pe-2026",
+      "expansion_questions": 262,
+      "direct_statement_reuse_questions": 0,
+      "copied_answer_fragment_questions": 0,
+      "public_meta_language_questions": 0,
+      "duplicate_expansion_statements": 0,
+      "distinct_stem_families": 260,
+      "minimum_stem_families": 7,
+      "dominant_stem_share_percent": 1.15,
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "course_slug": "agente-endemias-trindade-pe-2026",
+      "expansion_questions": 192,
+      "direct_statement_reuse_questions": 0,
+      "copied_answer_fragment_questions": 0,
+      "public_meta_language_questions": 0,
+      "duplicate_expansion_statements": 0,
+      "distinct_stem_families": 192,
+      "minimum_stem_families": 6,
+      "dominant_stem_share_percent": 0.52,
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "course_slug": "farmaceutico-trindade-pe-2026",
+      "expansion_questions": 144,
+      "direct_statement_reuse_questions": 0,
+      "copied_answer_fragment_questions": 0,
+      "public_meta_language_questions": 0,
+      "duplicate_expansion_statements": 0,
+      "distinct_stem_families": 144,
+      "minimum_stem_families": 6,
+      "dominant_stem_share_percent": 0.69,
+      "status": "PASS",
+      "failures": []
+    },
+    {
+      "course_slug": "tecnico-enfermagem-trindade-pe-2026",
+      "expansion_questions": 177,
+      "direct_statement_reuse_questions": 0,
+      "copied_answer_fragment_questions": 0,
+      "public_meta_language_questions": 0,
+      "duplicate_expansion_statements": 0,
+      "distinct_stem_families": 177,
+      "minimum_stem_families": 6,
+      "dominant_stem_share_percent": 0.56,
+      "status": "PASS",
+      "failures": []
+    }
+  ],
+  "failures": []
+}
