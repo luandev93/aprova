@@ -1,0 +1,107 @@
+"""Atomic four-ZIP importer, using *only synthetic* data and disposable CI DB.
+
+Do not run against production: the test requires an isolated database and
+explicit APROVA_HARRISON22E_TEST_DB=ephemeral-ci.
+"""
+from __future__ import annotations
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+import unittest
+import zipfile
+
+from harrison22e_bundle_audit import validate_bundle
+from harrison22e_import_bundle_staging import audited_bundle, apply_bundle
+from harrison22e_import_staging import assert_staging
+
+
+def synthetic_bundle(root: Path) -> Path:
+    number = 1
+    for pack in range(1, 5):
+        with zipfile.ZipFile(root / f"Harrison_22E_PTBR_parte{pack}_de_4.zip", "w",
+                             compression=zipfile.ZIP_DEFLATED) as z:
+            for part in range(1, 21):
+                if (part - 1) % 4 + 1 != pack:
+                    continue
+                chapters = []
+                for _ in range(26 if part <= 5 else 25):
+                    label = "Capitulo" if number == 170 else "Capítulo"
+                    chapters.append(f"- **{label} {number}** — {number} Synthetic chapter {number} _(p. {number + 40})_")
+                    number += 1
+                images = []
+                for n in range(1, 98 if part <= 6 else 97):
+                    figure = f"fig_{part}-{n}_p{n + 40}.png"
+                    asset = f"imagens_parte_{part:02d}/{figure}"
+                    images.append(f"![FIGURA {part}-{n}]({asset})")
+                    z.writestr(asset, b"\x89PNG\r\n\x1a\nsynthetic")
+                body = (f"# PARTE {part:02d} — PARTE {part} LEITURA SINTÉTICA\n\n"
+                        + "## Resumo da Parte\n\n" + "\n".join(chapters)
+                        + "\n\n---\nConteúdo sintético de teste.\n\n"
+                        + "\n\n".join(images) + "\n")
+                z.writestr(f"Parte_{part:02d}.md", body)
+
+    assert number == 506
+    audit = validate_bundle(root)
+    if not audit["passed"]:
+        raise AssertionError("synthetic bundle construction failed: " + repr(audit["issues"]))
+    ledger = {"packages": [{
+        "number": entry["number"], "sha256": entry["sha256"],
+        "parts": entry["parts"],
+    } for entry in audit["packages"]]}
+    path = root / "synthetic-ledger.json"
+    path.write_text(json.dumps(ledger), encoding="utf8")
+    return path
+
+
+class BundleAtomicTest(unittest.TestCase):
+    def test_preflight_and_transactional_import(self):
+        if os.getenv("APROVA_HARRISON22E_TEST_DB") != "ephemeral-ci":
+            self.skipTest("only in isolated GitHub Actions PostgreSQL")
+        dsn = os.getenv("DATABASE_URL", "")
+        assert_staging(dsn, "staging")
+        import psycopg
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            ledger = synthetic_bundle(root)
+            validated = audited_bundle(root, ledger)
+            self.assertEqual(validated["totals"]["indexed_chapters"], 505)
+            self.assertEqual(validated["totals"]["figures"], 1926)
+            self.assertEqual(validated["totals"]["parts"], 20)
+            with psycopg.connect(dsn) as conn:
+                with conn.cursor() as cur:
+                    cur.execute("SELECT count(*) FROM users")
+                    users_before = cur.fetchone()[0]
+                    cur.execute("SELECT count(*) FROM user_question_attempts")
+                    attempts_before = cur.fetchone()[0]
+            inserted = apply_bundle(root, dsn)
+            self.assertEqual(inserted["parts"], 20)
+            self.assertEqual(inserted["readings"], 20)
+            self.assertEqual(inserted["chapters_indexed_only"], 505)
+            self.assertEqual(sum(len(r["inserted_parts"]) for r in inserted["archive_results"]), 20)
+            self.assertEqual(sum(r["indexed_chapters"] for r in inserted["archive_results"]), 505)
+            repeat = apply_bundle(root, dsn)
+            self.assertEqual(sum(len(r["unchanged_parts"]) for r in repeat["archive_results"]), 20)
+            self.assertEqual(sum(r["unchanged_chapters"] for r in repeat["archive_results"]), 505)
+            with psycopg.connect(dsn) as conn:
+                with conn.cursor() as cur:
+                    cur.execute("SELECT count(*) FROM users")
+                    self.assertEqual(cur.fetchone()[0], users_before)
+                    cur.execute("SELECT count(*) FROM user_question_attempts")
+                    self.assertEqual(cur.fetchone()[0], attempts_before)
+                    cur.execute("SELECT count(*) FROM harrison22e_chapter_index WHERE body_span_verified")
+                    self.assertEqual(cur.fetchone()[0], 0)
+
+            # The original SHA ledger prevents a changed archive entering a
+            # second import: rejected before any DB connection/writes.
+            path = root / "Harrison_22E_PTBR_parte4_de_4.zip"
+            with zipfile.ZipFile(path, "a") as z:
+                z.writestr("revision-note.txt", "synthetic tampering")
+            with self.assertRaisesRegex(ValueError, "hash"):
+                audited_bundle(root, ledger)
+
+
+if __name__ == "__main__":
+    unittest.main()
