@@ -6,9 +6,8 @@ import { apiFetch } from "@/lib/api";
 type LessonIndex = { id: string; title: string };
 type Part = { id: string; title: string; position: number; lessons: LessonIndex[] };
 type Catalog = { module_active: boolean; course_published: boolean; parts: Part[] };
-type Article = { id: string; title: string; content_markdown: string };
+type Article = { id: string; title: string; content_markdown: string; page: number; total_pages: number; total_lines: number };
 
-const CHUNK_LINES = 450;
 const IMAGE = /^!\[([^\]]*)\]\(imagens_parte_(\d{2})\/(fig_[\w-]+_p\d+(?:_\d+)?\.png)\)$/;
 
 function Inline({ value }: { value: string }) {
@@ -123,25 +122,27 @@ export default function Harrison22EPreview() {
   useEffect(() => {
     if (!selected) return;
     let mounted = true;
-    load<Article>("/api/admin/harrison-22e/lessons/" + selected)
+    load<Article>("/api/admin/harrison-22e/lessons/" + selected + "?page=" + page)
       .then((value) => {
-        if (mounted) { setDetail(value); setPage(0); setError(""); }
+        if (mounted) { setDetail(value); setError(""); }
       }).catch((err) => { if (mounted) setError(String(err)); });
     return () => { mounted = false; };
-  }, [selected]);
+  }, [selected, page]);
   const all = useMemo(() => catalog?.parts.flatMap((part) => part.lessons) ?? [], [catalog]);
   const selectedIndex = all.findIndex((lesson) => lesson.id === selected);
   const lines = useMemo(() => detail?.content_markdown.split(/\r?\n/) ?? [], [detail]);
-  const pages = Math.max(1, Math.ceil(lines.length / CHUNK_LINES));
+  const pages = detail?.total_pages ?? 1;
 
-  function findText() {
-    if (!detail || !term.trim()) return;
-    const offset = detail.content_markdown.toLocaleLowerCase("pt-BR")
-      .indexOf(term.trim().toLocaleLowerCase("pt-BR"));
-    if (offset < 0) { setError("Termo não encontrado nesta parte."); return; }
-    const line = detail.content_markdown.slice(0, offset).split(/\r?\n/).length - 1;
-    setPage(Math.floor(line / CHUNK_LINES));
-    setError("");
+  async function findText() {
+    if (!selected || !term.trim()) return;
+    try {
+      const result = await load<{ line_index: number; page: number }>(
+        "/api/admin/harrison-22e/lessons/" + selected + "?find=" + encodeURIComponent(term.trim()),
+      );
+      if (result.line_index < 0) { setError("Termo não encontrado nesta parte."); return; }
+      setPage(result.page);
+      setError("");
+    } catch (err) { setError(String(err)); }
   }
 
   return <div className="space-y-4 px-2">
@@ -172,7 +173,7 @@ export default function Harrison22EPreview() {
               <h3 className="text-xs font-semibold text-slate-500">{part.title}</h3>
               {part.lessons.map((item) =>
                 <button type="button" key={item.id} aria-current={selected === item.id ? "page" : undefined}
-                  onClick={() => { setSelected(item.id); setError(""); }}
+                  onClick={() => { setSelected(item.id); setPage(0); setDetail(null); setError(""); }}
                   className={"my-1 block w-full rounded-md px-2 py-2 text-left text-sm " +
                     (selected === item.id ? "bg-blue-100 font-semibold text-blue-900" : "hover:bg-slate-100 dark:hover:bg-slate-800")}>
                   {item.title}
@@ -182,7 +183,7 @@ export default function Harrison22EPreview() {
         </>}
       </aside>
       <main className="min-w-0 rounded-lg border p-4 dark:border-slate-700">
-        {detail ? <>
+        {detail && detail.id === selected && detail.page === page ? <>
           <h3 className="text-xl font-semibold">{detail.title}</h3>
           <div role="progressbar" aria-label="Posição na prévia" aria-valuemin={1} aria-valuemax={pages}
             aria-valuenow={page + 1} className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200">
@@ -198,14 +199,14 @@ export default function Harrison22EPreview() {
               className="min-w-0 flex-1 rounded-md border bg-transparent px-3 py-2 text-sm" />
             <button type="button" onClick={findText} className="rounded-md border px-3 py-2 text-sm">Localizar</button>
           </div>
-          <Reading lines={lines.slice(page * CHUNK_LINES, (page + 1) * CHUNK_LINES)} />
+          <Reading lines={lines} />
           <nav aria-label="Paginação da prévia" className="mt-5 flex justify-between border-t pt-4">
             <button type="button" disabled={page === 0 && selectedIndex <= 0}
               className="rounded-md border px-3 py-2 text-sm disabled:opacity-40"
-              onClick={() => page > 0 ? setPage(page - 1) : setSelected(all[selectedIndex - 1].id)}>Anterior</button>
+              onClick={() => page > 0 ? setPage(page - 1) : (setSelected(all[selectedIndex - 1].id), setPage(0), setDetail(null))}>Anterior</button>
             <button type="button" disabled={page + 1 >= pages && selectedIndex + 1 >= all.length}
               className="rounded-md bg-blue-700 px-3 py-2 text-sm text-white disabled:opacity-40"
-              onClick={() => page + 1 < pages ? setPage(page + 1) : setSelected(all[selectedIndex + 1].id)}>Próximo</button>
+              onClick={() => page + 1 < pages ? setPage(page + 1) : (setSelected(all[selectedIndex + 1].id), setPage(0), setDetail(null))}>Próximo</button>
           </nav>
         </> : <p className="text-sm text-slate-500">Importe o conteúdo em homologação e selecione uma leitura.</p>}
       </main>
