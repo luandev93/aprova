@@ -1,3 +1,5 @@
+> **Atualização técnica posterior — 07/11/2026:** implementação da leitura paginada na API (450 linhas por requisição), pesquisa integral no servidor, renderização compartilhada de 1.926 referências de figuras, tela responsiva do aluno em `/harrison-22e`, navegação entre partes e retomada persistida pela migration **000030**. O acesso ao aluno exige `user_modules`, módulo ativo e curso publicado; **nenhum desses estados foi ativado em produção**. Testes em PostgreSQL sintético/descartável passaram; a homologação visual com os quatro ZIPs reais continua pendente. Com a integração adicional, o marco 4 está mais completo, mas o progresso permanece **5/8**, pois os marcos 6–8 exigem testes reais e revisão editorial. O índice de 505 capítulos pode ser reproduzido por `scripts/harrison22e_chapter_index.py`, sem inferir limites do corpo.
+
 # Harrison 22E — checkpoint atual da missão
 
 Data: 2026-11-07. Repositório privado `luandev93/aprova`, branch `feat/harrison-22e-ava-staging-2026-11-07` criada da base `content/pmpe-harrison-section-i-complete`.
