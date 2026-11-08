@@ -1,3 +1,5 @@
+> **Nova auditoria de 07/11/2026 — substitui os totais de associação abaixo, preservados como histórico:** 1.926 figuras verificadas; 1.740 associações textuais adjacentes e únicas, 33 associações adjacentes com identificador repetido e 20 associações textuais distantes e únicas. **1.793 candidatas textuais**, **133 imagens para revisão editorial**: 115 sem cabeçalho de legenda reconhecido e 18 com trecho adjacente sem limite completo. Foi acrescentado suporte às 11 figuras que usam um ponto logo após o identificador, como `FIGURA 179-1.`. Os resultados são reproduzíveis com `scripts/harrison22e_figure_editorial_queue.py`; o CSV de revisão inclui parte, figura, caminho e linha, **sem texto protegido**. Contagens anteriores de 108, 132 e 144 foram produzidas com critérios progressivamente diferentes e **não** devem ser usadas como a fila atual. Nenhum vínculo comprova correção semântica ou editorial. Produção não foi acessada.
+
 # Harrison 22E — relatório de vínculo de figuras e legendas
 
 Data: 07/11/2026. Análise dos **quatro arquivos ZIP originais fornecidos pelo usuário**, sem alterar nenhum arquivo.
