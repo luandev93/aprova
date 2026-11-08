@@ -43,6 +43,8 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_harrison22e_prepare.py' -v
       - name: Figure-caption review regression (synthetic source)
         run: python -m unittest discover -s scripts -p 'test_harrison22e_caption_review.py' -v
+      - name: Chapter-index exporter regression (505 synthetic chapters)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_chapter_index.py' -v
       - uses: actions/setup-go@v5
         with:
           go-version-file: apps/api/go.mod
