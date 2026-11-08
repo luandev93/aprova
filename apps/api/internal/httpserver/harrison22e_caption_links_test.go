@@ -28,6 +28,24 @@ func TestHarrison22ECaptionsOnlyLinkUniqueExactSource(t *testing.T) {
     }
     if len(captions) != 1 { t.Fatalf("expected one exact link: %v", captions) }
 
+    // Many real chapters use the figure number and title inside ONE bold span.
+    alternate := "![FIGURA 2-1](imagens_parte_01/fig_2-1_p51.png)\n\n" +
+        "**FIGURA 2-1 Perda de saúde com o envelhecimento.** Continuação original.\n" +
+        "Segunda linha de descrição.\n\n"
+    alt := harrison22eCaptionsForPage(alternate,
+        "![FIGURA 2-1](imagens_parte_01/fig_2-1_p51.png)")
+    if !strings.Contains(alt["FIGURA 2-1"], "Perda de saúde") ||
+       !strings.Contains(alt["FIGURA 2-1"], "Segunda linha") {
+        t.Fatalf("real-world inline bold figure title was missed: %v", alt)
+    }
+
+    // A caption for FIGURA 1-10 must never be misidentified as FIGURA 1-1.
+    prefixCase := "![FIGURA 1-1](imagens_parte_01/fig_1-1_p44.png)\n\n" +
+        "**FIGURA 1-10** Outro identificador.\n\n"
+    if got := harrison22eCaptionsForPage(prefixCase, page); len(got) != 0 {
+        t.Fatalf("figure label prefix collision: %v", got)
+    }
+
     duplicated := source + "\n**FIGURA 1-1** Rótulo duplicado.\n\n"
     if got := harrison22eCaptionsForPage(duplicated, page); len(got) != 0 {
         t.Fatalf("must refuse ambiguous duplicate captions: %v", got)
