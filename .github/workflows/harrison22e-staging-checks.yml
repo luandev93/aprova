@@ -47,6 +47,10 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_harrison22e_figure_editorial_queue.py' -v
       - name: Chapter-index exporter regression (505 synthetic chapters)
         run: python -m unittest discover -s scripts -p 'test_harrison22e_chapter_index.py' -v
+      - name: Install isolated chapter-anchor matcher
+        run: python -m pip install rapidfuzz==3.14.3
+      - name: Chapter boundary candidate audit regression (synthetic book)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_chapter_anchor_audit.py' -v
       - uses: actions/setup-go@v5
         with:
           go-version-file: apps/api/go.mod
