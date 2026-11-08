@@ -2,6 +2,8 @@ package httpserver
 
 import (
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"errors"
 	"fmt"
 	"io"
@@ -157,6 +159,11 @@ func harrisonFiguresRouterWithFetcher(pool *pgxpool.Pool, fetch harrisonImageFet
 		if object.Size <= 0 || object.Size > harrisonMaxImageBytes ||
 			object.Size != int64(len(object.Data)) || object.ContentType != "image/png" {
 			writeError(w, http.StatusServiceUnavailable, "invalid media object")
+			return
+		}
+		sum := sha256.Sum256(object.Data)
+		if object.Metadata["sha256"] != hex.EncodeToString(sum[:]) {
+			writeError(w, http.StatusServiceUnavailable, "media checksum mismatch")
 			return
 		}
 		w.Header().Set("Content-Type", "image/png")

@@ -3,6 +3,8 @@ package httpserver
 import (
 	"bytes"
 	"context"
+	"crypto/sha256"
+	"encoding/hex"
 	"image"
 	"image/png"
 	"net/http"
@@ -35,7 +37,9 @@ func TestHarrisonFigureBinaryDeliveryChecksAuthorizationAndObjectProvenance(t *t
 		t.Fatal(err)
 	}
 	imageBytes := pngBody.Bytes()
+	digest := sha256.Sum256(imageBytes)
 	imageMetadata := map[string]string{
+		"sha256": hex.EncodeToString(digest[:]),
 		"source_id": "HARRISON20E:I-43",
 		"figure_id": "I-43",
 		"edition": "20th",
@@ -104,6 +108,18 @@ func TestHarrisonFigureBinaryDeliveryChecksAuthorizationAndObjectProvenance(t *t
 	wrong := get(fx.firebaseUID, imageURL)
 	if wrong.Code != http.StatusServiceUnavailable || bytes.Contains(wrong.Body.Bytes(), imageBytes) {
 		t.Fatalf("source-mismatched object delivered: status %d", wrong.Code)
+	}
+
+	// Protect the actual PNG bytes, not just the object-to-question metadata.
+	media.Metadata = map[string]string{
+		"source_id": "HARRISON20E:I-43",
+		"figure_id": "I-43",
+		"edition": "20th",
+		"sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+	}
+	badChecksum := get(fx.firebaseUID, imageURL)
+	if badChecksum.Code != http.StatusServiceUnavailable || badChecksum.Header().Get("Content-Type") == "image/png" {
+		t.Fatalf("tampered image object was served: %d", badChecksum.Code)
 	}
 
 	// Reject incorrectly sized/truncated objects before writing PNG headers.
