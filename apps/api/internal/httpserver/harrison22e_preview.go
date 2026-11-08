@@ -165,7 +165,7 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
             }
             line := harrison22eFindLine(content, term)
             destination := -1
-            if line >= 0 { destination = line / harrison22eDefaultPageLines }
+            if line >= 0 { destination = harrison22ePageForLine(content, line) }
             writeJSON(w, http.StatusOK, map[string]any{
                 "line_index":line, "page":destination,
             })
