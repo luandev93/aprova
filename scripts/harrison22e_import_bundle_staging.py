@@ -15,7 +15,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from harrison22e_bundle_audit import BUNDLE_NAMES, validate_bundle
+from harrison22e_bundle_audit import PACKAGE_NAMES, validate_bundle
 from harrison22e_import_staging import assert_staging, import_parts_with_cursor
 from harrison22e_prepare import scan_archive
 
@@ -34,7 +34,8 @@ def audited_bundle(root: Path, ledger_path: Path) -> dict:
     for entry in source["packages"]:
         number = entry["number"]
         want_sha, want_parts = expected[number]
-        if entry["sha256"] != want_sha or sorted(entry["parts"]) != want_parts:
+        observed_parts = sorted(p["number"] for p in source["parts"] if p["package"] == number)
+        if entry["sha256"] != want_sha or observed_parts != want_parts:
             raise ValueError(f"pacote {number}: hash ou relação de partes difere do inventário aprovado")
     return source
 
@@ -50,7 +51,7 @@ def apply_bundle(root: Path, dsn: str) -> dict:
     with psycopg.connect(dsn, connect_timeout=10) as conn:
         with conn.transaction():
             with conn.cursor() as cur:
-                for name in BUNDLE_NAMES:
+                for name in PACKAGE_NAMES:
                     path = root / name
                     info = scan_archive(path, extract_to=None)
                     with zipfile.ZipFile(path) as archive:
@@ -102,7 +103,7 @@ def main() -> int:
         result = {
             "mode": "DRY_RUN_NO_DATABASE",
             "parts": report["totals"]["parts"],
-            "chapters_indexed_only": report["totals"]["indexed_chapters"],
+            "chapters_indexed_only": report["totals"]["chapters"],
             "figures_verified": report["totals"]["figures"],
             "published": False, "transaction_committed": False,
         }
