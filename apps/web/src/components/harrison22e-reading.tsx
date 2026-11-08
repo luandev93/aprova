@@ -61,7 +61,9 @@ function adjacentFigureCaption(lines: string[], imageLine: number, label: string
   return { description: collected.join(" "), nextIndex: at };
 }
 
-function Reading({ lines, mediaBasePath }: { lines: string[]; mediaBasePath: string }) {
+function Reading({ lines, mediaBasePath, figureCaptions }: {
+  lines: string[]; mediaBasePath: string; figureCaptions: Record<string, string>;
+}) {
   const out: React.ReactNode[] = [];
   let i = 0;
   while (i < lines.length) {
@@ -70,7 +72,7 @@ function Reading({ lines, mediaBasePath }: { lines: string[]; mediaBasePath: str
     const image = IMAGE.exec(line);
     if (image) {
       const linked = adjacentFigureCaption(lines, i, image[1]);
-      out.push(<SecureFigure key={i} caption={image[1]} description={linked?.description}
+      out.push(<SecureFigure key={i} caption={image[1]} description={linked?.description ?? figureCaptions[image[1]]}
         part={image[2]} filename={image[3]} mediaBasePath={mediaBasePath} />);
       i = linked ? linked.nextIndex : i + 1;
       continue;
@@ -120,6 +122,9 @@ function Reading({ lines, mediaBasePath }: { lines: string[]; mediaBasePath: str
 }
 
 
-export function Harrison22EReading({ content, mediaBasePath }: { content: string; mediaBasePath: string }) {
-  return <Reading lines={content.split(/\r?\n/)} mediaBasePath={mediaBasePath} />;
+export function Harrison22EReading({ content, mediaBasePath, figureCaptions = {} }: {
+  content: string; mediaBasePath: string; figureCaptions?: Record<string, string>;
+}) {
+  return <Reading lines={content.split(/\r?\n/)}
+    mediaBasePath={mediaBasePath} figureCaptions={figureCaptions} />;
 }
