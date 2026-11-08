@@ -42,6 +42,8 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     path:="/lessons/"+lessonID.String()
     code,_:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
     if code!=http.StatusNotFound {t.Fatalf("unpublished lesson accessible: %d",code)}
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,path+"/complete",nil)
+    if code!=http.StatusNotFound {t.Fatalf("unpublished lesson completion allowed: %d",code)}
     if _,err:=pool.Exec(ctx,"UPDATE modules SET is_active=true WHERE id=$1",moduleID);err!=nil{t.Fatal(err)}
     t.Cleanup(func(){_,_=pool.Exec(context.Background(),"UPDATE modules SET is_active=false WHERE id=$1",moduleID)})
     code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
@@ -53,6 +55,35 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     if code!=http.StatusOK {t.Fatalf("authorized catalog: %d %v",code,catalog)}
     parts,ok:=catalog["parts"].([]any)
     if !ok || len(parts)!=1 {t.Fatalf("expected synthetic part, got %v",parts)}
+    firstPart,ok:=parts[0].(map[string]any)
+    if !ok {t.Fatalf("malformed part: %v",parts)}
+    lessons,ok:=firstPart["lessons"].([]any)
+    if !ok || len(lessons)!=1 {t.Fatalf("expected one lesson: %v",firstPart)}
+    if lessons[0].(map[string]any)["completed"]!=false {t.Fatalf("new reading should not be complete")}
+    code,completion:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,path+"/complete",nil)
+    if code!=http.StatusOK || completion["completed"]!=true {
+        t.Fatalf("completion request failed: %d %v",code,completion)
+    }
+    code,catalog=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,"/catalog",nil)
+    if code!=http.StatusOK {t.Fatalf("catalog after completion: %d",code)}
+    lessons=catalog["parts"].([]any)[0].(map[string]any)["lessons"].([]any)
+    if lessons[0].(map[string]any)["completed"]!=true {
+        t.Fatalf("completed reading not persisted in catalog: %v",lessons[0])
+    }
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,path+"/complete",nil)
+    if code!=http.StatusOK {t.Fatalf("idempotent completion failed: %d",code)}
+    var recorded int
+    if err:=pool.QueryRow(ctx,"SELECT count(*) FROM user_lesson_progress WHERE user_id=$1 AND lesson_id=$2",fixture.userID,lessonID).Scan(&recorded);err!=nil{t.Fatal(err)}
+    if recorded!=1 {t.Fatalf("duplicate completion records: %d",recorded)}
+    code,completion=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodDelete,path+"/complete",nil)
+    if code!=http.StatusOK || completion["completed"]!=false {
+        t.Fatalf("undo completion failed: %d %v",code,completion)
+    }
+    if err:=pool.QueryRow(ctx,"SELECT count(*) FROM user_lesson_progress WHERE user_id=$1 AND lesson_id=$2",fixture.userID,lessonID).Scan(&recorded);err!=nil{t.Fatal(err)}
+    if recorded!=0 {t.Fatalf("completion not undone: %d",recorded)}
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,"/lessons/"+fixture.lessonID.String()+"/complete",nil)
+    if code!=http.StatusNotFound {t.Fatalf("foreign course completion allowed: %d",code)}
+
     code,reading:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?page=2",nil)
     if code!=http.StatusOK || reading["page"]!=float64(2) || reading["total_pages"]!=float64(3) {
         t.Fatalf("page 2: %d %v",code,reading)
