@@ -68,6 +68,16 @@ Cobertura de testes sintéticos no CI:
 
 O teste automatizado **não** substitui homologação com os quatro ZIPs reais, navegador e usuário médico sintético; registrar isso como pendente.
 
+### Aceite específico de progresso e legendas
+
+- Na sessão sintética autorizada, consultar `GET /api/student/harrison-22e/catalog` e conferir `completed=false` para a leitura ainda não concluída.
+- Em staging autorizado, executar `PUT /api/student/harrison-22e/lessons/{lessonID}/complete`, atualizar o catálogo e confirmar `completed=true`; repetir o PUT e confirmar que permanece um único registro.
+- Executar `DELETE` da mesma rota e verificar retorno a `completed=false`, sem afetar respostas ou progresso dos demais cursos.
+- Testar `GET/PUT /api/student/harrison-22e/positions/{lessonID}` e confirmar a retomada da última página, separada da conclusão.
+- Conferir `GET /api/student/harrison-22e/assets/{parte}/{figura}` com usuário autorizado e negado a usuário comum; imagem privada deve retornar `Cache-Control: private, no-store` e `X-Content-Type-Options: nosniff`.
+- Na prévia real, observar as legendas que acompanham diretamente as figuras e as legendas recuperadas pelo identificador único. A análise de origem apontou 1.794 vínculos seguros candidatos; manter 132 casos em revisão editorial (ver `RELATORIO_VINCULO_FIGURAS_LEGENDAS.md`).
+- Todos esses testes de interface devem ocorrer **sem** publicações no ambiente de produção, usando somente infraestrutura isolada, contas sintéticas e autorização operacional para alterações no staging.
+
 ## Fase 4 — mídias e interface privada
 
 Montar os quatro ZIPs **read-only** na API de homologação, em um diretório privado, e definir:
