@@ -40,8 +40,14 @@ def audited_bundle(root: Path, ledger_path: Path) -> dict:
     return source
 
 
-def apply_bundle(root: Path, dsn: str) -> dict:
-    """Caller must have run audited_bundle and assert_staging before calling."""
+def apply_bundle(root: Path, dsn: str, ledger_path: Path = DEFAULT_LEDGER) -> dict:
+    """Fail closed for direct Python calls too; never rely on CLI guards alone."""
+    # Protect against direct use of apply_bundle() by another caller.
+    # Validate destination, source integrity and pinned provenance BEFORE
+    # a PostgreSQL connection or any possible write operation.
+    assert_staging(dsn, "staging")
+    source = audited_bundle(root, ledger_path)
+    expected_hashes = {entry["number"]: entry["sha256"] for entry in source["packages"]}
     try:
         import psycopg
     except ImportError as exc:
@@ -51,9 +57,13 @@ def apply_bundle(root: Path, dsn: str) -> dict:
     with psycopg.connect(dsn, connect_timeout=10) as conn:
         with conn.transaction():
             with conn.cursor() as cur:
-                for name in PACKAGE_NAMES:
+                for index, name in enumerate(PACKAGE_NAMES, start=1):
                     path = root / name
                     info = scan_archive(path, extract_to=None)
+                    # If the mounted source changes after the preflight, fail
+                    # inside the transaction and roll back all four parts.
+                    if info["archive_sha256"] != expected_hashes[index]:
+                        raise ValueError(f"pacote {index} mudou após o preflight; rollback integral")
                     with zipfile.ZipFile(path) as archive:
                         result = import_parts_with_cursor(cur, info["parts"], archive)
                     results.append({"archive": name, **result})
@@ -98,7 +108,7 @@ def main() -> int:
     if args.apply:
         dsn = os.environ.get("DATABASE_URL", "")
         assert_staging(dsn, args.target)
-        result = apply_bundle(args.root, dsn)
+        result = apply_bundle(args.root, dsn, args.ledger)
     else:
         result = {
             "mode": "DRY_RUN_NO_DATABASE",
