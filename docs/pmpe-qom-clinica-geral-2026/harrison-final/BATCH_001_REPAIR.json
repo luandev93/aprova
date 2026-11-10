@@ -1,0 +1,270 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "001-REPAIR",
+  "source": "Harrison Self-Assessment 20e (user-provided PDF)",
+  "policy": "Original APROVA wording; preserve source_id/provenance; do not publish directly; inherit canonical EDITAL/TRANSVERSAL/BONUS classification.",
+  "status": "PREPARED_QA",
+  "counts": {"total": 20, "repair_closed": 20, "discarded": 0},
+  "questions": [
+    {
+      "source_id": "I-41", "topic": "convulsão febril", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Uma criança de 6 anos, com antecedente de convulsão febril, apresenta nova infecção febril. Qual orientação sobre antitérmicos é correta?",
+      "options": [
+        {"body":"Aspirina é preferível porque reduz recorrência de convulsão febril.","is_correct":false,"position":1},
+        {"body":"Paracetamol ou ibuprofeno podem ser usados para conforto, mas não previnem de forma confiável nova convulsão febril.","is_correct":true,"position":2},
+        {"body":"Antitérmicos devem ser evitados em qualquer criança com antecedente de convulsão febril.","is_correct":false,"position":3},
+        {"body":"A recorrência é determinada apenas pelo valor máximo da temperatura.","is_correct":false,"position":4},
+        {"body":"Aspirina e ibuprofeno apresentam o mesmo perfil de segurança nessa faixa etária.","is_correct":false,"position":5}
+      ],
+      "explanation": "Antitérmicos tratam febre e desconforto, mas não são estratégia confiável para evitar recorrência de convulsão febril. Aspirina deve ser evitada em crianças por risco de síndrome de Reye.",
+      "repair_applied": "Retirada da afirmação histórica de prevenção de recorrência por controle agressivo da febre."
+    },
+    {
+      "source_id": "I-42", "topic": "rubéola versus sarampo", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Adolescente com febre baixa, artralgia, linfonodomegalia pós-auricular e exantema que se inicia na face e progride caudalmente é avaliado. Qual informação ajuda mais a confirmar a hipótese epidemiológica principal?",
+      "options": [
+        {"body":"Situação vacinal contra rubéola.","is_correct":true,"position":1},
+        {"body":"Uso recente de anti-inflamatório como único dado relevante.","is_correct":false,"position":2},
+        {"body":"História de picada de carrapato, independentemente do restante do quadro.","is_correct":false,"position":3},
+        {"body":"Vacinação contra hepatite B.","is_correct":false,"position":4},
+        {"body":"História familiar de dermatite atópica.","is_correct":false,"position":5}
+      ],
+      "explanation": "O quadro é compatível com rubéola. A redação foi corrigida para não confundir rubella/rubéola com rubeola/measles/sarampo.",
+      "repair_applied": "Terminologia PT-BR uniformizada: rubéola ≠ sarampo."
+    },
+    {
+      "source_id": "I-43", "topic": "infecção aguda pelo HIV", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Adulto jovem apresenta síndrome febril prolongada, exantema, mialgia e candidíase oral. Após investigação, confirma-se infecção aguda pelo HIV. Sem tratamento efetivo, qual consequência representa a progressão imunológica da doença?",
+      "options": [
+        {"body":"Maior risco de infecções oportunistas à medida que a imunossupressão progride.","is_correct":true,"position":1},
+        {"body":"Proteção progressiva contra infecções fúngicas.","is_correct":false,"position":2},
+        {"body":"Desaparecimento permanente do risco infeccioso após a fase aguda.","is_correct":false,"position":3},
+        {"body":"Conversão obrigatória para doença desmielinizante.","is_correct":false,"position":4},
+        {"body":"Evolução típica para epiglotite recorrente.","is_correct":false,"position":5}
+      ],
+      "explanation": "A infecção pelo HIV não tratada pode evoluir com queda progressiva da imunidade celular e aumento do risco de infecções oportunistas. A questão foi reconstruída para não depender da figura de candidíase oral.",
+      "repair_applied": "Dependência de figura removida e inferência clínica tornada explícita."
+    },
+    {
+      "source_id": "I-54", "topic": "Ramsay Hunt/vertigem periférica", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Paciente com vertigem aguda contínua apresenta vesículas dolorosas no pavilhão auricular e achados compatíveis com síndrome vestibular periférica. Qual intervenção NÃO integra o manejo de uma síndrome de Ramsay Hunt sem evidência de AVC?",
+      "options": [
+        {"body":"Antiviral em contexto apropriado.","is_correct":false,"position":1},
+        {"body":"Corticosteroide quando indicado e sem contraindicação.","is_correct":false,"position":2},
+        {"body":"Trombólise intravenosa como tratamento da neurite vestibular/herpes-zóster ótico.","is_correct":true,"position":3},
+        {"body":"Supressor vestibular por curto período para sintomas intensos.","is_correct":false,"position":4},
+        {"body":"Reabilitação vestibular na recuperação.","is_correct":false,"position":5}
+      ],
+      "explanation": "Ramsay Hunt é relacionado à reativação do VZV e pode cursar com sintomas vestibulares. Trombólise só teria papel diante de AVC isquêmico elegível, não como terapia da síndrome periférica.",
+      "repair_applied": "Figura dispensada e indicação de trombólise contextualizada."
+    },
+    {
+      "source_id": "I-58", "topic": "localização neurológica", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Fraqueza de membro acompanhada de espasticidade e hiperreflexia localiza preferencialmente a lesão em qual nível?",
+      "options": [
+        {"body":"Junção neuromuscular.","is_correct":false,"position":1},
+        {"body":"Músculo esquelético.","is_correct":false,"position":2},
+        {"body":"Neurônio motor inferior.","is_correct":false,"position":3},
+        {"body":"Neurônio motor superior.","is_correct":true,"position":4},
+        {"body":"Nervo sensitivo periférico isolado.","is_correct":false,"position":5}
+      ],
+      "explanation": "Espasticidade e hiperreflexia são sinais de lesão do neurônio motor superior. O gabarito-fonte inconsistente foi corrigido.",
+      "repair_applied": "Gabarito corrigido para neurônio motor superior."
+    },
+    {
+      "source_id": "I-66", "topic": "marcha frontal/hidrocefalia", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Idoso apresenta marcha de base alargada, passos curtos, dificuldade para iniciar a deambulação e para girar, sem dismetria ou déficit sensitivo. Qual hipótese melhor explica uma marcha frontal desse padrão?",
+      "options": [
+        {"body":"Degeneração cerebelar alcoólica.","is_correct":false,"position":1},
+        {"body":"Hidrocefalia comunicante/pressão normal, conforme o contexto clínico e de imagem.","is_correct":true,"position":2},
+        {"body":"Neuropatia periférica sensitiva isolada.","is_correct":false,"position":3},
+        {"body":"Miopatia proximal pura.","is_correct":false,"position":4},
+        {"body":"Radiculopatia lombar unilateral.","is_correct":false,"position":5}
+      ],
+      "explanation": "A marcha frontal pode ocorrer na hidrocefalia de pressão normal/comunicante e se caracteriza por dificuldade de iniciação, passos curtos e instabilidade, com testes cerebelares sentados preservados.",
+      "repair_applied": "Enunciado limita a conclusão à marcha frontal e exige correlação clínica/imagem."
+    },
+    {
+      "source_id": "I-71", "topic": "MCI e Alzheimer", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Em paciente com comprometimento cognitivo leve, qual achado aumenta o risco de progressão para doença de Alzheimer, embora não determine sozinho o diagnóstico?",
+      "options": [
+        {"body":"História familiar de demência.","is_correct":true,"position":1},
+        {"body":"Ausência do alelo APOE ε4.","is_correct":false,"position":2},
+        {"body":"Aumento de Aβ no líquor como padrão típico da patologia amiloide.","is_correct":false,"position":3},
+        {"body":"Inclusões de alfa-sinucleína como marcador específico de Alzheimer.","is_correct":false,"position":4},
+        {"body":"PET com padrão exclusivamente frontotemporal.","is_correct":false,"position":5}
+      ],
+      "explanation": "História familiar é fator de risco. Na avaliação contemporânea, biomarcadores podem refinar a probabilidade de doença de Alzheimer, mas o item foi mantido em um conceito prognóstico estável e não afirma ausência de terapias modificadoras.",
+      "repair_applied": "Removido framing pré-biomarcadores/pré-terapias antiamiloide."
+    },
+    {
+      "source_id": "I-80", "topic": "anosmia persistente", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Qual condição NÃO figura entre as causas clássicas mais comuns de perda olfatória persistente?",
+      "options": [
+        {"body":"Envelhecimento.","is_correct":false,"position":1},
+        {"body":"Rinossinusite crônica.","is_correct":false,"position":2},
+        {"body":"Paralisia supranuclear progressiva como causa típica mais comum.","is_correct":true,"position":3},
+        {"body":"Trauma craniano.","is_correct":false,"position":4},
+        {"body":"Infecção viral de vias aéreas superiores.","is_correct":false,"position":5}
+      ],
+      "explanation": "Envelhecimento, doença nasossinusal, trauma e infecções virais estão entre causas frequentes de disfunção olfatória. A redação evita transformar associação neurológica menos comum em causa típica.",
+      "repair_applied": "Comando e distrator neurológico clarificados."
+    },
+    {
+      "source_id": "I-83", "topic": "presbiosmia/anosmia", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Sobre perda do olfato relacionada à idade e após trauma, assinale a alternativa correta.",
+      "options": [
+        {"body":"A perda olfatória relacionada à idade não tem repercussões de segurança ou nutrição.","is_correct":false,"position":1},
+        {"body":"Mulheres apresentam pior desempenho olfatório que homens em todas as faixas etárias.","is_correct":false,"position":2},
+        {"body":"Anosmia pós-traumática pode recuperar parcialmente em uma parcela dos pacientes; prognóstico não deve ser descrito como recuperação impossível.","is_correct":true,"position":3},
+        {"body":"Anosmia é manifestação exclusiva da fase terminal da doença de Parkinson.","is_correct":false,"position":4},
+        {"body":"Presbiosmia é rara em idosos muito longevos.","is_correct":false,"position":5}
+      ],
+      "explanation": "Perda olfatória tem impacto em nutrição e segurança. Após trauma, recuperação pode ocorrer, embora muitas vezes seja incompleta; a redação original era excessivamente absoluta.",
+      "repair_applied": "Afirmação absoluta sobre recuperação pós-trauma corrigida."
+    },
+    {
+      "source_id": "I-91", "topic": "faringite estreptocócica", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Adulto com quadro compatível com faringite estreptocócica necessita confirmação microbiológica. Se o teste rápido de antígeno for negativo e não houver circunstâncias especiais, qual estratégia é adequada?",
+      "options": [
+        {"body":"Tratar empiricamente todos os adultos com amoxicilina.","is_correct":false,"position":1},
+        {"body":"Realizar teste rápido; em adulto, cultura de confirmação após resultado negativo não é rotineiramente necessária.","is_correct":true,"position":2},
+        {"body":"Solicitar obrigatoriamente cultura após todo teste rápido negativo em adultos.","is_correct":false,"position":3},
+        {"body":"Solicitar cultura após qualquer teste rápido, seja positivo ou negativo.","is_correct":false,"position":4},
+        {"body":"Usar apenas cultura e nunca teste rápido.","is_correct":false,"position":5}
+      ],
+      "explanation": "Em adultos, cultura de confirmação após RADT negativo não é rotineiramente indicada. Em crianças e adolescentes, a estratégia é diferente.",
+      "repair_applied": "Explicação alinhada ao gabarito e separação adulto versus pediatria."
+    },
+    {
+      "source_id": "I-110", "topic": "perda ponderal involuntária no idoso", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Idosa apresenta perda ponderal involuntária superior a 5% do peso em menos de 1 ano. Qual abordagem inicial é mais apropriada?",
+      "options": [
+        {"body":"Considerar fisiológico e não investigar.","is_correct":false,"position":1},
+        {"body":"Realizar história e exame dirigidos, exames laboratoriais básicos e rastrear causas funcionais/psiquiátricas, incluindo depressão e comprometimento cognitivo quando pertinente.","is_correct":true,"position":2},
+        {"body":"Solicitar apenas PET-CT de corpo inteiro.","is_correct":false,"position":3},
+        {"body":"Iniciar estimulante de apetite antes de investigar causas.","is_correct":false,"position":4},
+        {"body":"Presumir neoplasia até prova em contrário.","is_correct":false,"position":5}
+      ],
+      "explanation": "Perda involuntária clinicamente relevante exige avaliação ampla e dirigida. Nem sempre uma causa é encontrada, e a perda de peso no idoso se associa a pior prognóstico.",
+      "repair_applied": "Contradições do caso removidas e abordagem inicial tornada clínica."
+    },
+    {
+      "source_id": "I-116", "topic": "ascite cardíaca/hemodinâmica", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Paciente com ascite, pressão venosa jugular elevada, impulso paraesternal direito e insuficiência tricúspide apresenta congestão venosa sistêmica. Qual princípio hemodinâmico é correto?",
+      "options": [
+        {"body":"A pressão venosa sistêmica elevada pode ser transmitida às veias hepáticas e contribuir para ascite de origem cardíaca.","is_correct":true,"position":1},
+        {"body":"Ascite cardíaca exige pressão jugular obrigatoriamente baixa.","is_correct":false,"position":2},
+        {"body":"A congestão direita reduz diretamente a pressão venosa hepática.","is_correct":false,"position":3},
+        {"body":"Insuficiência tricúspide exclui congestão hepática.","is_correct":false,"position":4},
+        {"body":"A etiologia cardíaca é incompatível com fígado pulsátil.","is_correct":false,"position":5}
+      ],
+      "explanation": "Insuficiência cardíaca direita e regurgitação tricúspide podem elevar pressão venosa hepática, produzir fígado pulsátil e ascite. A nova questão evita a formulação hemodinâmica ambígua do item-fonte.",
+      "repair_applied": "Item reformulado para princípio fisiopatológico inequívoco."
+    },
+    {
+      "source_id": "I-117", "topic": "mioglobinúria/rabdomiólise", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Urina com fita reagente positiva para sangue, mas sem hemácias à microscopia, em paciente com mialgia usando estatina, sugere principalmente:",
+      "options": [
+        {"body":"Mioglobinúria por rabdomiólise.","is_correct":true,"position":1},
+        {"body":"Hematúria glomerular obrigatória.","is_correct":false,"position":2},
+        {"body":"Infecção urinária sem piúria.","is_correct":false,"position":3},
+        {"body":"Hipercalciúria isolada como causa da reação da fita.","is_correct":false,"position":4},
+        {"body":"Erro analítico obrigatório da microscopia.","is_correct":false,"position":5}
+      ],
+      "explanation": "A fita detecta atividade heme e pode ser positiva com mioglobina mesmo sem hemácias no sedimento. No contexto de mialgia e estatina, deve-se investigar rabdomiólise, inclusive com CK.",
+      "repair_applied": "Diferenciação entre hematúria e pigmentúria explicitada."
+    },
+    {
+      "source_id": "I-121", "topic": "vasopressina e ducto coletor", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Após aumento da osmolalidade plasmática, a vasopressina atua no néfron promovendo qual efeito?",
+      "options": [
+        {"body":"Inserção de aquaporina-2 na membrana apical das células principais do ducto coletor.","is_correct":true,"position":1},
+        {"body":"Inibição de sede no hipotálamo.","is_correct":false,"position":2},
+        {"body":"Redução da concentração urinária.","is_correct":false,"position":3},
+        {"body":"Bloqueio da reabsorção de água no ducto coletor.","is_correct":false,"position":4},
+        {"body":"Ação primária no glomérulo para inserir aquaporina-2.","is_correct":false,"position":5}
+      ],
+      "explanation": "A vasopressina aumenta a permeabilidade à água no ducto coletor por inserção de AQP2. O erro anatômico 'glomerular collecting duct' foi removido.",
+      "repair_applied": "Correção anatômica: ducto coletor, não 'ducto coletor glomerular'."
+    },
+    {
+      "source_id": "I-124", "topic": "pseudohiponatremia", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Paciente com hipertrigliceridemia muito acentuada apresenta sódio baixo em método laboratorial indireto, mas sem quadro compatível com hipotonicidade. Qual fenômeno deve ser considerado?",
+      "options": [
+        {"body":"Pseudohiponatremia.","is_correct":true,"position":1},
+        {"body":"Diabetes insipidus central.","is_correct":false,"position":2},
+        {"body":"SIADH obrigatória.","is_correct":false,"position":3},
+        {"body":"Hipernatremia hiperosmolar verdadeira.","is_correct":false,"position":4},
+        {"body":"Perda renal de sódio por mineralocorticoide.","is_correct":false,"position":5}
+      ],
+      "explanation": "Hiperlipidemia extrema pode causar pseudohiponatremia em métodos que diluem a amostra. Osmolalidade/tonicidade e método de dosagem ajudam a reconhecer o fenômeno.",
+      "repair_applied": "Terminologia corrigida para pseudohiponatremia."
+    },
+    {
+      "source_id": "I-148", "topic": "neutropenia induzida por fármacos", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Pessoa com HIV avançado inicia profilaxia para infecções oportunistas e, semanas depois, apresenta neutropenia. Entre os fármacos abaixo, qual é causa reconhecida e clinicamente relevante de neutropenia?",
+      "options": [
+        {"body":"Trimetoprim-sulfametoxazol.","is_correct":true,"position":1},
+        {"body":"Prednisona em curso curto como causa típica de neutropenia por supressão medular.","is_correct":false,"position":2},
+        {"body":"Broncodilatador beta-2 inalatório.","is_correct":false,"position":3},
+        {"body":"Antiácido simples.","is_correct":false,"position":4},
+        {"body":"Solução salina nasal.","is_correct":false,"position":5}
+      ],
+      "explanation": "TMP-SMX pode causar citopenias, incluindo neutropenia. Ranitidina foi retirada do cenário para evitar ensinar um medicamento retirado do mercado em vários contextos regulatórios.",
+      "repair_applied": "Ranitidina removida do cenário contemporâneo."
+    },
+    {
+      "source_id": "I-156", "topic": "hipofunção esplênica", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Em paciente com neoplasia hematológica, a presença periférica de corpos de Howell-Jolly e outras inclusões eritrocitárias que normalmente seriam removidas pelo baço sugere:",
+      "options": [
+        {"body":"Hipofunção esplênica, inclusive por infiltração esplênica extensa conforme o contexto.","is_correct":true,"position":1},
+        {"body":"Coagulação intravascular disseminada como única explicação.","is_correct":false,"position":2},
+        {"body":"Hemólise autoimune obrigatória.","is_correct":false,"position":3},
+        {"body":"Transformação leucêmica aguda obrigatória.","is_correct":false,"position":4},
+        {"body":"Deficiência isolada de ferro.","is_correct":false,"position":5}
+      ],
+      "explanation": "Corpos de Howell-Jolly são marcador clássico de ausência/hipofunção esplênica. Em neoplasia com infiltração extensa do baço, esse mecanismo pode explicar a alteração do esfregaço.",
+      "repair_applied": "Explicação centrada em função esplênica, evitando inferência excessivamente específica."
+    },
+    {
+      "source_id": "III-234", "topic": "blastomicose", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Homem que trabalha com solo na região dos Grandes Lagos apresenta pneumonia subaguda e lesões cutâneas ulceradas. Exame micológico demonstra leveduras com brotamento de base larga. Em doença pulmonar/extrapulmonar não ameaçadora à vida, qual tratamento é opção de escolha?",
+      "options": [
+        {"body":"Itraconazol.","is_correct":true,"position":1},
+        {"body":"Isoniazida, rifampicina, pirazinamida e etambutol.","is_correct":false,"position":2},
+        {"body":"Vancomicina isolada.","is_correct":false,"position":3},
+        {"body":"Aciclovir.","is_correct":false,"position":4},
+        {"body":"Metronidazol isolado.","is_correct":false,"position":5}
+      ],
+      "explanation": "O conjunto é típico de blastomicose. Itraconazol é usado em doença leve/moderada; formas graves ou do SNC exigem abordagem diferente, frequentemente com anfotericina B na indução.",
+      "repair_applied": "Gravidade explicitada para evitar generalização terapêutica."
+    },
+    {
+      "source_id": "III-267", "topic": "diagnóstico de protozooses intestinais", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Qual protozoário intestinal pode ser identificado por exame parasitológico de fezes convencional, embora testes de antígeno/NAAT possam aumentar a sensibilidade conforme disponibilidade?",
+      "options": [
+        {"body":"Giardia duodenalis.","is_correct":true,"position":1},
+        {"body":"Microsporídios, que exigem métodos específicos.","is_correct":false,"position":2},
+        {"body":"Cyclospora como diagnóstico obrigatório apenas por O&P convencional sem coloração/método dirigido.","is_correct":false,"position":3},
+        {"body":"Cystoisospora como diagnóstico obrigatório apenas por O&P convencional sem método dirigido.","is_correct":false,"position":4},
+        {"body":"Cryptosporidium como diagnóstico obrigatório apenas por O&P convencional sem método dirigido.","is_correct":false,"position":5}
+      ],
+      "explanation": "Giardia pode ser detectada em exame parasitológico, mas métodos de antígeno ou moleculares são frequentemente mais sensíveis. Coccídios e microsporídios demandam técnicas específicas em muitos laboratórios.",
+      "repair_applied": "Terminologia moderna e limitação do O&P convencional adicionadas."
+    },
+    {
+      "source_id": "III-282", "topic": "esquistossomose", "destination": "INHERIT_CANONICAL_CLASSIFICATION", "status": "PREPARED_QA",
+      "statement": "Na esquistossomose humana, qual estrutura do parasito é o principal alvo da pesquisa parasitológica em fezes ou urina e também participa de grande parte da lesão tecidual?",
+      "options": [
+        {"body":"Ovo.","is_correct":true,"position":1},
+        {"body":"Verme adulto circulante eliminado rotineiramente nas fezes.","is_correct":false,"position":2},
+        {"body":"Cercária eliminada na urina como regra.","is_correct":false,"position":3},
+        {"body":"Caramujo adulto no sangue humano.","is_correct":false,"position":4},
+        {"body":"Miracídio identificado rotineiramente em hemocultura.","is_correct":false,"position":5}
+      ],
+      "explanation": "Os ovos podem ser demonstrados em excretas ou tecidos e são responsáveis por grande parte da resposta inflamatória e morbidade. Verme adulto não é o elemento rotineiramente detectado em fezes.",
+      "repair_applied": "Distrator histórico corrigido: ovos, não vermes adultos, são o alvo parasitológico usual."
+    }
+  ]
+}

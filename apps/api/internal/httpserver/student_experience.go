@@ -198,6 +198,27 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			return
 		}
 
+		// Zero module_id params means "Todos". Repeating module_id enables a
+		// multi-cargo view without changing or duplicating any saved attempt.
+		moduleIDs := make([]uuid.UUID, 0)
+		seenModules := make(map[uuid.UUID]struct{})
+		for _, raw := range req.URL.Query()["module_id"] {
+			raw = strings.TrimSpace(raw)
+			if raw == "" {
+				continue
+			}
+			id, err := uuid.Parse(raw)
+			if err != nil {
+				writeError(w, http.StatusBadRequest, "invalid module id")
+				return
+			}
+			if _, exists := seenModules[id]; exists {
+				continue
+			}
+			seenModules[id] = struct{}{}
+			moduleIDs = append(moduleIDs, id)
+		}
+
 		rows, err := pool.Query(req.Context(), `
 			WITH student AS (
 				SELECT id FROM users WHERE firebase_uid = $1
@@ -229,10 +250,11 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 				LIMIT 1
 			) selected_topic ON true
 			LEFT JOIN curriculum_topics parent_topic ON parent_topic.id = selected_topic.parent_id
+			WHERE cardinality($2::uuid[]) = 0 OR c.module_id = ANY($2::uuid[])
 			GROUP BY la.is_correct, s.title,
 				COALESCE(parent_topic.title, selected_topic.title, 'Sem tópico do edital')
 			ORDER BY la.is_correct DESC, COUNT(DISTINCT la.question_id) DESC, s.title ASC, topic_title ASC`,
-			user.UID,
+			user.UID, moduleIDs,
 		)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get topic performance")

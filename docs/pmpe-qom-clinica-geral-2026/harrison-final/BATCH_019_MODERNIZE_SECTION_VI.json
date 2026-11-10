@@ -1,0 +1,488 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "019-MODERNIZE-VI",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 14,
+    "modernize_closed": 14,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VI-6",
+      "topic": "contrast-associated AKI — mecanismos e sedimento urinário",
+      "statement": "Homem com diabetes e doença renal crônica desenvolve lesão renal aguda após cateterismo cardíaco com contraste iodado. Qual afirmação NÃO é compatível com esse quadro?",
+      "options": [
+        {
+          "body": "A creatinina pode começar a subir em 24–48 horas e atingir pico em cerca de 3–5 dias.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Diabetes e doença renal crônica aumentam o risco de lesão renal aguda associada ao contraste.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Alterações da microcirculação e lesão tubular podem participar do mecanismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A fração de excreção de sódio pode estar baixa em fases iniciais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cilindros leucocitários abundantes são o achado típico do sedimento urinário.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A lesão renal associada ao contraste pode envolver efeitos hemodinâmicos e lesão tubular. O sedimento costuma ser relativamente brando, sem cilindros leucocitários como achado típico; o risco é maior em pacientes com DRC e diabetes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-10",
+      "topic": "CKD — epidemiologia",
+      "statement": "Ao afirmar que diabetes é importante causa de DRC, qual cuidado editorial é correto?",
+      "options": [
+        {
+          "body": "Contextualizar a epidemiologia por país e período, mantendo diabetes e hipertensão como causas frequentes sem transformar percentuais antigos em universais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar prevalência fixa de qualquer edição antiga.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Excluir hipertensão como causa relevante.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desconsiderar envelhecimento populacional.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Assumir que etiologia independe do território.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A carga etiológica da DRC varia por população e tempo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-12",
+      "topic": "CKD — classificação",
+      "statement": "Como deve ser classificada a DRC atualmente?",
+      "options": [
+        {
+          "body": "Por causa, categoria de TFG G1–G5 e albuminúria A1–A3, integrando risco prognóstico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente pela creatinina sérica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas por proteinúria de 24 horas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sem considerar albuminúria.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Somente pela idade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "KDIGO combina TFG e albuminúria para estratificar risco e orientar seguimento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-13",
+      "topic": "CKD — prognóstico",
+      "statement": "Dois pacientes têm eGFR semelhante, mas albuminúria muito diferente. Qual conclusão é correta?",
+      "options": [
+        {
+          "body": "Maior albuminúria aumenta risco renal e cardiovascular, mesmo com eGFR semelhante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Albuminúria não altera prognóstico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente creatinina determina risco.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Albuminúria só importa em síndrome nefrótica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A1 e A3 têm o mesmo risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A matriz KDIGO combina categorias G e A para risco de progressão e eventos cardiovasculares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-18",
+      "topic": "indicação de diálise",
+      "statement": "Qual é uma indicação clássica de terapia renal substitutiva em AKI/DRC avançada?",
+      "options": [
+        {
+          "body": "Hipercalemia, acidose, sobrecarga volêmica ou sintomas urêmicos refratários ao tratamento clínico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Creatinina acima de um valor fixo isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "BUN acima de um número fixo em todo paciente assintomático.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Qualquer queda transitória de eGFR.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Proteinúria isolada sem complicações.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A decisão é guiada por complicações e sintomas, não por limiares isolados de ureia/creatinina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-19",
+      "topic": "peritonite em diálise peritoneal — agente etiológico",
+      "statement": "Mulher de 35 anos com doença renal terminal está em diálise peritoneal há um ano. É trazida ao pronto-socorro com febre, alteração do estado mental, dor abdominal difusa e dialisato turvo. A análise do efluente revela 125 leucócitos/µL, dos quais 85% são neutrófilos. Qual organismo é mais provável na cultura do líquido peritoneal?",
+      "options": [
+        {
+          "body": "Candida albicans.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Escherichia coli.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mycobacterium tuberculosis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pseudomonas aeruginosa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A peritonite associada à diálise peritoneal costuma ocorrer após falha da técnica estéril e é frequentemente causada por flora cutânea, especialmente espécies de Staphylococcus, incluindo S. epidermidis. Dialisato turvo, dor abdominal e efluente com mais de 100 leucócitos/µL e predomínio de neutrófilos sustentam o diagnóstico; culturas orientam o ajuste do tratamento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-20",
+      "topic": "mortalidade em diálise",
+      "statement": "Ao ensinar causas de morte em pacientes em diálise, qual formulação é adequada?",
+      "options": [
+        {
+          "body": "Risco cardiovascular e infeccioso permanece elevado, mas proporções variam por coorte, época e modalidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Existe uma única causa com percentual fixo universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Infecção não contribui para mortalidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença cardiovascular deixa de ser relevante após iniciar diálise.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Modalidade de diálise nunca influencia perfil de risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dados epidemiológicos devem ser datados e contextualizados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-24",
+      "topic": "nefropatia diabética tipo 1 — achados clínicos",
+      "statement": "Qual achado clínico é característico de pacientes com nefropatia decorrente de diabetes mellitus tipo 1?",
+      "options": [
+        {
+          "body": "Os rins costumam estar reduzidos de tamanho.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "A maioria dos pacientes também apresenta retinopatia diabética.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Proteinúria é incomum mesmo em doença estabelecida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A insuficiência renal ocorre invariavelmente em um a dois anos após o início da proteinúria.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cilindros hemáticos são típicos da nefropatia diabética.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mais de 90% dos pacientes com diabetes tipo 1 e nefropatia diabética também apresentam retinopatia diabética. Proteinúria pode variar muito; cilindros hemáticos sugerem outra causa de lesão glomerular, e a progressão renal não ocorre invariavelmente em um a dois anos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-26",
+      "topic": "TTP",
+      "statement": "Qual achado laboratorial é altamente sugestivo de TTP imune?",
+      "options": [
+        {
+          "body": "Atividade de ADAMTS13 inferior a 10% no contexto clínico apropriado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "INR elevado isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrinogênio sempre ausente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Plaquetas normais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Creatinina isolada confirma o diagnóstico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ADAMTS13 muito reduzida apoia fortemente TTP; tratamento contemporâneo inclui plasmaférese, imunossupressão e caplacizumabe em iTTP aguda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-30",
+      "topic": "ADPKD e aneurisma intracraniano",
+      "statement": "Em ADPKD, quem mais se beneficia de discussão sobre rastreamento de aneurisma intracraniano?",
+      "options": [
+        {
+          "body": "Pacientes com história pessoal/familiar relevante, ocupações de maior consequência, sintomas ou preferência informada após discussão de risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todos obrigatoriamente todo ano.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ninguém, pois ADPKD não se associa a aneurisma.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente após ruptura.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas pacientes em diálise.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "KDIGO 2025 favorece abordagem baseada em risco e decisão compartilhada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-35",
+      "topic": "nefrite intersticial — indicação de corticosteroide e recuperação renal",
+      "statement": "Em qual situação o tratamento com corticosteroides para nefrite intersticial comprovada por biópsia tem maior probabilidade de melhorar a recuperação renal a longo prazo?",
+      "options": [
+        {
+          "body": "Nefrite intersticial associada à sarcoidose.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doença lentamente progressiva por dois meses, com fibrose extensa na biópsia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nefrite intersticial após infecção por Salmonella em paciente com diabetes, sem outra indicação imunológica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nefrite intersticial alérgica após cefalosporina, na qual a recuperação renal de longo prazo não tem benefício comprovado de forma consistente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma das situações acima.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Corticosteroides podem melhorar a recuperação renal em algumas causas imunomediadas de nefrite intersticial, incluindo sarcoidose. O benefício é menos claro na doença com fibrose estabelecida; na nefrite alérgica induzida por fármaco, a retirada do agente é essencial e a evidência de melhora da recuperação de longo prazo é limitada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-36",
+      "topic": "nefrite intersticial alérgica — limites dos achados diagnósticos",
+      "statement": "Paciente hospitalizada desenvolve lesão renal aguda após exposição a cefalosporina; suspeita-se de nefrite intersticial alérgica. Qual achado confirma de forma confiável esse diagnóstico?",
+      "options": [
+        {
+          "body": "Hematúria isolada.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Eosinofilia periférica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Eosinófilos na microscopia urinária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cilindros leucocitários na microscopia urinária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum dos achados listados confirma de forma confiável o diagnóstico.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A nefrite intersticial alérgica é suspeitada pelo contexto clínico, pela exposição a um agente potencialmente causal e pela evolução da função renal. Hematúria, eosinofilia, eosinofilúria e cilindros leucocitários não confirmam o diagnóstico de modo confiável; a biópsia pode ser necessária quando houver incerteza clínica relevante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-39",
+      "topic": "trombose de veia renal",
+      "statement": "Qual método pode confirmar trombose de veia renal em adulto conforme função renal e contexto?",
+      "options": [
+        {
+          "body": "Angio-TC ou angio-RM, com Doppler como método complementar em situações selecionadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia simples.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteinúria isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ECG.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dosagem de renina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A escolha da imagem depende de função renal, disponibilidade e probabilidade clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-41",
+      "topic": "prevenção de nefrolitíase cálcica",
+      "statement": "Qual orientação reduz recorrência de cálculos de cálcio na maioria dos pacientes?",
+      "options": [
+        {
+          "body": "Aumentar ingestão hídrica, reduzir sódio e manter cálcio dietético normal, individualizando tiazídico/citrato conforme perfil metabólico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eliminar cálcio da dieta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Restringir água.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumentar sódio para elevar diurese.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar antibiótico crônico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Baixo cálcio dietético pode aumentar oxalato; prevenção deve ser guiada pelo tipo de cálculo e avaliação metabólica.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

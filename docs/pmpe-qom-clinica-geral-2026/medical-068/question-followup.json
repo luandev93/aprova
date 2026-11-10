@@ -1,0 +1,365 @@
+{
+  "checkpoint": "068",
+  "review_date": "2026-10-22",
+  "question_count": 21,
+  "new_questions_added": 0,
+  "approved_questions": 0,
+  "method": "SAME_ASSISTANT_TARGETED_DOCUMENTARY_REVIEW",
+  "reviews": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q046",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+      "locator": "subjects[2].lessons[8].questions[0]",
+      "question_sha256": "b0e3ce07ffc73adce31274bd6c35dbfad20bf7ad15ad538b9311246253dc419e",
+      "historical_answer": "B",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "PCR",
+      "teaching_addendum": "O núcleo da respostaB permanece coerente: AESP não ganha indicação de amiodarona pelo QRS. As proposições sobre gestação e opioides precisam de confronto específico; o algoritmo adulto geral não encerra essa revisão.",
+      "source_ids": [
+        "ALS25"
+      ],
+      "disposition": "PARTIAL_SPECIAL_CIRCUMSTANCES_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q050",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+      "locator": "subjects[1].lessons[3].questions[2]",
+      "question_sha256": "68dc3e84e0c0954488299f07fb7056d9e26cc691506ba7a6a42f998b251a24fd",
+      "historical_answer": "A",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Profundidade e ventilação",
+      "teaching_addendum": "A permissão de ultrapassar6cm é o defeito da alternativaA. Explicitar AHA2025 na nota de estudo; “novo protocolo” continua como expressão histórica do enunciado2016.",
+      "source_ids": [
+        "BLS25"
+      ],
+      "disposition": "CORE_DOCUMENTARY_SUPPORT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q033",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[0].questions[1]",
+      "question_sha256": "2aca4b1d3dbb44258f95a9a61abb6fecc4a58abf258a40bffefb04d92f4a9991",
+      "historical_answer": "C",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Capnografia",
+      "teaching_addendum": "O valor8mmHg orienta reavaliar a RCP; não demonstra isoladamente defeito de via aérea ou causa da parada. A análise deve preservar a prioridade de compressões e a interpretação contextual.",
+      "source_ids": [
+        "ALS25"
+      ],
+      "disposition": "CORE_DOCUMENTARY_SUPPORT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q035",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[0].questions[2]",
+      "question_sha256": "44d10effbb46b3d05a87af68177530ebf206e981b2d08100c65671c7a1c4497b",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Limite diagnóstico",
+      "teaching_addendum": "Capnografia não confirma especificamente pneumotórax hipertensivo. A opção prognóstica precisa ser entendida como parte de avaliação multimodal; não criar regra de encerramento pelo número isolado.",
+      "source_ids": [
+        "ALS25"
+      ],
+      "disposition": "CORE_WITH_EXPLICIT_CAVEAT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q032",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[1].questions[0]",
+      "question_sha256": "0f3e2f3111cb2de0f770aae72ed80d258ddc74edfc1128e6d75daf94e46bb347",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Fármaco no ramo chocável",
+      "teaching_addendum": "Amiodarona é a resposta históricaD; conferir a sequência no algoritmo linear antes de afirmar timing universal a partir apenas do circular. Lidocaína também é opção para ritmo refratário, embora ausente nesta lista.",
+      "source_ids": [
+        "PCR25"
+      ],
+      "disposition": "PARTIAL_LINEAR_TIMING_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q059",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[1].questions[3]",
+      "question_sha256": "e796a68a65755c439b825073aafc1b717afbeaff853301fe5c3be069831a589c",
+      "historical_answer": "B",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Alternativa antiarrítmica",
+      "teaching_addendum": "O algoritmo2025 apresenta lidocaína como alternativa à amiodarona na FV/TV sem pulso refratária. O enunciado deve permanecer limitado a esse ramo; não generalizar à AESP.",
+      "source_ids": [
+        "PCR25"
+      ],
+      "disposition": "CORE_DOCUMENTARY_SUPPORT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q057",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[1].questions[1]",
+      "question_sha256": "53beec21c1ebedc4bfc52fcc6da69c26eced6d9b68994b71054d5072aede60dd",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Unidade da adrenalina",
+      "teaching_addendum": "Conferido2–10mcg/min em infusão no algoritmo de bradicardia. Destacar que mcg/kg/min modifica a dose e1mg pertence a outro contexto; a faixa não é orientação de bolus.",
+      "source_ids": [
+        "BRADI25"
+      ],
+      "disposition": "CORE_DOCUMENTARY_SUPPORT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q058",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[1].questions[2]",
+      "question_sha256": "8e796d0baf5a031918b0c9d012d44d4d7634b1a66d648e04adab0765a86e4177",
+      "historical_answer": "B",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Unidade da dopamina",
+      "teaching_addendum": "Conferido5–20mcg/kg/min em infusão. A unidade por peso integra a resposta e não deve ser omitida no comentário ou na apresentação.",
+      "source_ids": [
+        "BRADI25"
+      ],
+      "disposition": "CORE_DOCUMENTARY_SUPPORT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q036",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[2].questions[0]",
+      "question_sha256": "6cae4837ed6b798533dd3fb23dad717dbd3e2e7edb2c2f3f08e16f55cde5dda2",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Opção disponível versus exclusividade",
+      "teaching_addendum": "Adrenalina é compatível entre as opções. A aula deve informar que o algoritmo também admite dopamina/estimulação conforme contexto, evitando ensinar exclusividade da droga.",
+      "source_ids": [
+        "BRADI25"
+      ],
+      "disposition": "CORE_WITH_EXPLICIT_CAVEAT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q018",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+      "locator": "subjects[0].lessons[7].questions[0]",
+      "question_sha256": "4c61187e210867afbd10cd409200f8420f33cc95515081abf8b2ffe13ee46fae",
+      "historical_answer": "A",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "SOFA e atualização2026",
+      "teaching_addendum": "Separar a pergunta sobre domínios do SOFA clássico da definição introdutória e da estratégia atual de triagem. SSC2026 não valida automaticamente o escore completo da prova nem sua aplicação como filtro único.",
+      "source_ids": [
+        "SSC26"
+      ],
+      "disposition": "PARTIAL_SOFA_VERSION_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q043",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+      "locator": "subjects[0].lessons[12].questions[2]",
+      "question_sha256": "ab8de045fc2c6b3ce421eaf9304aaee190dfe63f95bf3a8bd782edf40a46ff64",
+      "historical_answer": "E",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Fator precipitante",
+      "teaching_addendum": "A ingestão proteica isolada continua sendo a exceção pretendida no item. Na aula, acrescentar que glicemia pouco elevada não exclui cetoacidose em contextos apropriados; isso não altera a letra histórica.",
+      "source_ids": [
+        "CAD24"
+      ],
+      "disposition": "CORE_WITH_EXPLICIT_CAVEAT",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q041",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+      "locator": "subjects[2].lessons[4].questions[0]",
+      "question_sha256": "ff453c88ea9ea766ee85b2c378f210b6fd116c07f471a55b7e939803458d895d",
+      "historical_answer": "C",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Limite etário e fluido",
+      "teaching_addendum": "Paciente16anos: não transferir o limiar adulto3,5mmol/L como validação integral pediátrica. K2,8 é dado central, mas concentração do fluido, peso, cetonas e acompanhamento neurológico precisam de referência pediátrica própria.",
+      "source_ids": [
+        "CAD24"
+      ],
+      "disposition": "HOLD_PEDIATRIC_PROTOCOL",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q049",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+      "locator": "subjects[2].lessons[10].questions[0]",
+      "question_sha256": "0f1bec292e92a01c9e97960bf491234afa89178c0b227bd759bf20e55df17ed9",
+      "historical_answer": "E",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Cronicidade e rim único",
+      "teaching_addendum": "CGA e avaliação conjunta de filtração/albuminúria apoiam parte do comentário. A afirmação universal sobre rim único não foi adjudicada pela síntese KDIGO; conservar bloqueio específico e não marcar todo o item como atualizado.",
+      "source_ids": [
+        "KDIGO24"
+      ],
+      "disposition": "HOLD_UNIVERSAL_SOLITARY_KIDNEY_CLAIM",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q043",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+      "locator": "subjects[1].lessons[9].questions[0]",
+      "question_sha256": "c4e0c0eda378be042d69c08949d9fed12d00ae1c21a6961cacd09b5b70fa0670",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Transcrição e inferência",
+      "teaching_addendum": "Detectada expressão “14000 mil leucócitos” na transcrição; conferir original antes de corrigir unidade. Desidratação sugere mecanismo pré-renal, mas não exclui lesão coexistente ou cronicidade sem creatinina basal.",
+      "source_ids": [
+        "KDIGO24"
+      ],
+      "disposition": "HOLD_SOURCE_TRANSCRIPTION_AND_DIFFERENTIAL",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q060",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+      "locator": "subjects[0].lessons[9].questions[0]",
+      "question_sha256": "a2a1d48ca3cd350cf50de00920c143b0575fd66762a1d5f68225873693ea3be0",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Causas e coexistência",
+      "teaching_addendum": "Manter a distinção entre associação típica e possibilidade de causas concomitantes. UKKA2026 atualiza manejo e graduação da evidência; não usar essa atualização como prova automática de cada causa listada na questão.",
+      "source_ids": [
+        "UKKA26"
+      ],
+      "disposition": "PARTIAL_ETIOLOGY_REFERENCE_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q049",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+      "locator": "subjects[2].lessons[6].questions[0]",
+      "question_sha256": "dc264f410ee17f9cb7e3757aa12a3a174bb2c61f9ded0f7eb3cd35465619dc6e",
+      "historical_answer": "E",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Reperfusão e classificação2026",
+      "teaching_addendum": "A alternativaE reúne maior gravidade no caso histórico. Acrescentar ligação à aulaTEP2026, com categorias clínicas e avaliação de alternativas à trombólise; verificar contraindicações integralmente antes da liberação.",
+      "source_ids": [
+        "TEP26"
+      ],
+      "disposition": "PARTIAL_CONTRAINDICATIONS_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q058",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+      "locator": "subjects[2].lessons[12].questions[0]",
+      "question_sha256": "59da11f5d24c9c93edccba4581d3f76ddf42c163bab2ea7bc704d791c8139fe0",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Classes antitrombóticas",
+      "teaching_addendum": "A pergunta mistura classes. O resumoAHA2026 sustenta a distinção entre anticoagulação e terapia avançada, mas não nomeia todos os fármacos da lista; conferir referência farmacológica por alternativa.",
+      "source_ids": [
+        "TEP26"
+      ],
+      "disposition": "PARTIAL_DRUG_SPECIFIC_REFERENCE_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q040",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+      "locator": "subjects[0].lessons[5].questions[2]",
+      "question_sha256": "9e58859d19849ae4f2e099aea47e954a19209c176487b3e94f28093d5981a70d",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Erro introdutório e suporte",
+      "teaching_addendum": "Detectado erro conceitual na abertura: insulina é hormônio, não enzima. A alternativaD é inadequada, masC eE exigem fontes específicas. ACG2024 apoia alimentação precoce e antibiótico conforme infecção, sem validar toda a redação.",
+      "source_ids": [
+        "PAN24"
+      ],
+      "disposition": "HOLD_STEM_ERROR_AND_OTHER_ASSERTIONS",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q041",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+      "locator": "subjects[1].lessons[6].questions[2]",
+      "question_sha256": "d79bc3340a3cc23ad250d7efb60e864014b9ef6c6bf48a64400ad6a95c0a4e0d",
+      "historical_answer": "B",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Diagnóstico versus prognóstico",
+      "teaching_addendum": "Separar o papel prognóstico deRanson do diagnóstico. ACG consultado foi um resumo de manejo; etiologias virais e todo o conjunto de alternativas ainda precisam de evidência específica.",
+      "source_ids": [
+        "PAN24"
+      ],
+      "disposition": "PARTIAL_ETIOLOGY_REFERENCE_PENDING",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q015",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+      "locator": "subjects[0].lessons[4].questions[0]",
+      "question_sha256": "46a691741cdd594f93a2f0b65473cc6c7969fc4eb52578eb9100ad185272f667",
+      "historical_answer": "C",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Pressão diferencial",
+      "teaching_addendum": "Verificado90−70=20mmHg. Exigir discussão de perfusão e gravidade; não converter gabaritoC em classificação automática grupoC. O plano descrito na resposta é resumido e não substitui reavaliação.",
+      "source_ids": [
+        "DENGUE24"
+      ],
+      "disposition": "HOLD_SEVERITY_ADJUDICATION",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q034",
+      "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+      "locator": "subjects[2].lessons[1].questions[0]",
+      "question_sha256": "d6f93a6747dd839be0f9163e0991054809dea1c3c660cb0c57460d35b9a57924",
+      "historical_answer": "D",
+      "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+      "focus": "Conferência aritmética integral",
+      "teaching_addendum": "25mg em250mL=100mcg/mL;0,5×50×60=1500mcg/h;1500/100=15mL/h. Conferência inversa recupera0,5mcg/kg/min. O exercício não identifica o fármaco e não comprova compatibilidade de diluição real.",
+      "source_ids": [],
+      "disposition": "ARITHMETIC_VERIFIED_NOT_CLINICAL_PRESCRIPTION",
+      "approved": false,
+      "independent_review": "NOT_RUN",
+      "original_modified": false
+    }
+  ]
+}

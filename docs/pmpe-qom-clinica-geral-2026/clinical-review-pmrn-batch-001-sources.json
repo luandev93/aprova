@@ -1,0 +1,65 @@
+{
+  "checkpoint": "050",
+  "approved": false,
+  "records": [
+    {
+      "source_id": "SRC-146",
+      "title": "CDC BMI adulto",
+      "url": "https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html",
+      "read_status": "PRIMARY_WEB_BODY_READ",
+      "scope": "Faixas IMC adulto e limites do indicador; cálculo100/1.8² conferido separadamente."
+    },
+    {
+      "source_id": "SRC-147",
+      "title": "CFM Resolução2217/2018",
+      "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2217_2018.pdf",
+      "read_status": "PRIMARY_PDF_SECTIONS_READ",
+      "scope": "PDF17 páginas,considerandos/preâmbulo/princípios pp.1–3; alterações2222/2018 e2226/2019 indicadas na capa. Sem certificação integral do inventário normativo.",
+      "download_sha256": "2e7a95e3550690af6cfaf825951db6e06f78964b58ce3d6a96c3765945466777"
+    },
+    {
+      "source_id": "SRC-148",
+      "title": "MS Manual acidentes animais peçonhentos",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/manual_diagnostico_tratamento_acidendes_animais_peconhentos_2ed_rev.pdf",
+      "read_status": "OFFICIAL_MANUAL_PDF_SECTIONS_READ",
+      "scope": "PDFp.23,açõe locais/coagulantes/hemorrágicas; documento histórico para núcleo fisiopatológico,sem atualizar soroterapia.",
+      "download_sha256": "ce7c00420f6d742f8dc189332cb62296ec9ee3f95796636460e33b7df91fc274"
+    },
+    {
+      "source_id": "SRC-149",
+      "title": "IDSA bacteriúria assintomática2019",
+      "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/",
+      "read_status": "PRIMARY_WEB_BODY_SECTIONS_READ",
+      "scope": "Página marcada CURRENT;seçãoDefinitions e população saudável não gestante. EAS isolado não satisfaz definição quantitativa por cultura."
+    },
+    {
+      "source_id": "SRC-150",
+      "title": "MS SAMU suporte avançado2016",
+      "url": "https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_avancado_vida.pdf",
+      "read_status": "OFFICIAL_PROTOCOL_PDF_SECTION_READ",
+      "scope": "PDFp.550,ATox2 tabela4: síndrome anticolinérgica;fonte histórica sobre reconhecimento de padrão,não certificação de conduta atual.",
+      "download_sha256": "454859f7c352f59ce98e3996d0953478301afc498177181894c7d6ea1cc074aa"
+    },
+    {
+      "source_id": "SRC-151",
+      "title": "WHO meningitis2025",
+      "url": "https://www.who.int/publications/i/item/9789240108042",
+      "read_status": "PRIMARY_INDEX_AND_HOSTED_PRIMARY_EXCERPTS_READ",
+      "scope": "Definições e perfil liquórico indexados no documento OMS hospedado em https://www.ncbi.nlm.nih.gov/books/NBK614844/table/ch3.tab1/ ;corpo do espelho não retornou texto. Não reproduzida a tabela."
+    },
+    {
+      "source_id": "SRC-152",
+      "title": "IMACS câncer e miopatias2023",
+      "url": "https://www.nature.com/articles/s41584-023-01045-w",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "Texto e resumo primários indexados em https://pubmed.ncbi.nlm.nih.gov/37945774/ ; associação adulta com câncer. Correção2024 identificada https://www.nature.com/articles/s41584-024-01111-x ,corpo não conciliado; sem aplicar algoritmos de rastreamento."
+    },
+    {
+      "source_id": "SRC-153",
+      "title": "MS Intoxicação exógena e notificação",
+      "url": "https://www.gov.br/saude/pt-br/composicao/svsa/saude-ambiental/vigipeq",
+      "read_status": "PRIMARY_OFFICIAL_INDEXED_EXCERPTS",
+      "scope": "Notificação/Sinan,também https://bvsms.saude.gov.br/bvs/publicacoes/intoxicacao_exogena_sinan.pdf ;lista normativa e recorte temporal ainda pendentes."
+    }
+  ]
+}

@@ -1,0 +1,828 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "022-MODERNIZE-IX-P3",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 24,
+    "modernize_closed": 24,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IX-88",
+      "topic": "dislipidemia e ASCVD",
+      "statement": "Paciente com ASCVD permanece com LDL acima da meta apesar de estatina máxima tolerada. Qual estratégia pode ser adicionada?",
+      "options": [
+        {
+          "body": "Ezetimiba e, conforme risco/LDL, terapia com PCSK9 ou outras opções como inclisirana/bempedoico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Suspender estatina obrigatoriamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrato é sempre a segunda linha para LDL.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Niacina é obrigatória em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma terapia adicional reduz risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sequenciamento depende de risco, LDL, tolerância e disponibilidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-89",
+      "topic": "hipertrigliceridemia grave",
+      "statement": "Qual medida é prioritária em hipertrigliceridemia grave com risco de pancreatite?",
+      "options": [
+        {
+          "body": "Reduzir rapidamente triglicerídeos com dieta apropriada, tratar causas secundárias e usar terapia farmacológica indicada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumentar ingestão de álcool.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ignorar diabetes descompensado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar estatina como única intervenção em qualquer valor extremo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumentar gordura dietética.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fibrato/ômega-3 e controle de causas podem ser necessários; chylomicronemia genética exige abordagem específica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-90",
+      "topic": "hipercolesterolemia familiar",
+      "statement": "Qual achado aumenta suspeita de hipercolesterolemia familiar?",
+      "options": [
+        {
+          "body": "LDL muito elevado desde idade jovem com história familiar de doença cardiovascular precoce.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Triglicerídeos discretamente elevados isolados.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "HDL alto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Glicemia normal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de história familiar exclui totalmente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Avaliação clínica pode ser complementada por genética e rastreamento em cascata familiar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-91",
+      "topic": "síndrome metabólica e MASLD",
+      "statement": "Qual condição hepática está fortemente associada a obesidade visceral, resistência insulínica e dislipidemia?",
+      "options": [
+        {
+          "body": "MASLD.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hepatite A crônica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de Wilson obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PBC em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hepatite autoimune obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "MASLD substituiu grande parte da antiga nomenclatura NAFLD e se associa a risco cardiometabólico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-92",
+      "topic": "síndrome metabólica — risco cardiovascular em diabetes",
+      "statement": "Qual afirmação sobre a epidemiologia da síndrome metabólica é correta?",
+      "options": [
+        {
+          "body": "Em pessoas com diabetes mellitus, a coexistência de síndrome metabólica está associada a maior prevalência de doença cardiovascular do que no diabetes isolado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Depois dos 60 anos, homens são mais frequentemente afetados por síndrome metabólica do que mulheres.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O índice de massa corporal é o indicador que mais fortemente se associa à resistência à insulina e ao risco de diabetes, superando a circunferência abdominal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A maior prevalência já registrada nos Estados Unidos ocorre entre mulheres mexicano-americanas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A prevalência mundial mais baixa é observada na população japonesa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A coexistência de síndrome metabólica em pessoas com diabetes tipo 2 ou intolerância à glicose associa-se a maior prevalência de doença cardiovascular. A prevalência varia com idade, etnia e critérios diagnósticos; após os 60 anos, mulheres são mais afetadas que homens, e a obesidade central medida pela circunferência abdominal se associa mais fortemente à resistência à insulina e ao risco cardiometabólico do que o IMC isolado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-96",
+      "topic": "hipofosfatemia grave",
+      "statement": "Qual princípio orienta reposição IV de fosfato em hipofosfatemia grave sintomática?",
+      "options": [
+        {
+          "body": "Dose e velocidade devem considerar nível sérico, sintomas, função renal, potássio e cálcio, com monitorização.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar taxa fixa universal sem monitorar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Evitar reposição em qualquer sintoma grave.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fosfato nunca afeta cálcio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Função renal é irrelevante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Reposição excessiva pode causar hipocalcemia e calcificação; individualização é essencial.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-97",
+      "topic": "vitamina D — avaliação",
+      "statement": "Qual exame reflete melhor o estoque corporal de vitamina D?",
+      "options": [
+        {
+          "body": "25-hidroxivitamina D.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "1,25-di-hidroxivitamina D em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "PTH isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cálcio urinário isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fosfatase alcalina isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "25-OH-D é o marcador usual quando a avaliação é clinicamente indicada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-98",
+      "topic": "vitamina D — suplementação",
+      "statement": "Qual princípio é adequado para suplementação de vitamina D?",
+      "options": [
+        {
+          "body": "Individualizar conforme risco, dieta, exposição, saúde óssea e níveis quando indicados, evitando dose fixa universal para toda população.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar megadose diária em qualquer adulto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nunca suplementar idosos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar todos com a mesma dose independentemente de função renal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vitamina D não se relaciona à saúde óssea.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Recomendações populacionais e tratamento de deficiência são situações distintas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-101",
+      "topic": "rastreamento de osteoporose",
+      "statement": "Qual mulher deve realizar rastreamento de osteoporose de rotina?",
+      "options": [
+        {
+          "body": "Mulher com 65 anos ou mais; pós-menopausa mais jovem pode ser rastreada se risco aumentado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente após fratura de quadril.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Toda mulher aos 30 anos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nunca rastrear sem sintomas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas se cálcio sérico estiver baixo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Risco clínico e idade guiam densitometria.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-102",
+      "topic": "FRAX",
+      "statement": "Qual ferramenta pode estimar risco de fratura osteoporótica em 10 anos?",
+      "options": [
+        {
+          "body": "FRAX.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "CHA2DS2-VASc.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Wells.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "MELD.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "CURB-65.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "FRAX integra fatores clínicos e pode incluir densidade mineral óssea quando disponível.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-103",
+      "topic": "osteoporose — epidemiologia",
+      "statement": "Como devem ser apresentadas taxas de fratura osteoporótica?",
+      "options": [
+        {
+          "body": "Com ano, idade, sexo e população de referência.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Como percentuais universais permanentes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sem considerar idade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sem diferenciar fratura vertebral e quadril.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sem fonte.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Epidemiologia óssea varia entre populações e períodos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-104",
+      "topic": "bisfosfonatos",
+      "statement": "Qual mecanismo principal dos bisfosfonatos?",
+      "options": [
+        {
+          "body": "Inibir reabsorção óssea mediada por osteoclastos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Estimular diretamente osteoblastos como anabólico puro.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bloquear PTH.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumentar calcitonina endógena obrigatoriamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Agir como estrogênio sistêmico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "São anti-reabsortivos e continuam opções de primeira linha em muitos pacientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-105",
+      "topic": "denosumabe",
+      "statement": "Qual cuidado é essencial ao interromper denosumabe?",
+      "options": [
+        {
+          "body": "Planejar terapia anti-reabsortiva subsequente para reduzir rebound de turnover e fraturas vertebrais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Suspender sem plano em qualquer paciente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rebound não ocorre.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar apenas cálcio como transição.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nunca monitorar risco de fratura.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Interrupção abrupta pode causar perda óssea rápida e múltiplas fraturas vertebrais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-106",
+      "topic": "teriparatida/abaloparatida",
+      "statement": "Qual classe é considerada anabólica para osso?",
+      "options": [
+        {
+          "body": "Análogos de PTH/PTHrP, como teriparatida ou abaloparatida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bisfosfonatos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Denosumabe.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Calcitonina nasal como principal anabólico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Estatina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Terapias anabólicas são úteis em alto risco de fratura e geralmente seguidas por anti-reabsortivo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-107",
+      "topic": "romosozumabe",
+      "statement": "Qual mecanismo combina formação óssea aumentada e reabsorção reduzida?",
+      "options": [
+        {
+          "body": "Bloqueio de esclerostina por romosozumabe.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Inibição de RANKL por denosumabe apenas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bisfosfonato oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Calcitonina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vitamina D isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Romosozumabe é opção para alto risco, com consideração de risco cardiovascular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-108",
+      "topic": "sequenciamento em osteoporose",
+      "statement": "Em paciente de risco muito alto tratado inicialmente com anabólico, qual estratégia costuma consolidar ganho ósseo?",
+      "options": [
+        {
+          "body": "Seguir com terapia anti-reabsortiva.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Suspender toda terapia ao final do anabólico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar apenas analgésico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Evitar bisfosfonato/denosumabe sempre.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Trocar por corticosteroide.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sequenciamento anabólico → anti-reabsortivo preserva ganhos de densidade e reduz risco de fratura.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-111",
+      "topic": "osteogênese imperfeita",
+      "statement": "Qual princípio é correto no manejo de osteogênese imperfeita?",
+      "options": [
+        {
+          "body": "Cuidado multidisciplinar com reabilitação, prevenção de fraturas e terapias ósseas selecionadas conforme idade e gravidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Imobilização prolongada é desejável.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não há papel para fisioterapia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Toda doença é causada por deficiência de vitamina D.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cirurgia ortopédica nunca é usada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A genética e o fenótipo orientam acompanhamento; terapias anti-reabsortivas podem ser usadas em cenários específicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-112",
+      "topic": "Marfan e exercício",
+      "statement": "Em síndrome de Marfan, decisão sobre atividade esportiva deve considerar principalmente o quê?",
+      "options": [
+        {
+          "body": "Dimensões da aorta, crescimento, genótipo/fenótipo, valvopatias e risco cardiovascular individual.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proibir todo exercício em qualquer paciente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente altura corporal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aorta não precisa ser monitorada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Treino isométrico intenso é sempre seguro.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Restrições devem ser individualizadas após avaliação cardiovascular completa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-113",
+      "topic": "hemocromatose — tratamento e orientações a evitar",
+      "statement": "Todas as medidas abaixo podem ter papel no tratamento da hemocromatose hereditária e de suas complicações, EXCETO:",
+      "options": [
+        {
+          "body": "Quelantes de ferro, em situações selecionadas nas quais a flebotomia não é viável ou está contraindicada.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Reduzir ou evitar álcool conforme presença de lesão hepática e fase do tratamento.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reposição de testosterona quando houver hipogonadismo documentado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Suplementação rotineira de vitamina C em altas doses durante a sobrecarga de ferro.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Flebotomia terapêutica seriada, principal estratégia de remoção de ferro quando indicada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A flebotomia é o tratamento central da sobrecarga por hemocromatose; quelantes e tratamento de complicações são considerados em situações apropriadas. Suplementos de vitamina C devem ser evitados especialmente antes da depleção de ferro, pois podem aumentar a absorção/disponibilidade de ferro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-114",
+      "topic": "hemocromatose — rastreamento bioquímico",
+      "statement": "Homem assintomático pergunta sobre rastreamento de hemocromatose hereditária. Qual combinação de exames é o primeiro passo bioquímico mais apropriado?",
+      "options": [
+        {
+          "body": "Saturação de transferrina e ferritina sérica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste genético HFE isolado como rastreio inicial universal, sem avaliação bioquímica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ressonância magnética hepática para todos os indivíduos assintomáticos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dosagem isolada de ferro sérico, sem cálculo da saturação de transferrina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não existe teste bioquímico útil para investigar sobrecarga de ferro.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A saturação de transferrina e a ferritina são os exames bioquímicos iniciais usados para avaliar sobrecarga de ferro. O teste genético HFE pode ser indicado conforme os resultados, a história familiar e o contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-115",
+      "topic": "hemocromatose — confirmação etiológica em quadro clínico típico",
+      "statement": "Homem de 55 anos com diabetes, fraqueza, perda de peso, dor abdominal difusa, disfunção erétil, hepatomegalia, atrofia testicular, pele acinzentada e artropatia metacarpofalângica apresenta forte suspeita de hemocromatose hereditária. Após confirmar bioquimicamente sobrecarga de ferro, qual exame ajuda a identificar a causa hereditária comum?",
+      "options": [
+        {
+          "body": "Anticorpo antimúsculo liso.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Ceruloplasmina sérica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ultrassonografia hepática com Doppler.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticorpo contra o antígeno de superfície da hepatite B.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste genético para variantes patogênicas de HFE, interpretado junto aos índices de ferro.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Diabetes, hepatomegalia, hipogonadismo, pigmentação cutânea e artropatia sugerem sobrecarga sistêmica de ferro. Saturação de transferrina e ferritina caracterizam a sobrecarga; a investigação de variantes HFE pode estabelecer a etiologia hereditária no contexto apropriado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-118",
+      "topic": "Wilson — insuficiência hepática aguda",
+      "statement": "Qual é o tratamento definitivo em doença de Wilson com insuficiência hepática aguda grave?",
+      "options": [
+        {
+          "body": "Transplante hepático urgente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Quelante oral isolado sempre é suficiente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Flebotomia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "AAS.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Iodo radioativo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na falência fulminante, transplante é definitivo; quelantes são usados em doença não fulminante conforme contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-120",
+      "topic": "porfiria cutânea tardia",
+      "statement": "Qual terapia é usada na porfiria cutânea tardia?",
+      "options": [
+        {
+          "body": "Flebotomia periódica ou hidroxicloroquina em baixa dose, além de tratar fatores precipitantes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hidroxicloroquina em alta dose diária como padrão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transfusão crônica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Reposição de ferro.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Prednisona obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Reduzir ferro e fatores precipitantes é central; doses altas de antimalárico podem mobilizar porfirinas excessivamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-123",
+      "topic": "cistinúria",
+      "statement": "Qual medida reduz recorrência de cálculos de cistina?",
+      "options": [
+        {
+          "body": "Alta ingestão de líquidos e alcalinização urinária, acrescentando fármaco tiol em recorrência resistente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Acidificar urina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Restringir líquidos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Suplementar cistina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar antibiótico crônico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cristais hexagonais são clássicos; prevenção busca diluir e aumentar solubilidade da cistina.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

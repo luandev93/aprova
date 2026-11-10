@@ -14,6 +14,7 @@ import {
   getStudyCourse,
   listMockExams,
   type Difficulty,
+  type MockExamFeedbackMode,
   type MockExamListItem,
   type MockExamMode,
   type StudySubject,
@@ -42,6 +43,7 @@ export default function SimuladosPage() {
   const [quantity, setQuantity] = useState("20");
   const [duration, setDuration] = useState("60");
   const [mode, setMode] = useState<MockExamMode>("complete");
+  const [feedbackMode, setFeedbackMode] = useState<MockExamFeedbackMode>("immediate");
   const [repeatAnswered, setRepeatAnswered] = useState(false);
   const [error, setError] = useState("");
   const [generating, setGenerating] = useState(false);
@@ -126,6 +128,13 @@ export default function SimuladosPage() {
 
   const field = "select-field";
 
+  function selectCourse(nextCourseId: string) {
+    setSubjects([]);
+    setSubjectId("");
+    setError("");
+    setCourseId(nextCourseId);
+  }
+
   async function generate() {
     if (!courseId) {
       setError("Selecione um curso.");
@@ -141,6 +150,7 @@ export default function SimuladosPage() {
       const exam = await createMockExam({
         course_id: courseId,
         mode,
+        feedback_mode: feedbackMode,
         subject_id: mode !== "complete" && subjectId ? subjectId : undefined,
         difficulty: difficulty || undefined,
         quantity: Number(quantity),
@@ -174,8 +184,24 @@ export default function SimuladosPage() {
             </select>
           </label>
           <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
+            <span>Correção</span>
+            <select
+              className={field}
+              value={feedbackMode}
+              onChange={(e) => setFeedbackMode(e.target.value as MockExamFeedbackMode)}
+            >
+              <option value="immediate">Comentado — feedback imediato</option>
+              <option value="traditional">Tradicional — sem comentários</option>
+            </select>
+            <span style={{ fontSize: 10.5, color: "var(--muted)" }}>
+              {feedbackMode === "traditional"
+                ? "As respostas são registradas sem mostrar acerto, erro, gabarito ou explicação durante a prova."
+                : "Após responder, o APROVA mostra acerto ou erro, alternativa correta e explicação."}
+            </span>
+          </label>
+          <label style={{ display: "grid", gap: 5, fontSize: 11 }}>
             <span>Curso</span>
-            <select className={field} value={courseId} onChange={(e) => setCourseId(e.target.value)}>
+            <select className={field} value={courseId} onChange={(e) => selectCourse(e.target.value)}>
               {courses.length === 0 && <option value="">Nenhum curso liberado</option>}
               {courses.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -333,6 +359,9 @@ export default function SimuladosPage() {
                     <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
                       <strong style={{ fontSize: 13 }}>{modeLabel[exam.mode]}</strong>
                       <span className="stat-help">{exam.course_title}</span>
+                      <span className="stat-help">
+                        {exam.feedback_mode === "traditional" ? "Tradicional" : "Comentado"}
+                      </span>
                     </div>
                     <div className="stat-help" style={{ marginTop: 3 }}>
                       {date} ·{" "}

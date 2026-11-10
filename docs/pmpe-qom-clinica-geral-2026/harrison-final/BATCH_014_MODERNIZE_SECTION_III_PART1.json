@@ -1,0 +1,998 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "014-MODERNIZE-III-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 29,
+    "modernize_closed": 29,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-1",
+      "topic": "carga global de doenças infecciosas",
+      "statement": "Qual princípio é adequado ao comparar a carga global de doenças infecciosas?",
+      "options": [
+        {
+          "body": "Usar dados contemporâneos e regionais, pois posição entre causas de morte varia por período, país e faixa etária.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Considerar doenças infecciosas sempre a principal causa mundial de morte.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar números absolutos históricos como invariáveis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ignorar resistência antimicrobiana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Desconsiderar diferenças entre regiões.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A epidemiologia global é dinâmica; o núcleo preservável é reconhecer desigualdades regionais e a relevância persistente de resistência e infecções emergentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-4",
+      "topic": "microbioma humano",
+      "statement": "Qual afirmação sobre microbioma humano é correta?",
+      "options": [
+        {
+          "body": "A composição varia entre indivíduos e pode modular colonização por patógenos, metabolismo e respostas imunes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Existe um microbioma idêntico e fixo em todos os adultos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Microbiota não interage com imunidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibióticos não alteram microbiota.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Microbioma é composto apenas por bactérias patogênicas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Microbioma é ecossistema variável e funcionalmente relevante; associações causais específicas devem ser tratadas com cautela.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-5",
+      "topic": "sepse pós-esplenectomia — antibioticoterapia empírica",
+      "statement": "Homem de 42 anos, esplenectomizado após trauma há duas décadas, sem acompanhamento médico recente, chega ao pronto-socorro com febre de 39,1 °C, pressão arterial de 70/40 mmHg, taquicardia e taquipneia. Há suspeita de sepse fulminante pós-esplenectomia. Qual antibioticoterapia empírica intravenosa deve ser iniciada imediatamente?",
+      "options": [
+        {
+          "body": "Ceftriaxona associada a vancomicina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ceftriaxona, ampicilina e vancomicina de rotina, sem considerar suspeita de meningite.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ceftriaxona, vancomicina e anfotericina B.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Clindamicina, gentamicina e vancomicina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Clindamicina e quinina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A asplenia aumenta o risco de sepse fulminante por bactérias encapsuladas. Em um paciente em choque, a cobertura empírica deve ser iniciada sem atraso; ceftriaxona associada a vancomicina é uma opção inicial apropriada, com ajuste posterior conforme culturas, epidemiologia local e suspeita de meningite ou outros focos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-8",
+      "topic": "Vibrio vulnificus — tratamento antimicrobiano",
+      "statement": "Homem de 56 anos com cirrose alcoólica apresenta febre, dor intensa e eritema rapidamente progressivo na perna após pequena laceração durante o manuseio de frutos do mar em água costeira morna. Em poucas horas surgem bolhas hemorrágicas e hipotensão; há suspeita de infecção invasiva por Vibrio vulnificus. Qual esquema antimicrobiano empírico deve ser iniciado imediatamente?",
+      "options": [
+        {
+          "body": "Ceftazidima associada a doxiciclina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ceftriaxona isolada, sem cobertura adicional.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Metronidazol associado a fluconazol.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sulfametoxazol-trimetoprima isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vancomicina isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "V. vulnificus pode causar infecção invasiva da ferida e sepse rapidamente progressiva após exposição costeira, sobretudo em pessoas com doença hepática. A terapêutica empírica para doença grave inclui uma cefalosporina de terceira geração, como ceftazidima, associada a doxiciclina; avaliação cirúrgica urgente, desbridamento quando indicado e suporte hemodinâmico não devem ser atrasados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-9",
+      "topic": "fasciíte necrosante",
+      "statement": "Paciente pós-operatório apresenta dor intensa desproporcional ao exame, febre e rápida progressão de edema. Qual conduta é decisiva?",
+      "options": [
+        {
+          "body": "Avaliação cirúrgica imediata para exploração/desbridamento associada a antibióticos de amplo espectro.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar formação de abscesso bem delimitado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tratar somente com antibiótico oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticosteroide isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Exame de imagem deve sempre preceder cirurgia mesmo em instabilidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fasciíte necrosante é emergência de source control; atraso no desbridamento piora mortalidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-10",
+      "topic": "sarampo — epidemiologia",
+      "statement": "Qual fator favorece ressurgimento de sarampo em regiões onde a doença havia sido controlada?",
+      "options": [
+        {
+          "body": "Bolsões de baixa cobertura vacinal associados à importação de casos e transmissão sustentada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vacinação MMR causa sarampo comunitário persistente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sarampo não pode ser importado por viajantes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cobertura vacinal não influencia surtos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A doença ocorre apenas em adultos idosos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sarampo é altamente transmissível; surtos atuais devem ser contextualizados por ano/local e cobertura vacinal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-11",
+      "topic": "transmissão do sarampo",
+      "statement": "Após importação de um caso de sarampo, qual condição permite transmissão comunitária sustentada?",
+      "options": [
+        {
+          "body": "Concentração de pessoas suscetíveis/não vacinadas em redes com contato próximo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cobertura vacinal muito alta e homogênea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Uso de antibióticos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Imunidade populacional robusta.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de contato respiratório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O princípio epidemiológico é a perda de imunidade coletiva local; números de surtos históricos não devem ser decorados sem data.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-14",
+      "topic": "vacina febre amarela em viajantes",
+      "statement": "Qual vacina pode ser exigida por alguns países da África subsaariana conforme destino, origem da viagem e Regulamento Sanitário Internacional?",
+      "options": [
+        {
+          "body": "Febre amarela, com certificado internacional quando aplicável.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cólera para entrada universal em toda África.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hepatite C.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "HIV.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Malária.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Exigências são específicas de país/itinerário e podem mudar; devem ser confirmadas em fontes oficiais de viagem.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-15",
+      "topic": "quimioprofilaxia da malária",
+      "statement": "Viajante saudável irá a área de malária resistente à cloroquina. Qual princípio orienta profilaxia?",
+      "options": [
+        {
+          "body": "Escolher atovaquona-proguanil, doxiciclina, mefloquina ou outra opção conforme destino, resistência, comorbidades e duração da viagem.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cloroquina serve para todos os destinos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Profilaxia elimina necessidade de proteção contra mosquitos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Primaquina pode ser usada sem testar G6PD.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma droga precisa ser continuada após a viagem.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Escolha e duração dependem do fármaco e do destino; proteção contra picadas permanece indispensável.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-17",
+      "topic": "mudanças climáticas e infecções",
+      "statement": "Qual efeito das mudanças climáticas sobre doenças infecciosas é biologicamente plausível?",
+      "options": [
+        {
+          "body": "Alterar distribuição de vetores e ampliar sazonalidade/áreas de doenças como dengue, malária e outras arboviroses.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eliminar doenças vetoriais em regiões quentes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não modificar ecologia de vetores.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Afetar apenas infecções bacterianas hospitalares.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Impedir eventos extremos associados a surtos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Clima, mobilidade humana e ecologia interagem; o impacto é heterogêneo e não deve ser expresso como previsão absoluta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-18",
+      "topic": "CAP em hospitalizados",
+      "statement": "Qual agente deve ser lembrado em pneumonia adquirida na comunidade grave/hospitalizada, embora seja menos comum em tratamento ambulatorial típico?",
+      "options": [
+        {
+          "body": "Staphylococcus aureus, especialmente após influenza ou em doença necrosante, conforme contexto epidemiológico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "S. aureus nunca causa CAP.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Todo hospitalizado tem Pseudomonas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumococo só ocorre em ambulatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vírus respiratórios não causam CAP grave.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Etiologia depende de gravidade, comorbidades e fatores de risco; cobertura empírica anti-MRSA/antipseudomonas não é automática sem risco validado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-22",
+      "topic": "duração do tratamento da CAP",
+      "statement": "Adulto com CAP não complicada melhora clinicamente após antibiótico. Como definir duração?",
+      "options": [
+        {
+          "body": "Basear em estabilidade clínica e resposta, com cursos curtos, frequentemente cerca de 5 dias, quando critérios são atendidos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tratar sempre por 14 dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Interromper após 24 horas independentemente de estabilidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A duração depende apenas da radiografia normalizar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Todo paciente exige antibiótico IV por uma semana.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Duração deve ser individualizada por estabilidade, agente e complicações, evitando números rígidos fora do contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-23",
+      "topic": "abscesso pulmonar — características e indicação de intervenção",
+      "statement": "Sobre abscessos pulmonares primários, todas as afirmações abaixo são verdadeiras, EXCETO:",
+      "options": [
+        {
+          "body": "Os abscessos primários são frequentemente localizados nos segmentos posteriores dos lobos superiores e nos segmentos superiores dos lobos inferiores, dependendo da posição durante a aspiração.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Bactérias anaeróbias da flora orofaríngea participam frequentemente da etiologia, muitas vezes em infecção polimicrobiana.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ampicilina-sulbactam intravenosa é uma opção de tratamento em pacientes hospitalizados.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A cirurgia deve ser indicada rotineiramente sempre que a cavidade do abscesso ultrapassar 2 cm, independentemente da resposta ao tratamento clínico.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Aspiração orofaríngea é o principal fator de risco para abscesso pulmonar primário.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aspiração é o principal fator de risco e os abscessos primários são frequentemente polimicrobianos, com participação de anaeróbios. Ampicilina-sulbactam é uma opção clínica. Intervenção cirúrgica não é indicada rotineiramente apenas porque a cavidade ultrapassa 2 cm; considera-se drenagem/intervenção quando há falha terapêutica, complicações ou abscessos grandes e persistentes, em contexto multidisciplinar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-26",
+      "topic": "critérios Duke-ISCVID",
+      "statement": "Qual achado integra os critérios contemporâneos de endocardite infecciosa?",
+      "options": [
+        {
+          "body": "Imagem compatível por ecocardiografia e, em contextos selecionados de material protético, achados metabólicos/anatômicos adicionais podem contribuir conforme Duke-ISCVID 2023.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente o antigo Modified Duke pode ser usado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "PET/CT nunca contribui em prótese valvar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hemocultura não tem papel.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fenômenos vasculares são critérios maiores em todos os casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Duke-ISCVID 2023 atualizou microbiologia e imagem, especialmente em dispositivos/próteses.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-29",
+      "topic": "embolização na endocardite",
+      "statement": "Qual característica de vegetação aumenta risco de embolização sistêmica na endocardite esquerda?",
+      "options": [
+        {
+          "body": "Vegetação grande e móvel, especialmente em valva mitral, com maior risco nas primeiras fases do tratamento.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vegetação calcificada pequena sempre emboliza mais.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Localização não influencia risco.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico aumenta progressivamente risco embolígeno.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Embolização só ocorre em endocardite direita.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tamanho, mobilidade, localização, agente e embolização prévia influenciam risco e podem afetar decisão cirúrgica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-35",
+      "topic": "peritonite bacteriana espontânea — apresentação e critérios diagnósticos",
+      "statement": "Homem de 45 anos com provável cirrose e ascite é trazido por letargia, confusão, febre e dor abdominal difusa. O líquido ascítico apresenta 1.000 leucócitos/µL, dos quais 40% são neutrófilos. Qual afirmação sobre sua condição é verdadeira?",
+      "options": [
+        {
+          "body": "A febre está presente em mais da metade dos casos de peritonite bacteriana espontânea.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A terapia empírica inicial deve incluir metronidazol ou clindamicina de rotina para cobertura anaeróbia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A peritonite bacteriana espontânea não está confirmada, porque menos de 50% dos leucócitos são neutrófilos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Enterococcus é o agente causador mais provável na maioria dos casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A cultura do líquido ascítico apresenta rendimento superior a 90% dos casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A febre é frequente na peritonite bacteriana espontânea, embora sua ausência não a exclua. O diagnóstico é apoiado pela contagem absoluta de neutrófilos no líquido ascítico ≥250/µL: neste caso, 40% de 1.000 equivale a 400 PMN/µL. A cultura pode ser negativa, e o tratamento empírico não deve esperar o resultado da cultura; a cobertura anaeróbia rotineira não é necessária na ausência de suspeita de peritonite secundária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-40",
+      "topic": "CDI fulminante",
+      "statement": "Paciente com CDI apresenta choque e íleo. Qual esquema é compatível com doença fulminante?",
+      "options": [
+        {
+          "body": "Vancomicina enteral em dose elevada associada a metronidazol IV; considerar vancomicina retal se íleo impede entrega colônica e avaliar cirurgia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Metronidazol oral isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Loperamida isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fidaxomicina é obrigatória e exclusiva em choque com íleo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma avaliação cirúrgica é necessária em megacólon.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "CDI fulminante requer terapia intensiva e avaliação precoce de complicações; protocolos locais devem ser seguidos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-47",
+      "topic": "prostatite bacteriana aguda",
+      "statement": "Homem com febre, disúria e dor perineal apresenta próstata dolorosa. Qual cuidado é correto?",
+      "options": [
+        {
+          "body": "Obter urina/culturas e tratar com antibiótico de boa penetração prostática conforme gravidade; evitar massagem prostática vigorosa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Realizar massagem prostática intensa para confirmar diagnóstico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nitrofurantoína é ideal em prostatite febril por excelente penetração prostática.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não investigar retenção urinária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratamento dura apenas uma dose em todos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Prostatite aguda pode causar bacteremia e retenção; antibiótico e duração dependem do agente e gravidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-57",
+      "topic": "meningococo — tratamento e contatos",
+      "statement": "Paciente com meningite meningocócica confirmada está em tratamento. Qual medida adicional é necessária?",
+      "options": [
+        {
+          "body": "Quimioprofilaxia de contatos íntimos ou expostos diretamente a secreções respiratórias, independentemente de vacinação prévia conforme situação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Profilaxia de todas as pessoas que estiveram no mesmo prédio.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nenhuma profilaxia para contatos domiciliares.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vacina substitui antibiótico pós-exposição imediato quando indicado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Isolamento respiratório é desnecessário nas primeiras 24 h de terapia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Profilaxia é baseada em intimidade/exposição a secreções, não mera proximidade física casual.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-58",
+      "topic": "abscesso cerebral",
+      "statement": "Paciente com cefaleia subaguda, febre e déficit focal apresenta lesão com realce em anel. Qual manejo inicial é adequado?",
+      "options": [
+        {
+          "body": "Neuroimagem com contraste, antimicrobianos empíricos conforme fonte provável e avaliação neurocirúrgica para drenagem/diagnóstico quando indicado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Punção lombar rotineira antes da imagem em toda lesão expansiva.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibiótico oral curto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticosteroide obrigatório em todos, independentemente de efeito de massa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não investigar foco odontogênico/sinusal/hematogênico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "LP pode ser perigosa e de baixo rendimento em massa intracraniana; terapia e source control dependem da anatomia e etiologia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-70",
+      "topic": "antibióticos na gestação",
+      "statement": "Gestante de 24 semanas necessita antibiótico para celulite. Qual princípio é correto?",
+      "options": [
+        {
+          "body": "Escolher antibiótico eficaz com melhor perfil de segurança gestacional e individualizar risco-benefício; beta-lactâmicos são opções comuns quando apropriados.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tetraciclinas são preferidas de rotina em qualquer trimestre.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nenhum antibiótico pode ser usado na gestação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A gestação não altera farmacocinética ou segurança.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fluoroquinolona é obrigatória para toda celulite.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Evite regras absolutas, mas prefira agentes bem estabelecidos e considere trimestre, infecção e alternativas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-73",
+      "topic": "ESBL — escolha do antibiótico empírico",
+      "statement": "Na paciente criticamente enferma descrita na questão sobre surto hospitalar de E. coli produtora de ESBL, é necessário iniciar antibiótico empírico antes do resultado final de sensibilidade. Qual opção tem maior probabilidade de atividade contra a infecção presumida por ESBL?",
+      "options": [
+        {
+          "body": "Aztreonam.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Cefazolina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cefepima.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Meropenem.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Nafcilina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em infecção invasiva grave por Enterobacterales produtoras de ESBL, um carbapenêmico, como meropenem, é uma escolha empírica geralmente confiável enquanto se aguardam cultura e antibiograma. O tratamento deve ser ajustado assim que houver identificação e sensibilidade do isolado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-76",
+      "topic": "pneumonia pneumocócica",
+      "statement": "Sobre pneumonia pneumocócica em adultos, qual afirmação é correta?",
+      "options": [
+        {
+          "body": "Pode apresentar consolidação lobar ou padrão multifocal; hemocultura tem sensibilidade limitada e antígeno urinário pode auxiliar em casos selecionados.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hemocultura é positiva na maioria absoluta dos casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Imagem é sempre cavitária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antígeno urinário nunca tem valor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumococo não causa bacteremia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diagnóstico microbiológico depende de gravidade e contexto; vacinação e resistência local também influenciam prevenção/manejo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-80",
+      "topic": "síndrome do choque tóxico estafilocócico",
+      "statement": "Qual mecanismo explica o choque tóxico estafilocócico?",
+      "options": [
+        {
+          "body": "Superantígenos como TSST-1 promovem ativação maciça de células T e liberação de citocinas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Endotoxina LPS de S. aureus.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Toxina botulínica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Destruição direta de eritrócitos como mecanismo principal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Deficiência de complemento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tratamento moderno associa suporte, source control e antibióticos com cobertura adequada e supressão de toxina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-84",
+      "topic": "erisipela",
+      "statement": "Qual característica favorece erisipela em vez de celulite profunda?",
+      "options": [
+        {
+          "body": "Placa eritematosa brilhante, elevada e com bordas bem delimitadas, geralmente por estreptococo beta-hemolítico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Necrose muscular indolor.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bolha hemorrágica em cirrótico após marisco cru como padrão típico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ausência de febre em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Agente obrigatório Pseudomonas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Erisipela envolve derme superficial/linfáticos e é frequentemente estreptocócica; tratamento depende de gravidade e risco de MRSA.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-91",
+      "topic": "difteria — fatores de risco e epidemiologia",
+      "statement": "Qual das seguintes afirmações sobre infecções por Corynebacterium diphtheriae é correta?",
+      "options": [
+        {
+          "body": "O alcoolismo é um fator de risco para difteria em adultos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aves e cavalos são reservatórios animais significativos do microrganismo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A vacinação infantil confere imunidade protetora vitalícia a todos os indivíduos adequadamente vacinados.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A difteria cutânea é quase sempre causada por cepas toxigênicas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A vacinação eliminou completamente os casos de difteria em adultos nos Estados Unidos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A imunidade conferida pela vacinação infantil pode diminuir ao longo da vida. Alcoolismo, condições socioeconômicas desfavoráveis e habitação lotada estão entre os fatores associados à difteria em adultos. Humanos são o principal reservatório; muitas cepas isoladas em difteria cutânea não possuem o gene da toxina e não produzem toxina diftérica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-95",
+      "topic": "listeriose na gestação",
+      "statement": "Gestante no terceiro trimestre apresenta febre e bacteremia por Listeria monocytogenes. Qual tratamento é clássico?",
+      "options": [
+        {
+          "body": "Ampicilina, com gentamicina considerada em doença grave conforme contexto; cefalosporinas não têm atividade confiável.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ceftriaxona isolada como terapia de escolha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Azitromicina dose única.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhum tratamento materno é necessário.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doxiciclina é preferida na gestação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Listeriose gestacional ameaça feto e mãe e deve ser tratada prontamente; ampicilina é base.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-97",
+      "topic": "tétano",
+      "statement": "Paciente com tétano clínico apresenta espasmos generalizados. Qual conjunto de tratamento é adequado?",
+      "options": [
+        {
+          "body": "TIG IM, desbridamento, antibiótico, controle de espasmos/autonomia, suporte de via aérea e vacinação durante recuperação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antitoxina intratecal como padrão obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacinação isolada trata toxina já ligada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhum desbridamento é necessário.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A infecção gera imunidade duradoura e dispensa vacina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "TIG neutraliza toxina não ligada; doença não confere imunidade confiável, por isso o esquema vacinal deve ser atualizado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-98",
+      "topic": "botulismo",
+      "statement": "Paciente apresenta paresia craniana seguida de fraqueza descendente simétrica, sem déficit sensitivo importante. Qual conduta é prioritária?",
+      "options": [
+        {
+          "body": "Notificar rapidamente saúde pública, administrar antitoxina o mais cedo possível quando indicada e monitorar suporte ventilatório.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar confirmação laboratorial antes de antitoxina em forte suspeita.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar aminoglicosídeo como terapia neuromuscular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar com corticosteroide isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fraqueza ascendente é o padrão clássico obrigatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Botulismo é emergência neurológica; antitoxina precoce limita progressão e suporte respiratório pode ser necessário.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

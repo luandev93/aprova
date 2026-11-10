@@ -1,0 +1,64 @@
+{
+  "checkpoint": "069",
+  "verified_on": "2026-10-22",
+  "policy": "PRIMARY_OFFICIAL_FIRST",
+  "sources": [
+    {
+      "id": "PMGO-003-2022-FINAL-KEY",
+      "status": "VERIFIED_PRIMARY",
+      "use": "authoritative_answer_key",
+      "organization": "Governo de Goiás / SEAD",
+      "board": "Instituto AOCP",
+      "role": "2º Tenente QOS - Oficial Médico Clínica Geral",
+      "contest_page": "https://goias.gov.br/administracao/edital-003-2022-concurso-pm-go-cadete-e-2o-tenente/",
+      "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-GabDefTenente-961.pdf",
+      "publication": "2022-08-19",
+      "result": {
+        "objective_questions": 50,
+        "medical_questions": 40,
+        "usable_medical_questions": 37,
+        "annulled_canonical": [24, 25, 28]
+      }
+    },
+    {
+      "id": "PMGO-003-2022-APPEALS",
+      "status": "VERIFIED_PRIMARY_INDEX",
+      "use": "adjudication_trace",
+      "organization": "Governo de Goiás / SEAD",
+      "url": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/04/190822-PareceresTenente-910.pdf",
+      "publication": "2022-08-19"
+    },
+    {
+      "id": "CBMGO-005-2022-CLINICA",
+      "status": "NEXT_INGESTION_CANDIDATE",
+      "use": "prior_exam_discovery",
+      "organization": "Governo de Goiás / SEAD",
+      "board": "Instituto AOCP",
+      "role": "2º Tenente Oficial Médico - Clínica Médica",
+      "contest_page": "https://goias.gov.br/administracao/edital-005-2022-concurso-cbm-go-soldado-musico-2o-tenente/",
+      "preliminary_key": "https://goias.gov.br/administracao/wp-content/uploads/sites/27/2022/07/130223-GabPrel-ba9.pdf",
+      "guardrail": "Não importar como definitivo até localizar/adjudicar gabarito pós-recursos e caderno de questões verificável."
+    },
+    {
+      "id": "MS-PCDT-HAS-2025",
+      "status": "NEXT_LESSON_SOURCE",
+      "use": "clinical_update",
+      "organization": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/h/hipertensao-arterial-sistemica.pdf/view"
+    },
+    {
+      "id": "MS-PCDT-DM2-2026",
+      "status": "NEXT_LESSON_SOURCE",
+      "use": "clinical_update",
+      "organization": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/d/diabete-melito-tipo-2.pdf/view"
+    },
+    {
+      "id": "CFM-CEM",
+      "status": "NEXT_LESSON_SOURCE",
+      "use": "medical_ethics",
+      "organization": "Conselho Federal de Medicina",
+      "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf"
+    }
+  ]
+}

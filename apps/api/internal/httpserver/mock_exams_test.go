@@ -390,6 +390,14 @@ func TestMockExamAnswerAndSubmit(t *testing.T) {
 		t.Fatalf("answer q2 wrong: want 200/correct=false, got %d (%v)", code, answer)
 	}
 
+	code, list := doAuthedJSONList(t, exams, fx, http.MethodGet, "/")
+	if code != http.StatusOK || len(list) != 1 {
+		t.Fatalf("list unfinished traditional exam: want 200/1 item, got %d (%v)", code, list)
+	}
+	if list[0]["correct_count"] != 0.0 {
+		t.Fatalf("unfinished traditional exam must hide score, got %v", list[0])
+	}
+
 	code, result := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/submit", nil)
 	if code != http.StatusOK {
 		t.Fatalf("submit: want 200, got %d (%v)", code, result)
@@ -412,6 +420,101 @@ func TestMockExamAnswerAndSubmit(t *testing.T) {
 	}
 	if out["result"] == nil {
 		t.Fatalf("want result populated after submit, got %v", out)
+	}
+}
+
+func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q, nil)
+	exams := mockExamsRouter(pool)
+
+	fx := seedMockExamFixture(t, pool, admin)
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id":      fx.courseID.String(),
+		"mode":           "subject",
+		"feedback_mode":  "traditional",
+		"subject_id":     fx.subjects[0].id.String(),
+		"quantity":       1,
+	})
+	if code != http.StatusCreated {
+		t.Fatalf("create traditional mock exam: want 201, got %d (%v)", code, out)
+	}
+	if out["feedback_mode"] != "traditional" {
+		t.Fatalf("want feedback_mode=traditional, got %v", out["feedback_mode"])
+	}
+
+	examID := out["id"].(string)
+	questions, _ := out["questions"].([]any)
+	questionID := questions[0].(map[string]any)["id"].(string)
+
+	code, answer := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/questions/"+questionID+"/answer",
+		map[string]any{"option_position": 1})
+	if code != http.StatusOK {
+		t.Fatalf("answer traditional exam: want 200, got %d (%v)", code, answer)
+	}
+	if answer["deferred"] != true || answer["selected_position"] != 1.0 {
+		t.Fatalf("traditional answer should only acknowledge the selected option, got %v", answer)
+	}
+	for _, key := range []string{"correct", "correct_option_position", "explanation"} {
+		if _, exists := answer[key]; exists {
+			t.Fatalf("traditional answer leaked %s before submission: %v", key, answer)
+		}
+	}
+
+	code, unfinished := doAuthedJSON(t, exams, fx, http.MethodGet, "/"+examID, nil)
+	if code != http.StatusOK {
+		t.Fatalf("get unfinished traditional exam: want 200, got %d (%v)", code, unfinished)
+	}
+	answers, _ := unfinished["answers"].([]any)
+	if len(answers) != 1 {
+		t.Fatalf("want one saved traditional answer, got %d (%v)", len(answers), unfinished)
+	}
+	saved := answers[0].(map[string]any)
+	if saved["selected_position"] != 1.0 {
+		t.Fatalf("want selected_position=1, got %v", saved)
+	}
+	for _, key := range []string{"correct", "correct_option_position", "explanation"} {
+		if _, exists := saved[key]; exists {
+			t.Fatalf("unfinished traditional exam leaked %s: %v", key, saved)
+		}
+	}
+
+	code, result := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/submit", nil)
+	if code != http.StatusOK {
+		t.Fatalf("submit traditional exam: want 200, got %d (%v)", code, result)
+	}
+	if result["correct"] != 1.0 {
+		t.Fatalf("position 1 should be correct after submission, got %v", result)
+	}
+
+	code, submitted := doAuthedJSON(t, exams, fx, http.MethodGet, "/"+examID, nil)
+	if code != http.StatusOK {
+		t.Fatalf("get submitted traditional exam: want 200, got %d (%v)", code, submitted)
+	}
+	answers, _ = submitted["answers"].([]any)
+	revealed := answers[0].(map[string]any)
+	if revealed["correct"] != true || revealed["correct_option_position"] != 1.0 || revealed["explanation"] != "Explicação." {
+		t.Fatalf("submitted traditional exam should reveal grading data, got %v", revealed)
+	}
+}
+
+func TestMockExamRejectsInvalidFeedbackMode(t *testing.T) {
+	pool := testPool(t)
+	q := sqlc.New(pool)
+	admin := adminRouter(pool, q, nil)
+	exams := mockExamsRouter(pool)
+	fx := seedMockExamFixture(t, pool, admin)
+
+	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
+		"course_id":      fx.courseID.String(),
+		"mode":           "complete",
+		"feedback_mode":  "surpresa",
+		"quantity":       5,
+	})
+	if code != http.StatusBadRequest {
+		t.Fatalf("invalid feedback mode: want 400, got %d (%v)", code, out)
 	}
 }
 

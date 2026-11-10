@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "027-KEEP-III-P6",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-232",
+      "topic": "coccidioidomicose — pistas epidemiológicas",
+      "statement": "Após viagem ao Arizona, paciente desenvolve febre, tosse, artralgia e eritema nodoso. Qual achado adicional reforça coccidioidomicose pulmonar em vez de pneumonia bacteriana típica?",
+      "options": [
+        {
+          "body": "Eosinofilia periférica no contexto epidemiológico compatível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ausência de qualquer exposição ambiental.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Teste treponêmico positivo isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipoglicemia como achado específico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Culturas de sangue positivas para pneumococo como requisito diagnóstico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Coccidioidomicose pode causar síndrome respiratória febril, eosinofilia e manifestações reumatológicas ou cutâneas. A epidemiologia e a confirmação laboratorial devem ser integradas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-233",
+      "topic": "blastomicose — distribuição geográfica",
+      "statement": "Qual contexto geográfico é MENOS típico para blastomicose adquirida nos Estados Unidos?",
+      "options": [
+        {
+          "body": "Residência no sul do Arizona, sem outra exposição relevante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Exposição ambiental em áreas próximas aos Grandes Lagos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Exposição em regiões dos vales dos rios Ohio e Mississippi.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumonia associada a lesões cutâneas verrucosas em região endêmica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Possível disseminação para pele e osso.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Blastomyces é associado sobretudo a regiões específicas da América do Norte, incluindo áreas próximas aos Grandes Lagos e vales dos rios Ohio e Mississippi; o sul do Arizona não é área clássica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-237",
+      "topic": "candidíase invasiva — fatores de risco",
+      "statement": "Qual fator aumenta o risco de candidíase invasiva e disseminada em pacientes hospitalizados?",
+      "options": [
+        {
+          "body": "Uso recente de antibacterianos de amplo espectro, especialmente com outros fatores predisponentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ausência de hospitalização e de comorbidades.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacinação contra influenza.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Rinite alérgica isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dieta sem lactose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antibióticos de amplo espectro alteram a microbiota e, em pacientes vulneráveis, contribuem para candidíase invasiva. Cateteres, cirurgia abdominal, nutrição parenteral e imunossupressão também são fatores relevantes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-238",
+      "topic": "aspergilose invasiva — histopatologia",
+      "statement": "Paciente com leucemia mieloide aguda e neutropenia prolongada apresenta febre persistente e novas lesões sugestivas de infecção fúngica invasiva. Qual achado histológico é clássico de Aspergillus em tecido?",
+      "options": [
+        {
+          "body": "Hifas septadas com ramificação em ângulo agudo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Leveduras encapsuladas com brotamento estreito como único achado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hifas largas, paucisseptadas, com ramificação predominantemente em ângulo reto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cistos de protozoários com quatro núcleos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Espiroquetas extracelulares em campo escuro.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aspergillus costuma apresentar hifas septadas com ramificação em ângulo agudo. A histologia deve ser interpretada com cultura, testes complementares e contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-239",
+      "topic": "candidíase disseminada — escolha de antifúngico",
+      "statement": "Paciente neutropênico em quimioterapia desenvolve febre, mialgias intensas e múltiplas lesões cutâneas compatíveis com candidíase disseminada. Qual agente abaixo não deve ser usado isoladamente como terapia de rotina para candidíase invasiva?",
+      "options": [
+        {
+          "body": "Anfotericina B em formulação apropriada ao cenário clínico.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Uma equinocandina, como micafungina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fluconazol em paciente selecionado, estável e com isolado suscetível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Flucitosina como monoterapia.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Um azólico sistêmico selecionado conforme espécie e suscetibilidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A escolha do antifúngico depende da gravidade, espécie, suscetibilidade e exposições prévias. Flucitosina não é usada como monoterapia rotineira para candidíase invasiva, pois pode surgir resistência rapidamente; pode ter papel em combinações específicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-242",
+      "topic": "aspergilose hospitalar — exposição ambiental",
+      "statement": "Uma unidade de transplante de medula registra aumento de casos de aspergilose invasiva durante obras próximas ao hospital. Qual medida de controle deve ser priorizada?",
+      "options": [
+        {
+          "body": "Reduzir a entrada de poeira e esporos, com barreiras e controles ambientais adequados durante a construção.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Suspender a higiene das mãos para evitar ressecamento da pele.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumentar a abertura de janelas para ventilação não filtrada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar antibióticos profiláticos em todos os visitantes como medida isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Manter obras sem contenção porque Aspergillus não é transmitido ambientalmente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Obras podem aerosolizar esporos de Aspergillus. Pacientes altamente imunocomprometidos exigem controles de engenharia, contenção de poeira e estratégias de prevenção institucional.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-245",
+      "topic": "aspergilose broncopulmonar alérgica — diagnóstico",
+      "statement": "Paciente com asma difícil de controlar, bronquiectasias, tampões mucosos e IgE total muito elevada tem suspeita de aspergilose broncopulmonar alérgica. Qual exame é central para apoiar o diagnóstico?",
+      "options": [
+        {
+          "body": "IgE específica para Aspergillus fumigatus, integrada aos demais critérios clínicos e radiológicos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antígeno urinário de Legionella.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticorpo antinuclear isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Teste tuberculínico como confirmação específica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pesquisa de toxina de Clostridioides difficile.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A avaliação de aspergilose broncopulmonar alérgica integra sensibilização a Aspergillus, IgE total, eosinofilia e achados de imagem, conforme critérios vigentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-247",
+      "topic": "mucormicose — fatores predisponentes",
+      "statement": "Qual condição clínica é um fator de risco importante para mucormicose invasiva?",
+      "options": [
+        {
+          "body": "Cetoacidose diabética.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipoglicemia factícia isolada sem imunossupressão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rinite alérgica sazonal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Miopia não complicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipotireoidismo tratado e estável como fator específico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cetoacidose diabética, neutropenia, transplante, corticoides e uso de deferoxamina estão entre os fatores associados à mucormicose invasiva.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-248",
+      "topic": "mucormicose rino-orbitária — manejo",
+      "statement": "Paciente com diabetes descompensado e doença renal apresenta proptose, edema facial e paralisia de nervos cranianos. A biópsia demonstra hifas largas, paucisseptadas, com ramificação em ângulo próximo de 90°. Qual conduta integra o manejo inicial?",
+      "options": [
+        {
+          "body": "Anfotericina B lipossomal, desbridamento cirúrgico urgente e correção dos distúrbios metabólicos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Voriconazol isolado, sem cirurgia ou controle metabólico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fluconazol oral e reavaliação em quatro semanas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticoide em monoterapia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Observação até a cultura final, sem tratamento antifúngico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mucormicose rino-orbitária é emergência: requer antifúngico ativo, frequentemente anfotericina B lipossomal, avaliação cirúrgica urgente e reversão de fatores predisponentes. Voriconazol não cobre adequadamente Mucorales.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-249",
+      "topic": "tinea capitis — tratamento sistêmico",
+      "statement": "Estudante apresenta placa arredondada de alopecia, descamação e fios quebrados, sem sinais de cicatriz. Qual abordagem costuma ser necessária para tinea capitis?",
+      "options": [
+        {
+          "body": "Antifúngico sistêmico, como terbinafina ou griseofulvina conforme espécie e protocolo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Corticoide tópico isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibiótico intravenoso para todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Minoxidil como terapia etiológica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tratamento porque a doença é sempre autolimitada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tinea capitis envolve o folículo e o fio, por isso geralmente requer antifúngico sistêmico. A escolha pode variar conforme o dermatófito predominante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-250",
+      "topic": "pitiríase versicolor — agente etiológico",
+      "statement": "Paciente apresenta máculas hipocrômicas e acastanhadas no tronco; o exame com KOH revela hifas curtas e leveduras. Qual agente está associado à pitiríase versicolor?",
+      "options": [
+        {
+          "body": "Malassezia spp., tradicionalmente denominada M. furfur.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sporothrix schenckii.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fusarium solani.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Trichophyton rubrum como agente típico de pitiríase versicolor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Candida auris.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A pitiríase versicolor é causada por leveduras lipofílicas do gênero Malassezia e produz alterações pigmentares superficiais, especialmente no tronco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-251",
+      "topic": "esporotricose cutâneo-linfática — tratamento",
+      "statement": "Jardineira desenvolve nódulo ulcerado na mão após ferimento com espinho de roseira, seguido por nódulos ascendentes ao longo dos vasos linfáticos. Qual tratamento oral é uma opção habitual para doença cutâneo-linfática não complicada?",
+      "options": [
+        {
+          "body": "Itraconazol.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Claritromicina associada a etambutol.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Voriconazol tópico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vancomicina intravenosa por seis semanas como padrão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Isoniazida isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A esporotricose cutâneo-linfática é classicamente associada à inoculação ambiental e costuma responder ao itraconazol; doença grave ou extracutânea exige estratégia específica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-255",
+      "topic": "abscesso hepático amebiano — diagnóstico",
+      "statement": "Paciente com febre, dor no hipocôndrio direito e hepatomegalia apresenta lesão hepática compatível com abscesso, sem disenteria atual. Qual exame pode apoiar a confirmação de abscesso por Entamoeba histolytica?",
+      "options": [
+        {
+          "body": "Sorologia para anticorpos contra E. histolytica, interpretada no contexto epidemiológico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pesquisa de Campylobacter em fezes como teste específico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hemocultura positiva é necessária para o diagnóstico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Teste de cura para H. pylori.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sorologia para Borrelia burgdorferi.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A sorologia é útil no abscesso hepático amebiano, especialmente quando não há diarreia ativa. O diagnóstico combina imagem, epidemiologia e exames laboratoriais; a aspiração não é necessária em todos os casos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-256",
+      "topic": "malária grave — tratamento",
+      "statement": "Paciente recém-chegada de área endêmica apresenta febre alta, confusão e rebaixamento do nível de consciência, com malária confirmada. Qual tratamento deve ser iniciado na malária grave?",
+      "options": [
+        {
+          "body": "Artesunato intravenoso, sem atrasos evitáveis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cloroquina oral em monoterapia para qualquer espécie e gravidade.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Primaquina isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doxiciclina tópica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Adiar o tratamento até a identificação definitiva da espécie se houver sinais de gravidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Artesunato intravenoso é tratamento inicial recomendado para malária grave. Após estabilização, completa-se o esquema oral apropriado e avalia-se a necessidade de tratamento anti-hipnozoítos conforme espécie e G6PD.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-259",
+      "topic": "babesiose — diagnóstico",
+      "statement": "Após estadia em ilha endêmica do nordeste dos EUA, paciente apresenta febre, anemia, trombocitopenia e elevação de bilirrubina e transaminases. Qual exame inicial pode identificar parasitas intraeritrocitários?",
+      "options": [
+        {
+          "body": "Esfregaço de sangue periférico corado por Giemsa, com teste molecular quando indicado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "RPR.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antígeno urinário para Legionella.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sorologia para hepatite A como teste confirmatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cultura de escarro para micobactérias.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Babesia pode causar febre e hemólise, sobretudo em áreas endêmicas de carrapatos. Esfregaço e PCR são ferramentas diagnósticas; a gravidade e a parasitemia orientam a conduta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-261",
+      "topic": "doença de Chagas — transmissão",
+      "statement": "Qual é a via vetorial clássica de transmissão da doença de Chagas?",
+      "options": [
+        {
+          "body": "Contaminação da pele ou mucosas com fezes de triatomíneos infectados, geralmente após a picada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Picada de carrapato Ixodes como vetor habitual.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transmissão por mosquitos Aedes como principal via.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Contato casual entre pessoas no mesmo ambiente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Inalação de esporos de solo contaminado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Trypanosoma cruzi é transmitido classicamente por triatomíneos, cujas fezes infectadas contaminam a lesão ou mucosas. Também existem vias oral, transfusional, congênita e por transplante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-262",
+      "topic": "doença de Chagas crônica — cardiomiopatia",
+      "statement": "Paciente oriundo de área endêmica apresenta insuficiência cardíaca com dilatação ventricular e distúrbios de condução, sem fatores coronarianos importantes. Qual exame apoia o diagnóstico etiológico de cardiomiopatia chagásica crônica?",
+      "options": [
+        {
+          "body": "Sorologia IgG para T. cruzi com dois métodos diferentes, conforme algoritmo diagnóstico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "PCR sanguínea isolada como teste mais sensível em todos os casos crônicos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Troponina normal exclui Chagas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hemocultura bacteriana de rotina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste de antiglobulina direta.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na fase crônica, o diagnóstico geralmente depende de dois testes sorológicos com princípios distintos. A PCR pode ter sensibilidade variável e não substitui universalmente a sorologia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-263",
+      "topic": "doença de Chagas aguda — tratamento etiológico",
+      "statement": "Paciente com síndrome febril recente após exposição a triatomíneos apresenta parasitas compatíveis com T. cruzi no sangue. Qual medicamento etiológico deve ser considerado prontamente?",
+      "options": [
+        {
+          "body": "Benznidazol, conforme avaliação especializada e protocolo vigente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Primaquina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Voriconazol.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Metronidazol como terapia específica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas observação, pois a fase aguda nunca requer tratamento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tratamento antiparasitário é indicado na doença de Chagas aguda, congênita e em outras situações definidas; benznidazol é uma opção principal, com monitorização de eventos adversos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-269",
+      "topic": "giardíase — tratamento",
+      "statement": "Adulto apresenta diarreia aquosa e cólicas após viagem; antígeno fecal confirma Giardia duodenalis. Qual opção é um tratamento eficaz?",
+      "options": [
+        {
+          "body": "Tinidazol.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Clindamicina como tratamento de escolha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vancomicina intravenosa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fluconazol.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tratamento é necessário em todos os pacientes sintomáticos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Giardíase sintomática pode ser tratada com tinidazol, metronidazol ou nitazoxanida, conforme paciente e protocolo. Hidratação e prevenção da transmissão também são importantes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-270",
+      "topic": "triquinelose — fontes alimentares",
+      "statement": "Qual alimento é uma fonte menos típica de triquinelose humana em comparação com carne suína malcozida ou carne de caça?",
+      "options": [
+        {
+          "body": "Carne bovina de criação convencional.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Carne de javali ou urso malcozida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Carne de caça contaminada por Trichinella.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Carne suína contaminada e insuficientemente cozida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Carne de animais silvestres suscetíveis consumida crua ou malcozida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A triquinelose está associada sobretudo a carne suína ou de caça infectada e malcozida. Bovinos não são uma fonte habitual, devido à epidemiologia do parasita e às práticas de produção.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-271",
+      "topic": "triquinelose — manifestações musculares",
+      "statement": "Após consumir carne de urso malcozida, paciente desenvolve sintomas gastrointestinais seguidos de mialgia, fraqueza muscular, edema periocular, eosinofilia e CK elevada. Qual agente é mais provável?",
+      "options": [
+        {
+          "body": "Trichinella spp.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Giardia duodenalis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Taenia solium causando obrigatoriamente cisticercose cerebral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Campylobacter jejuni como causa típica de eosinofilia e miosite parasitária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hepatite A.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Trichinella é adquirida por carne infectada crua ou malcozida e pode causar fase intestinal seguida de invasão muscular, febre, mialgia, edema e eosinofilia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-272",
+      "topic": "toxocaríase — larva migrans visceral",
+      "statement": "Criança com contato frequente com filhote de cão apresenta febre, hepatosplenomegalia, sibilância e eosinofilia muito acentuada. Qual etiologia deve ser considerada?",
+      "options": [
+        {
+          "body": "Toxocaríase com larva migrans visceral.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Giardíase isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cisticercose muscular como explicação obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecção por Staphylococcus lugdunensis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tricomoníase.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Toxocara canis pode causar larva migrans visceral em crianças após ingestão de ovos presentes em solo contaminado, com febre, hepatomegalia, sintomas respiratórios e eosinofilia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-274",
+      "topic": "larva migrans cutânea — Ancylostoma braziliense",
+      "statement": "Após caminhar descalço em solo arenoso frequentado por cães e gatos, paciente desenvolve trajeto serpiginoso muito pruriginoso na pele dos pés. Qual agente é uma causa comum?",
+      "options": [
+        {
+          "body": "Ancylostoma braziliense.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Wuchereria bancrofti.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Schistosoma mansoni adulto na pele.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Toxoplasma gondii.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Entamoeba histolytica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Larvas de ancilostomídeos de cães e gatos podem penetrar a pele e migrar superficialmente, produzindo lesões serpiginosas pruriginosas; a apresentação é conhecida como larva migrans cutânea.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-275",
+      "topic": "Strongyloides — síndrome de hiperinfecção",
+      "statement": "Paciente que viveu em área endêmica recebe corticoide em alta dose e evolui com diarreia, infiltrados pulmonares, choque e bacteremia por enterobactéria; larvas são identificadas nas fezes. Qual agente explica melhor a síndrome?",
+      "options": [
+        {
+          "body": "Strongyloides stercoralis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Enterobius vermicularis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ascaris lumbricoides como causa típica de bacteremia por translocação durante corticoide.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Necator americanus.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Trichuris trichiura.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Corticoides podem precipitar hiperinfecção por Strongyloides, com acometimento gastrointestinal e pulmonar e translocação bacteriana. O tratamento com ivermectina deve ser urgente e acompanhado de manejo da infecção bacteriana.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-276",
+      "topic": "ascaridíase — manifestações e eosinofilia",
+      "statement": "Qual afirmação sobre infecção por Ascaris lumbricoides é INCORRETA?",
+      "options": [
+        {
+          "body": "A eosinofilia está presente obrigatoriamente em toda infecção assintomática por vermes adultos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A transmissão ocorre pela ingestão de ovos em material contaminado por fezes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A migração larvária pode causar pneumonite eosinofílica transitória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecção intensa pode provocar obstrução intestinal, especialmente em crianças.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Muitas infecções por vermes adultos são pouco sintomáticas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Eosinofilia é mais associada à migração larvária e não é obrigatória em toda infecção intestinal assintomática. Cargas elevadas podem causar complicações mecânicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-277",
+      "topic": "ascaridíase — tratamento",
+      "statement": "Exame parasitológico identifica ovos de Ascaris lumbricoides em paciente assintomático. Qual é a conduta habitual?",
+      "options": [
+        {
+          "body": "Tratar com anti-helmíntico, como albendazol, conforme protocolo local.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar fluconazol.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar metronidazol como fármaco de escolha para Ascaris.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não tratar porque a infecção assintomática nunca causa complicações.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar diethylcarbamazine como esquema universal para todos os helmintos intestinais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A ascaridíase intestinal é tratada com anti-helmíntico, como albendazol ou mebendazol, de acordo com protocolo e características do paciente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-278",
+      "topic": "anisakíase — dor após peixe cru",
+      "statement": "Poucas horas após ingerir peixe cru ou marinado, paciente apresenta dor abdominal intensa, vômitos e sinais de irritação peritoneal. Qual exame/procedimento pode ser diagnóstico e terapêutico quando há suspeita de anisakíase gástrica?",
+      "options": [
+        {
+          "body": "Endoscopia digestiva alta para visualizar e remover a larva, quando acessível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste tuberculínico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colonoscopia de rastreamento como primeira escolha em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sorologia para sífilis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratamento empírico com inibidor de bomba de prótons como única medida, sem reavaliação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Anisakíase pode causar dor aguda após ingestão de peixe cru. Endoscopia pode identificar e remover larvas gástricas; sinais de abdome agudo exigem avaliação urgente e exclusão de outras causas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-284",
+      "topic": "esquistossomose hepatoesplênica — hipertensão portal",
+      "statement": "Paciente com esquistossomose por Schistosoma mansoni apresenta fibrose periportal e esplenomegalia. Qual complicação decorre da hipertensão portal pré-sinusoidal?",
+      "options": [
+        {
+          "body": "Varizes esofágicas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hepatite fulminante por necrose hepatocelular como manifestação obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertireoidismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Miocardite viral.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Retinite por CMV.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A fibrose periportal por S. mansoni pode causar hipertensão portal e varizes esofágicas, frequentemente com esplenomegalia e hiperesplenismo, mesmo com função hepatocelular relativamente preservada.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

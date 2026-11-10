@@ -1,0 +1,2013 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "CE-IBFC-001",
+  "checkpoint": "057",
+  "checked_at": "2026-10-21",
+  "question_count": 28,
+  "commentaries_drafted": 28,
+  "alternative_commentaries_drafted": 140,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "references": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q031",
+      "topic_candidate": "CE-07",
+      "title": "Metotrexato na artrite reumatoide",
+      "booklet_page": 9,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_DOSE_AND_REPRODUCTIVE_UPDATE",
+      "commentary": "E é a incorreta histórica: a posologia reumatológica do metotrexato é semanal, e a confusão com administração diária pode ser fatal. A bula FDA2026 confirma esse risco. Isso não valida automaticamente as demais formulações da questão, sobretudo as categorias antigas de risco gestacional.",
+      "open_issue": "Conciliar diretriz SBR, recomendações reprodutivas atuais e dose de folato; não ensinar as letras B/X como classificação regulatória atual.",
+      "supporting_source_ids": [
+        "SRC-192"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Monoterapia antimalárica pode ser considerada em contextos selecionados; critérios de atividade e risco precisam ser conferidos.",
+          "supporting_source_ids": [
+            "SRC-192"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Os riscos reprodutivos são relevantes, mas a formulação absoluta e a categoria X exigem revisão própria.",
+          "supporting_source_ids": [
+            "SRC-192"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A compatibilidade da sulfassalazina precisa considerar suplementação e contexto; a categoria B da prova é histórica.",
+          "supporting_source_ids": [
+            "SRC-192"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Metotrexato é uma opção central no tratamento inicial, sujeito a contraindicações e decisão individual.",
+          "supporting_source_ids": [
+            "SRC-192"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O erro decisivo é mg/dia em vez do regime semanal; não reproduzir a dose diária como conduta.",
+          "supporting_source_ids": [
+            "SRC-192"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q032",
+      "topic_candidate": "CE-07",
+      "title": "Gota: reconhecimento e fármacos associados",
+      "booklet_page": 9,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_FULL_GOUT_SOURCE_REVIEW",
+      "commentary": "B é a sequência histórica F–F–F–F. O ataque típico tem início rápido, e podagra corresponde à primeira metatarsofalangeana, não metacarpofalangeana. A lista final não deve ser ensinada como conjunto uniformemente prejudicial ao urato. O apoio ACR consultado não encerra a revisão de todas as quatro afirmações.",
+      "open_issue": "Conferir fonte diagnóstica para cronologia e epidemiologia e evidência específica para cada classe farmacológica; efeito sobre urato não equivale a indicação para tratar gota.",
+      "supporting_source_ids": [
+        "SRC-193"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Considera verdadeiros os dois primeiros enunciados, contrariando a interpretação histórica.",
+          "supporting_source_ids": [
+            "SRC-193"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a sequência da banca; os motivos das quatro falsidades permanecem em revisão.",
+          "supporting_source_ids": [
+            "SRC-193"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O pico tardio e a articulação da terceira afirmação não descrevem o padrão clássico.",
+          "supporting_source_ids": [
+            "SRC-193"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A descrição epidemiológica e a localização articular não sustentam essa sequência.",
+          "supporting_source_ids": [
+            "SRC-193"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Mantém como verdadeiros o curso subagudo e a metacarpofalangeana, ambos problemáticos.",
+          "supporting_source_ids": [
+            "SRC-193"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q033",
+      "topic_candidate": "CE-03",
+      "title": "DPOC: pré-DPOC e PRISm",
+      "booklet_page": 9,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_PRECOPD_PRISM_OVERLAP_REVIEW",
+      "commentary": "D é o gabarito histórico. O resumo executivo GOLD2023 define pré-DPOC por sintomas e/ou alterações estruturais ou funcionais sem obstrução e define PRISm por relação preservada com VEF1 reduzido após broncodilatação. A aproximação de A com PRISm é documental; concluir que A também deve ser aceita como pré-DPOC é inferência editorial que exige revisão. Não tratar os dois conceitos como mutuamente exclusivos.",
+      "open_issue": "Definições históricas primárias agora lidas; resolver a abrangência de A e a possível sobreposição A/D por revisão independente, sem alterar a chave oficial.",
+      "supporting_source_ids": [
+        "SRC-120",
+        "SRC-213"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O padrão é compatível com PRISm se os dados forem pós-broncodilatador; a relação desse grupo com pré-DPOC não autoriza descarte automático nem aceitação automática de A.",
+          "supporting_source_ids": [
+            "SRC-120",
+            "SRC-213"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "GOLD2023 usa a faixa operacional de20–50 anos para DPOC em jovens, não apenas diagnóstico antes dos20.",
+          "supporting_source_ids": [
+            "SRC-120",
+            "SRC-213"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "PRISm descreve um padrão espirométrico e não uma etiologia ocupacional.",
+          "supporting_source_ids": [
+            "SRC-120",
+            "SRC-213"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Resume a definição histórica de pré-DPOC e permanece a resposta oficial.",
+          "supporting_source_ids": [
+            "SRC-120",
+            "SRC-213"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O conceito envolve tamanho das vias aéreas em relação ao pulmão; não a simples comparação caixa torácica/volume pulmonar.",
+          "supporting_source_ids": [
+            "SRC-120",
+            "SRC-213"
+          ],
+          "independently_validated": false
+        }
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-213"
+        ],
+        "current_answer_promoted": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q034",
+      "topic_candidate": "CE-03",
+      "title": "Asma: redução do tratamento",
+      "booklet_page": 9,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_UNSPECIFIED_LABA_CONFIRMED",
+      "commentary": "C é a incorreta histórica. O guia GINA2026 orienta evitar redução na gestação e manter tratamento com corticoide inalatório. Para alívio com corticoide associado a LABA, não basta nomear a classe: o esquema deve especificar formoterol e a associação/regime respaldados. Assim, a redação de E também precisa de ressalva.",
+      "open_issue": "Seções de gestação, redução e associação para alívio reconferidas no guia2026. Preservar C histórica; revisar se a imprecisão de E compromete a unicidade da questão original.",
+      "supporting_source_ids": [
+        "SRC-132"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Controle sustentado e função estável devem ser avaliados antes da redução.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fatores de risco exigem supervisão e reavaliação; não dispensam seleção individual.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A gestação é uma situação a evitar ao planejar a redução do tratamento.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A redução gradual exige plano e monitorização; não representa garantia universal de segurança.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "LABA sem especificação não identifica corretamente qualquer regime de alívio; formoterol e associação elegível precisam ser explicitados.",
+          "supporting_source_ids": [
+            "SRC-132"
+          ],
+          "independently_validated": false
+        }
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-132"
+        ],
+        "current_answer_promoted": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q035",
+      "topic_candidate": "CE-08",
+      "title": "ITU por E.coli ESBL",
+      "booklet_page": 9,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_AMR_VERSION_COMPARISON",
+      "commentary": "D é histórica: V–F–V–F. A escolha deve distinguir cistite de infecção renal e respeitar susceptibilidade. A orientação IDSA2026 mantém opções poupadoras de amplo espectro para cistite e diferencia fosfomicina oral de intravenosa; não transferir evidência de uma formulação para a outra.",
+      "open_issue": "Conferir a recomendação histórica e a classificação de ITU da versão2026, além de função renal e segurança dos aminoglicosídeos.",
+      "supporting_source_ids": [
+        "SRC-194"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Aceita quinolonas como melhores na cistite e fosfomicina oral na pielonefrite, duas generalizações inadequadas.",
+          "supporting_source_ids": [
+            "SRC-194"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A primeira afirmação é compatível com opções para cistite susceptível.",
+          "supporting_source_ids": [
+            "SRC-194"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inverte a primeira e aceita indevidamente a indicação renal da fosfomicina oral.",
+          "supporting_source_ids": [
+            "SRC-194"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a sequência histórica, sujeita à revisão contextual da orientação atual.",
+          "supporting_source_ids": [
+            "SRC-194"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Descarta aminoglicosídeo em dose única e aceita fosfomicina oral para pielonefrite, contrariando a lógica histórica.",
+          "supporting_source_ids": [
+            "SRC-194"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q036",
+      "topic_candidate": "CE-02",
+      "title": "Insuficiência cardíaca: ferro e terapias modificadoras",
+      "booklet_page": 10,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_HF_2026_UPDATE",
+      "commentary": "A é histórica pelo uso de ferro IV em pacientes sintomáticos selecionados com deficiência de ferro. A atualização ESC2023 ampliou recomendações de SGLT2 para outras faixas de fração de ejeção. O material2026 anteriormente localizado ainda não foi conciliado integralmente com este item.",
+      "open_issue": "Conferir definição de deficiência de ferro, elegibilidade, desfechos e a diretriz2026; evitar transformar A em indicação universal.",
+      "supporting_source_ids": [
+        "SRC-195",
+        "SRC-158"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o núcleo da resposta histórica para pacientes elegíveis.",
+          "supporting_source_ids": [
+            "SRC-195",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A negação global de início e titulação precoce contraria a estratégia de otimização em pacientes estabilizados.",
+          "supporting_source_ids": [
+            "SRC-195",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A restrição dos benefícios de SGLT2 apenas à fração reduzida está desatualizada.",
+          "supporting_source_ids": [
+            "SRC-195",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A comparação de evidências precisa considerar a classe e a versão; não sustenta a opção histórica.",
+          "supporting_source_ids": [
+            "SRC-195",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A afirmação de piora obrigatória da IC com finerenona não deve ser ensinada como regra.",
+          "supporting_source_ids": [
+            "SRC-195",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q037",
+      "topic_candidate": "CE-06",
+      "title": "Antidiabéticos, IC e função renal",
+      "booklet_page": 10,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_PIOGLITAZONE_ABSOLUTE_WORDING",
+      "commentary": "A é histórica por destacar retenção hídrica e risco de IC associados à pioglitazona. É necessário distinguir recomendação de evitar em IC da contraindicação regulatória por classe funcional e situação clínica. A função renal também influencia segurança e efeito glicêmico de diferentes fármacos.",
+      "open_issue": "Conferir a bula brasileira e a classe funcional antes de validar a formulação absoluta de A.",
+      "supporting_source_ids": [
+        "SRC-196"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É histórica pelo risco de agravamento da IC; a abrangência de contraindicação exige precisão.",
+          "supporting_source_ids": [
+            "SRC-196"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Saxagliptina não demonstrou o benefício sobre IC descrito e possui sinal de risco nesse desfecho.",
+          "supporting_source_ids": [
+            "SRC-196"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O estágio G3a, isoladamente, não configura proibição geral de metformina.",
+          "supporting_source_ids": [
+            "SRC-196"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Gliclazida não é sulfonilureia de primeira geração com a caracterização dada.",
+          "supporting_source_ids": [
+            "SRC-196"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A eficácia glicêmica de SGLT2 não aumenta à medida que a filtração se reduz; distinguir proteção cardiorrenal de queda da glicose.",
+          "supporting_source_ids": [
+            "SRC-196"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q038",
+      "topic_candidate": "CE-06",
+      "title": "Metformina: efeitos adversos",
+      "booklet_page": 10,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "B é a incorreta histórica. Acantose nigricans é associada à resistência insulínica e não é o efeito adverso típico cobrado para metformina. Sintomas digestivos e deficiência de B12 merecem atenção; acidose láctica é evento raro e grave, relacionado a contextos de risco.",
+      "open_issue": "Conferir bula e fatores predisponentes; perda de peso discreta não ocorre obrigatoriamente em toda pessoa tratada.",
+      "supporting_source_ids": [
+        "SRC-196",
+        "SRC-197"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Deficiência de B12 é associação reconhecida no uso prolongado.",
+          "supporting_source_ids": [
+            "SRC-196",
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o achado que não corresponde ao efeito adverso típico entre as opções.",
+          "supporting_source_ids": [
+            "SRC-196",
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode ocorrer redução discreta de peso, com variação individual.",
+          "supporting_source_ids": [
+            "SRC-196",
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É risco raro, especialmente relevante em situações predisponentes.",
+          "supporting_source_ids": [
+            "SRC-196",
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Diarreia é um efeito gastrointestinal conhecido.",
+          "supporting_source_ids": [
+            "SRC-196",
+            "SRC-197"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q039",
+      "topic_candidate": "CE-02",
+      "title": "Hipertensão: locais e períodos de medida",
+      "booklet_page": 10,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "D é a resposta histórica para o limiar noturno de MAPA de120/70mmHg. Consultório, vigília, sono e média de24h têm referências próprias. Não intercambiar um ponto de corte diagnóstico com uma meta de tratamento.",
+      "open_issue": "Reconferir tabela e técnica de medida na diretriz brasileira vigente; os valores da prova não devem ser transplantados para outra diretriz sem identificação.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-155"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "130/80 não é o limiar de consultório selecionado pela diretriz brasileira histórica da questão.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "140/90 é alto para o limiar da média de MAPA24h.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A MRPA tem referência distinta de140/90.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Identifica o período de sono e o limiar histórico correspondente.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "130/80 não corresponde ao corte histórico de vigília apresentado pela referência brasileira.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-155"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q040",
+      "topic_candidate": "CE-02",
+      "title": "Hipertensão e insuficiência cardíaca",
+      "booklet_page": 10,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_HF_BROAD_STATEMENTS",
+      "commentary": "E é a incorreta histórica: congestão pode exigir diurético de alça, e não cabe evitar furosemida de forma indiscriminada. O manejo precisa considerar fração de ejeção, volume, perfusão e tolerabilidade. As expressões todos e contraindicados nas demais opções também exigem revisão.",
+      "open_issue": "Revisar metas e classes à luz da diretriz atual; a escolha histórica não aprova automaticamente a abrangência de C ouD.",
+      "supporting_source_ids": [
+        "SRC-154",
+        "SRC-157",
+        "SRC-158"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A meta deve ser individualizada por tolerância e situação clínica.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-157",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Os fármacos citados incluem terapias de benefício prognóstico, mas a lista não esgota o tratamento atual.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-157",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Todos é amplo: outras contraindicações e comorbidades continuam válidas.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-157",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não generalizar a mesma força de contraindicação para classes diferentes sem conferência.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-157",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É histórica porque restringe indevidamente o uso de diurético de alça no paciente congesto.",
+          "supporting_source_ids": [
+            "SRC-154",
+            "SRC-157",
+            "SRC-158"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q041",
+      "topic_candidate": "CE-02",
+      "title": "FA: valvopatia e controle de frequência",
+      "booklet_page": 10,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_AF_GUIDELINE_AND_COMORBIDITIES",
+      "commentary": "B é a incorreta histórica: insuficiência mitral não equivale à estenose mitral relevante que limita o uso de anticoagulantes diretos. O acrônimo ABC é histórico; a ESC2024 utiliza AF-CARE. As decisões sobre amiodarona e controle de frequência precisam considerar função ventricular e estado agudo.",
+      "open_issue": "Conferir texto integral ESC2024 e contexto das opções D/E; evitar recomendar bloqueador não di-hidropiridínico sem avaliar fração de ejeção.",
+      "supporting_source_ids": [
+        "SRC-118",
+        "SRC-133"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Expressa abordagem global histórica, mas a nomenclatura da diretriz foi atualizada.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Confunde insuficiência com estenose mitral; é o erro selecionado pela banca.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Betabloqueador é opção de controle, sujeito a estabilidade e tolerância.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A relação com tireoide requer ponderação; não resumir todos os cenários a proibição automática.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "DPOC não dispensa avaliação da função ventricular nem autoriza uma primeira linha universal.",
+          "supporting_source_ids": [
+            "SRC-118",
+            "SRC-133"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q042",
+      "topic_candidate": "CE-02",
+      "title": "Antianginosos: modulador metabólico",
+      "booklet_page": 11,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "A identifica trimetazidina como agente metabólico. A classificação farmacológica não significa indicação universal ou tratamento de primeira linha. Restrições neurológicas, função renal e indicação autorizada precisam ser respeitadas.",
+      "open_issue": "Conferir bula brasileira e contexto de uso; não converter a questão de mecanismo em recomendação terapêutica individual.",
+      "supporting_source_ids": [
+        "SRC-198"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o modulador metabólico solicitado.",
+          "supporting_source_ids": [
+            "SRC-198"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nitroglicerina é nitrato vasodilatador.",
+          "supporting_source_ids": [
+            "SRC-198"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Metoprolol é betabloqueador.",
+          "supporting_source_ids": [
+            "SRC-198"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ivabradina atua sobre a corrente If e frequência cardíaca.",
+          "supporting_source_ids": [
+            "SRC-198"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nicorandil combina ação sobre canais de potássio e efeito tipo nitrato.",
+          "supporting_source_ids": [
+            "SRC-198"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q043",
+      "topic_candidate": "CE-02",
+      "title": "Estenose mitral e etiologia reumática",
+      "booklet_page": 11,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_EPIDEMIOLOGY_REVIEW_PENDING",
+      "commentary": "D é histórica. A diretriz brasileira de valvopatias2020 descreve febre reumática como principal etiologia de estenose mitral no país. A participação de degeneração calcífica aumenta em outros perfis etários e populações; a afirmação precisa ser datada.",
+      "open_issue": "Localizar confirmação epidemiológica mais recente; não extrapolar a distribuição brasileira para toda população.",
+      "supporting_source_ids": [
+        "SRC-199"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Degeneração calcífica é causa possível, mas não a principal na referência brasileira citada.",
+          "supporting_source_ids": [
+            "SRC-199"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Isquemia não é a causa típica principal de estenose mitral.",
+          "supporting_source_ids": [
+            "SRC-199"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Endocardite não explica a predominância epidemiológica cobrada.",
+          "supporting_source_ids": [
+            "SRC-199"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a etiologia selecionada e apoiada pela diretriz histórica.",
+          "supporting_source_ids": [
+            "SRC-199"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Miocardiopatia hipertrófica pode produzir obstrução dinâmica, não a principal estenose mitral anatômica.",
+          "supporting_source_ids": [
+            "SRC-199"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q044",
+      "topic_candidate": "CE-10",
+      "title": "Romhilt-Estes: derivação e onda",
+      "booklet_page": 11,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_ORIGINAL_SCORE_WAVE_SPECIFICATION",
+      "commentary": "E é a incorreta histórica pela troca de R lateral por S em V5–V6. A seção6.1.4.1 da diretriz SBC2022 foi lida e confirma os componentes citados em A–D: índice de Morris, strain, eixo e tempo de ativação. Entretanto, sua descrição de amplitude por plano não explicita sozinha toda a combinação onda/derivação; o confronto específico com a formulação original ainda está pendente.",
+      "open_issue": "Componentes A–D apoiados por diretriz primária. Obter definição completa de onda/derivação para E e conciliar limiares entre fontes; não reproduzir pontos ou tempos como universais.",
+      "supporting_source_ids": [
+        "SRC-200",
+        "SRC-219"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Índice de Morris aparece expressamente entre os componentes na diretriz SBC2022.",
+          "supporting_source_ids": [
+            "SRC-200",
+            "SRC-219"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Strain aparece na diretriz, com distinção quanto ao uso de digitálico.",
+          "supporting_source_ids": [
+            "SRC-200",
+            "SRC-219"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A diretriz inclui desvio de eixo à esquerda, com limiar próprio.",
+          "supporting_source_ids": [
+            "SRC-200",
+            "SRC-219"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O tempo de ativação ventricular aparece na diretriz, com limiar a conciliar com a formulação original.",
+          "supporting_source_ids": [
+            "SRC-200",
+            "SRC-219"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A troca de R lateral por S é a razão histórica; a diretriz consultada resume amplitude por plano e não encerra esse confronto específico.",
+          "supporting_source_ids": [
+            "SRC-200",
+            "SRC-219"
+          ],
+          "independently_validated": false
+        }
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-219"
+        ],
+        "current_answer_promoted": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q045",
+      "topic_candidate": "CE-13",
+      "title": "Sequência rápida de intubação",
+      "booklet_page": 11,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_SPECIFIC_ANESTHETIC_CONTEXT",
+      "commentary": "D é a sequência histórica V–F–V. A bula de quetamina contraindica seu uso quando elevação importante da pressão representa risco grave, dando apoio ao cuidado hemodinâmico de I. A bula de succinilcolina lista contraindicações específicas, mas não mencionar miastenia expressamente não prova segurança: doença e tratamento podem alterar a resposta. A afirmação sobre propofol na gestação ainda precisa de fonte obstétrica específica.",
+      "open_issue": "Duas bulas primárias lidas nas seções pertinentes; não equiparar ausência de miastenia na lista a indicação. Faltam revisão anestésica especializada, fonte obstétrica para III e conciliação regulatória brasileira.",
+      "supporting_source_ids": [
+        "SRC-201",
+        "SRC-214",
+        "SRC-215"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não corresponde ao gabarito histórico; a segunda e a terceira afirmações exigem análise específica, ainda incompleta.",
+          "supporting_source_ids": [
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nega também o risco hemodinâmico que a bula de quetamina reconhece em pacientes selecionados.",
+          "supporting_source_ids": [
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A primeira não pode ser descartada sem avaliar o risco de elevação pressórica; a segunda não tem validação suficiente como proibição universal.",
+          "supporting_source_ids": [
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a chave histórica. O apoio parcial das bulas não valida integralmente V–F–V.",
+          "supporting_source_ids": [
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não é a chave oficial; a lista de contraindicações não basta para decidir segurança na miastenia nem para julgar propofol na gestação.",
+          "supporting_source_ids": [
+            "SRC-201",
+            "SRC-214",
+            "SRC-215"
+          ],
+          "independently_validated": false
+        }
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-214",
+          "SRC-215"
+        ],
+        "current_answer_promoted": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q046",
+      "topic_candidate": "CE-01",
+      "title": "PCR: ritmos e medicamentos",
+      "booklet_page": 11,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "B é a incorreta histórica: atividade elétrica sem pulso é ritmo não chocável, e a largura do QRS não cria indicação de amiodarona. O algoritmo AHA2025 orienta RCP, adrenalina e busca de causas reversíveis nesse ramo. Naloxona não substitui ventilação ou RCP quando indicadas.",
+      "open_issue": "Conferir os detalhes de gestação e intoxicação nas circunstâncias especiais; não confundir parada respiratória com parada cardíaca.",
+      "supporting_source_ids": [
+        "SRC-202",
+        "SRC-127"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "FV eTV sem pulso pertencem ao ramo chocável.",
+          "supporting_source_ids": [
+            "SRC-202",
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A indicação proposta de amiodarona para AESP está errada.",
+          "supporting_source_ids": [
+            "SRC-202",
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Adrenalina integra ambos os ramos, com momentos de administração diferentes.",
+          "supporting_source_ids": [
+            "SRC-202",
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Naloxona pode ser utilizada no contexto apropriado sem atrasar suporte básico.",
+          "supporting_source_ids": [
+            "SRC-202",
+            "SRC-127"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Deslocamento uterino manual é medida específica conforme tamanho uterino e contexto.",
+          "supporting_source_ids": [
+            "SRC-202",
+            "SRC-127"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q047",
+      "topic_candidate": "CE-04",
+      "title": "Hemorragia digestiva alta: causa frequente",
+      "booklet_page": 11,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_POPULATION_DENOMINATOR",
+      "commentary": "C é histórica. Doença ulcerosa péptica é causa importante de hemorragia digestiva alta, mas declarar a principal causa exige definir a população e se o conjunto inclui ou exclui sangramento varicoso. A diretriz ACG localizada é voltada a sangramento alto e ulceroso; não fornece, pelo resumo, uma frequência universal.",
+      "open_issue": "Conferir série epidemiológica e denominador antes de publicar a hierarquia como atual e geral.",
+      "supporting_source_ids": [
+        "SRC-203"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Esofagite pode sangrar, mas não é a causa selecionada na pergunta histórica.",
+          "supporting_source_ids": [
+            "SRC-203"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Laceração após esforço emético é causa possível, sem demonstrar predominância aqui.",
+          "supporting_source_ids": [
+            "SRC-203"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a resposta histórica, sujeita à delimitação epidemiológica.",
+          "supporting_source_ids": [
+            "SRC-203"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Pode predominar em grupos com hipertensão portal; o enunciado não delimita esse perfil.",
+          "supporting_source_ids": [
+            "SRC-203"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Neoplasias podem sangrar, mas não são a principal causa indicada pela banca.",
+          "supporting_source_ids": [
+            "SRC-203"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q048",
+      "topic_candidate": "CE-04",
+      "title": "Colecistite alitiásica: isquemia",
+      "booklet_page": 11,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_MANAGEMENT_SOURCE_REQUIRED",
+      "commentary": "E é histórica. Estase e comprometimento perfusional participam da fisiopatologia. Um estudo primário de microangiografia encontrou enchimento capilar pobre e irregular na forma alitiásica. Esse estudo não define a conduta cirúrgica de todos os pacientes nem a mortalidade relativa atual.",
+      "open_issue": "Acrescentar diretriz específica de manejo e fonte para fatores de risco; não transformar cirurgia aberta em solução universal.",
+      "supporting_source_ids": [
+        "SRC-204"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A via e o procedimento dependem da condição e do risco; não há preferência universal demonstrada no item.",
+          "supporting_source_ids": [
+            "SRC-204"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A afirmação quantitativa de mortalidade não foi sustentada.",
+          "supporting_source_ids": [
+            "SRC-204"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Não estabelece o principal contexto de risco típico da forma alitiásica.",
+          "supporting_source_ids": [
+            "SRC-204"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Jejum e nutrição parenteral não devem ser ensinados como proteção automática.",
+          "supporting_source_ids": [
+            "SRC-204"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É compatível com o mecanismo histórico e com o apoio fisiopatológico consultado.",
+          "supporting_source_ids": [
+            "SRC-204"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q049",
+      "topic_candidate": "CE-05",
+      "title": "DRC: cronicidade e marcadores",
+      "booklet_page": 12,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_SOLITARY_KIDNEY_CONTEXT",
+      "commentary": "E é a sequência histórica V–V–F–F. A definição KDIGO combina alterações estruturais ou funcionais persistentes com implicações para a saúde. Albuminúria persistente pode caracterizar DRC mesmo com filtração preservada. Rim único exige contexto: doação, anatomia, adaptação e outros marcadores não devem ser apagados por uma regra simplificada.",
+      "open_issue": "Conferir o caráter universal de I e a classificação do transplantado; não usar intervalo obrigatório de12 meses para estabelecer cronicidade.",
+      "supporting_source_ids": [
+        "SRC-205"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A última afirmação impõe intervalo que não corresponde à definição usual de cronicidade.",
+          "supporting_source_ids": [
+            "SRC-205"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "III não permite declarar fim da DRC apenas pela normalização dos exames após transplante.",
+          "supporting_source_ids": [
+            "SRC-205"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Aceita III eIV, problemas que permanecem na leitura histórica.",
+          "supporting_source_ids": [
+            "SRC-205"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nega a albuminúria persistente e aceita o intervalo inadequado.",
+          "supporting_source_ids": [
+            "SRC-205"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a sequência histórica; a primeira afirmação requer revisão de contexto antes da validação atual.",
+          "supporting_source_ids": [
+            "SRC-205"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q050",
+      "topic_candidate": "CE-17",
+      "title": "Neuropatia diabética: padrão distal",
+      "booklet_page": 12,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "A é histórica: polineuropatia simétrica distal é a apresentação típica cobrada. Outras formas de neuropatia podem coexistir. O diagnóstico exige avaliação clínica e consideração de causas alternativas, incluindo deficiência de B12, álcool, hipotireoidismo e doença renal.",
+      "open_issue": "Conferir critérios clínicos e duração do diabetes; não atribuir todo sintoma neuropático ao diabetes sem avaliação.",
+      "supporting_source_ids": [
+        "SRC-197"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o padrão típico solicitado.",
+          "supporting_source_ids": [
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Neuropatia autonômica é possível, mas não substitui o padrão distal simétrico da resposta.",
+          "supporting_source_ids": [
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Polirradiculopatia não corresponde à apresentação típica mais comum cobrada.",
+          "supporting_source_ids": [
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Mononeurite múltipla demanda consideração de outros mecanismos e diagnósticos.",
+          "supporting_source_ids": [
+            "SRC-197"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Acometimento de pares cranianos não é o padrão típico selecionado.",
+          "supporting_source_ids": [
+            "SRC-197"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q051",
+      "topic_candidate": "CE-06",
+      "title": "Levotiroxina: monitorização e gestação",
+      "booklet_page": 12,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "D é a incorreta histórica: não se recomenda reduzir automaticamente a reposição a um quarto no primeiro trimestre. Necessidades frequentemente aumentam na gestação e exigem avaliação precoce. Horário de tomada, interações, idade e excesso de reposição influenciam seguimento.",
+      "open_issue": "Individualizar dose e metas; a página institucional de gestação não substitui avaliação e monitorização clínica.",
+      "supporting_source_ids": [
+        "SRC-176",
+        "SRC-206"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Regularidade e separação de interferentes na absorção são relevantes.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-206"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Após ajuste, é necessário intervalo para reavaliar o equilíbrio hormonal; conferir cenário e prazo.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-206"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Em idosos, metas podem ser individualizadas por idade e risco.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-206"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A redução automática para um quarto é o erro da alternativa.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-206"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Excesso de reposição pode aumentar risco de arritmia e perda óssea.",
+          "supporting_source_ids": [
+            "SRC-176",
+            "SRC-206"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q052",
+      "topic_candidate": "CE-06",
+      "title": "Tireoidite subaguda dolorosa",
+      "booklet_page": 12,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "C é histórica: V–V–F–F. A tireoidite subaguda costuma ser autolimitada e dolorosa; a fase de excesso hormonal decorre de liberação por lesão, com baixa captação. Hipotireoidismo permanente pode ocorrer, mas não na frequência de80% apresentada.",
+      "open_issue": "Conferir o limiar numérico de captação segundo método e contexto; manter seguimento para identificar disfunção persistente.",
+      "supporting_source_ids": [
+        "SRC-207"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A quarta afirmação é falsa: ausência de dor não é a marca típica da forma deQuervain.",
+          "supporting_source_ids": [
+            "SRC-207"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "I eII não são ambas falsas na interpretação histórica.",
+          "supporting_source_ids": [
+            "SRC-207"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a sequência correspondente ao padrão clínico cobrado.",
+          "supporting_source_ids": [
+            "SRC-207"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Aceita a alta frequência de disfunção permanente e a ausência de dor, duas afirmações inadequadas.",
+          "supporting_source_ids": [
+            "SRC-207"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Inverte a segunda e aceita III/IV, contrariando o padrão descrito.",
+          "supporting_source_ids": [
+            "SRC-207"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q053",
+      "topic_candidate": "CE-02",
+      "title": "SCA sem supra: alto e muito alto risco",
+      "booklet_page": 12,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "D é a incorreta histórica: GRACE>140 caracteriza alto risco, e não equivale, isoladamente, aos critérios de muito alto risco que justificam estratégia invasiva imediata. Instabilidade, arritmias ameaçadoras e complicações mecânicas exigem avaliação urgente.",
+      "open_issue": "Conferir os qualificadores da diretriz, em especial recorrência de alterações doST e contexto de dor/instabilidade.",
+      "supporting_source_ids": [
+        "SRC-156"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Arritmias ameaçadoras à vida integram muito alto risco.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Choque é manifestação de instabilidade e muito alto risco.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Rotura de músculo papilar é complicação mecânica grave.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É o critério de alto risco que a questão indevidamente agrupa como muito alto.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Alterações recorrentes podem integrar muito alto risco conforme seus qualificadores; não generalizar todoECG alterado.",
+          "supporting_source_ids": [
+            "SRC-156"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q054",
+      "topic_candidate": "CE-01",
+      "title": "Profilaxia de TEV: Pádua e Genebra",
+      "booklet_page": 12,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "HOLD_HISTORICAL_GENEVA_VALIDATION_DOCUMENTED",
+      "commentary": "B é o gabarito histórico, e Pádua é um modelo para pacientes clínicos internados. Foram localizadas validação multicêntrica do Genebra original publicada em2014 e validação externa do Genebra simplificado em2020, ambas anteriores à prova2023. Isso impede rejeitar C dizendo que Genebra serve exclusivamente para diagnosticar TEP. Um estudo comparativo2024 encontrou desempenho prognóstico limitado dos quatro modelos avaliados; existência de validação não significa alta precisão em toda população.",
+      "open_issue": "Ambiguidade editorial B/C agora fundamentada em publicações anteriores à prova. Reter para adjudicação independente e eventual exclusão da avaliação de resposta única; não declarar anulação oficial nem trocar B por C.",
+      "supporting_source_ids": [
+        "SRC-208",
+        "SRC-209",
+        "SRC-216",
+        "SRC-217",
+        "SRC-218"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Caprini é associado principalmente ao contexto cirúrgico; uma afirmação absoluta de uso exclusivo também exigiria cautela.",
+          "supporting_source_ids": [
+            "SRC-208",
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É modelo de risco no contexto clínico e a resposta histórica oficial.",
+          "supporting_source_ids": [
+            "SRC-208",
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Há Genebra original e simplificado para estratificação de risco hospitalar, distintos do homônimo diagnóstico de TEP; a redação sem versão é ambígua.",
+          "supporting_source_ids": [
+            "SRC-208",
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Khorana se destina a um contexto oncológico específico e não é o modelo geral selecionado pela banca.",
+          "supporting_source_ids": [
+            "SRC-208",
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Alvarado é voltado à avaliação de suspeita de apendicite, não à profilaxia de TEV.",
+          "supporting_source_ids": [
+            "SRC-208",
+            "SRC-209",
+            "SRC-216",
+            "SRC-217",
+            "SRC-218"
+          ],
+          "independently_validated": false
+        }
+      ],
+      "documentary_followup": {
+        "checkpoint": "058",
+        "checked_at": "2026-10-21",
+        "status": "AUTHOR_FOLLOWUP_NOT_INDEPENDENT_REVIEW",
+        "added_source_ids": [
+          "SRC-216",
+          "SRC-217",
+          "SRC-218"
+        ],
+        "current_answer_promoted": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q055",
+      "topic_candidate": "CE-05",
+      "title": "Síndrome cardiorrenal e congestão venosa",
+      "booklet_page": 12,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "C é histórica. Na IC congesta com perfusão preservada, aumento da pressão venosa pode reduzir o gradiente efetivo de perfusão renal. O estudo primário de congestão apoia esse mecanismo, mas não exclui que outras causas de lesão renal coexistam.",
+      "open_issue": "Não inferir causa única da creatinina em todo paciente com perfilB; avaliar volume, pressão, medicamentos e causas renais associadas.",
+      "supporting_source_ids": [
+        "SRC-210"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hipotensão pode causar lesão renal, mas não é a característica definidora do perfil quente e congesto.",
+          "supporting_source_ids": [
+            "SRC-210"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Atribui necrose tubular por sobredose sem dados que a comprovem.",
+          "supporting_source_ids": [
+            "SRC-210"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Explica o papel da congestão venosa na resposta histórica.",
+          "supporting_source_ids": [
+            "SRC-210"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Hipovolemia por associação diurética é hipótese contextual, não demonstrada no enunciado.",
+          "supporting_source_ids": [
+            "SRC-210"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Bloqueio do sistema não produz a vasoconstrição arteriolar generalizada afirmada como mecanismo básico.",
+          "supporting_source_ids": [
+            "SRC-210"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q058",
+      "topic_candidate": "CE-03",
+      "title": "TEP: anticoagulação e reperfusão",
+      "booklet_page": 13,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "D é a incorreta histórica. Tirofibana é antiagregante e não integra o tratamento padrão deTEP agudo. Anticoagulantes e fibrinolíticos têm papéis distintos; presença na lista não significa que todos sejam indicados em qualquer paciente.",
+      "open_issue": "Conferir indicação, contraindicações, função renal e gravidade; trombólise não é conduta universal noTEP.",
+      "supporting_source_ids": [
+        "SRC-166"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Heparina não fracionada é anticoagulante utilizável em contextos selecionados.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Fondaparinux é opção anticoagulante conforme elegibilidade.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Apixabana pode ser utilizada segundo regime e critérios adequados.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a opção que não corresponde ao tratamento padrão deTEP.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Alteplase é agente de reperfusão para indicações específicas, com avaliação de sangramento.",
+          "supporting_source_ids": [
+            "SRC-166"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q059",
+      "topic_candidate": "CE-08",
+      "title": "C.difficile: via de administração",
+      "booklet_page": 13,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "D é histórica. Vancomicina oral é opção para episódio inicial; a atualização IDSA/SHEA2021 favorece fidaxomicina quando disponível e mantém vancomicina como alternativa aceitável. A via é decisiva: vancomicina intravenosa não substitui a apresentação oral no tratamento luminal.",
+      "open_issue": "Conferir gravidade e recorrência; a escolha depende de recursos e contexto, e não se aplica automaticamente à doença fulminante.",
+      "supporting_source_ids": [
+        "SRC-211"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Metronidazol parenteral isolado não é o regime inicial selecionado para esse quadro.",
+          "supporting_source_ids": [
+            "SRC-211"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A via parenteral não corresponde à opção de vancomicina para ação luminal solicitada.",
+          "supporting_source_ids": [
+            "SRC-211"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ceftriaxona não é tratamento de erradicação deC.difficile.",
+          "supporting_source_ids": [
+            "SRC-211"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a alternativa adequada entre as apresentadas.",
+          "supporting_source_ids": [
+            "SRC-211"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Clindamicina não é tratamento dessa infecção e é associada a risco deCDI.",
+          "supporting_source_ids": [
+            "SRC-211"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q060",
+      "topic_candidate": "CE-18",
+      "title": "Meningite: cobertura de Listeria",
+      "booklet_page": 13,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_CLINICAL_REVIEW_PENDING",
+      "commentary": "C é histórica. A OMS2025 recomenda acrescentar ampicilina ou amoxicilina ao esquema empírico quando há fatores de risco paraListeria, incluindo idade acima de60 anos. A questão pergunta o componente adicional, não o esquema completo.",
+      "open_issue": "Conferir alergias, resistência, função renal e cobertura concomitante; não apresentar ampicilina isolada como terapia empírica completa.",
+      "supporting_source_ids": [
+        "SRC-212",
+        "SRC-151"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Tigeciclina não é o componente adicional padrão recomendado.",
+          "supporting_source_ids": [
+            "SRC-212",
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Linezolida não é a adição empírica usual para esse objetivo.",
+          "supporting_source_ids": [
+            "SRC-212",
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Ampicilina corresponde à cobertura adicional solicitada.",
+          "supporting_source_ids": [
+            "SRC-212",
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Imipenem não é a escolha padrão de adição apresentada pela recomendação.",
+          "supporting_source_ids": [
+            "SRC-212",
+            "SRC-151"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Vancomicina não substitui a cobertura adicional dirigida aListeria.",
+          "supporting_source_ids": [
+            "SRC-212",
+            "SRC-151"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ],
+  "last_documentary_followup_checkpoint": "058"
+}

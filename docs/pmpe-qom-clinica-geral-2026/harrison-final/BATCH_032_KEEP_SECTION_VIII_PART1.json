@@ -1,0 +1,658 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "032-KEEP-VIII-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 19,
+    "keep_adapted": 19,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VIII-1",
+      "topic": "imunologia — hipersensibilidade tardia",
+      "statement": "Uma pessoa apresenta induração no local de aplicação intradérmica de tuberculina, avaliada 72 horas após o teste. Qual mecanismo imunológico explica melhor essa reação?",
+      "options": [
+        {
+          "body": "Ativação de linfócitos T e recrutamento de células inflamatórias, sem depender primariamente de anticorpos circulantes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Degranulação imediata de mastócitos mediada por IgE.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Formação de imunocomplexos circulantes que se depositam nos vasos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Citotoxicidade direta por anticorpos contra antígenos de superfície celular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ativação isolada do complemento por anticorpos pré-formados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A reação tuberculínica é um exemplo de hipersensibilidade tardia mediada por células, tipicamente evidente após 48–72 horas. Difere das reações imediatas mediadas por IgE e das reações por imunocomplexos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-2",
+      "topic": "imunidade inata — características",
+      "statement": "Qual afirmação sobre a imunidade inata está incorreta?",
+      "options": [
+        {
+          "body": "É uma defesa evolutivamente antiga, presente também em organismos invertebrados.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Utiliza receptores codificados na linhagem germinativa para reconhecer padrões microbianos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Macrófagos e células natural killer participam de suas respostas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pode reconhecer estruturas microbianas conservadas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "É exclusiva dos vertebrados e surgiu depois da imunidade adaptativa.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A imunidade inata é evolutivamente antiga e existe também em invertebrados. Ela usa receptores de reconhecimento de padrões e células como macrófagos e NK.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-4",
+      "topic": "HLA — associação genética",
+      "statement": "Qual doença inflamatória apresenta associação clássica com o alelo HLA-B27, pertencente ao complexo principal de histocompatibilidade de classe I?",
+      "options": [
+        {
+          "body": "Doença celíaca.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Espondilite anquilosante.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Diabetes mellitus tipo 1.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artrite reumatoide soropositiva.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença de Huntington.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HLA-B27 está fortemente associado à espondiloartrite axial, incluindo espondilite anquilosante, embora não seja diagnóstico isolado nem esteja presente em todos os pacientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-5",
+      "topic": "MHC — apresentação de antígenos",
+      "statement": "Qual é a função central das moléculas MHC de classes I e II na resposta imune adaptativa?",
+      "options": [
+        {
+          "body": "Neutralizar diretamente toxinas bacterianas no plasma.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Ativar o complemento sem participação celular.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apresentar peptídeos antigênicos a linfócitos T para reconhecimento específico.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Produzir imunoglobulinas após ativação de linfócitos B.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fagocitar microrganismos e destruí-los no fagolisossomo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "As moléculas MHC exibem peptídeos para linfócitos T. Em termos gerais, MHC I apresenta peptídeos intracelulares a T CD8+, enquanto MHC II apresenta antígenos processados por células apresentadoras a T CD4+.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-6",
+      "topic": "imunodeficiências primárias — pistas clínicas",
+      "statement": "Qual afirmação sobre imunodeficiências primárias é falsa?",
+      "options": [
+        {
+          "body": "Infecções respiratórias recorrentes podem indicar defeito na resposta humoral.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Infecções graves ou incomuns podem ser a primeira pista diagnóstica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Candidíase persistente pode sugerir comprometimento da imunidade celular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Defeitos genéticos podem afetar componentes inatos ou adaptativos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A imunidade inata nunca é afetada por imunodeficiências primárias.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Imunodeficiências primárias podem comprometer imunidade humoral, celular, fagócitos, complemento ou outros componentes da imunidade inata; esta não está universalmente preservada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-8",
+      "topic": "atopia — comorbidades",
+      "statement": "Pessoa com rinite alérgica sazonal apresenta episódios recorrentes de espirros, prurido nasal e rinorreia durante a primavera. Qual condição abaixo não é classicamente associada ao espectro atópico?",
+      "options": [
+        {
+          "body": "Asma.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Conjuntivite alérgica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Algumas alergias alimentares.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Urticária em indivíduos predispostos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Psoríase.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Rinite alérgica pode coexistir com asma, conjuntivite alérgica e outras condições atópicas. Psoríase não é uma comorbidade atópica clássica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-10",
+      "topic": "anafilaxia — alergia a alfa-gal",
+      "statement": "Homem apresenta reação anafilática após refeição com carne vermelha. Ele havia recebido cetuximabe meses antes e vive em região com exposição a carrapatos. Qual alvo de IgE é uma explicação plausível para essa alergia?",
+      "options": [
+        {
+          "body": "Antígeno alfa-gal, um carboidrato presente em tecidos de mamíferos não primatas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antígeno de superfície do vírus da hepatite B.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colágeno tipo IV da membrana basal glomerular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Peptídeo citrulinado de proteínas sinoviais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antígeno nuclear de dupla fita.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A sensibilização a galactose-α-1,3-galactose (alfa-gal) pode ocorrer após picadas de carrapato e está associada a reações a carne de mamíferos; reações a cetuximabe também foram relacionadas a IgE contra alfa-gal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-12",
+      "topic": "mastocitose — histopatologia",
+      "statement": "Paciente com rubor episódico, diarreia, prurido e triptase sérica persistentemente elevada apresenta lesões cutâneas compatíveis com mastocitose. Qual achado histológico é mais esperado na biópsia da pele?",
+      "options": [
+        {
+          "body": "Depósito de cristais de urato monossódico na derme.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Infiltrado denso de mastócitos na pele.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Vasculite necrosante de pequenos vasos como achado definidor.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Granulomas não caseosos como padrão obrigatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Depósito linear de IgG ao longo da membrana basal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A mastocitose cutânea caracteriza-se por acúmulo anormal de mastócitos. Triptase elevada e sintomas mediados por liberação de mediadores sustentam a investigação, mas a confirmação depende da avaliação clínica e histopatológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-13",
+      "topic": "síndrome de Goodpasture — mecanismo",
+      "statement": "Paciente apresenta hemorragia alveolar e glomerulonefrite rapidamente progressiva, com anticorpos anti-membrana basal glomerular. Qual mecanismo causa a lesão de órgãos?",
+      "options": [
+        {
+          "body": "Imunocomplexos depositados exclusivamente na pele.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Ativação de receptores estimuladores por autoanticorpos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deficiência isolada de IgA secretora.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Autoanticorpos que se ligam à membrana basal e ativam complemento e inflamação.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Citotoxicidade de linfócitos T contra antígenos virais em células epiteliais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na doença anti-MBG, autoanticorpos dirigidos contra componentes da membrana basal desencadeiam inflamação glomerular e alveolar, com participação do complemento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-14",
+      "topic": "febre reumática — autoimunidade",
+      "statement": "Após infecção por estreptococo do grupo A, uma criança desenvolve cardite e poliartrite migratória. Qual mecanismo imunológico explica a reação contra tecidos do hospedeiro?",
+      "options": [
+        {
+          "body": "Deposição de cristais de urato.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Deficiência hereditária de C1-inibidor.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mimetismo molecular entre antígenos estreptocócicos e estruturas humanas.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Produção de IgE contra proteínas alimentares.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mutação somática restrita a linfócitos B sem resposta cruzada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na febre reumática, a resposta imune contra antígenos estreptocócicos pode reconhecer estruturas humanas por mimetismo molecular, causando manifestações cardíacas e articulares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-16",
+      "topic": "lúpus — fatores predisponentes",
+      "statement": "Qual condição abaixo não é reconhecida como fator predisponente típico para lúpus eritematoso sistêmico?",
+      "options": [
+        {
+          "body": "Deficiência de C1-inibidor.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sexo feminino.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Determinados alelos HLA-DR.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Exposição à radiação ultravioleta.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tabagismo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sexo feminino, predisposição genética e fatores ambientais como radiação ultravioleta e tabagismo podem contribuir para o risco de lúpus. Deficiência de C1-inibidor é associada a angioedema hereditário.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-17",
+      "topic": "lúpus — endocardite de Libman-Sacks",
+      "statement": "Paciente com lúpus, sem febre ou sinais sistêmicos de infecção, apresenta vegetação mitral ao ecocardiograma. Qual característica favorece endocardite de Libman-Sacks?",
+      "options": [
+        {
+          "body": "Hemoculturas sempre positivas para Staphylococcus aureus.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Vegetação exclusivamente relacionada a prótese valvar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ausência de qualquer risco embólico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Necessidade de presumir endocardite infecciosa mesmo sem avaliação adicional.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vegetações estéreis, com hemoculturas geralmente negativas, após excluir infecção.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A endocardite de Libman-Sacks é uma manifestação não infecciosa associada ao lúpus e à síndrome antifosfolípide. Hemoculturas negativas favorecem a hipótese, mas endocardite infecciosa deve ser avaliada conforme o quadro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-29",
+      "topic": "febre reumática — manifestação clínica",
+      "statement": "Qual manifestação clínica é mais comum na apresentação da febre reumática aguda?",
+      "options": [
+        {
+          "body": "Coreia isolada.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Eritema marginado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Poliartrite migratória.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Nódulos subcutâneos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vasculite de grandes vasos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A poliartrite migratória é uma manifestação frequente da febre reumática aguda. Cardite, coreia, eritema marginado e nódulos subcutâneos também podem ocorrer, mas são menos comuns.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-31",
+      "topic": "febre reumática — latência da coreia",
+      "statement": "Após episódio de faringite estreptocócica, qual manifestação da febre reumática pode surgir com atraso de semanas a meses, quando outros sinais já desapareceram?",
+      "options": [
+        {
+          "body": "Febre persistente diária.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Coreia de Sydenham.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Eritema marginado de início imediato.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Poliartrite que obrigatoriamente precede qualquer outro sinal por meses.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Glomerulonefrite rapidamente progressiva como critério maior obrigatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A coreia de Sydenham pode surgir meses após a infecção estreptocócica, por isso a relação temporal pode ser menos evidente que em outras manifestações da febre reumática.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-32",
+      "topic": "esclerose sistêmica — sintomas gastrointestinais",
+      "statement": "Paciente com esclerose sistêmica apresenta distensão abdominal, diarreia e perda de peso, sem sintomas predominantes de refluxo. Quais mecanismos podem contribuir para o quadro?",
+      "options": [
+        {
+          "body": "Exclusivamente deficiência de fator intrínseco.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Obstrução mecânica do esôfago em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Insuficiência pancreática hereditária como manifestação obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alteração da motilidade intestinal e supercrescimento bacteriano do intestino delgado.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Colite ulcerativa como manifestação definidora da esclerose sistêmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A dismotilidade gastrointestinal associada à esclerose sistêmica pode favorecer estase e supercrescimento bacteriano, causando distensão, diarreia e má absorção.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-33",
+      "topic": "esclerose sistêmica — complicações cardiovasculares",
+      "statement": "Qual condição não é uma complicação cardiovascular típica da esclerose sistêmica?",
+      "options": [
+        {
+          "body": "Aneurisma da aorta abdominal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Distúrbios de condução por fibrose miocárdica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Disfunção ventricular esquerda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão arterial pulmonar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fenômeno de Raynaud.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A esclerose sistêmica pode afetar miocárdio e sistema de condução, causar hipertensão pulmonar e fenômeno de Raynaud. Aneurisma de aorta abdominal não é uma complicação característica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-35",
+      "topic": "esclerose sistêmica — padrão difuso",
+      "statement": "Em comparação com a forma cutânea limitada da esclerose sistêmica, qual manifestação tende a ser mais frequente na forma cutânea difusa?",
+      "options": [
+        {
+          "body": "Fenômeno de Raynaud como única manifestação.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Ausência de acometimento visceral.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrose pulmonar intersticial.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Somente envolvimento de esôfago, sem doença pulmonar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de risco renal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A forma cutânea difusa associa-se mais frequentemente a acometimento visceral precoce, incluindo doença pulmonar intersticial. Hipertensão pulmonar pode ocorrer na forma limitada e em outros contextos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-50",
+      "topic": "arterite de Takayasu — vasos acometidos",
+      "statement": "Qual território arterial é menos característico do padrão habitual de acometimento da arterite de Takayasu?",
+      "options": [
+        {
+          "body": "Aorta abdominal.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Artérias subclávias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Artérias carótidas comuns.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artérias renais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Artérias cerebrais intracranianas.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A arterite de Takayasu afeta a aorta e seus principais ramos, incluindo subclávias, carótidas e artérias renais. O acometimento de artérias cerebrais intracranianas não é o padrão clássico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-53",
+      "topic": "vasculite crioglobulinêmica — investigação etiológica",
+      "statement": "Paciente apresenta púrpura palpável, neuropatia periférica, glomerulonefrite e crioglobulinas detectáveis. Qual exame é especialmente importante para investigar uma causa infecciosa associada?",
+      "options": [
+        {
+          "body": "Anticorpo antinuclear isolado.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Dosagem de vitamina B12.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pesquisa de mutação HFE.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PCR para vírus da hepatite C.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Dosagem de amilase.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A crioglobulinemia mista está fortemente associada à infecção pelo HCV. A investigação deve incluir testes virológicos apropriados e avaliação de outras causas conforme o perfil clínico.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

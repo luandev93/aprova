@@ -36,6 +36,12 @@ components:
 
 # APROVA — identidade e interface
 
+## Homepage pública — revisão de 10/11/2026
+
+Preservar o lockup, a raposa, Geist, o azul e os breakpoints existentes. A homepage apresenta recursos implementados, catálogo, demonstração, login e instalação; não promete datas de lançamento nem anuncia Harrison como disponível. A disponibilidade de conteúdo depende do curso liberado. Revisão editorial e direitos de distribuição continuam sendo requisitos de publicação.
+
+Os selects existentes usam o controle nativo do sistema operacional; a geometria do popup pertence ao navegador. A decisão está registrada em `apps/web/premium-ui.json`.
+
 ## Overview
 
 O painel deve funcionar como uma mesa de estudo: o aluno encontra o próximo conteúdo, lê seu avanço e volta à prática sem procurar controles. Público brasileiro de concursos, com uso recorrente no celular e desktop. Idioma pt-BR.

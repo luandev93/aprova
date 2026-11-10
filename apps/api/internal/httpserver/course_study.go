@@ -39,6 +39,8 @@ type studyAnswerResponse struct { Correct bool `json:"correct"`; SelectedPositio
 
 func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
+	// Every figure is served by authenticated API, never as a public static asset.
+	r.Mount("/{courseID}/questions/{questionID}/figures", harrisonFiguresRouter(pool))
 	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {

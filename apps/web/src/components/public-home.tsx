@@ -1,67 +1,39 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { FoxArtwork } from "@/components/fox-artwork";
 import { PublicBrand } from "@/components/public-brand";
-import { PublicContestCard } from "@/components/public-contest-card";
-import { HuBrasilAnnouncement } from "@/components/hu-brasil-announcement";
-import { BookIcon, ChartIcon, ChevronRightIcon, CommunityHealthIcon, HeadsetSupportIcon, ListIcon, MonitorIcon, TargetIcon, UserIcon, AlertCircleIcon } from "@/components/icons";
+import { BookIcon, ChartIcon, ChevronRightIcon, HeadsetSupportIcon, MonitorIcon, TargetIcon, UserIcon } from "@/components/icons";
 import "./public-home.css";
 
-const AOCP_CONTEST_URL = "https://www.institutoaocp.org.br/concursos/714";
-const INTEREST_WHATSAPP = "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Quero ser avisado quando a preparação PMPE estiver disponível no APROVA.");
-const SUPPORT_WHATSAPP = "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Preciso de ajuda com a plataforma APROVA.");
-const SUPPORT_EMAIL = "contato@oaprovado.com.br";
-const stats = [
-  { value: "1.320", label: "vagas", detail: "Soldado QPMG e cargos de Oficial", Icon: CommunityHealthIcon },
-  { value: "R$ 12.937,33", label: "soldo de até", detail: "Consulte os valores de cada cargo", Icon: ChartIcon },
-  { value: "21/02/2027", label: "Prova prevista em", detail: "Prepare-se com antecedência", Icon: CalendarIcon },
-  { value: "05/10 a 05/11", label: "Inscrições de 2026", detail: "Confira o prazo na banca", Icon: ListIcon },
+const SUPPORT = "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Preciso de orientação sobre os preparatórios e o acesso ao APROVA.");
+const resources = [
+  { title: "Aulas por matéria", text: "Encontre o conteúdo do seu curso organizado em matérias e aulas. Retome o estudo na área do aluno.", Icon: BookIcon },
+  { title: "Questões comentadas", text: "Pratique as questões liberadas no seu curso e consulte a correção e as explicações.", Icon: TargetIcon },
+  { title: "Simulados", text: "Monte simulados com as questões disponíveis e consulte os resultados para orientar a revisão.", Icon: MonitorIcon },
+  { title: "Acompanhamento de progresso", text: "Acompanhe aulas concluídas, respostas e desempenho para planejar os próximos estudos.", Icon: ChartIcon },
 ];
-const benefits = [
-  { title: "Foco no que cai", text: "Trilhas organizadas a partir do edital e dos conteúdos de cada cargo.", Icon: TargetIcon },
-  { title: "Estudo organizado", text: "Aulas por matéria para orientar sua rotina e a próxima revisão.", Icon: ChartIcon },
-  { title: "Tecnologia a seu favor", text: "Questões, simulados e acompanhamento da sua evolução.", Icon: MonitorIcon },
-  { title: "Ajuda para continuar", text: "Guia de uso da plataforma e canal de atendimento para suas dúvidas.", Icon: HeadsetSupportIcon },
-];
-const careers = [
-  { id: "soldado", title: "Soldado QPMG", image: "soldado", description: "Preparação orientada à prova objetiva e à redação da PMPE.", summary: "1.250 vagas · nível médio · soldo de R$ 5.617,92", details: ["Prova objetiva e redação previstas para 21/02/2027.", "Trilha em desenvolvimento para a matriz do Edital 001/2026.", "Exames de saúde, TAF, avaliação psicológica e investigação social conforme o edital."] },
-  { id: "medico", title: "Oficial Médico", image: "medico", description: "Conteúdo específico para a carreira médica na PMPE.", summary: "Clínica Geral · 15 vagas · soldo de R$ 12.937,33", details: ["Prova prevista para 21/02/2027, no turno dos cargos de Oficial.", "Trilha em preparação com conteúdo específico, Saúde Pública e Gestão de Saúde.", "Consulte os requisitos profissionais e militares no edital oficial."] },
-];
-function CalendarIcon({ size = 24 }: { size?: number }) {
-  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M7 18h2M12 18h2"/></svg>;
-}
-function BellIcon({ size = 22 }: { size?: number }) {
-  return <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a2 2 0 0 0-2 2v.3A6 6 0 0 0 6 10v5l-2 3h16l-2-3v-5a6 6 0 0 0-4-5.7V4a2 2 0 0 0-2-2Zm-2 18a2 2 0 0 0 4 0Z"/></svg>;
-}
 export function PublicHome() {
-  return <div className="public-home">
-    <div className="public-home__masthead">
-      <header className="public-home__container public-home__header">
-        <Link href="/" className="public-home__brand-link" aria-label="APROVA — página inicial"><PublicBrand /></Link>
-        <nav aria-label="Acesso à plataforma"><Link href="/login" className="public-home__login"><UserIcon size={21}/>Entrar</Link></nav>
-      </header>
-      <main id="main-content" tabIndex={-1}>
-        <section className="public-home__container public-home__hero" aria-labelledby="home-title">
-          <div className="public-home__hero-copy">
-            <span className="public-home__badge"><AlertCircleIcon size={17}/><strong>EDITAL PUBLICADO</strong><span>·</span>PMPE 2026/2027</span>
-            <h1 id="home-title"><span className="public-home__vacancies">1.320</span> vagas.<br/>Uma preparação que<br className="public-home__desktop-break"/> começa pelo que <span>realmente cai.</span></h1>
-            <p className="public-home__lead">Trilhas em preparação para Soldado QPMG e Oficial Médico da PMPE. Estude com foco, tecnologia e uma rotina orientada pelo edital.</p>
-            <div className="public-home__actions"><a href={INTEREST_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__button public-home__button--primary"><BellIcon/>Quero ser avisado<ChevronRightIcon/></a><Link href="/login" className="public-home__button public-home__button--secondary"><UserIcon/>Já sou aluno<ChevronRightIcon/></Link></div>
-          </div>
-          <div className="public-home__hero-art"><FoxArtwork size={560} variant="running" /></div>
-        </section>
-        <div className="public-home__container public-home__stats" aria-label="Informações do edital de abertura">
-          {stats.map(({ value, label, detail, Icon }) => <div className="public-home__stat" key={value}><span className="public-home__icon"><Icon size={30}/></span><div>{label === "Prova prevista em" && <span>{label}</span>}<strong>{value}</strong>{label !== "Prova prevista em" && <span>{label}</span>}<small>{detail}</small></div></div>)}
-        </div>
-        <section className="public-home__section public-home__trails" id="pmpe" aria-labelledby="trails-title">
-          <div className="public-home__container"><div className="public-home__section-head"><h2 id="trails-title">Escolha a sua trilha e conheça a proposta</h2><p>Preparação direcionada ao edital da PMPE. Trilhas em desenvolvimento.</p></div><div className="public-home__tracks">{careers.map(career => <PublicContestCard href={`#${career.id}`} key={career.id} title={career.title} description={career.description} image={career.image as "soldado" | "medico"}/>)}</div></div>
-        </section>
-        <HuBrasilAnnouncement/>
-        <section className="public-home__section" id="plataforma" aria-labelledby="benefits-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="benefits-title">Por que estudar com o APROVA?</h2><p>Conteúdo, prática e acompanhamento para organizar sua preparação.</p></div><div className="public-home__benefits">{benefits.map(({title,text,Icon})=><article className="public-home__benefit" key={title}><span className="public-home__icon"><Icon size={28}/></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div><div className="public-home__callout"><span className="public-home__icon"><BookIcon size={27}/></span><div><h3>Conheça a experiência antes de escolher.</h3><p>Leia uma aula, responda uma questão e veja o progresso em um exemplo interativo.</p></div><Link href="/demonstracao" className="public-home__button public-home__button--primary">Ver demonstração<ChevronRightIcon/></Link></div></div></section>
-        <section className="public-home__section" aria-labelledby="catalog-title"><div className="public-home__container public-home__catalog-callout"><span className="public-home__icon"><BookIcon size={28}/></span><div><h3 id="catalog-title">Seu cargo já está por aqui?</h3><p>Conheça os preparatórios de Trindade e Exu. Compare as opções e veja os detalhes do seu curso.</p></div><Link href="/preparatorios" className="public-home__button public-home__button--primary">Ver todos os preparatórios<ChevronRightIcon/></Link></div></section>
-        <section className="public-home__section public-home__details" id="cargos" aria-labelledby="careers-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="careers-title">Informações para a sua escolha</h2><p>Confira a proposta de preparação e consulte os requisitos na banca oficial.</p></div><div className="public-home__career-grid">{careers.map(career=><article className="public-home__career" id={career.id} key={career.id}><span className="public-home__eyebrow">Trilha em preparação</span><h3>{career.title}</h3><p className="public-home__summary">{career.summary}</p><ul>{career.details.map(detail=><li key={detail}>{detail}</li>)}</ul><a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__text-link">Consultar edital e inscrições na AOCP<ChevronRightIcon size={17}/></a></article>)}</div><p className="public-home__source">Informações baseadas no Edital de Abertura 001/2026. Datas, vagas e requisitos estão sujeitos às publicações oficiais da banca.</p></div></section>
-        <section className="public-home__section public-home__help" aria-labelledby="home-help-title"><div className="public-home__container"><div><h2 id="home-help-title">Precisa de orientação?</h2><p>Conheça os recursos no guia de uso ou converse com nosso atendimento.</p></div><div className="public-home__actions"><Link href="/ajuda" className="public-home__button public-home__button--secondary">Abrir guia de uso<ChevronRightIcon/></Link><a href={INTEREST_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__button public-home__button--primary"><BellIcon/>Quero ser avisado<ChevronRightIcon/></a></div></div></section>
-      </main>
-    </div>
-    <footer className="public-home__footer"><div className="public-home__container"><div className="public-home__footer-grid"><div className="public-home__footer-brand"><PublicBrand/><p>Preparação para concursos com estudo orientado, prática e acompanhamento de progresso.</p></div><nav aria-label="Plataforma"><h2>Plataforma</h2><Link href="/preparatorios">Preparatórios</Link><Link href="/demonstracao">Demonstração</Link><Link href="/ajuda">Guia de uso</Link><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso (minuta)</Link><Link href="/login">Área do aluno</Link></nav><nav aria-label="Concurso PMPE"><h2>Concurso PMPE</h2><a href="#soldado">Soldado QPMG</a><a href="#medico">Oficial Médico</a><a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer">Portal oficial da AOCP ↗</a></nav><nav aria-label="Atendimento"><h2>Atendimento</h2><a href={SUPPORT_WHATSAPP} target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp ↗</a><a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a></nav></div><div className="public-home__footer-bottom"><span>© {new Date().getFullYear()} APROVA. Todos os direitos reservados.</span><p>O APROVA é uma plataforma independente de preparação. Não realiza inscrições no concurso nem possui vínculo com a PMPE ou com o Instituto AOCP.</p></div></div></footer>
+  return <div className="public-home"><div className="public-home__masthead">
+    <header className="public-home__container public-home__header">
+      <Link href="/" className="public-home__brand-link" aria-label="APROVA — página inicial"><PublicBrand/></Link>
+      <nav aria-label="Acesso à plataforma"><Link href="/login" className="public-home__login"><UserIcon size={21}/>Entrar</Link></nav>
+    </header>
+    <main id="main-content" tabIndex={-1}>
+      <section className="public-home__container public-home__hero" aria-labelledby="home-title">
+        <div className="public-home__hero-copy"><span className="public-home__badge"><BookIcon size={17}/><strong>APROVA</strong><span>·</span>Preparação para concursos</span>
+          <h1 id="home-title">Menos tempo procurando.<br/>Mais tempo <span>estudando.</span></h1>
+          <p className="public-home__lead">Aulas, questões comentadas, simulados e progresso em um só lugar. Conheça os preparatórios e encontre o conteúdo liberado para o seu curso.</p>
+          <div className="public-home__actions"><Link href="/preparatorios" className="public-home__button public-home__button--primary">Conhecer preparatórios<ChevronRightIcon/></Link><Link href="/login" className="public-home__button public-home__button--secondary"><UserIcon/>Acessar meus estudos<ChevronRightIcon/></Link></div>
+        </div><div className="public-home__hero-art"><FoxArtwork size={560} variant="running"/></div>
+      </section>
+      <section className="public-home__section" id="plataforma" aria-labelledby="resources-title"><div className="public-home__container">
+        <div className="public-home__section-head"><h2 id="resources-title">Uma rotina de estudo que você acompanha</h2><p>Recursos da plataforma, conforme o conteúdo e o acesso liberados em cada curso.</p></div>
+        <div className="public-home__benefits">{resources.map(({title,text,Icon})=><article className="public-home__benefit" key={title}><span className="public-home__icon"><Icon size={28}/></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div>
+        <div className="public-home__callout"><span className="public-home__icon"><BookIcon size={27}/></span><div><h3>Experimente a organização dos estudos</h3><p>Explore uma aula, uma questão e o progresso em uma demonstração com dados de exemplo.</p></div><Link href="/demonstracao" className="public-home__button public-home__button--primary">Ver demonstração<ChevronRightIcon/></Link></div>
+      </div></section>
+      <section className="public-home__section" aria-labelledby="catalog-title"><div className="public-home__container public-home__catalog-callout"><span className="public-home__icon"><BookIcon size={28}/></span><div><h2 id="catalog-title">Encontre a preparação para o seu cargo</h2><p>Consulte os preparatórios de Trindade e Exu. Veja a proposta de cada curso e confirme as condições de acesso.</p></div><Link href="/preparatorios" className="public-home__button public-home__button--primary">Ver preparatórios<ChevronRightIcon/></Link></div></section>
+      <section className="public-home__section public-home__details" id="pmpe" aria-labelledby="pmpe-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="pmpe-title">PMPE e conteúdo médico</h2><p>A disponibilidade depende da liberação do curso. O material Harrison&apos;s 20th permanece em revisão e não está disponível aos alunos.</p></div><p>Consulte as opções de preparação e as condições de acesso com o atendimento. A matrícula em outro curso não libera conteúdo da PMPE.</p><a href={SUPPORT} target="_blank" rel="noopener noreferrer" className="public-home__text-link">Consultar atendimento<ChevronRightIcon size={17}/></a></div></section>
+      <section className="public-home__section public-home__help" aria-labelledby="help-title"><div className="public-home__container"><div><h2 id="help-title">Continue seus estudos onde estiver</h2><p>Use no celular ou computador. Consulte o guia para instalar o APROVA e tirar dúvidas sobre a plataforma.</p></div><div className="public-home__actions"><Link href="/ajuda/instalacao" className="public-home__button public-home__button--secondary"><MonitorIcon/>Como instalar<ChevronRightIcon/></Link><Link href="/ajuda" className="public-home__button public-home__button--primary"><HeadsetSupportIcon/>Guia de uso<ChevronRightIcon/></Link></div></div></section>
+    </main></div>
+    <footer className="public-home__footer"><div className="public-home__container"><div className="public-home__footer-grid"><div className="public-home__footer-brand"><PublicBrand/><p>Preparação para concursos com estudo orientado, prática e acompanhamento de progresso.</p></div><nav aria-label="Plataforma"><h2>Plataforma</h2><Link href="/preparatorios">Preparatórios</Link><Link href="/demonstracao">Demonstração</Link><Link href="/ajuda">Guia de uso</Link><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso</Link><Link href="/login">Área do aluno</Link></nav><nav aria-label="Preparação PMPE"><h2>PMPE</h2><a href="#pmpe">Disponibilidade do conteúdo</a></nav><nav aria-label="Atendimento"><h2>Atendimento</h2><a href={SUPPORT} target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp ↗</a><a href="mailto:contato@oaprovado.com.br">contato@oaprovado.com.br</a></nav></div><div className="public-home__footer-bottom"><span>© {new Date().getFullYear()} APROVA. Todos os direitos reservados.</span><p>Plataforma independente de preparação. As inscrições em concursos são feitas nos canais oficiais de cada organizadora.</p></div></div></footer>
   </div>;
 }

@@ -1,0 +1,73 @@
+{
+  "checkpoint": "065",
+  "references": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q053",
+      "historical_final_answer": "E",
+      "topic_candidate": "CE-11",
+      "commentary": "E é o gabarito histórico, mas D também pode ser lida como vedação segundo o art84 do CEM, que só explicita indícios de morte violenta como exceção. A impossibilidade de correlacionar a causa aparece em outros atos sobre DO; não imputar essa ressalva ao CEM sem base.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "O dever de atestar paciente assistido tem exceções, inclusive indícios de morte violenta; a opção elimina essa ressalva.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-266"
+          ],
+          "source_locator": "CEM2018, edição2019: arts77,83 e84, capítulos Sigilo/Documentos Médicos."
+        },
+        {
+          "letter": "B",
+          "rationale": "A expressão exclusivamente omite as hipóteses de plantonista e médico substituto previstas no art83.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-266"
+          ],
+          "source_locator": "CEM2018, edição2019: arts77,83 e84, capítulos Sigilo/Documentos Médicos."
+        },
+        {
+          "letter": "C",
+          "rationale": "Informações a seguradoras estão sujeitas ao sigilo e às regras específicas; não há dever genérico de revelação integral.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-266"
+          ],
+          "source_locator": "CEM2018, edição2019: arts77,83 e84, capítulos Sigilo/Documentos Médicos."
+        },
+        {
+          "letter": "D",
+          "rationale": "O art84 não explicita impossibilidade de correlacionar como exceção. Confrontar atos específicos e o recorte do enunciado; não fabricar exceção no CEM para invalidar D.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-266"
+          ],
+          "source_locator": "CEM2018, edição2019: arts77,83 e84, capítulos Sigilo/Documentos Médicos."
+        },
+        {
+          "letter": "E",
+          "rationale": "Atestar sem verificação pessoal é a conduta vedada no artigo83.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-266"
+          ],
+          "source_locator": "CEM2018, edição2019: arts77,83 e84, capítulos Sigilo/Documentos Médicos."
+        }
+      ],
+      "open_issue": "HOLD: unicidade da resposta e conflito CEM/atos específicos de DO; fora da contagem e do manifesto.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-266"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    }
+  ],
+  "included_in_staging": false,
+  "independent_review": "NOT_RUN"
+}

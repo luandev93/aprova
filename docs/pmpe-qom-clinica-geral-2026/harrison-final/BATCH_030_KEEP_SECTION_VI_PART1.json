@@ -1,0 +1,488 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "030-KEEP-VI-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 14,
+    "keep_adapted": 14,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VI-1",
+      "topic": "fisiologia renal — reabsorção de sódio",
+      "statement": "Qual segmento do néfron reabsorve a maior fração do cloreto de sódio filtrado?",
+      "options": [
+        {
+          "body": "Túbulo contorcido proximal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ducto coletor.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Túbulo contorcido distal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alça ascendente espessa de Henle.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cápsula de Bowman.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O túbulo proximal reabsorve a maior parte do sódio e do cloreto filtrados, além de água e outros solutos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-2",
+      "topic": "lesão renal aguda — nefrotoxicidade por gentamicina",
+      "statement": "Paciente em tratamento com gentamicina desenvolve elevação progressiva da creatinina após cinco dias, sem cilindros hemáticos ou leucocitários, e com hipomagnesemia. A ultrassonografia não mostra obstrução. Qual mecanismo é mais provável?",
+      "options": [
+        {
+          "body": "Lesão tubular aguda por toxicidade do aminoglicosídeo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Glomerulonefrite rapidamente progressiva.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nefrite intersticial alérgica como mecanismo obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Obstrução bilateral das vias urinárias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome hemolítico-urêmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aminoglicosídeos podem causar lesão tubular aguda, frequentemente após vários dias de exposição. Monitorização renal e ajuste de dose são essenciais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-3",
+      "topic": "lesão renal aguda — alterações laboratoriais",
+      "statement": "Qual alteração laboratorial pode acompanhar lesão renal aguda, dependendo da causa e do estado volêmico?",
+      "options": [
+        {
+          "body": "Hiponatremia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipercalcemia como achado obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipocalemia em todos os pacientes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipofosfatemia obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Alcalose metabólica em todos os casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A lesão renal aguda pode cursar com distúrbios hidroeletrolíticos diversos, incluindo hiponatremia por retenção de água. Hipercalemia, hiperfosfatemia e acidose metabólica também podem ocorrer.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-4",
+      "topic": "lesão renal aguda pós-operatória — risco",
+      "statement": "Entre os procedimentos abaixo, qual está associado a risco importante de lesão renal aguda pós-operatória?",
+      "options": [
+        {
+          "body": "Cirurgia de revascularização miocárdica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Extração de catarata.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reparo artroscópico isolado do ligamento cruzado anterior.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tireoidectomia não complicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pequeno procedimento dermatológico ambulatorial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cirurgia cardíaca, especialmente com circulação extracorpórea e instabilidade hemodinâmica, está associada a risco relevante de lesão renal aguda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-5",
+      "topic": "lesão renal isquêmica — mecanismos",
+      "statement": "Qual conjunto de mecanismos pode contribuir para lesão renal aguda isquêmica?",
+      "options": [
+        {
+          "body": "Lesão e morte de células tubulares, alteração da vasodilatação glomerular e aumento de vasoconstritores como endotelina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento sustentado da perfusão renal e ausência de lesão tubular.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas obstrução ureteral, sem alterações vasculares ou celulares.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento isolado da síntese de eritropoietina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Redução da adesão leucocitária como mecanismo único.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A lesão isquêmica combina alterações hemodinâmicas, disfunção endotelial, inflamação e lesão tubular. Mais de um mecanismo pode coexistir.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-7",
+      "topic": "lesão renal aguda pós-renal — hidronefrose bilateral",
+      "statement": "Qual paciente com lesão renal aguda tem maior probabilidade de apresentar hidronefrose bilateral por obstrução?",
+      "options": [
+        {
+          "body": "Mulher em tratamento para câncer cervical avançado, com possível compressão pélvica dos ureteres.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Jovem com lesão renal por sepse meningocócica e coagulação intravascular disseminada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Paciente com nefropatia crônica após contraste iodado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paciente com síndrome hemolítico-urêmica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Paciente com pielonefrite sem fatores obstrutivos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tumores pélvicos avançados podem comprimir ambos os ureteres e causar lesão renal pós-renal com hidronefrose bilateral.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-8",
+      "topic": "lesão tubular aguda — terapias sem benefício comprovado",
+      "statement": "Paciente séptico em vasopressor desenvolve lesão tubular aguda. Qual intervenção demonstrou melhorar de forma consistente os desfechos renais nessa condição?",
+      "options": [
+        {
+          "body": "Nenhuma das opções farmacológicas citadas demonstrou benefício consistente; o cuidado é de suporte e tratamento da causa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Furosemida em dose alta para todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dopamina em baixa dose para proteção renal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bosentana como tratamento renal padrão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fator de crescimento semelhante à insulina como terapia estabelecida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diuréticos podem auxiliar no controle de volume, mas não revertem a lesão tubular nem melhoram por si só desfechos renais. Dopamina em baixa dose e IGF não são terapias protetoras comprovadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-9",
+      "topic": "AINEs — hemodinâmica renal",
+      "statement": "Paciente em recuperação de azotemia pré-renal por desidratação começa a usar naproxeno. Por qual mecanismo o fármaco pode piorar a função renal?",
+      "options": [
+        {
+          "body": "Inibição de prostaglandinas, reduzindo a vasodilatação da arteríola aferente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vasodilatação intensa da arteríola aferente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vasoconstrição seletiva da arteríola eferente por aumento de angiotensina II.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Obstrução mecânica imediata dos ureteres.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumento da síntese de prostaglandinas renais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em situações dependentes de prostaglandinas para manter a perfusão renal, AINEs podem reduzir a vasodilatação aferente e precipitar piora da filtração glomerular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-15",
+      "topic": "calcifilaxia — diálise e necrose cutânea",
+      "statement": "Paciente em diálise peritoneal, com doença renal avançada e uso de varfarina, apresenta nódulo cutâneo muito doloroso que evolui para necrose e ulceração abdominal. Qual diagnóstico deve ser considerado?",
+      "options": [
+        {
+          "body": "Calcifilaxia (arteriolopatia urêmica calcificante).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Celulite simples como explicação suficiente em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Herpes-zóster sem vesículas ou distribuição dermatomérica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Lipoma subcutâneo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dermatite de contato alérgica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Calcifilaxia pode causar placas ou nódulos intensamente dolorosos, livedo e necrose cutânea em doença renal avançada, inclusive em pacientes em diálise. Requer avaliação urgente e abordagem multidisciplinar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-16",
+      "topic": "hemodiálise — complicação aguda",
+      "statement": "Qual é uma das complicações agudas mais frequentes durante uma sessão de hemodiálise?",
+      "options": [
+        {
+          "body": "Hipotensão intradialítica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipertensão grave em todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reação anafilática ao dialisador em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hemorragia intracraniana como complicação mais comum.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipercalcemia sintomática obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A hipotensão intradialítica é comum e pode relacionar-se à ultrafiltração, disfunção autonômica, ingestão alimentar e medicamentos. O manejo depende da causa e da estabilidade do paciente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-17",
+      "topic": "diálise peritoneal — efeitos metabólicos",
+      "statement": "Paciente com diabetes inicia diálise peritoneal com soluções contendo glicose. Quais complicações metabólicas devem ser monitoradas?",
+      "options": [
+        {
+          "body": "Hiperglicemia e hipertrigliceridemia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipoglicemia e hipocolesterolemia em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipercalcemia e hipofosfatemia como efeitos inevitáveis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hiponatremia sem alteração glicêmica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma alteração metabólica é associada à absorção de glicose do dialisato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A absorção de glicose do dialisato pode piorar o controle glicêmico e contribuir para ganho de peso e alterações lipídicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-21",
+      "topic": "hemodiálise — hipercalemia persistente",
+      "statement": "Paciente em hemodiálise apresenta hipercalemia recorrente apesar de revisão dietética e ajuste dos medicamentos. Qual próximo passo é razoável, dentro de um plano individualizado pela equipe de diálise?",
+      "options": [
+        {
+          "body": "Reavaliar e ajustar a concentração de potássio do dialisato, além de revisar a adequação e a duração da diálise.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Implantar desfibrilador automático apenas por hipercalemia recorrente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Realizar nefrectomia bilateral como conduta de rotina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar furosemida em paciente anúrico como única medida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ignorar o potássio se o ECG estiver normal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipercalemia persistente exige revisão da dieta, medicamentos, adequação dialítica e concentração de potássio do dialisato, com monitorização cuidadosa para evitar mudanças excessivas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-22",
+      "topic": "transplante renal — micofenolato mofetil",
+      "statement": "Qual imunossupressor utilizado após transplante renal inibe a síntese de purinas e pode causar diarreia como efeito adverso comum?",
+      "options": [
+        {
+          "body": "Micofenolato mofetil.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ciclosporina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tacrolimo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Belatacepte.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sirolimo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O micofenolato inibe a inosina monofosfato desidrogenase e reduz a síntese de guanosina em linfócitos. Diarreia e outros efeitos gastrointestinais são comuns.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VI-25",
+      "topic": "glomerulonefrite membranosa secundária — causas",
+      "statement": "Qual condição é menos frequentemente considerada causa clássica de glomerulopatia membranosa secundária em comparação com malignidade, lúpus, certos medicamentos e algumas infecções?",
+      "options": [
+        {
+          "body": "Tuberculose.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Lúpus eritematoso sistêmico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neoplasia sólida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Uso de anti-inflamatórios não esteroides.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Infecção por hepatite B ou C, conforme o contexto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A investigação de membranosa secundária considera neoplasias, doenças autoimunes, fármacos e infecções. A relação com tuberculose é incomum; o contexto clínico deve orientar a investigação.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

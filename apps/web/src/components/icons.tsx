@@ -46,3 +46,7 @@ export const CommunityHealthIcon = (props: IconProps) => <Base {...props}><circl
 export const PublicHealthIcon = (props: IconProps) => <Base {...props}><path d="M12 3 5 6v5c0 4.6 2.9 8.1 7 10 4.1-1.9 7-5.4 7-10V6l-7-3Z"/><path d="M12 8v7M8.5 11.5h7"/></Base>;
 export const NursingIcon = (props: IconProps) => <Base {...props}><circle cx="12" cy="12" r="9"/><path d="M12 7.5v9M7.5 12h9"/></Base>;
 export const LegalScaleIcon = (props: IconProps) => <Base {...props}><path d="M12 3v14M7 21h10"/><path d="M4 7h16"/><path d="M4 7 2 11a2.4 2.4 0 0 0 4 0Z"/><path d="M20 7 18 11a2.4 2.4 0 0 0 4 0Z"/></Base>;
+
+export const PencilIcon = (props: IconProps) => <Base {...props}><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/></Base>;
+export const TrashIcon = (props: IconProps) => <Base {...props}><path d="M3 6h18M8 6V4h8v2M19 6l-1 15H6L5 6M10 11v6M14 11v6"/></Base>;
+export const UserXIcon = (props: IconProps) => <Base {...props}><circle cx="9" cy="8" r="3"/><path d="M3 21a6 6 0 0 1 12 0M17 9l5 5M22 9l-5 5"/></Base>;

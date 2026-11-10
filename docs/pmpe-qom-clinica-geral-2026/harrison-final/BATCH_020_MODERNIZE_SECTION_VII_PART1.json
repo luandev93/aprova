@@ -1,0 +1,896 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "020-MODERNIZE-VII-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 26,
+    "modernize_closed": 26,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VII-5",
+      "topic": "rastreamento colorretal",
+      "statement": "Em adulto de risco habitual, a partir de que idade o rastreamento de câncer colorretal é geralmente recomendado nas diretrizes atuais?",
+      "options": [
+        {
+          "body": "45 anos, com estratégia escolhida entre métodos validados conforme perfil e preferência.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente após 60 anos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas com colonoscopia anual.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente se houver sintomas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nunca antes dos 70 anos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O rastreamento médio risco passou a iniciar aos 45 anos em recomendações contemporâneas; colonoscopia é uma das opções, não a única.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-6",
+      "topic": "endoscopia e antibioticoprofilaxia",
+      "statement": "Qual princípio orienta antibioticoprofilaxia em procedimentos endoscópicos?",
+      "options": [
+        {
+          "body": "Indicar apenas em procedimentos e perfis de risco específicos, não de forma universal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar antibiótico em toda endoscopia diagnóstica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nunca usar antibiótico em qualquer procedimento endoscópico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Basear decisão apenas na idade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Profilaxia independe do tipo de intervenção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A indicação depende do procedimento, risco de bacteremia/infecção e condições específicas do paciente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-7",
+      "topic": "hemorragia digestiva alta",
+      "statement": "Qual escore pode ajudar a identificar paciente com hemorragia digestiva alta de baixo risco antes da endoscopia?",
+      "options": [
+        {
+          "body": "Glasgow-Blatchford.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "CHA2DS2-VASc.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Wells para TEP.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "CURB-65.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "MELD isoladamente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O Glasgow-Blatchford auxilia estratificação pré-endoscópica e pode identificar pacientes potencialmente manejáveis ambulatorialmente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-8",
+      "topic": "UGIB — estratégia inicial",
+      "statement": "Em hemorragia digestiva alta não varicosa, qual estratégia é compatível com prática atual?",
+      "options": [
+        {
+          "body": "Estabilização, transfusão geralmente restritiva e endoscopia em até 24 horas após ressuscitação adequada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Transfundir para hemoglobina >12 g/dL em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Adiar endoscopia por vários dias independentemente da gravidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Evitar PPI após hemostasia endoscópica de alto risco.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Endoscopia antes de qualquer estabilização hemodinâmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Manejo contemporâneo equilibra ressuscitação, transfusão restritiva e endoscopia precoce após estabilização.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-13",
+      "topic": "Barrett",
+      "statement": "Qual afirmação sobre esôfago de Barrett é correta?",
+      "options": [
+        {
+          "body": "PPI controla refluxo e reduz exposição ácida, mas não garante regressão da metaplasia; displasia confirmada pode exigir erradicação endoscópica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "PPI sempre elimina Barrett.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Displasia nunca muda manejo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vigilância endoscópica não tem papel.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Barrett é diagnosticado apenas por sintomas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PPI trata refluxo, enquanto manejo de displasia envolve terapia endoscópica conforme grau e confirmação histológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-15",
+      "topic": "espasmo esofágico",
+      "statement": "Qual exame é central na classificação contemporânea dos distúrbios motores esofágicos?",
+      "options": [
+        {
+          "body": "Manometria esofágica de alta resolução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia simples de tórax.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ultrassom abdominal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colonoscopia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "ECG.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A Chicago Classification usa métricas da manometria de alta resolução, incluindo latência distal e padrão de contração.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-17",
+      "topic": "H. pylori — testes diagnósticos não invasivos",
+      "statement": "Em adulto com dispepsia e suspeita de infecção ativa por Helicobacter pylori, sem indicação imediata para endoscopia, qual afirmação sobre testes não invasivos é correta?",
+      "options": [
+        {
+          "body": "Teste respiratório da ureia e antígeno fecal podem detectar infecção ativa e também ser usados para confirmar erradicação após o intervalo e o preparo adequados.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sorologia IgG é o método preferido para confirmar cura após o tratamento.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O uso recente de PPI reduz a chance de falso-negativo e melhora a precisão de todos os testes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Todo paciente precisa de endoscopia para diagnosticar H. pylori.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O teste respiratório da ureia não é útil para acompanhamento após tratamento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Teste respiratório da ureia e antígeno fecal avaliam infecção ativa e podem ser usados no teste de cura. PPI, bismuto e antibióticos podem causar falso-negativo; sorologia não é adequada para confirmar erradicação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-18",
+      "topic": "H. pylori — tratamento inicial da úlcera péptica",
+      "statement": "Paciente com úlcera duodenal confirmada e teste positivo para H. pylori não tem resultado de suscetibilidade antibiótica. Qual estratégia inicial é preferida em muitos contextos atuais?",
+      "options": [
+        {
+          "body": "Terapia quádrupla otimizada com PPI, bismuto, tetraciclina e metronidazol por 14 dias.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "PPI isolado até desaparecer a dor, sem antibióticos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Terapia tripla com claritromicina em qualquer região, mesmo sem dados de suscetibilidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Amoxicilina isolada por três dias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratamento apenas com antiácido e observação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Para adultos com H. pylori e suscetibilidade desconhecida, diretrizes atuais favorecem terapia quádrupla otimizada com bismuto por 14 dias em muitos cenários. Regimes com claritromicina ou levofloxacino não devem ser usados empiricamente sem suscetibilidade demonstrada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-22",
+      "topic": "doença celíaca",
+      "statement": "Qual é a estratégia sorológica inicial mais usada para suspeita de doença celíaca em paciente que consome glúten?",
+      "options": [
+        {
+          "body": "tTG-IgA associada à dosagem de IgA total.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "EMA-IgG isolado para todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticorpo antinuclear.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ASCA isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Calprotectina fecal como teste confirmatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "tTG-IgA é teste inicial eficiente; IgA total identifica deficiência que pode exigir estratégia alternativa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-27",
+      "topic": "doença de Crohn — histologia",
+      "statement": "Qual afirmação sobre granulomas na doença de Crohn é correta?",
+      "options": [
+        {
+          "body": "São específicos quando presentes, mas sua ausência não exclui Crohn.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "São obrigatórios para o diagnóstico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aparecem em 100% das biópsias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Excluem doença transmural.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "São característicos apenas de retocolite ulcerativa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O diagnóstico integra clínica, endoscopia, imagem e histologia; granulomas têm baixa sensibilidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-29",
+      "topic": "IBD — epidemiologia",
+      "statement": "Como deve ser apresentada epidemiologia de doença inflamatória intestinal em material atual?",
+      "options": [
+        {
+          "body": "Com ano, território e população de referência, evitando rankings geográficos históricos como fatos permanentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usando prevalências antigas sem data.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Assumindo distribuição mundial uniforme.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ignorando mudanças de incidência em países emergentes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Atribuindo diferenças exclusivamente a genética.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A epidemiologia de IBD mudou substancialmente em diferentes regiões nas últimas décadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-31",
+      "topic": "síndrome do intestino irritável",
+      "statement": "Qual princípio é compatível com diagnóstico contemporâneo de síndrome do intestino irritável?",
+      "options": [
+        {
+          "body": "Diagnóstico positivo baseado em critérios clínicos, com investigação limitada orientada por sinais de alarme e subtipo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diagnóstico apenas após excluir todas as doenças possíveis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colonoscopia obrigatória em todo jovem sem red flags.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sintomas por menos de uma semana bastam.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Calprotectina elevada confirma IBS.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Rome IV favorece diagnóstico positivo; investigação depende de idade, red flags e padrão de sintomas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-32",
+      "topic": "IBS — investigação",
+      "statement": "Em paciente com provável IBS-D sem sinais de alarme, qual teste pode ser útil para afastar inflamação intestinal?",
+      "options": [
+        {
+          "body": "Calprotectina fecal ou CRP em contexto apropriado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "CA 19-9.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Troponina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "D-dímero.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Amilase urinária.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Marcadores inflamatórios podem ajudar a diferenciar IBD de IBS em pacientes selecionados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-33",
+      "topic": "IBS e doença celíaca",
+      "statement": "Em paciente com sintomas compatíveis com IBS-D, qual condição deve ser considerada e testada conforme contexto?",
+      "options": [
+        {
+          "body": "Doença celíaca.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Acromegalia em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Feocromocitoma em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Endocardite.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Glaucoma.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Testagem para doença celíaca é recomendada em muitos pacientes com sintomas diarréicos compatíveis com IBS.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-34",
+      "topic": "IBS — sinais de alarme",
+      "statement": "Qual achado exige investigação além de IBS funcional simples?",
+      "options": [
+        {
+          "body": "Perda ponderal inexplicada, sangramento, anemia ou início em idade de maior risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dor relacionada à evacuação sem outros achados.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Distensão episódica isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sintomas crônicos sem perda ponderal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Melhora após evacuar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Red flags mudam o limiar para colonoscopia e investigação orgânica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-35",
+      "topic": "diverticulite — diagnóstico",
+      "statement": "Em adulto com suspeita de diverticulite aguda e diagnóstico incerto, qual exame é mais útil?",
+      "options": [
+        {
+          "body": "TC de abdome/pelve com contraste quando não contraindicado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Colonoscopia durante fase aguda grave como primeira escolha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia simples sempre confirma.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ultrassom de tireoide.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma imagem tem utilidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "TC confirma diagnóstico e complicações; colonoscopia costuma ser adiada para após resolução quando indicada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-38",
+      "topic": "diverticulite — antibióticos",
+      "statement": "Em diverticulite não complicada, imunocompetente e clinicamente estável, qual princípio é atual?",
+      "options": [
+        {
+          "body": "Antibióticos podem ser usados seletivamente, não obrigatoriamente em todos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico IV por 14 dias é obrigatório para todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cirurgia imediata é padrão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dieta nunca pode ser retomada precocemente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Complicações não alteram a conduta.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A abordagem moderna individualiza antibióticos conforme gravidade, comorbidades e complicações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-42",
+      "topic": "pseudo-obstrução colônica aguda",
+      "statement": "Paciente com pseudo-obstrução colônica aguda não melhora com medidas conservadoras. Qual tratamento pode ser considerado?",
+      "options": [
+        {
+          "body": "Neostigmina IV sob monitorização, com descompressão endoscópica se apropriado ou falha.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Loperamida em alta dose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibra em grande volume imediatamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Opioide para reduzir motilidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma intervenção é possível.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Após correção de fatores precipitantes, neostigmina é opção eficaz em pacientes sem contraindicação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-45",
+      "topic": "apendicite não complicada",
+      "statement": "Qual afirmação sobre apendicite não complicada em adultos é correta?",
+      "options": [
+        {
+          "body": "Apendicectomia laparoscópica permanece padrão, mas antibióticos podem ser alternativa em pacientes selecionados após decisão compartilhada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibióticos nunca podem ser usados.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cirurgia aberta é obrigatória em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "TC não tem utilidade diagnóstica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Perfuração e abscesso não mudam manejo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tratamento não operatório é possível em casos selecionados, com risco de recorrência e necessidade de seguimento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-50",
+      "topic": "síndrome de realimentação",
+      "statement": "Qual eletrólito merece vigilância especial ao iniciar nutrição em paciente gravemente desnutrido?",
+      "options": [
+        {
+          "body": "Fosfato.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cloro apenas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bicarbonato apenas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ferro sérico apenas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "LDL apenas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipofosfatemia, hipocalemia e hipomagnesemia podem ocorrer; tiamina deve ser considerada antes/durante realimentação em alto risco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-55",
+      "topic": "nutrição no paciente crítico",
+      "statement": "Qual método é referência para estimar gasto energético em paciente crítico quando disponível?",
+      "options": [
+        {
+          "body": "Calorimetria indireta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Albumina sérica isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "IMC isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ureia isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Circunferência abdominal isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Calorimetria indireta reduz erro de fórmulas em cenários complexos; disponibilidade é variável.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-56",
+      "topic": "albumina e estado nutricional",
+      "statement": "Por que albumina sérica não deve ser usada isoladamente como marcador de desnutrição?",
+      "options": [
+        {
+          "body": "É influenciada por inflamação, doença hepática, perdas e estado volêmico, além da ingestão nutricional.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Porque nunca varia em doença aguda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Porque só mede função renal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Porque sempre aumenta na inflamação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Porque não é proteína plasmática.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Avaliação nutricional deve integrar história, ingestão, perda de peso, exame e outros dados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-58",
+      "topic": "Wernicke e nutrição",
+      "statement": "Paciente desnutrido que iniciará alimentação apresenta alto risco de deficiência de tiamina. Qual conduta é adequada?",
+      "options": [
+        {
+          "body": "Administrar tiamina prontamente e monitorar eletrólitos durante realimentação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar sintomas neurológicos antes de tratar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dar apenas folato.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Evitar qualquer carboidrato indefinidamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não monitorar fósforo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tiamina e eletrólitos são centrais na prevenção de complicações de realimentação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-62",
+      "topic": "MRCP versus ERCP",
+      "statement": "Em suspeita de coledocolitíase sem colangite e sem necessidade terapêutica imediata, qual exame pode avaliar via biliar de forma não invasiva?",
+      "options": [
+        {
+          "body": "MRCP ou EUS.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "ERCP diagnóstica obrigatória em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia simples.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Colonoscopia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "ECG.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ERCP é hoje predominantemente terapêutica; MRCP/EUS ajudam a evitar procedimento invasivo desnecessário.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-70",
+      "topic": "hepatite B — interpretação",
+      "statement": "Qual conjunto melhor caracteriza atividade da infecção crônica pelo HBV?",
+      "options": [
+        {
+          "body": "HBV DNA, ALT, HBeAg/anti-HBe e estágio de fibrose/cirrose, interpretados em conjunto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "HBsAg isolado define toda infectividade e necessidade de tratamento.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anti-HBs positivo indica replicação ativa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ALT normal exclui dano hepático em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fibrose não influencia decisão terapêutica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A nomenclatura de fases do HBV integra replicação, inflamação e fibrose; rótulos simples de alta/baixa infectividade são insuficientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-75",
+      "topic": "hepatite B crônica",
+      "statement": "Qual fator pode indicar tratamento antiviral na hepatite B crônica?",
+      "options": [
+        {
+          "body": "Carga viral, ALT, fibrose/cirrose e contexto clínico, não apenas HBeAg isolado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Qualquer HBsAg positivo exige terapia imediata idêntica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "HBV DNA não tem utilidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cirrose não altera indicação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "ALT sempre precisa estar muito elevada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Decisão terapêutica é baseada em replicação viral, atividade inflamatória, fibrose e situações especiais.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

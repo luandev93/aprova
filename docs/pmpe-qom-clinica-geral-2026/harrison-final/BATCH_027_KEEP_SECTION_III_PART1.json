@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "027-KEEP-III-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-2",
+      "topic": "febre — bradicardia relativa",
+      "statement": "Qual infecção clássica pode cursar com febre alta e bradicardia relativa (dissociação pulso-temperatura)?",
+      "options": [
+        {
+          "body": "Febre tifoide por Salmonella Typhi.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pneumonia pneumocócica como associação clássica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Infecção por Pseudomonas em qualquer sítio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Faringite estreptocócica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Celulite estafilocócica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Bradicardia relativa é descrita em algumas infecções sistêmicas, classicamente febre tifoide, entre outras.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-6",
+      "topic": "asplenia e sepse",
+      "statement": "Paciente esplenectomizado evolui com sepse fulminante. Qual agente encapsulado é causa clássica de overwhelming post-splenectomy infection?",
+      "options": [
+        {
+          "body": "Streptococcus pneumoniae.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Escherichia coli como agente clássico predominante.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pseudomonas aeruginosa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Haemophilus influenzae não encapsulado exclusivamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Candida albicans.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Asplenia aumenta risco de infecções invasivas por bactérias encapsuladas, especialmente pneumococo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-7",
+      "topic": "ectima gangrenoso",
+      "statement": "Paciente neutropênica após transplante apresenta sepse e lesões cutâneas hemorrágicas necróticas compatíveis com ectima gangrenoso. Qual agente deve ser fortemente suspeitado?",
+      "options": [
+        {
+          "body": "Pseudomonas aeruginosa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Neisseria meningitidis como causa mais típica de ectima gangrenoso.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rickettsia rickettsii.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Staphylococcus epidermidis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vibrio cholerae.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ectima gangrenoso em neutropenia é associação clássica com bacteremia por Pseudomonas. A figura foi substituída por descrição textual.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-13",
+      "topic": "vacinação na gestação",
+      "statement": "Qual vacina está contraindicada durante a gestação por ser vacina viva atenuada?",
+      "options": [
+        {
+          "body": "Varicela.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Influenza inativada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tdap.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hepatite A quando indicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hepatite B quando indicada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Vacinas vivas, como varicela, são evitadas na gestação; Tdap e influenza inativada têm papel importante durante a gravidez.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-16",
+      "topic": "medicina do viajante",
+      "statement": "Adulto jovem saudável vai realizar viagem curta ao Haiti. Qual intervenção NÃO é rotineiramente indicada apenas por essa viagem e idade?",
+      "options": [
+        {
+          "body": "Vacina pneumocócica por motivo exclusivo da viagem.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vacinação contra hepatite A quando não imunizado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Orientação sobre repelentes eficazes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Avaliação de necessidade de quimioprofilaxia contra malária conforme destino atualizado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Medidas para prevenir picadas de mosquitos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Vacina pneumocócica segue indicação por idade/risco, não simplesmente por viagem; recomendações de malária devem ser checadas conforme destino e período.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-19",
+      "topic": "pneumonia adquirida na comunidade",
+      "statement": "Homem previamente saudável apresenta pneumonia lobar, estabilidade hemodinâmica, saturação preservada e baixo risco clínico. Qual abordagem é apropriada?",
+      "options": [
+        {
+          "body": "Estratificar gravidade e, se baixo risco, tratar ambulatorialmente com esquema empírico apropriado e seguimento.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar cultura de escarro antes de iniciar qualquer antibiótico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Internar todo paciente com consolidação lobar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Realizar TC obrigatória antes de tratar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Broncoscopia imediata em todo primeiro episódio.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PSI/CURB-65 e julgamento clínico ajudam a decidir local de cuidado; pacientes de baixo risco podem ser tratados fora do hospital.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-20",
+      "topic": "pneumonia associada à ventilação",
+      "statement": "Qual afirmação é correta sobre diagnóstico de pneumonia associada à ventilação mecânica?",
+      "options": [
+        {
+          "body": "Não existe um único teste definitivo; diagnóstico integra novo infiltrado, sinais clínicos e microbiologia respiratória.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Qualquer aspirado endotraqueal positivo confirma VAP.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia com infiltrado isolado confirma VAP.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cultura quantitativa é infalível e obrigatória em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Febre isolada confirma pneumonia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Colonização da via aérea e baixa especificidade dos achados impedem um padrão-ouro simples; avaliação é clínico-radiológica e microbiológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-21",
+      "topic": "derrame parapneumônico",
+      "statement": "Qual achado isolado NÃO é indicação clássica de drenagem completa de derrame parapneumônico complicado?",
+      "options": [
+        {
+          "body": "Proteína pleural >5 g/dL isoladamente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "pH pleural muito baixo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Glicose pleural muito baixa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bactéria vista/cultivada no líquido.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "LDH pleural muito elevado em contexto compatível.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Drenagem é indicada em empiema/derrame complicado; proteína elevada isolada não define necessidade de tubo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-24",
+      "topic": "abscesso pulmonar — inadequação de metronidazol isolado",
+      "statement": "No abscesso pulmonar primário associado à aspiração, por que o metronidazol isolado não é um esquema empírico adequado?",
+      "options": [
+        {
+          "body": "Porque não cobre de modo confiável os estreptococos facultativos ou microaerófilos que podem integrar a flora mista, embora tenha atividade contra anaeróbios.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Porque todos os anaeróbios orais são intrinsecamente resistentes ao metronidazol.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Porque o metronidazol é ativo apenas contra bactérias aeróbias gram-positivas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Porque o abscesso por aspiração é causado exclusivamente por micobactérias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Porque qualquer tratamento antimicrobiano é contraindicado até a cavidade ser drenada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Abscessos pulmonares por aspiração costumam ser polimicrobianos. O metronidazol isolado não cobre adequadamente os estreptococos facultativos/microaerófilos que podem coexistir com anaeróbios; por isso, é preferível um esquema que cubra a flora mista, como ampicilina-sulbactam. A escolha deve considerar gravidade, alergias, microbiologia e evolução clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-25",
+      "topic": "endocardite de valva nativa",
+      "statement": "Em endocardite comunitária de valva nativa não associada ao uso de drogas injetáveis, qual grupo permanece causa frequente?",
+      "options": [
+        {
+          "body": "Estreptococos não enterocócicos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pseudomonas como causa dominante.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Candida em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Coagulase-negativos como única causa típica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Enterobactérias como grupo predominante universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A etiologia varia com exposição e assistência à saúde; estreptococos seguem importantes na endocardite comunitária de valva nativa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-28",
+      "topic": "endocardite com hemoculturas negativas",
+      "statement": "Pessoa em situação de rua com pediculose corporal apresenta endocardite subaguda e hemoculturas negativas sem antibiótico prévio. Qual agente deve ser considerado?",
+      "options": [
+        {
+          "body": "Bartonella quintana.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bacillus cereus.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Clostridium tetani.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Shigella sonnei.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vibrio parahaemolyticus.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Bartonella quintana é transmitida por piolho corporal e é causa clássica de endocardite com culturas negativas em pessoas vulneráveis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-30",
+      "topic": "lesões bolhosas infecciosas",
+      "statement": "Qual infecção costuma produzir vesículas, mas NÃO tipicamente grandes bolhas como apresentação característica?",
+      "options": [
+        {
+          "body": "Varicela.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome da pele escaldada estafilocócica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fasciite necrosante.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecção grave por Vibrio vulnificus.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Gangrena gasosa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Varicela causa lesões vesiculares em vários estágios; bolhas podem acompanhar infecções necrosantes e toxigênicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-31",
+      "topic": "infecção necrosante da parede torácica — agente etiológico",
+      "statement": "Homem de 49 anos com alcoolismo é internado com sepse, febre alta, hipotensão, taquicardia e excoriações cutâneas. Há dor, edema e sensibilidade na parede torácica anterior esquerda. A tomografia mostra edema e inflamação da parede torácica compatíveis com fasciíte necrosante e mionecrose, sem evidência de infecção do parênquima pulmonar. Qual agente é mais provável?",
+      "options": [
+        {
+          "body": "Actinomyces israelii.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Klebsiella pneumoniae.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bactérias anaeróbias orais como causa de infecção necrosante pulmonar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Streptococcus pneumoniae.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Streptococcus pyogenes (estreptococo do grupo A).",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A combinação de sepse e inflamação necrosante da parede torácica sem consolidação do parênquima pulmonar é compatível com fasciíte necrosante/mionecrose por Streptococcus pyogenes. O alcoolismo e a localização torácica poderiam sugerir infecção pulmonar por outros agentes, mas a imagem descrita não demonstra infecção pulmonar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-32",
+      "topic": "artrite séptica",
+      "statement": "Idosa com febre, joelho agudamente doloroso, eritematoso e com derrame deve receber qual abordagem inicial?",
+      "options": [
+        {
+          "body": "Hemoculturas, artrocentese urgente e antibiótico empírico após coleta, sem atrasar tratamento.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia e observar sem punção.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Infiltração intra-articular de corticoide antes de aspirar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar como gota sem análise de líquido.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aguardar cultura sanguínea antes de qualquer terapia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Artrite séptica é emergência; análise/cultura do líquido sinovial é central e S. aureus é causa comum em adultos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-33",
+      "topic": "osteomielite vertebral",
+      "statement": "Homem com febre baixa, dor lombar focal intensa e marcadores inflamatórios elevados, sem déficit neurológico, tem suspeita de osteomielite vertebral. Qual próximo passo é apropriado?",
+      "options": [
+        {
+          "body": "Obter hemoculturas e solicitar RM da coluna; se estável, buscar diagnóstico microbiológico antes de antibiótico empírico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia normal exclui a doença.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Iniciar antibiótico sempre antes de qualquer cultura em paciente estável.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "TC sem contraste é mais sensível que RM para infecção inicial.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Marcadores inflamatórios normais são obrigatórios.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "RM é o exame de escolha; pacientes estáveis permitem coleta microbiológica antes de terapia para aumentar rendimento diagnóstico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-34",
+      "topic": "infecção de prótese articular",
+      "statement": "Pessoa com prótese de joelho há anos apresenta dor progressiva por mais de 3 semanas, calor local e afrouxamento. Qual categoria melhor descreve o quadro?",
+      "options": [
+        {
+          "body": "Infecção periprotética crônica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Artrite reativa autolimitada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Gota como diagnóstico obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Infecção hematogênica aguda com sintomas <3 dias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bursite superficial sem relação com prótese.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sintomas prolongados em prótese sugerem PJI crônica, cujo diagnóstico e estratégia cirúrgica diferem de infecção aguda. A figura foi textualizada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-36",
+      "topic": "peritonite em diálise peritoneal",
+      "statement": "Paciente em diálise peritoneal apresenta dor abdominal, efluente turvo com neutrofilia e febre. Qual cobertura empírica deve fazer parte do esquema inicial?",
+      "options": [
+        {
+          "body": "Cobertura para gram-positivos, frequentemente com vancomicina conforme resistência/local protocolo, associada a cobertura gram-negativa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fluconazol isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Metronidazol isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Voriconazol isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum antimicrobiano até cultura final.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Peritonite relacionada à diálise costuma envolver flora cutânea; terapia empírica intraperitoneal deve cobrir gram-positivos e gram-negativos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-39",
+      "topic": "colite por C. difficile",
+      "statement": "Idosa após cefalosporina apresenta diarreia intensa, dor, distensão, hipotensão e leucocitose importante. Qual diagnóstico deve ser priorizado?",
+      "options": [
+        {
+          "body": "Infecção grave/fulminante por Clostridioides difficile.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome do intestino irritável.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colite microscópica assintomática.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apendicite simples.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Intolerância à lactose isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antibiótico recente, diarreia, colite sistêmica e íleo/toxicidade sugerem CDI grave; sangue macroscópico não é necessário.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-41",
+      "topic": "colonização versus infecção por C. difficile",
+      "statement": "Qual paciente NÃO deve ser tratado automaticamente para C. difficile?",
+      "options": [
+        {
+          "body": "Pessoa com apenas duas fezes amolecidas/dia por poucos dias, sem febre ou leucocitose e sem síndrome clínica compatível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Paciente com pseudomembranas e diarreia significativa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Paciente com íleo, febre/leucocitose e teste compatível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paciente com choque, dor abdominal e colite após antibiótico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Paciente sintomático com critérios clínicos e microbiológicos apropriados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Testar e tratar exige síndrome clínica compatível; colonização ou diarreia mínima sem critérios não deve levar a antibiótico automaticamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-43",
+      "topic": "risco de C. difficile por antibiótico",
+      "statement": "Entre os antibióticos abaixo, qual tende a ter associação relativamente mais fraca com C. difficile do que clindamicina, cefalosporinas e fluoroquinolonas?",
+      "options": [
+        {
+          "body": "Piperacilina-tazobactam.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Clindamicina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ceftriaxona.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ciprofloxacino.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Moxifloxacino.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Todos os antibióticos podem alterar microbiota, mas clindamicina, cefalosporinas e fluoroquinolonas são classes de maior risco clássico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-44",
+      "topic": "epidemiologia da ITU",
+      "statement": "Qual afirmação sobre infecção urinária é correta?",
+      "options": [
+        {
+          "body": "No período neonatal, ITU pode ser mais comum em meninos que em meninas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "ITU é sempre mais comum em mulheres em todas as idades.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bacteriúria assintomática na gestação nunca deve ser tratada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Relação sexual não influencia risco de cistite.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Somente um terço das mulheres terá ITU ao longo da vida como limite máximo universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fora de infância inicial e alguns cenários de idosos, mulheres têm maior risco; gestação é exceção importante para rastrear/tratar bacteriúria assintomática.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-46",
+      "topic": "bacteriúria assintomática na gestação",
+      "statement": "Gestante assintomática no segundo trimestre deve ser rastreada para bacteriúria assintomática?",
+      "options": [
+        {
+          "body": "Sim; deve ser feita urocultura no início da gestação/primeiro acompanhamento e tratar se positiva conforme critérios.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Não, porque bacteriúria assintomática nunca traz risco na gestação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente no terceiro trimestre.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apenas se houver disúria.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas se duas culturas do terceiro trimestre forem positivas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na gestação, bacteriúria assintomática aumenta risco de pielonefrite e complicações e é uma das situações em que rastreio/tratamento é indicado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-48",
+      "topic": "uretrite masculina",
+      "statement": "Qual organismo NÃO é causa típica de uretrite masculina?",
+      "options": [
+        {
+          "body": "Gardnerella vaginalis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Neisseria gonorrhoeae.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Chlamydia trachomatis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Mycoplasma genitalium.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Trichomonas vaginalis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Gardnerella se associa principalmente à vaginose bacteriana; gonococo, clamídia e M. genitalium são causas relevantes de uretrite.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-49",
+      "topic": "clamídia — síndrome uretral",
+      "statement": "Mulher jovem apresenta disúria interna, urgência, piúria e urocultura negativa. Qual teste é mais útil para investigar clamídia?",
+      "options": [
+        {
+          "body": "NAAT em urina ou amostra genital.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Clue cells.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "pH vaginal isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Urocultura bacteriana convencional repetida como único exame.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste de KOH para fungos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "NAAT é altamente sensível para C. trachomatis e N. gonorrhoeae em síndrome uretral/cervicite.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-50",
+      "topic": "vaginose bacteriana",
+      "statement": "Qual conjunto favorece vaginose bacteriana?",
+      "options": [
+        {
+          "body": "pH vaginal >4,5, clue cells e microbiota mista com redução de lactobacilos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "pH <4,5 com lactobacilos predominantes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Motilidade de tricomonas como critério de vaginose.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Inflamação vulvar intensa obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pseudohifas ao KOH.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Amsel inclui secreção homogênea, pH elevado, odor de amina e clue cells; inflamação costuma ser discreta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-51",
+      "topic": "tricomoníase — diagnóstico",
+      "statement": "Qual teste tem maior sensibilidade para diagnosticar Trichomonas vaginalis?",
+      "options": [
+        {
+          "body": "Teste de amplificação de ácido nucleico (NAAT).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Wet mount como método mais sensível.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Gram isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ELISA genérico obrigatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cultura de urina convencional.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "NAAT supera microscopia a fresco em sensibilidade e é método preferido quando disponível.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-52",
+      "topic": "Fitz-Hugh-Curtis",
+      "statement": "Mulher com doença inflamatória pélvica apresenta dor pleurítica no quadrante superior direito sem alteração importante de enzimas hepáticas. Qual síndrome explica o quadro?",
+      "options": [
+        {
+          "body": "Perihepatite de Fitz-Hugh-Curtis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Colecistite calculosa obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Abscesso hepático amebiano.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pancreatite aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hepatite viral fulminante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fitz-Hugh-Curtis é perihepatite associada a PID, frequentemente por clamídia/gonococo, com dor em QSD.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-53",
+      "topic": "cancro mole",
+      "statement": "Úlceras genitais múltiplas, profundas, purulentas, muito dolorosas, de bordas moles e que sangram facilmente sugerem qual agente?",
+      "options": [
+        {
+          "body": "Haemophilus ducreyi.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Treponema pallidum, que tipicamente produz cancro indolor e endurecido.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neisseria gonorrhoeae.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "HIV como causa direta da úlcera típica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Gardnerella vaginalis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cancro mole por H. ducreyi causa úlceras dolorosas e friáveis; o diagnóstico diferencial inclui HSV e sífilis.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

@@ -1,0 +1,2291 @@
+{
+  "schema_version": 3,
+  "course": {
+    "title": "PMPE QOM — Checkpoint parcial IBFC065",
+    "slug": "pmpe-qom-clinica-geral-2026-incremental-065",
+    "description": "Quarenta anteriores IBFC em elaboração; fecha o ciclo100 após244.",
+    "is_published": false
+  },
+  "subjects": [
+    {
+      "title": "Conhecimentos Específicos — Clínica Geral",
+      "position": 1,
+      "topics": [
+        {
+          "key": "CE-01",
+          "title": "Cuidados gerais com o paciente em medicina interna",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-01-COMPLEMENTAR",
+          "parent_key": "CE-01",
+          "title": "Complementar: Cuidados gerais com o paciente em medicina interna",
+          "position": 2,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-13",
+          "title": "Farmacologia",
+          "position": 3,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-02",
+          "title": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
+          "position": 4,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-08",
+          "title": "Doenças infecciosas e terapia antibiótica",
+          "position": 5,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-15",
+          "title": "Medicina baseada em evidências",
+          "position": 6,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-06",
+          "title": "Doenças endócrinas: diabetes mellitus; hipotireoidismo e hipertireoidismo; tireoidite e nódulos tireoidianos; distúrbios das glândulas suprarenais; distúrbios das glândulas paratireóides",
+          "position": 7,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-08-COMPLEMENTAR",
+          "parent_key": "CE-08",
+          "title": "Complementar: Doenças infecciosas e terapia antibiótica",
+          "position": 8,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "CE-18",
+          "title": "Doenças degenerativas e infecciosas do SNC",
+          "position": 9,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-03",
+          "title": "Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
+          "position": 10,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "CE-09",
+          "title": "Distúrbios hidroeletrolíticos e acido-básicos",
+          "position": 11,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Complementar — Cuidados gerais com o paciente em medicina interna",
+          "position": 1,
+          "topic_keys": [
+            "CE-01-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Assinale a alternativa que apresenta a principal função da avaliação primária na emergência.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a resposta histórica. A avaliação inicial busca ameaças imediatas à vida e permite intervir à medida que são identificadas; o exame detalhado vem depois da estabilização inicial.\n\nA) O exame completo integra avaliação secundária; esperar sua conclusão pode atrasar tratamento de ameaças imediatas. [Fonte: SRC-286; OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE.]\nB) Identificar e tratar deterioração potencialmente fatal é o objetivo da abordagem sistemática inicial. [Fonte: SRC-286; OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE.]\nC) A investigação etiológica continua, mas não deve retardar medidas de suporte diante de risco imediato. [Fonte: SRC-286; OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE.]\nD) Organizar fluxo é necessário ao serviço, porém não define a finalidade clínica da avaliação primária. [Fonte: SRC-286; OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE.]\nE) POCUS pode auxiliar situações selecionadas; não substitui avaliação e intervenção sistemáticas. [Fonte: SRC-286; OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE.]\n\nRessalva: Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Fazer um exame físico completo e detalhado do paciente",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Interromper processo de deterioração clínica e identificar as condições que levam a risco iminente de morte",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Realizar o diagnóstico etiológico do paciente crítico",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Definir o fluxo do paciente admitido em pronto socorro",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Realizar POCUS",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q031",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Durante a reanimação de um paciente, você solicita a instalação de dispositivo de capnografia. Este dispositivo aponta para um valor de 08mmHg. Assinale a alternativa que apresenta a sua melhor conduta diante deste valor.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é o gabarito histórico: ETCO2 baixo durante RCP pede reavaliação da qualidade das compressões, ventilação e outros determinantes. O número isolado não diagnostica a causa nem autoriza encerrar a reanimação.\n\nA) A administração de adrenalina segue ritmo/tempo; não é decidida exclusivamente pelo valor de ETCO2. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nB) Trocar para dispositivo supraglótico exige avaliação da via aérea; ETCO2 de8 isoladamente não demonstra falha do dispositivo. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nC) Reavaliar e melhorar compressões é uma resposta compatível com ETCO2 baixo ou em queda. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nD) Gasometria pode ter indicação contextual, mas não deve atrasar a correção imediata da RCP. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nE) Radiografia não é a prioridade para corrigir baixa perfusão durante compressões. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\n\nRessalva: Conferir permeabilidade/posição da via aérea e ventilação; não transformar ETCO2 em medida exclusiva da qualidade. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Solicitar a administração de adrenalina",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar a realização da passagem de dispositivo extra-glótico",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar melhoria da qualidade das compressões torácicas",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Solicitar a coleta de uma gasometria arterial durante as manobras de reanimação",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar um RX de Tórax durante a reanimação",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q033",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Em relação às situações indicadas pela capnografia durante as manobras de reanimação, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a alternativa histórica incorreta. Capnografia informa CO2 expirado e pode apoiar monitorização da ventilação, qualidade da RCP e suspeita de retorno da circulação; não confirma diretamente pneumotórax hipertensivo.\n\nA) A tendência do ETCO2 pode ajudar a reavaliar a RCP, com influência de ventilação, drogas e causa da parada. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nB) Elevação sustentada pode sugerir retorno circulatório; correlacionar com outros sinais sem interrupções prolongadas. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nC) ETCO2 pode contribuir à avaliação prognóstica, mas não deve ser usado sozinho para interromper esforços. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nD) Pneumotórax hipertensivo requer avaliação clínica e ferramentas apropriadas; não é diagnóstico específico da capnografia. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nE) Capnografia com onda contínua é recomendada para confirmar e acompanhar o tubo traqueal, considerando o contexto de baixo fluxo. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\n\nRessalva: A redação C só é aceitável como contribuição multimodal, jamais critério prognóstico único. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Qualidade das manobras de compressão torácica",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Retorno à circulação espontânea",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Prognóstico de retorno a circulação espontânea",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Presença de pneumotórax hipertensivo",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Tubo orotraqueal posicionado na traqueia",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q035",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Na regra 3-3-2, assinale a alternativa que apresenta o significado do número 2.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD corresponde ao espaço inferior usado na regra3-3-2: relação entre proeminência/cartilagem tireoidea e região hioidea/assoalho bucal. É uma triagem anatômica, com limitações de predição.\n\nA) A abertura interincisiva corresponde ao primeiro componente, convencionalmente de três dedos. [Fonte: SRC-288; Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances.]\nB) A distância hioide–mento corresponde ao segundo componente de três dedos. [Fonte: SRC-288; Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances.]\nC) A distância incisivos–mastoide não é o componente2 da regra. [Fonte: SRC-288; Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances.]\nD) O espaço tireo-hioideo, descrito na prova como tireoide–assoalho da boca, é o componente de dois dedos. [Fonte: SRC-288; Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances.]\nE) Mento–odontoide não integra a avaliação externa descrita pela regra. [Fonte: SRC-288; Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances.]\n\nRessalva: Variações de nomenclatura entre manuais exigem reconciliação editorial; não usar como medida única para prever intubação difícil. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A distância entre os dentes incisivos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A distância entre o osso hioide e o mento",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A distância entre os dentes incisivos e o processo mastoide",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A distância entre a proeminência tireoide e o assoalho da boca",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A distância entre o mento e o processo odontoide",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q039",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Com relação a avaliação de choque, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a resposta histórica. Na avaliação inicial da perfusão, usam-se sinais clínicos rapidamente disponíveis e sua evolução, como enchimento capilar, pele e estado mental. Nenhum achado isolado exclui choque.\n\nA) Cristaloides são a base usual da expansão inicial no contexto séptico; a fonte consultada não apoia preferência universal por albumina. [Fonte: SRC-287, SRC-286; MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial.]\nB) Enchimento capilar, coloração/temperatura cutânea e consciência ajudam a reconhecer hipoperfusão e acompanhar resposta. [Fonte: SRC-287, SRC-286; MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial.]\nC) LinhasA não constituem padrão obrigatório do choque cardiogênico; presença de congestão e etiologia modificam o ultrassom. [Fonte: SRC-287, SRC-286; MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial.]\nD) A avaliação e o suporte iniciais não devem depender da disponibilidade de cateter de artéria pulmonar. [Fonte: SRC-287, SRC-286; MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial.]\nE) Choque neurogênico é distributivo; choque medular designa fenômeno neurológico distinto, não categoria obstrutiva. [Fonte: SRC-287, SRC-286; MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial.]\n\nRessalva: Fonte hemodinâmica consultada tem contextoCOVID/sepse. C–E exigem fontes específicas de ultrassom e classificação dos choques antes de aprovação integral. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "As últimas evidências com relação à ressuscitação volêmica no choque séptico favorecem o uso de soluções albuminadas em detrimento de ringer lactato como escolha inicial",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Para a avaliação da perfusão periférica, os parâmetros de rápido acesso mais frequentemente utilizados na avaliação inicial são: tempo de enchimento capilar, cor e temperatura da pele, nível de consciência",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "No paciente com choque cardiogênico, é esperado na avaliação pulmonar com ultrassonografia um padrão de linhas A",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O cateter de Swan-Ganz é essencial na avaliação hemodinâmica inicial do doente com choque e deve ser garantido o mais breve possível",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O choque medular é um tipo de choque obstrutivo",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q048",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-267 p.11/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "Assinale a alternativa que apresenta o cuidado prioritário que deve ser realizado primeiramente para um melhor atendimento de urgência e emergência pré-hospitalar.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a resposta histórica. A segurança da cena precede aproximação e cuidado, protegendo equipe, vítima e outras pessoas. Avaliar risco não significa adiar ajuda que possa ser prestada com segurança.\n\nA) Checar perigos da cena é a prioridade antes de iniciar contato e atendimento. [Fonte: SRC-286; OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação.]\nB) ABCDE ocorre assim que houver acesso seguro à vítima. [Fonte: SRC-286; OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação.]\nC) Acionar ajuda deve ocorrer precocemente, sem ingressar em cena insegura. [Fonte: SRC-286; OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação.]\nD) EPI é necessário conforme riscos, mas não torna segura uma cena com perigos não controlados. [Fonte: SRC-286; OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação.]\nE) DEA exige acesso seguro e avaliação da vítima; não é primeira ação antes da segurança. [Fonte: SRC-286; OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação.]\n\nRessalva: A página consultada é índice do curso; localização integral da recomendação de segurança ainda pendente. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Verificar a segurança do local antes do atendimento",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Realizar o ABCDE do atendimento",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Chamar o SAMU",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Usar os equipamentos de proteção individual",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Instalar e acionar o DEA",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q041",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-301 p.10/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-01-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Farmacologia",
+          "position": 2,
+          "topic_keys": [
+            "CE-13"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Você está reanimando um paciente na Sala de Emergência. Todos os ritmos verificados são chocáveis. Após o terceiro choque, assinale a alternativa que apresenta a droga a ser utilizada segundo o Suporte Avançado de Vida Cardiovascular.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD corresponde ao antiarrítmico previsto após o terceiro choque no algoritmo de FV/TV sem pulso persistente. A desfibrilação e a RCP de qualidade continuam prioritárias.\n\nA) A adrenalina aparece antes, no ciclo após o segundo choque; repetir conforme intervalo não a torna o novo antiarrítmico solicitado. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nB) Atropina pertence ao manejo de certas bradicardias com pulso, não ao algoritmo de FV/TV sem pulso. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nC) Adenosina pode ser usada em taquicardias selecionadas com pulso; não trata FV. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nD) Amiodarona, ou lidocaína como alternativa, integra o ciclo após o terceiro choque. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nE) Magnésio não é medicação rotineira para qualquer ritmo chocável; exige indicação específica. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\n\nRessalva: Interpretar a pergunta como inclusão do antiarrítmico no ciclo, não proibição de adrenalina já programada. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Adrenalina",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Atropina",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Adenosina",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Amiodarona",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Sulfato de Magnésio",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q032",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-13"
+              ]
+            },
+            {
+              "statement": "Assinale a alternativa que apresenta a dose de adrenalina para tratamento de bradicardia sintomática.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD preserva a unidade correta da infusão de adrenalina para bradicardia: microgramas por minuto, titulados conforme resposta. Não confundir infusão com bolus empregado na PCR.\n\nA) Inclui peso no denominador, divergindo da faixa de adrenalina apresentada pelo algoritmo. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nB) 1 mg é a dose de bolus do algoritmo de PCR, não a infusão solicitada para bradicardia. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nC) A faixa por quilograma corresponde à dopamina, não à adrenalina. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nD) 2–10 mcg/min é a faixa de infusão de adrenalina indicada no algoritmo consultado. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nE) 300 mg não corresponde a dose de adrenalina neste cenário. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\n\nRessalva: Conferência independente de dose e unidade obrigatória; conteúdo de estudo, não prescrição individual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "2-10 mcg/Kg/min",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "1 mg",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "5-20 mcg/Kg/min",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "2-10 mcg/min",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "300 mg",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q057",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-13"
+              ]
+            },
+            {
+              "statement": "Assinale a alternativa que apresenta a dose de dopamina para tratamento da bradicardia sintomática.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a resposta histórica. O algoritmo de bradicardia apresenta dopamina em infusão por peso, com titulação pela resposta clínica.\n\nA) 2–10 mcg/min é a faixa de adrenalina, sem ajuste por peso nesse algoritmo. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nB) 5–20 mcg/kg/min corresponde à infusão usual de dopamina. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nC) 12 mg não representa a infusão de dopamina descrita. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nD) 150 mg não representa a infusão de dopamina descrita. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nE) 1 mg é quantidade de bolus de outro contexto, sem a unidade de infusão solicitada. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\n\nRessalva: Dose/unidade e preparo exigem revisão médica independente antes de liberar. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "2-10 mcg/min",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "5-20 mcg/Kg/min",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "12 mg",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "150 mg",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "1 mg",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q058",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-13"
+              ]
+            },
+            {
+              "statement": "Assinale a alternativa que apresenta a droga que pode ser utilizada como alternativa a amiodarona para pacientes em PCR com ritmos chocáveis",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a alternativa à amiodarona contemplada no algoritmo de PCR com FV/TV sem pulso refratária. Nenhuma dessas drogas substitui RCP e desfibrilação.\n\nA) Metoprolol não é o antiarrítmico alternativo indicado nesse ramo da PCR. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nB) Lidocaína aparece como alternativa à amiodarona após choques persistentes. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nC) Procainamida pode ter papel em arritmias com pulso; não é a alternativa do algoritmo citado. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nD) Atropina não é o antiarrítmico para FV/TV sem pulso. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nE) Cálcio não é recomendado rotineiramente em toda PCR; indicação depende de circunstância específica. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\n\nRessalva: Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Metoprolol",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Lidocaína",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Procainamida",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Atropina",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gluconato de cálcio",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q059",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-13"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças cardiovasculares: hipertensão arterial; cardiopatia isquêmica; miocardiopatias e valvulopatias; arritmias cardíacas",
+          "position": 3,
+          "topic_keys": [
+            "CE-02"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Assinale a alternativa que apresenta a droga vasoativa mais indicada nos casos de bradicardia instável não responsiva a primeira linha terapêutica.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a melhor opção entre as oferecidas. Se atropina for ineficaz na bradicardia com comprometimento, o algoritmo admite infusão de adrenalina ou dopamina e/ou estimulação transcutânea.\n\nA) Noradrenalina não é a infusão cronotrópica explicitada nesse ramo do algoritmo de bradicardia. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nB) Vasopressina não integra esse passo do algoritmo de bradicardia com pulso. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nC) Dobutamina não substitui automaticamente as opções de adrenalina/dopamina ou estimulação previstas. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nD) Adrenalina em infusão é uma das alternativas após atropina ineficaz. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nE) Bicarbonato não é cronotrópico de rotina; distúrbios específicos precisam ser identificados e tratados. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\n\nRessalva: A fonte não estabelece superioridade universal da adrenalina sobre dopamina/estimulação; o gabarito depende das opções disponíveis. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Noradrenalina",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Vasopressina",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Dobutamina",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Adrenalina",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Bicarbonato de sódio",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q036",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-02"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças infecciosas e terapia antibiótica",
+          "position": 4,
+          "topic_keys": [
+            "CE-08"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Você está de plantão pela Emergência e recebe a solicitação de um profissional da Classificação de Risco para avaliar um paciente oncológico. Este paciente apresenta mal-estar inespecífico com sinais vitais estáveis mas apresenta antecedente pessoal de carcinoma de pequenas células de pulmão e realizou quimioterapia há 07 dias. Ele apresenta um dispositivo venoso central de longa permanência. Sobre o caso, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é o gabarito histórico. No paciente após quimioterapia, alterações inespecíficas exigem avaliação clínica e laboratorial dirigida. Ácido úrico, potássio, cálcio e fósforo integram a investigação de lise tumoral.\n\nA) A lise pode ocorrer espontaneamente ou após tratamento, com janela que não se limita às primeiras48 horas. [Fonte: SRC-289; eviQ108: Background, definição Cairo-Bishop e fatores de risco.]\nB) O conjunto laboratorial permite investigar alterações metabólicas características de lise tumoral. [Fonte: SRC-289; eviQ108: Background, definição Cairo-Bishop e fatores de risco.]\nC) Quimioterapia pode aumentar vulnerabilidade infecciosa; estabilidade inicial não elimina infecção. [Fonte: SRC-289; eviQ108: Background, definição Cairo-Bishop e fatores de risco.]\nD) Cateter de longa permanência deve ser avaliado como possível foco, conforme apresentação clínica. [Fonte: SRC-289; eviQ108: Background, definição Cairo-Bishop e fatores de risco.]\nE) História de antibióticos, mucosas e outros riscos não deve ser descartada por pressuposta baixa gravidade. [Fonte: SRC-289; eviQ108: Background, definição Cairo-Bishop e fatores de risco.]\n\nRessalva: Fonte sustenta especificamente lise tumoral. Investigação de infecção/cateter e estratificação oncológica completa precisam de fontes adicionais; reclassificar tema predominante CE09/CE13 na revisão de aderência se indicado. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Síndrome de Lise Tumoral não deve ser considerada pois ela acontece apenas após 48 horas da quimioterapia",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A solicitação de ácido úrico, potássio, cálcio e fósforo sérico devem ser considerados",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Não devemos considerar quadros infecciosos, pois a quimioterapia aumenta a imunidade do paciente",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A avaliação do dispositivo venoso central de longa permanência não é necessária neste caso",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O uso recente de antibióticos e a avaliação de mucosas não são levadas em consideração neste caso devido ao baixo risco de complicações associadas nestes pacientes",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q053",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-267 p.11/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-08"
+              ]
+            },
+            {
+              "statement": "Os estados reacionais hansênicos são classificados em tipos I e II. Analise as afirmativas abaixo. I. Nas pessoas com hanseníase e que desenvolvam reação, a PQT deve ser interrompida, com o objetivo de evitar interações medicamentosas. II. A reação tipo I só ocorre nos casos multibacilares. III. A reação tipo II tem como característica o eritema nodoso. Assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a resposta histórica: somente III. As reações hansênicas são inflamatórias e precisam de avaliação própria; não se deve interromper automaticamente o tratamento antimicrobiano pelo simples aparecimento de reação.\n\nA) I propõe suspensão automática da PQT por interação presumida; não é a orientação geral para reação. [Fonte: SRC-291; Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT.]\nB) II restringe indevidamente a reação tipoI exclusivamente aos multibacilares. [Fonte: SRC-291; Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT.]\nC) III identifica eritema nodoso hansênico como manifestação característica do tipoII. [Fonte: SRC-291; Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT.]\nD) I e II contêm as duas generalizações incorretas. [Fonte: SRC-291; Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT.]\nE) Inclui III, mas mantém a restrição equivocada de II. [Fonte: SRC-291; Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT.]\n\nRessalva: Confrontar PCDT2022 e distinguir reação de efeito adverso medicamentoso, que pode requerer outra conduta. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "I apenas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "II apenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "III apenas",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "I e II apenas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "II e III apenas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q051",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-301 p.11/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-08"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Medicina baseada em evidências",
+          "position": 5,
+          "topic_keys": [
+            "CE-15"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A Medicina Baseada em Evidências (MBE) busca melhorar a assistência à saúde, aumentando sua eficiência e qualidade, fundamentada na seleção e decisão pelas melhores evidências científicas. Considerando os desafios que a MBE procura responder, analise as afirmativas abaixo, dê valores Verdadeiro (V) ou Falso (F): ( ) Manter-se atualizado e selecionar as melhores fontes de informação. ( ) Avaliar criticamente artigos originais, revisões sistemáticas e guidelines. ( ) Reduzir a utilização de procedimentos que possam ser danosos aos pacientes. ( ) Dimensionar o caráter científico da prática clínica. ( ) Integrar evidências ao manejo dos problemas de pacientes melhorando as decisões clínicas. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a sequência histórica, com as cinco proposições aceitas. A prática baseada em evidências requer busca, avaliação crítica e aplicação contextual, incluindo experiência clínica e valores da pessoa.\n\nA) Nega atualização e avaliação crítica, etapas necessárias para selecionar evidência utilizável. [Fonte: SRC-284; Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação.]\nB) Exclui redução de dano e aplicação à decisão clínica, que fazem parte da finalidade descrita. [Fonte: SRC-284; Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação.]\nC) Rejeita avaliação crítica e dimensão científica, incompatível com o método proposto. [Fonte: SRC-284; Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação.]\nD) Nega atualização e avaliação da prática enquanto mantém proposições igualmente relacionadas à MBE. [Fonte: SRC-284; Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação.]\nE) Reúne os cinco objetivos; o êxito depende da qualidade das evidências e do contexto. [Fonte: SRC-284; Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação.]\n\nRessalva: Distratores pouco discriminativos; dificuldade provisória. Fonte metodológica de síntese não documenta sozinha toda a história da MBE. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "F - F - V - V - V",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - V - F - F - F",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - F - V - F - V",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "F - V - V - F - V",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "V - V - V - V - V",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q055",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-269 p.13/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-15"
+              ]
+            },
+            {
+              "statement": "A importância da metanálise consiste primariamente em sintetizar as evidências disponíveis e apontar áreas onde há necessidade de mais pesquisas. Sobre a metanálise, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a definição mais adequada entre as oferecidas. Metanálise combina estatisticamente resultados de estudos que examinam questão comparável. A precisão pode aumentar, mas heterogeneidade e vieses persistem.\n\nA) Listar cálculos de testes/prevalência não define a síntese estatística de estudos. [Fonte: SRC-285; Cochrane Handbook,10.2–10.3: princípios e ponderação.]\nB) Questões clínicas distintas não devem ser agregadas indiscriminadamente em média única. [Fonte: SRC-285; Cochrane Handbook,10.2–10.3: princípios e ponderação.]\nC) Não se restringe à prevalência ou a amostras randomizadas, nem dispensa análise da incerteza. [Fonte: SRC-285; Cochrane Handbook,10.2–10.3: princípios e ponderação.]\nD) A agregação dos resultados numéricos de estudos de uma questão é o núcleo do método. [Fonte: SRC-285; Cochrane Handbook,10.2–10.3: princípios e ponderação.]\nE) Metanálise é uma etapa possível de revisão sistemática; os termos não são sinônimos e questões distintas exigem cautela. [Fonte: SRC-285; Cochrane Handbook,10.2–10.3: princípios e ponderação.]\n\nRessalva: “Aumento do tamanho amostral” é simplificação: quantidade de estudos não corrige viés ou incompatibilidade clínica. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "É caracterizada por um modelo matemático pelo qual podem-se calcular a sensibilidade e a especificidade de testes clínicos, assim como a prevalência de uma enfermidade numa população específica",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "É um método estatístico que apresenta como resultado a média ponderada de estudos analíticos da inferência estatística de fenômenos clínicos distintos, que se repetem sistematicamente em uma dada população, e determina uma prevalência média desses fenômenos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "É o cálculo estatístico que possibilita a visualização da média ponderada da prevalência de uma enfermidade, a partir de amostras randomizadas de diferentes estudos, sem guardar nenhuma relação com a significância global desses estudos",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Tem como princípio fundamental o aumento do tamanho amostral, o qual é obtido pelos resultados numéricos de vários estudos que examinam uma dada questão clínica, e caracteriza o método estatístico de análise de evidência reunida sistematicamente",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "É o estudo estatístico que permite agrupar diferentes questões clínicas de diversos estudos randomizados, e é sinônimo de revisão clínica sistemática",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q051",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-303 p.13/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-15"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças endócrinas: diabetes mellitus; hipotireoidismo e hipertireoidismo; tireoidite e nódulos tireoidianos; distúrbios das glândulas suprarenais; distúrbios das glândulas paratireóides",
+          "position": 6,
+          "topic_keys": [
+            "CE-06"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Sobre a avaliação dos pés no acompanhamento de paciente com diabete mellitus (DM), assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a alternativa incorreta. A prevenção de úlceras exige exame dos pés de pessoas com diabetes, incluindo as que apresentam controle glicêmico adequado; a frequência aumenta conforme o risco.\n\nA) Exame neurológico avalia sensibilidade protetora e outras modalidades conforme protocolo. [Fonte: SRC-290; Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular.]\nB) Palpação dos pulsos integra a avaliação vascular. [Fonte: SRC-290; Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular.]\nC) Inspeção busca lesões, deformidades, infecções e alterações de pele/unhas. [Fonte: SRC-290; Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular.]\nD) Restringir avaliação aos descompensados perde oportunidades de prevenção e reconhecimento de neuropatia. [Fonte: SRC-290; Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular.]\nE) Avaliação periódica ao menos anual é a referência para baixo risco, com intervalos menores quando indicado. [Fonte: SRC-290; Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular.]\n\nRessalva: Atualizar periodicidade por classificação de risco com diretriz vigente; a regra anual não serve a todos os riscos. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Inclui avaliação da sensibilidade superficial e profunda",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Inclui palpação de pulsos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Avaliação sobre a presença de feridas, infecções, deformidades e alterações de trofismo",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Deve ser indicado somente para quadros de DM descompensado",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Deve ser realizado no mínimo anualmente",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q046",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-301 p.11/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-06"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Doenças infecciosas e terapia antibiótica",
+          "position": 7,
+          "topic_keys": [
+            "CE-08-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "As queixas envolvendo lesões dermatológicas são frequentes nos atendimentos da atenção primária, sendo importante a identificação correta destas lesões. Assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a definição histórica correta. Abscesso é uma coleção localizada de pus, geralmente na derme profunda/subcutâneo; a descrição morfológica precisa ser associada à avaliação clínica.\n\nA) Inverte a distinção de tamanho: bolhas são maiores que vesículas, com limites variáveis entre referências. [Fonte: SRC-307; UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo.]\nB) A dimensão apresentada é própria de bolha nas convenções usuais, não de vesícula. [Fonte: SRC-307; UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo.]\nC) A descrição de lesão superficial purulenta é de pústula; furúnculo envolve infecção folicular mais profunda. [Fonte: SRC-307; UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo.]\nD) A coleção purulenta em plano dérmico profundo ou subcutâneo define o abscesso. [Fonte: SRC-307; UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo.]\nE) A descrição de infecção folicular profunda com necrose central corresponde ao furúnculo. [Fonte: SRC-307; UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo.]\n\nRessalva: Fonte integral e convenção de tamanho ainda por reconciliar. Complementar ao edital, sem transferir dermatologia como disciplina independente. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Bolha: lesão elevada com conteúdo líquido claro no seu interior, menor do que 0,5-1 cm",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Vesícula: lesão elevada com conteúdo líquido citrino, hemorrágico ou purulento, maior do que 0,5-1 cm",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Furúnculo: lesão elevada, superficial, que contém coleção purulenta. Pode ter tamanhos variados. Por exemplo, iodermites, acne, foliculite, psoríase pustular",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Abscesso: acúmulo de material purulento na derme profunda ou no tecido subcutâneo",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Pústula: foliculite necrosante profunda com supuração. Representa um folículo inflamado com um ponto necrótico central circundado por coleção purulenta. Vários furúnculos podem coalescer e formar um carbúnculo",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q050",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-301 p.11/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-08-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças degenerativas e infecciosas do SNC",
+          "position": 8,
+          "topic_keys": [
+            "CE-18"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Assinale a alternativa que apresenta a conduta inicial do médico de família e comunidade, quando há suspeita de demência.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a melhor opção inicial. A avaliação integra relato da pessoa, informação do cuidador e teste cognitivo apropriado. Testes de triagem não estabelecem sozinhos o diagnóstico de demência.\n\nA) Exames podem integrar investigação etiológica, mas não substituem história, funcionalidade e avaliação cognitiva inicial. [Fonte: SRC-292; OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012.]\nB) Ouvir pessoa e informante e aplicar triagem cognitiva é compatível com avaliação inicial estruturada. [Fonte: SRC-292; OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012.]\nC) Encaminhar pode ser necessário, mas não elimina o papel avaliativo e longitudinal da APS. [Fonte: SRC-292; OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012.]\nD) Ressonância não é a primeira resposta universal antes da avaliação clínica. [Fonte: SRC-292; OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012.]\nE) Informação do acompanhante, com respeito à autonomia e contexto, pode revelar declínio funcional relevante. [Fonte: SRC-292; OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012.]\n\nRessalva: OMS recomenda testes cognitivos apropriados, sem tornar MEEM único teste obrigatório. Considerar escolaridade, linguagem e diagnósticos diferenciais. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Solicitar tomografia de crânio, tireotrofina e vitamina B12",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Ouvir a pessoa e o cuidador e fazer o miniexame do estado mental",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Escutar as queixas da pessoa e referenciá-la ao neurologista",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Solicitar ressonância magnética e exame neuropsíquico",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Não valorizar as informações trazidas pelos acompanhantes",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q056",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-301 p.12/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-18"
+              ]
+            },
+            {
+              "statement": "Sobre os fatores que devem ser observados para o diagnóstico de doença de Parkinson, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é o gabarito histórico: sinais piramidais não são características motoras típicas da doença de Parkinson. O diagnóstico atual exige avaliação da síndrome, critérios de suporte e sinais de alerta.\n\nA) Babinski não é sinal cardinal de Parkinson; investigar outras causas, sem aplicar exclusão automática pela resposta plantar extensora isolada. [Fonte: SRC-293; PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4.]\nB) Rigidez pode compor a síndrome parkinsoniana junto à bradicinesia. [Fonte: SRC-293; PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4.]\nC) A progressão é componente importante da história; estabilidade prolongada pode levantar dúvida diagnóstica. [Fonte: SRC-293; PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4.]\nD) Assimetria/início unilateral é um padrão clínico que pode apoiar a hipótese, sem ser isoladamente diagnóstico. [Fonte: SRC-293; PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4.]\nE) Tremor de repouso pode apoiar o diagnóstico, mas sua ausência não exclui a doença. [Fonte: SRC-293; PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4.]\n\nRessalva: O PCDT2025 explicitamente exclui resposta plantar extensora isolada do alerta piramidal. Não converter a alternativaA em critério absoluto de exclusão. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Liberação piramidal com sinal de Babinski",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Rigidez muscular",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Progressão dos sintomas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Início unilateral",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Tremor de repouso",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q058",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-301 p.12/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-18"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Doenças pulmonares: embolia pulmonar; abscessos pulmonares; doença pulmonar intersticial; hipertensão pulmonar",
+          "position": 9,
+          "topic_keys": [
+            "CE-03"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Homem de 52 anos, funcionário de uma empresa de marmoraria, sem antecedente de tabagismo, exercendo funções laborais de cortar e polir pedras como granito, ardósia e mármore, e que trabalha neste setor de marmorarias há 27 anos, vem apresentando dispneia eventualmente aos esforços, que tem piorado progressivamente nos últimos dois anos. A ausculta pulmonar revela uma leve diminuição de sons respiratórios (murmúrio vesicular) bilateralmente, sem outros sinais. A radiografia de tórax demonstra múltiplos nódulos ou opacidades, arredondados, com 1 até 3 mm esparsos nos campos pulmonares superiores. Assinale a alternativa que apresenta a doença profissional que pode estar relacionada a esse quadro.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a hipótese ocupacional histórica. Exposição crônica a poeira de sílica em marmoraria e opacidades nodulares superiores sugerem silicose; o caso requer investigação de exposição e diagnósticos diferenciais.\n\nA) Asbestose está ligada ao asbesto e costuma apresentar outro contexto de exposição e padrão de fibrose. [Fonte: SRC-297; Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores.]\nB) O trabalho com corte/polimento de pedras e o padrão descrito são compatíveis com silicose. [Fonte: SRC-297; Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores.]\nC) Siderose relaciona-se à poeira de ferro; a exposição dominante apresentada é outra. [Fonte: SRC-297; Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores.]\nD) Beriliose requer contexto de exposição ao berílio, não demonstrado no caso. [Fonte: SRC-297; Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores.]\nE) Câncer relacionado ao trabalho é diferencial possível, mas o padrão descrito favorece pneumoconiose por sílica. [Fonte: SRC-297; Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores.]\n\nRessalva: Resumo institucional consultado; padrões diferenciaisA/C/D/E e diagnóstico definitivo exigem fontes e avaliação clínica adicionais. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Asbestose",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Silicose",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Siderose",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Beriliose",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Carcinoma broncogênico relacionado ao trabalho",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q054",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-303 p.13/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Distúrbios hidroeletrolíticos e acido-básicos",
+          "position": 10,
+          "topic_keys": [
+            "CE-09"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Sobre condições que justificam hipercalemia, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a exclusão histórica. Hipercalemia pode decorrer de menor excreção renal, baixa ação da aldosterona, fármacos e redistribuição. Alcalose metabólica tende a acompanhar queda, não elevação, do potássio sérico.\n\nA) Hipoaldosteronismo hiporreninêmico reduz a capacidade de excretar potássio. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nB) Lesão renal com oligúria pode comprometer a excreção de potássio. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nC) Acidose metabólica pode favorecer redistribuição extracelular; a relação varia com sua causa. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nD) Alcalose metabólica não é causa típica de hipercalemia; outras causas podem coexistir e devem ser procuradas. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nE) Espironolactona antagoniza aldosterona e pode elevar o potássio, sobretudo em contextos de risco. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\n\nRessalva: Não afirmar que qualquer acidose causa hipercalemia ou que alcalose exclui outras causas concomitantes. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Hipoaldosteromismo hiporreninêmico",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Lesão renal aguda associado a oligúria",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Acidose metabólica",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Alcalose metabólica",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Uso de espirinolactona",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Emergência",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M55-Q060",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "CE-09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gestão de Saúde",
+      "position": 2,
+      "topics": [
+        {
+          "key": "GS-09",
+          "title": "Indicadores de saúde: construção, interpretação e utilização no planejamento, monitoramento e avaliação em saúde",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-07",
+          "title": "Epidemiologia, conceitos fundamentais; medidas de frequência, associação e impacto; principais desenhos de estudos epidemiológicos",
+          "position": 2,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-02",
+          "title": "Evolução das políticas de saúde no Brasil",
+          "position": 3,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-17",
+          "title": "Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 4,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-17-COMPLEMENTAR",
+          "parent_key": "GS-17",
+          "title": "Complementar: Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 5,
+          "priority": "COMPLEMENTAR"
+        },
+        {
+          "key": "GS-06",
+          "title": "História natural, níveis e medidas de prevenção das doenças",
+          "position": 6,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-08",
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 7,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-08-COMPLEMENTAR",
+          "parent_key": "GS-08",
+          "title": "Complementar: Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 8,
+          "priority": "COMPLEMENTAR"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Indicadores de saúde: construção, interpretação e utilização no planejamento, monitoramento e avaliação em saúde",
+          "position": 1,
+          "topic_keys": [
+            "GS-09"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A população expressa o número de pessoas residentes, em um determinado espaço geográfico, sendo utilizada para prover o denominador para cálculo de diversos indicadores de saúde. Assinale a alternativa que contém a população utilizada para este fim.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a resposta histórica. Em indicadores que usam uma população média no período, a estimativa no meio do intervalo é a aproximação demográfica usual. Isso não se aplica indiscriminadamente a todo indicador.\n\nA) A população ao final não é a aproximação média pedida e pode distorcer indicadores com população em crescimento. [Fonte: SRC-276; CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population.]\nB) O último censo pode estar afastado temporalmente do evento estudado; requer estimativa compatível com o período. [Fonte: SRC-276; CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population.]\nC) A estimativa no meio do período aproxima a população média exposta ao evento. [Fonte: SRC-276; CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population.]\nD) Acrescentar nascimentos e óbitos não inclui automaticamente migração e outros ajustes necessários. [Fonte: SRC-276; CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population.]\nE) O início é apropriado a certas proporções de incidência, mas não substitui a população média em todas as taxas. [Fonte: SRC-276; CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population.]\n\nRessalva: Enunciado excessivamente abrangente: natalidade, mortalidade materna e incidência acumulada podem ter denominadores específicos. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A estimativa da população ajustada para o encerramento do período",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A população apurada no último censo demográfico oficial",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A estimativa da população ajustada para o meio do período",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "A população apurada no último censo demográfico, ajustada pelos dados do registro civil (nascimentos e óbitos)",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A estimativa da população ajustada para o início do período",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q034",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-269 p.9/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-09"
+              ]
+            },
+            {
+              "statement": "Leia o seguinte trecho: “Nascimento Vivo é a expulsão ou extração completa do corpo da mãe de um produto de concepção, ______.” Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD completa a definição: nascimento vivo independe da duração da gestação, desde que haja algum sinal de vida após a separação. A definição não depende de peso mínimo, corte do cordão ou desprendimento placentário.\n\nA) Respiração e batimentos não precisam estar ambos presentes; qualquer sinal definido de vida é suficiente. [Fonte: SRC-280; Portaria72/2010, art2II, texto em Matriz de Consolidação2017.]\nB) O cordão pode estar ou não cortado. [Fonte: SRC-280; Portaria72/2010, art2II, texto em Matriz de Consolidação2017.]\nC) Peso e comprimento não são requisitos mínimos para classificar nascimento vivo. [Fonte: SRC-280; Portaria72/2010, art2II, texto em Matriz de Consolidação2017.]\nD) A duração da gestação não condiciona a definição, presentes os sinais de vida. [Fonte: SRC-280; Portaria72/2010, art2II, texto em Matriz de Consolidação2017.]\nE) O desprendimento da placenta não é exigido para reconhecer nascimento vivo. [Fonte: SRC-280; Portaria72/2010, art2II, texto em Matriz de Consolidação2017.]\n\nRessalva: Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "que depois da separação, necessariamente respire e apresente batimentos cardíacos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "desde que o cordão umbilical esteja cortado",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "com peso igual ou superior a 500 g (quinhentos gramas), ou estatura igual ou superior a 25 cm (vinte e cinco centímetros)",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "independentemente da duração da gravidez",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "desde que a placenta esteja desprendida",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q059",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-269 p.14/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-09"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Epidemiologia, conceitos fundamentais; medidas de frequência, associação e impacto; principais desenhos de estudos epidemiológicos",
+          "position": 2,
+          "topic_keys": [
+            "GS-07"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Você é chamado para realizar a investigação epidemiológica de surto de intoxicação alimentar em uma creche de seu município, que afetou crianças e servidores. Assinale a alternativa que apresenta a forma mais apropriada de descrever numericamente a ocorrência do surto, procurando buscar uma possível etiologia.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o gabarito histórico. A taxa de ataque mede a proporção que adoece em um surto. Comparar taxas por exposição a alimentos ajuda a investigar a fonte, sem provar causalidade isoladamente.\n\nA) Prevalência reúne casos existentes; não é a medida preferida do risco de adoecimento ao longo do surto. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence proportion, food-specific attack rate.]\nB) Distribuição proporcional descreve composição dos casos, mas não fornece o risco entre expostos. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence proportion, food-specific attack rate.]\nC) O número absoluto não considera o total de pessoas sob risco em cada exposição. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence proportion, food-specific attack rate.]\nD) Taxa de ataque relaciona novos casos à população sob risco no intervalo do surto. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence proportion, food-specific attack rate.]\nE) Prevalência instantânea descreve um ponto no tempo, sem representar diretamente o risco cumulativo do surto. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence proportion, food-specific attack rate.]\n\nRessalva: Descrição numérica não basta para identificar etiologia; integrar investigação laboratorial e exposição. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Coeficiente de prevalência",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Distribuição proporcional",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Número absoluto",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Taxa de ataque",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Prevalência instantânea",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q037",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-269 p.10/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-07"
+              ]
+            },
+            {
+              "statement": "Leia o seguinte trecho: “No âmbito da promoção da saúde, a epidemiologia exerce importante papel ao se preocupar não apenas com o controle de doenças e de seus vetores, mas, sobretudo, com a melhoria da saúde da população. Em epidemiologia a frequência com que surgem novos casos de uma doença num intervalo de tempo em uma população específica é denominado de ______”. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é o gabarito histórico. Incidência mede casos novos em população e intervalo definidos; explicitar o denominador permite distinguir proporção de incidência e taxa por pessoa-tempo.\n\nA) Prevalência diz respeito aos casos existentes, e não exclusivamente aos novos. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate.]\nB) Incidência corresponde à ocorrência de casos novos no intervalo. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate.]\nC) Frequência é expressão genérica; não identifica a medida epidemiológica pedida. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate.]\nD) Odds ratio é medida de associação, não a frequência absoluta/relativa de casos novos. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate.]\nE) Risco pode ser estimado pela incidência acumulada, mas é conceito mais amplo que o termo solicitado. [Fonte: SRC-276; CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate.]\n\nRessalva: Conferência de semelhança com outros itens de definição pendente; não é duplicação textual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "prevalência",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "incidência",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "frequência",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "odds ratio",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "risco",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q037",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-303 p.10/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-07"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Evolução das políticas de saúde no Brasil",
+          "position": 3,
+          "topic_keys": [
+            "GS-02"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "O nascimento do Sistema Único de Saúde (SUS), no processo denominado Reforma Sanitária, ocorrido na década de 1980, está associado a um conjunto de acontecimentos e medidas legais e administrativas. Assinale a alternativa que não apresenta um destes acontecimentos.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o gabarito histórico. A LOPS é de1960 e pertence à trajetória previdenciária anterior. A questão procura o acontecimento fora do conjunto associado à reforma dos anos1980.\n\nA) A VIII Conferência Nacional de Saúde de1986 é marco do movimento sanitário. [Fonte: SRC-282, SRC-281; Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS.]\nB) O SUDS integra a transição e descentralização anteriores à consolidação constitucional do SUS. [Fonte: SRC-282, SRC-281; Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS.]\nC) O PREV-SAÚDE é iniciativa do início dos anos1980; não confundir proposta com implantação integral. [Fonte: SRC-282, SRC-281; Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS.]\nD) A Lei3807/1960 antecede o período delimitado e é a exclusão cronológica pretendida. [Fonte: SRC-282, SRC-281; Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS.]\nE) As Ações Integradas de Saúde compõem a trajetória da integração assistencial nos anos1980. [Fonte: SRC-282, SRC-281; Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS.]\n\nRessalva: LOPS verificada na primária; contexto dos demais acontecimentos apoiado em excertos primários indexados, capítulo integral pendente. Não concluir que a LOPS não teve influência histórica; a exclusão é relativa ao recorte do enunciado. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "VIII Conferência Nacional de Saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Sistema Unificado e Descentralizado de Saúde (SUDS)",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Programa Nacional de Serviços Básicos de Saúde (PREV-SAÚDE)",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Lei Orgânica da Previdência Social (LOPS)",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Ações Integradas de Saúde (AIS)",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q040",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-269 p.10/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-02"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 4,
+          "topic_keys": [
+            "GS-17-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "O “Pacto pela Saúde”, define a Saúde do Idoso como uma de suas prioridades pactuadas. Dentre as “diretrizes” estabelecidas pelo Pacto, para o trabalho nesta área, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a alternativa incorreta segundo as diretrizes históricas do Pacto. Atenção ao idoso não transforma geriatria especializada em porta de entrada preferencial de todo o SUS.\n\nA) Articulação intersetorial para integralidade está entre as diretrizes do eixo de saúde do idoso. [Fonte: SRC-283; Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes.]\nB) A formulação troca a organização pela atenção básica por porta especializada preferencial, ausente das diretrizes citadas. [Fonte: SRC-283; Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes.]\nC) Acolhimento preferencial deve respeitar critérios de risco; não significa ultrapassar situações de maior gravidade. [Fonte: SRC-283; Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes.]\nD) A atenção domiciliar aparece entre as ações contempladas no eixo de cuidado ao idoso. [Fonte: SRC-283; Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes.]\nE) Promoção do envelhecimento ativo e saudável é diretriz expressa do Pacto. [Fonte: SRC-283; Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes.]\n\nRessalva: Versão histórica2006; conferir política vigente antes de uso normativo atual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Estímulo às ações intersetoriais, visando à integralidade da atenção",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Implantação de serviços de geriatria como porta de entrada preferencial do idoso ao SUS",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Acolhimento preferencial em unidades de saúde, respeitado o critério de risco",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Implantação de serviços de atenção domiciliar",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Promoção do envelhecimento ativo e saudável",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q051",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-269 p.12/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-17-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "História natural, níveis e medidas de prevenção das doenças",
+          "position": 5,
+          "topic_keys": [
+            "GS-06"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Sobre ações da Prevenção Quaternária, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB descreve prevenção quaternária: proteger pessoas de intervenções desnecessárias e de seus danos. Não significa recusar automaticamente procedimentos indicados.\n\nA) A alternativa descreve melhoria de qualidade e governança clínica, sem identificar especificamente proteção contra excessos. [Fonte: SRC-294; MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária.]\nB) Evitar dano de intervenção desnecessária é o foco da prevenção quaternária. [Fonte: SRC-294; MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária.]\nC) Cirurgia de anomalia congênita pode ser indicada, mas não define prevenção quaternária. [Fonte: SRC-294; MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária.]\nD) Rastreamento pode trazer benefícios e danos; sua mera realização não constitui prevenção quaternária. [Fonte: SRC-294; MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária.]\nE) Tratar condições maternas pode prevenir complicações, mas não define a prevenção do excesso de intervenção. [Fonte: SRC-294; MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária.]\n\nRessalva: Trecho primário indexado; leitura integral e revisão das classificações específicas pendentes. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Melhoria contínua da qualidade dos serviços e garantia de elevados padrões de cuidados, criando um ambiente que estimule a excelência dos cuidados clínicos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Proteger as pessoas dos danos potencialmente significativos de novas intervenções desnecessárias",
+                  "position": 2,
+                  "is_correct": true
+                },
+                {
+                  "body": "Intervenção cirúrgica para determinadas anomalias congênitas como, por exemplo, fendas labiais ou palatinas e cardiopatias congênitas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Rastreamento genético e diagnóstico pré-natal de anomalias congênitas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Controle e tratamento de doenças maternas, como hipertensão, diabetes mellitus, epilepsia, hipotireoidismo, AIDS, entre outras",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q036",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "B",
+                "notes": "Fontes SRC-301 p.9/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-06"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Complementar — Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 6,
+          "topic_keys": [
+            "GS-08-COMPLEMENTAR"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Fundada em 1919, a Organização Internacional do Trabalho (OIT), é a entidade responsável pela formulação e aplicação das normas internacionais do trabalho. Em relação a Organização Internacional do Trabalho (OIT), assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a resposta histórica. A OIT tem estrutura tripartite, com representação de governos, empregadores e trabalhadores. A natureza jurídica dos instrumentos depende do tipo e da ratificação.\n\nA) Os três segmentos citados caracterizam o tripartismo institucional. [Fonte: SRC-300; OIT, Social dialogue and tripartism: segmentos e instrumentos.]\nB) A descrição de três espécies normativas omite a distinção própria entre instrumentos; diretrizes não substituem a classificação de convenções e recomendações. [Fonte: SRC-300; OIT, Social dialogue and tripartism: segmentos e instrumentos.]\nC) O campo da OIT inclui direitos e relações de trabalho e proteção social, não apenas segurança ocupacional. [Fonte: SRC-300; OIT, Social dialogue and tripartism: segmentos e instrumentos.]\nD) Ratificação de convenção gera obrigações; não se pode afirmar ausência de força jurídica em qualquer hipótese. [Fonte: SRC-300; OIT, Social dialogue and tripartism: segmentos e instrumentos.]\nE) Acrescenta organizações sociais como quarto polo, contrariando a estrutura tripartite. [Fonte: SRC-300; OIT, Social dialogue and tripartism: segmentos e instrumentos.]\n\nRessalva: Complementar à vigilância da saúde do trabalhador; não transferir legislação ocupacional/previdenciária integral ao PMPE. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A OIT é uma organização tripartite, formada por governos, empregadores e representantes dos trabalhadores, que desenvolve políticas, convenções, recomendações e orientações",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "A adoção e a supervisão das normas internacionais aplicáveis ao trabalho são as tarefas principais da OIT. A OIT adota, na International Labor Conference anual, três tipos de normas: convenções, diretrizes e recomendações",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "As convenções da OIT orientam todos os países exclusivamente na promoção da segurança no ambiente de trabalho",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "As convenções e recomendações da OIT sobre segurança e saúde ocupacional são acordos internacionais e não têm força legal mesmo nos casos em que forem ratificadas por algum país membro",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A OIT é uma organização quadripartite, formada por governos, empregadores, organizações sociais e representantes dos trabalhadores, que desenvolve políticas, convenções, recomendações e orientações",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q031",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-303 p.9/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08-COMPLEMENTAR"
+              ]
+            },
+            {
+              "statement": "O termo insalubridade é uma terminologia bastante utilizada no ramo do direito do trabalhador para identificar uma ocupação ou condições de trabalho que podem comprometer a segurança e integridade do trabalhador. Segundo o anexo 14, da norma regulamentadora n°15, assinale a alternativa que apresenta as atividades que podemos considerar insalubridade de grau máximo.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a resposta histórica. O Anexo14 inclui esgotos e coleta/industrialização do lixo urbano entre as atividades de grau máximo, observado contato permanente e enquadramento concreto.\n\nA) Inclui exumação de corpos, que o anexo relaciona ao grau médio. [Fonte: SRC-305; NR15,Anexo14,página1: grau máximo e médio.]\nB) Análise clínica/histopatologia e estábulos aparecem no grau médio; a lista mistura enquadramentos. [Fonte: SRC-305; NR15,Anexo14,página1: grau máximo e médio.]\nC) Esgotos e coleta de lixo urbano estão nas hipóteses de grau máximo. [Fonte: SRC-305; NR15,Anexo14,página1: grau máximo e médio.]\nD) Resíduos de animais deteriorados e atividades de cemitério não constituem essa lista de grau máximo. [Fonte: SRC-305; NR15,Anexo14,página1: grau máximo e médio.]\nE) Gabinetes de autópsia constam do grau médio para o pessoal técnico; a lista mistura atividades. [Fonte: SRC-305; NR15,Anexo14,página1: grau máximo e médio.]\n\nRessalva: Complementar: enquadramento trabalhista não é automaticamente aplicável à carreira militar ou a toda exposição eventual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Coleta de lixo urbano, limpeza de galerias com esgoto e trabalhadores em exumação de corpos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Trabalhadores na industrialização do lixo, pessoal técnico em análise clínica e histopatológica, trabalhadores de estábulos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Trabalhadores em contato permanente com esgotos e coleta de lixo urbano",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Contato com resíduos de animais deteriorados e trabalho de coveiro",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Gabinetes de autópsias, coleta de lixo e limpeza de tanques contendo esgoto",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q046",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-303 p.12/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08-COMPLEMENTAR"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 7,
+          "topic_keys": [
+            "GS-08"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Leia o seguinte trecho: “A atuação do médico do trabalho envolve o trabalhador, outros profissionais não médicos e o empregador, situação capaz de desencadear conflitos, requerendo que o médico conheça suas obrigações e limites ético- legais. A proteção da confidencialidade respeita os direitos humanos, mas dilemas podem surgir, não bastando obedecer aos ditames éticos, mas sendo necessário essencialmente seguir as normas legais. Após o desligamento do trabalhador, o coordenador do Programa de Controle Médico de Saúde Ocupacional (PCMSO) tem a responsabilidade de manter os registros médicos por ______”. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o prazo mínimo geral do texto consultado:20 anos após desligamento, ressalvadas previsões diversas dos anexos da NR7. A obrigação é da organização, com responsabilidade médica sobre o prontuário.\n\nA) 5 anos é inferior ao mínimo geral previsto pela NR7. [Fonte: SRC-295; NR7,7.6.1–7.6.1.3, PDFpp7–8.]\nB) 15 anos é inferior ao mínimo geral previsto pela NR7. [Fonte: SRC-295; NR7,7.6.1–7.6.1.3, PDFpp7–8.]\nC) 10 anos não atende ao mínimo geral da norma consultada. [Fonte: SRC-295; NR7,7.6.1–7.6.1.3, PDFpp7–8.]\nD) 20 anos corresponde ao mínimo geral, sem apagar as exceções dos anexos. [Fonte: SRC-295; NR7,7.6.1–7.6.1.3, PDFpp7–8.]\nE) 30 anos não é o mínimo geral perguntado; conservar por prazo maior pode ocorrer por outros fundamentos. [Fonte: SRC-295; NR7,7.6.1–7.6.1.3, PDFpp7–8.]\n\nRessalva: Texto2020 e anexos: reconciliação normativa até o corte pendente. Não reduzir toda guarda documental médica a essa única norma. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "5 anos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "15 anos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "10 anos",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "20 anos",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "30 anos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q040",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-303 p.11/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            },
+            {
+              "statement": "Leia o seguinte trecho: “Amianto ou asbesto são nomes de uma família de minérios encontrados amplamente na natureza e muito utilizado pelo setor industrial no último século. As principais atividades laborais em que há risco aumentado de exposição ao amianto são: mineração, moagem e ensacamento de asbesto, fabricação de produtos de cimento-amianto, fabricação de materiais de fricção e vedação, instalação e manutenção de vedações térmicas industriais, fabricação de têxteis com asbesto, instalação de produtos de cimento- amianto. A exposição ocorre principalmente através da inalação das fibras de amianto na forma de poeiras. A exposição ocupacional à poeira de amianto pode dar origem a ______”. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é o gabarito histórico. A exposição ao asbesto está associada a fibrose pulmonar e diferentes neoplasias; a alternativa reúne os agravos listados, sem afirmar que todos ocorrerão em cada exposto.\n\nA) Asbestose é doença relacionada ao asbesto, mas não é a única possibilidade da lista. [Fonte: SRC-296; OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal.]\nB) Mesotelioma peritoneal pode estar relacionado à exposição; a lista contém outros agravos igualmente associados. [Fonte: SRC-296; OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal.]\nC) Câncer de laringe integra os agravos causados por asbesto, mas a resposta isolada é incompleta. [Fonte: SRC-296; OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal.]\nD) Câncer pulmonar/brônquico também integra o espectro, sem esgotá-lo. [Fonte: SRC-296; OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal.]\nE) Reúne asbestose, mesotelioma e neoplasias de laringe e pulmão. [Fonte: SRC-296; OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal.]\n\nRessalva: Nexo individual e exposição precisam de avaliação; não inferir causalidade de um caso apenas pela ocupação. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "asbestose pulmonar",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "mesotelioma de peritônio",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "câncer de laringe",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "câncer brônquico",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "asbestose pulmonar, mesotelioma de peritônio, câncer de laringe e câncer brônquico",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q042",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-303 p.11/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            },
+            {
+              "statement": "Estabelecido em 1978, pela Norma Regulamentadora Nº7 do Ministério do Trabalho e Emprego, o Programa de Controle Médico de Saúde Ocupacional (PCMSO) determina que as empresas empregadoras desenvolvam e implementem iniciativas capazes de reduzir os acidentes laborais, além de promover e preservar a saúde dos colaboradores. Sobre o PCMSO, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a resposta histórica. A NR7 admite exames adicionais quando relacionados aos riscos classificados no PGR e tecnicamente justificados no PCMSO. A possibilidade não autoriza rastreamento ocupacional indiscriminado.\n\nA) Exames por gênero não são automaticamente exigidos nesse dispositivo; a seleção ocupacional depende de risco e justificativa. [Fonte: SRC-295; NR7,7.5.18, PDFp6.]\nB) A norma não limita o médico apenas aos exames dos anexos. [Fonte: SRC-295; NR7,7.5.18, PDFp6.]\nC) A faixa etária isolada não substitui os critérios de risco e justificativa técnica previstos. [Fonte: SRC-295; NR7,7.5.18, PDFp6.]\nD) A exposição deve estar relacionada aos riscos classificados no PGR; a alternativa dispensa indevidamente essa vinculação. [Fonte: SRC-295; NR7,7.5.18, PDFp6.]\nE) Reproduz as condições para outros exames complementares, a critério do médico responsável. [Fonte: SRC-295; NR7,7.5.18, PDFp6.]\n\nRessalva: Manter o texto como referência histórica e conferir alterações até29/09/2026; regras ocupacionais não se aplicam automaticamente a todo vínculo militar. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Devem ser realizados os exames complementares definidos nos anexos da NR- 7 e os exames de promoção de saúde e prevenção de doenças de acordo com gênero dos trabalhadores",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Somente podem ser realizados os exames complementares definidos nos anexos da NR- 7",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Devem ser realizados os exames complementares definidos nos anexos da NR- 7 e os exames de promoção de saúde e prevenção de doenças de acordo com faixa etária dos trabalhadores",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Podem ser realizados outros exames complementares, a critério do médico responsável, contanto que haja a exposição ocupacional no ambiente de trabalho, mesmo que não identificada no Programa de Gerenciamento de Riscos (PGR)",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Podem ser realizados outros exames complementares, a critério do médico responsável, desde que relacionados aos riscos ocupacionais classificados no Programa de Gerenciamento de Riscos (PGR) e tecnicamente justificados no Programa de Controle Médico de Saúde Ocupacional (PCMSO)",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q049",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-303 p.12/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            },
+            {
+              "statement": "A dermatose ocupacional é toda alteração das mucosas, pele e seus anexos que seja direta ou indiretamente causada, condicionada, mantida ou agravada por agentes presentes na atividade ocupacional ou no ambiente de trabalho. Um trabalhador da construção civil vem apresentando lesões cutâneas compatíveis com dermatite causada pelo cimento. Com relação a essa doença ocupacional, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o gabarito histórico. O cimento pode causar irritação e também dermatite alérgica, destacando-se sensibilização a metais como cromo e cobalto. A forma clínica não deve ser presumida apenas pela profissão.\n\nA) Nem toda dermatite por cimento é alérgica; há mecanismos irritativos importantes. [Fonte: SRC-298, SRC-308; MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento.]\nB) Intensidade/concentração e condições da exposição também influenciam a lesão. [Fonte: SRC-298, SRC-308; MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento.]\nC) Cimento úmido é alcalino; atribuir o mecanismo à acidez elevada é incorreto. [Fonte: SRC-298, SRC-308; MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento.]\nD) Cromo e cobalto são sensibilizantes relevantes da dermatite alérgica associada ao cimento. [Fonte: SRC-298, SRC-308; MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento.]\nE) Reexposição ao agente pode provocar recorrência; não se deve pressupor raridade. [Fonte: SRC-298, SRC-308; MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento.]\n\nRessalva: Diferenciar mecanismo irritativo/alérgico com história e testes quando indicados; sem recomendação individual de tratamento. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A dermatite causada pela exposição ao cimento é sempre do tipo alérgico",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A gravidade da lesão depende do tempo de exposição ao cimento, mas não tem relação com sua concentração",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A dermatite resulta, principalmente, da acidez elevada do cimento",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Cromo e cobalto são os principais responsáveis pelas dermatites alérgicas produzidas pelo cimento",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A dermatite causada pelo cimento raramente é recidivante",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q050",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-303 p.12/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            },
+            {
+              "statement": "O conceito de DORT (Doença Ocupacional Relacionada ao Trabalho) é uma evolução das LER (Lesões por Esforço Repetitivo), pois abrange uma série de fatores. Inclusive, atualmente o que antes era chamado de LER pelas autoridades trabalhistas, agora é chamado de DORT. Em relação às lesões por esforço repetitivo (LER/DORT), assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a resposta histórica. A organização do trabalho pode contribuir para LER/DORT; frequência e duração de ciclos, pausas e horários devem ser investigados junto a fatores físicos e psicossociais.\n\nA) Queixa dolorosa sem sinal objetivo não descarta automaticamente distúrbio relacionado ao trabalho. [Fonte: SRC-309; MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico.]\nB) O curso da dor pode oscilar e não precisa ser linear. [Fonte: SRC-309; MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico.]\nC) A intensidade relatada não pode ser deduzida apenas da ausência de lesão física demonstrada. [Fonte: SRC-309; MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico.]\nD) A contribuição de fatores psicossociais não está integralmente esclarecida em todas as situações. [Fonte: SRC-309; MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico.]\nE) Ciclo de trabalho, pausas e horários integram a investigação de fatores organizacionais. [Fonte: SRC-309; MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico.]\n\nRessalva: Não equiparar toda dor do trabalhador a DORT. O enunciado simplifica a evolução histórica das denominações; revisar terminologia. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "A ausência de sinais objetivos descarta a presença de LER/DORT, mesmo que o trabalhador relate dor intensa",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O comportamento da dor do trabalhador com LER/DORT segue um curso linear",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A ausência de lesões físicas está relacionada com quadro de dores mais leves",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A associação entre os fatores psicossociais e os problemas osteomusculares dolorosos está totalmente esclarecida",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Duração do ciclo do trabalho, distribuição das pausas e estruturas de horários são fatores de risco para as DORTs",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q057",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-303 p.14/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Saúde Pública",
+      "position": 3,
+      "topics": [
+        {
+          "key": "SP-07",
+          "title": "Política Nacional de Atenção Básica (Portaria no 2.436, de 21 de setembro de 2017), Atenção Primária à Saúde; Estratégia Saúde da Família; territorialização; coordenação e continuidade do cuidado; trabalho multiprofi ssional e saúde bucal na Atenção Primária à Saúde",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "SP-04",
+          "title": "Política Nacional de Promoção à Saúde Portaria nº 2.446, de 11 de novembro de 2014, consolidada na Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017, e alterações posteriores), Política Nacional de Práticas Integrativas e Complementares em Saúde (Portaria nº 971 de 2006, Portaria nº 849 de 2017, Portaria nº 702 de 2018 do Ministério da Saúde, e alterações posteriores)",
+          "position": 2,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "SP-13",
+          "title": "Política Nacional de Saúde do Trabalhador e da Trabalhadora (Portaria no 1.823, de 23 de agosto de 2012)",
+          "position": 3,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Política Nacional de Atenção Básica (Portaria no 2.436, de 21 de setembro de 2017), Atenção Primária à Saúde; Estratégia Saúde da Família; territorialização; coordenação e continuidade do cuidado; trabalho multiprofi ssional e saúde bucal na Atenção Primária à Saúde",
+          "position": 1,
+          "topic_keys": [
+            "SP-07"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A “responsabilização pela oferta de serviços em outros pontos de atenção à saúde e o reconhecimento adequado das necessidades biológicas, psicológicas, ambientais e sociais causadoras das doenças, e manejo das diversas tecnologias de cuidado e de gestão necessárias a estes fins”, consta na Política Nacional de Atenção Básica (PNAB) do Ministério da Saúde (Portaria nº 2436/2017), associado a um princípio desta Política. Assinale a alternativa que apresenta esse princípio.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a resposta histórica. Integralidade inclui responder às múltiplas necessidades e articular cuidado em outros pontos da rede, não apenas realizar procedimentos na própria unidade.\n\nA) Integralidade é o princípio definido pelo trecho da PNAB. [Fonte: SRC-277; PNAB, operacionalização, seção1.1: Integralidade.]\nB) Adstrição vincula população e território à responsabilidade de uma equipe, sem esgotar o conceito apresentado. [Fonte: SRC-277; PNAB, operacionalização, seção1.1: Integralidade.]\nC) Universalidade trata do acesso para todas as pessoas, não da abrangência integral descrita. [Fonte: SRC-277; PNAB, operacionalização, seção1.1: Integralidade.]\nD) Equidade orienta respostas conforme necessidades e desigualdades; não é o nome da definição transcrita. [Fonte: SRC-277; PNAB, operacionalização, seção1.1: Integralidade.]\nE) Hierarquização organiza pontos e fluxos da rede, mas não equivale ao conjunto da definição de integralidade. [Fonte: SRC-277; PNAB, operacionalização, seção1.1: Integralidade.]\n\nRessalva: Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Integralidade",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Adstrição",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Universalidade",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Equidade",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Hierarquização",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q049",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-269 p.12/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-07"
+              ]
+            },
+            {
+              "statement": "O cuidado multiprofissional na Atenção Básica à Saúde, garantido anteriormente pelo Núcleo de Apoio à Saúde da Família (NASF), retornou em maio de 2023 por meio da estratégia denominada de “eMulti”, abarcando mais de vinte diferentes profissionais e especialidades médicas. Sobre os profissionais que poderão ser incluídos nas equipes do eMulti, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a exclusão do elenco de2023. A composição das eMulti deve ser conferida no anexo normativo da versão exigida; não se trata de julgar a utilidade de uma profissão.\n\nA) Farmacêutico clínico consta do elenco do AnexoI. [Fonte: SRC-278; Portaria635/2023, AnexoI: categorias profissionais.]\nB) Médico veterinário consta do elenco do AnexoI. [Fonte: SRC-278; Portaria635/2023, AnexoI: categorias profissionais.]\nC) Físico médico não consta do elenco apresentado pela Portaria635/2023. [Fonte: SRC-278; Portaria635/2023, AnexoI: categorias profissionais.]\nD) Ginecologia/obstetrícia consta das especialidades médicas previstas. [Fonte: SRC-278; Portaria635/2023, AnexoI: categorias profissionais.]\nE) Profissional de educação física na saúde integra o elenco previsto. [Fonte: SRC-278; Portaria635/2023, AnexoI: categorias profissionais.]\n\nRessalva: Não apresentar elenco2023 como inventário atualizado em2026; mudanças posteriores ainda precisam de conciliação. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Farmacêutico Clínico",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Médico Veterinário",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Físico Médico",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Médico Ginecologista/Obstetra",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Profissional de Educação Física na Saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q052",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-269 p.12/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-07"
+              ]
+            },
+            {
+              "statement": "Entre as diretrizes operacionais da Estratégia de Saúde da Família preconizadas pelo Ministério da Saúde, assinale a correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é o gabarito histórico. A coordenação acompanha e organiza o percurso da pessoa entre os pontos da rede, com responsabilização continuada pela equipe da APS.\n\nA) Rede centralizada não é a diretriz de organização territorial e regional do SUS. [Fonte: SRC-277; PNAB, seção1.2: coordenação, resolutividade e participação da comunidade.]\nB) Transversalidade aparece em outras políticas e debates; não substitui a diretriz nominal de coordenação da PNAB. [Fonte: SRC-277; PNAB, seção1.2: coordenação, resolutividade e participação da comunidade.]\nC) Coordenar o cuidado é diretriz expressa da PNAB. [Fonte: SRC-277; PNAB, seção1.2: coordenação, resolutividade e participação da comunidade.]\nD) Baixa resolutividade contraria a busca de respostas efetivas na APS. [Fonte: SRC-277; PNAB, seção1.2: coordenação, resolutividade e participação da comunidade.]\nE) A participação da comunidade deve ser estimulada, não suprimida. [Fonte: SRC-277; PNAB, seção1.2: coordenação, resolutividade e participação da comunidade.]\n\nRessalva: Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Rede centralizada",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Transversalidade do cuidado",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Coordenação do cuidado",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Baixa resolutividade",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Ausência da participação popular",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_56",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina de Família e Comunidade",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M56-Q031",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_56.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-301 p.9/SRC-302 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-07"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Política Nacional de Promoção à Saúde Portaria nº 2.446, de 11 de novembro de 2014, consolidada na Portaria de Consolidação GM/MS nº 2, de 28 de setembro de 2017, e alterações posteriores), Política Nacional de Práticas Integrativas e Complementares em Saúde (Portaria nº 971 de 2006, Portaria nº 849 de 2017, Portaria nº 702 de 2018 do Ministério da Saúde, e alterações posteriores)",
+          "position": 2,
+          "topic_keys": [
+            "SP-04"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Considerando os temas prioritários da Política Nacional de Promoção da Saúde (PNPS), do Ministério da Saúde, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a alternativa ausente dos temas prioritários expressos da PNPS citada. Não confundir o elenco da promoção da saúde com o de práticas integrativas.\n\nA) Cultura da paz e direitos humanos é tema prioritário expresso. [Fonte: SRC-279; Portaria2446/2014, art10, temas prioritários.]\nB) Enfrentamento do uso abusivo de álcool e outras drogas consta do elenco. [Fonte: SRC-279; Portaria2446/2014, art10, temas prioritários.]\nC) Práticas corporais e atividades físicas integram os temas prioritários. [Fonte: SRC-279; Portaria2446/2014, art10, temas prioritários.]\nD) A prioridade à fitoenergética e práticas curativas populares não figura no art10 citado. [Fonte: SRC-279; Portaria2446/2014, art10, temas prioritários.]\nE) Enfrentamento do tabaco e derivados é tema prioritário expresso. [Fonte: SRC-279; Portaria2446/2014, art10, temas prioritários.]\n\nRessalva: Diz respeito ao elenco dessa norma; não implica exclusão de todas as ações comunitárias ou integrativas da saúde. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "Promoção da cultura da paz e dos direitos humanos",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Enfrentamento do uso abusivo de álcool e de outras drogas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Práticas corporais e atividades físicas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Prioridade à fitoenergética e às práticas curativas populares",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "Enfrentamento ao uso do tabaco e de seus derivados",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_66",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina Preventiva e Social",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M66-Q056",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_66.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-269 p.13/SRC-270 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-04"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Política Nacional de Saúde do Trabalhador e da Trabalhadora (Portaria no 1.823, de 23 de agosto de 2012)",
+          "position": 3,
+          "topic_keys": [
+            "SP-13"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial065\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "As instituições de saúde possuem ambientes complexos com vários riscos para a saúde dos trabalhadores e o acidente de trabalho com material biológico merece destaque, devido à possibilidade de transmissão de diversas doenças. Em relação à possibilidade de exposição acidental aos agentes biológicos, assinale a alternativa que contém a Norma Regulamentadora (NR) que tem por finalidade estabelecer e implementar medidas de proteção à segurança e à saúde dos trabalhadores dos serviços em estabelecimentos hospitalares.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é o gabarito histórico. A NR32 trata de segurança e saúde no trabalho em serviços de saúde, incluindo medidas diante de riscos biológicos. Não é um protocolo clínico completo de profilaxia pós-exposição.\n\nA) NR10 trata de segurança em instalações e serviços em eletricidade. [Fonte: SRC-263; NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos.]\nB) NR11 trata de transporte, movimentação, armazenagem e manuseio de materiais. [Fonte: SRC-263; NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos.]\nC) NR31 tem escopo ligado a agricultura, pecuária, silvicultura e atividades relacionadas. [Fonte: SRC-263; NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos.]\nD) NR32 é a norma específica de serviços de saúde no contexto perguntado. [Fonte: SRC-263; NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos.]\nE) NR38 trata de limpeza urbana e manejo de resíduos sólidos, com outro escopo. [Fonte: SRC-263; NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos.]\n\nRessalva: A fonte principal cobreNR32; títulos/escopos das demais NRs ainda precisam de confronto integral. Aplicabilidade por vínculo requer revisão. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+              "options": [
+                {
+                  "body": "NR 10",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "NR 11",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "NR 31",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "NR 32",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "NR 38",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_59",
+                "organization": "EBSERH Nacional",
+                "role": "Médico — Medicina do Trabalho",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-M59-Q058",
+                "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_59.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-303 p.14/SRC-304 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "FACIL",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-13"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

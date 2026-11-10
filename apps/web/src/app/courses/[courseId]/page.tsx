@@ -8,10 +8,10 @@ import { ConfirmDialog } from "@/components/confirm-dialog";
 import { LoadingScreen } from "@/components/loading-screen";
 import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components/icons";
 import { FoxReaction } from "@/components/fox-reaction";
-import { QuestionCarousel } from "@/components/question-carousel";
+import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
-import { completeLesson, getStudyCourse, resetLessonAnswers, submitStudyAnswer, uncompleteLesson, type MockExamAnswer, type StudyCourse } from "@/lib/student-api";
+import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
 type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
@@ -27,6 +27,7 @@ function LessonCard({
   onToggle,
   onComplete,
   onRequestReset,
+  onAnswerSaved,
 }: {
   courseId: string;
   lesson: StudyLesson;
@@ -38,6 +39,7 @@ function LessonCard({
   onToggle: () => void;
   onComplete: (completed: boolean) => void;
   onRequestReset: () => void;
+  onAnswerSaved: (questionId: string, answer: StudyAnswer) => void;
 }) {
   const [saving, setSaving] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
@@ -67,10 +69,6 @@ function LessonCard({
     }
   }
 
-  const visibleQuestions = hideAnswered ? lesson.questions.filter((q) => !q.answer) : lesson.questions;
-  const initialAnswers: MockExamAnswer[] = lesson.questions
-    .filter((q) => q.answer)
-    .map((q) => ({ question_id: q.id, ...(q.answer as NonNullable<typeof q.answer>) }));
 
   return (
     <article className="panel" style={{ padding: 0, overflow: "hidden", position: "relative" }}>
@@ -147,7 +145,7 @@ function LessonCard({
       {open && (
         <div style={{ padding: "0 18px 22px" }}>
           <div style={{ display: "flex", justifyContent: "flex-end", gap: 8, marginBottom: 14 }}>
-            {initialAnswers.length > 0 && (
+              {lesson.questions.some((question) => question.answer) && (
               <button type="button" className="btn-secondary" onClick={onRequestReset}>
                 <RotateIcon size={16} />
                 Resetar questões
@@ -166,16 +164,13 @@ function LessonCard({
           </div>
           <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
           <div style={{ marginTop: 20 }}>
-            {visibleQuestions.length === 0 ? (
-              <div className="panel">Todas as questões desta aula já foram respondidas.</div>
-            ) : (
-              <QuestionCarousel
+              <LessonQuestionCarousel
                 key={`${lesson.id}-${resetVersion}-${hideAnswered}`}
-                questions={visibleQuestions}
-                initialAnswers={initialAnswers}
-                onAnswer={(q, pos) => submitStudyAnswer(courseId, q.id, pos)}
+                courseId={courseId}
+                questions={lesson.questions}
+                hideAnswered={hideAnswered}
+                onAnswerSaved={onAnswerSaved}
               />
-            )}
           </div>
         </div>
       )}
@@ -229,6 +224,19 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
       else next.delete(lessonId);
       return next;
     });
+  }
+
+  function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
+    setCourse((previous) => previous ? {
+      ...previous,
+      subjects: previous.subjects.map((subject) => ({
+        ...subject,
+        lessons: subject.lessons.map((lesson) => lesson.id === lessonId ? {
+          ...lesson,
+          questions: lesson.questions.map((question) => question.id === questionId ? { ...question, answer } : question),
+        } : lesson),
+      })),
+    } : previous);
   }
 
   async function confirmResetLesson() {
@@ -345,6 +353,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         onToggle={() => setOpenLessonId((current) => (current === lesson.id ? "" : lesson.id))}
                         onComplete={(completed) => setLessonCompleted(lesson.id, completed)}
                         onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
+                        onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
                       />
                     );
                   })

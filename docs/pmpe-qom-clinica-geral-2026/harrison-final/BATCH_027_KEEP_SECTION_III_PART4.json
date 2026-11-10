@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "027-KEEP-III-P4",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-139",
+      "topic": "peste — transmissão zoonótica",
+      "statement": "Em uma região endêmica para peste, qual exposição costuma transmitir Yersinia pestis de roedores para seres humanos na forma bubônica?",
+      "options": [
+        {
+          "body": "Picada de pulga infectada associada a roedores.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Picada de mosquito Aedes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Contato com água clorada de piscina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Transmissão sexual como via predominante.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ingestão de leite pasteurizado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A peste bubônica é tipicamente adquirida pela picada de pulgas infectadas; a forma pneumônica pode permitir transmissão respiratória entre pessoas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-140",
+      "topic": "peste bubônica — diagnóstico clínico",
+      "statement": "Após trabalhar perto de cães-da-pradaria, um paciente apresenta febre alta e linfonodo axilar muito doloroso, aumentado e supurativo. Qual agente deve ser considerado prioritariamente?",
+      "options": [
+        {
+          "body": "Yersinia pestis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bartonella quintana.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Francisella tularensis como única hipótese possível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corynebacterium diphtheriae.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Treponema pallidum.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A associação entre exposição a roedores silvestres, febre aguda e bubão doloroso é compatível com peste bubônica. O diagnóstico e o tratamento são urgentes; a investigação não deve atrasar terapia quando a suspeita é alta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-141",
+      "topic": "Yersinia enterocolitica — ileíte e adenite mesentérica",
+      "statement": "Adolescente apresenta dor em fossa ilíaca direita; na cirurgia, o apêndice é normal, mas há ileíte terminal e adenite mesentérica. Relata ingestão recente de intestino suíno malcozido. Qual agente explica melhor o quadro?",
+      "options": [
+        {
+          "body": "Yersinia enterocolitica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Clostridioides difficile.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Staphylococcus aureus produtor de toxina pré-formada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Trichinella spiralis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vibrio cholerae.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Y. enterocolitica pode ser transmitida por carne suína contaminada e causar ileíte terminal e adenite mesentérica, simulando apendicite.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-142",
+      "topic": "Bartonella — endocardite com hemoculturas negativas",
+      "statement": "Qual associação epidemiológica ajuda a suspeitar de endocardite por Bartonella quintana?",
+      "options": [
+        {
+          "body": "Situação de rua e exposição a piolho corporal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Exposição exclusiva a água doce após enchente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Picada de carrapato com eritema migratório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Consumo de carne suína com cistos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uso de água não tratada em área com cólera.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "B. quintana é associada a piolhos corporais e vulnerabilidade social; Bartonella também pode causar endocardite subaguda com hemoculturas rotineiras negativas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-144",
+      "topic": "bartonelose — angiomatoses bacilares",
+      "statement": "Pessoa com HIV avançado, sem terapia antirretroviral, apresenta pápulas e nódulos vermelho-arroxeados friáveis. A biópsia mostra proliferação vascular e a hemocultura identifica Bartonella henselae. Qual é o diagnóstico mais provável?",
+      "options": [
+        {
+          "body": "Angiomatose bacilar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sarcoma de Kaposi confirmado apenas pela aparência.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Peste bubônica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ectima gangrenoso.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pioderma gangrenoso.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Angiomatose bacilar por Bartonella pode causar lesões vasoproliferativas em pessoas imunocomprometidas e pode mimetizar outras doenças cutâneas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-145",
+      "topic": "donovanose — Klebsiella granulomatis",
+      "statement": "Paciente apresenta úlcera genital crônica, indolor, de aspecto vermelho-vivo e friável. A microscopia do tecido evidencia corpos de Donovan em macrófagos. Qual é o agente etiológico?",
+      "options": [
+        {
+          "body": "Klebsiella granulomatis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Haemophilus ducreyi.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Treponema pallidum.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Neisseria gonorrhoeae.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Chlamydia trachomatis dos sorovares D–K.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A donovanose é causada por K. granulomatis e costuma produzir úlceras genitais indolores e friáveis; a confirmação pode demonstrar corpos de Donovan.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-147",
+      "topic": "actinomicose cervicofacial — diagnóstico",
+      "statement": "Paciente com doença dentária e massa mandibular crônica desenvolve trajetos fistulosos com secreção purulenta. Qual achado microscópico favorece actinomicose?",
+      "options": [
+        {
+          "body": "Grânulos de enxofre com filamentos bacterianos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hifas largas, paucisseptadas, com ramificação em ângulo reto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Leveduras encapsuladas em tinta da China.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bastonetes álcool-ácido resistentes em cadeia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Células gigantes com inclusões virais intranucleares.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Actinomyces pode causar infecção cervicofacial crônica com abscessos e fístulas; grânulos de enxofre são um achado clássico, embora não exclusivo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-148",
+      "topic": "actinomicose — tratamento",
+      "statement": "Em paciente com actinomicose cervicofacial confirmada, qual estratégia antimicrobiana costuma compor o tratamento de base?",
+      "options": [
+        {
+          "body": "Penicilina por curso prolongado, ajustado à extensão e ao controle do foco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Azitromicina em dose única.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Isoniazida isolada por seis meses.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Oseltamivir por cinco dias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum antibiótico após drenagem.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A actinomicose é tratada classicamente com penicilina ou alternativa apropriada por período prolongado; drenagem e abordagem cirúrgica podem ser necessárias conforme o foco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-150",
+      "topic": "abscesso pulmonar por aspiração — escolha empírica inicial",
+      "statement": "Homem de 68 anos em situação de rua, com etilismo crônico, várias semanas de febre, sudorese noturna, tosse produtiva, perda ponderal, halitose e dentição precária. A imagem mostra uma cavidade com nível hidroaéreo no lobo inferior direito. A investigação de tuberculose está em andamento; um IGRA negativo, isoladamente, não exclui doença ativa. Para o provável abscesso por aspiração, qual esquema antimicrobiano empírico é preferível?",
+      "options": [
+        {
+          "body": "Ampicilina-sulbactam intravenosa, com cobertura da flora oral mista e de anaeróbios.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Metronidazol isolado, sem agente adicional contra estreptococos facultativos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aztreonam isolado, sem cobertura específica da flora anaeróbia oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Micafungina isolada, dirigida a fungos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Meropenem intravenoso como escolha obrigatória em todo abscesso, independentemente de gravidade ou fatores de risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A apresentação favorece abscesso pulmonar por aspiração, frequentemente polimicrobiano. Um beta-lactâmico associado a inibidor de beta-lactamase, como ampicilina-sulbactam, é opção empírica preferida; carbapenêmicos ficam para situações em que cobertura mais ampla se justifique. Metronidazol isolado é inadequado para a flora mista. O IGRA negativo não descarta tuberculose ativa: a investigação respiratória e eventuais precauções de isolamento devem seguir a suspeita clínica enquanto se trata o provável abscesso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-151",
+      "topic": "infecções anaeróbias — fatores predisponentes",
+      "statement": "Qual condição favorece especialmente o estabelecimento de infecção por bactérias anaeróbias em tecidos profundos?",
+      "options": [
+        {
+          "body": "Trauma com necrose e baixa tensão de oxigênio.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tecido bem perfundido, sem lesão ou inflamação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Exposição à luz solar em pele íntegra.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Uso de solução salina isotônica em acesso venoso.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vacinação recente sem complicações.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Necrose, baixa oxigenação e alteração da barreira tecidual criam condições favoráveis para anaeróbios; muitas infecções são mistas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-152",
+      "topic": "tuberculose — transmissibilidade",
+      "statement": "Qual forma de tuberculose geralmente NÃO representa fonte relevante de transmissão aérea, na ausência de acometimento pulmonar ou laríngeo concomitante?",
+      "options": [
+        {
+          "body": "Tuberculose exclusivamente extrapulmonar, como linfonodal fechada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tuberculose pulmonar bacilífera.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tuberculose laríngea ativa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tuberculose pulmonar cavitária com tosse.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tuberculose pulmonar com baciloscopia positiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A transmissão ocorre principalmente por aerossóis gerados por pessoas com doença pulmonar ou laríngea infecciosa. Formas exclusivamente extrapulmonares em geral não são fontes de transmissão aérea.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-153",
+      "topic": "tuberculose latente — rastreamento por risco",
+      "statement": "Qual pessoa assintomática, sem exposição conhecida, imunossupressão ou outro fator de risco, tem menor indicação para rastreamento rotineiro de infecção latente por tuberculose?",
+      "options": [
+        {
+          "body": "Adulto saudável que trabalha como professor e não apresenta fatores epidemiológicos de risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Contato domiciliar recente de pessoa com tuberculose pulmonar infecciosa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pessoa com HIV.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paciente que iniciará anti-TNF.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pessoa com silicose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O rastreamento de infecção latente deve ser direcionado a pessoas com risco de exposição ou progressão para doença ativa, incluindo contatos, HIV, silicose e candidatos a certos imunossupressores.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-155",
+      "topic": "tuberculose em HIV — apresentação disseminada",
+      "statement": "Pessoa com HIV não tratado apresenta febre prolongada, sudorese noturna, perda ponderal e imagem torácica atípica, com pouca sintomatologia respiratória. Qual apresentação deve ser considerada especialmente em imunossupressão avançada?",
+      "options": [
+        {
+          "body": "Tuberculose disseminada ou extrapulmonar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tuberculose latente sem doença ativa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pneumonia lobar pneumocócica como única hipótese.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tuberculose descartada pela ausência de tosse.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Asma alérgica como explicação para todos os achados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em pessoas com HIV avançado, a tuberculose pode apresentar-se de forma disseminada, extrapulmonar ou radiologicamente atípica; a investigação não deve depender apenas de tosse ou cavitação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-156",
+      "topic": "tuberculose e HIV — início de TARV",
+      "statement": "Paciente com tuberculose pulmonar sensível e HIV recém-diagnosticado tem CD4 de 42 células/µL, sem sinais de meningite tuberculosa. Qual estratégia é geralmente recomendada?",
+      "options": [
+        {
+          "body": "Iniciar esquema antituberculose multidroga e começar TARV precocemente, em geral nas primeiras duas semanas, com ajuste de interações.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tratar apenas com isoniazida até normalizar a contagem de CD4.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Adiar a TARV por seis meses em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar apenas TARV e observar a tuberculose.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Substituir todos os fármacos antituberculose por macrolídeo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na coinfecção TB-HIV com CD4 muito baixo, a TARV é iniciada precocemente, geralmente em até duas semanas, exceto em situações como meningite tuberculosa, que exigem timing individualizado. É necessário manejar interações medicamentosas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-158",
+      "topic": "IGRA — limitações diagnósticas",
+      "statement": "Qual afirmação sobre os ensaios de liberação de interferon-gama (IGRA) para infecção por M. tuberculosis é INCORRETA?",
+      "options": [
+        {
+          "body": "A sensibilidade permanece perfeita em qualquer pessoa imunocomprometida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Os testes têm menor reatividade cruzada com BCG que o teste tuberculínico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Eles medem resposta de células T a antígenos relacionados ao M. tuberculosis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Podem ser usados na avaliação de infecção latente em contextos apropriados.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Um resultado negativo não exclui sempre infecção em pessoa com alto risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Imunossupressão pode reduzir a sensibilidade tanto do IGRA quanto do teste tuberculínico. A interpretação depende do risco clínico e epidemiológico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-159",
+      "topic": "BCG — proteção e contraindicações",
+      "statement": "Qual afirmação sobre a vacina BCG é INCORRETA?",
+      "options": [
+        {
+          "body": "A BCG oferece proteção confiável contra todas as formas de tuberculose em adultos com HIV.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Em países de alta incidência, a BCG neonatal protege especialmente contra formas graves na infância.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A vacinação pode interferir na interpretação do teste tuberculínico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A BCG é vacina viva e pode causar doença disseminada em imunodeficiência grave.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A BCG não substitui a investigação de sintomas compatíveis com tuberculose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A proteção da BCG varia por forma clínica e população; ela não garante prevenção de todas as formas de TB e é contraindicada em imunodeficiência grave por ser vacina viva.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-160",
+      "topic": "hanseníase tuberculoide — nervos periféricos",
+      "statement": "Paciente apresenta placas hipopigmentadas bem delimitadas com perda de sensibilidade. A biópsia mostra inflamação envolvendo nervos dérmicos. Qual forma de hanseníase é mais compatível?",
+      "options": [
+        {
+          "body": "Hanseníase tuberculoide, com resposta celular relativamente eficaz e doença localizada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hanseníase virchowiana, com disseminação bacilar difusa obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hanseníase exclusivamente do sistema nervoso central.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dermatite de contato sem comprometimento neural.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pitir íase versicolor, que causa anestesia cutânea.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A forma tuberculoide costuma causar poucas placas anestésicas e comprometimento de nervos periféricos; a avaliação neural é essencial para diagnóstico e prevenção de incapacidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-162",
+      "topic": "micobactérias de crescimento rápido — M. abscessus",
+      "statement": "Em pessoa com imunossupressão, uma cultura de lesão cutânea cresce micobactéria em poucos dias. Entre as espécies abaixo, qual é conhecida por crescimento rápido e pode causar doença cutânea ou disseminada?",
+      "options": [
+        {
+          "body": "Mycobacterium abscessus.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Mycobacterium avium complex, como regra de crescimento em poucos dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mycobacterium kansasii, tipicamente de crescimento rápido.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Mycobacterium tuberculosis, sempre detectada em cinco dias em cultura convencional.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mycobacterium leprae, facilmente cultivada em meios artificiais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "M. abscessus integra o grupo das micobactérias de crescimento rápido. A identificação de espécie e o teste de suscetibilidade são importantes porque o tratamento é complexo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-164",
+      "topic": "sífilis secundária — tratamento",
+      "statement": "Paciente apresenta exantema maculopapular envolvendo palmas e plantas, após úlcera genital indolor que regrediu espontaneamente. Não há sinais neurológicos, oculares ou auditivos. Qual tratamento é recomendado para sífilis secundária não complicada?",
+      "options": [
+        {
+          "body": "Penicilina G benzatina 2,4 milhões de unidades por via intramuscular, dose única.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Penicilina G cristalina intravenosa por 14 dias, obrigatoriamente em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Azitromicina em dose única como primeira escolha universal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doxiciclina em dose única.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tratamento se a úlcera já desapareceu.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A apresentação é compatível com sífilis secundária. Na ausência de neurossífilis ou acometimento ocular/ótico, a penicilina G benzatina em dose única é o esquema padrão; alergia e gestação exigem avaliação específica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-165",
+      "topic": "neurossífilis tardia — tabes dorsalis",
+      "statement": "Qual achado é MENOS compatível com tabes dorsalis por neurossífilis tardia?",
+      "options": [
+        {
+          "body": "Reflexo fotomotor preservado com perda da resposta de acomodação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Piora da propriocepção e da sensibilidade vibratória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Marcha atáxica sensitiva e sinal de Romberg positivo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dores lancinantes e redução de reflexos profundos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pupilas que contraem para acomodação, mas não à luz.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na pupila de Argyll Robertson, a resposta à acomodação é preservada e a resposta à luz está reduzida ou ausente. Tabes dorsalis também causa ataxia sensitiva, perda proprioceptiva e arreflexia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-166",
+      "topic": "sífilis — falso-positivo biológico do RPR",
+      "statement": "Pessoa idosa de baixo risco apresenta RPR de baixo título reagente, mas teste treponêmico confirmatório não reagente. Qual interpretação é mais provável?",
+      "options": [
+        {
+          "body": "Resultado falso-positivo biológico do teste não treponêmico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sífilis confirmada apenas pelo RPR baixo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neurossífilis comprovada sem necessidade de avaliação adicional.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Falha do teste treponêmico que sempre ocorre na sífilis secundária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Infecção por HIV confirmada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em contexto de baixa probabilidade pré-teste, RPR de baixo título com teste treponêmico negativo favorece falso-positivo biológico; a decisão clínica depende de exposição, sintomas e eventual repetição.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-170",
+      "topic": "bouba — tratamento",
+      "statement": "Paciente proveniente de região tropical apresenta lesão cutânea crônica seguida de pápulas e linfadenopatia. O quadro é compatível com bouba (yaws), causada por Treponema pallidum subsp. pertenue. Qual tratamento pode ser utilizado em casos não complicados, conforme recomendações locais?",
+      "options": [
+        {
+          "body": "Azitromicina por via oral, em dose única conforme protocolo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vancomicina intravenosa por 14 dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Esquema antituberculose de quatro fármacos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dapsona isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Oseltamivir por cinco dias.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A azitromicina é uma opção de tratamento para bouba não complicada em programas de erradicação; penicilina benzatina é alternativa em cenários definidos. A epidemiologia e a resistência devem orientar a escolha.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-171",
+      "topic": "leptospirose grave — distúrbios eletrolíticos",
+      "statement": "Após exposição a água contaminada por urina de roedores, paciente desenvolve icterícia, hemoptise e lesão renal aguda por leptospirose grave. Qual padrão eletrolítico pode ocorrer nessa forma de lesão renal?",
+      "options": [
+        {
+          "body": "Hipocalemia e hiponatremia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipercalemia e hipernatremia em todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipercalcemia isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipernatremia com alcalose metabólica obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Eletrólitos sempre normais, mesmo na lesão renal grave.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A leptospirose pode causar lesão tubular com perda renal de potássio, levando a hipocalemia, além de hiponatremia. A forma grave com hemorragia pulmonar exige tratamento urgente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-172",
+      "topic": "febre recorrente transmitida por carrapatos",
+      "statement": "Após acampamento em região montanhosa, paciente apresenta episódios de febre alta separados por períodos de melhora, com identificação de espiroquetas no sangue. Qual etiologia é mais provável?",
+      "options": [
+        {
+          "body": "Febre recorrente transmitida por carrapatos, causada por Borrelia spp.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Febre tifoide por Salmonella Typhi.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dengue sem fase afebril.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Leptospirose exclusivamente transmitida por mosquitos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mononucleose por EBV.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A febre recorrente transmitida por carrapatos pode causar episódios febris intermitentes e espiroquetas circulantes; o diagnóstico depende da exposição e da epidemiologia regional.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-173",
+      "topic": "febre maculosa — Rickettsia rickettsii",
+      "statement": "Após exposição a carrapatos, paciente apresenta febre, cefaleia intensa e exantema que evolui para acometer punhos, tornozelos, palmas e plantas. Qual agente deve ser tratado empiricamente diante de suspeita clínica relevante?",
+      "options": [
+        {
+          "body": "Rickettsia rickettsii.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Borrelia burgdorferi como causa exclusiva de exantema petequial palmoplantar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bartonella henselae.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anaplasma phagocytophilum como causa habitual de exantema palmoplantar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Treponema pertenue.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Febre maculosa pode progredir rapidamente e o tratamento com doxiciclina não deve ser atrasado aguardando confirmação laboratorial quando a suspeita é significativa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-174",
+      "topic": "doença de Lyme — cardite",
+      "statement": "Pessoa residente em área endêmica para Lyme apresenta síncope e bloqueio atrioventricular completo, sem evidência de isquemia aguda. Qual etiologia infecciosa deve ser considerada?",
+      "options": [
+        {
+          "body": "Doença de Lyme por Borrelia burgdorferi.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Peste bubônica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Leishmaniose visceral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença de Chagas aguda como única hipótese possível.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Febre tifoide.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A cardite de Lyme pode causar distúrbios de condução, inclusive bloqueio AV de alto grau. A avaliação e o manejo devem ser urgentes, com monitorização e tratamento conforme gravidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-175",
+      "topic": "doença de Lyme — indicação de sorologia",
+      "statement": "Em qual cenário a sorologia para Borrelia burgdorferi é mais útil para apoiar o diagnóstico, em vez de ser dispensável por uma apresentação clínica típica?",
+      "options": [
+        {
+          "body": "Paciente com artrite objetiva recorrente de grandes articulações, sem eritema migratório típico documentado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Paciente com eritema migratório clássico após picada de carrapato.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pessoa assintomática que vive em área endêmica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paciente com fadiga isolada e sem achados objetivos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pessoa que deseja rastreamento anual sem exposição ou sintomas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O eritema migratório típico é diagnóstico clínico e não exige sorologia inicial. Sorologia é mais útil em manifestações compatíveis sem lesão típica, como artrite objetiva, interpretada no contexto epidemiológico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-176",
+      "topic": "doença de Lyme — manifestações clínicas",
+      "statement": "Qual manifestação NÃO é uma complicação reconhecida da doença de Lyme?",
+      "options": [
+        {
+          "body": "Diarreia crônica como manifestação característica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bloqueio atrioventricular.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Artrite de grandes articulações.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Neuropatia periférica em apresentações selecionadas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sintomas cognitivos em alguns pacientes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Lyme pode comprometer pele, articulações, sistema nervoso e condução cardíaca. Diarreia crônica não é uma manifestação típica da doença.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

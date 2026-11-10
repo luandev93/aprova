@@ -1,0 +1,715 @@
+{
+  "schema_version": 3,
+  "course": {
+    "title": "PMPE QOM — Checkpoint parcial IBFC062",
+    "slug": "pmpe-qom-clinica-geral-2026-incremental-062",
+    "description": "Doze anteriores IBFC em elaboração; checkpoint parcial do próximo lote de100.",
+    "is_published": false
+  },
+  "subjects": [
+    {
+      "title": "Saúde Pública",
+      "position": 1,
+      "topics": [
+        {
+          "key": "SP-12",
+          "title": "Política Nacional de Vigilância em Saúde (Resolução no 588 de 12 de julho de 2018 do Conselho Nacional de Saúde)",
+          "position": 1,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Política Nacional de Vigilância em Saúde (Resolução no 588 de 12 de julho de 2018 do Conselho Nacional de Saúde)",
+          "position": 1,
+          "topic_keys": [
+            "SP-12"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A Política Nacional de Vigilância em Saúde (PNVS), desempenha um papel crucial na saúde pública brasileira. Considerando a PNVS e seu escopo, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD reúne os quatro campos articulados pela PNVS. A política é função essencial do SUS e sua gestão cabe exclusivamente ao poder público; a abrangência alcança também serviços privados, o que não transfere a gestão da política ao setor privado.\n\nA) A resolução integra a PNVS ao SUS e não a restringe à vigilância epidemiológica. [Fonte: SRC-234; Resolução CNS588/2018, art.2, §§1–2, e art.3]\nB) O art.2,§1 inclui proteção, promoção, prevenção e controle de riscos, agravos e doenças; a exclusão da prevenção torna a opção falsa. [Fonte: SRC-234; Resolução CNS588/2018, art.2, §§1–2, e art.3]\nC) A qualificação como política de Estado está correta, mas a gestão exclusiva do setor privado contradiz o art.2. [Fonte: SRC-234; Resolução CNS588/2018, art.2, §§1–2, e art.3]\nD) O art.3 articula vigilância epidemiológica, ambiental, do trabalhador e sanitária, em alinhamento às políticas do SUS. [Fonte: SRC-234; Resolução CNS588/2018, art.2, §§1–2, e art.3]\nE) A atuação nos determinantes não exclui prevenção e controle; esses objetivos constam da definição de vigilância. [Fonte: SRC-234; Resolução CNS588/2018, art.2, §§1–2, e art.3]\n\nRessalva: Q31 e Q32 têm forte proximidade temática: revisar redundância no conjunto; não apresentar como duas competências distintas. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "A PNVS é uma política pública que não se relaciona diretamente com o SUS e se concentra exclusivamente na vigilância epidemiológica",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A PNVS visa apenas a promoção da saúde, excluindo ações de prevenção de doenças e agravos",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A PNVS é uma política pública de Estado e função essencial do SUS, orientadora do modelo de atenção à saúde nos territórios, com gestão exclusiva do setor privado",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A PNVS inclui a articulação dos saberes, processos e práticas relacionados à vigilância epidemiológica, saúde ambiental, saúde do trabalhador e vigilância sanitária, alinhando-se ao conjunto de políticas de saúde do SUS",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A finalidade da PNVS é apenas a regulação e intervenção em condicionantes e determinantes da saúde, sem foco na prevenção e controle de riscos, agravos e doenças",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q031",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-230 p.7/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "SP-12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gestão de Saúde",
+      "position": 2,
+      "topics": [
+        {
+          "key": "GS-08",
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 1,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-22",
+          "title": "Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 2,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-03",
+          "title": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
+          "position": 3,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-19",
+          "title": "Gestão da informação e da tecnologia em saúde, transformação digital, segurança da informação e proteção de dados em saúde",
+          "position": 4,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-17",
+          "title": "Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 5,
+          "priority": "OFICIAL"
+        },
+        {
+          "key": "GS-12",
+          "title": "Participação popular e controle social, Conselhos e Conferências de Saúde",
+          "position": 6,
+          "priority": "OFICIAL"
+        }
+      ],
+      "lessons": [
+        {
+          "title": "Vigilância em Saúde e doenças de notifi cação compulsória, vigilância epidemiológica, sanitária, ambiental e saúde do trabalhador; doenças, agravos e eventos de saúde pública de notifi cação compulsória, conforme regulamentação vigente",
+          "position": 1,
+          "topic_keys": [
+            "GS-08"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "A Política Nacional de Vigilância em Saúde (PNVS) é essencial para o sistema de saúde brasileiro. Com base no entendimento da PNVS, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nO comando pede a alternativa incorreta: D. A PNVS é política pública de Estado vinculada ao SUS, com gestão exclusiva do poder público. Incidir sobre serviços privados não significa ser gerida por entidades privadas.\n\nA) A caracterização é compatível com o art.2, portanto não atende ao comando de marcar a incorreta. [Fonte: SRC-234; Resolução CNS588/2018, art.2,§1, art.3 e art.5]\nB) Os quatro campos correspondem à articulação prevista no art.3. [Fonte: SRC-234; Resolução CNS588/2018, art.2,§1, art.3 e art.5]\nC) A redução de riscos e de morbimortalidade é compatível com a finalidade de proteção, prevenção e controle da PNVS. [Fonte: SRC-234; Resolução CNS588/2018, art.2,§1, art.3 e art.5]\nD) A gestão privada exclusiva e a desvinculação do SUS contradizem diretamente o art.2; é a opção solicitada. [Fonte: SRC-234; Resolução CNS588/2018, art.2,§1, art.3 e art.5]\nE) O art.2,§1 define vigilância como processo contínuo e sistemático de coleta, consolidação, análise e disseminação de informações. [Fonte: SRC-234; Resolução CNS588/2018, art.2,§1, art.3 e art.5]\n\nRessalva: Proximidade com Q31 exige análise de redundância; a redação C é síntese, não transcrição literal da resolução. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "A PNVS é uma política pública de Estado, fundamental para o Sistema Único de Saúde (SUS)",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A PNVS abrange a vigilância epidemiológica, vigilância em saúde ambiental, saúde do trabalhador e vigilância sanitária",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A PNVS tem como uma de suas finalidades a redução da morbimortalidade e dos riscos associados à saúde",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A PNVS é gerida exclusivamente por entidades privadas e não está relacionada ao SUS",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A PNVS inclui processos contínuos e sistemáticos de coleta e análise de dados sobre eventos relacionados à saúde",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q032",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-230 p.7/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-08"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Planejamento Estratégico e análise de investimentos e tomada de decisão em saúde",
+          "position": 2,
+          "topic_keys": [
+            "GS-22"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "No contexto da saúde pública brasileira, a gestão em saúde engloba diversos aspectos, incluindo a administração de serviços e políticas de saúde. Com base nos modelos de gestão em saúde e no Sistema Único de Saúde (SUS), assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a descrição abrangente de gestão de serviços de saúde. As demais opções restringem indevidamente seu campo ou negam componentes da organização do SUS. O planejamento e a gestão de recursos se articulam à prestação do cuidado, sem substituir as responsabilidades das três esferas.\n\nA) Planejar e administrar pessoas e recursos são dimensões coerentes com a organização dos serviços; a frase sintetiza gestão, não constitui definição literal da Lei8.080. [Fonte: SRC-235; Lei8.080/1990, arts.6–9,15 e27]\nB) A Lei8.080 organiza ações e serviços públicos nas três esferas; a gestão não se limita ao setor privado. [Fonte: SRC-235; Lei8.080/1990, arts.6–9,15 e27]\nC) O SUS possui atribuições sobre planejamento, força de trabalho e serviços; reduzi-lo à dimensão financeira é incorreto. [Fonte: SRC-235; Lei8.080/1990, arts.6–9,15 e27]\nD) O art.9 prevê Ministério da Saúde na União e respectivas secretarias ou órgãos equivalentes nos Estados, DF e Municípios. [Fonte: SRC-235; Lei8.080/1990, arts.6–9,15 e27]\nE) A organização articulada e hierarquizada do SUS abrange ações preventivas e assistenciais; não exclui atenção primária e urgências. [Fonte: SRC-235; Lei8.080/1990, arts.6–9,15 e27]\n\nRessalva: A fonte legal sustenta as contraposições institucionais, mas a formulação gerencial completa de A ainda requer fonte didática específica. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "A gestão em saúde envolve o planejamento estratégico, gerenciamento de recursos humanos e financeiros, e a garantia de um ambiente seguro e saudável para trabalhadores e pacientes",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "O modelo de gestão em saúde é limitado apenas ao setor privado e não inclui instituições governamentais",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A gestão em saúde foca unicamente na gestão financeira, excluindo outras áreas como recursos humanos e controle de qualidade",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O SUS é gerido exclusivamente pelo Ministério da Saúde, sem participação dos Estados e Municípios",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "O SUS não inclui a atenção primária nem serviços de urgência e emergência",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q033",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-230 p.7/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-22"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Sistema Único de Saúde - SUS (Lei nº 8.080/90 e Lei nº 8.142/90), princípios, diretrizes, organização e competências das esferas de governo",
+          "position": 3,
+          "topic_keys": [
+            "GS-03"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "O Sistema Único de Saúde (SUS) no Brasil é estruturado para atender às necessidades de saúde da população de maneira integrada e eficiente. Com base no seu conhecimento sobre a organização do sistema de saúde brasileiro, assinale a alternativa incorreta.",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a incorreta: a direção do SUS é única em cada esfera e a descentralização é princípio organizativo. A participação privada é complementar quando a disponibilidade pública for insuficiente; o gabarito não autoriza terceirização irrestrita nem reduz todo o financiamento do SUS a pagamentos por procedimento.\n\nA) A descentralização e a distribuição de competências estão previstas nos arts.7,9 e16–18; não se trata de exclusividade federal. [Fonte: SRC-235; Lei8.080/1990, arts.7,9,16–18 e24–26]\nB) A articulação entre prevenção e assistência é coerente com o SUS; a expressão sobre atenção primária também requer a PNAB como fonte específica. [Fonte: SRC-235; Lei8.080/1990, arts.7,9,16–18 e24–26]\nC) Os arts.24–26 admitem participação complementar mediante contrato ou convênio; não estabelecem preferência geral pela alta complexidade. [Fonte: SRC-235; Lei8.080/1990, arts.7,9,16–18 e24–26]\nD) O art.26 prevê critérios e valores de remuneração. Isso não demonstra que todo prestador ou toda transferência utilize exclusivamente pagamento por procedimento. [Fonte: SRC-235; Lei8.080/1990, arts.7,9,16–18 e24–26]\nE) A centralização exclusiva na União contradiz a descentralização e as direções próprias das demais esferas. [Fonte: SRC-235; Lei8.080/1990, arts.7,9,16–18 e24–26]\n\nRessalva: RETER: fonte adicional PNAB e comprovação das generalizações C/D pendentes; preservar o gabarito histórico sem validar integralmente essas opções. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "O SUS incorpora um modelo de gestão descentralizada, onde municípios, estados e o governo federal compartilham responsabilidades na prestação de serviços de saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "A atenção primária à saúde é um dos pilares fundamentais do SUS, com ênfase na prevenção de doenças e promoção da saúde",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O SUS promove a contratualização de serviços com o setor privado, especialmente em áreas de alta complexidade e procedimentos especializados",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A tabela do SUS é um mecanismo de remuneração por procedimentos aplicável aos prestadores de serviços de saúde no sistema",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A política de saúde no SUS é centralizada exclusivamente no governo federal, com pouca ou nenhuma autonomia para os governos estaduais e municipais",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q040",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-230 p.9/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "Considerando as disposições da Lei Nº 8.080/1990 sobre a organização do Sistema Único de Saúde (SUS), analise as afirmativas abaixo. I. O SUS é constituído pelo conjunto de ações e serviços de saúde prestados por órgãos e instituições públicas federais, estaduais e municipais, da Administração direta e indireta, e das fundações mantidas pelo Poder Público. II. A iniciativa privada pode participar do SUS em caráter complementar, conforme regulamentação específica. III. Um dos objetivos do SUS é a identificação e divulgação dos fatores condicionantes e determinantes da saúde. IV. A direção do SUS é exercida em cada esfera de governo pelos respectivos Ministérios da Saúde. Estão corretas as afirmativas:",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nI, II e III estão corretas; IV está incorreta. A direção do SUS não é exercida por um Ministério em cada esfera: na União cabe ao Ministério da Saúde e nas demais aos órgãos de saúde correspondentes. Assim, o gabarito histórico A é compatível com os arts.4,5 e9.\n\nA) Reúne I (constituição do SUS), II (participação privada complementar) e III (identificação e divulgação dos determinantes), excluindo IV. [Fonte: SRC-235; Lei8.080/1990, art.4, caput e§2, art.5,I, e art.9]\nB) Inclui IV, que atribui incorretamente Ministérios às direções estaduais e municipais, e omite I. [Fonte: SRC-235; Lei8.080/1990, art.4, caput e§2, art.5,I, e art.9]\nC) A inclusão de IV impede considerar corretas todas as afirmativas. [Fonte: SRC-235; Lei8.080/1990, art.4, caput e§2, art.5,I, e art.9]\nD) I e III estão corretas, porém II também está; o conjunto apresentado é incompleto. [Fonte: SRC-235; Lei8.080/1990, art.4, caput e§2, art.5,I, e art.9]\nE) Inclui IV e omite II, contrariando os arts.4,§2 e9. [Fonte: SRC-235; Lei8.080/1990, art.4, caput e§2, art.5,I, e art.9]\n\nRessalva: Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "I, II e III apenas",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "II, III e IV apenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "I, II, III e IV",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "I e III apenas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "I, III e IV apenas",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q042",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-230 p.9/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "A saúde indígena no Brasil é atendida por um modelo específico dentro do Sistema Único de Saúde (SUS). Este modelo leva em consideração aspectos culturais, sociais e geográficos específicos dos povos indígenas, além de integrar ações de saúde, saneamento básico, nutrição, habitação, meio ambiente, demarcação de terras, educação sanitária e integração institucional. Assegura-se que a saúde indígena seja descentralizada, hierarquizada e regionalizada, baseando-se nos Distritos Sanitários Especiais Indígenas (DSEIs). A participação dos povos indígenas na formulação, acompanhamento e avaliação das políticas de saúde é garantida nos diferentes níveis do sistema de saúde. Considerando estas informações, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD corresponde à integração do Subsistema de Atenção à Saúde Indígena ao SUS, ao financiamento federal e à consideração da realidade local e das especificidades culturais. A lei admite atuação complementar de outros entes; não se deve interpretar a responsabilidade da União como proibição dessa colaboração.\n\nA) O subsistema integra o SUS; o art.19-E admite atuação complementar, não gestão exclusiva por ONGs. [Fonte: SRC-235; Lei8.080/1990, arts.19-B a19-H]\nB) O art.19-C atribui à União o financiamento com recursos próprios; não o torna responsabilidade exclusiva estadual e municipal. [Fonte: SRC-235; Lei8.080/1990, arts.19-B a19-H]\nC) O art.19-B inclui expressamente o subsistema no SUS. [Fonte: SRC-235; Lei8.080/1990, arts.19-B a19-H]\nD) Os arts.19-B,19-C e19-F sustentam integração ao SUS, financiamento da União e abordagem diferenciada cultural e territorial. [Fonte: SRC-235; Lei8.080/1990, arts.19-B a19-H]\nE) O modelo legal é um subsistema integrado, descentralizado, hierarquizado e regionalizado; não apenas resposta emergencial temporária. [Fonte: SRC-235; Lei8.080/1990, arts.19-B a19-H]\n\nRessalva: Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "A saúde indígena é gerida exclusivamente por organizações não-governamentais especializadas na cultura indígena",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "O financiamento do Subsistema de Atenção à Saúde Indígena é de responsabilidade exclusiva dos estados e municípios onde se localizam as populações indígenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O SUS não contempla a atenção à saúde indígena em sua estrutura, sendo esta uma responsabilidade de organizações internacionais",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "O Subsistema de Atenção à Saúde Indígena, integrado ao SUS, é financiado pela União e considera a realidade local e as especificidades culturais dos povos indígenas",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A saúde indígena é atendida exclusivamente por meio de programas emergenciais temporários, sem um modelo de atenção contínuo e integrado",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q043",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-230 p.9/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "A Constituição Federal do Brasil estabelece o direito fundamental à saúde e a responsabilidade do Estado em prover as condições necessárias para seu pleno exercício. Além disso, os níveis de saúde são influenciados por diversos determinantes sociais e econômicos, como alimentação, moradia, educação e trabalho. Com base nesses princípios, analise as afirmativas abaixo. I. A Constituição Federal determina que a saúde é um direito fundamental, e o Estado é o único responsável por garantir o acesso universal e igualitário aos serviços de saúde. II. A responsabilidade do Estado em garantir a saúde da população inclui a formulação de políticas econômicas e sociais que visem à redução de riscos de doenças. III. Os determinantes sociais e econômicos da saúde não têm impacto significativo nos níveis de saúde da população. IV. A saúde é um direito fundamental, mas as pessoas, famílias e empresas não têm nenhum dever ou responsabilidade relacionada à promoção da saúde. V. A saúde é influenciada por fatores como alimentação, moradia, trabalho e educação, sendo necessário abordar esses aspectos para garantir o bem-estar físico, mental e social da população. Estão corretas as afirmativas:",
+              "explanation": "Comentário em revisão — gabarito histórico: E.\n\nII e V estão corretas. O dever estatal de garantir a saúde não exclui responsabilidades das pessoas, famílias, empresas e sociedade. Alimentação, moradia, trabalho e educação integram os determinantes; por isso I,III eIV não podem compor o conjunto correto.\n\nA) I erra pela exclusividade e III nega a influência dos determinantes; ambas são incompatíveis com os arts.2–3. [Fonte: SRC-235; Lei8.080/1990, art.2,§§1–2, e art.3]\nB) II é compatível com a formulação de políticas econômicas e sociais, mas IV exclui deveres que o art.2,§2 preserva. [Fonte: SRC-235; Lei8.080/1990, art.2,§§1–2, e art.3]\nC) V é compatível com os determinantes; I atribui responsabilidade exclusiva ao Estado, incorretamente. [Fonte: SRC-235; Lei8.080/1990, art.2,§§1–2, e art.3]\nD) II e V são compatíveis, porém a inclusão de IV invalida o conjunto. [Fonte: SRC-235; Lei8.080/1990, art.2,§§1–2, e art.3]\nE) II corresponde ao art.2,§1 e V ao art.3; são as duas afirmativas corretas do item. [Fonte: SRC-235; Lei8.080/1990, art.2,§§1–2, e art.3]\n\nRessalva: O enunciado menciona a Constituição; os arts.2–3 da Lei8.080 são o fundamento imediato das distinções entre as afirmativas. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "I e III apenas",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "II e IV apenas",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "I e V apenas",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "II, IV e V apenas",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "II e V apenas",
+                  "position": 5,
+                  "is_correct": true
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q045",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "E",
+                "notes": "Fontes SRC-230 p.10/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            },
+            {
+              "statement": "De acordo com o Sistema Único de Saúde (SUS) e as competências definidas para a direção estadual do SUS, é correto afirmar que ao Distrito Federal competem as atribuições reservadas ______. Assinale a alternativa que preencha corretamente a lacuna.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é a resposta histórica: o Distrito Federal acumula as atribuições reservadas aos Estados e aos Municípios na organização do SUS. Essa regra está expressa no art.19 da Lei8.080 e não depende de inferir uma nova esfera de direção.\n\nA) A opção exclui as atribuições municipais, também conferidas ao DF. [Fonte: SRC-235; Lei8.080/1990, art.19]\nB) A opção exclui as atribuições estaduais, também conferidas ao DF. [Fonte: SRC-235; Lei8.080/1990, art.19]\nC) O art.19 atribui ao DF as competências reservadas tanto aos Estados quanto aos Municípios. [Fonte: SRC-235; Lei8.080/1990, art.19]\nD) A regra trata de atribuições estaduais e municipais; não de substituição geral da União. [Fonte: SRC-235; Lei8.080/1990, art.19]\nE) O art.19 prevê expressamente as duas categorias de atribuições. [Fonte: SRC-235; Lei8.080/1990, art.19]\n\nRessalva: Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "Exclusivamente aos Estados",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Exclusivamente aos Municípios",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "A ambos, Estados e Municípios",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Apenas à União",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "A nenhum dos entes federativos",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q046",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-230 p.10/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-03"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Gestão da informação e da tecnologia em saúde, transformação digital, segurança da informação e proteção de dados em saúde",
+          "position": 4,
+          "topic_keys": [
+            "GS-19"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Telessaúde, definida pela Lei nº 14.510 de 2022, representa um avanço significativo na prestação de serviços de saúde no Brasil, integrando tecnologias de informação e comunicação para oferecer assistência remota. Este modelo de atendimento segue princípios rigorosos para garantir a qualidade e a segurança do paciente, além de respeitar a autonomia e a dignidade dos profissionais de saúde. A validade dos atos praticados na telessaúde é reconhecida em todo o território nacional, e sua prática é regulada por normas éticas estabelecidas pelos conselhos federais de fiscalização do exercício profissional, alinhadas às normas do Sistema Único de Saúde (SUS). Considerando estas informações, assinale a alternativa correta.",
+              "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD reúne princípios expressos do art.26-A da Lei8.080, inseridos pela Lei14.510/2022: autonomia profissional, consentimento e direito ao atendimento presencial quando solicitado. A modalidade remota mantém deveres éticos e de proteção dos dados.\n\nA) O art.26-B inclui textos, sons, imagens e outras formas adequadas; a exclusão das imagens é falsa. [Fonte: SRC-235; Lei8.080/1990, arts.26-A a26-G, acrescentados pela Lei14.510/2022]\nB) O art.26-D atribui aos conselhos federais a normatização ética; seguir normas do SUS não dispensa esses deveres. [Fonte: SRC-235; Lei8.080/1990, arts.26-A a26-G, acrescentados pela Lei14.510/2022]\nC) Os arts.26-A,II e26-G,I exigem consentimento; eficiência não autoriza dispensá-lo. [Fonte: SRC-235; Lei8.080/1990, arts.26-A a26-G, acrescentados pela Lei14.510/2022]\nD) O art.26-A,I–III explicita autonomia, consentimento e garantia presencial quando o paciente recusa a modalidade remota. [Fonte: SRC-235; Lei8.080/1990, arts.26-A a26-G, acrescentados pela Lei14.510/2022]\nE) A Lei14.510 disciplinou a telessaúde e o art.26-B reconhece a validade nacional dos atos; não há ilegitimidade geral da modalidade. [Fonte: SRC-235; Lei8.080/1990, arts.26-A a26-G, acrescentados pela Lei14.510/2022]\n\nRessalva: Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "A telessaúde no Brasil, conforme a Lei nº 14.510 de 2022, permite a transmissão de dados e informações de saúde exclusivamente por meio de textos e sons, sem a utilização de imagens",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Na telessaúde, os profissionais de saúde não são obrigados a seguir as diretrizes éticas específicas para a modalidade, desde que sigam as normas gerais do SUS",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "O atendimento na modalidade de telessaúde dispensa o consentimento do paciente, focando-se primariamente na eficiência do serviço prestado",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "A telessaúde no Brasil é regida por princípios como a autonomia do profissional de saúde, o consentimento informado do paciente, e a garantia de atendimento presencial quando solicitado",
+                  "position": 4,
+                  "is_correct": true
+                },
+                {
+                  "body": "A telessaúde não é reconhecida como uma forma legítima de prestação de serviços de saúde no Brasil, segundo a legislação atual",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q044",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "D",
+                "notes": "Fontes SRC-230 p.10/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-19"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Políticas e Programas em Saúde Pública, Licitações e Contratos Administrativos aplicados à gestão em saúde (Lei nº 14.133, de 1º de abril de 2021, e alterações posteriores)",
+          "position": 5,
+          "topic_keys": [
+            "GS-17"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "De acordo com a Lei de Licitações e Contratos Administrativos (Lei nº 14.133/2021), assinale a alternativa que apresenta as modalidades de licitação previstas no artigo 28.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC apresenta as cinco modalidades do art.28 da Lei14.133: pregão, concorrência, concurso, leilão e diálogo competitivo. Convite não integra essa enumeração e sorteio não é modalidade de licitação; procedimentos auxiliares tampouco se confundem com modalidades.\n\nA) Inclui convite e omite diálogo competitivo; não corresponde à enumeração do art.28. [Fonte: SRC-236; Lei14.133/2021, art.28, caput e§§1–2]\nB) Troca concorrência por sorteio, que não consta como modalidade. [Fonte: SRC-236; Lei14.133/2021, art.28, caput e§§1–2]\nC) Reproduz o conjunto das cinco modalidades previstas nos incisos I–V. [Fonte: SRC-236; Lei14.133/2021, art.28, caput e§§1–2]\nD) Inclui sorteio e convite e omite pregão e diálogo competitivo. [Fonte: SRC-236; Lei14.133/2021, art.28, caput e§§1–2]\nE) Inclui sorteio e omite concurso; a enumeração fica incorreta. [Fonte: SRC-236; Lei14.133/2021, art.28, caput e§§1–2]\n\nRessalva: Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "Pregão, Concorrência, Concurso, Leilão, Convite",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Pregão, Sorteio, Concurso, Leilão, Diálogo Competitivo",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Pregão, Concorrência, Concurso, Leilão, Diálogo Competitivo",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Sorteio, Concorrência, Concurso, Leilão, Convite",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Sorteio, Concorrência, Pregão, Leilão, Diálogo Competitivo",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q048",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-230 p.11/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-17"
+              ]
+            },
+            {
+              "statement": "Assinale a alternativa que apresenta a modalidade de licitação que pode ser utilizada quando o objeto possui padrões de desempenho e qualidade que podem ser objetivamente definidos pelo edital, por meio de especificações usuais de mercado.",
+              "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA corresponde ao pregão para bens e serviços comuns, identificados por padrões objetivamente definíveis em especificações usuais de mercado. O art.29 deve ser lido com suas exceções: a regra não autoriza pregão para qualquer objeto que o gestor apenas chame de padronizado.\n\nA) O art.6,XLI e o art.29 associam o pregão aos bens e serviços comuns com a característica descrita. [Fonte: SRC-236; Lei14.133/2021, art.6,XXXVIII–XLII, arts.28–29 e32]\nB) Concorrência se destina às categorias do art.6,XXXVIII; não é a modalidade indicada pelo critério geral de bens e serviços comuns usado no comando. [Fonte: SRC-236; Lei14.133/2021, art.6,XXXVIII–XLII, arts.28–29 e32]\nC) Concurso seleciona trabalho técnico, científico ou artístico; não se define pelo fornecimento comum descrito. [Fonte: SRC-236; Lei14.133/2021, art.6,XXXVIII–XLII, arts.28–29 e32]\nD) Sorteio não consta entre as modalidades do art.28. [Fonte: SRC-236; Lei14.133/2021, art.6,XXXVIII–XLII, arts.28–29 e32]\nE) Diálogo competitivo segue pressupostos próprios do art.32, incompatíveis com sua escolha automática para o objeto usualmente especificável do comando. [Fonte: SRC-236; Lei14.133/2021, art.6,XXXVIII–XLII, arts.28–29 e32]\n\nRessalva: Não generalizar a conclusão para obras ou serviços predominantemente intelectuais; exceções no art.29,parágrafo único. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "Pregão",
+                  "position": 1,
+                  "is_correct": true
+                },
+                {
+                  "body": "Concorrência",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Concurso",
+                  "position": 3,
+                  "is_correct": false
+                },
+                {
+                  "body": "Sorteio",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Diálogo competitivo",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_187",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Saúde Coletiva",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-SC187-Q049",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101769/ibfc-2023-ebserh-analista-administrativo-saude-coletiva-prova.pdf",
+                "definitive_answer": "A",
+                "notes": "Fontes SRC-230 p.11/SRC-231 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-17"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Participação popular e controle social, Conselhos e Conferências de Saúde",
+          "position": 6,
+          "topic_keys": [
+            "GS-12"
+          ],
+          "content_markdown": "## Anteriores IBFC — checkpoint parcial062\n\nGabaritos históricos conciliados. Comentários em primeira autoria; fontes primárias selecionadas por alternativa; confronto normativo integral e revisão independente pendentes. Não publicado.",
+          "questions": [
+            {
+              "statement": "Com base na Lei 8.142/90 que dispõe sobre a Administração Pública no SUS, assinale a alternativa que não está contemplada na lei.",
+              "explanation": "Comentário em revisão — gabarito histórico: C.\n\nO comando pede o conteúdo não contemplado: C. A expressão “Plano Social de Saúde e verbas” não corresponde ao instrumento denominado plano de saúde pela Lei8.142. A lei trata da participação social e das transferências, exigindo fundo, conselho e outros instrumentos para recebimento dos recursos.\n\nA) Conselhos e conferências estão expressamente previstos no art.1; portanto não atendem ao comando negativo. [Fonte: SRC-237; Lei8.142/1990, arts.1–4]\nB) Os arts.2–3 disciplinam alocação e repasses de recursos; o tema é contemplado. [Fonte: SRC-237; Lei8.142/1990, arts.1–4]\nC) Essa denominação não é o instrumento legal: o art.4,III exige plano de saúde. É a opção indicada pelo gabarito. [Fonte: SRC-237; Lei8.142/1990, arts.1–4]\nD) O art.4,I exige Fundo de Saúde; no âmbito municipal isso corresponde ao fundo municipal. [Fonte: SRC-237; Lei8.142/1990, arts.1–4]\nE) O art.4,VI menciona comissão de elaboração do Plano de Carreira,Cargos e Salários; a referência é contemplada, com essa precisão. [Fonte: SRC-237; Lei8.142/1990, arts.1–4]\n\nRessalva: A alternativaE resume o instrumento: o requisito literal é comissão de elaboração do PCCS, não apenas a existência de um plano já implementado. Confronto temporal integral, revisão independente, aderência final ao edital, dificuldade e direitos de reutilização pendentes.",
+              "options": [
+                {
+                  "body": "Participação da comunidade na gestão do SUS: Conselhos de Saúde e Conferências de Saúde",
+                  "position": 1,
+                  "is_correct": false
+                },
+                {
+                  "body": "Transferências intergovernamentais de recursos financeiros na área da Saúde",
+                  "position": 2,
+                  "is_correct": false
+                },
+                {
+                  "body": "Plano Social de Saúde e verbas",
+                  "position": 3,
+                  "is_correct": true
+                },
+                {
+                  "body": "Fundo Municipal de Saúde",
+                  "position": 4,
+                  "is_correct": false
+                },
+                {
+                  "body": "Plano de Carreira, Cargos e Salários",
+                  "position": 5,
+                  "is_correct": false
+                }
+              ],
+              "source": {
+                "source_type": "OFICIAL_OUTRA_BANCA",
+                "board": "IBFC",
+                "exam_title": "01/2023 — Edital nº4, Área Administrativa — IBFC_194",
+                "organization": "EBSERH Nacional",
+                "role": "Analista Administrativo — Gestão Hospitalar",
+                "exam_year": 2023,
+                "question_ref": "EBSERH-IBFC-2023-GH194-Q045",
+                "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/101767/ibfc-2023-ebserh-analista-administrativo-gestao-hospitalar-prova.pdf",
+                "definitive_answer": "C",
+                "notes": "Fontes SRC-232 p.10/SRC-233 p.1; Caderno espelhado e gabarito primário. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+              },
+              "difficulty": "MEDIO",
+              "review_status": "BLOQUEADA",
+              "topic_keys": [
+                "GS-12"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

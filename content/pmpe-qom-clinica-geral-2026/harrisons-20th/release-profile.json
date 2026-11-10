@@ -1,0 +1,54 @@
+{
+  "schema": "aprova.harrisons-20th.release-preflight.v1",
+  "display_name": "Harrison's 20th",
+  "source_title": "Harrison's Principles of Internal Medicine — Self-Assessment and Board Review",
+  "source_edition": "20th Edition",
+  "source_year": 2021,
+  "target_course_slug": "pmpe-qom-clinica-geral-2026",
+  "target_audience": "PMPE — Médico QOM, cargo 402",
+  "delivery_intent": "Aula restrita ao curso PMPE com banco de questões adaptadas; acesso exclusivamente após liberação administrativa",
+  "student_visible": false,
+  "course_access_verified": false,
+  "expected": {
+    "batches": 57,
+    "questions": 1281,
+    "sections": {
+      "I": 156,
+      "II": 95,
+      "III": 286,
+      "IV": 171,
+      "V": 95,
+      "VI": 46,
+      "VII": 118,
+      "VIII": 95,
+      "IX": 123,
+      "X": 96
+    },
+    "figure_references": 119
+  },
+  "source_of_truth": {
+    "batches_dir": "docs/pmpe-qom-clinica-geral-2026/harrison-final",
+    "figure_audit": "docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md",
+    "superseded_batch": "BATCH_030_KEEP_SECTION_VI.json",
+    "figure_media_map": "content/pmpe-qom-clinica-geral-2026/harrisons-20th/figure-media-map.json"
+  },
+  "publication_gates": {
+    "publication_authorized": false,
+    "copyright_and_distribution_rights_verified": false,
+    "full_source_id_fidelity_verified": false,
+    "semantic_dedup_adjudicated": false,
+    "published_bank_readonly_comparison_passed": false,
+    "staging_import_and_e2e_passed": false,
+    "medical_editorial_approval": false,
+    "figure_and_asset_regression_passed": false,
+    "pmpe_course_access_enforced_and_tested": false
+  },
+  "integration_implementation": {
+    "protected_api_routes_implemented": true,
+    "client_blob_renderer_implemented": true,
+    "media_staging_uploader_implemented": true,
+    "staging_lesson_link_supported": true,
+    "real_staging_assets_uploaded": false,
+    "live_access_smoke_passed": false
+  }
+}
