@@ -108,6 +108,21 @@ export default function Harrison22EStudy() {
     } catch (err) { setError(String(err)); }
   }
 
+  async function jumpToChapter(part: Part, chapter: ChapterReference) {
+    const lesson = part.lessons[0];
+    if (!lesson) { setError("Leitura desta parte ainda não disponível."); return; }
+    setError("");
+    try {
+      const location = await query<{ page: number; approximate: boolean; basis: string }>(
+        BASE + "/lessons/" + lesson.id + "?chapter=" + chapter.number,
+      );
+      setReading(null);
+      setPosition({ id: lesson.id, page: location.page });
+      setSaveStatus("Localização aproximada pela página impressa");
+      await saveHarrison22EReadingPosition(lesson.id, location.page);
+    } catch (err) { setError(String(err)); }
+  }
+
   async function setReadingComplete(completed: boolean) {
     if (!position || completionBusy) return;
     const id = position.id;
@@ -186,13 +201,18 @@ export default function Harrison22EStudy() {
                     Índice dos capítulos ({part.chapter_index.length})
                   </summary>
                   <p className="py-1 text-[11px] opacity-70">
-                    Referências bibliográficas; capítulos ainda não segmentados em aulas.
+                    Toque no capítulo para ir à região aproximada da página original. As divisões editoriais ainda não foram validadas.
                   </p>
                   <ol className="ml-1 max-h-64 space-y-1 overflow-y-auto border-l pl-2">
                     {(needle && !matchesPart ? matchedChapters : part.chapter_index).map((chapter) =>
                       <li key={chapter.number} className="py-1">
-                        <span className="font-medium">{chapter.number}. {chapter.title}</span>
-                        <span className="ml-1 opacity-60">(p. {chapter.source_page})</span>
+                        <button type="button" onClick={() => void jumpToChapter(part, chapter)}
+                          disabled={part.lessons.length === 0}
+                          aria-label={"Ir para a região aproximada do capítulo " + chapter.number}
+                          className="w-full rounded px-1 py-1 text-left hover:bg-blue-50 focus-visible:outline-blue-600 disabled:opacity-40 dark:hover:bg-slate-800">
+                          <span className="font-medium">{chapter.number}. {chapter.title}</span>
+                          <span className="ml-1 opacity-60">(p. {chapter.source_page})</span>
+                        </button>
                       </li>)}
                   </ol>
                 </details>}
