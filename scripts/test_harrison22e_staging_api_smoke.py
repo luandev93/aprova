@@ -10,8 +10,8 @@ import unittest
 from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlsplit
 
-from harrison22e_staging_api_smoke import ensure_isolated_url, run
-from test_harrison22e_bundle_import import synthetic_bundle
+from harrison22e_staging_api_smoke import PART_PACKAGES, ZIP_NAME, ensure_isolated_url, run
+import zipfile
 
 
 def headers(**values):
@@ -106,7 +106,17 @@ class PrivateAPISmokeTest(unittest.TestCase):
     def test_full_20_part_admin_smoke_with_synthetic_pngs(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            synthetic_bundle(root)
+            # Real source ZIP packages are intentionally NON-SEQUENTIAL. A
+            # canonical synthetic media fixture verifies the actual mapping.
+            for package in range(1, 5):
+                with zipfile.ZipFile(root / (ZIP_NAME % package), "w") as archive:
+                    for part, assigned in PART_PACKAGES.items():
+                        if assigned != package:
+                            continue
+                        archive.writestr(
+                            f"imagens_parte_{part:02d}/fig_{part}-1_p42.png",
+                            b"\x89PNG\r\n\x1a\nsynthetic-private-figure"
+                        )
             fake = FakeStagingAPI()
             report = run("https://api-staging.example.org", root,
                          "synthetic-private-admin-token", opener=fake)
