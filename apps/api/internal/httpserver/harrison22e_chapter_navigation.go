@@ -1,8 +1,12 @@
 package httpserver
 
 import (
+    "context"
     "strconv"
     "strings"
+
+    "github.com/google/uuid"
+    "github.com/jackc/pgx/v5/pgxpool"
 )
 
 // Harrison 22E PDF page numbers are offset from the book's printed folios
@@ -75,4 +79,31 @@ func harrison22eChapterJump(content string, sourcePDFPage int) harrison22eChapte
         Approximate: true,
         Basis: basis,
     }
+}
+
+
+// Chapter metadata must belong to exactly the subject of this authorized
+// lesson. The caller must already have run admin or student access checks.
+func harrison22eChapterJumpForLesson(
+    ctx context.Context,
+    pool *pgxpool.Pool,
+    lessonID uuid.UUID,
+    chapterNo int,
+    content string,
+) (harrison22eChapterNavigation, error) {
+    var sourcePDFPage int
+    err := pool.QueryRow(ctx, `
+        SELECT i.source_pdf_page
+        FROM harrison22e_chapter_index i
+        JOIN lessons l ON l.subject_id=i.subject_id
+        JOIN subjects s ON s.id=l.subject_id
+        JOIN courses c ON c.id=s.course_id AND c.id=i.course_id
+        JOIN modules m ON m.id=c.module_id AND m.slug='harrison-22e'
+        WHERE l.id=$1 AND i.chapter_number=$2
+          AND c.slug='harrison-22e-medicina'
+    `, lessonID, chapterNo).Scan(&sourcePDFPage)
+    if err != nil {
+        return harrison22eChapterNavigation{}, err
+    }
+    return harrison22eChapterJump(content, sourcePDFPage), nil
 }
