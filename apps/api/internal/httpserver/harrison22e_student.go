@@ -122,6 +122,18 @@ func harrison22eStudentRouter(pool *pgxpool.Pool) chi.Router {
             "WHERE l.id=$1",id).Scan(&title,&content)
         if err==pgx.ErrNoRows {writeError(w,http.StatusNotFound,"lesson unavailable");return}
         if err!=nil {writeError(w,http.StatusInternalServerError,"read lesson");return}
+        if req.URL.Query().Has("chapter") {
+            number,parseErr:=strconv.Atoi(req.URL.Query().Get("chapter"))
+            if parseErr!=nil || number<1 || number>505 {
+                writeError(w,http.StatusBadRequest,"invalid chapter number");return
+            }
+            nav,navErr:=harrison22eChapterJumpForLesson(req.Context(),pool,id,number,content)
+            if navErr==pgx.ErrNoRows {writeError(w,http.StatusNotFound,"chapter unavailable");return}
+            if navErr!=nil {writeError(w,http.StatusInternalServerError,"load chapter location");return}
+            w.Header().Set("Cache-Control","private, no-store")
+            writeJSON(w,http.StatusOK,nav)
+            return
+        }
         if req.URL.Query().Has("find") {
             term:=req.URL.Query().Get("find")
             if len([]rune(term))>harrison22eMaxSearchCharacters {
