@@ -53,6 +53,8 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_harrison22e_chapter_anchor_audit.py' -v
       - name: Pinned Neon staging runner guards and dry-run
         run: python -m unittest discover -s scripts -p 'test_harrison22e_neon_homolog.py' -v
+      - name: Guarded staging API smoke-test regression (synthetic HTTP + PNG)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_staging_api_smoke.py' -v
       - uses: actions/setup-go@v5
         with:
           go-version-file: apps/api/go.mod
