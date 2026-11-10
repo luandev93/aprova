@@ -59,3 +59,7 @@ Chrome e Firefox encerrados; histórico, cookies, cache, sessões, IndexedDB/Loc
 ## Pendências fora do escopo desta publicação
 
 Preço, Asaas e checkout continuam pendentes; a oferta pública segue 503 controlado, sem botão de compra falso. Direitos de distribuição das figuras/questões devem ser tratados pelo proprietário antes de qualquer disponibilização ampla; este registro não afirma licença.
+
+## Correção posterior (2026-11-10)
+
+O curso foi publicado pelo painel administrativo após este relatório; a causa do estado "Rascunho" e a homologação real do aluno estão registradas em docs/PMPE_STUDENT_ACCESS_FIX_2026_11_10.md. Estado atual: is_published=true, 10 matérias e 1.281 questões ativas, aluno de teste com acesso funcional.
