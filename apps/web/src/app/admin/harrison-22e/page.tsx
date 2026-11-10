@@ -58,6 +58,20 @@ export default function Harrison22EPreview() {
     } catch (err) { setError(String(err)); }
   }
 
+  async function jumpToChapter(part: Part, chapter: ChapterRef) {
+    const lesson = part.lessons[0];
+    if (!lesson) { setError("Nenhuma leitura cadastrada nesta parte."); return; }
+    try {
+      const target = await load<{ page: number; approximate: boolean; basis: string }>(
+        "/api/admin/harrison-22e/lessons/" + lesson.id + "?chapter=" + chapter.number,
+      );
+      setDetail(null);
+      setSelected(lesson.id);
+      setPage(target.page);
+      setError("");
+    } catch (err) { setError(String(err)); }
+  }
+
   return <div className="space-y-4 px-2">
     <header>
       <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">Revisão editorial · administrador</p>
@@ -98,11 +112,16 @@ export default function Harrison22EPreview() {
                 <summary className="cursor-pointer py-1 font-medium">
                   Capítulos no índice ({part.chapter_index.length})
                 </summary>
-                <p className="py-1 text-[11px] opacity-70">Índice bibliográfico: capítulos ainda não segmentados em aulas.</p>
+                <p className="py-1 text-[11px] opacity-70">Salto aproximado para a página original; limites dos capítulos ainda não validados.</p>
                 <ol className="max-h-64 space-y-1 overflow-y-auto">
                   {(query && !matchesPart ? matchesChapters : part.chapter_index).map((ch) =>
                     <li key={ch.number} className="py-1">
-                      {ch.number}. {ch.title} <span className="opacity-60">(p. {ch.source_page})</span>
+                      <button type="button" disabled={part.lessons.length === 0}
+                        onClick={() => void jumpToChapter(part, ch)}
+                        aria-label={"Pré-visualizar região aproximada do capítulo " + ch.number}
+                        className="w-full rounded px-1 py-1 text-left hover:bg-blue-50 focus-visible:outline-blue-600 disabled:opacity-40 dark:hover:bg-slate-800">
+                        {ch.number}. {ch.title} <span className="opacity-60">(p. {ch.source_page})</span>
+                      </button>
                     </li>)}
                 </ol>
               </details>}
