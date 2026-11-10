@@ -94,6 +94,19 @@ jobs:
           migrate -path apps/api/db/migrations -database "$BUNDLE_DATABASE_URL" up
           DATABASE_URL="$BUNDLE_DATABASE_URL" python3 -m unittest discover -s scripts -p 'test_harrison22e_bundle_import.py' -v
 
+      - name: Stress-test exact original text volume in a third disposable PostgreSQL
+        env:
+          SCALE_DATABASE_URL: postgresql://aprova:aprova@127.0.0.1:5432/aprova_scale_test?sslmode=disable
+          APROVA_HARRISON22E_TEST_DB: ephemeral-ci
+          APROVA_IMPORT_TARGET: staging
+          APROVA_STAGING_DATABASE_HOSTS: 127.0.0.1
+          APROVA_STAGING_DATABASE_NAMES: aprova_scale_test
+          APROVA_PRODUCTION_DATABASE_HOSTS: aprova-db
+        run: |
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -c "CREATE DATABASE aprova_scale_test"
+          migrate -path apps/api/db/migrations -database "$SCALE_DATABASE_URL" up
+          DATABASE_URL="$SCALE_DATABASE_URL" python3 -m unittest discover -s scripts -p 'test_harrison22e_real_scale.py' -v
+
   frontend-types:
     runs-on: ubuntu-latest
     timeout-minutes: 15
