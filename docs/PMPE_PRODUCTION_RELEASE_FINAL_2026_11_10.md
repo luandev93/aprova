@@ -52,6 +52,10 @@ Evidências: `admin-publish-response.json`, `admin-unpublish-response.json`, `pr
 - CORS do backend inclui `https://oaprovado.com.br` e `https://www.oaprovado.com.br`.
 - Rollback de tráfego: API `aprova-api-legalfix4c95`; web `aprova-web-ptbrrel20261024183246`. Sem migração destrutiva, sem downgrade de schema, sem reset/restore sobre o banco vivo.
 
+## Limpeza pós-implantação (autorizada somente após sucesso)
+
+Chrome e Firefox encerrados; histórico, cookies, cache, sessões, IndexedDB/Local Storage e site storage removidos. Preservados e verificados por hash: senhas do Chrome (`Login Data`, `Login Data For Account`), autofill (`Web Data`) e preferências; favoritos do Firefox (26 bookmarks mantidos) e senhas (`logins.json`, `key4.db`). Relatório: `C:\Users\FARMACIA\dev\aprova-production-source\browser-cleanup-report-20261110.json`. Reinício do Windows agendado ao final.
+
 ## Pendências fora do escopo desta publicação
 
 Preço, Asaas e checkout continuam pendentes; a oferta pública segue 503 controlado, sem botão de compra falso. Direitos de distribuição das figuras/questões devem ser tratados pelo proprietário antes de qualquer disponibilização ampla; este registro não afirma licença.
