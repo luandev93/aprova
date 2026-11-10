@@ -15,12 +15,18 @@ import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, t
 import { toUserMessage } from "@/lib/errors";
 
 type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
+type StudySubject = StudyCourse["subjects"][number];
+
+// Harrison's 20th is the only course that uses the vertical, expandable
+// section navigator. Every other course keeps the historical horizontal tabs.
+const HARRISON_COURSE_SLUG = "pmpe-qom-clinica-geral-2026";
 
 function LessonCard({
   courseId,
   lesson,
   number,
   open,
+  active,
   completed,
   hideAnswered,
   resetVersion,
@@ -33,6 +39,7 @@ function LessonCard({
   lesson: StudyLesson;
   number: number;
   open: boolean;
+  active?: boolean;
   completed: boolean;
   hideAnswered: boolean;
   resetVersion: number;
@@ -71,7 +78,7 @@ function LessonCard({
 
 
   return (
-    <article className="panel" style={{ padding: 0, overflow: "hidden", position: "relative" }}>
+    <article className={`panel${active ? " harrison-lesson-card is-active" : ""}`} style={{ padding: 0, overflow: "hidden", position: "relative" }}>
       {celebrating && (
         <div
           aria-live="polite"
@@ -197,12 +204,33 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     getStudyCourse(courseId)
       .then((data) => {
         setCourse(data);
-        setActiveSubjectId(data.subjects[0]?.id ?? "");
-        setOpenLessonId(data.subjects[0]?.lessons[0]?.id ?? "");
+        let saved: string | null = null;
+        try {
+          saved = window.localStorage.getItem(`aprova:harrison:section:${courseId}:${user.uid}`);
+        } catch {
+          saved = null;
+        }
+        const preferred = data.subjects.find((subject) => subject.id === saved) ?? data.subjects[0];
+        setActiveSubjectId(preferred?.id ?? "");
+        setOpenLessonId(preferred?.lessons[0]?.id ?? "");
         setCompletedIds(new Set(data.subjects.flatMap((s) => s.lessons.filter((l) => l.completed).map((l) => l.id))));
+        // Harrison sections have a single long lesson each; hiding a completed
+        // lesson would hide the questions too. Keep them visible by default.
+        if (data.slug === HARRISON_COURSE_SLUG) setHideCompleted(false);
       })
       .catch((e) => setError(toUserMessage(e)));
   }, [courseId, user]);
+
+  // Restore/persist the last Harrison section opened. Empty selections are not
+  // stored, so collapsing a section keeps the previous preference.
+  useEffect(() => {
+    if (!user || !course || course.slug !== HARRISON_COURSE_SLUG || !activeSubjectId) return;
+    try {
+      window.localStorage.setItem(`aprova:harrison:section:${courseId}:${user.uid}`, activeSubjectId);
+    } catch {
+      // Storage may be unavailable (private mode/quota); navigation still works.
+    }
+  }, [activeSubjectId, course, courseId, user]);
 
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
@@ -211,10 +239,26 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
 
   const activeSubject = course.subjects.find((s) => s.id === activeSubjectId) ?? course.subjects[0];
   const visibleLessons = activeSubject ? activeSubject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id)) : [];
+  const isHarrison = course.slug === HARRISON_COURSE_SLUG;
 
   function selectSubject(id: string, firstLessonId: string) {
     setActiveSubjectId(id);
     setOpenLessonId(firstLessonId);
+  }
+
+  function toggleSection(subject: StudySubject) {
+    if (activeSubjectId === subject.id) {
+      setActiveSubjectId("");
+      setOpenLessonId("");
+      return;
+    }
+    setActiveSubjectId(subject.id);
+    setOpenLessonId(subject.lessons[0]?.id ?? "");
+  }
+
+  function toggleLesson(lessonId: string, subject: StudySubject) {
+    setActiveSubjectId(subject.id);
+    setOpenLessonId((current) => (current === lessonId ? "" : lessonId));
   }
 
   function setLessonCompleted(lessonId: string, completed: boolean) {
@@ -294,6 +338,97 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
 
       {course.subjects.length === 0 ? (
         <div className="panel" style={{ marginTop: 20 }}>Este curso ainda não tem disciplinas publicadas.</div>
+      ) : isHarrison ? (
+        <>
+          <p className="harrison-sections__hint">
+            Abra uma seção para ver a aula e responder às questões. Seu progresso é salvo automaticamente.
+          </p>
+          <div className="harrison-sections__filters">
+            <label>
+              <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
+              Ocultar aulas já concluídas
+            </label>
+            <label>
+              <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
+              Ocultar questões já respondidas
+            </label>
+          </div>
+          <div className="harrison-sections" aria-label="Seções do Harrison's 20th">
+            {course.subjects.map((subject, index) => {
+              const open = activeSubjectId === subject.id;
+              const totalLessons = subject.lessons.length;
+              const doneLessons = subject.lessons.filter((l) => completedIds.has(l.id)).length;
+              const totalQuestions = subject.lessons.reduce((sum, l) => sum + l.questions.length, 0);
+              const answeredQuestions = subject.lessons.reduce((sum, l) => sum + l.questions.filter((q) => q.answer).length, 0);
+              const sectionLessons = subject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id));
+              const bodyId = `harrison-section-body-${subject.id}`;
+              const percent = totalLessons > 0 ? Math.round((doneLessons / totalLessons) * 100) : 0;
+              return (
+                <section key={subject.id} className={`harrison-section${open ? " is-open" : ""}`}>
+                  <button
+                    type="button"
+                    className="harrison-section__header"
+                    aria-expanded={open}
+                    aria-controls={bodyId}
+                    onClick={() => toggleSection(subject)}
+                  >
+                    <span className="harrison-section__number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+                    <span className="harrison-section__heading">
+                      <span className="harrison-section__eyebrow">Seção {index + 1}</span>
+                      <strong>{subject.title}</strong>
+                      <span className="harrison-section__meta">
+                        {doneLessons}/{totalLessons} aula(s) concluída(s) · {answeredQuestions}/{totalQuestions} questões respondidas
+                      </span>
+                    </span>
+                    <span className="harrison-section__progress" aria-hidden="true">
+                      <span style={{ width: `${percent}%` }} />
+                    </span>
+                    <ChevronRightIcon
+                      size={17}
+                      style={{
+                        transform: open ? "rotate(90deg)" : "none",
+                        transition: "transform 150ms ease",
+                        color: open ? "var(--primary)" : "var(--muted)",
+                        flex: "none",
+                      }}
+                    />
+                  </button>
+                  {open && (
+                    <div id={bodyId} className="harrison-section__body" role="region" aria-label={subject.title}>
+                      {sectionLessons.length === 0 ? (
+                        <div className="notice">
+                          Todas as aulas desta seção já foram concluídas. Desmarque “Ocultar aulas já concluídas” para revisá-las.
+                        </div>
+                      ) : (
+                        sectionLessons.map((lesson) => {
+                          const number = subject.lessons.findIndex((l) => l.id === lesson.id) + 1;
+                          return (
+                            <div key={lesson.id} className={`harrison-lesson${openLessonId === lesson.id ? " is-active" : ""}`}>
+                              <LessonCard
+                                courseId={courseId}
+                                lesson={lesson}
+                                number={number}
+                                active={openLessonId === lesson.id}
+                                completed={completedIds.has(lesson.id)}
+                                hideAnswered={hideAnswered}
+                                resetVersion={resetVersions[lesson.id] ?? 0}
+                                open={openLessonId === lesson.id}
+                                onToggle={() => toggleLesson(lesson.id, subject)}
+                                onComplete={(completed) => setLessonCompleted(lesson.id, completed)}
+                                onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
+                                onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
+                              />
+                            </div>
+                          );
+                        })
+                      )}
+                    </div>
+                  )}
+                </section>
+              );
+            })}
+          </div>
+        </>
       ) : (
         <>
           <div className="subject-tabs" role="tablist" aria-label="Disciplinas do curso">
