@@ -17,6 +17,7 @@ import zipfile
 from harrison22e_bundle_audit import validate_bundle
 from harrison22e_import_bundle_staging import audited_bundle, apply_bundle
 from harrison22e_import_staging import assert_staging
+from harrison22e_verify_staging import verify_staging
 
 
 def synthetic_bundle(root: Path) -> Path:
@@ -123,6 +124,11 @@ class BundleAtomicTest(unittest.TestCase):
             self.assertEqual(inserted["chapters_indexed_only"], 505)
             self.assertEqual(sum(len(r["inserted_parts"]) for r in inserted["archive_results"]), 20)
             self.assertEqual(sum(r["indexed_chapters"] for r in inserted["archive_results"]), 505)
+            verified = verify_staging(root, ledger, dsn, "full")
+            self.assertEqual(verified["status"], "PASS")
+            self.assertEqual(verified["source_readings_verified"], 20)
+            self.assertEqual(verified["chapters_indexed_unreviewed"], 505)
+            self.assertEqual(verified["figures_verified_from_zips"], 1926)
             repeat = apply_bundle(root, dsn, ledger)
             self.assertEqual(sum(len(r["unchanged_parts"]) for r in repeat["archive_results"]), 20)
             self.assertEqual(sum(r["unchanged_chapters"] for r in repeat["archive_results"]), 505)
