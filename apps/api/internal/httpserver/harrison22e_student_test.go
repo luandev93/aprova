@@ -66,6 +66,8 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     path:="/lessons/"+lessonID.String()
     code,_:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
     if code!=http.StatusNotFound {t.Fatalf("unpublished lesson accessible: %d",code)}
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?chapter=501",nil)
+    if code!=http.StatusNotFound {t.Fatalf("chapter navigation exposed before publication: %d",code)}
     code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,path+"/complete",nil)
     if code!=http.StatusNotFound {t.Fatalf("unpublished lesson completion allowed: %d",code)}
     if _,err:=pool.Exec(ctx,"UPDATE modules SET is_active=true WHERE id=$1",moduleID);err!=nil{t.Fatal(err)}
@@ -126,6 +128,15 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
     if !ok || !strings.Contains(captions["FIGURA 501-1"].(string), "Legenda sintética distante") {
         t.Fatalf("distant caption not associated with page's image: %v",reading["figure_captions"])
     }
+    code,nav:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?chapter=501",nil)
+    if code!=http.StatusOK || nav["source_pdf_page"]!=float64(3904) ||
+        nav["approximate"]!=true || nav["basis"]!="part_start_fallback" {
+        t.Fatalf("invalid guarded chapter jump: %d %v",code,nav)
+    }
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?chapter=502",nil)
+    if code!=http.StatusNotFound {t.Fatalf("foreign chapter linked to lesson: %d",code)}
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?chapter=abc",nil)
+    if code!=http.StatusBadRequest {t.Fatalf("invalid chapter accepted: %d",code)}
     code,found:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path+"?find=Unique+target+901",nil)
     if code!=http.StatusOK || found["page"]!=float64(2) || found["line_index"]!=float64(901) {
         t.Fatalf("full-text search: %d %v",code,found)
