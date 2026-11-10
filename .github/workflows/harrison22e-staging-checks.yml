@@ -127,3 +127,6 @@ jobs:
         run: |
           npx next typegen
           npx tsc --noEmit
+      - name: Render synthetic Harrison clinical tables using real React TSX
+        working-directory: apps/web
+        run: node scripts/test-harrison22e-markup.cjs
