@@ -18,7 +18,7 @@ steps:
         test -n '${_FIREBASE_API_KEY}'
         test -n '${_FIREBASE_APP_ID}'
   - id: verify-firebase-key-live
-    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    name: python:3.12-slim
     entrypoint: python3
     env: ['FIREBASE_WEB_KEY=${_FIREBASE_API_KEY}', 'FIREBASE_WEB_APP_ID=${_FIREBASE_APP_ID}']
     args:
