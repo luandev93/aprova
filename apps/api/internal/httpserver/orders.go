@@ -131,16 +131,23 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 		}
 
 		var examDate time.Time
+		var salesClosed bool
 		if err := tx.QueryRow(r.Context(), `
-			SELECT exam_date
-			FROM modules
-			WHERE id = $1 AND is_active = true AND exam_date IS NOT NULL
-		`, body.ModuleID).Scan(&examDate); err != nil {
+			SELECT m.exam_date, (m.slug = $2 OR EXISTS (
+				SELECT 1 FROM courses c WHERE c.module_id = m.id AND c.slug = $2
+			))
+			FROM modules m
+			WHERE m.id = $1 AND m.is_active = true AND m.exam_date IS NOT NULL
+		`, body.ModuleID, closedExuPreparationSlug).Scan(&examDate, &salesClosed); err != nil {
 			if errors.Is(err, pgx.ErrNoRows) {
 				writeError(w, http.StatusNotFound, "purchasable module not found")
 				return
 			}
 			writeError(w, http.StatusInternalServerError, "load module")
+			return
+		}
+		if salesClosed {
+			writeError(w, http.StatusGone, "sales for this preparation are closed")
 			return
 		}
 
@@ -285,6 +292,26 @@ func createCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.H
 			return
 		}
 
+		// Also reject checkout retries for pending orders created before retirement.
+		// Existing paid access, webhooks and study routes remain untouched.
+		var salesClosed bool
+		if err := pool.QueryRow(r.Context(), `
+			SELECT EXISTS (
+				SELECT 1 FROM purchase_orders po
+				JOIN users u ON u.id = po.user_id AND u.firebase_uid = $2
+				JOIN modules m ON m.id = po.module_id
+				WHERE po.id = $1 AND (m.slug = $3 OR EXISTS (
+					SELECT 1 FROM courses c WHERE c.module_id = m.id AND c.slug = $3
+				))
+			)
+		`, orderID, user.UID, closedExuPreparationSlug).Scan(&salesClosed); err != nil {
+			writeError(w, http.StatusInternalServerError, "check order availability")
+			return
+		}
+		if salesClosed {
+			writeError(w, http.StatusGone, "sales for this preparation are closed")
+			return
+		}
 		attemptID := uuid.New()
 		var externalReference, moduleName string
 		var amountCents int32
@@ -360,13 +387,13 @@ func createCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.H
 
 		providerCheckout, err := checkout.client.CreateCheckout(r.Context(), billing.AsaasCheckoutRequest{
 			ExternalReference: externalReference,
-			ItemName:           "Preparatório APROVA — " + moduleName,
-			ItemDescription:    "Acesso temporário até " + endDate.Format("02/01/2006"),
-			AmountCents:        amountCents,
-			MinutesToExpire:    60,
-			SuccessURL:         checkoutCallbackURL(checkout.callbackBaseURL, "success", orderID),
-			CancelURL:          checkoutCallbackURL(checkout.callbackBaseURL, "cancel", orderID),
-			ExpiredURL:         checkoutCallbackURL(checkout.callbackBaseURL, "expired", orderID),
+			ItemName:          "Preparatório APROVA — " + moduleName,
+			ItemDescription:   "Acesso temporário até " + endDate.Format("02/01/2006"),
+			AmountCents:       amountCents,
+			MinutesToExpire:   60,
+			SuccessURL:        checkoutCallbackURL(checkout.callbackBaseURL, "success", orderID),
+			CancelURL:         checkoutCallbackURL(checkout.callbackBaseURL, "cancel", orderID),
+			ExpiredURL:        checkoutCallbackURL(checkout.callbackBaseURL, "expired", orderID),
 		})
 		if err != nil {
 			markCheckoutFailed(r, pool, orderID, attemptID)
