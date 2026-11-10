@@ -66,3 +66,13 @@ Go completo local e testes de seleção de ambiente/readiness: PASS; testes loca
 Frontend build/typecheck/lint, regressões e comparação visual foram aprovados no código preservado da PR #8. Build de imagens não representa publicação. **Checkout e pagamento reais continuam não verificados**, pois faltam credenciais, oferta, preço e conteúdo autorizado. Não há GO enquanto qualquer um desses itens estiver pendente.
 
 URLs de produção: [homepage](https://oaprovado.com.br), [catálogo](https://oaprovado.com.br/preparatorios), [destino PMPE ainda ausente](https://oaprovado.com.br/preparatorios/pmpe-qom-clinica-geral-2026).
+
+## Decisão vigente — liberação pelo admin (10/11/2026)
+
+A instrução posterior do proprietário substitui os bloqueios editoriais de acesso descritos acima. Publicação do curso e matrícula manual no painel controlam acesso ao PMPE completo, incluindo Harrison, questões e imagens. Não há filtro de revisão clínica nem chave global adicional para figuras. Estados editoriais permanecem factuais; a publicação não os transforma em validação médica.
+
+Migrações 31/32 e importação aditiva foram verificadas em clone restaurado. O banco contém 1.281 questões/6.405 alternativas em dez seções; 119 PNGs reais extraídos do PDF da 20ª edição atendem 118 questões. Manifesto privado registra origem, página, região e hash. Nenhum aluno será matriculado automaticamente. Históricos e matrículas existentes são preservados.
+
+Checkout, preço e ativação Asaas ficam pendentes para oportunidade futura, conforme autorização. A página pública não deve apresentar compra sem oferta válida. Exu permanece fora das novas vendas, com acesso histórico preservado.
+
+Validação local: suíte Go completa com PostgreSQL descartável PASS, incluindo publicação/despublicação, permissões, figuras e preservação de tentativas. Frontend: regressão, lint, typecheck e build PASS. Implantação e conferência pública serão registradas em documento específico após conclusão; este registro não declara deploy.

@@ -392,10 +392,10 @@ func TestMockExamAnswerAndSubmit(t *testing.T) {
 
 	code, list := doAuthedJSONList(t, exams, fx, http.MethodGet, "/")
 	if code != http.StatusOK || len(list) != 1 {
-		t.Fatalf("list unfinished traditional exam: want 200/1 item, got %d (%v)", code, list)
+		t.Fatalf("list unfinished immediate exam: want 200/1 item, got %d (%v)", code, list)
 	}
-	if list[0]["correct_count"] != 0.0 {
-		t.Fatalf("unfinished traditional exam must hide score, got %v", list[0])
+	if list[0]["feedback_mode"] != "immediate" || list[0]["correct_count"] != 1.0 {
+		t.Fatalf("unfinished immediate exam must show its confirmed correct answer count, got %v", list[0])
 	}
 
 	code, result := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/submit", nil)
@@ -432,11 +432,11 @@ func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
 	fx := seedMockExamFixture(t, pool, admin)
 
 	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
-		"course_id":      fx.courseID.String(),
-		"mode":           "subject",
-		"feedback_mode":  "traditional",
-		"subject_id":     fx.subjects[0].id.String(),
-		"quantity":       1,
+		"course_id":     fx.courseID.String(),
+		"mode":          "subject",
+		"feedback_mode": "traditional",
+		"subject_id":    fx.subjects[0].id.String(),
+		"quantity":      1,
 	})
 	if code != http.StatusCreated {
 		t.Fatalf("create traditional mock exam: want 201, got %d (%v)", code, out)
@@ -480,6 +480,13 @@ func TestMockExamTraditionalDefersFeedbackUntilSubmission(t *testing.T) {
 			t.Fatalf("unfinished traditional exam leaked %s: %v", key, saved)
 		}
 	}
+	code, list := doAuthedJSONList(t, exams, fx, http.MethodGet, "/")
+	if code != http.StatusOK || len(list) != 1 {
+		t.Fatalf("list unfinished traditional exam: want 200/1 item, got %d (%v)", code, list)
+	}
+	if list[0]["feedback_mode"] != "traditional" || list[0]["correct_count"] != 0.0 {
+		t.Fatalf("unfinished traditional exam must hide score, got %v", list[0])
+	}
 
 	code, result := doAuthedJSON(t, exams, fx, http.MethodPost, "/"+examID+"/submit", nil)
 	if code != http.StatusOK {
@@ -508,10 +515,10 @@ func TestMockExamRejectsInvalidFeedbackMode(t *testing.T) {
 	fx := seedMockExamFixture(t, pool, admin)
 
 	code, out := doAuthedJSON(t, exams, fx, http.MethodPost, "/", map[string]any{
-		"course_id":      fx.courseID.String(),
-		"mode":           "complete",
-		"feedback_mode":  "surpresa",
-		"quantity":       5,
+		"course_id":     fx.courseID.String(),
+		"mode":          "complete",
+		"feedback_mode": "surpresa",
+		"quantity":      5,
 	})
 	if code != http.StatusBadRequest {
 		t.Fatalf("invalid feedback mode: want 400, got %d (%v)", code, out)

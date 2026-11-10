@@ -17,6 +17,8 @@ function describeSource(source: QuestionSource | null): { label: string; officia
       return { label: "Já caiu em prova", official: true };
     case "LEGADO_NAO_OFICIAL":
       return { label: "Questão de referência (não oficial)", official: false };
+    case "MATERIAL_REFERENCIA_ADAPTADO":
+      return { label: "Material de referência adaptado", official: false };
     default:
       return { label: "Questão inédita APROVA", official: false };
   }

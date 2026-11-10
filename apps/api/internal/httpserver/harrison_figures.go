@@ -22,15 +22,15 @@ import (
 )
 
 const (
-	harrisonCourseSlug = "pmpe-qom-clinica-geral-2026"
+	harrisonCourseSlug    = "pmpe-qom-clinica-geral-2026"
 	harrisonMaxImageBytes = 8 << 20
 )
 
 type harrisonPrivateImage struct {
 	ContentType string
-	Size int64
-	Metadata map[string]string
-	Data []byte
+	Size        int64
+	Metadata    map[string]string
+	Data        []byte
 }
 type harrisonImageFetcher func(ctx context.Context, bucket, figureID string) (harrisonPrivateImage, error)
 
@@ -39,12 +39,16 @@ type harrisonImageFetcher func(ctx context.Context, bucket, figureID string) (ha
 func fetchHarrisonPrivateImage(ctx context.Context, bucket, figureID string) (harrisonPrivateImage, error) {
 	var out harrisonPrivateImage
 	client, err := storage.NewClient(ctx)
-	if err != nil { return out, err }
+	if err != nil {
+		return out, err
+	}
 	defer client.Close()
 
 	obj := client.Bucket(bucket).Object(harrisonmedia.ObjectName(figureID))
 	attrs, err := obj.Attrs(ctx)
-	if err != nil { return out, err }
+	if err != nil {
+		return out, err
+	}
 	out.ContentType = attrs.ContentType
 	out.Size = attrs.Size
 	out.Metadata = attrs.Metadata
@@ -52,11 +56,15 @@ func fetchHarrisonPrivateImage(ctx context.Context, bucket, figureID string) (ha
 		return out, errors.New("invalid private object type or size")
 	}
 	reader, err := obj.NewReader(ctx)
-	if err != nil { return out, err }
+	if err != nil {
+		return out, err
+	}
 	defer reader.Close()
 
 	out.Data, err = io.ReadAll(io.LimitReader(reader, harrisonMaxImageBytes+1))
-	if err != nil { return out, err }
+	if err != nil {
+		return out, err
+	}
 	if len(out.Data) != int(out.Size) {
 		return out, fmt.Errorf("private figure truncated or mismatched: expected %d, got %d", out.Size, len(out.Data))
 	}
@@ -64,7 +72,7 @@ func fetchHarrisonPrivateImage(ctx context.Context, bucket, figureID string) (ha
 }
 
 // Every request checks Firebase identity, module enrollment, course publication,
-// lesson ownership, and individual clinical/editorial approval. No public URL.
+// lesson ownership, and the question's active state. No public URL.
 func authorizedHarrisonSource(ctx context.Context, pool *pgxpool.Pool, uid string, courseID, questionID uuid.UUID) (string, error) {
 	var source string
 	err := pool.QueryRow(ctx, `
@@ -80,8 +88,7 @@ func authorizedHarrisonSource(ctx context.Context, pool *pgxpool.Pool, uid strin
 		WHERE c.id=$2 AND q.id=$3 AND c.slug=$4 AND c.is_published=true
 		AND q.source_type='MATERIAL_REFERENCIA_ADAPTADO'
 		AND q.source_question_ref LIKE 'HARRISON20E:%'
-		AND q.is_active=true AND q.review_status='VALIDADA'
-		AND q.editorial_status='APPROVED'
+		AND q.is_active=true
 		LIMIT 1
 	`, uid, courseID, questionID, harrisonCourseSlug).Scan(&source)
 	return source, err
@@ -98,34 +105,53 @@ func harrisonFiguresRouterWithFetcher(pool *pgxpool.Pool, fetch harrisonImageFet
 		return http.HandlerFunc(func(w http.ResponseWriter, req *http.Request) {
 			w.Header().Set("Cache-Control", "private, no-store")
 			w.Header().Set("X-Content-Type-Options", "nosniff")
-			if os.Getenv("HARRISON_MEDIA_ENABLED") != "true" {
-				writeError(w, http.StatusNotFound, "figure not found")
-				return
-			}
 			next.ServeHTTP(w, req)
 		})
 	})
 
 	locate := func(w http.ResponseWriter, req *http.Request) ([]harrisonmedia.Figure, bool) {
 		user, ok := auth.UserFromContext(req.Context())
-		if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return nil, false }
+		if !ok {
+			writeError(w, http.StatusUnauthorized, "unauthenticated")
+			return nil, false
+		}
 		courseID, err := uuid.Parse(chi.URLParam(req, "courseID"))
-		if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return nil, false }
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid course id")
+			return nil, false
+		}
 		questionID, err := uuid.Parse(chi.URLParam(req, "questionID"))
-		if err != nil { writeError(w, http.StatusBadRequest, "invalid question id"); return nil, false }
+		if err != nil {
+			writeError(w, http.StatusBadRequest, "invalid question id")
+			return nil, false
+		}
 
 		source, err := authorizedHarrisonSource(req.Context(), pool, user.UID, courseID, questionID)
-		if errors.Is(err, pgx.ErrNoRows) { writeError(w, http.StatusNotFound, "figure not found"); return nil, false }
-		if err != nil { writeError(w, http.StatusInternalServerError, "figure authorization failed"); return nil, false }
+		if errors.Is(err, pgx.ErrNoRows) {
+			writeError(w, http.StatusNotFound, "figure not found")
+			return nil, false
+		}
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "figure authorization failed")
+			return nil, false
+		}
 		figures, err := harrisonmedia.ForSource(source)
-		if err != nil { writeError(w, http.StatusInternalServerError, "figure catalog unavailable"); return nil, false }
-		if len(figures) == 0 { writeError(w, http.StatusNotFound, "figure not found"); return nil, false }
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "figure catalog unavailable")
+			return nil, false
+		}
+		if len(figures) == 0 {
+			writeError(w, http.StatusNotFound, "figure not found")
+			return nil, false
+		}
 		return figures, true
 	}
 
 	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
 		figures, ok := locate(w, req)
-		if !ok { return }
+		if !ok {
+			return
+		}
 		if strings.TrimSpace(os.Getenv("HARRISON_MEDIA_BUCKET")) == "" {
 			writeError(w, http.StatusServiceUnavailable, "private media not configured")
 			return
@@ -137,19 +163,36 @@ func harrisonFiguresRouterWithFetcher(pool *pgxpool.Pool, fetch harrisonImageFet
 
 	r.Get("/{figureID}", func(w http.ResponseWriter, req *http.Request) {
 		figures, ok := locate(w, req)
-		if !ok { return }
+		if !ok {
+			return
+		}
 		figureID := chi.URLParam(req, "figureID")
 		var selected *harrisonmedia.Figure
 		for i := range figures {
-			if figures[i].ID == figureID { selected = &figures[i]; break }
+			if figures[i].ID == figureID {
+				selected = &figures[i]
+				break
+			}
 		}
-		if selected == nil { writeError(w, http.StatusNotFound, "figure not found"); return }
+		if selected == nil {
+			writeError(w, http.StatusNotFound, "figure not found")
+			return
+		}
 		bucket := strings.TrimSpace(os.Getenv("HARRISON_MEDIA_BUCKET"))
-		if bucket == "" { writeError(w, http.StatusServiceUnavailable, "private media not configured"); return }
+		if bucket == "" {
+			writeError(w, http.StatusServiceUnavailable, "private media not configured")
+			return
+		}
 
 		object, err := fetch(req.Context(), bucket, figureID)
-		if errors.Is(err, storage.ErrObjectNotExist) { writeError(w, http.StatusNotFound, "figure not found"); return }
-		if err != nil { writeError(w, http.StatusServiceUnavailable, "private media unavailable"); return }
+		if errors.Is(err, storage.ErrObjectNotExist) {
+			writeError(w, http.StatusNotFound, "figure not found")
+			return
+		}
+		if err != nil {
+			writeError(w, http.StatusServiceUnavailable, "private media unavailable")
+			return
+		}
 		if object.Metadata["source_id"] != "HARRISON20E:"+selected.SourceID ||
 			object.Metadata["figure_id"] != selected.ID ||
 			object.Metadata["edition"] != "20th" {

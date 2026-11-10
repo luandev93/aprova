@@ -7,6 +7,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"testing"
+	"time"
 
 	"github.com/luandev93/aprova/apps/api/internal/auth"
 )
@@ -112,22 +113,35 @@ func TestAdminStudentMonitoring(t *testing.T) {
 	if student["study_seconds_total"].(float64) != 2700 {
 		t.Fatalf("list students: want 2700 seconds, got %v", student["study_seconds_total"])
 	}
-	if student["is_online"] != true {
-		t.Fatalf("list students: recent heartbeat should mark student online, got %v", student["is_online"])
+	// The current admin API/UI displays last_activity_at, not an is_online flag.
+	// Compare the persisted timestamp instead of relying on wall-clock timing.
+	assertActivity := func() {
+		t.Helper()
+		var expected time.Time
+		if err := pool.QueryRow(ctx, "SELECT MAX(updated_at) FROM user_study_time WHERE user_id=$1", userID).Scan(&expected); err != nil {
+			t.Fatal(err)
+		}
+		raw, ok := student["last_activity_at"].(string)
+		if !ok {
+			t.Fatalf("list students: want recorded activity timestamp, got %v", student["last_activity_at"])
+		}
+		actual, err := time.Parse(time.RFC3339Nano, raw)
+		if err != nil || !actual.Equal(expected) {
+			t.Fatalf("list students: activity = %q, want %s (parse error %v)", raw, expected, err)
+		}
 	}
+	assertActivity()
 
 	if _, err := pool.Exec(ctx, `UPDATE user_study_time SET updated_at = now() - INTERVAL '3 minutes' WHERE user_id = $1`, userID); err != nil {
-		t.Fatalf("age heartbeat: %v", err)
+		t.Fatalf("age activity timestamp: %v", err)
 	}
 	code, list = doJSON(t, router, http.MethodGet, "/?q="+email, nil)
 	if code != http.StatusOK {
-		t.Fatalf("refresh students after heartbeat age: want 200, got %d (%v)", code, list)
+		t.Fatalf("refresh students after activity update: want 200, got %d (%v)", code, list)
 	}
 	students = list["students"].([]any)
 	student = students[0].(map[string]any)
-	if student["is_online"] != false {
-		t.Fatalf("list students: stale heartbeat should mark student offline, got %v", student["is_online"])
-	}
+	assertActivity()
 
 	code, updated := doJSON(t, router, http.MethodPut, "/"+userID+"/payment-status", map[string]any{"payment_status": "partial"})
 	if code != http.StatusOK || updated["payment_status"] != "partial" {
