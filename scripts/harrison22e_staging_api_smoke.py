@@ -12,6 +12,7 @@
 from __future__ import annotations
 
 import argparse
+from getpass import getpass
 import json
 import os
 from pathlib import Path
@@ -182,6 +183,8 @@ def main() -> int:
     parser.add_argument("--out", type=Path, help="exclusive output report JSON")
     args = parser.parse_args()
     token = os.getenv("APROVA_STAGING_ADMIN_TOKEN", "").strip()
+    if not token and sys.stdin.isatty():
+        token = getpass("Token temporário do administrador Firebase de homologação: ").strip()
     result = run(args.api_base, args.root, token)
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
