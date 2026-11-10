@@ -94,11 +94,15 @@ func run() error {
 	apply := flags.Bool("apply", false, "add inactive questions to an explicitly allowlisted database; default is validation-only")
 	confirmAdminStaged := flags.Bool("confirm-admin-staged", false, "explicitly confirm additive administrative staging into an unpublished PMPE course")
 	section := flags.String("section", "", "complete Harrison section I-X; required for production-admin-staged")
+	timeout := flags.Duration("timeout", 2*time.Minute, "database operation timeout; administrative IAP imports may explicitly use 30m")
 	if err := flags.Parse(os.Args[1:]); err != nil {
 		return err
 	}
 	if *batchPath == "" {
 		return errors.New("-batch is required")
+	}
+	if *timeout <= 0 || *timeout > time.Hour {
+		return errors.New("-timeout must be positive and at most 1h")
 	}
 	raw, err := os.ReadFile(*batchPath)
 	if err != nil {
@@ -156,7 +160,7 @@ func run() error {
 		return errors.New("refusing administrative staging without a lesson-id")
 	}
 
-	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
+	ctx, cancel := context.WithTimeout(context.Background(), *timeout)
 	defer cancel()
 	pool, err := pgxpool.New(ctx, dbURL)
 	if err != nil {
@@ -220,40 +224,48 @@ func run() error {
 	}
 
 	inserted, skipped := 0, 0
-	for _, question := range batch.Questions {
-		existing, err := checkExistingQuestion(ctx, tx, *subjectID, question)
+	fastPath := false
+	if adminMode {
+		inserted, fastPath, err = insertNewAdminSection(ctx, tx, *subjectID, *lessonID, batch)
 		if err != nil {
-			return fmt.Errorf("source %s: %w", question.SourceID, err)
+			return fmt.Errorf("insert new administrative section: %w", err)
 		}
-		if existing {
-			if adminMode {
-				// Identical legacy prepared items may become admin-staged, but
-				// never overwrite existing released/reviewed or active states.
-				if _, err := tx.Exec(ctx, `UPDATE questions SET editorial_status=$3 WHERE source_type=$1 AND source_question_ref=$2 AND editorial_status='PREPARED_QA' AND is_active=false`, sourceType, sourceWork+":"+question.SourceID, adminStaged); err != nil {
-					return fmt.Errorf("administrative staging state: %w", err)
-				}
+	}
+	if !fastPath {
+		for _, question := range batch.Questions {
+			existing, err := checkExistingQuestion(ctx, tx, *subjectID, question)
+			if err != nil {
+				return fmt.Errorf("source %s: %w", question.SourceID, err)
 			}
-			if *lessonID != "" {
-				var currentID string
-				err = tx.QueryRow(ctx, "SELECT id::text FROM questions WHERE source_type=$1 AND source_question_ref=$2",
-					sourceType, sourceWork+":"+question.SourceID).Scan(&currentID)
-				if err != nil {
-					return fmt.Errorf("resolve existing %s: %w", question.SourceID, err)
+			if existing {
+				if adminMode {
+					// Identical legacy prepared items may become admin-staged, but
+					// never overwrite existing released/reviewed or active states.
+					if _, err := tx.Exec(ctx, `UPDATE questions SET editorial_status=$3 WHERE source_type=$1 AND source_question_ref=$2 AND editorial_status='PREPARED_QA' AND is_active=false`, sourceType, sourceWork+":"+question.SourceID, adminStaged); err != nil {
+						return fmt.Errorf("administrative staging state: %w", err)
+					}
 				}
-				if err = ensureLessonLink(ctx, tx, *lessonID, currentID); err != nil {
-					return fmt.Errorf("link existing %s: %w", question.SourceID, err)
+				if *lessonID != "" {
+					var currentID string
+					err = tx.QueryRow(ctx, "SELECT id::text FROM questions WHERE source_type=$1 AND source_question_ref=$2",
+						sourceType, sourceWork+":"+question.SourceID).Scan(&currentID)
+					if err != nil {
+						return fmt.Errorf("resolve existing %s: %w", question.SourceID, err)
+					}
+					if err = ensureLessonLink(ctx, tx, *lessonID, currentID); err != nil {
+						return fmt.Errorf("link existing %s: %w", question.SourceID, err)
+					}
 				}
+				skipped++
+				continue
 			}
-			skipped++
-			continue
-		}
-		sourceRef := sourceWork + ":" + question.SourceID
-		sourceRowID, err := getOrCreateSource(ctx, tx, sourceRef)
-		if err != nil {
-			return fmt.Errorf("source %s provenance: %w", question.SourceID, err)
-		}
-		var questionDBID string
-		err = tx.QueryRow(ctx, `
+			sourceRef := sourceWork + ":" + question.SourceID
+			sourceRowID, err := getOrCreateSource(ctx, tx, sourceRef)
+			if err != nil {
+				return fmt.Errorf("source %s provenance: %w", question.SourceID, err)
+			}
+			var questionDBID string
+			err = tx.QueryRow(ctx, `
 			INSERT INTO questions (
 				subject_id, statement, explanation, source_type, source_id,
 				source_question_ref, topic, difficulty, review_status,
@@ -263,26 +275,27 @@ func run() error {
 			        'PENDENTE', false, $9, $8)
 			RETURNING id::text
 		`, *subjectID, question.Statement, question.Explanation, sourceType,
-			sourceRowID, sourceRef, question.Topic, batch.Batch, editorialStatus).Scan(&questionDBID)
-		if err != nil {
-			return fmt.Errorf("insert question %s: %w", question.SourceID, err)
-		}
-		options := sortedOptions(question.Options)
-		for _, option := range options {
-			_, err := tx.Exec(ctx, `
+				sourceRowID, sourceRef, question.Topic, batch.Batch, editorialStatus).Scan(&questionDBID)
+			if err != nil {
+				return fmt.Errorf("insert question %s: %w", question.SourceID, err)
+			}
+			options := sortedOptions(question.Options)
+			for _, option := range options {
+				_, err := tx.Exec(ctx, `
 				INSERT INTO question_options (question_id, body, is_correct, position)
 				VALUES ($1::uuid, $2, $3, $4)
 			`, questionDBID, option.Body, option.IsCorrect, option.Position)
-			if err != nil {
-				return fmt.Errorf("insert option for %s: %w", question.SourceID, err)
+				if err != nil {
+					return fmt.Errorf("insert option for %s: %w", question.SourceID, err)
+				}
 			}
-		}
-		if *lessonID != "" {
-			if err = ensureLessonLink(ctx, tx, *lessonID, questionDBID); err != nil {
-				return fmt.Errorf("link %s: %w", question.SourceID, err)
+			if *lessonID != "" {
+				if err = ensureLessonLink(ctx, tx, *lessonID, questionDBID); err != nil {
+					return fmt.Errorf("link %s: %w", question.SourceID, err)
+				}
 			}
+			inserted++
 		}
-		inserted++
 	}
 
 	_, err = tx.Exec(ctx, `
@@ -310,6 +323,74 @@ func run() error {
 		EditorialStatus: editorialStatus,
 		Section:         *section,
 	})
+}
+
+// Fast path is deliberately all-or-nothing: a section with any existing source
+// or question uses the original content/provenance comparison path instead.
+// New sections pipeline all dependent INSERTs, avoiding per-option IAP trips.
+func insertNewAdminSection(ctx context.Context, tx pgx.Tx, subjectID, lessonID string, batch Batch) (int, bool, error) {
+	refs := make([]string, len(batch.Questions))
+	for i, question := range batch.Questions {
+		refs[i] = sourceWork + ":" + question.SourceID
+	}
+	var existing bool
+	if err := tx.QueryRow(ctx, `SELECT
+		EXISTS (SELECT 1 FROM questions WHERE source_type=$1 AND source_question_ref=ANY($2::text[]))
+		OR EXISTS (SELECT 1 FROM question_sources WHERE source_type=$1 AND question_ref=ANY($2::text[]))`, sourceType, refs).Scan(&existing); err != nil {
+		return 0, false, err
+	}
+	if existing {
+		return 0, false, nil
+	}
+	// Lock the lesson before allocating positions. The course is already locked
+	// by the caller, and foreign-key writers cannot insert competing links.
+	var lockedLesson string
+	if err := tx.QueryRow(ctx, "SELECT id::text FROM lessons WHERE id=$1::uuid AND subject_id=$2::uuid FOR UPDATE", lessonID, subjectID).Scan(&lockedLesson); err != nil {
+		return 0, false, err
+	}
+	var basePosition int
+	if err := tx.QueryRow(ctx, "SELECT COALESCE(MAX(position),0) FROM lesson_questions WHERE lesson_id=$1::uuid", lessonID).Scan(&basePosition); err != nil {
+		return 0, false, err
+	}
+	queued := &pgx.Batch{}
+	for i, question := range batch.Questions {
+		options, err := json.Marshal(sortedOptions(question.Options))
+		if err != nil {
+			return 0, false, err
+		}
+		queued.Queue(`WITH inserted_source AS (
+			INSERT INTO question_sources(source_type,question_ref,source_title,source_edition,source_publication_year,notes)
+			VALUES($1,$2,$3,$4,$5,'Adapted and rewritten editorial item; not an official exam question. Original source ID retained for traceability.') RETURNING id
+		), inserted_question AS (
+			INSERT INTO questions(subject_id,statement,explanation,source_type,source_id,source_question_ref,topic,difficulty,review_status,is_active,editorial_status,editorial_batch)
+			SELECT $6::uuid,$7,$8,$1,inserted_source.id,$2,$9,NULL,'PENDENTE',false,'ADMIN_STAGED',$10 FROM inserted_source RETURNING id
+		), inserted_options AS (
+			INSERT INTO question_options(question_id,body,is_correct,position)
+			SELECT inserted_question.id,opt.body,opt.is_correct,opt.position FROM inserted_question
+			CROSS JOIN jsonb_to_recordset($11::jsonb) AS opt(body text,is_correct boolean,position integer) RETURNING question_id
+		), inserted_link AS (
+			INSERT INTO lesson_questions(lesson_id,question_id,position)
+			SELECT $12::uuid,inserted_question.id,$13 FROM inserted_question RETURNING question_id
+		) SELECT inserted_question.id::text,(SELECT count(*) FROM inserted_options),(SELECT count(*) FROM inserted_link) FROM inserted_question`,
+			sourceType, sourceWork+":"+question.SourceID, sourceTitle, sourceEdition, sourceYear, subjectID, question.Statement, question.Explanation, question.Topic, batch.Batch, options, lessonID, basePosition+i+1)
+	}
+	results := tx.SendBatch(ctx, queued)
+	for range batch.Questions {
+		var id string
+		var options, links int
+		if err := results.QueryRow().Scan(&id, &options, &links); err != nil {
+			_ = results.Close()
+			return 0, false, err
+		}
+		if id == "" || options != 5 || links != 1 {
+			_ = results.Close()
+			return 0, false, errors.New("new section insert count mismatch; refusing partial import")
+		}
+	}
+	if err := results.Close(); err != nil {
+		return 0, false, err
+	}
+	return len(batch.Questions), true, nil
 }
 
 // Link an unpublished, inactive question to an existing staging lesson.
