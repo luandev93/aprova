@@ -15,6 +15,7 @@ type Config struct {
 	FirebaseCredentialsPath string
 	AllowedOrigins          []string
 	AsaasAPIKey             string
+	AsaasEnvironment        string
 	AsaasWebhookToken       string
 	CheckoutCallbackBaseURL string
 }
@@ -27,6 +28,7 @@ func Load() (Config, error) {
 		FirebaseCredentialsPath: os.Getenv("FIREBASE_CREDENTIALS_PATH"),
 		AllowedOrigins:          splitCSV(getEnv("ALLOWED_ORIGINS", "http://localhost:3000")),
 		AsaasAPIKey:             strings.TrimSpace(os.Getenv("ASAAS_API_KEY")),
+		AsaasEnvironment:        strings.ToLower(strings.TrimSpace(getEnv("ASAAS_ENVIRONMENT", "sandbox"))),
 		AsaasWebhookToken:       strings.TrimSpace(os.Getenv("ASAAS_WEBHOOK_TOKEN")),
 		CheckoutCallbackBaseURL: strings.TrimRight(strings.TrimSpace(os.Getenv("CHECKOUT_CALLBACK_BASE_URL")), "/"),
 	}
@@ -36,6 +38,9 @@ func Load() (Config, error) {
 	}
 	if cfg.FirebaseProjectID == "" {
 		return cfg, fmt.Errorf("FIREBASE_PROJECT_ID is required")
+	}
+	if cfg.AsaasEnvironment != "sandbox" && cfg.AsaasEnvironment != "production" {
+		return cfg, fmt.Errorf("ASAAS_ENVIRONMENT must be sandbox or production")
 	}
 	if cfg.AsaasAPIKey != "" {
 		if cfg.CheckoutCallbackBaseURL == "" {

@@ -32,7 +32,7 @@ func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
 		r.Post("/support", supportHandler(sendSupportEmail))
-		r.Get("/public/offers/{courseSlug}", publicOfferHandler(pool))
+		r.Get("/public/offers/{courseSlug}", publicOfferCheckoutHandler(pool, checkout))
 		if checkout != nil && checkout.webhookToken != "" { r.Post("/webhooks/asaas", asaasWebhookHandler(pool, checkout.webhookToken)) }
 		r.Group(func(r chi.Router) {
 			r.Use(verifier.Middleware); r.Use(syncUserMiddleware(pool)); r.Use(singleActiveLoginMiddleware(pool)); r.Get("/me", meHandler)

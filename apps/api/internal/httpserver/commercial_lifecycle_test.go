@@ -90,7 +90,7 @@ func TestCommercialLifecycle(t *testing.T) {
 	exec("INSERT INTO purchase_orders(id,user_id,module_id,amount_cents,status,external_reference,access_expires_at) VALUES($1,$3,$4,12345,'pending',$5,now()+interval '1 year'),($2,$3,$4,12345,'paid',$6,now()+interval '1 year')", pendingID, paidID, userID, exuModule, pendingID.String(), paidID.String())
 
 	calls := 0
-	client, err := billing.NewAsaasSandboxClient("synthetic-test-key", &http.Client{Transport: commercialTestTransport(func(req *http.Request) (*http.Response, error) {
+	client, err := billing.NewAsaasClient("synthetic-test-key", "production", &http.Client{Transport: commercialTestTransport(func(req *http.Request) (*http.Response, error) {
 		calls++
 		var body struct {
 			Items []struct {
@@ -105,7 +105,8 @@ func TestCommercialLifecycle(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	runtime := &checkoutRuntime{client: client, callbackBaseURL: "https://example.invalid"}
+	const token = "0123456789abcdef0123456789abcdef"
+	runtime := &checkoutRuntime{client: client, callbackBaseURL: "https://example.invalid", webhookToken: token}
 	router := ordersRouter(pool, runtime)
 	request := func(handler http.Handler, method, path, body string) *httptest.ResponseRecorder {
 		req := httptest.NewRequest(method, path, strings.NewReader(body))
@@ -132,7 +133,7 @@ func TestCommercialLifecycle(t *testing.T) {
 	}
 
 	offers := chi.NewRouter()
-	offers.Get("/{courseSlug}", publicOfferHandler(pool))
+	offers.Get("/{courseSlug}", publicOfferCheckoutHandler(pool, runtime))
 	offer := request(offers, "GET", "/pmpe-qom-clinica-geral-2026", "")
 	if offer.Code != 200 || !strings.Contains(offer.Body.String(), `"amount_cents":12345`) {
 		t.Fatalf("canonical PMPE offer: %d %s", offer.Code, offer.Body.String())
@@ -146,7 +147,10 @@ func TestCommercialLifecycle(t *testing.T) {
 	if checkout.Code != 201 || calls != 1 {
 		t.Fatalf("PMPE checkout: %d %s", checkout.Code, checkout.Body.String())
 	}
-	const token = "0123456789abcdef0123456789abcdef"
+	beforePayment := request(courseStudyRouter(pool), "GET", "/"+pmpeCourse.String(), "")
+	if beforePayment.Code != http.StatusNotFound {
+		t.Fatalf("checkout alone must not grant access: %d", beforePayment.Code)
+	}
 	webhook := asaasWebhookHandler(pool, token)
 	payload := fmt.Sprintf(`{"id":%q,"event":"CHECKOUT_PAID","checkout":{"id":"synthetic-checkout","externalReference":%q}}`, "event-"+uid, orderID.String())
 	for i := 0; i < 2; i++ {
@@ -161,5 +165,9 @@ func TestCommercialLifecycle(t *testing.T) {
 	var grants int
 	if err := pool.QueryRow(ctx, "SELECT count(*) FROM module_access_grants WHERE user_id=$1 AND module_id=$2 AND status='active'", userID, pmpeModule).Scan(&grants); err != nil || grants != 1 {
 		t.Fatalf("payment must grant exactly one access: %d %v", grants, err)
+	}
+	afterPayment := request(courseStudyRouter(pool), "GET", "/"+pmpeCourse.String(), "")
+	if afterPayment.Code != http.StatusOK {
+		t.Fatalf("confirmed payment must grant course access: %d %s", afterPayment.Code, afterPayment.Body.String())
 	}
 }

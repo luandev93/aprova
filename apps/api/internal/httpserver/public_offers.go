@@ -28,6 +28,23 @@ type publicOfferResponse struct {
 // Commercial retirement never changes enrollments, publication or student access.
 const closedExuPreparationSlug = "medico-plantonista-exu-pe-2026"
 
+const pmpePreparationSlug = "pmpe-qom-clinica-geral-2026"
+
+// A configured plan alone must not advertise the new PMPE acquisition flow.
+// Keep other course contracts unchanged while PMPE is brought online.
+func publicOfferCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.HandlerFunc {
+	loadOffer := publicOfferHandler(pool)
+	return func(w http.ResponseWriter, r *http.Request) {
+		if chi.URLParam(r, "courseSlug") == pmpePreparationSlug &&
+			(checkout == nil || !checkout.client.IsProduction() || checkout.callbackBaseURL == "" || len(checkout.webhookToken) < 32) {
+			w.Header().Set("Cache-Control", "no-store")
+			writeError(w, http.StatusServiceUnavailable, "purchase is not available")
+			return
+		}
+		loadOffer(w, r)
+	}
+}
+
 func publicOfferHandler(pool *pgxpool.Pool) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		slug := chi.URLParam(r, "courseSlug")

@@ -47,7 +47,7 @@ func run() error {
 	if cfg.AsaasAPIKey == "" {
 		router = httpserver.NewRouter(pool, verifier, cfg.AllowedOrigins)
 	} else {
-		asaasClient, err := billing.NewAsaasSandboxClient(cfg.AsaasAPIKey, nil)
+		asaasClient, err := billing.NewAsaasClient(cfg.AsaasAPIKey, cfg.AsaasEnvironment, nil)
 		if err != nil {
 			return err
 		}
