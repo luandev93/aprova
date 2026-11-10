@@ -41,6 +41,8 @@ Todos os gates editoriais permanecem falsos: revisão médica, direitos de distr
 
 - Python: `python -m unittest discover -s scripts -p 'test_harrison*.py' -v` — **19 testes aprovados**.
 - Preflight: `python scripts/harrison_release_preflight.py --output <arquivo>` — **PASS estrutural / publicação não aprovada**.
+- Importador Go compilado e executado em dry-run em **todos os 57 lotes ativos**, sem conexão com banco — **57 aprovados**.
+- Auditoria real `python scripts/harrison_figure_corpus_audit.py --output <arquivo>` — **PASS**, 119 vínculos em 118 questões, zero órfãos e zero figuras sem vínculo no catálogo.
 - Carrossel: `cd apps/web/tests/carousel; npm ci; npm test` — **10 cenários aprovados**.
 - Navegador Chrome real: homepage, larguras 320/390 sem overflow, links principais com HTTP 200, navegação ao login e formulário rotulado, manifesto PWA — **10 verificações aprovadas**. Não equivale a login autenticado nem a homologação de matrícula PMPE.
 - ESLint: **zero erros**, três avisos (imagens e navegação existentes).
