@@ -116,6 +116,24 @@ function Reading({ lines, mediaBasePath, figureCaptions }: {
       </div>);
       continue;
     }
+    // Original chapter prose also contains numbered clinical instructions.
+    // Preserve list numbering instead of joining distinct items as one paragraph.
+    const numbered = /^(\d{1,3})[.)]\s+(.+)$/.exec(line);
+    if (numbered) {
+      const start = i;
+      const first = Number(numbered[1]);
+      const items: string[] = [];
+      while (i < lines.length) {
+        const item = /^(\d{1,3})[.)]\s+(.+)$/.exec(lines[i].trim());
+        if (!item) break;
+        items.push(item[2]);
+        i++;
+      }
+      out.push(<ol key={start} start={first} className="my-3 list-decimal space-y-1 pl-6 text-sm leading-7">
+        {items.map((item, k) => <li key={k}><Inline value={item} /></li>)}
+      </ol>);
+      continue;
+    }
     if (line.startsWith("- ")) {
       const start = i; const items: string[] = [];
       while (i < lines.length && lines[i].trim().startsWith("- ")) {
