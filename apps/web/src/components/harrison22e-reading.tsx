@@ -5,10 +5,20 @@ import { apiFetch } from "@/lib/api";
 
 const IMAGE = /^!\[([^\]]*)\]\(imagens_parte_(\d{2})\/(fig_[\w-]+_p\d+(?:_\d+)?\.png)\)$/;
 
+// The original Markdown contains tens of thousands of literal <br> markers
+// inside clinical tables. Parse only this allowlisted tag rather than using
+// dangerouslySetInnerHTML; all other source text remains safely escaped.
+const INLINE_SOURCE_TOKENS = /(<br\s*\/?>|\*\*[^*]+\*\*)/gi;
+const SOURCE_LINE_BREAK = /^<br\s*\/?>$/i;
+
 function Inline({ value }: { value: string }) {
-  return <>{value.split(/(\*\*[^*]+\*\*)/g).map((s, i) =>
-    s.startsWith("**") && s.endsWith("**") ? <strong key={i}>{s.slice(2, -2)}</strong> : <span key={i}>{s}</span>,
-  )}</>;
+  return <>{value.split(INLINE_SOURCE_TOKENS).map((piece, i) => {
+    if (SOURCE_LINE_BREAK.test(piece)) return <br key={i} />;
+    if (piece.startsWith("**") && piece.endsWith("**")) {
+      return <strong key={i}>{piece.slice(2, -2)}</strong>;
+    }
+    return <span key={i}>{piece}</span>;
+  })}</>;
 }
 
 function SecureFigure({ caption, description, part, filename, mediaBasePath }: {
