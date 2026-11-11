@@ -12,6 +12,7 @@ import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { SubjectIcon } from "@/components/subject-icon";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage } from "@/lib/errors";
 
 type StudyLesson = StudyCourse["subjects"][number]["lessons"][number];
@@ -20,18 +21,6 @@ type StudySubject = StudyCourse["subjects"][number];
 // Harrison's 20th is the only course that uses the vertical, expandable
 // section navigator. Every other course keeps the historical horizontal tabs.
 const HARRISON_COURSE_SLUG = "pmpe-qom-clinica-geral-2026";
-
-// These sentences are stored as lesson content for traceability, but must not
-// appear in the study UI. Only the rendered copy is filtered; the backend
-// content, provenance and audit records stay untouched.
-function withoutEditorialNotices(markdown: string) {
-  return markdown
-    .replace(/Material de referência adaptado\./g, "")
-    .replace(/Revisão editorial pendente registrada como informação\./g, "")
-    .replace(/Acesso conforme publicação e liberação administrativa\./g, "")
-    .replace(/[ \t]{2,}/g, " ")
-    .trim();
-}
 
 function LessonCard({
   courseId,
@@ -326,7 +315,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         <Link href="/courses" style={{ fontSize: 12, textDecoration: "underline" }}>← Meus cursos</Link>
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
-        <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{course.description}</p>
+        <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{withoutEditorialNotices(course.description)}</p>
         {course.official_topics > 0 && (
           <span
             style={{
