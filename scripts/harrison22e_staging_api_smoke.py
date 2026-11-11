@@ -85,7 +85,8 @@ def http_read(opener, url: str, token: str | None, *, expect: int = 200):
     return data, headers
 
 
-def run(api_base: str, root: Path, token: str, *, opener=None) -> dict:
+def run(api_base: str, root: Path, token: str, *, opener=None,
+        all_chapters: bool = False) -> dict:
     base = ensure_isolated_url(api_base)
     if not token.strip():
         raise ValueError("APROVA_STAGING_ADMIN_TOKEN required")
@@ -120,6 +121,7 @@ def run(api_base: str, root: Path, token: str, *, opener=None) -> dict:
 
     reading_pages = 0
     media_checked = 0
+    chapter_jumps = 0
     for part in parts:
         number = part["position"]
         lessons = part.get("lessons", [])
@@ -152,12 +154,21 @@ def run(api_base: str, root: Path, token: str, *, opener=None) -> dict:
             raise ValueError("private image must prohibit content sniffing")
         media_checked += 1
 
-        chapter = part["chapter_index"][0]["number"]
-        jump, _ = http_read(
-            opener, prefix + f"/lessons/{lesson}?chapter={chapter}", token)
-        jump = json.loads(jump)
-        if jump.get("approximate") is not True or jump.get("page", -1) < 0:
-            raise ValueError(f"part {number:02d}: invalid chapter reference jump")
+        # Sample one jump per part by default; with all_chapters every indexed
+        # chapter number must resolve through the administrative jump route.
+        if all_chapters:
+            targets = [ref["number"] for ref in part["chapter_index"]]
+        else:
+            targets = [part["chapter_index"][0]["number"]]
+        for chapter in targets:
+            jump, _ = http_read(
+                opener, prefix + f"/lessons/{lesson}?chapter={chapter}", token)
+            jump = json.loads(jump)
+            if jump.get("approximate") is not True or jump.get("page", -1) < 0:
+                raise ValueError(
+                    f"part {number:02d}: invalid chapter reference jump for chapter {chapter}"
+                )
+            chapter_jumps += 1
 
     return {
         "status": "PASS",
@@ -167,7 +178,8 @@ def run(api_base: str, root: Path, token: str, *, opener=None) -> dict:
         "chapter_bodies_approved": 0,
         "readings_sampled": reading_pages,
         "private_images_sampled": media_checked,
-        "chapter_jumps_sampled": 20,
+        "chapter_jumps_sampled": chapter_jumps,
+        "chapter_jump_mode": "ALL_INDEXED" if all_chapters else "ONE_PER_PART",
         "publication": False,
         "production_accessed": False,
         "credentials_exported": False,
@@ -181,11 +193,15 @@ def main() -> int:
     parser.add_argument("--root", type=Path, required=True,
                         help="private folder containing all four original ZIPs")
     parser.add_argument("--out", type=Path, help="exclusive output report JSON")
+    parser.add_argument(
+        "--all-chapters", action="store_true",
+        help="jump through all 505 indexed chapter numbers instead of one per part",
+    )
     args = parser.parse_args()
     token = os.getenv("APROVA_STAGING_ADMIN_TOKEN", "").strip()
     if not token and sys.stdin.isatty():
         token = getpass("Token temporário do administrador Firebase de homologação: ").strip()
-    result = run(args.api_base, args.root, token)
+    result = run(args.api_base, args.root, token, all_chapters=args.all_chapters)
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
         with args.out.open("x", encoding="utf8") as output:

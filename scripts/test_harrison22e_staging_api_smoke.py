@@ -40,6 +40,7 @@ class DummyResponse:
 class FakeStagingAPI:
     def __init__(self):
         self.requests = []
+        self.chapter_jumps = []
         self.catalog = {"course_published": False, "module_active": False, "parts": []}
         chapter = 1
         counts = [26] * 5 + [25] * 15
@@ -71,7 +72,9 @@ class FakeStagingAPI:
                                  headers(Content_Type="application/json"))
         if re.match(r"^/api/admin/harrison-22e/lessons/lesson-\d\d$", path):
             lesson = path.rsplit("/", 1)[-1]
-            if "chapter" in parse_qs(parsed.query):
+            query = parse_qs(parsed.query)
+            if "chapter" in query:
+                self.chapter_jumps.append(int(query["chapter"][0]))
                 return DummyResponse(b'{"page":0,"approximate":true}',
                                      headers(Content_Type="application/json"))
             return DummyResponse(json.dumps({
@@ -124,6 +127,8 @@ class PrivateAPISmokeTest(unittest.TestCase):
             self.assertEqual(report["readings_sampled"], 20)
             self.assertEqual(report["private_images_sampled"], 20)
             self.assertEqual(report["chapter_jumps_sampled"], 20)
+            self.assertEqual(report["chapter_jump_mode"], "ONE_PER_PART")
+            self.assertEqual(len(fake.chapter_jumps), 20)
             self.assertFalse(report["publication"])
             self.assertGreaterEqual(len(fake.requests), 63)
             self.assertEqual(
@@ -131,6 +136,28 @@ class PrivateAPISmokeTest(unittest.TestCase):
                     if path.startswith("/api/") and not auth),
                 1, "exactly one deliberate unauthorized request"
             )
+
+    def test_all_chapters_jumps_every_indexed_number(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            for package in range(1, 5):
+                with zipfile.ZipFile(root / (ZIP_NAME % package), "w") as archive:
+                    for part, assigned in PART_PACKAGES.items():
+                        if assigned != package:
+                            continue
+                        archive.writestr(
+                            f"imagens_parte_{part:02d}/fig_{part}-1_p42.png",
+                            b"\x89PNG\r\n\x1a\nsynthetic-private-figure"
+                        )
+            fake = FakeStagingAPI()
+            report = run("https://api-staging.example.org", root,
+                         "synthetic-private-admin-token", opener=fake,
+                         all_chapters=True)
+            self.assertEqual(report["status"], "PASS")
+            self.assertEqual(report["chapter_jumps_sampled"], 505)
+            self.assertEqual(report["chapter_jump_mode"], "ALL_INDEXED")
+            # Every indexed number 1..505 must be requested exactly once.
+            self.assertEqual(sorted(fake.chapter_jumps), list(range(1, 506)))
 
 
 if __name__ == "__main__":
