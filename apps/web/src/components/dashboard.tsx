@@ -89,7 +89,7 @@ export function Dashboard({ user }: { user: User }) {
     <section className="dashboard-grid">
       <div>
         {selectedModule && <p className="dashboard-context">Progresso de <strong>{selectedModule.name}</strong></p>}
-        {modulesLoading || resource.loading ? <ResourceState loading title="Carregando seu progresso" description="Aulas e respostas deste módulo." /> : resource.error ? <ResourceState title="Seu progresso não pôde ser carregado" description={toUserMessage(resource.error)} onRetry={resource.retry} /> : subjects.length > 0 ? <ModuleProgressBar subjects={subjects} /> : <ResourceState title="Progresso ainda indisponível" description="As matérias aparecerão aqui quando o conteúdo do módulo estiver disponível." />}
+        {modulesLoading || resource.loading ? <ResourceState loading title="Carregando seu progresso" description="Aulas e respostas deste módulo." /> : resource.error ? <ResourceState title="Seu progresso não pôde ser carregado" description={toUserMessage(resource.error)} onRetry={resource.retry} /> : subjects.length > 0 ? <ModuleProgressBar subjects={subjects} activityProgress={selectedModule?.slug === "pmpe-qom-clinica-geral-2026"} /> : <ResourceState title="Progresso ainda indisponível" description="As matérias aparecerão aqui quando o conteúdo do módulo estiver disponível." />}
       </div>
       <PortugueseQuizCard />
     </section>

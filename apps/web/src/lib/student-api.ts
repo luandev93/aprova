@@ -28,7 +28,9 @@ export type DashboardStats = {
 export type SubjectProgress = {
   id: string; title: string; position: number; exam_weight_percent: number | null;
   total_lessons: number; completed_lessons: number; remaining_lessons: number; total_questions: number;
+  answered_questions: number;
   correct_answers: number; wrong_answers: number;
+  lessons_percent: number; questions_percent: number; progress_percent: number; completed: boolean;
 };
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
 export type StudyTimeDay = { date: string; seconds: number };

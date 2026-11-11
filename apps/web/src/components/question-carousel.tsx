@@ -9,7 +9,7 @@ import { playFeedbackSound } from "@/lib/audio-feedback";
 import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
-function describeSource(source: QuestionSource | null): { label: string; official: boolean } {
+function describeSource(source: QuestionSource | null): { label: string; official: boolean } | null {
   if (!source) return { label: "Questão inédita APROVA", official: false };
   switch (source.type) {
     case "OFICIAL_IGEDUC":
@@ -18,7 +18,9 @@ function describeSource(source: QuestionSource | null): { label: string; officia
     case "LEGADO_NAO_OFICIAL":
       return { label: "Questão de referência (não oficial)", official: false };
     case "MATERIAL_REFERENCIA_ADAPTADO":
-      return { label: "Material de referência adaptado", official: false };
+      // Editorial/legal metadata stays in the backend catalogue, but the
+      // study UI must not surface the old "adapted reference material" badge.
+      return null;
     default:
       return { label: "Questão inédita APROVA", official: false };
   }
@@ -174,6 +176,7 @@ export function QuestionCarousel({ questions, courseId, onAnswer, title = "Quest
       <div key={question.id} className="q-slide" style={{ "--slide-dir": slideDir } as CSSProperties}>
         {(() => {
           const source = describeSource(question.source);
+          if (!source) return null;
           return (
             <span
               style={{

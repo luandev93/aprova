@@ -21,6 +21,18 @@ type StudySubject = StudyCourse["subjects"][number];
 // section navigator. Every other course keeps the historical horizontal tabs.
 const HARRISON_COURSE_SLUG = "pmpe-qom-clinica-geral-2026";
 
+// These sentences are stored as lesson content for traceability, but must not
+// appear in the study UI. Only the rendered copy is filtered; the backend
+// content, provenance and audit records stay untouched.
+function withoutEditorialNotices(markdown: string) {
+  return markdown
+    .replace(/Material de referência adaptado\./g, "")
+    .replace(/Revisão editorial pendente registrada como informação\./g, "")
+    .replace(/Acesso conforme publicação e liberação administrativa\./g, "")
+    .replace(/[ \t]{2,}/g, " ")
+    .trim();
+}
+
 function LessonCard({
   courseId,
   lesson,
@@ -362,7 +374,12 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
               const answeredQuestions = subject.lessons.reduce((sum, l) => sum + l.questions.filter((q) => q.answer).length, 0);
               const sectionLessons = subject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id));
               const bodyId = `harrison-section-body-${subject.id}`;
-              const percent = totalLessons > 0 ? Math.round((doneLessons / totalLessons) * 100) : 0;
+              const lessonsPercent = totalLessons > 0 ? Math.round((doneLessons / totalLessons) * 100) : 0;
+              const questionsPercent = totalQuestions > 0 ? Math.round((answeredQuestions / totalQuestions) * 100) : 0;
+              // Combined mandatory-activity progress: a section is never 100%
+              // while its active questions remain unanswered.
+              const totalActivities = totalLessons + totalQuestions;
+              const percent = totalActivities > 0 ? Math.round(((doneLessons + Math.min(answeredQuestions, totalQuestions)) / totalActivities) * 100) : 0;
               return (
                 <section key={subject.id} className={`harrison-section${open ? " is-open" : ""}`}>
                   <button
@@ -377,7 +394,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                       <span className="harrison-section__eyebrow">Seção {index + 1}</span>
                       <strong>{subject.title}</strong>
                       <span className="harrison-section__meta">
-                        {doneLessons}/{totalLessons} aula(s) concluída(s) · {answeredQuestions}/{totalQuestions} questões respondidas
+                        Aulas {doneLessons}/{totalLessons} ({lessonsPercent}%) · Questões {answeredQuestions}/{totalQuestions} ({questionsPercent}%)
                       </span>
                     </span>
                     <span className="harrison-section__progress" aria-hidden="true">
@@ -402,11 +419,12 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                       ) : (
                         sectionLessons.map((lesson) => {
                           const number = subject.lessons.findIndex((l) => l.id === lesson.id) + 1;
+                          const displayLesson = { ...lesson, content_markdown: withoutEditorialNotices(lesson.content_markdown) };
                           return (
                             <div key={lesson.id} className={`harrison-lesson${openLessonId === lesson.id ? " is-active" : ""}`}>
                               <LessonCard
                                 courseId={courseId}
-                                lesson={lesson}
+                                lesson={displayLesson}
                                 number={number}
                                 active={openLessonId === lesson.id}
                                 completed={completedIds.has(lesson.id)}
