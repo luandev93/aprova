@@ -1,0 +1,85 @@
+# Pipeline ISOLADO de homologação do Harrison 22E.
+#
+# NÃO é o pipeline de produção (`cloudbuild-release.yaml`). Este arquivo não
+# publica `aprova-api` nem `aprova-web`, não cria trigger e não usa tag `latest`.
+# As imagens saem no repositório `aprova` com tag imutável `$BUILD_ID`.
+#
+# Uso (as substituições Firebase são passadas no submit, nunca versionadas):
+#   gcloud builds submit . --config infra/h22-homolog/cloudbuild-h22-homolog.yaml \
+#     --project aprova-33 \
+#     --substitutions=_API_BASE_URL=...,_FIREBASE_API_KEY=...,_FIREBASE_AUTH_DOMAIN=...,_FIREBASE_PROJECT_ID=...,_FIREBASE_APP_ID=...
+
+substitutions:
+  _REPO: aprova
+  _AR_HOST: us-central1-docker.pkg.dev
+  _API_BASE_URL: ''
+  _FIREBASE_API_KEY: ''
+  _FIREBASE_AUTH_DOMAIN: ''
+  _FIREBASE_PROJECT_ID: ''
+  _FIREBASE_APP_ID: ''
+
+options:
+  machineType: E2_MEDIUM
+  logging: CLOUD_LOGGING_ONLY
+
+steps:
+  # Impede publicar um bundle Next.js com Firebase vazio/inválido no formato.
+  # Não imprime os valores.
+  - id: check-firebase-config
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        set -euo pipefail
+        case "${_FIREBASE_API_KEY}" in
+          AIza*) ;;
+          *) echo "ERRO: _FIREBASE_API_KEY ausente ou fora do formato (deve comecar com AIza)." >&2; exit 1 ;;
+        esac
+        case "${_FIREBASE_APP_ID}" in
+          1:*:web:*) ;;
+          *) echo "ERRO: _FIREBASE_APP_ID ausente ou fora do formato 1:<num>:web:<hex>." >&2; exit 1 ;;
+        esac
+        echo "Configuracao Firebase presente e com formato valido."
+
+  - id: build-api
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-api:$BUILD_ID
+      - apps/api
+    waitFor: ['check-firebase-config']
+
+  - id: push-api
+    name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-api:$BUILD_ID
+    waitFor: ['build-api']
+
+  - id: build-web
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-web:$BUILD_ID
+      - --build-arg
+      - NEXT_PUBLIC_API_BASE_URL=${_API_BASE_URL}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_API_KEY=${_FIREBASE_API_KEY}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=${_FIREBASE_AUTH_DOMAIN}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_PROJECT_ID=${_FIREBASE_PROJECT_ID}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
+      - apps/web
+    waitFor: ['check-firebase-config']
+
+  - id: push-web
+    name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-web:$BUILD_ID
+    waitFor: ['build-web']
