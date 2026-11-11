@@ -90,6 +90,11 @@ Não é preciso criar código novo para o leitor funcionar; ele já está no `ma
 - Curso não publicado, módulo inativo, 0 usuários, 0 progresso, 0 questões.
 - Suite `scripts/test_harrison22e_*`: **24 passed, 2 skipped, 15 subtests**.
 - 31 migrations `.up.sql` contíguas (000001–000031).
+- **Leitor React executado de verdade**: o TSX real do componente compila e
+  renderiza tabelas clínicas (`<br>`), negrito, listas numeradas com `start`
+  preservado e escape de `<script>` — resultado
+  `Harrison 22E TSX rendering PASS: clinical table breaks, bold text, XSS escaping`,
+  com React 19.2.8 e TypeScript 5.9.3 (as versões fixadas em `apps/web/package.json`).
 
 **Pendente (não executado, sem declarar concluído)**
 
@@ -97,9 +102,8 @@ Não é preciso criar código novo para o leitor funcionar; ele já está no `ma
   (`db_audit.py`): a execução não ocorreu nesta etapa. Cobertura equivalente já é
   dada por `verify_staging`, que checa duplicidade, hashes, revisão e tabelas de aluno.
 - Deploy do ambiente de homologação (**API Go + Next.js + Firebase de teste**).
-- Teste de fumaça autenticado da API e verificação de mídia (`1926` via HTTP).
-- Teste de renderização React do leitor: roda no CI; não executado localmente
-  porque o checkout é esparso e `apps/web` não está materializado aqui.
+- Teste de fumaça autenticado da API e verificação de mídia (`1926` via HTTP):
+  exigem a API de homologação publicada; nenhum host de staging existe ainda.
 - Revisão editorial dos limites dos 505 capítulos, conteúdo médico e direitos das
   133 figuras triadas.
 
