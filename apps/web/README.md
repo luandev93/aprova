@@ -41,6 +41,12 @@ npm run dev
 
 Requer a API Go rodando (`../api`) para as rotas autenticadas funcionarem.
 
+Para homologação com identidade sintética, configure `NEXT_PUBLIC_ADMIN_EMAIL`
+no build e o mesmo valor em `APROVA_ADMIN_EMAIL` na API. Use um projeto Firebase
+de teste separado. O valor vazio preserva o administrador padrão atual. Essa
+configuração pública controla navegação e proteção visual da conta; a API
+verifica o token Firebase e autoriza cada requisição independentemente.
+
 ## Build / Docker
 
 ```sh

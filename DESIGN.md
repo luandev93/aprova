@@ -89,6 +89,8 @@ Todo controle oferece hover, foco visível, estado pressionado e desabilitado. C
 
 O AppShell é o proprietário da navegação autenticada. Listas administrativas têm paginação; busca possui limpeza explícita. Gráficos sempre mantêm um resumo numérico e dados detalhados próximos.
 
+A identidade administrativa usada na navegação, na entrada em `/admin` e na proteção da conta é centralizada em `apps/web/src/lib/admin-email.ts`. O build de homologação usa uma identidade sintética por `NEXT_PUBLIC_ADMIN_EMAIL`, correspondente a `APROVA_ADMIN_EMAIL` na API. A API continua responsável pela autorização com token Firebase; a visibilidade de controles no cliente não concede acesso.
+
 ### Forms and overlays
 
 Campos têm rótulos associados, feedback no próprio fluxo e foco azul visível. Formulários controlados pelo produto usam `noValidate`. Diálogos usam o componente acessível do aplicativo, nunca `alert`, `confirm` ou `prompt` do navegador.

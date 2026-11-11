@@ -118,7 +118,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			SET payment_status = $2, updated_at = now()
 			WHERE id = $1 AND role = 'student' AND LOWER(email) <> LOWER($3)
 			RETURNING payment_status
-		`, userID, input.PaymentStatus, adminEmail).Scan(&paymentStatus)
+		`, userID, input.PaymentStatus, adminAccountEmail()).Scan(&paymentStatus)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "student not found")
@@ -177,7 +177,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 				last_activity, is_online, COUNT(*) OVER()::int
 			FROM filtered
 			ORDER BY last_activity DESC NULLS LAST, LOWER(email) ASC
-			LIMIT $2 OFFSET $3`, query, pageSize, (page-1)*pageSize, adminEmail)
+			LIMIT $2 OFFSET $3`, query, pageSize, (page-1)*pageSize, adminAccountEmail())
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "list students")
 			return
@@ -215,7 +215,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			SELECT u.id, u.email, u.display_name, u.created_at, COALESCE(u.payment_status, 'pending') AS payment_status,
 				(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id),
 				COALESCE((SELECT MAX(updated_at) >= now() - INTERVAL '90 seconds' FROM user_study_time WHERE user_id = u.id), false)
-			FROM users u WHERE u.id = $1 AND u.role = 'student' AND u.is_active AND LOWER(u.email) <> LOWER($2)`, userID, adminEmail).Scan(
+			FROM users u WHERE u.id = $1 AND u.role = 'student' AND u.is_active AND LOWER(u.email) <> LOWER($2)`, userID, adminAccountEmail()).Scan(
 			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.PaymentStatus, &out.Student.ModuleCount, &out.Student.IsOnline)
 		if err != nil {
 			if err == pgx.ErrNoRows {

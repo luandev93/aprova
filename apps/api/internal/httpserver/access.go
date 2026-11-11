@@ -4,6 +4,7 @@ import (
 	"context"
 	"log"
 	"net/http"
+	"os"
 	"strings"
 
 	"github.com/go-chi/chi/v5"
@@ -17,6 +18,15 @@ import (
 )
 
 const adminEmail = "luandev93@gmail.com"
+
+// Keep the production account as the default; isolated environments can use
+// a synthetic identity without reusing a real administrator's Firebase account.
+func adminAccountEmail() string {
+	if configured := strings.TrimSpace(os.Getenv("APROVA_ADMIN_EMAIL")); configured != "" {
+		return strings.ToLower(configured)
+	}
+	return adminEmail
+}
 
 type accessUser struct {
 	ID          uuid.UUID `json:"id"`
@@ -74,7 +84,7 @@ type accessUserManager interface {
 func adminOnly(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		user, ok := auth.UserFromContext(r.Context())
-		if !ok || !strings.EqualFold(strings.TrimSpace(user.Email), adminEmail) {
+		if !ok || !strings.EqualFold(strings.TrimSpace(user.Email), adminAccountEmail()) {
 			writeError(w, http.StatusForbidden, "admin access denied")
 			return
 		}
@@ -227,7 +237,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			writeError(w, http.StatusBadRequest, "email is required")
 			return
 		}
-		if strings.EqualFold(input.Email, adminEmail) || verifier == nil {
+		if strings.EqualFold(input.Email, adminAccountEmail()) || verifier == nil {
 			writeError(w, http.StatusForbidden, "protected account")
 			return
 		}
@@ -246,7 +256,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			FROM users
 			WHERE id = $1 AND LOWER(email) <> LOWER($2)
 			FOR UPDATE
-		`, userID, adminEmail).Scan(&old.ID, &firebaseUID, &old.Email, &old.DisplayName, &old.Role, &old.IsActive)
+		`, userID, adminAccountEmail()).Scan(&old.ID, &firebaseUID, &old.Email, &old.DisplayName, &old.Role, &old.IsActive)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "user not found")
@@ -318,7 +328,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			FROM users
 			WHERE id = $1 AND LOWER(email) <> LOWER($2)
 			FOR UPDATE
-		`, userID, adminEmail).Scan(&user.ID, &firebaseUID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive)
+		`, userID, adminAccountEmail()).Scan(&user.ID, &firebaseUID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "user not found")
@@ -362,7 +372,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 		err = pool.QueryRow(r.Context(), `
 			SELECT firebase_uid, email FROM users
 			WHERE id = $1 AND LOWER(email) <> LOWER($2)
-		`, userID, adminEmail).Scan(&firebaseUID, &email)
+		`, userID, adminAccountEmail()).Scan(&firebaseUID, &email)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "user not found")
@@ -379,7 +389,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			writeError(w, http.StatusBadRequest, "delete firebase user")
 			return
 		}
-		tag, err := pool.Exec(r.Context(), "DELETE FROM users WHERE id = $1 AND LOWER(email) <> LOWER($2)", userID, adminEmail)
+		tag, err := pool.Exec(r.Context(), "DELETE FROM users WHERE id = $1 AND LOWER(email) <> LOWER($2)", userID, adminAccountEmail())
 		if err != nil {
 			log.Printf("access: firebase user %q deleted but database cleanup failed: %v", email, err)
 			writeError(w, http.StatusInternalServerError, "delete user data")

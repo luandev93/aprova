@@ -9,8 +9,7 @@ import { apiFetch } from "@/lib/api";
 import { BookIcon, ChartIcon, ListIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
 import { PWAInstall } from "@/components/pwa-install";
 import { Logo } from "@/components/logo";
-
-const adminEmail = "luandev93@gmail.com";
+import { isAdminEmail } from "@/lib/admin-email";
 
 const nav = [
   { href: "/perfil", label: "Meu Perfil", icon: UserIcon },
@@ -47,7 +46,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
-  const isAdmin = (user.email ?? "").toLowerCase() === adminEmail.toLowerCase();
+  const isAdmin = isAdminEmail(user.email);
 
   // The sidebar chip only shows initials by default — fetch the student's
   // uploaded photo (if any) so it actually reflects what they set on

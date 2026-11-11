@@ -28,8 +28,7 @@ import {
   type AccessUser,
 } from "@/lib/admin-api";
 import { ApiError, toUserMessage } from "@/lib/errors";
-
-const ADMIN_EMAIL = "luandev93@gmail.com";
+import { isAdminEmail } from "@/lib/admin-email";
 
 function randomPassword() {
   const chars = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789";
@@ -156,7 +155,7 @@ export default function AccessPage() {
   }
 
   const selectedUser = users.find((user) => user.id === selected);
-  const protectedAccount = selectedUser?.email.toLowerCase() === ADMIN_EMAIL;
+  const protectedAccount = isAdminEmail(selectedUser?.email);
 
   function beginEdit() {
     if (!selectedUser || protectedAccount) return;

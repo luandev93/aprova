@@ -7,7 +7,8 @@
 # Uso (as substituições Firebase são passadas no submit, nunca versionadas):
 #   gcloud builds submit . --config infra/h22-homolog/cloudbuild-h22-homolog.yaml \
 #     --project aprova-33 \
-#     --substitutions=_API_BASE_URL=...,_FIREBASE_API_KEY=...,_FIREBASE_AUTH_DOMAIN=...,_FIREBASE_PROJECT_ID=...,_FIREBASE_APP_ID=...
+#     --substitutions=_API_BASE_URL=...,_FIREBASE_API_KEY=...,_FIREBASE_AUTH_DOMAIN=...,_FIREBASE_PROJECT_ID=...,_FIREBASE_APP_ID=...,_ADMIN_EMAIL=h22-homolog-admin@example.invalid
+# _ADMIN_EMAIL deve corresponder a APROVA_ADMIN_EMAIL na API de homologação.
 
 substitutions:
   _REPO: aprova
@@ -17,6 +18,7 @@ substitutions:
   _FIREBASE_AUTH_DOMAIN: ''
   _FIREBASE_PROJECT_ID: ''
   _FIREBASE_APP_ID: ''
+  _ADMIN_EMAIL: h22-homolog-admin@example.invalid
 
 options:
   machineType: E2_MEDIUM
@@ -32,6 +34,21 @@ steps:
       - -c
       - |
         set -euo pipefail
+        if ! [[ "${_API_BASE_URL}" =~ ^https://aprova-h22-homolog-api-[a-z0-9.-]+[.]run[.]app$$ ]]; then
+          echo "ERRO: _API_BASE_URL deve ser a origem HTTPS da API exclusiva h22-homolog." >&2; exit 1
+        fi
+        case "${_FIREBASE_PROJECT_ID}" in
+          ''|aprova-33) echo "ERRO: Firebase de teste separado da producao e obrigatorio." >&2; exit 1 ;;
+          *test*|*homolog*|*staging*) ;;
+          *) echo "ERRO: o projeto Firebase deve identificar explicitamente teste/homologacao/staging." >&2; exit 1 ;;
+        esac
+        if [[ "${_FIREBASE_AUTH_DOMAIN}" != "${_FIREBASE_PROJECT_ID}.firebaseapp.com" ]]; then
+          echo "ERRO: o dominio Firebase deve corresponder ao projeto de teste selecionado." >&2; exit 1
+        fi
+        case "${_ADMIN_EMAIL}" in
+          h22-homolog-admin@example.invalid) ;;
+          *) echo "ERRO: use somente a identidade administrativa sintetica da homologacao." >&2; exit 1 ;;
+        esac
         case "${_FIREBASE_API_KEY}" in
           AIza*) ;;
           *) echo "ERRO: _FIREBASE_API_KEY ausente ou fora do formato (deve comecar com AIza)." >&2; exit 1 ;;
@@ -42,6 +59,27 @@ steps:
         esac
         echo "Configuracao Firebase presente e com formato valido."
 
+  - id: api-tests
+    name: golang:1.25-bookworm
+    dir: apps/api
+    entrypoint: bash
+    args: ['-ceu', 'go test -mod=vendor -p=1 ./...']
+    waitFor: ['check-firebase-config']
+
+  - id: frontend-tests
+    name: node:24-bookworm-slim
+    dir: apps/web
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        npm ci --no-audit --no-fund
+        node scripts/test-admin-email.cjs
+        node scripts/test-harrison22e-markup.cjs
+        npx next typegen
+        npx tsc --noEmit
+    waitFor: ['check-firebase-config']
+
   - id: build-api
     name: gcr.io/cloud-builders/docker
     args:
@@ -49,7 +87,7 @@ steps:
       - -t
       - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-api:$BUILD_ID
       - apps/api
-    waitFor: ['check-firebase-config']
+    waitFor: ['api-tests']
 
   - id: push-api
     name: gcr.io/cloud-builders/docker
@@ -74,8 +112,10 @@ steps:
       - NEXT_PUBLIC_FIREBASE_PROJECT_ID=${_FIREBASE_PROJECT_ID}
       - --build-arg
       - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
+      - --build-arg
+      - NEXT_PUBLIC_ADMIN_EMAIL=${_ADMIN_EMAIL}
       - apps/web
-    waitFor: ['check-firebase-config']
+    waitFor: ['frontend-tests']
 
   - id: push-web
     name: gcr.io/cloud-builders/docker

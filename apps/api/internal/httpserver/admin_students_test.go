@@ -48,6 +48,7 @@ func TestValidPaymentStatus(t *testing.T) {
 }
 
 func TestAdminOnlyUsesVerifiedEmail(t *testing.T) {
+	t.Setenv("APROVA_ADMIN_EMAIL", "")
 	next := http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) { w.WriteHeader(http.StatusNoContent) })
 	handler := adminOnly(next)
 
@@ -73,6 +74,41 @@ func TestAdminOnlyUsesVerifiedEmail(t *testing.T) {
 				t.Fatalf("want status %d, got %d", test.want, rec.Code)
 			}
 		})
+	}
+}
+
+func TestAdminOnlyUsesConfiguredSyntheticIdentity(t *testing.T) {
+	t.Setenv("APROVA_ADMIN_EMAIL", " H22-HOMOLOG-ADMIN@EXAMPLE.INVALID ")
+	next := http.HandlerFunc(func(w http.ResponseWriter, _ *http.Request) { w.WriteHeader(http.StatusNoContent) })
+	handler := adminOnly(next)
+	for _, test := range []struct {
+		email string
+		want  int
+	}{
+		{"h22-homolog-admin@example.invalid", http.StatusNoContent},
+		{" H22-HOMOLOG-ADMIN@EXAMPLE.INVALID ", http.StatusNoContent},
+		{adminEmail, http.StatusForbidden},
+		{"aluno@example.invalid", http.StatusForbidden},
+		{"", http.StatusForbidden},
+	} {
+		t.Run(test.email, func(t *testing.T) {
+			req := httptest.NewRequest(http.MethodGet, "/api/admin/harrison-22e", nil)
+			if test.email != "" {
+				req = req.WithContext(auth.WithUser(req.Context(), auth.User{UID: "synthetic", Email: test.email}))
+			}
+			rec := httptest.NewRecorder()
+			handler.ServeHTTP(rec, req)
+			if rec.Code != test.want {
+				t.Fatalf("want status %d, got %d", test.want, rec.Code)
+			}
+		})
+	}
+}
+
+func TestAdminEmailWhitespaceKeepsProductionDefault(t *testing.T) {
+	t.Setenv("APROVA_ADMIN_EMAIL", " \t ")
+	if got := adminAccountEmail(); got != adminEmail {
+		t.Fatalf("blank configuration changed the default administrator")
 	}
 }
 
