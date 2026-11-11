@@ -102,3 +102,34 @@ confundir indexação com navegação HTTP.
 
 Continuam pendentes revisão dos limites, revisão médica/editorial, 133 figuras
 triadas e direitos. UNREVIEWED / body_span_verified=false devem ser preservados.
+
+## Continuidade no executor gerenciado (após `f9ac4d2`)
+
+Uma nova sessão retomou a branch no HEAD remoto `f9ac4d2` e executou os checks
+locais que haviam ficado pendentes, sem reimportação, migration ou escrita no
+banco:
+
+- `node apps/web/scripts/test-harrison22e-markup.cjs`: **PASS** com o componente
+  TSX real (quebras de tabela, negrito, lista numerada e escape de script).
+- `npx next build --webpack`: **PASS**, incluindo TypeScript e as 17 páginas
+  estáticas; `/admin/harrison-22e` e `/harrison-22e` constam no artefato.
+- `go test -mod=vendor ./...` com Go 1.25.0: **PASS** em todos os pacotes da API.
+- Regressões sintéticas dos scripts de homologação: **7/7 PASS** (2 de smoke,
+  3 de SHA-256 de mídia e 2 de pinagem/guarda do Neon).
+
+O build padrão do Next com Turbopack não pôde abrir a porta interna usada pelo
+processador de CSS neste executor (`Operation not permitted`); o build Webpack
+equivalente concluiu. O build Docker local da API foi interrompido por falta de
+espaço do storage VFS ao expandir a imagem-base; a compilação e os testes Go
+diretos concluíram em seguida. Esses dois eventos são limitações do executor e
+não foram classificados como deploy ou E2E.
+
+O Neon exclusivo foi reconfirmado por `SELECT` somente leitura: banco
+`aprova_h22_staging`, migration 31, `dirty=false`, 20 partes, 20 leituras, 505
+capítulos, 0 limites verificados, curso não publicado, módulo inativo e 0
+concessões em `user_modules`.
+
+A sessão continua sem identidade GCP/Firebase configurada e os quatro ZIPs não
+estão materializados no workspace. Portanto nenhum recurso remoto, URL, usuário
+Firebase ou montagem de mídia foi criado; os testes HTTP reais permanecem
+0/20 leituras, 0/505 capítulos e 0/1926 imagens. Produção permaneceu inalterada.
