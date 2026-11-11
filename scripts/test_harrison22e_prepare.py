@@ -33,7 +33,13 @@ class ZIPAuditTest(unittest.TestCase):
             self.assertEqual(report['issues'], [])
             self.assertFalse(report['parts'][0]['chapter_index'][0]['content_span_verified'])
             self.assertEqual(report['parts'][0]['questions_state'], 'NONE_VERIFIED')
-            self.assertEqual((root / 'extracted' / 'Parte_01.md').read_text(), SOURCE)
+            # Extraction copies raw bytes, so the round-trip must compare as
+            # UTF-8 explicitly; read_text() defaults to the platform locale
+            # (cp1252 on Windows) and would corrupt em dashes and accents.
+            self.assertEqual(
+                (root / 'extracted' / 'Parte_01.md').read_text(encoding='utf-8'),
+                SOURCE,
+            )
 
     def test_traversal_rejected(self):
         with tempfile.TemporaryDirectory() as d:
