@@ -25,9 +25,33 @@ type publicOfferResponse struct {
 	PrivacyPolicyVersion string    `json:"privacy_policy_version"`
 }
 
+// Commercial retirement never changes enrollments, publication or student access.
+const closedExuPreparationSlug = "medico-plantonista-exu-pe-2026"
+
+const pmpePreparationSlug = "pmpe-qom-clinica-geral-2026"
+
+// A configured plan alone must not advertise the new PMPE acquisition flow.
+// Keep other course contracts unchanged while PMPE is brought online.
+func publicOfferCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.HandlerFunc {
+	loadOffer := publicOfferHandler(pool)
+	return func(w http.ResponseWriter, r *http.Request) {
+		if chi.URLParam(r, "courseSlug") == pmpePreparationSlug &&
+			(checkout == nil || !checkout.client.IsProduction() || checkout.callbackBaseURL == "" || len(checkout.webhookToken) < 32) {
+			w.Header().Set("Cache-Control", "no-store")
+			writeError(w, http.StatusServiceUnavailable, "purchase is not available")
+			return
+		}
+		loadOffer(w, r)
+	}
+}
+
 func publicOfferHandler(pool *pgxpool.Pool) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		slug := chi.URLParam(r, "courseSlug")
+		if slug == closedExuPreparationSlug {
+			writeError(w, http.StatusNotFound, "offer not available")
+			return
+		}
 		var out publicOfferResponse
 		var examDate time.Time
 		if err := pool.QueryRow(r.Context(), `
@@ -37,7 +61,9 @@ func publicOfferHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			JOIN module_offers mo ON mo.module_id = m.id AND mo.is_active = true
 			JOIN plans p ON p.id = mo.plan_id AND p.is_active = true AND p.price_cents > 0
 			WHERE c.slug = $1 AND c.is_published = true
-		`, slug).Scan(&out.CourseSlug, &out.CourseTitle, &out.ModuleID, &out.AmountCents, &examDate); err != nil {
+			AND m.slug <> $2
+			AND NOT EXISTS (SELECT 1 FROM courses retired WHERE retired.module_id = m.id AND retired.slug = $2)
+		`, slug, closedExuPreparationSlug).Scan(&out.CourseSlug, &out.CourseTitle, &out.ModuleID, &out.AmountCents, &examDate); err != nil {
 			if errors.Is(err, pgx.ErrNoRows) {
 				writeError(w, http.StatusNotFound, "offer not available")
 				return

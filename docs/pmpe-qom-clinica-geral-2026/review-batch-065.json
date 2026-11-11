@@ -1,0 +1,2699 @@
+{
+  "batch_id": "065",
+  "authored_at": "2026-10-21",
+  "commentaries_drafted": 40,
+  "alternative_analyses_drafted": 200,
+  "independent_review": "NOT_RUN",
+  "source_validation": "SELECTED_LOCATORS_PER_OPTION_NOT_FULL_CLEARANCE",
+  "approved": 0,
+  "references": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q031",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-01",
+      "commentary": "B é a resposta histórica. A avaliação inicial busca ameaças imediatas à vida e permite intervir à medida que são identificadas; o exame detalhado vem depois da estabilização inicial.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "O exame completo integra avaliação secundária; esperar sua conclusão pode atrasar tratamento de ameaças imediatas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE."
+        },
+        {
+          "letter": "B",
+          "rationale": "Identificar e tratar deterioração potencialmente fatal é o objetivo da abordagem sistemática inicial.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE."
+        },
+        {
+          "letter": "C",
+          "rationale": "A investigação etiológica continua, mas não deve retardar medidas de suporte diante de risco imediato.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE."
+        },
+        {
+          "letter": "D",
+          "rationale": "Organizar fluxo é necessário ao serviço, porém não define a finalidade clínica da avaliação primária.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE."
+        },
+        {
+          "letter": "E",
+          "rationale": "POCUS pode auxiliar situações selecionadas; não substitui avaliação e intervenção sistemáticas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC: apresentação do curso, avaliação inicial e abordagem ABCDE/SAMPLE."
+        }
+      ],
+      "open_issue": "Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-286"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q032",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-13",
+      "commentary": "D corresponde ao antiarrítmico previsto após o terceiro choque no algoritmo de FV/TV sem pulso persistente. A desfibrilação e a RCP de qualidade continuam prioritárias.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A adrenalina aparece antes, no ciclo após o segundo choque; repetir conforme intervalo não a torna o novo antiarrítmico solicitado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR."
+        },
+        {
+          "letter": "B",
+          "rationale": "Atropina pertence ao manejo de certas bradicardias com pulso, não ao algoritmo de FV/TV sem pulso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR."
+        },
+        {
+          "letter": "C",
+          "rationale": "Adenosina pode ser usada em taquicardias selecionadas com pulso; não trata FV.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR."
+        },
+        {
+          "letter": "D",
+          "rationale": "Amiodarona, ou lidocaína como alternativa, integra o ciclo após o terceiro choque.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR."
+        },
+        {
+          "letter": "E",
+          "rationale": "Magnésio não é medicação rotineira para qualquer ritmo chocável; exige indicação específica.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR."
+        }
+      ],
+      "open_issue": "Interpretar a pergunta como inclusão do antiarrítmico no ciclo, não proibição de adrenalina já programada. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-273",
+        "SRC-275"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q033",
+      "historical_final_answer": "C",
+      "topic_candidate": "CE-01",
+      "commentary": "C é o gabarito histórico: ETCO2 baixo durante RCP pede reavaliação da qualidade das compressões, ventilação e outros determinantes. O número isolado não diagnostica a causa nem autoriza encerrar a reanimação.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A administração de adrenalina segue ritmo/tempo; não é decidida exclusivamente pelo valor de ETCO2.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP."
+        },
+        {
+          "letter": "B",
+          "rationale": "Trocar para dispositivo supraglótico exige avaliação da via aérea; ETCO2 de8 isoladamente não demonstra falha do dispositivo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP."
+        },
+        {
+          "letter": "C",
+          "rationale": "Reavaliar e melhorar compressões é uma resposta compatível com ETCO2 baixo ou em queda.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP."
+        },
+        {
+          "letter": "D",
+          "rationale": "Gasometria pode ter indicação contextual, mas não deve atrasar a correção imediata da RCP.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP."
+        },
+        {
+          "letter": "E",
+          "rationale": "Radiografia não é a prioridade para corrigir baixa perfusão durante compressões.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP."
+        }
+      ],
+      "open_issue": "Conferir permeabilidade/posição da via aérea e ventilação; não transformar ETCO2 em medida exclusiva da qualidade. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-273",
+        "SRC-275"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q035",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-01",
+      "commentary": "D é a alternativa histórica incorreta. Capnografia informa CO2 expirado e pode apoiar monitorização da ventilação, qualidade da RCP e suspeita de retorno da circulação; não confirma diretamente pneumotórax hipertensivo.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A tendência do ETCO2 pode ajudar a reavaliar a RCP, com influência de ventilação, drogas e causa da parada.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término."
+        },
+        {
+          "letter": "B",
+          "rationale": "Elevação sustentada pode sugerir retorno circulatório; correlacionar com outros sinais sem interrupções prolongadas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término."
+        },
+        {
+          "letter": "C",
+          "rationale": "ETCO2 pode contribuir à avaliação prognóstica, mas não deve ser usado sozinho para interromper esforços.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término."
+        },
+        {
+          "letter": "D",
+          "rationale": "Pneumotórax hipertensivo requer avaliação clínica e ferramentas apropriadas; não é diagnóstico específico da capnografia.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término."
+        },
+        {
+          "letter": "E",
+          "rationale": "Capnografia com onda contínua é recomendada para confirmar e acompanhar o tubo traqueal, considerando o contexto de baixo fluxo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término."
+        }
+      ],
+      "open_issue": "A redação C só é aceitável como contribuição multimodal, jamais critério prognóstico único. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-273",
+        "SRC-275"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q036",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-02",
+      "commentary": "D é a melhor opção entre as oferecidas. Se atropina for ineficaz na bradicardia com comprometimento, o algoritmo admite infusão de adrenalina ou dopamina e/ou estimulação transcutânea.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Noradrenalina não é a infusão cronotrópica explicitada nesse ramo do algoritmo de bradicardia.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025, bradicardia com pulso, boxes5–6."
+        },
+        {
+          "letter": "B",
+          "rationale": "Vasopressina não integra esse passo do algoritmo de bradicardia com pulso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025, bradicardia com pulso, boxes5–6."
+        },
+        {
+          "letter": "C",
+          "rationale": "Dobutamina não substitui automaticamente as opções de adrenalina/dopamina ou estimulação previstas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025, bradicardia com pulso, boxes5–6."
+        },
+        {
+          "letter": "D",
+          "rationale": "Adrenalina em infusão é uma das alternativas após atropina ineficaz.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025, bradicardia com pulso, boxes5–6."
+        },
+        {
+          "letter": "E",
+          "rationale": "Bicarbonato não é cronotrópico de rotina; distúrbios específicos precisam ser identificados e tratados.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025, bradicardia com pulso, boxes5–6."
+        }
+      ],
+      "open_issue": "A fonte não estabelece superioridade universal da adrenalina sobre dopamina/estimulação; o gabarito depende das opções disponíveis. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-274"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q039",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-01",
+      "commentary": "D corresponde ao espaço inferior usado na regra3-3-2: relação entre proeminência/cartilagem tireoidea e região hioidea/assoalho bucal. É uma triagem anatômica, com limitações de predição.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A abertura interincisiva corresponde ao primeiro componente, convencionalmente de três dedos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-288"
+          ],
+          "source_locator": "Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances."
+        },
+        {
+          "letter": "B",
+          "rationale": "A distância hioide–mento corresponde ao segundo componente de três dedos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-288"
+          ],
+          "source_locator": "Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances."
+        },
+        {
+          "letter": "C",
+          "rationale": "A distância incisivos–mastoide não é o componente2 da regra.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-288"
+          ],
+          "source_locator": "Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances."
+        },
+        {
+          "letter": "D",
+          "rationale": "O espaço tireo-hioideo, descrito na prova como tireoide–assoalho da boca, é o componente de dois dedos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-288"
+          ],
+          "source_locator": "Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances."
+        },
+        {
+          "letter": "E",
+          "rationale": "Mento–odontoide não integra a avaliação externa descrita pela regra.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-288"
+          ],
+          "source_locator": "Pesquisa2022, Methods: interincisor, hyoid-to-mental e thyroid-to-hyoid distances."
+        }
+      ],
+      "open_issue": "Variações de nomenclatura entre manuais exigem reconciliação editorial; não usar como medida única para prever intubação difícil. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-288"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q048",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-01",
+      "commentary": "B é a resposta histórica. Na avaliação inicial da perfusão, usam-se sinais clínicos rapidamente disponíveis e sua evolução, como enchimento capilar, pele e estado mental. Nenhum achado isolado exclui choque.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Cristaloides são a base usual da expansão inicial no contexto séptico; a fonte consultada não apoia preferência universal por albumina.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-287",
+            "SRC-286"
+          ],
+          "source_locator": "MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial."
+        },
+        {
+          "letter": "B",
+          "rationale": "Enchimento capilar, coloração/temperatura cutânea e consciência ajudam a reconhecer hipoperfusão e acompanhar resposta.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-287",
+            "SRC-286"
+          ],
+          "source_locator": "MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial."
+        },
+        {
+          "letter": "C",
+          "rationale": "LinhasA não constituem padrão obrigatório do choque cardiogênico; presença de congestão e etiologia modificam o ultrassom.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-287",
+            "SRC-286"
+          ],
+          "source_locator": "MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial."
+        },
+        {
+          "letter": "D",
+          "rationale": "A avaliação e o suporte iniciais não devem depender da disponibilidade de cateter de artéria pulmonar.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-287",
+            "SRC-286"
+          ],
+          "source_locator": "MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial."
+        },
+        {
+          "letter": "E",
+          "rationale": "Choque neurogênico é distributivo; choque medular designa fenômeno neurológico distinto, não categoria obstrutiva.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-287",
+            "SRC-286"
+          ],
+          "source_locator": "MS/Conitec, suporte hemodinâmico: sinais de hipoperfusão e reposição; OMS/BEC: avaliação inicial."
+        }
+      ],
+      "open_issue": "Fonte hemodinâmica consultada tem contextoCOVID/sepse. C–E exigem fontes específicas de ultrassom e classificação dos choques antes de aprovação integral. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-287",
+        "SRC-286"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q053",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-08",
+      "commentary": "B é o gabarito histórico. No paciente após quimioterapia, alterações inespecíficas exigem avaliação clínica e laboratorial dirigida. Ácido úrico, potássio, cálcio e fósforo integram a investigação de lise tumoral.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A lise pode ocorrer espontaneamente ou após tratamento, com janela que não se limita às primeiras48 horas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-289"
+          ],
+          "source_locator": "eviQ108: Background, definição Cairo-Bishop e fatores de risco."
+        },
+        {
+          "letter": "B",
+          "rationale": "O conjunto laboratorial permite investigar alterações metabólicas características de lise tumoral.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-289"
+          ],
+          "source_locator": "eviQ108: Background, definição Cairo-Bishop e fatores de risco."
+        },
+        {
+          "letter": "C",
+          "rationale": "Quimioterapia pode aumentar vulnerabilidade infecciosa; estabilidade inicial não elimina infecção.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-289"
+          ],
+          "source_locator": "eviQ108: Background, definição Cairo-Bishop e fatores de risco."
+        },
+        {
+          "letter": "D",
+          "rationale": "Cateter de longa permanência deve ser avaliado como possível foco, conforme apresentação clínica.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-289"
+          ],
+          "source_locator": "eviQ108: Background, definição Cairo-Bishop e fatores de risco."
+        },
+        {
+          "letter": "E",
+          "rationale": "História de antibióticos, mucosas e outros riscos não deve ser descartada por pressuposta baixa gravidade.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-289"
+          ],
+          "source_locator": "eviQ108: Background, definição Cairo-Bishop e fatores de risco."
+        }
+      ],
+      "open_issue": "Fonte sustenta especificamente lise tumoral. Investigação de infecção/cateter e estratificação oncológica completa precisam de fontes adicionais; reclassificar tema predominante CE09/CE13 na revisão de aderência se indicado. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-289"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q057",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-13",
+      "commentary": "D preserva a unidade correta da infusão de adrenalina para bradicardia: microgramas por minuto, titulados conforme resposta. Não confundir infusão com bolus empregado na PCR.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Inclui peso no denominador, divergindo da faixa de adrenalina apresentada pelo algoritmo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274",
+            "SRC-273"
+          ],
+          "source_locator": "AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR."
+        },
+        {
+          "letter": "B",
+          "rationale": "1 mg é a dose de bolus do algoritmo de PCR, não a infusão solicitada para bradicardia.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274",
+            "SRC-273"
+          ],
+          "source_locator": "AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR."
+        },
+        {
+          "letter": "C",
+          "rationale": "A faixa por quilograma corresponde à dopamina, não à adrenalina.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274",
+            "SRC-273"
+          ],
+          "source_locator": "AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR."
+        },
+        {
+          "letter": "D",
+          "rationale": "2–10 mcg/min é a faixa de infusão de adrenalina indicada no algoritmo consultado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274",
+            "SRC-273"
+          ],
+          "source_locator": "AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR."
+        },
+        {
+          "letter": "E",
+          "rationale": "300 mg não corresponde a dose de adrenalina neste cenário.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274",
+            "SRC-273"
+          ],
+          "source_locator": "AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR."
+        }
+      ],
+      "open_issue": "Conferência independente de dose e unidade obrigatória; conteúdo de estudo, não prescrição individual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-274",
+        "SRC-273"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q058",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-13",
+      "commentary": "B é a resposta histórica. O algoritmo de bradicardia apresenta dopamina em infusão por peso, com titulação pela resposta clínica.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "2–10 mcg/min é a faixa de adrenalina, sem ajuste por peso nesse algoritmo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025: bradicardia, Doses/Details, Dopamine IV infusion."
+        },
+        {
+          "letter": "B",
+          "rationale": "5–20 mcg/kg/min corresponde à infusão usual de dopamina.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025: bradicardia, Doses/Details, Dopamine IV infusion."
+        },
+        {
+          "letter": "C",
+          "rationale": "12 mg não representa a infusão de dopamina descrita.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025: bradicardia, Doses/Details, Dopamine IV infusion."
+        },
+        {
+          "letter": "D",
+          "rationale": "150 mg não representa a infusão de dopamina descrita.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025: bradicardia, Doses/Details, Dopamine IV infusion."
+        },
+        {
+          "letter": "E",
+          "rationale": "1 mg é quantidade de bolus de outro contexto, sem a unidade de infusão solicitada.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-274"
+          ],
+          "source_locator": "AHA2025: bradicardia, Doses/Details, Dopamine IV infusion."
+        }
+      ],
+      "open_issue": "Dose/unidade e preparo exigem revisão médica independente antes de liberar. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-274"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q059",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-13",
+      "commentary": "B é a alternativa à amiodarona contemplada no algoritmo de PCR com FV/TV sem pulso refratária. Nenhuma dessas drogas substitui RCP e desfibrilação.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Metoprolol não é o antiarrítmico alternativo indicado nesse ramo da PCR.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos."
+        },
+        {
+          "letter": "B",
+          "rationale": "Lidocaína aparece como alternativa à amiodarona após choques persistentes.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos."
+        },
+        {
+          "letter": "C",
+          "rationale": "Procainamida pode ter papel em arritmias com pulso; não é a alternativa do algoritmo citado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos."
+        },
+        {
+          "letter": "D",
+          "rationale": "Atropina não é o antiarrítmico para FV/TV sem pulso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos."
+        },
+        {
+          "letter": "E",
+          "rationale": "Cálcio não é recomendado rotineiramente em toda PCR; indicação depende de circunstância específica.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-273",
+            "SRC-275"
+          ],
+          "source_locator": "AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos."
+        }
+      ],
+      "open_issue": "Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-273",
+        "SRC-275"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q034",
+      "historical_final_answer": "C",
+      "topic_candidate": "GS-09",
+      "commentary": "C é a resposta histórica. Em indicadores que usam uma população média no período, a estimativa no meio do intervalo é a aproximação demográfica usual. Isso não se aplica indiscriminadamente a todo indicador.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A população ao final não é a aproximação média pedida e pode distorcer indicadores com população em crescimento.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population."
+        },
+        {
+          "letter": "B",
+          "rationale": "O último censo pode estar afastado temporalmente do evento estudado; requer estimativa compatível com o período.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population."
+        },
+        {
+          "letter": "C",
+          "rationale": "A estimativa no meio do período aproxima a população média exposta ao evento.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population."
+        },
+        {
+          "letter": "D",
+          "rationale": "Acrescentar nascimentos e óbitos não inclui automaticamente migração e outros ajustes necessários.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population."
+        },
+        {
+          "letter": "E",
+          "rationale": "O início é apropriado a certas proporções de incidência, mas não substitui a população média em todas as taxas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2, incidence rate e aproximação por mid-year population."
+        }
+      ],
+      "open_issue": "Enunciado excessivamente abrangente: natalidade, mortalidade materna e incidência acumulada podem ter denominadores específicos. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-276"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q037",
+      "historical_final_answer": "D",
+      "topic_candidate": "GS-07",
+      "commentary": "D é o gabarito histórico. A taxa de ataque mede a proporção que adoece em um surto. Comparar taxas por exposição a alimentos ajuda a investigar a fonte, sem provar causalidade isoladamente.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Prevalência reúne casos existentes; não é a medida preferida do risco de adoecimento ao longo do surto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence proportion, food-specific attack rate."
+        },
+        {
+          "letter": "B",
+          "rationale": "Distribuição proporcional descreve composição dos casos, mas não fornece o risco entre expostos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence proportion, food-specific attack rate."
+        },
+        {
+          "letter": "C",
+          "rationale": "O número absoluto não considera o total de pessoas sob risco em cada exposição.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence proportion, food-specific attack rate."
+        },
+        {
+          "letter": "D",
+          "rationale": "Taxa de ataque relaciona novos casos à população sob risco no intervalo do surto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence proportion, food-specific attack rate."
+        },
+        {
+          "letter": "E",
+          "rationale": "Prevalência instantânea descreve um ponto no tempo, sem representar diretamente o risco cumulativo do surto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence proportion, food-specific attack rate."
+        }
+      ],
+      "open_issue": "Descrição numérica não basta para identificar etiologia; integrar investigação laboratorial e exposição. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-276"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q040",
+      "historical_final_answer": "D",
+      "topic_candidate": "GS-02",
+      "commentary": "D é o gabarito histórico. A LOPS é de1960 e pertence à trajetória previdenciária anterior. A questão procura o acontecimento fora do conjunto associado à reforma dos anos1980.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A VIII Conferência Nacional de Saúde de1986 é marco do movimento sanitário.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-282",
+            "SRC-281"
+          ],
+          "source_locator": "Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS."
+        },
+        {
+          "letter": "B",
+          "rationale": "O SUDS integra a transição e descentralização anteriores à consolidação constitucional do SUS.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-282",
+            "SRC-281"
+          ],
+          "source_locator": "Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS."
+        },
+        {
+          "letter": "C",
+          "rationale": "O PREV-SAÚDE é iniciativa do início dos anos1980; não confundir proposta com implantação integral.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-282",
+            "SRC-281"
+          ],
+          "source_locator": "Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS."
+        },
+        {
+          "letter": "D",
+          "rationale": "A Lei3807/1960 antecede o período delimitado e é a exclusão cronológica pretendida.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-282",
+            "SRC-281"
+          ],
+          "source_locator": "Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS."
+        },
+        {
+          "letter": "E",
+          "rationale": "As Ações Integradas de Saúde compõem a trajetória da integração assistencial nos anos1980.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-282",
+            "SRC-281"
+          ],
+          "source_locator": "Lei3807: data/objeto; Fiocruz/EPSJV, capítulo histórico, AIS/PREV-SAÚDE/SUDS."
+        }
+      ],
+      "open_issue": "LOPS verificada na primária; contexto dos demais acontecimentos apoiado em excertos primários indexados, capítulo integral pendente. Não concluir que a LOPS não teve influência histórica; a exclusão é relativa ao recorte do enunciado. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-282",
+        "SRC-281"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q049",
+      "historical_final_answer": "A",
+      "topic_candidate": "SP-07",
+      "commentary": "A é a resposta histórica. Integralidade inclui responder às múltiplas necessidades e articular cuidado em outros pontos da rede, não apenas realizar procedimentos na própria unidade.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Integralidade é o princípio definido pelo trecho da PNAB.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, operacionalização, seção1.1: Integralidade."
+        },
+        {
+          "letter": "B",
+          "rationale": "Adstrição vincula população e território à responsabilidade de uma equipe, sem esgotar o conceito apresentado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, operacionalização, seção1.1: Integralidade."
+        },
+        {
+          "letter": "C",
+          "rationale": "Universalidade trata do acesso para todas as pessoas, não da abrangência integral descrita.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, operacionalização, seção1.1: Integralidade."
+        },
+        {
+          "letter": "D",
+          "rationale": "Equidade orienta respostas conforme necessidades e desigualdades; não é o nome da definição transcrita.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, operacionalização, seção1.1: Integralidade."
+        },
+        {
+          "letter": "E",
+          "rationale": "Hierarquização organiza pontos e fluxos da rede, mas não equivale ao conjunto da definição de integralidade.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, operacionalização, seção1.1: Integralidade."
+        }
+      ],
+      "open_issue": "Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-277"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q051",
+      "historical_final_answer": "B",
+      "topic_candidate": "GS-17",
+      "commentary": "B é a alternativa incorreta segundo as diretrizes históricas do Pacto. Atenção ao idoso não transforma geriatria especializada em porta de entrada preferencial de todo o SUS.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Articulação intersetorial para integralidade está entre as diretrizes do eixo de saúde do idoso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-283"
+          ],
+          "source_locator": "Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes."
+        },
+        {
+          "letter": "B",
+          "rationale": "A formulação troca a organização pela atenção básica por porta especializada preferencial, ausente das diretrizes citadas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-283"
+          ],
+          "source_locator": "Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes."
+        },
+        {
+          "letter": "C",
+          "rationale": "Acolhimento preferencial deve respeitar critérios de risco; não significa ultrapassar situações de maior gravidade.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-283"
+          ],
+          "source_locator": "Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes."
+        },
+        {
+          "letter": "D",
+          "rationale": "A atenção domiciliar aparece entre as ações contempladas no eixo de cuidado ao idoso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-283"
+          ],
+          "source_locator": "Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes."
+        },
+        {
+          "letter": "E",
+          "rationale": "Promoção do envelhecimento ativo e saudável é diretriz expressa do Pacto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-283"
+          ],
+          "source_locator": "Portaria399/2006, AnexoI, Saúde do Idoso: diretrizes."
+        }
+      ],
+      "open_issue": "Versão histórica2006; conferir política vigente antes de uso normativo atual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-283"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q052",
+      "historical_final_answer": "C",
+      "topic_candidate": "SP-07",
+      "commentary": "C é a exclusão do elenco de2023. A composição das eMulti deve ser conferida no anexo normativo da versão exigida; não se trata de julgar a utilidade de uma profissão.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Farmacêutico clínico consta do elenco do AnexoI.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-278"
+          ],
+          "source_locator": "Portaria635/2023, AnexoI: categorias profissionais."
+        },
+        {
+          "letter": "B",
+          "rationale": "Médico veterinário consta do elenco do AnexoI.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-278"
+          ],
+          "source_locator": "Portaria635/2023, AnexoI: categorias profissionais."
+        },
+        {
+          "letter": "C",
+          "rationale": "Físico médico não consta do elenco apresentado pela Portaria635/2023.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-278"
+          ],
+          "source_locator": "Portaria635/2023, AnexoI: categorias profissionais."
+        },
+        {
+          "letter": "D",
+          "rationale": "Ginecologia/obstetrícia consta das especialidades médicas previstas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-278"
+          ],
+          "source_locator": "Portaria635/2023, AnexoI: categorias profissionais."
+        },
+        {
+          "letter": "E",
+          "rationale": "Profissional de educação física na saúde integra o elenco previsto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-278"
+          ],
+          "source_locator": "Portaria635/2023, AnexoI: categorias profissionais."
+        }
+      ],
+      "open_issue": "Não apresentar elenco2023 como inventário atualizado em2026; mudanças posteriores ainda precisam de conciliação. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-278"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q055",
+      "historical_final_answer": "E",
+      "topic_candidate": "CE-15",
+      "commentary": "E é a sequência histórica, com as cinco proposições aceitas. A prática baseada em evidências requer busca, avaliação crítica e aplicação contextual, incluindo experiência clínica e valores da pessoa.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Nega atualização e avaliação crítica, etapas necessárias para selecionar evidência utilizável.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-284"
+          ],
+          "source_locator": "Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação."
+        },
+        {
+          "letter": "B",
+          "rationale": "Exclui redução de dano e aplicação à decisão clínica, que fazem parte da finalidade descrita.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-284"
+          ],
+          "source_locator": "Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação."
+        },
+        {
+          "letter": "C",
+          "rationale": "Rejeita avaliação crítica e dimensão científica, incompatível com o método proposto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-284"
+          ],
+          "source_locator": "Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação."
+        },
+        {
+          "letter": "D",
+          "rationale": "Nega atualização e avaliação da prática enquanto mantém proposições igualmente relacionadas à MBE.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-284"
+          ],
+          "source_locator": "Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação."
+        },
+        {
+          "letter": "E",
+          "rationale": "Reúne os cinco objetivos; o êxito depende da qualidade das evidências e do contexto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-284"
+          ],
+          "source_locator": "Cochrane Handbook: planejamento, avaliação de viés, efeitos adversos e interpretação."
+        }
+      ],
+      "open_issue": "Distratores pouco discriminativos; dificuldade provisória. Fonte metodológica de síntese não documenta sozinha toda a história da MBE. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-284"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q056",
+      "historical_final_answer": "D",
+      "topic_candidate": "SP-04",
+      "commentary": "D é a alternativa ausente dos temas prioritários expressos da PNPS citada. Não confundir o elenco da promoção da saúde com o de práticas integrativas.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Cultura da paz e direitos humanos é tema prioritário expresso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-279"
+          ],
+          "source_locator": "Portaria2446/2014, art10, temas prioritários."
+        },
+        {
+          "letter": "B",
+          "rationale": "Enfrentamento do uso abusivo de álcool e outras drogas consta do elenco.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-279"
+          ],
+          "source_locator": "Portaria2446/2014, art10, temas prioritários."
+        },
+        {
+          "letter": "C",
+          "rationale": "Práticas corporais e atividades físicas integram os temas prioritários.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-279"
+          ],
+          "source_locator": "Portaria2446/2014, art10, temas prioritários."
+        },
+        {
+          "letter": "D",
+          "rationale": "A prioridade à fitoenergética e práticas curativas populares não figura no art10 citado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-279"
+          ],
+          "source_locator": "Portaria2446/2014, art10, temas prioritários."
+        },
+        {
+          "letter": "E",
+          "rationale": "Enfrentamento do tabaco e derivados é tema prioritário expresso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-279"
+          ],
+          "source_locator": "Portaria2446/2014, art10, temas prioritários."
+        }
+      ],
+      "open_issue": "Diz respeito ao elenco dessa norma; não implica exclusão de todas as ações comunitárias ou integrativas da saúde. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-279"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M66-Q059",
+      "historical_final_answer": "D",
+      "topic_candidate": "GS-09",
+      "commentary": "D completa a definição: nascimento vivo independe da duração da gestação, desde que haja algum sinal de vida após a separação. A definição não depende de peso mínimo, corte do cordão ou desprendimento placentário.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Respiração e batimentos não precisam estar ambos presentes; qualquer sinal definido de vida é suficiente.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-280"
+          ],
+          "source_locator": "Portaria72/2010, art2II, texto em Matriz de Consolidação2017."
+        },
+        {
+          "letter": "B",
+          "rationale": "O cordão pode estar ou não cortado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-280"
+          ],
+          "source_locator": "Portaria72/2010, art2II, texto em Matriz de Consolidação2017."
+        },
+        {
+          "letter": "C",
+          "rationale": "Peso e comprimento não são requisitos mínimos para classificar nascimento vivo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-280"
+          ],
+          "source_locator": "Portaria72/2010, art2II, texto em Matriz de Consolidação2017."
+        },
+        {
+          "letter": "D",
+          "rationale": "A duração da gestação não condiciona a definição, presentes os sinais de vida.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-280"
+          ],
+          "source_locator": "Portaria72/2010, art2II, texto em Matriz de Consolidação2017."
+        },
+        {
+          "letter": "E",
+          "rationale": "O desprendimento da placenta não é exigido para reconhecer nascimento vivo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-280"
+          ],
+          "source_locator": "Portaria72/2010, art2II, texto em Matriz de Consolidação2017."
+        }
+      ],
+      "open_issue": "Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-280"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q031",
+      "historical_final_answer": "C",
+      "topic_candidate": "SP-07",
+      "commentary": "C é o gabarito histórico. A coordenação acompanha e organiza o percurso da pessoa entre os pontos da rede, com responsabilização continuada pela equipe da APS.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Rede centralizada não é a diretriz de organização territorial e regional do SUS.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, seção1.2: coordenação, resolutividade e participação da comunidade."
+        },
+        {
+          "letter": "B",
+          "rationale": "Transversalidade aparece em outras políticas e debates; não substitui a diretriz nominal de coordenação da PNAB.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, seção1.2: coordenação, resolutividade e participação da comunidade."
+        },
+        {
+          "letter": "C",
+          "rationale": "Coordenar o cuidado é diretriz expressa da PNAB.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, seção1.2: coordenação, resolutividade e participação da comunidade."
+        },
+        {
+          "letter": "D",
+          "rationale": "Baixa resolutividade contraria a busca de respostas efetivas na APS.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, seção1.2: coordenação, resolutividade e participação da comunidade."
+        },
+        {
+          "letter": "E",
+          "rationale": "A participação da comunidade deve ser estimulada, não suprimida.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-277"
+          ],
+          "source_locator": "PNAB, seção1.2: coordenação, resolutividade e participação da comunidade."
+        }
+      ],
+      "open_issue": "Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-277"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q036",
+      "historical_final_answer": "B",
+      "topic_candidate": "GS-06",
+      "commentary": "B descreve prevenção quaternária: proteger pessoas de intervenções desnecessárias e de seus danos. Não significa recusar automaticamente procedimentos indicados.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "A alternativa descreve melhoria de qualidade e governança clínica, sem identificar especificamente proteção contra excessos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-294"
+          ],
+          "source_locator": "MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária."
+        },
+        {
+          "letter": "B",
+          "rationale": "Evitar dano de intervenção desnecessária é o foco da prevenção quaternária.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-294"
+          ],
+          "source_locator": "MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária."
+        },
+        {
+          "letter": "C",
+          "rationale": "Cirurgia de anomalia congênita pode ser indicada, mas não define prevenção quaternária.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-294"
+          ],
+          "source_locator": "MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária."
+        },
+        {
+          "letter": "D",
+          "rationale": "Rastreamento pode trazer benefícios e danos; sua mera realização não constitui prevenção quaternária.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-294"
+          ],
+          "source_locator": "MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária."
+        },
+        {
+          "letter": "E",
+          "rationale": "Tratar condições maternas pode prevenir complicações, mas não define a prevenção do excesso de intervenção.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-294"
+          ],
+          "source_locator": "MS, Vigiepi caderno teórico: níveis de prevenção, prevenção quaternária."
+        }
+      ],
+      "open_issue": "Trecho primário indexado; leitura integral e revisão das classificações específicas pendentes. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-294"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q041",
+      "historical_final_answer": "A",
+      "topic_candidate": "CE-01",
+      "commentary": "A é a resposta histórica. A segurança da cena precede aproximação e cuidado, protegendo equipe, vítima e outras pessoas. Avaliar risco não significa adiar ajuda que possa ser prestada com segurança.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Checar perigos da cena é a prioridade antes de iniciar contato e atendimento.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação."
+        },
+        {
+          "letter": "B",
+          "rationale": "ABCDE ocorre assim que houver acesso seguro à vítima.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação."
+        },
+        {
+          "letter": "C",
+          "rationale": "Acionar ajuda deve ocorrer precocemente, sem ingressar em cena insegura.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação."
+        },
+        {
+          "letter": "D",
+          "rationale": "EPI é necessário conforme riscos, mas não torna segura uma cena com perigos não controlados.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação."
+        },
+        {
+          "letter": "E",
+          "rationale": "DEA exige acesso seguro e avaliação da vítima; não é primeira ação antes da segurança.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-286"
+          ],
+          "source_locator": "OMS/BEC, segurança e avaliação inicial; confirmar a etapa explícita no manual antes da liberação."
+        }
+      ],
+      "open_issue": "A página consultada é índice do curso; localização integral da recomendação de segurança ainda pendente. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-286"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q046",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-06",
+      "commentary": "D é a alternativa incorreta. A prevenção de úlceras exige exame dos pés de pessoas com diabetes, incluindo as que apresentam controle glicêmico adequado; a frequência aumenta conforme o risco.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Exame neurológico avalia sensibilidade protetora e outras modalidades conforme protocolo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-290"
+          ],
+          "source_locator": "Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular."
+        },
+        {
+          "letter": "B",
+          "rationale": "Palpação dos pulsos integra a avaliação vascular.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-290"
+          ],
+          "source_locator": "Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular."
+        },
+        {
+          "letter": "C",
+          "rationale": "Inspeção busca lesões, deformidades, infecções e alterações de pele/unhas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-290"
+          ],
+          "source_locator": "Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular."
+        },
+        {
+          "letter": "D",
+          "rationale": "Restringir avaliação aos descompensados perde oportunidades de prevenção e reconhecimento de neuropatia.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-290"
+          ],
+          "source_locator": "Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular."
+        },
+        {
+          "letter": "E",
+          "rationale": "Avaliação periódica ao menos anual é a referência para baixo risco, com intervalos menores quando indicado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-290"
+          ],
+          "source_locator": "Manual do Pé Diabético2016, avaliação periódica, inspeção, avaliação neurológica/vascular."
+        }
+      ],
+      "open_issue": "Atualizar periodicidade por classificação de risco com diretriz vigente; a regra anual não serve a todos os riscos. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-290"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q050",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-08",
+      "commentary": "D é a definição histórica correta. Abscesso é uma coleção localizada de pus, geralmente na derme profunda/subcutâneo; a descrição morfológica precisa ser associada à avaliação clínica.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Inverte a distinção de tamanho: bolhas são maiores que vesículas, com limites variáveis entre referências.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-307"
+          ],
+          "source_locator": "UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo."
+        },
+        {
+          "letter": "B",
+          "rationale": "A dimensão apresentada é própria de bolha nas convenções usuais, não de vesícula.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-307"
+          ],
+          "source_locator": "UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo."
+        },
+        {
+          "letter": "C",
+          "rationale": "A descrição de lesão superficial purulenta é de pústula; furúnculo envolve infecção folicular mais profunda.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-307"
+          ],
+          "source_locator": "UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo."
+        },
+        {
+          "letter": "D",
+          "rationale": "A coleção purulenta em plano dérmico profundo ou subcutâneo define o abscesso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-307"
+          ],
+          "source_locator": "UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo."
+        },
+        {
+          "letter": "E",
+          "rationale": "A descrição de infecção folicular profunda com necrose central corresponde ao furúnculo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-307"
+          ],
+          "source_locator": "UNESP, Dicionário de Dermatologia: verbetes abscesso/bolha/vesícula/pústula/furúnculo."
+        }
+      ],
+      "open_issue": "Fonte integral e convenção de tamanho ainda por reconciliar. Complementar ao edital, sem transferir dermatologia como disciplina independente. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-307"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q051",
+      "historical_final_answer": "C",
+      "topic_candidate": "CE-08",
+      "commentary": "C é a resposta histórica: somente III. As reações hansênicas são inflamatórias e precisam de avaliação própria; não se deve interromper automaticamente o tratamento antimicrobiano pelo simples aparecimento de reação.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "I propõe suspensão automática da PQT por interação presumida; não é a orientação geral para reação.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-291"
+          ],
+          "source_locator": "Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT."
+        },
+        {
+          "letter": "B",
+          "rationale": "II restringe indevidamente a reação tipoI exclusivamente aos multibacilares.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-291"
+          ],
+          "source_locator": "Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT."
+        },
+        {
+          "letter": "C",
+          "rationale": "III identifica eritema nodoso hansênico como manifestação característica do tipoII.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-291"
+          ],
+          "source_locator": "Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT."
+        },
+        {
+          "letter": "D",
+          "rationale": "I e II contêm as duas generalizações incorretas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-291"
+          ],
+          "source_locator": "Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT."
+        },
+        {
+          "letter": "E",
+          "rationale": "Inclui III, mas mantém a restrição equivocada de II.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-291"
+          ],
+          "source_locator": "Guia Prático2017, capítulo11: diagnóstico/manejo das reações e manutenção da PQT."
+        }
+      ],
+      "open_issue": "Confrontar PCDT2022 e distinguir reação de efeito adverso medicamentoso, que pode requerer outra conduta. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-291"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q056",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-18",
+      "commentary": "B é a melhor opção inicial. A avaliação integra relato da pessoa, informação do cuidador e teste cognitivo apropriado. Testes de triagem não estabelecem sozinhos o diagnóstico de demência.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Exames podem integrar investigação etiológica, mas não substituem história, funcionalidade e avaliação cognitiva inicial.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-292"
+          ],
+          "source_locator": "OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012."
+        },
+        {
+          "letter": "B",
+          "rationale": "Ouvir pessoa e informante e aplicar triagem cognitiva é compatível com avaliação inicial estruturada.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-292"
+          ],
+          "source_locator": "OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012."
+        },
+        {
+          "letter": "C",
+          "rationale": "Encaminhar pode ser necessário, mas não elimina o papel avaliativo e longitudinal da APS.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-292"
+          ],
+          "source_locator": "OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012."
+        },
+        {
+          "letter": "D",
+          "rationale": "Ressonância não é a primeira resposta universal antes da avaliação clínica.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-292"
+          ],
+          "source_locator": "OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012."
+        },
+        {
+          "letter": "E",
+          "rationale": "Informação do acompanhante, com respeito à autonomia e contexto, pode revelar declínio funcional relevante.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-292"
+          ],
+          "source_locator": "OMS/mhGAP, Diagnosis of dementia, Recommendation(s)2012."
+        }
+      ],
+      "open_issue": "OMS recomenda testes cognitivos apropriados, sem tornar MEEM único teste obrigatório. Considerar escolaridade, linguagem e diagnósticos diferenciais. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-292"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M56-Q058",
+      "historical_final_answer": "A",
+      "topic_candidate": "CE-18",
+      "commentary": "A é o gabarito histórico: sinais piramidais não são características motoras típicas da doença de Parkinson. O diagnóstico atual exige avaliação da síndrome, critérios de suporte e sinais de alerta.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Babinski não é sinal cardinal de Parkinson; investigar outras causas, sem aplicar exclusão automática pela resposta plantar extensora isolada.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-293"
+          ],
+          "source_locator": "PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4."
+        },
+        {
+          "letter": "B",
+          "rationale": "Rigidez pode compor a síndrome parkinsoniana junto à bradicinesia.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-293"
+          ],
+          "source_locator": "PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4."
+        },
+        {
+          "letter": "C",
+          "rationale": "A progressão é componente importante da história; estabilidade prolongada pode levantar dúvida diagnóstica.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-293"
+          ],
+          "source_locator": "PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4."
+        },
+        {
+          "letter": "D",
+          "rationale": "Assimetria/início unilateral é um padrão clínico que pode apoiar a hipótese, sem ser isoladamente diagnóstico.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-293"
+          ],
+          "source_locator": "PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4."
+        },
+        {
+          "letter": "E",
+          "rationale": "Tremor de repouso pode apoiar o diagnóstico, mas sua ausência não exclui a doença.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-293"
+          ],
+          "source_locator": "PCDT2025, diagnóstico: sinais motores, critérios de suporte e sinais de alerta, PDFpp2–4."
+        }
+      ],
+      "open_issue": "O PCDT2025 explicitamente exclui resposta plantar extensora isolada do alerta piramidal. Não converter a alternativaA em critério absoluto de exclusão. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-293"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q031",
+      "historical_final_answer": "A",
+      "topic_candidate": "GS-08",
+      "commentary": "A é a resposta histórica. A OIT tem estrutura tripartite, com representação de governos, empregadores e trabalhadores. A natureza jurídica dos instrumentos depende do tipo e da ratificação.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Os três segmentos citados caracterizam o tripartismo institucional.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-300"
+          ],
+          "source_locator": "OIT, Social dialogue and tripartism: segmentos e instrumentos."
+        },
+        {
+          "letter": "B",
+          "rationale": "A descrição de três espécies normativas omite a distinção própria entre instrumentos; diretrizes não substituem a classificação de convenções e recomendações.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-300"
+          ],
+          "source_locator": "OIT, Social dialogue and tripartism: segmentos e instrumentos."
+        },
+        {
+          "letter": "C",
+          "rationale": "O campo da OIT inclui direitos e relações de trabalho e proteção social, não apenas segurança ocupacional.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-300"
+          ],
+          "source_locator": "OIT, Social dialogue and tripartism: segmentos e instrumentos."
+        },
+        {
+          "letter": "D",
+          "rationale": "Ratificação de convenção gera obrigações; não se pode afirmar ausência de força jurídica em qualquer hipótese.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-300"
+          ],
+          "source_locator": "OIT, Social dialogue and tripartism: segmentos e instrumentos."
+        },
+        {
+          "letter": "E",
+          "rationale": "Acrescenta organizações sociais como quarto polo, contrariando a estrutura tripartite.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-300"
+          ],
+          "source_locator": "OIT, Social dialogue and tripartism: segmentos e instrumentos."
+        }
+      ],
+      "open_issue": "Complementar à vigilância da saúde do trabalhador; não transferir legislação ocupacional/previdenciária integral ao PMPE. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-300"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q037",
+      "historical_final_answer": "B",
+      "topic_candidate": "GS-07",
+      "commentary": "B é o gabarito histórico. Incidência mede casos novos em população e intervalo definidos; explicitar o denominador permite distinguir proporção de incidência e taxa por pessoa-tempo.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Prevalência diz respeito aos casos existentes, e não exclusivamente aos novos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate."
+        },
+        {
+          "letter": "B",
+          "rationale": "Incidência corresponde à ocorrência de casos novos no intervalo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate."
+        },
+        {
+          "letter": "C",
+          "rationale": "Frequência é expressão genérica; não identifica a medida epidemiológica pedida.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate."
+        },
+        {
+          "letter": "D",
+          "rationale": "Odds ratio é medida de associação, não a frequência absoluta/relativa de casos novos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate."
+        },
+        {
+          "letter": "E",
+          "rationale": "Risco pode ser estimado pela incidência acumulada, mas é conceito mais amplo que o termo solicitado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-276"
+          ],
+          "source_locator": "CDC, Lesson3/Section2: incidence, incidence proportion e incidence rate."
+        }
+      ],
+      "open_issue": "Conferência de semelhança com outros itens de definição pendente; não é duplicação textual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-276"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q040",
+      "historical_final_answer": "D",
+      "topic_candidate": "GS-08",
+      "commentary": "D é o prazo mínimo geral do texto consultado:20 anos após desligamento, ressalvadas previsões diversas dos anexos da NR7. A obrigação é da organização, com responsabilidade médica sobre o prontuário.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "5 anos é inferior ao mínimo geral previsto pela NR7.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.6.1–7.6.1.3, PDFpp7–8."
+        },
+        {
+          "letter": "B",
+          "rationale": "15 anos é inferior ao mínimo geral previsto pela NR7.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.6.1–7.6.1.3, PDFpp7–8."
+        },
+        {
+          "letter": "C",
+          "rationale": "10 anos não atende ao mínimo geral da norma consultada.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.6.1–7.6.1.3, PDFpp7–8."
+        },
+        {
+          "letter": "D",
+          "rationale": "20 anos corresponde ao mínimo geral, sem apagar as exceções dos anexos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.6.1–7.6.1.3, PDFpp7–8."
+        },
+        {
+          "letter": "E",
+          "rationale": "30 anos não é o mínimo geral perguntado; conservar por prazo maior pode ocorrer por outros fundamentos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.6.1–7.6.1.3, PDFpp7–8."
+        }
+      ],
+      "open_issue": "Texto2020 e anexos: reconciliação normativa até o corte pendente. Não reduzir toda guarda documental médica a essa única norma. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-295"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q042",
+      "historical_final_answer": "E",
+      "topic_candidate": "GS-08",
+      "commentary": "E é o gabarito histórico. A exposição ao asbesto está associada a fibrose pulmonar e diferentes neoplasias; a alternativa reúne os agravos listados, sem afirmar que todos ocorrerão em cada exposto.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Asbestose é doença relacionada ao asbesto, mas não é a única possibilidade da lista.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-296"
+          ],
+          "source_locator": "OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal."
+        },
+        {
+          "letter": "B",
+          "rationale": "Mesotelioma peritoneal pode estar relacionado à exposição; a lista contém outros agravos igualmente associados.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-296"
+          ],
+          "source_locator": "OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal."
+        },
+        {
+          "letter": "C",
+          "rationale": "Câncer de laringe integra os agravos causados por asbesto, mas a resposta isolada é incompleta.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-296"
+          ],
+          "source_locator": "OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal."
+        },
+        {
+          "letter": "D",
+          "rationale": "Câncer pulmonar/brônquico também integra o espectro, sem esgotá-lo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-296"
+          ],
+          "source_locator": "OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal."
+        },
+        {
+          "letter": "E",
+          "rationale": "Reúne asbestose, mesotelioma e neoplasias de laringe e pulmão.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-296"
+          ],
+          "source_locator": "OMS, Asbestos: efeitos à saúde; ficha referenciada sobre mesoteliomas pleural/peritoneal."
+        }
+      ],
+      "open_issue": "Nexo individual e exposição precisam de avaliação; não inferir causalidade de um caso apenas pela ocupação. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-296"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q049",
+      "historical_final_answer": "E",
+      "topic_candidate": "GS-08",
+      "commentary": "E é a resposta histórica. A NR7 admite exames adicionais quando relacionados aos riscos classificados no PGR e tecnicamente justificados no PCMSO. A possibilidade não autoriza rastreamento ocupacional indiscriminado.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Exames por gênero não são automaticamente exigidos nesse dispositivo; a seleção ocupacional depende de risco e justificativa.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.5.18, PDFp6."
+        },
+        {
+          "letter": "B",
+          "rationale": "A norma não limita o médico apenas aos exames dos anexos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.5.18, PDFp6."
+        },
+        {
+          "letter": "C",
+          "rationale": "A faixa etária isolada não substitui os critérios de risco e justificativa técnica previstos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.5.18, PDFp6."
+        },
+        {
+          "letter": "D",
+          "rationale": "A exposição deve estar relacionada aos riscos classificados no PGR; a alternativa dispensa indevidamente essa vinculação.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.5.18, PDFp6."
+        },
+        {
+          "letter": "E",
+          "rationale": "Reproduz as condições para outros exames complementares, a critério do médico responsável.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-295"
+          ],
+          "source_locator": "NR7,7.5.18, PDFp6."
+        }
+      ],
+      "open_issue": "Manter o texto como referência histórica e conferir alterações até29/09/2026; regras ocupacionais não se aplicam automaticamente a todo vínculo militar. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-295"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q050",
+      "historical_final_answer": "D",
+      "topic_candidate": "GS-08",
+      "commentary": "D é o gabarito histórico. O cimento pode causar irritação e também dermatite alérgica, destacando-se sensibilização a metais como cromo e cobalto. A forma clínica não deve ser presumida apenas pela profissão.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Nem toda dermatite por cimento é alérgica; há mecanismos irritativos importantes.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-298",
+            "SRC-308"
+          ],
+          "source_locator": "MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento."
+        },
+        {
+          "letter": "B",
+          "rationale": "Intensidade/concentração e condições da exposição também influenciam a lesão.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-298",
+            "SRC-308"
+          ],
+          "source_locator": "MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento."
+        },
+        {
+          "letter": "C",
+          "rationale": "Cimento úmido é alcalino; atribuir o mecanismo à acidez elevada é incorreto.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-298",
+            "SRC-308"
+          ],
+          "source_locator": "MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento."
+        },
+        {
+          "letter": "D",
+          "rationale": "Cromo e cobalto são sensibilizantes relevantes da dermatite alérgica associada ao cimento.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-298",
+            "SRC-308"
+          ],
+          "source_locator": "MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento."
+        },
+        {
+          "letter": "E",
+          "rationale": "Reexposição ao agente pode provocar recorrência; não se deve pressupor raridade.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-298",
+            "SRC-308"
+          ],
+          "source_locator": "MS2006,cap3; SMS São Paulo, causas irritantes/alérgenos e cimento."
+        }
+      ],
+      "open_issue": "Diferenciar mecanismo irritativo/alérgico com história e testes quando indicados; sem recomendação individual de tratamento. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-298",
+        "SRC-308"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q051",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-15",
+      "commentary": "D é a definição mais adequada entre as oferecidas. Metanálise combina estatisticamente resultados de estudos que examinam questão comparável. A precisão pode aumentar, mas heterogeneidade e vieses persistem.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Listar cálculos de testes/prevalência não define a síntese estatística de estudos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-285"
+          ],
+          "source_locator": "Cochrane Handbook,10.2–10.3: princípios e ponderação."
+        },
+        {
+          "letter": "B",
+          "rationale": "Questões clínicas distintas não devem ser agregadas indiscriminadamente em média única.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-285"
+          ],
+          "source_locator": "Cochrane Handbook,10.2–10.3: princípios e ponderação."
+        },
+        {
+          "letter": "C",
+          "rationale": "Não se restringe à prevalência ou a amostras randomizadas, nem dispensa análise da incerteza.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-285"
+          ],
+          "source_locator": "Cochrane Handbook,10.2–10.3: princípios e ponderação."
+        },
+        {
+          "letter": "D",
+          "rationale": "A agregação dos resultados numéricos de estudos de uma questão é o núcleo do método.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-285"
+          ],
+          "source_locator": "Cochrane Handbook,10.2–10.3: princípios e ponderação."
+        },
+        {
+          "letter": "E",
+          "rationale": "Metanálise é uma etapa possível de revisão sistemática; os termos não são sinônimos e questões distintas exigem cautela.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-285"
+          ],
+          "source_locator": "Cochrane Handbook,10.2–10.3: princípios e ponderação."
+        }
+      ],
+      "open_issue": "“Aumento do tamanho amostral” é simplificação: quantidade de estudos não corrige viés ou incompatibilidade clínica. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-285"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q054",
+      "historical_final_answer": "B",
+      "topic_candidate": "CE-03",
+      "commentary": "B é a hipótese ocupacional histórica. Exposição crônica a poeira de sílica em marmoraria e opacidades nodulares superiores sugerem silicose; o caso requer investigação de exposição e diagnósticos diferenciais.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Asbestose está ligada ao asbesto e costuma apresentar outro contexto de exposição e padrão de fibrose.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-297"
+          ],
+          "source_locator": "Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores."
+        },
+        {
+          "letter": "B",
+          "rationale": "O trabalho com corte/polimento de pedras e o padrão descrito são compatíveis com silicose.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-297"
+          ],
+          "source_locator": "Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores."
+        },
+        {
+          "letter": "C",
+          "rationale": "Siderose relaciona-se à poeira de ferro; a exposição dominante apresentada é outra.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-297"
+          ],
+          "source_locator": "Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores."
+        },
+        {
+          "letter": "D",
+          "rationale": "Beriliose requer contexto de exposição ao berílio, não demonstrado no caso.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-297"
+          ],
+          "source_locator": "Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores."
+        },
+        {
+          "letter": "E",
+          "rationale": "Câncer relacionado ao trabalho é diferencial possível, mas o padrão descrito favorece pneumoconiose por sílica.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-297"
+          ],
+          "source_locator": "Fundacentro2025: riscos de marmorarias, sílica cristalina e lesões nodulares nos lobos superiores."
+        }
+      ],
+      "open_issue": "Resumo institucional consultado; padrões diferenciaisA/C/D/E e diagnóstico definitivo exigem fontes e avaliação clínica adicionais. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-297"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q057",
+      "historical_final_answer": "E",
+      "topic_candidate": "GS-08",
+      "commentary": "E é a resposta histórica. A organização do trabalho pode contribuir para LER/DORT; frequência e duração de ciclos, pausas e horários devem ser investigados junto a fatores físicos e psicossociais.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Queixa dolorosa sem sinal objetivo não descarta automaticamente distúrbio relacionado ao trabalho.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-309"
+          ],
+          "source_locator": "MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico."
+        },
+        {
+          "letter": "B",
+          "rationale": "O curso da dor pode oscilar e não precisa ser linear.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-309"
+          ],
+          "source_locator": "MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico."
+        },
+        {
+          "letter": "C",
+          "rationale": "A intensidade relatada não pode ser deduzida apenas da ausência de lesão física demonstrada.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-309"
+          ],
+          "source_locator": "MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico."
+        },
+        {
+          "letter": "D",
+          "rationale": "A contribuição de fatores psicossociais não está integralmente esclarecida em todas as situações.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-309"
+          ],
+          "source_locator": "MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico."
+        },
+        {
+          "letter": "E",
+          "rationale": "Ciclo de trabalho, pausas e horários integram a investigação de fatores organizacionais.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-309"
+          ],
+          "source_locator": "MS/INSS, protocoloLER/DORT, quadro de fatores de risco e diagnóstico clínico."
+        }
+      ],
+      "open_issue": "Não equiparar toda dor do trabalhador a DORT. O enunciado simplifica a evolução histórica das denominações; revisar terminologia. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-309"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q058",
+      "historical_final_answer": "D",
+      "topic_candidate": "SP-13",
+      "commentary": "D é o gabarito histórico. A NR32 trata de segurança e saúde no trabalho em serviços de saúde, incluindo medidas diante de riscos biológicos. Não é um protocolo clínico completo de profilaxia pós-exposição.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "NR10 trata de segurança em instalações e serviços em eletricidade.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-263"
+          ],
+          "source_locator": "NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos."
+        },
+        {
+          "letter": "B",
+          "rationale": "NR11 trata de transporte, movimentação, armazenagem e manuseio de materiais.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-263"
+          ],
+          "source_locator": "NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos."
+        },
+        {
+          "letter": "C",
+          "rationale": "NR31 tem escopo ligado a agricultura, pecuária, silvicultura e atividades relacionadas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-263"
+          ],
+          "source_locator": "NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos."
+        },
+        {
+          "letter": "D",
+          "rationale": "NR32 é a norma específica de serviços de saúde no contexto perguntado.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-263"
+          ],
+          "source_locator": "NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos."
+        },
+        {
+          "letter": "E",
+          "rationale": "NR38 trata de limpeza urbana e manejo de resíduos sólidos, com outro escopo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-263"
+          ],
+          "source_locator": "NR32,32.1 e32.2: objetivo/campo de aplicação e riscos biológicos."
+        }
+      ],
+      "open_issue": "A fonte principal cobreNR32; títulos/escopos das demais NRs ainda precisam de confronto integral. Aplicabilidade por vínculo requer revisão. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-263"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "FACIL",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q060",
+      "historical_final_answer": "D",
+      "topic_candidate": "CE-09",
+      "commentary": "D é a exclusão histórica. Hipercalemia pode decorrer de menor excreção renal, baixa ação da aldosterona, fármacos e redistribuição. Alcalose metabólica tende a acompanhar queda, não elevação, do potássio sérico.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Hipoaldosteronismo hiporreninêmico reduz a capacidade de excretar potássio.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-306"
+          ],
+          "source_locator": "Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo."
+        },
+        {
+          "letter": "B",
+          "rationale": "Lesão renal com oligúria pode comprometer a excreção de potássio.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-306"
+          ],
+          "source_locator": "Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo."
+        },
+        {
+          "letter": "C",
+          "rationale": "Acidose metabólica pode favorecer redistribuição extracelular; a relação varia com sua causa.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-306"
+          ],
+          "source_locator": "Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo."
+        },
+        {
+          "letter": "D",
+          "rationale": "Alcalose metabólica não é causa típica de hipercalemia; outras causas podem coexistir e devem ser procuradas.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-306"
+          ],
+          "source_locator": "Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo."
+        },
+        {
+          "letter": "E",
+          "rationale": "Espironolactona antagoniza aldosterona e pode elevar o potássio, sobretudo em contextos de risco.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-306"
+          ],
+          "source_locator": "Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo."
+        }
+      ],
+      "open_issue": "Não afirmar que qualquer acidose causa hipercalemia ou que alcalose exclui outras causas concomitantes. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-306"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "PENDING",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M59-Q046",
+      "historical_final_answer": "C",
+      "topic_candidate": "GS-08",
+      "commentary": "C é a resposta histórica. O Anexo14 inclui esgotos e coleta/industrialização do lixo urbano entre as atividades de grau máximo, observado contato permanente e enquadramento concreto.",
+      "option_analysis": [
+        {
+          "letter": "A",
+          "rationale": "Inclui exumação de corpos, que o anexo relaciona ao grau médio.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-305"
+          ],
+          "source_locator": "NR15,Anexo14,página1: grau máximo e médio."
+        },
+        {
+          "letter": "B",
+          "rationale": "Análise clínica/histopatologia e estábulos aparecem no grau médio; a lista mistura enquadramentos.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-305"
+          ],
+          "source_locator": "NR15,Anexo14,página1: grau máximo e médio."
+        },
+        {
+          "letter": "C",
+          "rationale": "Esgotos e coleta de lixo urbano estão nas hipóteses de grau máximo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-305"
+          ],
+          "source_locator": "NR15,Anexo14,página1: grau máximo e médio."
+        },
+        {
+          "letter": "D",
+          "rationale": "Resíduos de animais deteriorados e atividades de cemitério não constituem essa lista de grau máximo.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-305"
+          ],
+          "source_locator": "NR15,Anexo14,página1: grau máximo e médio."
+        },
+        {
+          "letter": "E",
+          "rationale": "Gabinetes de autópsia constam do grau médio para o pessoal técnico; a lista mistura atividades.",
+          "independently_validated": false,
+          "supporting_source_ids": [
+            "SRC-305"
+          ],
+          "source_locator": "NR15,Anexo14,página1: grau máximo e médio."
+        }
+      ],
+      "open_issue": "Complementar: enquadramento trabalhista não é automaticamente aplicável à carreira militar ou a toda exposição eventual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+      "commentary_status": "DRAFT_SELECTED_PRIMARY_SOURCES_INDEPENDENT_REVIEW_PENDING",
+      "supporting_source_ids": [
+        "SRC-305"
+      ],
+      "evidence_class": "EDITORIAL_REASONING_FROM_SELECTED_SOURCES",
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "current_medical_answer": null,
+      "countable": false,
+      "source_support_status": "SELECTED_LOCATORS_NOT_FULL_CLEARANCE",
+      "difficulty_candidate": "MEDIO",
+      "difficulty_status": "EDITORIAL_PROVISIONAL_NOT_CALIBRATED"
+    }
+  ]
+}

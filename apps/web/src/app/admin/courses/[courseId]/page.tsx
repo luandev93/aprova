@@ -57,13 +57,15 @@ export default function CourseDetailPage({ params }: PageProps<"/admin/courses/[
       if (!moduleId) {
         throw new UserFacingError("Selecione um módulo antes de salvar o curso.");
       }
+      // Bind the selected active module before publishing: new courses have
+      // no module yet and the database rejects publication without one.
+      await setCourseModule(courseId, moduleId);
       await updateCourse(courseId, {
         title: course.title,
         slug: course.slug,
         description: course.description,
         is_published: course.is_published,
       });
-      await setCourseModule(courseId, moduleId);
       reload();
     } catch (err) {
       setError(toUserMessage(err));

@@ -10,6 +10,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { ChevronRightIcon } from "@/components/icons";
 import { ProfessionIcon } from "@/components/profession-icon";
 import { apiFetch } from "@/lib/api";
+import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage, UserFacingError } from "@/lib/errors";
 
 type Module = { id: string; name: string; slug: string; exam_date: string | null; courses: { id: string; title: string; description: string }[] };
@@ -81,7 +82,7 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
 
     {selectedModule && <section style={{ marginTop: 22 }}>
       <div className="panel-title"><h2>Cursos</h2><span>{selectedModule.courses.length}</span></div>
-      {selectedModule.courses.length === 0 ? <div className="panel">Este módulo ainda não possui curso publicado.</div> : <div className="course-grid">{selectedModule.courses.map((course) => <Link key={course.id} href={`/courses/${course.id}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={selectedModule.slug} name={selectedModule.name} courseTitle={course.title} size={24}/></div><h3>{course.title}</h3><p>{course.description || "Aulas seguidas de questões."}</p><div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Entrar no curso <ChevronRightIcon size={15}/></div></Link>)}</div>}
+      {selectedModule.courses.length === 0 ? <div className="panel">Este módulo ainda não possui curso publicado.</div> : <div className="course-grid">{selectedModule.courses.map((course) => <Link key={course.id} href={`/courses/${course.id}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={selectedModule.slug} name={selectedModule.name} courseTitle={course.title} size={24}/></div><h3>{course.title}</h3><p>{withoutEditorialNotices(course.description) || "Aulas seguidas de questões."}</p><div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Entrar no curso <ChevronRightIcon size={15}/></div></Link>)}</div>}
     </section>}
   </AppShell>;
 }

@@ -1,0 +1,658 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "032-KEEP-VIII-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 19,
+    "keep_adapted": 19,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "VIII-54",
+      "topic": "doença de Kawasaki — sequela coronariana",
+      "statement": "Adulto jovem apresenta síndrome coronariana aguda e relata doença de Kawasaki na infância, tratada com imunoglobulina. Qual sequela tardia pode explicar o evento?",
+      "options": [
+        {
+          "body": "Vasculite obliterante isolada das artérias cerebrais.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Cardiomiopatia hipertrófica familiar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aneurisma coronariano com trombose ou estenose subsequente.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Calcificação difusa das válvulas mitral e aórtica como consequência obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Deficiência congênita de antitrombina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Kawasaki pode causar aneurismas coronarianos. Trombose, estenose ou alterações tardias desses vasos podem resultar em isquemia e infarto mesmo anos após a fase aguda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-56",
+      "topic": "vasculites — rendimento diagnóstico da biópsia",
+      "statement": "Em qual síndrome vasculítica a biópsia pulmonar pode ter rendimento diagnóstico particularmente útil quando há nódulos cavitários e acometimento respiratório?",
+      "options": [
+        {
+          "body": "Vasculite cutânea limitada à pele.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Vasculite por IgA sem acometimento pulmonar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Poliarterite nodosa clássica sem doença pulmonar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Granulomatose com poliangiíte.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Vasculite crioglobulinêmica sem alterações pulmonares.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A granulomatose com poliangiíte pode comprometer vias aéreas e pulmões, com nódulos e cavitações. A escolha do local de biópsia deve considerar segurança, acessibilidade e probabilidade de rendimento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-65",
+      "topic": "policondrite recidivante — associações",
+      "statement": "A policondrite recidivante pode coexistir com outras doenças inflamatórias sistêmicas. Qual combinação é compatível com associações descritas?",
+      "options": [
+        {
+          "body": "Doença de Huntington e doença celíaca.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Granulomatose com poliangiíte e artrite reumatoide.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Diabetes insípido e hemocromatose hereditária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Esclerose múltipla e doença de Wilson.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fibrose cística e doença de Kawasaki.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A policondrite recidivante pode ocorrer associada a vasculites, incluindo granulomatose com poliangiíte, e a doenças reumatológicas como artrite reumatoide.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-66",
+      "topic": "policondrite recidivante — exame físico",
+      "statement": "Paciente apresenta episódios de dor, edema e eritema da orelha externa, com preservação relativa do lóbulo. Qual diagnóstico explica melhor esse padrão?",
+      "options": [
+        {
+          "body": "Artrite gotosa da articulação temporomandibular.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Síndrome de Behçet.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Condrite infecciosa restrita ao lóbulo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de Cogan sem manifestação auricular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Policondrite recidivante.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Na policondrite recidivante, a inflamação acomete cartilagem auricular e tende a poupar o lóbulo, que não contém cartilagem. Episódios recorrentes podem deformar o pavilhão auricular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-68",
+      "topic": "sarcoidose — manifestação cutânea",
+      "statement": "Paciente com tosse seca e adenopatia hilar bilateral apresenta placas infiltradas violáceas no nariz e nas bochechas. Qual manifestação cutânea é mais compatível com sarcoidose?",
+      "options": [
+        {
+          "body": "Lúpus pérnio.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Eritema malar do lúpus.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Heliotropo da dermatomiosite.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Acne vulgar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Urticária colinérgica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Lúpus pérnio é uma manifestação cutânea crônica da sarcoidose, com lesões infiltradas violáceas em nariz e região malar. O contexto pulmonar e radiológico reforça a hipótese.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-69",
+      "topic": "sarcoidose — hipóteses patogênicas",
+      "statement": "Qual hipótese NÃO é considerada um mecanismo proposto para a patogênese da sarcoidose?",
+      "options": [
+        {
+          "body": "Predisposição genética do hospedeiro.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Resposta imune a componentes microbianos, incluindo proteínas micobacterianas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Possível participação de exposições ambientais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Expansão maligna clonal de linfócitos T auxiliares como mecanismo definidor.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Possível associação com microrganismos como Cutibacterium acnes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A sarcoidose é uma doença granulomatosa de etiologia não completamente definida. Predisposição genética, fatores ambientais e respostas imunes a possíveis antígenos infecciosos são hipóteses; expansão maligna de linfócitos T não é o mecanismo definidor.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-70",
+      "topic": "sarcoidose pulmonar — padrão radiológico",
+      "statement": "Qual padrão radiológico é característico da sarcoidose pulmonar?",
+      "options": [
+        {
+          "body": "Infiltrados exclusivamente nos lobos inferiores em todos os pacientes.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Ausência habitual de comprometimento pulmonar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Infiltrados com predomínio nos lobos superiores.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Consolidação lobar única como apresentação obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Opacidades que sempre indicam infecção bacteriana concomitante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A sarcoidose pulmonar frequentemente apresenta adenopatia hilar bilateral e acometimento parenquimatoso com predomínio superior. A apresentação é variável, e a imagem deve ser interpretada no contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-71",
+      "topic": "sarcoidose — hipercalcemia",
+      "statement": "Paciente com sarcoidose desenvolve hipercalcemia após reduzir o tratamento glicocorticoide. Qual mecanismo explica melhor esse distúrbio?",
+      "options": [
+        {
+          "body": "Aumento de produção de calcitonina pelas células C da tireoide.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Produção extrarrenal aumentada de 1,25-di-hidroxivitamina D por macrófagos granulomatosos.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Secreção excessiva de PTH por adenoma paratireoidiano como mecanismo obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Deficiência de vitamina D ativa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Redução da absorção intestinal de cálcio.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Macrófagos ativados em granulomas podem aumentar a conversão extrarrenal de 25-hidroxivitamina D em 1,25-di-hidroxivitamina D, elevando a absorção intestinal de cálcio e favorecendo hipercalcemia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-78",
+      "topic": "osteoartrite — distribuição articular",
+      "statement": "Qual articulação é relativamente poupada na distribuição típica da osteoartrite primária?",
+      "options": [
+        {
+          "body": "Interfalângica distal.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Interfalângica proximal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Quadril.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Coluna cervical.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Punho.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A osteoartrite acomete com frequência joelhos, quadris, coluna e articulações interfalângicas das mãos. O punho é relativamente menos típico, embora outras doenças articulares possam acometê-lo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-79",
+      "topic": "osteoartrite — líquido sinovial",
+      "statement": "Em paciente com dor crônica mecânica no joelho e radiografia compatível com osteoartrite, qual perfil do líquido sinovial é mais esperado se houver necessidade de artrocentese?",
+      "options": [
+        {
+          "body": "Contagem leucocitária geralmente baixa, frequentemente abaixo de 1.000 células/µL.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Predomínio de neutrófilos acima de 50.000 células/µL em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cristais de urato monossódico como achado obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cultura bacteriana positiva como critério diagnóstico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Contagem celular sempre superior à de artrite séptica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O líquido sinovial da osteoartrite costuma ser não inflamatório, com baixa contagem de leucócitos. Contagens muito elevadas exigem investigação de artrite séptica ou inflamatória.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-81",
+      "topic": "artrite por cristais — CPPD",
+      "statement": "Idosa apresenta derrame agudo no joelho, condrocalcinose radiográfica e cristais compatíveis com pirofosfato de cálcio no líquido sinovial. Qual é o diagnóstico mais provável?",
+      "options": [
+        {
+          "body": "Artrite séptica.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Artrite por depósito de pirofosfato de cálcio (CPPD).",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Artrite reumatoide soropositiva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artrite gotosa por urato monossódico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Artrite psoriásica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A combinação de condrocalcinose e cristais de pirofosfato de cálcio favorece CPPD, também chamada pseudogota. A avaliação do líquido sinovial continua importante para excluir infecção quando indicada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-82",
+      "topic": "gota — mecanismo metabólico",
+      "statement": "Homem em uso de tiazídico apresenta monoartrite aguda e cristais em forma de agulha com birrefringência negativa no líquido sinovial. Qual distúrbio metabólico está associado ao quadro?",
+      "options": [
+        {
+          "body": "Deposição de pirofosfato de cálcio por aumento da mineralização da cartilagem.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Produção de autoanticorpos contra membrana sinovial.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deficiência isolada de complemento.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Degeneração de cartilagem hialina sem cristais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hiperuricemia por produção excessiva ou excreção renal reduzida de urato.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Cristais de urato monossódico com birrefringência negativa são característicos da gota. A hiperuricemia pode resultar de produção aumentada ou, com frequência, excreção reduzida; diuréticos tiazídicos podem diminuir a excreção de urato.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-84",
+      "topic": "fibromialgia — achados clínicos",
+      "statement": "Qual achado pode ser observado em algumas pessoas com fibromialgia, embora não seja suficiente para estabelecer o diagnóstico isoladamente?",
+      "options": [
+        {
+          "body": "Sinovite erosiva persistente nas metacarpofalângicas.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Elevação obrigatória de proteína C reativa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Destruição óssea nas radiografias de mãos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desconforto à mobilização ou ao pinçamento da pele (skin-roll tenderness).",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Autoanticorpos antinucleares positivos em todos os pacientes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A fibromialgia associa-se a dor generalizada e sensibilidade aumentada. Skin-roll tenderness pode ocorrer, mas não é específica nem substitui os critérios clínicos atuais ou a avaliação de diagnósticos alternativos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-87",
+      "topic": "artropatia neuropática — causa comum",
+      "statement": "Qual condição é a causa mais frequente de artropatia neuropática (articulação de Charcot) em muitos cenários clínicos atuais?",
+      "options": [
+        {
+          "body": "Amiloidose hereditária em todos os casos.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Tabes dorsalis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Siringomielia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Diabetes mellitus com neuropatia periférica.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Insensibilidade congênita à dor.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A neuropatia diabética é uma causa importante de articulação de Charcot, sobretudo nos pés. A perda de sensibilidade protetora permite microtraumas repetidos e destruição articular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-88",
+      "topic": "baqueteamento digital — diagnóstico diferencial",
+      "statement": "Paciente apresenta baqueteamento digital. Qual condição abaixo, isoladamente, não costuma explicar esse achado e deve motivar investigação de outra causa pulmonar ou sistêmica?",
+      "options": [
+        {
+          "body": "Doença pulmonar obstrutiva crônica sem outra complicação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cardiopatia congênita cianótica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrose cística.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Carcinoma hepatocelular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipertireoidismo associado a acropaquia tireoidiana.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Baqueteamento digital associa-se a algumas doenças pulmonares, cardiopatias cianóticas, neoplasias e condições específicas como acropaquia tireoidiana. DPOC isolada não costuma causá-lo; sua presença exige procurar outra explicação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-90",
+      "topic": "bursite — causas",
+      "statement": "Qual condição abaixo não é, por si só, uma causa típica de bursite?",
+      "options": [
+        {
+          "body": "Infecção bacteriana local.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Fibromialgia.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Depósito de cristais em contexto de gota.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artrite reumatoide.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Microtrauma ou sobrecarga repetitiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Bursite pode decorrer de sobrecarga, infecção, gota ou doenças inflamatórias articulares. Fibromialgia causa dor e hipersensibilidade generalizadas, mas não é causa direta típica de inflamação de uma bursa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-92",
+      "topic": "síndrome da banda iliotibial — manejo",
+      "statement": "Corredora apresenta dor por sobrecarga na face lateral do joelho, reproduzida ao palpar o côndilo femoral lateral. Qual conduta é inadequada se a paciente pretende continuar treinando para uma prova nos próximos dias?",
+      "options": [
+        {
+          "body": "Reavaliar calçado, superfície de corrida e carga de treinamento.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Reduzir temporariamente a corrida e iniciar reabilitação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar anti-inflamatório por curto período quando não houver contraindicação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Planejar fisioterapia com alongamento e fortalecimento individualizados.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aplicar glicocorticoide local e retomar imediatamente a corrida intensa.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome da banda iliotibial é uma lesão por sobrecarga. Modificação de carga, correção de fatores biomecânicos e reabilitação são centrais; após infiltração com corticoide pode ser necessário evitar corrida por um período, não retomar imediatamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-93",
+      "topic": "ombro — capsulite adesiva",
+      "statement": "Pessoa com diabetes apresenta dor e rigidez progressiva no ombro, com limitação tanto da mobilidade ativa quanto da passiva e radiografia sem alterações degenerativas importantes. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Ruptura isolada do tendão do bíceps.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Artrite séptica do ombro.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Capsulite adesiva.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Artrose glenoumeral avançada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Luxação posterior crônica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A capsulite adesiva causa restrição progressiva de movimentos ativos e passivos e é mais frequente em pessoas com diabetes. A radiografia pode ser normal ou mostrar apenas alterações inespecíficas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VIII-94",
+      "topic": "tenossinovite de De Quervain — quadro clínico",
+      "statement": "Puérpera apresenta dor no lado radial do punho ao segurar o bebê e ao pinçar objetos. Há sensibilidade sobre o processo estiloide do rádio e a manobra de Finkelstein reproduz a dor. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Síndrome do túnel do carpo.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Artrite gotosa da primeira metacarpofalângica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fasciíte palmar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tenossinovite de De Quervain.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Artrite reumatoide com poliartrite simétrica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A tenossinovite de De Quervain envolve os tendões abdutor longo e extensor curto do polegar na região radial do punho. É comum em cuidadores de lactentes e pode ser provocada pela manobra de Finkelstein.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "028-KEEP-IV-P3",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IV-68",
+      "topic": "insuficiência cardíaca — classe funcional NYHA",
+      "statement": "Paciente com insuficiência cardíaca está confortável em repouso, mas apresenta dispneia e fadiga ao caminhar distâncias habituais, precisando interromper a atividade para se recuperar. Qual classe funcional NYHA melhor descreve o quadro?",
+      "options": [
+        {
+          "body": "Classe II.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Classe I.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Classe III.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Classe IV.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Classe V.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "NYHA II corresponde a limitação leve da atividade física: conforto em repouso, mas sintomas com atividade ordinária. A classificação depende da intensidade de esforço que desencadeia sintomas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-69",
+      "topic": "insuficiência cardíaca de alto débito — tireotoxicose",
+      "statement": "Mulher com dispneia, congestão pulmonar, edema, taquicardia, tremor fino e exoftalmia apresenta sinais de insuficiência cardíaca. Qual mecanismo é mais provável?",
+      "options": [
+        {
+          "body": "Estado de alto débito associado à tireotoxicose.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Infarto agudo com perda extensa de miocárdio como única explicação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cardiomiopatia restritiva por hemocromatose como diagnóstico obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Insuficiência cardíaca exclusivamente por anemia grave sem evidências laboratoriais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pericardite constritiva como causa específica de exoftalmia e tremor.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tireotoxicose pode produzir estado circulatório de alto débito e precipitar insuficiência cardíaca. O tratamento requer controle da causa tireoidiana e manejo da congestão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-70",
+      "topic": "insuficiência cardíaca com fração reduzida — mecanismos neuro-hormonais",
+      "statement": "Na insuficiência cardíaca com fração de ejeção reduzida, qual alteração NÃO é esperada como mecanismo compensatório crônico típico?",
+      "options": [
+        {
+          "body": "Aumento da recaptação de cálcio pelo retículo sarcoplasmático com melhora sustentada da função contrátil.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ativação do sistema renina-angiotensina-aldosterona.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento da atividade simpática noradrenérgica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Elevação de peptídeos natriuréticos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sinalização inflamatória e alterações do metabolismo miocárdico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A insuficiência cardíaca crônica envolve ativação neuro-hormonal e alterações do manejo intracelular do cálcio, com disfunção do retículo sarcoplasmático. O tratamento atual busca bloquear vias deletérias e melhorar desfechos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-71",
+      "topic": "BNP — fatores que alteram a concentração",
+      "statement": "Paciente com dispneia apresenta BNP elevado. Qual condição tende a reduzir, e não elevar, os níveis de BNP em comparação com outros pacientes de características semelhantes?",
+      "options": [
+        {
+          "body": "Obesidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Idade avançada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Insuficiência renal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Embolia pulmonar com sobrecarga ventricular direita.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sexo feminino.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Obesidade pode associar-se a concentrações relativamente menores de BNP/NT-proBNP, enquanto idade avançada, disfunção renal e estresse cardíaco podem elevá-las. Biomarcadores devem ser interpretados no contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-72",
+      "topic": "insuficiência cardíaca — remodelamento ventricular",
+      "statement": "Após infarto extenso, paciente sem terapia modificadora de prognóstico evolui com dilatação progressiva do ventrículo esquerdo e queda da fração de ejeção. Qual mecanismo NÃO explica esse remodelamento?",
+      "options": [
+        {
+          "body": "Aumento sustentado da sensibilidade beta-adrenérgica como resposta compensatória benéfica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Alterações no metabolismo e na eficiência energética dos cardiomiócitos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertrofia dos miócitos remanescentes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Perda progressiva de cardiomiócitos por diferentes formas de morte celular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mudanças nas propriedades contráteis das células miocárdicas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na insuficiência cardíaca, ocorre dessensibilização beta-adrenérgica, não aumento sustentado benéfico da sensibilidade. Neuro-hormônios, metabolismo anormal e perda celular contribuem para remodelamento progressivo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-73",
+      "topic": "ortopneia — fisiopatologia",
+      "statement": "Qual afirmação sobre ortopneia é correta?",
+      "options": [
+        {
+          "body": "Pode ser agravada por obesidade abdominal e costuma melhorar ao sentar ou elevar o tronco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Não melhora com mudança para a posição sentada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ocorre porque deitar desvia sangue para as circulações periférica e esplâncnica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sempre aparece antes da dispneia aos esforços.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A tosse noturna da insuficiência cardíaca não compartilha mecanismos com a ortopneia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ao deitar, há redistribuição de volume para a circulação central, podendo aumentar pressões de enchimento e congestão pulmonar. A ortopneia melhora ao elevar o tronco; obesidade abdominal também pode contribuir.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-74",
+      "topic": "insuficiência cardíaca — manifestações sistêmicas",
+      "statement": "Qual conjunto de sintomas pode ocorrer em insuficiência cardíaca, além de dispneia e edema periférico?",
+      "options": [
+        {
+          "body": "Confusão, saciedade precoce, noctúria e dor no hipocôndrio direito.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas dor torácica pleurítica, sem outros sintomas sistêmicos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente febre alta e exantema vesicular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apenas perda visual súbita.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum sintoma gastrointestinal, urinário ou cognitivo é possível.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Baixo débito e congestão sistêmica podem produzir confusão, saciedade precoce, noctúria e desconforto no hipocôndrio direito, entre outras manifestações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-76",
+      "topic": "insuficiência cardíaca agudamente descompensada — diurético",
+      "statement": "Paciente com insuficiência cardíaca descompensada apresenta ganho ponderal importante, estertores, turgência jugular, ascite e edema, com extremidades quentes e pressão preservada. Qual medida inicial é mais apropriada?",
+      "options": [
+        {
+          "body": "Diurético de alça intravenoso, como furosemida, com monitorização da resposta e função renal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dobutamina em todos os pacientes congestos, independentemente de perfusão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ultrafiltração imediata antes de tentar terapia farmacológica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Digoxina intravenosa como medida universal para remover volume.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cateter de artéria pulmonar obrigatório antes de qualquer diurético.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na congestão aguda com perfusão preservada, diurético de alça IV é uma intervenção inicial comum. Inotrópicos e monitorização invasiva são reservados a cenários selecionados, como hipoperfusão ou incerteza hemodinâmica relevante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-79",
+      "topic": "insuficiência cardíaca — achados do exame",
+      "statement": "Qual achado é MENOS provável em um paciente com insuficiência cardíaca clinicamente significativa?",
+      "options": [
+        {
+          "body": "ECG de 12 derivações completamente normal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão venosa jugular elevada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Edema periférico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fígado aumentado e pulsátil em congestão direita.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Terceira bulha cardíaca.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Embora nenhum achado isolado exclua ou confirme insuficiência cardíaca, um ECG inteiramente normal torna disfunção cardíaca clinicamente relevante menos provável e deve levar à revisão do diagnóstico diferencial.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-83",
+      "topic": "cardiomiopatia periparto — fatores de risco",
+      "statement": "Qual característica NÃO é considerada fator de risco clássico para cardiomiopatia periparto?",
+      "options": [
+        {
+          "body": "Primiparidade isolada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Idade materna avançada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Gestação gemelar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desnutrição.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uso de tocolíticos em contexto obstétrico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fatores associados incluem idade materna avançada, multiparidade, gestação múltipla, pré-eclâmpsia, desnutrição e uso de tocolíticos. Primiparidade isolada não é um fator clássico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-84",
+      "topic": "distrofia muscular de Duchenne — cardiomiopatia",
+      "statement": "Homem jovem com fraqueza muscular de longa evolução e dependência de cadeira de rodas apresenta cardiomiopatia dilatada. O ECG mostra ondas R altas em V1–V2 e ondas Q profundas em derivações laterais. Qual diagnóstico explica melhor o conjunto?",
+      "options": [
+        {
+          "body": "Distrofia muscular de Duchenne.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cardiopatia isquêmica aterosclerótica como causa típica nessa idade.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Comunicação interatrial isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tromboembolismo pulmonar crônico como causa de fraqueza muscular progressiva desde a infância.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Esclerose lateral amiotrófica como causa típica desse padrão eletrocardiográfico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Distrofinopatias podem causar cardiomiopatia e um padrão eletrocardiográfico característico com ondas R proeminentes nas derivações direitas e ondas Q profundas. A avaliação cardíaca é importante mesmo quando a limitação motora domina o quadro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-86",
+      "topic": "doença de Chagas — vetor",
+      "statement": "Qual inseto é o vetor clássico da transmissão vetorial de Trypanosoma cruzi?",
+      "options": [
+        {
+          "body": "Barbeiro (triatomíneo/redúvio).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Mosquito Anopheles.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Piolho corporal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Carrapato Ixodes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Carrapato estrela como vetor habitual.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A transmissão vetorial clássica da doença de Chagas ocorre por triatomíneos, cujas fezes infectadas contaminam a pele ou mucosas após a picada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-87",
+      "topic": "sarcoidose cardíaca — diagnóstico",
+      "statement": "Paciente com insuficiência cardíaca, bloqueio de condução, extrassístoles ventriculares e biópsia miocárdica com granulomas não caseosos apresenta qual diagnóstico mais provável?",
+      "options": [
+        {
+          "body": "Sarcoidose cardíaca.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Miocardite tuberculosa confirmada sem evidência microbiológica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Miocardite eosinofílica como única possibilidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença de Lyme como explicação obrigatória de granulomas não caseosos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cardiomiopatia alcoólica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sarcoidose cardíaca pode causar distúrbios de condução, arritmias ventriculares e disfunção ventricular; granulomas não caseosos apoiam o diagnóstico no contexto adequado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-88",
+      "topic": "transplante cardíaco — vasculopatia do enxerto",
+      "statement": "Cinco anos após transplante cardíaco, paciente desenvolve limitação progressiva ao esforço sem dor torácica. A função ventricular está preservada e o ECG é pouco alterado. Qual causa deve ser considerada?",
+      "options": [
+        {
+          "body": "Vasculopatia coronariana do enxerto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Rejeição aguda comprovada pela ausência de dor.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Endocardite como causa obrigatória de dispneia progressiva tardia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Efeito adverso medicamentoso como única hipótese.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Angina típica sempre presente em transplantados com doença coronariana.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A desnervação do coração transplantado pode atenuar a percepção de angina. Vasculopatia coronariana do enxerto é uma complicação tardia importante e pode manifestar-se por dispneia ou queda funcional.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-90",
+      "topic": "transplante cardíaco — técnica bicaval",
+      "statement": "Na técnica bicaval de transplante cardíaco ortotópico, qual tecido do átrio do receptor é preservado para permitir a anastomose atrial?",
+      "options": [
+        {
+          "body": "O teto do átrio esquerdo, incluindo a região de drenagem das veias pulmonares.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo o ventrículo esquerdo do receptor.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A válvula tricúspide nativa do receptor.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O septo interventricular do receptor como único tecido preservado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tecido atrial do receptor é preservado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na técnica bicaval, o tecido atrial esquerdo do receptor é preservado como cuff para anastomose com o átrio esquerdo do doador; as veias cavas e os grandes vasos são conectados separadamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-93",
+      "topic": "estenose aórtica baixo fluxo/baixo gradiente — avaliação",
+      "statement": "Paciente com fração de ejeção reduzida apresenta área valvar aórtica pequena, mas gradiente médio apenas moderado. Qual exame ajuda a diferenciar estenose verdadeiramente grave de pseudo-grave?",
+      "options": [
+        {
+          "body": "Ecocardiograma com estresse por dobutamina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste tuberculínico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia simples de tórax como exame definitivo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "BNP isolado sem avaliação valvar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "D-dímero.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "No cenário de baixo fluxo/baixo gradiente com fração de ejeção reduzida, o ecocardiograma com dobutamina ajuda a avaliar reserva de fluxo e distinguir estenose aórtica verdadeiramente grave de pseudo-grave.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-94",
+      "topic": "valva aórtica bicúspide — epidemiologia",
+      "statement": "Qual afirmação sobre a valva aórtica bicúspide é INCORRETA?",
+      "options": [
+        {
+          "body": "Há predominância de mulheres sobre homens.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É uma das cardiopatias congênitas mais comuns.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pode associar-se a dilatação e aneurisma da aorta ascendente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Algumas famílias apresentam variantes genéticas associadas, incluindo NOTCH1.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Exige seguimento da valva e da aorta conforme anatomia e gravidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A valva aórtica bicúspide é mais frequente em homens e pode associar-se a aortopatia, estenose ou regurgitação. A vigilância depende da valva e do diâmetro da aorta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-95",
+      "topic": "estenose aórtica grave — exame físico",
+      "statement": "Qual achado de pulso é característico de estenose aórtica grave?",
+      "options": [
+        {
+          "body": "Pulso carotídeo de ascensão lenta e amplitude reduzida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pulso em martelo d'água como achado típico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pulsos femorais amplos e colapsantes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sopro holossistólico apical irradiado para a axila.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sopro diastólico aspirativo como manifestação principal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O pulso parvus et tardus — pequeno e de ascensão tardia — é um achado clássico de estenose aórtica grave. A intensidade do sopro isoladamente não define gravidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-96",
+      "topic": "insuficiência aórtica crônica — hemodinâmica",
+      "statement": "Qual parâmetro tende a diminuir na insuficiência aórtica crônica grave?",
+      "options": [
+        {
+          "body": "Pressão arterial diastólica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pré-carga ventricular esquerda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diâmetro do ventrículo esquerdo em doença crônica avançada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Volume sistólico total do ventrículo esquerdo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Volume regurgitante como consequência da lesão valvar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na insuficiência aórtica, o refluxo diastólico da aorta para o ventrículo esquerdo reduz a pressão diastólica aórtica e aumenta a carga volumétrica do ventrículo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-97",
+      "topic": "insuficiência aórtica aguda grave — ponte para cirurgia",
+      "statement": "Paciente com insuficiência aórtica aguda grave, edema pulmonar e hipoperfusão aguarda cirurgia emergencial. Se a pressão arterial permitir, qual intervenção farmacológica pode reduzir a pós-carga e o volume regurgitante como medida temporária?",
+      "options": [
+        {
+          "body": "Nitroprussiato intravenoso, com monitorização hemodinâmica rigorosa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Betabloqueador intravenoso para reduzir a frequência a 60 bpm como regra.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Balão intra-aórtico, que é indicado rotineiramente em insuficiência aórtica grave.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vasopressina em dose alta como única medida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aguardar sem suporte até a cirurgia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na insuficiência aórtica aguda grave, a cirurgia é urgente. Em pacientes selecionados e com pressão suficiente, a redução de pós-carga com nitroprussiato pode melhorar o fluxo anterógrado enquanto se organiza a intervenção definitiva; balão intra-aórtico é contraindicado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-98",
+      "topic": "insuficiência aórtica — sinais físicos",
+      "statement": "Qual achado NÃO é característico de insuficiência aórtica e sugere mais uma lesão estenótica?",
+      "options": [
+        {
+          "body": "Sopro sistólico crescendo-decrescendo irradiado para as carótidas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pulso em martelo d'água.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sinal de Traube nas artérias femorais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sopro de vaivém sobre a artéria femoral comprimida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pulsação capilar ungueal alternante com pressão leve.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sopro sistólico ejetivo irradiado para as carótidas é típico de estenose aórtica. Insuficiência aórtica grave pode causar pressão de pulso ampla e sinais periféricos hiperdinâmicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-99",
+      "topic": "estenose mitral grave — hemodinâmica",
+      "statement": "Qual parâmetro costuma aumentar na estenose mitral grave?",
+      "options": [
+        {
+          "body": "Pressão do átrio esquerdo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Débito cardíaco em todas as fases da doença.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diâmetro do ventrículo esquerdo como consequência primária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Complacência vascular pulmonar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão de enchimento do ventrículo esquerdo obrigatoriamente elevada em todos os casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A obstrução ao fluxo do átrio esquerdo para o ventrículo esquerdo eleva a pressão atrial esquerda e pode causar hipertensão venosa pulmonar. O ventrículo esquerdo pode permanecer pequeno ou subpreenchido.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-100",
+      "topic": "estenose mitral e fibrilação atrial — edema pulmonar",
+      "statement": "Paciente com estenose mitral grave desenvolve fibrilação atrial de início recente e edema pulmonar. Qual intervenção é menos provável de reduzir a pressão atrial esquerda e pode piorar o enchimento?",
+      "options": [
+        {
+          "body": "Implantar marcapasso e estimular a frequência ventricular a 90 bpm sem outra indicação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diurético intravenoso para tratar congestão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Valvotomia mitral percutânea quando a anatomia e as condições clínicas permitem.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cardioversão sincronizada em cenário selecionado, após avaliação apropriada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Controle da frequência ventricular conforme estabilidade hemodinâmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Taquicardia e perda da contração atrial podem elevar a pressão atrial esquerda na estenose mitral. Estimular a frequência a 90 bpm sem indicação encurta a diástole e pode piorar o gradiente e a congestão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-101",
+      "topic": "estenose mitral — etiologia global",
+      "statement": "Qual é a causa mais comum de estenose mitral em escala mundial?",
+      "options": [
+        {
+          "body": "Doença cardíaca reumática.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Endocardite infecciosa como causa predominante.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Calcificação do anel mitral em todas as faixas etárias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Lúpus como causa mais comum.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Artrite reumatoide como etiologia predominante mundial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença reumática continua sendo a principal causa mundial de estenose mitral, embora a calcificação degenerativa do anel tenha relevância crescente em populações idosas de países de alta renda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-102",
+      "topic": "estenose mitral — resposta ao exercício",
+      "statement": "Durante exercício, paciente com estenose mitral grave apresenta elevação das pressões atriais e pulmonares. Qual variável tende a diminuir em vez de aumentar?",
+      "options": [
+        {
+          "body": "Tempo de enchimento diastólico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão atrial esquerda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Gradiente transvalvar mitral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pressão arterial pulmonar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Frequência cardíaca.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O exercício eleva a frequência cardíaca e encurta a diástole. Na estenose mitral, isso aumenta o gradiente transvalvar e as pressões atriais e pulmonares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-103",
+      "topic": "insuficiência mitral primária versus secundária",
+      "statement": "Qual definição diferencia corretamente insuficiência mitral primária da secundária?",
+      "options": [
+        {
+          "body": "Na primária, a alteração está nas estruturas valvares; na secundária, o remodelamento ventricular ou atrial impede a coaptação adequada dos folhetos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A primária ocorre apenas em crianças e a secundária apenas em idosos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A primária é sempre infecciosa e a secundária sempre congênita.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A secundária exige uma mutação valvar específica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não há diferença anatômica ou funcional entre os dois tipos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A insuficiência mitral primária decorre de doença dos folhetos, cordas ou músculos papilares. A secundária resulta de alterações geométricas do ventrículo ou átrio, com folhetos estruturalmente normais ou relativamente preservados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-104",
+      "topic": "insuficiência mitral grave — carga ventricular",
+      "statement": "Na insuficiência mitral grave, qual parâmetro NÃO tende a aumentar?",
+      "options": [
+        {
+          "body": "Pós-carga ventricular esquerda.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão atrial esquerda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Volume sistólico atrial esquerdo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pré-carga ventricular esquerda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Volume sistólico total ventricular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O refluxo para o átrio esquerdo oferece uma via de ejeção de menor impedância e pode reduzir a pós-carga efetiva, enquanto eleva a pré-carga e o volume sistólico total.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-106",
+      "topic": "prolapso da valva mitral — associações",
+      "statement": "Qual afirmação sobre prolapso da valva mitral é correta?",
+      "options": [
+        {
+          "body": "Pode estar associado a doenças do tecido conjuntivo, como síndrome de Marfan e Ehlers-Danlos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É sempre progressivo e inevitavelmente sintomático.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O folheto anterior é invariavelmente o único acometido.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O clique e o sopro ocorrem mais tarde durante Valsalva, quando o ventrículo se torna menor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não pode ocorrer em pessoas sem doença genética.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O prolapso mitral pode associar-se a doenças do tecido conjuntivo, mas também ocorre isoladamente. A redução da pré-carga durante Valsalva tende a deslocar o clique e o sopro para mais cedo na sístole.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

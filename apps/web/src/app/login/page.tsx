@@ -9,7 +9,7 @@ import {
   signInWithEmailAndPassword,
 } from "firebase/auth";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import { getFirebaseAuth } from "@/lib/firebase";
 import { Logo } from "@/components/logo";
@@ -51,6 +51,13 @@ export default function LoginPage() {
   const [supportSending, setSupportSending] = useState(false);
   const [supportError, setSupportError] = useState<string | null>(null);
   const [supportStatus, setSupportStatus] = useState<string | null>(null);
+
+  useEffect(() => {
+    const notice = window.sessionStorage.getItem("aprova.login.notice");
+    if (!notice) return;
+    window.sessionStorage.removeItem("aprova.login.notice");
+    queueMicrotask(() => setInfo(notice));
+  }, []);
 
   async function handleSubmit(event: React.FormEvent) {
     event.preventDefault();

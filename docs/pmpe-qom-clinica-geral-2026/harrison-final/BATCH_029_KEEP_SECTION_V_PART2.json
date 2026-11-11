@@ -1,0 +1,896 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "029-KEEP-V-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 26,
+    "keep_adapted": 26,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "V-14",
+      "topic": "asma fatal — histopatologia",
+      "statement": "Em asma quase fatal, qual achado NÃO é esperado como alteração típica das vias aéreas?",
+      "options": [
+        {
+          "body": "Infiltrado eosinofílico e neutrofílico difuso ocupando os espaços alveolares como padrão definidor.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Infiltração da mucosa brônquica por eosinófilos e linfócitos T ativados.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tampões de muco obstruindo o lúmen das vias aéreas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Espessamento e edema da parede brônquica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Espessamento da membrana basal com deposição subepitelial de colágeno.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A asma grave envolve inflamação e remodelamento das vias aéreas, com eosinófilos, edema, espessamento subepitelial e tampões de muco. Infiltrado alveolar difuso não é o achado histológico definidor da asma.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-40",
+      "topic": "síndrome antissintetase — doença intersticial",
+      "statement": "Mulher não fumante apresenta tosse seca, dispneia progressiva, fenômeno de Raynaud, mialgia proximal e fissuras hiperqueratósicas nas laterais dos dedos. A TC mostra doença intersticial. Qual exame é mais útil para investigar síndrome antissintetase?",
+      "options": [
+        {
+          "body": "Painel de autoanticorpos antissintetase, incluindo anti-Jo-1.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste tuberculínico isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Precipitinas contra antígenos de aves como único exame.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Biópsia pleural.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pesquisa de Legionella na urina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doença intersticial associada a miosite, Raynaud e mãos de mecânico sugere síndrome antissintetase. A investigação inclui anticorpos específicos e avaliação sistêmica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-41",
+      "topic": "doença intersticial relacionada ao tabagismo",
+      "statement": "Tabagista ativo apresenta tosse e dispneia, padrão restritivo leve e TC com nódulos centrolobulares difusos e áreas de vidro fosco. Qual intervenção é central quando se suspeita de doença intersticial relacionada ao tabagismo?",
+      "options": [
+        {
+          "body": "Cessação completa do tabagismo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nintedanibe para todos os casos, independentemente do padrão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sirolimo como tratamento padrão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Azatioprina obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibiótico prolongado sem evidência de infecção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doenças intersticiais relacionadas ao tabagismo, como bronquiolite respiratória associada à doença intersticial, exigem cessação do tabagismo. Tratamentos adicionais dependem do diagnóstico, gravidade e evolução.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-46",
+      "topic": "derrame parapneumônico em melhora — seguimento",
+      "statement": "Paciente com febre, dor pleurítica e derrame exsudativo melhora rapidamente após antibiótico; culturas e citologia são negativas e o derrame diminui em radiografia de controle. Qual é o próximo passo razoável?",
+      "options": [
+        {
+          "body": "Reavaliação clínica em curto prazo, com imagem de seguimento para confirmar resolução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Toracotomia imediata em todos os pacientes com derrame residual pequeno.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Repetir citologia diariamente até obter resultado positivo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Iniciar antifúngico sistêmico sem outra evidência.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ignorar sintomas persistentes e não realizar acompanhamento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Quando o quadro infeccioso e o derrame estão regredindo com tratamento, acompanhamento clínico e radiológico pode ser apropriado. Persistência, recorrência ou sinais de alarme exigem nova investigação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-47",
+      "topic": "mediastinite fibrosante — histoplasmose",
+      "statement": "Paisagista de região endêmica apresenta dispneia progressiva. A TC mostra calcificações mediastinais extensas envolvendo a veia cava superior e o brônquio principal direito; o teste para tuberculose é negativo. Qual abordagem é mais apropriada?",
+      "options": [
+        {
+          "body": "Encaminhar a centro especializado para avaliação de mediastinite fibrosante e possíveis intervenções vasculares ou de via aérea.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Prescrever corticoide como tratamento comprovadamente curativo para todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar antifúngico por tempo curto, que sempre reverte a fibrose estabelecida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Realizar apenas teste de antígeno urinário e dispensar avaliação anatômica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Atribuir o quadro a histoplasmose ativa sem avaliar outras causas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mediastinite fibrosante pode ocorrer após histoplasmose e comprimir estruturas mediastinais. Fibrose estabelecida frequentemente não responde a antifúngicos ou corticosteroides; casos sintomáticos complexos podem exigir equipe especializada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-50",
+      "topic": "DPOC — interpretação ácido-base",
+      "statement": "Paciente com DPOC apresenta confusão, pH 7,30, PaCO₂ de 75 mmHg e bicarbonato de 30 mEq/L. Qual interpretação ácido-base é mais provável?",
+      "options": [
+        {
+          "body": "Acidose respiratória aguda sobre crônica, com compensação metabólica parcial.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Alcalose metabólica isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Acidose metabólica isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alcalose respiratória aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Gasometria normal para o contexto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PaCO₂ muito elevada com acidemia indica acidose respiratória. O bicarbonato aumentado sugere compensação renal prévia, enquanto o pH ainda baixo aponta componente agudo sobre retenção crônica de CO₂.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-52",
+      "topic": "apneia central do sono — respiração de Cheyne-Stokes",
+      "statement": "Polissonografia mostra ciclos repetidos de aumento e redução gradual da ventilação, alternando hiperpneia e apneia. Qual paciente tem maior probabilidade de apresentar esse padrão?",
+      "options": [
+        {
+          "body": "Homem com insuficiência cardíaca sistólica avançada e fração de ejeção muito reduzida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Criança com hipertrofia adenotonsilar e ronco isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Adulto com obesidade e apneia obstrutiva típica sem cardiopatia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Mulher sem ronco, com despertares relacionados à menopausa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Adulto com rinite alérgica isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Respiração de Cheyne-Stokes e apneia central podem ocorrer na insuficiência cardíaca avançada devido à instabilidade do controle ventilatório e ao aumento do tempo de circulação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-54",
+      "topic": "hipertensão arterial pulmonar — transplante pulmonar",
+      "statement": "Paciente com hipertensão arterial pulmonar idiopática avançada e falha de tratamento específico é encaminhada para transplante pulmonar bilateral. Qual afirmação é correta?",
+      "options": [
+        {
+          "body": "A função do ventrículo direito pode recuperar-se após a redução da resistência vascular pulmonar proporcionada pelo transplante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Transplante coração-pulmão é obrigatório em todos os casos de disfunção grave do ventrículo direito.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transplante de pulmão único é sempre preferível na hipertensão arterial pulmonar idiopática.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A hipertensão arterial pulmonar nunca pode recorrer após o transplante.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pacientes com hipertensão arterial pulmonar têm contraindicação absoluta ao transplante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O ventrículo direito pode recuperar função após o transplante pulmonar ao diminuir a pós-carga pulmonar. A estratégia de transplante é individualizada; disfunção direita isoladamente não obriga transplante coração-pulmão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-55",
+      "topic": "transplante pulmonar — disfunção primária do enxerto",
+      "statement": "Dois dias após transplante pulmonar bilateral, paciente apresenta piora da oxigenação e infiltrados bilaterais. Não há sobrecarga hídrica, disfunção ventricular esquerda ou evidência clara de infecção. Qual complicação deve ser considerada?",
+      "options": [
+        {
+          "body": "Disfunção primária do enxerto pulmonar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Insuficiência cardíaca esquerda como diagnóstico obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rejeição crônica tardia como apresentação típica no segundo dia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bronquiolite obliterante como complicação imediata obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumotórax hipertensivo bilateral como única hipótese.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Disfunção primária do enxerto é uma causa de edema pulmonar não cardiogênico e hipoxemia nas primeiras 72 horas após transplante. O diagnóstico requer exclusão de outras causas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-57",
+      "topic": "escores de gravidade em UTI — limitações",
+      "statement": "Qual é o uso mais apropriado de escores como APACHE II em pacientes críticos?",
+      "options": [
+        {
+          "body": "Estratificar gravidade e apoiar comparações em pesquisa e avaliação de grupos, sem determinar isoladamente a mortalidade individual ou guiar toda a terapia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Prever com certeza o desfecho de cada paciente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Substituir o julgamento clínico e os dados evolutivos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Determinar automaticamente a limitação de suporte de vida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Escolher antibióticos específicos sem identificar o foco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Escores de gravidade são úteis para caracterização de grupos e pesquisa, mas têm limitações para prognóstico individual e não devem substituir avaliação clínica longitudinal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-58",
+      "topic": "transporte de oxigênio — componentes",
+      "statement": "Paciente politraumatizado apresenta hemoglobina de 5,2 g/dL, débito cardíaco elevado e PaO₂ de 72 mmHg com FiO₂ de 0,60. Qual variável contribui menos diretamente para o conteúdo arterial total de oxigênio?",
+      "options": [
+        {
+          "body": "PaO₂, pois o oxigênio dissolvido representa apenas pequena fração do conteúdo arterial total.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Concentração de hemoglobina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Saturação arterial de oxigênio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Débito cardíaco, quando se calcula a entrega total de oxigênio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hemoglobina e saturação em conjunto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A entrega de oxigênio depende do débito cardíaco e do conteúdo arterial, que é determinado principalmente pela hemoglobina e sua saturação. O oxigênio dissolvido, relacionado à PaO₂, contribui pouco em condições habituais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-59",
+      "topic": "hipotensão pós-intubação — causas",
+      "statement": "Paciente séptico desenvolve hipotensão imediatamente após intubação e início de ventilação com pressão positiva. Qual fator é MENOS provável como causa direta da queda pressórica?",
+      "options": [
+        {
+          "body": "Redução do trabalho respiratório após intubação, isoladamente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Efeito vasodilatador de sedativos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Redução do retorno venoso pela pressão intratorácica positiva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Intubação seletiva do brônquio principal direito com deterioração ventilatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hemorragia gastrointestinal concomitante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sedação, pressão intratorácica positiva e hipovolemia podem precipitar hipotensão após intubação. A melhora do trabalho respiratório, isoladamente, não é uma causa típica de queda pressórica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-60",
+      "topic": "teste de respiração espontânea — critérios de tolerância",
+      "statement": "Paciente ventilado por pneumonia melhora e é avaliado para teste de respiração espontânea. Qual achado é mais compatível com tolerância ao teste, em vez de predizer falha?",
+      "options": [
+        {
+          "body": "Frequência respiratória abaixo de 25 incursões por minuto, sem outros sinais de intolerância.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Saturação persistentemente abaixo de 90%.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Frequência cardíaca acima de 140 bpm.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pressão sistólica abaixo de 90 mmHg.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipertensão grave nova durante a redução da sedação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Frequência respiratória baixa e estável pode ser compatível com tolerância, enquanto hipoxemia, taquicardia importante e instabilidade hemodinâmica sugerem falha do teste. A decisão de extubação também depende de proteção de via aérea e secreções.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-62",
+      "topic": "ARDS — histopatologia precoce",
+      "statement": "Biópsia pulmonar realizada alguns dias após o início de ARDS mostra qual padrão esperado na fase aguda?",
+      "options": [
+        {
+          "body": "Dano alveolar difuso, com membranas hialinas e edema alveolar rico em proteínas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Granulomas não caseosos bem formados como padrão obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrose intersticial homogênea madura como achado invariável após quatro dias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Deposição de cristais de colesterol nos alvéolos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de lesão epitelial alveolar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O padrão histológico clássico de ARDS é dano alveolar difuso, com edema, lesão epitelial e membranas hialinas na fase exsudativa; a histologia varia com o tempo e a causa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-67",
+      "topic": "ventilação mecânica — assisto-controlada",
+      "statement": "Qual descrição corresponde à ventilação assisto-controlada?",
+      "options": [
+        {
+          "body": "Cada respiração, seja disparada pelo paciente ou pelo ventilador, recebe um volume corrente predefinido no modo volume-controlado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O ventilador apenas fornece pressão de suporte em respirações espontâneas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O modo é exclusivamente ciclado por fluxo e não permite disparo do ventilador.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O paciente deve realizar todas as respirações sem frequência mínima programada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O ventilador limita a pressão e nunca controla o volume corrente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na ventilação assisto-controlada, respirações disparadas pelo paciente ou pelo ventilador recebem a assistência programada. O modo específico pode ser controlado por volume ou por pressão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-68",
+      "topic": "ventilação mecânica — ventilação mandatória intermitente",
+      "statement": "Qual descrição corresponde à ventilação mandatória intermitente (IMV/SIMV, conforme configuração)?",
+      "options": [
+        {
+          "body": "Fornece uma ventilação-minuto mínima baseada na frequência e no volume programados; respirações espontâneas adicionais podem receber suporte conforme o modo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cada respiração é necessariamente limitada por pressão e ciclada por tempo, sem respirações espontâneas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "É um modo exclusivamente espontâneo, sem respirações mandatórias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não permite programação de frequência respiratória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "É sinônimo de ventilação não invasiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A ventilação mandatória intermitente combina respirações mandatórias programadas com a possibilidade de respirações espontâneas entre elas; a assistência dessas respirações depende da configuração.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-69",
+      "topic": "ventilação mecânica — controle por pressão",
+      "statement": "Qual característica define ventilação controlada por pressão?",
+      "options": [
+        {
+          "body": "O ventilador é limitado por pressão e ciclado por tempo; o volume corrente resultante depende da complacência e da resistência do sistema respiratório.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O volume corrente é invariavelmente fixo, independentemente da mecânica pulmonar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O modo só funciona quando o paciente está espontaneamente respirando.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A inspiração termina exclusivamente quando o fluxo cai a um limiar, sem limite de pressão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A pressão inspiratória não pode ser ajustada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na ventilação controlada por pressão, a pressão inspiratória é definida e o ciclo costuma terminar por tempo. O volume corrente varia com complacência, resistência e esforço do paciente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-70",
+      "topic": "ventilação mecânica — pressão de suporte",
+      "statement": "Qual característica corresponde à ventilação com pressão de suporte?",
+      "options": [
+        {
+          "body": "É disparada pelo paciente, limitada por pressão e geralmente ciclada quando o fluxo inspiratório cai a um limiar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todas as respirações são disparadas pelo ventilador e ciclam por tempo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O paciente não precisa apresentar esforço inspiratório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O ventilador garante volume corrente fixo independentemente do esforço e da mecânica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "É um modo reservado exclusivamente à ventilação controlada por volume.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A pressão de suporte depende de esforço inspiratório do paciente e é limitada por pressão; o volume corrente varia conforme esforço e mecânica pulmonar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-72",
+      "topic": "desmame ventilatório — segurança do teste espontâneo",
+      "statement": "Paciente em ventilação mecânica por pneumonia melhorou e está sendo considerado para teste de respiração espontânea. Qual condição sugere adiar o teste até estabilização?",
+      "options": [
+        {
+          "body": "Hipertensão nova e grave, com pressão sistólica próxima de 220 mmHg durante a redução da sedação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "FiO₂ de 0,40, isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Lesão renal aguda estável, sem repercussão respiratória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PEEP de 5 cmH₂O em paciente estável.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "História de intubação traumática sem sinais atuais de obstrução.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Instabilidade hemodinâmica significativa é motivo para adiar ou interromper o teste. A avaliação deve considerar oxigenação, esforço respiratório, estabilidade cardiovascular, estado neurológico e capacidade de proteger a via aérea.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-73",
+      "topic": "choque — resposta autonômica",
+      "statement": "Qual afirmação sobre a fisiopatologia do choque é INCORRETA?",
+      "options": [
+        {
+          "body": "A hipotensão reduz a atividade do centro vasomotor, diminuindo a descarga adrenérgica e aumentando o tônus vagal como resposta compensatória normal.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Disfunção mitocondrial pode reduzir ATP e contribuir para disfunção orgânica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mediadores inflamatórios podem contribuir para falência de múltiplos órgãos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dor e estresse podem aumentar ACTH e cortisol.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Alterações metabólicas e osmóticas podem contribuir para edema intersticial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A resposta compensatória à hipotensão geralmente aumenta a atividade simpática e reduz a influência vagal. As outras alterações descritas podem participar da fisiopatologia do choque.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-74",
+      "topic": "choque anafilático — hemodinâmica",
+      "statement": "Após picada de vespa, paciente desenvolve edema facial, dispneia e hipotensão profunda. Qual padrão hemodinâmico é compatível com choque anafilático?",
+      "options": [
+        {
+          "body": "Redução da resistência vascular sistêmica e queda das pressões de enchimento por vasodilatação e extravasamento capilar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento obrigatório da resistência vascular sistêmica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pressões de enchimento sempre elevadas por falência ventricular esquerda primária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Choque obstrutivo por tamponamento como mecanismo definidor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Débito cardíaco invariavelmente elevado em todas as fases, independentemente da gravidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A anafilaxia causa vasodilatação e aumento da permeabilidade capilar, reduzindo a resistência vascular sistêmica e o retorno venoso. O débito cardíaco depende da gravidade e da resposta compensatória; adrenalina IM é a intervenção inicial prioritária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-79",
+      "topic": "choque cardiogênico — hemodinâmica",
+      "statement": "Jovem apresenta síndrome viral seguida de dispneia, extremidades frias, turgência jugular, S3, hipotensão e lesão renal. Qual achado hemodinâmico é provável no choque cardiogênico?",
+      "options": [
+        {
+          "body": "Redução da saturação venosa mista de oxigênio, por baixo débito e maior extração tecidual.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Débito cardíaco elevado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Resistência vascular sistêmica reduzida como achado obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pressão de enchimento ventricular sempre baixa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumento do volume sistólico apesar de hipoperfusão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Choque cardiogênico geralmente cursa com baixo débito, pressões de enchimento elevadas e aumento compensatório da resistência vascular sistêmica. A saturação venosa mista tende a cair por maior extração de oxigênio.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-81",
+      "topic": "coma — herniação uncal",
+      "statement": "Após traumatismo craniano, paciente evolui com coma, pupila esquerda dilatada e fraqueza à direita. Qual mecanismo explica melhor o conjunto?",
+      "options": [
+        {
+          "body": "Herniação uncal esquerda com compressão do terceiro nervo craniano ipsilateral e comprometimento das vias motoras.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hidrocefalia comunicante sem efeito de massa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Lesão cerebelar isolada sem compressão do tronco cerebral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Neuropatia periférica bilateral.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipoglicemia sem lesão estrutural.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A herniação uncal pode comprimir o terceiro nervo craniano ipsilateral, causando midríase, e comprometer vias corticoespinais, causando déficit motor. É uma emergência neurológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-83",
+      "topic": "coma e desvio conjugado do olhar — localização",
+      "statement": "Paciente séptica evolui com redução da consciência e desvio conjugado dos olhos para a esquerda. Qual lesão pode produzir desvio do olhar em direção à lesão e sinais motores contralaterais?",
+      "options": [
+        {
+          "body": "Lesão pontina esquerda.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Lesão destrutiva do lobo frontal esquerdo, que sempre desvia o olhar para a lesão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neuropatia óptica bilateral isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Lesão cerebelar sem envolvimento de vias oculomotoras.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Encefalopatia hepática sem qualquer possibilidade de sinais focais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Lesões pontinas podem desviar o olhar conjugado para o lado da lesão; lesões destrutivas hemisféricas costumam desviar o olhar para o lado oposto à lesão. O contexto e a neuroimagem são essenciais para localizar a causa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-84",
+      "topic": "coma — definição clínica",
+      "statement": "Qual definição descreve melhor o coma?",
+      "options": [
+        {
+          "body": "Estado de inconsciência profunda, com olhos fechados, do qual o paciente não pode ser despertado por estímulos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Qualquer alteração de memória com o paciente plenamente desperto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Estado necessariamente irreversível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sinônimo de estado vegetativo persistente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Condição que exige sempre lesão estrutural demonstrada na tomografia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Coma é um estado de inconsciência em que o paciente não pode ser despertado e mantém os olhos fechados. A etiologia pode ser estrutural, tóxico-metabólica ou sistêmica; o termo não implica irreversibilidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-88",
+      "topic": "perfusão cerebral — pressão de perfusão",
+      "statement": "Como se calcula a pressão de perfusão cerebral (PPC) na prática clínica?",
+      "options": [
+        {
+          "body": "Pressão arterial média menos pressão intracraniana.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão arterial sistólica menos pressão venosa central.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pressão intracraniana menos pressão arterial média.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pressão de oclusão pulmonar menos pressão intracraniana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão arterial média mais pressão intracraniana.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A PPC é estimada por PAM − PIC. Tanto hipotensão sistêmica quanto aumento da pressão intracraniana podem comprometer a perfusão cerebral.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

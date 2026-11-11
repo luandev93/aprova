@@ -1,0 +1,590 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "028-KEEP-IV-P5",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 17,
+    "keep_adapted": 17,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IV-151",
+      "topic": "infarto renal tromboembólico — fibrilação atrial",
+      "statement": "Paciente com fibrilação atrial sem anticoagulação apresenta dor súbita no flanco, náuseas, hipertensão e elevação acentuada de LDH. A angiotomografia demonstra defeito de perfusão renal segmentar. Qual é o diagnóstico mais provável?",
+      "options": [
+        {
+          "body": "Infarto renal tromboembólico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nefropatia por contraste isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome nefrótica primária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pielonefrite não complicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cistite hemorrágica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fibrilação atrial sem anticoagulação aumenta o risco de embolia sistêmica. Dor aguda no flanco e elevação acentuada de LDH, associadas a defeito de perfusão renal, favorecem infarto renal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-153",
+      "topic": "embolia pulmonar — fisiologia respiratória",
+      "statement": "Qual alteração fisiológica é comum na embolia pulmonar aguda?",
+      "options": [
+        {
+          "body": "Hiperventilação alveolar, frequentemente com hipoxemia e aumento do gradiente alvéolo-arterial de oxigênio.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Redução obrigatória do gradiente alvéolo-arterial.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipoventilação alveolar universal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento do fluxo pulmonar para as regiões embolizadas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Correlação invariável entre tamanho do êmbolo e gradiente alvéolo-arterial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A embolia pulmonar pode provocar hiperventilação, alteração da relação ventilação/perfusão e aumento do gradiente alvéolo-arterial. A intensidade dos achados varia e não se correlaciona perfeitamente com o tamanho do êmbolo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-156",
+      "topic": "profilaxia de TEV hospitalar — medidas mecânicas",
+      "statement": "Paciente hospitalizado tem alto risco de tromboembolismo venoso, mas apresenta contraindicação temporária à anticoagulação farmacológica. Qual estratégia é apropriada?",
+      "options": [
+        {
+          "body": "Avaliar profilaxia mecânica, como compressão pneumática intermitente, e reavaliar diariamente a possibilidade de anticoagulação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Não realizar nenhuma profilaxia, independentemente do risco.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Considerar que trombose venosa profunda é sempre clinicamente evidente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Prescrever anticoagulante em dose plena apesar de contraindicação ativa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Adiar toda avaliação de risco até a alta hospitalar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A profilaxia deve ser baseada em risco trombótico e hemorrágico. Quando anticoagulação está contraindicada, medidas mecânicas podem ser indicadas; a decisão deve ser revista conforme a condição evolui.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-157",
+      "topic": "pseudoaneurisma arterial — definição",
+      "statement": "Qual característica diferencia um pseudoaneurisma de um aneurisma verdadeiro?",
+      "options": [
+        {
+          "body": "No pseudoaneurisma, há ruptura da parede arterial com coleção contida por tecidos adjacentes, sem preservação de todas as camadas da parede.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O pseudoaneurisma é sempre um artefato de imagem.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O aneurisma verdadeiro não envolve a parede arterial.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pseudoaneurismas nunca apresentam risco de sangramento.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aneurisma verdadeiro e pseudoaneurisma são termos equivalentes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Aneurisma verdadeiro envolve dilatação com as camadas da parede arterial preservadas; pseudoaneurisma resulta de ruptura contida, frequentemente após trauma ou procedimento vascular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-158",
+      "topic": "síndrome de Loeys-Dietz — genética",
+      "statement": "Paciente com aneurisma de aorta, hipertelorismo, úvula bífida e tortuosidade arterial apresenta suspeita de síndrome de Loeys-Dietz. Qual via genética está classicamente implicada?",
+      "options": [
+        {
+          "body": "Sinalização do fator de crescimento transformador beta (TGF-β), incluindo variantes em seus receptores.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Mutação do CFTR como causa específica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mutação STK11 como causa clássica da síndrome.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Deficiência isolada de fator VIII.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mutação da beta-globina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de Loeys-Dietz envolve alterações em genes da via TGF-β e associa-se a aneurismas e tortuosidade arterial, com risco de dissecção que exige acompanhamento especializado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-159",
+      "topic": "doença reumatológica — aortite e aneurisma",
+      "statement": "Qual doença reumatológica pode associar-se a aortite, insuficiência aórtica e dilatação da raiz da aorta?",
+      "options": [
+        {
+          "body": "Espondilite anquilosante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Osteoartrose isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibromialgia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Gota sem inflamação vascular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome do intestino irritável.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Espondilite anquilosante pode envolver a raiz da aorta e a valva aórtica. A presença de doença inflamatória sistêmica deve ser considerada na avaliação de aortopatia em pacientes selecionados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-160",
+      "topic": "aneurisma de aorta torácica — risco de ruptura",
+      "statement": "Entre os fatores listados, qual está mais diretamente associado ao risco futuro de ruptura de aneurisma de aorta torácica?",
+      "options": [
+        {
+          "body": "Diâmetro máximo do aneurisma.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Altura do paciente isoladamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Peso corporal isoladamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tempo desde o diagnóstico, independentemente do crescimento.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Idade isolada, sem considerar anatomia ou crescimento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O diâmetro, a velocidade de crescimento, a etiologia e outros fatores clínicos orientam o risco de complicações aórticas e o momento de intervenção.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-161",
+      "topic": "valva aórtica bicúspide — planejamento cirúrgico",
+      "statement": "Paciente com valva aórtica bicúspide necessita de troca valvar por estenose grave. Qual estrutura adicional deve ser avaliada cuidadosamente no planejamento?",
+      "options": [
+        {
+          "body": "Aorta torácica, devido à associação com aortopatia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Artérias renais em todos os pacientes, independentemente de achados.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Veia cava inferior como principal complicação da valva bicúspide.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Seio coronário como estrutura de avaliação obrigatória exclusiva.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aorta não precisa ser avaliada se a valva será substituída.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A valva aórtica bicúspide pode associar-se a dilatação da raiz e da aorta ascendente. A avaliação aórtica influencia o planejamento e pode modificar a estratégia cirúrgica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-162",
+      "topic": "doença arterial periférica — índice tornozelo-braquial",
+      "statement": "Tabagista com diabetes relata dor em panturrilhas ao caminhar que melhora com repouso e dor noturna aliviada ao deixar as pernas pendentes. Qual resultado é compatível com doença arterial periférica?",
+      "options": [
+        {
+          "body": "Índice tornozelo-braquial abaixo de 0,90.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Índice tornozelo-braquial persistentemente acima de 1,40 como resultado normal e definitivo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Índice tornozelo-braquial de 1,00 exclui doença em qualquer circunstância.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doppler venoso normal confirma doença arterial.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pulsos periféricos amplos excluem doença arterial apesar dos sintomas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Índice tornozelo-braquial abaixo de 0,90 apoia o diagnóstico de doença arterial periférica. Valores muito elevados podem indicar artérias não compressíveis e exigir testes adicionais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-163",
+      "topic": "tromboangeíte obliterante — tratamento",
+      "statement": "Homem jovem tabagista apresenta dor isquêmica distal, pulsos radiais e ulnares diminuídos e lesões segmentares de pequenos vasos. Qual intervenção tem maior chance de interromper a progressão da tromboangeíte obliterante?",
+      "options": [
+        {
+          "body": "Cessação completa do tabagismo e de toda exposição à nicotina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Prednisona como tratamento curativo padrão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticoagulação oral isolada sem parar de fumar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Enoxaparina permanente como única intervenção.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cilostazol sem modificação do tabagismo como estratégia definitiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na tromboangeíte obliterante, cessar completamente o tabagismo e a exposição à nicotina é a medida mais importante para reduzir progressão e amputações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-164",
+      "topic": "síndrome do desfiladeiro torácico — compressão vascular",
+      "statement": "Atleta que arremessa repetidamente apresenta dor e claudicação no braço ao elevar e rodar externamente o ombro; a manobra reproduz imediatamente os sintomas. Qual hipótese é mais provável?",
+      "options": [
+        {
+          "body": "Síndrome do desfiladeiro torácico com compressão neurovascular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Estenose aórtica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Abscesso epidural cervical.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Coarctação da aorta como causa exclusiva de dor unilateral desencadeada por abdução.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Distensão do bíceps como explicação obrigatória para qualquer alteração de pulso.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A compressão das estruturas neurovasculares no desfiladeiro torácico pode provocar dor, parestesias ou sintomas vasculares relacionados à posição do braço. A avaliação deve distinguir componentes arteriais, venosos e neurogênicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-165",
+      "topic": "fístula arteriovenosa traumática — insuficiência cardíaca de alto débito",
+      "statement": "Anos após ferimento penetrante no braço, paciente apresenta massa pulsátil com sopro, cardiomegalia e sinais de insuficiência cardíaca de alto débito. A compressão da massa reduz a frequência cardíaca. Qual tratamento pode corrigir a causa?",
+      "options": [
+        {
+          "body": "Reparo ou excisão cirúrgica da fístula arteriovenosa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico prolongado como tratamento definitivo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Transplante cardíaco como primeira medida em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Troca da valva mitral sem avaliar a lesão vascular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas diurético, mantendo a fístula sem intervenção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Uma fístula arteriovenosa de alto fluxo pode aumentar o débito cardíaco e causar insuficiência cardíaca. O tratamento da lesão vascular por reparo ou excisão pode resolver o mecanismo causal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-166",
+      "topic": "doença venosa crônica — fisiopatologia",
+      "statement": "Qual afirmação descreve corretamente a insuficiência venosa crônica?",
+      "options": [
+        {
+          "body": "Hipertensão venosa e extravasamento de líquido e elementos sanguíneos para os tecidos contribuem para edema e alterações cutâneas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É causada exclusivamente por insuficiência arterial.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A maioria dos pacientes evolui inevitavelmente para úlceras venosas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O edema é sempre causado por obstrução linfática primária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Elevar as pernas aumenta de forma sustentada a pressão venosa distal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A insuficiência venosa crônica decorre de hipertensão venosa, frequentemente relacionada a doença valvar ou obstrução venosa profunda. Pode causar edema, alterações cutâneas e, em uma parcela dos pacientes, úlceras.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-167",
+      "topic": "linfedema crônico — tratamento",
+      "statement": "Paciente com linfedema crônico solicita tratamento para reduzir o edema. Qual medida NÃO é recomendada como terapia de rotina do linfedema isolado?",
+      "options": [
+        {
+          "body": "Diuréticos de uso contínuo sem outra indicação clínica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fisioterapia descongestiva e drenagem linfática especializada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Elevação frequente do membro.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Compressão pneumática intermitente em pacientes selecionados.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Atividade física adaptada e cuidados com a pele.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diuréticos não corrigem o mecanismo do linfedema e podem causar depleção intravascular e alterações metabólicas. Terapias descongestivas, compressão, elevação e cuidados cutâneos são opções conforme o caso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-168",
+      "topic": "varizes — tratamento conservador",
+      "statement": "Paciente com varizes sintomáticas sem complicações pergunta sobre medidas conservadoras. Qual intervenção NÃO é uma medida habitual para alívio dos sintomas?",
+      "options": [
+        {
+          "body": "AAS como tratamento rotineiro das varizes não complicadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Evitar períodos prolongados em pé quando possível.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Elevar os membros inferiores periodicamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Meias elásticas de compressão quando apropriadas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Atividade física e medidas de autocuidado individualizadas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Elevação dos membros, evitar ortostatismo prolongado e compressão graduada podem aliviar sintomas. AAS não é tratamento rotineiro de varizes não complicadas, salvo outra indicação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-169",
+      "topic": "hipertensão pulmonar — confirmação hemodinâmica",
+      "statement": "Ecocardiograma sugere hipertensão pulmonar e a equipe precisa confirmar o diagnóstico hemodinâmico e orientar a classificação. Qual exame é o padrão de referência?",
+      "options": [
+        {
+          "body": "Cateterismo cardíaco direito.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tomografia de tórax isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Provas de função pulmonar isoladas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ecocardiograma sem avaliação invasiva em todos os cenários.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cintilografia ventilação/perfusão isolada para confirmar a hemodinâmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O cateterismo cardíaco direito confirma hipertensão pulmonar por medidas diretas e permite diferenciar padrões pré-capilares e pós-capilares. Ecocardiografia e outros exames ajudam na investigação, mas não substituem a confirmação hemodinâmica quando indicada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-171",
+      "topic": "hipertensão pulmonar pós-capilar — insuficiência cardíaca com FE preservada",
+      "statement": "Paciente com dispneia apresenta pressão média da artéria pulmonar elevada, pressão de oclusão pulmonar de 34 mmHg, pressão diastólica final do ventrículo esquerdo também de 34 mmHg e resistência vascular pulmonar de 1,8 UW. Qual é a causa mais provável da hipertensão pulmonar?",
+      "options": [
+        {
+          "body": "Doença cardíaca esquerda, compatível com insuficiência cardíaca com fração de ejeção preservada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipertensão arterial pulmonar idiopática pré-capilar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertensão pulmonar tromboembólica crônica como causa demonstrada pelos dados apresentados.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença pulmonar crônica com pressão de oclusão elevada por definição.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Estenose mitral significativa, que produziria obrigatoriamente gradiente entre pressão de oclusão e pressão diastólica final ventricular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pressão de oclusão e pressão diastólica final ventricular elevadas e semelhantes, com resistência vascular pulmonar baixa, sugerem hipertensão pulmonar pós-capilar por doença do coração esquerdo, como HFpEF.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

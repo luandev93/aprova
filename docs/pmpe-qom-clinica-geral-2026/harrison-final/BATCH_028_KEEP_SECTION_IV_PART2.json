@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "028-KEEP-IV-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IV-32",
+      "topic": "doença de condução — causas sistêmicas",
+      "statement": "Idoso com bloqueio atrioventricular completo está sendo investigado para causas sistêmicas. Qual condição abaixo NÃO é uma associação clássica com doença de condução cardíaca?",
+      "options": [
+        {
+          "body": "Hipertireoidismo isolado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doença de Chagas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de Lyme.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Lúpus eritematoso sistêmico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sífilis cardiovascular em apresentações selecionadas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Chagas, Lyme e algumas doenças autoimunes/infiltrativas podem comprometer o sistema de condução. Hipertireoidismo está mais associado a taquiarritmias, sobretudo fibrilação atrial, do que a bloqueio AV.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-33",
+      "topic": "bloqueio AV Mobitz I — ECG",
+      "statement": "No ECG, o intervalo PR aumenta progressivamente em batimentos consecutivos até ocorrer uma onda P não conduzida; após a pausa, o PR volta a ser mais curto. Qual é o diagnóstico?",
+      "options": [
+        {
+          "body": "Bloqueio AV de segundo grau Mobitz I (Wenckebach).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bloqueio AV de segundo grau Mobitz II.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bloqueio AV completo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fibrilação atrial.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Taquicardia ventricular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mobitz I caracteriza-se por prolongamento progressivo do PR até uma onda P bloqueada. Em atletas, pode ocorrer em repouso por aumento do tônus vagal, mas a interpretação depende dos sintomas e do contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-34",
+      "topic": "palpitações intermitentes — monitorização ambulatorial",
+      "statement": "Paciente relata palpitações de poucos minutos a cada dois a quatro dias, mas o ECG de repouso é normal. Qual exame é mais útil para correlacionar os sintomas com o ritmo?",
+      "options": [
+        {
+          "body": "Monitor de eventos ou monitorização ambulatorial por período suficiente para capturar episódios intermitentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tomografia abdominal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Estudo eletrofisiológico invasivo como primeiro exame em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhuma investigação, independentemente da frequência dos sintomas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste de esforço obrigatório mesmo sem relação com exercício.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A escolha entre Holter e monitor de eventos depende da frequência dos sintomas. Episódios não diários frequentemente exigem monitorização mais longa para obter correlação sintoma-ritmo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-35",
+      "topic": "extrassístoles atriais — significado clínico",
+      "statement": "Paciente apresenta extrassístoles atriais isoladas, sem cardiopatia estrutural conhecida, síncope ou sinais de alarme. Qual orientação é mais apropriada?",
+      "options": [
+        {
+          "body": "Explicar que geralmente são benignas, revisar gatilhos e investigar mais se houver sintomas relevantes ou sinais de doença estrutural.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Indicar ablação imediata em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Prescrever anticoagulação sistêmica apenas pela presença de extrassístoles.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Indicar cardioversão elétrica urgente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Assumir infarto agudo do miocárdio sem outros dados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Extrassístoles atriais são frequentes e muitas vezes benignas. A conduta depende da carga, sintomas, fatores precipitantes e suspeita de cardiopatia; não justificam automaticamente anticoagulação ou intervenção invasiva.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-38",
+      "topic": "taquicardia atrial multifocal — tratar a causa",
+      "statement": "Paciente idosa com DPOC exacerbada, dor intensa, desidratação e taquicardia irregular apresenta pelo menos três morfologias distintas de onda P. Qual é a primeira medida?",
+      "options": [
+        {
+          "body": "Tratar os fatores precipitantes, incluindo hipóxia, exacerbação pulmonar, dor e desidratação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cardioversão elétrica imediata como tratamento de rotina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Adenosina como tratamento definitivo da taquicardia atrial multifocal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticoagulação obrigatória para todos os pacientes com taquicardia atrial multifocal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Implantar marcapasso definitivo antes de corrigir causas reversíveis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A taquicardia atrial multifocal associa-se frequentemente a doença pulmonar aguda e distúrbios metabólicos. O tratamento prioritário é corrigir a causa; cardioversão geralmente não é eficaz.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-39",
+      "topic": "taquicardia supraventricular — resposta à Valsalva",
+      "statement": "Paciente estável apresenta taquicardia regular de QRS estreito. A manobra de Valsalva interrompe abruptamente o episódio. Qual mecanismo é mais compatível?",
+      "options": [
+        {
+          "body": "Taquicardia por reentrada dependente do nó AV, como AVNRT ou AVRT ortodrômica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fibrilação atrial.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Flutter atrial típico como mecanismo que sempre termina com Valsalva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Taquicardia ventricular polimórfica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Taquicardia sinusal fisiológica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A interrupção abrupta por manobra vagal sugere arritmia dependente da condução nodal AV, como AVNRT ou AVRT ortodrômica. Flutter e taquicardia atrial focal normalmente não terminam dessa forma.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-42",
+      "topic": "taquicardia supraventricular regular — adenosina",
+      "statement": "Durante internação por pneumonia, paciente estável desenvolve taquicardia regular de QRS estreito a 230 bpm, com leve tontura e pressão preservada. Qual intervenção pode interromper uma taquicardia dependente do nó AV?",
+      "options": [
+        {
+          "body": "Adenosina intravenosa, com monitorização e avaliação do ritmo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Implante imediato de marcapasso unicameral.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Carotidectomia cirúrgica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticoagulação como medida para terminar o episódio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Lidocaína tópica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em taquicardia regular de QRS estreito e paciente estável, manobras vagais e adenosina são opções iniciais quando se suspeita de mecanismo dependente do nó AV. Instabilidade exige cardioversão sincronizada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-43",
+      "topic": "taquicardia atrial focal — características",
+      "statement": "Qual afirmação sobre taquicardia atrial focal é correta?",
+      "options": [
+        {
+          "body": "Pode ocorrer mesmo na ausência de cardiopatia estrutural.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É sempre causada por múltiplos circuitos de reentrada no nó AV.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ocorre exclusivamente em pessoas com menos de 30 anos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fibrose atrial impede qualquer taquicardia focal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A anticoagulação sistêmica é obrigatória em todos os casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Taquicardia atrial focal pode ocorrer em corações estruturalmente normais ou doentes. O mecanismo pode envolver automatismo, atividade deflagrada ou microreentrada, conforme o caso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-44",
+      "topic": "taquicardia atrial focal — automatismo",
+      "statement": "Uma taquicardia atrial focal é causada por um foco com automatismo aumentado. Qual comportamento pode ser observado no início ou no término do episódio?",
+      "options": [
+        {
+          "body": "Aceleração e desaceleração graduais (warm-up/cool-down).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Interrupção obrigatória e imediata com qualquer dose de adenosina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "QRS sempre largo, independentemente da condução ventricular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dependência obrigatória de uma via acessória entre átrio e ventrículo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de ondas atriais em todos os registros.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Taquicardias focais por automatismo podem apresentar início e término graduais. Adenosina pode ajudar no diagnóstico ou reduzir a condução AV, mas nem sempre encerra o foco atrial.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-45",
+      "topic": "taquicardia por reentrada nodal AV — mecanismo",
+      "statement": "Qual mecanismo descreve melhor a forma mais comum de taquicardia supraventricular paroxística em adultos?",
+      "options": [
+        {
+          "body": "Reentrada envolvendo vias funcionais distintas no nó atrioventricular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Automatismo ventricular obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrilação atrial com resposta ventricular irregular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Um único foco atrial ectópico em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bloqueio AV completo com ritmo de escape.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A AVNRT é uma causa comum de taquicardia supraventricular paroxística e envolve circuitos funcionais de condução lenta e rápida na região nodal AV.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-46",
+      "topic": "taquicardia juncional ectópica — pós-operatório",
+      "statement": "Criança no primeiro dia após cirurgia para cardiopatia congênita desenvolve taquicardia juncional ectópica. Qual afirmação é INCORRETA?",
+      "options": [
+        {
+          "body": "O mecanismo habitual é reentrada dentro do nó AV.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pode ocorrer após cirurgia cardíaca.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "É observada com maior frequência em crianças.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pode comprometer o débito cardíaco no pós-operatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pode estar associada a automatismo juncional aumentado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A taquicardia juncional ectópica pós-operatória está relacionada principalmente a automatismo aumentado, não a reentrada nodal AV. Pode causar dissociação AV e instabilidade hemodinâmica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-47",
+      "topic": "vias acessórias — cardiopatias associadas",
+      "statement": "Qual condição congênita é classicamente associada a vias acessórias atrioventriculares e padrão de pré-excitação?",
+      "options": [
+        {
+          "body": "Anomalia de Ebstein.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Comunicação interatrial isolada sem outra anomalia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Estenose mitral reumática adquirida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Persistência do canal arterial isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Coarctação da aorta isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A anomalia de Ebstein associa-se a vias acessórias e síndrome de Wolff-Parkinson-White. Outras doenças genéticas também podem apresentar pré-excitação, mas a associação clássica é Ebstein.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-50",
+      "topic": "flutter atrial típico — circuito",
+      "statement": "Qual estrutura anatômica participa do circuito de reentrada do flutter atrial típico?",
+      "options": [
+        {
+          "body": "Istmo cavotricuspídeo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Feixe de His como circuito obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nó sinoatrial exclusivamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Via de saída do ventrículo esquerdo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Seio coronário como única estrutura do circuito.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O flutter atrial típico depende de um circuito macrorreentrante no átrio direito que atravessa o istmo cavotricuspídeo; esse istmo é o alvo da ablação com alta taxa de sucesso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-51",
+      "topic": "flutter atrial — ablação",
+      "statement": "Qual afirmação sobre o tratamento do flutter atrial típico é correta?",
+      "options": [
+        {
+          "body": "A ablação por cateter do istmo cavotricuspídeo costuma apresentar alta taxa de sucesso.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cardioversão elétrica nunca é indicada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A prevenção tromboembólica nunca é necessária.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O risco embólico é sempre nulo quando o ritmo é flutter.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A ablação é contraindicada em flutter típico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A ablação do istmo cavotricuspídeo é altamente eficaz para flutter típico. A prevenção de tromboembolismo e o manejo concomitante de fibrilação atrial devem ser considerados conforme o risco clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-52",
+      "topic": "fibrilação atrial — epidemiologia",
+      "statement": "Qual afirmação epidemiológica sobre fibrilação atrial é correta?",
+      "options": [
+        {
+          "body": "A prevalência aumenta com a idade e a condição associa-se a maior risco de acidente vascular cerebral e mortalidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A incidência diminui progressivamente com a idade.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não há associação com hipertensão arterial.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não aumenta o risco de eventos tromboembólicos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "É exclusiva de pacientes com cardiopatia valvar reumática.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fibrilação atrial torna-se mais comum com o envelhecimento e associa-se a AVC, insuficiência cardíaca e mortalidade. Hipertensão é um fator de risco importante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-53",
+      "topic": "fibrilação atrial — consequências clínicas",
+      "statement": "Quais mecanismos explicam as principais consequências clínicas da fibrilação atrial?",
+      "options": [
+        {
+          "body": "Perda da contração atrial, resposta ventricular rápida e formação de trombos com risco de embolização.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento obrigatório da fração de ejeção e redução do risco de AVC.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Bloqueio AV completo em todos os pacientes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vasodilatação coronariana como único mecanismo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Destruição irreversível do nó sinoatrial em todos os casos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A fibrilação atrial pode reduzir o enchimento ventricular pela perda da sístole atrial, causar sintomas por resposta rápida e favorecer tromboembolismo, especialmente a partir do apêndice atrial esquerdo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-54",
+      "topic": "fibrilação atrial instável — cardioversão",
+      "statement": "Paciente com fibrilação atrial e resposta ventricular rápida apresenta pressão de 50/30 mmHg, pele fria e rebaixamento da consciência. Qual é a conduta imediata?",
+      "options": [
+        {
+          "body": "Cardioversão elétrica sincronizada urgente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Metoprolol oral e reavaliação no dia seguinte.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Adenosina como tratamento definitivo da fibrilação atrial.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pacing transcutâneo como primeira escolha em qualquer fibrilação atrial.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aguardar anticoagulação por três semanas antes de intervir apesar do choque.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fibrilação atrial com instabilidade hemodinâmica exige cardioversão sincronizada imediata, sem atrasar a intervenção para completar anticoagulação. Anticoagulação e manejo subsequente são avaliados após estabilização.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-55",
+      "topic": "fibrilação atrial e estenose mitral reumática — anticoagulação",
+      "statement": "Paciente com estenose mitral reumática moderada a grave desenvolve fibrilação atrial. Qual anticoagulante oral é preferido para prevenção de AVC?",
+      "options": [
+        {
+          "body": "Varfarina, com monitorização do INR.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "AAS isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apixabana como escolha preferida em estenose mitral reumática significativa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhuma anticoagulação, independentemente do risco.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Clopidogrel isolado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em fibrilação atrial associada a estenose mitral reumática significativa, varfarina permanece a opção recomendada; DOACs são preferidos na maioria dos outros pacientes sem válvula mecânica ou estenose mitral relevante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-56",
+      "topic": "extrassístoles ventriculares multifocais — ECG",
+      "statement": "Um traçado mostra dois complexos ventriculares prematuros com morfologias diferentes, separados por batimentos sinusais. Qual é a interpretação mais provável?",
+      "options": [
+        {
+          "body": "Extrassístoles ventriculares multifocais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Flutter atrial típico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Taquicardia ventricular sustentada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ritmo sinusal sem ectopia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fibrilação atrial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Complexos ventriculares prematuros com morfologias distintas sugerem focos ventriculares diferentes. A avaliação deve considerar sintomas, carga de ectopia, eletrólitos e doença estrutural.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-57",
+      "topic": "antiarrítmicos — mecanismo farmacológico",
+      "statement": "Qual fármaco está corretamente associado ao seu principal mecanismo eletrofisiológico?",
+      "options": [
+        {
+          "body": "Sotalol — bloqueio de canais de potássio responsáveis pela corrente retificadora tardia, além de atividade betabloqueadora.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diltiazem — bloqueador de canal de cálcio di-hidropiridínico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Flecainida — bloqueio primário de canais de potássio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Metoprolol — bloqueio primário de canais de sódio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Verapamil — antagonista beta-adrenérgico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sotalol combina bloqueio beta-adrenérgico com bloqueio de canais de potássio. Diltiazem e verapamil são bloqueadores de canais de cálcio não di-hidropiridínicos; flecainida bloqueia canais de sódio.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-58",
+      "topic": "extrassístoles ventriculares — interpretação do ECG",
+      "statement": "Qual afirmação sobre extrassístoles ventriculares (EV) é correta?",
+      "options": [
+        {
+          "body": "A morfologia do QRS pode ajudar a inferir o local de origem e levantar suspeita de doença estrutural.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A origem anatômica nunca pode ser estimada pelo ECG de 12 derivações.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "EV durante isquemia excluem risco de arritmia sustentada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Morfologias múltiplas tornam doença estrutural menos provável em qualquer contexto.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "EV são sempre benignas e não requerem avaliação clínica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O ECG de 12 derivações pode ajudar a localizar a origem das EV e sua morfologia pode sugerir doença estrutural. Sintomas, carga de ectopia e contexto clínico determinam a necessidade de investigação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-59",
+      "topic": "síndrome de Brugada — síncope e morte súbita familiar",
+      "statement": "Homem com síncopes abruptas sem pródromos e familiares de primeiro e segundo grau com morte súbita precoce apresenta padrão de elevação do ST nas derivações precordiais direitas. Qual diagnóstico deve ser considerado?",
+      "options": [
+        {
+          "body": "Síndrome de Brugada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome de QT longo como única possibilidade.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Miocardiopatia hipertrófica comprovada sem avaliação adicional.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Variante normal em qualquer paciente com síncope.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome coronariana aguda obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Padrão de Brugada em V1–V3, associado a síncope arrítmica ou história familiar de morte súbita, requer avaliação especializada e estratificação de risco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-60",
+      "topic": "extrassístoles ventriculares pós-IAM — eletrólitos",
+      "statement": "Após infarto tratado com revascularização, paciente apresenta EV frequentes, potássio e magnésio baixos, mas sem taquicardia ventricular sustentada. Qual medida NÃO é rotineiramente indicada apenas para suprimir EV isoladas?",
+      "options": [
+        {
+          "body": "Lidocaína intravenosa profilática sem arritmia ventricular sustentada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Reposição de potássio.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reposição de magnésio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Betabloqueador quando indicado e tolerado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Monitorização e correção dos fatores precipitantes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Corrigir hipocalemia e hipomagnesemia e usar terapia pós-IAM baseada em evidência são medidas importantes. Lidocaína não deve ser usada rotineiramente como profilaxia para EV isoladas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-62",
+      "topic": "taquicardia de QRS largo — distinção SVT versus TV",
+      "statement": "Paciente com infarto prévio apresenta taquicardia regular de QRS largo. Qual achado favorece taquicardia supraventricular com aberrância em vez de taquicardia ventricular?",
+      "options": [
+        {
+          "body": "Ausência de onda R inicial na derivação aVR, interpretada junto aos demais critérios eletrocardiográficos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dissociação AV.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cardiopatia estrutural conhecida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Concordância precordial sugestiva de origem ventricular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Instabilidade hemodinâmica, que exclui taquicardia ventricular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em taquicardia de QRS largo, cardiopatia estrutural e dissociação AV favorecem TV. Critérios de ECG, como a ausência de onda R inicial em aVR, podem apoiar SVT com aberrância, mas nenhum achado isolado substitui a avaliação sistemática.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-63",
+      "topic": "miocardiopatia arritmogênica do ventrículo direito — genética",
+      "statement": "Mulher jovem tem parada cardíaca por taquicardia ventricular, coronárias normais e função ventricular esquerda preservada. O ECG sugere miocardiopatia arritmogênica do ventrículo direito. Qual grupo proteico é frequentemente implicado geneticamente?",
+      "options": [
+        {
+          "body": "Proteínas desmossômicas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Receptores beta-adrenérgicos como única causa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteínas exclusivas do surfactante pulmonar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hemoglobina fetal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Enzimas da síntese de bile.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A miocardiopatia arritmogênica é frequentemente associada a variantes em proteínas desmossômicas e pode causar arritmias ventriculares e morte súbita em jovens.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-64",
+      "topic": "taquicardia ventricular da via de saída do VD",
+      "statement": "Adulto jovem tem episódios de taquicardia ventricular monomórfica desencadeados por estresse; o ECG mostra morfologia de bloqueio de ramo esquerdo e eixo inferior, com ecocardiograma e ressonância normais. Qual origem é provável?",
+      "options": [
+        {
+          "body": "Via de saída do ventrículo direito.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cicatriz pós-infarto do ventrículo esquerdo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Miocardiopatia hipertrófica como diagnóstico obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bloqueio AV completo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fibrilação atrial.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Taquicardia ventricular idiopática da via de saída do ventrículo direito pode ocorrer em coração estruturalmente normal, frequentemente com morfologia de bloqueio de ramo esquerdo e eixo inferior.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-65",
+      "topic": "taquicardia ventricular polimórfica catecolaminérgica — genética",
+      "statement": "Jovem apresenta taquicardia ventricular bidirecional desencadeada por esforço ou emoção, sem cardiopatia estrutural evidente. Qual proteína é classicamente implicada na forma associada ao receptor de rianodina?",
+      "options": [
+        {
+          "body": "Receptor de rianodina cardíaco (RYR2).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteínas desmossômicas exclusivamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteínas do sarcômero como causa universal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Receptor de insulina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Proteína de canal de cloreto pulmonar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A taquicardia ventricular polimórfica catecolaminérgica pode estar associada a variantes em RYR2 ou CASQ2, com arritmias desencadeadas por catecolaminas em coração estruturalmente normal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-66",
+      "topic": "fibrilação ventricular sem pulso — desfibrilação",
+      "statement": "Paciente inconsciente e sem pulso apresenta traçado caótico, sem complexos QRS organizados, compatível com fibrilação ventricular. Qual é a intervenção prioritária?",
+      "options": [
+        {
+          "body": "RCP de alta qualidade e desfibrilação imediata, seguindo o algoritmo de suporte avançado de vida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar ecocardiograma antes de iniciar compressões.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Administrar apenas betabloqueador oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cardioversão sincronizada de rotina, sem desfibrilação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aguardar confirmação laboratorial antes de iniciar suporte.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fibrilação ventricular sem pulso é ritmo chocável: iniciar RCP de alta qualidade e desfibrilar prontamente, seguindo o algoritmo ACLS. Medicamentos não substituem a desfibrilação.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

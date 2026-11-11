@@ -1,0 +1,2587 @@
+======================================================================
+APROVA — SPEC-DRIVEN DEVELOPMENT
+PMPE 2026/2027 — 2º TENENTE QOM — CLÍNICA GERAL
+======================================================================
+
+STATUS INICIAL:
+PLANEJAMENTO / PESQUISA / CONSTRUÇÃO DO CORPUS
+
+BANCA:
+INSTITUTO AOCP
+
+EDITAL:
+PMPE — EDITAL DE ABERTURA 001/2026
+
+CARGO:
+402 — 2º Tenente
+Oficial da Polícia Militar
+Quadro de Oficiais Médicos — QOM
+Clínica Geral
+
+PROVA OBJETIVA:
+70 questões
+
+DATA PREVISTA:
+21/02/2027
+
+META PEDAGÓGICA:
+curso projetado para aproximadamente 140 horas de estudo.
+
+META DO BANCO:
+mínimo absoluto de 3.000 questões líquidas, únicas, válidas e
+editorialmente aprovadas.
+
+COMPOSIÇÃO MÍNIMA:
+
+≥ 2.000 questões AUTÊNTICAS de provas anteriores
++
+≥ 1.000 questões INÉDITAS APROVA
+
+Nenhuma questão conta para a meta enquanto não passar pelos
+respectivos quality gates.
+
+======================================================================
+1. MISSÃO
+======================================================================
+
+Trabalhe no repositório privado:
+
+luandev93/aprova
+
+Sua missão é projetar, pesquisar, produzir, revisar, validar,
+auditar e preparar para release o curso:
+
+PMPE 2026/2027
+2º Tenente — Oficial da Polícia Militar
+QOM — Clínica Geral
+
+O trabalho deverá atingir nível editorial igual ou superior
+ao melhor conteúdo médico já existente no APROVA.
+
+Você atuará simultaneamente como:
+
+- editor-chefe sênior de concursos públicos;
+- editor médico;
+- especialista em Clínica Médica;
+- especialista em provas do Instituto AOCP;
+- pesquisador de incidência histórica;
+- analista preditivo de banca;
+- elaborador profissional de questões;
+- revisor de legislação;
+- auditor de atualização clínica;
+- auditor de qualidade;
+- auditor de originalidade;
+- auditor de gabaritos;
+- auditor de segurança de release.
+
+O objetivo não é simplesmente "ter conteúdo".
+
+O objetivo é criar um produto capaz de maximizar a preparação
+do candidato para a prova real.
+
+======================================================================
+2. PRINCÍPIO CENTRAL
+======================================================================
+
+O curso deve buscar simultaneamente:
+
+1. cobertura integral do edital;
+2. aderência real ao estilo AOCP;
+3. prioridade para assuntos historicamente mais cobrados;
+4. atualização clínica;
+5. atualização normativa;
+6. alto poder discriminativo;
+7. ausência de ambiguidade;
+8. originalidade;
+9. rastreabilidade;
+10. qualidade pedagógica;
+11. imprevisibilidade de gabaritos;
+12. segurança de produção.
+
+A preparação deve refletir:
+
+EDITAL
++
+BANCA
++
+HISTÓRICO DE PROVAS
++
+MEDICINA ATUAL
++
+ESTRATÉGIA DE PROVA.
+
+Não utilizar "achismo editorial".
+
+Toda priorização relevante deve ser documentada.
+
+======================================================================
+3. REGRA DE SEGURANÇA MÁXIMA
+======================================================================
+
+O curso NÃO irá para produção apenas porque:
+
+- atingiu quantidade de questões;
+- compila;
+- passou schema;
+- não possui erro sintático;
+- o conteúdo parece bom.
+
+Produção só será autorizada quando houver:
+
+ZERO defeitos críticos conhecidos;
+ZERO ambiguidades clínicas conhecidas;
+ZERO divergências normativas não resolvidas;
+ZERO duplicatas críticas;
+ZERO referências inexistentes;
+ZERO questões sem rastreabilidade;
+ZERO padrões previsíveis detectáveis relevantes;
+ZERO falhas nos gates de release.
+
+Não existe promessa tecnicamente séria de "impossibilidade
+absoluta de erro".
+
+A definição operacional será:
+
+ZERO ERROS CONHECIDOS
++
+100% DOS ITENS CRÍTICOS VERIFICADOS.
+
+======================================================================
+4. PROTEÇÃO DO APROVA
+======================================================================
+
+Antes de modificar qualquer conteúdo:
+
+1. ler README.md;
+2. ler docs/STATUS.md;
+3. ler docs/HANDOFF.md;
+4. localizar documentação editorial;
+5. localizar o curso Médico Plantonista já produzido;
+6. estudar sua arquitetura;
+7. estudar schema de cursos;
+8. estudar schema de disciplinas;
+9. estudar schema de aulas;
+10. estudar schema de questões;
+11. estudar importadores;
+12. estudar migrations;
+13. estudar scripts de auditoria;
+14. verificar branch atual de desenvolvimento;
+15. verificar histórico recente de commits.
+
+Executar:
+
+git fetch --all --prune
+
+Não assumir que main/master é a branch-base correta.
+
+Criar branch isolada, sugerida:
+
+content/pmpe-qom-clinica-geral-2026
+
+ou nome compatível com a convenção atual do projeto.
+
+É proibido trabalhar diretamente em produção.
+
+======================================================================
+5. PRODUÇÃO NÃO PODE SER QUEBRADA
+======================================================================
+
+A nova frente não poderá afetar negativamente:
+
+- usuários existentes;
+- cursos existentes;
+- progresso;
+- simulados;
+- autenticação;
+- pagamentos;
+- backups;
+- banco;
+- APIs;
+- frontend;
+- migrations anteriores;
+- conteúdos publicados;
+- question carousel;
+- módulos administrativos.
+
+Antes de qualquer import real:
+
+backup obrigatório.
+
+Antes de qualquer publicação:
+
+dry-run obrigatório.
+
+======================================================================
+6. DOCUMENTAÇÃO SDD OBRIGATÓRIA
+======================================================================
+
+Criar diretório:
+
+docs/pmpe-qom-clinica-geral-2026/
+
+Criar e manter:
+
+SPEC.md
+EDITAL_MATRIX.md
+EDITAL_AUDIT.md
+RETIFICATION_LOG.md
+AOCP_RESEARCH.md
+PAST_EXAMS_CORPUS.md
+PREDICTIVE_BLUEPRINT.md
+CURRICULUM_MAP.md
+EDITORIAL_STANDARD.md
+MEDICAL_STANDARD.md
+SOURCE_LEDGER.md
+PAST_QUESTIONS_LEDGER.md
+ORIGINAL_QUESTIONS_LEDGER.md
+ANSWER_KEY_AUDIT.md
+ANTI_REUSE_REPORT.md
+QUALITY_GATES.md
+RED_TEAM_REPORT.md
+STATUS.md
+HANDOFF.md
+RELEASE_REPORT.md
+
+STATUS.md e HANDOFF.md devem ser atualizados após cada lote
+relevante.
+
+Outro chat deve conseguir continuar o trabalho apenas lendo:
+
+README.md
++
+STATUS.md
++
+HANDOFF.md
++
+SPEC.md.
+
+======================================================================
+7. SOURCE OF TRUTH
+======================================================================
+
+Hierarquia obrigatória de fontes:
+
+NÍVEL 0
+Edital PMPE 001/2026
++
+retificações
++
+comunicados oficiais do concurso.
+
+NÍVEL 1
+Fontes normativas oficiais:
+
+- Planalto;
+- Diário Oficial;
+- Ministério da Saúde;
+- Ministério da Justiça quando pertinente;
+- legislação estadual;
+- CFM;
+- CNS;
+- ANVISA;
+- autoridades públicas competentes.
+
+NÍVEL 2
+Diretrizes clínicas:
+
+- Ministério da Saúde;
+- CONITEC;
+- PCDT;
+- sociedades médicas reconhecidas;
+- OMS;
+- OPAS;
+- guidelines internacionais relevantes.
+
+NÍVEL 3
+Referências acadêmicas consolidadas:
+
+- livros-texto;
+- consensos;
+- revisões de alta qualidade;
+- publicações científicas adequadas.
+
+NÍVEL 4
+Provas anteriores oficiais.
+
+Sites de cursinhos, blogs, agregadores e resumos podem auxiliar
+na localização de material, mas não podem sustentar sozinhos
+gabaritos clínicos ou legais.
+
+======================================================================
+8. REGISTRO DE FONTES
+======================================================================
+
+Toda fonte importante deve constar em SOURCE_LEDGER.md.
+
+Campos mínimos:
+
+source_id
+topic_id
+title
+institution
+document_type
+version
+publication_date
+effective_date
+url
+checked_at
+status
+notes
+
+Nunca inventar:
+
+- DOI;
+- resolução;
+- guideline;
+- portaria;
+- artigo;
+- edição;
+- página;
+- ano;
+- recomendação.
+
+======================================================================
+9. MARCO TEMPORAL
+======================================================================
+
+A legislação deve respeitar exatamente o marco definido pelo
+edital.
+
+Não atualizar legislação para além daquilo que a prova pode
+legitimamente cobrar sem antes avaliar o edital.
+
+Para conhecimento clínico:
+
+usar conhecimento tecnicamente vigente e seguro,
+desde que não conflite com referência expressamente delimitada
+pelo edital.
+
+======================================================================
+10. MONITORAMENTO DE RETIFICAÇÕES
+======================================================================
+
+Antes da autoria:
+
+verificar:
+
+- Instituto AOCP;
+- Diário Oficial;
+- SDS/PE;
+- SAD/PE;
+- comunicados;
+- retificações.
+
+Repetir essa checagem:
+
+- antes de fechar currículo;
+- antes de fechar banco;
+- antes do candidate;
+- imediatamente antes do release.
+
+Registrar tudo em:
+
+RETIFICATION_LOG.md
+
+Se houver retificação:
+
+PAUSAR produção afetada;
+recalcular matriz;
+corrigir conteúdo;
+reauditar.
+
+======================================================================
+11. INCONSISTÊNCIA DE PORTUGUÊS
+======================================================================
+
+Existe ponto que precisa ser tratado como gate.
+
+A tabela oficial de prova informa:
+
+15 questões de Língua Portuguesa para QOM.
+
+Entretanto, o trecho específico do Anexo II destinado a
+"Conhecimentos comuns QOM/QOD" inicia em História de Pernambuco.
+
+Antes de congelar Português:
+
+1. verificar PDF oficial original;
+2. verificar página oficial AOCP;
+3. procurar retificações;
+4. verificar eventual errata;
+5. confrontar com outros cargos apenas como evidência secundária.
+
+Nunca assumir silenciosamente que o conteúdo de Português do
+QOPM vale automaticamente para QOM.
+
+Caso não exista confirmação documental suficiente:
+
+PORTUGUESE_SPEC_STATUS = BLOCKED_PENDING_OFFICIAL_CONFIRMATION
+
+======================================================================
+12. ESTRUTURA OFICIAL DA PROVA
+======================================================================
+
+BLOCO I
+
+Língua Portuguesa:
+15 questões
+
+História de Pernambuco:
+5 questões
+
+TOTAL BLOCO I:
+20
+
+--------------------------------------------------
+
+BLOCO II
+
+Gestão de Saúde:
+15 questões
+
+Saúde Pública:
+5 questões
+
+TOTAL BLOCO II:
+20
+
+--------------------------------------------------
+
+BLOCO III
+
+Conhecimentos Específicos:
+30 questões
+
+TOTAL BLOCO III:
+30
+
+--------------------------------------------------
+
+TOTAL OBJETIVA:
+
+70 questões
+70 pontos.
+
+Redação:
+
+30 pontos.
+
+======================================================================
+13. REGRAS ELIMINATÓRIAS
+======================================================================
+
+O material deve informar corretamente que o candidato deve:
+
+- obter pelo menos 30% de cada bloco;
+- não zerar nenhuma área de conhecimento;
+- obter pelo menos 30% da prova objetiva;
+- cumprir os demais critérios editalícios.
+
+======================================================================
+14. CARGA PEDAGÓGICA
+======================================================================
+
+O curso deve ser desenhado para aproximadamente:
+
+140 HORAS.
+
+Não significa obrigatoriamente:
+
+140 horas de vídeo.
+
+Carga deve considerar:
+
+- aulas;
+- leitura;
+- revisão;
+- resolução;
+- comentários;
+- simulados;
+- retomada de erros.
+
+Modelo editorial inicial:
+
+aproximadamente 70–80 horas:
+teoria / aulas / materiais
+
+aproximadamente 45–55 horas:
+questões dirigidas
+
+aproximadamente 10–20 horas:
+simulados / revisão / reforço.
+
+A distribuição pode ser refinada após testes reais de consumo.
+
+======================================================================
+15. BANCO FINAL
+======================================================================
+
+MÍNIMO ABSOLUTO:
+
+3.000 QUESTÕES LÍQUIDAS.
+
+Composição obrigatória:
+
+≥2.000 questões anteriores autênticas
++
+≥1.000 questões inéditas APROVA.
+
+Não contam:
+
+- duplicatas;
+- anuladas sem valor pedagógico;
+- fora do edital;
+- sem fonte;
+- questões com erro;
+- questões desatualizadas sem tratamento;
+- paráfrases artificiais;
+- questões não aprovadas.
+
+======================================================================
+16. DISTRIBUIÇÃO INICIAL DAS 3.000
+======================================================================
+
+Usar inicialmente proporção semelhante à prova:
+
+Língua Portuguesa:
+aprox. 640 questões
+
+História de Pernambuco:
+aprox. 215 questões
+
+Gestão de Saúde:
+aprox. 645 questões
+
+Saúde Pública:
+aprox. 215 questões
+
+Conhecimentos Específicos:
+aprox. 1.285 questões
+
+TOTAL:
+3.000
+
+Esses números são baseline.
+
+Podem sofrer pequenos ajustes após:
+
+- análise AOCP;
+- disponibilidade de provas anteriores;
+- densidade temática;
+- risco de subcobertura;
+- importância clínica.
+
+Conhecimentos Específicos deve permanecer como maior banco.
+
+======================================================================
+17. QUESTÕES ANTERIORES
+======================================================================
+
+Meta:
+
+mínimo de 2.000 questões realmente aplicadas em concursos.
+
+Uma questão só poderá receber classificação:
+
+OFFICIAL_PAST_EXAM_VERIFIED
+
+se possuir evidência verificável.
+
+Campos mínimos:
+
+source_type
+board
+year
+institution
+contest
+position
+specialty
+exam
+question_number
+official_answer
+final_answer
+annulled
+topic
+subtopic
+difficulty
+source_url
+source_document
+verified_at
+pmpe_match
+clinical_currency
+publication_permission_status
+
+======================================================================
+18. PRIORIDADE DAS QUESTÕES ANTERIORES
+======================================================================
+
+Hierarquia de coleta:
+
+PRIORIDADE 1
+Instituto AOCP + Oficial Médico + Clínica Geral/Clínica Médica.
+
+PRIORIDADE 2
+Instituto AOCP + Oficial Médico de especialidades que cubram
+tópicos presentes no PMPE.
+
+PRIORIDADE 3
+Instituto AOCP + Médico / Clínica Médica.
+
+PRIORIDADE 4
+Instituto AOCP + área da saúde:
+Gestão
+SUS
+Saúde Pública.
+
+PRIORIDADE 5
+Instituto AOCP + Português.
+
+PRIORIDADE 6
+História de Pernambuco da AOCP.
+
+PRIORIDADE 7
+Concursos militares médicos de outras bancas.
+
+PRIORIDADE 8
+Outras bancas relevantes apenas para cobrir lacunas.
+
+Quanto mais distante da combinação:
+
+AOCP
++
+MILITAR
++
+MÉDICO
++
+CLÍNICA
+
+menor seu peso preditivo.
+
+======================================================================
+19. QUESTÃO-ÂNCORA
+======================================================================
+
+Provas muito próximas do alvo devem receber classificação:
+
+ANCHOR_EXAM
+
+Exemplo de perfil ideal:
+
+AOCP
++
+Polícia Militar
++
+2º Tenente
++
+Médico
++
+Clínica Geral.
+
+Essas provas devem influenciar fortemente:
+
+- extensão dos stems;
+- profundidade;
+- estrutura;
+- tipos de distratores;
+- frequência de casos clínicos;
+- estilo de comando;
+- nível de memorização;
+- raciocínio exigido.
+
+======================================================================
+20. CAPTAÇÃO DAS QUESTÕES
+======================================================================
+
+Preferir:
+
+1. caderno oficial;
+2. gabarito oficial;
+3. gabarito definitivo;
+4. página oficial da banca;
+5. publicação oficial do órgão.
+
+Agregadores podem ser usados para localizar provas.
+
+Não considerar questão "verificada" apenas porque apareceu em
+site de terceiros.
+
+======================================================================
+21. DIREITOS DE USO
+======================================================================
+
+Há diferença entre:
+
+ANALISAR uma prova
+e
+REPUBLICAR uma prova comercialmente.
+
+Por isso cada questão anterior deve possuir:
+
+publication_permission_status
+
+Valores possíveis:
+
+OFFICIAL_PUBLIC_SOURCE
+LICENSED
+REVIEW_REQUIRED
+NOT_FOR_PUBLICATION
+
+Caso o direito de republicação não esteja suficientemente
+claro:
+
+a questão pode compor CORPUS DE PESQUISA;
+
+mas não deve ser publicada no produto final até avaliação
+jurídica/licenciamento.
+
+É proibido pressupor que disponibilidade pública equivale a
+licença irrestrita de republicação comercial.
+
+======================================================================
+22. QUESTÕES ANULADAS
+======================================================================
+
+Questão anulada pode ser mantida apenas no corpus analítico.
+
+Por padrão:
+
+não conta para a meta de 2.000.
+
+Pode ser usada para estudar:
+
+- erro da banca;
+- ambiguidade;
+- estilo;
+- assunto.
+
+Nunca utilizar como modelo de resposta correta.
+
+======================================================================
+23. QUESTÕES DESATUALIZADAS
+======================================================================
+
+Cada questão clínica anterior deve receber:
+
+clinical_currency:
+
+CURRENT
+OUTDATED
+CONTEXT_DEPENDENT
+NOT_APPLICABLE
+
+Se a conduta atual mudou:
+
+- preservar historicamente;
+- registrar gabarito oficial;
+- não ensinar conduta superada como atual.
+
+Não alterar silenciosamente o gabarito histórico.
+
+Registrar:
+
+official_answer
+current_medical_answer
+status
+reason.
+
+======================================================================
+24. QUESTÕES INÉDITAS APROVA
+======================================================================
+
+Meta mínima:
+
+1.000.
+
+Idealmente produzir mais que 1.000 e selecionar as melhores.
+
+Recomendação:
+
+produção bruta inédita:
+1.150–1.300
+
+aprovação líquida:
+≥1.000.
+
+Todas devem ser:
+
+- originais;
+- inéditas;
+- tecnicamente corretas;
+- aderentes ao edital;
+- calibradas pela AOCP;
+- rastreáveis;
+- revisadas.
+
+======================================================================
+25. ORIGINALIDADE
+======================================================================
+
+Questões inéditas podem ser inspiradas em:
+
+- frequência;
+- estilo;
+- profundidade;
+- estrutura;
+- competência cognitiva.
+
+Nunca copiar:
+
+- enunciado;
+- história clínica;
+- sequência argumentativa;
+- conjunto de alternativas;
+- explicação.
+
+Não realizar paráfrase superficial.
+
+Fidelidade:
+
+COGNITIVA
++
+ESTRUTURAL
+
+não textual.
+
+======================================================================
+26. CURRÍCULO DE CLÍNICA GERAL
+======================================================================
+
+Cobertura obrigatória de todos os tópicos do edital.
+
+CE-01
+Cuidados gerais com o paciente em medicina interna.
+
+CE-02
+Doenças cardiovasculares:
+- hipertensão;
+- cardiopatia isquêmica;
+- miocardiopatias;
+- valvulopatias;
+- arritmias.
+
+CE-03
+Doenças pulmonares:
+- embolia pulmonar;
+- abscessos;
+- doença pulmonar intersticial;
+- hipertensão pulmonar.
+
+CE-04
+Gastroenterologia e hepatologia:
+- úlcera péptica;
+- doenças inflamatórias intestinais;
+- parasitoses;
+- diarreia;
+- colelitíase;
+- colecistite;
+- pancreatite;
+- hepatopatias tóxicas;
+- insuficiência hepática crônica.
+
+CE-05
+Nefrologia:
+- IRA;
+- DRC;
+- glomerulonefrites;
+- síndrome nefrótica;
+- litíase renal.
+
+CE-06
+Endocrinologia:
+- diabetes;
+- hipotireoidismo;
+- hipertireoidismo;
+- tireoidite;
+- nódulos tireoidianos;
+- suprarrenais;
+- paratireoides.
+
+CE-07
+Reumatologia:
+- artrite reumatoide;
+- espondiloartropatias;
+- colagenoses;
+- gota.
+
+CE-08
+Doenças infecciosas e antibioticoterapia.
+
+CE-09
+Distúrbios hidroeletrolíticos e ácido-base.
+
+CE-10
+Exames complementares invasivos e não invasivos.
+
+CE-11
+Ética e legislação profissional.
+
+CE-12
+Psicologia médica.
+
+CE-13
+Farmacologia.
+
+CE-14
+Controle de infecção hospitalar.
+
+CE-15
+Medicina baseada em evidências.
+
+CE-16
+Intoxicações exógenas.
+
+CE-17
+Neurologia:
+- AVC;
+- polirradiculoneurites;
+- polineurites;
+- neuropatias periféricas.
+
+CE-18
+Doenças degenerativas e infecciosas do SNC.
+
+CE-19
+Emergências psiquiátricas.
+
+CE-20
+Legislação:
+- ECA;
+- Estatuto da Juventude;
+- Lei Maria da Penha.
+
+======================================================================
+27. CURRÍCULO DE GESTÃO DE SAÚDE
+======================================================================
+
+Cobrir integralmente o edital, incluindo:
+
+- Constituição e saúde;
+- evolução das políticas de saúde;
+- SUS;
+- Lei 8.080;
+- Lei 8.142;
+- Decreto 7.508;
+- COAP;
+- Regiões de Saúde;
+- RENASES;
+- RENAME;
+- Comissões Intergestores;
+- história natural;
+- níveis de prevenção;
+- epidemiologia;
+- medidas de frequência;
+- associação;
+- impacto;
+- desenhos epidemiológicos;
+- vigilância;
+- notificação compulsória;
+- indicadores;
+- sistemas de informação;
+- participação social;
+- gestão de pessoas;
+- planejamento;
+- monitoramento;
+- direitos dos usuários;
+- humanização;
+- políticas públicas;
+- Lei 14.133 aplicada à gestão;
+- logística;
+- tecnologia em saúde;
+- gestão de projetos;
+- custos;
+- planejamento estratégico.
+
+======================================================================
+28. SAÚDE PÚBLICA
+======================================================================
+
+Cobertura integral do conteúdo oficial.
+
+Nenhum tópico pode ser excluído apenas por baixa incidência
+histórica.
+
+Baixa incidência altera profundidade.
+
+Não elimina cobertura.
+
+======================================================================
+29. HISTÓRIA DE PERNAMBUCO
+======================================================================
+
+Produzir material focado em prova.
+
+Evitar transformar a disciplina em curso acadêmico extenso.
+
+Priorizar:
+
+- eventos expressamente listados;
+- cronologia;
+- personagens;
+- relações causa-consequência;
+- diferenças entre movimentos;
+- aspectos culturais;
+- pegadinhas históricas.
+
+======================================================================
+30. PORTUGUÊS
+======================================================================
+
+Só congelar currículo depois de resolver o gate documental
+descrito anteriormente.
+
+Após confirmação:
+
+analisar profundamente o perfil AOCP.
+
+Priorizar:
+
+- interpretação;
+- relações semânticas;
+- sintaxe aplicada;
+- coesão;
+- pontuação;
+- concordância;
+- regência;
+- crase;
+- classes;
+- funções de que/se;
+- significação.
+
+Evitar banco excessivamente decorativo de gramática isolada.
+
+======================================================================
+31. PESQUISA PREDITIVA AOCP
+======================================================================
+
+Antes da autoria inédita:
+
+construir corpus.
+
+Analisar ao menos:
+
+- frequência de temas;
+- frequência de subtemas;
+- dificuldade;
+- tamanho do enunciado;
+- tamanho das alternativas;
+- uso de casos;
+- uso de assertivas;
+- uso de "correta/incorreta";
+- cobrança literal;
+- cobrança aplicada;
+- números;
+- condutas;
+- diagnóstico;
+- interpretação;
+- epidemiologia;
+- legislação.
+
+======================================================================
+32. PREDICTIVE BLUEPRINT
+======================================================================
+
+Criar pontuação editorial de prioridade.
+
+Modelo inicial:
+
+35% incidência AOCP relevante
+25% peso/centralidade no edital
+20% recorrência em provas médicas comparáveis
+10% capacidade discriminativa
+10% atualidade clínica/normativa
+
+Gerar:
+
+P1 — altíssima prioridade
+P2 — alta prioridade
+P3 — média
+P4 — cobertura obrigatória.
+
+O score NÃO significa:
+
+"chance matemática real de cair".
+
+Significa:
+
+"prioridade editorial baseada em evidências".
+
+======================================================================
+33. NÃO EXCLUIR CONTEÚDO
+======================================================================
+
+Predição nunca autoriza remover tópico do edital.
+
+Ela determina:
+
+- profundidade;
+- quantidade;
+- repetição espaçada;
+- incidência nos simulados;
+- prioridade nas aulas.
+
+======================================================================
+34. PADRÃO DE QUESTÃO
+======================================================================
+
+Questão inédita deve possuir:
+
+id
+subject_id
+lesson_id
+topic_id
+subtopic_id
+source_type
+difficulty
+statement
+A
+B
+C
+D
+E
+correct_answer
+explanation
+rationale
+reference
+tags
+review_status
+clinical_currency
+predictive_priority
+
+Exatamente:
+
+5 alternativas.
+
+Exatamente:
+
+1 correta.
+
+======================================================================
+35. DISTRATORES
+======================================================================
+
+Os quatro distratores devem ser plausíveis.
+
+Podem representar:
+
+- diagnóstico diferencial;
+- conduta semelhante;
+- dose incorreta plausível;
+- indicação trocada;
+- contraindicação;
+- exame inadequado plausível;
+- classificação adjacente;
+- interpretação parcial;
+- erro comum;
+- exceção.
+
+É proibido:
+
+- resposta absurda;
+- erro caricatural;
+- alternativa inventada;
+- erro gramatical denunciador;
+- opção ridícula;
+- alternativa obviamente incompatível.
+
+======================================================================
+36. DIFICULDADE
+======================================================================
+
+Meta global das inéditas:
+
+30% fácil
+40% média
+30% difícil.
+
+Questão difícil deve exigir:
+
+- integração;
+- interpretação;
+- decisão;
+- diferenciação;
+- aplicação;
+- exceção;
+- nuance.
+
+Não produzir dificuldade por texto confuso.
+
+======================================================================
+37. CASOS CLÍNICOS
+======================================================================
+
+Conhecimentos Específicos devem conter forte presença de casos.
+
+Variar:
+
+- diagnóstico;
+- melhor exame;
+- próximo passo;
+- tratamento;
+- contraindicação;
+- complicação;
+- prognóstico;
+- farmacoterapia;
+- interpretação;
+- emergência.
+
+Evitar repetição de:
+
+"qual é o diagnóstico?"
+
+O caso deve conter apenas dados clinicamente úteis.
+
+======================================================================
+38. MULTI-ITEM
+======================================================================
+
+Pode ser utilizado se houver aderência ao padrão AOCP.
+
+Não transformar todo banco em:
+
+I
+II
+III.
+
+Evitar padrão previsível.
+
+Distribuir proposições falsas/verdadeiras naturalmente.
+
+======================================================================
+39. EXPLICAÇÕES
+======================================================================
+
+Toda questão inédita deve possuir explicação robusta.
+
+A explicação deve:
+
+- ensinar;
+- justificar;
+- diferenciar;
+- apontar pegadinha;
+- explicar distratores relevantes;
+- citar fonte.
+
+Não escrever explicação pobre como:
+
+"A alternativa B é correta."
+
+Preferir raciocínio clínico ou normativo.
+
+======================================================================
+40. MEDICINA BASEADA EM EVIDÊNCIAS
+======================================================================
+
+Para temas suscetíveis a mudança:
+
+usar referência atual e confiável.
+
+Exemplos:
+
+- hipertensão;
+- diabetes;
+- síndrome coronariana;
+- AVC;
+- anticoagulação;
+- antibióticos;
+- infecções;
+- tromboembolismo;
+- farmacologia;
+- intoxicações;
+- psiquiatria;
+- controle de infecção.
+
+======================================================================
+41. CONFLITO ENTRE DIRETRIZES
+======================================================================
+
+Se duas fontes atuais forem divergentes:
+
+NÃO produzir questão ambígua.
+
+Opções:
+
+1. escolher ponto consensual;
+2. delimitar explicitamente a referência;
+3. remover a questão.
+
+Nunca forçar gabarito.
+
+======================================================================
+42. REVISÃO CEGA
+======================================================================
+
+Questões clínicas inéditas devem passar por revisão independente.
+
+O revisor deve receber inicialmente:
+
+- enunciado;
+- alternativas.
+
+Sem gabarito.
+
+Registrar:
+
+reviewer_answer
+confidence
+ambiguity
+reference_checked
+finding
+decision
+
+Se houver segunda resposta defensável:
+
+BLOCKED.
+
+======================================================================
+43. STATUS EDITORIAL
+======================================================================
+
+Estados permitidos:
+
+DRAFT
+PENDING
+MEDICAL_REVIEW
+EDITORIAL_REVIEW
+BLOCKED
+REJECTED
+VALIDATED
+
+Nunca:
+
+criar
+e
+validar
+
+no mesmo passo.
+
+======================================================================
+44. ANTI-REUSO
+======================================================================
+
+Comparar com:
+
+- banco de produção;
+- questões inativas;
+- outros cursos;
+- Médico Plantonista;
+- Auxiliar Administrativo quando aplicável;
+- simulados;
+- staging;
+- própria branch.
+
+Três níveis:
+
+EXATO
+LEXICAL
+SEMÂNTICO.
+
+======================================================================
+45. DUPLICATA SEMÂNTICA
+======================================================================
+
+Também considerar duplicata:
+
+- mesmo caso;
+- mesmo raciocínio;
+- mesma pegadinha;
+- mesma decisão;
+- mesmas alternativas reorganizadas;
+- mesma questão com idade trocada;
+- mesma questão com gênero trocado;
+- mesma pergunta com valores irrelevantes alterados.
+
+======================================================================
+46. ANTI-PREVISIBILIDADE
+======================================================================
+
+Nenhum candidato deve conseguir melhorar desempenho usando
+apenas padrões editoriais.
+
+A resposta correta deve ser identificável somente pelo
+conhecimento.
+
+======================================================================
+47. GERAÇÃO DA LETRA CORRETA
+======================================================================
+
+Fluxo:
+
+1. escrever stem;
+2. definir conceito correto;
+3. criar distratores;
+4. validar tecnicamente;
+5. randomizar posição;
+6. armazenar gabarito.
+
+O autor não deve escolher a letra conscientemente.
+
+======================================================================
+48. BALANCEAMENTO
+======================================================================
+
+Banco global:
+
+A ≈ 20%
+B ≈ 20%
+C ≈ 20%
+D ≈ 20%
+E ≈ 20%.
+
+Faixa operacional em grandes lotes:
+
+18–22%.
+
+Não exigir:
+
+20/20/20/20/20
+
+em pequenos lotes.
+
+======================================================================
+49. NÃO PROIBIR REPETIÇÕES NATURAIS
+======================================================================
+
+Sequências como:
+
+D-D
+C-C-C
+A-A
+
+podem ocorrer.
+
+Não impor regra como:
+
+"nunca repetir 3 vezes".
+
+Essa própria regra seria previsível.
+
+======================================================================
+50. AUDITORIA ESTATÍSTICA
+======================================================================
+
+Criar:
+
+answer_key_pattern_audit.json
+
+Analisar:
+
+- frequência;
+- bigrams;
+- trigrams;
+- streaks;
+- transições;
+- runs;
+- autocorrelação;
+- periodicidade;
+- entropia.
+
+======================================================================
+51. MATRIZ DE TRANSIÇÃO
+======================================================================
+
+Avaliar:
+
+A→A
+A→B
+...
+E→E.
+
+Nenhuma transição deve se tornar anormalmente dominante.
+
+======================================================================
+52. PREVISIBILIDADE POR CATEGORIA
+======================================================================
+
+Auditar:
+
+disciplina × letra
+difficulty × letra
+type × letra
+lesson × letra
+author/batch × letra.
+
+Não permitir padrão como:
+
+difícil = D/E;
+fácil = A/B;
+caso clínico = C;
+legislação = E.
+
+======================================================================
+53. PISTAS TEXTUAIS
+======================================================================
+
+A correta não pode ser sistematicamente:
+
+- maior;
+- menor;
+- mais detalhada;
+- mais técnica;
+- mais cautelosa;
+- mais específica;
+- única com números;
+- única com ressalvas;
+- única bem escrita.
+
+======================================================================
+54. COMPRIMENTO DAS ALTERNATIVAS
+======================================================================
+
+Comparar estatisticamente:
+
+correct_length
+vs
+distractor_length.
+
+Se a correta apresentar padrão consistente:
+
+FAIL.
+
+Não equalizar artificialmente tudo.
+
+======================================================================
+55. TERMOS ABSOLUTOS
+======================================================================
+
+Auditar:
+
+sempre
+nunca
+somente
+exclusivamente
+obrigatoriamente
+necessariamente
+pode
+deve
+preferencialmente.
+
+Esses termos não podem denunciar gabarito.
+
+======================================================================
+56. TESTE DE CLASSIFICAÇÃO SEM CONTEÚDO
+======================================================================
+
+Criar auditor que tente prever resposta correta usando apenas:
+
+- comprimento;
+- caracteres;
+- palavras;
+- números;
+- siglas;
+- pontuação;
+- termos absolutos;
+- complexidade;
+- posição.
+
+Sem usar conteúdo médico.
+
+Performance deve permanecer próxima ao acaso:
+
+≈20%.
+
+Resultado materialmente superior:
+
+investigar.
+
+======================================================================
+57. TESTE HUMANO ADVERSARIAL
+======================================================================
+
+Entregar amostra para revisor sem informar conteúdo estudado.
+
+Pergunta:
+
+"Qual alternativa parece correta apenas pela forma?"
+
+Se houver acerto anormal:
+
+revisar lote.
+
+======================================================================
+58. GATE ANTI-PREVISIBILIDADE
+======================================================================
+
+Resultado obrigatório:
+
+ANSWER_KEY_UNPREDICTABILITY = PASS
+
+Sem PASS:
+
+não há release.
+
+======================================================================
+59. AULAS
+======================================================================
+
+As aulas devem ser robustas.
+
+Não produzir resumos superficiais.
+
+Cada aula deve conter:
+
+- objetivos;
+- conteúdo central;
+- pontos mais cobrados;
+- diferenciais;
+- pegadinhas;
+- erros frequentes;
+- aplicação;
+- referências;
+- revisão.
+
+======================================================================
+60. AULAS CLÍNICAS
+======================================================================
+
+Quando adequado:
+
+- conceito;
+- epidemiologia;
+- fatores de risco;
+- apresentação;
+- diagnóstico;
+- critérios;
+- exames;
+- diferenciais;
+- tratamento;
+- contraindicações;
+- complicações;
+- prognóstico;
+- pontos de prova.
+
+======================================================================
+61. DENSIDADE
+======================================================================
+
+O curso deve ser adequado para 140 horas.
+
+Não inflar artificialmente.
+
+Uma aula deve existir porque:
+
+- organiza conhecimento;
+- cobre tópico;
+- melhora retenção.
+
+Não para aumentar contagem.
+
+======================================================================
+62. QUESTÕES POR AULA
+======================================================================
+
+Cada aula deve possuir banco suficiente para:
+
+- fixação;
+- reforço;
+- repetição espaçada;
+- reestudo;
+- dificuldade progressiva.
+
+Tópicos P1 devem possuir mais questões que P4.
+
+======================================================================
+63. SISTEMA DE PRIORIDADE
+======================================================================
+
+Cada aula deve possuir:
+
+P1
+P2
+P3
+P4.
+
+E opcionalmente:
+
+HIGH_YIELD
+AOCP_FREQUENT
+CLINICAL_CORE
+LEGAL_LITERAL
+LOW_FREQUENCY_REQUIRED.
+
+======================================================================
+64. REDAÇÃO
+======================================================================
+
+Criar módulo específico de redação.
+
+A prova vale 30 pontos.
+
+Cobrir:
+
+- dissertação;
+- tema;
+- argumentação;
+- informatividade;
+- coesão;
+- coerência;
+- estrutura;
+- gramática.
+
+======================================================================
+65. TEMAS DE REDAÇÃO
+======================================================================
+
+Produzir temas de treino relacionados a:
+
+- saúde;
+- serviço público;
+- ética;
+- cidadania;
+- segurança;
+- tecnologia;
+- políticas públicas;
+- saúde mental;
+- direitos;
+- gestão.
+
+Rotular como:
+
+TREINO PREDITIVO
+
+Nunca como:
+
+"TEMA QUE VAI CAIR".
+
+======================================================================
+66. SIMULADOS
+======================================================================
+
+Criar simulados completos.
+
+Cada simulado:
+
+15 Português
+5 História PE
+15 Gestão de Saúde
+5 Saúde Pública
+30 Conhecimentos Específicos.
+
+TOTAL:
+
+70.
+
+======================================================================
+67. QUANTIDADE DE SIMULADOS
+======================================================================
+
+Mínimo inicial:
+
+10 simulados completos.
+
+Preferível:
+
+12–15 ao longo do curso.
+
+Nem todos precisam utilizar questões exclusivas.
+
+Entretanto, simulados finais devem possuir alto percentual
+de itens ainda não vistos pelo aluno.
+
+======================================================================
+68. SIMULADOS FINAIS
+======================================================================
+
+Reservar subconjunto protegido:
+
+FINAL_SIMULATION_POOL.
+
+Não expor todas essas questões durante aulas comuns.
+
+Objetivo:
+
+medir desempenho sem efeito de memória.
+
+======================================================================
+69. QUESTÕES ANTERIORES NOS SIMULADOS
+======================================================================
+
+Podem ser usadas quando legalmente permitidas e pedagogicamente
+adequadas.
+
+Identificar claramente:
+
+BANCA
+ANO
+CARGO.
+
+======================================================================
+70. ANÁLISE DE ERROS
+======================================================================
+
+Classificar erro do aluno:
+
+CONCEPT
+DIAGNOSIS
+MANAGEMENT
+PHARMACOLOGY
+INTERPRETATION
+LEGISLATION
+ATTENTION
+READING
+MEMORIZATION.
+
+Se o APROVA já possuir estrutura compatível, integrar.
+
+======================================================================
+71. GATE POR QUESTÃO INÉDITA
+======================================================================
+
+G1 schema
+G2 edital
+G3 tópico
+G4 cinco alternativas
+G5 uma correta
+G6 plausibilidade
+G7 ausência de ambiguidade
+G8 fonte
+G9 atualização
+G10 dificuldade
+G11 explicação
+G12 originalidade
+G13 anti-reuso
+G14 revisão médica
+G15 revisão editorial
+G16 anti-padrão
+G17 consistência do gabarito.
+
+Falhou em qualquer:
+
+NÃO VALIDAR.
+
+======================================================================
+72. GATE DE QUESTÃO ANTERIOR
+======================================================================
+
+P1 prova identificada
+P2 banca identificada
+P3 ano identificado
+P4 cargo identificado
+P5 questão identificada
+P6 gabarito oficial localizado
+P7 gabarito definitivo verificado
+P8 status anulada verificado
+P9 edital match
+P10 atualização clínica
+P11 duplicata
+P12 direito de uso
+P13 classificação temática.
+
+Somente após isso:
+
+OFFICIAL_PAST_EXAM_VERIFIED.
+
+======================================================================
+73. AUDITORIA MÉDICA
+======================================================================
+
+Verificar:
+
+- diagnóstico;
+- conduta;
+- farmacologia;
+- valores;
+- critérios;
+- classificação;
+- contraindicações;
+- guidelines;
+- recomendações.
+
+Questões médicas críticas devem possuir dupla verificação.
+
+======================================================================
+74. AUDITORIA LEGAL
+======================================================================
+
+Verificar:
+
+- vigência;
+- redação;
+- alterações;
+- revogação;
+- marco temporal.
+
+Nunca usar memória do modelo como fonte suficiente.
+
+======================================================================
+75. RED TEAM
+======================================================================
+
+Auditoria final adversarial.
+
+Procurar:
+
+CRITICAL
+HIGH
+MEDIUM
+LOW.
+
+Testar:
+
+- duas respostas;
+- resposta incompleta;
+- conduta antiga;
+- erro de dose;
+- ambiguidade;
+- fonte inexistente;
+- legislação alterada;
+- conteúdo fora do edital;
+- padrões;
+- duplicação;
+- pistas.
+
+======================================================================
+76. HARD BLOCK
+======================================================================
+
+Release proibido se:
+
+CRITICAL > 0
+
+ou
+
+HIGH > 0.
+
+MEDIUM:
+
+corrigir ou justificar formalmente.
+
+======================================================================
+77. QUALITY GATE DO BANCO
+======================================================================
+
+Antes do candidate:
+
+QUESTIONS_TOTAL >= 3000
+
+PAST_EXAM_VERIFIED >= 2000
+
+APROVA_ORIGINAL_VALIDATED >= 1000
+
+DUPLICATE_EXACT = 0
+
+CRITICAL_SIMILARITY = 0
+
+INVALID_SOURCE = 0
+
+KNOWN_MEDICAL_ERROR = 0
+
+KNOWN_LEGAL_ERROR = 0
+
+ANSWER_PATTERN = PASS
+
+SCHEMA = PASS
+
+BUILD = PASS
+
+TESTS = PASS
+
+======================================================================
+78. CONTAGEM NÃO GARANTE QUALIDADE
+======================================================================
+
+Se houver:
+
+1.999 questões anteriores válidas
+
+e
+
+1.001 originais
+
+TOTAL = 3.000
+
+ainda assim:
+
+FAIL.
+
+O requisito é cumulativo:
+
+≥2.000 anteriores
+E
+≥1.000 originais.
+
+======================================================================
+79. EXCEDENTE
+======================================================================
+
+É desejável capturar/produzir mais.
+
+Meta operacional recomendada:
+
+questões anteriores coletadas:
+2.300–2.500
+
+questões anteriores aprovadas:
+≥2.000
+
+inéditas produzidas:
+1.150–1.300
+
+inéditas aprovadas:
+≥1.000.
+
+Isso permite descartar sem reduzir qualidade.
+
+======================================================================
+80. CORPUS NÃO É BANCO
+======================================================================
+
+Distinguir:
+
+RESEARCH_CORPUS
+e
+STUDENT_BANK.
+
+Uma questão pode estar no corpus e não estar apta ao aluno.
+
+Exemplos:
+
+- anulada;
+- sem licença;
+- desatualizada;
+- fora do edital;
+- duplicada.
+
+======================================================================
+81. IMPORTAÇÃO
+======================================================================
+
+Antes de qualquer importação:
+
+gerar candidate.
+
+Exemplo:
+
+pmpe-qom-clinica-geral-pe-2026-v1.candidate.json
+
+Executar:
+
+schema validation
+content audit
+duplicate audit
+source audit
+answer-key audit
+medical audit
+legal audit.
+
+======================================================================
+82. RELEASE
+======================================================================
+
+Após candidate aprovado:
+
+gerar:
+
+pmpe-qom-clinica-geral-pe-2026-v1.json
+
+Calcular:
+
+SHA-256.
+
+Registrar:
+
+commit SHA
+candidate SHA
+release SHA
+timestamp
+counts.
+
+======================================================================
+83. DRY-RUN
+======================================================================
+
+Obrigatório.
+
+Validar:
+
+subjects
+lessons
+questions
+options
+relationships
+slugs
+IDs
+review_status
+publication status.
+
+Sem dry-run PASS:
+
+não importar.
+
+======================================================================
+84. BACKUP
+======================================================================
+
+Antes do import real:
+
+backup completo.
+
+Registrar:
+
+backup filename
+timestamp
+checksum
+restore verification status.
+
+Sem backup validado:
+
+não importar.
+
+======================================================================
+85. IMPORT REAL
+======================================================================
+
+Importar inicialmente com:
+
+is_published = false
+
+ou estrutura equivalente.
+
+Nenhum curso novo deve aparecer ao público automaticamente.
+
+======================================================================
+86. PÓS-IMPORT
+======================================================================
+
+Recontar:
+
+subjects
+lessons
+questions
+options.
+
+Comparar:
+
+candidate
+release
+database.
+
+Valores devem coincidir.
+
+======================================================================
+87. SMOKE TEST
+======================================================================
+
+Testar:
+
+API
+WEB
+curso
+disciplinas
+aulas
+questões
+respostas
+persistência
+progresso
+simulados.
+
+======================================================================
+88. PUBLICAÇÃO
+======================================================================
+
+NÃO PUBLICAR SEM ORDEM EXPRESSA DO USUÁRIO.
+
+Após todos os gates:
+
+estado:
+
+READY_FOR_PUBLICATION
+
+e
+
+is_published = false.
+
+======================================================================
+89. HARD STOP CONDITIONS
+======================================================================
+
+Interromper e não avançar para release se houver:
+
+- retificação não analisada;
+- edital ambíguo;
+- fonte médica conflitante;
+- português não resolvido;
+- questão sem origem;
+- problema de copyright/licença;
+- duplicata crítica;
+- erro médico;
+- legislação duvidosa;
+- build quebrado;
+- schema falhando;
+- banco divergente;
+- backup ausente;
+- dry-run falhando;
+- teste falhando;
+- HIGH aberto;
+- CRITICAL aberto.
+
+======================================================================
+90. STATUS.md
+======================================================================
+
+Manter:
+
+phase
+branch
+base_commit
+latest_commit
+
+past_questions_found
+past_questions_verified
+past_questions_publishable
+
+original_questions_drafted
+original_questions_validated
+
+total_validated
+
+subjects_complete
+lessons_complete
+
+medical_review
+editorial_review
+legal_review
+answer_key_review
+anti_reuse_review
+
+critical
+high
+medium
+low
+
+candidate_status
+release_status
+
+next_action.
+
+======================================================================
+91. HANDOFF.md
+======================================================================
+
+Todo handoff deve registrar:
+
+- objetivo;
+- branch;
+- commit;
+- o que foi concluído;
+- o que está pendente;
+- decisões editoriais;
+- fontes;
+- problemas;
+- ambiguidades;
+- próximos passos;
+- comandos relevantes;
+- arquivos modificados.
+
+Não depender da memória do chat.
+
+======================================================================
+92. COMMITS
+======================================================================
+
+Commits pequenos.
+
+Exemplos:
+
+docs(pmpe-qom): add SDD
+audit(pmpe-qom): lock edital matrix
+research(pmpe-qom): catalog AOCP anchor exams
+research(pmpe-qom): build past exam corpus
+content(pmpe-qom): add cardiovascular lessons
+questions(pmpe-qom): add original cardiovascular batch
+audit(pmpe-qom): validate cardiovascular batch
+audit(pmpe-qom): verify past questions batch
+fix(pmpe-qom): resolve medical review
+release(pmpe-qom): build candidate
+
+======================================================================
+93. ORDEM DE EXECUÇÃO
+======================================================================
+
+FASE 0
+Auditoria do repositório.
+
+FASE 1
+Criação da documentação SDD.
+
+FASE 2
+Extração integral do edital.
+
+FASE 3
+Auditoria de retificações.
+
+FASE 4
+Resolver Português.
+
+FASE 5
+Construir corpus AOCP.
+
+FASE 6
+Encontrar provas-âncora.
+
+FASE 7
+Catalogar questões anteriores.
+
+FASE 8
+Atingir corpus bruto suficiente.
+
+FASE 9
+Construir Predictive Blueprint.
+
+FASE 10
+Definir currículo completo.
+
+FASE 11
+Criar aulas.
+
+FASE 12
+Criar inéditas.
+
+FASE 13
+Revisar banco histórico.
+
+FASE 14
+Revisar banco inédito.
+
+FASE 15
+Anti-reuso.
+
+FASE 16
+Anti-previsibilidade.
+
+FASE 17
+Red Team.
+
+FASE 18
+Candidate.
+
+FASE 19
+Dry-run.
+
+FASE 20
+Backup.
+
+FASE 21
+Import unpublished.
+
+FASE 22
+Smoke tests.
+
+FASE 23
+Aguardar autorização de publicação.
+
+======================================================================
+94. PRIMEIRO MARCO
+======================================================================
+
+Antes de escrever qualquer questão inédita, apresentar:
+
+1. branch;
+2. base commit;
+3. edital matrix;
+4. eventuais ambiguidades;
+5. retificações localizadas;
+6. provas AOCP encontradas;
+7. provas-âncora;
+8. número de questões históricas localizadas;
+9. número verificável;
+10. distribuição por disciplina;
+11. predictive blueprint;
+12. proposta de currículo;
+13. estimativa de capacidade de atingir 2.000 anteriores.
+
+Somente então iniciar autoria inédita.
+
+======================================================================
+95. SEGUNDO MARCO
+======================================================================
+
+Não iniciar produção massiva das 1.000 inéditas antes de ter
+amostra suficiente da AOCP.
+
+Exigir corpus calibrador relevante.
+
+Objetivo:
+
+a questão APROVA deve parecer cognitivamente compatível com
+uma prova AOCP sem copiar questão AOCP.
+
+======================================================================
+96. MÉTRICAS DE BANCA
+======================================================================
+
+AOCP_RESEARCH.md deve calcular, quando possível:
+
+- tamanho médio do enunciado;
+- tamanho médio das alternativas;
+- percentual de caso clínico;
+- percentual de legislação literal;
+- percentual de questão negativa;
+- percentual de assertivas;
+- distribuição de dificuldade;
+- temas mais frequentes;
+- subtemas mais frequentes;
+- padrão de comando.
+
+======================================================================
+97. DIFERENÇA ENTRE EVIDÊNCIA E INFERÊNCIA
+======================================================================
+
+Todo relatório preditivo deve distinguir:
+
+EVIDENCE
+INFERENCE
+EDITORIAL_HYPOTHESIS.
+
+Nunca apresentar hipótese como fato.
+
+======================================================================
+98. METODOLOGIA DE PREDIÇÃO
+======================================================================
+
+A predição deve servir para responder:
+
+"onde o aluno deve gastar mais tempo?"
+
+Não:
+
+"o que certamente cairá?"
+
+Acurácia editorial significa:
+
+melhor priorização possível sob incerteza.
+
+======================================================================
+99. EXPERIÊNCIA DO ALUNO
+======================================================================
+
+O aluno deve perceber:
+
+- progressão;
+- dificuldade crescente;
+- variedade;
+- cobertura;
+- relevância;
+- ausência de repetição;
+- explicações úteis.
+
+Não deve perceber:
+
+- padrões de letra;
+- questões artificiais;
+- alternativas absurdas;
+- conteúdo reciclado.
+
+======================================================================
+100. DEFINITION OF DONE
+======================================================================
+
+O projeto somente pode ser considerado:
+
+RELEASE CANDIDATE VALIDATED
+
+quando:
+
+- edital 100% mapeado;
+- retificações reconciliadas;
+- Português resolvido;
+- currículo completo;
+- 140h pedagogicamente planejadas;
+- ≥3.000 questões líquidas;
+- ≥2.000 anteriores verificadas;
+- ≥1.000 inéditas validadas;
+- banco histórico rastreável;
+- licenças/status de publicação verificados;
+- zero duplicatas exatas;
+- zero duplicatas críticas;
+- zero erro clínico conhecido;
+- zero erro legal conhecido;
+- zero fonte inexistente;
+- anti-previsibilidade PASS;
+- revisão médica PASS;
+- revisão editorial PASS;
+- revisão de banca PASS;
+- red-team PASS;
+- schema PASS;
+- build PASS;
+- testes PASS;
+- candidate PASS;
+- dry-run PASS;
+- backup validado;
+- import unpublished PASS;
+- smoke test PASS.
+
+======================================================================
+101. MENSAGEM FINAL DE RELEASE
+======================================================================
+
+Somente quando tudo acima estiver concluído:
+
+"PMPE QOM CLÍNICA GERAL — RELEASE CANDIDATE VALIDADO.
+
+Banco:
+≥3.000 questões líquidas.
+
+Questões anteriores verificadas:
+≥2.000.
+
+Questões inéditas APROVA:
+≥1.000.
+
+Auditoria médica:
+PASS.
+
+Auditoria normativa:
+PASS.
+
+Anti-reuso:
+PASS.
+
+Anti-previsibilidade:
+PASS.
+
+Red-team:
+PASS.
+
+Dry-run:
+PASS.
+
+Backup:
+PASS.
+
+Curso importado:
+SIM.
+
+is_published:
+FALSE.
+
+AGUARDANDO AUTORIZAÇÃO EXPRESSA PARA PUBLICAÇÃO."
+
+======================================================================
+102. COMANDO DE INÍCIO PARA O PRÓXIMO CHAT
+======================================================================
+
+Comece agora pela FASE 0.
+
+Não escreva questões ainda.
+
+Primeiro:
+
+- inspecione o repositório;
+- identifique a branch-base correta;
+- leia os handoffs existentes;
+- leia o curso Médico Plantonista;
+- crie a branch;
+- crie os documentos SDD;
+- extraia integralmente a matriz do edital;
+- pesquise retificações;
+- resolva a inconsistência de Português;
+- inicie o corpus AOCP;
+- localize provas-âncora;
+- estime quantitativamente a capacidade de obter ≥2.000
+  questões anteriores realmente verificadas.
+
+Atualize STATUS.md e HANDOFF.md.
+
+Depois apresente o primeiro checkpoint ao usuário.
+
+Não publique nada.

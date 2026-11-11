@@ -14,9 +14,10 @@ import (
 )
 
 const (
-	AsaasSandboxBaseURL = "https://api-sandbox.asaas.com/v3"
-	AsaasCheckoutPageURL = "https://asaas.com/checkoutSession/show"
-	defaultAsaasUserAgent = "APROVA/1.0 (billing sandbox)"
+	AsaasSandboxBaseURL    = "https://api-sandbox.asaas.com/v3"
+	AsaasProductionBaseURL = "https://api.asaas.com/v3"
+	AsaasCheckoutPageURL   = "https://asaas.com/checkoutSession/show"
+	defaultAsaasUserAgent  = "APROVA/1.0 (billing sandbox)"
 	maxAsaasErrorBodyBytes = 4096
 )
 
@@ -29,13 +30,13 @@ type AsaasClient struct {
 
 type AsaasCheckoutRequest struct {
 	ExternalReference string
-	ItemName           string
-	ItemDescription    string
-	AmountCents        int32
-	MinutesToExpire    int
-	SuccessURL         string
-	CancelURL          string
-	ExpiredURL         string
+	ItemName          string
+	ItemDescription   string
+	AmountCents       int32
+	MinutesToExpire   int
+	SuccessURL        string
+	CancelURL         string
+	ExpiredURL        string
 }
 
 type AsaasCheckout struct {
@@ -66,6 +67,25 @@ type asaasCheckoutItem struct {
 
 func NewAsaasSandboxClient(apiKey string, httpClient *http.Client) (*AsaasClient, error) {
 	return newAsaasClient(AsaasSandboxBaseURL, apiKey, defaultAsaasUserAgent, httpClient)
+}
+
+// IsProduction reports the explicitly selected provider environment, not a
+// substitute for verifying credentials, webhook delivery and a real checkout.
+func (c *AsaasClient) IsProduction() bool {
+	return c != nil && c.baseURL == AsaasProductionBaseURL
+}
+
+// NewAsaasClient selects only official API endpoints. The legacy/default
+// environment remains sandbox; production requires an explicit configuration.
+func NewAsaasClient(apiKey, environment string, httpClient *http.Client) (*AsaasClient, error) {
+	switch strings.ToLower(strings.TrimSpace(environment)) {
+	case "", "sandbox":
+		return NewAsaasSandboxClient(apiKey, httpClient)
+	case "production":
+		return newAsaasClient(AsaasProductionBaseURL, apiKey, "APROVA/1.0 (billing production)", httpClient)
+	default:
+		return nil, errors.New("ASAAS_ENVIRONMENT must be sandbox or production")
+	}
 }
 
 func CheckoutURL(checkoutID string) (string, error) {

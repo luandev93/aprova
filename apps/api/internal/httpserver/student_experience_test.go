@@ -276,18 +276,82 @@ func TestTopicPerformanceEndpoint(t *testing.T) {
 		t.Fatalf("seed attempt: %v", err)
 	}
 
+	var firstModuleID uuid.UUID
+	if err := pool.QueryRow(ctx, `SELECT module_id FROM courses WHERE id = $1`, fx.courseID).Scan(&firstModuleID); err != nil {
+		t.Fatalf("resolve first module: %v", err)
+	}
+
+	pid := os.Getpid()
+	var secondModuleID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO modules (name, slug) VALUES ('Segundo cargo', $1) RETURNING id`,
+		fmt.Sprintf("topic-filter-module-%d", pid)).Scan(&secondModuleID); err != nil {
+		t.Fatalf("seed second module: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM modules WHERE id = $1`, secondModuleID) })
+	if _, err := pool.Exec(ctx, `INSERT INTO user_modules (user_id, module_id) VALUES ($1, $2)`, fx.userID, secondModuleID); err != nil {
+		t.Fatalf("grant second module: %v", err)
+	}
+
+	var secondCourseID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO courses (title, slug, is_published, module_id) VALUES ('Curso segundo cargo', $1, true, $2) RETURNING id`,
+		fmt.Sprintf("topic-filter-course-%d", pid), secondModuleID).Scan(&secondCourseID); err != nil {
+		t.Fatalf("seed second course: %v", err)
+	}
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM courses WHERE id = $1`, secondCourseID) })
+
+	var secondSubjectID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO subjects (course_id, title, position) VALUES ($1, 'Disciplina segundo cargo', 1) RETURNING id`,
+		secondCourseID).Scan(&secondSubjectID); err != nil {
+		t.Fatalf("seed second subject: %v", err)
+	}
+	var secondQuestionID uuid.UUID
+	if err := pool.QueryRow(ctx, `INSERT INTO questions (subject_id, statement, explanation) VALUES ($1, 'Pergunta do segundo cargo?', 'Explicação') RETURNING id`,
+		secondSubjectID).Scan(&secondQuestionID); err != nil {
+		t.Fatalf("seed second question: %v", err)
+	}
+	if _, err := pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1, $2, 1, true)`,
+		fx.userID, secondQuestionID); err != nil {
+		t.Fatalf("seed second attempt: %v", err)
+	}
+
 	router := studentExperienceRouter(pool)
+
 	code, out := doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, "/progress/topics", nil)
 	if code != http.StatusOK {
 		t.Fatalf("get topic performance: want 200, got %d (%v)", code, out)
 	}
 	correct, _ := out["correct"].([]any)
+	if len(correct) != 2 {
+		t.Fatalf("all modules: want 2 correct topic buckets, got %d (%v)", len(correct), out)
+	}
+
+	path := "/progress/topics?module_id=" + firstModuleID.String()
+	code, out = doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, path, nil)
+	if code != http.StatusOK {
+		t.Fatalf("filtered topic performance: want 200, got %d (%v)", code, out)
+	}
+	correct, _ = out["correct"].([]any)
 	if len(correct) != 1 {
-		t.Fatalf("want 1 correct topic bucket, got %d (%v)", len(correct), out)
+		t.Fatalf("first module only: want 1 bucket, got %d (%v)", len(correct), out)
 	}
 	item, _ := correct[0].(map[string]any)
 	if item["subject_title"] != "Disciplina teste" || item["count"] != 1.0 {
-		t.Fatalf("unexpected topic performance item: %v", item)
+		t.Fatalf("unexpected filtered topic performance item: %v", item)
+	}
+
+	path = "/progress/topics?module_id=" + firstModuleID.String() + "&module_id=" + secondModuleID.String()
+	code, out = doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, path, nil)
+	if code != http.StatusOK {
+		t.Fatalf("multi-module topic performance: want 200, got %d (%v)", code, out)
+	}
+	correct, _ = out["correct"].([]any)
+	if len(correct) != 2 {
+		t.Fatalf("two selected modules: want 2 buckets, got %d (%v)", len(correct), out)
+	}
+
+	code, _ = doAuthedJSONAs(t, router, fx.firebaseUID, http.MethodGet, "/progress/topics?module_id=not-a-uuid", nil)
+	if code != http.StatusBadRequest {
+		t.Fatalf("invalid module id: want 400, got %d", code)
 	}
 }
 

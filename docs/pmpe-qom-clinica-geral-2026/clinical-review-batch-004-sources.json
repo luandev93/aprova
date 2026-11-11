@@ -1,0 +1,132 @@
+{
+  "checkpoint": "048",
+  "clinical_approval": false,
+  "records": [
+    {
+      "source_id": "SRC-116",
+      "title": "EAU Urological Infections",
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+      "read_status": "PRIMARY_WEB_SECTIONS_READ",
+      "scope": "Capítulo de infecções urinárias; apoio ao núcleo etiológico/terapêutico, sem validar todos os cenários de candidúria."
+    },
+    {
+      "source_id": "SRC-117",
+      "title": "CDC Urethritis and Cervicitis",
+      "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+      "read_status": "PRIMARY_WEB_SECTIONS_READ",
+      "scope": "Etiologia/testagem e seção NGU Treatment; não generalizar quinolonas para toda uretrite."
+    },
+    {
+      "source_id": "SRC-118",
+      "title": "ESC2024 Atrial Fibrillation",
+      "url": "https://academic.oup.com/eurheartj/article/45/36/3314/7738779",
+      "read_status": "INDEXED_PRIMARY_EXCERPTS_ONLY",
+      "scope": "Conteúdo indexado; corpo integral indisponível. Escore, risco e controle de ritmo requerem revisão clínica contextual."
+    },
+    {
+      "source_id": "SRC-119",
+      "title": "ESC2025 Myocarditis and Pericarditis",
+      "url": "https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/myocarditis-and-pericarditis",
+      "read_status": "PRIMARY_INDEX_AND_PRIMARY_INDEXED_EXCERPTS",
+      "scope": "Índice e resumo essencial indexado sobre CMR; PDF essencial retornou403. Não confirma etiologia viral individual."
+    },
+    {
+      "source_id": "SRC-120",
+      "title": "GOLD2026 / comparação2025",
+      "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+      "read_status": "PRIMARY_INDEX_2026_AND_INDEXED_PRIMARY_2025_EXCERPTS",
+      "scope": "Relatório2026 localizado; leitura integral pendente. Trechos primários2025: https://goldcopd.org/wp-content/uploads/2024/11/GOLD-2025-Report-v1.0-12Nov2024_WMV-Draft.pdf ; núcleo AAT/obstrução em passagem preliminar, sem certificar atualização integral."
+    },
+    {
+      "source_id": "SRC-121",
+      "title": "EAU Urolithiasis",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention",
+      "read_status": "PRIMARY_WEB_SECTIONS_READ",
+      "scope": "Capítulo4 prevenção e capítulo3 diagnóstico, este em https://uroweb.org/guidelines/urolithiasis/chapter/guidelines ; TC/US e individualização metabólica."
+    },
+    {
+      "source_id": "SRC-122",
+      "title": "ACG Acute Pancreatitis2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38857482/",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "DOI10.14309/ajg.0000000000002645; trechos da diretriz em https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/ sobre alimentação/antibióticos. Corpo PMC bloqueado; não alegar leitura integral nem validação da pancreatite crônica."
+    },
+    {
+      "source_id": "SRC-123",
+      "title": "ATA Hypothyroidism in Children and Adolescents",
+      "url": "https://www.thyroid.org/hypothyroidism-children-adolescents/",
+      "read_status": "PRIMARY_WEB_BODY_READ",
+      "scope": "Hashimoto como principal causa adquirida e reposição hormonal; comparação etária da alternativa necessita delimitação."
+    },
+    {
+      "source_id": "SRC-124",
+      "title": "Methimazole: fabricante e NLM",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=74238d87-5f82-4a5e-a920-a9fc68115e91",
+      "read_status": "OFFICIAL_LABEL_BODY_READ",
+      "scope": "Síntese hormonal/indicação. Mecanismo também em https://meshb.nlm.nih.gov/record/ui?ui=D008713 ; não é auditoria integral do hipertireoidismo."
+    },
+    {
+      "source_id": "SRC-125",
+      "title": "ADA/EASD Consensus2024",
+      "url": "https://doi.org/10.2337/dci24-0032",
+      "read_status": "PRIMARY_REPORT_INDEXED_EXCERPTS",
+      "scope": "Precipitantes de CAD; texto indexado em https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/ ; acesso ao corpo limitado."
+    },
+    {
+      "source_id": "SRC-126",
+      "title": "Acetadote: bula do fabricante",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=472f158a-5ab9-4308-8e49-1116e6ea3d39",
+      "read_status": "OFFICIAL_LABEL_INDEXED_SECTIONS",
+      "scope": "Antídoto para paracetamol e avaliação temporal; não reproduzida posologia ou bula."
+    },
+    {
+      "source_id": "SRC-127",
+      "title": "AHA2025 Special Circumstances",
+      "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation",
+      "read_status": "PRIMARY_WEB_BODY_SECTIONS_READ",
+      "scope": "Seções benzodiazepínicos e opioides. Flumazenil restrito a pacientes selecionados; risco de convulsão/arritmia e suporte respiratório."
+    },
+    {
+      "source_id": "SRC-128",
+      "title": "Flumazenil: bula do fabricante",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a72d9fc1-121c-455d-93a9-002378c9968f",
+      "read_status": "OFFICIAL_LABEL_INDEXED_SECTIONS",
+      "scope": "Precauções de convulsões, dependência e coingestão; não representa indicação automática após autoenvenenamento."
+    },
+    {
+      "source_id": "SRC-129",
+      "title": "NIA: sintomas de Alzheimer",
+      "url": "https://www.nia.nih.gov/health/alzheimers-symptoms-and-diagnosis/what-are-signs-alzheimers-disease",
+      "read_status": "OFFICIAL_INSTITUTE_INDEXED_EXCERPTS",
+      "scope": "Julgamento pode ser afetado cedo; corpo não retornou texto utilizável. Revisão de estágios/imagem ainda necessária."
+    },
+    {
+      "source_id": "SRC-130",
+      "title": "MS PCDT AVC Isquêmico Agudo2023",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/acidente-vascular-cerebral-isquemico-agudo/@@download/file",
+      "read_status": "PRIMARY_PDF_SECTIONS_READ",
+      "scope": "Portaria conjunta29/2023,83 páginas; contraindicações pp.5–6 e25; cirurgia grande porte14 dias. Não substitui avaliação de elegibilidade integral."
+    },
+    {
+      "source_id": "SRC-131",
+      "title": "AASLD e NIDDK: cirrose",
+      "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-conundrum-coagulopathy-cirrhosis",
+      "read_status": "SOCIETY_INDEXED_EXCERPTS_AND_OFFICIAL_WEB_READ",
+      "scope": "Plaquetopenia e hemostasia; complicações em https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/definition-facts . Evidência específica óssea/hematológica adicional pendente."
+    },
+    {
+      "source_id": "SRC-132",
+      "title": "GINA Summary Guide2026",
+      "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf",
+      "read_status": "PRIMARY_PDF_SECTIONS_READ",
+      "scope": "Julho2026,47 páginas; definições/gravidade p.13 e tratamento p.23. Comentário próprio, sem copiar tabelas/fluxogramas; uso comercial dos materiais depende de autorização indicada pelo titular."
+    },
+    {
+      "source_id": "SRC-133",
+      "title": "ACC/AHA/ACCP/HRS AF2023",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842",
+      "read_status": "PRIMARY_GUIDELINE_INDEXED_EXCERPTS",
+      "scope": "Componentes CHA2DS2-VASc e idade≥75, sem certificar acesso ao texto integral."
+    }
+  ]
+}

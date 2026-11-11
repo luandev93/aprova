@@ -1,0 +1,64 @@
+{
+  "checkpoint": "062",
+  "new_references": 48,
+  "new_staged": 12,
+  "uncommented_research": 36,
+  "decisions": [
+    {
+      "item": "IBFC2023 administrative common Q21–25",
+      "disposition": "EXCLUDED_EXACT_DUPLICATES",
+      "reason": "Same statements/options already in clinical IBFC staging; not counted again."
+    },
+    {
+      "item": "SC187 Q34",
+      "disposition": "EXCLUDED_FROM_THIS_SELECTION",
+      "reason": "Saúde suplementar/ANS portability not mapped to GS epidemiology; syllabus fit requires separate decision."
+    },
+    {
+      "item": "SC187 Q41",
+      "disposition": "EXCLUDED_INCOMPLETE_PRINTED_OPTIONS",
+      "reason": "Printed booklet shows A,B,D,E without C; visually checked. Do not invent or relabel."
+    },
+    {
+      "item": "GH194 Q50",
+      "disposition": "EXCLUDED_ANNULLED",
+      "reason": "Primary post-resource key symbol*."
+    },
+    {
+      "item": "SC187 Q47",
+      "disposition": "RESEARCH_ONLY_AMBIGUITY_HOLD",
+      "reason": "Automatic impediment statement requires art14 scope/exceptions; historical B is not a current adjudication."
+    },
+    {
+      "item": "SC187 Q31/Q32",
+      "disposition": "STAGED_BLOCKED_REDUNDANCY_REVIEW",
+      "reason": "Both PNVS; likely close variants, no claim of independent competencies."
+    },
+    {
+      "item": "SC187 Q40",
+      "disposition": "STAGED_BLOCKED_SOURCE_GAPS",
+      "reason": "GabaritoE preserved; PNAB and empirical generalizations in C/D need additional sources."
+    },
+    {
+      "item": "IBFC152 Administração Hospitalar2019 catalog2020",
+      "disposition": "NO_FINAL_KEY_PROMOTION",
+      "reason": "Generic official key title without demonstrated post-resource/final status; year divergence unresolved."
+    },
+    {
+      "item": "AOCP nacional Administração Hospitalar2014/2015 JC47368",
+      "disposition": "PRELIMINARY_ONLY_NOT_ADDED",
+      "reason": "Key PDF explicitly Gabarito Preliminar; not final."
+    },
+    {
+      "item": "SES-SC2026 key mirrors",
+      "disposition": "NO_PAIRING_WITHOUT_IDENTITY",
+      "reason": "Tables alone do not establish role/type/version/finality."
+    },
+    {
+      "item": "PCI IBFC189/207 booklets",
+      "disposition": "ACCESS_BLOCKED_NOT_OBTAINED",
+      "reason": "CAPTCHA observed; no protected download attempted."
+    }
+  ],
+  "grants_publication": false
+}

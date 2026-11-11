@@ -1,0 +1,930 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "015-MODERNIZE-III-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 27,
+    "modernize_closed": 27,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "III-103",
+      "topic": "vacinação meningocócica",
+      "statement": "Qual adulto tem indicação clara de vacinação meningocócica além do calendário de rotina?",
+      "options": [
+        {
+          "body": "Pessoa com asplenia anatômica/funcional ou deficiência de complemento, conforme esquema e reforços atuais.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo adulto saudável recebe MenACWY anualmente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacina é contraindicada em asplenia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Viagem nunca modifica indicação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Reforço não existe para grupos de risco persistente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Indicações atuais incluem asplenia, deficiência/inibição de complemento, exposições ocupacionais, surtos e viagens específicas; esquema depende do produto e risco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-107",
+      "topic": "epiglotite do adulto",
+      "statement": "Adulto com odinofagia intensa, sialorreia, voz abafada e estridor é suspeito de epiglotite. Qual prioridade?",
+      "options": [
+        {
+          "body": "Garantir via aérea em ambiente controlado com equipe experiente e iniciar antimicrobianos após estabilização sem atrasos indevidos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Inspecionar agressivamente a orofaringe antes de preparar via aérea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Alta com analgésico se saturação estiver normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aguardar cultura antes de antibiótico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas com broncodilatador.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Epiglotite pode deteriorar rapidamente; airway first. A epidemiologia mudou após Hib, mas adultos continuam afetados por múltiplos agentes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-108",
+      "topic": "HACEK e endocardite",
+      "statement": "Sobre organismos HACEK na endocardite, qual afirmação é atual?",
+      "options": [
+        {
+          "body": "Sistemas modernos de hemocultura geralmente detectam HACEK sem necessidade rotineira de incubação extraordinariamente prolongada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sempre exigem 3–4 semanas de incubação antes de qualquer resultado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "São todos cocos gram-positivos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nunca causam endocardite.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não respondem a ceftriaxona.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HACEK são gram-negativos fastidiosos associados à endocardite, mas sistemas automatizados atuais reduziram a necessidade de incubação prolongada histórica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-113",
+      "topic": "Legionella",
+      "statement": "Qual teste fornece diagnóstico rápido de Legionella pneumophila sorogrupo 1 em pneumonia grave?",
+      "options": [
+        {
+          "body": "Antígeno urinário, complementado por cultura/PCR respiratória quando necessário para detectar outras espécies/sorogrupos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Gram de escarro sempre demonstra o organismo com facilidade.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hemocultura é o teste mais sensível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sorologia isolada é o padrão para decisão imediata.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste rápido de estreptococo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antígeno urinário é rápido mas limitado a L. pneumophila sg1; PCR/cultura respiratória ampliam a detecção e apoiam investigação epidemiológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-114",
+      "topic": "coqueluche — epidemiologia e transmissibilidade",
+      "statement": "Qual afirmação sobre a infecção por Bordetella pertussis é verdadeira?",
+      "options": [
+        {
+          "body": "Surtos cíclicos de coqueluche ocorrem regularmente a cada 17 anos.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Em populações não imunizadas, a incidência atinge seu pico exclusivamente em lactentes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A maioria dos casos mundiais ocorre em países de alta renda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A taxa de ataque entre contatos domiciliares não imunizados é de pelo menos 80%.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Crianças em idade escolar nunca atuam como fonte de infecção para lactentes de alto risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A coqueluche é altamente transmissível: a taxa de ataque entre contatos domiciliares não imunizados pode chegar a 80–100%. A doença mantém distribuição mundial e surtos cíclicos a cada 3–5 anos; crianças em idade escolar podem transmitir a infecção a lactentes vulneráveis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-117",
+      "topic": "sepse por gram-negativos",
+      "statement": "Em paciente com sepse por provável foco urinário e instabilidade, qual princípio melhora desfechos?",
+      "options": [
+        {
+          "body": "Administrar antimicrobiano empírico ativo precocemente, após culturas se isso não causar atraso, e ajustar quando houver microbiologia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Esperar antibiograma definitivo em choque.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar sempre o antibiótico mais estreito antes de conhecer resistência.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não realizar source control quando houver obstrução.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibioticoterapia precoce não influencia prognóstico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tempo para terapia ativa e controle de foco importam na sepse grave por GNB; epidemiologia local e exposições prévias orientam escolha.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-124",
+      "topic": "H. pylori — suscetibilidade e resistência a fluoroquinolonas",
+      "statement": "Ao selecionar um esquema para erradicação de Helicobacter pylori quando a suscetibilidade antibiótica não está disponível, qual orientação sobre regimes com levofloxacino é adequada?",
+      "options": [
+        {
+          "body": "Reservar regimes com levofloxacino para situações em que a suscetibilidade esteja demonstrada, evitando seu uso empírico indiscriminado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar levofloxacino como primeira escolha universal, independentemente da resistência local.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A resistência ao levofloxacino não interfere nas taxas de erradicação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Preferir monoterapia com levofloxacino por sete dias.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar sorologia para H. pylori como teste direto de suscetibilidade ao levofloxacino.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A resistência a fluoroquinolonas pode reduzir a eficácia dos regimes de erradicação. Diretrizes atuais recomendam reservar esquemas com levofloxacino para pacientes com suscetibilidade documentada; a escolha empírica deve considerar opções validadas e o histórico de tratamento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-125",
+      "topic": "H. pylori — investigação de persistência após tratamento",
+      "statement": "Mulher continua com dispepsia um mês após completar o tratamento de erradicação de H. pylori. Qual é o próximo passo mais apropriado para verificar se a infecção persiste?",
+      "options": [
+        {
+          "body": "Solicitar teste respiratório da ureia, respeitando o intervalo pós-antibiótico e a suspensão temporária de PPI quando possível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Solicitar sorologia IgG, que é o método preferido para confirmar erradicação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Repetir imediatamente o mesmo esquema antibiótico sem testar persistência.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Concluir que houve erradicação apenas porque a dor diminuiu parcialmente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Usar sangue oculto nas fezes como teste confirmatório de H. pylori.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na dispepsia persistente após tratamento, um teste não invasivo de infecção ativa, como teste respiratório da ureia ou antígeno fecal, ajuda a confirmar persistência. O teste de cura deve ser feito pelo menos quatro semanas após antibióticos, suspendendo PPI por cerca de duas semanas quando possível para reduzir falsos negativos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-127",
+      "topic": "pneumonia associada à ventilação",
+      "statement": "Paciente intubado há 6 dias desenvolve VAP com risco de Pseudomonas. Qual base do tratamento empírico?",
+      "options": [
+        {
+          "body": "Beta-lactâmico antipseudomonas selecionado por resistência local e fatores do paciente, com cobertura adicional quando critérios para MRSA/MDR estiverem presentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vancomicina isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Amoxicilina oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cobertura dupla antipseudomonas em todos, independentemente do antibiograma local.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aguardar cultura final antes de tratar paciente séptico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "VAP exige terapia guiada por gravidade, antibiograma local e fatores de resistência, seguida de descalonamento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-132",
+      "topic": "shigelose",
+      "statement": "Adulto saudável com diarreia por Shigella confirmada apresenta sintomas moderados. Qual princípio é atual?",
+      "options": [
+        {
+          "body": "Antibiótico é reservado conforme gravidade, risco de transmissão e suscetibilidade, porque resistência é crescente; hidratação continua essencial.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo caso deve receber o mesmo antibiótico independentemente de resistência.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antimotilidade é recomendada em disenteria.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Shigella não transmite pessoa a pessoa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cultura/PCR não têm papel em doença grave ou surto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Recomendações modernas consideram resistência e saúde pública; tratamento pode encurtar doença/transmissão em pacientes selecionados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-133",
+      "topic": "Campylobacter",
+      "statement": "Viajante retorna com febre, cólicas e diarreia inflamatória; Campylobacter é confirmado. Qual tratamento é preferido quando antibiótico é indicado?",
+      "options": [
+        {
+          "body": "Azitromicina, especialmente em doença grave/alto risco, considerando resistência local.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fluoroquinolona é sempre preferida mundialmente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vancomicina oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Metronidazol.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibiótico é obrigatório em todo caso leve autolimitado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Muitos casos são autolimitados; macrolídeo é preferível quando há indicação devido à resistência a fluoroquinolonas em várias regiões.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-135",
+      "topic": "cólera",
+      "statement": "Qual intervenção é central no tratamento da cólera com desidratação?",
+      "options": [
+        {
+          "body": "Reposição rápida de líquidos e eletrólitos, preferindo solução de reidratação oral quando possível e IV em desidratação grave.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico substitui reidratação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Evitar alimentação durante vários dias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar antimotilidade como terapia principal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Reidratação oral é contraindicada em doença moderada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Reidratação salva vidas; antibiótico pode reduzir duração/volume em doença grave e deve respeitar suscetibilidade local.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-138",
+      "topic": "tularemia",
+      "statement": "Caçador apresenta febre e úlcera com adenopatia após contato com coelho/carrapato. Qual agente é provável?",
+      "options": [
+        {
+          "body": "Francisella tularensis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Yersinia pestis obrigatoriamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Borrelia burgdorferi como causa típica da forma ulceroglandular clássica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corynebacterium diphtheriae.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Treponema pallidum.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tularemia tem exposições zoonóticas variadas; aminoglicosídeos são usados em doença grave, e doxiciclina/ciprofloxacino em situações selecionadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-146",
+      "topic": "nocardiose em transplantado",
+      "statement": "Transplantado renal apresenta nódulos pulmonares/cerebrais e cultura compatível com Nocardia. Qual princípio é correto?",
+      "options": [
+        {
+          "body": "TMP-SMX é agente fundamental em muitos casos, mas doença grave/disseminada pode requerer combinação inicial e terapia prolongada guiada por espécie/suscetibilidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tratamento é sempre 5 dias.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nocardia não dissemina para SNC.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vancomicina isolada é padrão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Imunossupressão não influencia risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Nocardiose em imunocomprometido exige investigação de disseminação, especialmente cerebral, e tratamento individualizado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-149",
+      "topic": "doença de Whipple",
+      "statement": "Homem com perda ponderal, diarreia, artralgias e manifestações neurológicas apresenta macrófagos PAS-positivos em intestino. Qual agente está relacionado?",
+      "options": [
+        {
+          "body": "Tropheryma whipplei.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Giardia como causa da histologia PAS-macrofágica clássica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "C. difficile.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vibrio cholerae.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Entamoeba histolytica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doença de Whipple requer antibiótico com penetração adequada e curso prolongado; PCR pode ajudar no diagnóstico e acompanhamento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-154",
+      "topic": "isolamento da tuberculose pulmonar",
+      "statement": "Paciente com forte suspeita de TB pulmonar cavitária deve permanecer em precaução aérea até quando?",
+      "options": [
+        {
+          "body": "Até avaliação microbiológica e clínica indicar baixa infectividade conforme protocolo institucional, integrando baciloscopia, NAAT, resposta ao tratamento e contexto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas até uma baciloscopia negativa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nunca precisa isolamento se estiver afebril.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente cultura negativa após semanas permite qualquer decisão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "NAAT nunca influencia controle de infecção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Critérios variam por protocolo e risco; a regra histórica de sequência fixa isolada deve ser integrada a NAAT e avaliação clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-157",
+      "topic": "infecção latente por tuberculose",
+      "statement": "Qual abordagem é preferida para tratar infecção latente por TB em pessoa elegível?",
+      "options": [
+        {
+          "body": "Regime curto baseado em rifamicina é preferido em muitos pacientes, após excluir TB ativa e revisar interações; IGRA é útil especialmente em vacinados com BCG.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nove meses de isoniazida são obrigatórios para todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "BCG positivo impede uso de IGRA.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Não é necessário excluir TB ativa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Rifamicinas não têm interações medicamentosas relevantes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "CDC favorece regimes curtos quando apropriados; escolha depende de gravidez, interações, resistência e comorbidades.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-161",
+      "topic": "MAC pulmonar",
+      "statement": "Paciente com bronquiectasias e doença pulmonar por MAC inicia tratamento. Qual princípio de duração está correto?",
+      "options": [
+        {
+          "body": "Manter regime macrolídeo + etambutol + rifamicina adequado por pelo menos 12 meses após conversão de culturas, não apenas 12 meses desde o início.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Interromper após uma cultura negativa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Macrolídeo isolado é suficiente e evita resistência.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Etambutol nunca é usado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Culturas seriadas não têm papel.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tratamento é prolongado e guiado por conversão microbiológica, gravidade e suscetibilidade a macrolídeo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-163",
+      "topic": "fármacos antituberculose",
+      "statement": "Qual afirmação sobre terapia da TB sensível é correta?",
+      "options": [
+        {
+          "body": "Rifamicinas têm numerosas interações por indução enzimática e pirazinamida permite encurtar regimes convencionais quando usada na fase inicial apropriada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Resistência global tem percentual fixo que não muda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Rifampicina não interage com antirretrovirais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pirazinamida é usada indefinidamente em todo esquema.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suscetibilidade não influencia tratamento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Epidemiologia de resistência e interações são dinâmicas; esquemas devem seguir diretrizes e testes de suscetibilidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-168",
+      "topic": "tratamento da neurossífilis",
+      "statement": "Qual é o tratamento de escolha para neurossífilis ou sífilis ocular?",
+      "options": [
+        {
+          "body": "Penicilina G cristalina aquosa IV em dose adequada por 10–14 dias, conforme guideline.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Penicilina benzatina IM isolada em dose única.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Azitromicina dose única.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhum tratamento se RPR for baixo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cefalexina oral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Penicilina G IV atinge concentrações treponemicidas no SNC; regimes alternativos dependem de alergia e contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-177",
+      "topic": "doença de Lyme precoce",
+      "statement": "Paciente com eritema migrans típico após exposição a carrapato não apresenta manifestações neurológicas ou cardíacas. Qual tratamento é apropriado?",
+      "options": [
+        {
+          "body": "Doxiciclina por curso recomendado, com amoxicilina/cefuroxima como alternativas em situações específicas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste sorológico é obrigatório antes de tratar eritema migrans típico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ceftriaxona IV é necessária em toda doença localizada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhum antibiótico é necessário.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Penicilina benzatina IM é padrão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Eritema migrans típico é diagnóstico clínico; tratamento oral é suficiente em doença precoce não complicada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-178",
+      "topic": "anaplasmose",
+      "statement": "Paciente no verão apresenta febre, cefaleia, leucopenia/trombocitopenia após exposição a carrapatos. Qual tratamento empírico é indicado?",
+      "options": [
+        {
+          "body": "Doxiciclina, sem aguardar confirmação quando a suspeita de anaplasmose/ehrlichiose é alta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Amoxicilina como terapia obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vancomicina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aguardar sorologia convalescente antes de tratar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Metronidazol.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doenças riquetsiais transmitidas por carrapato podem ser graves e devem receber doxiciclina empiricamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-184",
+      "topic": "doença inflamatória pélvica",
+      "statement": "Mulher sexualmente ativa apresenta dor pélvica e secreção cervical com dor à mobilização do colo. Qual princípio de manejo é correto?",
+      "options": [
+        {
+          "body": "Iniciar tratamento empírico para PID quando critérios clínicos mínimos são atendidos, cobrindo gonococo, clamídia e anaeróbios conforme regime atual.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aguardar cultura positiva antes de tratar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Excluir PID se ultrassom estiver normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Metronidazol isolado é suficiente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Parceiros nunca precisam avaliação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Baixo limiar para tratamento reduz sequelas tubárias; regime ambulatorial típico inclui ceftriaxona + doxiciclina + metronidazol.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-190",
+      "topic": "vacina recombinante contra zóster",
+      "statement": "Quem deve receber vacina recombinante contra herpes-zóster?",
+      "options": [
+        {
+          "body": "Adultos ≥50 anos e adultos imunocomprometidos ≥19 anos, conforme esquema recomendado, independentemente de episódio prévio de zóster em muitos casos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente maiores de 65 anos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "É vacina viva e contraindicada em imunocomprometidos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Substitui vacina contra varicela em pessoa soronegativa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uma dose é suficiente para todos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "RZV é vacina não viva de duas doses e não é substituto da vacinação contra varicela em pessoa sem imunidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-192",
+      "topic": "mononucleose por EBV",
+      "statement": "Jovem com febre, faringite, linfadenopatia posterior e linfócitos atípicos tem mononucleose por EBV. Qual orientação é importante?",
+      "options": [
+        {
+          "body": "Evitar esportes de contato durante período de risco de ruptura esplênica, individualizando retorno conforme sintomas e avaliação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ampicilina é terapia antiviral de escolha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Esplenomegalia nunca ocorre.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticosteroide é rotina em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Heterófilo negativo no início exclui definitivamente EBV.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tratamento é suporte; corticoide é reservado a complicações específicas e testes podem ser falsamente negativos cedo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-199",
+      "topic": "vacina HPV e rastreamento cervical",
+      "statement": "Mulher vacinada contra HPV pergunta se ainda precisa rastreamento cervical. Qual resposta é correta?",
+      "options": [
+        {
+          "body": "Sim; vacinação reduz risco, mas não elimina necessidade de rastreamento conforme idade e guideline.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vacinação elimina rastreamento por toda a vida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacina HPV trata infecção já estabelecida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vacina é recomendada rotineiramente apenas após 50 anos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uma dose é universalmente suficiente em todas as idades e condições.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "HPV vaccine previne novas infecções e cânceres associados; rastreamento cervical permanece indicado conforme recomendações locais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "III-200",
+      "topic": "resfriado comum",
+      "statement": "Adulto apresenta rinorreia, congestão e odinofagia leve por 5 dias, sem febre alta ou dispneia. Qual manejo é adequado?",
+      "options": [
+        {
+          "body": "Tratamento sintomático; antibiótico não é indicado para resfriado viral não complicado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Amoxicilina em todo resfriado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TC de tórax rotineira.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Oseltamivir independentemente de diagnóstico e tempo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Corticosteroide sistêmico por 10 dias.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Rinovírus e outros vírus causam resfriado comum; sinais de complicação ou diagnóstico alternativo mudam a avaliação.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

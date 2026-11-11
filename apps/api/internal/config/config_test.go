@@ -65,3 +65,36 @@ func TestLoadAcceptsAbsoluteCallbackBase(t *testing.T) {
 		t.Fatalf("callback base = %q", cfg.CheckoutCallbackBaseURL)
 	}
 }
+
+func TestLoadAsaasEnvironment(t *testing.T) {
+	for _, tc := range []struct {
+		name, value, want string
+		invalid           bool
+	}{
+		{"default stays sandbox", "", "sandbox", false},
+		{"explicit sandbox", "sandbox", "sandbox", false},
+		{"explicit production", " production ", "production", false},
+		{"unknown environment", "live", "", true},
+		{"arbitrary URL rejected", "https://example.invalid", "", true},
+	} {
+		t.Run(tc.name, func(t *testing.T) {
+			t.Setenv("DATABASE_URL", "postgresql://example")
+			t.Setenv("FIREBASE_PROJECT_ID", "aprova-test")
+			t.Setenv("ASAAS_API_KEY", "")
+			t.Setenv("ASAAS_ENVIRONMENT", tc.value)
+			cfg, err := Load()
+			if tc.invalid {
+				if err == nil {
+					t.Fatal("expected invalid environment error")
+				}
+				return
+			}
+			if err != nil {
+				t.Fatal(err)
+			}
+			if cfg.AsaasEnvironment != tc.want {
+				t.Fatalf("environment = %q, want %q", cfg.AsaasEnvironment, tc.want)
+			}
+		})
+	}
+}

@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "034-KEEP-X-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "X-1",
+      "topic": "neurologia — localização clínica",
+      "statement": "Paciente apresenta novo déficit neurológico focal. Antes de solicitar exames direcionados, qual deve ser a prioridade diagnóstica inicial?",
+      "options": [
+        {
+          "body": "Solicitar ecocardiograma para procurar embolia.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Realizar EEG em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pedir painel metabólico amplo sem exame clínico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Realizar ressonância com e sem contraste antes de examinar o paciente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Obter história e exame neurológico para localizar a região provavelmente responsável.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "História e exame neurológico orientam a localização anatômica e o diagnóstico diferencial. A partir dessa avaliação, escolhem-se exames urgentes e direcionados, sem atrasar protocolos de emergência quando indicados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-2",
+      "topic": "exame neurológico — orientação",
+      "statement": "Na avaliação da orientação de um paciente confuso, qual domínio costuma se alterar primeiro?",
+      "options": [
+        {
+          "body": "Identidade pessoal.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Reconhecimento de familiares próximos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Orientação temporal.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Capacidade de nomear objetos simples.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Reconhecimento de que está em um hospital.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A orientação temporal costuma se comprometer antes da orientação espacial e da identidade pessoal, embora a sequência varie conforme a causa e a gravidade do quadro.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-3",
+      "topic": "doença desmielinizante — imagem",
+      "statement": "Paciente apresenta episódios neurológicos sugestivos de doença desmielinizante do sistema nervoso central. Qual exame de imagem é mais útil para a investigação inicial?",
+      "options": [
+        {
+          "body": "Angiotomografia cerebral como único exame.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Tomografia simples sem avaliação adicional.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "EEG de rotina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ressonância magnética do sistema nervoso central.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Doppler transcraniano.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A ressonância magnética é central na investigação de doenças desmielinizantes, permitindo identificar lesões em diferentes regiões e tempos. O protocolo deve ser definido conforme a apresentação clínica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-6",
+      "topic": "segurança em ressonância magnética",
+      "statement": "Equipe de manutenção pretende introduzir uma máquina pesada com componentes metálicos na sala do aparelho de ressonância magnética. Qual deve ser a resposta da equipe responsável pela segurança?",
+      "options": [
+        {
+          "body": "Autorizar se não houver paciente no aparelho.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Autorizar se o equipamento for empurrado lentamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Desligar o computador e prosseguir.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Permitir a entrada apenas com o operador segurando a máquina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Impedir a entrada até confirmar que o equipamento é seguro para o ambiente de RM.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "O campo magnético de um aparelho de RM pode atrair violentamente objetos ferromagnéticos. Equipamentos só podem entrar após avaliação formal de segurança para o ambiente de ressonância.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-7",
+      "topic": "neurociência — funções dos astrócitos",
+      "statement": "Qual afirmação sobre os astrócitos é incorreta?",
+      "options": [
+        {
+          "body": "Podem modular sinapses por meio de sinais secretados.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Participam da regulação local do fluxo sanguíneo cerebral.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Atuam apenas como células de suporte intersticial durante a migração neuronal.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Contribuem para a homeostase do meio extracelular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Exercem múltiplas funções além do suporte estrutural.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Astrócitos participam da homeostase, sinalização sináptica, regulação vascular e resposta a lesões. Não se limitam a um papel estrutural durante a migração neuronal.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-8",
+      "topic": "primeira crise epiléptica no adulto — etiologia",
+      "statement": "Adulto com mais de 35 anos apresenta primeira crise epiléptica. Entre as causas possíveis, qual é menos provável como explicação de início recente nessa faixa etária?",
+      "options": [
+        {
+          "body": "Abstinência alcoólica.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Lesão estrutural, como tumor cerebral.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Alteração metabólica, incluindo distúrbio glicêmico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Encefalite autoimune.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença genética de canal iônico como explicação habitual de início novo nessa idade.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Em adultos com início recente de crises, devem ser consideradas causas vasculares, estruturais, metabólicas, tóxicas e autoimunes. Síndromes epilépticas hereditárias de canal iônico são menos típicas como primeira apresentação tardia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-11",
+      "topic": "epilepsia — classificação de crises focais",
+      "statement": "Qual afirmação sobre crises focais é falsa?",
+      "options": [
+        {
+          "body": "Elas se originam em redes limitadas a uma região cerebral.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Podem evoluir para crise bilateral tônico-clônica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Geralmente não se associam a anormalidades estruturais cerebrais.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "A classificação depende da manifestação inicial e da evolução.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A etiologia deve ser investigada conforme o contexto clínico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Crises focais frequentemente se associam a lesões estruturais, embora também possam ocorrer sem uma alteração evidente na neuroimagem. Elas podem evoluir para crises bilaterais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-12",
+      "topic": "epilepsia — crises de ausência",
+      "statement": "Qual achado não é típico de uma crise de ausência clássica?",
+      "options": [
+        {
+          "body": "Breve interrupção da atividade com olhar fixo.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Confusão pós-ictal prolongada.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Possível provocação por hiperventilação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Piscamento rápido durante o episódio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pequenos movimentos clônicos das mãos ou pálpebras.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Crises de ausência costumam ser breves, com recuperação rápida e sem confusão pós-ictal prolongada. Automatismos discretos e piscamento podem ocorrer.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-14",
+      "topic": "AVC agudo — primeiro exame",
+      "statement": "Paciente chega com disartria e confusão de início súbito, com suspeita clínica de acidente vascular cerebral. Qual é o próximo passo imediato antes de decidir sobre terapias antitrombóticas ou trombólise?",
+      "options": [
+        {
+          "body": "Administrar aspirina sem imagem.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Iniciar heparina intravenosa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Administrar trombolítico imediatamente sem excluir hemorragia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Realizar tomografia de crânio sem contraste.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Aguardar evolução clínica por 24 horas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A tomografia sem contraste é utilizada de forma urgente para excluir hemorragia intracraniana e orientar o tratamento do AVC agudo. A elegibilidade para reperfusão exige avaliação clínica e por imagem.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-15",
+      "topic": "AVC prévio — recrudescência de déficits",
+      "statement": "Paciente com sequela antiga de AVC desenvolve pneumonia e volta a apresentar temporariamente disartria e fraqueza previamente conhecidas. A imagem não mostra nova lesão ou oclusão. Qual explicação é plausível?",
+      "options": [
+        {
+          "body": "Recrudescência de déficits antigos precipitada por doença sistêmica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nova doença de Parkinson de início abrupto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Esclerose lateral amiotrófica com evolução em horas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Miastenia gravis como causa obrigatória de todo déficit focal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Demência frontotemporal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Infecção, febre e distúrbios metabólicos podem reativar transitoriamente déficits de um AVC antigo sem novo infarto, fenômeno conhecido como recrudescência pós-AVC. É necessário avaliar cuidadosamente a possibilidade de um novo evento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-17",
+      "topic": "AVC isquêmico — fatores de risco",
+      "statement": "Qual dos fatores abaixo não é considerado fator de risco convencional para AVC isquêmico?",
+      "options": [
+        {
+          "body": "Diabetes mellitus.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Colesterol HDL elevado.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Colesterol LDL elevado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão arterial.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Idade avançada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipertensão, diabetes, idade avançada e LDL elevado aumentam o risco vascular. HDL elevado é geralmente associado a perfil lipídico mais favorável, embora a interpretação dependa do contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-19",
+      "topic": "fibrilação atrial — prevenção de AVC",
+      "statement": "Paciente com fibrilação atrial, insuficiência cardíaca com fração de ejeção reduzida e dificuldade de realizar coletas frequentes de INR precisa de anticoagulação. Qual opção é razoável, na ausência de contraindicações específicas?",
+      "options": [
+        {
+          "body": "Cardioversão elétrica como única prevenção de AVC.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Amiodarona sem anticoagulação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticoagulante oral direto, como apixabana.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Aspirina isolada como substituto equivalente da anticoagulação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma anticoagulação porque a fração de ejeção é baixa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em muitos pacientes com fibrilação atrial não valvar, anticoagulantes orais diretos como apixabana evitam a necessidade de monitorização frequente do INR. A escolha depende do risco tromboembólico, função renal, interações e contraindicações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-21",
+      "topic": "hemorragia intracraniana — estabilização inicial",
+      "statement": "Paciente com hemorragia intracraniana confirmada está obtundido, com roncos e resposta mínima à dor. Qual é a prioridade imediata?",
+      "options": [
+        {
+          "body": "Craniotomia à beira do leito sem avaliação adicional.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Reduzir a pressão arterial antes de avaliar a via aérea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Administrar naloxona em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Solicitar EEG antes de qualquer intervenção.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Proteger a via aérea, incluindo intubação quando indicada.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Em paciente com rebaixamento importante de consciência e sinais de via aérea não protegida, a estabilização respiratória é prioritária. Controle hemodinâmico e avaliação neurocirúrgica vêm em paralelo conforme a situação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-22",
+      "topic": "hemorragia pontina — apresentação",
+      "statement": "Qual apresentação clínica é classicamente associada a uma hemorragia pontina extensa?",
+      "options": [
+        {
+          "body": "Hemianopsia homônima isolada.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Tremor de ação sem alteração de consciência.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Déficit sensitivo distal leve e crônico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Coma profundo com quadriplegia.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Afasia isolada com preservação motora.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hemorragias pontinas extensas podem causar coma profundo, quadriplegia e disfunção de tronco encefálico. O quadro varia com a localização e o volume da hemorragia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-25",
+      "topic": "cefaleia em salvas — reconhecimento clínico",
+      "statement": "Homem apresenta episódios de dor orbitária unilateral excruciante, de curta duração, acompanhada de lacrimejamento e congestão nasal ipsilateral, com inquietação durante a crise. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Cefaleia do tipo tensional.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Neuralgia occipital.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cefaleia em salvas.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Cefaleia por uso excessivo de analgésicos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aura de enxaqueca sem cefaleia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A cefaleia em salvas é uma cefaleia trigêmino-autonômica com dor unilateral muito intensa, sintomas autonômicos ipsilaterais e duração típica de minutos a poucas horas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-26",
+      "topic": "cefaleia — diferenciação entre enxaqueca e tensional",
+      "statement": "Ao diferenciar enxaqueca de cefaleia do tipo tensional, qual conjunto de sintomas torna a cefaleia tensional muito menos provável?",
+      "options": [
+        {
+          "body": "Agravamento com atividade física habitual.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Náuseas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fotofobia importante.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vômitos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Todas as alternativas anteriores.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Enxaqueca pode ser acompanhada de náusea, vômitos, fotofobia e agravamento com atividade física. Esses achados são menos compatíveis com cefaleia tensional típica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-27",
+      "topic": "cefaleia tensional — tratamento",
+      "statement": "Qual opção não é um tratamento usualmente eficaz para cefaleia tensional episódica não complicada?",
+      "options": [
+        {
+          "body": "Paracetamol.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Aspirina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Terapia comportamental de relaxamento.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ibuprofeno.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Triptanos.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Analgésicos simples, anti-inflamatórios e estratégias comportamentais podem ajudar na cefaleia tensional. Triptanos são direcionados principalmente à enxaqueca, não à cefaleia tensional pura.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-30",
+      "topic": "demência frontotemporal — variante comportamental",
+      "statement": "Homem previamente funcional desenvolve desinibição, comentários socialmente inadequados, impulsividade e mudanças de personalidade, seguidos por prejuízo executivo. Qual síndrome deve ser considerada?",
+      "options": [
+        {
+          "body": "Doença de Alzheimer amnéstica típica como única hipótese.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Demência com corpos de Lewy definida por alucinações visuais precoces.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hidrocefalia de pressão normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Delirium por infecção aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Demência frontotemporal, variante comportamental.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A variante comportamental da demência frontotemporal costuma iniciar com desinibição, perda de empatia, comportamentos compulsivos ou alterações de julgamento, podendo preceder perda de memória marcante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-31",
+      "topic": "hidrocefalia de pressão normal — teste diagnóstico",
+      "statement": "Idosa apresenta declínio executivo, marcha atáxica e incontinência urinária, com ventriculomegalia desproporcional à atrofia cortical. Qual procedimento pode ajudar a avaliar a possibilidade de benefício de derivação?",
+      "options": [
+        {
+          "body": "Biópsia cerebral.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "EEG de rotina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Retirada de grande volume de líquor por punção lombar, seguida de avaliação da marcha e cognição.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Angiografia coronariana.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste de esforço cardiopulmonar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A avaliação de resposta à retirada de grande volume de líquor pode apoiar o diagnóstico de hidrocefalia de pressão normal e ajudar a selecionar pacientes para avaliação de derivação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-33",
+      "topic": "AVC — fatores de risco não modificáveis",
+      "statement": "Entre idade, diabetes, dislipidemia, hipertensão e tabagismo, qual é o fator de risco mais forte para doença cerebrovascular em termos populacionais?",
+      "options": [
+        {
+          "body": "Idade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Diabetes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hiperlipidemia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tabagismo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A idade é um dos fatores de risco mais fortes para doença cerebrovascular. Hipertensão, diabetes, dislipidemia e tabagismo são fatores modificáveis importantes e devem ser tratados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-34",
+      "topic": "demência vascular — subtipo de AVC",
+      "statement": "Qual subtipo de AVC apresenta associação importante com comprometimento cognitivo vascular devido à lesão difusa de pequenas artérias e substância branca?",
+      "options": [
+        {
+          "body": "Hemorragia subaracnóidea.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Hemorragia subdural.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hemorragia intracerebral como única causa relevante.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "AVC isquêmico de pequenos vasos.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "AVC isquêmico de grande vaso apenas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de pequenos vasos, com infartos lacunares e alterações da substância branca, associa-se a comprometimento executivo e demência vascular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-35",
+      "topic": "CADASIL — genética",
+      "statement": "Qual gene está classicamente associado à arteriopatia cerebral autossômica dominante com infartos subcorticais e leucoencefalopatia (CADASIL)?",
+      "options": [
+        {
+          "body": "CFTR.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Distrofina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "NOTCH3.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Titina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Transtirretina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "CADASIL é uma doença hereditária de pequenos vasos associada a variantes patogênicas em NOTCH3, que pode causar enxaqueca com aura, eventos isquêmicos recorrentes e declínio cognitivo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-39",
+      "topic": "Parkinson — seleção para estimulação cerebral profunda",
+      "statement": "Qual paciente com doença de Parkinson é o candidato mais apropriado para avaliação de estimulação cerebral profunda?",
+      "options": [
+        {
+          "body": "Pessoa com demência avançada e piora cognitiva predominante.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Paciente com quedas recorrentes causadas por hipotensão ortostática grave.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Paciente com tremor incapacitante refratário ao tratamento dopaminérgico otimizado.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Paciente com instabilidade postural isolada sem resposta motora previsível.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Todos os pacientes com Parkinson se beneficiam igualmente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A estimulação cerebral profunda pode ser considerada em pacientes selecionados com sintomas motores incapacitantes, como tremor refratário ou flutuações motoras. Demência importante e sintomas axiais não responsivos reduzem a probabilidade de benefício.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-40",
+      "topic": "doença de Parkinson — neuropatologia",
+      "statement": "Qual população neuronal sofre degeneração característica na doença de Parkinson?",
+      "options": [
+        {
+          "body": "Neurônios dopaminérgicos da substância negra pars compacta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Neurônios serotoninérgicos exclusivamente do córtex occipital.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neurônios motores do corno anterior como lesão inicial obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Células de Purkinje do cerebelo como alteração definidora.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neurônios colinérgicos periféricos exclusivamente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A degeneração de neurônios dopaminérgicos da substância negra pars compacta reduz a dopamina estriatal e contribui para bradicinesia, rigidez e tremor de repouso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-41",
+      "topic": "tremor — tremor fisiológico exacerbado",
+      "statement": "Qual associação entre tipo de tremor e fator desencadeante está correta?",
+      "options": [
+        {
+          "body": "Tremor essencial — exclusivamente em repouso.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Parkinson — tremor de ação isolado como padrão definidor.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Disfunção cerebelar — tremor de repouso típico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tremor fisiológico exacerbado — consumo de cafeína.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Todos os pares apresentados estão incorretos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cafeína, ansiedade e outros estimulantes podem intensificar o tremor fisiológico. Tremor essencial costuma ser de ação, enquanto o tremor de repouso é característico, mas não exclusivo, da doença de Parkinson.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-42",
+      "topic": "tremor essencial — tratamento inicial",
+      "statement": "Pessoa com tremor de ação incapacitante apresenta bradicardia basal importante e pratica corrida regularmente. Qual opção é um tratamento inicial razoável, considerando a frequência cardíaca?",
+      "options": [
+        {
+          "body": "Aumentar consumo de álcool diariamente.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Levodopa em dose alta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Propranolol sem avaliar a bradicardia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Toxina botulínica bilateral como primeira escolha universal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Primidona.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Propranolol e primidona são opções para tremor essencial. Em paciente com bradicardia, um betabloqueador pode ser inadequado; a escolha deve considerar comorbidades e efeitos adversos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-43",
+      "topic": "doença de Huntington — herança genética",
+      "statement": "Qual alteração genética causa a doença de Huntington na forma clássica?",
+      "options": [
+        {
+          "body": "Mutação recessiva no gene CFTR.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Expansão de repetições CAG no gene HTT, com herança autossômica dominante.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Mutação mitocondrial transmitida exclusivamente pela mãe.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Expansão de trinucleotídeos no gene DMPK.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Mutação em NOTCH3 com herança autossômica recessiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Huntington decorre de expansão de repetições CAG no gene HTT e apresenta herança autossômica dominante, com fenômeno de antecipação associado a expansões maiores.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-44",
+      "topic": "esclerose lateral amiotrófica — localização da lesão",
+      "statement": "Paciente apresenta fraqueza progressiva, fasciculações da língua, atrofia muscular e hiperreflexia. Qual combinação anatômica explica esse padrão?",
+      "options": [
+        {
+          "body": "Lesão isolada de nervos sensitivos periféricos.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Desmielinização exclusiva de raízes dorsais.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Lesão exclusiva da junção neuromuscular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Comprometimento combinado de neurônios motores superiores e inferiores.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Lesão isolada dos gânglios da base.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A esclerose lateral amiotrófica compromete neurônios motores superiores e inferiores, produzindo sinais como hiperreflexia, espasticidade, atrofia e fasciculações, geralmente sem perda sensitiva proeminente.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

@@ -1,0 +1,1431 @@
+{
+  "format": "EDITORIAL_PRACTICE_EXISTING_ITEMS_NOT_IMPORT_MANIFEST",
+  "questions": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q046",
+      "original_question": {
+        "statement": "Em relação aos aspectos gerais da parada cardiorrespiratória conforme recomendações contidas no Suporte Avançado de Vida Cardiovascular (do inglês, Advanced Cardiovascular Life Support – ACLS), assinale a alternativa incorreta.",
+        "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a incorreta histórica: atividade elétrica sem pulso é ritmo não chocável, e a largura do QRS não cria indicação de amiodarona. O algoritmo AHA2025 orienta RCP, adrenalina e busca de causas reversíveis nesse ramo. Naloxona não substitui ventilação ou RCP quando indicadas.\n\nA) FV eTV sem pulso pertencem ao ramo chocável.\nB) A indicação proposta de amiodarona para AESP está errada.\nC) Adrenalina integra ambos os ramos, com momentos de administração diferentes.\nD) Naloxona pode ser utilizada no contexto apropriado sem atrasar suporte básico.\nE) Deslocamento uterino manual é medida específica conforme tamanho uterino e contexto.\n\nRessalva: Conferir os detalhes de gestação e intoxicação nas circunstâncias especiais; não confundir parada respiratória com parada cardíaca.",
+        "options": [
+          {
+            "body": "Os ritmos taquicardia ventricular sem pulso e fibrilação ventricular são passíveis de tratamento com desfibrilação",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "O ritmo atividade elétrica sem pulso poderá ser tratado com amiodarona, desde que o complexo QRS não esteja alargado",
+            "position": 2,
+            "is_correct": true
+          },
+          {
+            "body": "A utilização da adrenalina é recomendada em todos os padrões de ritmos de parada cardiorrespiratória",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "A naloxona pode ser realizada na presença respiração anormal (como bradipneia extrema) com suspeita etiológica de intoxicação opioide",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Em gestantes, é recomendado realizar manualmente o deslocamento uterino lateral esquerdo durante a reanimação cardiopulmonar",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "EBSERH Nacional — Edital 2/2023 — IBFC_26",
+          "organization": "EBSERH",
+          "role": "Médico — Clínica Médica",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-CM-Q046",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/114982/ibfc-2023-ebserh-medico-clinica-medica-prova.pdf",
+          "definitive_answer": "B",
+          "notes": "Caderno espelhado, página PDF11; gabarito primário pós-recursos. BROAD_OR_CONTEXT_REVIEW. Direitos, clínica/normas, dificuldade, comentários e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-01-COMPLEMENTAR"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q046",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+        "locator": "subjects[2].lessons[8].questions[0]",
+        "question_sha256": "b0e3ce07ffc73adce31274bd6c35dbfad20bf7ad15ad538b9311246253dc419e",
+        "historical_answer": "B",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "PCR",
+        "teaching_addendum": "O núcleo da respostaB permanece coerente: AESP não ganha indicação de amiodarona pelo QRS. As proposições sobre gestação e opioides precisam de confronto específico; o algoritmo adulto geral não encerra essa revisão.",
+        "source_ids": [
+          "ALS25"
+        ],
+        "disposition": "PARTIAL_SPECIAL_CIRCUMSTANCES_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q050",
+      "original_question": {
+        "statement": "Segundo o novo protocolo de Ressuscitação Cardiopulmonar (RCP), assinale a alternativa INCORRETA.",
+        "explanation": "Comentário em revisão — gabarito histórico: A.\n\nA é a incorreta histórica: compressões excessivamente profundas devem ser evitadas. A versão da diretriz precisa ser indicada em uma questão sobre novo protocolo.\n\nA) A permissão de exceder6cm torna a afirmação inadequada.\nB) A faixa100–120/min corresponde à orientação de referência.\nC) Via aérea avançada exige conciliar ventilação com o algoritmo e a versão.\nD) Permitir retorno completo do tórax é parte da qualidade das compressões.\nE) DEA disponível deve ser usado prontamente conforme algoritmo.\n\nRessalva: Conferir algoritmoAHA2025 e contexto de via aérea; nenhuma validação clínica independente.",
+        "options": [
+          {
+            "body": "A profundidade das compressões em adultos foi modificada para, pelo menos, 2 polegadas (5cm), podendo ser superior a 2,4 polegadas (6cm).",
+            "position": 1,
+            "is_correct": true
+          },
+          {
+            "body": "A frequência das compressões foi modificada para o intervalo de 100 a 120/min.",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Em pacientes com RCP em curso e uma via aérea avançada instalada, recomenda-se uma frequência de ventilação simplificada de 1 respiração a cada 6 segundos.",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Para que haja retorno total da parede do tórax após cada compressão, os socorristas devem evitar apoiar-se no tórax entre as compressões.",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Em parada cardiorrespiratória de adultos presenciada, quando há um desfibrilador automático externo disponível, imediatamente, deve-se usar o desfibrilador.",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "01/2016 edital 02 Área Médica — Caderno M02780",
+          "organization": "EBSERH CH-UFPA",
+          "role": "Clínica Médica",
+          "exam_year": 2016,
+          "question_ref": "EBSERH-UFPA-2016-CM-M02780-Q050",
+          "source_url": "https://www.estudegratis.com.br/images/provas/38954-instituto-aocp-2016-ebserh-medico-clinica-medica-ch-ufpa-prova.pdf",
+          "definitive_answer": "A",
+          "notes": "Fontes SRC-012 p.11/SRC-016 p.5; PDFs espelhados. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, fontes por alternativa e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-01-COMPLEMENTAR"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q050",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+        "locator": "subjects[1].lessons[3].questions[2]",
+        "question_sha256": "68dc3e84e0c0954488299f07fb7056d9e26cc691506ba7a6a42f998b251a24fd",
+        "historical_answer": "A",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Profundidade e ventilação",
+        "teaching_addendum": "A permissão de ultrapassar6cm é o defeito da alternativaA. Explicitar AHA2025 na nota de estudo; “novo protocolo” continua como expressão histórica do enunciado2016.",
+        "source_ids": [
+          "BLS25"
+        ],
+        "disposition": "CORE_DOCUMENTARY_SUPPORT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q033",
+      "original_question": {
+        "statement": "Durante a reanimação de um paciente, você solicita a instalação de dispositivo de capnografia. Este dispositivo aponta para um valor de 08mmHg. Assinale a alternativa que apresenta a sua melhor conduta diante deste valor.",
+        "explanation": "Comentário em revisão — gabarito histórico: C.\n\nC é o gabarito histórico: ETCO2 baixo durante RCP pede reavaliação da qualidade das compressões, ventilação e outros determinantes. O número isolado não diagnostica a causa nem autoriza encerrar a reanimação.\n\nA) A administração de adrenalina segue ritmo/tempo; não é decidida exclusivamente pelo valor de ETCO2. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nB) Trocar para dispositivo supraglótico exige avaliação da via aérea; ETCO2 de8 isoladamente não demonstra falha do dispositivo. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nC) Reavaliar e melhorar compressões é uma resposta compatível com ETCO2 baixo ou em queda. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nD) Gasometria pode ter indicação contextual, mas não deve atrasar a correção imediata da RCP. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\nE) Radiografia não é a prioridade para corrigir baixa perfusão durante compressões. [Fonte: SRC-273, SRC-275; AHA2025: quadro capnografia do algoritmo; ALS, monitorização fisiológica da RCP.]\n\nRessalva: Conferir permeabilidade/posição da via aérea e ventilação; não transformar ETCO2 em medida exclusiva da qualidade. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "Solicitar a administração de adrenalina",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Solicitar a realização da passagem de dispositivo extra-glótico",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Solicitar melhoria da qualidade das compressões torácicas",
+            "position": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Solicitar a coleta de uma gasometria arterial durante as manobras de reanimação",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Solicitar um RX de Tórax durante a reanimação",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q033",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "C",
+          "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-01-COMPLEMENTAR"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q033",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[0].questions[1]",
+        "question_sha256": "2aca4b1d3dbb44258f95a9a61abb6fecc4a58abf258a40bffefb04d92f4a9991",
+        "historical_answer": "C",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Capnografia",
+        "teaching_addendum": "O valor8mmHg orienta reavaliar a RCP; não demonstra isoladamente defeito de via aérea ou causa da parada. A análise deve preservar a prioridade de compressões e a interpretação contextual.",
+        "source_ids": [
+          "ALS25"
+        ],
+        "disposition": "CORE_DOCUMENTARY_SUPPORT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q035",
+      "original_question": {
+        "statement": "Em relação às situações indicadas pela capnografia durante as manobras de reanimação, assinale a alternativa incorreta.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a alternativa histórica incorreta. Capnografia informa CO2 expirado e pode apoiar monitorização da ventilação, qualidade da RCP e suspeita de retorno da circulação; não confirma diretamente pneumotórax hipertensivo.\n\nA) A tendência do ETCO2 pode ajudar a reavaliar a RCP, com influência de ventilação, drogas e causa da parada. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nB) Elevação sustentada pode sugerir retorno circulatório; correlacionar com outros sinais sem interrupções prolongadas. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nC) ETCO2 pode contribuir à avaliação prognóstica, mas não deve ser usado sozinho para interromper esforços. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nD) Pneumotórax hipertensivo requer avaliação clínica e ferramentas apropriadas; não é diagnóstico específico da capnografia. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\nE) Capnografia com onda contínua é recomendada para confirmar e acompanhar o tubo traqueal, considerando o contexto de baixo fluxo. [Fonte: SRC-273, SRC-275; AHA2025: Advanced Airway e capnografia; ALS, monitorização e regras de término.]\n\nRessalva: A redação C só é aceitável como contribuição multimodal, jamais critério prognóstico único. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "Qualidade das manobras de compressão torácica",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Retorno à circulação espontânea",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Prognóstico de retorno a circulação espontânea",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Presença de pneumotórax hipertensivo",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Tubo orotraqueal posicionado na traqueia",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q035",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "D",
+          "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-01-COMPLEMENTAR"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q035",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[0].questions[2]",
+        "question_sha256": "44d10effbb46b3d05a87af68177530ebf206e981b2d08100c65671c7a1c4497b",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Limite diagnóstico",
+        "teaching_addendum": "Capnografia não confirma especificamente pneumotórax hipertensivo. A opção prognóstica precisa ser entendida como parte de avaliação multimodal; não criar regra de encerramento pelo número isolado.",
+        "source_ids": [
+          "ALS25"
+        ],
+        "disposition": "CORE_WITH_EXPLICIT_CAVEAT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q032",
+      "original_question": {
+        "statement": "Você está reanimando um paciente na Sala de Emergência. Todos os ritmos verificados são chocáveis. Após o terceiro choque, assinale a alternativa que apresenta a droga a ser utilizada segundo o Suporte Avançado de Vida Cardiovascular.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD corresponde ao antiarrítmico previsto após o terceiro choque no algoritmo de FV/TV sem pulso persistente. A desfibrilação e a RCP de qualidade continuam prioritárias.\n\nA) A adrenalina aparece antes, no ciclo após o segundo choque; repetir conforme intervalo não a torna o novo antiarrítmico solicitado. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nB) Atropina pertence ao manejo de certas bradicardias com pulso, não ao algoritmo de FV/TV sem pulso. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nC) Adenosina pode ser usada em taquicardias selecionadas com pulso; não trata FV. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nD) Amiodarona, ou lidocaína como alternativa, integra o ciclo após o terceiro choque. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\nE) Magnésio não é medicação rotineira para qualquer ritmo chocável; exige indicação específica. [Fonte: SRC-273, SRC-275; AHA2025: algoritmo PCR, boxes5–8; ALS, antiarrítmicos na PCR.]\n\nRessalva: Interpretar a pergunta como inclusão do antiarrítmico no ciclo, não proibição de adrenalina já programada. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "Adrenalina",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Atropina",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Adenosina",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Amiodarona",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Sulfato de Magnésio",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q032",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "D",
+          "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-13"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q032",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[1].questions[0]",
+        "question_sha256": "0f3e2f3111cb2de0f770aae72ed80d258ddc74edfc1128e6d75daf94e46bb347",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Fármaco no ramo chocável",
+        "teaching_addendum": "Amiodarona é a resposta históricaD; conferir a sequência no algoritmo linear antes de afirmar timing universal a partir apenas do circular. Lidocaína também é opção para ritmo refratário, embora ausente nesta lista.",
+        "source_ids": [
+          "PCR25"
+        ],
+        "disposition": "PARTIAL_LINEAR_TIMING_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q059",
+      "original_question": {
+        "statement": "Assinale a alternativa que apresenta a droga que pode ser utilizada como alternativa a amiodarona para pacientes em PCR com ritmos chocáveis",
+        "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a alternativa à amiodarona contemplada no algoritmo de PCR com FV/TV sem pulso refratária. Nenhuma dessas drogas substitui RCP e desfibrilação.\n\nA) Metoprolol não é o antiarrítmico alternativo indicado nesse ramo da PCR. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nB) Lidocaína aparece como alternativa à amiodarona após choques persistentes. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nC) Procainamida pode ter papel em arritmias com pulso; não é a alternativa do algoritmo citado. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nD) Atropina não é o antiarrítmico para FV/TV sem pulso. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\nE) Cálcio não é recomendado rotineiramente em toda PCR; indicação depende de circunstância específica. [Fonte: SRC-273, SRC-275; AHA2025: PCR, box8 e Drug Therapy; ALS, antiarrítmicos.]\n\nRessalva: Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "Metoprolol",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Lidocaína",
+            "position": 2,
+            "is_correct": true
+          },
+          {
+            "body": "Procainamida",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Atropina",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Gluconato de cálcio",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q059",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "B",
+          "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "FACIL",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-13"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q059",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[1].questions[3]",
+        "question_sha256": "e796a68a65755c439b825073aafc1b717afbeaff853301fe5c3be069831a589c",
+        "historical_answer": "B",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Alternativa antiarrítmica",
+        "teaching_addendum": "O algoritmo2025 apresenta lidocaína como alternativa à amiodarona na FV/TV sem pulso refratária. O enunciado deve permanecer limitado a esse ramo; não generalizar à AESP.",
+        "source_ids": [
+          "PCR25"
+        ],
+        "disposition": "CORE_DOCUMENTARY_SUPPORT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q057",
+      "original_question": {
+        "statement": "Assinale a alternativa que apresenta a dose de adrenalina para tratamento de bradicardia sintomática.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD preserva a unidade correta da infusão de adrenalina para bradicardia: microgramas por minuto, titulados conforme resposta. Não confundir infusão com bolus empregado na PCR.\n\nA) Inclui peso no denominador, divergindo da faixa de adrenalina apresentada pelo algoritmo. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nB) 1 mg é a dose de bolus do algoritmo de PCR, não a infusão solicitada para bradicardia. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nC) A faixa por quilograma corresponde à dopamina, não à adrenalina. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nD) 2–10 mcg/min é a faixa de infusão de adrenalina indicada no algoritmo consultado. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\nE) 300 mg não corresponde a dose de adrenalina neste cenário. [Fonte: SRC-274, SRC-273; AHA2025: Doses/Details de bradicardia; comparação com Drug Therapy da PCR.]\n\nRessalva: Conferência independente de dose e unidade obrigatória; conteúdo de estudo, não prescrição individual. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "2-10 mcg/Kg/min",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "1 mg",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "5-20 mcg/Kg/min",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "2-10 mcg/min",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "300 mg",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q057",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "D",
+          "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "FACIL",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-13"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q057",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[1].questions[1]",
+        "question_sha256": "53beec21c1ebedc4bfc52fcc6da69c26eced6d9b68994b71054d5072aede60dd",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Unidade da adrenalina",
+        "teaching_addendum": "Conferido2–10mcg/min em infusão no algoritmo de bradicardia. Destacar que mcg/kg/min modifica a dose e1mg pertence a outro contexto; a faixa não é orientação de bolus.",
+        "source_ids": [
+          "BRADI25"
+        ],
+        "disposition": "CORE_DOCUMENTARY_SUPPORT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q058",
+      "original_question": {
+        "statement": "Assinale a alternativa que apresenta a dose de dopamina para tratamento da bradicardia sintomática.",
+        "explanation": "Comentário em revisão — gabarito histórico: B.\n\nB é a resposta histórica. O algoritmo de bradicardia apresenta dopamina em infusão por peso, com titulação pela resposta clínica.\n\nA) 2–10 mcg/min é a faixa de adrenalina, sem ajuste por peso nesse algoritmo. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nB) 5–20 mcg/kg/min corresponde à infusão usual de dopamina. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nC) 12 mg não representa a infusão de dopamina descrita. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nD) 150 mg não representa a infusão de dopamina descrita. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\nE) 1 mg é quantidade de bolus de outro contexto, sem a unidade de infusão solicitada. [Fonte: SRC-274; AHA2025: bradicardia, Doses/Details, Dopamine IV infusion.]\n\nRessalva: Dose/unidade e preparo exigem revisão médica independente antes de liberar. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "2-10 mcg/min",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "5-20 mcg/Kg/min",
+            "position": 2,
+            "is_correct": true
+          },
+          {
+            "body": "12 mg",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "150 mg",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "1 mg",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q058",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "B",
+          "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "FACIL",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-13"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q058",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[1].questions[2]",
+        "question_sha256": "8e796d0baf5a031918b0c9d012d44d4d7634b1a66d648e04adab0765a86e4177",
+        "historical_answer": "B",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Unidade da dopamina",
+        "teaching_addendum": "Conferido5–20mcg/kg/min em infusão. A unidade por peso integra a resposta e não deve ser omitida no comentário ou na apresentação.",
+        "source_ids": [
+          "BRADI25"
+        ],
+        "disposition": "CORE_DOCUMENTARY_SUPPORT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q036",
+      "original_question": {
+        "statement": "Assinale a alternativa que apresenta a droga vasoativa mais indicada nos casos de bradicardia instável não responsiva a primeira linha terapêutica.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a melhor opção entre as oferecidas. Se atropina for ineficaz na bradicardia com comprometimento, o algoritmo admite infusão de adrenalina ou dopamina e/ou estimulação transcutânea.\n\nA) Noradrenalina não é a infusão cronotrópica explicitada nesse ramo do algoritmo de bradicardia. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nB) Vasopressina não integra esse passo do algoritmo de bradicardia com pulso. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nC) Dobutamina não substitui automaticamente as opções de adrenalina/dopamina ou estimulação previstas. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nD) Adrenalina em infusão é uma das alternativas após atropina ineficaz. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\nE) Bicarbonato não é cronotrópico de rotina; distúrbios específicos precisam ser identificados e tratados. [Fonte: SRC-274; AHA2025, bradicardia com pulso, boxes5–6.]\n\nRessalva: A fonte não estabelece superioridade universal da adrenalina sobre dopamina/estimulação; o gabarito depende das opções disponíveis. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "Noradrenalina",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Vasopressina",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Dobutamina",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Adrenalina",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Bicarbonato de sódio",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q036",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "D",
+          "notes": "Fontes SRC-267 p.9/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-02"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q036",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[2].questions[0]",
+        "question_sha256": "6cae4837ed6b798533dd3fb23dad717dbd3e2e7edb2c2f3f08e16f55cde5dda2",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Opção disponível versus exclusividade",
+        "teaching_addendum": "Adrenalina é compatível entre as opções. A aula deve informar que o algoritmo também admite dopamina/estimulação conforme contexto, evitando ensinar exclusividade da droga.",
+        "source_ids": [
+          "BRADI25"
+        ],
+        "disposition": "CORE_WITH_EXPLICIT_CAVEAT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q018",
+      "original_question": {
+        "statement": "Sepse é uma resposta inflamatória sistêmica\nassociada à disfunção orgânica. É uma das\nprincipais causas de morte em paciente crítico.\nPara avaliar a disfunção orgânica de um paciente,\nutiliza-se o score SOFA. Diante disso, assinale a\nalternativa que apresenta os critérios avaliados no\nscore SOFA.",
+        "explanation": "Comentário em revisão — gabarito histórico: A.\n\nO SOFA clássico abrange respiração, coagulação, fígado, circulação, consciência e função renal. A resposta A corresponde aos principais parâmetros da tabela publicada com Sepsis-3. A formulação introdutória da questão sobre resposta inflamatória não deve substituir a definição de sepse centrada em disfunção orgânica por resposta desregulada à infecção. O domínio cardiovascular não se resume a usar vasopressor, nem o renal apenas à creatinina.\n\nA) Representa os seis domínios, mas é uma enumeração resumida da tabela completa.\nB) Agrupa sinais inflamatórios; não descreve os seis domínios do SOFA.\nC) Acrescenta febre/leucócitos e não preserva o conjunto de variáveis.\nD) Sinais inflamatórios e vitais não substituem a avaliação respiratória e cardiovascular do escore.\nE) Substitui a avaliação de consciência por leucócitos.\n\nRessalva de revisão: Conferir versões posteriores do SOFA e a formulação clínica antes de atribuir CURRENT. Não confundir SOFA, qSOFA e critérios inflamatórios.",
+        "options": [
+          {
+            "body": "Relação PaO2/FiO2, plaquetas, bilirrubinas,\nnecessidade de droga vasoativa, escala de coma\nde Glasgow e creatinina.",
+            "is_correct": true,
+            "position": 1
+          },
+          {
+            "body": "Febre, taquicardia, taquipneia, leucocitose e\naumento de bastões.",
+            "is_correct": false,
+            "position": 2
+          },
+          {
+            "body": "Febre, plaquetas, bilirrubina, necessidade de\ndroga vasoativa, escala de coma de Glasgow,\ncreatinina e leucocitose.",
+            "is_correct": false,
+            "position": 3
+          },
+          {
+            "body": "Febre, plaquetas, bilirrubina, taquicardia,\ntaquipneia, escala de coma de Glasgow,\ncreatinina.",
+            "is_correct": false,
+            "position": 4
+          },
+          {
+            "body": "Relação PaO2/FiO2, plaquetas, bilirrubinas,\nnecessidade de droga vasoativa, leucocitose e\ncreatinina.",
+            "is_correct": false,
+            "position": 5
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "PMGO 2022 — Tipo 01 — Edital 003/2022",
+          "organization": "PMGO",
+          "role": "2º Tenente QOS — Oficial Médico Clínica Geral",
+          "exam_year": 2022,
+          "question_ref": "PMGO-2022-CG-T01-Q018",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88968/instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf",
+          "definitive_answer": "A",
+          "notes": "SRC-104: PDF enviado. SRC-006: definitivo histórico; imagem SRC-105 concordante. BROAD_OR_CONTEXT_REVIEW. Dificuldade provisória não calibrada. Clínica, aderência, direitos e revisão independente pendentes; não publicar."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-08-COMPLEMENTAR"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMGO-2022-CG-T01-Q018",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+        "locator": "subjects[0].lessons[7].questions[0]",
+        "question_sha256": "4c61187e210867afbd10cd409200f8420f33cc95515081abf8b2ffe13ee46fae",
+        "historical_answer": "A",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "SOFA e atualização2026",
+        "teaching_addendum": "Separar a pergunta sobre domínios do SOFA clássico da definição introdutória e da estratégia atual de triagem. SSC2026 não valida automaticamente o escore completo da prova nem sua aplicação como filtro único.",
+        "source_ids": [
+          "SSC26"
+        ],
+        "disposition": "PARTIAL_SOFA_VERSION_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q043",
+      "original_question": {
+        "statement": "A cetoacidose diabética é uma condição grave,\nque pode levar o paciente à morte. Nesse caso, o\npaciente apresenta náuseas, vômito, dor\nabdominal-taquipneia. Assinale a alternativa que\nNÃO apresenta um evento desencadeante de\ncetoacidose diabética.",
+        "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a exceção pretendida. Infecção, omissão de insulina, eventos cardiovasculares e uso de substâncias podem precipitar cetoacidose. Alta ingestão proteica isolada não é um desencadeante clássico equivalente; não confundir cetoacidose diabética com outras formas de cetose.\n\nA) Omissão ou uso insuficiente de insulina é precipitante reconhecido.\nB) Infecções são precipitantes frequentes.\nC) Uso de substâncias pode contribuir para a descompensação.\nD) Infarto pode precipitar a crise metabólica.\nE) Exceção histórica; não equiparar ingestão proteica isolada aos demais.\n\nRessalva de revisão: Revisão independente da formulação negativa e dos contextos metabólicos.",
+        "options": [
+          {
+            "body": "Administração inadequada de insulina.",
+            "is_correct": false,
+            "position": 1
+          },
+          {
+            "body": "Quadros infecciosos.",
+            "is_correct": false,
+            "position": 2
+          },
+          {
+            "body": "Ingesta de drogas ilícitas.",
+            "is_correct": false,
+            "position": 3
+          },
+          {
+            "body": "Infarto agudo do miocárdio.",
+            "is_correct": false,
+            "position": 4
+          },
+          {
+            "body": "Alta ingesta de proteínas.",
+            "is_correct": true,
+            "position": 5
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "PMGO 2022 — Tipo 01 — Edital 003/2022",
+          "organization": "PMGO",
+          "role": "2º Tenente QOS — Oficial Médico Clínica Geral",
+          "exam_year": 2022,
+          "question_ref": "PMGO-2022-CG-T01-Q043",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88968/instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf",
+          "definitive_answer": "E",
+          "notes": "SRC-104: PDF enviado. SRC-006: definitivo histórico; imagem SRC-105 concordante. EXPLICIT_THEME_REVIEW_PENDING. Dificuldade provisória não calibrada. Clínica, aderência, direitos e revisão independente pendentes; não publicar."
+        },
+        "difficulty": "FACIL",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-06"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMGO-2022-CG-T01-Q043",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+        "locator": "subjects[0].lessons[12].questions[2]",
+        "question_sha256": "ab8de045fc2c6b3ce421eaf9304aaee190dfe63f95bf3a8bd782edf40a46ff64",
+        "historical_answer": "E",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Fator precipitante",
+        "teaching_addendum": "A ingestão proteica isolada continua sendo a exceção pretendida no item. Na aula, acrescentar que glicemia pouco elevada não exclui cetoacidose em contextos apropriados; isso não altera a letra histórica.",
+        "source_ids": [
+          "CAD24"
+        ],
+        "disposition": "CORE_WITH_EXPLICIT_CAVEAT",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q041",
+      "original_question": {
+        "statement": "MRV, 16 anos, sexo masculino, procura atendimento no pronto-socorro com queixa de dor abdominal; náuseas; vômitos; e,\nsonolência. Há um mês refere polidipsia, poliúria e polifagia. Nega comorbidades ou uso de medicação regular. Ao exame\nfísico: desidratado 4+/4; PA 100 x 50 mmHg; FC = 122; FR 25; tempo de enchimento capilar 4 s; sem demais alterações no\nexame. Coletados exames laboratoriais e realizada hidratação venosa com 1.000 ml de SF 0,9% na primeira hora. Exames\nlaboratoriais já disponíveis: glicemia 654; gasometria arterial: pH 7,10; pO2 98; pCO2 15; HCO3 9; Na 140; e, K 2,8. Assinale\na conduta imediata e adequada para o caso clínico.",
+        "explanation": "Comentário em revisão — gabarito histórico: C.\n\nA combinação de hiperglicemia e acidose sugere cetoacidose, mas a confirmação exige cetonas. Com potássio de 2,8, a reposição precede a insulina. C preserva essa prioridade e evita bicarbonato rotineiro. A escolha de NaCl 0,45% depende da avaliação pediátrica e neurológica.\n\nA) Iniciar insulina com esse potássio pode agravar a hipocalemia.\nB) Além da insulina precoce, propõe bicarbonato sem indicação demonstrada.\nC) É a resposta histórica pela reposição de potássio sem insulina imediata; tonicidade requer avaliação individual.\nD) Omitir insulina inicialmente é apropriado, mas bicarbonato não é rotina nessa apresentação.\nE) O bicarbonato acrescentado não está justificado pelos dados apresentados.\n\nRessalva de revisão: Faltam peso, cetonas e avaliação seriada; não converter o volume inicial ou o fluido da alternativa em protocolo universal.",
+        "options": [
+          {
+            "body": "Insulina regular EV e potássio EV, apenas.",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Potássio EV; bicarbonato de sódio EV; hidratação EV com SF 0,9%; e, insulina regular EV.",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Potássio EV; hidratação EV com SF 0,45%; não prescrever insulina e bicarbonato de sódio.",
+            "position": 3,
+            "is_correct": true
+          },
+          {
+            "body": "Potássio EV; bicarbonato de sódio EV; hidratação EV com SF 0,9%; e, não prescrever insulina.",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Potássio EV; bicarbonato de sódio EV; hidratação EV com SF 0,45%; e, não prescrever insulina.",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto Consulplan",
+          "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+          "organization": "PMRN",
+          "role": "QOSPM — Médico — Clínica Médica",
+          "exam_year": 2022,
+          "question_ref": "PMRN-2022-CM-T01-Q041",
+          "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+          "definitive_answer": "C",
+          "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+        },
+        "difficulty": "DIFICIL",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-06"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMRN-2022-CM-T01-Q041",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+        "locator": "subjects[2].lessons[4].questions[0]",
+        "question_sha256": "ff453c88ea9ea766ee85b2c378f210b6fd116c07f471a55b7e939803458d895d",
+        "historical_answer": "C",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Limite etário e fluido",
+        "teaching_addendum": "Paciente16anos: não transferir o limiar adulto3,5mmol/L como validação integral pediátrica. K2,8 é dado central, mas concentração do fluido, peso, cetonas e acompanhamento neurológico precisam de referência pediátrica própria.",
+        "source_ids": [
+          "CAD24"
+        ],
+        "disposition": "HOLD_PEDIATRIC_PROTOCOL",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q049",
+      "original_question": {
+        "statement": "Em relação à caracterização de doença renal crônica (DRC) conforme preconizado pelas diretrizes KDIGO, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) Um paciente que apresenta rim único é portador de DRC, mesmo que tenha taxa de filtração glomerular estimada >90 ml/min/1,73m2 e albuminúria <30 mg/dia. ( ) A presença de albuminúria em grau A2 persistente por mais de 3 meses já configura DRC, independentemente da taxa de filtração glomerular. ( ) Após transplante renal com sucesso e retorno da taxa de filtração glomerular e da albuminúria para os valores normais prévios, pode-se caracterizar a remissão de DRC. ( ) Para mudança de categoria na graduação da DRC, conforme a taxa de filtração glomerular, os valores alterados da creatinina deverão ser repetidos pelo menos 2 vezes, com no mínimo 12 meses de intervalo entre eles. Assinale a alternativa que apresenta a sequência correta de cima para baixo:",
+        "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a sequência histórica V–V–F–F. A definição KDIGO combina alterações estruturais ou funcionais persistentes com implicações para a saúde. Albuminúria persistente pode caracterizar DRC mesmo com filtração preservada. Rim único exige contexto: doação, anatomia, adaptação e outros marcadores não devem ser apagados por uma regra simplificada.\n\nA) A última afirmação impõe intervalo que não corresponde à definição usual de cronicidade.\nB) III não permite declarar fim da DRC apenas pela normalização dos exames após transplante.\nC) Aceita III eIV, problemas que permanecem na leitura histórica.\nD) Nega a albuminúria persistente e aceita o intervalo inadequado.\nE) É a sequência histórica; a primeira afirmação requer revisão de contexto antes da validação atual.\n\nRessalva: Conferir o caráter universal de I e a classificação do transplantado; não usar intervalo obrigatório de12 meses para estabelecer cronicidade.",
+        "options": [
+          {
+            "body": "V - V - F - V",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "F - F - V - F",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "F - V - V - V",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "V - F - V - V",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "V - V - F - F",
+            "position": 5,
+            "is_correct": true
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "EBSERH Nacional — Edital 2/2023 — IBFC_26",
+          "organization": "EBSERH",
+          "role": "Médico — Clínica Médica",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-CM-Q049",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/114982/ibfc-2023-ebserh-medico-clinica-medica-prova.pdf",
+          "definitive_answer": "E",
+          "notes": "Caderno espelhado, página PDF12; gabarito primário pós-recursos. EXPLICIT_THEME_REVIEW_PENDING. Direitos, clínica/normas, dificuldade, comentários e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-05"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q049",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+        "locator": "subjects[2].lessons[10].questions[0]",
+        "question_sha256": "0f1bec292e92a01c9e97960bf491234afa89178c0b227bd759bf20e55df17ed9",
+        "historical_answer": "E",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Cronicidade e rim único",
+        "teaching_addendum": "CGA e avaliação conjunta de filtração/albuminúria apoiam parte do comentário. A afirmação universal sobre rim único não foi adjudicada pela síntese KDIGO; conservar bloqueio específico e não marcar todo o item como atualizado.",
+        "source_ids": [
+          "KDIGO24"
+        ],
+        "disposition": "HOLD_UNIVERSAL_SOLITARY_KIDNEY_CLAIM",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q043",
+      "original_question": {
+        "statement": "Paciente, 75 anos e acamado, deu entrada no pronto-socorro com quadro de queda do estado geral, hiporexia e febre há 3 dias. Ao exame físico, apresenta-se em regular estado geral, consciente, descorado, desidratado e febril (38,5ºC). Laboratório evidencia creatinina de 4,0, ureia 110, sódio de 150, potássio de 4,0. Hemograma com 14000 mil leucócitos, 5% bastões, 150.000 plaquetas HB 13 HT 37. A elevação das escórias nitrogenadas é provavelmente devido",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a hipótese histórica pela desidratação e doença aguda, mas creatinina isolada não distingue mecanismo nem comprova lesão renal aguda sem basal e evolução.\n\nA) Lesão intrínseca pode coexistir e não foi excluída pelos dados.\nB) Não há documentação de cronicidade suficiente.\nC) Obstrução precisa de avaliação específica; não é demonstrada.\nD) Hipoperfusão é a hipótese da banca, ainda não confirmação.\nE) Os achados não permitem afirmar ausência de comprometimento renal.\n\nRessalva: HOLD: ausência de creatinina basal, diurese e evolução; evitar diagnóstico etiológico definitivo.",
+        "options": [
+          {
+            "body": "à insuficiência renal intrínseca.",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "à insuficiência renal crônica.",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "à insuficiência renal pós-renal.",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "à insuficiência renal pré-renal.",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "a não haver dano renal.",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "01/2016 edital 02 Área Médica — Caderno M02780",
+          "organization": "EBSERH CH-UFPA",
+          "role": "Clínica Médica",
+          "exam_year": 2016,
+          "question_ref": "EBSERH-UFPA-2016-CM-M02780-Q043",
+          "source_url": "https://www.estudegratis.com.br/images/provas/38954-instituto-aocp-2016-ebserh-medico-clinica-medica-ch-ufpa-prova.pdf",
+          "definitive_answer": "D",
+          "notes": "Fontes SRC-012 p.10/SRC-016 p.5; PDFs espelhados. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, fontes por alternativa e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-05"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q043",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+        "locator": "subjects[1].lessons[9].questions[0]",
+        "question_sha256": "c4e0c0eda378be042d69c08949d9fed12d00ae1c21a6961cacd09b5b70fa0670",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Transcrição e inferência",
+        "teaching_addendum": "Detectada expressão “14000 mil leucócitos” na transcrição; conferir original antes de corrigir unidade. Desidratação sugere mecanismo pré-renal, mas não exclui lesão coexistente ou cronicidade sem creatinina basal.",
+        "source_ids": [
+          "KDIGO24"
+        ],
+        "disposition": "HOLD_SOURCE_TRANSCRIPTION_AND_DIFFERENTIAL",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-M55-Q060",
+      "original_question": {
+        "statement": "Sobre condições que justificam hipercalemia, assinale a alternativa incorreta.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a exclusão histórica. Hipercalemia pode decorrer de menor excreção renal, baixa ação da aldosterona, fármacos e redistribuição. Alcalose metabólica tende a acompanhar queda, não elevação, do potássio sérico.\n\nA) Hipoaldosteronismo hiporreninêmico reduz a capacidade de excretar potássio. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nB) Lesão renal com oligúria pode comprometer a excreção de potássio. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nC) Acidose metabólica pode favorecer redistribuição extracelular; a relação varia com sua causa. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nD) Alcalose metabólica não é causa típica de hipercalemia; outras causas podem coexistir e devem ser procuradas. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\nE) Espironolactona antagoniza aldosterona e pode elevar o potássio, sobretudo em contextos de risco. [Fonte: SRC-306; Royal Devon NHS, seção5 e apêndices: causas, drogas e hipoaldosteronismo.]\n\nRessalva: Não afirmar que qualquer acidose causa hipercalemia ou que alcalose exclui outras causas concomitantes. Primeira autoria. Aderência final, confronto integral das alternativas, corte29/09/2026 quando aplicável, direitos e revisão independente pendentes.",
+        "options": [
+          {
+            "body": "Hipoaldosteromismo hiporreninêmico",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Lesão renal aguda associado a oligúria",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Acidose metabólica",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Alcalose metabólica",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Uso de espirinolactona",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "01/2023 — Edital nº2, Área Médica — IBFC_55",
+          "organization": "EBSERH Nacional",
+          "role": "Médico — Medicina de Emergência",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-M55-Q060",
+          "source_url": "https://fs.ibfc.org.br/arquivos/2317/caderno_area_medica_tqweig/pdf/CADERNO_IBFC_55.pdf",
+          "definitive_answer": "D",
+          "notes": "Fontes SRC-267 p.12/SRC-268 p.1; Caderno e gabarito primários. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, confronto normativo integral e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-09"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-M55-Q060",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json",
+        "locator": "subjects[0].lessons[9].questions[0]",
+        "question_sha256": "a2a1d48ca3cd350cf50de00920c143b0575fd66762a1d5f68225873693ea3be0",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Causas e coexistência",
+        "teaching_addendum": "Manter a distinção entre associação típica e possibilidade de causas concomitantes. UKKA2026 atualiza manejo e graduação da evidência; não usar essa atualização como prova automática de cada causa listada na questão.",
+        "source_ids": [
+          "UKKA26"
+        ],
+        "disposition": "PARTIAL_ETIOLOGY_REFERENCE_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q049",
+      "original_question": {
+        "statement": "Paciente, 63 anos, sexo masculino, em tratamento quimioterápico para neoplasia gástrica, sem intercorrências até o momento.\nProcura atendimento em pronto-socorro devido a início de dispneia súbita, associado à dor pleurítica e hemoptise. Ao exame,\npaciente em regular estado geral; agitado; taquipneico; e, taquicárdico. Realizado eletrocardiograma e evidenciado S1-Q3-T3.\nConsiderando a situação hipotética, o tratamento com trombólise indicado é:",
+        "explanation": "Comentário em revisão — gabarito histórico: E.\n\nE é a resposta histórica: falência ventricular direita com instabilidade hemodinâmica caracteriza apresentação de alto risco e demanda avaliar reperfusão. Troponina ou hipoxemia isoladas não tornam a trombólise obrigatória. O padrão S1-Q3-T3 sugere sobrecarga direita, mas não confirma TEP por si. Câncer, risco hemorrágico, contraindicações e alternativas de reperfusão devem entrar na decisão. A classificação AHA/ACC2026 exige conciliação com a terminologia antiga do item.\n\nA) Troponina elevada integra estratificação de risco; isoladamente não impõe trombólise.\nB) Hemoptise e dessaturação não bastam para estabelecer benefício líquido de trombólise.\nC) Hipoxemia sozinha não define a indicação.\nD) Dor refratária não substitui critérios de gravidade e avaliação hemodinâmica.\nE) É o conjunto de maior gravidade entre as opções; a decisão exige avaliação de contraindicações e alternativas.\n\nRessalva de revisão: Confirmar diagnóstico, contraindicações e estratégia de reperfusão; revisar classificação contemporânea sem presumir trombólise para qualquer disfunção de VD.",
+        "options": [
+          {
+            "body": "Troponina positiva.",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Hemoptise e SatO2 < 90%.",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Gasometria arterial com hipóxia.",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Dor torácica recorrente e refratária à analgesia.",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Falência de ventrículo direito e instabilidade hemodinâmica.",
+            "position": 5,
+            "is_correct": true
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto Consulplan",
+          "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+          "organization": "PMRN",
+          "role": "QOSPM — Médico — Clínica Médica",
+          "exam_year": 2022,
+          "question_ref": "PMRN-2022-CM-T01-Q049",
+          "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+          "definitive_answer": "E",
+          "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+        },
+        "difficulty": "DIFICIL",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-03"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMRN-2022-CM-T01-Q049",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+        "locator": "subjects[2].lessons[6].questions[0]",
+        "question_sha256": "dc264f410ee17f9cb7e3757aa12a3a174bb2c61f9ded0f7eb3cd35465619dc6e",
+        "historical_answer": "E",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Reperfusão e classificação2026",
+        "teaching_addendum": "A alternativaE reúne maior gravidade no caso histórico. Acrescentar ligação à aulaTEP2026, com categorias clínicas e avaliação de alternativas à trombólise; verificar contraindicações integralmente antes da liberação.",
+        "source_ids": [
+          "TEP26"
+        ],
+        "disposition": "PARTIAL_CONTRAINDICATIONS_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q058",
+      "original_question": {
+        "statement": "Das drogas antitrombóticas descritas a seguir, que podem ser usadas no tratamento do tromboembolismo pulmonar agudo, assinale a alternativa incorreta.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a incorreta histórica. Tirofibana é antiagregante e não integra o tratamento padrão deTEP agudo. Anticoagulantes e fibrinolíticos têm papéis distintos; presença na lista não significa que todos sejam indicados em qualquer paciente.\n\nA) Heparina não fracionada é anticoagulante utilizável em contextos selecionados.\nB) Fondaparinux é opção anticoagulante conforme elegibilidade.\nC) Apixabana pode ser utilizada segundo regime e critérios adequados.\nD) É a opção que não corresponde ao tratamento padrão deTEP.\nE) Alteplase é agente de reperfusão para indicações específicas, com avaliação de sangramento.\n\nRessalva: Conferir indicação, contraindicações, função renal e gravidade; trombólise não é conduta universal noTEP.",
+        "options": [
+          {
+            "body": "Heparina não fracionada",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Fondaparinux",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "Apixabana",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Tirofibana",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "Alteplase",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "IBFC",
+          "exam_title": "EBSERH Nacional — Edital 2/2023 — IBFC_26",
+          "organization": "EBSERH",
+          "role": "Médico — Clínica Médica",
+          "exam_year": 2023,
+          "question_ref": "EBSERH-IBFC-2023-CM-Q058",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/114982/ibfc-2023-ebserh-medico-clinica-medica-prova.pdf",
+          "definitive_answer": "D",
+          "notes": "Caderno espelhado, página PDF13; gabarito primário pós-recursos. EXPLICIT_THEME_REVIEW_PENDING. Direitos, clínica/normas, dificuldade, comentários e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-03"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-IBFC-2023-CM-Q058",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json",
+        "locator": "subjects[2].lessons[12].questions[0]",
+        "question_sha256": "59da11f5d24c9c93edccba4581d3f76ddf42c163bab2ea7bc704d791c8139fe0",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Classes antitrombóticas",
+        "teaching_addendum": "A pergunta mistura classes. O resumoAHA2026 sustenta a distinção entre anticoagulação e terapia avançada, mas não nomeia todos os fármacos da lista; conferir referência farmacológica por alternativa.",
+        "source_ids": [
+          "TEP26"
+        ],
+        "disposition": "PARTIAL_DRUG_SPECIFIC_REFERENCE_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q040",
+      "original_question": {
+        "statement": "O pâncreas é um órgão responsável pela\nprodução de diversas enzimas incluindo as\nenzimas digestivas e a insulina. A inflamação do\npâncreas é conhecida como pancreatite. Assinale\na alternativa INCORRETA a respeito dessa\ninflamação.",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nD é a alternativa incorreta histórica. O manejo não inclui antibiótico profilático universal nem dieta rica em gordura. Dor típica associada a enzimas ≥3 vezes o limite atende dois critérios diagnósticos; gravidade e indicação de intervenções exigem avaliação própria.\n\nA) As categorias etiológicas listadas são reconhecidas.\nB) Dois critérios podem estabelecer o diagnóstico; não exige sempre imagem.\nC) Distinguir fatores de ocorrência de marcadores de gravidade.\nD) Não constitui esquema geral correto para pancreatite aguda.\nE) A afirmação sobre doença crônica exige referência específica adicional.\n\nRessalva de revisão: Completar fontes de epidemiologia e pancreatite crônica.",
+        "options": [
+          {
+            "body": "A pancreatite aguda pode ser induzida por álcool,\nfármacos, cálculos biliares e fatores metabólicos.",
+            "is_correct": false,
+            "position": 1
+          },
+          {
+            "body": "Dor abdominal típica em epigástrio e elevação de\n3x ou mais do nível sérico de lipase e/ou amilase\nsão dados suficientes para fechar o diagnóstico\nde pancreatite.",
+            "is_correct": false,
+            "position": 2
+          },
+          {
+            "body": "Idade maior que 60 anos e obesidade são fatores\nde risco para pancreatite.",
+            "is_correct": false,
+            "position": 3
+          },
+          {
+            "body": "O tratamento é baseado em hidratação,\nantibioticoterapia e dieta rica em gorduras.",
+            "is_correct": true,
+            "position": 4
+          },
+          {
+            "body": "Paciente com pancreatite crônica pode\napresentar níveis séricos normais de amilase.",
+            "is_correct": false,
+            "position": 5
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "PMGO 2022 — Tipo 01 — Edital 003/2022",
+          "organization": "PMGO",
+          "role": "2º Tenente QOS — Oficial Médico Clínica Geral",
+          "exam_year": 2022,
+          "question_ref": "PMGO-2022-CG-T01-Q040",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88968/instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf",
+          "definitive_answer": "D",
+          "notes": "SRC-104: PDF enviado. SRC-006: definitivo histórico; imagem SRC-105 concordante. EXPLICIT_THEME_REVIEW_PENDING. Dificuldade provisória não calibrada. Clínica, aderência, direitos e revisão independente pendentes; não publicar."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-04"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMGO-2022-CG-T01-Q040",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+        "locator": "subjects[0].lessons[5].questions[2]",
+        "question_sha256": "9e58859d19849ae4f2e099aea47e954a19209c176487b3e94f28093d5981a70d",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Erro introdutório e suporte",
+        "teaching_addendum": "Detectado erro conceitual na abertura: insulina é hormônio, não enzima. A alternativaD é inadequada, masC eE exigem fontes específicas. ACG2024 apoia alimentação precoce e antibiótico conforme infecção, sem validar toda a redação.",
+        "source_ids": [
+          "PAN24"
+        ],
+        "disposition": "HOLD_STEM_ERROR_AND_OTHER_ASSERTIONS",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q041",
+      "original_question": {
+        "statement": "Em relação à Pancreatite aguda, assinale a alternativa correta.",
+        "explanation": "Comentário em revisão — gabarito histórico: B.\n\nHipertrigliceridemia pode causar pancreatite aguda. O diagnóstico não é dado pelos critérios deRanson, que se relacionam à avaliação prognóstica.\n\nA) Pancreatite aguda não se define como inflamação crônica.\nB) É causa reconhecida, cuja interpretação depende do nível e do contexto.\nC) A causa predominante varia; não cabe afirmar álcool como principal em toda população.\nD) A exclusão absoluta de etiologias virais é incorreta.\nE) Ranson não constitui o critério diagnóstico da doença.\n\nRessalva: Revisão independente, fonte integral por alternativa e aderência à matriz pendentes.",
+        "options": [
+          {
+            "body": "É definida pela inflamação crônica do pâncreas.",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "Hipertrigliceridemia é uma importante causa de pancreatite aguda não traumática.",
+            "position": 2,
+            "is_correct": true
+          },
+          {
+            "body": "O álcool é responsabilizado pela principal causa de pancreatite aguda.",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "Caxumba, hepatite B e varicela-zoster são vírus que não podem causar pancreatite.",
+            "position": 4,
+            "is_correct": false
+          },
+          {
+            "body": "Os critérios de Ranson são utilizados para diagnóstico de pancreatite.",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "01/2016 edital 02 Área Médica — Caderno M02780",
+          "organization": "EBSERH CH-UFPA",
+          "role": "Clínica Médica",
+          "exam_year": 2016,
+          "question_ref": "EBSERH-UFPA-2016-CM-M02780-Q041",
+          "source_url": "https://www.estudegratis.com.br/images/provas/38954-instituto-aocp-2016-ebserh-medico-clinica-medica-ch-ufpa-prova.pdf",
+          "definitive_answer": "B",
+          "notes": "Fontes SRC-012 p.10/SRC-016 p.5; PDFs espelhados. Gabarito histórico, não resposta médica atual validada. Dificuldade provisória; direitos, fontes por alternativa e revisão independente pendentes."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-04"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "EBSERH-UFPA-2016-CM-M02780-Q041",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json",
+        "locator": "subjects[1].lessons[6].questions[2]",
+        "question_sha256": "d79bc3340a3cc23ad250d7efb60e864014b9ef6c6bf48a64400ad6a95c0a4e0d",
+        "historical_answer": "B",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Diagnóstico versus prognóstico",
+        "teaching_addendum": "Separar o papel prognóstico deRanson do diagnóstico. ACG consultado foi um resumo de manejo; etiologias virais e todo o conjunto de alternativas ainda precisam de evidência específica.",
+        "source_ids": [
+          "PAN24"
+        ],
+        "disposition": "PARTIAL_ETIOLOGY_REFERENCE_PENDING",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q015",
+      "original_question": {
+        "statement": "Paciente de 22 anos procura ajuda em pronto-\nsocorro por queixa de cefaleia, febre, mialgia, dor\nretrorbitária, máculas hiperemiadas difusas,\nprurido, fadiga intensa, náuseas, vômitos,\nsensação de desmaio e dor abdominal há 4 dias.\nNega comorbidades e refere que há 7 dias, sofreu\npicada de insetos em viagem.\nO exame físico indica: T: 39ºC, PA: 90x70mmhg;\nSpO2: 98%; FC: 93bpm; FR: 12irpm.\nBEG, corado, desidratado, comunicativo, Glasgow\n15. Presença de rash cutâneo, AC e AP sem\nalterações. Abdome globoso, RHA+, dor à\npalpação de hipocôndrio direito.\nExames laboratoriais: hb: 16; ht: 46; leuco: 2.300;\nplaquetas: 45.000; NS1 positivo; TGO: 103; TGP:\n127; GGT: 109; amilase: 70.\nDiante desse quadro clínico, assinale a alternativa\ncorreta.",
+        "explanation": "Comentário em revisão — gabarito histórico: C.\n\nO conjunto clínico e NS1 orientam dengue. Lipotimia é sinal de alarme no manual MS 2024. A pressão diferencial estreita exige avaliar perfusão e possível choque; não classificar automaticamente como grupo C. O gabarito aponta hidratação e internação, mas a intensidade e a via dependem da gravidade e da reavaliação. Plaquetopenia isolada não define grupo nem indica, por si, transfusão.\n\nA) Não explica tão adequadamente o conjunto e o marcador de dengue; internação isolada não valida diagnóstico.\nB) Hipótese e conduta propostas não respondem aos sinais de alarme do caso.\nC) Letra histórica compatível com dengue e necessidade de assistência hospitalar; gravidade ainda exige análise.\nD) Enquadramento gastrointestinal isolado não integra os achados relevantes.\nE) Diagnóstico alternativo não é demonstrado; não inferir pancreatite apenas da dor abdominal.\n\nRessalva de revisão: Conferir classificação C/D e plano de manejo em revisão médica independente; não apresentar apenas antitérmico e hidratação inespecífica como conduta completa.",
+        "options": [
+          {
+            "body": "Trata-se de um quadro de Covid-19. Deve-se\niniciar hidratação imediata, seguida de\ninternamento hospitalar.",
+            "is_correct": false,
+            "position": 1
+          },
+          {
+            "body": "Trata-se de um quadro de Malária. Deve-se\niniciar Sulfato de Quinina, não sendo necessário\ninternamento hospitalar.",
+            "is_correct": false,
+            "position": 2
+          },
+          {
+            "body": "Trata-se de um quadro de Dengue. Deve-se\niniciar hidratação, antitérmico e internamento\nhospitalar.",
+            "is_correct": true,
+            "position": 3
+          },
+          {
+            "body": "Trata-se de um quadro de Gastroenterocolite\naguda. Deve-se iniciar hidratação, antitérmico,\nrepositor de flora e internamento hospitalar.",
+            "is_correct": false,
+            "position": 4
+          },
+          {
+            "body": "Trata-se de um quadro de Pancreatite. Deve-se\nsuspender dieta, iniciar hidratação e\ninternamento hospitalar.",
+            "is_correct": false,
+            "position": 5
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto AOCP",
+          "exam_title": "PMGO 2022 — Tipo 01 — Edital 003/2022",
+          "organization": "PMGO",
+          "role": "2º Tenente QOS — Oficial Médico Clínica Geral",
+          "exam_year": 2022,
+          "question_ref": "PMGO-2022-CG-T01-Q015",
+          "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/88968/instituto-aocp-2022-pm-go-2-tenente-medico-clinica-geral-prova.pdf",
+          "definitive_answer": "C",
+          "notes": "SRC-104: PDF enviado. SRC-006: definitivo histórico; imagem SRC-105 concordante. EXPLICIT_THEME_REVIEW_PENDING. Dificuldade provisória não calibrada. Clínica, aderência, direitos e revisão independente pendentes; não publicar."
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-08"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMGO-2022-CG-T01-Q015",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json",
+        "locator": "subjects[0].lessons[4].questions[0]",
+        "question_sha256": "46a691741cdd594f93a2f0b65473cc6c7969fc4eb52578eb9100ad185272f667",
+        "historical_answer": "C",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Pressão diferencial",
+        "teaching_addendum": "Verificado90−70=20mmHg. Exigir discussão de perfusão e gravidade; não converter gabaritoC em classificação automática grupoC. O plano descrito na resposta é resumido e não substitui reavaliação.",
+        "source_ids": [
+          "DENGUE24"
+        ],
+        "disposition": "HOLD_SEVERITY_ADJUDICATION",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    },
+    {
+      "reference_id": "PMRN-2022-CM-T01-Q034",
+      "original_question": {
+        "statement": "Determinado médico deseja prescrever para seu paciente, com 50 kg, uma medicação anti-hipertensiva por via endovenosa\ndisponível em uma ampola de 5 mL contendo 5 mg/mL. Para isso, dilui uma ampola em 245 mL de soro glicosado a 5%. A\ndose desejada da medicação é de 0,5 mcg/kg/min. Qual deverá ser, em mL/h, a velocidade de infusão da solução em BIC?",
+        "explanation": "Comentário em revisão — gabarito histórico: D.\n\nA ampola contém25mg; em volume final250mL, a concentração é100mcg/mL. A dose descrita equivale a25mcg/min, ou1500mcg/h. Dividindo pela concentração, obtém-se15mL/h: D. O cálculo não identifica nem valida a indicação do fármaco não nomeado.\n\nA) Essa velocidade forneceria100mcg/h, abaixo da dose calculada.\nB) Forneceria500mcg/h, abaixo do valor solicitado.\nC) Forneceria1000mcg/h, ainda abaixo do cálculo.\nD) 15mL/h vezes100mcg/mL resulta em1500mcg/h.\nE) Forneceria2500mcg/h, acima da dose calculada.\n\nRessalva de revisão: Revisão independente de unidades e segurança da situação clínica.",
+        "options": [
+          {
+            "body": "1 mL/hora",
+            "position": 1,
+            "is_correct": false
+          },
+          {
+            "body": "5 mL/hora",
+            "position": 2,
+            "is_correct": false
+          },
+          {
+            "body": "10 mL/hora",
+            "position": 3,
+            "is_correct": false
+          },
+          {
+            "body": "15 mL/hora",
+            "position": 4,
+            "is_correct": true
+          },
+          {
+            "body": "25 mL/hora",
+            "position": 5,
+            "is_correct": false
+          }
+        ],
+        "source": {
+          "source_type": "OFICIAL_OUTRA_BANCA",
+          "board": "Instituto Consulplan",
+          "exam_title": "PMRN 2022 — Tipo 01 — Branca — Edital 01/2022",
+          "organization": "PMRN",
+          "role": "QOSPM — Médico — Clínica Médica",
+          "exam_year": 2022,
+          "question_ref": "PMRN-2022-CM-T01-Q034",
+          "source_url": "https://www.pciconcursos.com.br/provas/download/qoaspm-medico-clinica-medica-policia-militar-rn-instituto-consulplan-2022",
+          "definitive_answer": "D",
+          "notes": "SRC-106: PDF enviado; SRC-108: gabarito pós-recursos espelhado p.4, fonte primária pendente; SRC-107 imagem concordante 80/80. EXPLICIT_THEME_REVIEW_PENDING. Comentários, dificuldade, clínica/normas, direitos e revisão independente pendentes. "
+        },
+        "difficulty": "MEDIO",
+        "review_status": "BLOQUEADA",
+        "topic_keys": [
+          "CE-13"
+        ]
+      },
+      "targeted_followup": {
+        "reference_id": "PMRN-2022-CM-T01-Q034",
+        "manifest_path": "content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json",
+        "locator": "subjects[2].lessons[1].questions[0]",
+        "question_sha256": "d6f93a6747dd839be0f9163e0991054809dea1c3c660cb0c57460d35b9a57924",
+        "historical_answer": "D",
+        "review_scope": "STEM_ALL_FIVE_OPTIONS_AND_EXISTING_COMMENTARY_READ; TARGETED_DOCUMENTARY_FOLLOWUP_NOT_COMPLETE_REVALIDATION",
+        "focus": "Conferência aritmética integral",
+        "teaching_addendum": "25mg em250mL=100mcg/mL;0,5×50×60=1500mcg/h;1500/100=15mL/h. Conferência inversa recupera0,5mcg/kg/min. O exercício não identifica o fármaco e não comprova compatibilidade de diluição real.",
+        "source_ids": [],
+        "disposition": "ARITHMETIC_VERIFIED_NOT_CLINICAL_PRESCRIPTION",
+        "approved": false,
+        "independent_review": "NOT_RUN",
+        "original_modified": false
+      }
+    }
+  ]
+}

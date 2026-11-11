@@ -7,13 +7,12 @@ import { AppShell } from "@/components/app-shell";
 import { ConfirmDialog } from "@/components/confirm-dialog";
 import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon, RotateIcon } from "@/components/icons";
-import { QuestionCarousel } from "@/components/question-carousel";
+import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { apiFetch } from "@/lib/api";
 import {
   completeLesson,
   resetLessonAnswers,
-  submitStudyAnswer,
   uncompleteLesson,
   type MockExamAnswer,
   type QuestionSource,
@@ -98,6 +97,16 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
     }
   }
 
+  function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
+    setSubject((previous) => previous ? {
+      ...previous,
+      lessons: previous.lessons.map((lesson) => lesson.id === lessonId ? {
+        ...lesson,
+        questions: lesson.questions.map((question) => question.id === questionId ? { ...question, answer } : question),
+      } : lesson),
+    } : previous);
+  }
+
   return (
     <AppShell user={user}>
       <Link href="/materias" style={{ fontSize: 12, textDecoration: "underline" }}>← Matérias</Link>
@@ -121,7 +130,6 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
           <div style={{ display: "grid", gap: 18, marginTop: 20 }}>
             {subject.lessons.map((lesson, i) => {
               const done = completedIds.has(lesson.id);
-              const visibleQuestions = hideAnswered ? lesson.questions.filter((q) => !q.answer) : lesson.questions;
               const initialAnswers: MockExamAnswer[] = lesson.questions
                 .filter((q) => q.answer)
                 .map((q) => ({ question_id: q.id, ...(q.answer as StudyAnswer) }));
@@ -153,16 +161,13 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                   <div style={{ marginTop: 16 }}>
                     <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
                   </div>
-                  {visibleQuestions.length === 0 ? (
-                    <div className="panel" style={{ marginTop: 16 }}>Todas as questões desta aula já foram respondidas.</div>
-                  ) : (
-                    <QuestionCarousel
-                      key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
-                      questions={visibleQuestions}
-                      initialAnswers={initialAnswers}
-                      onAnswer={(q, pos) => submitStudyAnswer(subject.course_id, q.id, pos)}
-                    />
-                  )}
+                  <LessonQuestionCarousel
+                    key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
+                    courseId={subject.course_id}
+                    questions={lesson.questions}
+                    hideAnswered={hideAnswered}
+                    onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
+                  />
                 </article>
               );
             })}

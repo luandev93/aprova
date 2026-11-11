@@ -1,0 +1,863 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "020-MODERNIZE-VII-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 25,
+    "modernize_closed": 26,
+    "discarded": 0,
+    "modernized": 25
+  },
+  "questions": [
+    {
+      "source_id": "VII-77",
+      "topic": "intoxicação por acetaminofeno",
+      "statement": "Em intoxicação significativa por acetaminofeno, qual tratamento deve ser iniciado prontamente quando indicado?",
+      "options": [
+        {
+          "body": "N-acetilcisteína.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vitamina K.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Flumazenil.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Atropina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Naloxona como antídoto específico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "NAC é o antídoto; hemodiálise fica reservada a intoxicações maciças selecionadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-78",
+      "topic": "tratamento de tuberculose latente",
+      "statement": "Qual estratégia é preferida em muitos adultos elegíveis para tratamento de infecção latente por tuberculose?",
+      "options": [
+        {
+          "body": "Regimes curtos baseados em rifamicina quando não houver contraindicação ou interação relevante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Isoniazida por tempo prolongado é sempre obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não tratar LTBI em nenhum paciente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar fluoroquinolona isolada de rotina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas após aparecer doença ativa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Regimes curtos melhoram adesão e são preferidos em muitos cenários, com atenção a interações das rifamicinas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-81",
+      "topic": "hepatite B crônica — antivirais",
+      "statement": "Qual agente é de primeira linha para muitos pacientes com hepatite B crônica que necessitam tratamento?",
+      "options": [
+        {
+          "body": "Tenofovir ou entecavir, conforme perfil clínico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Lamivudina como única opção preferida universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ribavirina isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aciclovir.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Interferon obrigatório em todos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "TAF/TDF e entecavir têm alta barreira genética e são escolhas de primeira linha em muitos contextos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-82",
+      "topic": "hepatite C — tratamento",
+      "statement": "Qual é o padrão terapêutico atual para a maioria das pessoas com hepatite C crônica?",
+      "options": [
+        {
+          "body": "Esquema oral com antivirais de ação direta, frequentemente pangenotípico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Interferon peguilado obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ribavirina isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sem tratamento até cirrose.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aciclovir por 6 meses.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "DAAs revolucionaram o tratamento e alcançam altas taxas de cura.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-83",
+      "topic": "hepatite C — estadiamento",
+      "statement": "Antes de tratar hepatite C, qual afirmação é correta sobre biópsia hepática?",
+      "options": [
+        {
+          "body": "Na maioria dos pacientes, métodos não invasivos de fibrose são suficientes e biópsia não é obrigatória para selecionar regime.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Biópsia é obrigatória em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrose não influencia seguimento.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Elastografia não tem utilidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Genótipo é sempre suficiente sem avaliar cirrose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "FIB-4, elastografia e outros métodos permitem estadiamento não invasivo em grande parte dos casos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-86",
+      "topic": "doença hepática associada ao álcool",
+      "statement": "Qual terminologia é preferida atualmente para doença hepática relacionada ao consumo de álcool?",
+      "options": [
+        {
+          "body": "Alcohol-associated liver disease.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Alcoholic liver disease como única terminologia aceitável.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "NASH alcoólica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hepatite viral alcoólica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doença colestática alcoólica obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A linguagem moderna busca maior precisão e menor estigma, sem alterar os fundamentos clínicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-88",
+      "topic": "hepatite associada ao álcool — prognóstico",
+      "statement": "Ao usar dados de mortalidade em hepatite associada ao álcool, qual cuidado é adequado?",
+      "options": [
+        {
+          "body": "Informar ano, gravidade e coorte e preferir escores prognósticos atuais em vez de percentuais históricos fixos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar um percentual único para todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ignorar MELD e função renal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Considerar infecção irrelevante.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Desconsiderar abstinência e suporte nutricional.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Prognóstico depende de gravidade, complicações e resposta terapêutica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-90",
+      "topic": "MASLD/MASH",
+      "statement": "Qual nomenclatura substitui amplamente NAFLD/NASH na prática atual?",
+      "options": [
+        {
+          "body": "MASLD/MASH.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Viral steatosis syndrome.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cryptogenic hepatitis obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alcoholic fatty liver em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "PBC metabólica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "MASLD/MASH moderniza a nomenclatura e deve ser acompanhada de avaliação não invasiva de fibrose, como FIB-4 e elastografia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-91",
+      "topic": "peritonite bacteriana espontânea",
+      "statement": "Qual achado no líquido ascítico sustenta diagnóstico de PBE?",
+      "options": [
+        {
+          "body": "PMN ≥250 células/mm³.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteína >5 g/dL obrigatoriamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hemácias >1000/mm³ isoladamente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "SAAG <1,1 g/dL obrigatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cultura positiva é indispensável.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PMN ≥250/mm³ indica tratamento; albumina é usada em pacientes com maior risco renal/hepático conforme critérios.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-92",
+      "topic": "PBC — nomenclatura",
+      "statement": "Qual é o nome atual da doença antes chamada primary biliary cirrhosis?",
+      "options": [
+        {
+          "body": "Primary biliary cholangitis.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Primary biliary carcinoma.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Primary bowel cholangitis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Primary viral cholangitis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Primary hepatic fibrosis.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O termo cholangitis substituiu cirrhosis porque muitos pacientes são diagnosticados antes de desenvolver cirrose.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-93",
+      "topic": "ascite cirrótica",
+      "statement": "Qual medida é central no manejo inicial da ascite por cirrose?",
+      "options": [
+        {
+          "body": "Restrição de sódio e diuréticos, geralmente espironolactona associada ou não a furosemida conforme contexto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Restrição hídrica universal em todo paciente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Reposição salina hipertônica de rotina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Suspender todos os diuréticos independentemente do quadro.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibiótico profilático para todos sem indicação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Restrição hídrica costuma ser reservada para hiponatremia significativa; sódio e diuréticos são pilares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-97",
+      "topic": "profilaxia secundária de sangramento varicoso",
+      "statement": "Após controle de sangramento varicoso, qual estratégia reduz recorrência?",
+      "options": [
+        {
+          "body": "Betabloqueador não seletivo associado a ligadura endoscópica seriada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Octreotida subcutânea crônica como padrão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "AAS diário.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sem terapia após alta.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Anticoagulação plena de rotina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Combinação NSBB + ligadura é padrão de profilaxia secundária em muitos pacientes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-100",
+      "topic": "transplante hepático — MELD",
+      "statement": "Qual sistema é usado para priorização de muitos adultos para transplante hepático?",
+      "options": [
+        {
+          "body": "MELD-Na/MELD 3.0, com exceções específicas conforme política de alocação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Child-Pugh isolado em toda alocação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "AST isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Bilirrubina isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Idade isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Modelos MELD atuais integram múltiplas variáveis e políticas de exception points.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-101",
+      "topic": "transplante hepático e HIV",
+      "statement": "Pessoa com HIV controlado e indicação hepática adequada pode ser candidata a transplante?",
+      "options": [
+        {
+          "body": "Sim, HIV controlado não é contraindicação absoluta e exige avaliação especializada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Não, HIV é contraindicação absoluta em todos os centros.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente se nunca tiver usado ART.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Carga viral e CD4 não precisam ser avaliados.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Interações medicamentosas são irrelevantes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Transplante em pessoas com HIV é possível com supressão viral, estado imunológico adequado e manejo de interações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-102",
+      "topic": "colelitíase assintomática",
+      "statement": "Qual é a conduta habitual para cálculos vesiculares assintomáticos incidentais?",
+      "options": [
+        {
+          "body": "Observação, salvo situações selecionadas de maior risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Colecistectomia obrigatória em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "ERCP profilática em todos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico crônico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Litotripsia extracorpórea universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A maioria permanece assintomática e não necessita cirurgia preventiva.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-104",
+      "topic": "colestase — imagem",
+      "statement": "Paciente tem colestase e ultrassom sem diagnóstico definitivo, sem colangite. Qual exame costuma preceder ERCP puramente diagnóstica?",
+      "options": [
+        {
+          "body": "MRCP ou EUS.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "ERCP obrigatória em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Colonoscopia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Radiografia de crânio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste ergométrico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Métodos não invasivos reduzem ERCP desnecessária quando não há necessidade terapêutica imediata.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-106",
+      "topic": "colecistite aguda",
+      "statement": "Em paciente operável com colecistite aguda, qual estratégia é preferida?",
+      "options": [
+        {
+          "body": "Colecistectomia laparoscópica precoce na mesma internação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Adiar cirurgia por meses em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibiótico isolado como tratamento definitivo universal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "ERCP de rotina mesmo sem coledocolitíase.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma intervenção é necessária.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cirurgia precoce reduz recorrência e novas internações em pacientes adequados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-107",
+      "topic": "PSC e IgG4-SC",
+      "statement": "Qual exame laboratorial pode ajudar no diferencial entre PSC e colangite relacionada à IgG4?",
+      "options": [
+        {
+          "body": "IgG4 sérica, interpretada junto a clínica, imagem e outros órgãos envolvidos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Troponina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "D-dímero.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PSA.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "CK-MB.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "IgG4 elevada pode apoiar IgG4-SC, mas não é isoladamente diagnóstica; PSC também se associa a IBD.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-111",
+      "topic": "pancreatite aguda — classificação",
+      "statement": "Qual classificação contemporânea é usada para gravidade e complicações da pancreatite aguda?",
+      "options": [
+        {
+          "body": "Revised Atlanta Classification.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Duke Criteria.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Child-Pugh.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "NYHA.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "KDIGO.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Revised Atlanta distingue pancreatite leve, moderadamente grave e grave e padroniza coleções/necrose.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-112",
+      "topic": "pancreatite aguda — fluidos",
+      "statement": "Qual cristalóide é frequentemente preferido na ressuscitação inicial de pancreatite aguda?",
+      "options": [
+        {
+          "body": "Ringer lactato, com estratégia moderada guiada por resposta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Soro hipertônico como rotina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dextrose 5% isolada em grande volume.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Coloide sintético obrigatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum fluido deve ser usado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A hidratação excessivamente agressiva aumenta sobrecarga; LR é frequentemente preferido.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-113",
+      "topic": "pancreatite aguda — alimentação",
+      "statement": "Em pancreatite aguda sem contraindicação, qual estratégia nutricional é preferida?",
+      "options": [
+        {
+          "body": "Alimentação oral/enteral precoce conforme tolerância.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Jejum prolongado até normalizar enzimas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nutrição parenteral total obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dieta zero por 7 dias em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Evitar nutrição enteral na doença grave.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Alimentação precoce reduz complicações e deve ser priorizada quando possível.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-114",
+      "topic": "pancreatite necrosante",
+      "statement": "Necrose pancreática estéril deve receber antibiótico profilático de rotina?",
+      "options": [
+        {
+          "body": "Não; antibiótico é reservado para infecção suspeita/confirmada ou outra indicação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sim, por pelo menos 4 semanas em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas vancomicina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Apenas antifúngico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibiótico previne toda necrose infectada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Profilaxia antibiótica em necrose estéril não é recomendada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-116",
+      "topic": "pancreatite biliar e ERCP",
+      "statement": "Quando ERCP urgente é claramente indicada na pancreatite aguda biliar?",
+      "options": [
+        {
+          "body": "Quando há colangite associada ou obstrução biliar persistente selecionada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Em toda pancreatite biliar, mesmo sem obstrução.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente após 30 dias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nunca é indicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas se amilase >1000.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ERCP rotineira não beneficia pancreatite biliar sem colangite/obstrução persistente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-117",
+      "topic": "necrose pancreática infectada",
+      "statement": "Qual estratégia é preferida para necrose pancreática infectada estável?",
+      "options": [
+        {
+          "body": "Abordagem step-up, iniciando drenagem minimamente invasiva quando indicada e adiando necrosectomia se possível.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Laparotomia imediata em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nenhuma drenagem pode ser feita.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antibiótico profilático é suficiente para qualquer coleção.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Cirurgia nas primeiras 24 horas é sempre melhor.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A estratégia step-up e intervenção tardia quando possível reduzem morbidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "VII-118",
+      "topic": "pancreatite crônica na fibrose cística",
+      "statement": "Qual complicação é esperada em fibrose cística com insuficiência pancreática exócrina?",
+      "options": [
+        {
+          "body": "Má absorção com deficiência de vitaminas lipossolúveis, podendo coexistir diabetes relacionado à fibrose cística.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipervitaminose lipossolúvel espontânea obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteção contra diabetes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ausência de necessidade de enzimas pancreáticas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Risco reduzido de desnutrição.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Reposição enzimática e suporte nutricional são pilares; diabetes pancreatogênico é complicação relevante.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

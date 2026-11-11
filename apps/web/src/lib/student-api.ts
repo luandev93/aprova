@@ -4,7 +4,7 @@ import { ApiError } from "@/lib/errors";
 export type Me = { uid: string; email: string };
 export type Course = { id: string; title: string; slug: string; description: string; is_published: boolean; created_at: string; updated_at: string };
 export type StudyQuestionOption = { id: string; body: string; position: number };
-export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL";
+export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL" | "MATERIAL_REFERENCIA_ADAPTADO";
 export type QuestionSource = {
   type: QuestionSourceType;
   board: string | null;
@@ -28,35 +28,49 @@ export type DashboardStats = {
 export type SubjectProgress = {
   id: string; title: string; position: number; exam_weight_percent: number | null;
   total_lessons: number; completed_lessons: number; remaining_lessons: number; total_questions: number;
+  answered_questions: number;
   correct_answers: number; wrong_answers: number;
+  lessons_percent: number; questions_percent: number; progress_percent: number; completed: boolean;
 };
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
 export type StudyTimeDay = { date: string; seconds: number };
 export type StudyTime = { total_seconds: number; by_day: StudyTimeDay[] };
 export type TopicPerformanceItem = { subject_title: string; topic_title: string; count: number };
 export type TopicPerformance = { correct: TopicPerformanceItem[]; wrong: TopicPerformanceItem[] };
+export type StudentModuleSummary = {
+  id: string; name: string; slug: string; exam_date: string | null;
+  courses: { id: string; title: string; description: string }[];
+};
 
 export type MockExamMode = "complete" | "subject" | "wrong";
+export type MockExamFeedbackMode = "immediate" | "traditional";
 export type Difficulty = "FACIL" | "MEDIO" | "DIFICIL";
 export type MockExamQuestion = { id: string; subject_id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null };
 export type MockExamAnswer = {
-  question_id: string; selected_position: number; correct: boolean;
-  correct_option_position: number; explanation: string;
+  question_id: string;
+  selected_position: number;
+  correct?: boolean;
+  correct_option_position?: number;
+  explanation?: string;
+};
+export type DeferredMockExamAnswer = {
+  selected_position: number;
+  deferred: true;
 };
 export type MockExamSubjectResult = { subject_id: string; subject_title: string; total: number; correct: number; wrong: number };
 export type MockExamResult = { total: number; correct: number; wrong: number; unanswered: number; by_subject: MockExamSubjectResult[] };
 export type MockExam = {
-  id: string; course_id: string; mode: MockExamMode; question_count: number;
+  id: string; course_id: string; mode: MockExamMode; feedback_mode: MockExamFeedbackMode; question_count: number;
   duration_minutes: number | null; submitted_at: string | null;
   questions: MockExamQuestion[]; answers: MockExamAnswer[]; result: MockExamResult | null;
 };
 export type MockExamListItem = {
-  id: string; course_id: string; course_title: string; mode: MockExamMode;
+  id: string; course_id: string; course_title: string; mode: MockExamMode; feedback_mode: MockExamFeedbackMode;
   question_count: number; answered_count: number; correct_count: number;
   created_at: string; submitted_at: string | null;
 };
 export type CreateMockExamInput = {
-  course_id: string; mode: MockExamMode; subject_id?: string; difficulty?: Difficulty;
+  course_id: string; mode: MockExamMode; feedback_mode?: MockExamFeedbackMode; subject_id?: string; difficulty?: Difficulty;
   quantity: number; duration_minutes?: number; repeat_answered?: boolean;
 };
 
@@ -77,7 +91,13 @@ export const submitStudyAnswer = (courseId: string, questionId: string, optionPo
 // lesson/question totals and exam dates get summed/mixed across modules.
 export const getDashboard = (moduleId?: string) => request<DashboardStats>(`/api/student/dashboard${moduleId ? `?module_id=${moduleId}` : ""}`);
 export const getSubjectProgress = (moduleId?: string) => request<SubjectProgress[]>(`/api/student/progress${moduleId ? `?module_id=${moduleId}` : ""}`);
-export const getTopicPerformance = () => request<TopicPerformance>("/api/student/progress/topics");
+export const getStudentModules = () => request<StudentModuleSummary[]>("/api/student/modules");
+export const getTopicPerformance = (moduleIds: string[] = []) => {
+  const params = new URLSearchParams();
+  moduleIds.forEach((moduleId) => params.append("module_id", moduleId));
+  const query = params.toString();
+  return request<TopicPerformance>(`/api/student/progress/topics${query ? `?${query}` : ""}`);
+};
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
 /** Clears only this lesson's answered questions — narrower than resetAllAnswers, which wipes the whole account. */
@@ -94,6 +114,6 @@ export const createMockExam = (input: CreateMockExamInput) =>
 export const getMockExam = (examId: string) => request<MockExam>(`/api/student/mock-exams/${examId}`);
 export const listMockExams = () => request<MockExamListItem[]>("/api/student/mock-exams");
 export const submitMockExamAnswer = (examId: string, questionId: string, optionPosition: number) =>
-  request<StudyAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
+  request<StudyAnswer | DeferredMockExamAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 export const submitMockExam = (examId: string) =>
   request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });

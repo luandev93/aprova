@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { apiFetch } from "@/lib/api";
@@ -8,17 +9,18 @@ import { getPublicOffer, type PublicOffer } from "@/lib/public-api";
 const brl = (cents: number) => (cents / 100).toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 const dateBR = (value: string) => new Intl.DateTimeFormat("pt-BR", { timeZone: "UTC" }).format(new Date(`${value}T12:00:00Z`));
 
-export function PreparationPurchase({ courseSlug, contactURL }: { courseSlug: string; contactURL: string }) {
+export function PreparationPurchase({ courseSlug, contactURL, salesStatus = "open" }: { courseSlug: string; contactURL: string; salesStatus?: "open" | "closed" }) {
+  const router = useRouter();
   const [offer, setOffer] = useState<PublicOffer | null | undefined>(undefined);
   const [accepted, setAccepted] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const requestIDRef = useRef<string | null>(null);
-  useEffect(() => { let active = true; getPublicOffer(courseSlug).then((value) => { if (active) setOffer(value); }).catch(() => { if (active) setOffer(null); }); return () => { active = false; }; }, [courseSlug]);
+  useEffect(() => { if (salesStatus === "closed") return; let active = true; getPublicOffer(courseSlug).then((value) => { if (active) setOffer(value); }).catch(() => { if (active) setOffer(null); }); return () => { active = false; }; }, [courseSlug, salesStatus]);
 
   async function purchase() {
-    if (!offer || !accepted || busy) return;
-    if (!getFirebaseAuth().currentUser) { window.location.assign(`/login?next=${encodeURIComponent(window.location.pathname)}`); return; }
+    if (salesStatus !== "open" || !offer || !accepted || busy) return;
+    if (!getFirebaseAuth().currentUser) { router.push(`/login?next=${encodeURIComponent(window.location.pathname)}`); return; }
     if (!requestIDRef.current) requestIDRef.current = crypto.randomUUID();
     setBusy(true); setError("");
     try {
@@ -35,6 +37,7 @@ export function PreparationPurchase({ courseSlug, contactURL }: { courseSlug: st
     } catch (e) { setError(e instanceof Error ? e.message : "Não foi possível iniciar a compra."); setBusy(false); }
   }
 
+  if (salesStatus === "closed") return <aside className="preparation-public__access"><h2>Comercialização encerrada</h2><p>Este preparatório não aceita novas compras. O encerramento da venda não altera o histórico nem os direitos de acesso dos alunos matriculados.</p><Link href="/login" className="preparation-public__button preparation-public__button--primary">Já sou aluno · acessar meus estudos</Link></aside>;
   if (offer === undefined) return <aside className="preparation-public__access"><h2>Consultando oferta…</h2><p>Carregando preço e prazo de acesso.</p></aside>;
   if (!offer) return <aside className="preparation-public__access"><h2>Consulte disponibilidade</h2><p>A compra online deste preparatório ainda não está liberada. O atendimento pode confirmar valor e acesso.</p><a href={contactURL} target="_blank" rel="noopener noreferrer" className="preparation-public__button preparation-public__button--primary">Falar com o atendimento ↗</a><Link href="/demonstracao" className="preparation-public__button">Experimentar a demonstração</Link></aside>;
   return <aside className="preparation-public__access" aria-labelledby="preparation-access-title">

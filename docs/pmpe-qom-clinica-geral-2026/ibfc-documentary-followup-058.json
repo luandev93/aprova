@@ -1,0 +1,123 @@
+{
+  "checkpoint": "058",
+  "checked_at": "2026-10-21",
+  "questions_followed_up": 5,
+  "new_questions": 0,
+  "new_commentaries": 0,
+  "new_approvals": 0,
+  "independent_review": "NOT_RUN",
+  "records": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q033",
+      "historical_final_answer": "D",
+      "previous_commentary_status": "HOLD_OVERLAPPING_PRECOPD_PRISM",
+      "new_commentary_status": "HOLD_PRECOPD_PRISM_OVERLAP_REVIEW",
+      "added_source_ids": [
+        "SRC-213"
+      ],
+      "independent_review": "NOT_RUN",
+      "approved": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q034",
+      "historical_final_answer": "C",
+      "previous_commentary_status": "HOLD_LABA_SPECIFICATION",
+      "new_commentary_status": "HOLD_UNSPECIFIED_LABA_CONFIRMED",
+      "added_source_ids": [
+        "SRC-132"
+      ],
+      "independent_review": "NOT_RUN",
+      "approved": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q044",
+      "historical_final_answer": "E",
+      "previous_commentary_status": "HOLD_ORIGINAL_SCORE_TABLE_REQUIRED",
+      "new_commentary_status": "HOLD_ORIGINAL_SCORE_WAVE_SPECIFICATION",
+      "added_source_ids": [
+        "SRC-219"
+      ],
+      "independent_review": "NOT_RUN",
+      "approved": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q045",
+      "historical_final_answer": "D",
+      "previous_commentary_status": "HOLD_DRUG_SPECIFIC_EVIDENCE_REQUIRED",
+      "new_commentary_status": "HOLD_SPECIFIC_ANESTHETIC_CONTEXT",
+      "added_source_ids": [
+        "SRC-214",
+        "SRC-215"
+      ],
+      "independent_review": "NOT_RUN",
+      "approved": false
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q054",
+      "historical_final_answer": "B",
+      "previous_commentary_status": "HOLD_MULTIPLE_VALIDATED_MODELS",
+      "new_commentary_status": "HOLD_HISTORICAL_GENEVA_VALIDATION_DOCUMENTED",
+      "added_source_ids": [
+        "SRC-216",
+        "SRC-217",
+        "SRC-218"
+      ],
+      "independent_review": "NOT_RUN",
+      "approved": false
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "SRC-213",
+      "title": "GOLD2023 Executive Summary",
+      "url": "https://academic.oup.com/ajrccm/article/207/7/819/8428320",
+      "read_status": "PRIMARY_BODY_SELECTED_SECTIONS",
+      "scope": "Seções YoungCOPD,Pre-COPD ePRISm lidas; relação entre A/D é inferência editorial, não decisão oficial."
+    },
+    {
+      "source_id": "SRC-214",
+      "title": "Quetamina: bula de fabricante viaDailyMed",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=76d6aad3-0515-49da-a6e1-3fe2a1938a24",
+      "read_status": "PRIMARY_LABEL_SECTIONS_4_5_1_READ",
+      "scope": "Contraindicação quando elevação pressórica é risco grave; não equivale a protocolo de intubação ou auditoria de bula brasileira."
+    },
+    {
+      "source_id": "SRC-215",
+      "title": "Succinilcolina Hikma: bula viaDailyMed",
+      "url": "https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=488e1689-84d4-4f96-ac85-fa0cbc661cb6&type=display",
+      "read_status": "PRIMARY_LABEL_SELECTED_SECTIONS_READ",
+      "scope": "Lista de contraindicações e alertas. Ausência do termo miastenia não estabelece segurança ou preferência de uso. Revisão especializada pendente."
+    },
+    {
+      "source_id": "SRC-216",
+      "title": "Nendaz etal ESTIMATE2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24226257/",
+      "read_status": "PRIMARY_STUDY_INDEXED_ABSTRACT",
+      "scope": "DOI10.1160/TH13-05-0427; Genebra original para risco deTEV em clínicos hospitalizados.1478 participantes no resumo. Abertura PubMed não expôs o corpo; artigo completo não lido."
+    },
+    {
+      "source_id": "SRC-217",
+      "title": "Blondon etal validaçãoGenebra2020",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31782886/",
+      "read_status": "PRIMARY_STUDY_INDEXED_ABSTRACT",
+      "scope": "DOI10.1111/jth.14688; validação externa doGenebra simplificado na coortePádua; artigo integral não obtido."
+    },
+    {
+      "source_id": "SRC-218",
+      "title": "Risk Assessment Models for VTE in Medical Inpatients2024",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2818562",
+      "read_status": "PRIMARY_STUDY_BODY_SELECTED_SECTIONS_READ",
+      "scope": "Coorte prospectiva comparaGenebra original/simplificado,Pádua eIMPROVE; desempenho limitado. Não usar estudo2024 como evidência disponível para a banca em2023."
+    },
+    {
+      "source_id": "SRC-219",
+      "title": "SBC laudos eletrocardiográficos2022",
+      "url": "https://www.scielo.br/j/abc/a/4QcQvX3T6kZBjNQLzrt5cXj/?ilang=pt_BR&lang=pt",
+      "read_status": "PRIMARY_BODY_AND_PDF_SECTION_6_1_4_1_READ",
+      "scope": "DOI10.36660/abc.20220623; página impressa655; componentes A–D. Texto de amplitude por plano não resolve isoladamente a especificação da onda/derivação em E. Errata na páginaHTML identificada, sem alteração desse núcleo."
+    }
+  ],
+  "reused_source_ids": [
+    "SRC-132"
+  ]
+}

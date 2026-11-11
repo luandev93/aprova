@@ -1,0 +1,1576 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "012-MODERNIZE-I",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 46,
+    "modernize_closed": 46,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "I-6",
+      "topic": "rastreamento preventivo",
+      "statement": "Qual recomendação de rastreamento está alinhada às orientações preventivas atuais para adultos de risco habitual?",
+      "options": [
+        {
+          "body": "Mamografia bienal entre 40 e 74 anos para mulheres de risco habitual, com decisão individualizada fora dessa faixa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ultrassom de aorta abdominal para toda mulher fumante de 65 a 75 anos como recomendação universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Mamografia apenas após os 50 anos em todas as diretrizes atuais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "DEXA anual para toda mulher a partir dos 50 anos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Rastreamento cardiovascular independe de idade e risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A USPSTF 2024 recomenda mamografia bienal dos 40 aos 74 anos. Outros rastreamentos, como AAA e osteoporose, dependem de sexo, idade e fatores de risco.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-7",
+      "topic": "vacinação do adulto",
+      "statement": "Qual vacina é rotineiramente indicada para adultos imunocompetentes a partir de 50 anos, salvo contraindicações específicas?",
+      "options": [
+        {
+          "body": "Vacina recombinante contra herpes-zóster (RZV).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Vacina HPV rotineira para toda pessoa acima de 65 anos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacina viva contra varicela para todo idoso independentemente da imunidade.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumocócica apenas após 80 anos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Influenza somente a cada 5 anos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "RZV é rotina a partir dos 50 anos e também em imunocomprometidos adultos em faixas específicas. HPV é rotina até 26 anos e pode envolver decisão compartilhada entre 27–45.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-10",
+      "topic": "rastreamento de câncer de pulmão — benefícios e limitações",
+      "statement": "Homem de 60 anos com longa história de tabagismo pergunta sobre rastreamento de câncer de pulmão. Qual explicação é mais correta?",
+      "options": [
+        {
+          "body": "A TC de baixa dose pode reduzir a mortalidade em pessoas de alto risco elegíveis, mas a decisão deve considerar também falsos positivos, exposição à radiação e possíveis exames invasivos subsequentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A radiografia anual de tórax é preferível porque a maioria dos cânceres detectados no rastreamento já é curável.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A TC de baixa dose não apresenta riscos relevantes, e qualquer resultado positivo confirma câncer.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A probabilidade de câncer após um resultado positivo é independente da história de tabagismo e do risco pré-teste.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não há evidência de benefício de rastreamento por qualquer método em pessoas com alto risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A TC de baixa dose demonstrou benefício em populações de alto risco elegíveis. O aconselhamento deve incluir benefícios e danos potenciais, inclusive falsos positivos e investigação invasiva. A probabilidade pós-teste depende do risco pré-teste; a radiografia simples não é o método recomendado para rastreamento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-17",
+      "topic": "diretivas antecipadas",
+      "statement": "Qual é a diferença correta entre testamento vital e designação de representante para cuidados de saúde?",
+      "options": [
+        {
+          "body": "O testamento vital registra preferências de tratamento; o representante é a pessoa autorizada a decidir quando o paciente não tiver capacidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "São necessariamente o mesmo documento e têm função idêntica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O representante só pode atuar enquanto o paciente mantém plena capacidade decisória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Testamento vital serve apenas para decisões financeiras.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diretivas antecipadas não têm utilidade em doenças não oncológicas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Planejamento antecipado inclui preferências de tratamento e, separadamente, a nomeação de um procurador/representante para situações de incapacidade.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-19",
+      "topic": "depressão em doença terminal",
+      "statement": "Paciente com câncer metastático apresenta humor deprimido persistente, anedonia e desesperança que excedem uma reação transitória ao diagnóstico. Qual princípio é adequado?",
+      "options": [
+        {
+          "body": "Avaliar depressão clinicamente significativa e oferecer tratamento psicoterápico e/ou farmacológico compatível com prognóstico, sintomas e preferências.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Não tratar porque depressão é inevitável e apropriada em doença terminal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Usar antidepressivo tricíclico sedativo em todo paciente como primeira escolha.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Diagnosticar depressão apenas pela presença de fadiga e perda de peso.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Evitar qualquer abordagem de saúde mental em cuidados paliativos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Depressão pode e deve ser tratada em cuidados paliativos. Sintomas afetivos/cognitivos como anedonia, culpa e desesperança ajudam a distinguir depressão de sintomas somáticos da doença.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-20",
+      "topic": "secreções terminais",
+      "statement": "Após retirada de ventilação mecânica em cuidado de fim de vida, paciente desenvolve secreções orofaríngeas audíveis. Qual abordagem é mais adequada?",
+      "options": [
+        {
+          "body": "Reposicionamento, redução de fluidos quando apropriado e antissecretórios podem ser considerados; aspiração profunda repetitiva não é rotina e pode gerar desconforto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aspiração traqueal profunda contínua é obrigatória em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Intubar novamente apenas pelo ruído das secreções.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Usar antibiótico para abolir o death rattle.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suspender analgesia opioide para reduzir secreções.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O death rattle costuma ser mais angustiante para familiares do que para o paciente. Medidas não invasivas e antissecretórios podem ser usados, com foco em conforto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-22",
+      "topic": "morte assistida — enquadramento ético-legal",
+      "statement": "Ao discutir physician-assisted dying com paciente terminal, qual afirmação é mais apropriada?",
+      "options": [
+        {
+          "body": "A legalidade varia conforme jurisdição e muda ao longo do tempo; avaliação de capacidade, voluntariedade, sofrimento, alternativas paliativas e requisitos legais locais é indispensável.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "É legal em todos os locais onde cuidados paliativos existem.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Perda de autonomia nunca participa dos motivos relatados pelos pacientes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Qualquer pedido dispensa avaliação de depressão e capacidade.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O médico deve basear conduta em número fixo de estados de uma edição de 2021.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Questões legais e éticas são dinâmicas e jurisdicionais. O item foi modernizado para evitar estatísticas legais desatualizadas e focar os princípios clínicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-24",
+      "topic": "dor neuropática periférica",
+      "statement": "Idoso com queimação e alodinia distal por neuropatia periférica necessita tratamento sintomático. Qual classe é apropriada?",
+      "options": [
+        {
+          "body": "Gabapentinoide ou antidepressivo com eficácia para dor neuropática, escolhido conforme comorbidades e efeitos adversos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Opioide de alta dose como primeira escolha universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibiótico crônico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticosteroide sistêmico para toda neuropatia diabética.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "AINE é sempre superior aos agentes neuropáticos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tratamento atual da dor neuropática inclui gabapentinoides, SNRIs, tricíclicos em pacientes selecionados e terapias tópicas. Opioides não são primeira linha rotineira.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-27",
+      "topic": "NSAIDs e segurança cardiovascular/renal",
+      "statement": "Qual princípio é correto ao escolher um AINE para paciente com risco cardiovascular e renal?",
+      "options": [
+        {
+          "body": "Usar a menor dose eficaz pelo menor tempo e considerar risco cardiovascular, gastrointestinal e renal; seletividade COX-2 não elimina nefrotoxicidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "COX-2 seletivo não tem risco renal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aspirina inibe COX de forma reversível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "AINE seletivo COX-2 sempre reduz risco cardiovascular.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Função renal não precisa ser considerada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Todos os AINEs podem afetar rim e risco cardiovascular. A escolha exige balanço de risco, dose e duração.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-31",
+      "topic": "investigação de HSA após TC normal",
+      "statement": "Adulto sem déficit focal apresenta cefaleia súbita e muito intensa há cerca de 4 horas. A TC de crânio sem contraste é normal, mas a suspeita clínica de hemorragia subaracnoidea permanece relevante. Qual etapa adicional pode ser indicada após considerar a qualidade e o tempo da TC?",
+      "options": [
+        {
+          "body": "Punção lombar para pesquisa de hemácias/xantocromia no LCR, quando a suspeita residual justificar investigação adicional.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "EEG para excluir hemorragia subaracnoidea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Radiografia simples de crânio como teste confirmatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alta obrigatória, pois qualquer TC normal nas primeiras 6 horas exclui HSA independentemente de técnica e contexto.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dosagem de troponina como teste confirmatório de HSA.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Depois de TC normal, o próximo passo depende do tempo desde o início, qualidade da imagem, exame neurológico e suspeita residual. Em pacientes selecionados, uma TC de alta qualidade realizada até 6 horas pode ser suficiente; quando persiste incerteza clínica, a investigação adicional pode incluir punção lombar ou angio-TC conforme o cenário e o protocolo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-33",
+      "topic": "dor cervical mecânica",
+      "statement": "Em cervicalgia inespecífica sem radiculopatia ou sinais de alarme, qual abordagem é mais apropriada?",
+      "options": [
+        {
+          "body": "Manter atividade conforme tolerado e considerar exercício/fisioterapia, AINE quando seguro e terapias manuais selecionadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Imobilização prolongada de rotina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cirurgia precoce sem déficit neurológico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Opioide crônico como primeira linha.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Manipulação cervical de alta velocidade é obrigatória em todo paciente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A maioria das cervicalgias mecânicas melhora com manejo conservador. Manipulação exige seleção e discussão de riscos; cirurgia é reservada a indicações específicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-35",
+      "topic": "lombalgia com radiculopatia — tratamento a evitar",
+      "statement": "Adulto com lombalgia aguda irradiada para a perna, compatível com radiculopatia por hérnia de disco, sem déficit motor progressivo ou sinais de alarme, necessita alívio sintomático. Qual medida deve ser evitada como rotina?",
+      "options": [
+        {
+          "body": "Repouso prolongado no leito.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Retorno gradual às atividades conforme tolerância.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "AINE por curto período, se não houver contraindicação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Analgesia individualizada e reavaliação clínica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Considerar injeção epidural em casos selecionados de ciatalgia persistente após avaliação apropriada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O repouso prolongado não melhora a recuperação da lombalgia ou ciatalgia e deve ser evitado. Atividade conforme tolerância e analgesia apropriada são preferíveis; intervenções epidurais podem oferecer alívio temporário em pacientes selecionados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-37",
+      "topic": "estenose lombar",
+      "statement": "Paciente com estenose lombar e claudicação neurogênica pergunta sobre injeção epidural. Qual informação é adequada?",
+      "options": [
+        {
+          "body": "Pode haver benefício sintomático de curto prazo em pacientes selecionados, mas o efeito é variável e não deve ser apresentado como cura ou benefício duradouro garantido.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Epidural resolve definitivamente a estenose em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "AINE é contraindicado em todos os pacientes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cirurgia é obrigatória no primeiro episódio de dor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Exercício sempre piora a doença e deve ser evitado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Epidural pode reduzir sintomas temporariamente em alguns pacientes. Indicação cirúrgica depende de déficit, limitação funcional, gravidade e resposta ao manejo conservador.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-38",
+      "topic": "lombalgia aguda",
+      "statement": "Paciente com lombalgia mecânica há 5 dias, sem red flags, apresenta limitação funcional. Qual intervenção tem melhor fundamento inicial?",
+      "options": [
+        {
+          "body": "AINE quando seguro, atividade progressiva e medidas não farmacológicas como calor.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Gabapentina de rotina em dor sem radiculopatia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Opioide de longa ação como primeira linha.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "RM imediata sem sinais de alarme.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Repouso absoluto até desaparecimento total da dor.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Lombalgia mecânica aguda costuma ser autolimitada. AINE e manutenção de atividade são preferíveis; gabapentinoides não têm papel rotineiro sem dor neuropática/radicular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-39",
+      "topic": "terapia baseada em evidência para lombalgia",
+      "statement": "Qual tratamento farmacológico apresenta evidência mais consistente para alívio de curto prazo de lombalgia aguda inespecífica em paciente sem contraindicações?",
+      "options": [
+        {
+          "body": "AINE, como ibuprofeno, por curto período.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Gabapentina para todo paciente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Prednisona sistêmica de rotina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tramadol como primeira opção universal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antibiótico profilático.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "AINEs têm benefício modesto de curto prazo. Relaxantes musculares podem ser considerados em casos selecionados; opioides e esteroides sistêmicos não são rotina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-46",
+      "topic": "síndrome do choque tóxico",
+      "statement": "Mulher com febre alta, hipotensão, eritrodermia difusa e disfunção multiorgânica apresenta quadro compatível com síndrome do choque tóxico estafilocócico. Qual manejo é apropriado?",
+      "options": [
+        {
+          "body": "Ressuscitação, controle de foco e antimicrobianos que cubram S. aureus e reduzam produção de toxina, como clindamicina associada a cobertura anti-MRSA/MSSA conforme o contexto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Somente corticoide tópico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aguardar cultura final antes de iniciar antimicrobiano.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vancomicina isolada sem controle de foco em todos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas com anti-histamínico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Toxic shock é emergência. Suporte hemodinâmico, source control e terapia antimicrobiana adequada são essenciais; clindamicina é usada pelo efeito antitoxina.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-50",
+      "topic": "febre de origem indeterminada — aplicação dos critérios clínicos",
+      "statement": "Qual dos seguintes pacientes preenche melhor os critérios clássicos de febre de origem indeterminada (FOI), após avaliação clínica apropriada?",
+      "options": [
+        {
+          "body": "Homem com febre de 39,2 °C por uma semana há três semanas, acompanhada de faringite, que se recuperou completamente e agora está assintomático.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Mulher com quatro semanas de febre, artrite, rash facial e úlceras orais, com investigação inicial sugerindo uma doença inflamatória sistêmica ainda em avaliação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Homem que relata calafrios diários há um mês, mas nunca documentou febre; a temperatura máxima medida em consulta é 38,1 °C.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paciente imunocomprometido em tratamento oncológico com febre persistente, cuja avaliação deve seguir o algoritmo específico para hospedeiro imunocomprometido.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Adulto sem imunocomprometimento com temperatura documentada ≥38,3 °C em várias ocasiões por mais de três semanas, sem diagnóstico após história, exame físico e investigação apropriada.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A definição clássica de FOI exige febre documentada (tipicamente ≥38,3 °C em várias ocasiões), duração prolongada (classicamente ≥3 semanas) e diagnóstico ainda incerto após avaliação apropriada, em pessoa sem estado imunocomprometido conhecido. Febre resolvida, temperatura não documentada ou uma categoria especial de hospedeiro não satisfazem, por si, a definição clássica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-52",
+      "topic": "PET-CT na FUO",
+      "statement": "Paciente com FUO e investigação inicial extensa negativa permanece sintomático. Qual método de imagem pode ajudar a localizar foco inflamatório, infeccioso ou neoplásico oculto?",
+      "options": [
+        {
+          "body": "FDG-PET/CT em paciente selecionado após avaliação inicial não diagnóstica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia de mão como rastreamento corporal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "EEG para localizar foco infeccioso sistêmico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Densitometria óssea.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ecocardiograma exclusivamente em todos, sem considerar o quadro.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "FDG-PET/CT tem papel crescente na FUO após investigação inicial, por localizar áreas metabolicamente ativas que podem direcionar biópsia ou exames adicionais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-57",
+      "topic": "ME/CFS",
+      "statement": "Qual conjunto é característico de ME/CFS?",
+      "options": [
+        {
+          "body": "Redução substancial de atividade por >6 meses, mal-estar pós-esforço e sono não reparador, com comprometimento cognitivo e/ou intolerância ortostática.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fadiga que melhora após esforço progressivo obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ausência de post-exertional malaise.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença definida por CK elevada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diagnóstico exige depressão maior.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Critérios contemporâneos enfatizam PEM, sono não reparador e limitação funcional, além de cognição/intolerância ortostática. O termo ME/CFS é preferido.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-65",
+      "topic": "quedas em idosos",
+      "statement": "Idosa sofre queda sem perda de consciência. Qual abordagem preventiva é mais adequada?",
+      "options": [
+        {
+          "body": "Avaliação multifatorial incluindo marcha/equilíbrio, medicamentos, visão, pressão ortostática, ambiente, força e comorbidades.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Solicitar TC de crânio como única medida preventiva para todas as quedas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Suspender atividade física para evitar recorrência.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Considerar queda como parte inevitável do envelhecimento.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Prescrever benzodiazepínico noturno para melhorar estabilidade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Quedas são multifatoriais. Revisão de fármacos e riscos ambientais, treinamento de força/equilíbrio e correção de fatores modificáveis reduzem recorrência.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-67",
+      "topic": "delirium hipoativo",
+      "statement": "Paciente idosa com sepse torna-se apática, desatenta e flutuante. Qual diagnóstico deve ser priorizado?",
+      "options": [
+        {
+          "body": "Delirium hipoativo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Depressão maior obrigatoriamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Demência de Alzheimer de início agudo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Catatonia sem investigação médica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Alteração normal do envelhecimento.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Delirium pode ser hiperativo ou hipoativo e caracteriza-se por início agudo, flutuação e desatenção. O tratamento é da causa e medidas não farmacológicas são centrais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-68",
+      "topic": "manejo do delirium",
+      "statement": "Qual intervenção é primeira linha para a maioria dos pacientes com delirium não relacionado à abstinência de álcool/benzodiazepínico?",
+      "options": [
+        {
+          "body": "Tratar a causa e implementar medidas não farmacológicas: reorientação, sono, mobilização, audição/visão, hidratação e redução de fármacos deliriogênicos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Benzodiazepínico de rotina em todos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antipsicótico para encurtar delirium em qualquer paciente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Restrição física contínua como tratamento principal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sedação profunda para normalizar o ciclo sono-vigília.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Medidas não farmacológicas e correção da causa são base. Antipsicóticos podem ser reservados a agitação perigosa em casos selecionados; benzodiazepínicos são úteis sobretudo em abstinência.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-70",
+      "topic": "biomarcadores da doença de Alzheimer",
+      "statement": "Qual afirmação reflete a avaliação contemporânea da doença de Alzheimer em fase inicial?",
+      "options": [
+        {
+          "body": "Biomarcadores de amiloide e tau podem aumentar a certeza etiológica e são necessários para selecionar algumas terapias modificadoras antiamiloide.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O diagnóstico moderno nunca utiliza biomarcadores.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não existe nenhuma terapia modificadora aprovada para Alzheimer inicial.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PET amiloide positivo confirma qualquer causa de demência sem contexto clínico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "APOE é teste diagnóstico isolado suficiente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Diagnóstico continua clínico, mas biomarcadores têm papel crescente. Antiamiloides exigem confirmação de patologia amiloide e monitorização de segurança.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-73",
+      "topic": "doença de Alzheimer — epidemiologia e apresentação",
+      "statement": "Qual afirmação descreve melhor o padrão epidemiológico e clínico da doença de Alzheimer em adultos mais velhos?",
+      "options": [
+        {
+          "body": "É a causa mais comum de demência em idosos e costuma ter evolução insidiosa e progressiva, frequentemente com comprometimento inicial da memória.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A apresentação típica é perda abrupta e importante de memória em menos de seis meses.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A doença explica apenas uma pequena fração dos casos de perda significativa de memória após os 70 anos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "As alterações neuropatológicas predominam no cerebelo, com preservação das regiões temporais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sintomas iniciais não relacionados à memória praticamente não ocorrem.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença de Alzheimer é a principal causa de demência em pessoas idosas e em geral progride lentamente, muitas vezes começando por prejuízo da memória. Apresentações iniciais com alterações de linguagem, organização ou orientação também podem ocorrer.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-77",
+      "topic": "hipertensão intracraniana induzida por tetraciclina",
+      "statement": "Paciente em uso de tetraciclina apresenta cefaleia e papiledema, sem lesão expansiva em neuroimagem. Qual manejo é adequado?",
+      "options": [
+        {
+          "body": "Suspender o fármaco desencadeante, excluir trombose venosa/causas secundárias e tratar hipertensão intracraniana, frequentemente com acetazolamida e acompanhamento visual.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas suspender o medicamento, sem avaliar risco visual.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Continuar tetraciclina e iniciar AINE.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tratar como glaucoma sem investigação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Papiledema dispensa neuroimagem.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fármacos como tetraciclinas podem precipitar hipertensão intracraniana. O risco de perda visual exige investigação e seguimento apropriados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-84",
+      "topic": "paralisia facial periférica — nervo craniano VII",
+      "statement": "Adulto apresenta fraqueza facial periférica unilateral e alteração do paladar, sem outros déficits neurológicos. Qual nervo craniano está mais provavelmente comprometido?",
+      "options": [
+        {
+          "body": "Nervo trigêmeo (V).",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Nervo abducente (VI).",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Nervo facial (VII).",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Nervo glossofaríngeo (IX).",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nervo hipoglosso (XII).",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O nervo facial (VII) controla a musculatura da expressão facial e conduz o paladar dos dois terços anteriores da língua. A combinação de paresia facial periférica e alteração do paladar é compatível com disfunção desse nervo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-85",
+      "topic": "perda auditiva por ruído — exame com diapasão",
+      "statement": "Homem de 64 anos relata perda auditiva gradual, pior à esquerda, dificuldade para compreender conversas e tinnitus contínuo mais intenso no ouvido esquerdo. Trabalhou por décadas em fábrica de peças de avião, com máquinas predominantemente à esquerda. Suspeita-se de perda auditiva sensorioneural induzida por ruído. Qual achado seria esperado no teste de Weber?",
+      "options": [
+        {
+          "body": "O som é percebido com maior intensidade no ouvido direito, menos afetado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O som é percebido com maior intensidade no ouvido esquerdo por ser o mais afetado por perda sensorioneural.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A condução óssea supera a condução aérea nos dois ouvidos, de forma típica de perda sensorioneural.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A membrana timpânica apresenta necessariamente bolsa de retração profunda na pars flaccida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O teste de Weber permanece sempre centralizado em toda perda auditiva unilateral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na perda auditiva sensorioneural assimétrica, o Weber tende a lateralizar para o ouvido com melhor audição. Na perda condutiva, em contraste, o som tende a lateralizar para o ouvido afetado; o padrão de Rinne e a audiometria ajudam a caracterizar o tipo de perda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-86",
+      "topic": "perda auditiva — exame diagnóstico inicial",
+      "statement": "No paciente descrito em I-85, qual é o próximo exame mais apropriado para estabelecer a gravidade, o tipo e a lateralidade da perda auditiva antes de decidir por estudos de imagem?",
+      "options": [
+        {
+          "body": "Audiometria tonal e vocal completas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tomografia computadorizada da cabeça como teste inicial obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ressonância magnética cerebral com gadolínio antes de caracterizar a perda auditiva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Teste de Schirmer para quantificar a produção lacrimal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Timpanometria isolada como substituto da audiometria.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A audiometria tonal estabelece os limiares por frequência e ajuda a determinar gravidade, tipo e lateralidade da perda; a audiometria vocal complementa a avaliação da compreensão da fala. Timpanometria avalia a mecânica da orelha média. TC ou RM são escolhidas conforme os achados e a suspeita anatômica, sendo a RM superior para muitas causas retrococleares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-87",
+      "topic": "rinossinusite bacteriana aguda",
+      "statement": "Qual padrão favorece rinossinusite bacteriana aguda em vez de infecção viral autolimitada?",
+      "options": [
+        {
+          "body": "Sintomas persistentes por ≥10 dias sem melhora, início grave com febre alta/secreção purulenta ou dupla piora após melhora inicial.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Coriza por 2 dias sem febre.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Qualquer secreção amarela no primeiro dia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cefaleia isolada sem sintomas nasais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Espirros sazonais com prurido ocular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Critérios clínicos de persistência, gravidade ou dupla piora aumentam probabilidade bacteriana. Antibiótico depende do quadro e de alergias/risco de resistência.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-88",
+      "topic": "angina de Ludwig",
+      "statement": "Paciente após extração dentária apresenta febre, edema submandibular/sublingual, disfagia, voz abafada e sialorreia. Qual prioridade?",
+      "options": [
+        {
+          "body": "Avaliação e proteção imediata da via aérea, seguida de antibiótico IV de amplo espectro e controle do foco odontogênico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Esperar formação de abscesso flutuante antes de avaliar via aérea.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tratar apenas com analgésico oral.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Realizar exame de imagem antes de qualquer intervenção em paciente com obstrução iminente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Alta domiciliar se saturação inicial estiver normal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ludwig angina pode obstruir rapidamente a via aérea. Airway first, antimicrobianos IV e source control são os pilares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-93",
+      "topic": "lesão oral suspeita",
+      "statement": "Tabagista apresenta úlcera oral indolor persistente em assoalho da boca. Qual conduta é mais apropriada?",
+      "options": [
+        {
+          "body": "Encaminhar para avaliação e biópsia de lesão persistente/suspeita para excluir carcinoma espinocelular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Observar por um ano sem investigação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tratar apenas com antifúngico sem exame histológico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Considerar tabagismo fator protetor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Realizar cauterização antes do diagnóstico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Lesões orais persistentes, sobretudo em locais de alto risco e em tabagistas, devem ser biopsiadas. A figura original deixa de ser necessária nesta adaptação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-103",
+      "topic": "profilaxia de endocardite em odontologia",
+      "statement": "Paciente com prolapso de valva mitral isolado, sem endocardite prévia nem material protético, fará procedimento odontológico. Precisa de profilaxia antibiótica para endocardite?",
+      "options": [
+        {
+          "body": "Não; MVP isolado não está entre as condições cardíacas de maior risco que recebem profilaxia odontológica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Sim, todo sopro cardíaco exige profilaxia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sim, porque qualquer valvopatia exige amoxicilina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Somente se tiver hipertensão arterial.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Profilaxia é indicada por presença de stent coronariano isolado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Profilaxia é reservada a grupos de maior risco, como válvula/material protético, endocardite prévia e cardiopatias congênitas selecionadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-106",
+      "topic": "regurgitação aórtica em Marfan",
+      "statement": "Paciente com síndrome de Marfan apresenta sopro diastólico e dilatação de raiz aórtica. Qual princípio de acompanhamento é correto?",
+      "options": [
+        {
+          "body": "Monitorar raiz/aorta com imagem seriada, controlar pressão e avaliar cirurgia profilática conforme diâmetro, crescimento, história familiar e fatores de risco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Usar nitrito de amila como teste terapêutico moderno de rotina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Dispensar imagem se o paciente estiver assintomático.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Permitir exercício competitivo intenso sem avaliação da aorta.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A dilatação de raiz não se relaciona a dissecção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Marfan requer vigilância da aorta e controle hemodinâmico. Manejo cirúrgico é baseado em dimensões e risco, não em manobras farmacológicas históricas de ausculta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-108",
+      "topic": "palpitação de esforço com pré-síncope",
+      "statement": "Homem relata palpitações rápidas durante exercício, dispneia e sensação de desmaio, com possível síncope. Qual é a conduta inicial?",
+      "options": [
+        {
+          "body": "Avaliação cardíaca urgente com ECG e investigação de arritmia/causa estrutural, restringindo esforço intenso até esclarecimento.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Atribuir a descondicionamento sem investigar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Iniciar estimulante antes do ECG.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Liberar exercício competitivo porque síncope de esforço é benigna.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Tratar apenas ansiedade.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Palpitação associada a pré-síncope/síncope de esforço é sinal de alarme e exige investigação de arritmias e cardiopatia estrutural.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-111",
+      "topic": "sangramento por úlcera péptica",
+      "statement": "Após hemostasia endoscópica de úlcera péptica de alto risco, qual manejo está correto?",
+      "options": [
+        {
+          "body": "Usar PPI em alta dose por esquema aceito, erradicar H. pylori se presente e retomar precocemente aspirina quando há indicação de prevenção cardiovascular secundária após controle do sangramento.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nunca tratar H. pylori após sangramento.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Suspender aspirina por várias semanas em todo paciente, mesmo após IAM prévio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PPI só pode ser administrado por infusão contínua; esquemas intermitentes nunca são equivalentes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Não é necessário confirmar erradicação de H. pylori.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "PPI pós-hemostasia pode ser contínuo ou intermitente em esquemas adequados. H. pylori deve ser tratado e aspirina de prevenção secundária retomada precocemente após hemostasia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-113",
+      "topic": "ascite — diagnóstico por SAAG",
+      "statement": "Paciente com ascite nova realiza paracentese diagnóstica. Qual interpretação do gradiente albumina soro-ascite (SAAG) é correta?",
+      "options": [
+        {
+          "body": "SAAG ≥1,1 g/dL sugere hipertensão portal; valores menores direcionam para causas como carcinomatose, tuberculose ou pancreatite conforme o contexto.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "SAAG alto exclui cirrose e insuficiência cardíaca.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Proteína total ascítica substitui completamente o SAAG.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Paracentese não é necessária em ascite nova.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "SAAG baixo confirma síndrome nefrótica em todos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "SAAG reflete presença de hipertensão portal; proteína ascítica e demais dados ajudam a diferenciar cirrose de causas cardíacas e outras.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-118",
+      "topic": "AKI hemodinâmica por AINE/RAAS",
+      "statement": "Paciente com DRC e hipertensão desenvolve elevação de creatinina após usar AINE, estando também em bloqueador do sistema renina-angiotensina. Qual mecanismo é plausível?",
+      "options": [
+        {
+          "body": "AINE reduz vasodilatação da arteríola aferente e bloqueio de RAS reduz tônus eferente, diminuindo pressão intraglomerular e TFG, sobretudo com hipovolemia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "AINE dilata fortemente a aferente e aumenta TFG.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "ACEi contrai a arteríola eferente.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O efeito é sempre necrose cortical irreversível.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diurético/volume não influenciam risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A combinação de AINE + RAAS blocker, especialmente com diurético/hipovolemia, pode produzir AKI hemodinâmica pela queda da pressão de filtração.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-126",
+      "topic": "hipercalcemia e cálcio ionizado",
+      "statement": "Paciente com malignidade e albumina baixa apresenta cálcio total aparentemente apenas discretamente elevado, mas sintomas compatíveis com hipercalcemia. Qual exame é mais confiável?",
+      "options": [
+        {
+          "body": "Cálcio ionizado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cálcio total sem considerar albumina ou estado crítico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fósforo urinário isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sódio corrigido.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Amilase sérica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Em hipoalbuminemia e doença crítica, fórmulas de correção do cálcio total podem ser imprecisas; cálcio ionizado é preferível quando o resultado altera conduta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-127",
+      "topic": "hipercalcemia grave da malignidade",
+      "statement": "Paciente com câncer apresenta cálcio de 15,2 mg/dL e sintomas neurológicos. Qual estratégia inicial é adequada?",
+      "options": [
+        {
+          "body": "Hidratação IV conforme estado volêmico e terapia antirreabsortiva com bisfosfonato IV ou denosumabe; calcitonina pode ser associada por 48–72 h em hipercalcemia grave.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas observação até repetir cálcio em uma semana.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tiazídico para aumentar excreção de cálcio.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Calcitonina isolada indefinidamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suplementar cálcio oral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipercalcemia grave requer intervenção rápida. Calcitonina age rapidamente mas sofre taquifilaxia; antirreabsortivos oferecem efeito sustentado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-128",
+      "topic": "hipercalcemia da malignidade — antirreabsortivos",
+      "statement": "Qual terapia antirreabsortiva é recomendada para hipercalcemia da malignidade?",
+      "options": [
+        {
+          "body": "Bisfosfonato intravenoso ou denosumabe, escolhidos conforme função renal, gravidade e contexto oncológico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Calcitonina como única terapia de manutenção por semanas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hidroclorotiazida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vitamina D em alta dose.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bicarbonato oral como terapia padrão.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Endocrine Society recomenda bisfosfonato IV ou denosumabe; em casos graves, calcitonina é adjuvante inicial temporária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-132",
+      "topic": "vacina contra varíola",
+      "statement": "Em programas específicos de vacinação contra varíola, qual condição constitui contraindicação relevante à vacina replicante tradicional?",
+      "options": [
+        {
+          "body": "Imunossupressão significativa ou eczema/dermatite atópica ativa ou importante, conforme o produto e protocolo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Idade acima de 50 anos isoladamente como contraindicação absoluta universal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vacinação prévia contra influenza.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão controlada isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Miopia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Vacinas vaccinia replicantes têm contraindicações por risco de complicações graves, sobretudo imunossupressão e doenças eczematosas. Protocolos militares/ocupacionais devem ser consultados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-138",
+      "topic": "dermatite herpetiforme",
+      "statement": "Paciente com dermatite herpetiforme confirmada pergunta sobre tratamento que modifica a doença de base. Qual é a principal intervenção?",
+      "options": [
+        {
+          "body": "Dieta estrita sem glúten; dapsona pode aliviar rapidamente sintomas após avaliação de segurança, incluindo G6PD e hemograma.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Antibiótico por 6 meses.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Corticosteroide sistêmico crônico obrigatório.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Exposição solar terapêutica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma relação com doença celíaca.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dermatite herpetiforme é manifestação cutânea da sensibilidade ao glúten. Dieta sem glúten é central; dapsona controla sintomas mas requer monitorização.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-146",
+      "topic": "eritrocitose",
+      "statement": "Fumante intenso apresenta hemoglobina persistentemente elevada. Qual conjunto faz parte da investigação inicial da eritrocitose?",
+      "options": [
+        {
+          "body": "Repetir hemograma, dosar eritropoietina, pesquisar JAK2 e avaliar hipóxia/exposição a monóxido de carbono conforme história.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Medir massa eritrocitária como etapa obrigatória antes de qualquer outra avaliação.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Diagnosticar policitemia vera apenas por tabagismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "EPO elevada confirma PV.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Saturação normal exclui exposição a CO.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Investigação moderna diferencia eritrocitose clonal de secundária com JAK2/EPO e avaliação de oxigenação/CO. Massa eritrocitária raramente é necessária como primeiro passo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-150",
+      "topic": "doença de von Willebrand no puerpério",
+      "statement": "Mulher com doença de von Willebrand apresenta sangramento tardio no puerpério. Qual explicação é plausível?",
+      "options": [
+        {
+          "body": "VWF e fator VIII aumentam durante a gestação e caem rapidamente após o parto, podendo aumentar risco de hemorragia tardia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "VWF permanece permanentemente elevado após o parto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de von Willebrand não causa sangramento obstétrico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "PT/INR é sempre o teste mais sensível para vWD.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Desmopressina é segura e indicada em qualquer subtipo sem avaliação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Alterações fisiológicas da gestação podem mascarar vWD; após o parto, a queda dos níveis hemostáticos aumenta risco de sangramento secundário.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-152",
+      "topic": "testagem de trombofilia",
+      "statement": "Mulher teve dois episódios de DVT, ambos claramente provocados por fatores transitórios maiores, e não tem história familiar. Qual princípio sobre painel de trombofilia é correto?",
+      "options": [
+        {
+          "body": "Testagem deve ser seletiva e realizada apenas quando o resultado provavelmente mudará manejo; não é painel automático em todo VTE provocado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Todo segundo VTE exige painel completo independentemente do contexto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Testagem durante anticoagulação nunca sofre interferência.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fator V Leiden é a única trombofilia relevante.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "História familiar e tipo de provocação não importam.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "ASH favorece testagem seletiva, guiada por cenário e impacto na decisão sobre duração da anticoagulação, contracepção/gestação ou aconselhamento familiar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "I-154",
+      "topic": "asplenia pós-esplenectomia",
+      "statement": "Qual complicação é especialmente importante após esplenectomia?",
+      "options": [
+        {
+          "body": "Maior risco de infecção invasiva por bactérias encapsuladas, exigindo vacinação e educação para atendimento rápido em febre.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Proteção contra pneumococo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Desaparecimento de corpos de Howell-Jolly.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Redução permanente do risco trombótico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Impossibilidade de infecção viral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Asplenia aumenta risco de infecção fulminante, particularmente por pneumococo, meningococo e Hib. Vacinação e plano de ação para febre são fundamentais.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

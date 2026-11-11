@@ -1,0 +1,1171 @@
+{
+  "extraction_schema_version": 1,
+  "checkpoint": "055",
+  "source_sha256": "630aa8c1a0b73113259bd87fb6379666f972321195f7915edaa0ca01a2c74a48",
+  "source_url": "https://arquivos.qconcursos.com/prova/arquivo_prova/114982/ibfc-2023-ebserh-medico-clinica-medica-prova.pdf",
+  "extraction_scope": "Q11-20 and Q31-60 only; Q1-10 Portuguese and Q21-30 institutional law not transcribed",
+  "method": "PyMuPDF native text split by columns; whitespace normalized; statements and option wording preserved; selected page visual comparison",
+  "shared_texts": [],
+  "objective_questions": [
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q011",
+      "question_number": 11,
+      "source_pdf_page": 4,
+      "statement": "De acordo com o previsto na Resolução 453/2012, do Conselho Nacional da Saúde, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A instituição dos Conselhos de Saúde é estabelecida por lei federal, estadual, do Distrito Federal e municipal, obedecida a Lei nº 8.142/90"
+        },
+        {
+          "letter": "B",
+          "text": "A participação dos membros eleitos do Poder Legislativo, representação do Poder Judiciário e do Ministério Público, como conselheiros, não é permitida nos Conselhos de Saúde"
+        },
+        {
+          "letter": "C",
+          "text": "Na instituição e reformulação dos Conselhos de Saúde o Poder Legislativo, respeitando os princípios da democracia, deverá acolher as demandas da população aprovadas nas Conferências de Saúde, e em consonância com a legislação"
+        },
+        {
+          "letter": "D",
+          "text": "As três esferas de Governo garantirão autonomia administrativa para o pleno funcionamento do Conselho de Saúde, dotação orçamentária, autonomia financeira e organização da secretaria-executiva com a necessária infraestrutura e apoio técnico"
+        },
+        {
+          "letter": "E",
+          "text": "Como Subsistema da Seguridade Social, o Conselho de Saúde atua na formulação e proposição de estratégias e no controle da execução das Políticas de Saúde, inclusive nos seus aspectos econômicos e financeiros"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q012",
+      "question_number": 12,
+      "source_pdf_page": 4,
+      "statement": "Com base na Constituição Federal de 1988, analise as afirmativas abaixo e assinale Verdadeiro (V) ou Falso (F): Compete ao Poder Público, nos termos da lei, organizar a seguridade social, com base nos seguintes objetivos: ( ) uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais. ( ) irredutibilidade do valor dos benefícios. ( ) seletividade da cobertura e do atendimento. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - V"
+        },
+        {
+          "letter": "B",
+          "text": "V - V - F"
+        },
+        {
+          "letter": "C",
+          "text": "V - F - V"
+        },
+        {
+          "letter": "D",
+          "text": "F - F - V"
+        },
+        {
+          "letter": "E",
+          "text": "F - F - F"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q013",
+      "question_number": 13,
+      "source_pdf_page": 4,
+      "statement": "De acordo com a Constituição Federal de 1988, analise o texto abaixo. “São de relevância pública as ______ e serviços de saúde, cabendo ao Poder Público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e ______, devendo sua execução ser feita diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito ______”. Assinale a alternativa que preencha correta e respectivamente as seguintes lacunas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "medidas / sanção / público"
+        },
+        {
+          "letter": "B",
+          "text": "ações / controle / público"
+        },
+        {
+          "letter": "C",
+          "text": "medidas / sanção / privado"
+        },
+        {
+          "letter": "D",
+          "text": "medidas / controle / público"
+        },
+        {
+          "letter": "E",
+          "text": "ações / controle / privado"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q014",
+      "question_number": 14,
+      "source_pdf_page": 5,
+      "statement": "Ante o que dispõe a Lei Orgânica da Saúde (Lei Federal nº 8.080/90) e suas alterações, analise as afirmativas abaixo. I. A saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício. II. O dever do Estado de garantir a saúde consiste na formulação e execução de políticas econômicas e sociais que visem à eliminação de riscos de doenças e de outros agravos e no estabelecimento de condições que assegurem acesso regional e igualitário às ações e aos serviços para a sua promoção, proteção e recuperação. III. O dever do Estado exclui o das pessoas, da família, das empresas e da sociedade. Assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Apenas a afirmativa I é verdadeira"
+        },
+        {
+          "letter": "B",
+          "text": "Apenas as afirmativas I e II são verdadeiras"
+        },
+        {
+          "letter": "C",
+          "text": "As afirmativas I, II e III são falsas"
+        },
+        {
+          "letter": "D",
+          "text": "Apenas as afirmativas II e III são verdadeiras"
+        },
+        {
+          "letter": "E",
+          "text": "Apenas as afirmativas I e III são verdadeiras"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q015",
+      "question_number": 15,
+      "source_pdf_page": 5,
+      "statement": "De acordo com a Lei Federal nº 8.142/1990 e suas alterações, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O Conselho Nacional de Secretários de Saúde (Conass) e o Conselho Nacional de Secretários Municipais de Saúde (Conasems) terão representação no Conselho Nacional de Saúde"
+        },
+        {
+          "letter": "B",
+          "text": "A representação dos usuários nos Conselhos de Saúde e Conferências será paritária em relação ao conjunto dos demais segmentos"
+        },
+        {
+          "letter": "C",
+          "text": "As Conferências de Saúde e os Conselhos de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, aprovadas pelo respectivo conselho"
+        },
+        {
+          "letter": "D",
+          "text": "O Conselho de Saúde, em caráter transitório e consultivo, órgão colegiado composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, atua na formulação de estratégias e no controle da execução da política de saúde na instância correspondente, inclusive nos aspectos econômicos e financeiros, cujas decisões serão homologadas pelo chefe do poder legalmente constituído em cada esfera do governo"
+        },
+        {
+          "letter": "E",
+          "text": "A Conferência de Saúde reunir-se-á a cada quatro anos com a representação dos vários segmentos sociais, para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde nos níveis correspondentes, convocada pelo Poder Executivo ou, extraordinariamente, por esta ou pelo Conselho de Saúde"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q016",
+      "question_number": 16,
+      "source_pdf_page": 5,
+      "statement": "Conforme a Resolução - RDC nº 63/2011, que dispõe sobre os requisitos de boas práticas de funcionamento para os serviços de saúde, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "O instrumento normativo em questão possui o objetivo de estabelecer requisitos de boas práticas para funcionamento de serviços de saúde, fundamentados na quantificação, na humanização da atenção e gestão, e na eliminação de riscos aos usuários e meio ambiente"
+        },
+        {
+          "letter": "B",
+          "text": "O instrumento normativo em análise se aplica a todos os serviços de saúde no país, exceto aos militares"
+        },
+        {
+          "letter": "C",
+          "text": "O serviço de saúde deve desenvolver ações no sentido de estabelecer uma política de qualidade envolvendo estrutura, processo e resultado na sua gestão dos serviços"
+        },
+        {
+          "letter": "D",
+          "text": "As Boas Práticas de Funcionamento (BPF) são os componentes da Garantia da Quantidade que asseguram que os serviços são ofertados de maneira suficiente"
+        },
+        {
+          "letter": "E",
+          "text": "O serviço de saúde deve utilizar a Garantia da Quantidade como ferramenta de gerenciamento"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q017",
+      "question_number": 17,
+      "source_pdf_page": 5,
+      "statement": "De acordo com a Carta dos Direitos e Deveres da Pessoa Usuária da Saúde (Resolução CNS nº 553/2017), a promoção e a proteção da saúde devem estar relacionadas com as condições sociais, culturais e econômicas das pessoas, incluídos aspectos como:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "segurança alimentar e nutricional, e saneamento básico e ambiental"
+        },
+        {
+          "letter": "B",
+          "text": "iniciativas de combate às endemias e doenças intransmissíveis, e combate a todas as formas de violência e discriminação"
+        },
+        {
+          "letter": "C",
+          "text": "educação baseada nos princípios do Direito Médico"
+        },
+        {
+          "letter": "D",
+          "text": "tratamento às doenças controladas conforme cada região do País"
+        },
+        {
+          "letter": "E",
+          "text": "acesso aos meios de trabalho, energia elétrica, transporte público e assistência social"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q018",
+      "question_number": 18,
+      "source_pdf_page": 6,
+      "statement": "Para efeito do Decreto nº 7.508/2011, o qual regulamentou a Lei nº 8.080/90, considera-se: I. ______ - acordo de colaboração firmado entre entes federativos com a finalidade de organizar e integrar as ações e serviços de saúde na rede regionalizada e hierarquizada, com definição de responsabilidades, indicadores e metas de saúde, critérios de avaliação de desempenho, recursos financeiros que serão disponibilizados, forma de controle e fiscalização de sua execução e demais elementos necessários à implementação integrada das ações e serviços de saúde. II. ______ - instâncias de pactuação consensual entre os entes federativos para definição das regras da gestão compartilhada do SUS. III. ______ - documento que estabelece: critérios para o diagnóstico da doença ou do agravo à saúde; o tratamento preconizado, com os medicamentos e demais produtos apropriados, quando couber; as posologias recomendadas; os mecanismos de controle clínico; e o acompanhamento e a verificação dos resultados terapêuticos, a serem seguidos pelos gestores do SUS. Assinale a alternativa que preencha correta e respectivamente as lacunas.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rede de Atenção à Saúde / Portas de Entrada / Região de Saúde"
+        },
+        {
+          "letter": "B",
+          "text": "Comissões Intergestores / Região de Saúde / Portas de Entrada"
+        },
+        {
+          "letter": "C",
+          "text": "Região de Saúde / Serviços Especiais de Acesso Aberto/ Contrato Organizativo da Ação Pública da Saúde"
+        },
+        {
+          "letter": "D",
+          "text": "Portas de Entrada / Rede de Atenção à Saúde / Região de Saúde"
+        },
+        {
+          "letter": "E",
+          "text": "Contrato Organizativo da Ação Pública da Saúde / Comissões Intergestores / Protocolo Clínico e Diretriz Terapêutica"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q019",
+      "question_number": 19,
+      "source_pdf_page": 6,
+      "statement": "De acordo com a Carta dos Direitos e Deveres da Pessoa Usuária da Saúde (Resolução CNS nº 553/2017), analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). É direito da pessoa ter atendimento adequado, inclusivo e acessível, com qualidade, no tempo certo e com garantia de continuidade do tratamento, e para isso deve ser assegurado: ( ) atendimento ágil, com estratégias para evitar o agravamento, com tecnologia apropriada, por equipe multiprofissional capacitada e com condições adequadas de atendimento. ( ) disponibilidade efêmera e acesso a bens e serviços de imunização conforme calendário e especificidades municipais. ( ) espaços de diálogo entre usuários e profissionais da saúde, gestores e o Ministério Público sobre diferentes formas de tratamentos possíveis. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - V"
+        },
+        {
+          "letter": "B",
+          "text": "V - V - F"
+        },
+        {
+          "letter": "C",
+          "text": "F - F - V"
+        },
+        {
+          "letter": "D",
+          "text": "V - F - F"
+        },
+        {
+          "letter": "E",
+          "text": "F - F - F"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q020",
+      "question_number": 20,
+      "source_pdf_page": 6,
+      "statement": "Quanto aos princípios e diretrizes que o Núcleo de Segurança do Paciente (NSP) deve adotar de acordo com a Resolução – RDC nº 36/2013, que institui ações para a segurança do paciente em serviços de saúde e dá outras providências, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A melhoria contínua dos processos de cuidado e do uso de tecnologias da saúde"
+        },
+        {
+          "letter": "B",
+          "text": "A contribuição à ocorrência do evento adverso"
+        },
+        {
+          "letter": "C",
+          "text": "A disseminação sistemática da cultura de segurança"
+        },
+        {
+          "letter": "D",
+          "text": "A articulação e a integração dos processos de gestão de risco"
+        },
+        {
+          "letter": "E",
+          "text": "A garantia das boas práticas de funcionamento do serviço de saúde"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q031",
+      "question_number": 31,
+      "source_pdf_page": 9,
+      "statement": "Em relação ao uso das medicações sintéticas convencionais modificadoras do curso da doença no manejo terapêutico da artrite reumatoide, conforme as diretrizes da Sociedade Brasileira de Reumatologia, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Antimaláricos (hidroxicloroquina/cloroquina) em monoterapia podem ser considerados em quadros com baixo potencial erosivo"
+        },
+        {
+          "letter": "B",
+          "text": "O metotrexato e a leflunomida são contraindicados de forma absoluta na gestação e amamentação (categoria X)"
+        },
+        {
+          "letter": "C",
+          "text": "Em gestantes, a sulfassalazina é uma opção potencial pois apresenta menor risco ao feto no primeiro trimestre (classe B de risco)"
+        },
+        {
+          "letter": "D",
+          "text": "De forma geral, na primeira etapa do tratamento, o metotrexato deve ser a primeira escolha terapêutica"
+        },
+        {
+          "letter": "E",
+          "text": "A dose máxima recomendada para o metotrexato é de 25 mg/dia, associado ao ácido fólico 10 mg/dia"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q032",
+      "question_number": 32,
+      "source_pdf_page": 9,
+      "statement": "Sobre a gota, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) A gota é mais comum em homens brancos com baixo peso. ( ) A apresentação típica é a monoartrite subaguda, com pico de intensidade entre 5-7 dias após o início dos sintomas. ( ) A primeira metacarpofalangeana é a articulação acometida com maior frequência. ( ) Exemplos de drogas para tratar comorbidades que potencialmente podem ter efeitos maléficos na gota são bloqueador de canal de cálcio, fenofibrato e inibidores de SGLT-2. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - F - F"
+        },
+        {
+          "letter": "B",
+          "text": "F - F - F - F"
+        },
+        {
+          "letter": "C",
+          "text": "F - V - V - V"
+        },
+        {
+          "letter": "D",
+          "text": "V - F - V - F"
+        },
+        {
+          "letter": "E",
+          "text": "F - V - V - F"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q033",
+      "question_number": 33,
+      "source_pdf_page": 9,
+      "statement": "Quanto à caracterização do espectro da doença pulmonar obstrutiva crônica (DPOC), conforme as atuais Diretrizes GOLD 2023, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Indivíduos assintomáticos com espirometria alterada (VEF1 <80% da referência), porém com relação VEF1/CVF preservada, são considerados portadores de pré-DPOC"
+        },
+        {
+          "letter": "B",
+          "text": "O termo “Young COPD” é reservado para os pacientes que têm o diagnóstico da doença antes dos 20 anos de idade"
+        },
+        {
+          "letter": "C",
+          "text": "O acrônimo PRISm refere-se aos casos de DPOC induzidos por poluição de indústrias e/ou relacionados à exposição no trabalho"
+        },
+        {
+          "letter": "D",
+          "text": "O termo pré-DPOC identifica indivíduos com sintomas respiratórios e/ou outras anormalidades estruturais e/ou funcionais detectáveis, na ausência de obstrução ao fluxo aéreo na espirometria"
+        },
+        {
+          "letter": "E",
+          "text": "O termo disanapse refere-se ao desbalanço da dimensão da caixa torácica em relação ao volume pulmonar total"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q034",
+      "question_number": 34,
+      "source_pdf_page": 9,
+      "statement": "Sobre o descalonamento terapêutico durante o tratamento crônico da asma, conforme as atuais Diretrizes GINA 2023, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pode-se considerar o descalonamento em pacientes que estejam >3 meses com sintomas bem controlados e com função pulmonar estável"
+        },
+        {
+          "letter": "B",
+          "text": "Caso o paciente tenha fatores de risco para exacerbações (por exemplo, exacerbações no último ano) ou limitação persistente do fluxo aéreo, o descalonamento pode ser realizado desde que sob estreita supervisão"
+        },
+        {
+          "letter": "C",
+          "text": "O momento para descalonamento deve ser oportuno, por exemplo, durante a gestação onde há melhora esperada na função pulmonar. Entretanto, deve ser evitado o descalonamento próximo a infecções pulmonares ou viagens"
+        },
+        {
+          "letter": "D",
+          "text": "Descalonar a dose de corticoide inalatório entre 25-50% em intervalos de 3 meses é factível e seguro para a maioria dos pacientes"
+        },
+        {
+          "letter": "E",
+          "text": "Para um paciente usando corticoide inalatório (ICS) em baixa dose diário associado a resgate com beta-agonista de curta ação, uma boa estratégia de descalonamento seria a troca para resgate com ICS baixa dose associado a beta-agonista de longa ação (LABA)"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q035",
+      "question_number": 35,
+      "source_pdf_page": 9,
+      "statement": "Considerando uma infecção urinária por Escherichia coli ESBL e que o padrão de sensibilidade foi confirmado para cada antibiótico citado adiante, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) Para casos de cistite não complicada, a nitrofurantoína ou o sulfametoxazol/trimetoprima são opções terapêuticas. ( ) Ciprofloxacino e levofloxacino são as melhores opções para poupar carbapenêmico na cistite simples. ( ) Aminoglicosídeo em dose única também pode ser um tratamento alternativo para cistite não- complicada. ( ) A fosfomicina oral é uma boa alternativa para tratamento de pielonefrite não obstrutiva em regime ambulatorial. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - F - V"
+        },
+        {
+          "letter": "B",
+          "text": "F - F - V - F"
+        },
+        {
+          "letter": "C",
+          "text": "F - V - F - V"
+        },
+        {
+          "letter": "D",
+          "text": "V - F - V - F"
+        },
+        {
+          "letter": "E",
+          "text": "V - V - F - F"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q036",
+      "question_number": 36,
+      "source_pdf_page": 10,
+      "statement": "Sobre as nuances terapêuticas da Insuficiência Cardíaca (IC), conforme as atuais diretrizes da ESC, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Nos pacientes sintomáticos que apresentam IC com fração de ejeção reduzida ou intermediaria, associada a deficiência de ferro, recomenda-se a suplementação de ferro intravenoso"
+        },
+        {
+          "letter": "B",
+          "text": "Recomenda-se contra a estratégia intensiva de início e rápida titulação do tratamento baseado em evidências antes da alta hospitalar para os pacientes que internaram por IC descompensada, devido ao maior risco de efeitos adversos sem benefício comprovado"
+        },
+        {
+          "letter": "C",
+          "text": "Para reduzir o risco de hospitalização por IC ou morte cardiovascular, recomenda-se o uso de inibidor de SGLT-2 nos pacientes com ICFE reduzida, mas não para ICFE intermediaria ou preservada"
+        },
+        {
+          "letter": "D",
+          "text": "Em pacientes com ICFE intermediária, o nível de evidência para recomendar o uso de sacubitril/valsartana é maior que o nível de evidência para a dapagliflozina"
+        },
+        {
+          "letter": "E",
+          "text": "O novo inibidor mineralocorticoide finerinona reduz os desfechos renais em pacientes diabéticos mas piora o controle da IC, motivo pelo qual deve ser evitado quando coexistirem essas patologias"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q037",
+      "question_number": 37,
+      "source_pdf_page": 10,
+      "statement": "Sobre os efeitos e cuidados no uso de medicações para o tratamento do diabetes mellitus, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Pioglitazona é contraindicada em portadores de insuficiência cardíaca (IC)"
+        },
+        {
+          "letter": "B",
+          "text": "Saxagliptina mostrou reduzir o desfecho composto de morte cardiovascular e internação por IC"
+        },
+        {
+          "letter": "C",
+          "text": "Metformina é contraindicada em pacientes com doença renal crônica a partir do estágio IIIA"
+        },
+        {
+          "letter": "D",
+          "text": "Gliclazida é a sulfonilureia de primeira geração com maior risco de hipoglicemia devido a sua longa ação (>48h)"
+        },
+        {
+          "letter": "E",
+          "text": "O efeito dos inibidores de SGLT-2 em reduzir a glicemia é maior em estágios avançados de doença renal crônica (DRC estágios IV e V)"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q038",
+      "question_number": 38,
+      "source_pdf_page": 10,
+      "statement": "Dentre os efeitos colaterais da metformina, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Deficiência de vitamina B12"
+        },
+        {
+          "letter": "B",
+          "text": "Acantose nigricans"
+        },
+        {
+          "letter": "C",
+          "text": "Perda de peso"
+        },
+        {
+          "letter": "D",
+          "text": "Acidose láctica"
+        },
+        {
+          "letter": "E",
+          "text": "Diarreia"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q039",
+      "question_number": 39,
+      "source_pdf_page": 10,
+      "statement": "Considerando os pontos de corte na pressão arterial sistólica (PAS) e diastólica (PAD) usados para diagnóstico de hipertensão arterial sistêmica, conforme as Diretrizes Brasileiras de Hipertensão Arterial, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Para medidas de consultório, os pontos de corte são PAS ≥ 130 e/ou PAD ≥ 80 mmHg"
+        },
+        {
+          "letter": "B",
+          "text": "Para medidas de monitorização ambulatorial de pressão arterial 24h, os pontos de corte são PAS ≥ 140 e/ou PAD ≥ 90 mmHg"
+        },
+        {
+          "letter": "C",
+          "text": "Para medidas de monitorização residencial de pressão arterial, os pontos de corte são PAS ≥ 140 e/ou PAD ≥ 90 mmHg"
+        },
+        {
+          "letter": "D",
+          "text": "Para medidas de monitorização ambulatorial de pressão arterial, no período de sono, os pontos de corte são PAS ≥ 120 e/ou PAD ≥ 70 mmHg"
+        },
+        {
+          "letter": "E",
+          "text": "Para medidas de monitorização ambulatorial de pressão arterial, no período de vigília, os pontos de corte são PAS ≥ 130 e/ou PAD ≥ 80 mmHg"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q040",
+      "question_number": 40,
+      "source_pdf_page": 10,
+      "statement": "Considerando a terapêutica de pacientes hipertensos portadores de insuficiência cardíaca, conforme recomendações nas Diretrizes Brasileiras de Hipertensão Arterial, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A meta pressórica desses pacientes é <130/80 mmHg"
+        },
+        {
+          "letter": "B",
+          "text": "Nos casos de IC com fração de ejeção reduzida devem ser utilizados anti-hipertensivos com comprovada redução de mortalidade (betabloqueadores, IECA/BRA, espironolactona)"
+        },
+        {
+          "letter": "C",
+          "text": "Na IC com fração de ejeção preservada todos os anti-hipertensivos podem ser utilizados"
+        },
+        {
+          "letter": "D",
+          "text": "Bloqueadores de canal de cálcio não di- hidropiridínicos e alfabloqueadores estão contraindicados na IC com fração de ejeção reduzida"
+        },
+        {
+          "letter": "E",
+          "text": "Na concomitância de HAS e IC devem-se priorizar os tiazídicos como agentes diuréticos, evitando ao máximo o uso de furosemida"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q041",
+      "question_number": 41,
+      "source_pdf_page": 10,
+      "statement": "Frente ao diagnóstico de fibrilação atrial (FA) e seguindo as atuais diretrizes da ESC para a abordagem terapêutica, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A abordagem através do acrônimo ABC reforça a importância de avaliação global do paciente com essa arritmia"
+        },
+        {
+          "letter": "B",
+          "text": "O uso de anticoagulantes orais diretos é contraindicado em portadores de FA e insuficiência mitral moderada/grave"
+        },
+        {
+          "letter": "C",
+          "text": "Betabloqueador é a droga de escolha para controle de frequência nos pacientes com FA e insuficiência cardíaca com fração de ejeção reduzida"
+        },
+        {
+          "letter": "D",
+          "text": "A amiodarona deve ser evitada em pacientes com FA desencadeada por hipertireoidismo"
+        },
+        {
+          "letter": "E",
+          "text": "Em pacientes com FA e DPOC grave, a primeira linha terapêutica para controle de frequência é com bloqueador de canal de cálcio não-diidropiridínico"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q042",
+      "question_number": 42,
+      "source_pdf_page": 11,
+      "statement": "Assinale a alternativa que apresenta corretamente uma droga anti-isquêmica do tipo modulador metabólico.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Trimetazidina"
+        },
+        {
+          "letter": "B",
+          "text": "Nitroglicerina"
+        },
+        {
+          "letter": "C",
+          "text": "Metoprolol"
+        },
+        {
+          "letter": "D",
+          "text": "Ivabradina"
+        },
+        {
+          "letter": "E",
+          "text": "Nicorandil"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q043",
+      "question_number": 43,
+      "source_pdf_page": 11,
+      "statement": "Assinale a alternativa que apresenta corretamente a principal causa de estenose mitral no Brasil.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Valvopatia senil"
+        },
+        {
+          "letter": "B",
+          "text": "Cardiopatia isquêmica"
+        },
+        {
+          "letter": "C",
+          "text": "Endocardite infecciosa"
+        },
+        {
+          "letter": "D",
+          "text": "Cardiopatia reumática"
+        },
+        {
+          "letter": "E",
+          "text": "Miocardiopatia hipertrófica obstrutiva"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q044",
+      "question_number": 44,
+      "source_pdf_page": 11,
+      "statement": "Dos critérios eletrocardiográficos utilizados para pesquisa de sobrecarga ventricular esquerda, conforme o sistema de pontuação Romhilt-Estes, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Índice de Morris"
+        },
+        {
+          "letter": "B",
+          "text": "Strain de ventrículo esquerdo"
+        },
+        {
+          "letter": "C",
+          "text": "Eixo do QRS desviado para a esquerda"
+        },
+        {
+          "letter": "D",
+          "text": "Aumento do tempo de ativação ventricular"
+        },
+        {
+          "letter": "E",
+          "text": "Onda S com amplitude >30 mm nas derivações V5-V6"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q045",
+      "question_number": 45,
+      "source_pdf_page": 11,
+      "statement": "Em relação às medicações comumente utilizadas durante a sequência rápida de intubação na sala de emergência, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) A quetamina não deve ser usada em pacientes com emergência hipertensiva ou síndrome coronária aguda. ( ) A succinilcolina é contraindicada em pacientes com miastenia gravis. ( ) O propofol é uma escolha relativamente boa como sedativo em gestantes. Assinale a alternativa que apresenta a sequência correta de cima para baixo.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - F"
+        },
+        {
+          "letter": "B",
+          "text": "F - F - F"
+        },
+        {
+          "letter": "C",
+          "text": "F - V - V"
+        },
+        {
+          "letter": "D",
+          "text": "V - F - V"
+        },
+        {
+          "letter": "E",
+          "text": "F - V - F"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q046",
+      "question_number": 46,
+      "source_pdf_page": 11,
+      "statement": "Em relação aos aspectos gerais da parada cardiorrespiratória conforme recomendações contidas no Suporte Avançado de Vida Cardiovascular (do inglês, Advanced Cardiovascular Life Support – ACLS), assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Os ritmos taquicardia ventricular sem pulso e fibrilação ventricular são passíveis de tratamento com desfibrilação"
+        },
+        {
+          "letter": "B",
+          "text": "O ritmo atividade elétrica sem pulso poderá ser tratado com amiodarona, desde que o complexo QRS não esteja alargado"
+        },
+        {
+          "letter": "C",
+          "text": "A utilização da adrenalina é recomendada em todos os padrões de ritmos de parada cardiorrespiratória"
+        },
+        {
+          "letter": "D",
+          "text": "A naloxona pode ser realizada na presença respiração anormal (como bradipneia extrema) com suspeita etiológica de intoxicação opioide"
+        },
+        {
+          "letter": "E",
+          "text": "Em gestantes, é recomendado realizar manualmente o deslocamento uterino lateral esquerdo durante a reanimação cardiopulmonar"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q047",
+      "question_number": 47,
+      "source_pdf_page": 11,
+      "statement": "Em relação à principal causa de hemorragia digestiva alta em adultos, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Doença do refluxo gastroesofágico"
+        },
+        {
+          "letter": "B",
+          "text": "Síndrome de Mallory-Weiss"
+        },
+        {
+          "letter": "C",
+          "text": "Doença ulcerosa péptica"
+        },
+        {
+          "letter": "D",
+          "text": "Varizes esofágicas"
+        },
+        {
+          "letter": "E",
+          "text": "Neoplasia gástrica"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q048",
+      "question_number": 48,
+      "source_pdf_page": 11,
+      "statement": "Em relação à colecistite aguda alitiásica, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A colecistectomia aberta é o tratamento de escolha"
+        },
+        {
+          "letter": "B",
+          "text": "A mortalidade é menos da metade da colecistite litiásica"
+        },
+        {
+          "letter": "C",
+          "text": "O principal fator de risco reconhecido é a anemia falciforme"
+        },
+        {
+          "letter": "D",
+          "text": "O jejum e a nutrição parenteral total são fatores de proteção"
+        },
+        {
+          "letter": "E",
+          "text": "A fisiopatologia envolve estase biliar e isquemia da vesícula biliar"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q049",
+      "question_number": 49,
+      "source_pdf_page": 12,
+      "statement": "Em relação à caracterização de doença renal crônica (DRC) conforme preconizado pelas diretrizes KDIGO, analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) Um paciente que apresenta rim único é portador de DRC, mesmo que tenha taxa de filtração glomerular estimada >90 ml/min/1,73m2 e albuminúria <30 mg/dia. ( ) A presença de albuminúria em grau A2 persistente por mais de 3 meses já configura DRC, independentemente da taxa de filtração glomerular. ( ) Após transplante renal com sucesso e retorno da taxa de filtração glomerular e da albuminúria para os valores normais prévios, pode-se caracterizar a remissão de DRC. ( ) Para mudança de categoria na graduação da DRC, conforme a taxa de filtração glomerular, os valores alterados da creatinina deverão ser repetidos pelo menos 2 vezes, com no mínimo 12 meses de intervalo entre eles. Assinale a alternativa que apresenta a sequência correta de cima para baixo:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - F - V"
+        },
+        {
+          "letter": "B",
+          "text": "F - F - V - F"
+        },
+        {
+          "letter": "C",
+          "text": "F - V - V - V"
+        },
+        {
+          "letter": "D",
+          "text": "V - F - V - V"
+        },
+        {
+          "letter": "E",
+          "text": "V - V - F - F"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q050",
+      "question_number": 50,
+      "source_pdf_page": 12,
+      "statement": "Assinale a alternativa que apresenta corretamente a apresentação típica da neuropatia diabética no portador de diabetes mellitus tipo 1.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Polineuropatia simétrica distal"
+        },
+        {
+          "letter": "B",
+          "text": "Neuropatia autonômica"
+        },
+        {
+          "letter": "C",
+          "text": "Polirradiculopatia simétrica"
+        },
+        {
+          "letter": "D",
+          "text": "Mononeurite multiplex"
+        },
+        {
+          "letter": "E",
+          "text": "Polineuropatia de pares cranianos"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q051",
+      "question_number": 51,
+      "source_pdf_page": 12,
+      "statement": "Sobre o tratamento crônico do hipotireoidismo, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A suplementação com levotiroxina pode ser realizada tanto de manhã quanto à noite, desde que seguidos os cuidados com medicações concomitantes e refeições"
+        },
+        {
+          "letter": "B",
+          "text": "Após reajustes na dosagem da levotiroxina, é recomendável uma nova reavaliação do TSH em 4-6 semanas"
+        },
+        {
+          "letter": "C",
+          "text": "Em pacientes idosos, os alvos de TSH podem ser mais “permissíveis”, ou seja, pode ser apropriado tolerar valores de TSH pouco acima da normalidade"
+        },
+        {
+          "letter": "D",
+          "text": "Durante o primeiro trimestre da gestação, a levotiroxina deve ser reduzida para 1/4 da dose usual prévia"
+        },
+        {
+          "letter": "E",
+          "text": "Efeitos deletérios potenciais da dosagem excessiva de levotiroxina incluem a fibrilação atrial e a osteoporose"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q052",
+      "question_number": 52,
+      "source_pdf_page": 12,
+      "statement": "Em relação aos aspectos gerais da tireoidite granulomatosa subaguda (também chamada tireoidite de Quervain), analise as afirmativas abaixo e dê valores Verdadeiro (V) ou Falso (F). ( ) É uma condição autolimitada e, na maioria dos casos, a glândula tireoide retorna à produção normal dos hormônios após alguns meses. ( ) Durante a fase tireotóxica, a cintilografia de tireoide mostra baixa captação (<2%) de iodo radioativo. ( ) Devido a intensa lise celular, o hipotireoidismo permanente é comum, sendo relatado em até 80% dos casos, e pode se desenvolver mais de 1 ano após a apresentação inicial. ( ) A ausência de dor na região cervical anterior é a principal característica clínica que a distingue das outras formas de tireoidite. Assinale a alternativa que apresenta a sequência correta de cima para baixo:",
+      "options": [
+        {
+          "letter": "A",
+          "text": "V - V - F - V"
+        },
+        {
+          "letter": "B",
+          "text": "F - F - V - F"
+        },
+        {
+          "letter": "C",
+          "text": "V - V - F - F"
+        },
+        {
+          "letter": "D",
+          "text": "F - F - V - V"
+        },
+        {
+          "letter": "E",
+          "text": "V - F - V - V"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q053",
+      "question_number": 53,
+      "source_pdf_page": 12,
+      "statement": "Dos critérios considerados como muito alto risco na estratificação de pacientes com IAM sem supradesnivelamento do segmento ST, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Arritmias malignas"
+        },
+        {
+          "letter": "B",
+          "text": "Choque cardiogênico"
+        },
+        {
+          "letter": "C",
+          "text": "Rotura de músculo papilar"
+        },
+        {
+          "letter": "D",
+          "text": "Escore GRACE >140 pontos"
+        },
+        {
+          "letter": "E",
+          "text": "Alterações dinâmicas recorrentes de ECG sugestivas de isquemia"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q054",
+      "question_number": 54,
+      "source_pdf_page": 12,
+      "statement": "Definir a melhor estratégia de profilaxia do tromboembolismo venoso faz parte dos cuidados gerais com o paciente hospitalizado por doença clínica. Nesse sentido, assinale a alternativa que apresenta corretamente um escore de risco validado para essa finalidade nesse perfil de paciente.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Escore de Caprini"
+        },
+        {
+          "letter": "B",
+          "text": "Escore de Pádua"
+        },
+        {
+          "letter": "C",
+          "text": "Escore de Genebra"
+        },
+        {
+          "letter": "D",
+          "text": "Escore de Khorana"
+        },
+        {
+          "letter": "E",
+          "text": "Escore de Alvarado"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q055",
+      "question_number": 55,
+      "source_pdf_page": 12,
+      "statement": "A insuficiência renal aguda, em um paciente com insuficiência cardíaca descompensada perfil B pode ser devido à síndrome cardiorrenal tipo 1. Em relação à fisiopatologia básica nessa situação, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Hipotensão arterial sistêmica desencadeando hipoperfusão pré-renal"
+        },
+        {
+          "letter": "B",
+          "text": "Sobredose de diurético de alça desencadeando necrose tubular aguda"
+        },
+        {
+          "letter": "C",
+          "text": "Hipertensão venosa central levando à redução do gradiente de perfusão renal"
+        },
+        {
+          "letter": "D",
+          "text": "Bloqueio sequencial do néfron distal por associação diurética levando hipovolemia relativa"
+        },
+        {
+          "letter": "E",
+          "text": "Vasoconstrição arteriolar renal por bloqueio do sistema renina-angiotensina-aldosterona"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q056",
+      "question_number": 56,
+      "source_pdf_page": 13,
+      "statement": "Dos sinais abaixo, assinale a alternativa que apresenta corretamente uma combinação que classifica um paciente com grau 3 de encefalopatia hepática conforme o escore de West Haven.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mudança de comportamento e nistagmo"
+        },
+        {
+          "letter": "B",
+          "text": "Marcada confusão e fala incoerente"
+        },
+        {
+          "letter": "C",
+          "text": "Prejuízo da soma/subtração e dispraxia"
+        },
+        {
+          "letter": "D",
+          "text": "Comportamento inadequado e asterixis"
+        },
+        {
+          "letter": "E",
+          "text": "Euforia e redução da atenção"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q057",
+      "question_number": 57,
+      "source_pdf_page": 13,
+      "statement": "Assinale a alternativa que apresenta corretamente um antibiótico para o qual é esperada a cobertura contra Pseudomonas aeruginosa.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tigeciclina"
+        },
+        {
+          "letter": "B",
+          "text": "Linezolida"
+        },
+        {
+          "letter": "C",
+          "text": "Sulfametoxazol/trimetoprima"
+        },
+        {
+          "letter": "D",
+          "text": "Ertapenem"
+        },
+        {
+          "letter": "E",
+          "text": "Doxiciclina"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q058",
+      "question_number": 58,
+      "source_pdf_page": 13,
+      "statement": "Das drogas antitrombóticas descritas a seguir, que podem ser usadas no tratamento do tromboembolismo pulmonar agudo, assinale a alternativa incorreta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Heparina não fracionada"
+        },
+        {
+          "letter": "B",
+          "text": "Fondaparinux"
+        },
+        {
+          "letter": "C",
+          "text": "Apixabana"
+        },
+        {
+          "letter": "D",
+          "text": "Tirofibana"
+        },
+        {
+          "letter": "E",
+          "text": "Alteplase"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q059",
+      "question_number": 59,
+      "source_pdf_page": 13,
+      "statement": "Dentre os possíveis esquemas recomendados para o tratamento inicial de diarreia devido a infecção não-grave por Clostridioides difficile, assinale a alternativa correta.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Metronidazol parenteral"
+        },
+        {
+          "letter": "B",
+          "text": "Vancomicina parenteral"
+        },
+        {
+          "letter": "C",
+          "text": "Ceftriaxona parenteral"
+        },
+        {
+          "letter": "D",
+          "text": "Vancomicina oral"
+        },
+        {
+          "letter": "E",
+          "text": "Clindamicina oral"
+        }
+      ],
+      "shared_text_ids": []
+    },
+    {
+      "id": "EBSERH-IBFC-2023-CM-Q060",
+      "question_number": 60,
+      "source_pdf_page": 13,
+      "statement": "Com o objetivo principal de cobertura contra Listeria monocytogenes, assinale a alternativa que apresenta corretamente o antibiótico que deve ser adicionado como parte do esquema de tratamento empírico da meningite bacteriana comunitária não-traumática em idosos.",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Tigeciclina"
+        },
+        {
+          "letter": "B",
+          "text": "Linezolida"
+        },
+        {
+          "letter": "C",
+          "text": "Ampicilina"
+        },
+        {
+          "letter": "D",
+          "text": "Imipenem"
+        },
+        {
+          "letter": "E",
+          "text": "Vancomicina"
+        }
+      ],
+      "shared_text_ids": []
+    }
+  ]
+}

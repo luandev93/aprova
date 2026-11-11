@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "028-KEEP-IV-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IV-1",
+      "topic": "epidemiologia cardiovascular — mortalidade",
+      "statement": "Em estatísticas nacionais recentes dos Estados Unidos, qual grande grupo de doenças permanece entre as principais causas de morte e lidera o conjunto das causas cardiovasculares?",
+      "options": [
+        {
+          "body": "Doenças cardiovasculares.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doença renal crônica isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Demência como única causa principal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Acidentes de trânsito exclusivamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Doenças parasitárias tropicais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "As doenças cardiovasculares, incluindo doença isquêmica e acidente vascular cerebral, representam uma grande carga de mortalidade. Estatísticas devem sempre ser associadas ao país e ao período de referência.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-3",
+      "topic": "sopro diastólico — avaliação inicial",
+      "statement": "Homem assintomático apresenta sopro diastólico novo à ausculta, sem outras alterações no exame físico. Qual é o próximo exame mais apropriado?",
+      "options": [
+        {
+          "body": "Ecocardiograma transtorácico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ultrassonografia de carótidas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tomografia cardíaca obrigatória como primeiro exame em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhuma investigação, pois sopros diastólicos são benignos por definição.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ressonância cardíaca antes de qualquer ecocardiograma.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sopros diastólicos são considerados patológicos até esclarecimento. A ecocardiografia caracteriza a valva, a gravidade da lesão e suas repercussões hemodinâmicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-4",
+      "topic": "fisiologia cardíaca — sarcômero",
+      "statement": "Durante a contração do músculo cardíaco, qual alteração estrutural ocorre no sarcômero?",
+      "options": [
+        {
+          "body": "As linhas Z aproximam-se.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "O filamento espesso encurta.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A banda A encurta proporcionalmente à força gerada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O filamento fino encurta.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A distância entre as linhas Z aumenta.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na teoria do deslizamento dos filamentos, actina e miosina deslizam uma sobre a outra. O sarcômero encurta, aproximando as linhas Z; o comprimento da banda A permanece essencialmente constante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-5",
+      "topic": "choque cardiogênico — inotropismo",
+      "statement": "Paciente em choque cardiogênico recebe um fármaco inotrópico positivo. Qual íon intracelular participa diretamente do aumento da força de contração dos cardiomiócitos?",
+      "options": [
+        {
+          "body": "Cálcio.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cloreto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fósforo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sódio como único mediador contrátil direto.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bicarbonato.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O aumento do cálcio citosólico disponível para interação entre actina e miosina eleva a contratilidade. A escolha de inotrópico no choque depende da hemodinâmica e da causa subjacente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-6",
+      "topic": "transição epidemiológica — doença cardiovascular",
+      "statement": "À medida que uma população passa de alta mortalidade por fome e epidemias para maior expectativa de vida e doenças crônicas, qual mudança tende a ocorrer na carga cardiovascular?",
+      "options": [
+        {
+          "body": "Aumenta a importância relativa de doença aterosclerótica, hipertensão e acidente vascular cerebral.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "As doenças cardiovasculares desaparecem com a transição.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Todos os países seguem trajetória idêntica, sem diferenças sociais ou regionais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cardiomiopatias infecciosas tornam-se a única causa cardiovascular relevante.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A mortalidade cardiovascular não varia com idade, urbanização ou fatores de risco.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A transição epidemiológica costuma deslocar a carga para doenças crônicas não transmissíveis, incluindo aterosclerose e hipertensão, embora o padrão varie entre regiões e grupos sociais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-7",
+      "topic": "cardiopatia congênita — cianose diferencial",
+      "statement": "Criança apresenta cianose e baqueteamento digital nos pés, mas não nas mãos. Qual cardiopatia deve ser considerada?",
+      "options": [
+        {
+          "body": "Persistência do canal arterial com hipertensão pulmonar e shunt direita-esquerda.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Comunicação interatrial simples sem hipertensão pulmonar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tetralogia de Fallot típica com cianose central uniforme.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Comunicação interventricular pequena sem repercussão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Transposição das grandes artérias sem outra particularidade anatômica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na síndrome de Eisenmenger associada a canal arterial, o shunt direita-esquerda distal à origem da subclávia esquerda pode causar cianose diferencial, mais evidente nos membros inferiores.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-8",
+      "topic": "exame cardiovascular — pressão venosa jugular",
+      "statement": "Qual afirmação descreve corretamente a avaliação clínica da pressão venosa jugular?",
+      "options": [
+        {
+          "body": "A altura da coluna venosa interna acima do ângulo esternal, com técnica adequada, ajuda a estimar a pressão atrial direita.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A pressão venosa jugular normalmente aumenta de forma sustentada durante a inspiração.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A veia jugular externa é sempre mais confiável que a interna.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Ondas venosas visíveis acima da clavícula em posição sentada são sempre normais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A inclinação do tronco não influencia a visualização da coluna venosa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A avaliação da jugular interna, ajustando a posição do paciente, estima a pressão atrial direita. Normalmente a pressão venosa cai com a inspiração; elevação persistente pode indicar congestão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-9",
+      "topic": "medição da pressão arterial — técnica",
+      "statement": "Qual efeito é esperado quando se utiliza um manguito de pressão arterial pequeno demais para a circunferência do braço?",
+      "options": [
+        {
+          "body": "A pressão medida tende a ficar artificialmente elevada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A pressão sistólica será sempre zero.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A pressão medida fica sistematicamente subestimada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "O tamanho do manguito não interfere na medida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A pressão diastólica desaparece em todos os pacientes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Um manguito inadequadamente pequeno tende a superestimar a pressão arterial. A medida deve seguir técnica padronizada, com manguito compatível com a circunferência do braço.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-10",
+      "topic": "pulsus alternans — disfunção ventricular",
+      "statement": "Paciente com insuficiência cardíaca avançada apresenta pulso regular, mas com alternância batimento a batimento na amplitude, independente da respiração. Qual mecanismo é mais provável?",
+      "options": [
+        {
+          "body": "Disfunção sistólica ventricular esquerda grave, associada a pulsus alternans.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fibrilação atrial com irregularidade completa.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pulsus paradoxus causado exclusivamente por asma leve.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão arterial sem repercussão cardíaca.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bradicardia sinusal fisiológica em atleta.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pulsus alternans é a alternância da amplitude do pulso a cada batimento e pode sinalizar disfunção ventricular esquerda importante.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-11",
+      "topic": "miocardiopatia hipertrófica obstrutiva — manobra que reduz o sopro",
+      "statement": "Em um paciente com sopro sistólico por miocardiopatia hipertrófica obstrutiva, sabe-se que a redução da pré-carga intensifica a obstrução dinâmica. Qual manobra tende a diminuir a intensidade do sopro ao aumentar o enchimento ventricular?",
+      "options": [
+        {
+          "body": "Elevação passiva das pernas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Manobra de Valsalva durante a fase de esforço.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ficar rapidamente em pé após agachar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Administração de um vasodilatador que reduza a pós-carga.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Estimulação inotrópica positiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A elevação passiva das pernas aumenta o retorno venoso e a pré-carga, reduzindo a obstrução dinâmica e suavizando o sopro da miocardiopatia hipertrófica obstrutiva. Valsalva na fase de esforço, ortostatismo e aumento da contratilidade tendem a intensificar a obstrução; vasodilatação também pode piorá-la ao reduzir a pós-carga.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-12",
+      "topic": "eletrofisiologia — sequência de ativação",
+      "statement": "Qual sequência corresponde à condução elétrica normal do coração?",
+      "options": [
+        {
+          "body": "Nó sinoatrial, miocárdio atrial, nó AV, feixe de His, sistema His-Purkinje e miocárdio ventricular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nó AV, nó sinoatrial, miocárdio ventricular e depois átrios.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Miocárdio ventricular, nó sinoatrial e feixe de His.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fibras de Purkinje iniciam normalmente cada batimento sinusal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A condução normal passa diretamente do átrio ao ventrículo sem tecido especializado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O impulso sinusal despolariza os átrios, atravessa o nó AV e segue pelo sistema His-Purkinje até os ventrículos, promovendo ativação coordenada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-13",
+      "topic": "eletrocardiograma — ondas e intervalos",
+      "statement": "Qual componente do ECG representa a despolarização ventricular?",
+      "options": [
+        {
+          "body": "Complexo QRS.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Onda P.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Segmento TP.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Onda U exclusivamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Intervalo PR inteiro.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A onda P representa despolarização atrial; o QRS representa despolarização ventricular; a onda T corresponde à repolarização ventricular. A repolarização atrial costuma ficar encoberta pelo QRS.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-14",
+      "topic": "ECG — eixo elétrico frontal",
+      "statement": "Qual eixo médio do QRS está dentro da faixa usual considerada normal em adultos?",
+      "options": [
+        {
+          "body": "−20°.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "−80°, classificado como eixo normal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "+150°, classificado como eixo normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "−170°, classificado como eixo normal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "+120°, classificado como eixo normal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A faixa normal do eixo QRS frontal é aproximadamente de −30° a +90°, com variações por idade e contexto clínico. −20° está dentro dessa faixa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-15",
+      "topic": "ECG — isquemia posterior",
+      "statement": "Em um paciente com dor torácica aguda, qual achado nas derivações V1–V3 pode representar imagem em espelho de isquemia ou infarto da parede posterior?",
+      "options": [
+        {
+          "body": "Depressão do segmento ST, especialmente com ondas R relativamente proeminentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Elevação do ST em V1–V3 como achado obrigatório de infarto posterior.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Onda P ausente como critério diagnóstico específico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Intervalo QT curto como marcador definitivo de oclusão posterior.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ondas U isoladas como confirmação de infarto posterior.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A isquemia/infarto posterior pode manifestar-se como alterações recíprocas, incluindo depressão do ST em V1–V3. O ECG deve ser interpretado com sintomas, troponina e derivações posteriores quando indicadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-16",
+      "topic": "hipercalemia — progressão no ECG",
+      "statement": "Paciente em hemodiálise perde duas sessões e desenvolve alterações eletrocardiográficas progressivas com ondas T apiculadas, prolongamento da condução e alargamento do QRS. Qual distúrbio deve ser tratado imediatamente?",
+      "options": [
+        {
+          "body": "Hipercalemia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hiponatremia isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipocalcemia leve sem repercussão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipercalcemia como causa típica de ondas T apiculadas e QRS progressivamente largo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipofosfatemia isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipercalemia pode causar ondas T apiculadas, prolongamento de intervalos, perda de ondas P e alargamento do QRS, evoluindo para arritmias fatais. Alterações eletrocardiográficas exigem tratamento urgente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-17",
+      "topic": "tamponamento cardíaco — choque e alternância elétrica",
+      "statement": "Paciente com hipotensão grave, dispneia, pulso paradoxal e alternância da amplitude do QRS no ECG apresenta qual causa provável do choque?",
+      "options": [
+        {
+          "body": "Derrame pericárdico com tamponamento cardíaco.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Estenose aórtica leve.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Asma sem comprometimento hemodinâmico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão essencial não complicada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Bradicardia sinusal fisiológica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Tamponamento cardíaco pode causar choque obstrutivo, pulso paradoxal e alternância elétrica. A avaliação à beira do leito e a drenagem urgente quando indicada não devem ser atrasadas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-19",
+      "topic": "imagem de perfusão miocárdica — defeito reversível",
+      "statement": "Na imagem de perfusão miocárdica, uma área apresenta redução de captação durante estresse, mas captação preservada em repouso. Qual interpretação é mais provável?",
+      "options": [
+        {
+          "body": "Isquemia miocárdica induzível, sugerindo limitação de fluxo coronariano durante estresse.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cicatriz transmural fixa sem componente reversível, obrigatoriamente.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Achado que exclui doença coronariana.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Artefato sempre benigno, sem necessidade de interpretação clínica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diagnóstico específico de miocardite viral sem outros dados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Um defeito reversível entre estresse e repouso é compatível com isquemia induzível. A localização e a extensão devem ser interpretadas na imagem original e no contexto clínico; esta versão preserva o conceito sem depender de figura.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-20",
+      "topic": "cateterismo direito — pressão capilar pulmonar",
+      "statement": "Durante cateterismo cardíaco direito, a pressão de oclusão da artéria pulmonar é medida após insuflar o balão em um ramo distal. Em condições apropriadas, essa medida estima principalmente qual pressão?",
+      "options": [
+        {
+          "body": "Pressão atrial esquerda, de forma indireta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão sistólica do ventrículo direito.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pressão venosa sistêmica medida na veia cava inferior.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pressão intrapericárdica em qualquer situação.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão arterial sistêmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A pressão de oclusão pulmonar pode estimar a pressão atrial esquerda quando não há fatores que distorçam a medida. O resultado deve ser integrado ao restante das pressões e ao estado clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-21",
+      "topic": "cateterismo direito — salto de saturação",
+      "statement": "No cateterismo, a saturação de oxigênio sobe de 62% na veia cava para 85% no átrio direito e permanece elevada no ventrículo direito e na artéria pulmonar. Qual lesão é mais compatível com esse salto inicial?",
+      "options": [
+        {
+          "body": "Comunicação interatrial com shunt esquerda-direita.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Persistência do canal arterial isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Comunicação interventricular como local obrigatório do salto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Shunt direita-esquerda com hipoxemia sistêmica obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Estenose mitral isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Um aumento de saturação no átrio direito sugere entrada de sangue oxigenado nesse nível, como em comunicação interatrial. A interpretação exige amostras adequadas e correlação hemodinâmica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-22",
+      "topic": "condução cardíaca — conexão atrioventricular",
+      "statement": "Em um coração normal, qual estrutura integra a via especializada que permite a condução elétrica fisiológica dos átrios aos ventrículos?",
+      "options": [
+        {
+          "body": "Nó atrioventricular e continuidade pelo feixe de His.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nó sinoatrial conectado diretamente ao miocárdio ventricular.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Feixe de Kent como via normal obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fibras de Purkinje atravessando diretamente o esqueleto fibroso sem o feixe de His.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nervo frênico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O esqueleto fibroso separa eletricamente átrios e ventrículos; a condução fisiológica ocorre pelo nó AV e feixe de His. Vias acessórias, como o feixe de Kent, são anormais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-23",
+      "topic": "arritmias — mecanismo de reentrada",
+      "statement": "Qual mecanismo é responsável por grande parte das taquiarritmias clínicas?",
+      "options": [
+        {
+          "body": "Reentrada elétrica em circuito funcional ou anatômico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Redução universal do acoplamento celular como único mecanismo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento de automatismo como causa de todas as taquiarritmias.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Despolarizações tardias em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Despolarizações precoces como mecanismo exclusivo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Reentrada é um mecanismo comum de taquiarritmias, incluindo várias taquicardias supraventriculares e algumas ventriculares; automatismo e atividade deflagrada também participam de arritmias específicas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-24",
+      "topic": "nó sinoatrial — automatismo",
+      "statement": "Qual propriedade eletrofisiológica permite que o nó sinoatrial atue como marcapasso dominante em ritmo sinusal normal?",
+      "options": [
+        {
+          "body": "Despolarização espontânea durante a fase 4 em frequência superior à de outros marcapassos latentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Ausência completa de canais iônicos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fase 0 mais rápida que a do miocárdio ventricular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dependência obrigatória de estímulo do nó AV.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Capacidade de gerar apenas potenciais de ação sem despolarização espontânea.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "As células do nó sinoatrial despolarizam espontaneamente durante a fase 4 e normalmente têm a maior frequência intrínseca, suprimindo marcapassos subsidiários.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-26",
+      "topic": "disfunção do nó sinusal — causas reversíveis",
+      "statement": "Qual fator é menos provável de ser uma causa reversível imediata de disfunção do nó sinusal, em comparação com hipotermia, hipotireoidismo ou toxicidade medicamentosa?",
+      "options": [
+        {
+          "body": "Radioterapia prévia com dano estrutural ao sistema de condução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipotermia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipotireoidismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Toxicidade por lítio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fármaco que reduz a frequência cardíaca.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Antes de atribuir bradicardia a doença intrínseca do nó sinusal, devem ser corrigidas causas reversíveis, como medicamentos, distúrbios metabólicos e hipotermia. Lesão estrutural por radioterapia pode ser persistente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-27",
+      "topic": "incompetência cronotrópica — teste de esforço",
+      "statement": "Paciente com fadiga ao esforço tem função ventricular e exames basais normais, mas a frequência cardíaca aumenta muito pouco durante teste de exercício adequado. Qual mecanismo pode explicar os sintomas?",
+      "options": [
+        {
+          "body": "Incompetência cronotrópica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Insuficiência cardíaca com fração de ejeção reduzida comprovada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertensão pulmonar confirmada apenas pelo teste de esforço.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Resposta cronotrópica normal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome coronariana aguda obrigatória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Incompetência cronotrópica é a incapacidade de elevar adequadamente a frequência cardíaca diante da demanda. Deve-se considerar idade, esforço alcançado, fármacos e comorbidades.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-28",
+      "topic": "bradicardia sinusal — revisão de medicamentos",
+      "statement": "Idoso com fadiga apresenta frequência cardíaca de 40 bpm e usa metoprolol. Hemoglobina, função tireoidiana e eletrólitos são normais; não há instabilidade hemodinâmica. Qual é um passo inicial razoável?",
+      "options": [
+        {
+          "body": "Reavaliar a indicação e reduzir ou suspender o betabloqueador sob supervisão clínica.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Implantar marcapasso definitivo imediatamente em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Iniciar antifúngico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Suspender o diurético tiazídico como única medida, sem revisar o betabloqueador.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ignorar os sintomas e não reavaliar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na bradicardia sintomática, a revisão de medicamentos que reduzem a frequência cardíaca é parte da avaliação inicial. Marcapasso depende de persistência, correlação sintoma-ritmo e exclusão de causas reversíveis.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-29",
+      "topic": "nó AV — condução decremental",
+      "statement": "Durante estudo eletrofisiológico, como demonstrar a condução decremental fisiológica do nó AV?",
+      "options": [
+        {
+          "body": "Estimular o átrio em frequências progressivamente maiores e observar aumento do tempo de condução até o feixe de His.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Estimular apenas o ventrículo e medir a pressão arterial sistêmica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Administrar atropina e esperar que a condução AV sempre se prolongue.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Administrar betabloqueador e esperar condução mais rápida em qualquer dose.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Medir apenas a duração da onda T.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A condução decremental significa que a condução nodal fica progressivamente mais lenta com estimulação atrial mais rápida, refletindo as propriedades eletrofisiológicas do nó AV.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-30",
+      "topic": "bloqueio AV completo pós-cirurgia valvar",
+      "statement": "Após troca cirúrgica da valva aórtica, paciente apresenta ondas P regulares sem relação fixa com QRS largos e frequência ventricular muito baixa. Qual causa deve ser considerada?",
+      "options": [
+        {
+          "body": "Lesão perioperatória do sistema de condução AV.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Bradicardia sinusal fisiológica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Recuperação normal do nó sinusal após exercício.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Fibrilação atrial com resposta ventricular rápida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipertensão essencial isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dissociação AV com ritmo de escape ventricular sugere bloqueio AV completo. A cirurgia valvar pode lesar o sistema de condução e exige monitorização e avaliação para estimulação temporária ou definitiva conforme evolução.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-31",
+      "topic": "lúpus materno — bloqueio AV congênito",
+      "statement": "Gestante com lúpus eritematoso sistêmico pergunta sobre a complicação cardíaca mais característica no recém-nascido associada a anticorpos maternos anti-Ro/SSA. Qual é?",
+      "options": [
+        {
+          "body": "Bloqueio atrioventricular congênito.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Estenose aórtica adquirida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença coronariana aterosclerótica neonatal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tetralogia de Fallot como consequência direta obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Miocardite bacteriana em todos os recém-nascidos expostos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Anticorpos maternos anti-Ro/SSA e anti-La/SSB estão associados ao lúpus neonatal e podem causar bloqueio AV congênito. A gestação exige aconselhamento e vigilância apropriados.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

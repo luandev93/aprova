@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "028-KEEP-IV-P4",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IV-108",
+      "topic": "estenose pulmonar — etiologia",
+      "statement": "Qual síndrome genética é uma causa reconhecida de estenose valvar pulmonar congênita?",
+      "options": [
+        {
+          "body": "Síndrome de Noonan.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome de Marfan como causa típica de estenose pulmonar.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Turner como causa predominante de estenose pulmonar valvar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de Lynch.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome de Gilbert.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de Noonan está associada a cardiopatias congênitas, especialmente estenose valvar pulmonar e, em alguns pacientes, miocardiopatia hipertrófica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-109",
+      "topic": "insuficiência pulmonar — ausculta",
+      "statement": "Qual característica do sopro favorece insuficiência pulmonar em vez de insuficiência aórtica?",
+      "options": [
+        {
+          "body": "Aumento da intensidade durante a inspiração.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pulso periférico em martelo d'água.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pressão de pulso sistêmica muito ampla como achado típico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sopro que necessariamente irradia para as carótidas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sopro sistólico ejetivo como manifestação exclusiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Sopros de origem direita tendem a aumentar com a inspiração pelo aumento do retorno venoso ao coração direito. A insuficiência aórtica é uma lesão esquerda e não costuma apresentar esse comportamento.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-110",
+      "topic": "insuficiência mitral aguda — hemodinâmica",
+      "statement": "Paciente com estenose aórtica grave desenvolve regurgitação mitral aguda e edema pulmonar. Qual alteração pode ocorrer pela redução da impedância à ejeção ventricular para o átrio esquerdo?",
+      "options": [
+        {
+          "body": "Aumento da fração de ejeção medida, apesar de queda do volume sistólico efetivo anterógrado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento obrigatório da pós-carga ventricular esquerda.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Redução imediata da pressão atrial esquerda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento obrigatório do gradiente transvalvar aórtico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de alteração hemodinâmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na regurgitação mitral aguda, parte do volume ejetado retorna ao átrio esquerdo. A fração de ejeção pode parecer preservada ou elevada enquanto o volume sistólico efetivo para a aorta cai e a pressão atrial aumenta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-111",
+      "topic": "estenose e regurgitação aórticas combinadas",
+      "statement": "Em paciente com estenose aórtica e insuficiência aórtica concomitantes, qual efeito da regurgitação sobre a hemodinâmica pode ser observado?",
+      "options": [
+        {
+          "body": "O volume de ejeção total pode aumentar, elevando a velocidade transvalvar e tornando a avaliação isolada do gradiente mais complexa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A pré-carga é sempre menor do que na estenose aórtica isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A velocidade transvalvar obrigatoriamente diminui.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A equação de Gorlin torna-se sempre mais precisa.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A combinação não altera a interpretação hemodinâmica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A regurgitação aumenta a carga volumétrica e o fluxo total através da valva, podendo elevar velocidades e sopro sistólico. A gravidade deve ser interpretada integrando múltiplos parâmetros ecocardiográficos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-112",
+      "topic": "tetralogia de Fallot — componentes",
+      "statement": "Qual alteração NÃO faz parte da tetralogia de Fallot clássica?",
+      "options": [
+        {
+          "body": "Atresia tricúspide.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obstrução da via de saída do ventrículo direito.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aorta cavalgante.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertrofia do ventrículo direito.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Comunicação interventricular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A tetralogia de Fallot compreende obstrução da via de saída do ventrículo direito, comunicação interventricular, aorta cavalgante e hipertrofia ventricular direita. Atresia tricúspide é outra cardiopatia congênita.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-114",
+      "topic": "cardiopatias congênitas — sobrevida",
+      "statement": "Qual afirmação descreve melhor a evolução contemporânea das cardiopatias congênitas nos Estados Unidos?",
+      "options": [
+        {
+          "body": "Com avanços no cuidado pré-natal, cirurgia e acompanhamento, a maioria dos recém-nascidos com cardiopatia congênita sobrevive até a vida adulta.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cardiopatias congênitas complicam apenas 0,1% dos nascidos vivos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A população adulta com cardiopatia congênita está desaparecendo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A gravidez não aumenta o risco de complicações em nenhuma cardiopatia congênita.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A sobrevida neonatal não mudou com os avanços terapêuticos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A sobrevida melhorou substancialmente, de modo que uma população crescente de adultos vive com cardiopatia congênita. O risco gestacional varia conforme a lesão e requer estratificação individual.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-115",
+      "topic": "forame oval patente — ecocardiografia",
+      "statement": "No ecocardiograma transesofágico, observa-se uma pequena passagem transitória de fluxo direita-esquerda através de uma fenda valvulada no septo atrial, sem defeito septal persistente. Qual é a explicação mais provável?",
+      "options": [
+        {
+          "body": "Forame oval patente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Defeito do septo atrial tipo ostium primum.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Retorno venoso pulmonar anômalo parcial.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Defeito do seio venoso.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Comunicação interventricular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O forame oval patente permite passagem intermitente entre os átrios por uma sobreposição valvulada, sem representar necessariamente um defeito septal aberto persistente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-117",
+      "topic": "comunicação interventricular — repercussão volumétrica",
+      "statement": "Uma comunicação interventricular com shunt esquerda-direita hemodinamicamente significativo aumenta o fluxo pulmonar. Qual câmara tende a dilatar-se por aumento do retorno venoso pulmonar?",
+      "options": [
+        {
+          "body": "Átrio esquerdo e, frequentemente, ventrículo esquerdo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas o átrio direito.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Apenas o ventrículo direito, sem alteração do lado esquerdo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Seio coronário exclusivamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhuma câmara, independentemente do tamanho do shunt.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O shunt esquerda-direita aumenta o fluxo pulmonar e o retorno venoso ao átrio esquerdo, podendo causar dilatação do átrio e do ventrículo esquerdos conforme a magnitude do shunt.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-119",
+      "topic": "pericardite constritiva — tratamento definitivo",
+      "statement": "Paciente com antecedente de radioterapia mediastinal apresenta congestão sistêmica, pressão jugular elevada, sinal de Kussmaul, pericárdio espessado e fração de ejeção preservada. Qual tratamento pode ser definitivo em doença constritiva sintomática selecionada?",
+      "options": [
+        {
+          "body": "Pericardiectomia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pericardiocentese isolada, mesmo sem derrame significativo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Troca da valva mitral como tratamento específico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Transplante cardíaco como primeira escolha em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Diurese isolada como cura da constrição.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A pericardiectomia é o tratamento definitivo para pericardite constritiva sintomática em pacientes apropriados; diuréticos podem aliviar congestão, mas não removem a constrição.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-120",
+      "topic": "tamponamento cardíaco — enchimento ventricular",
+      "statement": "Paciente com neoplasia metastática apresenta hipotensão, turgência jugular, bulhas abafadas e derrame pericárdico com sinais de tamponamento. Qual variável tende a diminuir pelo comprometimento do enchimento cardíaco?",
+      "options": [
+        {
+          "body": "Volume diastólico final do ventrículo esquerdo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão intrapericárdica.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pressão venosa jugular.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pressão atrial direita.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão de enchimento medida no átrio direito.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "No tamponamento, a pressão intrapericárdica elevada limita o enchimento diastólico e reduz o volume diastólico final e o débito cardíaco, enquanto as pressões venosas sistêmicas se elevam.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-121",
+      "topic": "tumores cardíacos — metástases",
+      "statement": "Qual afirmação sobre tumores cardíacos é correta?",
+      "options": [
+        {
+          "body": "Metástases cardíacas são mais comuns que tumores cardíacos primários; pulmão e mama são fontes frequentes.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Tumores primários são muito mais comuns que acometimento metastático.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tumores primários cardíacos são quase sempre malignos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tumores benignos nunca exigem ressecção.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "O coração não é acometido por neoplasias metastáticas.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O envolvimento metastático do coração é mais frequente que tumores primários. Neoplasias pulmonares e mamárias estão entre as fontes comuns; a necessidade de intervenção depende do tipo e da repercussão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-122",
+      "topic": "mixoma atrial — tratamento",
+      "statement": "Adolescente apresenta dispneia progressiva e um som diastólico precoce tipo plop. Ecocardiograma revela massa móvel no átrio esquerdo aderida ao septo interatrial, compatível com mixoma. Qual conduta é apropriada?",
+      "options": [
+        {
+          "body": "Ressecção cirúrgica após avaliação cardiológica e planejamento apropriado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radioterapia e quimioterapia como tratamento padrão.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Biópsia endomiocárdica antes da cirurgia em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Observação por anos, pois mixomas nunca causam embolia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Anticoagulação isolada como tratamento definitivo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Mixomas atriais podem causar obstrução valvar e embolização; a ressecção cirúrgica costuma ser indicada. A avaliação de possível predisposição familiar depende do contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-123",
+      "topic": "fisiologia coronariana — aumento da demanda",
+      "statement": "Durante exercício, o miocárdio saudável aumenta seu consumo de oxigênio. Qual resposta fisiológica permite atender à maior demanda?",
+      "options": [
+        {
+          "body": "Vasodilatação das arteríolas coronarianas intramiocárdicas, reduzindo a resistência e elevando o fluxo.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aumento expressivo da extração de oxigênio com fluxo coronariano fixo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento do tempo diastólico relativo durante exercício intenso.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vasoconstrição coronariana para elevar a pressão de perfusão.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Extração de oxigênio diretamente dos ventrículos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O miocárdio já extrai uma fração elevada do oxigênio em repouso; o aumento da demanda é atendido principalmente por aumento do fluxo coronariano mediado por vasodilatação microvascular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-124",
+      "topic": "isquemia miocárdica — alterações metabólicas",
+      "statement": "Durante isquemia miocárdica aguda, qual alteração NÃO é esperada?",
+      "options": [
+        {
+          "body": "Aumento do pH intracelular.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Mudança de metabolismo aeróbio para anaeróbio.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Depleção de fosfatos de alta energia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Alteração do cálcio citosólico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Perda de potássio para o espaço extracelular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A isquemia reduz a produção aeróbia de ATP e favorece acidose intracelular, além de alterar o cálcio e os gradientes iônicos. Portanto, o pH intracelular tende a cair, não a subir.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-125",
+      "topic": "angina estável — classificação funcional",
+      "statement": "Paciente apresenta pressão torácica previsível apenas ao subir uma ladeira íngreme durante sua rotina de trabalho; os sintomas cessam em poucos minutos de repouso e não ocorreram em repouso. Qual classificação é mais adequada?",
+      "options": [
+        {
+          "body": "Angina estável, classe funcional CCS II.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Angina instável.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Angina estável CCS IV.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Angina estável CCS III, com sintomas a esforços mínimos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dor torácica não cardíaca comprovada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "CCS II indica limitação leve, com sintomas durante atividades mais intensas ou esforços moderados, como subir ladeira ou escadas rapidamente. Dor em repouso ou padrão em aceleração sugere avaliação para síndrome coronariana aguda.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-126",
+      "topic": "estenose aórtica — angina sem coronariopatia obstrutiva",
+      "statement": "Idoso com angina aos esforços tem coronárias sem obstrução significativa, mas ecocardiograma mostra estenose aórtica grave e hipertrofia ventricular esquerda. Qual mecanismo explica melhor a angina?",
+      "options": [
+        {
+          "body": "Desequilíbrio entre oferta e demanda de oxigênio do miocárdio hipertrofiado.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pericardite como consequência obrigatória da estenose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Vasoespasmo coronariano comprovado apenas pela ausência de placa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Arritmia de esforço obrigatória em todos os pacientes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de mecanismo cardíaco possível sem coronariopatia.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A estenose aórtica grave aumenta a demanda de oxigênio do ventrículo hipertrofiado e pode reduzir a perfusão subendocárdica, causando angina mesmo sem doença coronariana obstrutiva.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-131",
+      "topic": "síndrome coronariana aguda — estratificação de risco",
+      "statement": "Em paciente hospitalizado com NSTEMI, qual achado abaixo é menos indicativo de risco aumentado de desfecho adverso em comparação com idade avançada, coronariopatia prévia e episódios frequentes de angina?",
+      "options": [
+        {
+          "body": "Apenas um episódio de angina nas últimas 24 horas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Idade avançada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença arterial coronariana prévia.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Angina recorrente várias vezes ao dia.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Biomarcadores positivos no contexto de NSTEMI.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Idade, doença coronariana prévia, biomarcadores positivos e recorrência frequente de angina contribuem para risco. Um único episódio recente, isoladamente, não representa o mesmo sinal de risco que angina repetida.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-133",
+      "topic": "síndrome coronariana aguda — exame inicial",
+      "statement": "Paciente chega com dor torácica opressiva de início recente, sudorese e dispneia. Qual exame deve ser obtido rapidamente por sua capacidade de orientar a conduta imediata?",
+      "options": [
+        {
+          "body": "ECG de 12 derivações.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Angiotomografia coronariana como primeiro exame em todos os pacientes.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Ecocardiograma antes de qualquer ECG.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "CK-MB isolada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Troponina isolada, aguardando resultado antes de registrar ECG.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O ECG de 12 derivações deve ser obtido prontamente na suspeita de síndrome coronariana aguda porque pode identificar STEMI e acelerar reperfusão. Troponinas de alta sensibilidade são avaliadas em paralelo conforme protocolo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-135",
+      "topic": "IAM com supra — mecanismo dos medicamentos",
+      "statement": "Qual associação entre medicamento e mecanismo está INCORRETA?",
+      "options": [
+        {
+          "body": "Nitroglicerina — redução primária da pós-carga como único mecanismo clínico relevante.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "AAS — inibição da síntese de tromboxano A2.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Abciximabe — bloqueio do receptor plaquetário GP IIb/IIIa.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Betabloqueadores — redução do consumo miocárdico de oxigênio em pacientes selecionados.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Clopidogrel — inibição do receptor plaquetário P2Y12.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A nitroglicerina exerce principalmente venodilatação e redução da pré-carga, além de efeitos coronarianos e, em doses maiores, redução da pós-carga. A indicação depende de pressão arterial, sintomas e contraindicações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-136",
+      "topic": "ritmo idioventricular acelerado após reperfusão",
+      "statement": "Após reperfusão bem-sucedida de um STEMI, paciente estável e assintomático apresenta ritmo ventricular de QRS largo a 75 bpm. Qual é a conduta mais apropriada?",
+      "options": [
+        {
+          "body": "Observação e monitorização, após confirmar ritmo idioventricular acelerado e estabilidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Amiodarona IV obrigatória para todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Flecainida oral em dose de ataque.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cardioversão elétrica imediata.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Massagem do seio carotídeo.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O ritmo idioventricular acelerado pode aparecer após reperfusão e, em pacientes estáveis, costuma ser transitório e não requer antiarrítmico específico. Instabilidade ou outra arritmia exige abordagem própria.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-137",
+      "topic": "IAM agudo — medicamentos a evitar",
+      "statement": "Qual classe de medicamento deve ser evitada como tratamento rotineiro do infarto agudo do miocárdio, salvo indicação específica independente?",
+      "options": [
+        {
+          "body": "Glicocorticoides sistêmicos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "AAS, quando não contraindicado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anticoagulação conforme a estratégia clínica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Betabloqueador em paciente apropriado e hemodinamicamente estável.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Terapia de reperfusão quando indicada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Glicocorticoides não são tratamento rotineiro do IAM e podem interferir na cicatrização miocárdica. A terapia deve seguir a estratégia contemporânea de reperfusão e prevenção secundária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-140",
+      "topic": "STEMI — contraindicação à fibrinólise",
+      "statement": "Paciente com STEMI apresenta-se em hospital sem acesso oportuno a angioplastia primária. Qual antecedente representa contraindicação absoluta clássica à fibrinólise sistêmica?",
+      "options": [
+        {
+          "body": "Hemorragia intracraniana prévia.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pressão arterial de 110/65 mmHg.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertensão controlada na história clínica.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença ulcerosa péptica sem sangramento ativo, isoladamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uso de estatina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hemorragia intracraniana prévia é contraindicação absoluta clássica à fibrinólise. A decisão deve seguir protocolo atualizado, ponderando contraindicações, tempo desde o início dos sintomas e disponibilidade de PCI.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-142",
+      "topic": "intervenção coronariana percutânea — risco",
+      "statement": "Qual conjunto de fatores aumenta o risco de complicações durante uma intervenção coronariana percutânea?",
+      "options": [
+        {
+          "body": "Idade avançada, procedimento emergencial, doença renal crônica e choque cardiogênico.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas sexo masculino, independentemente do contexto.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Somente colesterol LDL baixo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "A ausência de comorbidades e procedimento eletivo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Uso prévio de estatina como fator de risco independente dominante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Idade, urgência, disfunção renal e instabilidade hemodinâmica elevam o risco procedimental e devem ser integradas à preparação e à estratégia de intervenção.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-143",
+      "topic": "hipertensão resistente e hipocalemia — hiperaldosteronismo",
+      "statement": "Mulher jovem com hipertensão resistente, hipocalemia e alcalose metabólica apresenta suspeita de causa secundária. Qual diagnóstico é especialmente provável?",
+      "options": [
+        {
+          "body": "Hiperaldosteronismo primário (síndrome de Conn).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Pheocromocitoma como explicação mais específica para hipocalemia e alcalose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Cushing obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipertensão essencial sem necessidade de investigação adicional.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipotireoidismo primário.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipertensão resistente acompanhada de hipocalemia e alcalose metabólica sugere excesso de aldosterona. A avaliação deve considerar medicamentos e confirmar o diagnóstico com testes hormonais apropriados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-144",
+      "topic": "hiperaldosteronismo primário — investigação",
+      "statement": "Após corrigir fatores interferentes e revisar os medicamentos conforme protocolo, qual teste de rastreamento é usado para suspeita de hiperaldosteronismo primário?",
+      "options": [
+        {
+          "body": "Relação aldosterona plasmática/renina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cortisol urinário de 24 horas como teste inicial específico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Metanefrinas urinárias como confirmação de aldosteronismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Angiorressonância das artérias renais como teste hormonal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Renina da veia renal como rastreamento universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A relação aldosterona/renina é um teste de rastreamento para hiperaldosteronismo primário. Potássio, fármacos e condições de coleta influenciam o resultado e devem ser considerados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-147",
+      "topic": "resistência vascular sistêmica — anatomia",
+      "statement": "Quais vasos contribuem mais para a resistência vascular periférica sistêmica?",
+      "options": [
+        {
+          "body": "Pequenas artérias e arteríolas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aorta e grandes artérias elásticas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Veias de grande calibre.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Capilares como principal local regulador do tônus sistêmico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vênulas exclusivamente.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "As pequenas artérias e arteríolas regulam grande parte da resistência vascular sistêmica por mudanças no calibre e no tônus do músculo liso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-148",
+      "topic": "feocromocitoma — síndromes associadas",
+      "statement": "Feocromocitoma pode ocorrer em associação com várias síndromes hereditárias. Qual das seguintes NÃO é uma associação clássica?",
+      "options": [
+        {
+          "body": "Síndrome de Liddle.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Neoplasia endócrina múltipla tipo 2.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neurofibromatose tipo 1.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Doença de von Hippel-Lindau.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndromes hereditárias relacionadas a genes SDHx.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Feocromocitomas podem ocorrer em MEN2, NF1, von Hippel-Lindau e síndromes relacionadas a SDHx. A síndrome de Liddle causa hipertensão por ativação epitelial de canais de sódio e não é associação clássica de feocromocitoma.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IV-150",
+      "topic": "doença ateroembólica renal — após angiografia",
+      "statement": "Uma semana após angiografia coronariana, paciente desenvolve piora da função renal, febre baixa, livedo reticular e eosinofilia. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Doença renal ateroembólica por cristais de colesterol.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nefropatia por contraste com início típico imediato e sem manifestações cutâneas.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Churg-Strauss como diagnóstico obrigatório após cateterismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome nefrótica primária.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pielonefrite não complicada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Ateroembolismo por colesterol pode surgir dias a semanas após instrumentação arterial, causando lesão renal subaguda, livedo reticular e eosinofilia. O início tardio e os achados cutâneos ajudam a diferenciá-lo de lesão renal associada a contraste.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

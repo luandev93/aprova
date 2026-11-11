@@ -36,6 +36,12 @@ components:
 
 # APROVA — identidade e interface
 
+## Homepage pública — revisão de 10/11/2026
+
+Preservar a composição PMPE de `feat/aula-ptbr-ava-aaa`: banner e raposa, quatro informações do edital, cards de Soldado e Oficial Médico, trilhas, EBSERH/HU Brasil, plataforma, demonstração, catálogo, detalhes dos cargos, atendimento e rodapé. Manter lockup, Geist, azul, imagens e breakpoints existentes. Atualizar apenas informações verificadas e condições comerciais; não substituir essa composição por uma homepage genérica. Oficial Médico abre o preparatório PMPE e só anuncia disponibilidade após oferta válida da API. Harrison continua inativo até aprovação editorial e direitos de distribuição. O encerramento comercial de Exu não altera o acesso e o histórico dos alunos.
+
+Os selects existentes usam o controle nativo do sistema operacional; a geometria do popup pertence ao navegador. A decisão está registrada em `apps/web/premium-ui.json`.
+
 ## Overview
 
 O painel deve funcionar como uma mesa de estudo: o aluno encontra o próximo conteúdo, lê seu avanço e volta à prática sem procurar controles. Público brasileiro de concursos, com uso recorrente no celular e desktop. Idioma pt-BR.

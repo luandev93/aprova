@@ -75,13 +75,13 @@ func TestAsaasCreateCheckout(t *testing.T) {
 	}
 	checkout, err := client.CreateCheckout(context.Background(), AsaasCheckoutRequest{
 		ExternalReference: "order-123",
-		ItemName:           "Preparatório APROVA",
-		ItemDescription:    "Acesso temporário",
-		AmountCents:        4990,
-		MinutesToExpire:    60,
-		SuccessURL:         "https://aprova.example/compra/sucesso",
-		CancelURL:          "https://aprova.example/compra/cancelada",
-		ExpiredURL:         "https://aprova.example/compra/expirada",
+		ItemName:          "Preparatório APROVA",
+		ItemDescription:   "Acesso temporário",
+		AmountCents:       4990,
+		MinutesToExpire:   60,
+		SuccessURL:        "https://aprova.example/compra/sucesso",
+		CancelURL:         "https://aprova.example/compra/cancelada",
+		ExpiredURL:        "https://aprova.example/compra/expirada",
 	})
 	if err != nil {
 		t.Fatal(err)
@@ -124,12 +124,12 @@ func TestAsaasCreateCheckoutRejectsInvalidInputBeforeHTTP(t *testing.T) {
 	}
 	_, err = client.CreateCheckout(context.Background(), AsaasCheckoutRequest{
 		ExternalReference: "order-123",
-		ItemName:           "Preparatório",
-		AmountCents:        0,
-		MinutesToExpire:    60,
-		SuccessURL:         "https://aprova.example/sucesso",
-		CancelURL:          "https://aprova.example/cancelada",
-		ExpiredURL:         "https://aprova.example/expirada",
+		ItemName:          "Preparatório",
+		AmountCents:       0,
+		MinutesToExpire:   60,
+		SuccessURL:        "https://aprova.example/sucesso",
+		CancelURL:         "https://aprova.example/cancelada",
+		ExpiredURL:        "https://aprova.example/expirada",
 	})
 	if err == nil {
 		t.Fatal("expected validation error")
@@ -152,17 +152,48 @@ func TestAsaasCreateCheckoutDoesNotExposeErrorBody(t *testing.T) {
 	}
 	_, err = client.CreateCheckout(context.Background(), AsaasCheckoutRequest{
 		ExternalReference: "order-123",
-		ItemName:           "Preparatório",
-		AmountCents:        4990,
-		MinutesToExpire:    60,
-		SuccessURL:         "https://aprova.example/sucesso",
-		CancelURL:          "https://aprova.example/cancelada",
-		ExpiredURL:         "https://aprova.example/expirada",
+		ItemName:          "Preparatório",
+		AmountCents:       4990,
+		MinutesToExpire:   60,
+		SuccessURL:        "https://aprova.example/sucesso",
+		CancelURL:         "https://aprova.example/cancelada",
+		ExpiredURL:        "https://aprova.example/expirada",
 	})
 	if err == nil {
 		t.Fatal("expected provider error")
 	}
 	if strings.Contains(err.Error(), "provider-sensitive-payload") {
 		t.Fatalf("provider response leaked in error: %v", err)
+	}
+}
+
+func TestAsaasEnvironmentSelectsOfficialEndpoint(t *testing.T) {
+	for _, tc := range []struct{ environment, want string }{
+		{"", AsaasSandboxBaseURL},
+		{"sandbox", AsaasSandboxBaseURL},
+		{" production ", AsaasProductionBaseURL},
+	} {
+		client, err := NewAsaasClient("synthetic-key", tc.environment, nil)
+		if err != nil {
+			t.Fatal(err)
+		}
+		if client.baseURL != tc.want {
+			t.Fatalf("environment %q: endpoint = %q, want %q", tc.environment, client.baseURL, tc.want)
+		}
+		if client.IsProduction() != (tc.want == AsaasProductionBaseURL) {
+			t.Fatalf("incorrect production readiness for %q", tc.environment)
+		}
+	}
+	for _, environment := range []string{"live", "https://example.invalid"} {
+		if _, err := NewAsaasClient("synthetic-key", environment, nil); err == nil {
+			t.Fatalf("expected rejection of %q", environment)
+		}
+	}
+	if _, err := NewAsaasClient("", "production", nil); err == nil {
+		t.Fatal("production still requires a key")
+	}
+	var missing *AsaasClient
+	if missing.IsProduction() {
+		t.Fatal("nil client cannot be production-ready")
 	}
 }

@@ -1,0 +1,870 @@
+{
+  "checked_at": "2026-10-17",
+  "checkpoint": "042",
+  "source_id": "SRC-008",
+  "booklet_primary_verified": false,
+  "booklet_variant": "Tipo 01, T1827002N, edital 003/2022",
+  "items_rechecked_this_checkpoint": 35,
+  "items_rechecked_previous_checkpoint": 5,
+  "clinical_items_rechecked_total": 40,
+  "topic_changes_this_checkpoint": 29,
+  "case_flag_changes_this_checkpoint": 28,
+  "topic_distribution_after": {
+    "CE-01": 2,
+    "CE-02": 6,
+    "CE-03": 2,
+    "CE-04": 7,
+    "CE-05": 2,
+    "CE-06": 3,
+    "CE-07": 3,
+    "CE-08": 8,
+    "CE-16": 3,
+    "CE-17": 2,
+    "CE-18": 2
+  },
+  "individual_cases_after": 13,
+  "independent_review": "NOT_RUN",
+  "approved_question_count": 0,
+  "records": [
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q016",
+      "question_number": 16,
+      "booklet_page": 6,
+      "before": {
+        "topic": "CE-04",
+        "subtopic_candidate": "hepático",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-04",
+        "subtopic_candidate": "Child-Pugh e prognóstico da cirrose",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": false,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q017",
+      "question_number": 17,
+      "booklet_page": 6,
+      "before": {
+        "topic": "CE-04",
+        "subtopic_candidate": "dispepsia",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-01",
+        "subtopic_candidate": "Escala de coma de Glasgow",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q018",
+      "question_number": 18,
+      "booklet_page": 7,
+      "before": {
+        "topic": "CE-01",
+        "subtopic_candidate": "tabagismo",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Sepse e escore SOFA",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q019",
+      "question_number": 19,
+      "booklet_page": 7,
+      "before": {
+        "topic": "CE-05",
+        "subtopic_candidate": "renal",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Pneumonia comunitária: escore CRB-65",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q020",
+      "question_number": 20,
+      "booklet_page": 7,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "gestação",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Pneumonia comunitária: agentes bacterianos",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "B",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q021",
+      "question_number": 21,
+      "booklet_page": 7,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "síncope",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Pneumonias: agentes por contexto de aquisição",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "C",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q022",
+      "question_number": 22,
+      "booklet_page": 8,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "coronária",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Caxumba e complicações",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": false,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q023",
+      "question_number": 23,
+      "booklet_page": 8,
+      "before": {
+        "topic": "CE-11",
+        "subtopic_candidate": "ética",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Sorologia de hepatite B e imunidade vacinal",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "C",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q024",
+      "question_number": 24,
+      "booklet_page": 8,
+      "before": {
+        "topic": "CE-16",
+        "subtopic_candidate": "intoxicação",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-02",
+        "subtopic_candidate": "Hipertensão arterial sistêmica",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": null,
+      "annulled": true,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q025",
+      "question_number": 25,
+      "booklet_page": 8,
+      "before": {
+        "topic": "CE-03",
+        "subtopic_candidate": "embolia",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-04",
+        "subtopic_candidate": "Pancreatite: etiologia e diagnóstico",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": null,
+      "annulled": true,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q026",
+      "question_number": 26,
+      "booklet_page": 9,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "hipertensão",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-17",
+        "subtopic_candidate": "Acidente vascular cerebral",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q027",
+      "question_number": 27,
+      "booklet_page": 9,
+      "before": {
+        "topic": "CE-17",
+        "subtopic_candidate": "cognição",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-18",
+        "subtopic_candidate": "Doença de Parkinson e farmacologia",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "C",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q028",
+      "question_number": 28,
+      "booklet_page": 9,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "arritmia",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-02",
+        "subtopic_candidate": "Taquicardia de complexo estreito e ACLS",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": false,
+      "case_flag_changed": false,
+      "historical_final_answer": null,
+      "annulled": true,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q029",
+      "question_number": 29,
+      "booklet_page": 9,
+      "before": {
+        "topic": "CE-17",
+        "subtopic_candidate": "AVC",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-07",
+        "subtopic_candidate": "Artrite reumatoide",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "C",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q030",
+      "question_number": 30,
+      "booklet_page": 9,
+      "before": {
+        "topic": "CE-06",
+        "subtopic_candidate": "tireoide",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-07",
+        "subtopic_candidate": "Espondilite anquilosante",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "B",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q031",
+      "question_number": 31,
+      "booklet_page": 10,
+      "before": {
+        "topic": "CE-08",
+        "subtopic_candidate": "urinária",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-04",
+        "subtopic_candidate": "Doença inflamatória intestinal",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q032",
+      "question_number": 32,
+      "booklet_page": 10,
+      "before": {
+        "topic": "CE-17",
+        "subtopic_candidate": "AVC",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-01",
+        "subtopic_candidate": "Delirium: avaliação e manejo geral",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q033",
+      "question_number": 33,
+      "booklet_page": 10,
+      "before": {
+        "topic": "CE-03",
+        "subtopic_candidate": "DPOC",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-04",
+        "subtopic_candidate": "Hemorragia digestiva",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q034",
+      "question_number": 34,
+      "booklet_page": 10,
+      "before": {
+        "topic": "CE-08",
+        "subtopic_candidate": "pele",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-08",
+        "subtopic_candidate": "Infecção do trato urinário",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": false,
+      "case_flag_changed": true,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q035",
+      "question_number": 35,
+      "booklet_page": 10,
+      "before": {
+        "topic": "CE-03",
+        "subtopic_candidate": "pleural",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-02",
+        "subtopic_candidate": "Flutter atrial: diagnóstico e conduta",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": false,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q036",
+      "question_number": 36,
+      "booklet_page": 11,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "cardíaca",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-02",
+        "subtopic_candidate": "Fibrilação atrial: escore CHA2DS2-VASc",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": false,
+      "case_flag_changed": true,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q037",
+      "question_number": 37,
+      "booklet_page": 11,
+      "before": {
+        "topic": "CE-04",
+        "subtopic_candidate": "sangramento",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-02",
+        "subtopic_candidate": "Hipótese de miocardite e diagnóstico diferencial",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": false,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q038",
+      "question_number": 38,
+      "booklet_page": 11,
+      "before": {
+        "topic": "CE-10",
+        "subtopic_candidate": "Glasgow",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-03",
+        "subtopic_candidate": "Doença pulmonar obstrutiva crônica",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q039",
+      "question_number": 39,
+      "booklet_page": 11,
+      "before": {
+        "topic": "CE-08",
+        "subtopic_candidate": "pneumonia",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-05",
+        "subtopic_candidate": "Litíase renal",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q040",
+      "question_number": 40,
+      "booklet_page": 12,
+      "before": {
+        "topic": "CE-06",
+        "subtopic_candidate": "diabetes",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-04",
+        "subtopic_candidate": "Pancreatite",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q041",
+      "question_number": 41,
+      "booklet_page": 12,
+      "before": {
+        "topic": "CE-08",
+        "subtopic_candidate": "parotidite",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-06",
+        "subtopic_candidate": "Hipotireoidismo",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q042",
+      "question_number": 42,
+      "booklet_page": 12,
+      "before": {
+        "topic": "CE-09",
+        "subtopic_candidate": "acidobásico",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-06",
+        "subtopic_candidate": "Hipertireoidismo",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "C",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q043",
+      "question_number": 43,
+      "booklet_page": 12,
+      "before": {
+        "topic": "CE-04",
+        "subtopic_candidate": "sangramento",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-06",
+        "subtopic_candidate": "Cetoacidose diabética: desencadeantes",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q044",
+      "question_number": 44,
+      "booklet_page": 12,
+      "before": {
+        "topic": "CE-08",
+        "subtopic_candidate": "tuberculose",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-16",
+        "subtopic_candidate": "Intoxicação por paracetamol",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": false,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q045",
+      "question_number": 45,
+      "booklet_page": 13,
+      "before": {
+        "topic": "CE-16",
+        "subtopic_candidate": "intoxicação",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-16",
+        "subtopic_candidate": "Intoxicação por clonazepam",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": false,
+      "case_flag_changed": false,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q046",
+      "question_number": 46,
+      "booklet_page": 13,
+      "before": {
+        "topic": "CE-08",
+        "subtopic_candidate": "infecção",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-16",
+        "subtopic_candidate": "Intoxicação por codeína",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": false,
+      "historical_final_answer": "B",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q047",
+      "question_number": 47,
+      "booklet_page": 13,
+      "before": {
+        "topic": "CE-02",
+        "subtopic_candidate": "pericárdio",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "after": {
+        "topic": "CE-18",
+        "subtopic_candidate": "Doença de Alzheimer",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "C",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q048",
+      "question_number": 48,
+      "booklet_page": 13,
+      "before": {
+        "topic": "CE-07",
+        "subtopic_candidate": "lúpus",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-17",
+        "subtopic_candidate": "AVC: contraindicações à trombólise",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "D",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q049",
+      "question_number": 49,
+      "booklet_page": 13,
+      "before": {
+        "topic": "CE-04",
+        "subtopic_candidate": "hepático",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-04",
+        "subtopic_candidate": "Cirrose hepática: complicações",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "topic_changed": false,
+      "case_flag_changed": true,
+      "historical_final_answer": "A",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    },
+    {
+      "reference_id": "PMGO-2022-CG-T01-Q050",
+      "question_number": 50,
+      "booklet_page": 13,
+      "before": {
+        "topic": "CE-06",
+        "subtopic_candidate": "suprarrenal",
+        "case_based_candidate": true,
+        "scope_fit_candidate": "EXPLICIT_THEME_REVIEW_PENDING"
+      },
+      "after": {
+        "topic": "CE-03",
+        "subtopic_candidate": "Asma: tratamento",
+        "case_based_candidate": false,
+        "scope_fit_candidate": "BROAD_OR_CONTEXT_REVIEW"
+      },
+      "topic_changed": true,
+      "case_flag_changed": true,
+      "historical_final_answer": "E",
+      "annulled": false,
+      "review_method": "TEXT_EXTRACT_NUMBERED_ITEM_REREAD",
+      "independent_review": "NOT_RUN",
+      "countable": false
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 import { FoxReaction } from "@/components/fox-reaction";
+import { HarrisonQuestionFigures } from "@/components/harrison-question-figures";
 import { playFeedbackSound } from "@/lib/audio-feedback";
-import type { MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
+import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
-function describeSource(source: QuestionSource | null): { label: string; official: boolean } {
+function describeSource(source: QuestionSource | null): { label: string; official: boolean } | null {
   if (!source) return { label: "Questão inédita APROVA", official: false };
   switch (source.type) {
     case "OFICIAL_IGEDUC":
@@ -16,31 +17,38 @@ function describeSource(source: QuestionSource | null): { label: string; officia
       return { label: "Já caiu em prova", official: true };
     case "LEGADO_NAO_OFICIAL":
       return { label: "Questão de referência (não oficial)", official: false };
+    case "MATERIAL_REFERENCIA_ADAPTADO":
+      // Editorial/legal metadata stays in the backend catalogue, but the
+      // study UI must not surface the old "adapted reference material" badge.
+      return null;
     default:
       return { label: "Questão inédita APROVA", official: false };
   }
 }
 
-type AnswerState = "CORRETA" | "ERRADA" | "PULADA" | "NAO_RESPONDIDA";
+type AnswerState = "CORRETA" | "ERRADA" | "PULADA" | "RESPONDIDA" | "NAO_RESPONDIDA";
 type Outcome = { state: AnswerState; selectedPosition: number | null; result: StudyAnswer | null };
 type ReactionState = "correct" | "wrong" | null;
 
 function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAnswer[]): Record<string, Outcome> {
   const out: Record<string, Outcome> = {};
   for (const question of questions) {
-    out[question.id] = { state: "NAO_RESPONDIDA", selectedPosition: null, result: null };
+    const answer = question.answer;
+    out[question.id] = answer
+      ? { state: answer.correct ? "CORRETA" : "ERRADA", selectedPosition: answer.selected_position, result: answer }
+      : { state: "NAO_RESPONDIDA", selectedPosition: null, result: null };
   }
   for (const a of initialAnswers ?? []) {
     if (!out[a.question_id]) continue;
     out[a.question_id] = {
-      state: a.correct ? "CORRETA" : "ERRADA",
+      state: typeof a.correct === "boolean" ? (a.correct ? "CORRETA" : "ERRADA") : "RESPONDIDA",
       selectedPosition: a.selected_position,
-      result: {
+      result: typeof a.correct === "boolean" && typeof a.correct_option_position === "number" && typeof a.explanation === "string" ? {
         correct: a.correct,
         selected_position: a.selected_position,
         correct_option_position: a.correct_option_position,
         explanation: a.explanation,
-      },
+      } : null,
     };
   }
   return out;
@@ -48,13 +56,15 @@ function initialOutcomes(questions: StudyQuestion[], initialAnswers?: MockExamAn
 
 export type QuestionCarouselProps = {
   questions: StudyQuestion[];
-  onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer>;
+  courseId?: string;
+  onAnswer: (question: StudyQuestion, position: number) => Promise<StudyAnswer | DeferredMockExamAnswer>;
   title?: string;
   onComplete?: () => void;
   initialAnswers?: MockExamAnswer[];
+  summaryAction?: ReactNode;
 };
 
-export function QuestionCarousel({ questions, onAnswer, title = "Questões da aula", onComplete, initialAnswers }: QuestionCarouselProps) {
+export function QuestionCarousel({ questions, courseId, onAnswer, title = "Questões da aula", onComplete, initialAnswers, summaryAction }: QuestionCarouselProps) {
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions, initialAnswers));
   const [pending, setPending] = useState<number | null>(null);
@@ -68,6 +78,19 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
   useEffect(() => () => {
     if (reactionTimer.current) clearTimeout(reactionTimer.current);
   }, []);
+
+  const [answerInputs, setAnswerInputs] = useState({ questions, initialAnswers });
+  if (answerInputs.questions !== questions || answerInputs.initialAnswers !== initialAnswers) {
+    setAnswerInputs({ questions, initialAnswers });
+    const saved = initialOutcomes(questions, initialAnswers);
+    setOutcomes((previous) => {
+      const next = { ...previous };
+      for (const [id, outcome] of Object.entries(saved)) {
+        if (outcome.state !== "NAO_RESPONDIDA" && (!previous[id] || previous[id].state === "NAO_RESPONDIDA" || previous[id].state === "PULADA")) next[id] = outcome;
+      }
+      return next;
+    });
+  }
 
   const [renderedIndex, setRenderedIndex] = useState(index);
   const [slideDir, setSlideDir] = useState(1);
@@ -86,6 +109,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
       <CarouselSummary
         outcomes={outcomes}
         total={questions.length}
+        summaryAction={summaryAction}
         onReview={() => {
           setFinished(false);
           setIndex(0);
@@ -96,7 +120,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
 
   const question = questions[index];
   const outcome = outcomes[question.id];
-  const isLocked = outcome.state === "CORRETA" || outcome.state === "ERRADA";
+  const isLocked = outcome.state === "CORRETA" || outcome.state === "ERRADA" || outcome.state === "RESPONDIDA";
   const selectedPosition = isLocked ? outcome.selectedPosition : pending;
   const answeredCount = Object.values(outcomes).filter((o) => o.state !== "NAO_RESPONDIDA").length;
   const isLast = index === questions.length - 1;
@@ -107,6 +131,11 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
     setError("");
     try {
       const result = await onAnswer(question, pending);
+      if ("deferred" in result) {
+        setOutcomes((prev) => ({ ...prev, [question.id]: { state: "RESPONDIDA", selectedPosition: pending, result: null } }));
+        setAnnouncement("Resposta registrada.");
+        return;
+      }
       setOutcomes((prev) => ({
         ...prev,
         [question.id]: { state: result.correct ? "CORRETA" : "ERRADA", selectedPosition: pending, result },
@@ -147,6 +176,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
       <div key={question.id} className="q-slide" style={{ "--slide-dir": slideDir } as CSSProperties}>
         {(() => {
           const source = describeSource(question.source);
+          if (!source) return null;
           return (
             <span
               style={{
@@ -168,6 +198,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
           );
         })()}
         <p style={{ fontWeight: 700, fontSize: 14, margin: "10px 0 12px" }}>{question.statement}</p>
+        {courseId && question.source?.type === "MATERIAL_REFERENCIA_ADAPTADO" && <HarrisonQuestionFigures key={question.id} courseId={courseId} questionId={question.id}/>}
 
         <fieldset style={{ display: "grid", gap: 8, border: 0, padding: 0, margin: 0 }} disabled={submitting}>
           <legend className="sr-only">Alternativas</legend>
@@ -269,11 +300,11 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
         }}
       >
         <div style={{ display: "flex", gap: 8 }}>
-          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i - 1)} disabled={index === 0}>
+          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i - 1)} disabled={submitting || index === 0}>
             <ChevronLeftIcon size={16} />
             Anterior
           </button>
-          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i + 1)} disabled={isLast}>
+          <button type="button" className="btn-secondary" onClick={() => setIndex((i) => i + 1)} disabled={submitting || isLast}>
             Próxima
             <ChevronRightIcon size={16} />
           </button>
@@ -290,7 +321,7 @@ export function QuestionCarousel({ questions, onAnswer, title = "Questões da au
             </button>
           )}
           {isLast && (
-            <button type="button" className="btn-primary" onClick={onComplete ?? (() => setFinished(true))}>
+            <button type="button" className="btn-primary" disabled={submitting} onClick={onComplete ?? (() => setFinished(true))}>
               Concluir revisão
             </button>
           )}
@@ -304,10 +335,12 @@ function CarouselSummary({
   outcomes,
   total,
   onReview,
+  summaryAction,
 }: {
   outcomes: Record<string, Outcome>;
   total: number;
   onReview: () => void;
+  summaryAction?: ReactNode;
 }) {
   const values = Object.values(outcomes);
   const correct = values.filter((o) => o.state === "CORRETA").length;
@@ -358,6 +391,7 @@ function CarouselSummary({
       <button type="button" className="btn-secondary" style={{ marginTop: 14 }} onClick={onReview}>
         Rever questões
       </button>
+      {summaryAction}
     </div>
   );
 }

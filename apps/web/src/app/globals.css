@@ -14,6 +14,34 @@
 .subject-tab:hover{color:var(--foreground)}
 .subject-tab.active{color:var(--primary);border-bottom-color:var(--primary)}
 .subject-tab-count{padding:1px 7px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:11px;font-weight:800}
+/* Harrison's 20th: vertical, expandable section navigator (blue/minimal). */
+.harrison-sections__hint{margin:16px 0 0;color:var(--muted);font-size:12.5px}
+.harrison-sections__filters{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px}
+.harrison-sections__filters label{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);cursor:pointer}
+.harrison-sections{display:grid;gap:10px;margin-top:14px}
+.harrison-section{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;transition:border-color .15s ease}
+.harrison-section.is-open{border-color:color-mix(in srgb,var(--primary) 45%,var(--line))}
+.harrison-section__header{width:100%;min-height:64px;display:grid;grid-template-columns:auto minmax(0,1fr) 120px auto;align-items:center;gap:14px;padding:13px 16px;background:none;border:0;text-align:left;color:inherit;cursor:pointer;font:inherit}
+.harrison-section__header:hover{background:color-mix(in srgb,var(--primary-soft) 55%,transparent)}
+.harrison-section__header:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.harrison-section__number{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);font-size:12px;font-weight:800;letter-spacing:.04em}
+.harrison-section__heading{display:grid;gap:2px;min-width:0}
+.harrison-section__eyebrow{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--primary)}
+.harrison-section__heading strong{font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.harrison-section__meta{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.harrison-section__progress{height:7px;border-radius:999px;background:var(--primary-soft);overflow:hidden}
+.harrison-section__progress>span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--primary),#57a1ea);transition:width .4s ease}
+.harrison-section__body{display:grid;gap:12px;padding:14px 16px 16px;border-top:1px solid var(--line)}
+.harrison-lesson-card.is-active{border-color:var(--primary);box-shadow:0 0 0 2px var(--primary-soft)}
+@media(max-width:700px){
+  .harrison-section__header{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"num head chev" "progress progress progress";gap:8px 10px;padding:12px;min-height:0}
+  .harrison-section__number{grid-area:num;width:34px;height:34px}
+  .harrison-section__heading{grid-area:head}
+  .harrison-section__heading strong{white-space:normal}
+  .harrison-section__progress{grid-area:progress;width:100%}
+  .harrison-section__header>svg{grid-area:chev}
+  .harrison-section__body{padding:12px}
+}
 .aprova-loading-mark{display:inline-flex;line-height:0;transform-origin:center;animation:aprova-loading-pulse 1.35s ease-in-out infinite;will-change:transform,opacity}
 @keyframes aprova-loading-pulse{0%,100%{transform:scale(.94);opacity:.78}50%{transform:scale(1.08);opacity:1}}
 .aprova-check-pop{transform-box:fill-box;transform-origin:center;animation:aprova-check-pop 1.7s ease-in-out infinite}

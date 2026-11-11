@@ -1,0 +1,692 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "033-KEEP-IX-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 20,
+    "keep_adapted": 20,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "IX-1",
+      "topic": "eixo hipotálamo-hipófise — lesão da haste",
+      "statement": "Lesão envolvendo o hipotálamo ou a haste hipofisária pode comprometer especialmente a liberação de qual hormônio produzido por neurônios hipotalâmicos e armazenado na neuro-hipófise?",
+      "options": [
+        {
+          "body": "ACTH.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "GH.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Prolactina.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Oxitocina.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "TSH.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A neuro-hipófise recebe axônios de neurônios hipotalâmicos e libera oxitocina e vasopressina. A lesão da haste pode interromper essa via neuronal; entre as opções, a oxitocina é a resposta correta.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-2",
+      "topic": "prolactina — lactação e reprodução",
+      "statement": "Durante a amamentação, a prolactina elevada pode reduzir a atividade reprodutiva. Qual efeito abaixo NÃO é esperado desse mecanismo?",
+      "options": [
+        {
+          "body": "Supressão pulsátil de GnRH.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Redução da esteroidogênese gonadal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Maior probabilidade de anovulação.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Atenuação da função lútea.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Aumento da esteroidogênese gonadal.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A prolactina pode suprimir GnRH e reduzir a função gonadotrófica, contribuindo para anovulação e redução de esteroides sexuais. Aumento da esteroidogênese gonadal não é o efeito esperado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-5",
+      "topic": "hipopituitarismo adquirido — causas",
+      "statement": "Qual condição não é uma causa reconhecida de hipopituitarismo adquirido?",
+      "options": [
+        {
+          "body": "Amiloidose infiltrativa.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Tratamento com inibidor de checkpoint imune, com hipofisite.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Sarcoidose.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hemorragia subaracnóidea.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Lúpus eritematoso sistêmico como causa direta típica de hipofisite.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipopituitarismo pode decorrer de trauma, eventos vasculares, neoplasias, irradiação, doenças infiltrativas e hipofisite autoimune, inclusive associada a imunoterapia. O lúpus sistêmico não é causa típica estabelecida de inflamação hipofisária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-8",
+      "topic": "hipopituitarismo pós-radioterapia",
+      "statement": "Adolescente tratado com radioterapia craniana na infância desenvolve baixa estatura e atraso puberal anos depois. Qual deficiência hormonal é uma das mais comuns após irradiação craniana?",
+      "options": [
+        {
+          "body": "Deficiência de aldosterona isolada.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Deficiência de hormônio do crescimento.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Excesso persistente de prolactina como única alteração possível.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Deficiência primária de paratormônio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Excesso de insulina endógena.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A deficiência de GH é uma manifestação frequente do hipopituitarismo após radioterapia craniana. Outras deficiências podem surgir com latência variável, exigindo seguimento endocrinológico prolongado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-14",
+      "topic": "deficiência de iodo — consequências",
+      "statement": "Em regiões com deficiência importante de iodo, quais consequências são esperadas, EXCETO:",
+      "options": [
+        {
+          "body": "Bócio.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Hipotireoidismo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de Graves como consequência direta da deficiência de iodo.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Alterações do desenvolvimento neurológico fetal e infantil.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipotireoidismo congênito em casos graves não tratados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A deficiência de iodo pode causar bócio e hipotireoidismo e, quando grave durante o desenvolvimento, prejuízo neurológico. Graves é uma doença autoimune, não uma consequência direta típica da deficiência de iodo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-15",
+      "topic": "T4 total e livre — interpretação",
+      "statement": "Qual condição costuma elevar o T4 total mantendo o T4 livre dentro da faixa normal?",
+      "options": [
+        {
+          "body": "Síndrome do eutireoidiano doente durante doença aguda.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Graves não tratado com aumento do T4 livre.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Tireotoxicose exógena com supressão de TSH.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Destruição tireoidiana aguda com liberação excessiva de hormônio livre.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Crise tireotóxica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A gestação, o excesso de globulina ligadora de tiroxina e a hipertiroxinemia disalbuminêmica familiar podem elevar T4 total com função tireoidiana preservada. A síndrome do eutireoidiano doente não costuma produzir esse padrão.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-18",
+      "topic": "hipotireoidismo — efeitos cardiovasculares",
+      "statement": "Qual alteração hemodinâmica é compatível com hipotireoidismo clinicamente significativo?",
+      "options": [
+        {
+          "body": "Aumento sustentado da contratilidade miocárdica.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Elevação obrigatória do débito cardíaco.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Redução do volume sistólico.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Redução da resistência vascular periférica em todos os pacientes.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ausência de risco de derrame pericárdico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O hipotireoidismo pode reduzir frequência cardíaca, contratilidade e volume sistólico. Também pode elevar a resistência vascular sistêmica e, em casos relevantes, associar-se a derrame pericárdico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-19",
+      "topic": "hipotireoidismo primário — etiologia autoimune",
+      "statement": "Mulher com fadiga, constipação, TSH elevado e T4 livre baixo procura investigação etiológica. Qual exame é mais útil para apoiar tireoidite autoimune crônica?",
+      "options": [
+        {
+          "body": "Anticorpos antitireoperoxidase.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dosagem isolada de tireoglobulina.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cintilografia em todos os pacientes, independentemente do contexto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticorpos contra receptor de acetilcolina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dosagem de calcitonina como marcador de Hashimoto.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Anticorpos antitireoperoxidase são frequentemente detectados na tireoidite autoimune, uma causa comum de hipotireoidismo primário em áreas com ingestão suficiente de iodo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-20",
+      "topic": "tireoidite subaguda — apresentação",
+      "statement": "Paciente apresenta dor cervical que irradia para a mandíbula, febre baixa, palpitações, VHS elevado e tireoide dolorosa após quadro respiratório recente. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Doença de Graves.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Tireoidite de Hashimoto indolor como única hipótese.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Deficiência de iodo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Tireoidite subaguda dolorosa.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Carcinoma medular da tireoide.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A tireoidite subaguda costuma ocorrer após infecção viral ou quadro respiratório, com dor tireoidiana, VHS elevado e fase inicial de tireotoxicose por liberação de hormônios pré-formados.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-25",
+      "topic": "eixo hipófise-adrenal — aldosterona",
+      "statement": "Após remoção cirúrgica da hipófise, qual função adrenal tende a ser preservada imediatamente, por depender principalmente do sistema renina-angiotensina e do potássio?",
+      "options": [
+        {
+          "body": "Pico matinal de cortisol.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Liberação de cortisol em resposta ao estresse.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Secreção de ACTH.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Produção de GH.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Retenção de sódio mediada por aldosterona em resposta à hipovolemia.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A aldosterona é regulada principalmente pelo sistema renina-angiotensina e pela concentração de potássio. A produção de cortisol depende de ACTH e pode ser comprometida após perda da função hipofisária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-26",
+      "topic": "síndrome de Cushing — causa endógena",
+      "statement": "Entre as causas endógenas listadas, qual é a causa mais comum da síndrome de Cushing?",
+      "options": [
+        {
+          "body": "Carcinoma adrenocortical.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Adenoma hipofisário secretor de ACTH.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de McCune-Albright.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Secreção ectópica de ACTH em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Adenoma adrenal como causa predominante de todos os casos endógenos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Entre as causas endógenas, a doença de Cushing por adenoma hipofisário secretor de ACTH é a mais comum. A exposição exógena a glicocorticoides é a causa global mais frequente, mas não está entre as opções.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-28",
+      "topic": "feocromocitoma — síndromes hereditárias",
+      "statement": "Feocromocitoma pode ocorrer em diferentes síndromes hereditárias. Qual combinação inclui duas associações clássicas?",
+      "options": [
+        {
+          "body": "Neoplasia endócrina múltipla tipo 1 e síndrome de Turner.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Síndrome de Down e doença celíaca.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Neoplasia endócrina múltipla tipo 2 e doença de von Hippel-Lindau.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de Marfan e hemocromatose.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome de Kallmann e doença de Wilson.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Feocromocitoma está associado à MEN2 e à doença de von Hippel-Lindau, entre outras síndromes genéticas. A identificação dessas associações orienta avaliação de tumores adicionais e aconselhamento familiar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-33",
+      "topic": "síndromes poliglandulares autoimunes",
+      "statement": "Paciente com diabetes tipo 1 e tireoidite autoimune apresenta fadiga e constipação por hipotireoidismo. Qual síndrome autoimune poliglandular é mais compatível com a combinação clínica?",
+      "options": [
+        {
+          "body": "Síndrome poliglandular autoimune tipo 2.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Síndrome poliglandular autoimune tipo 1 obrigatoriamente ligada a candidíase e hipoparatireoidismo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de insensibilidade a andrógenos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome de POEMS.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome de Klinefelter.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome poliglandular autoimune tipo 2 envolve doença de Addison associada a doença tireoidiana autoimune e/ou diabetes tipo 1. A presença de doença celíaca pode coexistir com autoimunidade, mas não é por si só definidora.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-34",
+      "topic": "síndrome de POEMS — investigação",
+      "statement": "Homem apresenta polineuropatia, hepatoesplenomegalia, endocrinopatias e hiperpigmentação. Qual exame pode ajudar a identificar o componente plasmocitário monoclonal associado à síndrome suspeita?",
+      "options": [
+        {
+          "body": "Anticorpos anti-tireoperoxidase isolados.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Dosagem de vitamina B12 como teste confirmatório único.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pesquisa de anticorpos antinucleares.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Eletroforese de proteínas séricas com investigação de componente monoclonal.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Teste cutâneo para tuberculina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de POEMS associa polineuropatia, organomegalia, endocrinopatia, componente monoclonal e alterações cutâneas. A investigação de proteína monoclonal é parte importante da avaliação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-40",
+      "topic": "testículo — fármacos e testosterona",
+      "statement": "Qual substância abaixo não é conhecida principalmente por reduzir a testosterona por inibição direta da sua síntese testicular?",
+      "options": [
+        {
+          "body": "Consumo excessivo e prolongado de álcool.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Doença hepática crônica avançada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cetoconazol.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Marijuana/cannabis.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Radioterapia com exposição testicular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cetoconazol pode inibir a síntese de esteroides; doença sistêmica, álcool em excesso e radiação testicular também podem comprometer a função gonadal. Cannabis não é classificada aqui como inibidor direto da síntese de testosterona.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-42",
+      "topic": "ciclo menstrual — pico ovulatório",
+      "statement": "Na fase pré-ovulatória, o aumento sustentado de estradiol exerce retroalimentação positiva sobre o eixo hipotálamo-hipófise. Qual hormônio apresenta o pico responsável por desencadear a ovulação?",
+      "options": [
+        {
+          "body": "Cortisol.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "TSH.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "FSH exclusivamente, sem elevação de LH.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Prolactina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "LH.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "O aumento sustentado de estradiol desencadeia o pico de LH, que promove a ovulação. O FSH também pode aumentar em menor grau, mas o pico de LH é o evento hormonal central.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-43",
+      "topic": "puberdade feminina — sequência de eventos",
+      "statement": "Qual costuma ser o primeiro sinal clínico de puberdade em meninas com desenvolvimento típico?",
+      "options": [
+        {
+          "body": "Desenvolvimento mamário (telarca).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Menarca.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Velocidade máxima de crescimento.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Desenvolvimento de pelos axilares.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Fechamento das placas epifisárias.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A telarca é geralmente o primeiro sinal clínico da puberdade feminina. O pico de velocidade de crescimento costuma ocorrer depois, e a menarca aparece mais tardiamente.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-44",
+      "topic": "dor pélvica — doença inflamatória pélvica",
+      "statement": "Mulher sexualmente ativa apresenta dor pélvica, corrimento vaginal fétido e desconforto abdominal difuso. O teste de gravidez é negativo. Qual diagnóstico deve ser considerado prioritariamente?",
+      "options": [
+        {
+          "body": "Mioma uterino como causa mais provável de corrimento purulento.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Doença inflamatória pélvica.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Gravidez ectópica apesar de teste negativo como hipótese obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Endometriose como explicação de todos os sinais infecciosos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Síndrome do ovário policístico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Dor pélvica associada a corrimento anormal e risco sexual deve levantar suspeita de doença inflamatória pélvica. A avaliação clínica e a exclusão de gravidez e outras urgências são fundamentais.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-49",
+      "topic": "menopausa — perfil hormonal",
+      "statement": "Qual alteração hormonal é característica da transição para a menopausa estabelecida?",
+      "options": [
+        {
+          "body": "FSH reduzido e estradiol aumentado.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "FSH reduzido com LH elevado como padrão constante.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "FSH elevado e estradiol reduzido.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "LH reduzido com estradiol elevado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "FSH e estradiol ambos persistentemente elevados.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A redução da reserva folicular diminui a produção de estradiol e inibina, levando a elevação de FSH. Os valores podem variar durante a perimenopausa, mas esse é o padrão esperado na menopausa.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "IX-51",
+      "topic": "contracepção — eficácia no uso habitual",
+      "statement": "Entre as opções abaixo, qual método apresenta maior eficácia contraceptiva no uso habitual?",
+      "options": [
+        {
+          "body": "Diafragma.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Coito interrompido.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Espermicida isolado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Dispositivo intrauterino liberador de progestagênio.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Pílula combinada oral.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Métodos reversíveis de longa duração, como DIU hormonal, têm eficácia muito alta no uso habitual porque dependem pouco da ação diária da usuária.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

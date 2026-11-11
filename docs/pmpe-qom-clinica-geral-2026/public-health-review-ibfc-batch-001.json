@@ -1,0 +1,674 @@
+{
+  "review_schema_version": 1,
+  "batch_id": "GS-SP-IBFC-001",
+  "checkpoint": "056",
+  "checked_at": "2026-10-18",
+  "question_count": 10,
+  "commentaries_drafted": 10,
+  "alternative_commentaries_drafted": 50,
+  "approved_question_count": 0,
+  "full_question_text_stored": false,
+  "import_ready": false,
+  "references": [
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q011",
+      "topic_candidate": "GS-12",
+      "title": "Conselhos de Saúde: Executivo e controle social",
+      "booklet_page": 4,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "O comando pede a alternativa incorreta. C troca Executivo por Legislativo na segunda diretriz da Resolução CNS453/2012. A competência do Legislativo para editar leis não modifica o sujeito mencionado nessa disposição.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-184"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A instituição por lei corresponde à segunda diretriz.",
+          "supporting_source_ids": [
+            "SRC-184"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A vedação mencionada integra a terceira diretriz.",
+          "supporting_source_ids": [
+            "SRC-184"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a incorreta: o texto atribui o acolhimento das demandas ao Executivo.",
+          "supporting_source_ids": [
+            "SRC-184"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A autonomia e a estrutura de funcionamento são previstas na quarta diretriz.",
+          "supporting_source_ids": [
+            "SRC-184"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O papel estratégico e fiscalizador corresponde à primeira diretriz.",
+          "supporting_source_ids": [
+            "SRC-184"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q012",
+      "topic_candidate": "GS-01",
+      "title": "Objetivos da seguridade social",
+      "booklet_page": 4,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "A sequência histórica B é V–V–F. O art.194 contempla equivalência urbano-rural e irredutibilidade. A terceira afirmativa troca universalidade da cobertura e atendimento por seletividade, misturando objetivos distintos.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-185"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A terceira afirmativa não é verdadeira.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "As duas primeiras são verdadeiras e a terceira é falsa.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A segunda é verdadeira e a terceira é falsa.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A primeira e a segunda não são falsas.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "As duas primeiras afirmativas são verdadeiras.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q013",
+      "topic_candidate": "GS-01",
+      "title": "Relevância pública e execução das ações de saúde",
+      "booklet_page": 4,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "E completa o art.197: ações, controle e privado. A relevância pública permite regulação estatal mesmo quando a execução é privada; não significa execução exclusiva pelo Estado.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-185"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Substitui ações por medidas, controle por sanção e privado por público.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "As duas primeiras lacunas correspondem ao artigo; a terceira deveria ser privado.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A terceira está correta, mas as duas primeiras não.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A segunda corresponde ao artigo, mas a primeira e a terceira não.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "As três lacunas correspondem à redação constitucional.",
+          "supporting_source_ids": [
+            "SRC-185"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q014",
+      "topic_candidate": "GS-03",
+      "title": "Direito à saúde e responsabilidades compartilhadas",
+      "booklet_page": 5,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "A é histórica: apenas I corresponde ao art.2º da Lei8080. II troca redução por eliminação e universal por regional. III inverte a regra: o dever estatal não afasta as responsabilidades das pessoas, famílias, empresas e sociedade.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-186"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Apenas I está de acordo com o dispositivo.",
+          "supporting_source_ids": [
+            "SRC-186"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "II contém duas substituições que alteram a norma.",
+          "supporting_source_ids": [
+            "SRC-186"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "I é verdadeira, portanto não são todas falsas.",
+          "supporting_source_ids": [
+            "SRC-186"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "II e III são falsas.",
+          "supporting_source_ids": [
+            "SRC-186"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "III inverte o sentido do §2º.",
+          "supporting_source_ids": [
+            "SRC-186"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q015",
+      "topic_candidate": "GS-12",
+      "title": "Conselho permanente e deliberativo",
+      "booklet_page": 5,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "D é a incorreta: o art.1º da Lei8142 caracteriza o Conselho como permanente e deliberativo, não transitório e consultivo. Conferência e Conselho têm funções e temporalidades diferentes.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-187"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A representação dessas entidades no Conselho Nacional consta do §3º.",
+          "supporting_source_ids": [
+            "SRC-187"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A paridade dos usuários com os demais segmentos está no §4º.",
+          "supporting_source_ids": [
+            "SRC-187"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Regimento próprio aprovado pelo conselho corresponde ao §5º.",
+          "supporting_source_ids": [
+            "SRC-187"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Os qualificadores transitório e consultivo contrariam o §2º.",
+          "supporting_source_ids": [
+            "SRC-187"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A periodicidade e a convocação correspondem ao §1º.",
+          "supporting_source_ids": [
+            "SRC-187"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q016",
+      "topic_candidate": "SP-06",
+      "title": "Boas práticas e gestão da qualidade",
+      "booklet_page": 5,
+      "historical_final_answer": "C",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "C reproduz o núcleo do art.5º da RDC63/2011: a política de qualidade envolve estrutura, processo e resultado. As demais alternativas alteram termos centrais ou a abrangência da resolução.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-188"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A norma fala em qualificação e redução/controle de riscos; a opção substitui esses conceitos.",
+          "supporting_source_ids": [
+            "SRC-188"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O art.3º inclui expressamente serviços militares.",
+          "supporting_source_ids": [
+            "SRC-188"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A tríade apresentada está prevista no art.5º.",
+          "supporting_source_ids": [
+            "SRC-188"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O conceito normativo é Garantia da Qualidade, não Quantidade.",
+          "supporting_source_ids": [
+            "SRC-188"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O parágrafo único do art.5º utiliza Garantia da Qualidade.",
+          "supporting_source_ids": [
+            "SRC-188"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q017",
+      "topic_candidate": "GS-15",
+      "title": "Condições de vida e direitos da pessoa usuária",
+      "booklet_page": 5,
+      "historical_final_answer": "A",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "A corresponde à primeira diretriz da Resolução553/2017. O item cobra a redação da lista, sem negar que outros determinantes sociais possam influenciar a saúde.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-189"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Segurança alimentar/nutricional e saneamento integram a lista.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A redação citada menciona doenças transmissíveis, não intransmissíveis.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "O texto usa Direitos Humanos, não Direito Médico.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A norma se refere a doenças negligenciadas.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A lista foi alterada; não corresponde aos elementos apresentados nessa diretriz.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q018",
+      "topic_candidate": "GS-05",
+      "title": "Instrumentos da organização do SUS",
+      "booklet_page": 6,
+      "historical_final_answer": "E",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "E associa corretamente as três definições do art.2º do Decreto7508: contrato interfederativo, comissões de pactuação e documento de critérios clínicos. Não confundir o acordo de responsabilidades com uma região geográfica ou um ponto de entrada assistencial.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-190"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Nenhuma das três designações acompanha a definição correspondente.",
+          "supporting_source_ids": [
+            "SRC-190"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A primeira definição não é de comissão; as duas seguintes também estão deslocadas.",
+          "supporting_source_ids": [
+            "SRC-190"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Região e serviço de acesso aberto não correspondem às duas primeiras definições.",
+          "supporting_source_ids": [
+            "SRC-190"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Porta de entrada e rede não descrevem os dois primeiros instrumentos.",
+          "supporting_source_ids": [
+            "SRC-190"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A sequência identifica os incisos II,IV eVIII, respectivamente.",
+          "supporting_source_ids": [
+            "SRC-190"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q019",
+      "topic_candidate": "GS-15",
+      "title": "Atendimento adequado e continuidade",
+      "booklet_page": 6,
+      "historical_final_answer": "D",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "D é histórica: V–F–F. O atendimento ágil corresponde à segunda diretriz. A segunda afirmativa altera disponibilidade e referência do calendário; a terceira substitui defensoria pública por Ministério Público.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-189"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "II eIII não reproduzem a diretriz.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "II é falsa.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "I é verdadeira eIII é falsa.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "É a sequência compatível com as três afirmações.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "I corresponde ao texto e é verdadeira.",
+          "supporting_source_ids": [
+            "SRC-189"
+          ],
+          "independently_validated": false
+        }
+      ]
+    },
+    {
+      "reference_id": "EBSERH-IBFC-2023-CM-Q020",
+      "topic_candidate": "SP-05",
+      "title": "Núcleo de Segurança do Paciente",
+      "booklet_page": 6,
+      "historical_final_answer": "B",
+      "current_medical_answer": null,
+      "clinical_currency": "NOT_APPLICABLE",
+      "normative_currency": "PENDING",
+      "commentary_status": "DRAFT_NORMATIVE_REVIEW_PENDING",
+      "commentary": "B é a incorreta. A RDC36/2013 orienta redução de danos e gestão de riscos; contribuir para eventos adversos contraria esse objetivo. As demais opções correspondem aos princípios do art.6º.",
+      "open_issue": "Comentário em primeira autoria sobre o texto citado pela prova; vigência consolidada, aderência ao edital, direitos e revisão independente permanecem pendentes.",
+      "supporting_source_ids": [
+        "SRC-191"
+      ],
+      "independent_review": "NOT_RUN",
+      "rights_status": "REVIEW_REQUIRED",
+      "countable": false,
+      "option_analysis": [
+        {
+          "letter": "A",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A melhoria contínua está no incisoI.",
+          "supporting_source_ids": [
+            "SRC-191"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "B",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "Aumentar a ocorrência de eventos adversos contraria a finalidade da segurança do paciente.",
+          "supporting_source_ids": [
+            "SRC-191"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "C",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A cultura de segurança está no incisoII.",
+          "supporting_source_ids": [
+            "SRC-191"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "D",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A integração da gestão de riscos está no incisoIII.",
+          "supporting_source_ids": [
+            "SRC-191"
+          ],
+          "independently_validated": false
+        },
+        {
+          "letter": "E",
+          "first_pass_status": "DRAFT_REASONING_NOT_INDEPENDENTLY_VALIDATED",
+          "rationale": "A garantia de boas práticas está no incisoIV.",
+          "supporting_source_ids": [
+            "SRC-191"
+          ],
+          "independently_validated": false
+        }
+      ]
+    }
+  ]
+}

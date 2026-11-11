@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "034-KEEP-X-P2",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "X-45",
+      "topic": "doença do neurônio motor inferior — atrofia muscular espinhal",
+      "statement": "Adolescente apresenta fraqueza proximal progressiva, atrofia por desnervação e CK normal, sem sinais de distrofia muscular primária. Qual diagnóstico deve ser considerado?",
+      "options": [
+        {
+          "body": "Distrofia muscular de Duchenne.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Miopatia mitocondrial com acidose láctica obrigatória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Distrofia de Emery-Dreifuss.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Distrofia de cinturas como única hipótese.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Atrofia muscular espinhal.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A atrofia muscular espinhal decorre de perda de neurônios motores inferiores e pode causar fraqueza e atrofia neurogênicas com CK normal ou pouco alterada. A confirmação genética e a avaliação respiratória são importantes.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-46",
+      "topic": "doenças priônicas — agente etiológico",
+      "statement": "Qual característica distingue os príons de bactérias e vírus convencionais?",
+      "options": [
+        {
+          "body": "São bactérias sem parede celular.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "São vírus de DNA que infectam neurônios.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "São proteínas infecciosas sem ácido nucleico próprio.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "São toxinas ambientais não transmissíveis.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "São vírus de RNA de replicação rápida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Príons são proteínas mal dobradas capazes de induzir alteração conformacional de proteínas normais, sem genoma de DNA ou RNA.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-47",
+      "topic": "ataxia aguda e alteração de consciência — investigação",
+      "statement": "Adulto chega sonolento, com ataxia bilateral simétrica e sem vertigem, após evento social noturno. Qual exame simples é útil para investigar uma causa tóxica comum, sem deixar de avaliar emergências neurológicas?",
+      "options": [
+        {
+          "body": "Dosagem de etanol no sangue, junto à avaliação clínica e de causas alternativas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Biópsia cerebral imediata.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Teste genético para doença de Huntington como primeira medida.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Eletromiografia de membros inferiores.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Dosagem isolada de vitamina D.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Intoxicação alcoólica pode causar sonolência e ataxia simétrica. A dosagem de etanol pode apoiar a avaliação, mas não deve substituir a investigação de trauma, hipoglicemia, AVC ou outras causas quando suspeitas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-48",
+      "topic": "parkinsonismo — falência autonômica",
+      "statement": "Mulher apresenta bradicinesia, marcha progressivamente lenta, constipação grave, síncopes ortostáticas e resposta limitada ao tratamento dopaminérgico. Qual síndrome deve ser considerada?",
+      "options": [
+        {
+          "body": "Tremor essencial isolado.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Miastenia gravis.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de Huntington.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Atrofia de múltiplos sistemas.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Síndrome de Guillain-Barré.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Atrofia de múltiplos sistemas pode combinar parkinsonismo, disfunção autonômica proeminente e progressão relativamente rápida. Hipotensão ortostática importante e resposta limitada à levodopa ajudam a distingui-la da doença de Parkinson típica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-50",
+      "topic": "paralisia de Bell — etiologia",
+      "statement": "Qual agente viral é classicamente associado à maioria dos casos de paralisia de Bell idiopática?",
+      "options": [
+        {
+          "body": "Vírus Epstein-Barr como causa universal.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Herpes simples tipo 1.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Vírus da hepatite C.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Vírus da raiva.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vírus sincicial respiratório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A reativação do herpes simples tipo 1 é uma hipótese importante na paralisia de Bell. O diagnóstico é clínico após excluir sinais de outras causas de paralisia facial; corticoide oral precoce melhora a probabilidade de recuperação.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-53",
+      "topic": "neurosarcoidose — achados histológicos",
+      "statement": "Paciente com mielopatia progressiva, realce nodular da superfície medular, adenopatia hilar bilateral e hipercalcemia é submetido à biópsia de linfonodo. Qual achado é mais provável na sarcoidose?",
+      "options": [
+        {
+          "body": "Linfócitos atípicos clonais como achado definidor.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Granulomas caseosos em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Células pequenas com cromatina em sal e pimenta, típicas de carcinoma neuroendócrino.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Inflamação aguda supurativa sem granulomas.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Inflamação granulomatosa não caseosa.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Sarcoidose é uma doença granulomatosa sistêmica e costuma apresentar granulomas não caseosos. O diagnóstico exige excluir causas infecciosas e outras doenças granulomatosas; a manifestação neurológica pode ocorrer como neurosarcoidose.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-54",
+      "topic": "siringomielia — padrão sensitivo",
+      "statement": "Pessoa apresenta perda bilateral de dor e temperatura nas mãos e ombros, em distribuição semelhante a uma capa, mas preserva tato fino e propriocepção. Há atrofia de músculos da mão. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Malformação arteriovenosa espinal como única hipótese.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Compressão medular metastática.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Degeneração combinada subaguda por deficiência de B12.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Siringomielia.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Mielite transversa aguda.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A siringomielia pode lesar fibras que cruzam na comissura anterior da medula, causando perda dissociada de dor e temperatura em distribuição suspensa, com preservação relativa de outras modalidades sensitivas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-56",
+      "topic": "esclerose múltipla — ressonância magnética",
+      "statement": "Mulher apresenta neurite óptica dolorosa, redução da percepção de cores e sinais piramidais em membros inferiores, com episódios neurológicos separados no tempo. Qual achado de imagem é compatível com esclerose múltipla?",
+      "options": [
+        {
+          "body": "Lesão única expansiva com hidrocefalia obrigatória.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Ressonância sem qualquer alteração em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hiperintensidades em T2 em múltiplas regiões do encéfalo, tronco encefálico ou medula.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Aumento da condução em potenciais evocados como achado definidor.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pleocitose neutrofílica intensa como critério obrigatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A esclerose múltipla pode produzir lesões desmielinizantes disseminadas no espaço e no tempo, frequentemente visíveis como hiperintensidades em T2/FLAIR. A interpretação integra clínica, imagem e, quando indicado, líquor.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-60",
+      "topic": "toxicidade neuromuscular — hidroxicloroquina",
+      "statement": "Paciente com lúpus em uso prolongado de hidroxicloroquina desenvolve fraqueza proximal, alteração miopática na eletromiografia e redução de amplitudes nos estudos de condução. Qual causa medicamentosa deve ser considerada?",
+      "options": [
+        {
+          "body": "Síndrome de Guillain-Barré aguda.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Esclerose múltipla.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Polineuropatia desmielinizante inflamatória crônica como explicação obrigatória.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Toxicidade neuromuscular por hidroxicloroquina.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Neuropatia de fibras finas exclusivamente relacionada ao lúpus.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A hidroxicloroquina pode causar miopatia vacuolar e, em alguns casos, neuropatia periférica. A avaliação inclui correlação clínica, eletrofisiologia e, quando necessário, biópsia muscular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-61",
+      "topic": "radiculopatia — diagnóstico diferencial",
+      "statement": "Qual condição abaixo não é uma causa típica de radiculopatia?",
+      "options": [
+        {
+          "body": "Diabetes mellitus.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Hérnia de disco.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença de Lyme em contextos apropriados.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sarcoidose.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Deficiência de vitamina B6 como causa habitual de radiculopatia.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Hérnia discal, diabetes, Lyme e sarcoidose podem estar associados a síndromes radiculares em contextos específicos. Deficiência de B6 causa principalmente neuropatia periférica, não radiculopatia típica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-62",
+      "topic": "neuropatia hereditária — pé caído",
+      "statement": "Homem jovem apresenta fraqueza distal, atrofia das panturrilhas, arreflexia e pé caído. O pai e uma tia também apresentam fraqueza progressiva semelhante. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Doença de Charcot-Marie-Tooth.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Doença de Fabry.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome de Guillain-Barré aguda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Neuropatia neuralgiforme hereditária episódica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neuropatia autonômica hereditária isolada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Charcot-Marie-Tooth engloba neuropatias hereditárias motoras e sensitivas, frequentemente com fraqueza distal, pé caído, atrofia de panturrilhas e história familiar.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-63",
+      "topic": "neuropatia diabética — frequência e evolução",
+      "statement": "Paciente com diabetes de longa duração apresenta parestesias e queimação em distribuição distal simétrica, com alterações axonais nos estudos. Qual afirmação é correta?",
+      "options": [
+        {
+          "body": "Neuropatia autonômica quase nunca coexiste com neuropatia sensitiva.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Retinopatia ou nefropatia não têm relação com o risco de neuropatia.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A neuropatia diabética é uma das causas mais comuns de neuropatia periférica em países desenvolvidos.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Controle glicêmico reverte invariavelmente neuropatia estabelecida.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Neuropatia diabética acomete apenas fibras motoras.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A neuropatia diabética é uma causa muito comum de neuropatia periférica. Controle glicêmico e manejo de fatores de risco ajudam a reduzir progressão, mas não garantem reversão de lesões já estabelecidas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-64",
+      "topic": "síndrome de Guillain-Barré — tratamento",
+      "statement": "Qual tratamento específico é considerado de primeira linha para síndrome de Guillain-Barré com fraqueza progressiva significativa?",
+      "options": [
+        {
+          "body": "Glicocorticoides isolados.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Combinação obrigatória de IVIg e plasmaférese em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antibióticos como terapia imunomoduladora.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Imunoglobulina intravenosa ou plasmaférese; uma das duas pode ser usada.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tratamento reduz o risco de insuficiência respiratória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Imunoglobulina intravenosa e plasmaférese são tratamentos eficazes para Guillain-Barré e podem ser usados como alternativas. Corticoides isolados não demonstraram benefício adequado.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-65",
+      "topic": "Guillain-Barré — infecção antecedente",
+      "statement": "Homem desenvolve fraqueza ascendente rapidamente progressiva, arreflexia, parestesias e instabilidade autonômica. Qual antecedente infeccioso é clássico cerca de duas semanas antes do início?",
+      "options": [
+        {
+          "body": "Pneumonia por Pneumocystis como causa típica.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Episódio de diarreia aguda, por vezes associado a Campylobacter jejuni.",
+          "is_correct": true,
+          "position": 2
+        },
+        {
+          "body": "Adenopatia hilar crônica sem sintomas gastrointestinais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Monoclonalidade plasmocitária como antecedente habitual.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Vacinação recente como causa necessária.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A síndrome de Guillain-Barré pode seguir uma infecção gastrointestinal, particularmente por Campylobacter jejuni. A progressão rápida, arreflexia e disautonomia exigem monitorização respiratória e cardiovascular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-67",
+      "topic": "miastenia gravis — associações",
+      "statement": "Quais condições estão associadas à miastenia gravis?",
+      "options": [
+        {
+          "body": "Doença renal crônica e fibrose cística.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Diabetes e doença de Huntington.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Doença celíaca e doença de Wilson.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Esclerose múltipla e doença de Parkinson.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Artrite reumatoide e timoma.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Miastenia gravis pode coexistir com outras doenças autoimunes, incluindo artrite reumatoide, e associa-se a alterações tímicas, inclusive timoma.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-69",
+      "topic": "endocrinopatias — elevação de CK",
+      "statement": "Qual endocrinopatia pode provocar elevação da creatinoquinase, por vezes até cerca de dez vezes o limite superior, associada a miopatia?",
+      "options": [
+        {
+          "body": "Hiperaldosteronismo.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Hiperparatireoidismo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipertireoidismo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Hipoparatireoidismo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Hipotireoidismo.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Hipotireoidismo pode causar mialgia, fraqueza e elevação de CK. A investigação deve considerar o contexto clínico e excluir outras causas de miopatia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-70",
+      "topic": "miopatia necrosante imune — anti-HMGCR",
+      "statement": "Qual fármaco pode desencadear miopatia necrosante imune associada a anticorpos anti-HMGCR, além de causar miopatia tóxica em alguns pacientes?",
+      "options": [
+        {
+          "body": "Atorvastatina.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Gemfibrozila como causa clássica de anti-HMGCR.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Glicocorticoides.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Niacina.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Zidovudina.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Estatinas, incluindo atorvastatina, estão associadas à miopatia necrosante imune anti-HMGCR. Fraqueza proximal persistente e CK elevada apesar da suspensão do fármaco exigem investigação especializada.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-71",
+      "topic": "distrofia miotônica — diagnóstico",
+      "statement": "Paciente apresenta fraqueza distal progressiva, face alongada com atrofia temporal, disartria e relaxamento tardio da mão após preensão. Há familiares com sintomas semelhantes. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Doença de Pompe como explicação obrigatória.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Distrofia muscular de Becker.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Distrofia muscular de Duchenne.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Distrofia miotônica.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Miopatia nemalínica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Distrofia miotônica pode causar miotonia, fraqueza distal, atrofia facial e herança familiar. A forma tipo 1 está associada à expansão de repetições CTG no gene DMPK.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-74",
+      "topic": "transtorno do espectro autista — genética",
+      "statement": "Qual afirmação sobre a genética dos transtornos do espectro autista é incorreta?",
+      "options": [
+        {
+          "body": "Quase todos os casos decorrem de mutação em um único gene.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A concordância é elevada entre gêmeos monozigóticos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Familiares de primeiro grau apresentam risco aumentado.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Variantes em genes envolvidos na função sináptica podem contribuir.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A arquitetura genética é heterogênea e envolve múltiplos fatores.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O transtorno do espectro autista apresenta arquitetura genética heterogênea, com contribuição de múltiplos genes e fatores ambientais. Não é explicado por uma única mutação em quase todos os casos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-77",
+      "topic": "ataque de pânico — conduta após primeiro episódio",
+      "statement": "Paciente apresenta episódio único de dispneia, dor torácica, palpitações, tontura e medo intenso de morrer. A avaliação inicial não identifica sinal de emergência cardiopulmonar ou neurológica. Qual conduta é razoável após explicar os sinais de alerta?",
+      "options": [
+        {
+          "body": "Iniciar benzodiazepínico de uso contínuo sem seguimento.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Iniciar antidepressivo imediatamente após qualquer episódio isolado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Solicitar angiografia coronariana em todos os pacientes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Internar obrigatoriamente em psiquiatria.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Oferecer orientação e acompanhamento, discutindo tratamento psicológico ou medicamentoso se os episódios se tornarem recorrentes.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Após excluir causas médicas urgentes, um episódio isolado pode ser manejado com explicação, orientação e acompanhamento. Recorrência, sofrimento persistente ou prejuízo funcional justificam avaliação para tratamento específico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-83",
+      "topic": "álcool — absorção gastrointestinal",
+      "statement": "Qual fator pode acelerar a absorção do álcool do trato gastrointestinal para o sangue?",
+      "options": [
+        {
+          "body": "Consumir bebida alcoólica junto a uma bebida gaseificada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Consumir uma refeição rica em gordura.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Consumir uma refeição rica em proteínas.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Consumir uma refeição volumosa rica em carboidratos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A presença de alimento sempre acelera a absorção.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Bebidas gaseificadas podem acelerar o esvaziamento gástrico e a absorção de álcool. Alimentos, especialmente refeições volumosas, em geral retardam a absorção.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-84",
+      "topic": "álcool — neurotransmissores",
+      "statement": "Qual efeito do álcool sobre a neurotransmissão cerebral está correto?",
+      "options": [
+        {
+          "body": "Redução uniforme da atividade dopaminérgica em todas as regiões.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Redução obrigatória da atividade serotoninérgica em qualquer dose.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento da atividade mediada por GABA.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Estimulação direta dos receptores muscarínicos como mecanismo principal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Ativação dos receptores NMDA excitatórios.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O álcool potencializa a neurotransmissão GABAérgica e inibe, entre outros efeitos, a atividade glutamatérgica mediada por NMDA. Os efeitos variam conforme dose, tempo e adaptação neurobiológica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-87",
+      "topic": "transtorno por uso de álcool — prevenção de recaída",
+      "statement": "Pessoa em recuperação de transtorno por uso de álcool deseja reduzir o risco de recaída e tem antecedente de AVC durante crise hipertensiva. Quais medicamentos podem ser considerados após avaliar função renal/hepática, opioides e demais contraindicações?",
+      "options": [
+        {
+          "body": "Disulfiram obrigatoriamente como primeira opção em qualquer paciente.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Somente benzodiazepínico de uso prolongado.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Naloxona e fluoxetina como combinação padrão.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Acamprosato e naltrexona como opções farmacológicas possíveis.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Nenhum medicamento possui evidência para prevenção de recaída.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Naltrexona e acamprosato são opções farmacológicas para transtorno por uso de álcool, selecionadas conforme comorbidades e contraindicações. Disulfiram exige seleção e monitorização cuidadosas, especialmente em doença cardiovascular.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-89",
+      "topic": "abstinência de opioides — sinais clínicos",
+      "statement": "Paciente hospitalizado passa a apresentar lacrimejamento, bocejos repetidos, rinorreia, sudorese, inquietação, náuseas e vômitos. Qual síndrome explica melhor o quadro?",
+      "options": [
+        {
+          "body": "Abstinência alcoólica grave.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Intoxicação por cocaína.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Abstinência de cannabis.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Síndrome serotoninérgica obrigatória.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Abstinência de opioides.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "Lacrimejamento, bocejos, rinorreia, sudorese, sintomas gastrointestinais e inquietação são típicos de abstinência de opioides. A avaliação deve incluir a substância utilizada, o tempo desde a última dose e os riscos clínicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-90",
+      "topic": "opioides — efeitos sobre hormônios hipofisários",
+      "statement": "Qual alteração hormonal pode ocorrer com uso de opioides?",
+      "options": [
+        {
+          "body": "Redução de prolactina como efeito constante.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Aumento de LH.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento de TSH.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Aumento de GH.",
+          "is_correct": true,
+          "position": 4
+        },
+        {
+          "body": "Aumento de GH com inibição de alguns outros eixos hormonais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Opioides podem inibir a liberação de LH, CRF e TSH, além de aumentar prolactina e GH. A supressão gonadal pode contribuir para redução de libido e hipogonadismo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-91",
+      "topic": "superdosagem de opioides — recorrência da depressão respiratória",
+      "statement": "Paciente melhora após naloxona intravenosa por superdosagem de opioide, mas volta a ficar sonolento e hipoventilar poucos minutos depois. Qual é o próximo passo apropriado?",
+      "options": [
+        {
+          "body": "Administrar flumazenil sem outra avaliação.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Repetir apenas exames eletrolíticos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Realizar tomografia craniana como primeira medida em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Suspender monitorização porque a primeira dose funcionou.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Iniciar infusão de naloxona e manter monitorização respiratória.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A duração de ação da naloxona pode ser menor que a do opioide. A recorrência de sedação e hipoventilação pode exigir doses repetidas ou infusão contínua, com monitorização e suporte ventilatório.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-92",
+      "topic": "cocaína — complicações cardiovasculares",
+      "statement": "Qual alternativa identifica corretamente as complicações associadas ao uso de cocaína?",
+      "options": [
+        {
+          "body": "Vasoconstrição arterial.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Aumento da demanda miocárdica de oxigênio.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Taquicardia e risco trombótico.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Nenhuma das complicações cardiovasculares listadas ocorre com cocaína.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Todas as alternativas A, B e C são complicações possíveis.",
+          "is_correct": true,
+          "position": 5
+        }
+      ],
+      "explanation": "A cocaína aumenta atividade simpática, causa vasoconstrição, taquicardia e elevação da demanda de oxigênio, além de favorecer eventos trombóticos e isquemia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "X-93",
+      "topic": "uso problemático de Salvia divinorum — abordagem",
+      "statement": "Pessoa procura ajuda por uso compulsivo de Salvia divinorum e prejuízo funcional. Qual abordagem geral é mais apropriada, considerando a ausência de farmacoterapia específica bem estabelecida?",
+      "options": [
+        {
+          "body": "Acamprosato como tratamento específico aprovado.",
+          "is_correct": false,
+          "position": 1
+        },
+        {
+          "body": "Alprazolam contínuo como terapia de manutenção.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Intervenção comportamental e acompanhamento especializado para uso de substâncias.",
+          "is_correct": true,
+          "position": 3
+        },
+        {
+          "body": "Fluoxetina como antídoto farmacológico específico.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Naloxona como tratamento de primeira linha.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Não há farmacoterapia específica bem estabelecida para dependência de Salvia divinorum. Intervenções comportamentais, avaliação de comorbidades e tratamento individualizado do uso de substâncias são abordagens razoáveis.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}

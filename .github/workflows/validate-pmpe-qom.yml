@@ -1,0 +1,82 @@
+name: PMPE QOM editorial checkpoint
+
+on:
+  push:
+    branches: [content/pmpe-qom-clinica-geral-2026]
+  pull_request:
+    paths:
+      - 'docs/pmpe-qom-clinica-geral-2026/**'
+      - 'content/pmpe-qom-**'
+      - 'scripts/pmpe_*'
+      - '.github/workflows/validate-pmpe-qom.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  checkpoint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check documentation and each significant commit
+        shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          python3 scripts/pmpe_checkpoint.py --check
+          python3 scripts/pmpe_corpus_test.py
+          python3 scripts/pmpe_pmgo_staging.py
+          python3 scripts/pmpe_pmrn_staging.py
+          python3 scripts/pmpe_ibfc_staging.py
+          python3 scripts/pmpe_iaupe_staging.py
+          python3 scripts/pmpe_incremental_staging.py
+          python3 scripts/pmpe_incremental_ibfc_staging.py
+          python3 scripts/pmpe_incremental_ibfc_next_staging.py
+          python3 scripts/pmpe_incremental_064_staging.py
+          python3 scripts/pmpe_incremental_065_staging.py
+          python3 scripts/pmpe_review_cycle_test.py
+          python3 scripts/pmpe_exu_reuse.py --check
+          python3 scripts/pmpe_exu_reuse_067.py --check
+          python3 scripts/pmpe_medical_lessons.py --check
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+            base="$PR_BASE_SHA"
+          else
+            base="$BEFORE_SHA"
+          fi
+          if [[ -z "$base" || "$base" =~ ^0+$ ]]; then
+            base="$(git rev-parse "$HEAD_SHA^")"
+          fi
+          while IFS= read -r commit; do
+            parent="$(git rev-parse "$commit^")"
+            python3 scripts/pmpe_checkpoint.py --check --base "$parent" --head "$commit"
+          done < <(git rev-list --reverse --first-parent "$base..$HEAD_SHA")
+
+  staging-import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: apps/api/go.mod
+          cache-dependency-path: apps/api/go.sum
+      - name: Validate all editorial manifests with the real importer (no database)
+        working-directory: apps/api
+        env:
+          DATABASE_URL: ''
+        run: |
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/pmgo-2022.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/pmrn-2022.json --dry-run
+
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/ibfc-2023.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/iaupe-2018-hp.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-061.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-062.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-063.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-064.json --dry-run
+          go run ./cmd/content-import --file ../../content/pmpe-qom-clinica-geral-2026/staging/incremental-065.json --dry-run

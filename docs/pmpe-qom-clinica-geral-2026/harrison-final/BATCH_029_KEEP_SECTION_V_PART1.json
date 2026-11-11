@@ -1,0 +1,964 @@
+{
+  "schema": "aprova.harrison-remediation.v1",
+  "batch": "029-KEEP-V-P1",
+  "status": "PREPARED_QA",
+  "counts": {
+    "total": 28,
+    "keep_adapted": 28,
+    "discarded": 0
+  },
+  "questions": [
+    {
+      "source_id": "V-1",
+      "topic": "insuficiência respiratória hipercápnica — intoxicação por opioide",
+      "statement": "Homem encontrado inconsciente apresenta frequência respiratória de 8/min, hipoxemia e gasometria com acidemia e PaCO₂ muito elevada. Há antecedente de uso de opioides. Qual é a causa mais provável?",
+      "options": [
+        {
+          "body": "Depressão ventilatória por opioide.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Crise asmática isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pneumonia pneumocócica como explicação mais provável para a hipoventilação profunda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumonia por Pneumocystis como causa típica de bradipneia e hipercapnia aguda.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Embolia pulmonar como causa habitual de hipercapnia por hipoventilação.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Bradipneia, hipercapnia e acidemia sugerem hipoventilação alveolar; no contexto de uso de opioides, intoxicação é uma causa prioritária. Suporte ventilatório e naloxona devem ser considerados conforme o estado clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-2",
+      "topic": "artrite reumatoide — doença pulmonar intersticial",
+      "statement": "Paciente com artrite reumatoide e dispneia progressiva apresenta padrão restritivo na espirometria. Qual achado adicional favorece doença pulmonar intersticial associada à artrite reumatoide, em vez de restrição extrapulmonar isolada por deformidade torácica?",
+      "options": [
+        {
+          "body": "TLC reduzida e DLCO reduzida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "TLC reduzida com DLCO preservada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TLC normal e DLCO normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "TLC aumentada com DLCO aumentada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Relação FEV₁/FVC reduzida como único achado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doença intersticial costuma causar restrição e redução da capacidade de difusão. Restrição por cifoescoliose pode reduzir volumes com DLCO relativamente preservada, dependendo do contexto.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-3",
+      "topic": "estenose subglótica pós-intubação — curva fluxo-volume",
+      "statement": "Após ventilação mecânica prolongada, paciente desenvolve dispneia progressiva e sibilo bifásico mais audível sobre a traqueia. A curva fluxo-volume mostra limitação fixa do fluxo inspiratório e expiratório. Qual causa é mais provável?",
+      "options": [
+        {
+          "body": "Estenose subglótica adquirida após intubação.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "DPOC isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Fibrose pulmonar idiopática.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corpo estranho aspirado que causa obstrução variável de um brônquio segmentar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Paralisia unilateral de prega vocal como explicação obrigatória para limitação fixa inspiratória e expiratória.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Intubação prolongada pode causar estenose subglótica ou traqueal. A obstrução fixa de via aérea superior pode achatar os ramos inspiratório e expiratório da curva fluxo-volume.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-4",
+      "topic": "miastenia gravis — função pulmonar",
+      "statement": "Qual padrão de função pulmonar é compatível com fraqueza dos músculos respiratórios por miastenia gravis?",
+      "options": [
+        {
+          "body": "TLC e capacidade vital reduzidas, relação FEV₁/FVC preservada e pressão inspiratória máxima diminuída.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "TLC aumentada e relação FEV₁/FVC reduzida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TLC reduzida com pressão inspiratória máxima sempre normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Volumes e força inspiratória invariavelmente normais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "DLCO muito elevada como marcador específico de fraqueza neuromuscular.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Fraqueza neuromuscular pode reduzir volumes pulmonares e pressões respiratórias máximas, sem produzir necessariamente obstrução ao fluxo. A avaliação seriada é importante quando há risco de crise miastênica.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-5",
+      "topic": "fibrose pulmonar idiopática — função pulmonar",
+      "statement": "Qual padrão de função pulmonar é mais compatível com fibrose pulmonar idiopática estabelecida?",
+      "options": [
+        {
+          "body": "TLC, capacidade vital e volume residual reduzidos, relação FEV₁/FVC preservada ou aumentada e DLCO reduzida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "TLC e volume residual muito aumentados com relação FEV₁/FVC reduzida.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TLC aumentada e DLCO aumentada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Obstrução isolada com DLCO sempre normal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão inspiratória máxima reduzida como achado definidor.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A fibrose pulmonar produz padrão restritivo e redução da difusão. A confirmação diagnóstica integra história, tomografia de alta resolução e, em casos selecionados, avaliação multidisciplinar ou histologia.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-6",
+      "topic": "hipertensão arterial pulmonar familiar — função pulmonar",
+      "statement": "Em um paciente com hipertensão arterial pulmonar familiar, qual padrão pode ser observado na espirometria e nos volumes pulmonares, apesar da doença vascular pulmonar?",
+      "options": [
+        {
+          "body": "Volumes e relação FEV₁/FVC frequentemente preservados, embora a DLCO possa estar reduzida.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Obstrução grave com aumento obrigatório do volume residual.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Restrição intensa com pressão inspiratória máxima muito baixa em todos os casos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Padrão de enfisema obrigatório.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A hipertensão pulmonar sempre causa TLC extremamente elevada.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "As provas de função pulmonar podem ser relativamente preservadas na hipertensão arterial pulmonar, embora a DLCO frequentemente esteja reduzida. Os resultados devem ser integrados ao ecocardiograma e ao cateterismo direito.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-7",
+      "topic": "DPOC — volumes pulmonares",
+      "statement": "Qual padrão de função pulmonar é mais compatível com DPOC enfisematosa com aprisionamento aéreo?",
+      "options": [
+        {
+          "body": "TLC aumentada, capacidade vital reduzida e relação FEV₁/FVC diminuída.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "TLC reduzida e relação FEV₁/FVC aumentada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "TLC e volume residual reduzidos com DLCO sempre normal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Relação FEV₁/FVC normal obrigatoriamente.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pressão inspiratória máxima reduzida como principal marcador de obstrução.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A DPOC causa limitação persistente ao fluxo expiratório; o enfisema pode elevar TLC e volume residual por hiperinsuflação e aprisionamento aéreo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-8",
+      "topic": "hipoxemia grave — shunt intrapulmonar",
+      "statement": "Paciente com pneumonia multilobar apresenta PaO₂ de 54 mmHg mesmo recebendo FiO₂ de 1,0 e PEEP elevada. Qual mecanismo explica melhor a hipoxemia refratária?",
+      "options": [
+        {
+          "body": "Shunt intrapulmonar por unidades perfundidas, mas pouco ou nada ventiladas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Hipoventilação isolada.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Aumento isolado do espaço morto.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anemia sem alteração da pressão arterial de oxigênio.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Redução da demanda metabólica de oxigênio.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O shunt ocorre quando sangue atravessa regiões perfundidas sem ventilação adequada e responde pouco ao aumento da FiO₂. Pneumonia extensa e ARDS podem produzir esse mecanismo.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-9",
+      "topic": "enfisema — capacidade residual funcional",
+      "statement": "Qual doença tende a aumentar a capacidade residual funcional por perda do recolhimento elástico e aprisionamento aéreo?",
+      "options": [
+        {
+          "body": "Enfisema pulmonar.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Fibrose pulmonar idiopática.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Miastenia gravis com fraqueza diafragmática.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Obesidade grave, como regra.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Secção medular torácica com paralisia abdominal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A perda do recolhimento elástico no enfisema favorece hiperinsuflação e aumento da capacidade residual funcional. Fraqueza muscular, obesidade e fibrose tendem a reduzir volumes pulmonares.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-10",
+      "topic": "asma aguda — mecanismo de hipoxemia",
+      "statement": "Durante exacerbação asmática, paciente apresenta hipoxemia que melhora acentuadamente após oxigênio suplementar. Qual mecanismo explica melhor a hipoxemia inicial?",
+      "options": [
+        {
+          "body": "Desequilíbrio ventilação/perfusão.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Shunt anatômico fixo como mecanismo obrigatório.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Hipoventilação alveolar isolada com PaCO₂ sempre elevada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Defeito de difusão isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Redução da concentração de hemoglobina como causa da PaO₂ baixa.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Na exacerbação asmática, a obstrução heterogênea das vias aéreas cria regiões com baixa relação ventilação/perfusão. A hipoxemia geralmente melhora com oxigênio; elevação ou normalização da PaCO₂ em crise grave pode indicar fadiga.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-11",
+      "topic": "doença intersticial pulmonar — investigação por imagem",
+      "statement": "Homem com dispneia progressiva, tosse seca, crepitações bibasais, baqueteamento digital, padrão restritivo e DLCO reduzida precisa investigar doença intersticial. Qual exame é mais útil para caracterizar o padrão pulmonar?",
+      "options": [
+        {
+          "body": "Tomografia computadorizada de tórax de alta resolução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "PET scan como primeiro exame em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Teste ergométrico nuclear como exame definidor da etiologia pulmonar.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Radiografia abdominal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Broncoscopia com biópsia transbrônquica obrigatória antes de qualquer imagem de alta resolução.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A TC de alta resolução caracteriza padrões de doença intersticial e ajuda a direcionar a investigação. Biópsia é reservada a casos em que história, imagem e avaliação multidisciplinar não estabelecem o diagnóstico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-12",
+      "topic": "sarcoidose pulmonar — confirmação histológica",
+      "statement": "Mulher com dispneia, infiltrados peribroncovasculares e linfonodos hilares bilaterais aumentados apresenta suspeita de sarcoidose. Qual procedimento pode obter tecido pulmonar e amostra dos linfonodos com menor invasividade que mediastinoscopia?",
+      "options": [
+        {
+          "body": "Broncoscopia com biópsia transbrônquica e punção aspirativa guiada por ultrassom endobrônquico dos linfonodos.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Biópsia pleural por pleuroscopia como primeiro exame em todos os casos.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Biópsia renal.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Biópsia hepática sem qualquer evidência de acometimento hepático.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Biópsia cirúrgica pulmonar obrigatória em todos os pacientes.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A broncoscopia com amostragem transbrônquica e EBUS pode confirmar granulomas e amostrar linfonodos hilares/mediastinais. É necessário excluir causas infecciosas e outras doenças granulomatosas.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-18",
+      "topic": "pneumonia eosinofílica aguda — tratamento",
+      "statement": "Pessoa previamente saudável retoma tabagismo intenso e, dias depois, desenvolve febre, hipoxemia e infiltrados bilaterais difusos. O lavado broncoalveolar mostra eosinofilia importante e a avaliação inicial não identifica infecção causadora. Qual tratamento é apropriado para pneumonia eosinofílica aguda grave?",
+      "options": [
+        {
+          "body": "Corticosteroide sistêmico, após avaliação e cobertura diagnóstica adequada para excluir infecção.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Apenas aguardar culturas por várias semanas apesar da insuficiência respiratória.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Isoniazida isolada.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Anticoagulação plena como terapia etiológica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Antifúngico tópico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pneumonia eosinofílica aguda pode causar insuficiência respiratória rapidamente progressiva e costuma responder de forma marcante a corticosteroides sistêmicos. A exclusão de infecção e de outras causas permanece necessária.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-19",
+      "topic": "pneumonite de hipersensibilidade — exposição a aves",
+      "statement": "Funcionária de pet shop desenvolve tosse seca e dispneia progressiva após meses limpando gaiolas de aves e répteis. A TC mostra nódulos centrolobulares e vidro fosco; a biópsia evidencia inflamação intersticial linfocitária e granulomas frouxos, com culturas negativas. Qual diagnóstico é mais provável?",
+      "options": [
+        {
+          "body": "Pneumonite de hipersensibilidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Aspergilose invasiva.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Psitacose bacteriana aguda.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sarcoidose como única hipótese possível.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Pneumonia pneumocócica lobar.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Exposição a antígenos de aves, sintomas subagudos, nódulos centrolobulares e inflamação granulomatosa frouxa favorecem pneumonite de hipersensibilidade. Remoção do antígeno é central; corticosteroides dependem da gravidade e da fase.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-22",
+      "topic": "granulomatose eosinofílica com poliangiite — mononeurite",
+      "statement": "Paciente com asma de difícil controle, sintomas constitucionais e nova queda do pé apresenta perda sensitiva no território do nervo fibular. Qual diagnóstico sistêmico deve ser considerado?",
+      "options": [
+        {
+          "body": "Granulomatose eosinofílica com poliangiite (EGPA).",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "AVC cortical como explicação obrigatória do padrão periférico.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Síndrome compartimental sem dor ou edema.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Compressão postural simples como explicação suficiente para asma e sintomas constitucionais.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Esclerose múltipla como causa típica de mononeurite periférica.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Asma, sintomas sistêmicos e mononeurite sugerem EGPA, especialmente se houver eosinofilia ou outros sinais vasculíticos. A investigação e o tratamento dependem do envolvimento orgânico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-23",
+      "topic": "mesotelioma pleural — exposição ao asbesto",
+      "statement": "Ex-trabalhador de estaleiro com décadas de exposição a isolamento apresenta derrame pleural exsudativo, espessamento e calcificações pleurais. Qual característica epidemiológica é compatível com doença pleural relacionada ao asbesto?",
+      "options": [
+        {
+          "body": "A exposição pode ter sido relativamente breve e o período de latência pode alcançar várias décadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "A doença aparece obrigatoriamente no primeiro ano após exposição.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "O tabagismo é a causa necessária de mesotelioma.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Citologia pleural negativa exclui mesotelioma.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "A doença não está associada a exposições ocupacionais.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Doenças pleurais relacionadas ao asbesto podem surgir décadas após a exposição, que não precisa ser prolongada. Citologia negativa não exclui mesotelioma quando a suspeita clínica permanece.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-24",
+      "topic": "pneumonite de hipersensibilidade — exposição a feno mofado",
+      "statement": "Agricultor desenvolve febre, calafrios e dispneia poucas horas após manipular feno mofado; a radiografia mostra infiltrados alveolares bilaterais. Qual mecanismo explica melhor esse quadro agudo?",
+      "options": [
+        {
+          "body": "Resposta inflamatória imunomediada à inalação de antígenos orgânicos do feno, compatível com pneumonite de hipersensibilidade.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Embolia pulmonar por trombo venoso como consequência obrigatória da exposição ao feno.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pneumonia bacteriana lobar causada exclusivamente por pneumococo.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Edema cardiogênico por disfunção ventricular esquerda comprovada.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Asma alérgica isolada, que sempre cursa com infiltrados alveolares difusos.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "O início de sintomas sistêmicos respiratórios após exposição intensa a feno mofado é compatível com pneumonite de hipersensibilidade aguda (pulmão do fazendeiro). O diagnóstico depende da exposição, imagem e avaliação clínica; os antígenos específicos variam.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-25",
+      "topic": "doença pulmonar granulomatosa — exposição a berílio",
+      "statement": "Paciente com padrão intersticial e granulomas não caseosos tem hipótese inicial de sarcoidose. Qual história ocupacional deve levar a investigar doença crônica por berílio, que pode mimetizar sarcoidose?",
+      "options": [
+        {
+          "body": "Exposição direta ou indireta a poeiras de ligas metálicas/berílio, inclusive por contato com roupas de trabalho contaminadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Uso ocasional de lentes de contato.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Trabalho administrativo sem exposição a poeiras ou metais.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Consumo de laticínios pasteurizados.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Atividade física em ambiente externo sem exposição ocupacional relevante.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A doença crônica por berílio pode produzir granulomas não caseosos e imitar sarcoidose. A história ocupacional, inclusive exposição indireta a poeiras contaminadas, é essencial para orientar testes específicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-26",
+      "topic": "silicose e tuberculose latente — conduta",
+      "statement": "Trabalhador de pedreira apresenta radiografia compatível com silicose e teste de infecção tuberculosa positivo, sem sintomas ou achados que confirmem doença ativa. Qual é a conduta apropriada após avaliação para excluir tuberculose ativa?",
+      "options": [
+        {
+          "body": "Oferecer tratamento para infecção tuberculosa latente conforme protocolo vigente, pois a silicose aumenta o risco de progressão para doença ativa.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Assumir tuberculose pulmonar ativa apenas pelo teste positivo, sem investigação adicional.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Não tratar infecção latente em pessoas com silicose.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Realizar cirurgia pulmonar urgente em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Prescrever antifúngico para prevenir tuberculose.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Silicose aumenta o risco de tuberculose ativa. É necessário excluir doença ativa e, se houver infecção latente, escolher um regime preventivo recomendado atualmente, considerando interações e contraindicações.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-27",
+      "topic": "bronquiectasias — exame diagnóstico",
+      "statement": "Paciente apresenta tosse produtiva crônica, grande volume de escarro purulento, hemoptise ocasional e culturas respiratórias repetidamente positivas. Qual exame é mais indicado para confirmar e caracterizar bronquiectasias?",
+      "options": [
+        {
+          "body": "Tomografia computadorizada de tórax de alta resolução.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Radiografia simples como exame confirmatório definitivo.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Broncoscopia obrigatória antes de qualquer imagem.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cintilografia óssea.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste de esforço cardiopulmonar como exame anatômico.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A TC de alta resolução é o principal exame para confirmar bronquiectasias e avaliar sua distribuição. Investigações adicionais procuram causas subjacentes conforme a história e o padrão radiológico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-28",
+      "topic": "síndrome de Sjögren — bronquiectasias e doença intersticial",
+      "statement": "Mulher com infecções respiratórias recorrentes, bronquiectasias leves, artralgias matinais e xeroftalmia apresenta suspeita de doença autoimune. Qual investigação é mais útil?",
+      "options": [
+        {
+          "body": "Fator reumatoide e anticorpos anti-Ro/SSA e anti-La/SSB.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Teste de esforço para isquemia como investigação etiológica principal.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Antígeno urinário de Legionella.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Sorologia para sífilis como teste específico de Sjögren.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "D-dímero isolado.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Xeroftalmia, artralgias e doença pulmonar podem acompanhar síndrome de Sjögren. A investigação inclui autoanticorpos e avaliação objetiva da secura, interpretados no contexto clínico.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-29",
+      "topic": "fibrose cística — teste do suor",
+      "statement": "Adulto jovem com sinusites recorrentes, baixo peso, pólipos nasais e bronquiectasias em lobos superiores está em investigação para fibrose cística. Qual resultado do cloreto no suor, em teste tecnicamente adequado, fornece forte suporte diagnóstico?",
+      "options": [
+        {
+          "body": "Cloreto no suor igual ou superior a 60 mmol/L, com confirmação e interpretação clínica apropriadas.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Cloreto no suor abaixo de 10 mmol/L.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Cloreto no suor abaixo de 30 mmol/L como confirmação definitiva.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Cloreto no suor não tem utilidade diagnóstica.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Apenas cultura positiva para Pseudomonas confirma fibrose cística.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cloreto no suor ≥60 mmol/L apoia fortemente fibrose cística, mas o diagnóstico integra repetição/qualidade do teste, fenótipo e, quando indicado, análise genética de CFTR.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-31",
+      "topic": "fibrose cística — mecanismo das bronquiectasias",
+      "statement": "Qual mecanismo central explica a formação de bronquiectasias na fibrose cística?",
+      "options": [
+        {
+          "body": "Disfunção do CFTR reduz a hidratação da superfície epitelial, prejudica a depuração mucociliar e favorece obstrução e infecção recorrente.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Excesso de surfactante causa destruição direta de todos os brônquios.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "A doença resulta exclusivamente de deficiência de anticorpos.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Obstrução biliar provoca imunodeficiência como único mecanismo pulmonar.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Migração embrionária anormal de células-tronco é a causa principal estabelecida.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "A disfunção do CFTR altera o transporte iônico e a hidratação do muco, comprometendo a depuração mucociliar. Obstrução, infecção e inflamação crônicas contribuem para bronquiectasias.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-33",
+      "topic": "DPOC exacerbada — ventilação não invasiva",
+      "statement": "Paciente com DPOC grave apresenta exacerbação com pH 7,26, PaCO₂ de 78 mmHg, hipoxemia e uso intenso da musculatura acessória, mas permanece cooperativa e protege a via aérea. Qual intervenção reduz a necessidade de intubação e está associada a menor mortalidade nesse cenário?",
+      "options": [
+        {
+          "body": "Ventilação não invasiva com pressão positiva, com monitorização estreita para falha.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Intubação imediata em todos os casos de acidose respiratória, sem tentativa de NIV.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Oxigênio em alta concentração sem controle ou monitorização.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Corticosteroide inalatório isolado.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Sedação profunda sem suporte ventilatório.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "NIV é indicada em exacerbação de DPOC com acidose respiratória hipercápnica quando não há contraindicação e pode reduzir intubação e mortalidade. Deve haver reavaliação frequente e escalonamento rápido se houver falha.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-35",
+      "topic": "DPOC estável — cessação do tabagismo",
+      "statement": "Paciente com DPOC estável usa tiotrópio, tem poucos sintomas e não apresentou exacerbações recentes, mas continua fumando. Qual intervenção tem maior potencial de alterar a evolução da doença?",
+      "options": [
+        {
+          "body": "Aconselhamento estruturado para cessação do tabagismo, com oferta de farmacoterapia quando apropriada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Adicionar corticoide inalatório a todos os pacientes independentemente de sintomas ou exacerbações.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Oxigênio domiciliar sem evidência de hipoxemia crônica grave.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Prescrever antibiótico contínuo como estratégia universal.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Suspender toda atividade física.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Cessar o tabagismo é a intervenção mais importante para reduzir a progressão da DPOC. Apoio comportamental e farmacoterapia, como vareniclina ou outras opções apropriadas, aumentam a chance de sucesso.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-36",
+      "topic": "deficiência de alfa-1 antitripsina — enfisema precoce",
+      "statement": "Adulto de 40 anos com obstrução ao fluxo aéreo e enfisema panacinar predominante nas bases tem história de tabagismo moderado. Qual exame deve ser solicitado?",
+      "options": [
+        {
+          "body": "Dosagem de alfa-1 antitripsina, seguida de confirmação fenotípica/genotípica se indicada.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Anticorpos anti-Ro/SSA.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Pesquisa de ovos e parasitas nas fezes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Antígeno urinário de pneumococo.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Teste tuberculínico como investigação principal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Enfisema precoce, especialmente panacinar e predominante nas bases, é indicação para investigar deficiência de alfa-1 antitripsina, inclusive em pacientes que fumam.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-37",
+      "topic": "fibrose pulmonar idiopática — histopatologia",
+      "statement": "Biópsia cirúrgica de paciente com quadro clínico e tomográfico compatível com fibrose pulmonar idiopática mostra qual padrão histopatológico esperado?",
+      "options": [
+        {
+          "body": "Pneumonia intersticial usual (UIP), com heterogeneidade temporal e espacial da fibrose.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Dano alveolar difuso como padrão obrigatório de doença crônica estável.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Granulomas frouxos como achado definidor.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pneumonia intersticial não específica em todos os casos.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Desquamative interstitial pneumonia como padrão universal.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "UIP é o padrão histopatológico clássico da fibrose pulmonar idiopática, com fibrose heterogênea, focos fibroblásticos e áreas relativamente preservadas. A biópsia não é necessária quando a avaliação multidisciplinar estabelece o diagnóstico por critérios clínico-radiológicos.",
+      "status": "PREPARED_QA"
+    },
+    {
+      "source_id": "V-39",
+      "topic": "pneumonia em organização — tratamento",
+      "statement": "Paciente apresenta tosse, febre baixa, perda ponderal e infiltrados alveolares em placas. A biópsia mostra tecido de granulação preenchendo bronquíolos, ductos alveolares e alvéolos, com inflamação intersticial. Qual tratamento é frequentemente utilizado em doença sintomática após avaliação da causa?",
+      "options": [
+        {
+          "body": "Corticosteroide sistêmico, com dose e duração individualizadas e investigação de causas secundárias.",
+          "is_correct": true,
+          "position": 1
+        },
+        {
+          "body": "Nintedanibe como tratamento universal de primeira linha.",
+          "is_correct": false,
+          "position": 2
+        },
+        {
+          "body": "Anfotericina B em todos os pacientes.",
+          "is_correct": false,
+          "position": 3
+        },
+        {
+          "body": "Pirfenidona como tratamento padrão da pneumonia em organização.",
+          "is_correct": false,
+          "position": 4
+        },
+        {
+          "body": "Nenhum tratamento é eficaz mesmo em doença progressiva.",
+          "is_correct": false,
+          "position": 5
+        }
+      ],
+      "explanation": "Pneumonia em organização sintomática costuma responder a corticosteroides sistêmicos, mas é necessário investigar causas secundárias e monitorar recaídas e efeitos adversos.",
+      "status": "PREPARED_QA"
+    }
+  ]
+}
