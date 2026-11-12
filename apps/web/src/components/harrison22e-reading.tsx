@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { apiFetch } from "@/lib/api";
+import { HARRISON22E_FIGURE_VIEWPORTS, verifyFigureViewport } from "@/lib/harrison22e-figure-viewports";
 
 const IMAGE = /^!\[([^\]]*)\]\(imagens_parte_(\d{2})\/(fig_[\w-]+_p\d+(?:_\d+)?\.png)\)$/;
 
@@ -24,6 +25,7 @@ function Inline({ value }: { value: string }) {
 function SecureFigure({ caption, description, part, filename, mediaBasePath }: {
   caption: string; description?: string; part: string; filename: string; mediaBasePath: string;
 }) {
+  const viewport = HARRISON22E_FIGURE_VIEWPORTS[part + "/" + filename];
   const [src, setSrc] = useState("");
   const [unavailable, setUnavailable] = useState(false);
   useEffect(() => {
@@ -32,15 +34,23 @@ function SecureFigure({ caption, description, part, filename, mediaBasePath }: {
     apiFetch(mediaBasePath + "/" + part + "/" + filename)
       .then(async (res) => {
         if (!res.ok) throw Error("not mounted");
-        objectURL = URL.createObjectURL(await res.blob());
+        const blob = await res.blob();
+        if (viewport) await verifyFigureViewport(blob, viewport.sha256);
+        if (!active) return;
+        objectURL = URL.createObjectURL(blob);
         if (active) setSrc(objectURL);
         else URL.revokeObjectURL(objectURL);
       })
       .catch(() => { if (active) setUnavailable(true); });
     return () => { active = false; if (objectURL) URL.revokeObjectURL(objectURL); };
-  }, [part, filename, mediaBasePath]);
+  }, [part, filename, mediaBasePath, viewport]);
   return <figure className="my-4 rounded-lg border border-slate-200 p-3 dark:border-slate-700">
-    {src ? <img src={src} alt={caption} className="mx-auto max-h-[460px] max-w-full object-contain" />
+    {src ? viewport ? <svg role="img" aria-label={caption}
+      viewBox={`${viewport.x} ${viewport.y} ${viewport.cropWidth} ${viewport.cropHeight}`}
+      width={viewport.cropWidth} height={viewport.cropHeight}
+      className="mx-auto max-h-[460px] max-w-full" style={{ overflow: "hidden" }}>
+      <image href={src} width={viewport.width} height={viewport.height} />
+    </svg> : <img src={src} alt={caption} className="mx-auto max-h-[460px] max-w-full object-contain" />
       : <p className="py-8 text-center text-sm text-slate-500" role="status">
           {unavailable ? "Figura preservada no pacote; arquivo indisponível neste ambiente." : "Carregando figura..."}
         </p>}
@@ -90,7 +100,7 @@ function Reading({ lines, mediaBasePath, figureCaptions }: {
     const image = IMAGE.exec(line);
     if (image) {
       const linked = adjacentFigureCaption(lines, i, image[1]);
-      out.push(<SecureFigure key={i} caption={image[1]} description={linked?.description ?? figureCaptions[image[1]]}
+      out.push(<SecureFigure key={`${mediaBasePath}/${image[2]}/${image[3]}/${i}`} caption={image[1]} description={linked?.description ?? figureCaptions[image[1]]}
         part={image[2]} filename={image[3]} mediaBasePath={mediaBasePath} />);
       i = linked ? linked.nextIndex : i + 1;
       continue;

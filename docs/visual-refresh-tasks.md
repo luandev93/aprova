@@ -54,8 +54,8 @@ não altera a publicação do lote visual/comercial.
   e renumeração de listas da fonte; preservar grants ocultos e histórico.
 - [x] Conferir os quatro hashes de fonte e o índice de 505 capítulos.
 - [x] Fazer triagem visual privada das 133 figuras e registrar achados por hash.
-- [ ] Resolver três casos confirmados de legenda de figura vizinha no mesmo PNG;
-  confrontar suspeitas de recorte/contexto com a fonte paginada original.
+- [x] Corrigir a apresentação das três misturas confirmadas com janelas presas ao SHA original.
+- [ ] Confrontar integridade e suspeitas de recorte/contexto com a fonte paginada original.
 - [ ] Validar corpos/limites clínico-editoriais dos 505 capítulos e direitos.
 
 Detalhes e alcance da revisão: `docs/harrison-22e/REVISAO_EDITORIAL_TECNICA_2026-11-12.md`.

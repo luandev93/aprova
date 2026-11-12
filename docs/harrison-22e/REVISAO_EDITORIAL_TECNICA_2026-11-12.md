@@ -4,6 +4,10 @@ Pedido: revisar editorialmente o pacote e tecnicamente o PR/diffs. Base revisada
 `e578618529608b5290f4fa2639b16a2308e5e26c`. A mesma branch de preparação foi
 mantida; o checkout original e suas alterações sem commit foram preservados.
 
+**Atualização posterior:** as três misturas visuais têm correção de apresentação
+na [nota de correção](CORRECAO_FIGURAS_2026-11-12.md). O registro abaixo preserva
+os achados da revisão original; a fonte não foi reescrita nem aprovada clinicamente.
+
 **Parecer editorial: não liberar em produção.** Há três casos de contexto misto
 confirmados na mídia de origem e 505 corpos/limites sem validação editorial
 completa. A triagem estrutural e visual descrita aqui não é aprovação clínica.

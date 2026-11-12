@@ -27,8 +27,18 @@ assert.equal(diagnostics.length, 0, "Harrison reader TSX must transpile");
 const compiled = new Module(component, module);
 compiled.filename = component;
 compiled.paths = Module._nodeModulePaths(path.dirname(component));
+const viewportPath = path.resolve(__dirname, "../src/lib/harrison22e-figure-viewports.ts");
+const viewportModule = new Module(viewportPath, module);
+viewportModule._compile(ts.transpileModule(fs.readFileSync(viewportPath, "utf8"), {
+  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
+}).outputText, viewportPath);
+const { HARRISON22E_FIGURE_VIEWPORTS, verifyFigureViewport } = viewportModule.exports;
 const defaultRequire = compiled.require.bind(compiled);
 compiled.require = (id) => {
+  if (id === "@/lib/harrison22e-figure-viewports") return viewportModule.exports;
+  // Synthetic loaded media lets SSR inspect the actual SVG branch without
+  // fetching licensed assets or requiring Firebase in this regression.
+  if (id === "react") return { ...React, useState: (value) => [typeof value === "string" ? "blob:synthetic" : value, () => {}] };
   if (id === "@/lib/api") {
     return { apiFetch: () => { throw Error("SSR should not fetch media"); } };
   }
@@ -71,3 +81,28 @@ assert.ok(html.includes("&lt;script&gt;evil()&lt;/script&gt;"),
   "Untrusted text must remain HTML-escaped");
 assert.ok(!html.includes("<script>"), "Reader must never inject source HTML");
 console.log("Harrison 22E TSX rendering PASS: clinical table breaks, bold text, XSS escaping");
+
+async function checkViewports() {
+  assert.equal(Object.keys(HARRISON22E_FIGURE_VIEWPORTS).length, 3);
+  for (const [key, v] of Object.entries(HARRISON22E_FIGURE_VIEWPORTS)) {
+    assert.ok(v.x >= 0 && v.y >= 0 && v.x + v.cropWidth <= v.width && v.y + v.cropHeight <= v.height);
+    const [part, file] = key.split("/");
+    const markup = renderToStaticMarkup(React.createElement(Harrison22EReading, {
+      content: `![Figura sintética](imagens_parte_${part}/${file})`, mediaBasePath: "/private",
+    }));
+    assert.ok(markup.includes(`viewBox="${v.x} ${v.y} ${v.cropWidth} ${v.cropHeight}"`));
+    assert.ok(markup.includes('overflow:hidden') && markup.includes('aria-label="Figura sintética"'));
+    assert.ok(markup.includes(`<image href="blob:synthetic" width="${v.width}" height="${v.height}"`));
+    assert.ok(!markup.includes("<img"), "Reviewed composites must never fall back to showing adjacent figures");
+  }
+  const ordinary = renderToStaticMarkup(React.createElement(Harrison22EReading, {
+    content: "![Comum](imagens_parte_01/fig_1-1_p1.png)", mediaBasePath: "/private",
+  }));
+  assert.ok(ordinary.includes("<img") && !ordinary.includes("<svg"));
+  const blob = new Blob(["synthetic source"]);
+  const hash = require("node:crypto").createHash("sha256").update("synthetic source").digest("hex");
+  await verifyFigureViewport(blob, hash);
+  await assert.rejects(verifyFigureViewport(blob, "0".repeat(64)), /differs/);
+  console.log("Harrison 22E viewports PASS: 3 bounded windows, accessible SVG, ordinary figure unchanged, SHA mismatch rejected");
+}
+checkViewports().catch((error) => { console.error(error); process.exitCode = 1; });

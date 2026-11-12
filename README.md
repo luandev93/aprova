@@ -1,6 +1,6 @@
 # APROVA
 
-> **Harrison 22E — revisão de pré-produção (12/11/2026):** frente isolada no [PR #10](https://github.com/luandev93/aprova/pull/10), sem promoção de produção. Revisão e bloqueios editoriais em [REVISAO_EDITORIAL_TECNICA_2026-11-12.md](docs/harrison-22e/REVISAO_EDITORIAL_TECNICA_2026-11-12.md). Os checkpoints de produção abaixo conservam suas datas históricas.
+> **Harrison 22E — revisão de pré-produção (12/11/2026):** frente isolada no [PR #10](https://github.com/luandev93/aprova/pull/10), sem promoção de produção. Revisão e bloqueios editoriais em [REVISAO_EDITORIAL_TECNICA_2026-11-12.md](docs/harrison-22e/REVISAO_EDITORIAL_TECNICA_2026-11-12.md). Correção das três figuras em [CORRECAO_FIGURAS_2026-11-12.md](docs/harrison-22e/CORRECAO_FIGURAS_2026-11-12.md). Os checkpoints de produção abaixo conservam suas datas históricas.
 
 Plataforma SaaS de preparação para concursos, com trilhas por curso, disciplinas, aulas, questões, correção, simulados, acompanhamento de progresso e administração de alunos.
 

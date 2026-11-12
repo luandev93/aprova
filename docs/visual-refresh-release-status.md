@@ -123,3 +123,8 @@ Toda alteração significativa nesta frente deve atualizar, no mesmo ciclo:
 - documentação de handoff relevante quando houver mudança arquitetural ou operacional.
 
 A retomada futura deve partir desses arquivos e do HEAD da branch, sem depender do histórico do chat.
+
+
+Harrison 22E — 12/11/2026: correção de apresentação das três figuras confirmadas
+na mesma branch do PR #10; detalhes, verificações e limites em
+`docs/harrison-22e/CORRECAO_FIGURAS_2026-11-12.md`. Produção não promovida.
