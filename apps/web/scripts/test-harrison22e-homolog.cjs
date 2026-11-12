@@ -5,6 +5,8 @@
 const { firefox } = require('playwright');
 const { readFileSync, writeFileSync } = require('node:fs');
 const assert = require('node:assert/strict');
+const { createHash } = require('node:crypto');
+const scriptHash=createHash('sha256').update(readFileSync(__filename)).digest('hex');
 const cfg = JSON.parse(readFileSync(process.env.H22_E2E_PRIVATE_FILE, 'utf8'));
 const WEB = 'https://aprova-h22-homolog-web-ps6u3ou3qq-uc.a.run.app';
 const API = 'https://aprova-h22-homolog-api-ps6u3ou3qq-uc.a.run.app';
@@ -19,7 +21,11 @@ async function main() {
  const adminContext = await browser.newContext();
  const studentContext = await browser.newContext();
  const admin = await adminContext.newPage(), student = await studentContext.newPage();
+ const commerceCalls=[];
+ const accessStatus={unauthenticated_http:null,non_admin_http:null};
+ for(const page of [admin,student]) page.on('request',request=>{const path=new URL(request.url()).pathname;if(/^\/api\/(orders|subscriptions|public\/offers)(\/|$)/.test(path)) commerceCalls.push(path);});
  let studentToken = '';
+ let completed = false;
  student.on('request', request => { if(request.url().startsWith(API+'/api/')) studentToken = request.headers().authorization || studentToken; });
  async function login(page, account) {
   await page.goto(WEB+'/login');
@@ -47,7 +53,11 @@ async function main() {
  try {
   await login(student,cfg.accounts.student); await refreshMenu();
   await student.waitForTimeout(1500);
-  assert.equal(await menu.count(),0); pass('login sintético e menu sem acesso');
+  assert.equal(await menu.count(),0);
+  accessStatus.unauthenticated_http=(await studentContext.request.get(API+'/api/student/harrison-22e/catalog')).status();
+  accessStatus.non_admin_http=(await api('/api/admin/access/users')).status();
+  assert.equal(accessStatus.unauthenticated_http,401);assert.equal(accessStatus.non_admin_http,403);
+  pass('login sintético e menu sem acesso');
   await login(admin,cfg.accounts.admin); await admin.goto(WEB+'/admin/access');
   await admin.locator('select').selectOption({label:cfg.accounts.student.email});
   await admin.locator('label.access-module').filter({hasText:'Harrison 22E — Medicina'}).waitFor();
@@ -75,16 +85,22 @@ async function main() {
    await student.getByText('Bloco '+(page+2)+' de ',{exact:false}).waitFor();
   }
   await student.locator('figure img').first().waitFor({timeout:60000});
-  assert.ok(await student.locator('figure img').first().evaluate(img=>img.complete&&img.naturalWidth>0));
+  await student.waitForFunction(()=>{const img=document.querySelector('figure img');return img?.complete&&img.naturalWidth>0;});
   pass('catálogo 20 partes, navegação e figura privada no navegador');
   await student.getByRole('button',{name:'Marcar como concluída',exact:true}).click();
   await student.getByRole('button',{name:'Desfazer conclusão',exact:true}).waitFor();
   const before=await (await api('/api/student/harrison-22e/positions/'+lessonId)).json();
   await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
   await student.locator('#app-sidebar.collapsed').waitFor();assert.ok(await menu.isVisible());
+  await menu.focus();await student.keyboard.press('Enter');
   await student.setViewportSize({width:390,height:844});
   await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
   await student.locator('#app-sidebar.mobile-open').waitFor();assert.ok(await menu.isVisible());
+  await student.keyboard.press('Escape');
+  await student.locator('#app-sidebar.mobile-open').waitFor({state:'hidden'});
+  await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
+  await menu.click();
+  await student.locator('#app-sidebar.mobile-open').waitFor({state:'hidden'});
   pass('menu expandido, recolhido e celular');
   await grant(false); await refreshMenu(); await menu.waitFor({state:'detached',timeout:30000});
   for(const path of ['/api/student/harrison-22e/catalog','/api/student/harrison-22e/lessons/'+lessonId,imagePath,'/api/student/harrison-22e/positions/'+lessonId]) assert.equal((await api(path)).status(),404);
@@ -110,6 +126,7 @@ async function main() {
   assert.equal((await api('/api/student/harrison-22e/catalog')).status(),200);
   await grant(true,"Harrison's 20th — homologação");
   assert.equal((await api('/api/courses/'+h20.course_id)).status(),200);
+  assert.equal(commerceCalls.length,0,'educational flow must not call commerce');
   pass('Harrison 20th amostrado e outro curso: navegação e permissões isoladas');
   await student.goto(WEB+'/harrison-22e');
   await student.getByRole('progressbar',{name:'Posição de leitura',exact:true}).waitFor();
@@ -118,9 +135,15 @@ async function main() {
   if (await student.locator('#app-sidebar').evaluate(el=>el.classList.contains('collapsed'))) await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
   await student.locator('#app-sidebar:not(.collapsed)').waitFor();
   await student.locator('#app-sidebar').screenshot({mask:[student.locator('.sidebar-user-copy')],path:process.env.H22_E2E_SIDEBAR_FILE || '/tmp/h22-sidebar.png'});
+  completed=true;
  } finally {
-  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:results.length===8?'PASS':'INCOMPLETE',checks:results,web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
+  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===8?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
   await browser.close();
  }
 }
-main().catch(error=>{ console.error(error.name+': '+error.message);process.exitCode=1; });
+main().catch(error=>{
+ let message=String(error.message).replace(/authorization:[^\n]*/gi,'authorization: [redacted]').replace(/Bearer\s+[\w.~-]+/gi,'Bearer [redacted]');
+ for(const account of Object.values(cfg.accounts)) message=message.split(account.password).join('[redacted]');
+ for(const value of [cfg.dsn,cfg.firebase.apiKey]) if(value) message=message.split(value).join('[redacted]');
+ console.error(error.name+': '+message);process.exitCode=1;
+});

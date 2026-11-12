@@ -1,0 +1,95 @@
+{
+  "aprova-api": {
+    "active_revisions": [
+      {
+        "revision": "aprova-api-00142-buv",
+        "percent": 100,
+        "image": "us-central1-docker.pkg.dev/aprova-33/aprova/api@sha256:d5b88de70e7e04bc85c0231ef1523b29b1e102e0f47e0a9511f9aefd3e667980",
+        "digest": "us-central1-docker.pkg.dev/aprova-33/aprova/api@sha256:d5b88de70e7e04bc85c0231ef1523b29b1e102e0f47e0a9511f9aefd3e667980",
+        "labels": {
+          "cloud.googleapis.com/location": "us-central1",
+          "release-commit": "a5908f17",
+          "release-scope": "pmpe-progress",
+          "run.googleapis.com/startupProbeType": "Default",
+          "serving.knative.dev/configuration": "aprova-api",
+          "serving.knative.dev/configurationGeneration": "129",
+          "serving.knative.dev/route": "aprova-api",
+          "serving.knative.dev/service": "aprova-api",
+          "serving.knative.dev/serviceUid": "991159d0-5fa3-4bf7-95ca-ca17dbf0b6a2"
+        }
+      }
+    ],
+    "latest_ready": "aprova-api-00142-buv"
+  },
+  "aprova-web": {
+    "active_revisions": [
+      {
+        "revision": "aprova-web-00136-feg",
+        "percent": 100,
+        "image": "us-central1-docker.pkg.dev/aprova-33/aprova/web@sha256:4daf679186420f703d492bbfe3b96877d6a8a4dc6d8e92a25bcf8494d86d962e",
+        "digest": "us-central1-docker.pkg.dev/aprova-33/aprova/web@sha256:4daf679186420f703d492bbfe3b96877d6a8a4dc6d8e92a25bcf8494d86d962e",
+        "labels": {
+          "cloud.googleapis.com/location": "us-central1",
+          "release-commit": "ee4efe93",
+          "release-scope": "pmpe-progress",
+          "run.googleapis.com/startupProbeType": "Default",
+          "serving.knative.dev/configuration": "aprova-web",
+          "serving.knative.dev/configurationGeneration": "118",
+          "serving.knative.dev/route": "aprova-web",
+          "serving.knative.dev/service": "aprova-web",
+          "serving.knative.dev/serviceUid": "33873d69-e438-4781-a712-bca12c30a3a3"
+        }
+      }
+    ],
+    "latest_ready": "aprova-web-00136-feg"
+  },
+  "aprova-h22-homolog-api": {
+    "active_revisions": [
+      {
+        "revision": "aprova-h22-homolog-api-00002-4sg",
+        "percent": 100,
+        "image": "us-central1-docker.pkg.dev/aprova-33/aprova/h22-api@sha256:eb3d3712c32107229b91f7f9b4848b4b1a784dde4fdfaf71f5a6579e8d7a369c",
+        "digest": "us-central1-docker.pkg.dev/aprova-33/aprova/h22-api@sha256:eb3d3712c32107229b91f7f9b4848b4b1a784dde4fdfaf71f5a6579e8d7a369c",
+        "labels": {
+          "client.knative.dev/nonce": "qapgvmrjqt",
+          "cloud.googleapis.com/location": "us-central1",
+          "release-commit": "f5fc4ac4",
+          "run.googleapis.com/startupProbeType": "Default",
+          "serving.knative.dev/configuration": "aprova-h22-homolog-api",
+          "serving.knative.dev/configurationGeneration": "2",
+          "serving.knative.dev/route": "aprova-h22-homolog-api",
+          "serving.knative.dev/service": "aprova-h22-homolog-api",
+          "serving.knative.dev/serviceUid": "e226b680-5de6-4466-8330-2eeb3c7e97f7"
+        }
+      }
+    ],
+    "latest_ready": "aprova-h22-homolog-api-00002-4sg"
+  },
+  "aprova-h22-homolog-web": {
+    "active_revisions": [
+      {
+        "revision": "aprova-h22-homolog-web-00003-pvk",
+        "percent": 100,
+        "image": "us-central1-docker.pkg.dev/aprova-33/aprova/h22-web@sha256:d9d5497cda1a50d94e1d8341558466c8f7765b8779bc0275695d8181f26867ee",
+        "digest": "us-central1-docker.pkg.dev/aprova-33/aprova/h22-web@sha256:d9d5497cda1a50d94e1d8341558466c8f7765b8779bc0275695d8181f26867ee",
+        "labels": {
+          "app": "aprova22e",
+          "client.knative.dev/nonce": "lqwixsdxmv",
+          "cloud.googleapis.com/location": "us-central1",
+          "costwatch": "true",
+          "env": "homolog",
+          "environment": "homolog",
+          "purpose": "harrison22e",
+          "release-commit": "f5fc4ac4",
+          "run.googleapis.com/startupProbeType": "Default",
+          "serving.knative.dev/configuration": "aprova-h22-homolog-web",
+          "serving.knative.dev/configurationGeneration": "3",
+          "serving.knative.dev/route": "aprova-h22-homolog-web",
+          "serving.knative.dev/service": "aprova-h22-homolog-web",
+          "serving.knative.dev/serviceUid": "5858e807-0b64-4190-83e5-9112da5f10ff"
+        }
+      }
+    ],
+    "latest_ready": "aprova-h22-homolog-web-00003-pvk"
+  }
+}
