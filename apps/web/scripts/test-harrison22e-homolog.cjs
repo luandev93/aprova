@@ -87,9 +87,17 @@ async function main() {
   await student.locator('figure img').first().waitFor({timeout:60000});
   await student.waitForFunction(()=>{const img=document.querySelector('figure img');return img?.complete&&img.naturalWidth>0;});
   pass('catálogo 20 partes, navegação e figura privada no navegador');
+  // Persist a genuinely nonzero bookmark even when the first figure happens
+  // to be in block zero. A default page=0 must not masquerade as persistence.
+  const readingProgress=student.getByRole('progressbar',{name:'Posição de leitura',exact:true});
+  const currentBlock=Number(await readingProgress.getAttribute('aria-valuenow'));
+  await student.getByRole('button',{name:'Próximo',exact:true}).click();
+  await student.waitForFunction(expected=>document.querySelector('[aria-label="Posição de leitura"]')?.getAttribute('aria-valuenow')===String(expected),currentBlock+1);
+  await student.getByText('Posição salva',{exact:true}).waitFor();
   await student.getByRole('button',{name:'Marcar como concluída',exact:true}).click();
   await student.getByRole('button',{name:'Desfazer conclusão',exact:true}).waitFor();
   const before=await (await api('/api/student/harrison-22e/positions/'+lessonId)).json();
+  assert.ok(before.page>0,'nonzero saved position required');
   await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
   await student.locator('#app-sidebar.collapsed').waitFor();assert.ok(await menu.isVisible());
   await menu.focus();await student.keyboard.press('Enter');

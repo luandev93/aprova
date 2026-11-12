@@ -138,3 +138,9 @@ exige plano específico e snapshot, nunca exclusão de progresso como rollback.
 - Autorização explícita de promoção e de público elegível: pendente.
 
 Os testes técnicos não substituem nenhum desses quatro itens.
+
+## Aceite técnico da candidata
+
+O fluxo real publicado passou em 8/8 verificações; ver
+[ACEITE_PRE_PRODUCAO_2026-11-12.md](ACEITE_PRE_PRODUCAO_2026-11-12.md).
+O aceite técnico não remove os quatro gates de revisão/autorização acima.
