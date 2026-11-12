@@ -99,6 +99,22 @@ async function checkViewports() {
     content: "![Comum](imagens_parte_01/fig_1-1_p1.png)", mediaBasePath: "/private",
   }));
   assert.ok(ordinary.includes("<img") && !ordinary.includes("<svg"));
+  if (process.env.H22_ORIGINAL_ZIP_DIR) {
+    const { execFileSync } = require("node:child_process");
+    const { createHash } = require("node:crypto");
+    const ledger = JSON.parse(fs.readFileSync(path.resolve(__dirname, "../../../content/harrison-22e/manifests/packages-01-04-ledger.json"), "utf8"));
+    for (const [key, v] of Object.entries(HARRISON22E_FIGURE_VIEWPORTS)) {
+      const [part, file] = key.split("/");
+      const entry = ledger.packages.find((item) => item.parts.includes(Number(part)));
+      const zip = path.join(process.env.H22_ORIGINAL_ZIP_DIR, entry.file);
+      assert.equal(createHash("sha256").update(fs.readFileSync(zip)).digest("hex"), entry.sha256);
+      const raw = execFileSync("unzip", ["-p", zip, `imagens_parte_${part}/${file}`], { maxBuffer: 8 * 1024 * 1024 });
+      assert.equal(createHash("sha256").update(raw).digest("hex"), v.sha256);
+      assert.equal(raw.readUInt32BE(16), v.width);
+      assert.equal(raw.readUInt32BE(20), v.height);
+    }
+    console.log("Private source verification PASS: canonical ZIP ledger, three PNG hashes and dimensions; no media exported");
+  }
   const blob = new Blob(["synthetic source"]);
   const hash = require("node:crypto").createHash("sha256").update("synthetic source").digest("hex");
   await verifyFigureViewport(blob, hash);
