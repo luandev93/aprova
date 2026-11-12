@@ -18,6 +18,7 @@ SHA mais recente estão nos [checks do PR](https://github.com/luandev93/aprova/p
 | P1 | O leitor usava somente `ol start`; saltos e reinícios viravam sequência automática, alterando a numeração de instruções | Cada `li` recebe seu número original. Encontrados dois casos reais (parte 12, linhas 28678 e 29076), além da regressão React sintética |
 | P2 | Painéis com snapshot antigo podiam apagar uma concessão feita em outra sessão | Painel envia `base_module_ids`; API retorna 409 sem mutação quando o snapshot diverge. Erro fica visível fora da confirmação e orienta atualizar |
 | P2 | Permissão do menu não era vinculada ao UID e consulta sem resposta podia bloquear revalidações indefinidamente | Estado identificado por UID, AbortController e limite de 10s; resposta obsoleta não restabelece permissão. Teste real inclui falha de transporte e recuperação |
+| P2 | Trocas rápidas de partes podiam reabrir a resposta mais antiga; gravações fora de ordem podiam recuar o bookmark | Versão de navegação descarta respostas antigas; fila de escritas preserva ordem e UID. Cenários reais com atraso induzido exercitam seleção e posição final |
 | P2 | Falha ao salvar mantinha confirmação aberta, deixando a mensagem inline atrás do diálogo modal | Fechar a confirmação no erro, mantendo seleção pendente e mostrando orientação localizada |
 
 Concessões ocultas/inativas permanecem preservadas. Nova concessão explícita de
@@ -86,7 +87,7 @@ de promoção/rollback. A base de produção referenciada continua sendo API
 
 Os resultados anteriores de 8/8 navegador, carga real e 1.926 imagens continuam
 como histórico da base, não como aceite automático das correções desta revisão.
-A nova execução deve registrar seu SHA/digests e o novo cenário de timeout.
+A nova execução deve registrar seu SHA/digests e os novos cenários de timeout e concorrência de leitura.
 Nenhuma produção, matrícula real, aprovação médica ou confirmação de direitos
 foi executada ou inferida nesta revisão.
 

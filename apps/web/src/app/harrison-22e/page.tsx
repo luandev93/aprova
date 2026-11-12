@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
 import { Harrison22EReading } from "@/components/harrison22e-reading";
 import { apiFetch } from "@/lib/api";
+import { getFirebaseAuth } from "@/lib/firebase";
 import { getHarrison22EReadingPosition, saveHarrison22EReadingPosition } from "@/lib/student-api";
 
 type LessonIndex = { id: string; title: string; completed: boolean };
@@ -41,24 +42,38 @@ export default function Harrison22EStudy() {
   const [saveStatus, setSaveStatus] = useState("");
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => new Set());
   const [completionBusy, setCompletionBusy] = useState(false);
+  const navigationVersion = useRef(0);
+  const bookmarkWrites = useRef<Promise<unknown>>(Promise.resolve());
+
+  async function saveBookmark(id: string, page: number) {
+    const owner = user?.uid;
+    const operation = bookmarkWrites.current.catch(() => undefined).then(() => {
+      if (getFirebaseAuth().currentUser?.uid !== owner) throw Error("Sua conta mudou. Abra a leitura novamente.");
+      return saveHarrison22EReadingPosition(id, page);
+    });
+    bookmarkWrites.current = operation;
+    await operation;
+  }
   const allLessons = useMemo(() => catalog?.parts.flatMap((p) => p.lessons) ?? [], [catalog]);
   const currentIndex = allLessons.findIndex((x) => x.id === position?.id);
 
   async function chooseLesson(id: string) {
+    const version = ++navigationVersion.current;
     setReading(null);
     setError("");
     setSaveStatus("");
     try {
       const last = await getHarrison22EReadingPosition(id);
-      setPosition({ id, page: last.page });
+      if (version === navigationVersion.current) setPosition({ id, page: last.page });
     } catch (err) {
-      setError(String(err));
+      if (version === navigationVersion.current) setError(String(err));
     }
   }
 
   useEffect(() => {
     if (!user) return;
     let live = true;
+    const version = ++navigationVersion.current;
     query<Catalog>(BASE + "/catalog")
       .then(async (data) => {
         if (!live) return;
@@ -67,9 +82,9 @@ export default function Harrison22EStudy() {
         const first = data.parts.flatMap((p) => p.lessons)[0];
         if (first) {
           const saved = await getHarrison22EReadingPosition(first.id);
-          if (live) setPosition({ id: first.id, page: saved.page });
+          if (live && version === navigationVersion.current) setPosition({ id: first.id, page: saved.page });
         }
-      }).catch((err) => { if (live) setError(String(err)); });
+      }).catch((err) => { if (live && version === navigationVersion.current) setError(String(err)); });
     return () => { live = false; };
   }, [user]);
 
@@ -84,13 +99,15 @@ export default function Harrison22EStudy() {
 
   async function goPage(page: number) {
     if (!position) return;
+    const version = ++navigationVersion.current;
     setReading(null);
     setPosition({ id: position.id, page });
     setSaveStatus("Salvando posição…");
     try {
-      await saveHarrison22EReadingPosition(position.id, page);
-      setSaveStatus("Posição salva");
+      await saveBookmark(position.id, page);
+      if (version === navigationVersion.current) setSaveStatus("Posição salva");
     } catch (err) {
+      if (version !== navigationVersion.current) return;
       setSaveStatus("Falha ao salvar a posição");
       setError(String(err));
     }
@@ -98,29 +115,33 @@ export default function Harrison22EStudy() {
 
   async function findInCurrentLesson() {
     if (!position || !term.trim()) return;
+    const version = ++navigationVersion.current;
     try {
       const found = await query<{ line_index: number; page: number }>(
         BASE + "/lessons/" + position.id + "?find=" + encodeURIComponent(term.trim()),
       );
+      if (version !== navigationVersion.current) return;
       if (found.line_index < 0) { setError("Termo não encontrado nesta leitura."); return; }
       setError("");
       await goPage(found.page);
-    } catch (err) { setError(String(err)); }
+    } catch (err) { if (version === navigationVersion.current) setError(String(err)); }
   }
 
   async function jumpToChapter(part: Part, chapter: ChapterReference) {
     const lesson = part.lessons[0];
     if (!lesson) { setError("Leitura desta parte ainda não disponível."); return; }
+    const version = ++navigationVersion.current;
     setError("");
     try {
       const location = await query<{ page: number; approximate: boolean; basis: string }>(
         BASE + "/lessons/" + lesson.id + "?chapter=" + chapter.number,
       );
+      if (version !== navigationVersion.current) return;
       setReading(null);
       setPosition({ id: lesson.id, page: location.page });
       setSaveStatus("Localização aproximada pela página impressa");
-      await saveHarrison22EReadingPosition(lesson.id, location.page);
-    } catch (err) { setError(String(err)); }
+      await saveBookmark(lesson.id, location.page);
+    } catch (err) { if (version === navigationVersion.current) setError(String(err)); }
   }
 
   async function setReadingComplete(completed: boolean) {

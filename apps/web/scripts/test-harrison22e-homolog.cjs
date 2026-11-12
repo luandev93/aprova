@@ -68,6 +68,23 @@ async function main() {
   const catalogRes=await api('/api/student/harrison-22e/catalog');assert.equal(catalogRes.status(),200);
   const catalog=await catalogRes.json();assert.equal(catalog.parts.length,20);
   const lessonId=catalog.parts[0].lessons[0].id;
+  // Delay the second part's bookmark while choosing the third part. The
+  // slower response must never reopen the older selection.
+  const second=catalog.parts[1].lessons[0],third=catalog.parts[2].lessons[0];
+  const slowBookmark=API+'/api/student/harrison-22e/positions/'+second.id;
+  await student.route(slowBookmark,async route=>{
+    await new Promise(resolve=>setTimeout(resolve,2000));await route.continue();
+  });
+  const slowRequest=student.waitForRequest(request=>request.url()===slowBookmark);
+  await student.getByRole('button',{name:second.title,exact:true}).click();await slowRequest;
+  await student.getByRole('button',{name:third.title,exact:true}).click();
+  await student.locator('h2.text-lg').filter({hasText:third.title}).waitFor();
+  await student.waitForTimeout(2500);
+  assert.equal(await student.locator('h2.text-lg').innerText(),third.title);
+  await student.unroute(slowBookmark);
+  await student.getByRole('button',{name:catalog.parts[0].lessons[0].title,exact:true}).click();
+  await student.locator('h2.text-lg').filter({hasText:catalog.parts[0].lessons[0].title}).waitFor();
+  pass('troca rápida de partes ignora resposta antiga de posição');
   // Source search navigates to an existing figure without exposing book content
   // in logs. Choose the first source image from a bounded API page scan.
   let imagePath, imagePage;
@@ -94,6 +111,21 @@ async function main() {
   await student.getByRole('button',{name:'Próximo',exact:true}).click();
   await student.waitForFunction(expected=>document.querySelector('[aria-label="Posição de leitura"]')?.getAttribute('aria-valuenow')===String(expected),currentBlock+1);
   await student.getByText('Posição salva',{exact:true}).waitFor();
+  const savePath=API+'/api/student/harrison-22e/positions/'+lessonId;
+  let delayedWrite=false;
+  await student.route(savePath,async route=>{
+    if(route.request().method()==='PUT'&&!delayedWrite){delayedWrite=true;await new Promise(resolve=>setTimeout(resolve,2000));}
+    await route.continue();
+  });
+  const raceBlock=Number(await readingProgress.getAttribute('aria-valuenow'));
+  for(let advance=1;advance<=2;advance++){
+    await student.getByRole('button',{name:'Próximo',exact:true}).click();
+    await student.waitForFunction(expected=>document.querySelector('[aria-label="Posição de leitura"]')?.getAttribute('aria-valuenow')===String(expected),raceBlock+advance);
+  }
+  await student.getByText('Posição salva',{exact:true}).waitFor();
+  await student.unroute(savePath);
+  assert.equal((await (await api('/api/student/harrison-22e/positions/'+lessonId)).json()).page,raceBlock+1);
+  pass('gravações consecutivas preservam a posição mais recente');
   await student.getByRole('button',{name:'Marcar como concluída',exact:true}).click();
   await student.getByRole('button',{name:'Desfazer conclusão',exact:true}).waitFor();
   const before=await (await api('/api/student/harrison-22e/positions/'+lessonId)).json();
@@ -158,7 +190,7 @@ async function main() {
   pass('consulta de permissão travada oculta item e recuperação restaura acesso');
   completed=true;
  } finally {
-  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===9?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
+  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===11?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
   await browser.close();
  }
 }

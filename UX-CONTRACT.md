@@ -109,3 +109,7 @@ O menu vincula a permissão ao UID e oculta o item após 10s sem resposta; uma
 resposta antiga não restaura uma permissão expirada ou de outra conta.
 Listas numéricas do leitor preservam o valor de cada item, inclusive saltos e
 reinícios presentes na fonte, sem renumerar instruções clínicas.
+
+Trocar a parte invalida respostas antigas de posição/busca/salto. Escritas de
+bookmark são sequenciais e verificam o UID antes de executar, para impedir
+recuo por respostas fora de ordem ou gravação após troca de conta.
