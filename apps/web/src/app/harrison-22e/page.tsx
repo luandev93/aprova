@@ -31,6 +31,18 @@ async function query<T>(url: string): Promise<T> {
   return response.json() as Promise<T>;
 }
 
+async function queryReading<T>(url: string, onProgress: (percent: number) => void): Promise<T> {
+  onProgress(15);
+  const response = await apiFetch(url);
+  if (!response.ok) throw new Error(response.status === 404
+    ? "Módulo indisponível ou não liberado para esta conta."
+    : "Falha ao carregar o conteúdo (" + response.status + ").");
+  onProgress(55);
+  const data = await response.json() as T;
+  onProgress(85);
+  return data;
+}
+
 export default function Harrison22EStudy() {
   const { user, loading: authLoading } = useAuth();
   const [catalog, setCatalog] = useState<Catalog | null>(null);
@@ -40,6 +52,7 @@ export default function Harrison22EStudy() {
   const [term, setTerm] = useState("");
   const [expanded, setExpanded] = useState(true);
   const [error, setError] = useState("");
+  const [loadProgress, setLoadProgress] = useState(0);
   const [saveStatus, setSaveStatus] = useState("");
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => new Set());
   const [completionBusy, setCompletionBusy] = useState(false);
@@ -92,9 +105,21 @@ export default function Harrison22EStudy() {
   useEffect(() => {
     if (!user || !position) return;
     let live = true;
-    query<ReadingPage>(BASE + "/lessons/" + position.id + "?page=" + position.page)
-      .then((page) => { if (live) setReading(page); })
-      .catch((err) => { if (live) setError(String(err)); });
+    setLoadProgress(0);
+    (async () => {
+      try {
+        const page = await queryReading<ReadingPage>(
+          BASE + "/lessons/" + position.id + "?page=" + position.page,
+          (percent) => { if (live) setLoadProgress(percent); },
+        );
+        if (!live) return;
+        setLoadProgress(100);
+        await new Promise((resolve) => setTimeout(resolve, 180));
+        if (live) setReading(page);
+      } catch (err) {
+        if (live) setError(String(err));
+      }
+    })();
     return () => { live = false; };
   }, [user, position]);
 
@@ -284,7 +309,7 @@ export default function Harrison22EStudy() {
                 onClick={() => position.page+1 < pages ? void goPage(position.page+1) :
                   void chooseLesson(allLessons[currentIndex+1].id)}>Próximo</button>
             </nav>
-          </> : <ReadingLoading />}
+          </> : <ReadingLoading progress={loadProgress} />}
         </section>
       </div>}
     </div>

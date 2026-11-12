@@ -11,10 +11,14 @@ type Part = { id: string; title: string; position: number; lessons: LessonIndex[
 type Catalog = { module_active: boolean; course_published: boolean; parts: Part[] };
 type Article = { id: string; title: string; content_markdown: string; page: number; total_pages: number; total_lines: number; figure_captions?: Record<string, string> };
 
-async function load<T>(url: string): Promise<T> {
+async function load<T>(url: string, onProgress?: (percent: number) => void): Promise<T> {
+  onProgress?.(15);
   const response = await apiFetch(url);
   if (!response.ok) throw Error("Falha ao carregar conteúdo (" + response.status + ").");
-  return response.json() as Promise<T>;
+  onProgress?.(55);
+  const data = await response.json() as T;
+  onProgress?.(85);
+  return data;
 }
 
 export default function Harrison22EPreview() {
@@ -26,6 +30,7 @@ export default function Harrison22EPreview() {
   // (e.g. clicking chapter 1 while already on page 0). Without it the detail
   // is cleared and the loading state never resolves.
   const [reloadKey, setReloadKey] = useState(0);
+  const [loadProgress, setLoadProgress] = useState(0);
   const [expanded, setExpanded] = useState(true);
   const [indexQuery, setIndexQuery] = useState("");
   const [term, setTerm] = useState("");
@@ -41,8 +46,13 @@ export default function Harrison22EPreview() {
   useEffect(() => {
     if (!selected) return;
     let mounted = true;
-    load<Article>("/api/admin/harrison-22e/lessons/" + selected + "?page=" + page)
-      .then((value) => {
+    setLoadProgress(0);
+    load<Article>("/api/admin/harrison-22e/lessons/" + selected + "?page=" + page,
+      (percent) => { if (mounted) setLoadProgress(percent); })
+      .then(async (value) => {
+        if (!mounted) return;
+        setLoadProgress(100);
+        await new Promise((resolve) => setTimeout(resolve, 180));
         if (mounted) { setDetail(value); setError(""); }
       }).catch((err) => { if (mounted) setError(String(err)); });
     return () => { mounted = false; };
@@ -161,7 +171,7 @@ export default function Harrison22EPreview() {
               className="rounded-md bg-blue-700 px-3 py-2 text-sm text-white disabled:opacity-40"
               onClick={() => page + 1 < pages ? setPage(page + 1) : (setSelected(all[selectedIndex + 1].id), setPage(0), setDetail(null))}>Próximo</button>
           </nav>
-        </> : error ? <p className="text-sm text-slate-500">Não foi possível carregar a leitura.</p> : all.length === 0 ? <p className="text-sm text-slate-500">Nenhuma leitura disponível.</p> : <ReadingLoading />}
+        </> : error ? <p className="text-sm text-slate-500">Não foi possível carregar a leitura.</p> : all.length === 0 ? <p className="text-sm text-slate-500">Nenhuma leitura disponível.</p> : <ReadingLoading progress={loadProgress} />}
       </main>
     </div>}
   </div>;
