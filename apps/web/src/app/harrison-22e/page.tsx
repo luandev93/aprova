@@ -173,7 +173,7 @@ export default function Harrison22EStudy() {
       <header>
         <Link className="text-xs text-blue-700 underline" href="/courses">Meus cursos</Link>
         <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-blue-700">Medicina · Material de estudo</p>
-        <h1 className="mt-1 text-2xl font-bold">{catalog?.title ?? "Harrison 22E"}</h1>
+        <h1 className="mt-1 text-2xl font-bold">{catalog?.title ?? "Harrison's 22E"}</h1>
       </header>
       {error && <p role="alert" className="rounded-md border border-red-300 p-3 text-sm text-red-700">{error}</p>}
       {!catalog && !error && <p className="text-sm text-slate-500">Carregando curso...</p>}

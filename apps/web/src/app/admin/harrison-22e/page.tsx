@@ -75,7 +75,7 @@ export default function Harrison22EPreview() {
   return <div className="space-y-4 px-2">
     <header>
       <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">Medicina</p>
-      <h2 className="mt-1 text-2xl font-bold">Harrison 22E</h2>
+      <h2 className="mt-1 text-2xl font-bold">Harrison's 22E</h2>
       <p className="mt-2 text-sm text-slate-500">Explore as partes e os capítulos para iniciar a leitura.</p>
     </header>
     {catalog && <p className="text-sm text-slate-500">

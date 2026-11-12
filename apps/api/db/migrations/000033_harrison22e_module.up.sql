@@ -1,13 +1,13 @@
--- Harrison 22E: separate, unpublished editorial module.
+-- Harrison's 22E: separate, unpublished editorial module.
 -- This migration only seeds metadata; never grants users access or inserts lessons.
 -- No existing course, question, answer, history or progress is modified.
 INSERT INTO modules (name, slug, is_active)
-VALUES ('Harrison 22E — Medicina', 'harrison-22e', false)
+VALUES ('Harrison''s 22E — Medicina', 'harrison-22e', false)
 ON CONFLICT (slug) DO NOTHING;
 
 INSERT INTO courses (title, slug, description, is_published, module_id)
 SELECT
-    'Harrison 22E — Princípios de Medicina Interna',
+    'Harrison''s 22E — Princípios de Medicina Interna',
     'harrison-22e-medicina',
     'Leitura médica em português — revisão editorial pendente.',
     false,
@@ -26,6 +26,6 @@ BEGIN
         WHERE c.slug = 'harrison-22e-medicina'
           AND (m.slug IS DISTINCT FROM 'harrison-22e' OR c.is_published)
     ) THEN
-        RAISE EXCEPTION 'Harrison 22E seed conflict: unexpected course module or published course';
+        RAISE EXCEPTION 'Harrison''s 22E seed conflict: unexpected course module or published course';
     END IF;
 END $$;

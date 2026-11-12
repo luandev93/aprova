@@ -94,10 +94,10 @@ export function AppShell({ user, children }: { user: User; children: React.React
   }, [user.uid, pathname]);
 
   // Administrators always see the module entry (it opens the admin preview);
-  // students only see it once the Harrison 22E module is available to them.
+  // students only see it once the Harrison's 22E module is available to them.
   const harrisonNavVisible = isAdmin || (harrisonAccess?.uid === user.uid && harrisonAccess.allowed);
   const visibleNav = harrisonNavVisible
-    ? [...nav, { href: "/harrison-22e", label: "Harrison 22E", icon: BookIcon }]
+    ? [...nav, { href: "/harrison-22e", label: "Harrison's 22E", icon: BookIcon }]
     : nav;
 
   // The sidebar mirrors the profile photo/avatar. It listens for the local

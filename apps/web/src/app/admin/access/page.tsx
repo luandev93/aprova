@@ -426,7 +426,7 @@ export default function AccessPage() {
       <ConfirmDialog
         open={confirmModules}
         title="Salvar permissões de módulos?"
-        description={`${selectedUser?.email ?? ""}: ${modules.filter((module) => module.enabled !== checked.includes(module.id)).map((module) => `${checked.includes(module.id) ? "liberar" : "revogar"} ${module.name}`).join("; ")}. Progresso e histórico serão preservados. O Harrison 22E não exige compra ou assinatura.`}
+        description={`${selectedUser?.email ?? ""}: ${modules.filter((module) => module.enabled !== checked.includes(module.id)).map((module) => `${checked.includes(module.id) ? "liberar" : "revogar"} ${module.name}`).join("; ")}. Progresso e histórico serão preservados. O Harrison's 22E não exige compra ou assinatura.`}
         confirmLabel={saving ? "Salvando..." : "Salvar permissões"}
         intent="warning"
         busy={saving}
