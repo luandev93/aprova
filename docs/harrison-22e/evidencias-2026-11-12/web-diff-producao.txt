@@ -1,0 +1,18 @@
+ apps/web/.env.example                              |   4 +
+ apps/web/Dockerfile                                |   2 +
+ apps/web/README.md                                 |   6 +
+ apps/web/scripts/test-admin-email.cjs              |  37 +++
+ apps/web/scripts/test-harrison22e-markup.cjs       |  70 ++++++
+ apps/web/src/app/admin/access/page.tsx             |  39 ++-
+ apps/web/src/app/admin/harrison-22e/page.tsx       | 162 +++++++++++++
+ apps/web/src/app/admin/layout.tsx                  |   5 +-
+ apps/web/src/app/admin/page.tsx                    |   9 +
+ apps/web/src/app/courses/page.tsx                  |   2 +-
+ apps/web/src/app/harrison-22e/page.tsx             | 270 +++++++++++++++++++++
+ apps/web/src/app/modulos/[moduleSlug]/page.tsx     |   2 +-
+ apps/web/src/components/app-shell.tsx              |  38 ++-
+ apps/web/src/components/harrison22e-reading.tsx    | 166 +++++++++++++
+ .../src/components/lesson-question-carousel.tsx    |   4 +
+ apps/web/src/lib/admin-email.ts                    |   9 +
+ apps/web/src/lib/student-api.ts                    |  15 ++
+ 17 files changed, 823 insertions(+), 17 deletions(-)

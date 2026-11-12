@@ -80,3 +80,20 @@ Home → preparatórios → detalhe → consulta ao atendimento. public-catalog.
 ## Instalação e condições da conta
 
 Ajuda → tutorial de instalação → instruções por dispositivo; rodapés oferecem o mesmo destino. A regra de sessão única é decisão expressa do proprietário em 06/10/2026, documentada em docs/installation-and-account-help.md e docs/billing-legal-asaas.md. platform-use-terms.ts é a fonte única da cláusula compartilhada com a minuta pública; não há aceite local ou publicação em legal_documents. A integração técnica de sessões deve ser reconciliada com a implementação de produção antes de release.
+
+## Harrison 22E — liberação administrativa (12/11/2026)
+
+Fonte de negócio: solicitação de preparação do Harrison 22E; API `access.go`,
+`harrison22e_student.go` e `harrison22e_position.go`.
+
+- `/admin/access` é o proprietário da concessão/revogação por usuário. O estado salvo
+  aparece em texto; alterações pendentes exigem confirmação pelo ConfirmDialog.
+- O Harrison inativo pode receber uma permissão preparada. A leitura continua
+  dependendo de módulo ativo e curso publicado. Nenhuma aprovação médica é inferida.
+- AppShell mostra o link somente para concessão válida com curso publicado;
+  revalida ao navegar, receber foco e a cada 15 segundos. A API nega imediatamente
+  pedidos posteriores à revogação, incluindo imagem privada e URL direta.
+- Concessão e revogação não apagam posição, conclusão, respostas ou histórico.
+  Oferta, pedido e checkout não são meios de liberar o Harrison 22E.
+- Teste de navegador: `apps/web/scripts/test-harrison22e-homolog.cjs`, somente
+  Firebase e URLs de teste fixadas. Relatórios excluem tokens e conteúdo licenciado.

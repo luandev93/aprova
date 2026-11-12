@@ -321,3 +321,30 @@ func TestHarrison22EMountPrecedence(t *testing.T) {
 		t.Fatalf("specific student reader route was shadowed by the general student router: %d", code)
 	}
 }
+
+func TestHarrison22EAdministrativeAccessNeverCreatesPurchase(t *testing.T) {
+	pool := testPool(t)
+	fixture := seedStudyFixture(t, pool)
+	var moduleID uuid.UUID
+	if err := pool.QueryRow(context.Background(), "SELECT id FROM modules WHERE slug='harrison-22e'").Scan(&moduleID); err != nil {
+		t.Fatal(err)
+	}
+	requestID := uuid.NewString()
+	code, _ := doAuthedJSONAs(t, http.HandlerFunc(createOrderHandler(pool)), fixture.firebaseUID, http.MethodPost, "/", map[string]any{"request_id": requestID, "module_id": moduleID.String(), "accept_legal": true})
+	if code != http.StatusNotFound {
+		t.Fatalf("administrative module accepted purchase: %d", code)
+	}
+	var count int
+	if err := pool.QueryRow(context.Background(), "SELECT count(*) FROM purchase_orders WHERE id=$1", requestID).Scan(&count); err != nil {
+		t.Fatal(err)
+	}
+	if count != 0 {
+		t.Fatal("Harrison created an order")
+	}
+	r := chi.NewRouter()
+	r.Get("/{courseSlug}", publicOfferHandler(pool))
+	code, _ = doJSON(t, r, http.MethodGet, "/harrison-22e-medicina", nil)
+	if code != http.StatusNotFound {
+		t.Fatalf("Harrison advertised a purchase offer: %d", code)
+	}
+}

@@ -1,0 +1,123 @@
+/* Real Firebase + deployed homologation E2E. Never records tokens, passwords,
+ * book text or image bytes. Credentials are read only from a private input file.
+ * NODE_PATH may point to an external Playwright installation. */
+const { firefox } = require('playwright');
+const { readFileSync, writeFileSync } = require('node:fs');
+const assert = require('node:assert/strict');
+const cfg = JSON.parse(readFileSync(process.env.H22_E2E_PRIVATE_FILE, 'utf8'));
+const WEB = 'https://aprova-h22-homolog-web-ps6u3ou3qq-uc.a.run.app';
+const API = 'https://aprova-h22-homolog-api-ps6u3ou3qq-uc.a.run.app';
+assert.equal(cfg.firebase.projectId, 'aprova-h22-test-20261111');
+assert.equal(cfg.accounts.admin.email, 'h22-homolog-admin@example.invalid');
+assert.match(cfg.accounts.student.email, /^h22-.*@example\.invalid$/);
+const regression = JSON.parse(readFileSync(process.env.H22_E2E_FIXTURES_FILE, 'utf8'));
+const results = [];
+function pass(name) { results.push({ name, result: 'PASS' }); console.log(name + ': PASS'); }
+async function main() {
+ const browser = await firefox.launch({ headless: true, executablePath: process.env.H22_FIREFOX_PATH });
+ const adminContext = await browser.newContext();
+ const studentContext = await browser.newContext();
+ const admin = await adminContext.newPage(), student = await studentContext.newPage();
+ let studentToken = '';
+ student.on('request', request => { if(request.url().startsWith(API+'/api/')) studentToken = request.headers().authorization || studentToken; });
+ async function login(page, account) {
+  await page.goto(WEB+'/login');
+  await page.locator('input[type=email]').fill(account.email);
+  await page.locator('input[autocomplete=current-password]').fill(account.password);
+  await page.getByRole('button', {name:'Entrar',exact:true}).click();
+  await page.waitForURL(url => url.pathname !== '/login', {timeout:90000});
+  await page.locator('#app-sidebar').waitFor();
+ }
+ const menu = student.getByRole('link',{name:'Harrison 22E',exact:true});
+ async function refreshMenu() { await student.evaluate(()=>window.dispatchEvent(new Event('focus'))); }
+ async function grant(enabled, moduleName = "Harrison 22E — Medicina") {
+  const row = admin.locator('label.access-module').filter({hasText:moduleName});
+  await row.getByRole('checkbox').setChecked(enabled);
+  await admin.getByRole('button',{name:'Salvar permissões',exact:true}).click();
+  const dialog = admin.getByRole('dialog',{name:'Salvar permissões de módulos?'});
+  await dialog.getByRole('button',{name:'Salvar permissões',exact:true}).click();
+  await dialog.waitFor({state:'hidden'});
+  await admin.getByRole('status').filter({hasText:'Permissões salvas'}).waitFor();
+ }
+ async function api(path) {
+  const res = await studentContext.request.get(API+path,{headers:{Authorization:studentToken}});
+  return res;
+ }
+ try {
+  await login(student,cfg.accounts.student); await refreshMenu();
+  await student.waitForTimeout(1500);
+  assert.equal(await menu.count(),0); pass('login sintético e menu sem acesso');
+  await login(admin,cfg.accounts.admin); await admin.goto(WEB+'/admin/access');
+  await admin.locator('select').selectOption({label:cfg.accounts.student.email});
+  await admin.locator('label.access-module').filter({hasText:'Harrison 22E — Medicina'}).waitFor();
+  await grant(true); pass('admin concede pelo painel sem pagamento');
+  await refreshMenu(); await menu.waitFor({timeout:30000}); await menu.click();
+  await student.getByRole('progressbar',{name:'Posição de leitura',exact:true}).waitFor({timeout:90000});
+  assert.equal(await menu.getAttribute('aria-current'),'page'); pass('menu autorizado e ativo abre leitura');
+  const catalogRes=await api('/api/student/harrison-22e/catalog');assert.equal(catalogRes.status(),200);
+  const catalog=await catalogRes.json();assert.equal(catalog.parts.length,20);
+  const lessonId=catalog.parts[0].lessons[0].id;
+  // Source search navigates to an existing figure without exposing book content
+  // in logs. Choose the first source image from a bounded API page scan.
+  let imagePath, imagePage;
+  for(let page=0;page<12&&!imagePath;page++) {
+   const response=await api('/api/student/harrison-22e/lessons/'+lessonId+'?page='+page);
+   assert.equal(response.status(),200);
+   const reading=await response.json();
+   const match=reading.content_markdown.match(/!\[[^\]]*\]\(imagens_parte_(\d{2})\/(fig_[\w-]+_p\d+(?:_\d+)?\.png)\)/);
+   if(match){imagePath='/api/student/harrison-22e/assets/'+match[1]+'/'+match[2];imagePage=page;}
+  }
+  assert.ok(imagePath,'figure available in first twelve blocks');
+  // Follow the real reader controls to the same block.
+  for(let page=0;page<imagePage;page++) {
+   await student.getByRole('button',{name:'Próximo',exact:true}).click();
+   await student.getByText('Bloco '+(page+2)+' de ',{exact:false}).waitFor();
+  }
+  await student.locator('figure img').first().waitFor({timeout:60000});
+  assert.ok(await student.locator('figure img').first().evaluate(img=>img.complete&&img.naturalWidth>0));
+  pass('catálogo 20 partes, navegação e figura privada no navegador');
+  await student.getByRole('button',{name:'Marcar como concluída',exact:true}).click();
+  await student.getByRole('button',{name:'Desfazer conclusão',exact:true}).waitFor();
+  const before=await (await api('/api/student/harrison-22e/positions/'+lessonId)).json();
+  await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
+  await student.locator('#app-sidebar.collapsed').waitFor();assert.ok(await menu.isVisible());
+  await student.setViewportSize({width:390,height:844});
+  await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
+  await student.locator('#app-sidebar.mobile-open').waitFor();assert.ok(await menu.isVisible());
+  pass('menu expandido, recolhido e celular');
+  await grant(false); await refreshMenu(); await menu.waitFor({state:'detached',timeout:30000});
+  for(const path of ['/api/student/harrison-22e/catalog','/api/student/harrison-22e/lessons/'+lessonId,imagePath,'/api/student/harrison-22e/positions/'+lessonId]) assert.equal((await api(path)).status(),404);
+  await student.goto(WEB+'/harrison-22e');
+  await student.getByRole('alert').filter({hasText:'não liberado'}).waitFor();
+  pass('revogação oculta item e recusa URL direta, posição e imagem');
+  await grant(true);await student.reload();
+  await student.getByRole('button',{name:'Desfazer conclusão',exact:true}).waitFor({timeout:90000});
+  const after=await (await api('/api/student/harrison-22e/positions/'+lessonId)).json();
+  assert.equal(after.page,before.page);pass('nova liberação preserva posição e conclusão');
+  const h20=regression.fixtures.find(f=>f.special_harrison20);
+  const other=regression.fixtures.find(f=>!f.special_harrison20);
+  for(const fixture of regression.fixtures) assert.equal((await api('/api/courses/'+fixture.course_id)).status(),200);
+  await student.goto(WEB+'/courses/'+h20.course_id);
+  await student.getByRole('heading',{name:"Harrison's 20th — homologação",exact:true}).waitFor();
+  await student.locator('.harrison-sections').waitFor();
+  await student.goto(WEB+'/courses/'+other.course_id);
+  await student.getByRole('heading',{name:'Curso de regressão sintético',exact:true}).waitFor();
+  assert.equal(await student.locator('.harrison-sections').count(),0);
+  await grant(false,"Harrison's 20th — homologação");
+  assert.equal((await api('/api/courses/'+h20.course_id)).status(),404);
+  assert.equal((await api('/api/courses/'+other.course_id)).status(),200);
+  assert.equal((await api('/api/student/harrison-22e/catalog')).status(),200);
+  await grant(true,"Harrison's 20th — homologação");
+  assert.equal((await api('/api/courses/'+h20.course_id)).status(),200);
+  pass('Harrison 20th amostrado e outro curso: navegação e permissões isoladas');
+  await student.goto(WEB+'/harrison-22e');
+  await student.getByRole('progressbar',{name:'Posição de leitura',exact:true}).waitFor();
+  // Save only a sidebar crop: no source chapter text or licensed figure.
+  await student.setViewportSize({width:1280,height:900});
+  await student.locator('#app-sidebar').screenshot({path:process.env.H22_E2E_SIDEBAR_FILE || '/tmp/h22-sidebar.png'});
+ } finally {
+  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:results.length===8?'PASS':'INCOMPLETE',checks:results,web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
+  await browser.close();
+ }
+}
+main().catch(error=>{ console.error(error.name+': '+error.message);process.exitCode=1; });

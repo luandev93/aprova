@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "from": 31,
+  "to": 35,
+  "scope": "historical_staging_only",
+  "readings": 20,
+  "chapter_index": 505,
+  "text_index_position_progress_fingerprints_equal": true,
+  "raw_report_retained": false,
+  "note": "A primeira execução confirmou PASS após comparação de fingerprints antes/depois. A segunda tentativa foi recusada por já estar em schema 35 e sobrescreveu o arquivo temporário; este registro preserva a conclusão observada, não inventa os hashes perdidos.",
+  "production_accessed": false
+}
