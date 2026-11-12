@@ -188,9 +188,47 @@ async function main() {
   await student.unroute(modulePath);
   await refreshMenu();await menu.waitFor({timeout:30000});
   pass('consulta de permissão travada oculta item e recuperação restaura acesso');
+  // Verify the three source-pinned display windows using real private assets.
+  const corrected = [
+   {part:2,file:'fig_65-2_p481.png',label:'FIGURA 65-2',box:'45 599 599 402'},
+   {part:2,file:'fig_65-26_p485.png',label:'FIGURA 65-26',box:'45 596 599 394'},
+   {part:5,file:'fig_198-3_p1549.png',label:'FIGURA 198-3',box:'766 2 411 568'},
+  ];
+  async function findFigure(test) {
+   const lesson=catalog.parts[test.part-1].lessons[0];
+   await student.getByRole('button',{name:lesson.title,exact:true}).click();
+   await student.locator('h2.text-lg').filter({hasText:lesson.title}).waitFor();
+   await student.getByRole('textbox',{name:'Pesquisar na leitura'}).fill(test.file);
+   await student.getByRole('button',{name:'Buscar',exact:true}).click();
+  }
+  for(const test of corrected) {
+   await findFigure(test);
+   const svg=student.getByRole('img',{name:test.label,exact:true});
+   await svg.waitFor({timeout:60000});
+   assert.equal(await svg.getAttribute('viewBox'),test.box);
+   assert.equal(await svg.locator('image').count(),1);
+   assert.match(await svg.locator('image').getAttribute('href'),/^blob:/);
+   assert.equal(await svg.evaluate(el=>getComputedStyle(el).overflow),'hidden');
+   for(const width of [1280,390]) {
+    await student.setViewportSize({width,height:900});
+    const bounds=await svg.boundingBox();assert.ok(bounds.width>0&&bounds.width<=width);
+   }
+  }
+  pass('três figuras originais privadas: SHA validado e janela correta em desktop e celular');
+  const changed=corrected[0];
+  const assetURL=API+'/api/student/harrison-22e/assets/02/'+changed.file;
+  await student.route(assetURL,route=>route.fulfill({status:200,contentType:'image/png',body:Buffer.from('synthetic changed source')}));
+  await student.reload();
+  await student.getByRole('progressbar',{name:'Posição de leitura',exact:true}).waitFor();
+  await findFigure(changed);
+  await student.locator('figure').filter({hasText:changed.label}).getByRole('status').filter({hasText:'arquivo indisponível'}).waitFor({timeout:60000});
+  assert.equal(await student.getByRole('img',{name:changed.label,exact:true}).count(),0);
+  await student.unroute(assetURL);
+  pass('fonte divergente: hash rejeitado, sem exibir composição ou aplicar janela antiga');
+  assert.equal(commerceCalls.length,0);
   completed=true;
  } finally {
-  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===11?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
+  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===13?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
   await browser.close();
  }
 }

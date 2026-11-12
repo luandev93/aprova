@@ -14,6 +14,9 @@ on:
       - 'apps/web/src/app/admin/access/**'
       - 'apps/web/src/app/harrison-22e/**'
       - 'apps/web/src/components/app-shell.tsx'
+      - 'apps/web/src/components/harrison22e-reading.tsx'
+      - 'apps/web/src/lib/harrison22e-figure-viewports.ts'
+      - 'apps/web/scripts/test-harrison22e-*.cjs'
       - '.github/workflows/harrison22e-staging-checks.yml'
 
 permissions:
