@@ -29,6 +29,10 @@ export function LessonQuestionCarousel({
     return question ? [question] : [];
   });
 
+  // Theory-only lessons do not have a question bank. Avoid claiming that
+  // their nonexistent questions have already been answered.
+  if (questions.length === 0) return null;
+
   if (roundQuestions.length === 0) {
     return <div className="panel" style={{ marginTop: 16 }}>Todas as questões desta aula já foram respondidas.</div>;
   }

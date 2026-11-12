@@ -1,0 +1,19 @@
+{
+  "phase": "production",
+  "source": "da5b0de9ee5ffac8f161e57159e18acffdd57795",
+  "result": "PASS",
+  "module_active": false,
+  "real_student_access_granted": false,
+  "health_http": 200,
+  "unauthenticated_http": 401,
+  "authenticated_without_access": {
+    "/api/student/harrison-22e/catalog": 404,
+    "/api/student/harrison-22e/assets/02/fig_65-2_p481.png": 404
+  },
+  "non_admin_http": 403,
+  "firebase_real_production_login": true,
+  "menu_hidden": true,
+  "commerce_calls": 0,
+  "page_errors": 0,
+  "browser": "Firefox 157.0"
+}

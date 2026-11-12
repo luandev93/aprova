@@ -84,6 +84,21 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
 }
 export const getMe = () => request<Me>("/api/me");
 export const getCourses = () => request<Course[]>("/api/courses");
+/** Harrison 22E bookmark is isolated from existing completion/question history.
+ * The backend rejects every request unless the student is assigned to the
+ * activated module and the course has been explicitly published.
+ */
+export type Harrison22EReadingPosition = { page: number; total_pages: number };
+export const getHarrison22EReadingPosition = (lessonId: string) =>
+  request<Harrison22EReadingPosition>(`/api/student/harrison-22e/positions/${lessonId}`);
+export const saveHarrison22EReadingPosition = (lessonId: string, page: number) =>
+  request<Harrison22EReadingPosition>(`/api/student/harrison-22e/positions/${lessonId}`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ page }),
+  });
+
+
 export const getStudyCourse = (courseId: string) => request<StudyCourse>(`/api/courses/${courseId}`);
 export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) => request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 // moduleId scopes the figures to one module — an account with more than one

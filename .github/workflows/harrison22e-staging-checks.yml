@@ -1,0 +1,146 @@
+name: Harrison 22E isolated staging checks
+
+on:
+  push:
+    branches:
+      - feat/harrison-22e-ava-staging-2026-11-07
+      - prep/harrison-22e-producao-2026-11-12
+  pull_request:
+    paths:
+      - 'scripts/harrison22e_*'
+      - 'apps/api/internal/httpserver/**'
+      - 'apps/api/db/migrations/000033_harrison22e_module.*'
+      - 'apps/web/src/app/admin/harrison-22e/**'
+      - 'apps/web/src/app/admin/access/**'
+      - 'apps/web/src/app/harrison-22e/**'
+      - 'apps/web/src/components/app-shell.tsx'
+      - 'apps/web/src/components/harrison22e-reading.tsx'
+      - 'apps/web/src/lib/harrison22e-figure-viewports.ts'
+      - 'apps/web/scripts/test-harrison22e-*.cjs'
+      - '.github/workflows/harrison22e-staging-checks.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  audit-and-api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: aprova
+          POSTGRES_PASSWORD: aprova
+          POSTGRES_DB: aprova_staging
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U aprova -d aprova_staging"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://aprova:aprova@127.0.0.1:5432/aprova_staging?sslmode=disable
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: ZIP audit/guard tests (synthetic source)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_prepare.py' -v
+      - name: Figure-caption review regression (synthetic source)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_caption_review.py' -v
+      - name: Conservative figure-caption editorial queue regression
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_figure_editorial_queue.py' -v
+      - name: Chapter-index exporter regression (505 synthetic chapters)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_chapter_index.py' -v
+      - name: Install isolated chapter-anchor matcher
+        run: python -m pip install rapidfuzz==3.14.3
+      - name: Chapter boundary candidate audit regression (synthetic book)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_chapter_anchor_audit.py' -v
+      - name: Pinned Neon staging runner guards and dry-run
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_neon_homolog.py' -v
+      - name: Guarded staging API smoke-test regression (synthetic HTTP + PNG)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_staging_api_smoke.py' -v
+      - name: Verify SHA-256 of every private PNG (1,926 synthetic HTTP requests)
+        run: python -m unittest discover -s scripts -p 'test_harrison22e_staging_media_sha256.py' -v
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: apps/api/go.mod
+          cache-dependency-path: apps/api/go.sum
+      - name: Install migration CLI
+        run: |
+          go install -tags 'postgres' github.com/golang-migrate/migrate/v4/cmd/migrate@v4.18.3
+          echo "$HOME/go/bin" >> "$GITHUB_PATH"
+      - name: Apply full schema in disposable PostgreSQL
+        working-directory: apps/api
+        run: migrate -path db/migrations -database "$DATABASE_URL" up
+      - name: Confirm inactive unpublished seed in disposable database
+        run: |
+          test "$(psql "$DATABASE_URL" -Atc "SELECT count(*) FROM courses c JOIN modules m ON m.id=c.module_id WHERE c.slug='harrison-22e-medicina' AND m.slug='harrison-22e' AND NOT c.is_published AND NOT m.is_active")" -eq 1
+      - name: Build API and execute no-question regression in PostgreSQL
+        working-directory: apps/api
+        run: |
+          go test ./internal/httpserver -run TestTheoryLessonWithoutQuestionBank -v -count=1
+          go test ./internal/httpserver -v -count=1
+          go build ./cmd/api
+      - name: Validate synthetic staging import idempotency and unchanged user data
+        env:
+          APROVA_HARRISON22E_TEST_DB: ephemeral-ci
+          APROVA_IMPORT_TARGET: staging
+          APROVA_STAGING_DATABASE_HOSTS: 127.0.0.1
+          APROVA_STAGING_DATABASE_NAMES: aprova_staging
+          APROVA_PRODUCTION_DATABASE_HOSTS: aprova-db
+        run: |
+          python3 -m pip install "psycopg[binary]"
+          python3 -m unittest discover -s scripts -p 'test_harrison22e_staging_integration.py' -v
+      - name: Validate atomic four-package importer in a second disposable database
+        env:
+          BUNDLE_DATABASE_URL: postgresql://aprova:aprova@127.0.0.1:5432/aprova_bundle_test?sslmode=disable
+          APROVA_HARRISON22E_TEST_DB: ephemeral-ci
+          APROVA_IMPORT_TARGET: staging
+          APROVA_STAGING_DATABASE_HOSTS: 127.0.0.1
+          APROVA_STAGING_DATABASE_NAMES: aprova_bundle_test
+          APROVA_PRODUCTION_DATABASE_HOSTS: aprova-db
+        run: |
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -c "CREATE DATABASE aprova_bundle_test"
+          migrate -path apps/api/db/migrations -database "$BUNDLE_DATABASE_URL" up
+          DATABASE_URL="$BUNDLE_DATABASE_URL" python3 -m unittest discover -s scripts -p 'test_harrison22e_bundle_import.py' -v
+
+      - name: Stress-test exact original text volume in a third disposable PostgreSQL
+        env:
+          SCALE_DATABASE_URL: postgresql://aprova:aprova@127.0.0.1:5432/aprova_scale_test?sslmode=disable
+          APROVA_HARRISON22E_TEST_DB: ephemeral-ci
+          APROVA_IMPORT_TARGET: staging
+          APROVA_STAGING_DATABASE_HOSTS: 127.0.0.1
+          APROVA_STAGING_DATABASE_NAMES: aprova_scale_test
+          APROVA_PRODUCTION_DATABASE_HOSTS: aprova-db
+        run: |
+          psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -c "CREATE DATABASE aprova_scale_test"
+          migrate -path apps/api/db/migrations -database "$SCALE_DATABASE_URL" up
+          DATABASE_URL="$SCALE_DATABASE_URL" python3 -m unittest discover -s scripts -p 'test_harrison22e_real_scale.py' -v
+
+  frontend-types:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: apps/web
+        run: npm ci --no-audit --no-fund
+      - name: Generate Next.js route types and type-check frontend
+        working-directory: apps/web
+        run: |
+          npx next typegen
+          npx tsc --noEmit
+      - name: Render synthetic Harrison clinical tables using real React TSX
+        working-directory: apps/web
+        run: node scripts/test-harrison22e-markup.cjs
+      - name: Verify isolated administrator identity and production fallback
+        working-directory: apps/web
+        run: node scripts/test-admin-email.cjs

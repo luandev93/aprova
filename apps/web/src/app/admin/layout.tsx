@@ -7,8 +7,7 @@ import { AdminAccessStyles } from "@/components/admin-access-styles";
 import { AdminStudentMonitoringStyles } from "@/components/admin-student-monitoring-styles";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
-
-const ADMIN_EMAIL = "luandev93@gmail.com";
+import { isAdminEmail } from "@/lib/admin-email";
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   const { user, loading } = useAuth();
@@ -21,7 +20,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     redirect("/login");
   }
 
-  if (user.email?.trim().toLowerCase() !== ADMIN_EMAIL) {
+  if (!isAdminEmail(user.email)) {
     redirect("/");
   }
 

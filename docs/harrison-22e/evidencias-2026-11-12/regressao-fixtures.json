@@ -1,0 +1,20 @@
+{
+  "fixtures": [
+    {
+      "course_id": "006e5cac-453c-44f2-8bfc-fa519ed7d441",
+      "module_id": "07d5f55f-18f6-45b5-aa61-a6b4f171a48b",
+      "special_harrison20": true,
+      "source_question_sample_count": 1,
+      "editorial_approval_asserted": false
+    },
+    {
+      "course_id": "e1c008c6-1619-416b-bf95-8bb391a57b75",
+      "module_id": "d7afaec0-c559-402f-8f13-16532443c5dd",
+      "special_harrison20": false,
+      "source_question_sample_count": 1,
+      "editorial_approval_asserted": false
+    }
+  ],
+  "harrison20_source_batch_sha256": "c66521bba2573afb8556ff60772012448bd40d2b45df5e14e50d84b6c511177d",
+  "scope": "one source-backed H20 sample and one synthetic course; no full-corpus validation"
+}

@@ -1,0 +1,125 @@
+# Pipeline ISOLADO de homologação do Harrison 22E.
+#
+# NÃO é o pipeline de produção (`cloudbuild-release.yaml`). Este arquivo não
+# publica `aprova-api` nem `aprova-web`, não cria trigger e não usa tag `latest`.
+# As imagens saem no repositório `aprova` com tag imutável `$BUILD_ID`.
+#
+# Uso (as substituições Firebase são passadas no submit, nunca versionadas):
+#   gcloud builds submit . --config infra/h22-homolog/cloudbuild-h22-homolog.yaml \
+#     --project aprova-33 \
+#     --substitutions=_API_BASE_URL=...,_FIREBASE_API_KEY=...,_FIREBASE_AUTH_DOMAIN=...,_FIREBASE_PROJECT_ID=...,_FIREBASE_APP_ID=...,_ADMIN_EMAIL=h22-homolog-admin@example.invalid
+# _ADMIN_EMAIL deve corresponder a APROVA_ADMIN_EMAIL na API de homologação.
+
+substitutions:
+  _REPO: aprova
+  _AR_HOST: us-central1-docker.pkg.dev
+  _API_BASE_URL: ''
+  _FIREBASE_API_KEY: ''
+  _FIREBASE_AUTH_DOMAIN: ''
+  _FIREBASE_PROJECT_ID: ''
+  _FIREBASE_APP_ID: ''
+  _ADMIN_EMAIL: h22-homolog-admin@example.invalid
+
+options:
+  machineType: E2_MEDIUM
+  logging: CLOUD_LOGGING_ONLY
+
+steps:
+  # Impede publicar um bundle Next.js com Firebase vazio/inválido no formato.
+  # Não imprime os valores.
+  - id: check-firebase-config
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -c
+      - |
+        set -euo pipefail
+        if ! [[ "${_API_BASE_URL}" =~ ^https://aprova-h22-homolog-api-[a-z0-9.-]+[.]run[.]app$$ ]]; then
+          echo "ERRO: _API_BASE_URL deve ser a origem HTTPS da API exclusiva h22-homolog." >&2; exit 1
+        fi
+        case "${_FIREBASE_PROJECT_ID}" in
+          ''|aprova-33) echo "ERRO: Firebase de teste separado da producao e obrigatorio." >&2; exit 1 ;;
+          *test*|*homolog*|*staging*) ;;
+          *) echo "ERRO: o projeto Firebase deve identificar explicitamente teste/homologacao/staging." >&2; exit 1 ;;
+        esac
+        if [[ "${_FIREBASE_AUTH_DOMAIN}" != "${_FIREBASE_PROJECT_ID}.firebaseapp.com" ]]; then
+          echo "ERRO: o dominio Firebase deve corresponder ao projeto de teste selecionado." >&2; exit 1
+        fi
+        case "${_ADMIN_EMAIL}" in
+          h22-homolog-admin@example.invalid) ;;
+          *) echo "ERRO: use somente a identidade administrativa sintetica da homologacao." >&2; exit 1 ;;
+        esac
+        case "${_FIREBASE_API_KEY}" in
+          AIza*) ;;
+          *) echo "ERRO: _FIREBASE_API_KEY ausente ou fora do formato (deve comecar com AIza)." >&2; exit 1 ;;
+        esac
+        case "${_FIREBASE_APP_ID}" in
+          1:*:web:*) ;;
+          *) echo "ERRO: _FIREBASE_APP_ID ausente ou fora do formato 1:<num>:web:<hex>." >&2; exit 1 ;;
+        esac
+        echo "Configuracao Firebase presente e com formato valido."
+
+  - id: api-tests
+    name: golang:1.25-bookworm
+    dir: apps/api
+    entrypoint: bash
+    args: ['-ceu', 'go test -mod=vendor -p=1 ./...']
+    waitFor: ['check-firebase-config']
+
+  - id: frontend-tests
+    name: node:24-bookworm-slim
+    dir: apps/web
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        npm ci --no-audit --no-fund
+        node scripts/test-admin-email.cjs
+        node scripts/test-harrison22e-markup.cjs
+        npx next typegen
+        npx tsc --noEmit
+    waitFor: ['check-firebase-config']
+
+  - id: build-api
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-api:$BUILD_ID
+      - apps/api
+    waitFor: ['api-tests']
+
+  - id: push-api
+    name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-api:$BUILD_ID
+    waitFor: ['build-api']
+
+  - id: build-web
+    name: gcr.io/cloud-builders/docker
+    args:
+      - build
+      - -t
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-web:$BUILD_ID
+      - --build-arg
+      - NEXT_PUBLIC_API_BASE_URL=${_API_BASE_URL}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_API_KEY=${_FIREBASE_API_KEY}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=${_FIREBASE_AUTH_DOMAIN}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_PROJECT_ID=${_FIREBASE_PROJECT_ID}
+      - --build-arg
+      - NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID}
+      - --build-arg
+      - NEXT_PUBLIC_ADMIN_EMAIL=${_ADMIN_EMAIL}
+      - apps/web
+    waitFor: ['frontend-tests']
+
+  - id: push-web
+    name: gcr.io/cloud-builders/docker
+    args:
+      - push
+      - ${_AR_HOST}/$PROJECT_ID/${_REPO}/h22-web:$BUILD_ID
+    waitFor: ['build-web']

@@ -104,8 +104,8 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			JOIN users u ON u.id = um.user_id AND u.firebase_uid = $1
 			JOIN lessons l ON l.subject_id = s.id
 			LEFT JOIN user_lesson_progress ulp ON ulp.user_id = u.id AND ulp.lesson_id = l.id
-			JOIN lesson_questions lq ON lq.lesson_id = l.id
-			JOIN questions q ON q.id = lq.question_id AND q.is_active = true
+			LEFT JOIN lesson_questions lq ON lq.lesson_id = l.id
+			LEFT JOIN questions q ON q.id = lq.question_id AND q.is_active = true
 			LEFT JOIN question_sources qsrc ON qsrc.id = q.source_id
 			LEFT JOIN LATERAL (
 				SELECT position FROM question_options WHERE question_id = q.id AND is_correct = true LIMIT 1
@@ -115,15 +115,18 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 				WHERE user_id = u.id AND question_id = q.id
 				ORDER BY answered_at DESC LIMIT 1
 			) latest ON true
-			JOIN question_options qo ON qo.question_id = q.id
+			LEFT JOIN question_options qo ON qo.question_id = q.id
 			WHERE s.course_id = $2 AND c.is_published = true
 			ORDER BY s.position ASC, s.created_at ASC, l.position ASC, l.created_at ASC, lq.position ASC, qo.position ASC`, user.UID, courseID)
 		if err != nil { writeError(w, http.StatusInternalServerError, "list course content"); return }; defer rows.Close()
 		subjectIndex := make(map[uuid.UUID]int); lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
 		for rows.Next() {
-			var subjectID, lessonID, questionID, optionID uuid.UUID
-			var subjectTitle, lessonTitle, lessonContent, questionStatement, explanation, optionBody string
-			var subjectPosition, lessonPosition, optionPosition int32
+			var subjectID, lessonID uuid.UUID
+			var questionID, optionID *uuid.UUID
+			var subjectTitle, lessonTitle, lessonContent string
+			var questionStatement, explanation, optionBody *string
+			var subjectPosition, lessonPosition int32
+			var optionPosition *int32
 			var completed bool
 			var sourceType, sourceBoard, sourceOrg, sourceRef *string
 			var sourceYear *int32
@@ -132,17 +135,19 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionStatement, &explanation, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &correctOptionPosition, &latestSelectedPosition, &latestIsCorrect, &optionID, &optionBody, &optionPosition); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
 			si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
 			li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Completed: completed, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
-			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == questionID { qi=i; break } }
+			// Aulas teóricas podem não ter questões; manter a aula acessível e sem questões fictícias.
+			if questionID == nil || optionID == nil || optionBody == nil || optionPosition == nil || questionStatement == nil || explanation == nil { continue }
+			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == *questionID { qi=i; break } }
 			if qi == -1 {
 				var source *studyQuestionSource
 				if sourceType != nil { source = &studyQuestionSource{Type: *sourceType, Board: sourceBoard, Organization: sourceOrg, Year: sourceYear, Ref: sourceRef} }
 				var answer *studyAnswerResponse
 				if latestSelectedPosition != nil && correctOptionPosition != nil {
-					answer = &studyAnswerResponse{Correct: latestIsCorrect != nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: explanation}
+					answer = &studyAnswerResponse{Correct: latestIsCorrect != nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: *explanation}
 				}
-				*qs = append(*qs, studyQuestion{ID: questionID, Statement: questionStatement, Options: []studyQuestionOption{}, Source: source, Answer: answer}); qi=len(*qs)-1
+				*qs = append(*qs, studyQuestion{ID: *questionID, Statement: *questionStatement, Options: []studyQuestionOption{}, Source: source, Answer: answer}); qi=len(*qs)-1
 			}
-			(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: optionID, Body: optionBody, Position: optionPosition})
+			(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: *optionID, Body: *optionBody, Position: *optionPosition})
 		}
 		if err := rows.Err(); err != nil { writeError(w, http.StatusInternalServerError, "iterate course content"); return }; if out.Subjects == nil { out.Subjects=[]studySubject{} }
 		if err := pool.QueryRow(r.Context(), `

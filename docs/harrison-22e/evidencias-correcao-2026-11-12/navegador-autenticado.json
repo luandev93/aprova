@@ -1,0 +1,77 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "name": "login sintético e menu sem acesso",
+      "result": "PASS"
+    },
+    {
+      "name": "admin concede pelo painel sem pagamento",
+      "result": "PASS"
+    },
+    {
+      "name": "menu autorizado e ativo abre leitura",
+      "result": "PASS"
+    },
+    {
+      "name": "troca rápida de partes ignora resposta antiga de posição",
+      "result": "PASS"
+    },
+    {
+      "name": "catálogo 20 partes, navegação e figura privada no navegador",
+      "result": "PASS"
+    },
+    {
+      "name": "gravações consecutivas preservam a posição mais recente",
+      "result": "PASS"
+    },
+    {
+      "name": "menu expandido, recolhido e celular",
+      "result": "PASS"
+    },
+    {
+      "name": "revogação oculta item e recusa URL direta, posição e imagem",
+      "result": "PASS"
+    },
+    {
+      "name": "nova liberação preserva posição e conclusão",
+      "result": "PASS"
+    },
+    {
+      "name": "Harrison 20th amostrado e outro curso: navegação e permissões isoladas",
+      "result": "PASS"
+    },
+    {
+      "name": "consulta de permissão travada oculta item e recuperação restaura acesso",
+      "result": "PASS"
+    },
+    {
+      "name": "três figuras originais privadas: SHA validado e janela correta em desktop e celular",
+      "result": "PASS"
+    },
+    {
+      "name": "fonte divergente: hash rejeitado, sem exibir composição ou aplicar janela antiga",
+      "result": "PASS"
+    }
+  ],
+  "commerce_calls": 0,
+  "unauthenticated_http": 401,
+  "non_admin_http": 403,
+  "script_sha256": "035104b6ffc069b1c72fe13f40014c30fc424580cf3445ae675736fb06ab94f7",
+  "browser": "Firefox 157.0",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900
+    },
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "web": "https://aprova-h22-homolog-web-ps6u3ou3qq-uc.a.run.app",
+  "firebase_test_project": "aprova-h22-test-20261111",
+  "production_accessed": false,
+  "credentials_reported": false,
+  "licensed_content_published": false
+}

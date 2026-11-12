@@ -1,0 +1,63 @@
+{
+  "reviewed_base": "e578618529608b5290f4fa2639b16a2308e5e26c",
+  "paid_entitlement_before_fix": "FAIL: changing Harrison rewrote expiry/source order/creation timestamp",
+  "paid_entitlement_after_fix": "PASS: original entitlement JSON unchanged through grant and revoke",
+  "numbered_renderer_before_fix": "FAIL: nonconsecutive source item numbers not preserved",
+  "numbered_renderer_after_fix": "PASS: explicit li values preserve gaps/restarts",
+  "real_source_numbering_cases": [
+    {
+      "part": 12,
+      "line": 28678,
+      "from": 2,
+      "to": 4
+    },
+    {
+      "part": 12,
+      "line": 29076,
+      "from": 8,
+      "to": 4
+    }
+  ],
+  "stale_snapshot": "PASS: HTTP 409 and no lost grant",
+  "hidden_inactive_assignment": "PASS: preserved",
+  "expired_explicit_regrant": "PASS",
+  "paid_fallback_integration": "PASS",
+  "full_http_suite_before_last_added_case": {
+    "passed": 71,
+    "database": "disposable local PostgreSQL"
+  },
+  "production_writes": 0,
+  "source_editorial_audit_tests": {
+    "figure_queue": 5,
+    "chapter_anchors": 2,
+    "result": "PASS",
+    "python": "isolated venv with rapidfuzz 3.14.3"
+  },
+  "typescript": "PASS",
+  "eslint": {
+    "errors": 0,
+    "existing_private_blob_img_warning": 1
+  },
+  "private_image_repo_guard": "PASS",
+  "concurrent_other_revocation": {
+    "before": "FAIL: unrelated access resurrected after simulated refund",
+    "after": "PASS: unchanged IDs are never reinserted; revocation remains effective",
+    "simulation": "PostgreSQL trigger, disposable database only"
+  },
+  "full_http_suite_final": {
+    "passed": 73,
+    "separately_guarded_commercial_test": "separate disposable database",
+    "database": "local disposable PostgreSQL"
+  },
+  "separate_commercial_lifecycle": {
+    "result": "PASS",
+    "database": "aprova_commercial_test",
+    "external_provider": "mocked",
+    "real_provider_calls": 0
+  },
+  "source_png_decode": {
+    "result": "PASS",
+    "count": 1926,
+    "new_http_requests": 0
+  }
+}

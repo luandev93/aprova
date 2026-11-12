@@ -178,3 +178,38 @@ func TestCourseStudyNoAnswerIsNil(t *testing.T) {
 		t.Fatalf("want answer: null for an unanswered question, got %v", questions[0].(map[string]any)["answer"])
 	}
 }
+
+ // TestTheoryLessonWithoutQuestionBank confirms courses/subjects expose theoretical
+ // lessons even when the editorial source includes no vetted MCQ. A fake
+ // question must never be created solely to satisfy a SQL inner join.
+ func TestTheoryLessonWithoutQuestionBank(t *testing.T) {
+     pool := testPool(t)
+     fx := seedStudyFixture(t, pool)
+     if _, err := pool.Exec(context.Background(),
+         "DELETE FROM lesson_questions WHERE lesson_id=$1", fx.lessonID); err != nil {
+         t.Fatalf("unlink practice item: %v", err)
+     }
+     courseRouter := courseStudyRouter(pool)
+     status, out := doAuthedJSONAs(t, courseRouter, fx.firebaseUID,
+         http.MethodGet, "/"+fx.courseID.String(), nil)
+     if status != http.StatusOK {
+         t.Fatalf("course: status %d, payload %v", status, out)
+     }
+     subjects, _ := out["subjects"].([]any)
+     if len(subjects) != 1 { t.Fatalf("expected one subject, got %d", len(subjects)) }
+     lessons, _ := subjects[0].(map[string]any)["lessons"].([]any)
+     if len(lessons) != 1 { t.Fatalf("expected theory lesson, got %d", len(lessons)) }
+     questions, _ := lessons[0].(map[string]any)["questions"].([]any)
+     if len(questions) != 0 { t.Fatalf("expected no fabricated questions, got %d", len(questions)) }
+     subjectRouter := chi.NewRouter()
+     subjectRouter.Get("/{subjectID}", studentSubjectHandler(pool))
+     subjectStatus, subjectOut := doAuthedJSONAs(t, subjectRouter, fx.firebaseUID,
+         http.MethodGet, "/"+fx.subjectID.String(), nil)
+     if subjectStatus != http.StatusOK {
+         t.Fatalf("subject: status %d, payload %v", subjectStatus, subjectOut)
+     }
+     subjectLessons, _ := subjectOut["lessons"].([]any)
+     if len(subjectLessons) != 1 {
+         t.Fatalf("expected theory lesson on subject route, got %d", len(subjectLessons))
+     }
+ }

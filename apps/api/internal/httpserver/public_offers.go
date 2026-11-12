@@ -48,7 +48,7 @@ func publicOfferCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) h
 func publicOfferHandler(pool *pgxpool.Pool) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		slug := chi.URLParam(r, "courseSlug")
-		if slug == closedExuPreparationSlug {
+		if slug == closedExuPreparationSlug || slug == "harrison-22e-medicina" {
 			writeError(w, http.StatusNotFound, "offer not available")
 			return
 		}
@@ -61,7 +61,7 @@ func publicOfferHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			JOIN module_offers mo ON mo.module_id = m.id AND mo.is_active = true
 			JOIN plans p ON p.id = mo.plan_id AND p.is_active = true AND p.price_cents > 0
 			WHERE c.slug = $1 AND c.is_published = true
-			AND m.slug <> $2
+			AND m.slug <> $2 AND m.slug <> 'harrison-22e'
 			AND NOT EXISTS (SELECT 1 FROM courses retired WHERE retired.module_id = m.id AND retired.slug = $2)
 		`, slug, closedExuPreparationSlug).Scan(&out.CourseSlug, &out.CourseTitle, &out.ModuleID, &out.AmountCents, &examDate); err != nil {
 			if errors.Is(err, pgx.ErrNoRows) {

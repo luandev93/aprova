@@ -99,7 +99,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			UPDATE users SET payment_status = $2, updated_at = now()
 			WHERE id = $1 AND role = 'student' AND LOWER(email) <> LOWER($3)
 			RETURNING payment_status
-		`, userID, input.PaymentStatus, adminEmail).Scan(&paymentStatus)
+		`, userID, input.PaymentStatus, adminAccountEmail()).Scan(&paymentStatus)
 		if err != nil {
 			if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "student not found"); return }
 			writeError(w, http.StatusInternalServerError, "update payment status"); return
@@ -139,7 +139,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 			SELECT id, email, display_name, created_at, payment_status, module_count,
 				study_total, study_today, study_seven_days, study_thirty_days, last_activity, COUNT(*) OVER()::int
 			FROM filtered ORDER BY last_activity DESC NULLS LAST, LOWER(email) ASC
-			LIMIT $2 OFFSET $3`, query, pageSize, (page-1)*pageSize, adminEmail)
+			LIMIT $2 OFFSET $3`, query, pageSize, (page-1)*pageSize, adminAccountEmail())
 		if err != nil { writeError(w, http.StatusInternalServerError, "list students"); return }
 		defer rows.Close()
 		out := adminStudentListResponse{Students: make([]adminStudentSummary, 0), Page: page, PageSize: pageSize}
@@ -164,7 +164,7 @@ func adminStudentsRouter(pool *pgxpool.Pool) chi.Router {
 		err = pool.QueryRow(req.Context(), `
 			SELECT u.id, u.email, u.display_name, u.created_at, COALESCE(u.payment_status, 'pending') AS payment_status,
 				(SELECT COUNT(*)::int FROM user_modules um WHERE um.user_id = u.id)
-			FROM users u WHERE u.id = $1 AND u.role = 'student' AND LOWER(u.email) <> LOWER($2)`, userID, adminEmail).Scan(
+			FROM users u WHERE u.id = $1 AND u.role = 'student' AND LOWER(u.email) <> LOWER($2)`, userID, adminAccountEmail()).Scan(
 			&out.Student.ID, &out.Student.Email, &out.Student.DisplayName, &out.Student.CreatedAt, &out.Student.PaymentStatus, &out.Student.ModuleCount)
 		if err != nil {
 			if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "student not found"); return }

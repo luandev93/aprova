@@ -44,6 +44,7 @@ func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 				r.Get("/student/modules", studentModulesHandler(pool))
 				r.Get("/student/subjects/{subjectID}", studentSubjectHandler(pool))
 				r.Mount("/courses", courseStudyRouter(pool))
+				r.Mount("/student/harrison-22e", harrison22eStudentRouter(pool))
 				r.Mount("/student", studentExperienceRouter(pool))
 				r.Mount("/student/mock-exams", mockExamsRouter(pool))
 				r.Mount("/student/quick-quiz", quickQuizStateRouter(pool))
@@ -54,7 +55,7 @@ func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []str
 }
 
 func adminRouter(pool *pgxpool.Pool, q *sqlc.Queries, verifier *auth.Verifier) chi.Router {
-	r := chi.NewRouter(); r.Mount("/courses", coursesRouter(pool, q)); r.Mount("/plans", plansRouter(q)); r.Mount("/offers", moduleOffersRouter(pool)); r.Mount("/subscriptions", subscriptionsRouter(q)); r.Mount("/users/{userID}/subscription", userSubscriptionRouter(q)); r.Mount("/access", accessRouter(pool, verifier)); r.Mount("/students", adminStudentsRouter(pool)); return r
+	r := chi.NewRouter(); r.Mount("/courses", coursesRouter(pool, q)); r.Mount("/plans", plansRouter(q)); r.Mount("/offers", moduleOffersRouter(pool)); r.Mount("/subscriptions", subscriptionsRouter(q)); r.Mount("/users/{userID}/subscription", userSubscriptionRouter(q)); r.Mount("/access", accessRouter(pool, verifier)); r.Mount("/students", adminStudentsRouter(pool)); r.Mount("/harrison-22e", harrison22ePreviewRouter(pool)); return r
 }
 func healthHandler(pool *pgxpool.Pool) http.HandlerFunc{return func(w http.ResponseWriter,r *http.Request){if err:=pool.Ping(r.Context());err!=nil{w.WriteHeader(http.StatusServiceUnavailable);json.NewEncoder(w).Encode(map[string]string{"status":"degraded","error":err.Error()});return};w.Header().Set("Content-Type","application/json");w.WriteHeader(http.StatusOK);json.NewEncoder(w).Encode(map[string]string{"status":"ok"})}}
 func meHandler(w http.ResponseWriter,r *http.Request){user,ok:=auth.UserFromContext(r.Context());if !ok{http.Error(w,"unauthenticated",http.StatusUnauthorized);return};w.Header().Set("Content-Type","application/json");json.NewEncoder(w).Encode(map[string]string{"uid":user.UID,"email":user.Email})}

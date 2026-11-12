@@ -4,6 +4,7 @@ import (
 	"context"
 	"log"
 	"net/http"
+	"os"
 	"strings"
 
 	"github.com/go-chi/chi/v5"
@@ -17,6 +18,15 @@ import (
 )
 
 const adminEmail = "luandev93@gmail.com"
+
+// Keep the production account as the default; isolated environments can use
+// a synthetic identity without reusing a real administrator's Firebase account.
+func adminAccountEmail() string {
+	if configured := strings.TrimSpace(os.Getenv("APROVA_ADMIN_EMAIL")); configured != "" {
+		return strings.ToLower(configured)
+	}
+	return adminEmail
+}
 
 type accessUser struct {
 	ID          uuid.UUID `json:"id"`
@@ -42,7 +52,8 @@ type accessModule struct {
 }
 
 type setUserModulesInput struct {
-	ModuleIDs []string `json:"module_ids"`
+	ModuleIDs     []string  `json:"module_ids"`
+	BaseModuleIDs *[]string `json:"base_module_ids,omitempty"`
 }
 
 type setCourseModuleInput struct {
@@ -74,7 +85,7 @@ type accessUserManager interface {
 func adminOnly(next http.Handler) http.Handler {
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		user, ok := auth.UserFromContext(r.Context())
-		if !ok || !strings.EqualFold(strings.TrimSpace(user.Email), adminEmail) {
+		if !ok || !strings.EqualFold(strings.TrimSpace(user.Email), adminAccountEmail()) {
 			writeError(w, http.StatusForbidden, "admin access denied")
 			return
 		}
@@ -217,7 +228,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			writeError(w, http.StatusBadRequest, "email is required")
 			return
 		}
-		if strings.EqualFold(input.Email, adminEmail) || verifier == nil {
+		if strings.EqualFold(input.Email, adminAccountEmail()) || verifier == nil {
 			writeError(w, http.StatusForbidden, "protected account")
 			return
 		}
@@ -236,7 +247,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			FROM users
 			WHERE id = $1 AND LOWER(email) <> LOWER($2)
 			FOR UPDATE
-		`, userID, adminEmail).Scan(&old.ID, &firebaseUID, &old.Email, &old.DisplayName, &old.Role, &old.IsActive)
+		`, userID, adminAccountEmail()).Scan(&old.ID, &firebaseUID, &old.Email, &old.DisplayName, &old.Role, &old.IsActive)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "user not found")
@@ -308,7 +319,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			FROM users
 			WHERE id = $1 AND LOWER(email) <> LOWER($2)
 			FOR UPDATE
-		`, userID, adminEmail).Scan(&user.ID, &firebaseUID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive)
+		`, userID, adminAccountEmail()).Scan(&user.ID, &firebaseUID, &user.Email, &user.DisplayName, &user.Role, &user.IsActive)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "user not found")
@@ -352,7 +363,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 		err = pool.QueryRow(r.Context(), `
 			SELECT firebase_uid, email FROM users
 			WHERE id = $1 AND LOWER(email) <> LOWER($2)
-		`, userID, adminEmail).Scan(&firebaseUID, &email)
+		`, userID, adminAccountEmail()).Scan(&firebaseUID, &email)
 		if err != nil {
 			if err == pgx.ErrNoRows {
 				writeError(w, http.StatusNotFound, "user not found")
@@ -367,7 +378,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			writeError(w, http.StatusBadRequest, "delete firebase user")
 			return
 		}
-		tag, err := pool.Exec(r.Context(), "DELETE FROM users WHERE id = $1 AND LOWER(email) <> LOWER($2)", userID, adminEmail)
+		tag, err := pool.Exec(r.Context(), "DELETE FROM users WHERE id = $1 AND LOWER(email) <> LOWER($2)", userID, adminAccountEmail())
 		if err != nil {
 			log.Printf("access: firebase user %q deleted but database cleanup failed: %v", email, err)
 			writeError(w, http.StatusInternalServerError, "delete user data")
@@ -410,7 +421,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 				c.is_published
 			FROM modules m
 			LEFT JOIN courses c ON c.module_id = m.id
-			WHERE m.is_active = true
+			WHERE m.is_active = true OR m.slug = 'harrison-22e'
 			ORDER BY m.name ASC, c.created_at ASC
 		`, userID)
 		if err != nil {
@@ -506,18 +517,83 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			return
 		}
 
-		// Administrative assignments are explicit/manual grants. They operate on
-		// the writable storage table and remain unlimited (access_expires_at NULL).
-		if _, err := tx.Exec(r.Context(), "DELETE FROM user_module_access WHERE user_id = $1", userID); err != nil {
+		// Read the current manageable assignments once. Existing assignments
+		// are never reinserted: a concurrent refund/revocation must not be
+		// undone merely because a different module is being granted.
+		current := make(map[uuid.UUID]bool)
+		rows, err := tx.Query(r.Context(), `SELECT um.module_id FROM user_modules um
+            JOIN modules m ON m.id=um.module_id
+            WHERE um.user_id=$1 AND (m.is_active OR m.slug='harrison-22e')`, userID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "check access snapshot")
+			return
+		}
+		for rows.Next() {
+			var id uuid.UUID
+			if err := rows.Scan(&id); err != nil {
+				rows.Close()
+				writeError(w, http.StatusInternalServerError, "read access snapshot")
+				return
+			}
+			current[id] = true
+		}
+		err = rows.Err()
+		rows.Close()
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "read access snapshot")
+			return
+		}
+		if input.BaseModuleIDs != nil {
+			expected := make(map[uuid.UUID]bool)
+			for _, value := range *input.BaseModuleIDs {
+				id, err := uuid.Parse(value)
+				if err != nil {
+					writeError(w, http.StatusBadRequest, "invalid base module id")
+					return
+				}
+				expected[id] = true
+			}
+			matches := len(expected) == len(current)
+			for id := range current {
+				if !expected[id] {
+					matches = false
+				}
+			}
+			if !matches {
+				writeError(w, http.StatusConflict, "module access changed; reload permissions")
+				return
+			}
+		}
+
+		// Reject unknown/unmanageable IDs before changing any assignment. An inactive
+		// Harrison can be prepared explicitly; activation/publication remain separate.
+		for _, moduleID := range moduleIDs {
+			var allowed bool
+			if err := tx.QueryRow(r.Context(), `SELECT EXISTS (
+				SELECT 1 FROM modules WHERE id=$1 AND (is_active OR slug='harrison-22e')
+			)`, moduleID).Scan(&allowed); err != nil {
+				writeError(w, http.StatusInternalServerError, "check module")
+				return
+			}
+			if !allowed {
+				writeError(w, http.StatusBadRequest, "module unavailable")
+				return
+			}
+		}
+
+		if _, err := tx.Exec(r.Context(), `DELETE FROM user_module_access WHERE user_id = $1 AND module_id IN (SELECT id FROM modules WHERE is_active = true OR slug = 'harrison-22e') AND NOT (module_id = ANY($2::uuid[]))`, userID, moduleIDs); err != nil {
 			writeError(w, http.StatusInternalServerError, "clear module access")
 			return
 		}
 		for _, moduleID := range moduleIDs {
+			if current[moduleID] {
+				continue
+			}
 			if _, err := tx.Exec(r.Context(), `
 				INSERT INTO user_module_access (user_id, module_id, access_expires_at, source_order_id)
-				SELECT $1, id, NULL, NULL FROM modules WHERE id = $2 AND is_active = true
-				ON CONFLICT (user_id, module_id) DO UPDATE
-				SET access_expires_at = NULL, source_order_id = NULL
+				SELECT $1, id, NULL, NULL FROM modules WHERE id = $2 AND (is_active = true OR slug = 'harrison-22e')
+				ON CONFLICT (user_id, module_id) DO UPDATE SET access_expires_at=NULL, source_order_id=NULL
+                WHERE user_module_access.access_expires_at <= now()
 			`, userID, moduleID); err != nil {
 				writeError(w, http.StatusInternalServerError, "grant module access")
 				return
@@ -536,7 +612,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			SELECT m.id, m.name, m.slug, m.is_active, c.id, c.title, c.is_published
 			FROM modules m
 			LEFT JOIN courses c ON c.module_id = m.id
-			WHERE m.is_active = true
+			WHERE m.is_active = true OR m.slug = 'harrison-22e'
 			ORDER BY m.name ASC, c.created_at ASC
 		`)
 		if err != nil {
@@ -647,7 +723,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 
 func ensureUserExistsTx(ctx context.Context, tx pgx.Tx, userID uuid.UUID) error {
 	var exists bool
-	if err := tx.QueryRow(ctx, "SELECT EXISTS (SELECT 1 FROM users WHERE id = $1)", userID).Scan(&exists); err != nil {
+	if err := tx.QueryRow(ctx, "SELECT true FROM users WHERE id = $1 FOR UPDATE", userID).Scan(&exists); err != nil {
 		return err
 	}
 	if !exists {

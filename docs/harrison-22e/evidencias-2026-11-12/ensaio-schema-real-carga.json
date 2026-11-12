@@ -1,0 +1,43 @@
+{
+  "result": "PASS",
+  "scope": "real production schema copied read-only; real verified staging book; synthetic history only",
+  "migrations": [
+    33,
+    34,
+    35
+  ],
+  "subjects": 20,
+  "readings_sha256_verified": 20,
+  "chapters_exactly_equal": 505,
+  "load_passes": 2,
+  "conflict_rejected_and_rolled_back": true,
+  "synthetic_history_unchanged": true,
+  "active": false,
+  "published": false,
+  "grants": 0,
+  "production_writes": 0,
+  "reading_sha256": {
+    "06e1e1d3-b60d-4dd5-8a0d-f1c4a25e2d86": "ab95490932108b22140f6df9ece317d86bccdc824f9137b5ebc4c7167cca93bf",
+    "1da0eb20-4c26-423e-ae26-e9428edfd441": "27ebcbe0a6c1752f19222b7786f938a10807eb01b947df68adf63cf06db29c8e",
+    "1f5b9050-64e1-44f5-a737-95865e51ca01": "b836449840d374ddc99fffeda718d5c66d0347f469641352ac5763447eef9fb8",
+    "3530092f-6936-4753-bde9-b18b0d16b10d": "c69ce10fbdc4ef6172f6a220953768483102f5c2abfe8f13201c8a4b0aa91622",
+    "3f5c06d6-488f-4fb7-aa0c-236dbaa87286": "3c876ae0b7ff50f891e29ac3343a412da7cee304972537f5a597a79afa8106a8",
+    "42606ec6-1fdc-49d2-b601-2e6d16fc18de": "4f907a92faddfd23f25c45980bd209be64d68c6aae08d5c450afa40dcc97fcee",
+    "505bd2a4-85fc-4ac4-ad7c-0a353679b678": "87648c8f99e59ee170caa8a5c85060d5ee7a38c3fdc7ef0af61d9d0e85c6827c",
+    "6f3607a1-8266-476e-b3f2-a5a05e486418": "d09dd65cad053e176ebe13d4f0ee28a71a1607eaa451eab7b518ed713e999a97",
+    "723175c8-7548-4c59-abac-d9b39295be07": "050ab89a79ba96f3a3d00420c963a5574d93e69de2f11cd0e65dc6decbcdd155",
+    "751d6a44-9649-4c01-9b30-d79c7918e1ae": "5aba1b1d0ea2b439e2e801d8100c44b701eaa344612312899c870dcf3b95c6ba",
+    "7677c3e0-c18f-4e90-95d1-f628a4cb5858": "ae026e8c431ed96c6c8b4b61e84aa8d66d4a740f14fe219dc7becba238e32bab",
+    "7d25ecff-3c06-43a5-bcf1-6e4fa4a79460": "ee6a0304f73d4a179a9474e6b5b261c471f11df1da59a1d29806b1466503423c",
+    "a3dddc2a-7ad5-47dd-89e8-4b4772d88598": "a9ec5eb9179ba87e88f311f85642560ad7c21c8037bd90ffffe9da6dab913ba0",
+    "ce2c2133-147b-4764-9286-ca972e94079d": "364dd3a3d0d2e65bcc187a05ebf1f00094953d54365130c4c6a48ba83e88d4e2",
+    "e0bd7217-83dd-4e4d-892d-8a85d3139e17": "56e6e41c4608672a4e1c69728b049f91a47105d6d54c6cd1daec3bc931f18849",
+    "e9012a60-3a01-4018-9b42-3677def7babe": "cb7b3912142280af55664e95814ed787f64520a23604a8a08d9bba3a57ac3eaa",
+    "eb0010fc-6612-4ddd-ba49-cdc75c753346": "28cf2fed441cce905c60bc7a4722123318cf9d4590783ccb36cb70bf80b48b64",
+    "ed9f6ea1-8b23-446c-aec5-78529be5b0b5": "f1b6bb6847d090fd929fd4e3ccc11ff19dffef199e7f3347a8059490a48fcd9b",
+    "ef99c3f0-0e03-455d-b309-1e9c193fd006": "dfec13119db0b57efcc367406d99666e09461b0f2b15a551730fa13dd715abc9",
+    "f75301f4-70ad-4abb-aaca-40b20d89f36f": "b6956d45d410f6b4dcc61a71be45712aad04a94431cfee04d12ae80762132e14"
+  },
+  "production_schema_export_sha256": "8a37be51423d8e98b86009071fcc7c2a23174338aa8451437977eaff1b226871",
+  "production_personal_data_copied": false
+}

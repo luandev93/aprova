@@ -9,8 +9,7 @@ import { apiFetch } from "@/lib/api";
 import { BookIcon, ChartIcon, ListIcon, UserIcon, SettingsIcon, MenuIcon, LogOutIcon, TargetIcon } from "@/components/icons";
 import { PWAInstall } from "@/components/pwa-install";
 import { Logo } from "@/components/logo";
-
-const adminEmail = "luandev93@gmail.com";
+import { isAdminEmail } from "@/lib/admin-email";
 
 const nav = [
   { href: "/perfil", label: "Meu Perfil", icon: UserIcon },
@@ -51,7 +50,52 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const [collapsed, setCollapsed] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
-  const isAdmin = (user.email ?? "").toLowerCase() === adminEmail.toLowerCase();
+  const isAdmin = isAdminEmail(user.email);
+  const [harrisonAccess, setHarrisonAccess] = useState<{ uid: string; allowed: boolean } | null>(null);
+
+  useEffect(() => {
+    let live = true;
+    let pending = false;
+    let controller: AbortController | null = null;
+    async function refreshAccess() {
+      if (pending) return;
+      pending = true;
+      const current = new AbortController();
+      controller = current;
+      const timeout = window.setTimeout(() => {
+        current.abort();
+        if (live && controller === current) {
+          pending = false;
+          setHarrisonAccess({ uid: user.uid, allowed: false });
+        }
+      }, 10000);
+      try {
+        const response = await apiFetch("/api/student/modules", { cache: "no-store", signal: current.signal });
+        const modules = response.ok ? await response.json() as { slug: string; courses: unknown[] }[] : [];
+        if (live && controller === current && !current.signal.aborted) {
+          setHarrisonAccess({ uid: user.uid, allowed: modules.some((module) => module.slug === "harrison-22e" && module.courses.length > 0) });
+        }
+      } catch {
+        if (live && controller === current) setHarrisonAccess({ uid: user.uid, allowed: false });
+      } finally {
+        window.clearTimeout(timeout);
+        if (controller === current) pending = false;
+      }
+    }
+    void refreshAccess();
+    window.addEventListener("focus", refreshAccess);
+    const timer = window.setInterval(refreshAccess, 15000);
+    return () => {
+      live = false;
+      controller?.abort();
+      window.removeEventListener("focus", refreshAccess);
+      window.clearInterval(timer);
+    };
+  }, [user.uid, pathname]);
+
+  const visibleNav = harrisonAccess?.uid === user.uid && harrisonAccess.allowed
+    ? [...nav, { href: "/harrison-22e", label: "Harrison 22E", icon: BookIcon }]
+    : nav;
 
   // The sidebar mirrors the profile photo/avatar. It listens for the local
   // update event emitted by /perfil so a newly selected fox avatar appears
@@ -209,7 +253,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
           </div>
 
           <nav className="side-nav" aria-label="Navegação principal">
-            {nav.map(({ href, label, icon: Icon }) => {
+            {visibleNav.map(({ href, label, icon: Icon }) => {
               const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
               return <Link key={href} href={href} onClick={() => setMobileOpen(false)} aria-current={active ? "page" : undefined} aria-label={label} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}

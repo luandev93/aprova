@@ -80,3 +80,41 @@ Home → preparatórios → detalhe → consulta ao atendimento. public-catalog.
 ## Instalação e condições da conta
 
 Ajuda → tutorial de instalação → instruções por dispositivo; rodapés oferecem o mesmo destino. A regra de sessão única é decisão expressa do proprietário em 06/10/2026, documentada em docs/installation-and-account-help.md e docs/billing-legal-asaas.md. platform-use-terms.ts é a fonte única da cláusula compartilhada com a minuta pública; não há aceite local ou publicação em legal_documents. A integração técnica de sessões deve ser reconciliada com a implementação de produção antes de release.
+
+## Harrison 22E — liberação administrativa (12/11/2026)
+
+Fonte de negócio: solicitação de preparação do Harrison 22E; API `access.go`,
+`harrison22e_student.go` e `harrison22e_position.go`.
+
+- `/admin/access` é o proprietário da concessão/revogação por usuário. O estado salvo
+  aparece em texto; alterações pendentes exigem confirmação pelo ConfirmDialog.
+- O Harrison inativo pode receber uma permissão preparada. A leitura continua
+  dependendo de módulo ativo e curso publicado. Nenhuma aprovação médica é inferida.
+- AppShell mostra o link somente para concessão válida com curso publicado;
+  revalida ao navegar, receber foco e a cada 15 segundos. A API nega imediatamente
+  pedidos posteriores à revogação, incluindo imagem privada e URL direta.
+- Concessão e revogação não apagam posição, conclusão, respostas ou histórico.
+  Oferta, pedido e checkout não são meios de liberar o Harrison 22E.
+- Teste de navegador: `apps/web/scripts/test-harrison22e-homolog.cjs`, somente
+  Firebase e URLs de teste fixadas. Relatórios excluem tokens e conteúdo licenciado.
+
+
+### Revisão técnica Harrison 22E — 12/11/2026
+
+Salvar permissões preserva vencimento, origem e data de concessões que continuam
+marcadas, inclusive de outros cursos. O painel envia o conjunto originalmente
+carregado; divergência concorrente retorna 409 sem mutação e orienta atualizar.
+Falha na gravação fecha a confirmação para tornar o erro inline acessível.
+O menu vincula a permissão ao UID e oculta o item após 10s sem resposta; uma
+resposta antiga não restaura uma permissão expirada ou de outra conta.
+Listas numéricas do leitor preservam o valor de cada item, inclusive saltos e
+reinícios presentes na fonte, sem renumerar instruções clínicas.
+
+Trocar a parte invalida respostas antigas de posição/busca/salto. Escritas de
+bookmark são sequenciais e verificam o UID antes de executar, para impedir
+recuo por respostas fora de ordem ou gravação após troca de conta.
+
+Figuras com janela editorial dependem da verificação do original antes de
+exibir. Fonte divergente produz estado indisponível e não volta à composição
+incorreta. A janela preserva os pixels existentes; não comprova integridade
+contra a obra paginada nem aprovação médica/editorial.

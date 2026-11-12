@@ -1,0 +1,51 @@
+{
+  "schema": "aprova.harrison22e.package-ledger.v1",
+  "package": "Harrison_22E_PTBR_parte1_de_4.zip",
+  "package_number": 1,
+  "total_packages_expected": 4,
+  "sha256": "cdfa14f9a44621b55ff91da713cde6a10086c4b911c7c942b343973c30a29db6",
+  "module_slug": "harrison-22e",
+  "course_slug": "harrison-22e-medicina",
+  "published": false,
+  "editorial_status": "UNREVIEWED",
+  "chapter_segmentation": "index_only",
+  "chapters_indexed": 157,
+  "figures_png": 467,
+  "referenced_png_resolved": 467,
+  "figure_file_signatures_verified": 467,
+  "questions_verified": 0,
+  "parts": [
+    {
+      "number": 1,
+      "chapters": 13,
+      "png": 32,
+      "md_sha256": "ee6a0304f73d4a179a9474e6b5b261c471f11df1da59a1d29806b1466503423c"
+    },
+    {
+      "number": 5,
+      "chapters": 119,
+      "png": 348,
+      "md_sha256": "d09dd65cad053e176ebe13d4f0ee28a71a1607eaa451eab7b518ed713e999a97"
+    },
+    {
+      "number": 7,
+      "chapters": 16,
+      "png": 46,
+      "md_sha256": "cb7b3912142280af55664e95814ed787f64520a23604a8a08d9bba3a57ac3eaa"
+    },
+    {
+      "number": 15,
+      "chapters": 6,
+      "png": 26,
+      "md_sha256": "28cf2fed441cce905c60bc7a4722123318cf9d4590783ccb36cb70bf80b48b64"
+    },
+    {
+      "number": 17,
+      "chapters": 3,
+      "png": 15,
+      "md_sha256": "ab95490932108b22140f6df9ece317d86bccdc824f9137b5ebc4c7167cca93bf"
+    }
+  ],
+  "editorial_issues": [],
+  "correction": "Item 170 exists; source heading uses Capitulo without diacritic. See packages-01-04-ledger.json."
+}

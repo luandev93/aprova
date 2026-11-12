@@ -1,0 +1,65 @@
+{
+  "result": "PASS",
+  "migrations": [
+    33,
+    34,
+    35
+  ],
+  "migration_sha256": {
+    "000033_harrison22e_module.up.sql": "68e16291e8b3449f657b356d1f2d0b7fbb6bb8ff25a34f7d12fde41e20f3f26b",
+    "000034_harrison22e_reading_positions.up.sql": "fe98d200aaf9bd9b2ae115d230a0a9c6afa817611c8147b19074c0c5534d9c87",
+    "000035_harrison22e_chapter_index.up.sql": "36446399e46c145bae82bbad0f7c9901ffb8623cb1dc71cca861694051a1b69f"
+  },
+  "existing_rows_unchanged": true,
+  "before_after_fingerprints": {
+    "users": [
+      26,
+      "6b9aebab1f7319ccc5be6a873f467ccf"
+    ],
+    "modules": [
+      11,
+      "5fc332c09dbd757b922cac954cd9a4aa"
+    ],
+    "courses": [
+      11,
+      "76e2f4b04af49c522327fb1882c74278"
+    ],
+    "subjects": [
+      51,
+      "ec34ec95264f25f821022f63e5626609"
+    ],
+    "lessons": [
+      610,
+      "6dcb0bacaa0f0f1410ff51cbe0fe83af"
+    ],
+    "questions": [
+      12177,
+      "3da0cb587431b300ae120bf87d426d99"
+    ],
+    "user_question_attempts": [
+      3471,
+      "a528216ef73e9d95eecdf4089aa6b9a1"
+    ],
+    "user_lesson_progress": [
+      137,
+      "1b947b450733684060b3f4726a605d98"
+    ],
+    "user_module_access": [
+      30,
+      "d1f0c29fd9429f0d5f8e4eaa00d28fed"
+    ],
+    "purchase_orders": [
+      0,
+      "d41d8cd98f00b204e9800998ecf8427e"
+    ],
+    "subscriptions": [
+      0,
+      "d41d8cd98f00b204e9800998ecf8427e"
+    ]
+  },
+  "active": false,
+  "published": false,
+  "grants": 0,
+  "book_loaded": false,
+  "schema": 35
+}

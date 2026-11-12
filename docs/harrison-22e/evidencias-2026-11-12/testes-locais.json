@@ -1,0 +1,22 @@
+{
+  "disposable_postgresql": {
+    "migrations_applied": 35,
+    "result": "PASS"
+  },
+  "harrison_go_integration": {
+    "result": "PASS",
+    "log": "/tmp/h22-go-db.log",
+    "database": "disposable local PostgreSQL",
+    "skipped": false
+  },
+  "harrison_no_purchase_regression": {
+    "result": "PASS",
+    "orders_created": 0
+  },
+  "typescript": "PASS",
+  "eslint_changed_screens": "PASS",
+  "tsx_real_react_render": "PASS",
+  "admin_identity_policy": "PASS",
+  "premium_static_errors": 0,
+  "historical_http_and_media_reused": true
+}

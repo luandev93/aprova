@@ -26,7 +26,9 @@ func singleActiveLoginMiddleware(pool *pgxpool.Pool) func(http.Handler) http.Han
 				return
 			}
 
-			if strings.EqualFold(strings.TrimSpace(user.Email), adminEmail) {
+			// Operational/admin access is intentionally excluded from the
+			// student anti-sharing rule.
+			if strings.EqualFold(strings.TrimSpace(user.Email), adminAccountEmail()) {
 				next.ServeHTTP(w, r)
 				return
 			}

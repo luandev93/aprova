@@ -34,6 +34,12 @@ docker compose up -d
 
 Também requer um projeto Firebase configurado (`FIREBASE_PROJECT_ID`).
 
+Homologações podem definir `APROVA_ADMIN_EMAIL` para uma identidade sintética
+no Firebase de teste separado. O valor vazio mantém o administrador padrão
+existente. A configuração vale também para a proteção da conta administrativa
+e para a política de sessão; tokens Firebase continuam obrigatórios. Configure
+o mesmo e-mail no build web por `NEXT_PUBLIC_ADMIN_EMAIL`.
+
 ```sh
 cp .env.example .env   # já aponta para o Postgres local do compose acima
 export $(cat .env | xargs)
