@@ -113,3 +113,8 @@ reinícios presentes na fonte, sem renumerar instruções clínicas.
 Trocar a parte invalida respostas antigas de posição/busca/salto. Escritas de
 bookmark são sequenciais e verificam o UID antes de executar, para impedir
 recuo por respostas fora de ordem ou gravação após troca de conta.
+
+Figuras com janela editorial dependem da verificação do original antes de
+exibir. Fonte divergente produz estado indisponível e não volta à composição
+incorreta. A janela preserva os pixels existentes; não comprova integridade
+contra a obra paginada nem aprovação médica/editorial.

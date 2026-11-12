@@ -33,7 +33,27 @@ Não há PDF original nos quatro ZIPs. Nenhum pixel ausente foi reconstruído.
 O teste do renderizador executa a ramificação SVG real com mídia sintética,
 confere os três viewBox, os limites, o nome acessível, a figura comum e o hash
 correto/incorreto. Conteúdo licenciado fica apenas no ambiente privado.
-A verificação de navegador/build será anexada após a execução.
+A compilação isolada `2d6dd767-2819-4fa5-a16c-8ed9da551865` passou;
+web `aprova-h22-homolog-web-00005-mpx`, fonte de produto `c1954f44`, digest
+`363c381d84532e62a13e4290b06684829a8a065cc0fb2f384173898ee810d973`.
+A API continua `aprova-h22-homolog-api-00004-gjq`. Os commits seguintes adicionam
+somente testes, workflow e documentação.
+
+**13/13 cenários autenticados PASS** em Firefox, 1280px e 390px: inclui os
+11 cenários anteriores, as três áreas reais privadas com hash validado e fonte
+divergente recusada sem fallback. Zero chamadas comerciais. TypeScript passou;
+ESLint tem zero erros e um aviso anterior de img privado. Regressões React,
+ledger dos ZIPs, hashes/dimensões dos três PNGs e auditoria de UI estrita passaram.
+As revisões, digests e percentuais de produção foram comparados antes/depois:
+API `aprova-api-00142-buv` e web `aprova-web-00136-feg`, ambas inalteradas.
+Os sete arquivos locais preservados continuam idênticos ao backup.
+
+Evidências sanitizadas em [evidencias-correcao-2026-11-12](evidencias-correcao-2026-11-12/).
+[Checks do PR #10](https://github.com/luandev93/aprova/pull/10/checks).
+Para repetir a conferência privada, executar o teste de markup com
+`H22_ORIGINAL_ZIP_DIR` apontando para os quatro ZIPs fora do repositório;
+nenhuma mídia é exportada. O teste de navegador usa somente Firebase de teste
+e contas sintéticas. Não versionar o arquivo de credenciais.
 
 Esta mudança corrige a mistura visual na apresentação das três figuras, mas não
 repara os binários de origem. Continuam pendentes: confronto com a fonte paginada

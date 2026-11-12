@@ -1,0 +1,71 @@
+{
+  "result": "PASS",
+  "original_zip_ledger_verified": true,
+  "original_source_changed": false,
+  "licensed_media_published": false,
+  "figures": [
+    {
+      "part": "02",
+      "file": "fig_65-2_p481.png",
+      "sha256": "acfa45960648fbe9ff4a588a51be40a3448bf8f53ca4a49cef2c5c73092c8bcc",
+      "original_dimensions": [
+        648,
+        1001
+      ],
+      "viewport": [
+        45,
+        599,
+        599,
+        402
+      ],
+      "source_sha_verified": true,
+      "medical_approval": false
+    },
+    {
+      "part": "02",
+      "file": "fig_65-26_p485.png",
+      "sha256": "94e8cdb36a9153987c53696966afdb8c5428d1efe31fb3b143623b089eaa1805",
+      "original_dimensions": [
+        648,
+        990
+      ],
+      "viewport": [
+        45,
+        596,
+        599,
+        394
+      ],
+      "source_sha_verified": true,
+      "medical_approval": false
+    },
+    {
+      "part": "05",
+      "file": "fig_198-3_p1549.png",
+      "sha256": "36a5ad8b18a91d8e3335b469895141a1fd720449059f6b1a5451ae390efdb178",
+      "original_dimensions": [
+        1177,
+        570
+      ],
+      "viewport": [
+        766,
+        2,
+        411,
+        568
+      ],
+      "source_sha_verified": true,
+      "medical_approval": false
+    }
+  ],
+  "checks": [
+    "TypeScript --noEmit: PASS",
+    "ESLint: 0 errors; 1 existing private img warning",
+    "actual React markup regression: PASS",
+    "correct/mismatched SHA-256: PASS",
+    "private ZIP ledger, PNG hashes/dimensions: PASS"
+  ],
+  "code_sha256": {
+    "apps/web/src/lib/harrison22e-figure-viewports.ts": "e23971665f3b0c394dbc6d6b7ec6630ff492f863b979feec3393b8a5282c6edc",
+    "apps/web/src/components/harrison22e-reading.tsx": "4eccfd02f1e66efea39d8dd5cf117470e83eeab7d060c1656cbfa6af0c5ed992",
+    "apps/web/scripts/test-harrison22e-markup.cjs": "965c9601d73858ac3082138b742979f2987339193d0e4dd46a4f5f2a512807ef"
+  }
+}

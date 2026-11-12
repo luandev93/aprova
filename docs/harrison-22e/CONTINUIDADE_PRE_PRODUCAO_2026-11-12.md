@@ -1,5 +1,7 @@
 # Harrison 22E — continuidade para produção
 
+Atualização das três figuras: [correção de apresentação e aceite 13/13](CORRECAO_FIGURAS_2026-11-12.md). Fonte paginada, revisão médica/editorial e direitos continuam pendentes.
+
 12/11/2026. Este registro complementa o checkpoint de infraestrutura de 11/11. Escopo desta rodada: homologação e preparação de produção.
 
 ## Evidências

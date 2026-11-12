@@ -1,5 +1,7 @@
 # Harrison 22E — candidata de promoção para revisão
 
+Atualização das três figuras: [correção de apresentação e aceite 13/13](CORRECAO_FIGURAS_2026-11-12.md). Fonte paginada, revisão médica/editorial e direitos continuam pendentes.
+
 Esta preparação não autoriza deploy, publicação em produção ou acesso de alunos
 reais. A branch é `prep/harrison-22e-producao-2026-11-12`.
 

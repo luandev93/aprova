@@ -99,3 +99,8 @@ Referências recebidas de raposa são a fonte da geometria, sem redesenho. FoxAr
 O anúncio EBSERH/HU Brasil usa o mesmo PublicContestCard da PMPE: banner fotográfico azul, título branco, recorte à esquerda e seta circular. O asset médico é ilustrativo e não representa vínculo com a instituição. A prévia separa planejamento, fonte jornalística e publicação oficial; contato via WhatsApp não simula inscrição ou compra. Favicon e atalhos reutilizam a geometria do PublicBrand em public/brand/aprova-mark.svg.
 
 A navegação Harrison 22E reutiliza AppShell e side-link: label acessível em modo recolhido, estado aria-current e mesmo drawer móvel. A identidade administrativa é centralizada em lib/admin-email.ts e configurável apenas para homologação; a API decide acesso.
+
+No leitor Harrison 22E, três composições conhecidas usam janelas SVG presas ao
+SHA-256 da fonte para mostrar somente a figura identificada. Preservar nome
+acessível e proporção; nunca usar geração de imagem para preencher conteúdo
+clínico ausente. Os originais privados permanecem inalterados.
