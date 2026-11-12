@@ -1,0 +1,94 @@
+{
+  "result": "PASS",
+  "source": "da5b0de9ee5ffac8f161e57159e18acffdd57795",
+  "stages": [
+    {
+      "service": "aprova-api",
+      "new_percent": 5,
+      "active": [
+        {
+          "revision": "aprova-api-00142-buv",
+          "percent": 95
+        },
+        {
+          "revision": "aprova-api-h22-da5b0de9",
+          "percent": 5
+        }
+      ]
+    },
+    {
+      "service": "aprova-web",
+      "new_percent": 5,
+      "active": [
+        {
+          "revision": "aprova-web-00136-feg",
+          "percent": 95
+        },
+        {
+          "revision": "aprova-web-h22-da5b0de9",
+          "percent": 5
+        }
+      ]
+    },
+    {
+      "service": "aprova-api",
+      "new_percent": 25,
+      "active": [
+        {
+          "revision": "aprova-api-00142-buv",
+          "percent": 75
+        },
+        {
+          "revision": "aprova-api-h22-da5b0de9",
+          "percent": 25
+        }
+      ]
+    },
+    {
+      "service": "aprova-web",
+      "new_percent": 25,
+      "active": [
+        {
+          "revision": "aprova-web-00136-feg",
+          "percent": 75
+        },
+        {
+          "revision": "aprova-web-h22-da5b0de9",
+          "percent": 25
+        }
+      ]
+    },
+    {
+      "service": "aprova-api",
+      "new_percent": 100,
+      "active": [
+        {
+          "revision": "aprova-api-h22-da5b0de9",
+          "percent": 100
+        }
+      ]
+    },
+    {
+      "service": "aprova-web",
+      "new_percent": 100,
+      "active": [
+        {
+          "revision": "aprova-web-h22-da5b0de9",
+          "percent": 100
+        }
+      ]
+    }
+  ],
+  "baseline": {
+    "aprova-api": "aprova-api-00142-buv",
+    "aprova-web": "aprova-web-00136-feg"
+  },
+  "current": {
+    "aprova-api": "aprova-api-h22-da5b0de9",
+    "aprova-web": "aprova-web-h22-da5b0de9"
+  },
+  "module_active": false,
+  "published": false,
+  "student_grants": 0,
+  "content_loaded": false
+}

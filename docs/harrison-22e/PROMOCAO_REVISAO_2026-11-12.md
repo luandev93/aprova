@@ -1,5 +1,7 @@
 # Harrison 22E — candidata de promoção para revisão
 
+Atualização posterior: [implantação técnica autorizada em produção, módulo inativo](DEPLOY_TECNICO_2026-11-12.md). O histórico abaixo conserva o estado anterior; aprovação médico-editorial e direitos não foram presumidos.
+
 Atualização das três figuras: [correção de apresentação e aceite 13/13](CORRECAO_FIGURAS_2026-11-12.md). Fonte paginada, revisão médica/editorial e direitos continuam pendentes.
 
 Esta preparação não autoriza deploy, publicação em produção ou acesso de alunos

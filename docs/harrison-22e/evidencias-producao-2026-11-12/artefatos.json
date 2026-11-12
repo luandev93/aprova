@@ -1,0 +1,14 @@
+{
+  "build": "8f20f2d1-64a7-4a35-a60e-6fdd80a7e70a",
+  "source": "da5b0de9ee5ffac8f161e57159e18acffdd57795",
+  "services": {
+    "aprova-api": {
+      "revision": "aprova-api-h22-da5b0de9",
+      "digest": "us-central1-docker.pkg.dev/aprova-33/aprova/api@sha256:5fbb2cf164bd5647a14fa016445a70218c4ad22ad8eca3375a28ba1eef948189"
+    },
+    "aprova-web": {
+      "revision": "aprova-web-h22-da5b0de9",
+      "digest": "us-central1-docker.pkg.dev/aprova-33/aprova/web@sha256:7a42fd711c7f6bdde77a1109b2b1c92b43fe5faddb37241ca5e0381d4c1c8b54"
+    }
+  }
+}

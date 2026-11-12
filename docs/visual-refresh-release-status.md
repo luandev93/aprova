@@ -128,3 +128,10 @@ A retomada futura deve partir desses arquivos e do HEAD da branch, sem depender 
 Harrison 22E — 12/11/2026: correção de apresentação das três figuras confirmadas
 na mesma branch do PR #10; detalhes, verificações e limites em
 `docs/harrison-22e/CORRECAO_FIGURAS_2026-11-12.md`. Produção não promovida.
+
+
+Harrison 22E — implantação técnica autorizada em 12/11/2026: API/web h22-da5b0de9,
+schema 35, módulo inativo/não publicado, sem carga ou concessões. Backup completo
+restaurado e retido privadamente. Ativação depende da decisão do proprietário;
+pendências editoriais e direitos continuam sem aprovação. Resultado e rollback:
+`docs/harrison-22e/DEPLOY_TECNICO_2026-11-12.md`.

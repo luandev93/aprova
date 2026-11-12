@@ -1,5 +1,7 @@
 # Correção de exibição das três figuras confirmadas
 
+Atualização posterior: [implantação técnica autorizada em produção, módulo inativo](DEPLOY_TECNICO_2026-11-12.md). O histórico abaixo conserva o estado anterior; aprovação médico-editorial e direitos não foram presumidos.
+
 Pedido: corrigir os achados da revisão do PR #10. Implementação na mesma branch
 `prep/harrison-22e-producao-2026-11-12`, preservando o checkout original.
 

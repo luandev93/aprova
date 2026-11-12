@@ -59,3 +59,11 @@ não altera a publicação do lote visual/comercial.
 - [ ] Validar corpos/limites clínico-editoriais dos 505 capítulos e direitos.
 
 Detalhes e alcance da revisão: `docs/harrison-22e/REVISAO_EDITORIAL_TECNICA_2026-11-12.md`.
+
+
+## Implantação técnica Harrison 22E — 12/11/2026
+
+- [x] Receber autorização de produção, fazer backup completo privado e ensaiar restauração/migrações.
+- [x] Aplicar 33–35 preservando registros e criar candidatas API/web sem tráfego.
+- [x] Concluir promoção gradual 5/25/100% e smoke final da implementação com módulo inativo.
+- [ ] Decidir ativação/carga para liberação individual diante das pendências editoriais e de direitos.
