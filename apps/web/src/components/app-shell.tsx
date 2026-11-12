@@ -93,7 +93,10 @@ export function AppShell({ user, children }: { user: User; children: React.React
     };
   }, [user.uid, pathname]);
 
-  const visibleNav = harrisonAccess?.uid === user.uid && harrisonAccess.allowed
+  // Administrators always see the module entry (it opens the admin preview);
+  // students only see it once the Harrison 22E module is available to them.
+  const harrisonNavVisible = isAdmin || (harrisonAccess?.uid === user.uid && harrisonAccess.allowed);
+  const visibleNav = harrisonNavVisible
     ? [...nav, { href: "/harrison-22e", label: "Harrison 22E", icon: BookIcon }]
     : nav;
 
@@ -253,7 +256,8 @@ export function AppShell({ user, children }: { user: User; children: React.React
           </div>
 
           <nav className="side-nav" aria-label="Navegação principal">
-            {visibleNav.map(({ href, label, icon: Icon }) => {
+            {visibleNav.map(({ href: route, label, icon: Icon }) => {
+              const href = route === "/harrison-22e" && isAdmin ? "/admin/harrison-22e" : route;
               const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
               return <Link key={href} href={href} onClick={() => setMobileOpen(false)} aria-current={active ? "page" : undefined} aria-label={label} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}

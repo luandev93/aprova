@@ -222,7 +222,7 @@ export default function Harrison22EStudy() {
                     Índice dos capítulos ({part.chapter_index.length})
                   </summary>
                   <p className="py-1 text-[11px] opacity-70">
-                    Toque no capítulo para ir à região aproximada da página original. As divisões editoriais ainda não foram validadas.
+                    Toque no capítulo para navegar pela página original.
                   </p>
                   <ol className="ml-1 max-h-64 space-y-1 overflow-y-auto border-l pl-2">
                     {(needle && !matchesPart ? matchedChapters : part.chapter_index).map((chapter) =>
