@@ -6,6 +6,7 @@ import { useAuth } from "@/components/auth-provider";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
 import { Harrison22EReading } from "@/components/harrison22e-reading";
+import { ReadingLoading } from "@/components/reading-loading";
 import { apiFetch } from "@/lib/api";
 import { getFirebaseAuth } from "@/lib/firebase";
 import { getHarrison22EReadingPosition, saveHarrison22EReadingPosition } from "@/lib/student-api";
@@ -283,7 +284,7 @@ export default function Harrison22EStudy() {
                 onClick={() => position.page+1 < pages ? void goPage(position.page+1) :
                   void chooseLesson(allLessons[currentIndex+1].id)}>Próximo</button>
             </nav>
-          </> : <p className="text-sm text-slate-500">Carregando leitura...</p>}
+          </> : <ReadingLoading />}
         </section>
       </div>}
     </div>

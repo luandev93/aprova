@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { apiFetch } from "@/lib/api";
 import { Harrison22EReading } from "@/components/harrison22e-reading";
+import { ReadingLoading } from "@/components/reading-loading";
 
 type LessonIndex = { id: string; title: string };
 type ChapterRef = { number: number; title: string; source_page: number; body_verified: boolean };
@@ -137,7 +138,7 @@ export default function Harrison22EPreview() {
             <div className="h-full bg-blue-600" style={{ width: (100 * (page + 1) / pages) + "%" }} />
           </div>
           <p className="my-2 text-xs text-slate-500">
-            Bloco {page + 1} de {pages} · Não representa progresso de aluno
+            Bloco {page + 1} de {pages}
           </p>
           <div className="mb-4 flex gap-2">
             <input aria-label="Buscar no conteúdo" placeholder="Pesquisar no texto" value={term}
@@ -155,7 +156,7 @@ export default function Harrison22EPreview() {
               className="rounded-md bg-blue-700 px-3 py-2 text-sm text-white disabled:opacity-40"
               onClick={() => page + 1 < pages ? setPage(page + 1) : (setSelected(all[selectedIndex + 1].id), setPage(0), setDetail(null))}>Próximo</button>
           </nav>
-        </> : <p className="text-sm text-slate-500">{error ? "Não foi possível carregar a leitura." : all.length === 0 ? "Nenhuma leitura disponível." : "Carregando leitura..."}</p>}
+        </> : error ? <p className="text-sm text-slate-500">Não foi possível carregar a leitura.</p> : all.length === 0 ? <p className="text-sm text-slate-500">Nenhuma leitura disponível.</p> : <ReadingLoading />}
       </main>
     </div>}
   </div>;
