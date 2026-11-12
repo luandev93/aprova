@@ -432,7 +432,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 				c.is_published
 			FROM modules m
 			LEFT JOIN courses c ON c.module_id = m.id
-			WHERE m.is_active = true
+			WHERE m.is_active = true OR m.slug = 'harrison-22e'
 			ORDER BY m.name ASC, c.created_at ASC
 		`, userID)
 		if err != nil {
@@ -528,14 +528,30 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			return
 		}
 
-		if _, err := tx.Exec(r.Context(), "DELETE FROM user_modules WHERE user_id = $1", userID); err != nil {
+		// Reject unknown/unmanageable IDs before changing any assignment. An inactive
+		// Harrison can be prepared explicitly; activation/publication remain separate.
+		for _, moduleID := range moduleIDs {
+			var allowed bool
+			if err := tx.QueryRow(r.Context(), `SELECT EXISTS (
+				SELECT 1 FROM modules WHERE id=$1 AND (is_active OR slug='harrison-22e')
+			)`, moduleID).Scan(&allowed); err != nil {
+				writeError(w, http.StatusInternalServerError, "check module")
+				return
+			}
+			if !allowed {
+				writeError(w, http.StatusBadRequest, "module unavailable")
+				return
+			}
+		}
+
+		if _, err := tx.Exec(r.Context(), `DELETE FROM user_modules WHERE user_id = $1 AND module_id IN (SELECT id FROM modules WHERE is_active = true OR slug = 'harrison-22e')`, userID); err != nil {
 			writeError(w, http.StatusInternalServerError, "clear module access")
 			return
 		}
 		for _, moduleID := range moduleIDs {
 			if _, err := tx.Exec(r.Context(), `
 				INSERT INTO user_modules (user_id, module_id)
-				SELECT $1, id FROM modules WHERE id = $2 AND is_active = true
+				SELECT $1, id FROM modules WHERE id = $2 AND (is_active = true OR slug = 'harrison-22e')
 				ON CONFLICT DO NOTHING
 			`, userID, moduleID); err != nil {
 				writeError(w, http.StatusInternalServerError, "grant module access")
@@ -555,7 +571,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			SELECT m.id, m.name, m.slug, m.is_active, c.id, c.title, c.is_published
 			FROM modules m
 			LEFT JOIN courses c ON c.module_id = m.id
-			WHERE m.is_active = true
+			WHERE m.is_active = true OR m.slug = 'harrison-22e'
 			ORDER BY m.name ASC, c.created_at ASC
 		`)
 		if err != nil {
@@ -666,7 +682,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 
 func ensureUserExistsTx(ctx context.Context, tx pgx.Tx, userID uuid.UUID) error {
 	var exists bool
-	if err := tx.QueryRow(ctx, "SELECT EXISTS (SELECT 1 FROM users WHERE id = $1)", userID).Scan(&exists); err != nil {
+	if err := tx.QueryRow(ctx, "SELECT true FROM users WHERE id = $1 FOR UPDATE", userID).Scan(&exists); err != nil {
 		return err
 	}
 	if !exists {

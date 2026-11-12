@@ -33,7 +33,8 @@ func studentModulesHandler(pool *pgxpool.Pool) http.HandlerFunc {
       JOIN user_modules um ON um.module_id = m.id
       JOIN users u ON u.id = um.user_id
       LEFT JOIN courses c ON c.module_id = m.id AND c.is_published = true
-      WHERE m.is_active = true AND u.firebase_uid = $1
+      WHERE m.is_active = true AND u.firebase_uid = $1 AND u.is_active = true
+      AND (m.slug <> 'harrison-22e' OR c.id IS NOT NULL)
       ORDER BY m.name, c.created_at DESC
     `, user.UID)
     if err != nil { writeError(w, http.StatusInternalServerError, "list student modules"); return }
@@ -48,6 +49,7 @@ func studentModulesHandler(pool *pgxpool.Pool) http.HandlerFunc {
       if courseID != nil { out[i].Courses = append(out[i].Courses, studentModuleCourse{ID:*courseID,Title:*courseTitle,Description:*courseDescription}) }
     }
     if err := rows.Err(); err != nil { writeError(w,http.StatusInternalServerError,"iterate student modules"); return }
+    w.Header().Set("Cache-Control", "private, no-store")
     writeJSON(w,http.StatusOK,out)
   }
 }

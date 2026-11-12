@@ -176,6 +176,34 @@ func TestHarrison22EStudentReaderRequiresPublication(t *testing.T) {
         t.Fatalf("private image response headers unsafe: %v",mediaRes.Header())
     }
 
+    // Exercise the existing administrative permission API, not a direct SQL
+    // revocation. It must leave unrelated courses, history and reading state intact.
+    access := accessRouter(pool, nil)
+    grantPath := "/users/"+fixture.userID.String()+"/modules"
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,path+"/complete",nil)
+    if code!=http.StatusOK {t.Fatalf("complete before revoke: %d",code)}
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodPut,"/positions/"+lessonID.String(),map[string]any{"page":2})
+    if code!=http.StatusOK {t.Fatalf("save before revoke: %d",code)}
+    var otherModule uuid.UUID
+    if err:=pool.QueryRow(ctx,"SELECT module_id FROM courses WHERE id=$1",fixture.courseID).Scan(&otherModule);err!=nil{t.Fatal(err)}
+    code,_=doAuthedJSONAs(t,access,fixture.firebaseUID,http.MethodPut,grantPath,map[string]any{"module_ids":[]string{otherModule.String()}})
+    if code!=http.StatusOK {t.Fatalf("admin revoke: %d",code)}
+    for _, endpoint := range []string{"/catalog",path,mediaPath,"/positions/"+lessonID.String()} {
+        code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,endpoint,nil)
+        if code!=http.StatusNotFound {t.Fatalf("revoked route %s: %d",endpoint,code)}
+    }
+    code,_=doAuthedJSONAs(t,access,fixture.firebaseUID,http.MethodPut,grantPath,map[string]any{"module_ids":[]string{otherModule.String(),moduleID.String()}})
+    if code!=http.StatusOK {t.Fatalf("admin regrant: %d",code)}
+    code,saved:=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,"/positions/"+lessonID.String(),nil)
+    if code!=http.StatusOK || saved["page"]!=float64(2) {t.Fatalf("position lost on revoke: %d %v",code,saved)}
+    if err:=pool.QueryRow(ctx,"SELECT count(*) FROM user_lesson_progress WHERE user_id=$1 AND lesson_id=$2",fixture.userID,lessonID).Scan(&recorded);err!=nil{t.Fatal(err)}
+    if recorded!=1 {t.Fatal("completion lost on revoke")}
+    // Invalid IDs must fail atomically, preserving the grants just restored.
+    code,_=doAuthedJSONAs(t,access,fixture.firebaseUID,http.MethodPut,grantPath,map[string]any{"module_ids":[]string{uuid.NewString()}})
+    if code!=http.StatusBadRequest {t.Fatalf("unknown module accepted: %d",code)}
+    code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,path,nil)
+    if code!=http.StatusOK {t.Fatalf("invalid update erased access: %d",code)}
+
     // Neither a published non-Harrison course nor an arbitrary UUID should
     // be accepted as a Harrison-specific reading lesson.
     code,_=doAuthedJSONAs(t,router,fixture.firebaseUID,http.MethodGet,

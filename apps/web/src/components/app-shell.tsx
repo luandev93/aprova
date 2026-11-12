@@ -47,6 +47,37 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const isAdmin = isAdminEmail(user.email);
+  const [harrisonAccess, setHarrisonAccess] = useState(false);
+
+  useEffect(() => {
+    let live = true;
+    let pending = false;
+    async function refreshAccess() {
+      if (pending) return;
+      pending = true;
+      try {
+        const response = await apiFetch("/api/student/modules", { cache: "no-store" });
+        const modules = response.ok ? await response.json() as { slug: string; courses: unknown[] }[] : [];
+        if (live) setHarrisonAccess(modules.some((module) => module.slug === "harrison-22e" && module.courses.length > 0));
+      } catch {
+        if (live) setHarrisonAccess(false);
+      } finally {
+        pending = false;
+      }
+    }
+    void refreshAccess();
+    window.addEventListener("focus", refreshAccess);
+    const timer = window.setInterval(refreshAccess, 15000);
+    return () => {
+      live = false;
+      window.removeEventListener("focus", refreshAccess);
+      window.clearInterval(timer);
+    };
+  }, [user.uid, pathname]);
+
+  const visibleNav = harrisonAccess
+    ? [...nav, { href: "/harrison-22e", label: "Harrison 22E", icon: BookIcon }]
+    : nav;
 
   // The sidebar chip only shows initials by default — fetch the student's
   // uploaded photo (if any) so it actually reflects what they set on
@@ -158,9 +189,9 @@ export function AppShell({ user, children }: { user: User; children: React.React
           </div>
 
           <nav className="side-nav" aria-label="Navegação principal">
-            {nav.map(({ href, label, icon: Icon }) => {
+            {visibleNav.map(({ href, label, icon: Icon }) => {
               const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
-              return <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
+              return <Link key={href} href={href} onClick={() => setMobileOpen(false)} aria-current={active ? "page" : undefined} aria-label={label} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}
           </nav>
         </aside>

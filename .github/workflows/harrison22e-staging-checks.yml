@@ -4,12 +4,16 @@ on:
   push:
     branches:
       - feat/harrison-22e-ava-staging-2026-11-07
+      - prep/harrison-22e-producao-2026-11-12
   pull_request:
     paths:
       - 'scripts/harrison22e_*'
       - 'apps/api/internal/httpserver/**'
       - 'apps/api/db/migrations/000029_harrison22e_module.*'
       - 'apps/web/src/app/admin/harrison-22e/**'
+      - 'apps/web/src/app/admin/access/**'
+      - 'apps/web/src/app/harrison-22e/**'
+      - 'apps/web/src/components/app-shell.tsx'
       - '.github/workflows/harrison22e-staging-checks.yml'
 
 permissions:

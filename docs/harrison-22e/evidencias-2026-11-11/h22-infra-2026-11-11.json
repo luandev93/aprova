@@ -1,0 +1,217 @@
+{
+  "region": "us-central1",
+  "gcp_project": "aprova-33",
+  "firebase_test_project": "aprova-h22-test-20261111",
+  "services": {
+    "aprova-h22-homolog-api": {
+      "url": "https://aprova-h22-homolog-api-ps6u3ou3qq-uc.a.run.app",
+      "ready_revision": "aprova-h22-homolog-api-00001-vhb",
+      "image": "us-central1-docker.pkg.dev/aprova-33/aprova/h22-api@sha256:c6f4239fb459d5a8c92e967f692f6b437a0ac771e7aee2599517a5d6b81950f2",
+      "service_account": "aprova-h22-homolog-api@aprova-33.iam.gserviceaccount.com",
+      "scaling": {
+        "autoscaling.knative.dev/maxScale": "1"
+      },
+      "traffic": [
+        {
+          "latestRevision": true,
+          "percent": 100,
+          "revisionName": "aprova-h22-homolog-api-00001-vhb"
+        }
+      ],
+      "ready": "True",
+      "firebase_project": "aprova-h22-test-20261111",
+      "admin_identity_is_synthetic": true,
+      "database_secret_reference": {
+        "key": "1",
+        "name": "H22_HOMOLOG_DATABASE_URL"
+      },
+      "volumes": [
+        {
+          "csi": {
+            "driver": "gcsfuse.run.googleapis.com",
+            "readOnly": true,
+            "volumeAttributes": {
+              "bucketName": "aprova-h22-homolog-media-aprova33"
+            }
+          },
+          "name": "zipdir"
+        }
+      ],
+      "http_status": 200
+    },
+    "aprova-h22-homolog-web": {
+      "url": "https://aprova-h22-homolog-web-ps6u3ou3qq-uc.a.run.app",
+      "ready_revision": "aprova-h22-homolog-web-00002-2rg",
+      "image": "us-central1-docker.pkg.dev/aprova-33/aprova/h22-web@sha256:0d58ede1d4f91473c2ff885fc3ff7f640398c1ee18037e82543315a23dce1ae6",
+      "service_account": "aprova-h22-homolog-web@aprova-33.iam.gserviceaccount.com",
+      "scaling": {
+        "autoscaling.knative.dev/maxScale": "1"
+      },
+      "traffic": [
+        {
+          "latestRevision": true,
+          "percent": 100,
+          "revisionName": "aprova-h22-homolog-web-00002-2rg"
+        }
+      ],
+      "ready": "True",
+      "http_status": 200
+    }
+  },
+  "production": {
+    "aprova-api": {
+      "ready_revision": "aprova-api-00142-buv",
+      "ready_revision_unchanged": true,
+      "traffic": [
+        {
+          "revisionName": "aprova-api-00105-hik",
+          "tag": "gcm-retificacao",
+          "url": "https://gcm-retificacao---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-00111-qov",
+          "tag": "aaa-api-07ca69f",
+          "url": "https://aaa-api-07ca69f---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-00127-zuv",
+          "tag": "hotfix-api-536a31da",
+          "url": "https://hotfix-api-536a31da---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-00128-taw",
+          "tag": "hotfix-api-5d2aa116",
+          "url": "https://hotfix-api-5d2aa116---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "percent": 100,
+          "revisionName": "aprova-api-00142-buv",
+          "tag": "progress-api",
+          "url": "https://progress-api---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-billing-rc",
+          "tag": "billing-rc",
+          "url": "https://billing-rc---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-domain-cors-20261004",
+          "tag": "domain-cors",
+          "url": "https://domain-cors---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-pmpe-5ce14f28",
+          "tag": "pmpe-review",
+          "url": "https://pmpe-review---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-api-ptbrcors-170109",
+          "tag": "ptbr-api-canary",
+          "url": "https://ptbr-api-canary---aprova-api-ps6u3ou3qq-uc.a.run.app"
+        }
+      ]
+    },
+    "aprova-web": {
+      "ready_revision": "aprova-web-00136-feg",
+      "ready_revision_unchanged": true,
+      "traffic": [
+        {
+          "revisionName": "aprova-web-00096-yaq",
+          "tag": "aaa-web-07ca69f",
+          "url": "https://aaa-web-07ca69f---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00100-nur",
+          "tag": "carousel-fix-2faaa02",
+          "url": "https://carousel-fix-2faaa02---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00109-nub",
+          "tag": "hotfix-web-536a31da",
+          "url": "https://hotfix-web-536a31da---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00110-seq",
+          "tag": "hotfix-web-d582ec93",
+          "url": "https://hotfix-web-d582ec93---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00111-fam",
+          "tag": "hotfix-web-7ac8f81d",
+          "url": "https://hotfix-web-7ac8f81d---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00112-yib",
+          "tag": "hotfix-web-1f95ccae",
+          "url": "https://hotfix-web-1f95ccae---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00115-jig",
+          "tag": "hotfix-web-5d2aa116",
+          "url": "https://hotfix-web-5d2aa116---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00122-hek",
+          "tag": "foxfix-157ec055",
+          "url": "https://foxfix-157ec055---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00123-fuv",
+          "tag": "foxfix2-157ec055",
+          "url": "https://foxfix2-157ec055---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00124-zew",
+          "tag": "foxprod-8e540845",
+          "url": "https://foxprod-8e540845---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00125-rut",
+          "tag": "foxprod2-8e540845",
+          "url": "https://foxprod2-8e540845---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00126-deq",
+          "tag": "foxprod3-8e540845",
+          "url": "https://foxprod3-8e540845---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-00132-miz",
+          "tag": "harrison-nav",
+          "url": "https://harrison-nav---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "percent": 100,
+          "revisionName": "aprova-web-00136-feg",
+          "tag": "pmpe-review",
+          "url": "https://pmpe-review---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-aceitefix-ea5d596d",
+          "tag": "aceitefix",
+          "url": "https://aceitefix---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-ptbr261024170640",
+          "tag": "ptbr-canary",
+          "url": "https://ptbr-canary---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-ptbrrel20261024183246",
+          "tag": "ptbrrel-20261024183246",
+          "url": "https://ptbrrel-20261024183246---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        },
+        {
+          "revisionName": "aprova-web-web-billing-rc",
+          "tag": "web-billing-rc",
+          "url": "https://web-billing-rc---aprova-web-ps6u3ou3qq-uc.a.run.app"
+        }
+      ]
+    }
+  },
+  "secrets_reported": false,
+  "database_secret_version": {
+    "version": 1,
+    "state": "ENABLED"
+  }
+}

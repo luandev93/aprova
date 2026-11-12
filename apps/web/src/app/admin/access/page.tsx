@@ -41,6 +41,8 @@ export default function AccessPage() {
   const [modules, setModules] = useState<AccessModule[]>([]);
   const [checked, setChecked] = useState<string[]>([]);
   const [saving, setSaving] = useState(false);
+  const [confirmModules, setConfirmModules] = useState(false);
+  const [modulesLoadedFor, setModulesLoadedFor] = useState("");
   const [message, setMessage] = useState("");
   const [loadingUsers, setLoadingUsers] = useState(true);
 
@@ -67,6 +69,8 @@ export default function AccessPage() {
   if (selected !== renderedSelected) {
     setRenderedSelected(selected);
     setModules([]);
+    setModulesLoadedFor("");
+    setConfirmModules(false);
     setChecked([]);
     setEditing(false);
     setEditError("");
@@ -87,6 +91,8 @@ export default function AccessPage() {
   }
 
   useEffect(() => {
+    // reloadUsers owns asynchronous loading/error feedback.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     void reloadUsers();
   }, []);
 
@@ -97,6 +103,7 @@ export default function AccessPage() {
       .then((result) => {
         if (!active) return;
         setModules(result);
+        setModulesLoadedFor(selected);
         setChecked(result.filter((module) => module.enabled).map((module) => module.id));
       })
       .catch((error) => {
@@ -108,11 +115,14 @@ export default function AccessPage() {
   }, [selected]);
 
   async function saveModules() {
+    if (saving || modulesLoadedFor !== selected) return;
     setSaving(true);
     setMessage("");
     try {
       await setUserModuleAccess(selected, checked);
-      setMessage("Permissões salvas.");
+      setModules((current) => current.map((module) => ({ ...module, enabled: checked.includes(module.id) })));
+      setConfirmModules(false);
+      setMessage("Permissões salvas. O progresso e o histórico foram preservados.");
     } catch (error) {
       setMessage(toUserMessage(error));
     } finally {
@@ -216,6 +226,8 @@ export default function AccessPage() {
       if (selected === deleteTarget.id) {
         setSelected("");
         setModules([]);
+    setModulesLoadedFor("");
+    setConfirmModules(false);
         setChecked([]);
       }
       setDeleteTarget(null);
@@ -295,7 +307,7 @@ export default function AccessPage() {
       <section className="panel access-panel">
         <label className="access-user-picker">
           <span>Aluno</span>
-          <select value={selected} onChange={(event) => setSelected(event.target.value)} disabled={loadingUsers}>
+          <select value={selected} onChange={(event) => setSelected(event.target.value)} disabled={loadingUsers || saving}>
             <option value="">{loadingUsers ? "Carregando usuários..." : "Selecione um usuário..."}</option>
             {users.map((user) => (
               <option key={user.id} value={user.id}>
@@ -367,7 +379,7 @@ export default function AccessPage() {
                     <input
                       type="checkbox"
                       checked={isChecked}
-                      disabled={!selectedUser.is_active}
+                      disabled={!selectedUser.is_active || saving}
                       onChange={(event) =>
                         setChecked((current) =>
                           event.target.checked ? [...current, module.id] : current.filter((id) => id !== module.id),
@@ -376,6 +388,9 @@ export default function AccessPage() {
                     />
                     <div>
                       <strong><BookIcon size={14} /> {module.name}</strong>
+                      <span>Estado salvo: {module.enabled ? "liberado" : "sem acesso"}{isChecked !== module.enabled ? " · alteração não salva" : ""}</span>
+                      {module.slug === "harrison-22e" && <small>Liberação administrativa, sem compra ou assinatura. Revogar preserva o progresso.</small>}
+                      {!module.is_active && <small>Módulo inativo: a permissão só permitirá leitura após a ativação e publicação.</small>}
                       <span>{module.courses.length} curso(s) vinculado(s)</span>
                       {module.courses.map((course) => (
                         <small key={course.id}><ChevronRightIcon size={11} /> {course.title}{!course.is_published && " · rascunho"}</small>
@@ -390,8 +405,8 @@ export default function AccessPage() {
             <button
               type="button"
               className="btn-primary"
-              disabled={saving || !selectedUser.is_active}
-              onClick={() => void saveModules()}
+              disabled={saving || !selectedUser.is_active || modulesLoadedFor !== selected || !modules.some((module) => module.enabled !== checked.includes(module.id))}
+              onClick={() => setConfirmModules(true)}
             >
               {saving ? "Salvando..." : "Salvar permissões"}
             </button>
@@ -400,6 +415,17 @@ export default function AccessPage() {
 
         {message && <div className="notice access-message" role="status">{message}</div>}
       </section>
+
+      <ConfirmDialog
+        open={confirmModules}
+        title="Salvar permissões de módulos?"
+        description={`${selectedUser?.email ?? ""}: ${modules.filter((module) => module.enabled !== checked.includes(module.id)).map((module) => `${checked.includes(module.id) ? "liberar" : "revogar"} ${module.name}`).join("; ")}. Progresso e histórico serão preservados. O Harrison 22E não exige compra ou assinatura.`}
+        confirmLabel={saving ? "Salvando..." : "Salvar permissões"}
+        intent="warning"
+        busy={saving}
+        onConfirm={() => void saveModules()}
+        onCancel={() => setConfirmModules(false)}
+      />
 
       <ConfirmDialog
         open={statusTarget !== null}
