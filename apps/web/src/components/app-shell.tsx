@@ -95,9 +95,19 @@ export function AppShell({ user, children }: { user: User; children: React.React
 
   // Administrators always see the module entry (it opens the admin preview);
   // students only see it once the Harrison's 22E module is available to them.
+  // The entry sits right above "Gramática Essencial" instead of at the end.
   const harrisonNavVisible = isAdmin || (harrisonAccess?.uid === user.uid && harrisonAccess.allowed);
   const visibleNav = harrisonNavVisible
-    ? [...nav, { href: "/harrison-22e", label: "Harrison's 22E", icon: BookIcon }]
+    ? (() => {
+        const items = [...nav];
+        const gramatica = items.findIndex((item) => item.href === "/aula-ptbr");
+        items.splice(gramatica === -1 ? items.length : gramatica, 0, {
+          href: "/harrison-22e",
+          label: "Harrison's 22E",
+          icon: BookIcon,
+        });
+        return items;
+      })()
     : nav;
 
   // The sidebar mirrors the profile photo/avatar. It listens for the local
