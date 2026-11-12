@@ -61,6 +61,17 @@ func createOrderHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			writeError(w, http.StatusBadRequest, "invalid body")
 			return
 		}
+		// Harrison 22E is exclusively assigned by administrators, even if
+		// somebody accidentally configures a price or calls checkout directly.
+		var administrativeOnly bool
+		if err := pool.QueryRow(r.Context(), "SELECT EXISTS (SELECT 1 FROM modules WHERE id=$1 AND slug='harrison-22e')", body.ModuleID).Scan(&administrativeOnly); err != nil {
+			writeError(w, http.StatusInternalServerError, "check module access mode")
+			return
+		}
+		if administrativeOnly {
+			writeError(w, http.StatusNotFound, "module is assigned administratively")
+			return
+		}
 		if !body.AcceptLegal {
 			writeError(w, http.StatusUnprocessableEntity, "legal acceptance is required")
 			return
@@ -300,7 +311,7 @@ func createCheckoutHandler(pool *pgxpool.Pool, checkout *checkoutRuntime) http.H
 				SELECT 1 FROM purchase_orders po
 				JOIN users u ON u.id = po.user_id AND u.firebase_uid = $2
 				JOIN modules m ON m.id = po.module_id
-				WHERE po.id = $1 AND (m.slug = $3 OR EXISTS (
+				WHERE po.id = $1 AND (m.slug = 'harrison-22e' OR m.slug = $3 OR EXISTS (
 					SELECT 1 FROM courses c WHERE c.module_id = m.id AND c.slug = $3
 				))
 			)
