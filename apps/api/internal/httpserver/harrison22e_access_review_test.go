@@ -2,8 +2,10 @@ package httpserver
 
 import (
 	"context"
+	"fmt"
 	"github.com/google/uuid"
 	"net/http"
+	"strings"
 	"testing"
 )
 
@@ -111,5 +113,43 @@ func TestHarrison22EAdminPreservesHiddenInactiveAssignment(t *testing.T) {
 	var exists bool
 	if err := pool.QueryRow(ctx, "SELECT EXISTS(SELECT 1 FROM user_module_access WHERE user_id=$1 AND module_id=$2)", fx.userID, hidden).Scan(&exists); err != nil || !exists {
 		t.Fatal("saving visible modules deleted hidden assignment")
+	}
+}
+
+func TestHarrison22EAdminDoesNotResurrectConcurrentlyRevokedOtherGrant(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	fx := seedStudyFixture(t, pool)
+	var other, harrison uuid.UUID
+	if err := pool.QueryRow(ctx, "SELECT module_id FROM courses WHERE id=$1", fx.courseID).Scan(&other); err != nil {
+		t.Fatal(err)
+	}
+	if err := pool.QueryRow(ctx, "SELECT id FROM modules WHERE slug='harrison-22e'").Scan(&harrison); err != nil {
+		t.Fatal(err)
+	}
+	name := "review_refund_" + strings.ReplaceAll(uuid.NewString(), "-", "")
+	// Simulate a refund removing the other grant after the snapshot was checked,
+	// immediately before the new Harrison assignment is written.
+	sql := fmt.Sprintf(`CREATE FUNCTION %s() RETURNS trigger LANGUAGE plpgsql AS $$ BEGIN
+ IF NEW.user_id='%s'::uuid AND NEW.module_id='%s'::uuid THEN
+ DELETE FROM user_module_access WHERE user_id=NEW.user_id AND module_id='%s'::uuid;
+ END IF; RETURN NEW; END $$;
+ CREATE TRIGGER %s BEFORE INSERT ON user_module_access FOR EACH ROW EXECUTE FUNCTION %s()`, name, fx.userID, harrison, other, name, name)
+	if _, err := pool.Exec(ctx, sql); err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() {
+		_, _ = pool.Exec(context.Background(), fmt.Sprintf("DROP TRIGGER IF EXISTS %s ON user_module_access; DROP FUNCTION IF EXISTS %s()", name, name))
+	})
+	code, _ := doAuthedJSONAs(t, accessRouter(pool, nil), fx.firebaseUID, http.MethodPut, "/users/"+fx.userID.String()+"/modules", map[string]any{"module_ids": []string{harrison.String(), other.String()}, "base_module_ids": []string{other.String()}})
+	if code != http.StatusOK {
+		t.Fatalf("grant Harrison: %d", code)
+	}
+	var resurrected bool
+	if err := pool.QueryRow(ctx, "SELECT EXISTS(SELECT 1 FROM user_module_access WHERE user_id=$1 AND module_id=$2)", fx.userID, other).Scan(&resurrected); err != nil {
+		t.Fatal(err)
+	}
+	if resurrected {
+		t.Fatal("changing Harrison resurrected a concurrently revoked unrelated entitlement")
 	}
 }

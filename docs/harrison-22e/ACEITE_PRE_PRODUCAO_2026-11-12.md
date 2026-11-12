@@ -1,5 +1,10 @@
 # Harrison 22E — aceite técnico de pré-produção
 
+> Checkpoint do código `e5786185`. A revisão posterior encontrou falhas técnicas
+> corrigidas e bloqueios editoriais confirmados na fonte. Consulte o parecer
+> atual em [REVISAO_EDITORIAL_TECNICA_2026-11-12.md](REVISAO_EDITORIAL_TECNICA_2026-11-12.md).
+> Os resultados 8/8 abaixo são históricos, não aprovação das correções posteriores.
+
 Pacote preparado no [PR #10](https://github.com/luandev93/aprova/pull/10), contra
 `integration/aprova-production-2026-11-10`. **Nenhuma promoção de produção foi
 executada.** O PR permanece rascunho para impedir promoção confundida com aceite

@@ -26,5 +26,27 @@
     "passed": 71,
     "database": "disposable local PostgreSQL"
   },
-  "production_writes": 0
+  "production_writes": 0,
+  "source_editorial_audit_tests": {
+    "figure_queue": 5,
+    "chapter_anchors": 2,
+    "result": "PASS",
+    "python": "isolated venv with rapidfuzz 3.14.3"
+  },
+  "typescript": "PASS",
+  "eslint": {
+    "errors": 0,
+    "existing_private_blob_img_warning": 1
+  },
+  "private_image_repo_guard": "PASS",
+  "concurrent_other_revocation": {
+    "before": "FAIL: unrelated access resurrected after simulated refund",
+    "after": "PASS: unchanged IDs are never reinserted; revocation remains effective",
+    "simulation": "PostgreSQL trigger, disposable database only"
+  },
+  "full_http_suite_final": {
+    "passed": 73,
+    "separately_guarded_commercial_test": "separate disposable database",
+    "database": "local disposable PostgreSQL"
+  }
 }

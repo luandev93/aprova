@@ -18,3 +18,11 @@
 4. Aguardar autorização explícita para promover e liberar. Esta rodada não fez implantação nem publicação em produção.
 
 Nenhum relatório deve incluir credenciais ou conteúdo integral do material.
+
+## Revisão posterior no PR #10
+
+A solicitação de revisão editorial/técnica foi executada na mesma branch de
+preparação. Parecer e evidências em
+[REVISAO_EDITORIAL_TECNICA_2026-11-12.md](REVISAO_EDITORIAL_TECNICA_2026-11-12.md).
+Não tratar a revisão estrutural do índice nem os hashes de mídia como aprovação
+dos 505 corpos ou dos recortes: três contextos mistos foram confirmados na fonte.

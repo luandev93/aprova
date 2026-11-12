@@ -14,7 +14,7 @@ SHA mais recente estão nos [checks do PR](https://github.com/luandev93/aprova/p
 
 | Prioridade | Problema reproduzido | Correção e verificação |
 |---|---|---|
-| P1 | Ao conceder/revogar apenas Harrison, o PUT apagava/recriava a concessão de outro curso e zerava seu vencimento/origem de compra | Conservar linhas que continuam marcadas. Comparar JSON completo da concessão antes/depois. Regressão falhou na base e passou após correção |
+| P1 | Ao conceder/revogar apenas Harrison, o PUT apagava/recriava a concessão de outro curso e zerava seu vencimento/origem de compra | Conservar linhas que continuam marcadas e não reinseri-las se uma revogação/refund ocorrer no meio do salvamento. Comparar JSON completo antes/depois e simular concorrência por trigger. Regressão falhou na base e passou após correção |
 | P1 | O leitor usava somente `ol start`; saltos e reinícios viravam sequência automática, alterando a numeração de instruções | Cada `li` recebe seu número original. Encontrados dois casos reais (parte 12, linhas 28678 e 29076), além da regressão React sintética |
 | P2 | Painéis com snapshot antigo podiam apagar uma concessão feita em outra sessão | Painel envia `base_module_ids`; API retorna 409 sem mutação quando o snapshot diverge. Erro fica visível fora da confirmação e orienta atualizar |
 | P2 | Permissão do menu não era vinculada ao UID e consulta sem resposta podia bloquear revalidações indefinidamente | Estado identificado por UID, AbortController e limite de 10s; resposta obsoleta não restabelece permissão. Teste real inclui falha de transporte e recuperação |
@@ -33,7 +33,10 @@ Os quatro ZIPs privados foram lidos sem alteração; todos os SHA-256 conferem c
 o ledger fixado no projeto. Não foram enviados ao GitHub imagens, miniaturas,
 legendas integrais, capítulos ou credenciais. O script reproduzível é
 `scripts/harrison22e_editorial_review.py`; requer `rapidfuzz==3.14.3` e acesso
-privado aos ZIPs.
+privado aos ZIPs. Para reproduzir folhas de contato, usar
+`scripts/harrison22e_private_contact_sheets.py` com `Pillow==13.0.0`; o programa
+recusa imagens dentro do repositório e diretórios de saída já existentes.
+Somente hashes do conjunto de prévias foram versionados.
 
 - 20 partes, **396.999 linhas**: conferência estrutural de índice, identificadores,
   numeração, hashes, controles e marcadores de extração. Zero caracteres de

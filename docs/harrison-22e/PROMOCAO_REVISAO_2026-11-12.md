@@ -144,3 +144,11 @@ Os testes técnicos não substituem nenhum desses quatro itens.
 O fluxo real publicado passou em 8/8 verificações; ver
 [ACEITE_PRE_PRODUCAO_2026-11-12.md](ACEITE_PRE_PRODUCAO_2026-11-12.md).
 O aceite técnico não remove os quatro gates de revisão/autorização acima.
+
+## Bloqueios encontrados na revisão posterior
+
+O [parecer editorial/técnico](REVISAO_EDITORIAL_TECNICA_2026-11-12.md) confirma
+três PNGs com contexto de legenda de figura vizinha. Resolver esses casos e
+adjudicar recortes antes de considerar promoção. A integridade 1.926/1.926
+não elimina esse bloqueio. Os 505 corpos/limites continuam sem validação
+editorial completa; revisão de índice não substitui essa validação.

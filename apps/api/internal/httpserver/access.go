@@ -517,8 +517,32 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			return
 		}
 
-		// A current panel sends its original snapshot. Reject stale saves instead
-		// of silently revoking grants made in another administrative session.
+		// Read the current manageable assignments once. Existing assignments
+		// are never reinserted: a concurrent refund/revocation must not be
+		// undone merely because a different module is being granted.
+		current := make(map[uuid.UUID]bool)
+		rows, err := tx.Query(r.Context(), `SELECT um.module_id FROM user_modules um
+            JOIN modules m ON m.id=um.module_id
+            WHERE um.user_id=$1 AND (m.is_active OR m.slug='harrison-22e')`, userID)
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "check access snapshot")
+			return
+		}
+		for rows.Next() {
+			var id uuid.UUID
+			if err := rows.Scan(&id); err != nil {
+				rows.Close()
+				writeError(w, http.StatusInternalServerError, "read access snapshot")
+				return
+			}
+			current[id] = true
+		}
+		err = rows.Err()
+		rows.Close()
+		if err != nil {
+			writeError(w, http.StatusInternalServerError, "read access snapshot")
+			return
+		}
 		if input.BaseModuleIDs != nil {
 			expected := make(map[uuid.UUID]bool)
 			for _, value := range *input.BaseModuleIDs {
@@ -529,33 +553,13 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 				}
 				expected[id] = true
 			}
-			rows, err := tx.Query(r.Context(), `SELECT um.module_id FROM user_modules um
-                JOIN modules m ON m.id=um.module_id
-                WHERE um.user_id=$1 AND (m.is_active OR m.slug='harrison-22e')`, userID)
-			if err != nil {
-				writeError(w, http.StatusInternalServerError, "check access snapshot")
-				return
-			}
-			matches, count := true, 0
-			for rows.Next() {
-				var id uuid.UUID
-				if err := rows.Scan(&id); err != nil {
-					rows.Close()
-					writeError(w, http.StatusInternalServerError, "read access snapshot")
-					return
-				}
-				count++
+			matches := len(expected) == len(current)
+			for id := range current {
 				if !expected[id] {
 					matches = false
 				}
 			}
-			err = rows.Err()
-			rows.Close()
-			if err != nil {
-				writeError(w, http.StatusInternalServerError, "read access snapshot")
-				return
-			}
-			if !matches || count != len(expected) {
+			if !matches {
 				writeError(w, http.StatusConflict, "module access changed; reload permissions")
 				return
 			}
@@ -582,6 +586,9 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			return
 		}
 		for _, moduleID := range moduleIDs {
+			if current[moduleID] {
+				continue
+			}
 			if _, err := tx.Exec(r.Context(), `
 				INSERT INTO user_module_access (user_id, module_id, access_expires_at, source_order_id)
 				SELECT $1, id, NULL, NULL FROM modules WHERE id = $2 AND (is_active = true OR slug = 'harrison-22e')
