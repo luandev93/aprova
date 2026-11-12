@@ -15,7 +15,7 @@
 1. Recuperar os quatro relatórios do checkout que executou a homologação. Conferir os totais e publicar somente evidências sanitizadas. Se o teste autenticado no navegador não tiver evidência, executar o percurso de login, catálogo, leitura, navegação e figura privada com contas sintéticas do Firebase de teste. Registrar negação para usuário sem acesso. Reutilizar os resultados HTTP existentes.
 2. Revisão editorial: o proprietário confirmou em 12/11/2026 que já passou. Não repetir a revisão como requisito desta continuidade. Localizar a evidência anterior para vinculação documental, sem inventar resultados nem alterar flags do banco por inferência. A análise de direitos de uso foi retirada do escopo desta etapa por instrução do proprietário; isso não constitui comprovação de licença.
 3. Preparar a promoção em revisão separada. Identificar a base real de produção e revisar o diff. Confirmar migrações aplicáveis, plano de carga verificada para o destino, armazenamento privado, perfis autorizados, revisão de rollback e testes pós-implantação. Usar as evidências da homologação para orientar as checagens de produção.
-4. Aguardar autorização explícita para promover e liberar. Esta rodada não fez implantação nem publicação em produção.
+4. Publicação autorizada explicitamente pelo proprietário em 12/11/2026 ("vamos publicar"). Executar a promoção após as verificações técnicas; não pedir novamente essa autorização. A liberação individual permanece pelo painel administrativo, sem conceder acesso em massa.
 
 Nenhum relatório deve incluir credenciais ou conteúdo integral do material.
 
@@ -40,3 +40,24 @@ Acesso desta sessão: GitHub conectado e HTTP de homologação funcionando.
 Nenhum gcloud ou configuração local GCP foi encontrado. Não há credencial de
 teste Firebase disponibilizada ao executor. Portanto implantação e E2E
 autenticado não foram executados nesta retomada. Nenhuma alteração em produção.
+
+## Interface e liberação individual — instrução confirmada
+
+Commit de interface: cd72e05d590219af758817798274ef97bbc29932.
+Harrison 22E foi movido do cartão administrativo para o final do menu lateral
+retrátil. Administrador abre /admin/harrison-22e; aluno abre /harrison-22e.
+Removidos textos de revisão/homologação das telas tocadas.
+
+O proprietário exige Harrison 22E na lista de checkboxes de /admin/access,
+igual aos demais cargos, para conceder/revogar por aluno, sem pagamento.
+Inspeção confirmou: access.go lista apenas modules.is_active=true; salva em
+user_modules. harrison22e_student.go exige módulo ativo, curso publicado e
+user_modules, inclusive para imagens. Não acrescentar bypass nem acesso em massa.
+Na promoção, verificar existência e conteúdo no banco de destino e ativar
+somente o módulo harrison-22e e publicar somente harrison-22e-medicina.
+Não aplicar um deploy completo de branch antiga sobre produção: comparar a
+base real para preservar Gramática Essencial, Como usar e demais recursos que
+aparecem na captura de produção e não constam no AppShell desta branch.
+
+A presente sessão não executou deploy nem ativação em banco de produção.
+Acesso autenticado GCP continua ausente. CI de interface: run 43277840180.
