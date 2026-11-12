@@ -1,5 +1,6 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { use, useEffect, useState } from "react";
@@ -77,7 +78,7 @@ export default function SubjectDetailPage({
 
       {error && <p className="text-sm text-red-600">{error}</p>}
 
-      <form onSubmit={handleSave} className="max-w-md space-y-2">
+      <AppForm onSubmit={handleSave} className="max-w-md space-y-2">
         <h2 className="text-base font-semibold">Editar disciplina</h2>
         <input
           value={subject.title}
@@ -96,7 +97,7 @@ export default function SubjectDetailPage({
             Excluir disciplina
           </button>
         </div>
-      </form>
+      </AppForm>
 
       <ConfirmDialog
         open={confirmingDeleteSubject}
@@ -190,3 +191,4 @@ export default function SubjectDetailPage({
     </div>
   );
 }
+

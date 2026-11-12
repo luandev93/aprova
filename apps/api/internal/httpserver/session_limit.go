@@ -33,9 +33,6 @@ func singleActiveLoginMiddleware(pool *pgxpool.Pool) func(http.Handler) http.Han
 				return
 			}
 
-			// Direct handler tests attach users without a Firebase token. Real
-			// Firebase ID tokens always carry auth_time; skip only this synthetic
-			// zero value so existing unit/integration helpers remain valid.
 			if user.AuthTime <= 0 {
 				next.ServeHTTP(w, r)
 				return
@@ -71,8 +68,6 @@ func singleActiveLoginMiddleware(pool *pgxpool.Pool) func(http.Handler) http.Han
 					return
 				}
 
-				// A newer authentication may have won a race between the SELECT
-				// and UPDATE. Re-read only in that uncommon path.
 				if tag.RowsAffected() == 0 {
 					if err := pool.QueryRow(r.Context(),
 						`SELECT active_auth_time FROM users WHERE firebase_uid = $1`,

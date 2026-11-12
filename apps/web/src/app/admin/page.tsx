@@ -6,7 +6,7 @@ export default function AdminHomePage() {
       <div>
         <h2 className="text-xl font-semibold">Painel administrativo</h2>
         <p className="mt-1 text-sm opacity-70">
-          Controle de cursos e liberação de módulos para os alunos.
+          Controle de cursos, acessos e acompanhamento dos alunos.
         </p>
       </div>
 
@@ -15,9 +15,9 @@ export default function AdminHomePage() {
           href="/admin/students"
           className="rounded border border-black/10 p-5 transition hover:bg-black/[0.03] dark:border-white/20 dark:hover:bg-white/[0.03]"
         >
-          <h3 className="font-semibold">Acompanhamento</h3>
+          <h3 className="font-semibold">Acompanhamento de alunos</h3>
           <p className="mt-1 text-sm opacity-70">
-            Veja tempo de estudo, atividade e progresso de cada aluno.
+            Veja tempo de estudo, atividade, progresso, desempenho e situação de pagamento.
           </p>
         </Link>
 

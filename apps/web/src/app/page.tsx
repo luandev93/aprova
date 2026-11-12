@@ -1,23 +1,22 @@
 "use client";
 
-import { useRouter } from "next/navigation";
-import { useEffect } from "react";
-
 import { useAuth } from "@/components/auth-provider";
 import { Dashboard } from "@/components/dashboard";
 import { LoadingScreen } from "@/components/loading-screen";
+import { PublicHome } from "@/components/public-home";
+import { QuickQuizSyncGate } from "@/components/quick-quiz-sync-gate";
+import { QuizFeedbackBridge } from "@/components/quiz-feedback-bridge";
 
 export default function Home() {
   const { user, loading } = useAuth();
-  const router = useRouter();
 
-  useEffect(() => {
-    if (!loading && !user) router.replace("/login");
-  }, [loading, user, router]);
+  if (loading) return <LoadingScreen />;
+  if (user) return (
+    <QuickQuizSyncGate>
+      <QuizFeedbackBridge />
+      <Dashboard user={user} />
+    </QuickQuizSyncGate>
+  );
 
-  if (user) {
-    return <Dashboard user={user} />;
-  }
-
-  return <LoadingScreen />;
+  return <PublicHome />;
 }

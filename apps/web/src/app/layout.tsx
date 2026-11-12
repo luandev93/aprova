@@ -14,14 +14,18 @@ export const metadata: Metadata = {
   title: "APROVA — Preparação para concursos",
   description: "Plataforma de preparação para concursos com módulos, aulas, questões e acompanhamento de progresso.",
   manifest: "/manifest.webmanifest",
+  icons: {
+    icon: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
+    shortcut: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
+  },
 };
 
-export const viewport: Viewport = { themeColor: "#0b4f9c", width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#0055ed", width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
-      <body><ThemeProvider><AuthProvider><ServiceWorker /><StudyTimeTracker />{children}</AuthProvider></ThemeProvider></body>
+      <body><a href="#main-content" className="skip-link">Ir para o conteúdo</a><ThemeProvider><AuthProvider><ServiceWorker /><StudyTimeTracker />{children}</AuthProvider></ThemeProvider></body>
     </html>
   );
 }

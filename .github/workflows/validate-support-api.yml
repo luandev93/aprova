@@ -1,0 +1,118 @@
+name: Validate Support API
+
+on:
+  push:
+    branches:
+      - feat/mascote-raposa-visual-refresh
+    paths:
+      - "apps/api/**"
+      - ".github/workflows/validate-support-api.yml"
+  pull_request:
+    paths:
+      - "apps/api/**"
+      - ".github/workflows/validate-support-api.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  support-api:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: aprova_test
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d aprova_test"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    defaults:
+      run:
+        working-directory: apps/api
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.25.x"
+          cache-dependency-path: apps/api/go.sum
+
+      - name: Test support, webhook and purchase transport
+        run: go test ./internal/httpserver -run 'Test(SupportHandler|AsaasWebhook|PurchaseLegalGuard)' -count=1
+
+      - name: Test billing rules
+        run: go test ./internal/billing -count=1
+
+      - name: Test runtime config
+        run: go test ./internal/config -count=1
+
+      - name: Build API
+        run: go build ./cmd/api
+
+      - name: Validate production migration preparer syntax
+        run: bash -n scripts/prepare-production-billing-migration.sh
+
+      - name: Validate read-only production preflight on pre-billing schema
+        env:
+          PGPASSWORD: postgres
+        run: |
+          createdb -h 127.0.0.1 -U postgres aprova_preflight
+          for migration in db/migrations/*.up.sql; do
+            case "$(basename "$migration")" in
+              000029_billing_legal_access.up.sql) continue ;;
+            esac
+            echo "Applying pre-billing ${migration}"
+            psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 -f "${migration}"
+          done
+          psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE TABLE schema_migrations (version bigint NOT NULL, dirty boolean NOT NULL);
+          INSERT INTO schema_migrations(version, dirty) VALUES (28, false);
+          ALTER TABLE users ADD COLUMN IF NOT EXISTS active_auth_time BIGINT NOT NULL DEFAULT 0;
+          SQL
+          psql -h 127.0.0.1 -U postgres -d aprova_preflight -v ON_ERROR_STOP=1 -f db/production_billing_preflight.sql
+
+      - name: Validate production migration candidate generation
+        env:
+          DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_preflight?sslmode=disable
+          OUTPUT_DIR: /tmp/aprova-billing-production-candidate
+        run: |
+          bash scripts/prepare-production-billing-migration.sh
+          test -f /tmp/aprova-billing-production-candidate/000029_billing_legal_access.up.sql
+          test -f /tmp/aprova-billing-production-candidate/000029_billing_legal_access.down.sql
+          test -f /tmp/aprova-billing-production-candidate/SHA256SUMS
+          grep -q '^candidate_version=29$' /tmp/aprova-billing-production-candidate/STATE.txt
+          cmp db/migrations/000029_billing_legal_access.up.sql /tmp/aprova-billing-production-candidate/000029_billing_legal_access.up.sql
+          cmp db/migrations/000029_billing_legal_access.down.sql /tmp/aprova-billing-production-candidate/000029_billing_legal_access.down.sql
+
+      - name: Apply migrations on PostgreSQL 16
+        env:
+          PGPASSWORD: postgres
+        run: |
+          for migration in db/migrations/*.up.sql; do
+            echo "Applying ${migration}"
+            psql -h 127.0.0.1 -U postgres -d aprova_test -v ON_ERROR_STOP=1 -f "${migration}"
+          done
+
+      - name: Assert billing access semantics
+        env:
+          PGPASSWORD: postgres
+        run: psql -h 127.0.0.1 -U postgres -d aprova_test -v ON_ERROR_STOP=1 -f db/tests/billing_access.sql
+
+      - name: Test paid grant fallback on PostgreSQL 16
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_test?sslmode=disable
+        run: go test ./internal/httpserver -run TestPaidAccessGrantFallbackIntegration -count=1
+
+      - name: Test single active login on PostgreSQL 16
+        env:
+          TEST_DATABASE_URL: postgresql://postgres:postgres@127.0.0.1:5432/aprova_test?sslmode=disable
+        run: go test ./internal/httpserver -run TestSingleActiveLoginMiddleware -count=1

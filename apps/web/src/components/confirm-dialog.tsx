@@ -34,16 +34,19 @@ export function ConfirmDialog({
   const [typed, setTyped] = useState("");
 
   useEffect(() => {
-    const element = ref.current;
-    if (!element) return;
-    if (open && !element.open) {
+    const dialog = ref.current;
+    if (!dialog) return;
+    if (open && !dialog.open) {
       setTyped("");
-      element.showModal();
+      dialog.showModal();
     }
-    if (!open && element.open) element.close();
+    if (!open && dialog.open) dialog.close();
   }, [open]);
 
   const confirmationMatches = !confirmationText || typed.trim() === confirmationText;
+  const confirmClass = intent === "warning"
+    ? "rounded border border-amber-600 bg-amber-600 px-3 py-1 text-sm text-white disabled:opacity-50"
+    : "rounded border border-red-600 bg-red-600 px-3 py-1 text-sm text-white disabled:opacity-50";
 
   return (
     <dialog
@@ -54,14 +57,18 @@ export function ConfirmDialog({
         event.preventDefault();
         if (!busy) onCancel();
       }}
-      className="confirm-dialog"
+      className="rounded-lg border border-black/10 p-0 backdrop:bg-black/40 dark:border-white/20"
     >
-      <div className="confirm-dialog-body">
-        <h2 id={titleId}>{title}</h2>
-        <p id={descriptionId}>{description}</p>
+      <div className="w-full max-w-sm space-y-4 p-5">
+        <h2 id={titleId} className="text-base font-semibold">
+          {title}
+        </h2>
+        <p id={descriptionId} className="text-sm opacity-80">
+          {description}
+        </p>
 
         {confirmationText && (
-          <label className="confirm-dialog-field" htmlFor={inputId}>
+          <label htmlFor={inputId} className="grid gap-1 text-xs font-semibold">
             <span>{confirmationLabel ?? `Digite “${confirmationText}” para confirmar`}</span>
             <input
               id={inputId}
@@ -70,19 +77,25 @@ export function ConfirmDialog({
               autoComplete="off"
               spellCheck={false}
               disabled={busy}
+              className="rounded border border-black/10 bg-transparent px-3 py-2 text-sm dark:border-white/20"
             />
           </label>
         )}
 
-        <div className="confirm-dialog-actions">
-          <button type="button" className="btn-secondary" onClick={onCancel} disabled={busy} autoFocus>
+        <div className="flex justify-end gap-2">
+          <button
+            type="button"
+            onClick={onCancel}
+            disabled={busy}
+            className="rounded border border-black/10 px-3 py-1 text-sm disabled:opacity-50 dark:border-white/20"
+          >
             {cancelLabel}
           </button>
           <button
             type="button"
-            className={intent === "warning" ? "btn-warning" : "btn-danger"}
             onClick={onConfirm}
             disabled={busy || !confirmationMatches}
+            className={confirmClass}
           >
             {confirmLabel}
           </button>

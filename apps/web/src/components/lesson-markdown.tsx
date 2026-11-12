@@ -15,12 +15,21 @@ function renderInline(text: string): React.ReactNode[] {
   );
 }
 
-export function LessonMarkdown({ content, skipLeadingTitle }: { content: string; skipLeadingTitle?: string }) {
+export function LessonMarkdown({
+  content,
+  skipLeadingTitle,
+  fontScale = 1,
+}: {
+  content: string;
+  skipLeadingTitle?: string;
+  fontScale?: number;
+}) {
   const elements: React.ReactNode[] = [];
   let paragraphLines: string[] = [];
   let listItems: string[] = [];
   let skippedTitle = false;
   let key = 0;
+  const scaled = (px: number) => Math.round(px * fontScale * 10) / 10;
 
   function flushParagraph() {
     if (paragraphLines.length === 0) return;
@@ -66,10 +75,10 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
         continue;
       }
       const style = level <= 2
-        ? { fontSize: 19, fontWeight: 800, margin: 0 }
+        ? { fontSize: scaled(19), fontWeight: 800, margin: 0 }
         : level === 3
-          ? { fontSize: 16, fontWeight: 700, margin: 0 }
-          : { fontSize: 14, fontWeight: 700, margin: 0, color: "var(--muted)" };
+          ? { fontSize: scaled(16), fontWeight: 700, margin: 0 }
+          : { fontSize: scaled(14), fontWeight: 700, margin: 0, color: "var(--muted)" };
       const Tag = level <= 2 ? "h3" : level === 3 ? "h4" : "h5";
       elements.push(<Tag key={key++} style={style}>{text}</Tag>);
       continue;
@@ -116,7 +125,7 @@ export function LessonMarkdown({ content, skipLeadingTitle }: { content: string;
   // paragraphs/list items wider than the viewport, invisibly clipped by
   // the lesson card's `overflow: hidden` instead of wrapping.
   return (
-    <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 14, fontSize: 14, lineHeight: 1.75 }}>
+    <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 14, fontSize: scaled(14), lineHeight: 1.75 }}>
       {elements}
     </div>
   );

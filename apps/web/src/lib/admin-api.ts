@@ -47,6 +47,18 @@ export type Plan = {
   updated_at: string;
 };
 
+export type ModuleOffer = {
+  module_id: string;
+  module_name: string;
+  module_slug: string;
+  module_active: boolean;
+  plan_id: string | null;
+  plan_name: string | null;
+  plan_slug: string | null;
+  price_cents: number | null;
+  offer_active: boolean | null;
+};
+
 export type AccessUser = {
   id: string;
   email: string;
@@ -89,7 +101,6 @@ export type AdminStudentSummary = {
   study_seconds_7_days: number;
   study_seconds_30_days: number;
   last_activity_at: string | null;
-  is_online: boolean;
 };
 
 export type AdminStudentList = {
@@ -134,9 +145,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
     const body = await res.json().catch(() => ({}));
     throw new ApiError(res.status, body.error ?? `request failed: ${res.status}`);
   }
-  if (res.status === 204) {
-    return undefined as T;
-  }
+  if (res.status === 204) return undefined as T;
   return res.json() as Promise<T>;
 }
 
@@ -144,104 +153,42 @@ function json(body: unknown): RequestInit {
   return { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) };
 }
 
-// Courses
-
 export const listCourses = () => request<Course[]>("/api/admin/courses");
 export const getCourse = (id: string) => request<Course>(`/api/admin/courses/${id}`);
-export const createCourse = (input: Omit<Course, "id" | "created_at" | "updated_at">) =>
-  request<Course>("/api/admin/courses", json(input));
-export const updateCourse = (id: string, input: Omit<Course, "id" | "created_at" | "updated_at">) =>
-  request<Course>(`/api/admin/courses/${id}`, { ...json(input), method: "PUT" });
-export const deleteCourse = (id: string) =>
-  request<void>(`/api/admin/courses/${id}`, { method: "DELETE" });
+export const createCourse = (input: Omit<Course, "id" | "created_at" | "updated_at">) => request<Course>("/api/admin/courses", json(input));
+export const updateCourse = (id: string, input: Omit<Course, "id" | "created_at" | "updated_at">) => request<Course>(`/api/admin/courses/${id}`, { ...json(input), method: "PUT" });
+export const deleteCourse = (id: string) => request<void>(`/api/admin/courses/${id}`, { method: "DELETE" });
 
-// Course-module binding
-
-export const getCourseModule = (courseId: string) =>
-  request<CourseModule>(`/api/admin/access/courses/${courseId}/module`);
-export const setCourseModule = (courseId: string, moduleId: string) =>
-  request<{ ok: boolean; module_id: string }>(`/api/admin/access/courses/${courseId}/module`, {
-    ...json({ module_id: moduleId }),
-    method: "PUT",
-  });
+export const getCourseModule = (courseId: string) => request<CourseModule>(`/api/admin/access/courses/${courseId}/module`);
+export const setCourseModule = (courseId: string, moduleId: string) => request<{ ok: boolean; module_id: string }>(`/api/admin/access/courses/${courseId}/module`, { ...json({ module_id: moduleId }), method: "PUT" });
 export const listModules = () => request<AccessModule[]>("/api/admin/access/modules");
 
-// Subjects
+export const listSubjects = (courseId: string) => request<Subject[]>(`/api/admin/courses/${courseId}/subjects`);
+export const createSubject = (courseId: string, input: { title: string; position: number }) => request<Subject>(`/api/admin/courses/${courseId}/subjects`, json(input));
+export const getSubject = (courseId: string, subjectId: string) => request<Subject>(`/api/admin/courses/${courseId}/subjects/${subjectId}`);
+export const updateSubject = (courseId: string, subjectId: string, input: { title: string; position: number }) => request<Subject>(`/api/admin/courses/${courseId}/subjects/${subjectId}`, { ...json(input), method: "PUT" });
+export const deleteSubject = (courseId: string, subjectId: string) => request<void>(`/api/admin/courses/${courseId}/subjects/${subjectId}`, { method: "DELETE" });
 
-export const listSubjects = (courseId: string) =>
-  request<Subject[]>(`/api/admin/courses/${courseId}/subjects`);
-export const createSubject = (courseId: string, input: { title: string; position: number }) =>
-  request<Subject>(`/api/admin/courses/${courseId}/subjects`, json(input));
-export const getSubject = (courseId: string, subjectId: string) =>
-  request<Subject>(`/api/admin/courses/${courseId}/subjects/${subjectId}`);
-export const updateSubject = (
-  courseId: string,
-  subjectId: string,
-  input: { title: string; position: number },
-) => request<Subject>(`/api/admin/courses/${courseId}/subjects/${subjectId}`, { ...json(input), method: "PUT" });
-export const deleteSubject = (courseId: string, subjectId: string) =>
-  request<void>(`/api/admin/courses/${courseId}/subjects/${subjectId}`, { method: "DELETE" });
-
-// Questions
-
-const questionsBase = (courseId: string, subjectId: string) =>
-  `/api/admin/courses/${courseId}/subjects/${subjectId}/questions`;
-
-export const listQuestions = (courseId: string, subjectId: string) =>
-  request<Question[]>(questionsBase(courseId, subjectId));
-
-export const createQuestion = (
-  courseId: string,
-  subjectId: string,
-  input: { statement: string; explanation: string; options: QuestionOption[] },
-) => request<Question>(questionsBase(courseId, subjectId), json(input));
-
-export const updateQuestion = (
-  courseId: string,
-  subjectId: string,
-  questionId: string,
-  input: { statement: string; explanation: string; options: QuestionOption[] },
-) =>
-  request<Question>(`${questionsBase(courseId, subjectId)}/${questionId}`, {
-    ...json(input),
-    method: "PUT",
-  });
-
-export const deleteQuestion = (courseId: string, subjectId: string, questionId: string) =>
-  request<void>(`${questionsBase(courseId, subjectId)}/${questionId}`, { method: "DELETE" });
-
-// Plans
+const questionsBase = (courseId: string, subjectId: string) => `/api/admin/courses/${courseId}/subjects/${subjectId}/questions`;
+export const listQuestions = (courseId: string, subjectId: string) => request<Question[]>(questionsBase(courseId, subjectId));
+export const createQuestion = (courseId: string, subjectId: string, input: { statement: string; explanation: string; options: QuestionOption[] }) => request<Question>(questionsBase(courseId, subjectId), json(input));
+export const updateQuestion = (courseId: string, subjectId: string, questionId: string, input: { statement: string; explanation: string; options: QuestionOption[] }) => request<Question>(`${questionsBase(courseId, subjectId)}/${questionId}`, { ...json(input), method: "PUT" });
+export const deleteQuestion = (courseId: string, subjectId: string, questionId: string) => request<void>(`${questionsBase(courseId, subjectId)}/${questionId}`, { method: "DELETE" });
 
 export const listPlans = () => request<Plan[]>("/api/admin/plans");
-export const createPlan = (input: Omit<Plan, "id" | "created_at" | "updated_at">) =>
-  request<Plan>("/api/admin/plans", json(input));
-export const updatePlan = (id: string, input: Omit<Plan, "id" | "created_at" | "updated_at">) =>
-  request<Plan>(`/api/admin/plans/${id}`, { ...json(input), method: "PUT" });
+export const createPlan = (input: Omit<Plan, "id" | "created_at" | "updated_at">) => request<Plan>("/api/admin/plans", json(input));
+export const updatePlan = (id: string, input: Omit<Plan, "id" | "created_at" | "updated_at">) => request<Plan>(`/api/admin/plans/${id}`, { ...json(input), method: "PUT" });
 export const deletePlan = (id: string) => request<void>(`/api/admin/plans/${id}`, { method: "DELETE" });
-
-// User/module permissions
+export const listModuleOffers = () => request<ModuleOffer[]>("/api/admin/offers");
+export const setModuleOffer = (moduleId: string, input: { plan_id: string; is_active: boolean }) => request<{ module_id: string; plan_id: string; is_active: boolean }>(`/api/admin/offers/${moduleId}`, { ...json(input), method: "PUT" });
 
 export const listAccessUsers = () => request<AccessUser[]>("/api/admin/access/users");
-export const createAccessUser = (input: { email: string; password: string; display_name?: string }) =>
-  request<AccessUser>("/api/admin/access/users", json(input));
-export const updateAccessUser = (userId: string, input: { email: string; display_name: string }) =>
-  request<AccessUser>(`/api/admin/access/users/${userId}`, { ...json(input), method: "PUT" });
-export const setAccessUserStatus = (userId: string, isActive: boolean) =>
-  request<AccessUser>(`/api/admin/access/users/${userId}/status`, {
-    ...json({ is_active: isActive }),
-    method: "PUT",
-  });
-export const deleteAccessUser = (userId: string) =>
-  request<void>(`/api/admin/access/users/${userId}`, { method: "DELETE" });
-export const getUserModuleAccess = (userId: string) =>
-  request<AccessModule[]>(`/api/admin/access/users/${userId}/modules`);
-export const setUserModuleAccess = (userId: string, moduleIds: string[]) =>
-  request<{ ok: boolean; module_ids: string[] }>(`/api/admin/access/users/${userId}/modules`, {
-    ...json({ module_ids: moduleIds }),
-    method: "PUT",
-  });
-
-// Student monitoring (admin only)
+export const createAccessUser = (input: { email: string; password: string; display_name?: string }) => request<AccessUser>("/api/admin/access/users", json(input));
+export const updateAccessUser = (userId: string, input: { email: string; display_name: string }) => request<AccessUser>(`/api/admin/access/users/${userId}`, { ...json(input), method: "PUT" });
+export const setAccessUserStatus = (userId: string, isActive: boolean) => request<AccessUser>(`/api/admin/access/users/${userId}/status`, { ...json({ is_active: isActive }), method: "PUT" });
+export const deleteAccessUser = (userId: string) => request<void>(`/api/admin/access/users/${userId}`, { method: "DELETE" });
+export const getUserModuleAccess = (userId: string) => request<AccessModule[]>(`/api/admin/access/users/${userId}/modules`);
+export const setUserModuleAccess = (userId: string, moduleIds: string[]) => request<{ ok: boolean; module_ids: string[] }>(`/api/admin/access/users/${userId}/modules`, { ...json({ module_ids: moduleIds }), method: "PUT" });
 
 export const listAdminStudents = (input: { query?: string; page?: number; pageSize?: number } = {}) => {
   const params = new URLSearchParams({
@@ -252,12 +199,6 @@ export const listAdminStudents = (input: { query?: string; page?: number; pageSi
   return request<AdminStudentList>(`/api/admin/students?${params}`);
 };
 
-export const getAdminStudent = (userId: string, days = 30) =>
-  request<AdminStudentDetail>(`/api/admin/students/${userId}?days=${days}`);
+export const getAdminStudent = (userId: string, days = 30) => request<AdminStudentDetail>(`/api/admin/students/${userId}?days=${days}`);
 
-
-export const setAdminStudentPaymentStatus = (userId: string, paymentStatus: PaymentStatus) =>
-  request<{ payment_status: PaymentStatus }>(`/api/admin/students/${userId}/payment-status`, {
-    ...json({ payment_status: paymentStatus }),
-    method: "PUT",
-  });
+export const setAdminStudentPaymentStatus = (userId: string, paymentStatus: PaymentStatus) => request<{ payment_status: PaymentStatus }>(`/api/admin/students/${userId}/payment-status`, { ...json({ payment_status: paymentStatus }), method: "PUT" });

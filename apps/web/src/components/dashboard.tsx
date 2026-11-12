@@ -2,56 +2,82 @@
 
 import Link from "next/link";
 import type { User } from "firebase/auth";
-import { useEffect, useState } from "react";
+import { useCallback } from "react";
 import { AppShell } from "@/components/app-shell";
 import { ModuleSelector } from "@/components/module-selector";
 import { BookIcon, TargetIcon, TimerIcon } from "@/components/icons";
+import { ProfessionIcon } from "@/components/profession-icon";
+import { FoxRunningMark } from "@/components/fox-line-art";
 import { ExamCountdown } from "@/components/exam-countdown";
 import { ModuleProgressBar } from "@/components/module-progress-bar";
+import { PortugueseQuizCard } from "@/components/portuguese-quiz-card";
+import { SoundPreferenceToggle } from "@/components/sound-preference-toggle";
 import { AnswerBalanceBar } from "@/components/answer-balance-bar";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
 import { useSelectedModule } from "@/lib/use-selected-module";
+import { useResource } from "@/lib/use-resource";
+import { ResourceState } from "@/components/resource-state";
 import { toUserMessage } from "@/lib/errors";
 
+function ceilDailyGoal(remaining: number, daysUntilExam: number | null | undefined, fallback: number) {
+  if (remaining <= 0) return 0;
+  if (daysUntilExam == null || daysUntilExam <= 0) return fallback;
+  return Math.ceil(remaining / Math.max(daysUntilExam, 1));
+}
+
 export function Dashboard({ user }: { user: User }) {
-  const { modules, selectedId, select, loading: modulesLoading, error: modulesError } = useSelectedModule();
-  const [stats, setStats] = useState<DashboardStats | null>(null);
-  const [subjects, setSubjects] = useState<SubjectProgress[]>([]);
-  const [error, setError] = useState<string | null>(null);
-
-  // Clears the previous module's stats the instant the selection changes,
-  // adjusted during render (React's documented pattern, same as
-  // app-shell.tsx's sidebar reset) instead of an effect, so stale data
-  // never flashes while the new module's fetch is in flight.
-  const [renderedSelectedId, setRenderedSelectedId] = useState(selectedId);
-  if (selectedId !== renderedSelectedId) {
-    setRenderedSelectedId(selectedId);
-    setStats(null);
-    setSubjects([]);
-  }
-
-  // Dashboard/progress are module-scoped — wait for a module to be
-  // selected instead of fetching an unscoped (all-modules-mixed) fallback.
-  useEffect(() => {
-    if (!selectedId) return;
-    Promise.all([getDashboard(selectedId), getSubjectProgress(selectedId)])
-      .then(([d, p]) => { setStats(d); setSubjects(p); })
-      .catch((err) => setError(toUserMessage(err)));
+  const { modules, selectedId, select, loading: modulesLoading, error: modulesError, retry: retryModules } = useSelectedModule();
+  const load = useCallback(async () => {
+    const [stats, subjects] = await Promise.all([getDashboard(selectedId), getSubjectProgress(selectedId)]);
+    return { stats, subjects: subjects ?? [] };
   }, [selectedId]);
+  const resource = useResource(selectedId ? `dashboard:${user.uid}:${selectedId}` : null, load);
+  const stats: DashboardStats | null = resource.data?.stats ?? null;
+  const subjects: SubjectProgress[] = resource.data?.subjects ?? [];
+  const selectedModule = modules.find((module) => module.id === selectedId);
+  const studyHref = selectedModule ? `/modulos/${selectedModule.slug}` : null;
+  const progressReady = Boolean(resource.data);
+
+  const hasSubjectInventory = subjects.length > 0;
+  const subjectQuestionTotal = subjects.reduce((sum, subject) => sum + subject.total_questions, 0);
+  const subjectAnsweredQuestions = subjects.reduce((sum, subject) => sum + subject.correct_answers + subject.wrong_answers, 0);
+  const subjectCorrectAnswers = subjects.reduce((sum, subject) => sum + subject.correct_answers, 0);
+  const subjectRemainingLessons = subjects.reduce((sum, subject) => sum + subject.remaining_lessons, 0);
+  const answeredQuestions = hasSubjectInventory ? subjectAnsweredQuestions : (stats?.answered_questions ?? 0);
+  const correctAnswers = hasSubjectInventory ? subjectCorrectAnswers : (stats?.correct_answers ?? 0);
+  const remainingQuestions = hasSubjectInventory
+    ? Math.max(subjectQuestionTotal - subjectAnsweredQuestions, 0)
+    : (stats?.remaining_questions ?? 0);
+  const remainingLessons = hasSubjectInventory ? subjectRemainingLessons : (stats?.remaining_lessons ?? 0);
+  const dailyLessonGoal = ceilDailyGoal(remainingLessons, stats?.days_until_exam, stats?.daily_lesson_goal ?? 0);
+  const dailyQuestionGoal = ceilDailyGoal(remainingQuestions, stats?.days_until_exam, stats?.daily_question_goal ?? 0);
 
   return <AppShell user={user}>
-    <section className="hero">
-      <div className="eyebrow">Página inicial</div>
-      <h1>Escolha o que estudar.</h1>
-      <p>Entre em um módulo para acessar o curso, as aulas e as questões.</p>
+    <section className="hero" style={{ minHeight: 128 }}>
+      <div style={{ position: "relative", zIndex: 2, paddingRight: "clamp(78px,23vw,300px)" }}>
+        <div className="eyebrow">Página inicial</div>
+        <h1>Seu próximo passo começa aqui.</h1>
+        <p>{selectedModule ? `Continue sua preparação em ${selectedModule.name}.` : "Escolha seu módulo, estude e acompanhe sua evolução."}</p>
+        <div className="dashboard-hero-actions">
+          {studyHref && <Link href={studyHref} className="btn-secondary">Ir para o estudo →</Link>}
+          <Link href="/ajuda#pagina-inicial" className="dashboard-hero-help">Entender o painel</Link>
+        </div>
+      </div>
+      <FoxRunningMark
+        style={{
+          position: "absolute",
+          right: 16,
+          bottom: -5,
+          width: "clamp(145px,24vw,280px)",
+          height: "auto",
+          color: "rgba(255,255,255,.94)",
+          zIndex: 1,
+        }}
+      />
     </section>
 
-    {(error || Boolean(modulesError)) && <div className="notice" style={{ marginTop: 16 }}>{modulesError ? toUserMessage(modulesError) : error}</div>}
 
-    <section style={{ marginTop: 20 }}>
-      <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
-      {!modulesLoading && modules.length === 0 ? <div className="panel">Nenhum módulo liberado para sua conta.</div> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><BookIcon size={22}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
-    </section>
+
 
     {modules.length > 1 && (
       <>
@@ -61,22 +87,23 @@ export function Dashboard({ user }: { user: User }) {
     )}
 
     <section className="dashboard-grid">
-      <ModuleProgressBar subjects={subjects} />
-      <div className="panel">
-        <div className="panel-title"><h2>Prova</h2><span>{stats?.exam_date ? stats.exam_date.split("-").reverse().join("/") : "sem data"}</span></div>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", gap: 10 }}>
-          <div className="notice"><div className="stat-label">Faltam</div><strong style={{ fontSize: 20 }}>{stats?.days_until_exam == null ? "—" : `${stats.days_until_exam}d`}</strong></div>
-          <div className="notice"><div className="stat-label">Aulas/dia</div><strong style={{ fontSize: 20 }}>{stats?.daily_lesson_goal ?? 0}</strong></div>
-          <div className="notice"><div className="stat-label">Questões/dia</div><strong style={{ fontSize: 20 }}>{stats?.daily_question_goal ?? 0}</strong></div>
-        </div>
+      <div>
+        {selectedModule && <p className="dashboard-context">Progresso de <strong>{selectedModule.name}</strong></p>}
+        {modulesLoading || resource.loading ? <ResourceState loading title="Carregando seu progresso" description="Aulas e respostas deste módulo." /> : resource.error ? <ResourceState title="Seu progresso não pôde ser carregado" description={toUserMessage(resource.error)} onRetry={resource.retry} /> : subjects.length > 0 ? <ModuleProgressBar subjects={subjects} activityProgress={selectedModule?.slug === "pmpe-qom-clinica-geral-2026"} /> : <ResourceState title="Progresso ainda indisponível" description="As matérias aparecerão aqui quando o conteúdo do módulo estiver disponível." />}
       </div>
+      <PortugueseQuizCard />
     </section>
 
-    <section className="grid-stats">
+    <div style={{ display: "flex", justifyContent: "flex-end", marginTop: 10 }}>
+      <SoundPreferenceToggle variant="surface" />
+    </div>
+
+    {progressReady && <>
+    <section className="grid-stats" aria-label="Resumo do módulo selecionado">
       <article className="stat-card"><span className="stat-label">Aulas</span><div className="stat-value">{stats?.completed_lessons ?? "—"}</div><div className="stat-help">concluídas</div></article>
-      <article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats?.answered_questions ?? "—"}</div><div className="stat-help">{stats?.correct_answers ?? 0} acertos</div></article>
-      <article className="stat-card"><span className="stat-label">Aulas pendentes</span><div className="stat-value">{stats?.remaining_lessons ?? "—"}</div><div className="stat-help">para concluir</div></article>
-      <article className="stat-card"><span className="stat-label">Aproveitamento</span><div className="stat-value">{stats && stats.answered_questions > 0 ? `${((stats.correct_answers / stats.answered_questions) * 100).toFixed(0)}%` : "—"}</div><div className="stat-help">questões respondidas</div></article>
+      <article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats ? answeredQuestions : "—"}</div><div className="stat-help">{correctAnswers} acertos</div></article>
+      <article className="stat-card"><span className="stat-label">Aulas pendentes</span><div className="stat-value">{stats ? remainingLessons : "—"}</div><div className="stat-help">para concluir</div></article>
+      <article className="stat-card"><span className="stat-label">Aproveitamento</span><div className="stat-value">{stats && answeredQuestions > 0 ? `${((correctAnswers / answeredQuestions) * 100).toFixed(0)}%` : "—"}</div><div className="stat-help">questões respondidas</div></article>
     </section>
 
     <section className="dashboard-grid">
@@ -98,15 +125,22 @@ export function Dashboard({ user }: { user: User }) {
         {subjects.length === 0 && <div className="notice">Nenhuma matéria disponível.</div>}
       </div>
       <aside className="panel">
-        <div className="panel-title"><h2>Hoje</h2><span>meta</span></div>
-        <div className="todo"><div className="todo-icon"><BookIcon size={18}/></div><div><strong>{stats?.daily_lesson_goal ?? 0} aula(s)</strong><div className="stat-help">meta de aulas</div></div></div>
-        <div className="todo"><div className="todo-icon"><TargetIcon size={18}/></div><div><strong>{stats?.daily_question_goal ?? 0} questão(ões)</strong><div className="stat-help">meta de questões</div></div></div>
-        <div className="todo"><div className="todo-icon"><TimerIcon size={18}/></div><div><strong>{stats?.days_until_exam == null ? "—" : `${stats.days_until_exam} dias`}</strong><div className="stat-help">até a prova</div></div></div>
+        <div className="panel-title"><h2>Plano de estudo</h2><span>{stats?.days_until_exam != null && stats.days_until_exam > 0 ? "ritmo até a prova" : "revisão"}</span></div>
+        <div className="todo"><div className="todo-icon"><BookIcon size={18}/></div><div><strong>{dailyLessonGoal} aula(s)</strong><div className="stat-help">{stats?.days_until_exam != null && stats.days_until_exam > 0 ? `para concluir ${remainingLessons} restantes até a prova` : `${remainingLessons} aulas restantes para revisar`}</div></div></div>
+        <div className="todo"><div className="todo-icon"><TargetIcon size={18}/></div><div><strong>{dailyQuestionGoal} questão(ões)</strong><div className="stat-help">{stats?.days_until_exam != null && stats.days_until_exam > 0 ? `para concluir ${remainingQuestions} restantes até a prova` : `${remainingQuestions} questões restantes para praticar`}</div></div></div>
+        <div className="todo"><div className="todo-icon"><TimerIcon size={18}/></div><div><strong>{stats?.days_until_exam == null ? "Não informada" : stats.days_until_exam <= 0 ? "Data alcançada" : `${stats.days_until_exam} dias`}</strong><div className="stat-help">data oficial da prova</div></div></div>
       </aside>
     </section>
 
     <section style={{ marginTop: 18 }}>
-      <ExamCountdown examDate={stats?.exam_date} dailyLessonGoal={stats?.daily_lesson_goal} dailyQuestionGoal={stats?.daily_question_goal} />
+      <ExamCountdown examDate={stats?.exam_date} dailyLessonGoal={dailyLessonGoal} dailyQuestionGoal={dailyQuestionGoal} />
     </section>
+    </>}
+    <section style={{ marginTop: 20 }}>
+      <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
+      {modulesLoading ? <ResourceState loading title="Carregando seus módulos" description="Buscando os preparatórios liberados para sua conta." /> : modulesError ? <ResourceState title="Não foi possível carregar seus módulos" description={toUserMessage(modulesError)} onRetry={retryModules} /> : modules.length === 0 ? <ResourceState title="Seu primeiro módulo aparecerá aqui" description="Se você já adquiriu acesso, confira a conta utilizada e consulte a central de ajuda." href="/ajuda" /> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={module.slug} name={module.name} courseTitle={module.courses.map((course) => course.title).join(" ")} size={24}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
+    </section>
+
   </AppShell>;
 }
+

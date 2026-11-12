@@ -32,7 +32,7 @@ func TestHarrison22ESavedPositionRequiresExplicitAccess(t *testing.T) {
     if err := pool.QueryRow(ctx, "SELECT id FROM courses WHERE slug='harrison-22e-medicina'").Scan(&courseID); err != nil {
         t.Fatal(err)
     }
-    if _, err := pool.Exec(ctx,"INSERT INTO user_modules(user_id,module_id) VALUES($1,$2)",fixture.userID,moduleID); err != nil {
+    if _, err := pool.Exec(ctx,"INSERT INTO user_module_access(user_id,module_id) VALUES($1,$2)",fixture.userID,moduleID); err != nil {
         t.Fatal(err)
     }
 

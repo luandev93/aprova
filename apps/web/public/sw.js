@@ -1,12 +1,12 @@
-const CACHE = "aprova-shell-v1";
-const SHELL = ["/", "/login", "/manifest.webmanifest"];
+const CACHE = "aprova-shell-v3-brand";
+const SHELL = ["/", "/login", "/manifest.webmanifest", "/brand/aprova-mark.svg?v=3", "/icon.svg?v=3"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((key) => key.startsWith("aprova-shell-") && key !== CACHE).map((key) => caches.delete(key)))).then(() => self.clients.claim()));
 });
 
 self.addEventListener("fetch", (event) => {

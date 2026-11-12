@@ -39,6 +39,7 @@ export function LessonQuestionCarousel({
 
   return (
     <QuestionCarousel
+      courseId={courseId}
       questions={roundQuestions}
       onAnswer={async (question, position) => {
         const answer = await submitStudyAnswer(courseId, question.id, position);

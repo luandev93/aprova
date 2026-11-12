@@ -112,7 +112,7 @@ func (v *Verifier) DeleteUser(ctx context.Context, uid string) error {
 	return v.client.DeleteUser(ctx, uid)
 }
 
-
+// UserFromContext returns the authenticated user attached by Middleware.
 func UserFromContext(ctx context.Context) (User, bool) {
 	u, ok := ctx.Value(userContextKey).(User)
 	return u, ok

@@ -1,5 +1,22 @@
 # Status — PMPE QOM · Clínica Geral
 
+## Harrison's 20th — API e visualização de imagens protegidas (07/11/2026)
+
+Implementada **somente na branch de preparação** a visualização de imagens PNG em aulas e simulados, via API autenticada que confere matrícula no módulo, curso PMPE publicado e aprovação editorial individual da questão. Os 119 vínculos de figura estão registrados no catálogo embutido; o carregador valida o ZIP corrigido e pode enviar os 119 arquivos para **bucket privado de homologação** com prevenção obrigatória de acesso público. A CLI de importação aceita `-lesson-id` para associar questões inativas a aulas em staging, sem apagar tentativas. **Nenhuma imagem foi enviada ao bucket, nenhum acesso foi ativado e nenhum deploy ocorreu.** O conteúdo continua PREPARED_QA e fora da produção. [Operação e testes](harrison-final/HARRISON_MEDIA_IMPLEMENTATION_2026_11_07.md).
+
+
+## Figuras do Harrison 20e — ZIP recebido e saneado (07/11/2026)
+
+Foram recebidos 119 PNGs de 118 questões. Auditoria local dos arquivos contra o PDF: 119 nomes e vínculos presentes, 94 imagens idênticas a objetos do PDF; 10 recortes incorretos reparados no arquivo corrigido anexado à conversa. A correspondência dos arquivos no ZIP foi registrada no mapa, porém os PNGs **não foram enviados ao repositório nem estão ligados à API/UI**, portanto não há imagens exibidas pelo APROVA. Distribuição de imagens da obra depende de autorização; curso PMPE segue sem ativação. [Relatório](harrison-final/FIGURES_ZIP_REVIEW_2026_11_07.md).
+
+
+## Atualização Harrison's 20th — 07/11/2026
+
+Preparação técnica isolada no PR #7, sem alteração de curso publicado, usuários, progresso, simulados ou banco real. Nome previsto **Harrison's 20th** (Self-Assessment and Board Review, 20e), exclusivo para **PMPE QOM — Médico (402)** mediante autorização administrativa. Corpus fonte: **57 lotes ativos / 1.281 questões / 10 seções** em `PREPARED_QA`; não somar ao total vigente de **344 questões em preparação do curso** até haver importação e revisão válida. Figura→questão: **119 vínculos** mapeados, mas **0 binários de figuras da 20ª edição aprovados ou confirmados em público**. A obra teórica da 22ª edição é distinta.
+
+Foi adicionada validação de pré-release somente leitura, testes e proteção do default legado de dificuldade na migração 000028. O PR mantém gates de liberação desativados e não implementa, por si só, entitlement na API/UI. Fonte de continuidade: [Harrison's 20th — release readiness](harrison-final/HARRISONS_20TH_RELEASE_READINESS.md). Gate clínico, jurídico, duplicidades contra produção e E2E continuam pendentes.
+
+
 ## Estado vigente — foco médico068
 
 Checkpoint068 —22/10/2026. Ordem vigente: trabalhar somente em aulas/questões de especialidade médica. Entregues10 aulas focais escritas e caderno de21 questões médicas já existentes com comentários dirigidos e acompanhamento documental. Não são21 questões novas. CE permanece160/1000 em preparação (faltam840);0/1000 aprovadas. Total344/2200 em preparação;0/2200 aprovadas. Revisão acumulada obrigatória em440, a96 novas questões. CI06739764611866 success; CI068 pendente até sincronização.
@@ -371,3 +388,43 @@ Meta revisada pelo usuário: **2.200 questões** — Português 500, História P
 ## Checkpoint065
 
 Ciclo100 fechado em344, com200 novas análises e19 novas referências.17 pendentes064retidas; críticaM66Q53fora do manifesto. Nove builders; sem importação/publicação.
+
+
+### Validação ZIP Harrison 20e — 07/11/2026
+
+119 PNGs e 119 SHA-256 conferidos no pacote corrigido, sem órfãos. A CLI de homologação foi reforçada para rejeitar divergência entre pacote, checksum e questão. Não ocorreu upload GCP nem alteração de produção.
+
+
+### Ensaio integral de importação (banco descartável)
+
+Criado teste de CI que importa os 57 lotes e as 1.281 questões na base PostgreSQL descartável e não publicada, verifica 6.405 alternativas, vínculos de aula, zero tentativas e idempotência integral. Não confundir com homologação GCP: este é um ensaio automatizado e não altera alunos ou produção. O resultado do teste deve ser confirmado após a execução do CI.
+
+
+### Resultado comprovado — ensaio integral 1.281/1.281
+
+No commit `e44f6da9b835aa7f8a9a6a42da8e98386022abfc`, o workflow de homologação **descartável** [42424110461](https://github.com/luandev93/aprova/actions/runs/42424110461) concluiu **SUCCESS**: 57 lotes, 1.281 questões inativas PREPARED_QA, 6.405 alternativas, 1.281 vínculos com aula sintética, reimportação 1.281/1.281 sem duplicar, tentativas de aluno 0 e recusa de conteúdo alterado. Não houve importação real em GCP, upload de imagens ou promoção a produção.
+
+
+## Preparação das 10 seções do Harrison 20e (07/11/2026)
+
+Criado particionador determinístico dos 57 lotes em 10 arquivos staging `SECTION_I.json` … `SECTION_X.json`, conferindo os 1.281 IDs, as quantidades oficiais por seção e rejeitando duplicidades, itens não pendentes e totais divergentes. O CI também valida o particionamento e preserva lotes originais. São **arquivos para homologação**, não uma importação real; nenhuma publicação, imagem ou progresso do aluno foi alterado.
+
+
+### Ensaio das dez seções no PostgreSQL descartável
+
+O workflow foi preparado para testar **10 disciplinas e 10 aulas**, uma por seção I–X, com 1.281 questões, 6.405 alternativas, zero tentativas, recusa de conteúdo divergente e reimportação idempotente. Este passo não cria curso na homologação real e não publica nada. Registrar resultado somente depois da execução do CI.
+
+
+### Resultado PASS — dez seções no banco descartável
+
+O workflow [42426135420](https://github.com/luandev93/aprova/actions/runs/42426135420) concluiu com **SUCCESS** no commit `08c3859a08b0d71325f22abf01c03632b11ca456`. O CI particionou 57 lotes em 10 seções validadas e criou **10 disciplinas + 10 aulas** em PostgreSQL de teste, com 1.281 questões, 6.405 alternativas, nenhuma questão aprovada/publicada, nenhuma tentativa de aluno e 1.281 reimportações idempotentes; alteração divergente foi recusada. Nenhum dado foi enviado à homologação real, Cloud Storage ou produção. [Relatório](harrison-final/HARRISON_TEN_SECTION_CI_2026_11_07.md).
+
+
+### Pinagem SHA-256 dos 119 PNGs do ZIP corrigido
+
+O importador em `apps/api/cmd/harrison-media-upload` agora valida o SHA-256 da coleção inteira de 119 arquivos contra a assinatura confiável `484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1`, calculada a partir do pacote corrigido recebido. A comparação inclui os IDs ordenados e hashes de cada PNG. Impede substituir imagens e manifestos conjuntamente sem validação explícita. O usuário não perde progresso; arquivo visual nenhum foi publicado. A integridade do ZIP não implica direitos autorais liberados.
+
+
+### Correção factual de SHA-256 do pacote validado (07/11/2026)
+
+Conferência independente dos PNGs do ZIP `harrison20_figuras_corrigidas_119.zip`, com 119 arquivos, 118 chaves de questão e ausência de divergências entre os 119 hashes do manifesto e os bytes, identificou que a antiga raiz `f7d24626205c33a2ace13f8e498b4e977edc149fb4e80a682f8032dfc13240cf` estava **incorreta**. A raiz canônica válida é **`484731eb08037bd9d7f4a74494703c148386cf85fe71e5faefbdb5e5bc5361f1`** (linhas `ID:SHA256\\n` em ordenação lexical). SHA-256 do próprio ZIP: `de75fd2ccac3b1f552a54824d9fae34f66f3fd4602fe6e2b196677e6ca875350`. O importador foi atualizado: manter a assinatura antiga teria impedido qualquer upload de pacote correto. Não houve upload ou deploy.

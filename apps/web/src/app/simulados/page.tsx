@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/components/auth-provider";
+import { PageHeading } from "@/components/page-heading";
 import { AppShell } from "@/components/app-shell";
 import { LoadingScreen } from "@/components/loading-screen";
 import { ConfirmDialog } from "@/components/confirm-dialog";
@@ -166,13 +167,7 @@ export default function SimuladosPage() {
 
   return (
     <AppShell user={user}>
-      <div>
-        <p className="eyebrow" style={{ color: "var(--primary)" }}>
-          Área de prova
-        </p>
-        <h1 style={{ fontSize: 28, fontWeight: 800, margin: "6px 0" }}>Simulados</h1>
-        <p style={{ fontSize: 13, color: "var(--muted)" }}>Monte o treino pelo conteúdo que deseja revisar.</p>
-      </div>
+      <PageHeading title="Simulados" description="Escolha o conteúdo, configure o treino e acompanhe seus resultados." eyebrow="Área de prova" />
 
       <section className="panel" style={{ marginTop: 20 }}>
         <div className="panel-title">
@@ -413,3 +408,4 @@ export default function SimuladosPage() {
     </AppShell>
   );
 }
+

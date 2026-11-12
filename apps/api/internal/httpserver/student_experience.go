@@ -30,20 +30,31 @@ type studentDashboardResponse struct {
 	DailyQuestionGoal  int     `json:"daily_question_goal"`
 }
 type studentSubjectProgress struct {
-	ID               uuid.UUID `json:"id"`
-	Title            string    `json:"title"`
-	Position         int32     `json:"position"`
-	ExamWeightPercent *float64 `json:"exam_weight_percent"`
-	TotalLessons     int       `json:"total_lessons"`
-	CompletedLessons int       `json:"completed_lessons"`
-	RemainingLessons int       `json:"remaining_lessons"`
-	TotalQuestions   int       `json:"total_questions"`
+	ID                uuid.UUID `json:"id"`
+	Title             string    `json:"title"`
+	Position          int32     `json:"position"`
+	ExamWeightPercent *float64  `json:"exam_weight_percent"`
+	TotalLessons      int       `json:"total_lessons"`
+	CompletedLessons  int       `json:"completed_lessons"`
+	RemainingLessons  int       `json:"remaining_lessons"`
+	TotalQuestions    int       `json:"total_questions"`
+	// AnsweredQuestions counts distinct active questions of this subject with
+	// at least one attempt (a retried question counts once). It is kept apart
+	// from lesson completion so a section is never declared 100% while
+	// mandatory questions remain unanswered.
+	AnsweredQuestions int `json:"answered_questions"`
 	// CorrectAnswers/WrongAnswers count distinct questions of this subject
 	// by their latest attempt (a retried question only counts once, as
 	// whatever it resolved to most recently) — a simple per-subject
 	// performance signal, not the full per-topic adaptive diagnostic.
 	CorrectAnswers int `json:"correct_answers"`
 	WrongAnswers   int `json:"wrong_answers"`
+	// Split percentages and the combined activity percentage are computed by
+	// the server so API, database counters and every client agree.
+	LessonsPercent   float64 `json:"lessons_percent"`
+	QuestionsPercent float64 `json:"questions_percent"`
+	ProgressPercent  float64 `json:"progress_percent"`
+	Completed        bool    `json:"completed"`
 }
 type studentTopicPerformanceItem struct {
 	SubjectTitle string `json:"subject_title"`
@@ -86,7 +97,13 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 		var out studentDashboardResponse
 		var examDate *time.Time
-		err := pool.QueryRow(req.Context(), `SELECT COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id),COUNT(DISTINCT q.id),COUNT(DISTINCT uqa.id),COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),MAX(m.exam_date) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id LEFT JOIN lesson_questions lq ON lq.lesson_id=l.id LEFT JOIN questions q ON q.id=lq.question_id AND q.is_active=true LEFT JOIN LATERAL(SELECT id,is_correct FROM user_question_attempts WHERE user_id=u.id AND question_id=q.id ORDER BY answered_at DESC LIMIT 1) uqa ON true WHERE u.firebase_uid=$1 AND ($2::uuid IS NULL OR m.id=$2)`, user.UID, moduleID).Scan(&out.TotalLessons, &out.CompletedLessons, &out.TotalQuestions, &out.AnsweredQuestions, &out.CorrectAnswers, &examDate)
+		// Questions are counted from their subject, not from lesson_questions.
+		// A valid active question may belong to the course bank without being
+		// attached to a lesson carousel yet; excluding those rows understates
+		// remaining_questions and produces a daily goal that cannot finish the
+		// full bank before the exam. COUNT(DISTINCT ...) keeps the lesson x
+		// question cross-product from inflating either side of the dashboard.
+		err := pool.QueryRow(req.Context(), `SELECT COUNT(DISTINCT l.id),COUNT(DISTINCT ulp.lesson_id),COUNT(DISTINCT q.id),COUNT(DISTINCT uqa.id),COUNT(DISTINCT CASE WHEN uqa.is_correct THEN uqa.id END),MAX(m.exam_date) FROM users u JOIN user_modules um ON um.user_id=u.id JOIN modules m ON m.id=um.module_id AND m.is_active=true JOIN courses c ON c.module_id=m.id AND c.is_published=true JOIN subjects s ON s.course_id=c.id JOIN lessons l ON l.subject_id=s.id LEFT JOIN user_lesson_progress ulp ON ulp.user_id=u.id AND ulp.lesson_id=l.id LEFT JOIN questions q ON q.subject_id=s.id AND q.is_active=true LEFT JOIN LATERAL(SELECT id,is_correct FROM user_question_attempts WHERE user_id=u.id AND question_id=q.id ORDER BY answered_at DESC LIMIT 1) uqa ON true WHERE u.firebase_uid=$1 AND ($2::uuid IS NULL OR m.id=$2)`, user.UID, moduleID).Scan(&out.TotalLessons, &out.CompletedLessons, &out.TotalQuestions, &out.AnsweredQuestions, &out.CorrectAnswers, &examDate)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get student dashboard")
 			return
@@ -99,8 +116,10 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		if out.RemainingQuestions < 0 {
 			out.RemainingQuestions = 0
 		}
-		if out.TotalLessons > 0 {
-			out.ProgressPercent = float64(out.CompletedLessons) / float64(out.TotalLessons) * 100
+		// Module progress counts every mandatory activity, not only lessons:
+		// a section is not done while its active questions remain unanswered.
+		if totalActivities := out.TotalLessons + out.TotalQuestions; totalActivities > 0 {
+			out.ProgressPercent = float64(out.CompletedLessons+out.AnsweredQuestions) / float64(totalActivities) * 100
 		}
 		if examDate != nil {
 			date := examDate.Format("2006-01-02")
@@ -143,6 +162,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 				COUNT(DISTINCT l.id),
 				COUNT(DISTINCT ulp.lesson_id),
 				COUNT(DISTINCT q.id),
+				COUNT(DISTINCT latest.question_id),
 				COUNT(DISTINCT CASE WHEN latest.is_correct = true THEN latest.question_id END),
 				COUNT(DISTINCT CASE WHEN latest.is_correct = false THEN latest.question_id END)
 			FROM users u
@@ -169,13 +189,25 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		out := make([]studentSubjectProgress, 0)
 		for rows.Next() {
 			var item studentSubjectProgress
-			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TotalLessons, &item.CompletedLessons, &item.TotalQuestions, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
+			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TotalLessons, &item.CompletedLessons, &item.TotalQuestions, &item.AnsweredQuestions, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode student progress")
 				return
 			}
 			item.RemainingLessons = item.TotalLessons - item.CompletedLessons
 			if item.RemainingLessons < 0 {
 				item.RemainingLessons = 0
+			}
+			if item.TotalLessons > 0 {
+				item.LessonsPercent = float64(item.CompletedLessons) / float64(item.TotalLessons) * 100
+			}
+			if item.TotalQuestions > 0 {
+				item.QuestionsPercent = float64(item.AnsweredQuestions) / float64(item.TotalQuestions) * 100
+			}
+			// Combined activity progress: lessons + active questions. A section
+			// only reports Completed when both mandatory activity types are done.
+			if totalActivities := item.TotalLessons + item.TotalQuestions; totalActivities > 0 {
+				item.ProgressPercent = float64(item.CompletedLessons+item.AnsweredQuestions) / float64(totalActivities) * 100
+				item.Completed = item.CompletedLessons >= item.TotalLessons && item.AnsweredQuestions >= item.TotalQuestions
 			}
 			out = append(out, item)
 		}
@@ -406,7 +438,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 
 		writeJSON(w, http.StatusOK, map[string]int{
-			"attempts_deleted": attemptsDeleted,
+			"attempts_deleted":   attemptsDeleted,
 			"mock_exams_deleted": mockExamsDeleted,
 		})
 	})
@@ -454,7 +486,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		}
 
 		writeJSON(w, http.StatusOK, map[string]int{
-			"attempts_deleted": attemptsDeleted,
+			"attempts_deleted":   attemptsDeleted,
 			"mock_exams_deleted": mockExamsDeleted,
 		})
 	})

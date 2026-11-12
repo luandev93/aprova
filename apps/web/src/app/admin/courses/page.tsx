@@ -1,5 +1,6 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -62,7 +63,7 @@ export default function CoursesPage() {
 
       {error && <p className="text-sm text-red-600">{error}</p>}
 
-      <form onSubmit={handleCreate} className="flex flex-wrap items-end gap-2">
+      <AppForm onSubmit={handleCreate} className="flex flex-wrap items-end gap-2">
         <div>
           <label className="block text-xs opacity-70">Título</label>
           <input
@@ -84,7 +85,7 @@ export default function CoursesPage() {
         <button type="submit" className="rounded bg-foreground px-3 py-1 text-background">
           Criar curso
         </button>
-      </form>
+      </AppForm>
 
       {loading ? (
         <p className="text-sm opacity-70">Carregando cursos...</p>
@@ -108,3 +109,4 @@ export default function CoursesPage() {
     </div>
   );
 }
+

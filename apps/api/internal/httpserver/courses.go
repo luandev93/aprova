@@ -74,7 +74,7 @@ func coursesRouter(pool *pgxpool.Pool, q *sqlc.Queries) chi.Router {
 				return
 			}
 
-			course, err := q.UpdateCourse(r.Context(), sqlc.UpdateCourseParams{
+			course, err := updateCourseWithAdminRelease(r.Context(), pool, q, sqlc.UpdateCourseParams{
 				ID:          id,
 				Title:       body.Title,
 				Slug:        body.Slug,

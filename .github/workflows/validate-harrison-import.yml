@@ -4,11 +4,32 @@ on:
   push:
     branches:
       - content/pmpe-harrison-section-i-complete
+      - prep/pmpe-harrisons-20th-2026-11-07
     paths:
       - 'apps/api/cmd/harrison-import/**'
-      - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
+      - 'apps/api/cmd/harrison-media-upload/**'
+      - 'apps/api/internal/harrisonmedia/**'
+      - 'apps/api/internal/httpserver/harrison_admin_release*.go'
+      - 'apps/api/internal/httpserver/harrison_figures.go'
+      - 'apps/api/internal/httpserver/harrison_figures*_test.go'
+      - 'apps/api/internal/httpserver/course_study.go'
+      - 'apps/web/src/components/harrison-question-figures.tsx'
+      - 'apps/web/src/components/question-carousel.tsx'
+      - 'apps/web/src/components/lesson-question-carousel.tsx'
+      - 'apps/web/src/app/simulados/**'
+      - 'apps/web/src/lib/student-api.ts'
+      - 'apps/api/db/migrations/000031_harrison_editorial_import.*.sql'
+      - 'apps/api/db/migrations/000032_harrison_admin_release.*.sql'
       - 'apps/api/Makefile'
       - 'scripts/harrison_semantic_audit.py'
+      - 'scripts/harrison_figure_corpus_audit.py'
+      - 'scripts/test_harrison_figure_corpus_audit.py'
+      - 'scripts/harrison_sectionize.py'
+      - 'scripts/test_harrison_sectionize.py'
+      - 'scripts/harrison_release_preflight.py'
+      - 'scripts/test_harrison_release_preflight.py'
+      - 'content/pmpe-qom-clinica-geral-2026/harrisons-20th/**'
+      - 'docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md'
       - 'scripts/harrison_export_published_questions.sql'
       - 'scripts/harrison_compare_published_export.py'
       - 'scripts/test_harrison_compare_published_export.py'
@@ -18,8 +39,28 @@ on:
   pull_request:
     paths:
       - 'apps/api/cmd/harrison-import/**'
-      - 'apps/api/db/migrations/000028_harrison_editorial_import.*.sql'
+      - 'apps/api/cmd/harrison-media-upload/**'
+      - 'apps/api/internal/harrisonmedia/**'
+      - 'apps/api/internal/httpserver/harrison_admin_release*.go'
+      - 'apps/api/internal/httpserver/harrison_figures.go'
+      - 'apps/api/internal/httpserver/harrison_figures*_test.go'
+      - 'apps/api/internal/httpserver/course_study.go'
+      - 'apps/web/src/components/harrison-question-figures.tsx'
+      - 'apps/web/src/components/question-carousel.tsx'
+      - 'apps/web/src/components/lesson-question-carousel.tsx'
+      - 'apps/web/src/app/simulados/**'
+      - 'apps/web/src/lib/student-api.ts'
+      - 'apps/api/db/migrations/000031_harrison_editorial_import.*.sql'
+      - 'apps/api/db/migrations/000032_harrison_admin_release.*.sql'
       - 'apps/api/Makefile'
+      - 'scripts/harrison_figure_corpus_audit.py'
+      - 'scripts/test_harrison_figure_corpus_audit.py'
+      - 'scripts/harrison_sectionize.py'
+      - 'scripts/test_harrison_sectionize.py'
+      - 'scripts/harrison_release_preflight.py'
+      - 'scripts/test_harrison_release_preflight.py'
+      - 'content/pmpe-qom-clinica-geral-2026/harrisons-20th/**'
+      - 'docs/pmpe-qom-clinica-geral-2026/HARRISON_FIGURE_AUDIT.md'
       - 'docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_*.json'
       - '.github/workflows/validate-harrison-import.yml'
 
@@ -73,9 +114,39 @@ jobs:
         working-directory: apps/api
         run: migrate -path db/migrations -database "$DATABASE_URL" up
 
-      - name: Run focused Harrison importer unit tests
+      - name: Run Harrison importer, media catalog and protected API checks
         working-directory: apps/api
-        run: go test ./cmd/harrison-import
+        run: |
+          go test ./cmd/harrison-import ./cmd/harrison-media-upload ./internal/harrisonmedia
+          go test ./internal/httpserver -run '^TestHarrison(Figure|Admin)' -count=1
+          go build -o "$RUNNER_TEMP/harrison-api" ./cmd/api
+          go build -o "$RUNNER_TEMP/harrison-media-upload" ./cmd/harrison-media-upload
+
+      - name: Type-check authenticated figure rendering in the Next.js client
+        working-directory: apps/web
+        run: |
+          npm ci --no-audit --no-fund
+          # Next.js 16 defines PageProps/LayoutProps in generated .next/types.
+          npx next typegen
+          npx tsc --noEmit
+
+      - name: Ensure historic question difficulty default survives Harrison migration
+        run: |
+          observed="$(psql "$DATABASE_URL" -Atc "SELECT COALESCE(column_default, '') LIKE '%MEDIO%' FROM information_schema.columns WHERE table_schema='public' AND table_name='questions' AND column_name='difficulty'")"
+          test "$observed" = "t"
+
+      - name: Validate Harrison's 20th PMPE release candidate without publishing
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_harrison_release_preflight.py' -v
+          python3 scripts/harrison_release_preflight.py --output "$RUNNER_TEMP/harrison-release-preflight.json"
+
+      - name: Upload 20th release preflight report
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-20th-preflight
+          path: ${{ runner.temp }}/harrison-release-preflight.json
+          if-no-files-found: error
+          retention-days: 14
 
 
       - name: Build Harrison importer
@@ -105,6 +176,20 @@ jobs:
       - name: Test local read-only export comparator with synthetic fixtures
         run: python3 -m unittest discover -s scripts -p 'test_harrison_compare_published_export.py'
 
+      - name: Verify that all 119 figures refer to real Harrison 20th questions
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_harrison_figure_corpus_audit.py' -v
+          python3 scripts/harrison_figure_corpus_audit.py --output "$RUNNER_TEMP/harrison-figure-corpus-audit.json"
+          jq -e '.status=="PASS" and .orphan_figures==0 and .figure_assets==119 and .linked_question_ids==118 and .question_ids==1281' "$RUNNER_TEMP/harrison-figure-corpus-audit.json"
+
+      - name: Preserve figure-to-question corpus audit evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-20th-figure-corpus-audit
+          path: ${{ runner.temp }}/harrison-figure-corpus-audit.json
+          retention-days: 14
+          if-no-files-found: error
+
       - name: Analyze the full 1,281-question semantic corpus
         run: |
           python3 scripts/harrison_semantic_audit.py --output "$RUNNER_TEMP/harrison-semantic-audit.json"
@@ -117,37 +202,79 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
-      - name: Verify guarded import and idempotency in disposable database
+      - name: Partition 57 batches into 10 strictly validated staging sections
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_harrison_sectionize.py' -v
+          python3 scripts/harrison_sectionize.py --output-dir "$RUNNER_TEMP/harrison-section-batches" > "$RUNNER_TEMP/section-manifest.json"
+          test "$(find "$RUNNER_TEMP/harrison-section-batches" -name 'SECTION_*.json' | wc -l)" -eq 10
+          jq -e '.source_batches==57 and .source_question_count==1281 and (.sections|length)==10' "$RUNNER_TEMP/section-manifest.json"
+
+      - name: Preserve the ten private staging-only section batches
+        uses: actions/upload-artifact@v4
+        with:
+          name: harrison-20th-staging-ten-sections
+          path: ${{ runner.temp }}/harrison-section-batches/
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Verify the real 10-section hierarchy in disposable PostgreSQL
         working-directory: apps/api
         shell: bash
         run: |
           set -euo pipefail
-          batch='../../docs/pmpe-qom-clinica-geral-2026/harrison-final/BATCH_034_KEEP_SECTION_X_PART1.json'
-          course_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO courses(title, slug, description, is_published) VALUES ('Harrison importer CI', 'harrison-importer-ci', 'Disposable CI course', false) RETURNING id")"
-          subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc             "INSERT INTO subjects(course_id, title, position) VALUES ('$course_id', 'Harrison CI', 1) RETURNING id")"
-
-          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" > "$RUNNER_TEMP/import-first.json"
-          "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" > "$RUNNER_TEMP/import-second.json"
-
-          test "$(jq -r '.expected' "$RUNNER_TEMP/import-first.json")" -eq 28
-          test "$(jq -r '.inserted' "$RUNNER_TEMP/import-first.json")" -eq 28
-          test "$(jq -r '.skipped' "$RUNNER_TEMP/import-first.json")" -eq 0
-          test "$(jq -r '.inserted' "$RUNNER_TEMP/import-second.json")" -eq 0
-          test "$(jq -r '.skipped' "$RUNNER_TEMP/import-second.json")" -eq 28
-
-          created="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM questions WHERE editorial_batch = '034-KEEP-X-P1'")"
-          inactive_prepared="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM questions WHERE editorial_batch = '034-KEEP-X-P1' AND editorial_status = 'PREPARED_QA' AND review_status = 'PENDENTE' AND is_active = false AND difficulty IS NULL")"
-          options="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM question_options o JOIN questions q ON q.id = o.question_id WHERE q.editorial_batch = '034-KEEP-X-P1'")"
-          anomalies="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -Atc             "SELECT count(*) FROM (SELECT q.id FROM questions q JOIN question_options o ON o.question_id = q.id WHERE q.editorial_batch = '034-KEEP-X-P1' GROUP BY q.id HAVING count(o.id) <> 5 OR count(*) FILTER (WHERE o.is_correct) <> 1) bad")"
-          test "$created" -eq 28
-          test "$inactive_prepared" -eq 28
-          test "$options" -eq 140
-          test "$anomalies" -eq 0
-
-          jq '.questions[0].statement += " [intentional idempotency conflict]"' "$batch" > "$RUNNER_TEMP/conflicting-batch.json"
-          if "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$RUNNER_TEMP/conflicting-batch.json" -course-id "$course_id" -subject-id "$subject_id"; then
-            echo "Expected divergent source ID to be rejected, but import succeeded." >&2
+          dir="$RUNNER_TEMP/harrison-section-batches"
+          manifest="$dir/manifest.json"
+          test "$(jq -r '.source_batches' "$manifest")" -eq 57
+          test "$(jq -r '.source_question_count' "$manifest")" -eq 1281
+          course_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "INSERT INTO courses(title,slug,description,is_published) VALUES ('Harrison 20e CI','harrison-ci-disposable','Nonpublished CI only',false) RETURNING id")"
+          index=0
+          inserted=0
+          for section in I II III IV V VI VII VIII IX X; do
+            index=$((index+1))
+            subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "INSERT INTO subjects(course_id,title,position) VALUES ('$course_id','Harrison Seção $section',$index) RETURNING id")"
+            lesson_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "INSERT INTO lessons(subject_id,title,position,content_markdown) VALUES ('$subject_id','Questões da seção $section',1,'CI staging only') RETURNING id")"
+            batch="$dir/SECTION_$section.json"
+            expected="$(jq -r --arg section "$section" '.sections[$section].count' "$manifest")"
+            "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$batch" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/section-first.json"
+            test "$(jq -r '.inserted' "$RUNNER_TEMP/section-first.json")" -eq "$expected"
+            test "$(jq -r '.skipped' "$RUNNER_TEMP/section-first.json")" -eq 0
+            test "$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM lesson_questions WHERE lesson_id='$lesson_id'")" -eq "$expected"
+            inserted=$((inserted+expected))
+          done
+          test "$index" -eq 10
+          test "$inserted" -eq 1281
+          total="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM questions q JOIN subjects s ON s.id=q.subject_id WHERE s.course_id='$course_id'")"
+          inactive="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM questions q JOIN subjects s ON s.id=q.subject_id WHERE s.course_id='$course_id' AND q.is_active=false AND q.review_status='PENDENTE' AND q.editorial_status='PREPARED_QA' AND q.difficulty IS NULL")"
+          unique_refs="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(DISTINCT q.source_question_ref) FROM questions q JOIN subjects s ON s.id=q.subject_id WHERE s.course_id='$course_id'")"
+          options="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM question_options qo JOIN questions q ON q.id=qo.question_id JOIN subjects s ON s.id=q.subject_id WHERE s.course_id='$course_id'")"
+          bad_keys="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM (SELECT q.id FROM questions q JOIN subjects s ON s.id=q.subject_id JOIN question_options qo ON qo.question_id=q.id WHERE s.course_id='$course_id' GROUP BY q.id HAVING count(qo.id)<>5 OR count(*) FILTER (WHERE qo.is_correct)<>1) defects")"
+          attempts="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM user_question_attempts a JOIN questions q ON q.id=a.question_id JOIN subjects s ON s.id=q.subject_id WHERE s.course_id='$course_id'")"
+          subject_count="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM subjects WHERE course_id='$course_id'")"
+          lesson_count="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT count(*) FROM lessons l JOIN subjects s ON s.id=l.subject_id WHERE s.course_id='$course_id'")"
+          published="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT is_published FROM courses WHERE id='$course_id'")"
+          test "$total" -eq 1281
+          test "$inactive" -eq 1281
+          test "$unique_refs" -eq 1281
+          test "$options" -eq 6405
+          test "$bad_keys" -eq 0
+          test "$attempts" -eq 0
+          test "$subject_count" -eq 10
+          test "$lesson_count" -eq 10
+          test "$published" = f
+          skipped=0
+          for section in I II III IV V VI VII VIII IX X; do
+            subject_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT id FROM subjects WHERE course_id='$course_id' AND title='Harrison Seção $section'")"
+            lesson_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT id FROM lessons WHERE subject_id='$subject_id' AND position=1")"
+            "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$dir/SECTION_$section.json" -course-id "$course_id" -subject-id "$subject_id" -lesson-id "$lesson_id" > "$RUNNER_TEMP/section-repeat.json"
+            test "$(jq -r '.inserted' "$RUNNER_TEMP/section-repeat.json")" -eq 0
+            skipped=$((skipped+$(jq -r '.skipped' "$RUNNER_TEMP/section-repeat.json")))
+          done
+          test "$skipped" -eq 1281
+          x_id="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT id FROM subjects WHERE course_id='$course_id' AND title='Harrison Seção X'")"
+          x_lesson="$(psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -qAtc "SELECT id FROM lessons WHERE subject_id='$x_id' AND position=1")"
+          jq '.questions[0].statement += " [simulated divergent content]"' "$dir/SECTION_X.json" > "$RUNNER_TEMP/conflicting-section.json"
+          if "$RUNNER_TEMP/harrison-import" -apply -target staging -batch "$RUNNER_TEMP/conflicting-section.json" -course-id "$course_id" -subject-id "$x_id" -lesson-id "$x_lesson"; then
+            echo "ERROR: importer allowed a divergent source ID" >&2
             exit 1
           fi
-
-          echo "Staging guard, prepared/inactive invariant, option integrity, idempotency, and divergent-content rejection passed in disposable CI PostgreSQL."
+          echo "HARRISON_TEN_SECTION_CI_PASS: 10 subjects, 10 lessons, 1281 inactive questions, 6405 options, 1281 idempotent skips, zero student attempts."

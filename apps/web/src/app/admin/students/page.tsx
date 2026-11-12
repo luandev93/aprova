@@ -3,14 +3,11 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 
-import { ConfirmDialog } from "@/components/confirm-dialog";
-import { ChevronLeftIcon, ChevronRightIcon, TimerIcon, TrashIcon, UserIcon } from "@/components/icons";
+import { ChevronLeftIcon, ChevronRightIcon, TimerIcon, UserIcon } from "@/components/icons";
 import {
   listAdminStudents,
-  setAccessUserStatus,
   setAdminStudentPaymentStatus,
   type AdminStudentList,
-  type AdminStudentSummary,
   type PaymentStatus,
 } from "@/lib/admin-api";
 import { toUserMessage } from "@/lib/errors";
@@ -45,9 +42,6 @@ export default function AdminStudentsPage() {
   const [error, setError] = useState("");
   const [paymentSaving, setPaymentSaving] = useState("");
   const [paymentError, setPaymentError] = useState("");
-  const [removeTarget, setRemoveTarget] = useState<AdminStudentSummary | null>(null);
-  const [removeBusy, setRemoveBusy] = useState(false);
-  const [removeError, setRemoveError] = useState("");
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -63,30 +57,20 @@ export default function AdminStudentsPage() {
 
   useEffect(() => {
     let active = true;
-    const fetchStudents = (surfaceError: boolean) =>
-      listAdminStudents({ query: committedQuery, page, pageSize: PAGE_SIZE })
-        .then((result) => {
-          if (active) {
-            setData(result);
-            setError("");
-          }
-        })
-        .catch((caught) => {
-          if (active && surfaceError) setError(toUserMessage(caught));
-        })
-        .finally(() => {
-          if (active && surfaceError) setLoading(false);
-        });
-
-    void fetchStudents(true);
-    const presenceRefresh = window.setInterval(() => {
-      void fetchStudents(false);
-    }, 30_000);
-
-    return () => {
-      active = false;
-      window.clearInterval(presenceRefresh);
-    };
+    listAdminStudents({ query: committedQuery, page, pageSize: PAGE_SIZE })
+      .then((result) => {
+        if (active) {
+          setData(result);
+          setError("");
+        }
+      })
+      .catch((caught) => {
+        if (active) setError(toUserMessage(caught));
+      })
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => { active = false; };
   }, [committedQuery, page]);
 
   async function updatePaymentStatus(userId: string, paymentStatus: PaymentStatus) {
@@ -112,25 +96,6 @@ export default function AdminStudentsPage() {
       setPaymentError(toUserMessage(caught));
     } finally {
       setPaymentSaving("");
-    }
-  }
-
-  async function confirmRemove() {
-    if (!removeTarget) return;
-    setRemoveBusy(true);
-    setRemoveError("");
-    try {
-      await setAccessUserStatus(removeTarget.id, false);
-      setData((current) => current ? {
-        ...current,
-        students: current.students.filter((student) => student.id !== removeTarget.id),
-        total: Math.max(0, current.total - 1),
-      } : current);
-      setRemoveTarget(null);
-    } catch (caught) {
-      setRemoveError(toUserMessage(caught));
-    } finally {
-      setRemoveBusy(false);
     }
   }
 
@@ -179,7 +144,6 @@ export default function AdminStudentsPage() {
       </form>
 
       {paymentError && <div className="notice admin-payment-error" role="alert">{paymentError}</div>}
-      {removeError && <div className="notice admin-payment-error" role="alert">{removeError}</div>}
 
       {error ? (
         <section className="admin-state panel" role="alert">
@@ -208,23 +172,14 @@ export default function AdminStudentsPage() {
                   <th>Total</th>
                   <th>Última atividade</th>
                   <th><span className="sr-only">Abrir detalhes</span></th>
-                  <th><span className="sr-only">Remover</span></th>
                 </tr>
               </thead>
               <tbody>
                 {data?.students.map((student) => (
                   <tr key={student.id}>
                     <td data-label="Aluno">
-                      <div className="admin-student-name-line">
-                        <span
-                          className={`admin-presence-dot ${student.is_online ? "is-online" : "is-offline"}`}
-                          role="img"
-                          aria-label={student.is_online ? "Online" : "Offline"}
-                          title={student.is_online ? "Online" : "Offline"}
-                        />
-                        <strong>{student.display_name || "Nome não informado"}</strong>
-                      </div>
-                      <span className="admin-student-email">{student.email}</span>
+                      <strong>{student.display_name || "Nome não informado"}</strong>
+                      <span>{student.email}</span>
                     </td>
                     <td data-label="Pagamento">
                       <fieldset className="admin-payment-status" disabled={paymentSaving === student.id} aria-label={`Pagamento de ${student.display_name || student.email}`}>
@@ -252,17 +207,6 @@ export default function AdminStudentsPage() {
                         Ver detalhes <ChevronRightIcon size={15} />
                       </Link>
                     </td>
-                    <td>
-                      <button
-                        type="button"
-                        className="admin-student-remove"
-                        onClick={() => setRemoveTarget(student)}
-                        aria-label={`Remover ${student.display_name || student.email} da lista`}
-                        title="Desativar e remover da lista"
-                      >
-                        <TrashIcon size={15} />
-                      </button>
-                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -284,17 +228,6 @@ export default function AdminStudentsPage() {
       )}
 
       <p className="admin-tracking-note"><TimerIcon size={14} /> O tempo conta somente com a página visível e interação recente do aluno.</p>
-
-      <ConfirmDialog
-        open={removeTarget !== null}
-        title="Remover da lista de acompanhamento?"
-        description={`${removeTarget?.display_name || removeTarget?.email || ""} será desativado e deixará de aparecer aqui. Cadastro, pagamento e histórico serão preservados; reative em Controle de acesso quando quiser.`}
-        confirmLabel={removeBusy ? "Removendo..." : "Remover da lista"}
-        intent="warning"
-        busy={removeBusy}
-        onConfirm={() => void confirmRemove()}
-        onCancel={() => setRemoveTarget(null)}
-      />
     </div>
   );
 }

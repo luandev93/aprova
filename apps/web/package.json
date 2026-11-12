@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "generate:brand-icons": "node scripts/generate-brand-icons.mjs",
+    "validate:assets": "node scripts/validate-visual-assets.mjs",
+    "validate:quiz": "node scripts/validate-portuguese-quiz.mjs"
   },
   "dependencies": {
     "firebase": "^12.18.0",
@@ -25,3 +28,4 @@
     "typescript": "^5"
   }
 }
+

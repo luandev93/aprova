@@ -19,3 +19,5 @@ envio lento, prevenção de clique duplicado, confirmação tardia, reset explí
 restrito à aula, simulados imediato/tradicional e aula toda respondida.
 
 Esses testes não substituem o smoke test no navegador do canário.
+
+`npm test` também executa `commercial.test.mjs`: preservação do cadastro histórico Exu com venda encerrada, exclusão da listagem, inclusão da PMPE e validação de ofertas antes de habilitar a compra. Preços e IDs usados são fixtures; nenhuma oferta real é criada.

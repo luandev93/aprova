@@ -4,7 +4,7 @@ import { ApiError } from "@/lib/errors";
 export type Me = { uid: string; email: string };
 export type Course = { id: string; title: string; slug: string; description: string; is_published: boolean; created_at: string; updated_at: string };
 export type StudyQuestionOption = { id: string; body: string; position: number };
-export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL";
+export type QuestionSourceType = "OFICIAL_IGEDUC" | "OFICIAL_OUTRA_BANCA" | "INEDITA_APROVA_VALIDADA" | "LEGADO_NAO_OFICIAL" | "MATERIAL_REFERENCIA_ADAPTADO";
 export type QuestionSource = {
   type: QuestionSourceType;
   board: string | null;
@@ -28,7 +28,9 @@ export type DashboardStats = {
 export type SubjectProgress = {
   id: string; title: string; position: number; exam_weight_percent: number | null;
   total_lessons: number; completed_lessons: number; remaining_lessons: number; total_questions: number;
+  answered_questions: number;
   correct_answers: number; wrong_answers: number;
+  lessons_percent: number; questions_percent: number; progress_percent: number; completed: boolean;
 };
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
 export type StudyTimeDay = { date: string; seconds: number };

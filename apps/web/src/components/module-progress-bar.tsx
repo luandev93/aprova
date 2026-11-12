@@ -1,6 +1,7 @@
 import { ChartIcon } from "@/components/icons";
 import { SubjectIcon } from "@/components/subject-icon";
 import type { SubjectProgress } from "@/lib/student-api";
+import { formatProgressPercent, moduleActivityProgress, moduleLessonProgress, subjectActivityProgress, subjectWeights } from "@/lib/module-progress";
 
 function shortTitle(title: string) {
   const normalized = title.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
@@ -14,26 +15,24 @@ function shortTitle(title: string) {
   return title;
 }
 
-function subjectWeights(subjects: SubjectProgress[]) {
-  const explicitTotal = subjects.reduce((sum, subject) => sum + (subject.exam_weight_percent ?? 0), 0);
-  const missing = subjects.filter((subject) => subject.exam_weight_percent == null).length;
-  const fallback = missing > 0 ? Math.max(0, 100 - explicitTotal) / missing : 0;
-  const raw = subjects.map((subject) => subject.exam_weight_percent ?? fallback);
-  const total = raw.reduce((sum, value) => sum + value, 0);
-  return total > 0 ? raw.map((value) => (value / total) * 100) : subjects.map(() => 100 / subjects.length);
-}
-
 // One color per subject row — cycles if there are more than four.
 const BAR_COLORS = ["#2f7fe0", "#14b8a6", "#f0506e", "#f59e0b", "#8b5cf6", "#22c55e"];
 
-export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] }) {
+export function ModuleProgressBar({ subjects, activityProgress = false }: { subjects: SubjectProgress[]; activityProgress?: boolean }) {
   if (subjects.length === 0) return null;
 
   const weights = subjectWeights(subjects);
   const progress = subjects.map((subject) =>
-    subject.total_lessons > 0 ? Math.min(100, (subject.completed_lessons / subject.total_lessons) * 100) : 0,
+    activityProgress
+      ? subjectActivityProgress(subject)
+      : subject.total_lessons > 0
+        ? Math.min(100, (subject.completed_lessons / subject.total_lessons) * 100)
+        : 0,
   );
-  const overall = Math.round(progress.reduce((sum, value, index) => sum + value * weights[index] / 100, 0));
+  // Lesson-only modules keep the historical floor; the Harrison/PMPE module
+  // shows the real combined activity percentage (lessons + answered questions).
+  const overall = activityProgress ? moduleActivityProgress(subjects) : Math.floor(moduleLessonProgress(subjects));
+  const overallLabel = activityProgress ? formatProgressPercent(overall) : `${overall}%`;
 
   return (
     <section className="panel" aria-labelledby="module-progress-title">
@@ -46,7 +45,7 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
           </div>
         </div>
         <span style={{ textAlign: "right" }}>
-          <strong style={{ display: "block", fontSize: 16 }}>{overall}%</strong>
+          <strong style={{ display: "block", fontSize: 16 }}>{overallLabel}</strong>
           <span style={{ fontSize: 10 }}>concluído</span>
         </span>
       </div>
@@ -69,10 +68,16 @@ export function ModuleProgressBar({ subjects }: { subjects: SubjectProgress[] })
                 </strong>
                 <span style={{ color: "var(--muted)", fontSize: 11 }}>Peso {weight}%</span>
               </div>
+              {activityProgress && (
+                <div style={{ fontSize: 10.5, color: "var(--muted)", marginBottom: 4 }}>
+                  Aulas {subject.completed_lessons}/{subject.total_lessons} · Questões{" "}
+                  {subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers)}/{subject.total_questions}
+                </div>
+              )}
               <div
                 role="img"
-                aria-label={shortTitle(subject.title) + ": " + done + "% das aulas concluídas (peso " + weight + "% do edital)"}
-                title={done + "% das aulas concluídas"}
+                aria-label={shortTitle(subject.title) + ": " + done + (activityProgress ? "% das atividades concluídas (aulas e questões)" : "% das aulas concluídas") + " (peso " + weight + "% do edital)"}
+                title={done + (activityProgress ? "% das atividades concluídas" : "% das aulas concluídas")}
                 style={{ height: 22, borderRadius: 8, background: "var(--primary-soft)", overflow: "hidden", position: "relative" }}
               >
                 <div

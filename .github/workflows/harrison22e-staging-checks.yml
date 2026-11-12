@@ -9,7 +9,7 @@ on:
     paths:
       - 'scripts/harrison22e_*'
       - 'apps/api/internal/httpserver/**'
-      - 'apps/api/db/migrations/000029_harrison22e_module.*'
+      - 'apps/api/db/migrations/000033_harrison22e_module.*'
       - 'apps/web/src/app/admin/harrison-22e/**'
       - 'apps/web/src/app/admin/access/**'
       - 'apps/web/src/app/harrison-22e/**'
@@ -79,7 +79,7 @@ jobs:
         working-directory: apps/api
         run: |
           go test ./internal/httpserver -run TestTheoryLessonWithoutQuestionBank -v -count=1
-          go test ./internal/httpserver -run TestHarrison22E -v -count=1
+          go test ./internal/httpserver -v -count=1
           go build ./cmd/api
       - name: Validate synthetic staging import idempotency and unchanged user data
         env:

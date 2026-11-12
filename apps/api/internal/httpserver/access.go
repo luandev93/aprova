@@ -106,7 +106,7 @@ func syncUserMiddleware(pool *pgxpool.Pool) func(http.Handler) http.Handler {
 				INSERT INTO users (firebase_uid, email)
 				VALUES ($1, $2)
 				ON CONFLICT (firebase_uid) DO UPDATE
-				SET updated_at = now()
+				SET email = EXCLUDED.email, updated_at = now()
 				RETURNING is_active
 			`, user.UID, strings.TrimSpace(user.Email)).Scan(&isActive)
 			if err != nil {
@@ -137,10 +137,6 @@ func ensureUserExists(ctx context.Context, pool *pgxpool.Pool, userID uuid.UUID)
 func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 	r := chi.NewRouter()
 
-	// Creates the Firebase Auth account and the matching Postgres row in one
-	// step, so the student shows up in the picker below immediately instead
-	// of only after their first login (syncUserMiddleware normally creates
-	// that row lazily, on first authenticated request).
 	r.Post("/users", func(w http.ResponseWriter, r *http.Request) {
 		var input createUserInput
 		if err := decodeJSON(r, &input); err != nil {
@@ -167,12 +163,6 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 				writeError(w, http.StatusConflict, "email already registered")
 				return
 			}
-			// The Admin SDK error (permission, password policy, invalid
-			// email, quota...) was previously discarded here, leaving both
-			// the server logs and the admin UI with no way to tell why
-			// user creation failed. Logging it is safe (server-side only)
-			// and this whole route is already gated to the single admin
-			// email by adminOnly, so echoing it back is safe too.
 			log.Printf("access: create firebase user %q: %v", email, err)
 			writeError(w, http.StatusBadRequest, "create firebase user: "+err.Error())
 			return
@@ -382,8 +372,6 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			return
 		}
 
-		// Firebase is deleted first: if PostgreSQL fails, the account remains
-		// unable to log in and the admin can safely retry the database cleanup.
 		if err := verifier.DeleteUser(r.Context(), firebaseUID); err != nil && !fbauth.IsUserNotFound(err) {
 			log.Printf("access: delete firebase user %q: %v", email, err)
 			writeError(w, http.StatusBadRequest, "delete firebase user")
@@ -544,15 +532,15 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			}
 		}
 
-		if _, err := tx.Exec(r.Context(), `DELETE FROM user_modules WHERE user_id = $1 AND module_id IN (SELECT id FROM modules WHERE is_active = true OR slug = 'harrison-22e')`, userID); err != nil {
+		if _, err := tx.Exec(r.Context(), `DELETE FROM user_module_access WHERE user_id = $1 AND module_id IN (SELECT id FROM modules WHERE is_active = true OR slug = 'harrison-22e')`, userID); err != nil {
 			writeError(w, http.StatusInternalServerError, "clear module access")
 			return
 		}
 		for _, moduleID := range moduleIDs {
 			if _, err := tx.Exec(r.Context(), `
-				INSERT INTO user_modules (user_id, module_id)
-				SELECT $1, id FROM modules WHERE id = $2 AND (is_active = true OR slug = 'harrison-22e')
-				ON CONFLICT DO NOTHING
+				INSERT INTO user_module_access (user_id, module_id, access_expires_at, source_order_id)
+				SELECT $1, id, NULL, NULL FROM modules WHERE id = $2 AND (is_active = true OR slug = 'harrison-22e')
+				ON CONFLICT (user_id, module_id) DO UPDATE SET access_expires_at=NULL, source_order_id=NULL
 			`, userID, moduleID); err != nil {
 				writeError(w, http.StatusInternalServerError, "grant module access")
 				return

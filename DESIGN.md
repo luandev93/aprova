@@ -1,16 +1,16 @@
 ---
 version: alpha
-name: "APROVA"
-description: "Ambiente de estudo para concursos com linguagem institucional, alta densidade útil e identidade azul."
+name: APROVA
+description: Preparação para concursos com estudo orientado, prática e progresso.
 colors:
+  primary: "#0b4f9c"
+  primary-strong: "#083d79"
+  primary-soft: "#eaf3ff"
   background: "#f5f8fc"
   foreground: "#10233f"
   surface: "#ffffff"
   muted: "#607089"
   line: "#dbe4ef"
-  primary: "#0b4f9c"
-  primary-strong: "#083d79"
-  primary-soft: "#eaf3ff"
   success: "#15803d"
   warning: "#b45309"
   danger: "#b42318"
@@ -18,98 +18,82 @@ typography:
   sans:
     fontFamily: "Geist, Arial, sans-serif"
   mono:
-    fontFamily: "Geist Mono, ui-monospace, monospace"
+    fontFamily: "Geist Mono, monospace"
 rounded:
-  sm: "0.5rem"
-  DEFAULT: "0.625rem"
-  lg: "1rem"
+  control: "10px"
+  panel: "16px"
+  hero: "20px"
 spacing:
-  page-max: "87.5rem"
-  page-gutter-mobile: "0.75rem"
-  page-gutter-desktop: "3rem"
+  page-max: "1400px"
+  panel: "16px"
+  grid-gap: "14px"
 components:
-  button: {}
-  card: {}
-  table: {}
-  input: {}
-  progress: {}
+  button:
+    height: "44px"
+  panel:
+    rounded: "{rounded.panel}"
 ---
 
-# APROVA Design System
+# APROVA — identidade e interface
+
+## Homepage pública — revisão de 10/11/2026
+
+Preservar a composição PMPE de `feat/aula-ptbr-ava-aaa`: banner e raposa, quatro informações do edital, cards de Soldado e Oficial Médico, trilhas, EBSERH/HU Brasil, plataforma, demonstração, catálogo, detalhes dos cargos, atendimento e rodapé. Manter lockup, Geist, azul, imagens e breakpoints existentes. Atualizar apenas informações verificadas e condições comerciais; não substituir essa composição por uma homepage genérica. Oficial Médico abre o preparatório PMPE e só anuncia disponibilidade após oferta válida da API. Harrison continua inativo até aprovação editorial e direitos de distribuição. O encerramento comercial de Exu não altera o acesso e o histórico dos alunos.
+
+Os selects existentes usam o controle nativo do sistema operacional; a geometria do popup pertence ao navegador. A decisão está registrada em `apps/web/premium-ui.json`.
 
 ## Overview
 
-### Creative North Star
+O painel deve funcionar como uma mesa de estudo: o aluno encontra o próximo conteúdo, lê seu avanço e volta à prática sem procurar controles. Público brasileiro de concursos, com uso recorrente no celular e desktop. Idioma pt-BR.
 
-O APROVA combina a clareza de um caderno de acompanhamento de concurso com a precisão de um painel de desempenho. A interface deve parecer focada, confiável e pronta para consulta rápida, sem assumir o visual genérico de um dashboard corporativo.
+Registro híbrido: home pública, ajuda e demonstração apresentam a plataforma; áreas autenticadas priorizam operação e densidade. A assinatura visual é a raposa azul, reservada à identidade, ao avatar e à progressão. Questões usam feedback direto, sem animação que atrase respostas.
 
-### Product context and register
+Não transformar dados de estudo em números promocionais, nem usar a estética de landing em formulários administrativos. Preservar o monograma oficial e ícones lineares existentes.
 
-- **Audience and primary job:** candidatos brasileiros a concursos estudam pelo celular; o administrador acompanha conteúdo, acesso e evolução dos alunos.
-- **Target market and evidence:** Brasil, conforme conteúdo em português brasileiro, editais municipais e formatação `pt-BR` já implementada.
-- **Locale and language policy:** interface e mensagens em `pt-BR`; termos técnicos internos não aparecem para o usuário.
-- **Usage scene:** uso diário, prioritariamente móvel, com sessões de estudo e consultas administrativas curtas.
-- **Register:** produto; identidade de marca aparece no azul, monograma e barras de progresso, enquanto tarefas administrativas permanecem densas e discretas.
-- **Memorable signature:** progresso em azul e dados de estudo visualizados como ritmo contínuo, conectando preparação e constância.
-- **Restraint:** tabelas, formulários, estados e ações seguem convenções familiares; movimento é reservado a feedback e transição de estado.
-- **Anti-references:** não usar gradientes neon, excesso de cartões decorativos, glassmorphism pesado ou elementos que pareçam uma landing page promocional.
-- **Token ownership/runtime mapping:** este arquivo documenta os tokens canônicos implementados em `apps/web/src/app/globals.css`; alterações duráveis devem atualizar ambos no mesmo commit.
+Fonte canônica dos tokens: `apps/web/src/app/globals.css`. Este documento espelha os valores aceitos; não gera CSS. Mapeamento: `:root` e `[data-theme]` → variáveis semânticas → componentes compartilhados; `@theme inline` fornece os adaptadores Tailwind. Geist/Geist Mono são carregadas em `apps/web/src/app/layout.tsx`.
 
 ## Colors
 
-O azul `primary` identifica navegação, progresso, foco e ações principais. `surface`, `line` e `muted` mantêm a hierarquia de dados em telas densas. Verde, âmbar e vermelho são exclusivamente semânticos. O tema escuro preserva esses papéis por meio dos tokens alternativos em `globals.css`.
+Azul indica ação e seleção; superfícies claras e bordas delimitam conteúdos. Verde, âmbar e vermelho mantêm sentido semântico e sempre recebem texto. No tema escuro, o CSS remapeia fundo, superfície, texto, linhas e azul preservando a hierarquia. As páginas públicas mantêm sua apresentação clara, mesmo quando a conta prefere tema escuro; isso é intencional e documentado.
+
+A home pública segue a referência enviada pelo usuário em 2026-10-06: azul #0055ed, texto #081c55, fundo fotográfico claro e lockup público de três faixas em degradê azul com subtítulo. O CSS da home vive em public-home.css. Ajuda e demonstração preservam azul #145fb4 e texto #112643 em seus shells. Novos blocos da demonstração seguem a mesma superfície clara e usam contraste de texto explícito.
 
 ## Typography
 
-Geist é a fonte de interface e Geist Mono fica restrita a dados técnicos quando necessário. Títulos usam peso 700–800; corpo e dados usam contraste de tamanho e cor antes de adicionar peso. Números de desempenho devem usar alinhamento e largura estáveis quando comparados em sequência.
+Geist para leitura e controles; Geist Mono para dados quando pertinente. Títulos principais 26–34px no produto; texto de instrução 13–14px, com altura de linha suficiente. Números tabulares nas estatísticas. Quebrar nomes longos sem esconder a informação essencial. Não substituir o conjunto tipográfico numa alteração de página.
 
 ## Layout
 
-O conteúdo usa largura máxima de 1400px e gutters fluidos. Grades de quatro colunas reduzem para duas e uma conforme a largura. Tabelas são semânticas no desktop e viram cartões rotulados no celular. O documento continua sendo o proprietário do scroll; somente tabelas realmente largas recebem overflow horizontal local.
+Área autenticada com máximo de 1400px, sidebar existente, quatro estatísticas em desktop e duas em telas menores. Breakpoints existentes: 1000px para densidade, 650px para menu móvel. Navegação pública tem disclosure móvel até 900px. A home do aluno prioriza próximo passo, módulo selecionado e progresso antes do catálogo completo.
+
+Carregamento, falha e ausência de conteúdo devem ter regiões próprias; não anunciar zero enquanto uma requisição está em andamento. Controles de ação com mínimo de 44px. Tabelas administrativas podem rolar horizontalmente em contêiner identificado.
 
 ## Elevation & Depth
 
-Superfícies usam borda fina e a sombra canônica `0 12px 32px rgba(16,35,63,.08)`. Elevação mais forte fica restrita a menus móveis e identidades de destaque. Não empilhar sombras em painéis aninhados.
+Bordas e superfícies organizam o conteúdo; sombra existente de painel: `--shadow`. Não criar múltiplas camadas de cartões vazios. Elevação maior somente em menus e sobreposições.
 
 ## Shapes
 
-Controles usam 8–10px, painéis 13–16px e barras de progresso são cápsulas. Ícones de contexto ficam em quadrados arredondados com fundo `primary-soft`. Formas não substituem rótulos em ações administrativas.
+Controles de 10px, painéis de 16px e hero de 20px; páginas públicas preservam raios maiores já implementados. Ícones lineares no componente `icons.tsx`, normalmente entre 18 e 24px.
 
 ## Components
 
-### Foundational visual states
+`AppShell` é o dono da navegação autenticada. `PublicNavigation` é o dono do menu público desktop/móvel. `PageHeading` mantém título, descrição e ajuda contextual. `ResourceState` distingue consulta, erro com nova tentativa e ausência de acesso. `useResource` isola consultas por conta/módulo.
 
-Todo controle oferece hover, foco visível, estado pressionado e desabilitado. Carregamento mantém a geometria do conteúdo; erros ficam no fluxo com orientação de nova tentativa; vazios explicam o próximo passo. `prefers-reduced-motion` reduz animações globalmente.
+Botões têm foco visível, estado ocupado textual e dimensões estáveis. Feedback crítico permanece junto ao formulário; sucesso é anunciado em região de status. Exclusão usa `ConfirmDialog`, com Cancelar antes da ação destrutiva.
 
-### Buttons and actions
+A demonstração usa dados ilustrativos explícitos e não simula compras ou autorização. A ajuda explica os controles presentes e mantém um índice; imagens reais continuam no backlog.
 
-`.btn-primary` representa a ação principal e `.btn-secondary` ações neutras. O rótulo permanece estável durante operações assíncronas. Ações perigosas exigem intenção visual e confirmação própria do aplicativo.
-
-### Navigation and data display
-
-O AppShell é o proprietário da navegação autenticada. Listas administrativas têm paginação; busca possui limpeza explícita. Gráficos sempre mantêm um resumo numérico e dados detalhados próximos.
-
-A identidade administrativa usada na navegação, na entrada em `/admin` e na proteção da conta é centralizada em `apps/web/src/lib/admin-email.ts`. O build de homologação usa uma identidade sintética por `NEXT_PUBLIC_ADMIN_EMAIL`, correspondente a `APROVA_ADMIN_EMAIL` na API. A API continua responsável pela autorização com token Firebase; a visibilidade de controles no cliente não concede acesso.
-
-### Forms and overlays
-
-Campos têm rótulos associados, feedback no próprio fluxo e foco azul visível. Formulários controlados pelo produto usam `noValidate`. Diálogos usam o componente acessível do aplicativo, nunca `alert`, `confirm` ou `prompt` do navegador.
-
-### Iconography
-
-Ícones lineares próprios, traço 1.8, normalmente entre 14 e 20px. Ícones decorativos usam `aria-hidden`; ações ambíguas mantêm rótulo textual ou nome acessível.
-
-### Motion
-
-Transições duram aproximadamente 140–220ms e comunicam foco, abertura ou mudança de estado. Não animar dados continuamente nem usar movimento decorativo em tabelas.
-
-### Content and data visualization
-
-Voz direta, em português brasileiro, com verbos claros. Durações são exibidas em horas e minutos; datas usam `pt-BR`. Azul representa atividade/progresso, e nenhuma interpretação depende apenas da cor.
+Animações existentes respeitam `prefers-reduced-motion`. Scrollbars são globais, visíveis e estáveis, com fallback para cores forçadas. Estado e progresso nunca dependem só da cor.
 
 ## Do's and Don'ts
 
-- **Do:** priorizar leitura rápida, comparações honestas e rótulos claros.
-- **Do:** reutilizar AppShell, painéis, botões, estados e tokens existentes.
-- **Don't:** transformar cada métrica em um cartão quando uma tabela ou linha resolve melhor.
-- **Don't:** esconder erros, permissões ou ausência de dados atrás de decoração.
+- Manter o módulo visível ao lado do progresso.
+- Preferir verbos que descrevem a ação real.
+- Não usar respostas de outra conta/módulo em estados de transição.
+- Não mostrar promessas comerciais ou pagamentos concluídos sem confirmação do backend.
+- Não declarar uma tela profissionalmente validada apenas por leitura de código.
+
+Referências recebidas de raposa são a fonte da geometria, sem redesenho. FoxArtwork mantém os PNG originais e altera apenas a cor de apresentação via filtro SVG; detalhes em docs/brand-reference-assets.md. PublicBrand usa degradês com IDs únicos por instância.
+
+O anúncio EBSERH/HU Brasil usa o mesmo PublicContestCard da PMPE: banner fotográfico azul, título branco, recorte à esquerda e seta circular. O asset médico é ilustrativo e não representa vínculo com a instituição. A prévia separa planejamento, fonte jornalística e publicação oficial; contato via WhatsApp não simula inscrição ou compra. Favicon e atalhos reutilizam a geometria do PublicBrand em public/brand/aprova-mark.svg.

@@ -1,5 +1,6 @@
 "use client";
 
+import { AppForm } from "@/components/app-form";
 import { useState } from "react";
 
 import type { QuestionOption } from "@/lib/admin-api";
@@ -83,7 +84,7 @@ export function QuestionForm({
   }
 
   return (
-    <form
+    <AppForm
       onSubmit={handleSubmit}
       className="space-y-3 rounded border border-black/10 p-4 dark:border-white/20"
       aria-busy={submitting}
@@ -96,7 +97,7 @@ export function QuestionForm({
           required
           value={statement}
           onChange={(event) => setStatement(event.target.value)}
-          className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
+          className="resize-none w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
         />
       </label>
       <label className="block space-y-1">
@@ -104,7 +105,7 @@ export function QuestionForm({
         <textarea
           value={explanation}
           onChange={(event) => setExplanation(event.target.value)}
-          className="w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
+          className="resize-none w-full rounded border border-black/10 px-2 py-1 dark:border-white/20"
         />
       </label>
 
@@ -142,6 +143,7 @@ export function QuestionForm({
       >
         {submitting ? "Salvando..." : submitLabel}
       </button>
-    </form>
+    </AppForm>
   );
 }
+
