@@ -115,7 +115,9 @@ async function main() {
   await student.getByRole('progressbar',{name:'Posição de leitura',exact:true}).waitFor();
   // Save only a sidebar crop: no source chapter text or licensed figure.
   await student.setViewportSize({width:1280,height:900});
-  await student.locator('#app-sidebar').screenshot({path:process.env.H22_E2E_SIDEBAR_FILE || '/tmp/h22-sidebar.png'});
+  if (await student.locator('#app-sidebar').evaluate(el=>el.classList.contains('collapsed'))) await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
+  await student.locator('#app-sidebar:not(.collapsed)').waitFor();
+  await student.locator('#app-sidebar').screenshot({mask:[student.locator('.sidebar-user-copy')],path:process.env.H22_E2E_SIDEBAR_FILE || '/tmp/h22-sidebar.png'});
  } finally {
   writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:results.length===8?'PASS':'INCOMPLETE',checks:results,web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
   await browser.close();

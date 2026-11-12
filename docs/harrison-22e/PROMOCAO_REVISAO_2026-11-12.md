@@ -69,8 +69,15 @@ de retenção do relatório bruto em `ponte-schema-homologacao.json`.
 
 Antes de promover, obter snapshot/backup recuperável e registrar versão,
 contagens e fingerprints de cursos, questões, respostas e progresso existentes.
-Preparar uma cópia isolada do destino e ensaiar a carga nela antes de escrever
-em produção. Os importadores atuais recusam produção deliberadamente; não
+O ensaio já passou em PostgreSQL descartável restaurado de um export
+**somente do schema real de produção**, sem linhas de usuários reais. Foram
+carregados os 20 textos reais da homologação (SHA-256 de cada texto igual ao
+destino) e as 505 referências exatas, em duas passagens idempotentes; um
+conflito foi recusado e revertido. Sentinelas sintéticas de usuário, concessão
+e conclusão permaneceram iguais. O resultado final ficou inativo, não publicado
+e sem concessões Harrison. Ver `ensaio-schema-real-carga.json` e o script
+`scripts/harrison22e_rehearse_production_schema.py`. Isso não é uma escrita nem
+um ensaio com todas as linhas do banco vivo. Os importadores atuais recusam produção deliberadamente; não
 contornar sua guarda nem mudar `APROVA_IMPORT_TARGET` para fingir staging.
 
 A carga autorizada deve ser uma transação aditiva, vinculada aos quatro hashes
@@ -79,8 +86,8 @@ imutável ao módulo `harrison-22e` e curso `harrison-22e-medicina`. Conferir 20
 20 leituras, 505 referências e os hashes de cada texto e origem. Manter
 `is_active=false`, `is_published=false`, nenhuma concessão e nenhuma alteração de
 corpos/progresso de outros cursos durante a carga. Repetição idempotente deve
-produzir o mesmo inventário, com falha atômica em qualquer conflito. Não aprovar
-como carga verificada no destino até executar esse ensaio e guardar seu relatório.
+produzir o mesmo inventário, com falha atômica em qualquer conflito. O ensaio em schema real foi verificado; a carga no destino vivo continua
+não executada e depende de autorização de promoção.
 
 Manter os quatro ZIPs originais em armazenamento privado, com uniform bucket
 access, public access prevention e leitura somente pela identidade da API. Não

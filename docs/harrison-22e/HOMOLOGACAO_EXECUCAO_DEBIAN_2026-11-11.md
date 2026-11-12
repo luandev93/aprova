@@ -1,5 +1,10 @@
 # Harrison 22E — execução de homologação no Debian (11/11/2026)
 
+> Checkpoint histórico. Os resultados finais recuperados e a candidata integrada
+> são registrados em `PROMOCAO_REVISAO_2026-11-12.md` e
+> `evidencias-2026-11-12/`. A tabela abaixo descreve o momento de 11/11;
+> o relatório de mídia recuperado em 12/11 confirma 1.926/1.926 PNGs por SHA-256.
+
 Branch de trabalho: `feat/harrison-22e-ava-staging-2026-11-07`.
 HEAD inicial: `c6d72dd9c4366683cbc5e38965f0c31d330f51e1`.
 
