@@ -22,6 +22,10 @@ export default function Harrison22EPreview() {
   const [detail, setDetail] = useState<Article | null>(null);
   const [selected, setSelected] = useState("");
   const [page, setPage] = useState(0);
+  // Bumping this forces a refetch even when selected/page keep the same values
+  // (e.g. clicking chapter 1 while already on page 0). Without it the detail
+  // is cleared and the loading state never resolves.
+  const [reloadKey, setReloadKey] = useState(0);
   const [expanded, setExpanded] = useState(true);
   const [indexQuery, setIndexQuery] = useState("");
   const [term, setTerm] = useState("");
@@ -42,7 +46,7 @@ export default function Harrison22EPreview() {
         if (mounted) { setDetail(value); setError(""); }
       }).catch((err) => { if (mounted) setError(String(err)); });
     return () => { mounted = false; };
-  }, [selected, page]);
+  }, [selected, page, reloadKey]);
   const all = useMemo(() => catalog?.parts.flatMap((part) => part.lessons) ?? [], [catalog]);
   const selectedIndex = all.findIndex((lesson) => lesson.id === selected);
   const pages = detail?.total_pages ?? 1;
@@ -69,6 +73,7 @@ export default function Harrison22EPreview() {
       setDetail(null);
       setSelected(lesson.id);
       setPage(target.page);
+      setReloadKey((value) => value + 1);
       setError("");
     } catch (err) { setError(String(err)); }
   }
@@ -104,7 +109,7 @@ export default function Harrison22EPreview() {
               <h3 className="text-xs font-semibold text-slate-500">{part.title}</h3>
               {part.lessons.map((item) =>
                 <button type="button" key={item.id} aria-current={selected === item.id ? "page" : undefined}
-                  onClick={() => { setSelected(item.id); setPage(0); setDetail(null); setError(""); }}
+                  onClick={() => { setSelected(item.id); setPage(0); setDetail(null); setReloadKey((value) => value + 1); setError(""); }}
                   className={"my-1 block w-full rounded-md px-2 py-2 text-left text-sm " +
                     (selected === item.id ? "bg-blue-100 font-semibold text-blue-900" : "hover:bg-slate-100 dark:hover:bg-slate-800")}>
                   {item.title}
