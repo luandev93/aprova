@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Standalone Node CommonJS browser acceptance script. */
 /* Real Firebase + deployed homologation E2E. Never records tokens, passwords,
  * book text or image bytes. Credentials are read only from a private input file.
  * NODE_PATH may point to an external Playwright installation. */

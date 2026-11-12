@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- Standalone Node CommonJS rendering regression. */
 /* Regression test for actual Harrison 22E React renderer.
  * Compiles its TSX in-memory and renders synthetic clinical tables via React
  * server-side renderer. No browser, credentials, textbook content or network.

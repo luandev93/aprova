@@ -1,0 +1,36 @@
+{
+  "result": "PASS",
+  "original_checkout_unchanged": true,
+  "isolated_clone": "/tmp/aprova-h22-work",
+  "preservation_archive": "/tmp/harrison22e-preservacao/alteracoes-locais.tgz",
+  "files": [
+    {
+      "path": "docs/harrison-22e/HOMOLOGACAO_INFRA_2026-11-11.md",
+      "sha256": "abb18851e8b26016e76bf9e4e2ff61266e1ea67f8969553d393ac3e911d6e510"
+    },
+    {
+      "path": "docs/harrison-22e/HOMOLOGACAO_EXECUCAO_DEBIAN_2026-11-11.md",
+      "sha256": "880dde57831e06b4edf129ced88e684885571e1012a62a71303d7dea8f807ca6"
+    },
+    {
+      "path": "docs/harrison-22e/evidencias-2026-11-11/h22-http-access-2026-11-11.json",
+      "sha256": "c53f0ec21032f4f6f1aef11e43fb69eaa5da27e6d0a2449ceb9fe8ac8d369164"
+    },
+    {
+      "path": "docs/harrison-22e/evidencias-2026-11-11/h22-http-media-2026-11-11.json",
+      "sha256": "0306113138283b484ebe2db61fd46e91838b55cfe1acedce0b646c236ba21e38"
+    },
+    {
+      "path": "docs/harrison-22e/evidencias-2026-11-11/h22-http-smoke-2026-11-11.json",
+      "sha256": "21e3057eaa6aced4be0702e647dd63e55091085f1fe1a40b8c18eba495bdbfca"
+    },
+    {
+      "path": "docs/harrison-22e/evidencias-2026-11-11/h22-infra-2026-11-11.json",
+      "sha256": "5dc0aab9c938b314f21175e82bb49d2e79fa39b6377841d1bff2318983534108"
+    },
+    {
+      "path": "docs/harrison-22e/evidencias-2026-11-11/h22-database-state-2026-11-11.json",
+      "sha256": "3c84c2044d0561c6262ff45d03e330d12dcefd4f757a0d0ff219c0ecafb3b345"
+    }
+  ]
+}
