@@ -48,5 +48,16 @@
     "passed": 73,
     "separately_guarded_commercial_test": "separate disposable database",
     "database": "local disposable PostgreSQL"
+  },
+  "separate_commercial_lifecycle": {
+    "result": "PASS",
+    "database": "aprova_commercial_test",
+    "external_provider": "mocked",
+    "real_provider_calls": 0
+  },
+  "source_png_decode": {
+    "result": "PASS",
+    "count": 1926,
+    "new_http_requests": 0
   }
 }

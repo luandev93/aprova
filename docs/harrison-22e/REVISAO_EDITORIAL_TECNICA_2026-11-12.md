@@ -47,6 +47,9 @@ Somente hashes do conjunto de prévias foram versionados.
   estados comprova o começo/fim real ou a revisão médica de um capítulo.
 - **1.264 itens numerados** verificados; dois saltos/reinícios devem ser
   preservados pelo leitor, e não corrigidos silenciosamente na fonte.
+- **1.926/1.926 PNGs** decodificados localmente, sem arquivos uniformes ou
+  totalmente transparentes. Essa verificação não repetiu as requisições HTTP
+  aprovadas anteriormente e não aprova recortes/legendas.
 - **1.926 figuras** recenseadas; 1.793 candidatas a vínculo textual e a mesma fila
   de 133 casos (115 sem cabeçalho isolado, 18 sem delimitação segura).
 - **133/133 casos** da fila passaram por triagem visual em 12 folhas de contato
@@ -90,10 +93,49 @@ de promoção/rollback. A base de produção referenciada continua sendo API
 
 Os resultados anteriores de 8/8 navegador, carga real e 1.926 imagens continuam
 como histórico da base, não como aceite automático das correções desta revisão.
-A nova execução deve registrar seu SHA/digests e os novos cenários de timeout e concorrência de leitura.
+A nova execução registrou SHA/digests e passou em **11/11 cenários**, incluindo
+timeout de permissão, troca rápida de partes, gravações consecutivas, concessão,
+revogação, acesso direto negado e preservação de posição não zero/conclusão.
+Não houve chamada comercial no percurso.
 Nenhuma produção, matrícula real, aprovação médica ou confirmação de direitos
 foi executada ou inferida nesta revisão.
 
 Antes de promover, permanecem necessários: resolver os recortes confirmados e
 adjudicar a fila; validar conteúdo/limites dos corpos dos 505 capítulos; comprovar
 direitos; revisar o pacote final e autorizar explicitamente a promoção.
+
+
+## Verificações de regressão da revisão
+
+A suite HTTP em PostgreSQL descartável passou em 73 testes; o teste comercial
+que exige banco com nome/flag específicos foi executado separadamente em
+`aprova_commercial_test` e passou, com transporte/provedor simulado. Nenhum
+pedido real foi criado. Testes de fila editorial (5), âncoras (2), renderização
+React, tipos TS e lint passaram. Lint mantém apenas o aviso conhecido de imagem
+privada via blob; zero erros. Auditoria estática de interface: zero ocorrências.
+
+O primeiro build revisado é `99f957f4-d7ae-4a10-abdc-36cb5d087359` (web/API do
+código `3c98c0bc`). A proteção adicional de revogação concorrente altera somente
+a API; por isso há um segundo build isolado de API. A web é reutilizada somente
+após confirmar que seu código permanece idêntico ao build anterior. Os digests
+e o aceite autenticado final desta combinação ficam nesta pasta de evidências.
+
+
+## Aceite técnico final da revisão
+
+- API: `aprova-h22-homolog-api-00004-gjq`, código `1121060b`, build isolado
+  `249767a4-67c9-41a0-ab7f-dd865e26e4a4`.
+- Web: `aprova-h22-homolog-web-00004-q2p`, código `3c98c0bc`, build isolado
+  `99f957f4-d7ae-4a10-abdc-36cb5d087359`. Comparação confirma fonte web idêntica
+  ao HEAD final; não foi reaproveitada uma imagem com código diferente.
+- [Navegador autenticado final — 11/11](evidencias-revisao-2026-11-12/navegador-autenticado-final.json)
+- [Regressões antes/depois](evidencias-revisao-2026-11-12/regressoes-red-green.json)
+- [Índice/estrutura dos 505 capítulos](evidencias-revisao-2026-11-12/editorial-estrutural.json)
+- [Triagem visual das 133 figuras](evidencias-revisao-2026-11-12/133-figuras-revisao-visual.json)
+- [Decodificação local dos 1.926 PNGs](evidencias-revisao-2026-11-12/1926-png-decode.json)
+- [Revisões/digests antes](evidencias-revisao-2026-11-12/revisoes-antes.json) e
+  [depois](evidencias-revisao-2026-11-12/revisoes-depois.json): produção igual.
+
+**Resultado:** as correções técnicas estão verificadas; o parecer editorial é
+**solicitar correções, sem GO de produção**. Nenhum capítulo ou figura foi marcado
+clinicamente aprovado e nenhuma autorização de reprodução foi presumida.
