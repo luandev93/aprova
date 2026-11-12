@@ -12,7 +12,7 @@ type Article = { id: string; title: string; content_markdown: string; page: numb
 
 async function load<T>(url: string): Promise<T> {
   const response = await apiFetch(url);
-  if (!response.ok) throw Error("Falha ao consultar prévia (" + response.status + ").");
+  if (!response.ok) throw Error("Falha ao carregar conteúdo (" + response.status + ").");
   return response.json() as Promise<T>;
 }
 
@@ -74,9 +74,9 @@ export default function Harrison22EPreview() {
 
   return <div className="space-y-4 px-2">
     <header>
-      <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">Revisão editorial · administrador</p>
-      <h2 className="mt-1 text-2xl font-bold">Harrison 22E — Medicina</h2>
-      <p className="mt-2 text-sm text-slate-500">Leituras integrais preservadas; divisões entre capítulos ainda não verificadas.</p>
+      <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">Medicina</p>
+      <h2 className="mt-1 text-2xl font-bold">Harrison 22E</h2>
+      <p className="mt-2 text-sm text-slate-500">Explore as partes e os capítulos para iniciar a leitura.</p>
     </header>
     {catalog && <p className="text-sm text-slate-500">
       Módulo {catalog.module_active ? "ativo" : "inativo"} · Curso {catalog.course_published ? "publicado" : "não publicado"}
@@ -112,13 +112,13 @@ export default function Harrison22EPreview() {
                 <summary className="cursor-pointer py-1 font-medium">
                   Capítulos no índice ({part.chapter_index.length})
                 </summary>
-                <p className="py-1 text-[11px] opacity-70">Salto aproximado para a página original; limites dos capítulos ainda não validados.</p>
+                <p className="py-1 text-[11px] opacity-70">Navegação pela página original.</p>
                 <ol className="max-h-64 space-y-1 overflow-y-auto">
                   {(query && !matchesPart ? matchesChapters : part.chapter_index).map((ch) =>
                     <li key={ch.number} className="py-1">
                       <button type="button" disabled={part.lessons.length === 0}
                         onClick={() => void jumpToChapter(part, ch)}
-                        aria-label={"Pré-visualizar região aproximada do capítulo " + ch.number}
+                        aria-label={"Abrir capítulo " + ch.number}
                         className="w-full rounded px-1 py-1 text-left hover:bg-blue-50 focus-visible:outline-blue-600 disabled:opacity-40 dark:hover:bg-slate-800">
                         {ch.number}. {ch.title} <span className="opacity-60">(p. {ch.source_page})</span>
                       </button>
@@ -132,7 +132,7 @@ export default function Harrison22EPreview() {
       <main className="min-w-0 rounded-lg border p-4 dark:border-slate-700">
         {detail && detail.id === selected && detail.page === page ? <>
           <h3 className="text-xl font-semibold">{detail.title}</h3>
-          <div role="progressbar" aria-label="Posição na prévia" aria-valuemin={1} aria-valuemax={pages}
+          <div role="progressbar" aria-label="Posição na leitura" aria-valuemin={1} aria-valuemax={pages}
             aria-valuenow={page + 1} className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200">
             <div className="h-full bg-blue-600" style={{ width: (100 * (page + 1) / pages) + "%" }} />
           </div>
@@ -147,7 +147,7 @@ export default function Harrison22EPreview() {
             <button type="button" onClick={findText} className="rounded-md border px-3 py-2 text-sm">Localizar</button>
           </div>
           <Harrison22EReading content={detail.content_markdown} mediaBasePath="/api/admin/harrison-22e/assets" figureCaptions={detail.figure_captions ?? {}} />
-          <nav aria-label="Paginação da prévia" className="mt-5 flex justify-between border-t pt-4">
+          <nav aria-label="Paginação da leitura" className="mt-5 flex justify-between border-t pt-4">
             <button type="button" disabled={page === 0 && selectedIndex <= 0}
               className="rounded-md border px-3 py-2 text-sm disabled:opacity-40"
               onClick={() => page > 0 ? setPage(page - 1) : (setSelected(all[selectedIndex - 1].id), setPage(0), setDetail(null))}>Anterior</button>
@@ -155,7 +155,7 @@ export default function Harrison22EPreview() {
               className="rounded-md bg-blue-700 px-3 py-2 text-sm text-white disabled:opacity-40"
               onClick={() => page + 1 < pages ? setPage(page + 1) : (setSelected(all[selectedIndex + 1].id), setPage(0), setDetail(null))}>Próximo</button>
           </nav>
-        </> : <p className="text-sm text-slate-500">Importe o conteúdo em homologação e selecione uma leitura.</p>}
+        </> : <p className="text-sm text-slate-500">{error ? "Não foi possível carregar a leitura." : all.length === 0 ? "Nenhuma leitura disponível." : "Carregando leitura..."}</p>}
       </main>
     </div>}
   </div>;

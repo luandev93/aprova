@@ -17,6 +17,7 @@ const nav = [
   { href: "/courses", label: "Cursos", icon: BookIcon },
   { href: "/materias", label: "Matérias", icon: ListIcon },
   { href: "/simulados", label: "Simulados", icon: TargetIcon },
+  { href: "/harrison-22e", label: "Harrison 22E", icon: BookIcon },
 ];
 
 function TopClock() {
@@ -158,9 +159,10 @@ export function AppShell({ user, children }: { user: User; children: React.React
           </div>
 
           <nav className="side-nav" aria-label="Navegação principal">
-            {nav.map(({ href, label, icon: Icon }) => {
+            {nav.map(({ href: route, label, icon: Icon }) => {
+              const href = route === "/harrison-22e" && isAdmin ? "/admin/harrison-22e" : route;
               const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
-              return <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={active ? "side-link active" : "side-link"} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
+              return <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={active ? "side-link active" : "side-link"} aria-current={active ? "page" : undefined} aria-label={label} title={collapsed ? label : undefined}><Icon size={20}/><span>{label}</span></Link>;
             })}
           </nav>
         </aside>
