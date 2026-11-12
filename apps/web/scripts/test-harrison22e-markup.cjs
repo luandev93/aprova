@@ -47,7 +47,8 @@ const md = [
   "- **Negrito** na lista",
   "",
   "4. Primeira instrução numérica",
-  "5. Segunda instrução numérica",
+  "7. Segunda instrução numérica",
+  "2. Terceira instrução numérica",
   "",
   "Parágrafo sintético com **ênfase segura**.",
 ].join("\n");
@@ -60,6 +61,7 @@ assert.equal(breaks.length, 3, "All original table line-break markers must rende
 assert.ok(html.includes("Informação A") && html.includes("Informação B"));
 assert.ok(html.includes("<strong>Negrito</strong>"), "Bold Markdown must remain readable");
 assert.ok(html.includes("<strong>ênfase segura</strong>"), "Inline formatting must remain");
+assert.ok(html.includes('<li value="7"') && html.includes('<li value="2"'), "Each clinical item must preserve its exact source number, even for gaps or restarts");
 assert.ok(html.includes('<ol start="4"'), "Numbered medical lists must retain their original start index");
 assert.ok(html.includes("Primeira instrução numérica") && html.includes("Segunda instrução numérica"),
   "Both numbered clinical instructions must remain visible");

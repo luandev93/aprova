@@ -129,11 +129,12 @@ export default function AccessPage() {
     setSaving(true);
     setMessage("");
     try {
-      await setUserModuleAccess(selected, checked);
+      await setUserModuleAccess(selected, checked, modules.filter((module) => module.enabled).map((module) => module.id));
       setModules((current) => current.map((module) => ({ ...module, enabled: checked.includes(module.id) })));
       setConfirmModules(false);
       setMessage("Permissões salvas. O progresso e o histórico foram preservados.");
     } catch (error) {
+      setConfirmModules(false);
       setMessage(toUserMessage(error));
     } finally {
       setSaving(false);
@@ -236,8 +237,8 @@ export default function AccessPage() {
       if (selected === deleteTarget.id) {
         setSelected("");
         setModules([]);
-    setModulesLoadedFor("");
-    setConfirmModules(false);
+        setModulesLoadedFor("");
+        setConfirmModules(false);
         setChecked([]);
       }
       setDeleteTarget(null);

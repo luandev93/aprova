@@ -20,6 +20,7 @@ export class UserFacingError extends Error {
 // have a specific, actionable translation. Anything not listed here falls
 // back to a generic message keyed off the HTTP status.
 const KNOWN_CODES: Record<string, string> = {
+  "module access changed; reload permissions": "As permissões desse usuário mudaram em outra sessão. Atualize a página antes de tentar novamente.",
   "no authenticated user": "Sua sessão expirou. Faça login novamente.",
   "mock exam already submitted": "Este simulado já foi enviado e não pode ser respondido de novo.",
   "course has no subjects": "Este curso ainda não tem disciplinas cadastradas.",

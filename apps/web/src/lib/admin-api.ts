@@ -188,7 +188,7 @@ export const updateAccessUser = (userId: string, input: { email: string; display
 export const setAccessUserStatus = (userId: string, isActive: boolean) => request<AccessUser>(`/api/admin/access/users/${userId}/status`, { ...json({ is_active: isActive }), method: "PUT" });
 export const deleteAccessUser = (userId: string) => request<void>(`/api/admin/access/users/${userId}`, { method: "DELETE" });
 export const getUserModuleAccess = (userId: string) => request<AccessModule[]>(`/api/admin/access/users/${userId}/modules`);
-export const setUserModuleAccess = (userId: string, moduleIds: string[]) => request<{ ok: boolean; module_ids: string[] }>(`/api/admin/access/users/${userId}/modules`, { ...json({ module_ids: moduleIds }), method: "PUT" });
+export const setUserModuleAccess = (userId: string, moduleIds: string[], baseModuleIds?: string[]) => request<{ ok: boolean; module_ids: string[] }>(`/api/admin/access/users/${userId}/modules`, { ...json({ module_ids: moduleIds, base_module_ids: baseModuleIds }), method: "PUT" });
 
 export const listAdminStudents = (input: { query?: string; page?: number; pageSize?: number } = {}) => {
   const params = new URLSearchParams({

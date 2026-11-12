@@ -143,9 +143,22 @@ async function main() {
   if (await student.locator('#app-sidebar').evaluate(el=>el.classList.contains('collapsed'))) await student.getByRole('button',{name:'Abrir ou recolher menu de navegação'}).click();
   await student.locator('#app-sidebar:not(.collapsed)').waitFor();
   await student.locator('#app-sidebar').screenshot({mask:[student.locator('.sidebar-user-copy')],path:process.env.H22_E2E_SIDEBAR_FILE || '/tmp/h22-sidebar.png'});
+  // A stalled entitlement request must not leave an old permission visible.
+  await student.waitForTimeout(50);
+  const modulePath=API+'/api/student/modules';
+  await student.route(modulePath,async route=>{
+    await new Promise(resolve=>setTimeout(resolve,14000));
+    await route.abort().catch(()=>undefined);
+  });
+  const blocked=student.waitForRequest(request=>request.url()===modulePath);
+  await refreshMenu();await blocked;
+  await menu.waitFor({state:'detached',timeout:11500});
+  await student.unroute(modulePath);
+  await refreshMenu();await menu.waitFor({timeout:30000});
+  pass('consulta de permissão travada oculta item e recuperação restaura acesso');
   completed=true;
  } finally {
-  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===8?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
+  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===9?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
   await browser.close();
  }
 }

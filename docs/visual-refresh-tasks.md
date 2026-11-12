@@ -42,3 +42,20 @@ Branch: `feat/mascote-raposa-visual-refresh`. Atualizado em 08/10/2026. Implemen
 Parceiros/afiliados continuam fora do escopo. **Nenhum deploy, migration de produção ou chamada real ao Asaas foi executado nesta frente.**
 
 Runbook de cutover: `docs/production-billing-cutover.md`.
+
+
+## Revisão autorizada Harrison 22E — 12/11/2026
+
+Frente específica no PR #10 e branch `prep/harrison-22e-producao-2026-11-12`;
+não altera a publicação do lote visual/comercial.
+
+- [x] Revisar diffs contra API/web reais preservadas e base de integração.
+- [x] Reproduzir e corrigir concessões colaterais com prazo, concorrência do painel
+  e renumeração de listas da fonte; preservar grants ocultos e histórico.
+- [x] Conferir os quatro hashes de fonte e o índice de 505 capítulos.
+- [x] Fazer triagem visual privada das 133 figuras e registrar achados por hash.
+- [ ] Resolver três casos confirmados de legenda de figura vizinha no mesmo PNG;
+  confrontar suspeitas de recorte/contexto com a fonte paginada original.
+- [ ] Validar corpos/limites clínico-editoriais dos 505 capítulos e direitos.
+
+Detalhes e alcance da revisão: `docs/harrison-22e/REVISAO_EDITORIAL_TECNICA_2026-11-12.md`.

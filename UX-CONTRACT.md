@@ -97,3 +97,15 @@ Fonte de negócio: solicitação de preparação do Harrison 22E; API `access.go
   Oferta, pedido e checkout não são meios de liberar o Harrison 22E.
 - Teste de navegador: `apps/web/scripts/test-harrison22e-homolog.cjs`, somente
   Firebase e URLs de teste fixadas. Relatórios excluem tokens e conteúdo licenciado.
+
+
+### Revisão técnica Harrison 22E — 12/11/2026
+
+Salvar permissões preserva vencimento, origem e data de concessões que continuam
+marcadas, inclusive de outros cursos. O painel envia o conjunto originalmente
+carregado; divergência concorrente retorna 409 sem mutação e orienta atualizar.
+Falha na gravação fecha a confirmação para tornar o erro inline acessível.
+O menu vincula a permissão ao UID e oculta o item após 10s sem resposta; uma
+resposta antiga não restaura uma permissão expirada ou de outra conta.
+Listas numéricas do leitor preservam o valor de cada item, inclusive saltos e
+reinícios presentes na fonte, sem renumerar instruções clínicas.

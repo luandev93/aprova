@@ -51,22 +51,35 @@ export function AppShell({ user, children }: { user: User; children: React.React
   const [mobileOpen, setMobileOpen] = useState(false);
   const [avatarUrl, setAvatarUrl] = useState<string | null>(null);
   const isAdmin = isAdminEmail(user.email);
-  const [harrisonAccess, setHarrisonAccess] = useState(false);
+  const [harrisonAccess, setHarrisonAccess] = useState<{ uid: string; allowed: boolean } | null>(null);
 
   useEffect(() => {
     let live = true;
     let pending = false;
+    let controller: AbortController | null = null;
     async function refreshAccess() {
       if (pending) return;
       pending = true;
+      const current = new AbortController();
+      controller = current;
+      const timeout = window.setTimeout(() => {
+        current.abort();
+        if (live && controller === current) {
+          pending = false;
+          setHarrisonAccess({ uid: user.uid, allowed: false });
+        }
+      }, 10000);
       try {
-        const response = await apiFetch("/api/student/modules", { cache: "no-store" });
+        const response = await apiFetch("/api/student/modules", { cache: "no-store", signal: current.signal });
         const modules = response.ok ? await response.json() as { slug: string; courses: unknown[] }[] : [];
-        if (live) setHarrisonAccess(modules.some((module) => module.slug === "harrison-22e" && module.courses.length > 0));
+        if (live && controller === current && !current.signal.aborted) {
+          setHarrisonAccess({ uid: user.uid, allowed: modules.some((module) => module.slug === "harrison-22e" && module.courses.length > 0) });
+        }
       } catch {
-        if (live) setHarrisonAccess(false);
+        if (live && controller === current) setHarrisonAccess({ uid: user.uid, allowed: false });
       } finally {
-        pending = false;
+        window.clearTimeout(timeout);
+        if (controller === current) pending = false;
       }
     }
     void refreshAccess();
@@ -74,12 +87,13 @@ export function AppShell({ user, children }: { user: User; children: React.React
     const timer = window.setInterval(refreshAccess, 15000);
     return () => {
       live = false;
+      controller?.abort();
       window.removeEventListener("focus", refreshAccess);
       window.clearInterval(timer);
     };
   }, [user.uid, pathname]);
 
-  const visibleNav = harrisonAccess
+  const visibleNav = harrisonAccess?.uid === user.uid && harrisonAccess.allowed
     ? [...nav, { href: "/harrison-22e", label: "Harrison 22E", icon: BookIcon }]
     : nav;
 

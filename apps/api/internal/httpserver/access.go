@@ -52,7 +52,8 @@ type accessModule struct {
 }
 
 type setUserModulesInput struct {
-	ModuleIDs []string `json:"module_ids"`
+	ModuleIDs     []string  `json:"module_ids"`
+	BaseModuleIDs *[]string `json:"base_module_ids,omitempty"`
 }
 
 type setCourseModuleInput struct {
@@ -516,6 +517,50 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			return
 		}
 
+		// A current panel sends its original snapshot. Reject stale saves instead
+		// of silently revoking grants made in another administrative session.
+		if input.BaseModuleIDs != nil {
+			expected := make(map[uuid.UUID]bool)
+			for _, value := range *input.BaseModuleIDs {
+				id, err := uuid.Parse(value)
+				if err != nil {
+					writeError(w, http.StatusBadRequest, "invalid base module id")
+					return
+				}
+				expected[id] = true
+			}
+			rows, err := tx.Query(r.Context(), `SELECT um.module_id FROM user_modules um
+                JOIN modules m ON m.id=um.module_id
+                WHERE um.user_id=$1 AND (m.is_active OR m.slug='harrison-22e')`, userID)
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "check access snapshot")
+				return
+			}
+			matches, count := true, 0
+			for rows.Next() {
+				var id uuid.UUID
+				if err := rows.Scan(&id); err != nil {
+					rows.Close()
+					writeError(w, http.StatusInternalServerError, "read access snapshot")
+					return
+				}
+				count++
+				if !expected[id] {
+					matches = false
+				}
+			}
+			err = rows.Err()
+			rows.Close()
+			if err != nil {
+				writeError(w, http.StatusInternalServerError, "read access snapshot")
+				return
+			}
+			if !matches || count != len(expected) {
+				writeError(w, http.StatusConflict, "module access changed; reload permissions")
+				return
+			}
+		}
+
 		// Reject unknown/unmanageable IDs before changing any assignment. An inactive
 		// Harrison can be prepared explicitly; activation/publication remain separate.
 		for _, moduleID := range moduleIDs {
@@ -532,7 +577,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 			}
 		}
 
-		if _, err := tx.Exec(r.Context(), `DELETE FROM user_module_access WHERE user_id = $1 AND module_id IN (SELECT id FROM modules WHERE is_active = true OR slug = 'harrison-22e')`, userID); err != nil {
+		if _, err := tx.Exec(r.Context(), `DELETE FROM user_module_access WHERE user_id = $1 AND module_id IN (SELECT id FROM modules WHERE is_active = true OR slug = 'harrison-22e') AND NOT (module_id = ANY($2::uuid[]))`, userID, moduleIDs); err != nil {
 			writeError(w, http.StatusInternalServerError, "clear module access")
 			return
 		}
@@ -541,6 +586,7 @@ func accessRouter(pool *pgxpool.Pool, verifier accessUserManager) chi.Router {
 				INSERT INTO user_module_access (user_id, module_id, access_expires_at, source_order_id)
 				SELECT $1, id, NULL, NULL FROM modules WHERE id = $2 AND (is_active = true OR slug = 'harrison-22e')
 				ON CONFLICT (user_id, module_id) DO UPDATE SET access_expires_at=NULL, source_order_id=NULL
+                WHERE user_module_access.access_expires_at <= now()
 			`, userID, moduleID); err != nil {
 				writeError(w, http.StatusInternalServerError, "grant module access")
 				return
