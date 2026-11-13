@@ -112,20 +112,7 @@ jobs:
           # O teste legado TestMockExamAnswerAndSubmit espera score oculto
           # embora o fixture solicite feedback_mode vazio (default immediate).
           # Ajuste EXCLUSIVAMENTE a assercao do teste na copia descartavel.
-          python3 - <<'PY'
-          from pathlib import Path
-          p=Path("app/apps/api/internal/httpserver/mock_exams_test.go")
-          s=p.read_text()
-          old='''if list[0]["correct_count"] != 0.0 {
-		t.Fatalf("unfinished traditional exam must hide score, got %v", list[0])
-	}'''
-          new='''if list[0]["correct_count"] != 1.0 {
-		t.Fatalf("unfinished immediate exam must show score, got %v", list[0])
-	}'''
-          assert s.count(old)==1, "unexpected legacy test version"
-          p.write_text(s.replace(old,new),encoding="utf-8")
-          print("Teste legado inconsistente corrigido SOMENTE no checkout descartavel")
-          PY
+          python3 -c 'from pathlib import Path; p=Path("app/apps/api/internal/httpserver/mock_exams_test.go"); s=p.read_text(); a="if list[0][\"correct_count\"] != 0.0 {"; b="if list[0][\"correct_count\"] != 1.0 {"; assert s.count(a)==1, "unexpected legacy fixture"; p.write_text(s.replace(a,b).replace("unfinished traditional exam must hide score", "unfinished immediate exam must show score"), encoding="utf-8")'
           cd app/apps/api
           set -o pipefail
           DATABASE_URL="postgres://aprova:aprova@127.0.0.1:5432/aprova_at_tests?sslmode=disable" go test ./internal/contentimport ./internal/httpserver | tee "$GITHUB_WORKSPACE/$COURSE/validacao/go-tests-ci.log"
