@@ -2,7 +2,7 @@
  "disciplina": "Informática",
  "unidades": [
   {
-   "topic_key": "INF-01",
+   "topic_key": "INF-03",
    "topic": "Backup de dados",
    "questions": [
     {
@@ -37,7 +37,7 @@
      ],
      "explanation": "A sincronização replica a exclusão; por isso, a recuperação depende de uma cópia independente que guarde versões anteriores. Um terceiro computador apenas recebe a mesma exclusão. Um atalho aponta para a pasta original e não preserva conteúdo. Mudar a pasta de disco mantém o arquivo sob a mesma política de sincronização. Aumentar o intervalo de sincronização somente adia a propagação, sem criar histórico recuperável.",
      "difficulty": "MEDIO",
-     "topic_key": "INF-01",
+     "topic_key": "INF-03",
      "subtopic": "backup x sincronização"
     }
    ]
