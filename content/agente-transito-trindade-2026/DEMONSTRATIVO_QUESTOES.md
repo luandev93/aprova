@@ -1,6 +1,6 @@
 # Demonstrativo de questões — Agente de Trânsito de Trindade/PE
 
-Atualizado em 13/11/2026. Contagem conferida por ID no banco consolidado, no manifesto e no ensaio de importação. O curso segue o Edital 001/2026 (Igeduc) e a matriz 10/10/15/15.
+Atualizado em 13/11/2026. Contagem conferida pelos IDs dos carrosséis e pelos totais registrados no log do ensaio de importação. O curso segue o Edital 001/2026 (Igeduc) e a matriz 10/10/15/15.
 
 ## 1. Estado anterior e reconciliação
 
@@ -10,19 +10,19 @@ O último estado da branch somava **420 registros**: 170 questões de Português
 - As 6 questões de CTB do piloto (`CTB-001..006`) tinham correspondência direta com itens novos do banco. Para evitar dupla contagem e repetição, o piloto foi substituído e está registrado como histórico em `aulas/ctb-lote-01.md`.
 - Os 70 itens de Português (interpretação e crase) e os 180 de Informática, antes apontados como “não localizados”, estavam no acervo do Auxiliar Administrativo. Foram extraídos, triados e incorporados 27 de Português e 137 de Informática; os excedentes ficaram registrados em `bancos/excluidos-reuso.json`.
 - As 238 questões históricas continuam como corpus de calibração, sem contagem como aprovadas: a revisão parcial de Flores tem 17 divergências de gabarito e os itens de 4 alternativas/V-F não são importáveis no formato de 5 alternativas sem reescrita. Nenhum item histórico foi contado.
-- O total de 420 registros não era, portanto, um total de questões aprovadas. A contagem de aprovadas começa em 0 neste ciclo e chega ao quadro da seção 2.
+- O total de 420 registros não era, portanto, um total de questões aprovadas. Os itens de origem APROVA mantêm a validação de origem.
 
-## 2. Banco aprovado por disciplina
+## 2. Banco montado por disciplina
 
-| Disciplina | Meta | Reaproveitadas | Autorais | Aprovadas | Faltantes |
+| Disciplina | Meta | Reaproveitadas | Autorais | Montadas | Faltantes para a meta de montagem |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Língua Portuguesa | 200 | 170 | 30 | 200 | 0 |
+| Língua Portuguesa | 200 | 197 | 3 | 200 | 0 |
 | Informática | 140 | 137 | 3 | 140 | 0 |
 | Conhecimentos Profissionais — Código de Trânsito Brasileiro | 405 | 0 | 415 | 415 | 0 |
 | Resoluções do CONTRAN | 255 | 0 | 255 | 255 | 0 |
-| **Total** | **1.000** | **307** | **703** | **1010** | **0** |
+| **Total** | **1.000** | **334** | **676** | **1.010** | **0** |
 
-Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aulas e simulados contam uma vez. O banco tem 1.000 IDs distintos quando o total acima é 1.000.
+Os 88 carrosséis contêm 1.010 IDs distintos. Os 334 IDs dos bancos reaproveitados estão vinculados aos tópicos correspondentes. A comparação das 170 questões da primeira seleção de Português confirmou preservação de enunciado, texto das alternativas, resposta correta e comentário.
 
 ## 3. Aulas e carrosséis
 
@@ -39,9 +39,9 @@ Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aul
 
 ## 4. Revisão cega e qualidade
 
-- Revisão cega: **238/239** respostas coincidiram com o gabarito (99.6%).
-- Divergências abertas: **1**.
-- Flags registradas: nenhuma.
+- O relatório de revisão cega registra **479 acertos em 480 itens** (234 CTB e 246 CONTRAN), com divergência em **AT-CTB-020** e **12 questões sinalizadas**.
+- Faltam registros de revisão para **181 questões de CTB e 9 de CONTRAN** nesse relatório. Conferir por ID as seis autorais de Português e Informática em evidência própria.
+- Priorizar a divergência e os itens sinalizados. Revisar conteúdo novo ainda sem evidência. Para o acervo validado, conferir apenas procedência, aderência, integridade e vínculo de importação.
 - Validação estrutural dos lotes: **0 erros** e **11 alertas**; os alertas são de extensão/comentário e estão listados em `validacao/relatorio-lotes.json`.
 - Duplicidade de enunciados: **0** repetição(ões) exata(s).
 - Distribuição do gabarito A–E: {'D': 198, 'B': 216, 'C': 207, 'E': 180, 'A': 209}; a correta é a alternativa mais longa em 333/1010 (33.0%).
@@ -59,7 +59,7 @@ Estrutura 10/10/15/15; pesos por acerto 2,0 / 1,4 / 2,7 / 1,7; mínimo de 50 pon
 
 ## 6. Ensaio de importação
 
-Ensaio registrado em `validacao/ensaio-importacao.md` e no log correspondente.
+O [log versionado](validacao/ensaio-importacao.log) registra importação em banco isolado de 1 curso, 4 disciplinas, 88 aulas, 1.010 questões e 5.050 alternativas. Também registra 88 aulas com carrossel e zero questões sem aula ou sem resposta única. Repetir o ensaio quando o manifesto mudar.
 
 ## 7. Fontes
 
@@ -70,6 +70,7 @@ Ensaio registrado em `validacao/ensaio-importacao.md` e no log correspondente.
 
 ## 8. Pendências editoriais
 
-- Reconciliação item a item das 17 divergências de gabarito de Flores e conferência dos cadernos oficiais de Paulista/Jati.
-- Revisão jurídica final das aulas de CTB/CONTRAN antes de publicação.
+- Fechar as divergências, os alertas de conteúdo e a cobertura de revisão dos itens novos.
+- Reaproveitar as aulas validadas de Português e Informática quando a correspondência por tópico for direta. Complementar a aula apenas quando o carrossel de destino cobrar um ponto ainda ausente.
+- O corpus histórico segue como referência de estilo. Cruzar com o caderno e o gabarito oficiais quando um item for selecionado para uso no curso.
 - Publicação em produção: etapa separada, fora desta branch.
