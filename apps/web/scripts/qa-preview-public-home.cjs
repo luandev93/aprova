@@ -30,7 +30,7 @@ const { join } = require("node:path");
       await page.locator(".public-home__journey-demo .study-demo").waitFor({ timeout: 45000 });
       assert.equal(await page.getByRole("heading", { name: /aula, questão, comentário/i }).count(), 1, "Headline exists");
       assert.equal(await page.locator(".public-home__hero-art svg").count(), 1, "Fox preserved");
-      assert.equal(await page.locator(".public-home__track").count(), 2, "Career cards preserved");
+      assert.equal(await page.locator(".public-home__tracks .public-home__track").count(), 2, "Career cards preserved");
       await page.screenshot({ path: join(output, `${config.name}-home.png`), fullPage: true, animations: "disabled" });
       const before = await page.evaluate(() => ({
         scrollWidth: document.documentElement.scrollWidth,
