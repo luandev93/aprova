@@ -45,8 +45,26 @@ Inventariar as aulas e questões de Português e Informática do Auxiliar Admini
 1. Escrever aulas com objetivo, explicação, exemplo e exercício. Em trânsito, explicitar regra, condições, exceções e aplicação em fiscalização, com referência ao dispositivo e anexo.
 2. Começar por CTB e CONTRAN, que somam 66 pontos, em paralelo à triagem das matérias comuns. Distribuir questões por cobertura e evidência do dossiê.
 3. Montar um piloto de 50 questões, no arranjo 10/10/15/15. Usar o piloto para calibrar extensão, variedade de comandos, plausibilidade e profundidade. Rever também as três questões da aula inicial antes de contar qualquer uma como aprovada.
-4. Expandir por lotes após a revisão do piloto. O volume do banco será definido pela cobertura dos tópicos, pela variedade de exercícios e pela capacidade de revisão.
+4. Expandir por lotes após a revisão do piloto até atingir a meta mínima por disciplina.
 5. Montar simulados de quatro horas, com nota ponderada e indicação do critério de 50 pontos e pelo menos um acerto em cada disciplina.
+
+### Meta mínima do banco
+
+| Disciplina | Questões na prova | Pontos na prova | Meta de itens aprovados |
+| --- | ---: | ---: | ---: |
+| Português | 10 | 20 | 200 |
+| Informática | 10 | 14 | 140 |
+| CTB | 15 | 40,5 | 405 |
+| Resoluções do CONTRAN | 15 | 25,5 | 255 |
+| **Total** | **50** | **100** | **1.000** |
+
+A meta segue a pontuação máxima de cada disciplina. CTB e CONTRAN recebem 660 itens. Contar questões únicas, aderentes ao edital e incorporadas ao banco editorial. Questões validadas do APROVA entram na meta quando selecionadas e incorporadas. O corpus histórico permanece como referência de calibração até que itens específicos sejam admitidos. Questões do piloto ou de simulados já presentes no banco contam uma vez.
+
+O acervo inicial inclui 170 questões reaproveitadas de Português. Faltam 30 para a meta dessa disciplina. A prioridade é buscar interpretação de textos e crase no Auxiliar Administrativo. Em Informática, buscar 140 itens distribuídos pelos tópicos do edital entre os 180 apontados no inventário da origem.
+
+### Lote para produção em paralelo
+
+Delegar as **255 questões de Resoluções do CONTRAN**. O lote será entregue em Markdown com IDs únicos, cinco alternativas, gabarito, comentário dos distratores, resolução, dispositivo, link oficial e revisão registrada por item. Entregar também a distribuição por resolução e o resultado da auditoria de gabarito, duplicatas e pistas de resposta. As nove resoluções devem estar representadas. A quantidade por resolução deve acompanhar o conteúdo e a evidência de provas oficiais. O piloto inicial de 15 questões faz parte das 255.
 
 ## 5. Critérios de aprovação das questões
 
