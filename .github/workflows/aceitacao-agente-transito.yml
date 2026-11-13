@@ -1,0 +1,117 @@
+name: Aceitacao Agente de Transito (isolada)
+on:
+  push:
+    branches:
+      - qa/aceitacao-agente-transito-2026-11-13
+permissions:
+  contents: read
+jobs:
+  pacote-e-importacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: aprova
+          POSTGRES_PASSWORD: aprova
+          POSTGRES_DB: aprova_at
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U aprova -d aprova_at"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      COURSE: content/agente-transito-trindade-2026
+      SOURCE_SHA: 946df9658386ba3bbe67940a2023a7de2c85000d
+      DATABASE_URL: postgres://aprova:aprova@127.0.0.1:5432/aprova_at?sslmode=disable
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: aprova
+      PGPASSWORD: aprova
+      PGDATABASE: aprova_at
+    steps:
+      - name: Checkout do conteudo (branch QA isolada)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Registrar SHA de origem
+        run: |
+          echo "SOURCE_SHA=$SOURCE_SHA"
+          git rev-parse HEAD
+      - name: Gerar manifesto e quatro simulados pelo fluxo oficial
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash "$COURSE/ferramentas/fechar_entrega.sh"
+          python3 "$COURSE/ferramentas/checar_revisao.py"
+          python3 "$COURSE/ferramentas/aceitacao_offline.py" | tee "$COURSE/validacao/aceitacao-offline-ci.log"
+          sha256sum "$COURSE/manifest/agente-transito-trindade-pe-2026.json" | tee "$COURSE/validacao/manifesto-regenerado.sha256"
+          echo "Arquivos alterados pela geracao:"
+          git status --short
+      - name: Checkout da base compativel com importador
+        uses: actions/checkout@v4
+        with:
+          ref: 7d52026e
+          path: app
+      - name: Preparar migracao de conteudo
+        run: cp "$COURSE/../..//apps/api/db/migrations/000029_agente_transito_module.up.sql" app/apps/api/db/migrations/
+      - name: Configurar Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: app/apps/api/go.mod
+          cache-dependency-path: app/apps/api/go.sum
+      - name: Compilar e validar importador
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd app/apps/api
+          go test ./internal/contentimport ./internal/httpserver
+          go build -o "$RUNNER_TEMP/content-import" ./cmd/content-import
+          cd "$GITHUB_WORKSPACE"
+          "$RUNNER_TEMP/content-import" -dry-run -file "$COURSE/manifest/agente-transito-trindade-pe-2026.json" | tee "$COURSE/validacao/dry-run-ci.log"
+      - name: Importar em PostgreSQL 16 descartavel
+        shell: bash
+        run: |
+          set -euo pipefail
+          if ! command -v psql >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq postgresql-client
+          fi
+          for sql in app/apps/api/db/migrations/*.up.sql; do
+            echo "migration $(basename "$sql")"
+            psql -v ON_ERROR_STOP=1 -q -f "$sql"
+          done
+          "$RUNNER_TEMP/content-import" -file "$COURSE/manifest/agente-transito-trindade-pe-2026.json" | tee "$COURSE/validacao/importacao-ci.log"
+          psql -At -c "SELECT 'subjects', count(*) FROM subjects UNION ALL SELECT 'lessons', count(*) FROM lessons UNION ALL SELECT 'questions', count(*) FROM questions UNION ALL SELECT 'options', count(*) FROM question_options UNION ALL SELECT 'carousels', count(*) FROM (SELECT DISTINCT lesson_id FROM lesson_questions) l UNION ALL SELECT 'invalid_answer_keys', count(*) FROM (SELECT question_id FROM question_options GROUP BY question_id HAVING sum(is_correct::int) <> 1) x;" | tee "$COURSE/validacao/sql-invariantes-ci.log"
+          test "$(psql -At -c 'SELECT count(*) FROM subjects')" = 4
+          test "$(psql -At -c 'SELECT count(*) FROM lessons')" = 88
+          test "$(psql -At -c 'SELECT count(*) FROM questions')" = 1010
+          test "$(psql -At -c 'SELECT count(*) FROM question_options')" = 5050
+          test "$(psql -At -c 'SELECT count(*) FROM (SELECT DISTINCT lesson_id FROM lesson_questions) v')" = 88
+          test "$(psql -At -c 'SELECT count(*) FROM (SELECT question_id FROM question_options GROUP BY question_id HAVING sum(is_correct::int) <> 1) v')" = 0
+      - name: Verificar recusa de reimportacao nao aditiva
+        shell: bash
+        run: |
+          set -euo pipefail
+          if "$RUNNER_TEMP/content-import" -file "$COURSE/manifest/agente-transito-trindade-pe-2026.json" > /tmp/at-reimportacao.log 2>&1; then
+            echo "ERRO: importacao repetida foi aceita sem -replace"
+            exit 1
+          fi
+          cat /tmp/at-reimportacao.log
+          grep -Eqi 'already exists|refusing non-additive' /tmp/at-reimportacao.log
+      - name: Publicar evidencias do ensaio como artifact (sem producao)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aceite-agente-transito-sha-946df965
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            content/agente-transito-trindade-2026/manifest/agente-transito-trindade-pe-2026.json
+            content/agente-transito-trindade-2026/simulados/*.json
+            content/agente-transito-trindade-2026/simulados/gabaritos/*.json
+            content/agente-transito-trindade-2026/validacao/*-ci.*
+            content/agente-transito-trindade-2026/validacao/manifesto-regenerado.sha256
