@@ -53,7 +53,7 @@ export function PublicHome() {
         <section className="public-home__container public-home__hero" aria-labelledby="home-title">
           <div className="public-home__hero-copy">
             <span className="public-home__badge"><AlertCircleIcon size={17}/><strong>EDITAL PUBLICADO</strong><span>·</span>PMPE 2026/2027</span>
-            <h1 id="home-title"><span className="public-home__vacancies">1.320</span> vagas.<br/>Uma preparação que<br className="public-home__desktop-break"/> começa pelo que <span>realmente cai.</span></h1>
+            <h1 id="home-title"><span className="public-home__vacancies">1.320</span> vagas.<br/>Sua preparação começa<br className="public-home__desktop-break"/> pelo que <span>realmente cai.</span></h1>
             <p className="public-home__lead">Conheça os cargos de Soldado QPMG e Oficial Médico da PMPE. Estude com foco, tecnologia e uma rotina orientada pelo edital.</p>
             <div className="public-home__actions"><Link href={pmpeRoute} className="public-home__button public-home__button--primary"><BookIcon/>Conhecer preparatório<ChevronRightIcon/></Link><Link href="/login" className="public-home__button public-home__button--secondary"><UserIcon/>Já sou aluno<ChevronRightIcon/></Link></div>
             <div className="public-home__hero-features" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Aulas por matéria</span><span><CheckIcon size={16}/>Questões comentadas</span><span><CheckIcon size={16}/>Acompanhamento do estudo</span></div>
