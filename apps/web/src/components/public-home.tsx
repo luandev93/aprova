@@ -5,8 +5,9 @@ import Link from "next/link";
 import { FoxArtwork } from "@/components/fox-artwork";
 import { PublicBrand } from "@/components/public-brand";
 import { PublicContestCard } from "@/components/public-contest-card";
+import { StudyDemo } from "@/components/study-demo";
 import { HuBrasilAnnouncement } from "@/components/hu-brasil-announcement";
-import { BookIcon, ChartIcon, ChevronRightIcon, CommunityHealthIcon, HeadsetSupportIcon, ListIcon, MonitorIcon, TargetIcon, UserIcon, AlertCircleIcon } from "@/components/icons";
+import { BookIcon, ChartIcon, CheckIcon, ChevronRightIcon, CommunityHealthIcon, HeadsetSupportIcon, ListIcon, MonitorIcon, TargetIcon, UserIcon, AlertCircleIcon } from "@/components/icons";
 import { getPublicOffer } from "@/lib/public-api";
 import { PMPE_PREPARATION_SLUG } from "@/lib/public-catalog";
 import "./public-home.css";
@@ -45,6 +46,7 @@ export function PublicHome() {
     <div className="public-home__masthead">
       <header className="public-home__container public-home__header">
         <Link href="/" className="public-home__brand-link" aria-label="APROVA — página inicial"><PublicBrand /></Link>
+        <nav className="public-home__quick-nav" aria-label="Navegação da página"><a href="#pmpe">Trilhas</a><a href="#experiencia">Como funciona</a><Link href="/preparatorios">Preparatórios</Link></nav>
         <nav aria-label="Acesso à plataforma"><Link href="/login" className="public-home__login"><UserIcon size={21}/>Entrar</Link></nav>
       </header>
       <main id="main-content" tabIndex={-1}>
@@ -54,6 +56,8 @@ export function PublicHome() {
             <h1 id="home-title"><span className="public-home__vacancies">1.320</span> vagas.<br/>Uma preparação que<br className="public-home__desktop-break"/> começa pelo que <span>realmente cai.</span></h1>
             <p className="public-home__lead">Conheça os cargos de Soldado QPMG e Oficial Médico da PMPE. Estude com foco, tecnologia e uma rotina orientada pelo edital.</p>
             <div className="public-home__actions"><Link href={pmpeRoute} className="public-home__button public-home__button--primary"><BookIcon/>Conhecer preparatório<ChevronRightIcon/></Link><Link href="/login" className="public-home__button public-home__button--secondary"><UserIcon/>Já sou aluno<ChevronRightIcon/></Link></div>
+            <div className="public-home__hero-features" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Aulas por matéria</span><span><CheckIcon size={16}/>Questões comentadas</span><span><CheckIcon size={16}/>Acompanhamento do estudo</span></div>
+            <a href="#experiencia" className="public-home__discover">Descubra como é estudar no APROVA <ChevronRightIcon size={17}/></a>
           </div>
           <div className="public-home__hero-art"><FoxArtwork size={560} variant="running" /></div>
         </section>
@@ -63,8 +67,27 @@ export function PublicHome() {
         <section className="public-home__section public-home__trails" id="pmpe" aria-labelledby="trails-title">
           <div className="public-home__container"><div className="public-home__section-head"><h2 id="trails-title">Escolha a sua trilha e conheça a proposta</h2><p>Conheça os cargos, os conteúdos e as condições de acesso ao preparatório.</p></div><div className="public-home__tracks">{careers.map(career => <PublicContestCard href={career.id === "medico" ? pmpeRoute : `#${career.id}`} note={career.id === "medico" ? (pmpeAvailable ? "Preparatório disponível" : "Consulte as condições de acesso") : "Conheça o cargo e o edital"} actionLabel={career.id === "medico" ? "Ver preparatório" : "Ver detalhes do cargo"} key={career.id} title={career.title} description={career.description} image={career.image as "soldado" | "medico"}/>)}</div></div>
         </section>
+        <section className="public-home__section public-home__journey" id="experiencia" aria-labelledby="experience-title">
+          <div className="public-home__container public-home__journey-layout">
+            <div className="public-home__journey-copy">
+              <span className="public-home__journey-kicker"><span aria-hidden="true"/> A EXPERIÊNCIA APROVA</span>
+              <h2 id="experience-title">Aula, questão, comentário. <span>O estudo faz sentido quando você pratica.</span></h2>
+              <p className="public-home__journey-lead">Descubra como funciona uma sessão de estudo. Você lê uma explicação objetiva, escolhe sua resposta e entende o raciocínio por trás da alternativa correta.</p>
+              <ol className="public-home__journey-steps">
+                <li><span className="public-home__journey-index">01</span><div><strong>Aprenda o essencial</strong><p>Uma aula organizada para chegar ao ponto principal.</p></div></li>
+                <li><span className="public-home__journey-index">02</span><div><strong>Coloque à prova</strong><p>Responda à questão e confronte sua compreensão.</p></div></li>
+                <li><span className="public-home__journey-index">03</span><div><strong>Entenda o comentário</strong><p>Veja o gabarito explicado e acompanhe seu resultado.</p></div></li>
+              </ol>
+              <Link href="/preparatorios" className="public-home__journey-link">Conhecer todos os preparatórios <ChevronRightIcon size={18}/></Link>
+            </div>
+            <div className="public-home__journey-demo">
+              <div className="public-home__demo-window-label"><span className="public-home__demo-status" aria-hidden="true"/><span>Prévia interativa</span><span className="public-home__demo-window-tag">Sem cadastro</span></div>
+              <StudyDemo />
+            </div>
+          </div>
+        </section>
         <HuBrasilAnnouncement/>
-        <section className="public-home__section" id="plataforma" aria-labelledby="benefits-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="benefits-title">Por que estudar com o APROVA?</h2><p>Conteúdo, prática e acompanhamento para organizar sua preparação.</p></div><div className="public-home__benefits">{benefits.map(({title,text,Icon})=><article className="public-home__benefit" key={title}><span className="public-home__icon"><Icon size={28}/></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div><div className="public-home__callout"><span className="public-home__icon"><BookIcon size={27}/></span><div><h3>Conheça a experiência antes de escolher.</h3><p>Leia uma aula, responda uma questão e veja o progresso em um exemplo interativo.</p></div><Link href="/demonstracao" className="public-home__button public-home__button--primary">Ver demonstração<ChevronRightIcon/></Link></div></div></section>
+        <section className="public-home__section" id="plataforma" aria-labelledby="benefits-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="benefits-title">Por que estudar com o APROVA?</h2><p>Conteúdo, prática e acompanhamento para organizar sua preparação.</p></div><div className="public-home__benefits">{benefits.map(({title,text,Icon})=><article className="public-home__benefit" key={title}><span className="public-home__icon"><Icon size={28}/></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></div></section>
         <section className="public-home__section" aria-labelledby="catalog-title"><div className="public-home__container public-home__catalog-callout"><span className="public-home__icon"><BookIcon size={28}/></span><div><h3 id="catalog-title">Seu cargo já está por aqui?</h3><p>Conheça os preparatórios de Trindade e da PMPE. Compare as opções e veja os detalhes do seu curso.</p></div><Link href="/preparatorios" className="public-home__button public-home__button--primary">Ver todos os preparatórios<ChevronRightIcon/></Link></div></section>
         <section className="public-home__section public-home__details" id="cargos" aria-labelledby="careers-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="careers-title">Informações para a sua escolha</h2><p>Confira a proposta de preparação e consulte os requisitos na banca oficial.</p></div><div className="public-home__career-grid">{careers.map(career=><article className="public-home__career" id={career.id} key={career.id}><span className="public-home__eyebrow">{career.id === "medico" ? (pmpeAvailable ? "Preparatório disponível" : "Consulte o preparatório") : "Concurso PMPE 2026/2027"}</span><h3>{career.title}</h3><p className="public-home__summary">{career.summary}</p><ul>{career.details.map(detail=><li key={detail}>{detail}</li>)}</ul><a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__text-link">Inscrição no concurso e edital na AOCP<ChevronRightIcon size={17}/></a></article>)}</div><p className="public-home__source">Informações do Edital 001/2026 e do Primeiro Termo de Retificação. Inscrições no concurso até 23/11/2026, às 14h, horário de Brasília. A aquisição do preparatório APROVA não realiza a inscrição no concurso. Datas, vagas e requisitos seguem as publicações oficiais da banca.</p></div></section>
         <section className="public-home__section public-home__help" aria-labelledby="home-help-title"><div className="public-home__container"><div><h2 id="home-help-title">Precisa de orientação?</h2><p>Conheça os recursos no guia de uso ou converse com nosso atendimento.</p></div><div className="public-home__actions"><Link href="/ajuda" className="public-home__button public-home__button--secondary">Abrir guia de uso<ChevronRightIcon/></Link><a href={SUPPORT_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__button public-home__button--primary"><HeadsetSupportIcon/>Falar com atendimento<ChevronRightIcon/></a></div></div></section>
