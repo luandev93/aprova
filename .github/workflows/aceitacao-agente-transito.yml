@@ -54,7 +54,7 @@ jobs:
       - name: Checkout da base compativel com importador
         uses: actions/checkout@v4
         with:
-          ref: 7d52026e
+          ref: 7d52026ec554431ae6a9b7525129ce04c5f96b6a
           path: app
       - name: Preparar migracao de conteudo
         run: cp "$COURSE/../..//apps/api/db/migrations/000029_agente_transito_module.up.sql" app/apps/api/db/migrations/
