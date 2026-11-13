@@ -24,7 +24,7 @@ N_SIMULADOS = 4
 SEED = 20261113
 
 
-def pick(questions, n, used, rnd):
+def pick(questions, n, used, topic_usage, rnd):
     """Seleciona n questões cobrindo o máximo de tópicos, sem repetir."""
     disponiveis = [q for q in questions if q["id"] not in used]
     por_topico = {}
@@ -35,11 +35,13 @@ def pick(questions, n, used, rnd):
         rnd.shuffle(por_topico[k])
     escolhidas = []
     chaves = sorted(por_topico)
+    rnd.shuffle(chaves)
     while len(escolhidas) < n:
         progresso = False
-        for k in chaves:
+        for k in sorted(chaves, key=lambda key: topic_usage.get(key, 0)):
             if por_topico[k] and len(escolhidas) < n:
                 escolhidas.append(por_topico[k].pop())
+                topic_usage[k] = topic_usage.get(k, 0) + 1
                 progresso = True
         if not progresso:
             break
@@ -55,13 +57,14 @@ def main():
     by_title = {s["title"]: s for s in banco["subjects"]}
     rnd = random.Random(SEED)
     usados = set()
+    uso_por_disciplina = {title: {} for title, _, _ in QUOTAS}
     indice = []
     for i in range(1, N_SIMULADOS + 1):
         questoes = []
         for title, quota, peso in QUOTAS:
             subject = by_title[title]
             pool = [q for l in subject["lessons"] for q in l["questions"]]
-            escolhidas = pick(pool, quota, usados, rnd)
+            escolhidas = pick(pool, quota, usados, uso_por_disciplina[title], rnd)
             usados.update(q["id"] for q in escolhidas)
             for q in escolhidas:
                 questoes.append({"subject": title, "weight": peso, **q})
