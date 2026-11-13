@@ -67,3 +67,4 @@ Acervo APROVA do curso Auxiliar Administrativo — Trindade/PE 2026, revisto par
 - APROVA-AUX-INF-BKP-005
 - APROVA-AUX-INF-BKP-007
 - APROVA-AUX-INF-BKP-006
+- AT-INF-001
