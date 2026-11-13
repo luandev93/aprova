@@ -2,7 +2,7 @@
 
 **Branch:** `content/agente-transito-trindade-2026`  
 **Repositório:** [luandev93/aprova](https://github.com/luandev93/aprova)  
-**SHA da entrega:** preencher no fechamento  
+**SHA da entrega:** ver commit de fechamento (revisão cega concluída + manifesto regenerado)  
 **Data:** 13/11/2026  
 **Escopo:** preparatório completo (conteúdo + manifesto + ensaio de importação). Publicação em produção é etapa separada.
 
@@ -37,6 +37,26 @@ Pendências operacionais no momento da falha: concluir a revisão cega dos lotes
 CTB-05 a CTB-37 e CON-02 a CON-27 (os arquivos de resposta estavam sendo
 gravados pelos revisores) e rodar `ferramentas/checar_revisao.py` para atualizar
 `validacao/revisao-cega.json`. O restante está pronto.
+
+### Retomada concluída em 13/11/2026 (DSH)
+
+- Revisão cega concluída: 64 lotes, 670 questões autorais CTB/CONTRAN.
+  Concordância **669/670 (99,9%)**.
+- A divergência `AT-CTB-314` (CTB-28) era **erro de gabarito** no draft — a
+  afirmativa incorreta é "cruzar pistas em viadutos/pontes/túneis" (art. 254, II),
+  não "infração leve com multa de 50%". Corrigido em `drafts/CTB-28.json` e
+  regenerados `revisao/chaves/CTB-28.json`, o manifesto e o banco consolidado.
+- A divergência `AT-CTB-020` (CTB-02) foi adjudicada como **erro do revisor**:
+  o gabarito ("turismo" fora da composição do art. 10) está correto.
+- A questão `AT-CTB-056` (CTB-05) recebeu flag `AMBIGUA` (duas alternativas
+  indefensáveis) para revisão de redação; não afeta o gabarito.
+- Ensaio de importação reexecutado sobre o manifesto regenerado: válido
+  (4 disciplinas, 88 aulas, 1.010 questões, 5.050 opções), todos os invariantes
+  íntegros. Reimportar sem `-replace` recusa (sem duplicatas); com `-replace`
+  substitui sem duplicar.
+- Registro de pontos ausentes para complemento editorial em
+  `reaproveitamento/pontos-ausentes-complemento-editorial.json` e roteiro de
+  deploy em `DEPLOY.md`.
 
 ## 1. O que está pronto
 

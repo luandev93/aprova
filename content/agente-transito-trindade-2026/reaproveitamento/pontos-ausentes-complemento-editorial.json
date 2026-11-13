@@ -1,0 +1,33 @@
+{
+  "objetivo": "Cruzamento das 24 aulas de destino (9 Português + 15 Informática) com as aulas de origem do Auxiliar Administrativo. Registra os pontos exigidos pelo carrossel que não estão presentes no texto da aula de origem, para complemento editorial.",
+  "metodo": "Conferência (1) das 6 questões autorais adicionadas sobre o acervo e (2) dos alertas de baixa sobreposição lexical do conferidor aula-carrossel (validacao/vinculos.json). O texto da aula de destino é o texto de origem preservado (montar_manifesto.py).",
+  "data": "2026-11-13",
+  "fonte": "referencias/acervo-auxiliar-extraido.json (branch content/auxiliar-administrativo-trindade-2026, commit 7d52026e)",
+  "pontos_ausentes": [
+    {
+      "aula": "INF-01 — Aplicativos de edição de texto",
+      "questao": "AT-INF-001",
+      "ponto_exigido_pelo_carrossel": "Sincronização em nuvem, propagação de exclusão entre dispositivos e recuperação por repositório independente com retenção de versões.",
+      "situacao": "Ponto NÃO ensinado na aula INF-01 (editor de texto: tabelas, copiar/colar, localizar/substituir, comentários, controlar alterações, estilos). O ponto pertence às aulas INF-02 (Armazenamento em nuvem — seções 2, 5 e 6) e INF-03 (Backup — seções 6 a 8).",
+      "complemento_editorial": "Mover AT-INF-001 para INF-02/INF-03 OU acrescentar à aula INF-01 uma seção curta sobre pasta sincronizada e recuperação de versões."
+    },
+    {
+      "aula": "POR-02 — Análise e interpretação de textos",
+      "questao": "AT-POR-002",
+      "ponto_exigido_pelo_carrossel": "Conector 'Como' com valor causal (= 'já que').",
+      "situacao": "A aula POR-02 lista os conectivos de causa como 'porque' (seção 6 — Relações lógicas), mas não exemplifica 'como' com valor causal.",
+      "complemento_editorial": "Acrescentar 'como (= já que): causa' à lista de conectivos da seção 6 da aula POR-02."
+    }
+  ],
+  "alertas_baixa_sobreposicao": {
+    "nota": "O conferidor aula-carrossel sinaliza 15 questões reaproveitadas com baixa sobreposição lexical com o texto da aula. A conferência manual indica que todas estão dentro do tópico da aula; a baixa sobreposição decorre do formato de texto-base funcional (enunciados com mini-texto), não de ponto ausente. Nenhum complemento editorial obrigatório.",
+    "itens": {
+      "POR-02": ["APROVA-AUX-POR-INTERP-038", "APROVA-AUX-POR-INTERP-041"],
+      "POR-03": ["APROVA-AUX-POR-COER-002", "APROVA-AUX-POR-COER-007", "APROVA-AUX-POR-COER-011", "APROVA-AUX-POR-COER-019"],
+      "POR-04": ["APROVA-AUX-POR-COES-009", "APROVA-AUX-POR-COES-012", "APROVA-AUX-POR-COES-013"],
+      "POR-07": ["APROVA-AUX-POR-CR-003"],
+      "POR-08": ["APROVA-AUX-POR-ORT-002", "APROVA-AUX-POR-ORT-004", "APROVA-AUX-POR-ORT-008"],
+      "INF-10": ["APROVA-AUX-INF-WIN-012"]
+    }
+  }
+}

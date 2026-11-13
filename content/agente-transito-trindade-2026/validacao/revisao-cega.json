@@ -1,7 +1,7 @@
 {
- "total_questoes": 480,
- "acertos": 479,
- "concordancia": 0.9979,
+ "total_questoes": 670,
+ "acertos": 669,
+ "concordancia": 0.9985,
  "lotes": [
   {
    "lote": "CTB-01",
@@ -48,7 +48,7 @@
      "flags": [],
      "justificativa": "O art. 7º, I, define o CONTRAN como coordenador do Sistema e órgão máximo normativo e consultivo, e o inciso II descreve os CETRAN e o CONTRANDIFE como normativos, consultivos e coordenadores. A alternativa que retira a coordenação do CONTRAN e a transfere aos conselhos estaduais inverte a distribuição dos incisos.",
      "comentario": "O art. 10 relaciona as áreas de competência cujos Ministros de Estado compõem o CONTRAN, entre elas ciência, tecnologia e inovações, mobilidade urbana, segurança pública e transportes terrestres. Turismo não consta do rol. As demais alternativas indicam áreas efetivamente previstas no artigo, de modo que não respondem ao pedido de exclusão.",
-     "dispositivo": "art. 10, XXIX e XXX"
+     "dispositivo": "art. 10, III, XXVIII, XXIX e XXX"
     }
    ],
    "flags": []
@@ -62,6 +62,28 @@
   },
   {
    "lote": "CTB-04",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-05",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": [
+    {
+     "id": "AT-CTB-056",
+     "flags": [
+      "AMBIGUA"
+     ],
+     "justificativa": "A alternativa incorreta visada pela questão é a que nega exceção à vedação de ultrapassagem nas travessias de pedestres: o art. 32 do CTB lista as travessias entre os locais vedados, mas a cláusula final ('exceto quando houver sinalização permitindo a ultrapassagem') alcança todos os locais enumerados, inclusive as travessias. As demais refletem os arts. 32 e 33. Ressalva: a alternativa que generaliza a vedação a toda 'via de duplo sentido e pista única' também é imprecisa, pois o art. 32 só veda nos trechos específicos ali indicados, o que torna a questão ambígua por apresentar duas alternativas indefensáveis."
+    }
+   ]
+  },
+  {
+   "lote": "CTB-06",
    "questoes": 12,
    "acertos": 12,
    "divergencias": [],
@@ -104,6 +126,13 @@
    ]
   },
   {
+   "lote": "CTB-11",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
    "lote": "CTB-12",
    "questoes": 9,
    "acertos": 9,
@@ -114,6 +143,20 @@
    "lote": "CTB-13",
    "questoes": 10,
    "acertos": 10,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-14",
+   "questoes": 9,
+   "acertos": 9,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-15",
+   "questoes": 12,
+   "acertos": 12,
    "divergencias": [],
    "flags": []
   },
@@ -165,6 +208,13 @@
    "lote": "CTB-18",
    "questoes": 12,
    "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-19",
+   "questoes": 11,
+   "acertos": 11,
    "divergencias": [],
    "flags": []
   },
@@ -225,7 +275,84 @@
    "flags": []
   },
   {
+   "lote": "CTB-28",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-29",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-30",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-31",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-32",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-33",
+   "questoes": 11,
+   "acertos": 11,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-34",
+   "questoes": 11,
+   "acertos": 11,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-35",
+   "questoes": 12,
+   "acertos": 12,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-36",
+   "questoes": 9,
+   "acertos": 9,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CTB-37",
+   "questoes": 10,
+   "acertos": 10,
+   "divergencias": [],
+   "flags": []
+  },
+  {
    "lote": "CON-01",
+   "questoes": 9,
+   "acertos": 9,
+   "divergencias": [],
+   "flags": []
+  },
+  {
+   "lote": "CON-02",
    "questoes": 9,
    "acertos": 9,
    "divergencias": [],

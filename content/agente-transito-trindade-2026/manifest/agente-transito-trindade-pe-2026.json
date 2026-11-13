@@ -1652,8 +1652,8 @@
        ]
       },
       {
-       "statement": "No texto, a expressão “placas adicionais” retoma",
-       "explanation": "“Placas adicionais” especifica a medida antes descrita como reforço da sinalização nas vias de acesso, mantendo a continuidade do relato. A avenida principal é o local da manutenção; o trajeto habitual é o percurso que parte dos motoristas insistia em seguir; a Rua das Flores é o desvio; o trecho interditado é a consequência da obra. Nenhum desses termos designa o recurso instalado pela equipe.",
+       "statement": "Durante a manutenção da avenida principal, a circulação foi desviada pela Rua das Flores. Como parte dos motoristas continuava seguindo pelo trajeto habitual, a equipe reforçou a sinalização nas vias de acesso. Após a instalação das placas adicionais, diminuiu o número de retornos no trecho interditado. Nesse contexto, a expressão “placas adicionais” retoma",
+       "explanation": "“Placas adicionais” especifica a medida antes descrita como reforço da sinalização nas vias de acesso, mantendo a continuidade do relato. A avenida principal é o local da manutenção; o trajeto habitual é o percurso que parte dos motoristas insistia em seguir; a Rua das Flores é o desvio; o trecho interditado é a parte da avenida fechada ao trânsito. Nenhum desses termos designa o recurso instalado pela equipe.",
        "options": [
         {
          "body": "a avenida principal.",
@@ -10017,52 +10017,6 @@
        "topic_keys": [
         "INF-01"
        ]
-      },
-      {
-       "statement": "Uma equipe mantém os relatórios em uma pasta sincronizada entre os computadores. Um servidor apaga um arquivo nessa pasta e a exclusão é propagada. Para recuperar o conteúdo mesmo depois de expirado o prazo da lixeira da plataforma, qual medida atende a esse cenário?",
-       "explanation": "A sincronização replica a exclusão; por isso, a recuperação depende de uma cópia independente que guarde versões anteriores. Um terceiro computador apenas recebe a mesma exclusão. Um atalho aponta para a pasta original e não preserva conteúdo. Mudar a pasta de disco mantém o arquivo sob a mesma política de sincronização. Aumentar o intervalo de sincronização somente adia a propagação, sem criar histórico recuperável.",
-       "options": [
-        {
-         "body": "Ativar a sincronização em um terceiro computador da equipe.",
-         "is_correct": false,
-         "position": 1
-        },
-        {
-         "body": "Programar cópias em um repositório independente, com retenção de versões.",
-         "is_correct": true,
-         "position": 2
-        },
-        {
-         "body": "Criar um atalho para a pasta sincronizada na área de trabalho.",
-         "is_correct": false,
-         "position": 3
-        },
-        {
-         "body": "Transferir a pasta sincronizada para outro disco do mesmo computador.",
-         "is_correct": false,
-         "position": 4
-        },
-        {
-         "body": "Configurar o aplicativo para sincronizar em intervalos maiores.",
-         "is_correct": false,
-         "position": 5
-        }
-       ],
-       "source": {
-        "source_type": "INEDITA_APROVA_VALIDADA",
-        "board": "APROVA",
-        "exam_title": "Preparatório Agente de Trânsito — Trindade/PE 2026",
-        "organization": "APROVA",
-        "role": "Agente de Trânsito",
-        "exam_year": 2026,
-        "question_ref": "AT-INF-001",
-        "notes": "Autoral APROVA, Informática, lote INF-AUTORAL. Dispositivo: . Revisão cega e auditoria editorial em 13/11/2026."
-       },
-       "difficulty": "MEDIO",
-       "review_status": "VALIDADA",
-       "topic_keys": [
-        "INF-01"
-       ]
       }
      ]
     },
@@ -10813,6 +10767,52 @@
         "exam_year": 2026,
         "question_ref": "APROVA-AUX-INF-BKP-006",
         "notes": "Reaproveitada do acervo APROVA (Auxiliar Administrativo — Trindade/PE 2026), branch content/auxiliar-administrativo-trindade-2026, commit 7d52026ec554431ae6a9b7525129ce04c5f96b6a; ID de origem APROVA-AUX-INF-BKP-006. Conteúdo preservado."
+       },
+       "difficulty": "MEDIO",
+       "review_status": "VALIDADA",
+       "topic_keys": [
+        "INF-03"
+       ]
+      },
+      {
+       "statement": "Uma equipe mantém os relatórios em uma pasta sincronizada entre os computadores. Um servidor apaga um arquivo nessa pasta e a exclusão é propagada. Para recuperar o conteúdo mesmo depois de expirado o prazo da lixeira da plataforma, qual medida atende a esse cenário?",
+       "explanation": "A sincronização replica a exclusão; por isso, a recuperação depende de uma cópia independente que guarde versões anteriores. Um terceiro computador apenas recebe a mesma exclusão. Um atalho aponta para a pasta original e não preserva conteúdo. Mudar a pasta de disco mantém o arquivo sob a mesma política de sincronização. Aumentar o intervalo de sincronização somente adia a propagação, sem criar histórico recuperável.",
+       "options": [
+        {
+         "body": "Ativar a sincronização em um terceiro computador da equipe.",
+         "is_correct": false,
+         "position": 1
+        },
+        {
+         "body": "Programar cópias em um repositório independente, com retenção de versões.",
+         "is_correct": true,
+         "position": 2
+        },
+        {
+         "body": "Criar um atalho para a pasta sincronizada na área de trabalho.",
+         "is_correct": false,
+         "position": 3
+        },
+        {
+         "body": "Transferir a pasta sincronizada para outro disco do mesmo computador.",
+         "is_correct": false,
+         "position": 4
+        },
+        {
+         "body": "Configurar o aplicativo para sincronizar em intervalos maiores.",
+         "is_correct": false,
+         "position": 5
+        }
+       ],
+       "source": {
+        "source_type": "INEDITA_APROVA_VALIDADA",
+        "board": "APROVA",
+        "exam_title": "Preparatório Agente de Trânsito — Trindade/PE 2026",
+        "organization": "APROVA",
+        "role": "Agente de Trânsito",
+        "exam_year": 2026,
+        "question_ref": "AT-INF-001",
+        "notes": "Autoral APROVA, Informática, lote INF-AUTORAL. Dispositivo: . Revisão cega e auditoria editorial em 13/11/2026."
        },
        "difficulty": "MEDIO",
        "review_status": "VALIDADA",
@@ -17294,7 +17294,7 @@
         "role": "Agente de Trânsito",
         "exam_year": 2026,
         "question_ref": "AT-CTB-020",
-        "notes": "Autoral APROVA, CTB, lote CTB-02. Dispositivo: art. 10, XXIX e XXX. Revisão cega e auditoria editorial em 13/11/2026."
+        "notes": "Autoral APROVA, CTB, lote CTB-02. Dispositivo: art. 10, III, XXVIII, XXIX e XXX. Revisão cega e auditoria editorial em 13/11/2026."
        },
        "difficulty": "MEDIO",
        "review_status": "VALIDADA",
@@ -19138,7 +19138,7 @@
       },
       {
        "statement": "Um condutor sai de um posto de combustível, lote lindeiro de uma avenida, e ingressa na pista de rolamento. Conforme o art. 36 do CTB, ele deve",
-       "explanation": "O art. 36 manda dar preferência aos veículos e pedestres que estejam transitando pela via a quem ingressa de lote lindeiro. A preferência não é do condutor que entra, não depende de o ingresso ser sinalizado e não se limita a vias de trânsito rápido. A alternativa que espera espaço seguro e cede passagem descreve corretamente o dever; as demais invertem a preferência ou criam condição inexistente.",
+       "explanation": "O art. 36 manda que o condutor que ingressa na via, procedente de lote lindeiro, dê preferência aos veículos e pedestres que por ela estejam transitando. A preferência não é do condutor que entra, não depende de o ingresso ser sinalizado e não se limita a vias de trânsito rápido. A alternativa que espera espaço seguro e cede passagem descreve corretamente o dever; as demais invertem a preferência ou criam condição inexistente.",
        "options": [
         {
          "body": "dar preferência aos veículos que já estejam na avenida, sem dever especial quanto aos pedestres.",
@@ -21155,7 +21155,7 @@
        ]
       },
       {
-       "statement": "Sobre a circulação de bicicletas nos passeios, o art. 59 do CTB exige autorização e sinalização do órgão ou entidade com circunscrição sobre a via. Assinale a alternativa incorreta.",
+       "statement": "Sobre a circulação de bicicletas nos passeios, disciplinada pelo art. 59 do CTB, assinale a alternativa incorreta.",
        "explanation": "O art. 59 do CTB condiciona a circulação de bicicletas nos passeios à autorização e à sinalização do órgão ou entidade com circunscrição sobre a via. A permissão é ato do poder público, não escolha do condutor. Está correta a afirmação de que a permissão depende desse ato; a de que o trecho liberado deve estar devidamente sinalizado; a de que a largura do passeio e o movimento de pedestres não dispensam a autorização; e a de que, sem autorização e sem sinalização, a circulação no passeio não é permitida. A afirmação a assinalar é a que substitui os dois requisitos por velocidade moderada e preferência aos pedestres. Cuidado com pedestre e velocidade reduzida são condutas desejáveis, mas não suprem a autorização nem a sinalização exigidas pelo artigo.",
        "options": [
         {
@@ -23128,10 +23128,10 @@
       },
       {
        "statement": "Uma emissora de rádio explorada pelo poder público municipal recebe pedido do órgão executivo de trânsito local para difundir gratuitamente campanha educativa e repeti-la na frequência indicada. A emissora recusa o pedido, alegando que apenas campanhas nacionais seriam gratuitas e que a difusão dependeria de contrato com repasse de custos. Nos termos do art. 75 do Código de Trânsito Brasileiro, o pedido",
-       "explanation": "O § 2º do art. 75 confere caráter permanente às campanhas e obriga os serviços de rádio e de difusão sonora de sons e imagens explorados pelo poder público a difundi-las gratuitamente, com a frequência recomendada pelos órgãos competentes do Sistema; o § 1º permite que os órgãos promovam outras campanhas na sua circunscrição, conforme peculiaridades locais. A alegação de que só as campanhas nacionais seriam gratuitas ignora o § 2º, que não faz essa distinção entre nacional e local. Excluir o rádio contraria a menção expressa do dispositivo aos serviços de rádio. Estender a obrigação a qualquer veículo, inclusive privado, e afastar a gratuidade contraria a limitação aos serviços explorados pelo poder público. Condicionar a difusão a convênio com repasse de custos cria exigência que o texto não traz.",
+       "explanation": "O § 2º do art. 75 confere caráter permanente às campanhas e obriga os serviços de rádio e de difusão sonora de sons e imagens explorados pelo poder público a difundi-las gratuitamente, com a frequência recomendada pelos órgãos competentes do Sistema; o § 1º determina que os órgãos promovam outras campanhas na sua circunscrição, conforme peculiaridades locais. A alegação de que só as campanhas nacionais seriam gratuitas ignora o § 2º, que não faz essa distinção entre nacional e local. Excluir o rádio contraria a menção expressa do dispositivo aos serviços de rádio. Estender a obrigação a qualquer veículo, inclusive privado, e afastar a gratuidade contraria a limitação aos serviços explorados pelo poder público. Condicionar a difusão a convênio com repasse de custos cria exigência que o texto não traz.",
        "options": [
         {
-         "body": "procede, pois as campanhas têm caráter permanente e os serviços de rádio explorados pelo poder público devem difundi-las gratuitamente, na frequência indicada pelos órgãos do Sistema, podendo os órgãos promover campanhas locais.",
+         "body": "procede, pois as campanhas têm caráter permanente e os serviços de rádio explorados pelo poder público devem difundi-las gratuitamente, na frequência indicada pelos órgãos do Sistema, devendo os órgãos promover também campanhas locais.",
          "is_correct": true,
          "position": 1
         },
@@ -25471,7 +25471,7 @@
     {
      "title": "CTB-19 — Identificação veicular",
      "position": 19,
-     "content_markdown": "# Identificação veicular\n\n## Objetivo\n\nAo terminar a aula, o candidato deve aplicar as regras de identificação do veículo nos arts. 113 a 119 do Código de Trânsito Brasileiro: responsabilidade dos fabricantes, gravação no chassi ou no monobloco, regravação, placas dianteira e traseira, cores e modelos especiais, dispensa da placa dianteira, aparelhos automotores e máquinas agrícolas, placas particulares em veículos oficiais, inscrições de carga e lotação e o regime dos veículos em circulação internacional com comunicação ao RENAVAM.\n\n## Responsabilidade de fabricantes e importadores\n\nO art. 113 responsabiliza civil e criminalmente importadores, montadoras, encarroçadoras e fabricantes de veículos e autopeças por danos causados aos usuários, a terceiros e ao meio ambiente, quando decorrentes de falhas de projeto e da qualidade dos materiais e equipamentos utilizados na fabricação. A responsabilidade é dupla, alcança três destinatários e não depende de dolo nem de uso inadequado posterior à entrega do veículo.\n\n## Gravação no chassi ou no monobloco\n\nO caput do art. 114 impõe a identificação obrigatória por caracteres gravados no chassi ou no monobloco, reproduzidos em outras partes, conforme dispuser o CONTRAN. O § 1º atribui a gravação ao fabricante ou montador, que deve identificar o veículo, seu fabricante, suas características e o ano de fabricação, o qual não pode ser alterado. A reprodução em outras partes segue a regulamentação do CONTRAN, e não a especificação isolada do fabricante.\n\n## Regravação e modificação\n\nO § 2º disciplina a regravação: exige prévia autorização da autoridade executiva de trânsito, execução por estabelecimento por ela credenciado, comprovação de propriedade do veículo e manutenção da mesma identificação anterior, inclusive o ano de fabricação. O § 3º veda ao proprietário fazer ou ordenar modificações da identificação sem prévia permissão da autoridade executiva de trânsito. Comunicação posterior, nota fiscal ou laudo de oficina não substituem a autorização.\n\n## Placas dianteira e traseira\n\nO art. 115 identifica o veículo externamente por placas dianteira e traseira, lacrada a traseira em sua estrutura, obedecidas as especificações e os modelos do CONTRAN. Pelo § 1º, os caracteres são individualizados para cada veículo, acompanham-no até a baixa do registro e não podem ser reaproveitados. Os veículos de duas ou três rodas são dispensados da placa dianteira (§ 6º), circulando apenas com a traseira. As placas com tecnologia que permita identificar o veículo ao qual estão atreladas dispensam o lacre (§ 9º), na forma regulamentada pelo CONTRAN. O § 5º exclui do artigo os veículos de uso bélico.\n\n## Cores e modelos especiais\n\nAs placas com as cores verde e amarela da Bandeira Nacional (§ 2º) são reservadas aos veículos de representação pessoal do Presidente e do Vice-Presidente da República, dos Presidentes do Senado Federal e da Câmara dos Deputados, do Presidente e dos Ministros do Supremo Tribunal Federal, dos Ministros de Estado, do Advogado-Geral da União e do Procurador-Geral da República. O § 3º prevê placas especiais, de modelos definidos pelo CONTRAN, para os Presidentes dos Tribunais Federais, os Governadores, os Prefeitos, os Secretários Estaduais e Municipais, os Presidentes das Assembléias Legislativas, das Câmaras Municipais, dos Tribunais Estaduais e do Distrito Federal, o chefe do Ministério Público e os Oficiais Generais das Forças Armadas. Excepcionalmente, o § 7º permite placas especiais temporárias a veículos de membros do Poder Judiciário e do Ministério Público que exerçam competência criminal, mediante autorização fundamentada das corregedorias, comunicação aos órgãos de trânsito e regulamento conjunto de CNJ, CNMP e CONTRAN.\n\n## Aparelhos automotores e máquinas agrícolas\n\nPelo § 4º, os aparelhos automotores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos de construção ou pavimentação sujeitam-se a registro na repartição competente quando transitarem em via pública, dispensados o licenciamento e o emplacamento. O § 4º-A cuida dos tratores e demais aparelhos automotores destinados a puxar ou arrastar maquinaria agrícola ou a executar trabalhos agrícolas, desde que facultados a transitar em via pública: ficam sujeitos a registro único, sem ônus, em cadastro específico do Ministério da Agricultura e Pecuária, acessível aos componentes do Sistema Nacional de Trânsito. Os jericos, veículos artesanais de trabalho agrícola, são dispensados da exigência do art. 106 (§ 8º).\n\n## Veículos oficiais com placas particulares\n\nO art. 116 permite que veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, ou aqueles sob posse dos órgãos de segurança pública, usem placas particulares. No caso dos órgãos de segurança pública, a permissão alcança apenas o uso estrito em serviço reservado de caráter policial, obedecidos os critérios e os limites da legislação que regula o uso de veículo oficial. Pelo parágrafo único, as placas são concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e ficam vinculadas ao órgão solicitante.\n\n## Inscrições de carga e lotação\n\nO art. 117 exige que os veículos de transporte de carga e os coletivos de passageiros contenham, em local facilmente visível, inscrição indicativa de tara, peso bruto total, peso bruto total combinado ou capacidade máxima de tração e lotação, vedado o uso em desacordo com sua classificação.\n\n## Circulação internacional e RENAVAM\n\nO art. 118 submete a circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e os países com os quais exista acordo ou tratado, às disposições do Código e às convenções e acordos internacionais ratificados. O art. 119 determina que as repartições aduaneiras e os órgãos de controle de fronteira comuniquem diretamente ao RENAVAM a entrada e a saída temporária ou definitiva de veículos. Pelo § 1º, o veículo licenciado no exterior não sai do território nacional sem o pagamento prévio ou o depósito, judicial ou administrativo, das infrações cometidas e do ressarcimento de danos ao patrimônio público ou de particulares, independentemente da fase do processo. Pelo § 2º, o veículo que sair sem esse cumprimento e for flagrado tentando ingressar ou já em circulação será retido até a regularização da situação.\n\n## Exemplos de aplicação\n\nUm automóvel com chassi regravado por estabelecimento credenciado mantém a numeração anterior e o ano de fabricação; se a regravação ocorreu sem autorização prévia da autoridade executiva, o serviço não atende ao § 2º. Um trator agrícola facultado a transitar em via pública não recebe placa: ingressa no cadastro único do Ministério da Agricultura e Pecuária. Um veículo de representação de Governador usa placa especial do § 3º, e não a verde e amarela do § 2º.\n\n## Erros comuns\n\nTrocar a autoridade que autoriza a regravação, que é a executiva de trânsito e não o CONTRAN; admitir comunicação posterior em lugar de autorização prévia; supor que a cor verde e amarela alcança Governadores e Prefeitos; atribuir placa dianteira a motocicletas; exigir licenciamento e emplacamento de trator agrícola; estender as placas particulares dos órgãos de segurança pública ao policiamento ostensivo; atribuir ao órgão executivo estadual, e não ao RENAVAM, a comunicação de fronteira.",
+     "content_markdown": "# Identificação veicular\n\n## Objetivo\n\nAo terminar a aula, o candidato deve aplicar as regras de identificação do veículo nos arts. 113 a 119 do Código de Trânsito Brasileiro: responsabilidade dos fabricantes, gravação no chassi ou no monobloco, regravação, placas dianteira e traseira, cores e modelos especiais, dispensa da placa dianteira, aparelhos automotores e máquinas agrícolas, placas particulares em veículos oficiais, inscrições de carga e lotação e o regime dos veículos em circulação internacional com comunicação ao RENAVAM.\n\n## Responsabilidade de fabricantes e importadores\n\nO art. 113 responsabiliza civil e criminalmente importadores, montadoras, encarroçadoras e fabricantes de veículos e autopeças por danos causados aos usuários, a terceiros e ao meio ambiente, quando decorrentes de falhas de projeto e da qualidade dos materiais e equipamentos utilizados na fabricação. A responsabilidade é dupla, alcança três destinatários e não depende de dolo nem de uso inadequado posterior à entrega do veículo.\n\n## Gravação no chassi ou no monobloco\n\nO caput do art. 114 impõe a identificação obrigatória por caracteres gravados no chassi ou no monobloco, reproduzidos em outras partes, conforme dispuser o CONTRAN. O § 1º atribui a gravação ao fabricante ou montador, que deve identificar o veículo, seu fabricante, suas características e o ano de fabricação, o qual não pode ser alterado. A reprodução em outras partes segue a regulamentação do CONTRAN, e não a especificação isolada do fabricante.\n\n## Regravação e modificação\n\nO § 2º disciplina a regravação: exige prévia autorização da autoridade executiva de trânsito, execução por estabelecimento por ela credenciado, comprovação de propriedade do veículo e manutenção da mesma identificação anterior, inclusive o ano de fabricação. O § 3º veda ao proprietário fazer ou ordenar modificações da identificação sem prévia permissão da autoridade executiva de trânsito. Comunicação posterior, nota fiscal ou laudo de oficina não substituem a autorização.\n\n## Placas dianteira e traseira\n\nO art. 115 identifica o veículo externamente por placas dianteira e traseira, lacrada a traseira em sua estrutura, obedecidas as especificações e os modelos do CONTRAN. Pelo § 1º, os caracteres são individualizados para cada veículo, acompanham-no até a baixa do registro e não podem ser reaproveitados. Os veículos de duas ou três rodas são dispensados da placa dianteira (§ 6º), circulando apenas com a traseira. As placas com tecnologia que permita identificar o veículo ao qual estão atreladas dispensam o lacre (§ 9º), na forma regulamentada pelo CONTRAN. O § 5º exclui do artigo os veículos de uso bélico.\n\n## Cores e modelos especiais\n\nAs placas com as cores verde e amarela da Bandeira Nacional (§ 2º) são reservadas aos veículos de representação pessoal do Presidente e do Vice-Presidente da República, dos Presidentes do Senado Federal e da Câmara dos Deputados, do Presidente e dos Ministros do Supremo Tribunal Federal, dos Ministros de Estado, do Advogado-Geral da União e do Procurador-Geral da República. O § 3º prevê placas especiais, de modelos definidos pelo CONTRAN, para os Presidentes dos Tribunais Federais, os Governadores, os Prefeitos, os Secretários Estaduais e Municipais, os Presidentes das Assembléias Legislativas, das Câmaras Municipais, dos Tribunais Estaduais e do Distrito Federal, o chefe do Ministério Público e os Oficiais Generais das Forças Armadas. Excepcionalmente, o § 7º permite placas especiais temporárias a veículos de membros do Poder Judiciário e do Ministério Público que exerçam competência criminal, mediante autorização fundamentada das corregedorias, comunicação aos órgãos de trânsito e regulamento conjunto de CNJ, CNMP e CONTRAN.\n\n## Aparelhos automotores e máquinas agrícolas\n\nPelo § 4º, os aparelhos automotores destinados a puxar ou arrastar maquinaria de qualquer natureza ou a executar trabalhos de construção ou pavimentação sujeitam-se a registro na repartição competente quando transitarem em via pública, dispensados o licenciamento e o emplacamento. O § 4º-A cuida dos tratores e demais aparelhos automotores destinados a puxar ou arrastar maquinaria agrícola ou a executar trabalhos agrícolas, desde que facultados a transitar em via pública: ficam sujeitos a registro único, sem ônus, em cadastro específico do Ministério da Agricultura e Pecuária, acessível aos componentes do Sistema Nacional de Trânsito. Os jericos, veículos artesanais de trabalho agrícola, são dispensados da exigência do art. 106 (§ 8º).\n\n## Veículos oficiais com placas particulares\n\nO art. 116 permite que veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, ou aqueles sob posse dos órgãos de segurança pública, usem placas particulares. A permissão vale somente quando o veículo é estritamente usado em serviço reservado de caráter policial, obedecidos os critérios e os limites da legislação que regula o uso de veículo oficial. Pelo parágrafo único, as placas são concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e ficam vinculadas ao órgão solicitante.\n\n## Inscrições de carga e lotação\n\nO art. 117 exige que os veículos de transporte de carga e os coletivos de passageiros contenham, em local facilmente visível, inscrição indicativa de tara, peso bruto total, peso bruto total combinado ou capacidade máxima de tração e lotação, vedado o uso em desacordo com sua classificação.\n\n## Circulação internacional e RENAVAM\n\nO art. 118 submete a circulação de veículo no território nacional, independentemente de sua origem, em trânsito entre o Brasil e os países com os quais exista acordo ou tratado, às disposições do Código e às convenções e acordos internacionais ratificados. O art. 119 determina que as repartições aduaneiras e os órgãos de controle de fronteira comuniquem diretamente ao RENAVAM a entrada e a saída temporária ou definitiva de veículos. Pelo § 1º, o veículo licenciado no exterior não sai do território nacional sem o pagamento prévio ou o depósito, judicial ou administrativo, das infrações cometidas e do ressarcimento de danos ao patrimônio público ou de particulares, independentemente da fase do processo. Pelo § 2º, o veículo que sair sem esse cumprimento e for flagrado tentando ingressar ou já em circulação será retido até a regularização da situação.\n\n## Exemplos de aplicação\n\nUm automóvel com chassi regravado por estabelecimento credenciado mantém a numeração anterior e o ano de fabricação; se a regravação ocorreu sem autorização prévia da autoridade executiva, o serviço não atende ao § 2º. Um trator agrícola facultado a transitar em via pública não recebe placa: ingressa no cadastro único do Ministério da Agricultura e Pecuária. Um veículo de representação de Governador usa placa especial do § 3º, e não a verde e amarela do § 2º.\n\n## Erros comuns\n\nTrocar a autoridade que autoriza a regravação, que é a executiva de trânsito e não o CONTRAN; admitir comunicação posterior em lugar de autorização prévia; supor que a cor verde e amarela alcança Governadores e Prefeitos; atribuir placa dianteira a motocicletas; exigir licenciamento e emplacamento de trator agrícola; estender as placas particulares dos órgãos de segurança pública ao policiamento ostensivo; atribuir ao órgão executivo estadual, e não ao RENAVAM, a comunicação de fronteira.",
      "topic_keys": [
       "CTB-19"
      ],
@@ -25846,7 +25846,7 @@
       },
       {
        "statement": "Sobre o uso de placas particulares por veículos oficiais, o art. 116 do Código de Trânsito Brasileiro autoriza",
-       "explanation": "O art. 116 autoriza placas particulares nos veículos de propriedade da União, dos Estados e do Distrito Federal, desde que devidamente registrados e licenciados, e naqueles sob posse dos órgãos de segurança pública, somente quando estritamente usados em serviço reservado de caráter policial, obedecidos os critérios e limites da legislação que regula o uso de veículo oficial. A dispensa de registro e licenciamento contraria condição expressa do caput. O uso em qualquer serviço, inclusive ostensivo, extrapola a restrição ao serviço reservado. A comunicação ao CONTRAN não substitui a solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal, que concedem a placa vinculada ao órgão solicitante, conforme o parágrafo único. As Forças Armadas não figuram nessa hipótese.",
+       "explanation": "O art. 116 autoriza placas particulares nos veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, e naqueles sob posse dos órgãos de segurança pública; em qualquer dos casos, somente quando estritamente usados em serviço reservado de caráter policial, obedecidos os critérios e limites da legislação que regula o uso de veículo oficial. A dispensa de registro e licenciamento contraria condição expressa do caput. O uso em qualquer serviço, inclusive ostensivo, extrapola a restrição ao serviço reservado. A comunicação ao CONTRAN não substitui a solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal, que concedem a placa vinculada ao órgão solicitante, conforme o parágrafo único. As Forças Armadas não figuram nessa hipótese.",
        "options": [
         {
          "body": "os veículos das Forças Armadas a usar placas particulares sempre que empregados em operação de garantia da lei e da ordem.",
@@ -25859,7 +25859,7 @@
          "position": 2
         },
         {
-         "body": "os veículos de propriedade da União, dos Estados e do Distrito Federal, registrados e licenciados, a usar placas particulares, obedecidos os critérios da legislação sobre veículo oficial.",
+         "body": "os veículos de propriedade da União, dos Estados e do Distrito Federal, registrados e licenciados, a usar placas particulares somente quando estritamente usados em serviço reservado de caráter policial.",
          "is_correct": true,
          "position": 3
         },
@@ -25895,7 +25895,7 @@
        "explanation": "A inscrição apagada impede a conferência exigida pelo art. 117, que exige, nos veículos de transporte de carga e nos coletivos de passageiros, inscrição em local facilmente visível com a tara, o peso bruto total, o peso bruto total combinado ou a capacidade máxima de tração e a lotação, vedado o uso em desacordo com a classificação. A indicação apenas de tara e lotação suprime os dados de peso e de tração. A que dispensa a lotação nos coletivos contraria exigência expressa do dispositivo. A que troca esses dados por número de chassi e de RENAVAM altera o conteúdo da inscrição. A que restringe a exigência aos veículos de carga exclui os coletivos de passageiros, igualmente alcançados.",
        "options": [
         {
-         "body": "tara, do peso bruto total, do peso bruto total combinado ou da capacidade máxima de tração e da lotação, vedado o uso em desacordo com a classificação.",
+         "body": "tara, peso bruto total, peso bruto total combinado ou capacidade máxima de tração e lotação, vedado o uso em desacordo com a classificação.",
          "is_correct": true,
          "position": 1
         },
@@ -25905,7 +25905,7 @@
          "position": 2
         },
         {
-         "body": "tara, de peso bruto total e de lotação, exigidas as inscrições apenas nos veículos de transporte de carga.",
+         "body": "tara, peso bruto total e lotação, exigidas as inscrições apenas nos veículos de transporte de carga.",
          "is_correct": false,
          "position": 3
         },
@@ -30529,14 +30529,14 @@
     {
      "title": "CTB-28 — Infrações de motocicleta, carga e conduta",
      "position": 28,
-     "content_markdown": "# CTB-28 — Infrações de motocicleta, carga e conduta\n\n## Objetivo\n\nFixar as infrações dos arts. 244 a 255 do Código de Trânsito Brasileiro com a natureza, a penalidade e a medida administrativa de cada conduta, e as ressalvas que separam a autuação correta do erro.\n\n## Como o art. 244 se organiza\n\nO caput pune conduzir motocicleta, motoneta ou ciclomotor. O bloco de sanções que vem depois dos incisos I a V — gravíssima, multa e suspensão do direito de dirigir, retenção do veículo até a regularização e recolhimento do documento de habilitação — alcança as condutas dos incisos I a VIII. O inciso IX tem bloco próprio: grave, multa e apreensão do veículo para regularização. O inciso XI também: média, multa e retenção até a regularização. O inciso X, acrescido pela Lei 14.071/2020, não traz bloco próprio e acompanha a regra geral do caput.\n\n## Capacete, passageiro e criança\n\nInciso I: sem capacete de segurança ou sem vestuário conforme as normas e especificações do Contran. Inciso II: passageiro sem capacete, na forma do inciso I, ou fora do assento suplementar colocado atrás do condutor ou em carro lateral. Inciso V: criança menor de dez anos ou que, nas circunstâncias, não tenha condições de cuidar da própria segurança. Inciso X: capacete sem viseira ou óculos de proteção, ou com viseira em desacordo com a regulamentação do Contran. Inciso XI: passageiro com capacete usado na forma do inciso X.\n\nAqui está a pegadinha mais cobrada: o capacete irregular do condutor e o do passageiro não produzem a mesma consequência. O inciso XI é infração média, com multa e retenção, enquanto a criança do inciso V permanece gravíssima, com suspensão e recolhimento da habilitação.\n\n## Conduta na motocicleta\n\n- Inciso III: malabarismo ou equilíbrio sobre uma só roda — gravíssima.\n- Inciso VII: sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras — gravíssima.\n- Inciso VI: rebocar outro veículo — gravíssima, com a ressalva do § 3º, que exclui a restrição para motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e homologados pelo órgão competente.\n- Inciso VIII: carga incompatível com as especificações do veículo ou em desacordo com o § 2º do art. 139-A — gravíssima.\n- Inciso IX: transporte remunerado de mercadorias em desacordo com o art. 139-A ou com as normas dos mototaxistas — grave, multa e apreensão para regularização.\n\n## Ciclos e ciclomotores\n\nO § 1º aplica aos ciclos os incisos III, VII e VIII e acrescenta três alíneas: passageiro fora da garupa ou do assento especial, trânsito em vias de trânsito rápido ou rodovias — salvo onde houver acostamento ou faixas de rolamento próprias — e transporte de criança sem condições de cuidar da própria segurança. O § 2º estende aos ciclomotores a alínea da circulação em via rápida ou rodovia, com infração média e multa.\n\n## Via como depósito e obstáculo (arts. 245 e 246)\n\nO art. 245 pune usar a via para depósito de mercadorias, materiais ou equipamentos sem autorização do órgão com circunscrição: grave, multa e remoção da mercadoria ou do material, alcançando a pessoa física ou jurídica responsável. O art. 246 pune deixar de sinalizar obstáculo à livre circulação, no leito da via ou na calçada, e também obstaculizar a via indevidamente: gravíssima, multa agravada em até cinco vezes conforme o risco, e sinalização de emergência às expensas do responsável.\n\n## Tração animal e carga em veículo de passageiros (arts. 247 e 248)\n\nO art. 247 exige que os veículos de tração ou propulsão humana e os de tração animal sigam pelo bordo da pista, em fila única, quando faltar acostamento ou faixa destinada: média, multa. O art. 248 pune a carga excedente em veículo destinado ao transporte de passageiros, em desacordo com o art. 109: grave, multa e retenção para o transbordo.\n\n## Luzes (arts. 249 a 251)\n\nO art. 249 pune deixar de manter acesas, à noite, as luzes de posição com o veículo parado para embarque, desembarque, carga ou descarga: média. O art. 250, I, exige a luz baixa à noite, de dia em túneis e sob chuva, neblina ou cerração, nos coletivos em faixas ou pistas próprias, nas motocicletas, motonetas e ciclomotores e, ainda, nas rodovias de pista simples fora do perímetro urbano, para os veículos sem luz de rodagem diurna. O inciso III cuida da placa traseira iluminada à noite. Todas são médias. O inciso IV, acrescido pela Lei 14.440/2022, é a exceção de gravidade: deixar o coletivo ou o escolar de manter a porta fechada é gravíssima, com retenção até a regularização. O art. 251 permite o pisca-alerta em imobilizações e emergências e o uso intermitente de baixa e alta apenas nas alíneas que descreve; fora delas, média.\n\n## Conduta do condutor (art. 252)\n\nSão médias: braço do lado de fora; transportar pessoas, animais ou volume à esquerda ou entre os braços e as pernas; incapacidade física ou mental temporária; calçado que não se firme nos pés; uma só mão, exceto sinais regulamentares, troca de marcha e acionamento de equipamentos; fones ou celular; cobrança de tarifa em movimento. O parágrafo único transforma em gravíssima a hipótese de uma só mão quando o condutor segura ou manuseia telefone celular.\n\n## Bloqueio da via (arts. 253 e 253-A)\n\nBloquear a via com veículo é gravíssima, com multa e apreensão do veículo, além da remoção. O art. 253-A pune usar veículo para interromper, restringir ou perturbar deliberadamente a circulação sem autorização: gravíssima, multa vinte vezes, suspensão do direito de dirigir por doze meses e remoção. A multa sobe a sessenta vezes para os organizadores e dobra na reincidência em doze meses.\n\n## Pedestre e ciclista (arts. 254 e 255)\n\nO art. 254 veda ao pedestre permanecer ou andar nas pistas, cruzar pistas em viadutos, pontes ou túneis, atravessar dentro das áreas de cruzamento, usar a via em agrupamentos que perturbem o trânsito, andar fora da faixa, passarela ou passagem e desobedecer à sinalização específica: leve, com multa de cinquenta por cento do valor da infração leve. O art. 255 pune conduzir bicicleta em passeios onde a circulação não é permitida, ou de forma agressiva: média, multa e remoção da bicicleta mediante recibo para o pagamento da multa.\n\n## Duas aplicações\n\n1. Motocicleta com semi-reboque projetado e homologado: não há reboque irregular, porque o § 3º afasta o inciso VI.\n2. Mototaxista sem autorização do art. 139-A: inciso IX, grave, com apreensão para regularização — não é a gravíssima do inciso VIII.\n\n## Erros comuns\n\nTrocar a média do capacete irregular do passageiro pela gravíssima da criança; atribuir remoção onde a lei fala em retenção para transbordo; confundir apreensão para regularização com remoção do veículo; ler o § 3º como autorização genérica de reboque; esquecer o agravamento de até cinco vezes do art. 246 e a multa pela metade do art. 254.",
+     "content_markdown": "# CTB-28 — Infrações de motocicleta, carga e conduta\n\n## Objetivo\n\nFixar as infrações dos arts. 244 a 255 do Código de Trânsito Brasileiro com a natureza, a penalidade e a medida administrativa de cada conduta, e as ressalvas que separam a autuação correta do erro.\n\n## Como o art. 244 se organiza\n\nO caput pune conduzir motocicleta, motoneta ou ciclomotor. O bloco de sanções que vem depois dos incisos I a V — gravíssima, multa e suspensão do direito de dirigir, retenção do veículo até a regularização e recolhimento do documento de habilitação — alcança apenas as condutas dos incisos I a V. Os incisos VI a IX dividem o bloco seguinte: grave, multa e apreensão do veículo para regularização. Os incisos X e XI, acrescidos pela Lei 14.071/2020, dividem o terceiro bloco: média, multa e retenção até a regularização. Cada bloco de sanção vale para os incisos que o antecedem, até o bloco anterior.\n\n## Capacete, passageiro e criança\n\nInciso I: sem capacete de segurança ou sem vestuário conforme as normas e especificações do Contran. Inciso II: passageiro sem capacete, na forma do inciso I, ou fora do assento suplementar colocado atrás do condutor ou em carro lateral. Inciso V: criança menor de dez anos ou que, nas circunstâncias, não tenha condições de cuidar da própria segurança. Inciso X: capacete sem viseira ou óculos de proteção, ou com viseira em desacordo com a regulamentação do Contran. Inciso XI: passageiro com capacete usado na forma do inciso X.\n\nAqui está a pegadinha mais cobrada: a falta de capacete e o capacete sem viseira ou óculos de proteção não produzem a mesma consequência. Os incisos X e XI são infração média, com multa e retenção, enquanto a falta de capacete dos incisos I e II e a criança do inciso V permanecem gravíssimas, com suspensão e recolhimento da habilitação.\n\n## Conduta na motocicleta\n\n- Inciso III: malabarismo ou equilíbrio sobre uma só roda — gravíssima.\n- Inciso VII: sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras — grave, com multa e apreensão para regularização.\n- Inciso VI: rebocar outro veículo — grave, com multa e apreensão para regularização, e com a ressalva do § 3º, que exclui a restrição para motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e homologados pelo órgão competente.\n- Inciso VIII: carga incompatível com as especificações do veículo ou em desacordo com o § 2º do art. 139-A — grave, com multa e apreensão para regularização.\n- Inciso IX: transporte remunerado de mercadorias em desacordo com o art. 139-A ou com as normas dos mototaxistas — grave, multa e apreensão para regularização.\n\n## Ciclos e ciclomotores\n\nO § 1º aplica aos ciclos os incisos III, VII e VIII e acrescenta três alíneas: passageiro fora da garupa ou do assento especial, trânsito em vias de trânsito rápido ou rodovias — salvo onde houver acostamento ou faixas de rolamento próprias — e transporte de criança sem condições de cuidar da própria segurança. O § 2º estende aos ciclomotores a alínea da circulação em via rápida ou rodovia, com infração média e multa.\n\n## Via como depósito e obstáculo (arts. 245 e 246)\n\nO art. 245 pune usar a via para depósito de mercadorias, materiais ou equipamentos sem autorização do órgão com circunscrição: grave, multa e remoção da mercadoria ou do material, alcançando a pessoa física ou jurídica responsável. O art. 246 pune deixar de sinalizar obstáculo à livre circulação, no leito da via ou na calçada, e também obstaculizar a via indevidamente: gravíssima, multa agravada em até cinco vezes conforme o risco, e sinalização de emergência às expensas do responsável.\n\n## Tração animal e carga em veículo de passageiros (arts. 247 e 248)\n\nO art. 247 exige que os veículos de tração ou propulsão humana e os de tração animal sigam pelo bordo da pista, em fila única, quando faltar acostamento ou faixa destinada: média, multa. O art. 248 pune a carga excedente em veículo destinado ao transporte de passageiros, em desacordo com o art. 109: grave, multa e retenção para o transbordo.\n\n## Luzes (arts. 249 a 251)\n\nO art. 249 pune deixar de manter acesas, à noite, as luzes de posição com o veículo parado para embarque, desembarque, carga ou descarga: média. O art. 250, I, exige a luz baixa à noite, de dia em túneis e sob chuva, neblina ou cerração, nos coletivos em faixas ou pistas próprias, nas motocicletas, motonetas e ciclomotores e, ainda, nas rodovias de pista simples fora do perímetro urbano, para os veículos sem luz de rodagem diurna. O inciso III cuida da placa traseira iluminada à noite. Todas são médias. O inciso IV, acrescido pela Lei 14.440/2022, é a exceção de gravidade: deixar o coletivo ou o escolar de manter a porta fechada é gravíssima, com retenção até a regularização. O art. 251 permite o pisca-alerta em imobilizações e emergências e o uso intermitente de baixa e alta apenas nas alíneas que descreve; fora delas, média.\n\n## Conduta do condutor (art. 252)\n\nSão médias: braço do lado de fora; transportar pessoas, animais ou volume à esquerda ou entre os braços e as pernas; incapacidade física ou mental temporária; calçado que não se firme nos pés; uma só mão, exceto sinais regulamentares, troca de marcha e acionamento de equipamentos; fones ou celular; cobrança de tarifa em movimento. O parágrafo único transforma em gravíssima a hipótese de uma só mão quando o condutor segura ou manuseia telefone celular.\n\n## Bloqueio da via (arts. 253 e 253-A)\n\nBloquear a via com veículo é gravíssima, com multa e apreensão do veículo, além da remoção. O art. 253-A pune usar veículo para interromper, restringir ou perturbar deliberadamente a circulação sem autorização: gravíssima, multa vinte vezes, suspensão do direito de dirigir por doze meses e remoção. A multa sobe a sessenta vezes para os organizadores e dobra na reincidência em doze meses.\n\n## Pedestre e ciclista (arts. 254 e 255)\n\nO art. 254 veda ao pedestre permanecer ou andar nas pistas, cruzar pistas em viadutos, pontes ou túneis, atravessar dentro das áreas de cruzamento, usar a via em agrupamentos que perturbem o trânsito, andar fora da faixa, passarela ou passagem e desobedecer à sinalização específica: leve, com multa de cinquenta por cento do valor da infração leve. O art. 255 pune conduzir bicicleta em passeios onde a circulação não é permitida, ou de forma agressiva: média, multa e remoção da bicicleta mediante recibo para o pagamento da multa.\n\n## Duas aplicações\n\n1. Motocicleta com semi-reboque projetado e homologado: não há reboque irregular, porque o § 3º afasta o inciso VI.\n2. Mototaxista sem autorização do art. 139-A: inciso IX, grave, com apreensão para regularização — a mesma sanção dos incisos VI a VIII, e não a gravíssima dos incisos I a V.\n\n## Erros comuns\n\nTrocar a média do capacete sem viseira pela gravíssima da falta de capacete ou da criança; tratar como gravíssimas as condutas dos incisos VI a VIII, que são graves; atribuir remoção onde a lei fala em retenção para transbordo; confundir apreensão para regularização com remoção do veículo; ler o § 3º como autorização genérica de reboque; esquecer o agravamento de até cinco vezes do art. 246 e a multa pela metade do art. 254.",
      "topic_keys": [
       "CTB-28"
      ],
      "questions": [
       {
        "statement": "Em fiscalização numa avenida, o agente aborda motociclista que conduz o veículo sem capacete de segurança, sem qualquer justificativa para a ausência do equipamento. Nos termos do art. 244, I, do Código de Trânsito Brasileiro, a conduta configura infração",
-       "explanation": "O art. 244, I, do Código de Trânsito Brasileiro pune conduzir motocicleta, motoneta ou ciclomotor sem capacete de segurança ou sem vestuário conforme as normas e especificações aprovadas pelo Contran. A sanção é infração gravíssima, com multa e suspensão do direito de dirigir, e a medida administrativa é dupla: retenção do veículo até a regularização e recolhimento do documento de habilitação. A apreensão para regularização acompanha o inciso IX, do transporte remunerado de mercadorias. A natureza média com retenção é do inciso XI, que trata do passageiro com capacete irregular. A advertência por escrito não integra a resposta legal do artigo, que prevê suspensão e duas medidas administrativas. A remoção ao pátio pertence aos arts. 253 e 253-A, não ao art. 244. Não há infração leve nesse rol de motocicleta.",
+       "explanation": "O art. 244, I, do Código de Trânsito Brasileiro pune conduzir motocicleta, motoneta ou ciclomotor sem capacete de segurança ou sem vestuário conforme as normas e especificações aprovadas pelo Contran. A sanção é infração gravíssima, com multa e suspensão do direito de dirigir, e a medida administrativa é dupla: retenção do veículo até a regularização e recolhimento do documento de habilitação. A apreensão para regularização acompanha a infração grave dos incisos VI a IX, entre eles o do transporte remunerado de mercadorias. A natureza média com retenção é dos incisos X e XI, que tratam do capacete sem viseira ou óculos de proteção. A advertência por escrito não integra a resposta legal do artigo, que prevê suspensão e duas medidas administrativas. A remoção ao pátio pertence aos arts. 253 e 253-A, não ao art. 244. Não há infração leve nesse rol de motocicleta.",
        "options": [
         {
          "body": "gravíssima, com multa, advertência por escrito e retenção do veículo até a regularização.",
@@ -30674,7 +30674,7 @@
       },
       {
        "statement": "Em via urbana, o agente vê uma motocicleta tracionando um semi-reboque de projeto específico para esse acoplamento, com homologação do órgão competente. Diante do art. 244, VI, e do § 3º, o agente deve",
-       "explanation": "O art. 244, VI, pune rebocar outro veículo, mas o § 3º, acrescido pela Lei 10.517/2002, afasta essa restrição para motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e devidamente homologados pelo órgão competente. Com o projeto específico e a homologação, não há infração a autuar. O reboque sem a ressalva é gravíssimo, com multa, suspensão, retenção e recolhimento da habilitação, e não admite a leitura de vedação absoluta. A multa grave com apreensão pertence ao inciso IX, do transporte remunerado de mercadorias. A ressalva não distingue uso particular e uso profissional: o critério é o veículo e a homologação. A remoção do semi-reboque também não consta do artigo.",
+       "explanation": "O art. 244, VI, pune rebocar outro veículo, mas o § 3º, acrescido pela Lei 10.517/2002, afasta essa restrição para motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e devidamente homologados pelo órgão competente. Com o projeto específico e a homologação, não há infração a autuar. Sem a ressalva, o reboque é infração grave, com multa e apreensão do veículo para regularização, sanção comum aos incisos VI a IX; a gravíssima com suspensão é reservada aos incisos I a V, e a vedação não é absoluta. A autuação grave por falta de autorização do Contran não se sustenta, porque o § 3º exige projeto específico e homologação do órgão competente, ambos presentes. A ressalva não distingue uso particular e uso profissional: o critério é o veículo e a homologação. A remoção do semi-reboque também não consta do artigo.",
        "options": [
         {
          "body": "autuar por infração grave, com multa e apreensão do veículo para regularização, por faltar autorização do Contran.",
@@ -30720,7 +30720,7 @@
       },
       {
        "statement": "Motociclista cadastrado como mototaxista transporta mercadorias mediante remuneração sem atender às exigências do art. 139-A do CTB, e a motocicleta não possui a autorização de circulação exigida. Nos termos do art. 244, IX, a conduta é infração",
-       "explanation": "O art. 244, IX, do Código de Trânsito Brasileiro classifica como grave o transporte remunerado de mercadorias em desacordo com o art. 139-A ou com as normas que regem a atividade dos mototaxistas, com multa e apreensão do veículo para regularização. A gravíssima com suspensão é a resposta do caput e dos incisos I a VIII, entre eles o inciso VIII, da carga incompatível com as especificações ou em desacordo com o § 2º do art. 139-A, hipótese distinta do transporte remunerado. A média com retenção até a regularização é do inciso XI. A remoção ao pátio não é a medida do inciso IX, que determina apreensão para regularização. A combinação entre gravíssima e apreensão não existe no artigo: a apreensão acompanha a infração grave.",
+       "explanation": "O art. 244, IX, do Código de Trânsito Brasileiro classifica como grave o transporte remunerado de mercadorias em desacordo com o art. 139-A ou com as normas que regem a atividade dos mototaxistas, com multa e apreensão do veículo para regularização. A gravíssima com suspensão é a resposta dos incisos I a V. Os incisos VI a VIII, entre eles o da carga incompatível com as especificações ou em desacordo com o § 2º do art. 139-A, compartilham com o inciso IX a natureza grave, a multa e a apreensão para regularização. A média com retenção até a regularização é do inciso XI. A remoção ao pátio não é a medida do inciso IX, que determina apreensão para regularização. A combinação entre gravíssima e apreensão não existe no artigo: a apreensão acompanha a infração grave.",
        "options": [
         {
          "body": "grave, com multa e remoção do veículo ao pátio do órgão de trânsito.",
@@ -31051,7 +31051,7 @@
         },
         {
          "body": "Cruzar pistas de rolamento nos viadutos, pontes ou túneis é permitido ao pedestre, desde que o faça em passo rápido e pela faixa central.",
-         "is_correct": false,
+         "is_correct": true,
          "position": 2
         },
         {
@@ -31066,7 +31066,7 @@
         },
         {
          "body": "A infração do pedestre é leve, com multa de cinquenta por cento do valor da infração de natureza leve.",
-         "is_correct": true,
+         "is_correct": false,
          "position": 5
         }
        ],
@@ -32682,7 +32682,7 @@
       },
       {
        "statement": "Condutor abordado em fiscalização apresenta sinais de alteração da capacidade psicomotora e se recusa a soprar o aparelho de medição de alcoolemia. Sobre as consequências da recusa e a apuração da infração, o Código de Trânsito Brasileiro dispõe que",
-       "explanation": "O § 3º do art. 277 determina que se apliquem ao condutor que se recusa a se submeter aos procedimentos do caput as penalidades e medidas administrativas do art. 165-A. A recusa, portanto, não impede a autuação nem se resolve com a simples retenção do veículo. O § 2º admite caracterizar a infração do art. 165 mediante imagem, vídeo, constatação de sinais que indiquem alteração da capacidade psicomotora ou outras provas admitidas em direito, de modo que o aparelho de medição não é o único meio. O art. 276 sujeita o condutor às penalidades do art. 165 por qualquer concentração de álcool por litro de sangue ou de ar alveolar, cabendo ao Contran disciplinar as margens de tolerância, e não à lei fixar limite.",
+       "explanation": "O § 3º do art. 277 determina que se apliquem ao condutor que se recusa a se submeter aos procedimentos do caput as penalidades e medidas administrativas do art. 165-A. A recusa, portanto, não impede a autuação nem depende de exame clínico que confirme a influência de álcool: a infração do art. 165-A é a própria recusa. O § 2º admite caracterizar a infração do art. 165 mediante imagem, vídeo, constatação de sinais que indiquem alteração da capacidade psicomotora ou outras provas admitidas em direito, de modo que o aparelho de medição não é o único meio. O art. 276 sujeita o condutor às penalidades do art. 165 por qualquer concentração de álcool por litro de sangue ou de ar alveolar, cabendo ao Contran disciplinar as margens de tolerância, e não à lei fixar limite.",
        "options": [
         {
          "body": "a recusa sujeita o condutor às penalidades e medidas administrativas do art. 165-A.",
@@ -32695,7 +32695,7 @@
          "position": 2
         },
         {
-         "body": "a recusa sujeita o condutor a retenção do veículo até a chegada de outro condutor habilitado.",
+         "body": "a recusa só pode ser punida depois de exame clínico que confirme a influência de álcool.",
          "is_correct": false,
          "position": 3
         },
@@ -32921,8 +32921,8 @@
        ]
       },
       {
-       "statement": "Agente de trânsito recebe vídeo gravado por cidadão, no qual um veículo é flagrado avançando o sinal vermelho dois dias antes. O agente não presenciou o fato e vai autuar o proprietário. Nessa hipótese, o art. 280, § 3º, determina que o agente",
-       "explanation": "Nos termos do art. 280, § 3º, não sendo possível a autuação em flagrante, o agente relata o fato à autoridade no próprio auto, informando os dados do veículo e os elementos dos incisos I, II e III, para o procedimento do artigo seguinte, o art. 281. Arquivar a apuração porque não houve flagrante contraria o parágrafo, que existe justamente para essa hipótese. Instaurar processo criminal antes do auto inverte a ordem, pois a esfera administrativa é autônoma e não depende da penal. Aguardar a identificação do condutor não é condição, já que o auto pode ser lavrado com os dados do veículo e a notificação segue ao proprietário. Remeter o vídeo ao CONTRAN desloca competência que o Código atribui à autoridade de trânsito do órgão autuador.",
+       "statement": "Agente de trânsito presencia um veículo avançar o sinal vermelho, mas não consegue abordá-lo, porque o condutor segue em frente e se afasta do local. Nessa hipótese, em que não é possível a autuação em flagrante, o art. 280, § 3º, determina que o agente",
+       "explanation": "Nos termos do art. 280, § 3º, não sendo possível a autuação em flagrante, o agente relata o fato à autoridade no próprio auto, informando os dados do veículo e os elementos dos incisos I, II e III, para o procedimento do artigo seguinte, o art. 281. Deixar de lavrar o auto porque o condutor não foi abordado contraria o parágrafo, que existe justamente para essa hipótese. Instaurar processo criminal antes do auto inverte a ordem, pois a esfera administrativa é autônoma e não depende da penal. Aguardar a identificação do condutor não é condição, já que o auto pode ser lavrado com os dados do veículo e a notificação segue ao proprietário. Remeter o relato ao CONTRAN desloca competência que o Código atribui à autoridade de trânsito do órgão autuador.",
        "options": [
         {
          "body": "instaure processo criminal antes de lavrar o auto de infração",
@@ -32930,12 +32930,12 @@
          "position": 1
         },
         {
-         "body": "arquive a apuração, pois a autuação exige flagrante do agente",
+         "body": "deixe de lavrar o auto, pois a autuação exige a abordagem do condutor",
          "is_correct": false,
          "position": 2
         },
         {
-         "body": "remeta o vídeo ao CONTRAN, que lavrará o auto no lugar do órgão local",
+         "body": "remeta o relato ao CONTRAN, que lavrará o auto no lugar do órgão local",
          "is_correct": false,
          "position": 3
         },
@@ -33576,7 +33576,7 @@
       },
       {
        "statement": "Autuado por infração, o condutor recolhe o valor da multa e, depois, apresenta recurso, que é provido, com o afastamento da penalidade. Sobre a interposição do recurso contra a imposição de multa e o destino do valor pago, o art. 286 do Código de Trânsito Brasileiro dispõe que",
-       "explanation": "O caput do art. 286 do Código de Trânsito Brasileiro permite interpor o recurso no prazo legal sem o recolhimento do valor da multa, e o § 2º determina a devolução da importância paga, atualizada em UFIR ou por índice legal de correção dos débitos fiscais, quando a penalidade for julgada improcedente. Não há recolhimento prévio como condição de admissibilidade, nem exigência de comprovação de hipossuficiência. O pagamento não retira o objeto do recurso, e a devolução não depende de prazo de trinta dias para reconhecimento do erro nem se faz pelo valor histórico, sem correção.",
+       "explanation": "O caput do art. 286 do Código de Trânsito Brasileiro permite interpor o recurso no prazo legal sem o recolhimento do valor da multa, e o § 2º determina a devolução da importância paga, atualizada em UFIR ou por índice legal de correção dos débitos fiscais, quando a penalidade for julgada improcedente. Não há recolhimento prévio como condição de admissibilidade. O pagamento não impede a devolução, que não depende de prazo de trinta dias para reconhecimento do erro nem se faz pelo valor histórico, sem correção.",
        "options": [
         {
          "body": "o recurso pode ser interposto sem recolhimento, e o valor pago é devolvido, atualizado em UFIR ou por índice legal de correção.",
@@ -34654,7 +34654,7 @@
       },
       {
        "statement": "Quatro condutores combinam disputa de velocidade em avenida movimentada da cidade, sem autorização do órgão de trânsito, e são flagrados pela fiscalização. Sobre o enquadramento no art. 308 do CTB, assinale a afirmação incorreta.",
-       "explanation": "O art. 308 pune participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição, ou de exibição ou demonstração de perícia em manobra, não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada. É crime de perigo concreto: consuma-se com a conduta que gera risco, sem lesão corporal. A exigência de via pública está no caput. A dispensa da exibição de perícia decorre de o tipo abranger também as competições. A autorização da autoridade afasta a elementar negativa. A pena do caput é detenção, de seis meses a três anos, multa e suspensão ou proibição. Lesão grave e morte apenas qualificam, nos §§ 1º e 2º.",
+       "explanation": "O art. 308 pune participar, na direção de veículo automotor, em via pública, de corrida, disputa ou competição, ou de exibição ou demonstração de perícia em manobra, não autorizada pela autoridade competente, gerando situação de risco à incolumidade pública ou privada. É crime de perigo concreto: consuma-se com a conduta que gera risco, sem lesão corporal. A exigência de via pública está no caput. A corrida, a disputa e a competição bastam ao tipo, que as prevê ao lado da exibição de perícia, e não cumulativamente. A autorização da autoridade afasta a elementar negativa. A pena do caput é detenção, de seis meses a três anos, multa e suspensão ou proibição. Lesão grave e morte apenas qualificam, nos §§ 1º e 2º.",
        "options": [
         {
          "body": "A pena do caput é detenção, de seis meses a três anos, multa e suspensão ou proibição de obter a permissão ou a habilitação.",
@@ -34677,7 +34677,7 @@
          "position": 4
         },
         {
-         "body": "A participação na direção de veículo automotor basta, ainda que não haja exibição de perícia em manobra.",
+         "body": "O tipo alcança a corrida, a disputa e a competição, ainda que não haja exibição de perícia em manobra.",
          "is_correct": false,
          "position": 5
         }
@@ -39238,7 +39238,7 @@
       },
       {
        "statement": "Sobre a impressão, a assinatura e a identificação do condutor no auto de infração de trânsito (AIT), assinale a afirmativa incorreta.",
-       "explanation": "O art. 3º, § 3º, determina que o registro da infração do inciso III seja referendado por autoridade de trânsito ou seu agente, identificado no AIT. A afirmação de que o registro automático dispensa o referendo contraria esse dispositivo e é a resposta. As demais afirmações reproduzem o texto legal e por isso não estão incorretas: o § 2º manda imprimir, sempre que possível, o AIT lavrado nas formas dos incisos II e III, para início do processo administrativo do Capítulo XVIII do CTB, e dispensa a assinatura da autoridade ou de seu agente; o § 4º determina a identificação do condutor no momento da lavratura, sempre que possível. Nenhuma delas, portanto, serve como resposta.",
+       "explanation": "O art. 3º, § 2º, dispensa a assinatura da autoridade ou de seu agente apenas no AIT impresso a partir das formas dos incisos II e III do § 1º, isto é, do talão eletrônico e do sistema eletrônico de processamento de dados. O auto lavrado por anotação em documento próprio, forma do inciso I, não está alcançado pela dispensa, e a afirmação que a estende a ele é a resposta. As demais afirmações reproduzem o texto e por isso não estão incorretas: o § 2º manda imprimir, sempre que possível, o AIT lavrado nas formas eletrônicas, para início do processo administrativo do Capítulo XVIII do CTB, com dispensa da assinatura; o § 4º determina a identificação do condutor no momento da lavratura, sempre que possível.",
        "options": [
         {
          "body": "A assinatura da autoridade ou de seu agente é dispensada no AIT impresso a partir das formas de registro eletrônico.",
@@ -39251,7 +39251,7 @@
          "position": 2
         },
         {
-         "body": "O registro da infração comprovada por equipamento com registrador de imagem independe de referendo, por ser automático.",
+         "body": "A dispensa de assinatura da autoridade ou de seu agente alcança também o AIT lavrado por anotação em documento próprio.",
          "is_correct": true,
          "position": 3
         },
@@ -41739,27 +41739,27 @@
        "explanation": "O parágrafo único do art. 2º é expresso: não devem ser instalados bagageiros ou suportes em veículos cujo fabricante não recomende ou proíba a instalação. Os incisos I a III do mesmo artigo mandam observar o peso máximo do veículo e as especificações dos fabricantes do veículo e do bagageiro, mas esses requisitos não superam a vedação. Certificado de instituto de metrologia não é condição prevista para afastar a proibição. AET também não é caminho: o art. 4º, § 3º, veda sua concessão em qualquer hipótese para essas espécies. O limite de sessenta por cento do balanço traseiro (art. 7º, III) é regra de carga indivisível em caminhonete e utilitário, sem relação com a instalação do bagageiro. Preservar luzes e placa atende ao art. 3º, V, e ao art. 5º, mas não sana a proibição do fabricante.",
        "options": [
         {
-         "body": "A instalação é vedada, pois não se instalam bagageiros ou suportes em veículo cujo fabricante não recomende ou proíba a instalação.",
+         "body": "é vedada, pois não se instalam bagageiros ou suportes em veículo cujo fabricante não recomende ou proíba a instalação.",
          "is_correct": true,
          "position": 1
         },
         {
-         "body": "A instalação é permitida, desde que a carga não encobre as luzes de freio nem a placa traseira do veículo, com uso de régua se necessário.",
+         "body": "é permitida, desde que a carga não encubra as luzes de freio nem a placa traseira do veículo, com uso de régua se necessário.",
          "is_correct": false,
          "position": 2
         },
         {
-         "body": "A instalação é permitida, desde que o bagageiro seja certificado por instituto de metrologia e resista ao dobro do peso da carga.",
+         "body": "é permitida, desde que o bagageiro seja certificado por instituto de metrologia e resista ao dobro do peso da carga.",
          "is_correct": false,
          "position": 3
         },
         {
-         "body": "A instalação é permitida, desde que o condutor obtenha Autorização Especial de Trânsito junto ao órgão executivo de trânsito.",
+         "body": "é permitida, desde que o condutor obtenha Autorização Especial de Trânsito junto ao órgão executivo de trânsito.",
          "is_correct": false,
          "position": 4
         },
         {
-         "body": "A instalação é permitida, desde que a carga seja indivisível e o balanço traseiro não ultrapasse sessenta por cento da distância entre eixos.",
+         "body": "é permitida, desde que a carga seja indivisível e o balanço traseiro não ultrapasse sessenta por cento da distância entre eixos.",
          "is_correct": false,
          "position": 5
         }
@@ -42814,7 +42814,7 @@
       },
       {
        "statement": "Durante fiscalização, constata-se que o vidro traseiro (vigia) de um automóvel tem transmitância luminosa de 32%. O veículo traz espelho retrovisor interno e espelho retrovisor externo apenas do lado do motorista. Nessa situação, o agente deve",
-       "explanation": "O art. 4º, § 2º aplica ao vidro traseiro o inciso II, com mínimo de 28%, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados, conforme a legislação vigente. Com apenas o espelho interno e o externo do lado do motorista, a condição não se cumpre, e os 32% não bastam para regularizar o vigia. Liberar o veículo apenas porque o índice supera 28% ignora essa condição legal. O espelho interno não substitui o espelho externo do lado do passageiro. Dizer que o vigia se sujeita a 70% mesmo com os dois espelhos também erra, porque nessa hipótese incide o § 2º. A exclusão dos limites alcança apenas os vidros do teto (§ 3º), não o vigia.",
+       "explanation": "O art. 4º, § 2º aplica ao vidro traseiro o inciso II, com mínimo de 28%, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados, conforme a legislação vigente. Com apenas o espelho interno e o externo do lado do motorista, a condição não se cumpre, e os 32% não bastam para regularizar o vigia. Liberar o veículo apenas porque o índice supera 28% ignora essa condição legal. O espelho interno não substitui o espelho externo do lado do passageiro. Também erra quem reserva a exigência dos espelhos aos índices inferiores a 28%: a dotação em ambos os lados é a condição para que o índice de 28% se aplique ao vigia. A exclusão dos limites alcança apenas os vidros do teto (§ 3º), não o vigia.",
        "options": [
         {
          "body": "autuar o veículo, pois o índice de 28% do vigia exige espelho retrovisor em ambos os lados, e não apenas o interno e o do motorista.",
@@ -42832,7 +42832,7 @@
          "position": 3
         },
         {
-         "body": "autuar o veículo, pois o vidro traseiro se sujeita ao mínimo de 70%, ainda que o veículo tenha espelhos retrovisores em ambos os lados.",
+         "body": "liberar o veículo, pois a exigência de espelhos em ambos os lados só incide quando a transmitância do vigia for inferior a 28%.",
          "is_correct": false,
          "position": 4
         },
@@ -42859,31 +42859,31 @@
        ]
       },
       {
-       "statement": "Um veículo apresenta vidro panorâmico no teto, com transmitância luminosa de 15%, e vidros das portas traseiras com 30%. Sobre a exigência de transmitância luminosa dessas áreas, é correto afirmar que",
-       "explanation": "O art. 4º, § 3º exclui os vidros de segurança do teto dos limites de transmitância, de modo que os 15% medidos não configuram irregularidade. O vidro da porta traseira não integra as áreas indispensáveis à dirigibilidade e se sujeita ao inciso II, com mínimo de 28%; os 30% o mantêm regular. Exigir 70% de ambos confunde as áreas indispensáveis com as demais. Dizer que ambos estão excluídos ignora que a exclusão do § 3º é restrita ao teto. Inverter os índices, com 28% no teto e 70% na porta traseira, contraria os incisos I e II. A condição dos espelhos retrovisores em ambos os lados é do vigia (§ 2º) e não alcança essas duas áreas.",
+       "statement": "Após a aplicação de película não refletiva, a medição do conjunto vidro-película de um automóvel indica transmitância luminosa de 10% no vidro do teto e de 25% nos vidros das portas traseiras. Considerando os arts. 4º e 8º da Resolução CONTRAN nº 960/2022, é correto afirmar que",
+       "explanation": "O art. 8º permite a película não refletiva desde que o conjunto vidro-película atenda às mesmas condições de transmitância do art. 4º. O vidro da porta traseira não integra as áreas indispensáveis à dirigibilidade e se sujeita ao inciso II, com mínimo de 28%; os 25% medidos deixam o conjunto irregular. Os vidros do teto ficam excluídos dos limites pelo § 3º do art. 4º, de modo que os 10% não configuram irregularidade. Considerar as duas áreas regulares ignora o inciso II, e considerá-las irregulares ignora a exclusão do teto. Inverter a conclusão erra duas vezes, porque a película se submete aos índices do art. 4º. A condição dos espelhos retrovisores em ambos os lados é do vigia (§ 2º) e não alcança as portas traseiras.",
        "options": [
         {
-         "body": "o vidro do teto e o da porta traseira só precisam atender ao limite de transmitância se o veículo possuir espelhos retrovisores externos em ambos os lados.",
+         "body": "o teto está regular, e as portas traseiras só estariam irregulares se o veículo não tivesse espelhos retrovisores em ambos os lados.",
          "is_correct": false,
          "position": 1
         },
         {
-         "body": "ambos estão excluídos dos limites, pois a resolução se limita ao para-brisa e às laterais dianteiras.",
+         "body": "as duas áreas estão irregulares, pois o conjunto vidro-película deve atingir 28% em toda área que não seja indispensável à dirigibilidade.",
          "is_correct": false,
          "position": 2
         },
         {
-         "body": "o vidro do teto deve observar o mínimo de 28%, e o da porta traseira, o mínimo de 70%.",
+         "body": "o teto está irregular, por ficar abaixo de 28%, e as portas traseiras estão regulares, pois a película não se sujeita aos índices do art. 4º.",
          "is_correct": false,
          "position": 3
         },
         {
-         "body": "o vidro do teto está excluído dos limites do art. 4º, mas o vidro da porta traseira, que não interfere na dirigibilidade, deve observar o mínimo de 28%.",
+         "body": "o teto está regular, pois seus vidros ficam excluídos dos limites, e as portas traseiras estão irregulares, pois o conjunto deve atingir 28%.",
          "is_correct": true,
          "position": 4
         },
         {
-         "body": "ambos devem observar o mínimo de 70%, por integrarem o conjunto de áreas envidraçadas do veículo.",
+         "body": "as duas áreas estão regulares, pois os limites de transmitância alcançam apenas o para-brisa e as laterais dianteiras.",
          "is_correct": false,
          "position": 5
         }
@@ -42896,7 +42896,7 @@
         "role": "Agente de Trânsito",
         "exam_year": 2026,
         "question_ref": "AT-CON-145",
-        "notes": "Autoral APROVA, CONTRAN, lote CON-16. Dispositivo: art. 4º, § 3º e inciso II. Revisão cega e auditoria editorial em 13/11/2026."
+        "notes": "Autoral APROVA, CONTRAN, lote CON-16. Dispositivo: art. 4º, II e § 3º; art. 8º. Revisão cega e auditoria editorial em 13/11/2026."
        },
        "difficulty": "MEDIO",
        "review_status": "VALIDADA",
@@ -46767,8 +46767,8 @@
        ]
       },
       {
-       "statement": "Assinale a afirmativa incorreta a respeito das consequências da falta de escrituração dos livros de registro de que trata a Resolução CONTRAN nº 969/2022.",
-       "explanation": "O art. 49 pune com a multa prevista para as infrações gravíssimas a falta de escrituração dos livros do art. 41, o atraso, a fraude e a recusa de exibição, independentemente das demais cominações legais; o art. 60, VI, repete a hipótese e a enquadra no art. 238 do CTB. Não existe sanção de advertência isolada para a recusa de exibição, que recebe o mesmo tratamento das demais condutas. As afirmativas que descrevem falta de escrituração, atraso e fraude reproduzem corretamente a multa de infração gravíssima. A que trata da recusa de exibição como multa gravíssima, sem prejuízo das demais cominações, também está correta. A única incorreta é a que substitui a multa por advertência.",
+       "statement": "Assinale a afirmativa incorreta a respeito das sanções ligadas à escrituração dos livros de registro de que trata a Resolução CONTRAN nº 969/2022.",
+       "explanation": "O art. 49 pune com a multa prevista para as infrações gravíssimas a falta de escrituração dos livros do art. 41, o atraso, a fraude e a recusa de exibição, independentemente das demais cominações legais; o art. 60, VI, repete a hipótese e a enquadra no art. 238 do CTB. As quatro condutas recebem a mesma sanção, sem gradação entre elas, de modo que a afirmativa que reserva ao atraso a multa das infrações médias é a incorreta. As demais reproduzem o dispositivo: a falta de escrituração é punida com a multa das infrações gravíssimas, os livros alcançados são os do art. 41, a multa não exclui outras cominações legais e a fraude e a recusa de exibição têm a mesma resposta da falta de escrituração.",
        "options": [
         {
          "body": "A falta de escrituração dos livros é punida com a multa prevista para as infrações gravíssimas.",
@@ -46776,22 +46776,22 @@
          "position": 1
         },
         {
-         "body": "O atraso na escrituração dos livros sujeita o estabelecimento à multa prevista para as infrações gravíssimas.",
+         "body": "A sanção alcança os livros de registro de que trata o art. 41 da Resolução.",
          "is_correct": false,
          "position": 2
         },
         {
-         "body": "A recusa de exibição dos livros é punida com a multa prevista para as infrações gravíssimas, sem prejuízo das demais cominações legais.",
+         "body": "A fraude na escrituração e a recusa de exibição dos livros recebem a mesma sanção da falta de escrituração.",
          "is_correct": false,
          "position": 3
         },
         {
-         "body": "A fraude na escrituração dos livros é punida com a multa prevista para as infrações gravíssimas, independentemente das demais cominações legais.",
+         "body": "A multa é aplicada independentemente das demais cominações legais.",
          "is_correct": false,
          "position": 4
         },
         {
-         "body": "A recusa de exibição dos livros é punida apenas com advertência por escrito, por se tratar de falta de natureza formal.",
+         "body": "O atraso na escrituração é punido com a multa prevista para as infrações médias, por ser falta menos grave que a fraude.",
          "is_correct": true,
          "position": 5
         }
@@ -47192,7 +47192,7 @@
       },
       {
        "statement": "A Resolução CONTRAN nº 1.004/2023, ao alinhar o PNATRANS às abordagens de Sistema Seguro e de Visão Zero, adota a premissa de que",
-       "explanation": "O art. 4º, § 1º, define Sistema Seguro e Visão Zero pela premissa de que o erro humano é inevitável, mas as mortes e os ferimentos graves não são, com base na compreensão das causas das fatalidades e das lesões, e com o objetivo de zerar mortos e feridos graves. Tolerar mortes como custo do desenvolvimento contraria o § 2º, I. Atribuir responsabilidade exclusiva aos condutores ignora o § 2º, IV, que a compartilha com projetistas, construtores, gestores, fiscais, usuários e atendentes de vítimas. A meta de redução de cinquenta por cento não substitui o objetivo de zerar. Eliminar o erro humano não é premissa, pois o texto o considera inevitável e age sobre o sistema para que o erro não produza morte.",
+       "explanation": "O art. 4º, § 1º, define Sistema Seguro e Visão Zero pela premissa de que o erro humano é inevitável, mas as mortes e os ferimentos graves não são, com base na compreensão das causas das fatalidades e das lesões, e com o objetivo de zerar mortos e feridos graves. Admitir níveis aceitáveis de fatalidade contraria o objetivo de zerar e o § 2º, I, segundo o qual nenhuma morte no trânsito é aceitável. Atribuir responsabilidade exclusiva aos condutores ignora o § 2º, IV, que a compartilha com projetistas, construtores, gestores, fiscais, usuários e atendentes de vítimas. A meta de redução de cinquenta por cento não substitui o objetivo de zerar. Eliminar o erro humano não é premissa, pois o texto o considera inevitável e age sobre o sistema para que o erro não produza morte.",
        "options": [
         {
          "body": "o erro humano é inevitável, mas as mortes e os ferimentos graves no trânsito não são.",
@@ -47205,7 +47205,7 @@
          "position": 2
         },
         {
-         "body": "as mortes no trânsito são inevitáveis e devem ser toleradas como custo do desenvolvimento.",
+         "body": "as mortes no trânsito podem ser reduzidas, mas não eliminadas, o que justifica trabalhar com níveis aceitáveis de fatalidade.",
          "is_correct": false,
          "position": 3
         },
