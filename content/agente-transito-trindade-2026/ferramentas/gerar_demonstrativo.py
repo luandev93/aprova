@@ -3,7 +3,7 @@
 import json
 import os
 import re
-from collections import Counter, defaultdict
+from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -26,19 +26,32 @@ def main():
     metas = {"Língua Portuguesa": 200, "Informática": 140,
              "Conhecimentos Profissionais — Código de Trânsito Brasileiro": 405,
              "Resoluções do CONTRAN": 255}
-    reaproveitadas = {"Língua Portuguesa": 170, "Informática": 137,
-                      "Conhecimentos Profissionais — Código de Trânsito Brasileiro": 0,
-                      "Resoluções do CONTRAN": 0}
+    ids_reaproveitados = {
+        q["id"]
+        for nome in ("portugues", "informatica")
+        for unidade in load(f"bancos/{nome}-reuso.json")["unidades"]
+        for q in unidade["questions"]
+    }
+    reaproveitadas = Counter()
+    ids_vistos = set()
+    vinculos = load("vinculos/aulas-carrossel.json", {})
+    validacao_vinculos = load("validacao/vinculos.json", {})
 
     total = 0
     por_disc = {}
-    topicos = []
     for s in banco["subjects"]:
         n = sum(len(l["questions"]) for l in s["lessons"])
         total += n
         por_disc[s["title"]] = n
         for l in s["lessons"]:
-            topicos.append((s["title"], l["key"], l["title"], len(l["questions"])))
+            for q in l["questions"]:
+                qid = q["id"]
+                if qid in ids_vistos:
+                    raise ValueError(f"ID repetido no banco consolidado: {qid}")
+                ids_vistos.add(qid)
+                if qid in ids_reaproveitados:
+                    reaproveitadas[s["title"]] += 1
+    total_reaproveitado = sum(reaproveitadas.values())
     aulas = sum(len(s["lessons"]) for s in banco["subjects"])
     minq = min((len(l["questions"]) for s in banco["subjects"] for l in s["lessons"]), default=0)
     maxq = max((len(l["questions"]) for s in banco["subjects"] for l in s["lessons"]), default=0)
@@ -66,58 +79,56 @@ def main():
     # flags da revisão cega
     flags = Counter()
     for l in cega.get("lotes", []):
-        for d in l.get("divergencias", []):
-            for f in d.get("flags", []):
-                flags[f] += 1
+        for registro in l.get("flags", []) + l.get("divergencias", []):
+            flags.update(registro.get("flags", []))
+    revisadas = Counter()
+    for lote in cega.get("lotes", []):
+        revisadas[lote["lote"].split("-", 1)[0]] += lote["questoes"]
+    total_revisadas = cega.get("total_questoes", 0)
+    acertos_revisao = cega.get("acertos", 0)
+    percentual_revisao = 100 * acertos_revisao / total_revisadas if total_revisadas else 0
 
     linhas = []
     linhas.append("# Demonstrativo de questões — Agente de Trânsito de Trindade/PE")
     linhas.append("")
-    linhas.append("Atualizado em 13/11/2026. Contagem conferida por ID no banco consolidado, no manifesto e no ensaio de importação. O curso segue o Edital 001/2026 (Igeduc) e a matriz 10/10/15/15.")
+    linhas.append("Contagem por ID no banco consolidado e nos arquivos de reaproveitamento. O curso segue o Edital 001/2026 (Igeduc) e a matriz 10/10/15/15.")
     linhas.append("")
-    linhas.append("## 1. Estado anterior e reconciliação")
+    linhas.append("## 1. Banco montado por disciplina")
     linhas.append("")
-    linhas.append("O último estado da branch somava **420 registros**: 170 questões de Português reaproveitadas, 238 questões históricas da Igeduc e 12 questões autorais em revisão (3 de Português, 3 de Informática e 6 de CTB). A reconferência por ID encontrou as seguintes divergências, agora corrigidas:")
-    linhas.append("")
-    linhas.append("- O demonstrativo anterior tratava os 12 autorais como “rascunhos” sem IDs. Os 3 de Português e os 3 de Informática foram aprovados e incorporados como `AT-POR-001..003` e `AT-INF-001..003`.")
-    linhas.append("- As 6 questões de CTB do piloto (`CTB-001..006`) tinham correspondência direta com itens novos do banco. Para evitar dupla contagem e repetição, o piloto foi substituído e está registrado como histórico em `aulas/ctb-lote-01.md`.")
-    linhas.append("- Os 70 itens de Português (interpretação e crase) e os 180 de Informática, antes apontados como “não localizados”, estavam no acervo do Auxiliar Administrativo. Foram extraídos, triados e incorporados 27 de Português e 137 de Informática; os excedentes ficaram registrados em `bancos/excluidos-reuso.json`.")
-    linhas.append("- As 238 questões históricas continuam como corpus de calibração, sem contagem como aprovadas: a revisão parcial de Flores tem 17 divergências de gabarito e os itens de 4 alternativas/V-F não são importáveis no formato de 5 alternativas sem reescrita. Nenhum item histórico foi contado.")
-    linhas.append("- O total de 420 registros não era, portanto, um total de questões aprovadas. A contagem de aprovadas começa em 0 neste ciclo e chega ao quadro da seção 2.")
-    linhas.append("")
-    linhas.append("## 2. Banco aprovado por disciplina")
-    linhas.append("")
-    linhas.append("| Disciplina | Meta | Reaproveitadas | Autorais | Aprovadas | Faltantes |")
+    linhas.append("| Disciplina | Meta | Reaproveitadas | Autorais | Montadas | Faltantes |")
     linhas.append("| --- | ---: | ---: | ---: | ---: | ---: |")
     for disc, meta in metas.items():
         n = por_disc.get(disc, 0)
         reu = reaproveitadas[disc]
         linhas.append(f"| {disc} | {meta} | {reu} | {n - reu} | {n} | {max(0, meta - n)} |")
-    linhas.append(f"| **Total** | **1.000** | **307** | **{total - 307}** | **{total}** | **{max(0, 1000 - total)}** |")
+    linhas.append(f"| **Total** | **1.000** | **{total_reaproveitado}** | **{total - total_reaproveitado}** | **{total}** | **{max(0, 1000 - total)}** |")
     linhas.append("")
-    linhas.append("Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aulas e simulados contam uma vez. O banco tem 1.000 IDs distintos quando o total acima é 1.000.")
+    linhas.append("Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aulas e simulados contam uma vez. ")
     linhas.append("")
-    linhas.append("## 3. Aulas e carrosséis")
+    linhas.append("## 2. Aulas e carrosséis")
     linhas.append("")
-    linhas.append(f"- **{aulas} aulas** com carrossel vinculado, entre {minq} e {maxq} questões por aula.")
+    linhas.append(f"- **{aulas} aulas** no banco e **{len(vinculos)} carrosséis** declarados, entre {minq} e {maxq} questões por aula.")
     linhas.append("- Vínculos em `vinculos/aulas-carrossel.json`; cada aula lista seus IDs em `aulas/<chave>.md`.")
-    linhas.append("- A conferência nos dois sentidos é feita por `ferramentas/conferir_vinculos.py`: toda questão do carrossel pertence ao tópico ensinado e todo ponto declarado em `taught_points` tem questão correspondente.")
+    linhas.append(f"- Conferência de vínculos: {len(validacao_vinculos.get('erros', []))} erros e {len(validacao_vinculos.get('alertas', []))} alertas no último relatório gerado." if validacao_vinculos else "- Relatório de vínculos pendente.")
     linhas.append("")
     linhas.append("| Disciplina | Aulas | Questões |")
     linhas.append("| --- | ---: | ---: |")
     for s in banco["subjects"]:
         linhas.append(f"| {s['title']} | {len(s['lessons'])} | {por_disc.get(s['title'], 0)} |")
     linhas.append("")
-    linhas.append("## 4. Revisão cega e qualidade")
+    linhas.append("## 3. Revisão cega e qualidade")
     linhas.append("")
-    linhas.append(f"- Revisão cega: **{cega.get('acertos', 0)}/{cega.get('total_questoes', 0)}** respostas coincidiram com o gabarito ({round(100*cega.get('acertos',0)/cega.get('total_questoes',1),1)}%).")
+    linhas.append(f"- Revisão cega registrada: **{acertos_revisao}/{total_revisadas}** respostas coincidiram ({percentual_revisao:.1f}%).")
+    for prefixo, disciplina in (("CTB", "Conhecimentos Profissionais — Código de Trânsito Brasileiro"), ("CON", "Resoluções do CONTRAN")):
+        n = por_disc.get(disciplina, 0)
+        linhas.append(f"- {prefixo}: {revisadas[prefixo]} de {n} itens cobertos no relatório de revisão.")
     linhas.append(f"- Divergências abertas: **{sum(len(l.get('divergencias', [])) for l in cega.get('lotes', []))}**.")
     linhas.append(f"- Flags registradas: {dict(flags) if flags else 'nenhuma'}.")
     linhas.append(f"- Validação estrutural dos lotes: **{len(lotes.get('erros', []))} erros** e **{len(lotes.get('alertas', []))} alertas**; os alertas são de extensão/comentário e estão listados em `validacao/relatorio-lotes.json`.")
     linhas.append(f"- Duplicidade de enunciados: **{dup}** repetição(ões) exata(s).")
     linhas.append(f"- Distribuição do gabarito A–E: {dict(pos)}; a correta é a alternativa mais longa em {longest}/{allq} ({round(100*longest/max(allq,1),1)}%).")
     linhas.append("")
-    linhas.append("## 5. Simulados")
+    linhas.append("## 4. Simulados")
     linhas.append("")
     linhas.append("| Simulado | Questões | Duração | Pontos máximos |")
     linhas.append("| --- | ---: | ---: | ---: |")
@@ -126,7 +137,7 @@ def main():
     linhas.append("")
     linhas.append("Estrutura 10/10/15/15; pesos por acerto 2,0 / 1,4 / 2,7 / 1,7; mínimo de 50 pontos e pelo menos um acerto em cada disciplina. A correção está em `ferramentas/corrigir_simulado.py`.")
     linhas.append("")
-    linhas.append("## 6. Ensaio de importação")
+    linhas.append("## 5. Ensaio de importação")
     linhas.append("")
     if ensaio:
         linhas.append(f"- Ambiente: PostgreSQL isolado, migrations de `apps/api/db/migrations`, importador `content-import` do APROVA.")
@@ -135,19 +146,19 @@ def main():
         linhas.append(f"- Invariantes: {ensaio.get('invariantes', 'n/d')}")
         linhas.append(f"- Log: `{ensaio.get('log', 'validacao/ensaio-importacao.log')}`")
     else:
-        linhas.append("Ensaio registrado em `validacao/ensaio-importacao.md` e no log correspondente.")
+        linhas.append("Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). A geração deste demonstrativo não executa o ensaio.")
     linhas.append("")
-    linhas.append("## 7. Fontes")
+    linhas.append("## 6. Fontes")
     linhas.append("")
     linhas.append("- Edital 001/2026 atualizado em 04/11/2026 e Anexo II (bloco do cargo).")
     linhas.append("- CTB: Lei 9.503/1997, texto atualizado da Câmara dos Deputados, conferido até a Lei 15.428/2026 (341 artigos).")
     linhas.append("- Nove resoluções do CONTRAN, texto do DOU, com publicação, vigência e artigos conferidos em `validacao/fontes-oficiais.md`.")
     linhas.append("- Corpus Igeduc de 238 questões preservado como calibração; revisão parcial de Flores mantida como pendência de reconciliação.")
     linhas.append("")
-    linhas.append("## 8. Pendências editoriais")
+    linhas.append("## 7. Pendências editoriais")
     linhas.append("")
-    linhas.append("- Reconciliação item a item das 17 divergências de gabarito de Flores e conferência dos cadernos oficiais de Paulista/Jati.")
-    linhas.append("- Revisão jurídica final das aulas de CTB/CONTRAN antes de publicação.")
+    linhas.append("- Conferir caderno e gabarito oficiais quando um item do corpus histórico for selecionado para o curso.")
+    linhas.append("- Fechar a revisão dos itens novos ainda sem evidência e os alertas de conteúdo. Preservar a validação de origem do acervo reaproveitado.")
     linhas.append("- Publicação em produção: etapa separada, fora desta branch.")
     linhas.append("")
 
