@@ -1,5 +1,7 @@
 // Visual + functional smoke for the public home. Runs only against localhost.
 // Images are stored in a CI artifact and never deployed.
+// CI-only CommonJS script; Playwright is never shipped in the web bundle.
+/* eslint-disable @typescript-eslint/no-require-imports */
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const { mkdirSync } = require("node:fs");
