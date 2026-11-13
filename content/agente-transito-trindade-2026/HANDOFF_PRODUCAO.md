@@ -34,9 +34,9 @@ O importador é compilado a partir de `apps/api/cmd/content-import` do commit `7
 
 ## 2. Home pública animada (landing)
 
-- Há a branch `feat/public-home-motion` (2 commits de "Luan Dev", 13/11/2026): `0cbf9a5` anima a entrada da raposa na home pública e `10a104a` destaca a demonstração interativa e a jornada de estudo. Não foi mesclada em `main`.
-- **Não verificado por quem escreve este handoff:** build, aparência, desempenho, acessibilidade (`prefers-reduced-motion`), e se esse é o "conceito de landing page animada" que o proprietário pediu. O briefing do conceito não está neste histórico; peça-o ao proprietário.
-- Verificação mínima antes de publicar: `cd apps/web && npm ci && npm run build`, captura de tela em desktop e celular, conferir que a animação respeita `prefers-reduced-motion` e não bloqueia o carregamento.
+- Branch `feat/public-home-motion` (ponta verificada em 13/11/2026: `a5bc80c`). Traz a animação de entrada da raposa e o destaque da demonstração interativa e da jornada de estudo. Não foi mesclada em `main`.
+- **Verificado (build local, `apps/web`, `npm ci` e `next build`):** compila sem erro; a home responde 200; renderiza no desktop (1440 px) e no celular (390 px); com `prefers-reduced-motion: reduce` as animações caem de 9 para 0.
+- **Não verificado:** login e qualquer fluxo que dependa da API ou do Firebase (o ambiente de teste não tinha chaves); desempenho; acessibilidade além do movimento reduzido; e se este é o conceito de "landing page animada" que o proprietário pediu. As capturas foram mostradas a ele, mas ele não registrou aprovação. Confirme antes de publicar.
 - O frontend é um app Next.js (`apps/web`, com `Dockerfile`). O serviço Cloud Run do frontend e o pipeline de build podem ou não existir; verificar.
 
 ## 3. O que o proprietário precisa liberar
