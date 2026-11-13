@@ -26,7 +26,7 @@ fi
 
 echo "== git =="
 cd "$ROOT"
-git add content/agente-transito-trindade-2026 apps/api/db/migrations/000029_agente_transito_module.up.sql
+git add content/agente-transito-trindade-2026 apps/api/db/migrations/000036_agente_transito_module.up.sql
 git status --short | sed -n '1,30p'
 
 git commit -m "content(agente-transito): fecha 1.010 questões, 88 aulas e manifesto validado" \

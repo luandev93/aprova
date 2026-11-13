@@ -394,6 +394,17 @@ def main():
     with open(os.path.join(OUT_MANIFEST, nome), "w", encoding="utf-8") as fh:
         json.dump(manifest_payload, fh, ensure_ascii=False, indent=1)
 
+    if not parcial:
+        # Variante para o importador do release vivo, que usa DisallowUnknownFields e
+        # NÃO conhece exam_weight_percent (rejeita o manifesto completo com
+        # "unknown field"). Idêntica ao manifesto completo, sem os pesos. Os pesos
+        # 20/20/30/30 são gravados depois da importação por ferramentas/pos_importacao_pesos.sql.
+        producao = json.loads(json.dumps(manifest_payload, ensure_ascii=False))
+        for subject in producao["subjects"]:
+            subject.pop("exam_weight_percent", None)
+        with open(os.path.join(OUT_MANIFEST, "agente-transito-trindade-pe-2026.producao.json"), "w", encoding="utf-8") as fh:
+            json.dump(producao, fh, ensure_ascii=False, indent=1)
+
     with open(os.path.join(OUT_VINC, "aulas-carrossel.json"), "w", encoding="utf-8") as fh:
         json.dump(vinc, fh, ensure_ascii=False, indent=1)
 

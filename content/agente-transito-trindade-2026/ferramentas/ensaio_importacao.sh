@@ -7,7 +7,7 @@
 # Variáveis:
 #   PGHOST, PGPORT, PGUSER  — cluster isolado
 #   DB                      — banco do ensaio (padrão: aprova_at)
-#   MIGRATIONS              — pasta de migrations (inclui a 000029)
+#   MIGRATIONS              — pasta de migrations (inclui a migration do curso, 000036 no schema vivo)
 #   MANIFEST                — manifesto schema v3
 #   IMPORTER                — binário content-import
 set -euo pipefail
@@ -111,9 +111,9 @@ contagem() {
   psql -d "$DB" -At -F'|' -c "SELECT (SELECT count(*) FROM courses), (SELECT count(*) FROM subjects), (SELECT count(*) FROM lessons), (SELECT count(*) FROM questions), (SELECT count(*) FROM question_options), (SELECT count(*) FROM lesson_questions);"
 }
 
-echo "== migration 000029 reaplicada (idempotência) ==" | tee -a "$LOG"
+echo "== migration do curso reaplicada (idempotência) ==" | tee -a "$LOG"
 ANTES=$(contagem)
-psql -v ON_ERROR_STOP=1 -d "$DB" -q -f "$MIGRATIONS/000029_agente_transito_module.up.sql" >>"$LOG" 2>&1 && echo "reaplicada sem erro" | tee -a "$LOG"
+psql -v ON_ERROR_STOP=1 -d "$DB" -q -f "$MIGRATIONS/000036_agente_transito_module.up.sql" >>"$LOG" 2>&1 && echo "reaplicada sem erro" | tee -a "$LOG"
 
 echo "== segunda importação, sem -replace ==" | tee -a "$LOG"
 set +e

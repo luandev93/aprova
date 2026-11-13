@@ -72,7 +72,7 @@ gravados pelos revisores) e rodar `ferramentas/checar_revisao.py` para atualizar
 | Revisão | revisão cega por questão, sem gabarito | `validacao/revisao-cega.json` |
 | Fontes | CTB em 341 artigos e 9 resoluções do DOU | `referencias/fontes/`, `validacao/fontes-oficiais.md` |
 | Ensaio de importação | PostgreSQL isolado + importador oficial | `validacao/ensaio-importacao.md` e `.log` |
-| Migração do módulo | `agente-transito` | `apps/api/db/migrations/000029_agente_transito_module.up.sql` |
+| Migração do módulo | `agente-transito` | `apps/api/db/migrations/000036_agente_transito_module.up.sql` |
 
 ## 2. Contagens
 
@@ -90,7 +90,7 @@ O CTB tem 10 questões acima da meta para cobrir os arts. 176 a 183, que ficaram
 
 ```bash
 # 1. aplicar a migration do módulo
-psql "$DATABASE_URL" -f apps/api/db/migrations/000029_agente_transito_module.up.sql
+psql "$DATABASE_URL" -f apps/api/db/migrations/000036_agente_transito_module.up.sql
 
 # 2. validar sem gravar
 go run ./apps/api/cmd/content-import \

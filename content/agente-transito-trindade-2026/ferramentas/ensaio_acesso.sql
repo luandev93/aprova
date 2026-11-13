@@ -1,5 +1,5 @@
 -- Checagem de acesso em banco ISOLADO, com as mesmas condições das consultas da API
--- (course_study.go): curso publicado + módulo ativo + módulo liberado ao aluno.
+-- Checagem de acesso em banco ISOLADO no schema do release vivo (user_modules é uma VIEW sobre user_module_access; concede-se em user_module_access).
 -- Tudo dentro de uma transação desfeita ao final: o curso permanece despublicado.
 \set ON_ERROR_STOP on
 \pset format unaligned
@@ -14,7 +14,7 @@ CREATE TEMP VIEW visivel AS
   JOIN users u ON u.id = um.user_id AND u.firebase_uid = 'ensaio-aluno'
   WHERE c.is_published = true AND c.slug = 'agente-transito-trindade-pe-2026';
 SELECT '1_sem_liberacao_e_despublicado', count(*) FROM visivel;
-INSERT INTO user_modules (user_id, module_id)
+INSERT INTO user_module_access (user_id, module_id)
   SELECT u.id, m.id FROM users u, modules m WHERE u.firebase_uid = 'ensaio-aluno' AND m.slug = 'agente-transito';
 SELECT '2_modulo_liberado_curso_despublicado', count(*) FROM visivel;
 UPDATE courses SET is_published = true WHERE slug = 'agente-transito-trindade-pe-2026';
@@ -27,7 +27,7 @@ SELECT '5_questoes_de_carrossel_com_gabarito_e_comentario', count(DISTINCT q.id)
   JOIN question_options qo ON qo.question_id = q.id AND qo.is_correct = true
   WHERE btrim(q.explanation) <> '';
 SELECT '6_questoes_por_disciplina_para_simulado', s.title, count(*) FROM visivel v JOIN subjects s ON s.course_id = v.id JOIN questions q ON q.subject_id = s.id AND q.is_active = true GROUP BY s.title, s.position ORDER BY s.position;
-DELETE FROM user_modules WHERE user_id = (SELECT id FROM users WHERE firebase_uid = 'ensaio-aluno');
+DELETE FROM user_module_access WHERE user_id = (SELECT id FROM users WHERE firebase_uid = 'ensaio-aluno');
 SELECT '7_modulo_revogado_curso_publicado', count(*) FROM visivel;
 ROLLBACK;
 SELECT '8_is_published_apos_rollback', is_published FROM courses WHERE slug = 'agente-transito-trindade-pe-2026';

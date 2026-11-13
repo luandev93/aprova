@@ -1,0 +1,41 @@
+== identificacao ==
+data_utc|2026-11-13T20:55:39Z
+sha_conteudo|1e92f103cc8dbf1f1822f2ab1168ad20d8c13132
+manifesto|agente-transito-trindade-pe-2026.producao.json
+manifesto_sha256|75de7f4ceeb3bb5004c6d8f668f1e6c8de9276817ab902bf94d812021db90f6d
+migrations|36 arquivos; ultima 000036_agente_transito_module.up.sql
+== banco isolado e migrations ==
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig36/000007_question_bank.up.sql:11: NOTICE:  constraint "questions_source_type_check" of relation "questions" does not exist, skipping
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig36/000007_question_bank.up.sql:18: NOTICE:  constraint "questions_difficulty_check" of relation "questions" does not exist, skipping
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig36/000008_content_taxonomy.up.sql:42: NOTICE:  column "difficulty" of relation "questions" already exists, skipping
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig36/000024_mock_exam_feedback_mode.up.sql:5: NOTICE:  constraint "mock_exams_feedback_mode_check" of relation "mock_exams" does not exist, skipping
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig36/000029_billing_legal_access.up.sql:7: NOTICE:  column "active_auth_time" of relation "users" already exists, skipping
+migrations aplicadas sem erro
+== o manifesto COMPLETO deve ser recusado pelo importador vivo (documenta a restricao) ==
+2026/11/13 20:55:41 invalid manifest: decode content: json: unknown field "exam_weight_percent"
+== alunos de teste e snapshot antes ==
+tabelas_no_snapshot|21
+== dry-run e importacao (importador vivo) ==
+Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+Import complete: 1 course, 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+== pesos antes do pos-passo (esperado: vazios) ==
+Língua Portuguesa|NULL
+Informática|NULL
+Conhecimentos Profissionais — Código de Trânsito Brasileiro|NULL
+Resoluções do CONTRAN|NULL
+== pos_importacao_pesos.sql ==
+distribuicao_simulado_50|10/10/15/15
+== invariantes ==
+curso_publicado|false
+modulo|agente-transito
+disciplinas|aulas|questoes|opcoes|4|88|1010|5050
+questoes_sem_uma_correta_ou_sem_5_alt|0
+== alunos e demais tabelas: antes x depois ==
+tabelas_nao_escritas|IDENTICAS
+== segunda importacao (sem --replace) ==
+Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+2026/11/13 20:55:44 import failed: course slug "agente-transito-trindade-pe-2026" already exists; rerun with --replace to replace it
+codigo_de_saida|1
+duplicatas|0
+== fim: PASS ==

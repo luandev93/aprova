@@ -46,7 +46,7 @@ São 88 aulas breves: 9 de Português, 15 de Informática, 37 de CTB e 27 de CON
 
 ## Como importar
 
-Pré-requisito: módulo `agente-transito` criado pela migration `apps/api/db/migrations/000029_agente_transito_module.up.sql`.
+Pré-requisito: módulo `agente-transito` criado pela migration `apps/api/db/migrations/000036_agente_transito_module.up.sql`.
 
 ```bash
 go run ./apps/api/cmd/content-import \
