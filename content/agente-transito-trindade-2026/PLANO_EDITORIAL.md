@@ -23,6 +23,19 @@ Fontes primárias: [CTB consolidado no Planalto](https://www.planalto.gov.br/cci
 
 Classificar cada questão por prova, número, assunto, dispositivo quando aplicável, tipo de comando, habilidade exigida, extensão do enunciado, construção dos distratores e situação no gabarito definitivo. Contar versões equivalentes uma vez. Usar questões anuladas como exemplos de falhas de elaboração e registrar quais tópicos coincidem com Trindade. Distinguir recorrência observada de estimativa de dificuldade. Medir frequências somente após a classificação e publicar os denominadores. Reservar uma prova para confrontar o perfil obtido. Em Trindade, adaptar os formatos observados a cinco alternativas e uma única resposta correta.
 
+### Corpus fornecido
+
+O [arquivo de referência](referencias/corpus-igeduc-fornecido.txt) preserva integralmente a transcrição fornecida, com 238 questões e 238 marcações de gabarito.
+
+| Bloco do arquivo | Questões | Fonte para conferência |
+| --- | ---: | --- |
+| Jati/CE, 2026 | 50 | [Portal oficial da Igeduc](https://igeduc.selecao.net.br/informacoes/158/) |
+| Prova com município e ano a identificar | 100 | Identificar pelo texto e pelo conjunto de itens antes de atribuir procedência |
+| Flores/PE, edital de 2025 | 38 | [Portal oficial da Igeduc](https://igeduc.selecao.net.br/informacoes/110/) |
+| Paulista/PE, edital de 2025, prova aplicada em 2026 | 50 | [Portal oficial da Igeduc](https://igeduc.selecao.net.br/informacoes/113/) |
+
+Conferir cada transcrição com o caderno e o gabarito definitivo da versão correspondente. Registrar itens ausentes, diferenças de numeração, textos-base e figuras a recuperar, alterações de resposta e anulações. Cruzar Paulista com a referência já listada para evitar dupla contagem. Usar o bloco sem identificação para triagem exploratória até confirmar sua origem. As 238 entradas são o total bruto recebido. Frequências oficiais serão calculadas após conferência, deduplicação e filtro pelo edital de Trindade. Manter o corpus como referência editorial da branch e usar o edital e as fontes normativas oficiais para validar os itens autorais.
+
 ## 3. Reaproveitamento no APROVA
 
 Inventariar as aulas e questões de Português e Informática do Auxiliar Administrativo. Cruzar cada item com a matriz de Trindade e registrar ID de origem, tópico, aderência e decisão de uso. Consultar GCM para lacunas nas matérias comuns. Conferir versão de software, contexto e alternativas. Aplicar o mesmo padrão de revisão a itens novos e reaproveitados. O registro de 240 questões de Português e 180 de Informática no release do Auxiliar é uma referência do acervo. A contagem de itens aprovados para este curso depende da triagem.
