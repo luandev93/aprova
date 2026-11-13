@@ -1016,5 +1016,42 @@
   "revisadas_contran": 9,
   "corrigidas_nesses_lotes": 12,
   "autorais_por_inf": 6
+ },
+ "segunda_rodada": {
+  "data": "2026-11-13",
+  "base": "39c612d",
+  "conferencias": [
+   "Chaves de revisao/chaves/ recalculadas para os 64 lotes: todas batem com o gabarito e a ordem dos drafts, inclusive AT-CTB-314.",
+   "Prova cega de CON-02 regenerada: AT-CON-018 ainda trazia o texto anterior à correção.",
+   "Simulados e gabaritos de 39c612d: as 120 questões de CTB/CONTRAN usadas batem com os drafts em enunciado, alternativas, gabarito e comentário; nenhuma das 19 questões corrigidas foi sorteada.",
+   "Aulas CTB-24 a CTB-27 lidas contra os arts. 161 a 243 do CTB: natureza, penalidade e medida administrativa conferem.",
+   "Art. 244 fora do lote CTB-28: só há remissões em CON-13 (Res. 940/2022, art. 5º), sem atribuição de gravidade; nada a corrigir.",
+   "Varredura das 670 questões contra o texto da aula (vocabulário do comentário ausente da aula) e leitura das mais distantes: em todas a aula ensina a regra cobrada.",
+   "AT-POR-003 e AT-INF-001 reconferidas após o ajuste do DSH (texto-base e mudança para INF-03): sem alteração."
+  ],
+  "arquivos_derivados_defasados": {
+   "validacao/banco-consolidado.json": [
+    "AT-CTB-060",
+    "AT-CTB-103",
+    "AT-CTB-145",
+    "AT-CTB-203",
+    "AT-CTB-204",
+    "AT-CTB-303",
+    "AT-CTB-306",
+    "AT-CTB-307",
+    "AT-CTB-314",
+    "AT-CTB-349",
+    "AT-CTB-354",
+    "AT-CTB-368",
+    "AT-CTB-391",
+    "AT-CON-068",
+    "AT-CON-121",
+    "AT-CON-144",
+    "AT-CON-145",
+    "AT-CON-228",
+    "AT-CON-237"
+   ],
+   "manifest/": "anterior às correções (a18f726)"
+  }
  }
 }
