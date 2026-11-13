@@ -1,6 +1,6 @@
 == identificacao ==
-data_utc|2026-11-13T20:55:39Z
-sha_conteudo|1e92f103cc8dbf1f1822f2ab1168ad20d8c13132
+data_utc|2026-11-13T20:56:15Z
+sha_conteudo|5e179e066d72d77afb0fa584a2024ee9277302d1
 manifesto|agente-transito-trindade-pe-2026.producao.json
 manifesto_sha256|75de7f4ceeb3bb5004c6d8f668f1e6c8de9276817ab902bf94d812021db90f6d
 migrations|36 arquivos; ultima 000036_agente_transito_module.up.sql
@@ -12,7 +12,7 @@ psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratc
 psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig36/000029_billing_legal_access.up.sql:7: NOTICE:  column "active_auth_time" of relation "users" already exists, skipping
 migrations aplicadas sem erro
 == o manifesto COMPLETO deve ser recusado pelo importador vivo (documenta a restricao) ==
-2026/11/13 20:55:41 invalid manifest: decode content: json: unknown field "exam_weight_percent"
+2026/11/13 20:56:17 invalid manifest: decode content: json: unknown field "exam_weight_percent"
 == alunos de teste e snapshot antes ==
 tabelas_no_snapshot|21
 == dry-run e importacao (importador vivo) ==
@@ -35,7 +35,7 @@ questoes_sem_uma_correta_ou_sem_5_alt|0
 tabelas_nao_escritas|IDENTICAS
 == segunda importacao (sem --replace) ==
 Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
-2026/11/13 20:55:44 import failed: course slug "agente-transito-trindade-pe-2026" already exists; rerun with --replace to replace it
+2026/11/13 20:56:20 import failed: course slug "agente-transito-trindade-pe-2026" already exists; rerun with --replace to replace it
 codigo_de_saida|1
 duplicatas|0
 == fim: PASS ==

@@ -1,46 +1,53 @@
-# Handoff para colocar no ar — Agente de Trânsito e home pública
+# Comando para o harness de produção — Agente de Trânsito e home pública
 
-Data: 13/11/2026. Destinatário: o agente/harness que executará a publicação (com as permissões GCP liberadas pelo proprietário). Quem escreveu **não** publicou nada e **não** tinha credencial GCP; tudo abaixo é leitura de repositório e ensaio em banco isolado.
+Fonte de verdade: `content/agente-transito-trindade-2026/DEPLOY.md` (branch `content/agente-transito-trindade-2026`). Cole o bloco abaixo como instrução.
 
-## 0. Regras que não mudam
+```
+Execute a publicação do Aprova (projeto GCP aprova-33) até o estado final descrito, sem lacunas
+e sem deixar nada em aberto. Leia DEPLOY.md da branch content/agente-transito-trindade-2026 antes
+de qualquer ação: ele traz SHAs, hashes, ordem e critérios de aborto.
 
-- Não publicar curso nem liberar módulo a alunos sem autorização expressa do proprietário. O curso nasce com `is_published = false`.
-- Nunca Owner/Editor para service account da aplicação; nunca credencial no GitHub, no frontend ou em Dockerfile (`docs/infra-handoff.md`).
-- O PostgreSQL de produção fica em VM sem IP público (`aprova-db`, projeto `aprova-33`, `us-central1-a`); acesso só por IAP.
-- Confirmar o estado real antes de agir: `docs/infra-handoff.md` é de 01/09/2026 e lista Cloud Run e banco como pendentes, mas há notas posteriores de releases em produção em outros cursos. Não assumir nenhum dos dois; listar os recursos (somente leitura) primeiro.
+REGRAS ABSOLUTAS
+- Não apagar nem alterar dado de aluno, acesso, tentativa, progresso, cobrança ou outro curso.
+- Não bloquear acesso: migration e importação com lock_timeout/statement_timeout curtos, janela
+  de baixo tráfego; se o lock não vier, aborte sem escrever.
+- Nunca usar --replace. Nunca publicar curso nem liberar módulo (não autorizado).
+- Sem Owner/Editor; sem credencial no repositório, em log ou em arquivo versionado.
 
-## 1. Curso Agente de Trânsito (conteúdo)
+PACOTE
+- Conteúdo testado: SHA 5e179e066d72d77afb0fa584a2024ee9277302d1.
+- Importar SOMENTE manifest/agente-transito-trindade-pe-2026.producao.json,
+  SHA-256 75de7f4ceeb3bb5004c6d8f668f1e6c8de9276817ab902bf94d812021db90f6d.
+  O manifesto completo é rejeitado pelo importador vivo (campo exam_weight_percent).
+- Importador: compilar apps/api/cmd/content-import do release vivo da5b0de9 (não o de 7d52026).
+- Migration do curso: 000036_agente_transito_module.up.sql (a 000029 é billing_legal_access).
+- Depois de importar: ferramentas/pos_importacao_pesos.sql (pesos 20/20/30/30; sem ele o
+  simulado sai 12/13/12/13).
 
-Roteiro completo e consultas de verificação: `content/agente-transito-trindade-2026/DEPLOY.md`.
+ORDEM (aborte em qualquer falha, antes de escrever)
+1 leitura: estado real; schema_migrations = 35; 000036 livre; slug do curso ausente; hash do manifesto.
+2 preflight: comparar o schema real com o do release vivo (pg_dump -s), só leitura.
+3 ensaio: ferramentas/ensaio_schema_vivo.sh numa cópia isolada; exigir PASS.
+4 ferramentas/snapshot_tabelas.sh em produção, guardar (impressão digital das tabelas de alunos).
+5 migration 000036 -> 6 dry-run (esperado: 4 subject(s), 88 lesson(s), 1010 question(s), 5050
+  option(s)) -> 7 import sem --replace -> 8 pos_importacao_pesos.sql.
+9 verificações do DEPLOY.md + snapshot_tabelas.sh de novo: tem de ser IDÊNTICO ao de antes.
+10 parar com o curso is_published=false.
 
-| Item | Valor |
-| --- | --- |
-| SHA do conteúdo testado | `d979d9a327ac65514b85610ec5cba522c4f8c50e` |
-| SHA-256 do manifesto | `82f42fb1652ce428bf19e8e4a5fa62f28c0228626209300496633ca799162360` |
-| Importador e migrations 000001–000028 | `content/auxiliar-administrativo-trindade-2026` @ `7d52026ec554431ae6a9b7525129ce04c5f96b6a` |
-| Migration do curso | `apps/api/db/migrations/000029_agente_transito_module.up.sql` |
+HOME: publicar a5bc80c (versão testada, escolhida pelo proprietário) como revisão nova do frontend
+em canário; validar /, /login e uma chamada de API; rollback = devolver o tráfego à revisão anterior.
 
-Ordem: conferir o hash do manifesto → confirmar que `000029` está livre e a versão em `schema_migrations` → aplicar a migration → `content-import -dry-run` → `content-import` → rodar as consultas de `DEPLOY.md` → **parar com o curso despublicado**.
+ACESSO: ainda falta conceder iap.tunnelResourceAccessor + compute.viewer e secretAccessor em
+DATABASE_URL à aprova-deploy, e tokenCreator ao proprietário. Antes do túnel, verifique se o
+firewall permite o IAP chegar ao banco (o registro de 01/09 só liberava SSH/22); alterar firewall
+exige autorização própria.
 
-Pontos a decidir ou verificar antes de publicar:
+ENTREGA: relatório com SHA implantado, hash do manifesto, saída de cada verificação, os dois
+snapshots e a prova de que são idênticos, e qualquer item que tenha impedido o estado final.
+Se algo impedir, pare e diga exatamente o que falta; não improvise.
+```
 
-1. **Pesos 20/20/30/30.** Mudaram em relação ao que o GPT de QA validou (a distribuição do simulado completo sai 10/10/15/15 só assim). O proprietário precisa estar ciente.
-2. **Testes de ponta a ponta em homologação, sem evidência até agora** (lista exata em `DEPLOY.md`): liberação pelo admin, acesso do aluno, carrossel, comentário, progresso, simulado completo de 50 questões.
-3. **`TestMockExamAnswerAndSubmit` falha** na aplicação de referência `7d52026` (simulado tradicional não concluído expõe `correct_count`). Independe do conteúdo; avaliar antes de depender de simulados em produção.
-4. Os quatro cadernos de `simulados/` não são importados; a pontuação do edital existe só em `ferramentas/corrigir_simulado.py`.
-5. Migration sem `.down.sql`. Rollback = despublicar pelo admin.
+## O que o proprietário ainda precisa decidir (fora do comando)
 
-O importador é compilado a partir de `apps/api/cmd/content-import` do commit `7d52026` (Go 1.25). Importar no banco privado exige IAP ou um job dentro da VPC; não há caminho público.
-
-## 2. Home pública animada (landing)
-
-- Branch `feat/public-home-motion` (ponta verificada em 13/11/2026: `a5bc80c`). Traz a animação de entrada da raposa e o destaque da demonstração interativa e da jornada de estudo. Não foi mesclada em `main`.
-- **Verificado (build local, `apps/web`, `npm ci` e `next build`):** compila sem erro; a home responde 200; renderiza no desktop (1440 px) e no celular (390 px); com `prefers-reduced-motion: reduce` as animações caem de 9 para 0.
-- **Não verificado:** login e qualquer fluxo que dependa da API ou do Firebase (o ambiente de teste não tinha chaves); desempenho; acessibilidade além do movimento reduzido; e se este é o conceito de "landing page animada" que o proprietário pediu. As capturas foram mostradas a ele, mas ele não registrou aprovação. Confirme antes de publicar.
-- O frontend é um app Next.js (`apps/web`, com `Dockerfile`). O serviço Cloud Run do frontend e o pipeline de build podem ou não existir; verificar.
-
-## 3. O que o proprietário precisa liberar
-
-- Preferência: service account de deploy de menor privilégio (`aprova-deploy`, já no Terraform), com token de curta duração. Não usar chave de Owner.
-- Papéis mínimos para o que está descrito: Cloud Run (deploy), Artifact Registry (escrita), IAP-secured Tunnel (para o banco), Secret Manager (leitura de `DATABASE_URL` só no job de importação).
-- Autorização explícita, por escrito, para: aplicar a migration no banco de produção; importar o curso; (depois, e separadamente) publicar o curso e liberar o módulo; publicar a nova home.
+- **Publicar o curso e liberar o módulo:** autorização separada, depois dos seis testes de ponta a ponta de `DEPLOY.md`.
+- **Conceder o acesso** descrito no comando.
