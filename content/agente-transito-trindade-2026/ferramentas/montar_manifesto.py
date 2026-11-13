@@ -272,7 +272,7 @@ def main():
     subjects.append({
         "title": "Informática",
         "position": 2,
-        "exam_weight_percent": 14.0,
+        "exam_weight_percent": 20.0,
         "topics": topics,
         "lessons": lessons,
     })
@@ -280,8 +280,12 @@ def main():
 
     # ---------------- CTB e CONTRAN ----------------
     for prefix, disciplina, parent_defs, weight, position in [
-        ("CTB", "CTB", CTB_PARENTS, 40.5, 3),
-        ("CON", "CONTRAN", CON_PARENTS, 25.5, 4),
+        # exam_weight_percent define a distribuição de QUESTÕES do "simulado completo"
+        # do aplicativo (mock_exams.go, distributeQuestionCounts). O edital distribui
+        # 10/10/15/15 em 50 questões, logo 20/20/30/30, como no Auxiliar Administrativo.
+        # A pontuação do edital (2,0/1,4/2,7/1,7 por acerto) fica em corrigir_simulado.py.
+        ("CTB", "CTB", CTB_PARENTS, 30.0, 3),
+        ("CON", "CONTRAN", CON_PARENTS, 30.0, 4),
     ]:
         index = json.load(open(os.path.join(ROOT, "briefs", "_indice.json"), encoding="utf-8"))
         itens = [i for i in index if i["disciplina"] == disciplina]

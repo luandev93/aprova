@@ -98,6 +98,15 @@ FROM courses c JOIN subjects s ON s.course_id = c.id JOIN lessons l ON l.subject
 JOIN lesson_questions lq ON lq.lesson_id = l.id WHERE c.slug = '$SLUG' GROUP BY s.title, s.exam_weight_percent, s.position ORDER BY s.position;
 " | tee -a "$LOG"
 
+echo "== distribuição do simulado completo de 50 questões pelos pesos ==" | tee -a "$LOG"
+DIST=$(psql -d "$DB" -At -c "
+SELECT string_agg(round(s.exam_weight_percent / t.total * 50)::int::text, '/' ORDER BY s.position)
+FROM courses c JOIN subjects s ON s.course_id = c.id
+CROSS JOIN (SELECT sum(s2.exam_weight_percent) total FROM courses c2 JOIN subjects s2 ON s2.course_id = c2.id WHERE c2.slug = '$SLUG') t
+WHERE c.slug = '$SLUG';")
+echo "distribuicao|$DIST" | tee -a "$LOG"
+if [ "$DIST" != "10/10/15/15" ]; then echo "FALHA: distribuição diferente de 10/10/15/15" | tee -a "$LOG"; exit 1; fi
+
 contagem() {
   psql -d "$DB" -At -F'|' -c "SELECT (SELECT count(*) FROM courses), (SELECT count(*) FROM subjects), (SELECT count(*) FROM lessons), (SELECT count(*) FROM questions), (SELECT count(*) FROM question_options), (SELECT count(*) FROM lesson_questions);"
 }
