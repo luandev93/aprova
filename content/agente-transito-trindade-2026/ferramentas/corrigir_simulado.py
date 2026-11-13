@@ -11,7 +11,6 @@ questão no caderno e o índice da alternativa escolhida (0 a 4).
 """
 import argparse
 import json
-import os
 
 
 def main():
@@ -26,13 +25,23 @@ def main():
     gab = json.load(open(args.gabarito, encoding="utf-8"))
     resp = json.load(open(args.respostas, encoding="utf-8"))
 
+    questoes = sim["questions"]
+    respostas = gab["answers"]
+    if sim["id"] != gab["id"] or len(questoes) != len(respostas):
+        ap.error("o gabarito não corresponde ao caderno")
+    for questao, item in zip(questoes, respostas):
+        if any(questao[k] != item[k] for k in ("position", "id", "subject")):
+            ap.error("o gabarito não corresponde ao caderno")
+        if type(item["correct_index"]) is not int or not 0 <= item["correct_index"] < len(questao["options"]):
+            ap.error("o gabarito contém um índice de alternativa inválido")
+
     pesos = {s["subject"]: s["points_per_correct"] for s in sim["structure"]}
     por_disciplina = {s["subject"]: {"questoes": s["questions"], "acertos": 0, "pontos": 0.0} for s in sim["structure"]}
     detalhe = []
-    for item in gab["answers"]:
+    for item in respostas:
         pos = str(item["position"])
         escolha = resp.get(pos)
-        acertou = isinstance(escolha, int) and escolha == item["correct_index"]
+        acertou = type(escolha) is int and escolha == item["correct_index"]
         if acertou:
             por_disciplina[item["subject"]]["acertos"] += 1
         detalhe.append({"posicao": item["position"], "id": item["id"], "disciplina": item["subject"],
