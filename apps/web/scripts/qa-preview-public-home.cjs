@@ -10,7 +10,7 @@ const { join } = require("node:path");
 (async () => {
   const output = join(__dirname, "..", "qa-preview");
   mkdirSync(output, { recursive: true });
-  const browser = await chromium.launch({ headless: true });
+  const browser = await chromium.launch({ headless: true, executablePath: process.env.CHROME_PATH || undefined });
   const reports = [];
   try {
     for (const config of [
