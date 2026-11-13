@@ -60,7 +60,10 @@ jobs:
       - name: QA de navegação e demonstração + screenshots
         env:
           CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
-        run: node scripts/qa-preview-public-home.cjs | tee qa-preview-report.log
+        shell: bash
+        run: |
+          set -o pipefail
+          node scripts/qa-preview-public-home.cjs | tee qa-preview-report.log
       - name: Publicar capturas como artefato
         if: always()
         uses: actions/upload-artifact@v4
