@@ -1,3 +1,5 @@
+> **Lote piloto histórico (13/11/2026).** Este arquivo registra as três primeiras aulas breves de CTB e as seis questões que estavam em revisão. A revisão editorial concluiu que os seis itens têm correspondência direta no banco definitivo e foram substituídos para evitar duplicidade: CTB-001 e CTB-002 → aula CTB-01 (sinalização e ordens do agente); CTB-003 e CTB-004 → aula CTB-31 (retenção e remoção); CTB-005 e CTB-006 → aula CTB-32 (auto de infração e defesa prévia). O piloto não é contado em separado no demonstrativo. As aulas definitivas estão em `aulas/CTB-01.md` a `aulas/CTB-36.md`, e os vínculos, em `vinculos/aulas-carrossel.json`.
+
 # CTB — Aulas breves e carrossel | Trindade–PE
 
 Neste lote, cada aula cobre as regras necessárias para o seu carrossel. Na montagem para o aluno, exibir o comentário depois da resposta. Os IDs abaixo ligam aula e questões no material editorial.

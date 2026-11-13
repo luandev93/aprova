@@ -1,0 +1,116 @@
+{
+ "disciplina": "Língua Portuguesa",
+ "unidades": [
+  {
+   "topic_key": "POR-02",
+   "topic": "Análise e interpretação de textos",
+   "questions": [
+    {
+     "id": "AT-POR-001",
+     "statement": "Durante a manutenção da avenida principal, a circulação foi desviada pela Rua das Flores. Como parte dos motoristas continuava seguindo pelo trajeto habitual, a equipe reforçou a sinalização nas vias de acesso. Após a instalação das placas adicionais, diminuiu o número de retornos no trecho interditado. Qual alternativa resume melhor o texto?",
+     "options": [
+      {
+       "position": 1,
+       "body": "A manutenção foi interrompida devido aos retornos na avenida.",
+       "is_correct": false
+      },
+      {
+       "position": 2,
+       "body": "A Rua das Flores recebeu obras para ampliar a circulação.",
+       "is_correct": false
+      },
+      {
+       "position": 3,
+       "body": "A sinalização do desvio foi reforçada e, em seguida, houve menos retornos no trecho interditado.",
+       "is_correct": true
+      },
+      {
+       "position": 4,
+       "body": "Todos os condutores passaram a seguir o novo trajeto após a instalação das placas.",
+       "is_correct": false
+      },
+      {
+       "position": 5,
+       "body": "O trajeto habitual foi reaberto antes do fim da manutenção.",
+       "is_correct": false
+      }
+     ],
+     "explanation": "O texto encadeia três informações: o desvio pela Rua das Flores, a persistência de parte dos motoristas no trajeto habitual e o reforço da sinalização, seguido da redução de retornos no trecho interditado. A primeira alternativa inverte a relação de causa e consequência. A segunda atribui obras à Rua das Flores, que é apenas o trajeto alternativo. A quarta generaliza: o texto diz que parte dos motoristas continuava no trajeto habitual e que os retornos diminuíram, não que todos aderiram. A quinta afirma reabertura que o texto não menciona.",
+     "difficulty": "MEDIO",
+     "topic_key": "POR-02",
+     "subtopic": "ideia central"
+    },
+    {
+     "id": "AT-POR-002",
+     "statement": "No período “Como parte dos motoristas continuava seguindo pelo trajeto habitual, a equipe reforçou a sinalização nas vias de acesso”, a palavra “Como” introduz uma relação de",
+     "options": [
+      {
+       "position": 1,
+       "body": "comparação.",
+       "is_correct": false
+      },
+      {
+       "position": 2,
+       "body": "causa.",
+       "is_correct": true
+      },
+      {
+       "position": 3,
+       "body": "finalidade.",
+       "is_correct": false
+      },
+      {
+       "position": 4,
+       "body": "oposição.",
+       "is_correct": false
+      },
+      {
+       "position": 5,
+       "body": "condição.",
+       "is_correct": false
+      }
+     ],
+     "explanation": "A oração iniciada por “Como” apresenta o motivo que levou a equipe a reforçar a sinalização: a permanência de parte dos motoristas no trajeto habitual. Por isso, “Como” equivale a “Já que” e introduz causa. Comparação exigiria um confronto entre termos; finalidade pediria “para que”; oposição pediria “mas” ou “embora”; condição pediria “se” ou “caso”. Nenhuma dessas relações explica a resposta da equipe ao comportamento observado.",
+     "difficulty": "FACIL",
+     "topic_key": "POR-02",
+     "subtopic": "relação lógica"
+    },
+    {
+     "id": "AT-POR-003",
+     "statement": "No texto, a expressão “placas adicionais” retoma",
+     "options": [
+      {
+       "position": 1,
+       "body": "a avenida principal.",
+       "is_correct": false
+      },
+      {
+       "position": 2,
+       "body": "o trajeto habitual.",
+       "is_correct": false
+      },
+      {
+       "position": 3,
+       "body": "a Rua das Flores.",
+       "is_correct": false
+      },
+      {
+       "position": 4,
+       "body": "o reforço da sinalização.",
+       "is_correct": true
+      },
+      {
+       "position": 5,
+       "body": "o trecho interditado.",
+       "is_correct": false
+      }
+     ],
+     "explanation": "“Placas adicionais” especifica a medida antes descrita como reforço da sinalização nas vias de acesso, mantendo a continuidade do relato. A avenida principal é o local da manutenção; o trajeto habitual é o percurso que parte dos motoristas insistia em seguir; a Rua das Flores é o desvio; o trecho interditado é a consequência da obra. Nenhum desses termos designa o recurso instalado pela equipe.",
+     "difficulty": "FACIL",
+     "topic_key": "POR-02",
+     "subtopic": "coesão referencial"
+    }
+   ]
+  }
+ ]
+}

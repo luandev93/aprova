@@ -1,0 +1,128 @@
+{
+ "disciplina": "Informática",
+ "unidades": [
+  {
+   "topic_key": "INF-01",
+   "topic": "Backup de dados",
+   "questions": [
+    {
+     "id": "AT-INF-001",
+     "statement": "Uma equipe mantém os relatórios em uma pasta sincronizada entre os computadores. Um servidor apaga um arquivo nessa pasta e a exclusão é propagada. Para recuperar o conteúdo mesmo depois de expirado o prazo da lixeira da plataforma, qual medida atende a esse cenário?",
+     "options": [
+      {
+       "position": 1,
+       "body": "Ativar a sincronização em um terceiro computador da equipe.",
+       "is_correct": false
+      },
+      {
+       "position": 2,
+       "body": "Programar cópias em um repositório independente, com retenção de versões.",
+       "is_correct": true
+      },
+      {
+       "position": 3,
+       "body": "Criar um atalho para a pasta sincronizada na área de trabalho.",
+       "is_correct": false
+      },
+      {
+       "position": 4,
+       "body": "Transferir a pasta sincronizada para outro disco do mesmo computador.",
+       "is_correct": false
+      },
+      {
+       "position": 5,
+       "body": "Configurar o aplicativo para sincronizar em intervalos maiores.",
+       "is_correct": false
+      }
+     ],
+     "explanation": "A sincronização replica a exclusão; por isso, a recuperação depende de uma cópia independente que guarde versões anteriores. Um terceiro computador apenas recebe a mesma exclusão. Um atalho aponta para a pasta original e não preserva conteúdo. Mudar a pasta de disco mantém o arquivo sob a mesma política de sincronização. Aumentar o intervalo de sincronização somente adia a propagação, sem criar histórico recuperável.",
+     "difficulty": "MEDIO",
+     "topic_key": "INF-01",
+     "subtopic": "backup x sincronização"
+    }
+   ]
+  },
+  {
+   "topic_key": "INF-06",
+   "topic": "Ferramentas de planilhas eletrônicas",
+   "questions": [
+    {
+     "id": "AT-INF-002",
+     "statement": "Em uma planilha, B2 contém o total de vistorias registradas na primeira região. F1 contém o mesmo fator de ajuste para todas as regiões. A fórmula em C2 será copiada para C3 e C4, usando o total da linha correspondente e sempre o fator de F1. Qual fórmula atende ao objetivo?",
+     "options": [
+      {
+       "position": 1,
+       "body": "=$B$2*F1",
+       "is_correct": false
+      },
+      {
+       "position": 2,
+       "body": "=B$2*$F1",
+       "is_correct": false
+      },
+      {
+       "position": 3,
+       "body": "=B2*F$2",
+       "is_correct": false
+      },
+      {
+       "position": 4,
+       "body": "=B2*$F$1",
+       "is_correct": true
+      },
+      {
+       "position": 5,
+       "body": "=$B$2*$F$1",
+       "is_correct": false
+      }
+     ],
+     "explanation": "A referência relativa B2 deve mudar de linha ao ser copiada para C3 e C4; a referência absoluta $F$1 mantém o fator fixo. A primeira fórmula fixa o total em B2 e deixa o fator variar. A segunda fixa a linha do total e também deixa o fator variar na linha. A terceira aponta o fator para a linha 2, e não para F1. A quinta fixa o total, repetindo o valor da primeira região em todas as linhas.",
+     "difficulty": "MEDIO",
+     "topic_key": "INF-06",
+     "subtopic": "referência relativa e absoluta"
+    }
+   ]
+  },
+  {
+   "topic_key": "INF-05",
+   "topic": "Correio eletrônico (e-mail)",
+   "questions": [
+    {
+     "id": "AT-INF-003",
+     "statement": "O setor precisa enviar por e-mail um comunicado a vários destinatários externos. Cada pessoa deve receber a mensagem sem que os endereços dos demais destinatários apareçam no cabeçalho que ela recebe. A equipe fará um único envio. Em qual campo devem ser inseridos os endereços externos?",
+     "options": [
+      {
+       "position": 1,
+       "body": "Cco.",
+       "is_correct": true
+      },
+      {
+       "position": 2,
+       "body": "Cc.",
+       "is_correct": false
+      },
+      {
+       "position": 3,
+       "body": "Para.",
+       "is_correct": false
+      },
+      {
+       "position": 4,
+       "body": "Responder a.",
+       "is_correct": false
+      },
+      {
+       "position": 5,
+       "body": "Assunto.",
+       "is_correct": false
+      }
+     ],
+     "explanation": "O campo Cco (cópia oculta) envia a mensagem sem exibir os endereços nele inseridos aos demais destinatários. O campo Para exibe os endereços a todos; Cc faz o mesmo em cópia visível. Responder a define para onde vão as respostas e não controla a exibição dos destinatários. Assunto identifica o tema da mensagem e não recebe endereços.",
+     "difficulty": "FACIL",
+     "topic_key": "INF-05",
+     "subtopic": "campos do e-mail"
+    }
+   ]
+  }
+ ]
+}

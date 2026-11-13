@@ -1,0 +1,40 @@
+{
+ "simulados": [
+  {
+   "id": "SIM-AT-01",
+   "title": "Simulado completo 01 — Agente de Trânsito Trindade/PE 2026",
+   "arquivo": "simulado-01.json",
+   "gabarito": "gabaritos/simulado-01.json",
+   "questoes": 50,
+   "pontos_maximos": 100.0
+  },
+  {
+   "id": "SIM-AT-02",
+   "title": "Simulado completo 02 — Agente de Trânsito Trindade/PE 2026",
+   "arquivo": "simulado-02.json",
+   "gabarito": "gabaritos/simulado-02.json",
+   "questoes": 50,
+   "pontos_maximos": 100.0
+  },
+  {
+   "id": "SIM-AT-03",
+   "title": "Simulado completo 03 — Agente de Trânsito Trindade/PE 2026",
+   "arquivo": "simulado-03.json",
+   "gabarito": "gabaritos/simulado-03.json",
+   "questoes": 50,
+   "pontos_maximos": 100.0
+  },
+  {
+   "id": "SIM-AT-04",
+   "title": "Simulado completo 04 — Agente de Trânsito Trindade/PE 2026",
+   "arquivo": "simulado-04.json",
+   "gabarito": "gabaritos/simulado-04.json",
+   "questoes": 50,
+   "pontos_maximos": 100.0
+  }
+ ],
+ "criterio": {
+  "minimo_pontos": 50,
+  "minimo_um_acerto_por_disciplina": true
+ }
+}

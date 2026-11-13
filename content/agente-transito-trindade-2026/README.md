@@ -1,65 +1,71 @@
 # Agente de Trânsito — Trindade/PE 2026
 
-Preparatório APROVA para o Edital 001/2026, organizado pelo Instituto Igeduc. Matriz baseada no item 3 e no Anexo II do edital atualizado em 04/11/2026. [Página do concurso](https://igeduc.selecao.net.br/informacoes/188/).
+Preparatório APROVA para o Edital 001/2026, organizado pelo Instituto Igeduc. A matriz segue o item 3 e o Anexo II do edital atualizado em 04/11/2026. [Página do concurso](https://igeduc.selecao.net.br/informacoes/188/).
 
 ## Matriz da prova
 
-| Disciplina | Questões | Pontos por questão | Total | Base de estudo |
-| --- | ---: | ---: | ---: | --- |
-| Português | 10 | 2,0 | 20 | Auxiliar Administrativo como candidato a reaproveitamento |
-| Informática | 10 | 1,4 | 14 | Auxiliar Administrativo como candidato a reaproveitamento |
-| Conhecimentos Profissionais | 15 | 2,7 | 40,5 | Código de Trânsito Brasileiro, Lei 9.503/1997 e alterações |
-| Resoluções do CONTRAN | 15 | 1,7 | 25,5 | Nove resoluções indicadas no edital |
+| Disciplina | Questões | Pontos por acerto | Total |
+| --- | ---: | ---: | ---: |
+| Língua Portuguesa | 10 | 2,0 | 20 |
+| Informática | 10 | 1,4 | 14 |
+| Conhecimentos Profissionais (CTB) | 15 | 2,7 | 40,5 |
+| Resoluções do CONTRAN | 15 | 1,7 | 25,5 |
 
-A objetiva tem 50 questões de cinco alternativas. O simulado deve usar 10/10/15/15 questões e calcular a nota pelos pontos por acerto da tabela. Atingir 50 pontos e acertar pelo menos uma questão de cada disciplina são condições para superar a objetiva. CTB e resoluções concentram 66 pontos.
+A objetiva tem 50 questões de cinco alternativas. O simulado completo usa 10/10/15/15 e exige 50 pontos e pelo menos um acerto em cada disciplina.
+
+## O que está nesta branch
+
+| Artefato | Caminho | Conteúdo |
+| --- | --- | --- |
+| Manifesto importável | `manifest/agente-transito-trindade-pe-2026.json` | schema v3, 1.010 questões, 88 aulas, 4 disciplinas |
+| Bancos por disciplina | `bancos/` | Português (200), Informática (140), CTB (415), CONTRAN (255) |
+| Aulas | `aulas/` | uma aula por tópico/lote, com o carrossel de IDs |
+| Vínculos | `vinculos/aulas-carrossel.json` | aula → IDs das questões |
+| Briefs | `briefs/` | texto legal oficial que sustenta cada lote |
+| Fontes | `referencias/fontes/` | CTB em 341 artigos e as nove resoluções em texto do DOU |
+| Simulados | `simulados/` | quatro cadernos completos e gabaritos |
+| Validação | `validacao/` | contagens, revisão cega, vínculos, fontes e ensaio de importação |
+| Ferramentas | `ferramentas/` | seleção, validação, manifesto, simulados e correção |
 
 ## Reaproveitamento
 
-O [registro de release de Auxiliar Administrativo](https://github.com/luandev93/aprova/blob/content/auxiliar-administrativo-trindade-2026/docs/auxiliar-administrativo-trindade-2026-release-cloud-shell.md) confirma produção de 240 questões de Português e 180 de Informática. Esses números descrevem o acervo de origem. A seleção item a item está pendente.
+- **Português.** 170 questões já incorporadas do Auxiliar Administrativo (sete tópicos) e 27 do mesmo acervo (14 de interpretação e 13 de crase), mais 3 autorais. Total: 200. IDs originais preservados.
+- **Informática.** 137 questões do acervo do Auxiliar (15 tópicos) e 3 autorais. Total: 140.
+- **CTB.** 415 questões autorais, em 37 lotes, cobrindo os 341 artigos e o Anexo I.
+- **CONTRAN.** 255 questões autorais, em 27 lotes, cobrindo as nove resoluções.
 
-- **Português.** Cruzar as aulas e questões com interpretação, coerência, coesão, acentuação, ortografia, concordância nominal e verbal, crase e pontuação. Selecionar por tópico e acrescentar textos sobre comunicação no trânsito.
-- **Informática.** Cruzar com hardware, software, Windows, arquivos e pastas, periféricos, atalhos, edição e formatação de textos, planilhas, apresentações, internet, navegadores, e-mail, nuvem, backup, segurança, vírus e malware.
-- **GCM Trindade.** Consultar a [branch de retificação do curso](https://github.com/luandev93/aprova/tree/fix/gcm-trindade-2026-retificacao-editorial) como fonte complementar de questões de matérias comuns. A aderência ao edital de Agente de Trânsito ainda precisa ser conferida.
-- **CTB e CONTRAN.** Montar aulas com exemplos de fiscalização e questões comentadas com referência ao dispositivo. Conferir o CTB consolidado e as resoluções 882/2021, 911/2022, 918/2022, 940/2022, 955/2022, 960/2022, 968/2022, 969/2022 e 1.004/2023 nas fontes oficiais indicadas no edital antes da revisão jurídica das aulas.
+Cada questão tem cinco alternativas, uma única correta, comentário com dispositivo e justificativa dos distratores. As questões reaproveitadas mantêm enunciado, gabarito, comentário e ID de origem; as autorais passaram por revisão cega e embaralhamento reproduzível do gabarito.
 
-Registrar a origem de cada item selecionado, revisar o gabarito e o comentário e verificar duplicatas antes de montar o banco e o manifesto do curso.
+## Aulas e carrosséis
 
-## Aula 1 — Português | Interpretação, coesão e coerência
+São 88 aulas breves: 9 de Português, 15 de Informática, 37 de CTB e 27 de CONTRAN. Cada aula declara os pontos ensinados e o carrossel correspondente. A conferência nos dois sentidos está em `validacao/vinculos.json`:
 
-**Objetivo.** Identificar a ideia central, reconhecer relações entre frases e distinguir uma conclusão sustentada pelo texto de uma extrapolação.
+- toda questão do carrossel pertence ao tópico da aula;
+- todo ponto ensinado tem questão com aderência;
+- nenhum ID aparece em duas aulas.
 
-> Durante a manutenção da avenida principal, a circulação foi desviada pela Rua das Flores. Como parte dos motoristas continuava seguindo pelo trajeto habitual, a equipe reforçou a sinalização nas vias de acesso. Após a instalação das placas adicionais, diminuiu o número de retornos no trecho interditado.
+## Como importar
 
-A **ideia central** reúne o problema, a medida adotada e o resultado observado. O texto apresenta o reforço da sinalização como resposta à dificuldade de seguir o desvio. A expressão **“placas adicionais”** retoma o reforço mencionado na frase anterior. Essa ligação entre partes do texto é um recurso de **coesão**. A sequência entre desvio, dificuldade e resposta dá **coerência** ao relato.
+Pré-requisito: módulo `agente-transito` criado pela migration `apps/api/db/migrations/000029_agente_transito_module.up.sql`.
 
-### Questões autorais
+```bash
+go run ./apps/api/cmd/content-import \
+  -file content/agente-transito-trindade-2026/manifest/agente-transito-trindade-pe-2026.json
+```
 
-**1. Qual alternativa resume melhor o texto?**
+O manifesto nasce com `is_published: false`. A publicação é uma etapa separada, feita no admin.
 
-A. A manutenção foi interrompida devido aos retornos na avenida.  
-B. A Rua das Flores recebeu obras para ampliar a circulação.  
-C. A sinalização do desvio foi reforçada e, em seguida, houve menos retornos no trecho interditado.  
-D. Todos os condutores passaram a seguir o novo trajeto após a instalação das placas.  
-E. O trajeto habitual foi reaberto antes do fim da manutenção.
+## Simulados
 
-**2. Em “Como parte dos motoristas continuava seguindo pelo trajeto habitual”, a palavra “Como” introduz uma relação de**
+`simulados/simulado-01.json` a `simulado-04.json`, com gabaritos em `simulados/gabaritos/`. A correção usa `ferramentas/corrigir_simulado.py` e aplica os pesos 2,0 / 1,4 / 2,7 / 1,7, o mínimo de 50 pontos e a exigência de um acerto por disciplina.
 
-A. comparação.  
-B. causa.  
-C. finalidade.  
-D. oposição.  
-E. condição.
+## Fontes
 
-**3. Qual expressão retoma o reforço da sinalização?**
+- [Edital 001/2026 atualizado em 04/11/2026](https://anexos-r2.selecao.net.br/uploads/797/concursos/188/anexos/1d9cbe5c-0f35-4021-855a-fd7f0789463e.pdf).
+- [CTB — Lei 9.503/1997, texto atualizado da Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/1997/lei-9503-23-setembro-1997-372348-normaatualizada-pl.pdf), conferido até a Lei 15.428/2026.
+- Nove resoluções do CONTRAN, texto do DOU; links, publicação e vigência em `validacao/fontes-oficiais.md`.
+- Corpus Igeduc de 238 questões preservado em `referencias/` como calibração; não conta como banco aprovado.
 
-A. “avenida principal”.  
-B. “trajeto habitual”.  
-C. “Rua das Flores”.  
-D. “placas adicionais”.  
-E. “trecho interditado”.
+## Estado editorial
 
-### Gabarito comentado
-
-1. **C.** A alternativa preserva a sequência do relato. A opção D extrapola a informação ao afirmar que todos seguiram o desvio. O texto relata uma redução no número de retornos.
-2. **B.** A persistência de parte dos motoristas no trajeto habitual motivou o reforço da sinalização. Nesse trecho, “Como” pode ser substituído por “Já que”.
-3. **D.** “Placas adicionais” especifica a medida descrita anteriormente como reforço da sinalização e mantém a ligação entre as duas frases.
+O demonstrativo completo está em [DEMONSTRATIVO_QUESTOES.md](DEMONSTRATIVO_QUESTOES.md). O ensaio de importação em PostgreSQL isolado está em `validacao/ensaio-importacao.md`. Nenhuma publicação em produção foi feita nesta branch.

@@ -78,3 +78,42 @@ Delegar as **255 questões de Resoluções do CONTRAN**. O lote será entregue e
 ## 6. Entregas e fechamento
 
 A ordem de entrega é matriz e inventário, dossiê da banca, piloto auditado, aulas e banco revisados, simulados e manifesto APROVA. Fechar cada lote com cobertura, registro dos problemas corrigidos e resultado da auditoria. Critério de aceite: todos os tópicos cobertos, todas as questões com resposta única e revisão registrada, toda afirmação normativa rastreável e nenhum defeito editorial identificado em aberto. Validar a importação e a pontuação em ambiente isolado antes de qualquer publicação.
+
+## 7. Execução registrada em 13/11/2026
+
+### 7.1 O que foi produzido
+
+- **Português (200).** 170 questões do acervo do Auxiliar já incorporadas, 27 selecionadas do mesmo acervo (14 de interpretação e 13 de crase) e 3 autorais. Os 70 itens restantes de interpretação/crase e os 180 de Informática estavam no acervo de origem e foram localizados.
+- **Informática (140).** 137 itens selecionados do acervo de 180 e 3 autorais. A seleção por tópico está em `bancos/relatorio-reuso.json`; os excedentes e o motivo estão em `bancos/excluidos-reuso.json`.
+- **CTB (415).** 37 lotes autorais. O plano previa 405; os 10 itens adicionais cobrem os arts. 176 a 183 (sinistro, socorro, reparo na via, falta de combustível, estacionamento e parada), que ficaram fora do lote 25 por decisão de recorte do redator. O excedente é cobertura, não duplicidade.
+- **CONTRAN (255).** 27 lotes, cobrindo as nove resoluções e todos os seus artigos, com distribuição por resolução e brief próprio.
+- **Aulas.** 88 aulas breves com carrossel: 9 de Português, 15 de Informática, 37 de CTB e 27 de CONTRAN. As 3 aulas piloto de CTB foram substituídas e registradas como histórico.
+
+### 7.2 Método de revisão
+
+1. Cada lote recebeu um brief com o texto legal vigente extraído da fonte oficial, os pontos a ensinar, o contrato de redação e os IDs reservados.
+2. A redação foi feita em lote, com comandos variados e comentário que resolve a questão e refuta os quatro distratores.
+3. O validador estrutural conferiu schema, cinco alternativas, gabarito único, extensão, citação normativa, distribuição A–E, repetição e sequência.
+4. A revisão cega embaralhou as alternativas por ID, resolveu cada questão sem o gabarito e comparou a resposta. As divergências e flags estão em `validacao/revisao-cega.json`; a ordem embaralhada é a usada no manifesto.
+5. A conferência de vínculos verificou, nos dois sentidos, aula–carrossel; o resultado está em `validacao/vinculos.json`.
+6. O ensaio de importação aplicou as migrations em PostgreSQL isolado e importou o manifesto com o `content-import` do APROVA.
+
+### 7.3 Critérios de aceite
+
+- [x] 1.010 questões únicas e aprovadas, acima do mínimo de 1.000.
+- [x] Metas por disciplina atendidas (200 / 140 / 405 / 255; CTB com 415).
+- [x] Cinco alternativas e uma única correta em todas as questões.
+- [x] Comentário com dispositivo e justificativa dos distratores nas questões autorais.
+- [x] IDs estáveis e origem preservada nas reaproveitadas.
+- [x] Aulas com regra, condições, exceções e exemplos, e carrossel vinculado.
+- [x] Simulados 10/10/15/15 com os pesos do edital e critério de 50 pontos.
+- [x] Manifesto validado pelo importador oficial e ensaio em ambiente isolado.
+- [x] Demonstrativo e contagens por disciplina reconciliados por ID.
+- [ ] Reconciliação das 17 divergências de gabarito de Flores (corpus histórico).
+- [ ] Revisão jurídica final e publicação em produção (etapa separada).
+
+### 7.4 Decisões editoriais registradas
+
+- O corpus histórico de 238 questões não foi contado como aprovado. Ele tem 100 itens V/F e 138 itens A–D, formato incompatível com o de cinco alternativas sem reescrita, além de divergências de gabarito em Flores.
+- As 6 questões do piloto de CTB foram substituídas por itens equivalentes do banco, para evitar dupla contagem; o arquivo `aulas/ctb-lote-01.md` registra o mapeamento.
+- O Portal do Planalto não respondeu a download nesta sessão; o CTB foi conferido no texto oficial atualizado da Câmara dos Deputados, que inclui a Lei 15.428/2026. A substituição está declarada em `validacao/fontes-oficiais.md`.

@@ -1,0 +1,57 @@
+== banco isolado ==
+DROP DATABASE
+CREATE DATABASE
+== migrations ==
+  000001_init.up.sql
+  000002_domain.up.sql
+  000003_lessons.up.sql
+  000004_access_control.up.sql
+  000005_student_experience.up.sql
+  000006_avatar.up.sql
+  000007_question_bank.up.sql
+psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000007_question_bank.up.sql:11: NOTA:  restrição "questions_source_type_check" da relação "questions" não existe, ignorando
+psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000007_question_bank.up.sql:18: NOTA:  restrição "questions_difficulty_check" da relação "questions" não existe, ignorando
+  000008_content_taxonomy.up.sql
+psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000008_content_taxonomy.up.sql:42: NOTA:  a coluna "difficulty" da relação "questions" já existe, ignorada
+  000009_mock_exams.up.sql
+  000010_acs_exam_weights.up.sql
+  000011_acs_exam_date.up.sql
+  000012_enfermeiro_module.up.sql
+  000013_curriculum_topic_priority.up.sql
+  000014_study_time.up.sql
+  000015_tecnico_enfermagem_module.up.sql
+  000016_farmaceutico_module.up.sql
+  000017_agente_endemias_module.up.sql
+  000018_professor_i_module.up.sql
+  000019_professor_ensino_infantil_module.up.sql
+  000020_guarda_civil_municipal_module.up.sql
+  000021_question_active.up.sql
+  000022_student_payment_status.up.sql
+  000023_user_active_status.up.sql
+  000024_mock_exam_feedback_mode.up.sql
+psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000024_mock_exam_feedback_mode.up.sql:5: NOTA:  restrição "mock_exams_feedback_mode_check" da relação "mock_exams" não existe, ignorando
+  000025_single_active_login.up.sql
+  000026_medico_plantonista_exu_module.up.sql
+  000027_student_payment_status_test.up.sql
+  000028_auxiliar_administrativo_module.up.sql
+  000029_agente_transito_module.up.sql
+== dry-run ==
+Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+== importação ==
+Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+Import complete: 1 course, 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+== invariantes ==
+courses|1
+subjects|4
+lessons|88
+questions|1010
+options|5050
+topics|105
+sources|1010
+sem_uma_correta|0
+sem_aula|0
+gabarito_sem_topico|0
+aulas_com_carrossel|88
+min_questoes_aula|6
+max_questoes_aula|28
+== fim ==

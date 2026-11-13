@@ -1,0 +1,565 @@
+{
+ "aulas": 88,
+ "aulas_com_carrossel": 88,
+ "questoes_vinculadas": 1010,
+ "erros": [],
+ "alertas": [
+  "POR-02: 2 questão(ões) com baixa sobreposição com o texto da aula: ['APROVA-AUX-POR-INTERP-038', 'APROVA-AUX-POR-INTERP-041']",
+  "POR-03: 4 questão(ões) com baixa sobreposição com o texto da aula: ['APROVA-AUX-POR-COER-002', 'APROVA-AUX-POR-COER-007', 'APROVA-AUX-POR-COER-011', 'APROVA-AUX-POR-COER-019']",
+  "POR-04: 3 questão(ões) com baixa sobreposição com o texto da aula: ['APROVA-AUX-POR-COES-009', 'APROVA-AUX-POR-COES-012', 'APROVA-AUX-POR-COES-013']",
+  "POR-07: 1 questão(ões) com baixa sobreposição com o texto da aula: ['APROVA-AUX-POR-CR-003']",
+  "POR-08: 3 questão(ões) com baixa sobreposição com o texto da aula: ['APROVA-AUX-POR-ORT-002', 'APROVA-AUX-POR-ORT-004', 'APROVA-AUX-POR-ORT-008']",
+  "INF-10: 1 questão(ões) com baixa sobreposição com o texto da aula: ['APROVA-AUX-INF-WIN-012']",
+  "CTB-05: 1 ponto(s) sem questão com sobreposição suficiente: ['art. 26, I e II: deveres de abstenção dos usuários, inclusive a vedação de atirar, depositar ou abandonar objetos na via']",
+  "CTB-13: 2 ponto(s) sem questão com sobreposição suficiente: ['art. 68, §§ 2º e 3º, parte final: exceções em locais proibidos pela sinalização e quando a segurança ficar comprometida', 'art. 69, caput e incisos: precauções de segurança, uso de faixa a até cinquenta metros, sentido perpendicular, foco de pedestres e travessia na continuação da calçada sem aumentar percurso ou parar sem necessidade']",
+  "CTB-14: 2 ponto(s) sem questão com sobreposição suficiente: ['art. 78: cinco ministérios desenvolvem programas de prevenção de sinistros por intermédio do Contran, com repasse mensal de até 5% dos valores destinados à Seguridade Social dos prêmios do SPVAT', 'art. 77-E: advertência por escrito, suspensão de outra propaganda do produto por até sessenta dias e multa de R$ 1.627,00 a R$ 8.135,00, com dobro até quíntuplo na reincidência, aplicáveis isolada ou cumulativamente, além da suspensão imediata da peça']",
+  "CTB-16: 1 ponto(s) sem questão com sobreposição suficiente: ['art. 92: dispositivo vetado, sem regra em vigor']",
+  "CTB-19: 1 ponto(s) sem questão com sobreposição suficiente: ['dispensa do lacre para placas com tecnologia de identificação e placas especiais temporárias do Judiciário e do Ministério Público (art. 115, §§ 7º e 9º)']",
+  "CTB-21: 1 ponto(s) sem questão com sobreposição suficiente: ['registrador instantâneo inalterável de velocidade e tempo, lanternas e cintos em número igual à lotação (art. 136, IV a VI)']",
+  "CTB-22: 1 ponto(s) sem questão com sobreposição suficiente: ['requisitos das categorias D e E, inclusive escolares, emergência e produto perigoso (art. 145)']",
+  "CTB-23: 1 ponto(s) sem questão com sobreposição suficiente: ['registro único no RENACH, validade vinculada ao exame de aptidão física e mental, quitação de débitos e aviso com trinta dias (art. 159, §§ 7º, 8º, 10 e 12)']",
+  "CTB-28: 1 ponto(s) sem questão com sobreposição suficiente: ['art. 244, VI e § 3º: reboque vedado, ressalvado o semi-reboque projetado e homologado']",
+  "CTB-33: 1 ponto(s) sem questão com sobreposição suficiente: ['art. 289, parágrafo único: JARI única e formação de novos colegiados especiais']",
+  "CTB-37: 1 ponto(s) sem questão com sobreposição suficiente: ['art. 181, §§ 1º e 2º: aplicação da penalidade após a remoção e proibição de abandonar o calço']",
+  "CON-05: 2 ponto(s) sem questão com sobreposição suficiente: ['embarcador como remetente ou expedidor (art. 56)', 'revogações e vigência em 3 de janeiro de 2022 (arts. 64 e 65)']",
+  "CON-09: 1 ponto(s) sem questão com sobreposição suficiente: ['rol do art. 8º sem menção à alienação fiduciária']",
+  "CON-11: 3 ponto(s) sem questão com sobreposição suficiente: ['SELIC acumulada e não capitalizada, mais 1%, após o mês subsequente ao vencimento, com duas casas decimais sem arredondamento (art. 23)', 'refazimento do ato em caso de falha de notificação (art. 31), endereço do proprietário da data da infração e validade da notificação devolvida (art. 32)', 'antecipação do pagamento (art. 33), prescrição da Lei nº 9.873/1999 (art. 36), revogações (arts. 38 e 39) e vigência em 1º de abril de 2022 (art. 40)']",
+  "CON-14: 1 ponto(s) sem questão com sobreposição suficiente: ['verificação periódica da amarração pelo condutor durante o percurso (art. 3º, parágrafo único)']",
+  "CON-18: 3 ponto(s) sem questão com sobreposição suficiente: ['campo de aplicação e exceções do art. 2º: tratores, protótipos de competição, veículos de uso bélico e de exportação sem registro', 'ETA: requisitos, afixação, plaqueta substituta em reboques e ônibus e vedação de película (art. 8º)', 'informação ao órgão máximo: arquivos de imagens e atualização com 30 dias de antecedência (art. 13)']",
+  "CON-19: 2 ponto(s) sem questão com sobreposição suficiente: ['anulação com dois caracteres A, um ao início e outro ao final (art. 14, § 3º)', 'registro fotográfico da remarcação ao órgão de registro e regulamentação do credenciamento (art. 14, §§ 7º e 8º)']",
+  "CON-22: 1 ponto(s) sem questão com sobreposição suficiente: ['veículo clonado e veículo dublê ou clone (art. 6º, VI e VII)']",
+  "CON-23: 6 ponto(s) sem questão com sobreposição suficiente: ['fabricante disponibiliza ao estampador equipamentos e sistemas informatizados contra fraudes e histórico dos processos (art. 14)', 'bloqueio do acesso ao sistema informatizado de emplacamento durante suspensão, cassação ou não renovação (art. 20, § 6º)', 'exigências das credenciadas: insumos do Anexo I, confidencialidade, arquivo eletrônico e auditorias, registro no sistema, vedação de atividades conexas (art. 21, I a V)']",
+  "CON-24: 2 ponto(s) sem questão com sobreposição suficiente: ['PIV-Fab: finalidade de teste, extensão a fornecedores, veículos importados, montadoras com componentes comuns e solidariedade entre comodante e comodatário (art. 35)', 'livro de registro físico ou digital, informações exigidas e escrituração antes da saída (arts. 41 e 43)']",
+  "CON-25: 4 ponto(s) sem questão com sobreposição suficiente: ['ofício à instituição credora em caso de gravame financeiro e comunicação ao juízo e à Receita Federal (art. 53, §§ 1º a 3º)', 'exigência da PIV no primeiro emplacamento e nas hipóteses do art. 56, § 1º', 'empresas credenciadas até o fim do prazo, PIV especiais do Anexo I, anexos disponíveis no sítio do órgão máximo executivo, revogações e vigência em 1º de julho de 2022 (arts. 58 a 65)']"
+ ],
+ "cobertura": [
+  {
+   "aula": "POR-01",
+   "questoes": 18,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-02",
+   "questoes": 17,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-03",
+   "questoes": 22,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-04",
+   "questoes": 24,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-05",
+   "questoes": 26,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-06",
+   "questoes": 28,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-07",
+   "questoes": 13,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-08",
+   "questoes": 28,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "POR-09",
+   "questoes": 24,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-01",
+   "questoes": 13,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-02",
+   "questoes": 7,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-03",
+   "questoes": 9,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-04",
+   "questoes": 9,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-05",
+   "questoes": 10,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-06",
+   "questoes": 14,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-07",
+   "questoes": 9,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-08",
+   "questoes": 9,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-09",
+   "questoes": 11,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-10",
+   "questoes": 12,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-11",
+   "questoes": 6,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-12",
+   "questoes": 9,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-13",
+   "questoes": 6,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-14",
+   "questoes": 10,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "INF-15",
+   "questoes": 6,
+   "pontos": 0,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-01",
+   "questoes": 11,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-02",
+   "questoes": 10,
+   "pontos": 9,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-03",
+   "questoes": 11,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-04",
+   "questoes": 12,
+   "pontos": 12,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-05",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-06",
+   "questoes": 12,
+   "pontos": 9,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-07",
+   "questoes": 11,
+   "pontos": 12,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-08",
+   "questoes": 11,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-09",
+   "questoes": 10,
+   "pontos": 12,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-10",
+   "questoes": 10,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-11",
+   "questoes": 12,
+   "pontos": 12,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-12",
+   "questoes": 9,
+   "pontos": 12,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-13",
+   "questoes": 10,
+   "pontos": 12,
+   "pontos_sem_questao": 2
+  },
+  {
+   "aula": "CTB-14",
+   "questoes": 9,
+   "pontos": 16,
+   "pontos_sem_questao": 2
+  },
+  {
+   "aula": "CTB-15",
+   "questoes": 12,
+   "pontos": 14,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-16",
+   "questoes": 9,
+   "pontos": 10,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-17",
+   "questoes": 11,
+   "pontos": 11,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-18",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-19",
+   "questoes": 11,
+   "pontos": 13,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-20",
+   "questoes": 12,
+   "pontos": 16,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-21",
+   "questoes": 10,
+   "pontos": 12,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-22",
+   "questoes": 12,
+   "pontos": 16,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-23",
+   "questoes": 12,
+   "pontos": 15,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-24",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-25",
+   "questoes": 14,
+   "pontos": 15,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-26",
+   "questoes": 13,
+   "pontos": 16,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-27",
+   "questoes": 12,
+   "pontos": 17,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-28",
+   "questoes": 12,
+   "pontos": 17,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-29",
+   "questoes": 12,
+   "pontos": 11,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-30",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-31",
+   "questoes": 12,
+   "pontos": 14,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-32",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-33",
+   "questoes": 11,
+   "pontos": 15,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CTB-34",
+   "questoes": 11,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-35",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-36",
+   "questoes": 9,
+   "pontos": 11,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CTB-37",
+   "questoes": 10,
+   "pontos": 11,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CON-01",
+   "questoes": 9,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-02",
+   "questoes": 9,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-03",
+   "questoes": 9,
+   "pontos": 14,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-04",
+   "questoes": 9,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-05",
+   "questoes": 8,
+   "pontos": 19,
+   "pontos_sem_questao": 2
+  },
+  {
+   "aula": "CON-06",
+   "questoes": 10,
+   "pontos": 11,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-07",
+   "questoes": 10,
+   "pontos": 8,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-08",
+   "questoes": 9,
+   "pontos": 8,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-09",
+   "questoes": 8,
+   "pontos": 14,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CON-10",
+   "questoes": 8,
+   "pontos": 9,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-11",
+   "questoes": 8,
+   "pontos": 13,
+   "pontos_sem_questao": 3
+  },
+  {
+   "aula": "CON-12",
+   "questoes": 11,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-13",
+   "questoes": 11,
+   "pontos": 11,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-14",
+   "questoes": 11,
+   "pontos": 16,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CON-15",
+   "questoes": 11,
+   "pontos": 15,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-16",
+   "questoes": 12,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-17",
+   "questoes": 11,
+   "pontos": 22,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-18",
+   "questoes": 10,
+   "pontos": 15,
+   "pontos_sem_questao": 3
+  },
+  {
+   "aula": "CON-19",
+   "questoes": 9,
+   "pontos": 14,
+   "pontos_sem_questao": 2
+  },
+  {
+   "aula": "CON-20",
+   "questoes": 9,
+   "pontos": 11,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-21",
+   "questoes": 9,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-22",
+   "questoes": 8,
+   "pontos": 18,
+   "pontos_sem_questao": 1
+  },
+  {
+   "aula": "CON-23",
+   "questoes": 8,
+   "pontos": 21,
+   "pontos_sem_questao": 6
+  },
+  {
+   "aula": "CON-24",
+   "questoes": 8,
+   "pontos": 16,
+   "pontos_sem_questao": 2
+  },
+  {
+   "aula": "CON-25",
+   "questoes": 8,
+   "pontos": 16,
+   "pontos_sem_questao": 4
+  },
+  {
+   "aula": "CON-26",
+   "questoes": 11,
+   "pontos": 13,
+   "pontos_sem_questao": 0
+  },
+  {
+   "aula": "CON-27",
+   "questoes": 11,
+   "pontos": 10,
+   "pontos_sem_questao": 0
+  }
+ ]
+}

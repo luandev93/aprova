@@ -1,0 +1,680 @@
+{
+ "id": "SIM-AT-01",
+ "title": "Simulado completo 01 — Agente de Trânsito Trindade/PE 2026",
+ "duration_minutes": 240,
+ "question_count": 50,
+ "structure": [
+  {
+   "subject": "Língua Portuguesa",
+   "questions": 10,
+   "points_per_correct": 2.0
+  },
+  {
+   "subject": "Informática",
+   "questions": 10,
+   "points_per_correct": 1.4
+  },
+  {
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "questions": 15,
+   "points_per_correct": 2.7
+  },
+  {
+   "subject": "Resoluções do CONTRAN",
+   "questions": 15,
+   "points_per_correct": 1.7
+  }
+ ],
+ "questions": [
+  {
+   "position": 1,
+   "id": "APROVA-AUX-INF-HWSW-003",
+   "subject": "Informática",
+   "statement": "Qual afirmação diferencia corretamente RAM e armazenamento permanente?",
+   "options": [
+    "A RAM preserva os dados sem energia, enquanto SSD e HDD perdem seu conteúdo ao desligar.",
+    "O HDD executa instruções e a RAM apenas exibe imagens.",
+    "RAM e SSD são ambos voláteis e perdem todos os dados ao desligar.",
+    "A RAM é memória de trabalho volátil; SSD e HDD armazenam dados de forma não volátil.",
+    "SSD e HDD existem apenas para aumentar a velocidade da internet."
+   ]
+  },
+  {
+   "position": 2,
+   "id": "AT-CON-126",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Um utilitário trafega com suporte traseiro no qual vai uma bicicleta. O conjunto encobre parcialmente a lanterna de freio e a placa traseira do veículo. Para regularizar a situação perante a Resolução CONTRAN nº 955/2022, o condutor deve providenciar",
+   "options": [
+    "o uso de régua de sinalização e de segunda placa traseira fixada à régua ou à estrutura do veículo.",
+    "apenas a régua de sinalização, pois o extensor de caçamba dispensa a segunda placa de identificação.",
+    "a obtenção de Autorização Especial de Trânsito e a realização de nova vistoria de segurança veicular.",
+    "apenas o uso de régua de sinalização, pois a segunda placa só é exigida quando a placa é totalmente encoberta.",
+    "apenas a fixação de segunda placa traseira, dispensada a régua por se tratar de transporte de bicicleta."
+   ]
+  },
+  {
+   "position": 3,
+   "id": "APROVA-AUX-INF-BKP-004",
+   "subject": "Informática",
+   "statement": "Um setor fez backup completo no domingo e incrementais na segunda, terça e quarta. O sistema falhou após o incremental de quarta. Para reconstruir o estado correspondente a quarta-feira, qual conjunto é necessário, em regra?",
+   "options": [
+    "Somente o incremental de quarta.",
+    "Somente o completo de domingo e o incremental de quarta.",
+    "Somente os incrementais de segunda, terça e quarta.",
+    "O completo de domingo e os incrementais de segunda, terça e quarta.",
+    "O completo de domingo e qualquer um dos incrementais, pois eles são cumulativos."
+   ]
+  },
+  {
+   "position": 4,
+   "id": "APROVA-AUX-INF-WEB-007",
+   "subject": "Informática",
+   "statement": "Ao limpar apenas o histórico de downloads no navegador, o que acontece com os arquivos que já foram baixados para o computador?",
+   "options": [
+    "os arquivos são eliminados do disco após limpar a lista.",
+    "os arquivos passam automaticamente a uma pasta na nuvem.",
+    "a lista é apagada; os arquivos baixados permanecem.",
+    "os downloads são convertidos em páginas favoritas.",
+    "os arquivos ficam bloqueados até reiniciar o navegador."
+   ]
+  },
+  {
+   "position": 5,
+   "id": "AT-CTB-122",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Sobre as exigências financeiras e securitárias das provas e competições em via pública, o art. 67 do CTB e seu parágrafo único dispõem que",
+   "options": [
+    "a caução ou fiança e o contrato de seguro são dispensáveis quando a prova é organizada por entidade filiada à confederação.",
+    "os valores mínimos da caução ou fiança e do contrato de seguro são arbitrados pela autoridade com circunscrição sobre a via.",
+    "os valores mínimos da caução ou fiança e do seguro são fixados pela confederação desportiva responsável pela prova.",
+    "o recolhimento dos custos operacionais é posterior à realização da prova, mediante prestação de contas.",
+    "o contrato de seguro contra riscos e sinistros é feito em favor do órgão permissionário, e não de terceiros."
+   ]
+  },
+  {
+   "position": 6,
+   "id": "AT-CTB-128",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "O art. 67-E disciplina o controle e o registro do tempo de condução do motorista profissional. Assinale a alternativa incorreta.",
+   "options": [
+    "A inobservância dos períodos de descanso do art. 67-C sujeita o motorista profissional às penalidades previstas no Código.",
+    "O motorista profissional responde pelo controle e pelo registro do tempo de condução, com vistas à estrita observância do art. 67-C.",
+    "O tempo de direção pode ser controlado por registrador instantâneo inalterável de velocidade e tempo, por diário de bordo, por papeleta ou ficha de trabalho externo ou por meios eletrônicos instalados no veículo, conforme norma do Contran.",
+    "A guarda, a preservação e a exatidão das informações do registrador competem ao embarcador, que responde por eventual adulteração.",
+    "O equipamento eletrônico ou registrador deve funcionar de forma independente de qualquer interferência do condutor quanto aos dados registrados."
+   ]
+  },
+  {
+   "position": 7,
+   "id": "AT-CON-067",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Em fiscalização com equipamento de detecção provido de registrador de imagem, regulamentado pelo CONTRAN, o agente registra a infração diretamente no sistema eletrônico de processamento de dados do órgão autuador. Nos termos do art. 3º da Resolução CONTRAN nº 918/2022, esse registro",
+   "options": [
+    "deve ser impresso e assinado pela autoridade de trânsito antes do início do processo administrativo.",
+    "deve ser transcrito em documento próprio e assinado pelo agente, sob pena de nulidade do registro.",
+    "só produz efeitos após a assinatura do condutor autuado no momento da abordagem.",
+    "dispensa qualquer providência posterior, porque o registrador de imagem substitui o referendo.",
+    "é referendado por autoridade de trânsito ou seu agente, que será identificado no AIT."
+   ]
+  },
+  {
+   "position": 8,
+   "id": "APROVA-AUX-POR-CN-020",
+   "subject": "Língua Portuguesa",
+   "statement": "Complete: “As servidoras ficaram ______ na sala, isto é, sem companhia, mas ______ durante a conferência, isto é, apenas nesse período.” Qual sequência e justificativa estão corretas?",
+   "options": [
+    "sós — sós: os dois termos são adjetivos e concordam com “servidoras”.",
+    "só — só: os dois termos são advérbios e não admitem flexão de número.",
+    "só — sós: o primeiro é advérbio, e o segundo é adjetivo no plural.",
+    "sós — só: o primeiro é adjetivo, e o segundo é advérbio invariável.",
+    "sós — só: os dois termos são adjetivos, mas o segundo não concorda."
+   ]
+  },
+  {
+   "position": 9,
+   "id": "AT-CON-009",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Ao conferir as dimensões de um veículo em fiscalização, o agente deve observar que",
+   "options": [
+    "a distância entre eixos é medida de extremidade a extremidade das rodas de cada eixo.",
+    "o balanço traseiro dos reboques e semirreboques pode alcançar 4,00 m.",
+    "os instrumentos e equipamentos de medição utilizados devem atender à legislação metrológica em vigor.",
+    "os equipamentos do Anexo I devem ser somados à largura para efeito de fiscalização.",
+    "o comprimento total é medido entre os para-choques, desconsiderados os acessórios."
+   ]
+  },
+  {
+   "position": 10,
+   "id": "APROVA-AUX-INF-EDT-011",
+   "subject": "Informática",
+   "statement": "Um documento contém `Setor`, `setor` e `SETOR`. O usuário quer substituir apenas as ocorrências com a mesma combinação de maiúsculas e minúsculas do termo pesquisado. No recurso Localizar e Substituir, deve utilizar uma opção equivalente a:",
+   "options": [
+    "Substituir apenas a primeira ocorrência.",
+    "Diferenciar maiúsculas de minúsculas.",
+    "Controlar Alterações por autor.",
+    "Pesquisar somente em comentários.",
+    "Converter automaticamente a pesquisa em tabela."
+   ]
+  },
+  {
+   "position": 11,
+   "id": "APROVA-AUX-POR-ACENT-001",
+   "subject": "Língua Portuguesa",
+   "statement": "Assinale a frase em que a forma verbal expressa corretamente o pretérito perfeito do indicativo, com a acentuação exigida pela norma.",
+   "options": [
+    "Ontem, a chefia pode concluir a análise antes do prazo.",
+    "Ontem, a chefia podê concluir a análise antes do prazo.",
+    "Ontem, a chefia poderá concluir a análise antes do prazo.",
+    "Ontem, a chefia pôde concluir a análise antes do prazo.",
+    "Ontem, a chefia podia concluir a análise antes do prazo."
+   ]
+  },
+  {
+   "position": 12,
+   "id": "APROVA-AUX-POR-COES-001",
+   "subject": "Língua Portuguesa",
+   "statement": "Leia: “O setor recebeu o requerimento e o encaminhou à comissão. Ela fará a análise na próxima reunião.” O pronome “Ela” retoma:",
+   "options": [
+    "a análise.",
+    "o requerimento.",
+    "o setor.",
+    "a próxima reunião.",
+    "a comissão."
+   ]
+  },
+  {
+   "position": 13,
+   "id": "AT-CTB-029",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Em exame de aptidão física e mental, órgão executivo estadual de trânsito declara candidato inapto permanentemente para conduzir veículo automotor. O candidato recorre, e o CETRAN defere o recurso. Nos termos do art. 14 da Lei 9.503/1997, o conselho deve, nessa hipótese,",
+   "options": [
+    "converter o julgamento em consulta ao CONTRAN, por se tratar de matéria de competência normativa federal",
+    "declarar a aptidão do candidato e expedir diretamente a Carteira Nacional de Habilitação",
+    "encaminhar o caso ao CONTRAN, que decide em grau único sobre a capacidade do candidato",
+    "determinar que o órgão executivo estadual refaça o exame, vedada a participação de terceiros",
+    "designar junta especial de saúde para examinar o candidato à habilitação"
+   ]
+  },
+  {
+   "position": 14,
+   "id": "APROVA-AUX-POR-INTERP-007",
+   "subject": "Língua Portuguesa",
+   "statement": "Leia: “Dos 200 processos analisados, 160 foram concluídos sem pendência. Entre os demais, parte aguardava documento do interessado e parte dependia de manifestação de outro setor.” Assinale a conclusão que o texto NÃO permite:",
+   "options": [
+    "Quatro quintos dos processos analisados foram concluídos sem pendência.",
+    "Parte dos pendentes dependia de manifestação de outro setor.",
+    "Os pendentes foram divididos em dois grupos de exatamente 20 processos.",
+    "Parte dos pendentes aguardava documento a ser apresentado pelo interessado.",
+    "Um quinto dos processos não integra o grupo concluído sem pendência."
+   ]
+  },
+  {
+   "position": 15,
+   "id": "APROVA-AUX-POR-ORT-027",
+   "subject": "Língua Portuguesa",
+   "statement": "Qual alternativa apresenta apenas formas ortograficamente corretas?",
+   "options": [
+    "exceção — privilégio — paralização — empecilho",
+    "exceção — privilégio — paralização — impecilho",
+    "excessão — privilégio — paralisação — empecilho",
+    "exceção — privilégio — paralisação — empecilho",
+    "exceção — previlégio — paralisação — impecilho"
+   ]
+  },
+  {
+   "position": 16,
+   "id": "APROVA-AUX-POR-CV-024",
+   "subject": "Língua Portuguesa",
+   "statement": "Compare: I. “Um ou outro servidor apresentou a justificativa.” II. “Um ou outro servidor apresentaria a justificativa.” III. “Um ou outro servidor apresentaram a justificativa.” Qual análise separa corretamente concordância e tempo/modo?",
+   "options": [
+    "Só I concorda: o futuro do pretérito de II impede o uso de sujeito singular.",
+    "I e II concordam: ambas usam singular; o tempo/modo difere, sem criar erro de concordância.",
+    "II e III concordam: a alternância expressa por “ou” exige singular apenas no futuro.",
+    "I e III concordam: a quantidade possível de servidores autoriza o plural em III.",
+    "Só II concorda: “um ou outro” exige uma ação hipotética no futuro do pretérito."
+   ]
+  },
+  {
+   "position": 17,
+   "id": "AT-CTB-098",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "O condutor de um ciclomotor pretende utilizar uma via de trânsito rápido e, no trecho final do trajeto, encurtar caminho pela calçada. Nos termos do art. 57 do CTB, a circulação de ciclomotores",
+   "options": [
+    "é permitida nas vias de trânsito rápido, desde que o condutor use capacete e vestuário de proteção.",
+    "é proibida nas vias de trânsito rápido e sobre as calçadas das vias urbanas.",
+    "é permitida sobre a calçada, quando o ciclomotor for conduzido em baixa velocidade.",
+    "é permitida nas vias de trânsito rápido, desde que pela faixa da direita.",
+    "é proibida apenas nas vias de trânsito rápido, sendo livre a circulação nas calçadas."
+   ]
+  },
+  {
+   "position": 18,
+   "id": "AT-CON-075",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Um veículo foi autuado por infração de natureza média em 10 de março, e a notificação da autuação foi expedida em 25 de março. O proprietário quer apresentar defesa da autuação e pergunta até quando pode fazê-lo. Nos termos da Resolução CONTRAN nº 918/2022, o prazo para a defesa",
+   "options": [
+    "não pode ser inferior a 30 dias, contados da data de expedição da notificação, e a data de seu término deve constar da própria notificação.",
+    "não pode ser inferior a 15 dias, contados da data do cometimento da infração, por ser esse o prazo geral da defesa prévia.",
+    "não pode ser inferior a 30 dias, contados da data em que o proprietário receber a notificação no endereço que consta do cadastro do veículo.",
+    "não pode ser inferior a 60 dias, contados da data de expedição da notificação, prazo único para pessoa física e jurídica.",
+    "não pode ser inferior a 30 dias, contados da data do cometimento da infração, ainda que a notificação seja expedida depois."
+   ]
+  },
+  {
+   "position": 19,
+   "id": "AT-CTB-086",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "O § 3º do art. 48 do CTB disciplina o estacionamento sem abandono do condutor. Considere:\n\nI. O estacionamento com o condutor ao volante só é admitido em local previsto no Código ou regulamentado por sinalização específica;\nII. A permanência do condutor no veículo dispensa a regulamentação do local, por descaracterizar o estacionamento;\nIII. A sinalização específica pode regulamentar o local para essa forma de estacionamento;\nIV. A exigência alcança somente os veículos de carga, por sua maior dimensão.\n\nEstá correto o que se afirma em",
+   "options": [
+    "II e IV, apenas.",
+    "I, II e III, apenas.",
+    "I, II, III e IV.",
+    "I e IV, apenas.",
+    "I e III, apenas."
+   ]
+  },
+  {
+   "position": 20,
+   "id": "APROVA-AUX-POR-PONT-004",
+   "subject": "Língua Portuguesa",
+   "statement": "Qual frase delimita por duas vírgulas a expressão explicativa “isto é”, que introduz a reformulação do sentido de “obrigatório”?",
+   "options": [
+    "O anexo é obrigatório, isto é, deve acompanhar o pedido.",
+    "O anexo é obrigatório, isto é deve acompanhar o pedido.",
+    "O anexo é obrigatório isto, é, deve acompanhar o pedido.",
+    "O anexo é obrigatório isto é deve, acompanhar o pedido.",
+    "O anexo é obrigatório isto é, deve acompanhar o pedido."
+   ]
+  },
+  {
+   "position": 21,
+   "id": "AT-CTB-136",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "O art. 69 do Código disciplina a travessia e a conduta do pedestre diante da sinalização. Assinale a alternativa incorreta.",
+   "options": [
+    "Para cruzar a pista, o pedestre deve levar em conta, principalmente, a visibilidade, a distância e a velocidade dos veículos.",
+    "Onde houver foco de pedestres, as indicações das luzes devem ser obedecidas pelo pedestre que pretende atravessar.",
+    "Onde não houver foco de pedestres, o pedestre pode iniciar a travessia assim que o semáforo liberar os veículos, desde que em passo rápido.",
+    "Onde não houver faixa ou passagem destinada ao pedestre, o cruzamento da via deve ser feito em sentido perpendicular ao de seu eixo.",
+    "Onde não houver foco de pedestres, o pedestre aguarda que o semáforo ou o agente de trânsito interrompa o fluxo de veículos antes de iniciar a travessia."
+   ]
+  },
+  {
+   "position": 22,
+   "id": "APROVA-AUX-INF-EMAIL-006",
+   "subject": "Informática",
+   "statement": "Um setor precisa enviar um PDF juntamente com uma mensagem explicativa. Qual procedimento corresponde ao uso normal de e-mail?",
+   "options": [
+    "Inserir o PDF como texto dentro do campo Cc.",
+    "Anexar o PDF, identificá-lo no corpo e conferir o envio.",
+    "Enviar somente o caminho local do arquivo do remetente.",
+    "Inserir o e-mail do destinatário no nome do arquivo PDF.",
+    "Renomear o documento como texto e pô-lo no Assunto."
+   ]
+  },
+  {
+   "position": 23,
+   "id": "AT-INF-002",
+   "subject": "Informática",
+   "statement": "Em uma planilha, B2 contém o total de vistorias registradas na primeira região. F1 contém o mesmo fator de ajuste para todas as regiões. A fórmula em C2 será copiada para C3 e C4, usando o total da linha correspondente e sempre o fator de F1. Qual fórmula atende ao objetivo?",
+   "options": [
+    "=$B$2*F1",
+    "=B$2*$F1",
+    "=B2*F$2",
+    "=B2*$F$1",
+    "=$B$2*$F$1"
+   ]
+  },
+  {
+   "position": 24,
+   "id": "AT-CON-032",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Um caminhão registrado em Estado Parte do Mercosul, habilitado ao transporte internacional de carga, é pesado em circulação pelo território nacional. O veículo apresenta PBT de 45 t e um eixo triplo dotado de 12 rodas que transmite 27 t ao pavimento. À luz do art. 34 da Resolução CONTRAN nº 882/2021, é correto afirmar que",
+   "options": [
+    "o PBT de 45 t está no limite do acordo, mas os 27 t do eixo triplo dotado de 12 rodas excedem o limite de 25,5 t.",
+    "o veículo deve ser enquadrado nos limites do Capítulo III, pois o acordo do Mercosul não fixa PBT próprio para o transporte internacional de carga.",
+    "o eixo triplo dotado de 12 rodas admite 21 t, de modo que o excesso apurado no eixo é de 6 t sobre o limite aplicável.",
+    "o PBT de 45 t excede o limite do acordo, que é de 39,5 t para veículos de carga em circulação internacional pelo território nacional.",
+    "o conjunto atende integralmente ao acordo, pois o eixo triplo dotado de 12 rodas admite até 27 t de peso bruto transmitido ao pavimento."
+   ]
+  },
+  {
+   "position": 25,
+   "id": "AT-CON-051",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "A Autorização para Trânsito de Veículo (ATV) é disciplinada no art. 6º da Resolução CONTRAN nº 911/2022. Qual das afirmativas a seguir contraria esse dispositivo?",
+   "options": [
+    "Tem por base o documento fiscal e é exigida para o transporte remunerado de cargas ou passageiros.",
+    "É emitida em duas vias, ambas arquivadas no órgão emissor, vedada a forma eletrônica.",
+    "Vale por 15 dias consecutivos da emissão, prorrogáveis por igual período por motivo de força maior.",
+    "É obtida pelo comprador final junto ao órgão executivo de trânsito do Estado de origem do veículo.",
+    "Autoriza o trânsito apenas entre o Município de aquisição e o de destino onde o veículo será registrado."
+   ]
+  },
+  {
+   "position": 26,
+   "id": "AT-CON-010",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Uma empresa de transporte consulta o órgão executivo rodoviário sobre os valores que servem de teto para um caminhão de carga não articulado e para uma combinação com reboque que não seja formada por caminhão. Nos termos do art. 6º, I, da Resolução CONTRAN nº 882/2021, esses limites são, respectivamente,",
+   "options": [
+    "29 t e 39,5 t, respeitada a CMT da unidade tratora.",
+    "39,5 t e 45 t, respeitada a CMT da unidade tratora.",
+    "29 t e 45 t, respeitada a CMT da unidade tratora.",
+    "29 t e 57 t, respeitada a CMT da unidade tratora.",
+    "45 t e 39,5 t, respeitada a CMT da unidade tratora."
+   ]
+  },
+  {
+   "position": 27,
+   "id": "AT-CON-040",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Sobre o prosseguimento da viagem, considere:\n\nI — o veículo só prossegue após sanadas as irregularidades, observadas as condições de segurança;\nII — a critério do agente, podem ser dispensados o remanejamento ou o transbordo de produtos perigosos, perecíveis, cargas vivas e passageiros;\nIII — não dispensado o remanejamento, o veículo é recolhido ao depósito e liberado após sanar a irregularidade e pagar as despesas;\nIV — o saneamento da irregularidade impede a multa cabível.\n\nEstá correto o que se afirma em",
+   "options": [
+    "I, II e IV.",
+    "II e III.",
+    "I e IV.",
+    "I, II, III e IV.",
+    "I, II e III."
+   ]
+  },
+  {
+   "position": 28,
+   "id": "APROVA-AUX-INF-CLOUD-006",
+   "subject": "Informática",
+   "statement": "Um notebook ficará sem internet durante uma atividade externa. O servidor precisa garantir previamente que determinado conjunto de arquivos do OneDrive permaneça acessível no dispositivo. Qual ação é mais adequada?",
+   "options": [
+    "compartilhar consigo por link, que garante leitura offline.",
+    "apagar pasta local para forçar a criação de cópia offline.",
+    "marcar os itens como sempre disponíveis antes de sair da rede.",
+    "marcar os itens como somente online e desligar a rede.",
+    "desvincular a conta e depender apenas do cache do navegador."
+   ]
+  },
+  {
+   "position": 29,
+   "id": "AT-CON-115",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Um motociclista autuado quer consultar o Anexo da Resolução CONTRAN nº 940/2022 para conferir as especificações do seu capacete. De acordo com o art. 7º, o Anexo está disponível",
+   "options": [
+    "no Diário Oficial da União, que o publica na íntegra a cada atualização da Resolução.",
+    "apenas na versão certificada do Diário Oficial, mediante requerimento dirigido ao órgão autuador.",
+    "no sítio eletrônico do órgão executivo estadual de trânsito do domicílio do infrator.",
+    "no sítio eletrônico do Conselho Nacional de Trânsito, em seção restrita aos agentes de fiscalização.",
+    "no sítio eletrônico do órgão máximo executivo de trânsito da União."
+   ]
+  },
+  {
+   "position": 30,
+   "id": "AT-CON-106",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Sobre o posicionamento da viseira e da queixeira nos capacetes, o art. 4º, § 3º, da Resolução CONTRAN nº 940/2022 estabelece, quanto aos capacetes modulares, que",
+   "options": [
+    "a queixeira e a viseira podem ser rebatidas para trás durante o percurso, desde que a viseira permaneça abaixada e limpa.",
+    "a queixeira deve estar totalmente abaixada e travada e, nos escamoteáveis, travada na posição frontal ou traseira, além da viseira em proteção total.",
+    "a queixeira deve estar totalmente abaixada, ficando dispensado o travamento sempre que o capacete for do tipo escamoteável.",
+    "a queixeira deve estar travada apenas na posição frontal, sendo vedada a fixação na posição traseira do capacete modular.",
+    "a queixeira pode permanecer levantada durante todo o percurso, desde que a viseira esteja abaixada e dando proteção total frontal aos olhos do usuário."
+   ]
+  },
+  {
+   "position": 31,
+   "id": "AT-CTB-054",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Em via de pista dupla, um condutor circula pela faixa da esquerda quando percebe, pelo espelho retrovisor, que o veículo de trás pretende ultrapassá-lo. Nos termos do art. 30 do CTB, ele deve",
+   "options": [
+    "deslocar-se para a faixa da direita, acelerando para não atrapalhar o fluxo",
+    "manter-se na faixa da esquerda e reduzir a velocidade para facilitar a manobra",
+    "permanecer na faixa em que está e sinalizar com a luz indicadora de direção à esquerda",
+    "deslocar-se para a faixa da direita, sem acelerar a marcha",
+    "acelerar para concluir a ultrapassagem que fazia e liberar a faixa depois"
+   ]
+  },
+  {
+   "position": 32,
+   "id": "AT-CTB-063",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Sobre a posição de aproximação para sair da via pelo lado esquerdo, o art. 38, II, do CTB estabelece:\n\nI. Em pista com circulação nos dois sentidos, o condutor aproxima-se o máximo possível de seu eixo ou da linha divisória da pista.\nII. Em pista de um só sentido, o condutor aproxima-se o máximo possível do bordo esquerdo.\nIII. Em qualquer pista, o condutor aproxima-se o máximo possível do bordo direito antes de converter à esquerda.\n\nEstá correto o que se afirma em",
+   "options": [
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "II, apenas.",
+    "I, apenas.",
+    "I e III, apenas."
+   ]
+  },
+  {
+   "position": 33,
+   "id": "APROVA-AUX-INF-WIN-007",
+   "subject": "Informática",
+   "statement": "Um usuário quer alternar rapidamente entre aplicativos abertos sem fechá-los. Qual atalho padrão é apropriado?",
+   "options": [
+    "Ctrl+P.",
+    "F2.",
+    "Windows+E.",
+    "Alt+Tab.",
+    "Windows+L."
+   ]
+  },
+  {
+   "position": 34,
+   "id": "AT-CTB-151",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "A sinalização viária colocada ao longo das vias segue disciplina do Código de Trânsito Brasileiro. De acordo com o art. 80, caput, a sinalização utilizada na via é",
+   "options": [
+    "a prevista no Código e em legislação complementar, vedada a utilização de qualquer outra.",
+    "a prevista na legislação municipal, complementada pela estadual, dispensada a regulamentação federal.",
+    "a definida em resolução do CONTRAN, que prevalece sobre as previsões do Código quando mais recente.",
+    "a prevista no Código, admitido o emprego de sinais diversos desde que autorizados pela autoridade municipal.",
+    "a prevista no Código, facultada a criação de sinais novos pelo órgão com circunscrição sobre a via."
+   ]
+  },
+  {
+   "position": 35,
+   "id": "AT-CTB-011",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Durante ronda, o Agente de Trânsito observa um veículo imobilizado junto ao meio-fio. O condutor desembarca, ausenta-se do local e retorna após tempo superior ao necessário para o embarque e o desembarque de passageiros. Conforme o Anexo I do CTB, a situação caracteriza",
+   "options": [
+    "imobilização de emergência.",
+    "operação de carga e descarga.",
+    "parada.",
+    "estacionamento.",
+    "interrupção de marcha."
+   ]
+  },
+  {
+   "position": 36,
+   "id": "AT-CON-055",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "A Resolução CONTRAN nº 911/2022 autoriza a circulação de veículos novos destinados à exportação entre o fabricante, o transformador ou o encarroçador e a fronteira nacional ou o local de embarque. De acordo com o art. 9º, caput, essa autorização alcança",
+   "options": [
+    "apenas os ônibus e micro-ônibus já encarroçados, com chassi montado e carroçaria concluída.",
+    "quaisquer veículos novos, inclusive os de coleção e os importados que já tenham sido registrados.",
+    "tratores agrícolas, máquinas de construção civil e veículos de transporte de valores.",
+    "caminhões, caminhões-tratores, ônibus e micro-ônibus, plataformas de ônibus, chassis de ônibus, de micro-ônibus e de caminhões, reboques e semirreboques.",
+    "os chassis e as plataformas de ônibus e de caminhões, pois os veículos completos seguem para o exterior já embarcados, sem transitar em vias públicas."
+   ]
+  },
+  {
+   "position": 37,
+   "id": "AT-CTB-039",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Agente municipal de trânsito constata infração de circulação cometida no estacionamento de edificação privada de uso coletivo. Nos termos do art. 24, VI e § 3º, da Lei 9.503/1997, a atuação municipal nesse espaço",
+   "options": [
+    "é vedada, pois a fiscalização municipal se restringe às vias terrestres públicas",
+    "alcança as infrações de circulação, mas não as relativas a vagas reservadas",
+    "alcança qualquer infração de trânsito cometida na área interna da edificação",
+    "depende de convênio com o órgão executivo estadual para cada autuação",
+    "alcança somente as infrações de uso de vagas reservadas em estacionamentos"
+   ]
+  },
+  {
+   "position": 38,
+   "id": "APROVA-AUX-INF-SEC-013",
+   "subject": "Informática",
+   "statement": "Um usuário informa que digitou a senha em um site falso. Qual resposta inicial é mais adequada?",
+   "options": [
+    "ignorar o fato porque o navegador exibiu ícone de cadeado.",
+    "compartilhar a senha antiga para a equipe verificar o acesso.",
+    "desligar registros de acesso para reduzir a exposição do caso.",
+    "reutilizar a senha até que se comprove tentativa de fraude.",
+    "trocar senha comprometida, comunicar incidente e reforçar MFA."
+   ]
+  },
+  {
+   "position": 39,
+   "id": "AT-CON-025",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Uma transportadora requer AET para uma composição de transporte de animais vivos articulada, tipo Romeu e Julieta, com 24 m de comprimento e PBTC de 70 t. As unidades tracionadas foram registradas em 2008 e o pedido não veio acompanhado de laudo técnico. Nos termos do art. 17 da Resolução CONTRAN nº 882/2021,",
+   "options": [
+    "o pedido deve ser indeferido, pois o PBTC de 70 t excede o limite de 57 t aplicável às composições articuladas.",
+    "o pedido deve ser indeferido, pois o comprimento de 24 m excede o limite de 19,80 m previsto para o trânsito diuturno.",
+    "o pedido pode ser deferido independentemente de laudo técnico, pois a isenção do § 2º afasta todos os requisitos do caput para essa categoria de veículo.",
+    "o pedido deve ser indeferido, pois as unidades tracionadas foram registradas depois de 3 de fevereiro de 2006.",
+    "a data de registro não impede o deferimento, pois o § 2º isenta os VTAV articulados de até 25 m desse requisito, mas o laudo com ART continua exigido."
+   ]
+  },
+  {
+   "position": 40,
+   "id": "APROVA-AUX-INF-FMT-003",
+   "subject": "Informática",
+   "statement": "O setor quer repetir automaticamente o nome do órgão no topo das páginas de um documento. O recurso apropriado é:",
+   "options": [
+    "Nota de rodapé.",
+    "Comentário.",
+    "Legenda.",
+    "Cabeçalho.",
+    "Quebra de seção."
+   ]
+  },
+  {
+   "position": 41,
+   "id": "APROVA-AUX-POR-ACENT-006",
+   "subject": "Língua Portuguesa",
+   "statement": "Analise as afirmativas sobre a acentuação vigente.\nI. Hífen recebe acento, mas hifens, mantendo-se paroxítona, não conserva o acento do singular.\nII. Piauí mantém o acento no i final tônico, apesar do ditongo precedente.\nIII. Feiura deve receber acento no u, pois toda vogal tônica em hiato após ditongo segue a mesma regra das oxítonas.\nAssinale a alternativa correta.",
+   "options": [
+    "Apenas I.",
+    "Apenas III.",
+    "Apenas II e III.",
+    "I, II e III.",
+    "Apenas I e II."
+   ]
+  },
+  {
+   "position": 42,
+   "id": "AT-CON-095",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Um veículo registrado em nome de repartição consular de carreira é autuado por infração de trânsito em Trindade. Segundo o art. 28, a notificação relativa a esse veículo deve ser",
+   "options": [
+    "enviada à representação diplomática no país de origem do veículo.",
+    "enviada ao endereço constante no registro do veículo, com comunicação ao Ministério das Relações Exteriores.",
+    "entregue exclusivamente ao Ministério das Relações Exteriores, que a repassa ao proprietário do veículo.",
+    "publicada por edital, por impossibilidade de notificação pessoal ao condutor do veículo.",
+    "substituída por comunicação ao órgão máximo executivo de trânsito da União."
+   ]
+  },
+  {
+   "position": 43,
+   "id": "AT-CTB-076",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Em via de trânsito intenso, o condutor à frente reduz a marcha de forma repentina; o veículo que o segue freia com força e deixa marcas na pista. Nos termos do art. 42 do CTB, o condutor",
+   "options": [
+    "pode frear bruscamente quando o veículo de trás mantiver distância regular.",
+    "pode frear bruscamente para advertir quem o segue a aumentar a distância.",
+    "pode frear bruscamente em rodovias, onde a manobra é expressamente admitida.",
+    "não deve frear bruscamente em nenhuma hipótese, ainda que haja risco iminente.",
+    "não deve frear bruscamente, salvo por razões de segurança."
+   ]
+  },
+  {
+   "position": 44,
+   "id": "AT-CTB-016",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Quanto à presidência e ao quórum de deliberação do Conselho Nacional de Trânsito, a Lei 9.503/1997 dispõe que o colegiado",
+   "options": [
+    "é presidido pelo Ministro de Estado da Justiça, independentemente da pasta à qual se subordine o órgão máximo executivo.",
+    "elege seu presidente entre os ministros de Estado que o compõem, com mandato de dois anos, e delibera por maioria simples.",
+    "é presidido pelo dirigente do órgão máximo executivo de trânsito da União, que vota apenas em caso de empate.",
+    "é presidido pelo Ministro de Estado ao qual está subordinado o órgão máximo executivo de trânsito da União e delibera por maioria absoluta.",
+    "é presidido pelo Secretário-Executivo do Contran e delibera por maioria simples dos ministros presentes."
+   ]
+  },
+  {
+   "position": 45,
+   "id": "AT-CON-133",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "Um condutor transporta duas bicicletas sobre o teto do automóvel, presas a suporte fixado na carroçaria, e o conjunto ultrapassa meio metro de altura. Ao avaliar a regularidade, o agente deve considerar que",
+   "options": [
+    "o transporte sobre o teto fica limitado a uma única bicicleta por veículo, salvo autorização estadual.",
+    "a altura do conjunto pode chegar a duas vezes a largura do veículo, como no compartimento de carga.",
+    "o transporte sobre o teto é admitido apenas em utilitário e camioneta, nunca em automóvel.",
+    "a altura especificada no § 2º do art. 6º não se aplica ao transporte de bicicleta sobre o teto.",
+    "o limite de cinquenta centímetros alcança o conjunto, incluída a altura do suporte instalado no teto."
+   ]
+  },
+  {
+   "position": 46,
+   "id": "AT-CTB-105",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "No estudo da hierarquia viária, o agente precisa identificar as espécies de via que o Código submete ao regime urbano, sem confundi-las com as rurais. Considerando o art. 60, I, do CTB, são vias urbanas",
+   "options": [
+    "via de trânsito rápido, via coletora, rodovia e via local.",
+    "via de trânsito rápido, via arterial, via coletora e via local.",
+    "via arterial, via coletora, via local e estrada.",
+    "via de trânsito rápido, via arterial, rodovia e estrada.",
+    "via arterial, via local, estrada e rodovia."
+   ]
+  },
+  {
+   "position": 47,
+   "id": "APROVA-AUX-POR-CR-003",
+   "subject": "Língua Portuguesa",
+   "statement": "Um setor anuncia horários com as formas “de 8h a 12h” e “das 8h às 12h”. Por que a crase aparece apenas na segunda construção?",
+   "options": [
+    "Porque qualquer hora precedida de algarismo exige crase, salvo quando vem no início da frase.",
+    "Porque a hora final sempre exige crase, independentemente da preposição que abre o intervalo.",
+    "Porque “de... a...” não traz artigo, enquanto “das... às...” mantém a correlação com artigo.",
+    "Porque a preposição “de” impede toda referência a horário determinado no mesmo aviso.",
+    "Porque “das... às...” é a única correlação admitida para indicar um intervalo de horas."
+   ]
+  },
+  {
+   "position": 48,
+   "id": "APROVA-AUX-POR-COER-005",
+   "subject": "Língua Portuguesa",
+   "statement": "Qual sequência de totais mensais é coerente com a afirmação “O total de pendências diminuiu a cada passagem entre os três meses observados”?",
+   "options": [
+    "80 → 90 → 50.",
+    "80 → 80 → 50.",
+    "80 → 65 → 50.",
+    "50 → 65 → 80.",
+    "80 → 65 → 80."
+   ]
+  },
+  {
+   "position": 49,
+   "id": "AT-CON-086",
+   "subject": "Resoluções do CONTRAN",
+   "statement": "A respeito dos recursos administrativos previstos na Resolução CONTRAN nº 918/2022, assinale a afirmativa incorreta.",
+   "options": [
+    "O recurso de segunda instância é julgado pela JARI do órgão autuador, que atua como instância revisora.",
+    "Aplicadas as penalidades de que trata a Resolução, cabe recurso em primeira instância, respeitado o disposto no § 2º do art. 11 do CTB.",
+    "O recurso de primeira instância é julgado por JARI que funciona junto ao órgão autuador.",
+    "O recurso de segunda instância observa a forma dos arts. 288 e 289 do CTB.",
+    "O recurso de primeira instância observa a forma dos arts. 285, 286 e 287 do CTB."
+   ]
+  },
+  {
+   "position": 50,
+   "id": "AT-CTB-145",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "statement": "Uma emissora de rádio explorada pelo poder público municipal recebe pedido do órgão executivo de trânsito local para difundir gratuitamente campanha educativa e repeti-la na frequência indicada. A emissora recusa o pedido, alegando que apenas campanhas nacionais seriam gratuitas e que a difusão dependeria de contrato com repasse de custos. Nos termos do art. 75 do Código de Trânsito Brasileiro, o pedido",
+   "options": [
+    "procede, pois as campanhas têm caráter permanente e os serviços de rádio explorados pelo poder público devem difundi-las gratuitamente, na frequência indicada pelos órgãos do Sistema, podendo os órgãos promover campanhas locais.",
+    "improcede, pois a gratuidade alcança apenas as campanhas nacionais fixadas anualmente pelo CONTRAN, ficando as campanhas locais sujeitas a patrocínio privado.",
+    "procede apenas mediante convênio entre a emissora e o órgão executivo, com repasse de custos fixado em regulamento do CONTRAN.",
+    "procede, pois a obrigação alcança qualquer veículo de comunicação, inclusive os explorados pela iniciativa privada, sem exigência de gratuidade.",
+    "improcede, pois a difusão gratuita é dever das emissoras de televisão, único meio de comunicação referido no dispositivo legal."
+   ]
+  }
+ ]
+}
