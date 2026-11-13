@@ -60,30 +60,30 @@
     "autuar o veículo, pois o índice de 28% do vigia exige espelho retrovisor em ambos os lados, e não apenas o interno e o do motorista.",
     "liberar o veículo, pois 32% supera o mínimo de 28% aplicável ao vidro traseiro, independentemente da dotação de espelhos.",
     "liberar o veículo, pois o espelho retrovisor interno supre a ausência do espelho externo do lado do passageiro.",
-    "autuar o veículo, pois o vidro traseiro se sujeita ao mínimo de 70%, ainda que o veículo tenha espelhos retrovisores em ambos os lados.",
+    "liberar o veículo, pois a exigência de espelhos em ambos os lados só incide quando a transmitância do vigia for inferior a 28%.",
     "liberar o veículo, pois os vidros traseiros estão excluídos dos limites de transmitância fixados pela resolução."
    ],
    "correct_index": 0,
-   "explanation": "O art. 4º, § 2º aplica ao vidro traseiro o inciso II, com mínimo de 28%, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados, conforme a legislação vigente. Com apenas o espelho interno e o externo do lado do motorista, a condição não se cumpre, e os 32% não bastam para regularizar o vigia. Liberar o veículo apenas porque o índice supera 28% ignora essa condição legal. O espelho interno não substitui o espelho externo do lado do passageiro. Dizer que o vigia se sujeita a 70% mesmo com os dois espelhos também erra, porque nessa hipótese incide o § 2º. A exclusão dos limites alcança apenas os vidros do teto (§ 3º), não o vigia.",
+   "explanation": "O art. 4º, § 2º aplica ao vidro traseiro o inciso II, com mínimo de 28%, desde que o veículo esteja dotado de espelho retrovisor em ambos os lados, conforme a legislação vigente. Com apenas o espelho interno e o externo do lado do motorista, a condição não se cumpre, e os 32% não bastam para regularizar o vigia. Liberar o veículo apenas porque o índice supera 28% ignora essa condição legal. O espelho interno não substitui o espelho externo do lado do passageiro. Também erra quem reserva a exigência dos espelhos aos índices inferiores a 28%: a dotação em ambos os lados é a condição para que o índice de 28% se aplique ao vigia. A exclusão dos limites alcança apenas os vidros do teto (§ 3º), não o vigia.",
    "difficulty": "MEDIO",
    "device": "art. 4º, § 2º",
    "subtopic": "vigia: índice de 28% condicionado a espelhos retrovisores em ambos os lados"
   },
   {
    "id": "AT-CON-145",
-   "statement": "Um veículo apresenta vidro panorâmico no teto, com transmitância luminosa de 15%, e vidros das portas traseiras com 30%. Sobre a exigência de transmitância luminosa dessas áreas, é correto afirmar que",
+   "statement": "Após a aplicação de película não refletiva, a medição do conjunto vidro-película de um automóvel indica transmitância luminosa de 10% no vidro do teto e de 25% nos vidros das portas traseiras. Considerando os arts. 4º e 8º da Resolução CONTRAN nº 960/2022, é correto afirmar que",
    "options": [
-    "ambos devem observar o mínimo de 70%, por integrarem o conjunto de áreas envidraçadas do veículo.",
-    "ambos estão excluídos dos limites, pois a resolução se limita ao para-brisa e às laterais dianteiras.",
-    "o vidro do teto está excluído dos limites do art. 4º, mas o vidro da porta traseira, que não interfere na dirigibilidade, deve observar o mínimo de 28%.",
-    "o vidro do teto deve observar o mínimo de 28%, e o da porta traseira, o mínimo de 70%.",
-    "o vidro do teto e o da porta traseira só precisam atender ao limite de transmitância se o veículo possuir espelhos retrovisores externos em ambos os lados."
+    "as duas áreas estão regulares, pois os limites de transmitância alcançam apenas o para-brisa e as laterais dianteiras.",
+    "as duas áreas estão irregulares, pois o conjunto vidro-película deve atingir 28% em toda área que não seja indispensável à dirigibilidade.",
+    "o teto está regular, pois seus vidros ficam excluídos dos limites, e as portas traseiras estão irregulares, pois o conjunto deve atingir 28%.",
+    "o teto está irregular, por ficar abaixo de 28%, e as portas traseiras estão regulares, pois a película não se sujeita aos índices do art. 4º.",
+    "o teto está regular, e as portas traseiras só estariam irregulares se o veículo não tivesse espelhos retrovisores em ambos os lados."
    ],
    "correct_index": 2,
-   "explanation": "O art. 4º, § 3º exclui os vidros de segurança do teto dos limites de transmitância, de modo que os 15% medidos não configuram irregularidade. O vidro da porta traseira não integra as áreas indispensáveis à dirigibilidade e se sujeita ao inciso II, com mínimo de 28%; os 30% o mantêm regular. Exigir 70% de ambos confunde as áreas indispensáveis com as demais. Dizer que ambos estão excluídos ignora que a exclusão do § 3º é restrita ao teto. Inverter os índices, com 28% no teto e 70% na porta traseira, contraria os incisos I e II. A condição dos espelhos retrovisores em ambos os lados é do vigia (§ 2º) e não alcança essas duas áreas.",
+   "explanation": "O art. 8º permite a película não refletiva desde que o conjunto vidro-película atenda às mesmas condições de transmitância do art. 4º. O vidro da porta traseira não integra as áreas indispensáveis à dirigibilidade e se sujeita ao inciso II, com mínimo de 28%; os 25% medidos deixam o conjunto irregular. Os vidros do teto ficam excluídos dos limites pelo § 3º do art. 4º, de modo que os 10% não configuram irregularidade. Considerar as duas áreas regulares ignora o inciso II, e considerá-las irregulares ignora a exclusão do teto. Inverter a conclusão erra duas vezes, porque a película se submete aos índices do art. 4º. A condição dos espelhos retrovisores em ambos os lados é do vigia (§ 2º) e não alcança as portas traseiras.",
    "difficulty": "MEDIO",
-   "device": "art. 4º, § 3º e inciso II",
-   "subtopic": "exclusão dos vidros do teto e índice aplicável às laterais traseiras"
+   "device": "art. 4º, II e § 3º; art. 8º",
+   "subtopic": "película no teto e nas laterais traseiras: exclusão do teto e mínimo de 28%"
   },
   {
    "id": "AT-CON-146",

@@ -30,7 +30,7 @@ Pelo § 4º, os aparelhos automotores destinados a puxar ou arrastar maquinaria 
 
 ## Veículos oficiais com placas particulares
 
-O art. 116 permite que veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, ou aqueles sob posse dos órgãos de segurança pública, usem placas particulares. No caso dos órgãos de segurança pública, a permissão alcança apenas o uso estrito em serviço reservado de caráter policial, obedecidos os critérios e os limites da legislação que regula o uso de veículo oficial. Pelo parágrafo único, as placas são concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e ficam vinculadas ao órgão solicitante.
+O art. 116 permite que veículos de propriedade da União, dos Estados e do Distrito Federal, devidamente registrados e licenciados, ou aqueles sob posse dos órgãos de segurança pública, usem placas particulares. A permissão vale somente quando o veículo é estritamente usado em serviço reservado de caráter policial, obedecidos os critérios e os limites da legislação que regula o uso de veículo oficial. Pelo parágrafo único, as placas são concedidas mediante solicitação aos órgãos executivos de trânsito dos Estados e do Distrito Federal e ficam vinculadas ao órgão solicitante.
 
 ## Inscrições de carga e lotação
 

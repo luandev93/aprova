@@ -1,0 +1,1020 @@
+{
+ "data": "2026-11-13",
+ "metodo": "Conferência aberta, item a item, de enunciado, alternativas, gabarito, comentário e dispositivo contra referencias/fontes/ctb-artigos.json e referencias/fontes/resolucoes/*.txt. Não é revisão cega: o revisor viu o gabarito. Não substitui revisao/respostas/.",
+ "divergencia": {
+  "id": "AT-CTB-020",
+  "decisao": "GABARITO MANTIDO",
+  "fundamento": "O art. 10 lista ciência, tecnologia e inovações (III), transportes terrestres (XXVIII), segurança pública (XXIX) e mobilidade urbana (XXX); turismo não consta. A resposta registrada pelo revisor cego traz justificativa sobre o art. 7º, de outra questão, e por isso não corresponde a este item.",
+  "ajuste": "campo device corrigido para \"art. 10, III, XXVIII, XXIX e XXX\""
+ },
+ "sinalizadas": [
+  {
+   "id": "AT-CTB-009",
+   "flag": "OBVIA",
+   "decisao": "mantida",
+   "motivo": "o enunciado atual não repete \"trânsito livre\"; as alternativas são as cinco espécies de via do Anexo I"
+  },
+  {
+   "id": "AT-CTB-103",
+   "flag": "OBVIA",
+   "decisao": "corrigida",
+   "motivo": "o enunciado antecipava o requisito de autorização e sinalização; comando reescrito"
+  },
+  {
+   "id": "AT-CTB-166",
+   "flag": "OBVIA",
+   "decisao": "mantida",
+   "motivo": "distratores plausíveis e gabarito literal do art. 94, parágrafo único"
+  },
+  {
+   "id": "AT-CTB-168",
+   "flag": "OBVIA",
+   "decisao": "mantida",
+   "motivo": "distratores plausíveis e gabarito literal do art. 95, § 1º"
+  },
+  {
+   "id": "AT-CTB-171",
+   "flag": "OBVIA",
+   "decisao": "mantida",
+   "motivo": "distratores plausíveis e gabarito literal do art. 95, § 4º"
+  },
+  {
+   "id": "AT-CTB-181",
+   "flag": "OBVIA",
+   "decisao": "mantida",
+   "motivo": "gabarito literal do art. 102; item classificado como fácil"
+  },
+  {
+   "id": "AT-CON-068",
+   "flag": "DUPLICADA",
+   "decisao": "corrigida",
+   "motivo": "repetia o referendo de AT-CON-067; a afirmativa incorreta passou a cobrar o alcance da dispensa de assinatura (art. 3º, § 2º, só incisos II e III)"
+  },
+  {
+   "id": "AT-CON-121",
+   "flag": "ERRO_MATERIAL",
+   "decisao": "corrigida",
+   "motivo": "alternativas repetiam \"A instalação é\"; corrigido também \"não encobre\" para \"não encubra\""
+  },
+  {
+   "id": "AT-CON-144",
+   "flag": "AMBIGUA",
+   "decisao": "corrigida",
+   "motivo": "alternativa D também levava à autuação; substituída por distrator de liberação"
+  },
+  {
+   "id": "AT-CON-145",
+   "flag": "DUPLICADA",
+   "decisao": "corrigida",
+   "motivo": "cenário repetia AT-CON-143; reescrita com película (art. 8º), teto excluído e portas traseiras a 25%, irregulares"
+  },
+  {
+   "id": "AT-CON-228",
+   "flag": "OBVIA",
+   "decisao": "corrigida",
+   "motivo": "quatro alternativas repetiam a mesma consequência e duas se contradiziam; alternativas reescritas"
+  },
+  {
+   "id": "AT-CON-237",
+   "flag": "OBVIA",
+   "decisao": "corrigida",
+   "motivo": "distrator B pouco competitivo; substituído"
+  }
+ ],
+ "lotes_sem_revisao_cega": [
+  {
+   "lote": "CON-02",
+   "questoes": 9,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CON-010",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-011",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-012",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-013",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-014",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-015",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-016",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-017",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CON-018",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-05",
+   "questoes": 12,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-045",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-046",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-047",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-048",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-049",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-050",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-051",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-052",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-053",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-054",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-055",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-056",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-06",
+   "questoes": 12,
+   "corrigidas": 1,
+   "itens": [
+    {
+     "id": "AT-CTB-057",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-058",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-059",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-060",
+     "resultado": "CORRIGIDO",
+     "correcao": "comentário: redação do art. 36 reescrita (trecho ambíguo); gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-061",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-062",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-063",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-064",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-065",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-066",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-067",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-068",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-11",
+   "questoes": 12,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-111",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-112",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-113",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-114",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-115",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-116",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-117",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-118",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-119",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-120",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-121",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-122",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-14",
+   "questoes": 9,
+   "corrigidas": 1,
+   "itens": [
+    {
+     "id": "AT-CTB-142",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-143",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-144",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-145",
+     "resultado": "CORRIGIDO",
+     "correcao": "alternativa correta e comentário: o § 1º do art. 75 impõe (\"deverão promover\") outras campanhas, não apenas faculta; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-146",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-147",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-148",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-149",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-150",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-15",
+   "questoes": 12,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-151",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-152",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-153",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-154",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-155",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-156",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-157",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-158",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-159",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-160",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-161",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-162",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-19",
+   "questoes": 11,
+   "corrigidas": 2,
+   "itens": [
+    {
+     "id": "AT-CTB-195",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-196",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-197",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-198",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-199",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-200",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-201",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-202",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-203",
+     "resultado": "CORRIGIDO",
+     "correcao": "alternativa correta: incluída a condição \"somente quando estritamente usados em serviço reservado de caráter policial\" (art. 116); comentário e aula CTB-19 alinhados; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-204",
+     "resultado": "CORRIGIDO",
+     "correcao": "erro material de regência nas alternativas D e E; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-205",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-28",
+   "questoes": 12,
+   "corrigidas": 4,
+   "itens": [
+    {
+     "id": "AT-CTB-303",
+     "resultado": "CORRIGIDO",
+     "correcao": "comentário: apreensão para regularização é dos incisos VI a IX e a média é dos incisos X e XI do art. 244; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-304",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-305",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-306",
+     "resultado": "CORRIGIDO",
+     "correcao": "comentário: rebocar outro veículo (art. 244, VI) é infração grave com apreensão para regularização, não gravíssima; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-307",
+     "resultado": "CORRIGIDO",
+     "correcao": "comentário: a gravíssima do art. 244 alcança os incisos I a V, não I a VIII; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-308",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-309",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-310",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-311",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-312",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-313",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-314",
+     "resultado": "CORRIGIDO",
+     "correcao": "GABARITO CORRIGIDO de B para A: a afirmativa incorreta é a que permite ao pedestre cruzar pistas em viadutos, pontes ou túneis (art. 254, II); a alternativa B reproduz a sanção do art. 254 e o próprio comentário já apontava A"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-29",
+   "questoes": 12,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-315",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-316",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-317",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-318",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-319",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-320",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-321",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-322",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-323",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-324",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-325",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-326",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-30",
+   "questoes": 12,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-327",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-328",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-329",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-330",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-331",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-332",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-333",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-334",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-335",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-336",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-337",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-338",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-31",
+   "questoes": 12,
+   "corrigidas": 1,
+   "itens": [
+    {
+     "id": "AT-CTB-339",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-340",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-341",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-342",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-343",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-344",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-345",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-346",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-347",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-348",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-349",
+     "resultado": "CORRIGIDO",
+     "correcao": "alternativa B trocada: a retenção do veículo integra as medidas do art. 165-A e tornava a alternativa defensável; comentário ajustado; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-350",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-32",
+   "questoes": 12,
+   "corrigidas": 1,
+   "itens": [
+    {
+     "id": "AT-CTB-351",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-352",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-353",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-354",
+     "resultado": "CORRIGIDO",
+     "correcao": "enunciado e alternativas A e D: o caso passava a autuar com base em vídeo de terceiro não presenciado pelo agente, hipótese que o art. 280, § 3º, não cobre; reescrito para infração presenciada sem abordagem; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-355",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-356",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-357",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-358",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-359",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-360",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-361",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-362",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-33",
+   "questoes": 11,
+   "corrigidas": 1,
+   "itens": [
+    {
+     "id": "AT-CTB-363",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-364",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-365",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-366",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-367",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-368",
+     "resultado": "CORRIGIDO",
+     "correcao": "comentário: removidas referências a alternativas inexistentes; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-369",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-370",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-371",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-372",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-373",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-34",
+   "questoes": 11,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-374",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-375",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-376",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-377",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-378",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-379",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-380",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-381",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-382",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-383",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-384",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-35",
+   "questoes": 12,
+   "corrigidas": 1,
+   "itens": [
+    {
+     "id": "AT-CTB-385",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-386",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-387",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-388",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-389",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-390",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-391",
+     "resultado": "CORRIGIDO",
+     "correcao": "alternativa B reescrita para não sugerir que a participação dispensa a situação de risco; comentário ajustado; gabarito mantido"
+    },
+    {
+     "id": "AT-CTB-392",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-393",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-394",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-395",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-396",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-36",
+   "questoes": 9,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-397",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-398",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-399",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-400",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-401",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-402",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-403",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-404",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-405",
+     "resultado": "OK"
+    }
+   ]
+  },
+  {
+   "lote": "CTB-37",
+   "questoes": 10,
+   "corrigidas": 0,
+   "itens": [
+    {
+     "id": "AT-CTB-406",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-407",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-408",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-409",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-410",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-411",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-412",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-413",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-414",
+     "resultado": "OK"
+    },
+    {
+     "id": "AT-CTB-415",
+     "resultado": "OK"
+    }
+   ]
+  }
+ ],
+ "autorais_portugues_informatica": [
+  {
+   "id": "AT-POR-001",
+   "resultado": "OK"
+  },
+  {
+   "id": "AT-POR-002",
+   "resultado": "OK"
+  },
+  {
+   "id": "AT-POR-003",
+   "resultado": "OK"
+  },
+  {
+   "id": "AT-INF-001",
+   "resultado": "OK"
+  },
+  {
+   "id": "AT-INF-002",
+   "resultado": "OK"
+  },
+  {
+   "id": "AT-INF-003",
+   "resultado": "OK"
+  }
+ ],
+ "aulas_ajustadas": {
+  "CTB-28": "a aula ensinava que os incisos VI a VIII do art. 244 eram gravíssimos e que o inciso X seguia o caput; corrigida para os três blocos do Código (I a V gravíssima; VI a IX grave com apreensão para regularização; X e XI média com retenção)",
+  "CTB-19": "art. 116: a condição de serviço reservado de caráter policial vale para as duas hipóteses de placas particulares"
+ },
+ "pendencias": [
+  "Revisão cega independente dos 17 lotes abaixo (181 CTB + 9 CONTRAN): continua sem arquivo em revisao/respostas/; esta conferência foi aberta.",
+  "Itens reescritos em lotes que já tinham revisão cega (AT-CON-068, AT-CON-144, AT-CON-145, AT-CON-228, AT-CON-237, AT-CTB-103, AT-CON-121): a resposta cega registrada refere-se ao texto anterior.",
+  "Não rodar ferramentas/aplicar_correcoes.py para estas correções: elas foram gravadas direto nos drafts e o script apagaria revisao/respostas/ dos lotes.",
+  "Arquivos derivados não regenerados: manifesto, simulados e gabaritos, validacao/banco-consolidado.json, validacao/revisao-cega.json, vinculos, DEMONSTRATIVO_QUESTOES.md. AT-CTB-314 muda de gabarito e AT-CON-145 muda de texto nesses arquivos.",
+  "Art. 244, VI a VIII: conferir se algum item de outros lotes ou de simulado cita essas condutas como gravíssimas (fora do escopo desta rodada)."
+ ],
+ "totais": {
+  "revisadas_ctb": 181,
+  "revisadas_contran": 9,
+  "corrigidas_nesses_lotes": 12,
+  "autorais_por_inf": 6
+ }
+}

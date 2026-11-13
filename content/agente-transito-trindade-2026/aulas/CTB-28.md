@@ -6,20 +6,20 @@ Fixar as infrações dos arts. 244 a 255 do Código de Trânsito Brasileiro com 
 
 ## Como o art. 244 se organiza
 
-O caput pune conduzir motocicleta, motoneta ou ciclomotor. O bloco de sanções que vem depois dos incisos I a V — gravíssima, multa e suspensão do direito de dirigir, retenção do veículo até a regularização e recolhimento do documento de habilitação — alcança as condutas dos incisos I a VIII. O inciso IX tem bloco próprio: grave, multa e apreensão do veículo para regularização. O inciso XI também: média, multa e retenção até a regularização. O inciso X, acrescido pela Lei 14.071/2020, não traz bloco próprio e acompanha a regra geral do caput.
+O caput pune conduzir motocicleta, motoneta ou ciclomotor. O bloco de sanções que vem depois dos incisos I a V — gravíssima, multa e suspensão do direito de dirigir, retenção do veículo até a regularização e recolhimento do documento de habilitação — alcança apenas as condutas dos incisos I a V. Os incisos VI a IX dividem o bloco seguinte: grave, multa e apreensão do veículo para regularização. Os incisos X e XI, acrescidos pela Lei 14.071/2020, dividem o terceiro bloco: média, multa e retenção até a regularização. Cada bloco de sanção vale para os incisos que o antecedem, até o bloco anterior.
 
 ## Capacete, passageiro e criança
 
 Inciso I: sem capacete de segurança ou sem vestuário conforme as normas e especificações do Contran. Inciso II: passageiro sem capacete, na forma do inciso I, ou fora do assento suplementar colocado atrás do condutor ou em carro lateral. Inciso V: criança menor de dez anos ou que, nas circunstâncias, não tenha condições de cuidar da própria segurança. Inciso X: capacete sem viseira ou óculos de proteção, ou com viseira em desacordo com a regulamentação do Contran. Inciso XI: passageiro com capacete usado na forma do inciso X.
 
-Aqui está a pegadinha mais cobrada: o capacete irregular do condutor e o do passageiro não produzem a mesma consequência. O inciso XI é infração média, com multa e retenção, enquanto a criança do inciso V permanece gravíssima, com suspensão e recolhimento da habilitação.
+Aqui está a pegadinha mais cobrada: a falta de capacete e o capacete sem viseira ou óculos de proteção não produzem a mesma consequência. Os incisos X e XI são infração média, com multa e retenção, enquanto a falta de capacete dos incisos I e II e a criança do inciso V permanecem gravíssimas, com suspensão e recolhimento da habilitação.
 
 ## Conduta na motocicleta
 
 - Inciso III: malabarismo ou equilíbrio sobre uma só roda — gravíssima.
-- Inciso VII: sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras — gravíssima.
-- Inciso VI: rebocar outro veículo — gravíssima, com a ressalva do § 3º, que exclui a restrição para motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e homologados pelo órgão competente.
-- Inciso VIII: carga incompatível com as especificações do veículo ou em desacordo com o § 2º do art. 139-A — gravíssima.
+- Inciso VII: sem segurar o guidom com ambas as mãos, salvo eventualmente para indicação de manobras — grave, com multa e apreensão para regularização.
+- Inciso VI: rebocar outro veículo — grave, com multa e apreensão para regularização, e com a ressalva do § 3º, que exclui a restrição para motocicletas e motonetas que tracionem semi-reboques especialmente projetados para esse fim e homologados pelo órgão competente.
+- Inciso VIII: carga incompatível com as especificações do veículo ou em desacordo com o § 2º do art. 139-A — grave, com multa e apreensão para regularização.
 - Inciso IX: transporte remunerado de mercadorias em desacordo com o art. 139-A ou com as normas dos mototaxistas — grave, multa e apreensão para regularização.
 
 ## Ciclos e ciclomotores
@@ -53,11 +53,11 @@ O art. 254 veda ao pedestre permanecer ou andar nas pistas, cruzar pistas em via
 ## Duas aplicações
 
 1. Motocicleta com semi-reboque projetado e homologado: não há reboque irregular, porque o § 3º afasta o inciso VI.
-2. Mototaxista sem autorização do art. 139-A: inciso IX, grave, com apreensão para regularização — não é a gravíssima do inciso VIII.
+2. Mototaxista sem autorização do art. 139-A: inciso IX, grave, com apreensão para regularização — a mesma sanção dos incisos VI a VIII, e não a gravíssima dos incisos I a V.
 
 ## Erros comuns
 
-Trocar a média do capacete irregular do passageiro pela gravíssima da criança; atribuir remoção onde a lei fala em retenção para transbordo; confundir apreensão para regularização com remoção do veículo; ler o § 3º como autorização genérica de reboque; esquecer o agravamento de até cinco vezes do art. 246 e a multa pela metade do art. 254.
+Trocar a média do capacete sem viseira pela gravíssima da falta de capacete ou da criança; tratar como gravíssimas as condutas dos incisos VI a VIII, que são graves; atribuir remoção onde a lei fala em retenção para transbordo; confundir apreensão para regularização com remoção do veículo; ler o § 3º como autorização genérica de reboque; esquecer o agravamento de até cinco vezes do art. 246 e a multa pela metade do art. 254.
 
 ## Carrossel
 
