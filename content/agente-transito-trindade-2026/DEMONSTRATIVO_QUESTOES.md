@@ -32,8 +32,8 @@ Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aul
 - Revisão cega registrada: **669/670** respostas coincidiram (99.9%).
 - CTB: 415 de 415 itens cobertos no relatório de revisão.
 - CON: 255 de 255 itens cobertos no relatório de revisão.
-- Divergências abertas: **1**.
-- Flags registradas: {'OBVIA': 8, 'AMBIGUA': 2, 'DUPLICADA': 2, 'ERRO_MATERIAL': 1}.
+- Divergências abertas: **0**. A divergência histórica foi adjudicada.
+- Sinalizações editoriais abertas na revisão cega: **0**. As decisões estão preservadas em `validacao/revisao-cega.json`.
 - Validação estrutural dos lotes: **0 erros** e **11 alertas**; os alertas são de extensão/comentário e estão listados em `validacao/relatorio-lotes.json`.
 - Duplicidade de enunciados: **0** repetição(ões) exata(s).
 - Distribuição do gabarito A–E: {'D': 198, 'B': 217, 'C': 207, 'E': 179, 'A': 209}; a correta é a alternativa mais longa em 337/1010 (33.4%).
@@ -51,7 +51,7 @@ Estrutura 10/10/15/15; pesos por acerto 2,0 / 1,4 / 2,7 / 1,7; mínimo de 50 pon
 
 ## 5. Ensaio de importação
 
-Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). A geração deste demonstrativo não executa o ensaio.
+Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). O ensaio registrado é anterior a esta regeneração. Repetir a importação isolada com o manifesto de SHA-256 `a155855a914a18fca28107bc2c32781a85e363c0b10948638a7dc41023074b6a`.
 
 ## 6. Fontes
 
@@ -63,5 +63,5 @@ Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). A geraç
 ## 7. Pendências editoriais
 
 - Conferir caderno e gabarito oficiais quando um item do corpus histórico for selecionado para o curso.
-- Fechar a revisão dos itens novos ainda sem evidência e os alertas de conteúdo. Preservar a validação de origem do acervo reaproveitado.
+- Conferir os 27 alertas de sobreposição textual nas aulas e registrar as decisões de cobertura. A revisão das seis autorais de Português e Informática está em `revisao/autorais-portugues-informatica.json`.
 - Publicação em produção: etapa separada, fora desta branch.
