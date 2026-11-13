@@ -1,0 +1,57 @@
+# Demonstrativo de questões — Agente de Trânsito de Trindade/PE
+
+Atualizado em 13/11/2026. Contagem do [corpus fornecido](referencias/corpus-igeduc-fornecido.txt) e dos exercícios autorais desta branch.
+
+| Acervo recebido | Questões | Formato | Gabaritos informados |
+| --- | ---: | --- | --- |
+| Jati/CE | 50 | A–D | A 14 · B 8 · C 16 · D 12 |
+| Prova sem identificação | 100 | V/F | V 56 · F 44 |
+| Flores/PE | 38 | A–D | A 9 · B 10 · C 10 · D 9 |
+| Paulista/PE | 50 | A–D | A 15 · B 9 · C 12 · D 14 |
+| **Total bruto** | **238** | **138 A–D e 100 V/F** | **238 registros** |
+
+A triagem estrutural confirmou a numeração consecutiva em cada bloco e uma marcação de gabarito por item. As 138 questões de múltipla escolha têm quatro opções e a letra informada existe no item. A conferência com os cadernos, gabaritos definitivos e fontes oficiais segue pendente. As frequências acima descrevem o arquivo recebido.
+
+| Disciplina | Meta do piloto | Rascunhos | Aprovadas na revisão editorial |
+| --- | ---: | ---: | ---: |
+| Português | 10 | 3 | 0 |
+| Informática | 10 | 3 | 0 |
+| CTB | 15 | 0 | 0 |
+| CONTRAN | 15 | 0 | 0 |
+| **Total** | **50** | **6** | **0** |
+
+Há **244 registros** no conjunto da branch, somando referência e produção própria. O piloto tem **6 de 50 rascunhos**. A aula de [Português](README.md) já explica pontos que coincidem com respostas dos exercícios. Na montagem do piloto, os itens devem ser apresentados com seu texto-base e o comentário após a resolução.
+
+## Informática — lote inicial
+
+**INF-01.** Uma equipe mantém os relatórios em uma pasta sincronizada entre os computadores. Um servidor apaga um arquivo nessa pasta e a exclusão é propagada. Para recuperar o conteúdo mesmo depois de expirado o prazo da lixeira da plataforma, qual medida atende a esse cenário?
+
+A. Ativar a sincronização em um terceiro computador da equipe.  
+B. Programar cópias em um repositório independente, com retenção de versões.  
+C. Criar um atalho para a pasta sincronizada na área de trabalho.  
+D. Transferir a pasta sincronizada para outro disco do mesmo computador.  
+E. Configurar o aplicativo para sincronizar em intervalos maiores.
+
+**INF-02.** Em uma planilha, B2 contém o total de vistorias registradas na primeira região. F1 contém o mesmo fator de ajuste para todas as regiões. A fórmula em C2 será copiada para C3 e C4, usando o total da linha correspondente e sempre o fator de F1. Qual fórmula atende ao objetivo?
+
+A. `=$B$2*F1`  
+B. `=B$2*$F1`  
+C. `=B2*F$2`  
+D. `=B2*$F$1`  
+E. `=$B$2*$F$1`
+
+**INF-03.** O setor precisa enviar por e-mail um comunicado a vários destinatários externos. Cada pessoa deve receber a mensagem sem que os endereços dos demais destinatários apareçam no cabeçalho que ela recebe. A equipe fará um único envio. Em qual campo devem ser inseridos os endereços externos?
+
+A. Cco.  
+B. Cc.  
+C. Para.  
+D. Responder a.  
+E. Assunto.
+
+### Gabarito comentado
+
+- **INF-01 — B.** Uma cópia independente com retenção permite recuperar uma versão anterior. A replica a exclusão em outro dispositivo. C aponta para a mesma pasta. D altera o local de armazenamento. E apenas adia a propagação.
+- **INF-02 — D.** B2 muda de linha e os cifrões mantêm F1 fixa. A fixa B2 e deixa F1 variar. B fixa a linha de B2 e deixa variar a linha do fator. C usa a linha 2 para o fator. E fixa também o total em B2.
+- **INF-03 — A.** Cco oculta a lista de destinatários desse campo para os demais destinatários. Cc e Para exibem endereços. Responder a define o destino das respostas. Assunto identifica o tema da mensagem.
+
+O lote está em revisão. A próxima contagem deve manter separadas a triagem do corpus, a autoria e a aprovação editorial.
