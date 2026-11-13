@@ -52,7 +52,14 @@ Estrutura 10/10/15/15; pesos por acerto 2,0 / 1,4 / 2,7 / 1,7; mínimo de 50 pon
 
 ## 5. Ensaio de importação
 
-Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). A geração deste demonstrativo não executa o ensaio.
+- Ambiente: PostgreSQL 16.15 isolado, migrations 000001 a 000029, importador `content-import` do APROVA (content/auxiliar-administrativo-trindade-2026@7d52026ec554431ae6a9b7525129ce04c5f96b6a).
+- SHA do conteúdo testado: `d979d9a327ac65514b85610ec5cba522c4f8c50e`.
+- SHA-256 do manifesto testado: `82f42fb1652ce428bf19e8e4a5fa62f28c0228626209300496633ca799162360` (igual ao manifesto atual).
+- Dry-run: Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+- Importação: Import complete: 1 course, 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+- `is_published` após a importação: `false` (curso despublicado); simulado completo de 50 questões pelos pesos: 10/10/15/15.
+- Segunda importação sem `-replace`: recusada (código de saída 1, "course slug already exists; refusing non-additive import"); contagens inalteradas, 0 duplicatas
+- Log: `validacao/ensaio-importacao.log`
 
 ## 6. Fontes
 

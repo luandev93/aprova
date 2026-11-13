@@ -1,3 +1,10 @@
+== identificação ==
+data_utc|2026-11-13T19:06:05Z
+sha_conteudo|d979d9a327ac65514b85610ec5cba522c4f8c50e
+manifesto|agente-transito-trindade-pe-2026.json
+manifesto_sha256|82f42fb1652ce428bf19e8e4a5fa62f28c0228626209300496633ca799162360
+importador_sha|content/auxiliar-administrativo-trindade-2026@7d52026ec554431ae6a9b7525129ce04c5f96b6a
+postgres|16.15 (Ubuntu 16.15-0ubuntu0.24.04.1)
 == banco isolado ==
 DROP DATABASE
 CREATE DATABASE
@@ -9,10 +16,10 @@ CREATE DATABASE
   000005_student_experience.up.sql
   000006_avatar.up.sql
   000007_question_bank.up.sql
-psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000007_question_bank.up.sql:11: NOTA:  restrição "questions_source_type_check" da relação "questions" não existe, ignorando
-psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000007_question_bank.up.sql:18: NOTA:  restrição "questions_difficulty_check" da relação "questions" não existe, ignorando
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig/000007_question_bank.up.sql:11: NOTICE:  constraint "questions_source_type_check" of relation "questions" does not exist, skipping
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig/000007_question_bank.up.sql:18: NOTICE:  constraint "questions_difficulty_check" of relation "questions" does not exist, skipping
   000008_content_taxonomy.up.sql
-psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000008_content_taxonomy.up.sql:42: NOTA:  a coluna "difficulty" da relação "questions" já existe, ignorada
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig/000008_content_taxonomy.up.sql:42: NOTICE:  column "difficulty" of relation "questions" already exists, skipping
   000009_mock_exams.up.sql
   000010_acs_exam_weights.up.sql
   000011_acs_exam_date.up.sql
@@ -29,7 +36,7 @@ psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000008_content_taxonomy.up.s
   000022_student_payment_status.up.sql
   000023_user_active_status.up.sql
   000024_mock_exam_feedback_mode.up.sql
-psql:/mnt/ssd/work/rehearsal/apps/api/db/migrations/000024_mock_exam_feedback_mode.up.sql:5: NOTA:  restrição "mock_exams_feedback_mode_check" da relação "mock_exams" não existe, ignorando
+psql:/tmp/claude-0/-home-user-aprova/1e5c56cb-f84e-5582-a14c-6b1fbd4a6144/scratchpad/mig/000024_mock_exam_feedback_mode.up.sql:5: NOTICE:  constraint "mock_exams_feedback_mode_check" of relation "mock_exams" does not exist, skipping
   000025_single_active_login.up.sql
   000026_medico_plantonista_exu_module.up.sql
   000027_student_payment_status_test.up.sql
@@ -54,4 +61,43 @@ gabarito_sem_topico|0
 aulas_com_carrossel|88
 min_questoes_aula|6
 max_questoes_aula|28
+== curso, módulo e pesos ==
+is_published|false
+modulo|agente-transito
+questoes_distintas_no_curso|1010
+questoes_sem_5_alternativas|0
+peso|Língua Portuguesa|20.00|9|200
+peso|Informática|20.00|15|140
+peso|Conhecimentos Profissionais — Código de Trânsito Brasileiro|30.00|37|415
+peso|Resoluções do CONTRAN|30.00|27|255
+== distribuição do simulado completo de 50 questões pelos pesos ==
+distribuicao|10/10/15/15
+== migration 000029 reaplicada (idempotência) ==
+reaplicada sem erro
+== segunda importação, sem -replace ==
+Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)
+2026/11/13 19:06:08 import failed: course slug "agente-transito-trindade-pe-2026" already exists; refusing non-additive import
+codigo_de_saida|1
+contagem_antes|1|4|88|1010|5050|1010
+contagem_depois|1|4|88|1010|5050|1010
+duplicatas|0 (segunda tentativa recusada; contagens inalteradas)
+is_published_apos_segunda_tentativa|false
 == fim ==
+== acesso (ferramentas/ensaio_acesso.sql; transação desfeita) ==
+1_sem_liberacao_e_despublicado|0
+2_modulo_liberado_curso_despublicado|0
+3_modulo_liberado_curso_publicado|1
+4_aulas_visiveis|88
+5_questoes_de_carrossel_com_gabarito_e_comentario|1010
+6_questoes_por_disciplina_para_simulado|Língua Portuguesa|200
+6_questoes_por_disciplina_para_simulado|Informática|140
+6_questoes_por_disciplina_para_simulado|Conhecimentos Profissionais — Código de Trânsito Brasileiro|415
+6_questoes_por_disciplina_para_simulado|Resoluções do CONTRAN|255
+7_modulo_revogado_curso_publicado|0
+8_is_published_apos_rollback|f
+9_usuario_de_ensaio_remanescente|0
+== testes Go da aplicação de referência (7d52026) em banco migrado até a 000029 ==
+internal/contentimport|ok
+internal/httpserver|27 PASS, 1 FAIL (TestMockExamAnswerAndSubmit, mock_exams_test.go:398: simulado tradicional não concluído expõe correct_count; falha determinística, independente do conteúdo deste curso)
+== conteúdo importado x manifesto ==
+enunciado_e_alternativa_correta_identicos|sim (1010 questões)

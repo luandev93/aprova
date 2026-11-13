@@ -158,7 +158,7 @@ def main():
         linhas.append(f"- SHA-256 do manifesto testado: `{ensaio.get('manifesto_sha256', 'n/d')}`" + (" (igual ao manifesto atual)." if mesmo else f". **O manifesto atual tem outro hash (`{sha_atual}`): repetir o ensaio.**"))
         linhas.append(f"- Dry-run: {ensaio.get('dry_run', 'n/d')}")
         linhas.append(f"- Importação: {ensaio.get('import', 'n/d')}")
-        linhas.append(f"- Curso despublicado após a importação: {ensaio.get('is_published', 'n/d')}.")
+        linhas.append(f"- `is_published` após a importação: `{ensaio.get('is_published', 'n/d')}` (curso despublicado); simulado completo de 50 questões pelos pesos: {ensaio.get('distribuicao_simulado_completo_50', 'n/d')}.")
         linhas.append(f"- Segunda importação sem `-replace`: {ensaio.get('segunda_importacao', 'n/d')}")
         linhas.append(f"- Log: `{ensaio.get('log', 'validacao/ensaio-importacao.log')}`")
     else:

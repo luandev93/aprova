@@ -1,0 +1,18 @@
+{
+ "data_utc": "2026-11-13T19:06:05Z",
+ "sha_conteudo": "d979d9a327ac65514b85610ec5cba522c4f8c50e",
+ "manifesto_sha256": "82f42fb1652ce428bf19e8e4a5fa62f28c0228626209300496633ca799162360",
+ "importador_sha": "content/auxiliar-administrativo-trindade-2026@7d52026ec554431ae6a9b7525129ce04c5f96b6a",
+ "postgres": "16.15",
+ "dry_run": "Manifest valid: 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)",
+ "import": "Import complete: 1 course, 4 subject(s), 88 lesson(s), 1010 question(s), 5050 option(s)",
+ "invariantes": "1 curso, 4 disciplinas, 88 aulas, 1.010 questões, 5.050 alternativas, 88 aulas com carrossel, 0 questões sem resposta única, 0 sem aula",
+ "is_published": "false",
+ "modulo": "agente-transito",
+ "distribuicao_simulado_completo_50": "10/10/15/15",
+ "segunda_importacao": "recusada (código de saída 1, \"course slug already exists; refusing non-additive import\"); contagens inalteradas, 0 duplicatas",
+ "conteudo_identico_ao_manifesto": "sim (1010 questões)",
+ "acesso": "curso invisível sem módulo liberado ou despublicado; visível com módulo liberado e curso publicado (88 aulas, 1.010 questões com gabarito e comentário); transação desfeita",
+ "testes_go": "contentimport ok; httpserver 27 PASS e 1 FAIL (TestMockExamAnswerAndSubmit), falha da aplicação de referência",
+ "log": "validacao/ensaio-importacao.log"
+}
