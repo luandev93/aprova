@@ -28,7 +28,7 @@ O requerimento é instruído com cópias (documento de identificação e CPF, ou
 
 ### 3.3 Conclusão (art. 53)
 
-Concluído o processo com a comprovação da clonagem, o órgão estadual ou do Distrito Federal insere "CL" ao final do VIN e do número do motor no registro do veículo original; cria novo registro no RENAVAM, com novo número e nova PIV; realiza novo emplacamento; retira os dados do proprietário do registro cujo VIN termine em CL, lançando a expressão "Registro de veículo clonado"; anota essa restrição; e dá baixa por clonagem nesse registro. Havendo gravame financeiro, a instituição credora é oficiada e responde exclusivamente pela inclusão da restrição sobre a nova placa; havendo restrição judicial ou "RFB", o juízo e a Receita Federal são informados.
+Concluído o processo com a comprovação da clonagem, o órgão estadual ou do Distrito Federal insere "CL" ao final do VIN e do número do motor no registro do veículo original; cria novo registro no RENAVAM, com novo número e nova PIV; realiza novo emplacamento; retira os dados do proprietário do registro cujo VIN termine em CL, lançando a expressão "Registro de veículo clonado"; anota essa restrição; e dá baixa por clonagem nesse registro. Havendo gravame financeiro, a instituição credora ou o responsável pelo gerenciamento eletrônico do gravame é oficiado para que a restrição financeira seja suspensa ou cancelada, e a instituição credora responde exclusivamente pela inclusão da restrição sobre a nova placa; havendo restrição judicial ou "RFB", o juízo e a Receita Federal são informados.
 
 ### 3.4 Débitos, migração e pontuação (arts. 54, 55 e 62)
 

@@ -24,7 +24,7 @@ A educação para o trânsito é promovida na pré-escola e nas escolas de 1º, 
 
 ### Arts. 77 e 78: saúde e prevenção
 
-O art. 77 confia ao Ministério da Saúde, mediante proposta do Contran, campanha nacional sobre as condutas a seguir nos primeiros socorros em sinistros de trânsito, permanente por intermédio do SUS. O art. 78 reúne os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública para desenvolver, por intermédio do Contran, programas de prevenção de sinistros; o parágrafo único repassa mensalmente ao Coordenador do Sistema Nacional de Trânsito até 5% do total dos valores arrecadados destinados à Seguridade Social dos prêmios do SPVAT.
+O art. 77 confia ao Ministério da Saúde, mediante proposta do Contran, campanha nacional sobre as condutas a seguir nos primeiros socorros em sinistros de trânsito, permanente por intermédio do SUS. O art. 78 reúne os Ministérios da Saúde, da Educação, do Trabalho e Emprego, dos Transportes e da Justiça e Segurança Pública para desenvolver, por intermédio do Contran, programas de prevenção de sinistros; o parágrafo único repassa mensalmente ao Coordenador do Sistema Nacional de Trânsito até 5% do total dos valores arrecadados destinados à Seguridade Social dos prêmios do SPVAT, para aplicação nesses programas e na divulgação do SPVAT.
 
 ### Arts. 77-A a 77-E: publicidade
 
@@ -38,7 +38,7 @@ A obrigação do art. 77-B exige a reunião de quatro elementos: peça publicit�
 
 ## Exceções
 
-O outdoor à margem de rodovia é a hipótese que amplia: qualquer produto, qualquer anunciante, inclusive institucional ou eleitoral, dentro ou fora da faixa de domínio. No art. 75, a gratuidade de difusão alcança apenas os serviços explorados pelo poder público. No art. 77-E, as sanções podem ser aplicadas isolada ou cumulativamente, conforme o regulamento, e a suspensão de qualquer outra propaganda do produto tem prazo de até sessenta dias, sem prejuízo da suspensão imediata da peça irregular.
+O outdoor à margem de rodovia é a hipótese que amplia: qualquer produto, qualquer anunciante, inclusive institucional ou eleitoral, dentro ou fora da faixa de domínio. No art. 75, a gratuidade de difusão alcança apenas os serviços explorados pelo poder público. O art. 77-E prevê três sanções para a publicidade em desacordo com os arts. 77-A a 77-D: advertência por escrito (inciso I); suspensão, nos veículos de divulgação da publicidade, de qualquer outra propaganda do produto, por até sessenta dias (inciso II); e multa de R$ 1.627,00 a R$ 8.135,00, cobrada do dobro até o quíntuplo na reincidência (inciso III). Pelo § 1º, as sanções podem ser aplicadas isolada ou cumulativamente, conforme o regulamento. Pelo § 2º, qualquer infração acarreta a imediata suspensão da veiculação da peça publicitária até que sejam cumpridas as exigências dos arts. 77-A a 77-D.
 
 ## Exemplos
 

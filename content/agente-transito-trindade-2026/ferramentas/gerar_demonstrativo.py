@@ -110,6 +110,8 @@ def main():
     linhas.append(f"- **{aulas} aulas** no banco e **{len(vinculos)} carrosséis** declarados, entre {minq} e {maxq} questões por aula.")
     linhas.append("- Vínculos em `vinculos/aulas-carrossel.json`; cada aula lista seus IDs em `aulas/<chave>.md`.")
     linhas.append(f"- Conferência de vínculos: {len(validacao_vinculos.get('erros', []))} erros e {len(validacao_vinculos.get('alertas', []))} alertas no último relatório gerado." if validacao_vinculos else "- Relatório de vínculos pendente.")
+    if "itens_em_aberto" in validacao_vinculos:
+        linhas.append(f"- Itens alertados: {validacao_vinculos.get('itens_alertados', 0)}; adjudicados em `vinculos/adjudicacoes.json`: {len(validacao_vinculos.get('itens_adjudicados', []))}; em aberto: **{len(validacao_vinculos['itens_em_aberto'])}**.")
     linhas.append("")
     linhas.append("| Disciplina | Aulas | Questões |")
     linhas.append("| --- | ---: | ---: |")
@@ -122,8 +124,15 @@ def main():
     for prefixo, disciplina in (("CTB", "Conhecimentos Profissionais — Código de Trânsito Brasileiro"), ("CON", "Resoluções do CONTRAN")):
         n = por_disc.get(disciplina, 0)
         linhas.append(f"- {prefixo}: {revisadas[prefixo]} de {n} itens cobertos no relatório de revisão.")
-    linhas.append(f"- Divergências abertas: **{sum(len(l.get('divergencias', [])) for l in cega.get('lotes', []))}**.")
-    linhas.append(f"- Flags registradas: {dict(flags) if flags else 'nenhuma'}.")
+    n_div = sum(len(l.get('divergencias', [])) for l in cega.get('lotes', []))
+    div_abertas = cega.get("divergencias_em_aberto")
+    sin_abertas = cega.get("sinalizacoes_em_aberto")
+    if div_abertas is None:
+        linhas.append(f"- Divergências abertas: **{n_div}**.")
+        linhas.append(f"- Flags registradas: {dict(flags) if flags else 'nenhuma'}.")
+    else:
+        linhas.append(f"- Divergências abertas: **{len(div_abertas)}** de {n_div} registrada(s); decisões em `revisao/adjudicacoes.json`.")
+        linhas.append(f"- Sinalizações editoriais abertas: **{len(sin_abertas or [])}** de {sum(flags.values())} registrada(s) ({dict(flags) if flags else 'nenhuma'}).")
     linhas.append(f"- Validação estrutural dos lotes: **{len(lotes.get('erros', []))} erros** e **{len(lotes.get('alertas', []))} alertas**; os alertas são de extensão/comentário e estão listados em `validacao/relatorio-lotes.json`.")
     linhas.append(f"- Duplicidade de enunciados: **{dup}** repetição(ões) exata(s).")
     linhas.append(f"- Distribuição do gabarito A–E: {dict(pos)}; a correta é a alternativa mais longa em {longest}/{allq} ({round(100*longest/max(allq,1),1)}%).")
@@ -139,11 +148,18 @@ def main():
     linhas.append("")
     linhas.append("## 5. Ensaio de importação")
     linhas.append("")
+    import hashlib
+    mpath = os.path.join(ROOT, "manifest", "agente-transito-trindade-pe-2026.json")
+    sha_atual = hashlib.sha256(open(mpath, "rb").read()).hexdigest() if os.path.exists(mpath) else "n/d"
     if ensaio:
-        linhas.append(f"- Ambiente: PostgreSQL isolado, migrations de `apps/api/db/migrations`, importador `content-import` do APROVA.")
+        mesmo = ensaio.get("manifesto_sha256") == sha_atual
+        linhas.append(f"- Ambiente: PostgreSQL {ensaio.get('postgres', 'n/d')} isolado, migrations 000001 a 000029, importador `content-import` do APROVA ({ensaio.get('importador_sha', 'n/d')}).")
+        linhas.append(f"- SHA do conteúdo testado: `{ensaio.get('sha_conteudo', 'n/d')}`.")
+        linhas.append(f"- SHA-256 do manifesto testado: `{ensaio.get('manifesto_sha256', 'n/d')}`" + (" (igual ao manifesto atual)." if mesmo else f". **O manifesto atual tem outro hash (`{sha_atual}`): repetir o ensaio.**"))
         linhas.append(f"- Dry-run: {ensaio.get('dry_run', 'n/d')}")
         linhas.append(f"- Importação: {ensaio.get('import', 'n/d')}")
-        linhas.append(f"- Invariantes: {ensaio.get('invariantes', 'n/d')}")
+        linhas.append(f"- Curso despublicado após a importação: {ensaio.get('is_published', 'n/d')}.")
+        linhas.append(f"- Segunda importação sem `-replace`: {ensaio.get('segunda_importacao', 'n/d')}")
         linhas.append(f"- Log: `{ensaio.get('log', 'validacao/ensaio-importacao.log')}`")
     else:
         linhas.append("Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). A geração deste demonstrativo não executa o ensaio.")
@@ -158,7 +174,11 @@ def main():
     linhas.append("## 7. Pendências editoriais")
     linhas.append("")
     linhas.append("- Conferir caderno e gabarito oficiais quando um item do corpus histórico for selecionado para o curso.")
-    linhas.append("- Fechar a revisão dos itens novos ainda sem evidência e os alertas de conteúdo. Preservar a validação de origem do acervo reaproveitado.")
+    abertos = len(validacao_vinculos.get("itens_em_aberto", [])) if "itens_em_aberto" in validacao_vinculos else None
+    if abertos is None or abertos or (div_abertas or sin_abertas):
+        linhas.append("- Fechar as divergências, sinalizações e alertas de vínculo ainda em aberto. Preservar a validação de origem do acervo reaproveitado.")
+    else:
+        linhas.append("- Revisão cega e alertas de vínculo adjudicados; decisões em `revisao/adjudicacoes.json` e `vinculos/adjudicacoes.json`. A revisão das seis autorais de Português e Informática está em `revisao/autorais-portugues-informatica.json`.")
     linhas.append("- Publicação em produção: etapa separada, fora desta branch.")
     linhas.append("")
 

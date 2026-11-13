@@ -22,6 +22,20 @@ LOG="$OUT/ensaio-importacao.log"
 mkdir -p "$OUT"
 : > "$LOG"
 
+SLUG="${SLUG:-agente-transito-trindade-pe-2026}"
+GIT_SHA="${GIT_SHA:-$(git rev-parse HEAD)}"
+MANIFEST_SHA256="$(sha256sum "$MANIFEST" | cut -d' ' -f1)"
+IMPORTER_SHA="${IMPORTER_SHA:-n/d}"
+URL="postgresql://${PGUSER}@${PGHOST}:${PGPORT}/${DB}?sslmode=disable"
+
+echo "== identificação ==" | tee -a "$LOG"
+echo "data_utc|$(date -u +%Y-%m-%dT%H:%M:%SZ)" | tee -a "$LOG"
+echo "sha_conteudo|$GIT_SHA" | tee -a "$LOG"
+echo "manifesto|$(basename "$MANIFEST")" | tee -a "$LOG"
+echo "manifesto_sha256|$MANIFEST_SHA256" | tee -a "$LOG"
+echo "importador_sha|$IMPORTER_SHA" | tee -a "$LOG"
+echo "postgres|$(psql -d postgres -Atc 'show server_version')" | tee -a "$LOG"
+
 echo "== banco isolado ==" | tee -a "$LOG"
 psql -d postgres -c "DROP DATABASE IF EXISTS $DB;" >>"$LOG" 2>&1
 psql -d postgres -c "CREATE DATABASE $DB;" >>"$LOG" 2>&1
@@ -70,5 +84,41 @@ UNION ALL SELECT 'max_questoes_aula', max(n) FROM (
   SELECT lesson_id, count(*) n FROM lesson_questions GROUP BY lesson_id
 ) z;
 " | tee -a "$LOG"
+
+echo "== curso, módulo e pesos ==" | tee -a "$LOG"
+psql -d "$DB" -At -F'|' -c "
+SELECT 'is_published', c.is_published::text FROM courses c WHERE c.slug = '$SLUG'
+UNION ALL SELECT 'modulo', coalesce(m.slug, 'SEM MODULO') FROM courses c LEFT JOIN modules m ON m.id = c.module_id WHERE c.slug = '$SLUG'
+UNION ALL SELECT 'questoes_distintas_no_curso', count(DISTINCT lq.question_id)::text FROM courses c JOIN subjects s ON s.course_id = c.id JOIN lessons l ON l.subject_id = s.id JOIN lesson_questions lq ON lq.lesson_id = l.id WHERE c.slug = '$SLUG'
+UNION ALL SELECT 'questoes_sem_5_alternativas', count(*)::text FROM (SELECT question_id FROM question_options GROUP BY question_id HAVING count(*) <> 5) x;
+" | tee -a "$LOG"
+psql -d "$DB" -At -F'|' -c "
+SELECT 'peso', s.title, s.exam_weight_percent, count(DISTINCT l.id), count(DISTINCT lq.question_id)
+FROM courses c JOIN subjects s ON s.course_id = c.id JOIN lessons l ON l.subject_id = s.id
+JOIN lesson_questions lq ON lq.lesson_id = l.id WHERE c.slug = '$SLUG' GROUP BY s.title, s.exam_weight_percent, s.position ORDER BY s.position;
+" | tee -a "$LOG"
+
+contagem() {
+  psql -d "$DB" -At -F'|' -c "SELECT (SELECT count(*) FROM courses), (SELECT count(*) FROM subjects), (SELECT count(*) FROM lessons), (SELECT count(*) FROM questions), (SELECT count(*) FROM question_options), (SELECT count(*) FROM lesson_questions);"
+}
+
+echo "== migration 000029 reaplicada (idempotência) ==" | tee -a "$LOG"
+ANTES=$(contagem)
+psql -v ON_ERROR_STOP=1 -d "$DB" -q -f "$MIGRATIONS/000029_agente_transito_module.up.sql" >>"$LOG" 2>&1 && echo "reaplicada sem erro" | tee -a "$LOG"
+
+echo "== segunda importação, sem -replace ==" | tee -a "$LOG"
+set +e
+SEGUNDA=$(DATABASE_URL="$URL" "$IMPORTER" -file "$MANIFEST" 2>&1)
+RC=$?
+set -e
+echo "$SEGUNDA" | tee -a "$LOG"
+echo "codigo_de_saida|$RC" | tee -a "$LOG"
+DEPOIS=$(contagem)
+echo "contagem_antes|$ANTES" | tee -a "$LOG"
+echo "contagem_depois|$DEPOIS" | tee -a "$LOG"
+if [ "$RC" -eq 0 ]; then echo "FALHA: a segunda importação não foi recusada" | tee -a "$LOG"; exit 1; fi
+if [ "$ANTES" != "$DEPOIS" ]; then echo "FALHA: a segunda tentativa alterou as contagens" | tee -a "$LOG"; exit 1; fi
+echo "duplicatas|0 (segunda tentativa recusada; contagens inalteradas)" | tee -a "$LOG"
+psql -d "$DB" -At -F'|' -c "SELECT 'is_published_apos_segunda_tentativa', is_published::text FROM courses WHERE slug = '$SLUG';" | tee -a "$LOG"
 
 echo "== fim ==" | tee -a "$LOG"

@@ -4,21 +4,28 @@
  "metodo": "Para cada ponto: leitura das questões do carrossel com o mesmo dispositivo, comparação da regra cobrada com o texto da aula e conferência do trecho da aula contra a fonte oficial em referencias/fontes/.",
  "resultado": {
   "pontos": 38,
-  "falso_positivo": 15,
-  "parcial": 4,
+  "falso_positivo": 13,
+  "parcial": 6,
   "sem_questao": 19,
-  "aulas_ajustadas": []
+  "aulas_ajustadas": [
+   "CTB-14",
+   "CTB-19",
+   "CTB-33",
+   "CTB-37",
+   "CON-11",
+   "CON-25"
+  ]
  },
- "conclusao": "Em nenhum ponto faltava condição, exceção ou prazo no texto da aula; nenhuma aula foi alterada. Os alertas reais são de cobertura do carrossel (ponto ensinado e não cobrado), não de aula.",
+ "conclusao": "Conferência de fidelidade ao texto oficial em 13/11/2026 levou a complementar seis aulas com condições que faltavam. As decisões vigentes por ponto estão em vinculos/adjudicacoes.json e são anexadas a validacao/vinculos.json pelo conferidor.",
  "itens": [
   {
    "aula": "CTB-05",
    "dispositivo": "art. 26, I e II",
-   "classificacao": "FALSO_POSITIVO",
+   "classificacao": "PARCIAL",
    "questoes": [
     "AT-CTB-045"
    ],
-   "nota": "questão cobra o dever de abstenção do inciso I; aula traz os incisos I e II"
+   "nota": "AT-CTB-045 cobra só o inciso I; o inciso II está na aula, sem questão."
   },
   {
    "aula": "CTB-13",
@@ -50,11 +57,11 @@
   {
    "aula": "CTB-14",
    "dispositivo": "art. 77-E",
-   "classificacao": "FALSO_POSITIVO",
+   "classificacao": "PARCIAL",
    "questoes": [
     "AT-CTB-150"
    ],
-   "nota": "multa, dobro até quíntuplo e aplicação isolada ou cumulativa cobrados e ensinados"
+   "nota": "AT-CTB-150 cobra só a multa do inciso III; advertência, suspensão e §§ 1º e 2º estão na aula (complementada), sem questão."
   },
   {
    "aula": "CTB-16",

@@ -19,6 +19,7 @@ Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aul
 - **88 aulas** no banco e **88 carrosséis** declarados, entre 6 e 28 questões por aula.
 - Vínculos em `vinculos/aulas-carrossel.json`; cada aula lista seus IDs em `aulas/<chave>.md`.
 - Conferência de vínculos: 0 erros e 27 alertas no último relatório gerado.
+- Itens alertados: 52; adjudicados em `vinculos/adjudicacoes.json`: 52; em aberto: **0**.
 
 | Disciplina | Aulas | Questões |
 | --- | ---: | ---: |
@@ -32,8 +33,8 @@ Questões únicas: cada ID aparece uma vez no manifesto; questões usadas em aul
 - Revisão cega registrada: **669/670** respostas coincidiram (99.9%).
 - CTB: 415 de 415 itens cobertos no relatório de revisão.
 - CON: 255 de 255 itens cobertos no relatório de revisão.
-- Divergências abertas: **0**. A divergência histórica foi adjudicada.
-- Sinalizações editoriais abertas na revisão cega: **0**. As decisões estão preservadas em `validacao/revisao-cega.json`.
+- Divergências abertas: **0** de 1 registrada(s); decisões em `revisao/adjudicacoes.json`.
+- Sinalizações editoriais abertas: **0** de 13 registrada(s) ({'OBVIA': 8, 'AMBIGUA': 2, 'DUPLICADA': 2, 'ERRO_MATERIAL': 1}).
 - Validação estrutural dos lotes: **0 erros** e **11 alertas**; os alertas são de extensão/comentário e estão listados em `validacao/relatorio-lotes.json`.
 - Duplicidade de enunciados: **0** repetição(ões) exata(s).
 - Distribuição do gabarito A–E: {'D': 198, 'B': 217, 'C': 207, 'E': 179, 'A': 209}; a correta é a alternativa mais longa em 337/1010 (33.4%).
@@ -51,7 +52,7 @@ Estrutura 10/10/15/15; pesos por acerto 2,0 / 1,4 / 2,7 / 1,7; mínimo de 50 pon
 
 ## 5. Ensaio de importação
 
-Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). O ensaio registrado é anterior a esta regeneração. Repetir a importação isolada com o manifesto de SHA-256 `a155855a914a18fca28107bc2c32781a85e363c0b10948638a7dc41023074b6a`.
+Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). A geração deste demonstrativo não executa o ensaio.
 
 ## 6. Fontes
 
@@ -63,5 +64,5 @@ Consulte o [log versionado do ensaio](validacao/ensaio-importacao.log). O ensaio
 ## 7. Pendências editoriais
 
 - Conferir caderno e gabarito oficiais quando um item do corpus histórico for selecionado para o curso.
-- Conferir os 27 alertas de sobreposição textual nas aulas e registrar as decisões de cobertura. A revisão das seis autorais de Português e Informática está em `revisao/autorais-portugues-informatica.json`.
+- Revisão cega e alertas de vínculo adjudicados; decisões em `revisao/adjudicacoes.json` e `vinculos/adjudicacoes.json`. A revisão das seis autorais de Português e Informática está em `revisao/autorais-portugues-informatica.json`.
 - Publicação em produção: etapa separada, fora desta branch.

@@ -166,7 +166,7 @@
  },
  "vinculos_reaproveitadas": {
   "fonte": "validacao/vinculos.json",
-  "nota": "Aulas e questões reaproveitadas não foram alteradas; conferido apenas o vínculo.",
+  "nota": "Decisões vigentes por questão em vinculos/adjudicacoes.json: 10 ensinadas e 4 ensinadas em parte; aulas e questões reaproveitadas não foram alteradas.",
   "itens": [
    {
     "id": "APROVA-AUX-POR-INTERP-038",
@@ -265,15 +265,15 @@
    },
    {
     "id": "AT-POR-002",
-    "resultado": "pendente",
-    "motivo": "A aula POR-02 ensina a relação de causa com \"porque\" e não exemplifica \"como\" causal. A aula é reaproveitada e não foi alterada; trocar o conectivo da questão a tornaria repetição de APROVA-AUX-POR-COES-013. Decisão: acrescentar \"como (= já que)\" à lista da aula de origem ou aceitar a questão como inferência pelo contexto."
+    "resultado": "corrigido",
+    "motivo": "Comando reescrito para cobrar a relação lógica entre os fatos (POR-02, seções 2 e 6), e não o valor do conectivo \"como\"; comentário passa a parafrasear com \"porque\", conectivo que a aula ensina. Gabarito (causa) e alternativas inalterados. Aula reaproveitada não foi tocada."
    }
   ]
  },
  "vinculos_ctb_contran": {
   "fonte": "validacao/vinculos.json",
   "detalhe": "validacao/vinculos-adjudicacao.json",
-  "nota": "38 pontos ensinados sem questão correspondente no carrossel; nenhuma aula precisou de acréscimo.",
+  "nota": "Decisões vigentes por ponto em vinculos/adjudicacoes.json (38 pontos, todos adjudicados; seis aulas complementadas).",
   "itens": [
    {
     "aula": "CTB-05",

@@ -38,6 +38,20 @@ def main():
         for l in s["lessons"]:
             aulas[l["key"]] = {"subject": s["title"], "title": l["title"], "questions": l["questions"]}
     erros, alertas = [], []
+    # Decisões editoriais sobre alertas já analisados (vinculos/adjudicacoes.json).
+    adj_path = os.path.join(ROOT, "vinculos", "adjudicacoes.json")
+    adj = json.load(open(adj_path, encoding="utf-8")) if os.path.exists(adj_path) else {}
+    adj_pontos = adj.get("pontos", {})
+    adj_questoes = adj.get("questoes", {})
+    adjudicados, em_aberto = [], []
+
+    def registrar(aula, tipo, chave, decisao):
+        item = {"aula": aula, "tipo": tipo, "item": chave}
+        if decisao:
+            item["adjudicacao"] = decisao
+            adjudicados.append(item)
+        else:
+            em_aberto.append(item)
     vistos = {}
     cobertura = []
     for key, ids in vinc.items():
@@ -81,12 +95,16 @@ def main():
                     break
             if not coberto:
                 sem.append(p)
+        for p in sem:
+            registrar(key, "ponto_sem_questao", p, adj_pontos.get(f"{key}|{p}"))
         if sem:
             alertas.append(f"{key}: {len(sem)} ponto(s) sem questão com sobreposição suficiente: {sem[:3]}")
         # questões sem conteúdo na aula
         md = next((l["content_markdown"] for s in banco["subjects"] for l in s["lessons"] if l["key"] == key), "")
         lt = toks(md)
         fracas = [q["id"] for q in aula["questions"] if jac(lt, toks(q["statement"] + " " + q["explanation"])) < 0.02]
+        for qid in fracas:
+            registrar(key, "questao_baixa_sobreposicao", qid, adj_questoes.get(qid))
         if fracas:
             alertas.append(f"{key}: {len(fracas)} questão(ões) com baixa sobreposição com o texto da aula: {fracas[:5]}")
         cobertura.append({"aula": key, "questoes": len(ids), "pontos": len(pontos), "pontos_sem_questao": len(sem)})
@@ -101,12 +119,16 @@ def main():
         "questoes_vinculadas": sum(len(v) for v in vinc.values()),
         "erros": erros,
         "alertas": alertas,
+        "itens_alertados": len(adjudicados) + len(em_aberto),
+        "itens_em_aberto": em_aberto,
+        "itens_adjudicados": adjudicados,
         "cobertura": cobertura,
     }
     os.makedirs(os.path.join(ROOT, "validacao"), exist_ok=True)
     json.dump(out, open(os.path.join(ROOT, "validacao", "vinculos.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"aulas: {len(aulas)}; com carrossel: {len(vinc)}; questões vinculadas: {out['questoes_vinculadas']}")
     print(f"erros: {len(erros)}; alertas: {len(alertas)}")
+    print(f"itens alertados: {len(adjudicados) + len(em_aberto)}; adjudicados: {len(adjudicados)}; em aberto: {len(em_aberto)}")
     for e in erros[:20]:
         print("ERRO", e)
     for a in alertas[:15]:
