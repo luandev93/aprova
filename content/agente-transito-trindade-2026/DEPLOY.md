@@ -63,3 +63,9 @@ A linhagem de referência do ensaio inclui as migrations `000001`–`000028` e o
 ## Conferência dos simulados
 
 No commit `04cea3aa`, os quatro simulados contêm 200 IDs distintos e cobrem os 88 tópicos de aula. Os enunciados, textos das alternativas, respostas corretas e comentários coincidem com os arquivos editoriais nesse SHA. Repetir a geração e a conferência se um item selecionado for alterado.
+
+## Reprodução do pacote
+
+A partir do commit `2dadbfa`, a reconstrução local reproduziu byte a byte o manifesto, o banco consolidado, os vínculos e os quatro cadernos versionados. O manifesto reproduzido tem SHA-256 `c568c85ee9bb3d69339582eb2273cf964fbe5651b6f394ef033dfa45ec091535`.
+
+O [log versionado](validacao/ensaio-importacao.log) registra o ensaio em PostgreSQL isolado. Como o log disponível não inclui o hash do manifesto, registrar juntos o SHA final da branch, o SHA-256 do manifesto e o log na próxima execução, após as correções editoriais. A reprodução dos arquivos acima foi local e não executou o importador.
