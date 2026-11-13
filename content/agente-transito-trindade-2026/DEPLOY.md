@@ -1,6 +1,6 @@
 # Deploy — Agente de Trânsito — Trindade/PE 2026
 
-Estado: **pronto para deploy, curso despublicado** (`is_published: false`).
+Estado: **ensaio isolado registrado e manifesto com `is_published: false`**. A execução em produção cabe ao DSH após o fechamento editorial.
 
 ## Situação da branch em relação à base de destino
 
@@ -9,14 +9,11 @@ A branch `content/agente-transito-trindade-2026` fornece **conteúdo + a migrati
 `000001` e `000002` no diretório `apps/api/db/migrations/`, sem o comando
 `content-import` nem as migrations `000003`–`000028`.
 
-A base de destino (produção) já possui as migrations `000001`–`000028` e o
-comando `content-import` (linhagem `content/auxiliar-administrativo-trindade-2026`,
-commit `7d52026e`). O deploy deve ocorrer **sobre essa linhagem**, não como
-checkout isolado da branch de conteúdo.
+A linhagem de referência do ensaio inclui as migrations `000001`–`000028` e o comando `content-import` do release do Auxiliar Administrativo (`7d52026e`). Antes de executar em produção, conferir o SHA da aplicação implantada, a versão real em `schema_migrations` e se `000029` está livre nessa linhagem. Em caso de colisão, reconciliar a numeração com a base de destino.
 
 ## Passos de deploy
 
-1. Levar `apps/api/db/migrations/000029_agente_transito_module.up.sql` para o
+1. Conferir o SHA final do conteúdo, o hash do manifesto usado no ensaio, a versão das migrations e a existência prévia do slug `agente-transito-trindade-pe-2026`. Levar `apps/api/db/migrations/000029_agente_transito_module.up.sql` para o
    diretório de migrations da base de destino, imediatamente após a `000028`.
 2. Aplicar a migration:
    ```bash
@@ -34,7 +31,7 @@ checkout isolado da branch de conteúdo.
    content-import -file content/agente-transito-trindade-2026/manifest/agente-transito-trindade-pe-2026.json
    ```
    O curso entra com `is_published: false`.
-5. Publicar depois, no admin (etapa separada, fora desta branch).
+5. Conferir 4 disciplinas, 88 aulas, 1.010 questões e 5.050 alternativas, carrosséis, pesos e acesso com uma conta de teste. Validar a publicação e a liberação pelo admin conforme a autorização do proprietário.
 
 ## Segurança (preservação de cursos e histórico dos alunos)
 
@@ -46,21 +43,23 @@ checkout isolado da branch de conteúdo.
   `question_topics`, `question_options` e `question_sources`. Não altera
   `users`, `subscriptions`, `study_time`, progresso ou tentativas de simulado.
 - Reimportar sem `-replace` recusa (`course slug already exists; refusing
-  non-additive import`) — **não gera duplicatas**. Com `-replace`, substitui a
-  árvore do mesmo slug de forma limpa (mesmas contagens, sem duplicatas).
+  non-additive import`) e preserva a árvore existente. Se o slug já estiver presente, conferir se a importação anterior corresponde ao SHA pretendido. Para ajustes após publicação, preservar as referências usadas pelo histórico dos alunos.
 
 ## Ressalvas
 
 - A migration `000029` não possui `.down.sql` (rollback não automatizado). É
-  forward-only; uma reversão exigiria remoção manual do módulo/curso.
+  forward-only. Para conter um incidente de acesso, despublique o curso pelo admin e preserve os registros.
 - Revisão cega concluída sobre as 670 questões autorais CTB/CONTRAN: 669/670
-  (99,9%). Uma divergência aberta (`AT-CTB-020`, lote CTB-02): adjudicada como
+  (99,9%). O relatório histórico mantém uma divergência (`AT-CTB-020`, lote CTB-02), adjudicada como
   erro do revisor — o gabarito ("turismo" fora da composição do art. 10) está
   correto. A divergência `AT-CTB-314` (lote CTB-28) era erro de gabarito no
   draft (apontava "infração leve com multa de 50%" como a afirmativa incorreta;
   a incorreta é "cruzar pistas em viadutos, pontes ou túneis" — art. 254, II) e
   foi corrigida nesta sessão. A questão `AT-CTB-056` (lote CTB-05) recebeu flag
-  `AMBIGUA` (duas alternativas indefensáveis) para revisão de redação; não afeta
-  o gabarito.
+  `AMBIGUA` para revisão da redação. Conferir o fechamento desse item e dos demais alertas editoriais no SHA final.
 - Alertas cosméticos de extensão de comentário/alternativa em
   `validacao/relatorio-lotes.json` (11 alertas, 0 erros) não bloqueiam o deploy.
+
+## Conferência dos simulados
+
+No commit `04cea3aa`, os quatro simulados contêm 200 IDs distintos e cobrem os 88 tópicos de aula. Os enunciados, textos das alternativas, respostas corretas e comentários coincidem com os arquivos editoriais nesse SHA. Repetir a geração e a conferência se um item selecionado for alterado.
