@@ -57,6 +57,14 @@ Os 88 carrosséis contêm 1.010 IDs distintos. Os 334 IDs dos bancos reaproveita
 
 Estrutura 10/10/15/15; pesos por acerto 2,0 / 1,4 / 2,7 / 1,7; mínimo de 50 pontos e pelo menos um acerto em cada disciplina. A correção está em `ferramentas/corrigir_simulado.py`.
 
+### Conferência dos simulados
+
+Os quatro cadernos versionados têm 50 questões cada, 200 IDs distintos no conjunto e gabaritos compatíveis por posição, ID e disciplina. Na comparação com os arquivos editoriais, quatro IDs apresentaram diferenças de conteúdo: AT-CTB-145, AT-CTB-103, AT-CON-068 e AT-CON-121.
+
+O gerador passou a priorizar tópicos menos usados nos cadernos anteriores. O corretor rejeita gabaritos de outro caderno e valores booleanos como resposta. Em teste local com o banco reconstruído dos arquivos editoriais, os quatro cadernos gerados tiveram 200 IDs distintos e cobriram 88 tópicos, contra 49 nos cadernos versionados. O teste conferiu aprovação com exatamente 50 pontos e acertos nas quatro disciplinas, reprovação com 86 pontos e zero em Informática, respostas em branco e rejeição de gabarito trocado.
+
+Os cadernos publicados na branch serão regenerados junto do banco consolidado final, incorporando a revisão editorial. O ensaio acima é do gerador e do corretor em execução local.
+
 ## 6. Ensaio de importação
 
 O [log versionado](validacao/ensaio-importacao.log) registra importação em banco isolado de 1 curso, 4 disciplinas, 88 aulas, 1.010 questões e 5.050 alternativas. Também registra 88 aulas com carrossel e zero questões sem aula ou sem resposta única. Repetir o ensaio quando o manifesto mudar.
