@@ -2,6 +2,23 @@
 
 Atualizado em 13/11/2026. Contagem do [corpus fornecido](referencias/corpus-igeduc-fornecido.txt) e dos exercícios autorais desta branch.
 
+## Reaproveitamento do acervo validado do APROVA
+
+Foram incorporadas **170 questões de Português** do Auxiliar Administrativo, com os IDs originais, cinco alternativas, gabarito e comentário. A seleção cobre sete tópicos previstos no Anexo II.F. O [arquivo de questões](reaproveitamento/portugues-auxiliar.json) registra a origem por tópico.
+
+| Tópico | Incorporadas |
+| --- | ---: |
+| Acentuação gráfica | 18 |
+| Coerência textual | 22 |
+| Coesão textual | 24 |
+| Concordância nominal | 26 |
+| Concordância verbal | 28 |
+| Ortografia oficial | 28 |
+| Pontuação | 24 |
+| **Total** | **170** |
+
+A matriz do Auxiliar registra outros 70 itens de Português (interpretação e crase) e 180 de Informática em tópicos também previstos no edital. Os arquivos individuais desses 250 itens ainda precisam ser localizados para incorporação. As 170 questões estão disponíveis na branch para seleção dos simulados. A contagem do piloto autoral abaixo continua própria.
+
 | Acervo recebido | Questões | Formato | Gabaritos informados |
 | --- | ---: | --- | --- |
 | Jati/CE | 50 | A–D | A 14 · B 8 · C 16 · D 12 |
@@ -20,7 +37,7 @@ A triagem estrutural confirmou a numeração consecutiva em cada bloco e uma mar
 | CONTRAN | 15 | 0 | 0 |
 | **Total** | **50** | **6** | **0** |
 
-Há **244 registros** no conjunto da branch, somando referência e produção própria. O piloto tem **6 de 50 rascunhos**. A aula de [Português](README.md) já explica pontos que coincidem com respostas dos exercícios. Na montagem do piloto, os itens devem ser apresentados com seu texto-base e o comentário após a resolução.
+Há **414 registros** na branch, somando 170 reaproveitados, 238 de referência e 6 autorais. O piloto tem **6 de 50 rascunhos**. A aula de [Português](README.md) já explica pontos que coincidem com respostas dos exercícios. Na montagem do piloto, os itens devem ser apresentados com seu texto-base e o comentário após a resolução.
 
 ## Informática — lote inicial
 
