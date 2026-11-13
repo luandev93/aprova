@@ -1,0 +1,320 @@
+{
+ "data": "2026-11-13",
+ "escopo": "Alertas de CTB e CONTRAN de validacao/vinculos.json. Todos são do tipo \"ponto ensinado sem questão com sobreposição suficiente\"; não há alerta de questão sem apoio na aula nessas disciplinas. O relatório lista só três pontos por aula; aqui estão os 38, recalculados com a regra de ferramentas/conferir_vinculos.py sobre os drafts.",
+ "metodo": "Para cada ponto: leitura das questões do carrossel com o mesmo dispositivo, comparação da regra cobrada com o texto da aula e conferência do trecho da aula contra a fonte oficial em referencias/fontes/.",
+ "resultado": {
+  "pontos": 38,
+  "falso_positivo": 15,
+  "parcial": 4,
+  "sem_questao": 19,
+  "aulas_ajustadas": []
+ },
+ "conclusao": "Em nenhum ponto faltava condição, exceção ou prazo no texto da aula; nenhuma aula foi alterada. Os alertas reais são de cobertura do carrossel (ponto ensinado e não cobrado), não de aula.",
+ "itens": [
+  {
+   "aula": "CTB-05",
+   "dispositivo": "art. 26, I e II",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CTB-045"
+   ],
+   "nota": "questão cobra o dever de abstenção do inciso I; aula traz os incisos I e II"
+  },
+  {
+   "aula": "CTB-13",
+   "dispositivo": "art. 68, §§ 2º e 3º, parte final",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "AT-CTB-133 cobra a regra de sentido, não as exceções (sinalização proibitiva e segurança comprometida); a aula ensina as duas"
+  },
+  {
+   "aula": "CTB-13",
+   "dispositivo": "art. 69, caput e incisos",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CTB-135",
+    "AT-CTB-136",
+    "AT-CTB-137"
+   ],
+   "nota": "cinquenta metros, sentido perpendicular, foco de pedestres e continuação da calçada cobrados e ensinados"
+  },
+  {
+   "aula": "CTB-14",
+   "dispositivo": "art. 78",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CTB-147"
+   ],
+   "nota": "cinco ministérios por intermédio do Contran e teto de 5% cobrados e ensinados"
+  },
+  {
+   "aula": "CTB-14",
+   "dispositivo": "art. 77-E",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CTB-150"
+   ],
+   "nota": "multa, dobro até quíntuplo e aplicação isolada ou cumulativa cobrados e ensinados"
+  },
+  {
+   "aula": "CTB-16",
+   "dispositivo": "art. 92 (vetado)",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [],
+   "nota": "dispositivo vetado: não há regra a cobrar; a aula apenas registra o veto"
+  },
+  {
+   "aula": "CTB-19",
+   "dispositivo": "art. 115, §§ 7º e 9º",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "aula ensina a dispensa do lacre e as placas temporárias do Judiciário e do Ministério Público; nenhuma questão cobra"
+  },
+  {
+   "aula": "CTB-21",
+   "dispositivo": "art. 136, IV a VI",
+   "classificacao": "PARCIAL",
+   "questoes": [
+    "AT-CTB-221"
+   ],
+   "nota": "questão cobra as lanternas (V); registrador (IV) e cintos (VI) estão na aula, sem questão"
+  },
+  {
+   "aula": "CTB-22",
+   "dispositivo": "art. 145",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CTB-235"
+   ],
+   "nota": "requisitos da categoria D cobrados e ensinados"
+  },
+  {
+   "aula": "CTB-23",
+   "dispositivo": "art. 159, §§ 7º, 8º, 10 e 12",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "AT-CTB-250 cobra os §§ 1º, 1º-A e 5º; registro único, quitação de débitos, validade e aviso de trinta dias estão na aula, sem questão"
+  },
+  {
+   "aula": "CTB-28",
+   "dispositivo": "art. 244, VI e § 3º",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CTB-306"
+   ],
+   "nota": "ressalva do semi-reboque homologado cobrada e ensinada"
+  },
+  {
+   "aula": "CTB-33",
+   "dispositivo": "art. 289, parágrafo único",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "AT-CTB-371 cobra só os incisos I e II; JARI única e novos colegiados estão na aula, sem questão"
+  },
+  {
+   "aula": "CTB-37",
+   "dispositivo": "art. 181, §§ 1º e 2º",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "penalidade preferencialmente após a remoção e calço de segurança estão na aula, sem questão"
+  },
+  {
+   "aula": "CON-05",
+   "dispositivo": "Res. 882/2021, art. 56",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "conceito de embarcador ensinado, sem questão"
+  },
+  {
+   "aula": "CON-05",
+   "dispositivo": "Res. 882/2021, arts. 64 e 65",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "revogações e vigência ensinadas, sem questão"
+  },
+  {
+   "aula": "CON-09",
+   "dispositivo": "Res. 918/2022, art. 8º",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-078"
+   ],
+   "nota": "rol de contratos, registro do possuidor e 180 dias cobrados e ensinados"
+  },
+  {
+   "aula": "CON-11",
+   "dispositivo": "Res. 918/2022, art. 23",
+   "classificacao": "PARCIAL",
+   "questoes": [
+    "AT-CON-097"
+   ],
+   "nota": "questão cobra o § 4º (juros desde o encerramento da instância); o cálculo pela SELIC do caput e dos §§ 1º e 2º está na aula, sem questão"
+  },
+  {
+   "aula": "CON-11",
+   "dispositivo": "Res. 918/2022, arts. 31 e 32",
+   "classificacao": "PARCIAL",
+   "questoes": [
+    "AT-CON-094"
+   ],
+   "nota": "questão cobra o refazimento do art. 31; o art. 32 está na aula, sem questão"
+  },
+  {
+   "aula": "CON-11",
+   "dispositivo": "Res. 918/2022, arts. 33, 36 e 38 a 40",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "antecipação do pagamento, prescrição e vigência ensinadas, sem questão"
+  },
+  {
+   "aula": "CON-14",
+   "dispositivo": "Res. 955/2022, art. 3º, parágrafo único",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "verificação periódica da amarração ensinada, sem questão"
+  },
+  {
+   "aula": "CON-18",
+   "dispositivo": "Res. 968/2022, art. 2º",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-165"
+   ],
+   "nota": "exceção dos tratores cobrada; os quatro grupos estão na aula"
+  },
+  {
+   "aula": "CON-18",
+   "dispositivo": "Res. 968/2022, art. 8º",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-171"
+   ],
+   "nota": "requisitos e locais de afixação da ETA cobrados e ensinados"
+  },
+  {
+   "aula": "CON-18",
+   "dispositivo": "Res. 968/2022, art. 13",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-174"
+   ],
+   "nota": "antecedência de trinta dias e identificação oculta fora do CAT cobradas e ensinadas"
+  },
+  {
+   "aula": "CON-19",
+   "dispositivo": "Res. 968/2022, art. 14, § 3º",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-177"
+   ],
+   "nota": "anulação da gravação deteriorada cobrada; os dois caracteres A estão na aula"
+  },
+  {
+   "aula": "CON-19",
+   "dispositivo": "Res. 968/2022, art. 14, §§ 7º e 8º",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "registro fotográfico e regulamentação do credenciamento ensinados, sem questão"
+  },
+  {
+   "aula": "CON-22",
+   "dispositivo": "Res. 969/2022, art. 6º, VI e VII",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "AT-CON-206 cobra só os incisos I e II; clonado e dublê estão na aula, sem questão"
+  },
+  {
+   "aula": "CON-23",
+   "dispositivo": "Res. 969/2022, art. 14",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "ensinado, sem questão"
+  },
+  {
+   "aula": "CON-23",
+   "dispositivo": "Res. 969/2022, art. 20, § 6º",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "AT-CON-215 cobra o inciso II e os §§ 1º a 5º; o bloqueio de acesso está na aula, sem questão"
+  },
+  {
+   "aula": "CON-23",
+   "dispositivo": "Res. 969/2022, art. 21, I a V",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "ensinado, sem questão"
+  },
+  {
+   "aula": "CON-23",
+   "dispositivo": "Res. 969/2022, art. 21, VII e VIII",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "ensinado, sem questão"
+  },
+  {
+   "aula": "CON-23",
+   "dispositivo": "Res. 969/2022, art. 22",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "ensinado, sem questão"
+  },
+  {
+   "aula": "CON-23",
+   "dispositivo": "Res. 969/2022, art. 24",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "ensinado, sem questão"
+  },
+  {
+   "aula": "CON-24",
+   "dispositivo": "Res. 969/2022, art. 35",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-223",
+    "AT-CON-224"
+   ],
+   "nota": "uso da PIV-Fab, comodato e solidariedade cobrados e ensinados"
+  },
+  {
+   "aula": "CON-24",
+   "dispositivo": "Res. 969/2022, arts. 41 e 43",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-225"
+   ],
+   "nota": "livro físico ou digital cobrado; escrituração antes da saída está na aula"
+  },
+  {
+   "aula": "CON-25",
+   "dispositivo": "Res. 969/2022, art. 53, §§ 1º a 3º",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "AT-CON-231 cobra os incisos I a VI; ofício à credora e comunicações estão na aula, sem questão"
+  },
+  {
+   "aula": "CON-25",
+   "dispositivo": "Res. 969/2022, art. 56, § 1º",
+   "classificacao": "FALSO_POSITIVO",
+   "questoes": [
+    "AT-CON-233"
+   ],
+   "nota": "hipóteses de exigência da PIV cobradas e ensinadas"
+  },
+  {
+   "aula": "CON-25",
+   "dispositivo": "Res. 969/2022, arts. 58 a 65",
+   "classificacao": "SEM_QUESTAO",
+   "questoes": [],
+   "nota": "a vigência aparece apenas em distrator de AT-CON-233; arts. 58, 59, 63 e 64 ensinados, sem questão"
+  },
+  {
+   "aula": "CON-25",
+   "dispositivo": "Res. 969/2022, art. 60",
+   "classificacao": "PARCIAL",
+   "questoes": [
+    "AT-CON-228"
+   ],
+   "nota": "questão cobra o inciso VI; a distinção entre QR Code arranhado (art. 221) e violado (art. 230, I) está na aula, sem questão"
+  }
+ ]
+}
