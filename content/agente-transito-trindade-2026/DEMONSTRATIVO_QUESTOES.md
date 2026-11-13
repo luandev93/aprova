@@ -22,7 +22,7 @@ O último estado da branch somava **420 registros**: 170 questões de Português
 | Resoluções do CONTRAN | 255 | 0 | 255 | 255 | 0 |
 | **Total** | **1.000** | **334** | **676** | **1.010** | **0** |
 
-Os 88 carrosséis contêm 1.010 IDs distintos. Os 334 IDs dos bancos reaproveitados estão vinculados aos tópicos correspondentes. A comparação das 170 questões da primeira seleção de Português confirmou preservação de enunciado, texto das alternativas, resposta correta e comentário.
+Os 88 carrosséis contêm 1.010 IDs distintos. Os 334 IDs dos bancos reaproveitados estão vinculados aos tópicos correspondentes. A comparação das 334 questões com os arquivos de origem fixados no commit `7d52026ec554431ae6a9b7525129ce04c5f96b6a` confirmou IDs, enunciados, comentários, ordem das alternativas e respostas corretas. As 24 aulas de Português e Informática preservam o corpo didático da origem. Título, referência de origem e seção de carrossel seguem o curso de destino.
 
 ## 3. Aulas e carrosséis
 
@@ -71,6 +71,6 @@ O [log versionado](validacao/ensaio-importacao.log) registra importação em ban
 ## 8. Pendências editoriais
 
 - Fechar as divergências, os alertas de conteúdo e a cobertura de revisão dos itens novos.
-- Reaproveitar as aulas validadas de Português e Informática quando a correspondência por tópico for direta. Complementar a aula apenas quando o carrossel de destino cobrar um ponto ainda ausente.
+- O reaproveitamento de Português e Informática está conferido. Nos arquivos editoriais, AT-INF-001 foi movida para o carrossel de Backup de dados (INF-03), e AT-POR-003 passou a incluir o texto-base. Regenerar os artefatos derivados e repetir o ensaio com o manifesto atualizado.
 - O corpus histórico segue como referência de estilo. Cruzar com o caderno e o gabarito oficiais quando um item for selecionado para uso no curso.
 - Publicação em produção: etapa separada, fora desta branch.
