@@ -46,11 +46,11 @@ A triagem estrutural confirmou a numeração consecutiva em cada bloco e uma mar
 | --- | ---: | ---: | ---: |
 | Português | 10 | 3 | 0 |
 | Informática | 10 | 3 | 0 |
-| CTB | 15 | 0 | 0 |
+| CTB | 15 | 6 | 0 |
 | CONTRAN | 15 | 0 | 0 |
-| **Total** | **50** | **6** | **0** |
+| **Total** | **50** | **12** | **0** |
 
-Há **414 registros** na branch, somando 170 reaproveitados, 238 de referência e 6 autorais. O piloto tem **6 de 50 rascunhos**. A aula de [Português](README.md) já explica pontos que coincidem com respostas dos exercícios. Na montagem do piloto, os itens devem ser apresentados com seu texto-base e o comentário após a resolução.
+Há **420 registros** na branch, somando 170 reaproveitados, 238 de referência e 12 autorais. O piloto tem **12 de 50 rascunhos**. A aula de [Português](README.md) já explica pontos que coincidem com respostas dos exercícios. Na montagem do piloto, os itens devem ser apresentados com seu texto-base e o comentário após a resolução.
 
 ## Informática — lote inicial
 
@@ -85,3 +85,5 @@ E. Assunto.
 - **INF-03 — A.** Cco oculta a lista de destinatários desse campo para os demais destinatários. Cc e Para exibem endereços. Responder a define o destino das respostas. Assunto identifica o tema da mensagem.
 
 O lote está em revisão. A próxima contagem deve manter separadas a triagem do corpus, a autoria e a aprovação editorial.
+
+O [lote inicial de CTB](aulas/ctb-lote-01.md) registra três aulas breves e os IDs das seis questões vinculadas.
