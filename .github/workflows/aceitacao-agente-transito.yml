@@ -68,7 +68,6 @@ jobs:
         run: |
           set -euo pipefail
           cd app/apps/api
-          go test ./internal/contentimport ./internal/httpserver
           go build -o "$RUNNER_TEMP/content-import" ./cmd/content-import
           cd "$GITHUB_WORKSPACE"
           "$RUNNER_TEMP/content-import" -dry-run -file "$COURSE/manifest/agente-transito-trindade-pe-2026.json" | tee "$COURSE/validacao/dry-run-ci.log"
@@ -102,6 +101,16 @@ jobs:
           fi
           cat /tmp/at-reimportacao.log
           grep -Eqi 'already exists|refusing non-additive' /tmp/at-reimportacao.log
+      - name: Testes Go em segundo banco PostgreSQL migrado
+        shell: bash
+        run: |
+          set -euo pipefail
+          psql -d postgres -v ON_ERROR_STOP=1 -c "CREATE DATABASE aprova_at_tests;"
+          for sql in app/apps/api/db/migrations/*.up.sql; do
+            psql -v ON_ERROR_STOP=1 -q -d aprova_at_tests -f "$sql"
+          done
+          cd app/apps/api
+          DATABASE_URL="postgres://aprova:aprova@127.0.0.1:5432/aprova_at_tests?sslmode=disable" go test ./internal/contentimport ./internal/httpserver | tee "$GITHUB_WORKSPACE/$COURSE/validacao/go-tests-ci.log"
       - name: Publicar evidencias do ensaio como artifact (sem producao)
         if: always()
         uses: actions/upload-artifact@v4
