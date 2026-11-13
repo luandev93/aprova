@@ -3,62 +3,22 @@
  "answers": [
   {
    "position": 1,
-   "id": "APROVA-AUX-INF-HWSW-003",
-   "subject": "Informática",
-   "correct_index": 3,
-   "explanation": "A RAM é usada como memória de trabalho e é volátil; SSD e HDD mantêm dados mesmo sem alimentação. A principal armadilha é confundir memória de trabalho com armazenamento.",
-   "device": "memória e armazenamento"
+   "id": "AT-CON-238",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 2,
+   "explanation": "O art. 4º, § 2º, I e II, enuncia que nenhuma morte no trânsito é aceitável e que os seres humanos cometem erros e são vulneráveis a lesões. O item III está errado porque o inciso IV do mesmo parágrafo atribui a responsabilidade por evitar feridos e mortos a quem projeta, constrói, gerencia, fiscaliza e usa as vias e os veículos, além dos agentes de atendimento às vítimas, dentro de suas competências legais. A exclusividade dos condutores e pedestres, portanto, não se sustenta. As combinações que incluem apenas o item I, apenas os itens II e III ou os três itens ficam afastadas pela leitura conjunta dos incisos.",
+   "device": "art. 4º, § 2º, I a IV"
   },
   {
    "position": 2,
-   "id": "AT-CON-126",
+   "id": "AT-CON-039",
    "subject": "Resoluções do CONTRAN",
-   "correct_index": 0,
-   "explanation": "O art. 5º, caput, exige, quando o transporte de carga indivisível ou de bicicleta encobre total ou parcialmente a sinalização traseira ou a placa, o uso de régua de sinalização e, respectivamente, de segunda placa traseira fixada à régua ou à estrutura do veículo. O encobrimento parcial já dispara a exigência, o que derruba a versão que dispensa a segunda placa. A bicicleta é carga indivisível (art. 10), mas isso não afasta a régua, ao contrário do que sugere a alternativa que a dispensa. Também não se exige AET nem nova vistoria: o art. 4º, § 3º, veda AET para essas espécies. O extensor de caçamba dispensa a régua (art. 5º, § 5º), e não a segunda placa.",
-   "device": "art. 5º, caput e §§ 5º e 6º"
+   "correct_index": 4,
+   "explanation": "O PBT de 29 t, com os 5% do art. 50, I, alcança 30,45 t; as 30,8 t verificadas geram excesso de 1.800 kg, dos quais 350 kg ficam acima da tolerância. O art. 53 determina multa somente sobre a parcela que exceder a tolerância e o transbordo do excesso que ultrapassar esse limite. Autuar sobre 1.800 kg alcança a parcela coberta pela tolerância. Dispensar o transbordo por o excesso ser inferior a 500 kg cria exceção inexistente; a dispensa do art. 54, § 1º, é discricionária e restrita a produtos perigosos, perecíveis, cargas vivas e passageiros. Remanejar e liberar de imediato contraria o art. 54, que exige sanar a irregularidade. Os 12,5% são do peso por eixo, não do PBT.",
+   "device": "art. 53, caput e parágrafo único"
   },
   {
    "position": 3,
-   "id": "APROVA-AUX-INF-BKP-004",
-   "subject": "Informática",
-   "correct_index": 3,
-   "explanation": "Cada incremental contém mudanças desde o backup imediatamente anterior. Para restaurar até quarta-feira, é necessário o backup completo de base e todos os incrementais subsequentes em ordem; um dos distratores confunde incremental com diferencial.",
-   "device": "cadeia de restauração"
-  },
-  {
-   "position": 4,
-   "id": "APROVA-AUX-INF-WEB-007",
-   "subject": "Informática",
-   "correct_index": 2,
-   "explanation": "A documentação do Edge diferencia a lista/histórico de downloads dos arquivos efetivamente baixados. Limpar a lista não elimina necessariamente os arquivos.",
-   "device": "downloads"
-  },
-  {
-   "position": 5,
-   "id": "AT-CTB-122",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 1,
-   "explanation": "O inciso II do art. 67 exige caução ou fiança para cobrir possíveis danos materiais à via, e o inciso III, contrato de seguro contra riscos e sinistros em favor de terceiros. O parágrafo único atribui à autoridade com circunscrição sobre a via o arbitramento dos valores mínimos da caução ou fiança e do contrato de seguro. Erra a que dispensa as garantias por filiação desportiva, pois a exigência não admite essa dispensa. Erra a que inverte o beneficiário do seguro, que é terceiro. Erra a que entrega à confederação a fixação dos valores mínimos, pois a confederação apenas autoriza a prova. Erra a que torna posterior o recolhimento dos custos operacionais, que o inciso IV exige prévio.",
-   "device": "art. 67, incisos II, III e IV e parágrafo único"
-  },
-  {
-   "position": 6,
-   "id": "AT-CTB-128",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 3,
-   "explanation": "O § 4º do art. 67-E põe a guarda, a preservação e a exatidão das informações do registrador instantâneo inalterável de velocidade e de tempo sob responsabilidade do condutor, e não do embarcador; é essa a afirmativa que contraria a lei. As demais reproduzem o texto: o caput imputa ao motorista o controle e o registro do tempo de condução; o § 2º lista o registrador, o diário de bordo, a papeleta ou ficha de trabalho externo e os meios eletrônicos instalados no veículo, conforme norma do Contran; o § 3º exige funcionamento independente de interferência do condutor quanto aos dados registrados; e o § 1º sujeita o motorista às penalidades daí decorrentes quando não observa os descansos.",
-   "device": "art. 67-E, caput e §§ 1º a 4º"
-  },
-  {
-   "position": 7,
-   "id": "AT-CON-067",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 4,
-   "explanation": "O art. 3º, § 1º, III, autoriza o registro do AIT em sistema eletrônico de processamento de dados quando a infração é comprovada por equipamento de detecção com registrador de imagem regulamentado pelo CONTRAN. O § 3º exige que esse registro seja referendado por autoridade de trânsito ou seu agente, identificado no AIT. Transcrever o registro em documento próprio com assinatura do agente é a forma do inciso I, não etapa obrigatória do registro eletrônico. O equipamento com registrador de imagem não substitui o referendo, que é condição expressa. A assinatura do condutor não é requisito de eficácia do auto; ela apenas produz o efeito do § 5º, de o AIT valer como Notificação da Autuação. Exigir impressão e assinatura da autoridade antes do processo contraria o § 2º, que dispensa essa assinatura.",
-   "device": "art. 3º, § 1º, III, e § 3º"
-  },
-  {
-   "position": 8,
    "id": "APROVA-AUX-POR-CN-020",
    "subject": "Língua Portuguesa",
    "correct_index": 3,
@@ -66,231 +26,15 @@
    "device": ""
   },
   {
-   "position": 9,
-   "id": "AT-CON-009",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 2,
-   "explanation": "O art. 5º exige que os instrumentos ou equipamentos usados na medição de dimensões atendam à legislação metrológica em vigor, o que dá validade ao resultado aferido. O art. 4º, § 1º, define o comprimento total do ponto mais avançado da extremidade dianteira ao ponto mais avançado da traseira, incluídos todos os acessórios para os quais não esteja prevista exceção, e não apenas o vão entre para-choques. O § 3º manda medir a distância entre eixos de centro a centro das rodas dos eixos extremos. O § 2º, II, limita o balanço traseiro de reboques e semirreboques a 3,50 m. O § 6º exclui os equipamentos do Anexo I da largura, do comprimento total e do balanço traseiro, e o § 7º admite protusão de até 100 mm além da largura.",
-   "device": "art. 5º"
-  },
-  {
-   "position": 10,
-   "id": "APROVA-AUX-INF-EDT-011",
-   "subject": "Informática",
-   "correct_index": 1,
-   "explanation": "O Word oferece a opção de diferenciar maiúsculas de minúsculas na pesquisa/substituição. Isso restringe a correspondência ao padrão de caixa informado; as demais opções não cumprem esse objetivo.",
-   "device": "análise de opção avançada"
-  },
-  {
-   "position": 11,
-   "id": "APROVA-AUX-POR-ACENT-001",
-   "subject": "Língua Portuguesa",
-   "correct_index": 3,
-   "explanation": "O pretérito perfeito é pôde, com acento diferencial em relação a pode, presente. Podia é pretérito imperfeito, e poderá é futuro; ambos deixam de atender ao tempo expressamente solicitado. A forma podê não corresponde à flexão normativa. A indicação do tempo verbal evita depender somente de marcadores temporais, que podem ocorrer em narrativas.",
-   "device": ""
-  },
-  {
-   "position": 12,
-   "id": "APROVA-AUX-POR-COES-001",
-   "subject": "Língua Portuguesa",
-   "correct_index": 4,
-   "explanation": "“Ela” retoma “a comissão”, termo feminino singular mencionado na frase anterior.",
-   "device": ""
-  },
-  {
-   "position": 13,
-   "id": "AT-CTB-029",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 4,
-   "explanation": "O art. 14, V, b, do CTB submete ao CETRAN o recurso contra decisão dos órgãos e entidades executivos estaduais nos casos de inaptidão permanente constatada em exames de aptidão física, mental ou psicológica, e o inciso XI do mesmo artigo determina que o conselho designe junta especial de saúde para examinar os candidatos quando o recurso é deferido ou o exame é reavaliado. O CONTRAN não julga esse recurso nem em grau único. Determinar que o próprio órgão que declarou a inaptidão refaça o exame não é a providência legal, que prevê junta especial. Consulta ao CONTRAN não é efeito do deferimento. O CETRAN não habilita nem expede a Carteira Nacional de Habilitação, ato do órgão executivo.",
-   "device": "art. 14, V, b e XI"
-  },
-  {
-   "position": 14,
-   "id": "APROVA-AUX-POR-INTERP-007",
-   "subject": "Língua Portuguesa",
-   "correct_index": 2,
-   "explanation": "160 de 200 equivalem a quatro quintos; os 40 restantes correspondem a um quinto. O texto indica dois tipos de pendência, mas não informa o tamanho de cada grupo: repartir 20/20 seria acrescentar dado inexistente. A divisão não decorre da simples menção de duas categorias.",
-   "device": ""
-  },
-  {
-   "position": 15,
-   "id": "APROVA-AUX-POR-ORT-027",
-   "subject": "Língua Portuguesa",
-   "correct_index": 3,
-   "explanation": "As quatro formas corretas são “exceção”, “privilégio”, “paralisação” e “empecilho”.",
-   "device": ""
-  },
-  {
-   "position": 16,
-   "id": "APROVA-AUX-POR-CV-024",
-   "subject": "Língua Portuguesa",
-   "correct_index": 1,
-   "explanation": "Na construção apresentada, “um ou outro servidor” pede singular, tanto em “apresentou” quanto em “apresentaria”. A diferença de tempo/modo não é erro de concordância. “Apresentaram” é plural e não atende a essa concordância; o comando não trata contexto temporal como se fosse flexão de número.",
-   "device": ""
-  },
-  {
-   "position": 17,
-   "id": "AT-CTB-098",
+   "position": 4,
+   "id": "AT-CTB-397",
    "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
    "correct_index": 1,
-   "explanation": "O art. 57 do CTB manda conduzir o ciclomotor pela direita da pista de rolamento, preferencialmente no centro da faixa mais à direita ou no bordo direito da pista quando não houver acostamento ou faixa própria, e proíbe expressamente a circulação nas vias de trânsito rápido e sobre as calçadas das vias urbanas. A proibição é objetiva: não depende de velocidade, de faixa, de sinalização local nem de equipamento de segurança do condutor. Erra a hipótese que autoriza a via de trânsito rápido pela faixa da direita, e erra a que admite a via rápida mediante capacete e vestuário, pois nenhum requisito do art. 54 abre essa possibilidade. Erra a que libera a calçada em baixa velocidade. E erra a que reduz a proibição às vias rápidas, deixando as calçadas livres.",
-   "device": "art. 57, caput"
+   "explanation": "O art. 340 fixou a entrada em vigor do Código em cento e vinte dias após a publicação, e o art. 317 determina aos órgãos e entidades de trânsito conceder prazo de até um ano para a adaptação dos veículos de condução de escolares (art. 136, III) e de aprendizagem (art. 154): as assertivas I e III estão corretas. A assertiva II é falsa, pois o art. 316 condicionou a vigência do prazo de notificação do inciso II do parágrafo único do art. 281 a duzentos e quarenta dias contados da publicação, e não à aplicação imediata. Erram, portanto, as respostas que incluem a assertiva II: a que reúne I e II, a que reúne II e III, a que aceita as três assertivas e a que isola a assertiva II como única correta.",
+   "device": "arts. 316, 317 e 340"
   },
   {
-   "position": 18,
-   "id": "AT-CON-075",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 0,
-   "explanation": "O art. 4º, § 2º, fixa o prazo de defesa da autuação em não menos de 30 dias, contados da data de expedição da notificação da autuação ou da publicação por edital, e determina que a data de término conste da notificação. A contagem não começa no cometimento da infração nem no recebimento postal, que não é o termo inicial previsto. Não há prazo geral de 15 dias para a defesa: esse piso existe apenas para notificações expedidas antes de 12 de abril de 2021, conforme o § 6º, e não alcança o caso. Também não há prazo de 60 dias nem prazo diferenciado para pessoa jurídica. Apresentada a defesa nesse prazo, ela é tida como tempestiva, com reflexo no prazo do art. 9º, § 3º.",
-   "device": "art. 4º, § 2º"
-  },
-  {
-   "position": 19,
-   "id": "AT-CTB-086",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 4,
-   "explanation": "O § 3º do art. 48 do CTB permite o estacionamento dos veículos sem abandono do condutor somente nos locais previstos no Código ou naqueles regulamentados por sinalização específica. A assertiva que reproduz essa limitação está correta, e a que reconhece na sinalização específica uma forma de regulamentar o local também está. A assertiva que supõe que a permanência do condutor dispensa a regulamentação erra, porque o parágrafo trata exatamente dos veículos sem abandono do condutor: permanecer ao volante não torna livre o estacionamento em ponto não regulamentado. A que restringe a exigência aos veículos de carga erra, pois o dispositivo não distingue categoria de veículo. Falham, assim, as combinações que incluem a assertiva sobre a dispensa, a que inclui a restrição aos veículos de carga, a que reúne as duas e a que acolhe as quatro.",
-   "device": "art. 48, § 3º"
-  },
-  {
-   "position": 20,
-   "id": "APROVA-AUX-POR-PONT-004",
-   "subject": "Língua Portuguesa",
-   "correct_index": 0,
-   "explanation": "“Isto é” introduz uma reformulação: ser obrigatório significa que o anexo deve acompanhar o pedido. As duas vírgulas delimitam a expressão. A explicação precisa estar efetivamente presente; apenas intercalar “isto é” sem reformulação não produziria um exemplo adequado.",
-   "device": ""
-  },
-  {
-   "position": 21,
-   "id": "AT-CTB-136",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 2,
-   "explanation": "A alínea b do inciso II do art. 69 é expressa: onde não houver foco de pedestres, o pedestre deve aguardar que o semáforo ou o agente de trânsito interrompa o fluxo de veículos. Iniciar a travessia justamente quando os veículos são liberados contraria esse comando, e a rapidez do passo não supre a exigência legal. As demais afirmativas reproduzem o artigo e por isso não respondem ao pedido: o inciso I fixa o cruzamento perpendicular ao eixo da via; a alínea a do inciso II manda obedecer às indicações das luzes onde houver foco de pedestres; o caput exige atenção à visibilidade, à distância e à velocidade dos veículos; e a própria alínea b determina a espera pela interrupção do fluxo.",
-   "device": "art. 69, II, a e b"
-  },
-  {
-   "position": 22,
-   "id": "APROVA-AUX-INF-EMAIL-006",
-   "subject": "Informática",
-   "correct_index": 1,
-   "explanation": "Anexos são incluídos por recurso próprio da mensagem. Informar apenas um caminho local não disponibiliza o arquivo ao destinatário.",
-   "device": "anexo e corpo da mensagem"
-  },
-  {
-   "position": 23,
-   "id": "AT-INF-002",
-   "subject": "Informática",
-   "correct_index": 3,
-   "explanation": "A referência relativa B2 deve mudar de linha ao ser copiada para C3 e C4; a referência absoluta $F$1 mantém o fator fixo. A primeira fórmula fixa o total em B2 e deixa o fator variar. A segunda fixa a linha do total e também deixa o fator variar na linha. A terceira aponta o fator para a linha 2, e não para F1. A quinta fixa o total, repetindo o valor da primeira região em todas as linhas.",
-   "device": ""
-  },
-  {
-   "position": 24,
-   "id": "AT-CON-032",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 0,
-   "explanation": "O art. 34 da Resolução CONTRAN nº 882/2021 submete os veículos registrados em Estados Parte do Mercosul aos limites do acordo aprovado pela Resolução MERCOSUL/GMC/RES. nº 65/08. O § 1º fixa PBT de 45 t (inciso I) e, para o peso bruto transmitido por eixo às superfícies das vias públicas, 25,5 t no eixo triplo dotado de 12 rodas (inciso II, alínea \"h\"). O veículo do caso está no limite de PBT, mas os 27 t do eixo excedem o limite de 25,5 t. Remeter o veículo ao Capítulo III contraria o art. 34. Admitir 27 t no eixo triplo de 12 rodas contraria o § 1º. Os 39,5 t pertencem aos limites do art. 6º. Os 21 t são o limite do eixo triplo de 10 rodas, não do de 12 rodas.",
-   "device": "art. 34, § 1º, I e II, \"h\""
-  },
-  {
-   "position": 25,
-   "id": "AT-CON-051",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 1,
-   "explanation": "O art. 6º, II, manda emitir a ATV em 2 vias, das quais a primeira deve ser portada no veículo e a segunda arquivada no órgão emissor, podendo ser documento físico ou eletrônico. A afirmativa incorreta erra duas vezes: arquiva as duas vias no órgão e veda a forma eletrônica, que o inciso admite. O inciso I confirma que a autorização é obtida pelo comprador final junto aos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal de origem do veículo, com base no documento fiscal, válida por 15 dias consecutivos a partir da emissão e prorrogável por igual período, pelo mesmo órgão, por motivo de força maior. O inciso III confirma que a ATV somente autoriza o trânsito no percurso entre o Município de aquisição e o Município de destino onde o veículo deverá ser registrado, e o caput confirma a exigência para o transporte remunerado.",
-   "device": "art. 6º, I, II e III"
-  },
-  {
-   "position": 26,
-   "id": "AT-CON-010",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 0,
-   "explanation": "O art. 6º, I, da Resolução CONTRAN nº 882/2021 fixa, respeitada a CMT da unidade tratora, PBT de 29 t para veículo não articulado (alínea \"a\") e peso combinado de 39,5 t para veículos com reboque ou semirreboque, exceto caminhões (alínea \"b\"). Os 45 t invocados na sequência são o PBTC das combinações articuladas com menos de 16 m (alínea \"c\") e o de caminhão com reboque abaixo de 17,5 m (alínea \"g\"). Inverter a ordem dos dois valores troca os destinatários de cada limite. Os 57 t pertencem à combinação de caminhão com reboque igual ou superior a 17,5 m (alínea \"h\") e à combinação com mais de duas unidades (alínea \"j\"), hipóteses estranhas ao caso.",
-   "device": "art. 6º, I, alíneas \"a\" e \"b\""
-  },
-  {
-   "position": 27,
-   "id": "AT-CON-040",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 4,
-   "explanation": "O art. 54, caput, condiciona o prosseguimento ao saneamento das irregularidades, com atenção às condições de segurança. O § 1º autoriza o agente, avaliados riscos e segurança, a dispensar remanejamento ou transbordo de produtos perigosos, perecíveis, cargas vivas e passageiros. O § 2º manda recolher ao depósito o veículo quando não houver dispensa, liberando-o após o saneamento e o pagamento das despesas de remoção e estada. O § 3º é expresso: o saneamento não impede a multa cabível, e a afirmativa que vê na regularização causa de afastamento da multa está errada. As combinações que incluem essa proposição acolhem um erro; a que reúne apenas a dispensa do transbordo e o recolhimento omite o caput, que exige o saneamento prévio. Assim, apenas as três primeiras afirmativas reproduzem os dispositivos.",
-   "device": "art. 54, caput, §§ 1º a 3º"
-  },
-  {
-   "position": 28,
-   "id": "APROVA-AUX-INF-CLOUD-006",
-   "subject": "Informática",
-   "correct_index": 2,
-   "explanation": "Arquivos marcados como “Sempre manter neste dispositivo” são baixados e permanecem disponíveis offline. Arquivos somente online dependem de conexão para abertura.",
-   "device": "situação offline"
-  },
-  {
-   "position": 29,
-   "id": "AT-CON-115",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 4,
-   "explanation": "O art. 7º da Resolução CONTRAN nº 940/2022 determina que o Anexo encontra-se disponível no sítio eletrônico do órgão máximo executivo de trânsito da União. A referência é ao órgão executivo federal, e não ao órgão executivo estadual de trânsito, nem ao Conselho Nacional de Trânsito, que é órgão normativo. O dispositivo também não condiciona o acesso à versão certificada do Diário Oficial nem a requerimento ao órgão autuador, e não há regra de republicação do Anexo no Diário Oficial a cada atualização. O que a norma fixa é o local de disponibilização, que resolve a consulta do autuado sem depender de órgão estadual ou de publicação oficial específica.",
-   "device": "art. 7º"
-  },
-  {
-   "position": 30,
-   "id": "AT-CON-106",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 1,
-   "explanation": "O art. 4º, § 3º, III e IV, da Resolução CONTRAN nº 940/2022 exige, nos capacetes modulares, além da viseira disposta com proteção total frontal aos olhos, a queixeira totalmente abaixada e travada; nos modulares escamoteáveis, a queixeira deve estar totalmente abaixada e travada na posição frontal ou traseira. Manter a queixeira levantada com a viseira abaixada contraria o inciso III. Dispensar o travamento no escamoteável contraria o inciso IV. Rebatidas para trás ambas as partes, a exigência de viseira e de queixeira na posição frontal não é atendida. Limitar o travamento à posição frontal ignora a permissão expressa da posição traseira.",
-   "device": "art. 4º, § 3º, III e IV"
-  },
-  {
-   "position": 31,
-   "id": "AT-CTB-054",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 3,
-   "explanation": "O art. 30, I, do CTB manda que o condutor que circula pela faixa da esquerda e percebe a intenção de ultrapassagem se desloque para a faixa da direita, sem acelerar a marcha. Permanecer na faixa da esquerda contraria o inciso, ainda que reduza a velocidade. Acelerar para concluir uma ultrapassagem própria ou para não atrapalhar o fluxo desrespeita a expressa vedação de acelerar. Deslocar-se para a direita acelerando cumpre apenas metade do comando. Permanecer na faixa e sinalizar à esquerda não atende ao dever de liberar a passagem. Nas demais faixas, o inciso II manda manter-se na faixa em que se está, igualmente sem acelerar.",
-   "device": "art. 30, I e II"
-  },
-  {
-   "position": 32,
-   "id": "AT-CTB-063",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 1,
-   "explanation": "O art. 38, II, do CTB fixa duas posições conforme o regime da pista: com circulação nos dois sentidos, aproximação máxima do eixo ou da linha divisória; em pista de um só sentido, aproximação máxima do bordo esquerdo. Os dois primeiros enunciados correspondem ao inciso, e nenhum deles é dispensável, pois a posição muda com o sentido de circulação. A assertiva que manda aproximar-se do bordo direito antes de converter à esquerda descreve a posição do inciso I, aplicável à saída pelo lado direito, e contamina as combinações que a incluem. Falham, assim, a combinação restrita ao primeiro enunciado, a restrita ao segundo e as duas que acrescentam o bordo direito. A referência ao eixo tampouco substitui a do bordo esquerdo quando a pista é de mão única.",
-   "device": "art. 38, II"
-  },
-  {
-   "position": 33,
-   "id": "APROVA-AUX-INF-WIN-007",
-   "subject": "Informática",
-   "correct_index": 3,
-   "explanation": "Alt+Tab alterna entre aplicativos/janelas abertas. Windows+L bloqueia o computador; F2 renomeia item selecionado.",
-   "device": "multitarefa"
-  },
-  {
-   "position": 34,
-   "id": "AT-CTB-151",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 0,
-   "explanation": "O art. 80, caput, admite ao longo da via apenas a sinalização prevista no próprio Código e em legislação complementar, destinada a condutores e pedestres, vedada a utilização de qualquer outra. Não se sustenta a versão que deixa a autoridade municipal autorizar sinais diversos: o município não pode ampliar o rol do caput nem criar sinalização por conta própria. Também é falsa a ideia de resolução do CONTRAN que prevaleça sobre o Código, pois resolução regulamenta e não substitui a lei. Igualmente incorreta é a que atribui ao órgão com circunscrição a criação de sinais novos, e a que inverte a hierarquia das fontes, colocando a legislação municipal e a estadual à frente da complementação federal.",
-   "device": "art. 80, caput"
-  },
-  {
-   "position": 35,
-   "id": "AT-CTB-011",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 3,
-   "explanation": "O Anexo I do CTB define estacionamento como a imobilização de veículos por tempo superior ao necessário para embarque ou desembarque de passageiros, exatamente a hipótese do enunciado. Parada é a imobilização com a finalidade e pelo tempo estritamente necessários ao embarque ou desembarque, o que não ocorre quando o condutor se ausenta. Interrupção de marcha atende circunstância momentânea do trânsito, como a fila ou o sinal. Operação de carga e descarga serve ao carregamento ou descarregamento de animais ou carga, na forma disciplinada pelo órgão competente. Imobilização de emergência não é definição autônoma do Anexo I.",
-   "device": "Anexo I, verbetes parada, estacionamento e interrupção de marcha"
-  },
-  {
-   "position": 36,
-   "id": "AT-CON-055",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 3,
-   "explanation": "O art. 9º, caput, da Resolução CONTRAN nº 911/2022 autoriza a circulação, entre o fabricante, o transformador ou o encarroçador e a fronteira nacional ou o local de embarque, de caminhões, caminhões-tratores, ônibus e micro-ônibus, plataformas de ônibus, chassis de ônibus, de micro-ônibus e de caminhões, reboques e semirreboques, desde que novos e destinados à exportação. Restringir o alcance a ônibus e micro-ônibus encarroçados contraria a menção expressa às plataformas e aos chassis. Reduzi-lo a chassis e plataformas ignora que os veículos completos também constam do rol. Estender a autorização a veículos de coleção e a importados já registrados esbarra no requisito de veículo novo e na finalidade de exportação. Acrescentar tratores agrícolas, máquinas de construção e veículos de valores introduz categorias que o dispositivo não lista.",
-   "device": "art. 9º, caput"
-  },
-  {
-   "position": 37,
+   "position": 5,
    "id": "AT-CTB-039",
    "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
    "correct_index": 4,
@@ -298,31 +42,111 @@
    "device": "art. 24, VI e § 3º"
   },
   {
-   "position": 38,
-   "id": "APROVA-AUX-INF-SEC-013",
+   "position": 6,
+   "id": "APROVA-AUX-POR-INTERP-007",
+   "subject": "Língua Portuguesa",
+   "correct_index": 2,
+   "explanation": "160 de 200 equivalem a quatro quintos; os 40 restantes correspondem a um quinto. O texto indica dois tipos de pendência, mas não informa o tamanho de cada grupo: repartir 20/20 seria acrescentar dado inexistente. A divisão não decorre da simples menção de duas categorias.",
+   "device": ""
+  },
+  {
+   "position": 7,
+   "id": "AT-CTB-151",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 0,
+   "explanation": "O art. 80, caput, admite ao longo da via apenas a sinalização prevista no próprio Código e em legislação complementar, destinada a condutores e pedestres, vedada a utilização de qualquer outra. Não se sustenta a versão que deixa a autoridade municipal autorizar sinais diversos: o município não pode ampliar o rol do caput nem criar sinalização por conta própria. Também é falsa a ideia de resolução do CONTRAN que prevaleça sobre o Código, pois resolução regulamenta e não substitui a lei. Igualmente incorreta é a que atribui ao órgão com circunscrição a criação de sinais novos, e a que inverte a hierarquia das fontes, colocando a legislação municipal e a estadual à frente da complementação federal.",
+   "device": "art. 80, caput"
+  },
+  {
+   "position": 8,
+   "id": "APROVA-AUX-INF-WEB-002",
    "subject": "Informática",
-   "correct_index": 4,
-   "explanation": "Após comprometimento, é adequado substituir a credencial, evitar reutilização e seguir o processo institucional de resposta. MFA fortalece a conta, mas não elimina a necessidade de tratar a senha exposta.",
-   "device": "análise de incidente"
+   "correct_index": 0,
+   "explanation": "Favoritos permitem salvar páginas para acesso rápido e organização posterior.",
+   "device": "favoritos"
   },
   {
-   "position": 39,
-   "id": "AT-CON-025",
+   "position": 9,
+   "id": "AT-CTB-219",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 2,
+   "explanation": "O caput do art. 136 atribui a autorização ao órgão ou entidade executivos de trânsito dos Estados e do Distrito Federal. O órgão municipal não emite essa autorização, ainda que o art. 139 lhe preserve a competência para aplicar as exigências do seu regulamento, providência distinta. O Conselho Nacional de Trânsito edita normas gerais, e o artigo não lhe confere autorização por veículo. O poder público concedente é o agente do art. 135, ligado ao veículo de aluguel, e não ao escolar. O órgão máximo executivo da União não figura no caput, e a existência de cadastro nacional não desloca a competência estadual ou distrital. Resta a autorização do órgão ou entidade executivos estaduais ou do Distrito Federal.",
+   "device": "art. 136, caput"
+  },
+  {
+   "position": 10,
+   "id": "AT-CON-246",
    "subject": "Resoluções do CONTRAN",
-   "correct_index": 4,
-   "explanation": "O art. 17, § 2º, permite a concessão de AET para os VTAV articulados com até 25 m e isenta esses veículos do requisito de registro das unidades tracionadas até 3 de fevereiro de 2006, previsto no caput. A isenção alcança apenas esse requisito: o § 1º continua exigindo laudo técnico de estabilidade e segurança com ART, de modo que o deferimento depende desse laudo, e a dispensa ampla não existe. O caput admite PBTC de até 74 t, e os 70 t do caso estão dentro desse teto, não no limite de 57 t. O registro em 2008 é irrelevante para o VTAV, mas decisivo para as demais composições. O § 3º trata do trânsito diuturno de CVC de até 19,80 m, não de comprimento máximo para a AET.",
-   "device": "art. 17, caput, §§ 1º a 3º"
+   "correct_index": 1,
+   "explanation": "O art. 9º, § 2º, admite que CETRAN, CONTRANDIFE e PRF proponham ao CONTRAN metas diferentes, desde que fundamentadas e encaminhadas até 1º de agosto do ano anterior. A data é de agosto do ano que antecede aquele a que a meta se refere, e não do próprio exercício. Trinta de junho e 1º de março antecipam indevidamente o termo, criando prazos que a norma não prevê. Trinta e um de dezembro esgota o ano anterior e elimina a antecedência exigida, de modo que a proposta não produz o efeito do § 2º.",
+   "device": "art. 9º, § 2º"
   },
   {
-   "position": 40,
-   "id": "APROVA-AUX-INF-FMT-003",
+   "position": 11,
+   "id": "AT-CTB-127",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 4,
+   "explanation": "O § 8º do art. 67-C remete ao Contran a regulamentação das situações excepcionais justificadas por indisponibilidade de pontos de parada e de descanso na rota programada ou por exaurimento das vagas de estacionamento. O § 1º-A do art. 67-E afasta as penalidades do Código para o motorista de transporte rodoviário de cargas que deixar de observar os períodos de direção e de descanso nessa hipótese. Falha a que inverte o destinatário do afastamento. Falha a que exige autorização prévia do Contran por viagem, exigência inexistente. Falha a que cria tolerância de trinta minutos. Falha a que invoca o § 2º, que trata de outra hipótese excepcional, ligada ao deslocamento até local com segurança e atendimento.",
+   "device": "art. 67-C, § 8º; art. 67-E, § 1º-A"
+  },
+  {
+   "position": 12,
+   "id": "AT-CTB-204",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 0,
+   "explanation": "A inscrição apagada impede a conferência exigida pelo art. 117, que exige, nos veículos de transporte de carga e nos coletivos de passageiros, inscrição em local facilmente visível com a tara, o peso bruto total, o peso bruto total combinado ou a capacidade máxima de tração e a lotação, vedado o uso em desacordo com a classificação. A indicação apenas de tara e lotação suprime os dados de peso e de tração. A que dispensa a lotação nos coletivos contraria exigência expressa do dispositivo. A que troca esses dados por número de chassi e de RENAVAM altera o conteúdo da inscrição. A que restringe a exigência aos veículos de carga exclui os coletivos de passageiros, igualmente alcançados.",
+   "device": "art. 117"
+  },
+  {
+   "position": 13,
+   "id": "APROVA-AUX-POR-COES-024",
+   "subject": "Língua Portuguesa",
+   "correct_index": 0,
+   "explanation": "“Ela” retoma a comissão, único referente feminino singular compatível na frase. Nos demais casos, “seu” ou “sua” pode indicar a posse por um ou outro participante. A ausência de contexto que identifique o possuidor mantém a ambiguidade.",
+   "device": ""
+  },
+  {
+   "position": 14,
+   "id": "APROVA-AUX-INF-BKP-004",
    "subject": "Informática",
    "correct_index": 3,
-   "explanation": "Cabeçalho é a área destinada a conteúdo repetido na parte superior das páginas. Rodapé cumpre função equivalente na parte inferior.",
-   "device": "cabeçalho"
+   "explanation": "Cada incremental contém mudanças desde o backup imediatamente anterior. Para restaurar até quarta-feira, é necessário o backup completo de base e todos os incrementais subsequentes em ordem; um dos distratores confunde incremental com diferencial.",
+   "device": "cadeia de restauração"
   },
   {
-   "position": 41,
+   "position": 15,
+   "id": "AT-CTB-396",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 1,
+   "explanation": "O art. 312 pune inovar artificiosamente, em sinistro automobilístico com vítima, na pendência de procedimento preparatório, inquérito ou processo, o estado de lugar, de coisa ou de pessoa, para induzir a erro o agente policial, o perito ou o juiz, com detenção, de seis meses a um ano, ou multa. O parágrafo único manda aplicar o artigo ainda que não iniciados o procedimento, o inquérito ou o processo, o que derruba a tese de que a instauração seria requisito. O art. 305 exige afastamento do local com fim de fuga, e o condutor permaneceu. O art. 304 cuida de omissão de socorro. O tipo não exige a morte da vítima.",
+   "device": "art. 312, caput e parágrafo único"
+  },
+  {
+   "position": 16,
+   "id": "AT-CTB-047",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 4,
+   "explanation": "O art. 28 do CTB determina que o condutor tenha domínio do veículo a todo momento, dirigindo com atenção e cuidados indispensáveis à segurança do trânsito. A assertiva I reproduz o caput. A assertiva II reduz indevidamente o dever, porque a norma não limita a atenção a evitar colisões com outros veículos: alcança pedestres, animais, obstáculos, condições da via e do tempo. A assertiva III reproduz a expressão legal dos cuidados exigidos. Por isso a resposta reúne apenas I e III. As combinações que incluem II acolhem a restrição indevida, e as que trazem somente I ou somente III ignoram parte do que o artigo exige do condutor.",
+   "device": "art. 28"
+  },
+  {
+   "position": 17,
+   "id": "APROVA-AUX-INF-PPT-008",
+   "subject": "Informática",
+   "correct_index": 0,
+   "explanation": "Layout/tema organiza e padroniza o visual; transições atuam entre slides; animações controlam efeitos em objetos.",
+   "device": "fluxo de criação"
+  },
+  {
+   "position": 18,
+   "id": "APROVA-AUX-POR-PONT-004",
+   "subject": "Língua Portuguesa",
+   "correct_index": 0,
+   "explanation": "“Isto é” introduz uma reformulação: ser obrigatório significa que o anexo deve acompanhar o pedido. As duas vírgulas delimitam a expressão. A explicação precisa estar efetivamente presente; apenas intercalar “isto é” sem reformulação não produziria um exemplo adequado.",
+   "device": ""
+  },
+  {
+   "position": 19,
    "id": "APROVA-AUX-POR-ACENT-006",
    "subject": "Língua Portuguesa",
    "correct_index": 4,
@@ -330,47 +154,63 @@
    "device": ""
   },
   {
-   "position": 42,
-   "id": "AT-CON-095",
-   "subject": "Resoluções do CONTRAN",
+   "position": 20,
+   "id": "APROVA-AUX-INF-FMT-009",
+   "subject": "Informática",
    "correct_index": 1,
-   "explanation": "O art. 28 manda enviar as notificações ao endereço constante no registro do veículo junto ao órgão executivo de trânsito do Estado ou do Distrito Federal e comunicar o Ministério das Relações Exteriores para as providências cabíveis, na forma definida pelo órgão máximo executivo de trânsito da União, respeitado o § 3º do art. 10. Não há entrega exclusiva ao Ministério, que é comunicado, e não destinatário único. A via editalícia é subsidiária e depende de esgotamento das tentativas postal e pessoal, não do caráter diplomático do registro. O envio ao país de origem não é previsto. Tampouco existe substituição da notificação por comunicação ao órgão máximo executivo da União.",
-   "device": "art. 28"
+   "explanation": "A opção Primeira Página Diferente permite tratar o cabeçalho/rodapé da primeira página separadamente, evitando soluções manuais frágeis.",
+   "device": "primeira página diferente"
   },
   {
-   "position": 43,
-   "id": "AT-CTB-076",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "position": 21,
+   "id": "APROVA-AUX-POR-CV-024",
+   "subject": "Língua Portuguesa",
+   "correct_index": 1,
+   "explanation": "Na construção apresentada, “um ou outro servidor” pede singular, tanto em “apresentou” quanto em “apresentaria”. A diferença de tempo/modo não é erro de concordância. “Apresentaram” é plural e não atende a essa concordância; o comando não trata contexto temporal como se fosse flexão de número.",
+   "device": ""
+  },
+  {
+   "position": 22,
+   "id": "AT-CON-074",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 1,
+   "explanation": "O art. 4º, caput, da Resolução CONTRAN nº 918/2022 manda expedir a notificação da autuação no prazo máximo de 30 dias contados da data do cometimento da infração, e o § 1º é expresso: a não expedição nesse prazo enseja o arquivamento do auto de infração. O prazo não se conta da verificação de regularidade nem da lavratura do auto, e o atraso não fica sem consequência, pois o arquivamento é efeito legal e não depende de requerimento do proprietário. Não existe prazo de 60 dias nem interrupção por defesa, nem prazo de 15 dias contado em dobro para pessoa jurídica: 15 dias é o piso do prazo de defesa, e apenas para notificações expedidas antes de 12 de abril de 2021, conforme o § 6º.",
+   "device": "art. 4º, caput e § 1º"
+  },
+  {
+   "position": 23,
+   "id": "AT-CON-218",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 1,
+   "explanation": "O art. 26 abrange, entre outras autoridades, o chefe do respectivo Ministério Público. Vice-Governadores, Senadores e Ministros dos Tribunais Federais só usam os mesmos modelos mediante solicitação dos Presidentes das respectivas instituições, conforme o art. 27, e por isso não se enquadram no caput nem dispensam o pedido. O Comandante da Aeronáutica é identificado pela figura 9 do Anexo I, por força do art. 30, que lhe dá modelo próprio ao lado dos demais Comandantes e dos Oficiais Generais das Forças Armadas.",
+   "device": "art. 26"
+  },
+  {
+   "position": 24,
+   "id": "AT-CON-055",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 3,
+   "explanation": "O art. 9º, caput, da Resolução CONTRAN nº 911/2022 autoriza a circulação, entre o fabricante, o transformador ou o encarroçador e a fronteira nacional ou o local de embarque, de caminhões, caminhões-tratores, ônibus e micro-ônibus, plataformas de ônibus, chassis de ônibus, de micro-ônibus e de caminhões, reboques e semirreboques, desde que novos e destinados à exportação. Restringir o alcance a ônibus e micro-ônibus encarroçados contraria a menção expressa às plataformas e aos chassis. Reduzi-lo a chassis e plataformas ignora que os veículos completos também constam do rol. Estender a autorização a veículos de coleção e a importados já registrados esbarra no requisito de veículo novo e na finalidade de exportação. Acrescentar tratores agrícolas, máquinas de construção e veículos de valores introduz categorias que o dispositivo não lista.",
+   "device": "art. 9º, caput"
+  },
+  {
+   "position": 25,
+   "id": "AT-CON-093",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 2,
+   "explanation": "O art. 27, § 12, I, exclui do parcelamento as multas inscritas em dívida ativa, ao lado dos parcelamentos inscritos em cobrança administrativa, dos veículos licenciados em outras Unidades da Federação e das multas aplicadas por outros órgãos autuadores que não autorizam o parcelamento ou a arrecadação por cartão. O tempo de vencimento não integra o rol: multa vencida pode ser parcelada, com juros de mora na forma do § 10. Multa do próprio órgão arrecadador é a hipótese ordinária, e o § 13 confere ao órgão autuador competência facultativa para autorizar o parcelamento. A quantidade de autos vinculados ao veículo não é critério, pois o § 8º admite englobar uma ou mais multas. Pessoa jurídica proprietária não está excluída, como mostra o art. 32.",
+   "device": "art. 27, § 12, I"
+  },
+  {
+   "position": 26,
+   "id": "APROVA-AUX-INF-CLOUD-002",
+   "subject": "Informática",
    "correct_index": 4,
-   "explanation": "O art. 42 do CTB veda a frenagem brusca, ressalvadas as razões de segurança. A exceção é a única prevista e decorre do risco, não da conduta dos demais. Manter distância regular não autoriza a freada brusca, e o dispositivo não condiciona a vedação ao comportamento de quem vem atrás. A freada como advertência a quem segue também não é admitida: o Código não atribui à frenagem função de aviso, e a redução de velocidade tem regramento próprio no art. 43, II e III. Restringir a permissão às rodovias cria hipótese que o texto não traz. A vedação absoluta, por sua vez, ignora a ressalva expressa das razões de segurança.",
-   "device": "art. 42"
+   "explanation": "Arquivos somente online aparecem no Explorador de Arquivos, mas não ocupam espaço local até serem baixados/abertos. A característica central é economizar armazenamento no dispositivo.",
+   "device": "situação de uso"
   },
   {
-   "position": 44,
-   "id": "AT-CTB-016",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 3,
-   "explanation": "O art. 10, § 3º-A, do CTB atribui a presidência do Contran ao Ministro de Estado ao qual estiver subordinado o órgão máximo executivo de trânsito da União, e o § 6º fixa o quórum de votação e de aprovação em maioria absoluta. A presidência pelo dirigente do órgão máximo executivo contraria o § 3º-A, pois o § 5º reserva a esse dirigente a função de Secretário-Executivo. A eleição do presidente entre os ministros, com mandato de dois anos, não existe no texto, que também não adota maioria simples. A indicação do Ministro da Justiça ignora o critério de vinculação do órgão máximo executivo. A presidência pelo Secretário-Executivo inverte as funções dos §§ 3º-A e 5º e reduz o quórum exigido.",
-   "device": "art. 10, § 3º-A e § 6º"
-  },
-  {
-   "position": 45,
-   "id": "AT-CON-133",
-   "subject": "Resoluções do CONTRAN",
-   "correct_index": 3,
-   "explanation": "O art. 8º, § 2º, afasta de forma expressa a altura do § 2º do art. 6º quando a bicicleta é transportada sobre o teto, de modo que o limite de cinquenta centímetros, já incluída a altura do bagageiro, não incide nessa posição. A ressalva é só desse parâmetro: fixação em dispositivo apropriado e cuidados de segurança continuam exigidos. O parâmetro de duas vezes a largura do veículo pertence ao compartimento de carga, não ao teto. O caput do art. 8º admite o teto nas espécies alcançadas pela Resolução, sem restringi-lo a utilitário ou camioneta, e não fixa quantidade de uma bicicleta, matéria entregue às instruções do art. 9º, III.",
-   "device": "art. 8º, § 2º"
-  },
-  {
-   "position": 46,
-   "id": "AT-CTB-105",
-   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 1,
-   "explanation": "O art. 60, I, do CTB arrola quatro espécies de via urbana: via de trânsito rápido, na alínea a; via arterial, na alínea b; via coletora, na alínea c; e via local, na alínea d. Rodovia e estrada pertencem ao inciso II, que trata das vias rurais, de modo que não podem integrar o conjunto urbano. A relação que acrescenta rodovia e estrada transporta para o inciso I espécies do inciso II. A que troca a via de trânsito rápido pela estrada comete a mesma mistura. A que substitui a via arterial pela rodovia e a que troca a via coletora pela estrada repetem o erro de inserir uma via rural no rol urbano. Só a relação formada pelas quatro espécies do inciso I está integralmente correta.",
-   "device": "art. 60, I, a a d"
-  },
-  {
-   "position": 47,
+   "position": 27,
    "id": "APROVA-AUX-POR-CR-003",
    "subject": "Língua Portuguesa",
    "correct_index": 2,
@@ -378,7 +218,143 @@
    "device": ""
   },
   {
-   "position": 48,
+   "position": 28,
+   "id": "APROVA-AUX-POR-COES-001",
+   "subject": "Língua Portuguesa",
+   "correct_index": 4,
+   "explanation": "“Ela” retoma “a comissão”, termo feminino singular mencionado na frase anterior.",
+   "device": ""
+  },
+  {
+   "position": 29,
+   "id": "AT-CON-215",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 3,
+   "explanation": "O art. 20, II, fixa a suspensão do credenciamento em trinta dias, e o § 3º determina que, durante a suspensão, o credenciado não pode produzir, estampar nem comercializar as PIV. A afirmação que dobra o prazo para sessenta dias e libera a produção contraria os dois dispositivos. As demais reproduzem o escalonamento legal: o § 1º manda expedir advertência, determinando o saneamento da irregularidade de menor gravidade; o § 2º converte em suspensão a advertência não sanada no prazo de trinta dias; o § 4º autoriza a cassação em caso de irregularidade grave ou persistência do motivo da suspensão; e o § 5º exige o decurso de dois anos para novo requerimento, sujeito à análise das causas pelo órgão competente.",
+   "device": "art. 20, II e §§ 1º a 5º"
+  },
+  {
+   "position": 30,
+   "id": "APROVA-AUX-INF-FILE-013",
+   "subject": "Informática",
+   "correct_index": 2,
+   "explanation": "O nome final coincide, mas os caminhos completos diferem. Nomes iguais podem existir em pastas distintas. Cada arquivo tem como pasta pai imediata o ano indicado; RH é uma ancestral comum. xlsx é a extensão, enquanto C: identifica a unidade.",
+   "device": "caminho hierárquico"
+  },
+  {
+   "position": 31,
+   "id": "APROVA-AUX-INF-WIN-004",
+   "subject": "Informática",
+   "correct_index": 3,
+   "explanation": "O aplicativo Configurações reúne grande parte das opções administrativas do usuário. O atalho Windows+I o abre diretamente.",
+   "device": "configurações"
+  },
+  {
+   "position": 32,
+   "id": "AT-CON-183",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 1,
+   "explanation": "O art. 24, III, da Resolução 968/2022 fixa em até trinta dias, após a emissão da nota fiscal de que trata o art. 21, IV, o prazo para o proprietário regularizar o veículo junto ao órgão ou entidade executivo de trânsito no qual ele esteja registrado. Essa nota fiscal é a do fornecimento do componente. Sessenta dias é a validade da autorização emitida na forma do art. 18, § 1º, e não prazo de regularização. Contar da instalação ou do laudo fotográfico desloca o termo inicial, que a lei vincula à nota fiscal. Noventa dias, contados da nota fiscal de serviço, não têm previsão. A regularização não pode ser postergada para a vistoria anual, pois o prazo é próprio e o art. 22 cuida da instalação.",
+   "device": "art. 24, III, e art. 21, IV"
+  },
+  {
+   "position": 33,
+   "id": "APROVA-AUX-POR-ORT-027",
+   "subject": "Língua Portuguesa",
+   "correct_index": 3,
+   "explanation": "As quatro formas corretas são “exceção”, “privilégio”, “paralisação” e “empecilho”.",
+   "device": ""
+  },
+  {
+   "position": 34,
+   "id": "AT-CTB-284",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 2,
+   "explanation": "O art. 210 do CTB pune com infração gravíssima transpor, sem autorização, bloqueio viário policial. A penalidade é multa, apreensão do veículo e suspensão do direito de dirigir; a medida administrativa é remoção do veículo e recolhimento do documento de habilitação. A resposta que suprime as medidas administrativas fica incompleta. Retenção do veículo e advertência por escrito não integram a resposta legal desse artigo. A cassação da CNH é penalidade autônoma, com hipóteses próprias, e não acompanha o bloqueio policial. A previsão de apreensão sem a suspensão do direito de dirigir reduz a penalidade do dispositivo.",
+   "device": "art. 210"
+  },
+  {
+   "position": 35,
+   "id": "AT-CON-134",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 3,
+   "explanation": "O art. 9º, I a IV, exige instruções sobre a forma de instalação do dispositivo no veículo; o modo de fixação da bicicleta ao suporte; a quantidade máxima de bicicletas transportadas com segurança; e os cuidados de segurança durante o transporte. Não há previsão de registro do dispositivo em órgão estadual nem de prazo de validade de licença, exigência estranha ao rol e incompatível com a ausência de cadastro do equipamento. A forma de instalação consta do inciso I; o modo de fixação da bicicleta, do inciso II; a quantidade máxima transportada com segurança, do inciso III; e os cuidados durante o transporte, do inciso IV, sem acréscimo de requisito burocrático.",
+   "device": "art. 9º, I a IV"
+  },
+  {
+   "position": 36,
+   "id": "APROVA-AUX-INF-EDT-011",
+   "subject": "Informática",
+   "correct_index": 1,
+   "explanation": "O Word oferece a opção de diferenciar maiúsculas de minúsculas na pesquisa/substituição. Isso restringe a correspondência ao padrão de caixa informado; as demais opções não cumprem esse objetivo.",
+   "device": "análise de opção avançada"
+  },
+  {
+   "position": 37,
+   "id": "AT-CTB-086",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 4,
+   "explanation": "O § 3º do art. 48 do CTB permite o estacionamento dos veículos sem abandono do condutor somente nos locais previstos no Código ou naqueles regulamentados por sinalização específica. A assertiva que reproduz essa limitação está correta, e a que reconhece na sinalização específica uma forma de regulamentar o local também está. A assertiva que supõe que a permanência do condutor dispensa a regulamentação erra, porque o parágrafo trata exatamente dos veículos sem abandono do condutor: permanecer ao volante não torna livre o estacionamento em ponto não regulamentado. A que restringe a exigência aos veículos de carga erra, pois o dispositivo não distingue categoria de veículo. Falham, assim, as combinações que incluem a assertiva sobre a dispensa, a que inclui a restrição aos veículos de carga, a que reúne as duas e a que acolhe as quatro.",
+   "device": "art. 48, § 3º"
+  },
+  {
+   "position": 38,
+   "id": "AT-CTB-349",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 0,
+   "explanation": "O § 3º do art. 277 determina que se apliquem ao condutor que se recusa a se submeter aos procedimentos do caput as penalidades e medidas administrativas do art. 165-A. A recusa, portanto, não impede a autuação nem depende de exame clínico que confirme a influência de álcool: a infração do art. 165-A é a própria recusa. O § 2º admite caracterizar a infração do art. 165 mediante imagem, vídeo, constatação de sinais que indiquem alteração da capacidade psicomotora ou outras provas admitidas em direito, de modo que o aparelho de medição não é o único meio. O art. 276 sujeita o condutor às penalidades do art. 165 por qualquer concentração de álcool por litro de sangue ou de ar alveolar, cabendo ao Contran disciplinar as margens de tolerância, e não à lei fixar limite.",
+   "device": "arts. 276, 277, §§ 2º e 3º"
+  },
+  {
+   "position": 39,
+   "id": "AT-CTB-027",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 2,
+   "explanation": "O art. 12, XIV, do CTB atribui ao CONTRAN dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal, enquanto o art. 14, IX, reserva aos CETRAN a mesma função no âmbito dos Municípios. Por isso o litígio entre Estados cabe ao CONTRAN e o litígio entre Município e órgão estadual cabe ao CETRAN. A inversão das competências contraria ambos os dispositivos. A exclusividade do CONTRAN ignora o art. 14, IX. O CONTRANDIFE atua no Distrito Federal, e a JARI julga recursos de infração. Os órgãos executivos não decidem o próprio conflito.",
+   "device": "art. 12, XIV e art. 14, IX"
+  },
+  {
+   "position": 40,
+   "id": "APROVA-AUX-INF-EMAIL-002",
+   "subject": "Informática",
+   "correct_index": 3,
+   "explanation": "O campo Assunto resume o tema da mensagem. Destinatários são informados em Para, Cc ou Cco; anexos são adicionados separadamente.",
+   "device": "campos da mensagem"
+  },
+  {
+   "position": 41,
+   "id": "AT-CON-146",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 1,
+   "explanation": "As assertivas I e II reproduzem o art. 4º, § 1º, I. Esse inciso exclui da área do para-brisa a faixa periférica de serigrafia destinada a acabamento, a banda degradê, se existente, e a faixa de 20 centímetros na parte inferior dos veículos de carga com PBT superior a 3.500 kg, dos micro-ônibus e dos ônibus. A assertiva III está errada porque o inciso II inclui as áreas envidraçadas das laterais dianteiras, respeitado o campo de visão do condutor, e não as laterais traseiras; a existência de espelhos retrovisores externos não converte a lateral traseira em área indispensável. Por isso não se assinalam as combinações que incluem a assertiva III nem a que reúne as três. A faixa de 20 centímetros não se aplica a automóveis de passeio, o que confirma o recorte do inciso I, restrito aos veículos de maior porte ali indicados.",
+   "device": "art. 4º, § 1º, I e II"
+  },
+  {
+   "position": 42,
+   "id": "APROVA-AUX-INF-KEY-008",
+   "subject": "Informática",
+   "correct_index": 3,
+   "explanation": "Windows+V abre o histórico da área de transferência quando o recurso está ativado; na primeira utilização, o Windows pode oferecer sua ativação.",
+   "device": "renomear"
+  },
+  {
+   "position": 43,
+   "id": "AT-CON-206",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 2,
+   "explanation": "O art. 6º, I, define estampador de PIV como a empresa credenciada pelo órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal, com uso de sistema informatizado do órgão máximo executivo da União, responsável por exercer exclusivamente o acabamento final das PIV e sua comercialização junto aos proprietários. O fabricante de PIV é o credenciado pela União para fabricar, operar a logística, gerenciar de forma informatizada e distribuir as placas semiacabadas aos estampadores (art. 6º, II). O encarroçador é destinatário da PIV-Fab, não uma categoria de estampador. A PIV-Fab é concedida a fabricantes, montadoras e encarroçadores para testes, e não a quem compra, vende ou desmonta veículos. A PIV-Exp é concedida a esses estabelecimentos de comércio e desmonte, conforme o art. 330 do CTB, e não se confunde com a empresa de acabamento final.",
+   "device": "art. 6º, I e II"
+  },
+  {
+   "position": 44,
+   "id": "AT-CON-194",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 0,
+   "explanation": "O art. 39, caput, manda reverter o procedimento e restituir o cadastro à condição inicial quando verificada, a qualquer tempo, a inconsistência ou a inveracidade das informações prestadas pelo órgão solicitante. O parágrafo único reserva ao órgão máximo executivo da União apenas a regulamentação da forma de efetivação, não a decisão do caso concreto nem a competência para bloquear. Cassação com apreensão, exclusão definitiva e bloqueio até comprovação são providências estranhas ao art. 39: a norma fala em restituir a condição anterior, não em punir o cadastro, e a reversão não fica condicionada a decisão da União.",
+   "device": "art. 39, caput e parágrafo único"
+  },
+  {
+   "position": 45,
    "id": "APROVA-AUX-POR-COER-005",
    "subject": "Língua Portuguesa",
    "correct_index": 2,
@@ -386,20 +362,44 @@
    "device": ""
   },
   {
-   "position": 49,
-   "id": "AT-CON-086",
+   "position": 46,
+   "id": "AT-CTB-208",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 3,
+   "explanation": "O caput do art. 123 lista quatro hipóteses de novo Certificado de Registro de Veículo: transferência de propriedade, mudança de Município de domicílio ou residência, alteração de qualquer característica do veículo e mudança de categoria, correspondentes aos incisos I a IV. A mudança de endereço dentro do mesmo Município não integra essa lista, pois o § 2º cuida do caso determinando apenas a comunicação do novo endereço em trinta dias e a espera do novo licenciamento para alterar o Certificado de Licenciamento Anual. As demais situações reproduzem os incisos I, II, III e IV e, por isso, exigem o novo certificado.",
+   "device": "art. 123, caput e incisos I a IV"
+  },
+  {
+   "position": 47,
+   "id": "AT-CON-072",
+   "subject": "Resoluções do CONTRAN",
+   "correct_index": 2,
+   "explanation": "O art. 2º, V, atribui ao órgão arrecadador o repasse de 5% do valor da multa à conta do FUNSET, conforme o § 1º do art. 320 do CTB. Sobre R$ 240,00, 5% correspondem a R$ 12,00. Os R$ 24,00 resultam de 10% do valor, percentual que a Resolução não fixa. Os R$ 48,00 equivalem a 20% da multa. Os R$ 4,80 representam 2%, e os R$ 120,00, metade do valor, que corresponderia a 50%. O percentual é único e incide sobre o valor da multa recebida, independentemente de a cobrança ser de competência do próprio órgão ou de terceiros.",
+   "device": "art. 2º, V"
+  },
+  {
+   "position": 48,
+   "id": "AT-CON-032",
    "subject": "Resoluções do CONTRAN",
    "correct_index": 0,
-   "explanation": "O art. 15 da Resolução CONTRAN nº 918/2022 atribui o julgamento do recurso de primeira instância às JARI que funcionam junto ao órgão autuador, na forma dos arts. 285, 286 e 287 do CTB, respeitado o § 2º do art. 11. O art. 16 reserva a segunda instância aos arts. 288 e 289 do CTB, dirigida ao CETRAN, que é a instância superior. Dizer que a JARI julga a segunda instância inverte a ordem dos graus e contraria esses dois dispositivos, e é exatamente esse o erro que a questão pede. As outras afirmativas descrevem corretamente a competência e a base legal de cada grau: primeira instância na JARI, segunda instância na forma dos arts. 288 e 289 do CTB, sempre depois de aplicada a penalidade e com observância do § 2º do art. 11.",
-   "device": "arts. 15 e 16"
+   "explanation": "O art. 34 da Resolução CONTRAN nº 882/2021 submete os veículos registrados em Estados Parte do Mercosul aos limites do acordo aprovado pela Resolução MERCOSUL/GMC/RES. nº 65/08. O § 1º fixa PBT de 45 t (inciso I) e, para o peso bruto transmitido por eixo às superfícies das vias públicas, 25,5 t no eixo triplo dotado de 12 rodas (inciso II, alínea \"h\"). O veículo do caso está no limite de PBT, mas os 27 t do eixo excedem o limite de 25,5 t. Remeter o veículo ao Capítulo III contraria o art. 34. Admitir 27 t no eixo triplo de 12 rodas contraria o § 1º. Os 39,5 t pertencem aos limites do art. 6º. Os 21 t são o limite do eixo triplo de 10 rodas, não do de 12 rodas.",
+   "device": "art. 34, § 1º, I e II, \"h\""
+  },
+  {
+   "position": 49,
+   "id": "AT-CTB-411",
+   "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
+   "correct_index": 2,
+   "explanation": "O art. 181, XV, do CTB pune com infração média e multa o estacionamento na contramão de direção, sem prever medida administrativa de remoção; é a única hipótese do artigo sem essa providência. As demais condutas listadas trazem a remoção expressamente: afastamento superior a um metro da guia no inciso III, hidrante e registro de água no inciso VI, guia rebaixada para entrada e saída de veículos no inciso IX e acostamento, salvo motivo de força maior, no inciso VII. A ausência de remoção no inciso XV não afasta a multa nem autoriza a permanência do veículo em local que comprometa a segurança viária.",
+   "device": "art. 181, XV"
   },
   {
    "position": 50,
-   "id": "AT-CTB-145",
+   "id": "AT-CTB-174",
    "subject": "Conhecimentos Profissionais — Código de Trânsito Brasileiro",
-   "correct_index": 0,
-   "explanation": "O § 2º do art. 75 confere caráter permanente às campanhas e obriga os serviços de rádio e de difusão sonora de sons e imagens explorados pelo poder público a difundi-las gratuitamente, com a frequência recomendada pelos órgãos competentes do Sistema; o § 1º permite que os órgãos promovam outras campanhas na sua circunscrição, conforme peculiaridades locais. A alegação de que só as campanhas nacionais seriam gratuitas ignora o § 2º, que não faz essa distinção entre nacional e local. Excluir o rádio contraria a menção expressa do dispositivo aos serviços de rádio. Estender a obrigação a qualquer veículo, inclusive privado, e afastar a gratuidade contraria a limitação aos serviços explorados pelo poder público. Condicionar a difusão a convênio com repasse de custos cria exigência que o texto não traz.",
-   "device": "art. 75, §§ 1º e 2º"
+   "correct_index": 4,
+   "explanation": "O art. 96, III, do Código lista as categorias: oficial; de representação diplomática, de repartições consulares de carreira ou organismos internacionais acreditados junto ao Governo brasileiro; particular; de aluguel; de aprendizagem. Misturar a categoria oficial com as espécies de passageiros e de carga descaracteriza o rol. Trocar a representação diplomática pela espécie misto também erra, pois misto não é categoria. Reunir competição, coleção e especial agrupa apenas espécies do inciso II. Citar tração animal, propulsão humana e automotor traz classes de tração do inciso I. Nenhuma dessas listas contém somente categorias.",
+   "device": "art. 96, III"
   }
  ]
 }
