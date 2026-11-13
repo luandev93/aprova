@@ -2,6 +2,19 @@
 
 Atualizado em 13/11/2026. Contagem do [corpus fornecido](referencias/corpus-igeduc-fornecido.txt) e dos exercícios autorais desta branch.
 
+## Revisão parcial enviada em 13/11/2026
+
+O [novo anexo](referencias/corpus-igeduc-revisao-parcial.txt) é uma revisão do acervo recebido. Traz 50 questões de Jati e 38 de Flores. Afogados da Ingazeira e Paulista aparecem em notas, com o conteúdo mantido no arquivo anterior. As 88 questões desta revisão já fazem parte da contagem do acervo.
+
+| Prova | Situação |
+| --- | --- |
+| Jati | 50 questões, com validação informada pelo usuário. Conferir disponibilidade dos textos-base para exibição ao aluno. |
+| Flores | 17 divergências na comparação direta por número com o [gabarito definitivo](https://anexos.cdn.selecao.net.br/uploads/797/concursos/110/anexos/313e1cb7-da52-4022-a409-98c1018c4818.pdf). O caderno oficial tem 40 posições, com 14 e 26 anuladas, e o anexo tem 38 posições consecutivas. Reconciliar enunciado por enunciado antes de usar as letras. No exemplo da CNH cassada (37 no anexo), C descreve infração leve, enquanto D é compatível com o art. 162, II, do CTB. |
+| Afogados da Ingazeira | Identificação informada no anexo. Gabarito técnico indicado no próprio arquivo. |
+| Paulista | [Gabarito definitivo localizado](https://anexos.cdn.selecao.net.br/uploads/797/concursos/113/anexos/bcc2bd7b-cbda-41e9-b894-909a3766e627.pdf). Cruzar com o tipo de caderno antes de aplicar as respostas. |
+
+A publicação desta revisão permanece pendente de reconciliação dos itens e montagem do conteúdo para o aluno.
+
 ## Reaproveitamento do acervo validado do APROVA
 
 Foram incorporadas **170 questões de Português** do Auxiliar Administrativo, com os IDs originais, cinco alternativas, gabarito e comentário. A seleção cobre sete tópicos previstos no Anexo II.F. O [arquivo de questões](reaproveitamento/portugues-auxiliar.json) registra a origem por tópico.
