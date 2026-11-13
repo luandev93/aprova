@@ -1,0 +1,68 @@
+name: Preview public home motion
+on:
+  push:
+    branches:
+      - feat/public-home-motion
+    paths:
+      - "apps/web/**"
+      - ".github/workflows/preview-public-home-motion.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    defaults:
+      run:
+        working-directory: apps/web
+    env:
+      NEXT_PUBLIC_API_BASE_URL: http://127.0.0.1:8080
+      NEXT_PUBLIC_FIREBASE_API_KEY: test-api-key
+      NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN: example.firebaseapp.com
+      NEXT_PUBLIC_FIREBASE_PROJECT_ID: example
+      NEXT_PUBLIC_FIREBASE_APP_ID: 1:123:web:test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+      - name: Instalar dependencias travadas
+        run: npm ci
+      - name: Verificar assets, quiz e lint
+        run: |
+          npm run validate:assets
+          npm run validate:quiz
+          npm run lint
+      - name: Build de producao, sem deploy
+        run: npm run build
+      - name: Instalar Playwright apenas no runner
+        run: |
+          npm install --no-save --package-lock=false playwright@1.56.1
+          npx playwright install --with-deps chromium
+      - name: Iniciar servidor da build
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/aprova-home-preview.log 2>&1 &
+          echo $! >/tmp/aprova-home-preview.pid
+          for attempt in $(seq 1 70); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then exit 0; fi
+            sleep 2
+          done
+          tail -100 /tmp/aprova-home-preview.log
+          exit 1
+      - name: QA de navegação e demonstração + screenshots
+        run: node scripts/qa-preview-public-home.cjs | tee qa-preview-report.log
+      - name: Publicar capturas como artefato
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aprova-home-motion-desktop-mobile
+          retention-days: 10
+          if-no-files-found: warn
+          path: |
+            apps/web/qa-preview/*.png
+            apps/web/qa-preview-report.log
