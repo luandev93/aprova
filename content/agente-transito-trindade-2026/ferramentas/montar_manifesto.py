@@ -148,8 +148,16 @@ def q_from_author(q, topic_key, lote, disciplina):
     chave = _chave_lote(lote).get(q["id"])
     if chave:
         ordem = chave["original_order"]
-        corpos = [q["options"][i] for i in ordem]
-        correta = chave["correct_index"]
+        opcoes = q["options"]
+        if (any(type(i) is not int for i in ordem)
+                or sorted(ordem) != list(range(len(opcoes)))):
+            raise ValueError(f"{lote}/{q['id']}: ordem de alternativas inválida na chave de revisão")
+        corpos = [opcoes[i] for i in ordem]
+        if corpos and isinstance(corpos[0], dict):
+            correta = None
+        else:
+            # A chave preserva a ordem da revisão. O gabarito vem do lote atual.
+            correta = ordem.index(int(q["correct_index"]))
     elif q["options"] and isinstance(q["options"][0], dict):
         corpos = q["options"]
         correta = None
