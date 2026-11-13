@@ -69,3 +69,14 @@ A lista ponto a ponto está em `validacao/vinculos-adjudicacao.json`.
 4. **Arquivos derivados defasados**: `validacao/banco-consolidado.json` e `manifest/` ainda trazem o texto anterior de 19 questões. Como os simulados saem do banco, convém regenerar o banco antes deles.
 5. **Não usar `ferramentas/aplicar_correcoes.py`** para estas correções: ele apagaria `revisao/respostas/` dos lotes tocados.
 6. **Art. 116 (CTB-19, AT-CTB-203)**: a leitura de que o serviço reservado condiciona também os veículos próprios da União, Estados e DF merece confirmação na revisão jurídica.
+
+## 8. Atualização sobre a base 2dadbfa
+
+O DSH concluiu a revisão cega dos 17 lotes restantes (669/670) e regenerou manifesto e banco. Com isso, a pendência 1 da seção 7 está encerrada e a 4 foi atendida.
+
+- **AT-CTB-056** (sinalizada como ambígua na nova revisão cega): corrigida. A alternativa que generalizava a vedação do art. 32 foi reescrita; gabarito e ordem inalterados.
+- **AT-CTB-020**: registrada como resolvida em `revisao/adjudicacoes.json`. O relatório `validacao/revisao-cega.json` mantém o registro do revisor e passa a trazer a decisão ao lado; não há divergência nem sinalização em aberto.
+- **Alertas restantes**: resultado por ID em `validacao/alertas-adjudicados.json`.
+- **Autorais de Português e Informática**: registro próprio em `revisao/autorais-portugues-informatica.json`.
+
+Seguem pendentes: os 23 pontos de CTB/CONTRAN ensinados sem questão (19) ou cobrados em parte (4); AT-POR-002 ("como" causal não exemplificado na aula reaproveitada POR-02); e a resposta cega de sete itens reescritos, que se refere ao texto anterior (AT-CTB-056, AT-CTB-103, AT-CON-068, 144, 145, 228, 237).

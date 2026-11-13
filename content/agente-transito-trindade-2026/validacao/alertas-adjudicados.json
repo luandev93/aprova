@@ -1,0 +1,590 @@
+{
+ "data": "2026-11-13",
+ "base": "2dadbfa",
+ "revisao_cega": {
+  "fonte": "validacao/revisao-cega.json",
+  "registro": "revisao/adjudicacoes.json",
+  "divergencias_em_aberto": [],
+  "sinalizacoes_em_aberto": [],
+  "itens": [
+   {
+    "id": "AT-CTB-020",
+    "tipo": "DIVERGENCIA",
+    "resultado": "falso positivo",
+    "motivo": "Turismo não consta do art. 10 do CTB (incisos III, XXVIII, XXIX e XXX listam as demais áreas). A justificativa do revisor trata do art. 7º, de outra questão: erro do revisor."
+   },
+   {
+    "id": "AT-CTB-009",
+    "tipo": "OBVIA",
+    "resultado": "falso positivo",
+    "motivo": "O enunciado atual não contém \"trânsito livre\"; as alternativas são as cinco espécies de via do Anexo I."
+   },
+   {
+    "id": "AT-CTB-056",
+    "tipo": "AMBIGUA",
+    "resultado": "corrigido",
+    "motivo": "A alternativa que generalizava a vedação a toda via de duplo sentido e pista única foi reescrita para apenas registrar a referência do art. 32 a essas vias; resta uma única afirmação incorreta. Gabarito e ordem inalterados. A resposta cega registrada é do texto anterior."
+   },
+   {
+    "id": "AT-CTB-103",
+    "tipo": "OBVIA",
+    "resultado": "corrigido",
+    "motivo": "Comando reescrito sem antecipar o requisito do art. 59. A sinalização refere-se ao texto anterior."
+   },
+   {
+    "id": "AT-CTB-166",
+    "tipo": "OBVIA",
+    "resultado": "falso positivo",
+    "motivo": "Gabarito literal do art. 94, parágrafo único; distratores plausíveis."
+   },
+   {
+    "id": "AT-CTB-168",
+    "tipo": "OBVIA",
+    "resultado": "falso positivo",
+    "motivo": "Gabarito literal do art. 95, § 1º; distratores plausíveis."
+   },
+   {
+    "id": "AT-CTB-171",
+    "tipo": "OBVIA",
+    "resultado": "falso positivo",
+    "motivo": "Gabarito literal do art. 95, § 4º; distratores plausíveis."
+   },
+   {
+    "id": "AT-CTB-181",
+    "tipo": "OBVIA",
+    "resultado": "falso positivo",
+    "motivo": "Gabarito literal do art. 102; item classificado como fácil."
+   },
+   {
+    "id": "AT-CON-068",
+    "tipo": "DUPLICADA",
+    "resultado": "corrigido",
+    "motivo": "A afirmativa incorreta passou a cobrar o alcance da dispensa de assinatura (Res. 918/2022, art. 3º, § 2º), e não mais o referendo de AT-CON-067. A sinalização refere-se ao texto anterior."
+   },
+   {
+    "id": "AT-CON-121",
+    "tipo": "ERRO_MATERIAL",
+    "resultado": "corrigido",
+    "motivo": "Alternativas deixaram de repetir \"A instalação é\"; \"não encobre\" corrigido para \"não encubra\"."
+   },
+   {
+    "id": "AT-CON-144",
+    "tipo": "AMBIGUA",
+    "resultado": "corrigido",
+    "motivo": "A alternativa que também levava à autuação foi trocada por distrator de liberação. A sinalização refere-se ao texto anterior."
+   },
+   {
+    "id": "AT-CON-145",
+    "tipo": "DUPLICADA",
+    "resultado": "corrigido",
+    "motivo": "Cenário reescrito com película (Res. 960/2022, art. 8º), diferente do de AT-CON-143. A sinalização refere-se ao texto anterior."
+   },
+   {
+    "id": "AT-CON-228",
+    "tipo": "OBVIA",
+    "resultado": "corrigido",
+    "motivo": "Alternativas reescritas; não repetem a mesma consequência nem se contradizem. A sinalização refere-se ao texto anterior."
+   },
+   {
+    "id": "AT-CON-237",
+    "tipo": "OBVIA",
+    "resultado": "corrigido",
+    "motivo": "Distrator pouco competitivo substituído. A sinalização refere-se ao texto anterior."
+   }
+  ]
+ },
+ "relatorio_lotes": {
+  "fonte": "validacao/relatorio-lotes.json",
+  "itens": [
+   {
+    "id": "AT-CTB-003",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CTB-146",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CTB-243",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CTB-251",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CON-130",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CON-168",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CON-171",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CON-174",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CON-226",
+    "alerta": "comentário muito curto em relação ao enunciado",
+    "resultado": "falso positivo",
+    "motivo": "Questão de assertivas, com enunciado longo; o comentário trata cada assertiva e cita o dispositivo. O alerta mede só a razão de tamanho (comentário < 1,5 x enunciado)."
+   },
+   {
+    "id": "AT-CTB-009",
+    "alerta": "alternativa correta muito mais longa que a média",
+    "resultado": "falso positivo",
+    "motivo": "As alternativas são os nomes das cinco espécies de via; \"de trânsito rápido\" é a denominação legal."
+   },
+   {
+    "id": "AT-CTB-020",
+    "alerta": "alternativa correta muito mais curta que a média",
+    "resultado": "falso positivo",
+    "motivo": "As alternativas são áreas ministeriais do art. 10; \"turismo\" é uma palavra só."
+   }
+  ]
+ },
+ "vinculos_reaproveitadas": {
+  "fonte": "validacao/vinculos.json",
+  "nota": "Aulas e questões reaproveitadas não foram alteradas; conferido apenas o vínculo.",
+  "itens": [
+   {
+    "id": "APROVA-AUX-POR-INTERP-038",
+    "aula": "POR-02",
+    "resultado": "falso positivo",
+    "motivo": "Questões de interpretação com texto-base próprio; vínculo com a aula de interpretação correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-INTERP-041",
+    "aula": "POR-02",
+    "resultado": "falso positivo",
+    "motivo": "Questões de interpretação com texto-base próprio; vínculo com a aula de interpretação correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COER-002",
+    "aula": "POR-03",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coerência com texto-base próprio; vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COER-007",
+    "aula": "POR-03",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coerência com texto-base próprio; vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COER-011",
+    "aula": "POR-03",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coerência com texto-base próprio; vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COER-019",
+    "aula": "POR-03",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coerência com texto-base próprio; vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COES-009",
+    "aula": "POR-04",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coesão (referência ambígua, correlação, conectivo causal); vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COES-012",
+    "aula": "POR-04",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coesão (referência ambígua, correlação, conectivo causal); vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-COES-013",
+    "aula": "POR-04",
+    "resultado": "falso positivo",
+    "motivo": "Questões de coesão (referência ambígua, correlação, conectivo causal); vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-CR-003",
+    "aula": "POR-07",
+    "resultado": "falso positivo",
+    "motivo": "Crase em indicação de horário; vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-ORT-002",
+    "aula": "POR-08",
+    "resultado": "falso positivo",
+    "motivo": "Grafia de palavras isoladas; enunciado curto, vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-ORT-004",
+    "aula": "POR-08",
+    "resultado": "falso positivo",
+    "motivo": "Grafia de palavras isoladas; enunciado curto, vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-POR-ORT-008",
+    "aula": "POR-08",
+    "resultado": "falso positivo",
+    "motivo": "Grafia de palavras isoladas; enunciado curto, vínculo correto."
+   },
+   {
+    "id": "APROVA-AUX-INF-WIN-012",
+    "aula": "INF-10",
+    "resultado": "falso positivo",
+    "motivo": "Arrastar arquivos no Windows; vínculo correto."
+   }
+  ]
+ },
+ "pontos_ausentes_autorais": {
+  "fonte": "reaproveitamento/pontos-ausentes-complemento-editorial.json",
+  "itens": [
+   {
+    "id": "AT-INF-001",
+    "resultado": "corrigido",
+    "vinculo": "INF-01 -> INF-03",
+    "motivo": "Já movida pelo DSH para o carrossel de Backup de dados (INF-03), onde o ponto é ensinado."
+   },
+   {
+    "id": "AT-POR-002",
+    "resultado": "pendente",
+    "motivo": "A aula POR-02 ensina a relação de causa com \"porque\" e não exemplifica \"como\" causal. A aula é reaproveitada e não foi alterada; trocar o conectivo da questão a tornaria repetição de APROVA-AUX-POR-COES-013. Decisão: acrescentar \"como (= já que)\" à lista da aula de origem ou aceitar a questão como inferência pelo contexto."
+   }
+  ]
+ },
+ "vinculos_ctb_contran": {
+  "fonte": "validacao/vinculos.json",
+  "detalhe": "validacao/vinculos-adjudicacao.json",
+  "nota": "38 pontos ensinados sem questão correspondente no carrossel; nenhuma aula precisou de acréscimo.",
+  "itens": [
+   {
+    "aula": "CTB-05",
+    "dispositivo": "art. 26, I e II",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CTB-045"
+    ],
+    "motivo": "questão cobra o dever de abstenção do inciso I; aula traz os incisos I e II"
+   },
+   {
+    "aula": "CTB-13",
+    "dispositivo": "art. 68, §§ 2º e 3º, parte final",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "AT-CTB-133 cobra a regra de sentido, não as exceções (sinalização proibitiva e segurança comprometida); a aula ensina as duas Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CTB-13",
+    "dispositivo": "art. 69, caput e incisos",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CTB-135",
+     "AT-CTB-136",
+     "AT-CTB-137"
+    ],
+    "motivo": "cinquenta metros, sentido perpendicular, foco de pedestres e continuação da calçada cobrados e ensinados"
+   },
+   {
+    "aula": "CTB-14",
+    "dispositivo": "art. 78",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CTB-147"
+    ],
+    "motivo": "cinco ministérios por intermédio do Contran e teto de 5% cobrados e ensinados"
+   },
+   {
+    "aula": "CTB-14",
+    "dispositivo": "art. 77-E",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CTB-150"
+    ],
+    "motivo": "multa, dobro até quíntuplo e aplicação isolada ou cumulativa cobrados e ensinados"
+   },
+   {
+    "aula": "CTB-16",
+    "dispositivo": "art. 92 (vetado)",
+    "resultado": "falso positivo",
+    "questoes": [],
+    "motivo": "dispositivo vetado: não há regra a cobrar; a aula apenas registra o veto"
+   },
+   {
+    "aula": "CTB-19",
+    "dispositivo": "art. 115, §§ 7º e 9º",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "aula ensina a dispensa do lacre e as placas temporárias do Judiciário e do Ministério Público; nenhuma questão cobra Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CTB-21",
+    "dispositivo": "art. 136, IV a VI",
+    "resultado": "pendente",
+    "questoes": [
+     "AT-CTB-221"
+    ],
+    "motivo": "questão cobra as lanternas (V); registrador (IV) e cintos (VI) estão na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CTB-22",
+    "dispositivo": "art. 145",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CTB-235"
+    ],
+    "motivo": "requisitos da categoria D cobrados e ensinados"
+   },
+   {
+    "aula": "CTB-23",
+    "dispositivo": "art. 159, §§ 7º, 8º, 10 e 12",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "AT-CTB-250 cobra os §§ 1º, 1º-A e 5º; registro único, quitação de débitos, validade e aviso de trinta dias estão na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CTB-28",
+    "dispositivo": "art. 244, VI e § 3º",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CTB-306"
+    ],
+    "motivo": "ressalva do semi-reboque homologado cobrada e ensinada"
+   },
+   {
+    "aula": "CTB-33",
+    "dispositivo": "art. 289, parágrafo único",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "AT-CTB-371 cobra só os incisos I e II; JARI única e novos colegiados estão na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CTB-37",
+    "dispositivo": "art. 181, §§ 1º e 2º",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "penalidade preferencialmente após a remoção e calço de segurança estão na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-05",
+    "dispositivo": "Res. 882/2021, art. 56",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "conceito de embarcador ensinado, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-05",
+    "dispositivo": "Res. 882/2021, arts. 64 e 65",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "revogações e vigência ensinadas, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-09",
+    "dispositivo": "Res. 918/2022, art. 8º",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-078"
+    ],
+    "motivo": "rol de contratos, registro do possuidor e 180 dias cobrados e ensinados"
+   },
+   {
+    "aula": "CON-11",
+    "dispositivo": "Res. 918/2022, art. 23",
+    "resultado": "pendente",
+    "questoes": [
+     "AT-CON-097"
+    ],
+    "motivo": "questão cobra o § 4º (juros desde o encerramento da instância); o cálculo pela SELIC do caput e dos §§ 1º e 2º está na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-11",
+    "dispositivo": "Res. 918/2022, arts. 31 e 32",
+    "resultado": "pendente",
+    "questoes": [
+     "AT-CON-094"
+    ],
+    "motivo": "questão cobra o refazimento do art. 31; o art. 32 está na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-11",
+    "dispositivo": "Res. 918/2022, arts. 33, 36 e 38 a 40",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "antecipação do pagamento, prescrição e vigência ensinadas, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-14",
+    "dispositivo": "Res. 955/2022, art. 3º, parágrafo único",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "verificação periódica da amarração ensinada, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-18",
+    "dispositivo": "Res. 968/2022, art. 2º",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-165"
+    ],
+    "motivo": "exceção dos tratores cobrada; os quatro grupos estão na aula"
+   },
+   {
+    "aula": "CON-18",
+    "dispositivo": "Res. 968/2022, art. 8º",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-171"
+    ],
+    "motivo": "requisitos e locais de afixação da ETA cobrados e ensinados"
+   },
+   {
+    "aula": "CON-18",
+    "dispositivo": "Res. 968/2022, art. 13",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-174"
+    ],
+    "motivo": "antecedência de trinta dias e identificação oculta fora do CAT cobradas e ensinadas"
+   },
+   {
+    "aula": "CON-19",
+    "dispositivo": "Res. 968/2022, art. 14, § 3º",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-177"
+    ],
+    "motivo": "anulação da gravação deteriorada cobrada; os dois caracteres A estão na aula"
+   },
+   {
+    "aula": "CON-19",
+    "dispositivo": "Res. 968/2022, art. 14, §§ 7º e 8º",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "registro fotográfico e regulamentação do credenciamento ensinados, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-22",
+    "dispositivo": "Res. 969/2022, art. 6º, VI e VII",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "AT-CON-206 cobra só os incisos I e II; clonado e dublê estão na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-23",
+    "dispositivo": "Res. 969/2022, art. 14",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "ensinado, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-23",
+    "dispositivo": "Res. 969/2022, art. 20, § 6º",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "AT-CON-215 cobra o inciso II e os §§ 1º a 5º; o bloqueio de acesso está na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-23",
+    "dispositivo": "Res. 969/2022, art. 21, I a V",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "ensinado, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-23",
+    "dispositivo": "Res. 969/2022, art. 21, VII e VIII",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "ensinado, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-23",
+    "dispositivo": "Res. 969/2022, art. 22",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "ensinado, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-23",
+    "dispositivo": "Res. 969/2022, art. 24",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "ensinado, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-24",
+    "dispositivo": "Res. 969/2022, art. 35",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-223",
+     "AT-CON-224"
+    ],
+    "motivo": "uso da PIV-Fab, comodato e solidariedade cobrados e ensinados"
+   },
+   {
+    "aula": "CON-24",
+    "dispositivo": "Res. 969/2022, arts. 41 e 43",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-225"
+    ],
+    "motivo": "livro físico ou digital cobrado; escrituração antes da saída está na aula"
+   },
+   {
+    "aula": "CON-25",
+    "dispositivo": "Res. 969/2022, art. 53, §§ 1º a 3º",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "AT-CON-231 cobra os incisos I a VI; ofício à credora e comunicações estão na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-25",
+    "dispositivo": "Res. 969/2022, art. 56, § 1º",
+    "resultado": "falso positivo",
+    "questoes": [
+     "AT-CON-233"
+    ],
+    "motivo": "hipóteses de exigência da PIV cobradas e ensinadas"
+   },
+   {
+    "aula": "CON-25",
+    "dispositivo": "Res. 969/2022, arts. 58 a 65",
+    "resultado": "pendente",
+    "questoes": [],
+    "motivo": "a vigência aparece apenas em distrator de AT-CON-233; arts. 58, 59, 63 e 64 ensinados, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   },
+   {
+    "aula": "CON-25",
+    "dispositivo": "Res. 969/2022, art. 60",
+    "resultado": "pendente",
+    "questoes": [
+     "AT-CON-228"
+    ],
+    "motivo": "questão cobra o inciso VI; a distinção entre QR Code arranhado (art. 221) e violado (art. 230, I) está na aula, sem questão Fechar exige questão nova, fora da numeração sequencial do lote."
+   }
+  ]
+ },
+ "totais": {
+  "falso positivo": 46,
+  "corrigido": 9,
+  "pendente": 24
+ }
+}

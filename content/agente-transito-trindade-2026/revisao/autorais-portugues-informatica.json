@@ -1,0 +1,48 @@
+{
+ "data": "2026-11-13",
+ "metodo": "Conferência aberta de enunciado, alternativas, gabarito, comentário e vínculo com a aula. Não é revisão cega.",
+ "itens": [
+  {
+   "id": "AT-POR-001",
+   "aula": "POR-02",
+   "gabarito": "A sinalização do desvio foi reforçada e, em seguida, houve menos retornos no trecho interditado.",
+   "resultado": "OK",
+   "nota": "Síntese fiel do texto-base; distratores invertem causa, generalizam ou acrescentam fato."
+  },
+  {
+   "id": "AT-POR-002",
+   "aula": "POR-02",
+   "gabarito": "causa.",
+   "resultado": "OK",
+   "nota": "\"Como\" no início do período equivale a \"já que\": causa. A aula não exemplifica esse conectivo (ver validacao/alertas-adjudicados.json)."
+  },
+  {
+   "id": "AT-POR-003",
+   "aula": "POR-02",
+   "gabarito": "o reforço da sinalização.",
+   "resultado": "OK",
+   "nota": "Reconferida após a inclusão do texto-base pelo DSH; \"placas adicionais\" retoma o reforço da sinalização."
+  },
+  {
+   "id": "AT-INF-001",
+   "aula": "INF-03",
+   "gabarito": "Programar cópias em um repositório independente, com retenção de versões.",
+   "resultado": "OK",
+   "nota": "Reconferida após a mudança para INF-03; sincronização replica a exclusão, cópia independente com versões recupera."
+  },
+  {
+   "id": "AT-INF-002",
+   "aula": "INF-06",
+   "gabarito": "=B2*$F$1",
+   "resultado": "OK",
+   "nota": "=B2*$F$1: total relativo, fator absoluto."
+  },
+  {
+   "id": "AT-INF-003",
+   "aula": "INF-05",
+   "gabarito": "Cco.",
+   "resultado": "OK",
+   "nota": "Cco oculta os endereços dos demais destinatários."
+  }
+ ]
+}

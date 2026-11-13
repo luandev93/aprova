@@ -2,6 +2,8 @@
  "total_questoes": 670,
  "acertos": 669,
  "concordancia": 0.9985,
+ "divergencias_em_aberto": [],
+ "sinalizacoes_em_aberto": [],
  "lotes": [
   {
    "lote": "CTB-01",
@@ -14,7 +16,14 @@
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "A descrição corresponde literalmente à via de trânsito rápido no Anexo I: acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível. A via arterial é a hipótese mais próxima, mas tem interseções em nível e acesso aos lotes lindeiros. Flag OBVIA: o enunciado repete \"trânsito livre\" e a palavra trânsito aparece em uma única alternativa, funcionando como pista lexical."
+     "justificativa": "A descrição corresponde literalmente à via de trânsito rápido no Anexo I: acessos especiais com trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível. A via arterial é a hipótese mais próxima, mas tem interseções em nível e acesso aos lotes lindeiros. Flag OBVIA: o enunciado repete \"trânsito livre\" e a palavra trânsito aparece em uma única alternativa, funcionando como pista lexical.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "mantida",
+      "data": "2026-11-13",
+      "fundamento": "O enunciado atual não contém \"trânsito livre\"; as alternativas são as cinco espécies de via do Anexo I."
+     }
     }
    ]
   },
@@ -48,7 +57,14 @@
      "flags": [],
      "justificativa": "O art. 7º, I, define o CONTRAN como coordenador do Sistema e órgão máximo normativo e consultivo, e o inciso II descreve os CETRAN e o CONTRANDIFE como normativos, consultivos e coordenadores. A alternativa que retira a coordenação do CONTRAN e a transfere aos conselhos estaduais inverte a distribuição dos incisos.",
      "comentario": "O art. 10 relaciona as áreas de competência cujos Ministros de Estado compõem o CONTRAN, entre elas ciência, tecnologia e inovações, mobilidade urbana, segurança pública e transportes terrestres. Turismo não consta do rol. As demais alternativas indicam áreas efetivamente previstas no artigo, de modo que não respondem ao pedido de exclusão.",
-     "dispositivo": "art. 10, III, XXVIII, XXIX e XXX"
+     "dispositivo": "art. 10, III, XXVIII, XXIX e XXX",
+     "adjudicacao": {
+      "tipo": "DIVERGENCIA",
+      "status": "resolvida",
+      "decisao": "gabarito mantido",
+      "data": "2026-11-13",
+      "fundamento": "Turismo não consta do art. 10 do CTB (incisos III, XXVIII, XXIX e XXX listam as demais áreas). A justificativa do revisor trata do art. 7º, de outra questão: erro do revisor."
+     }
     }
    ],
    "flags": []
@@ -78,7 +94,14 @@
      "flags": [
       "AMBIGUA"
      ],
-     "justificativa": "A alternativa incorreta visada pela questão é a que nega exceção à vedação de ultrapassagem nas travessias de pedestres: o art. 32 do CTB lista as travessias entre os locais vedados, mas a cláusula final ('exceto quando houver sinalização permitindo a ultrapassagem') alcança todos os locais enumerados, inclusive as travessias. As demais refletem os arts. 32 e 33. Ressalva: a alternativa que generaliza a vedação a toda 'via de duplo sentido e pista única' também é imprecisa, pois o art. 32 só veda nos trechos específicos ali indicados, o que torna a questão ambígua por apresentar duas alternativas indefensáveis."
+     "justificativa": "A alternativa incorreta visada pela questão é a que nega exceção à vedação de ultrapassagem nas travessias de pedestres: o art. 32 do CTB lista as travessias entre os locais vedados, mas a cláusula final ('exceto quando houver sinalização permitindo a ultrapassagem') alcança todos os locais enumerados, inclusive as travessias. As demais refletem os arts. 32 e 33. Ressalva: a alternativa que generaliza a vedação a toda 'via de duplo sentido e pista única' também é imprecisa, pois o art. 32 só veda nos trechos específicos ali indicados, o que torna a questão ambígua por apresentar duas alternativas indefensáveis.",
+     "adjudicacao": {
+      "tipo": "AMBIGUA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "A alternativa que generalizava a vedação a toda via de duplo sentido e pista única foi reescrita para apenas registrar a referência do art. 32 a essas vias; resta uma única afirmação incorreta. Gabarito e ordem inalterados. A resposta cega registrada é do texto anterior."
+     }
     }
    ]
   },
@@ -121,7 +144,14 @@
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O art. 59 condiciona a circulação no passeio a autorização e sinalização do órgão ou entidade com circunscrição sobre a via, de modo que \"basta velocidade moderada e preferência aos pedestres\" é a afirmativa incorreta. As outras três afirmativas apenas repetem o caput do artigo, e a do enunciado já antecipa o requisito, o que torna a incorreta identificável por contraste com o próprio comando."
+     "justificativa": "O art. 59 condiciona a circulação no passeio a autorização e sinalização do órgão ou entidade com circunscrição sobre a via, de modo que \"basta velocidade moderada e preferência aos pedestres\" é a afirmativa incorreta. As outras três afirmativas apenas repetem o caput do artigo, e a do enunciado já antecipa o requisito, o que torna a incorreta identificável por contraste com o próprio comando.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "Comando reescrito sem antecipar o requisito do art. 59. A sinalização refere-se ao texto anterior."
+     }
     }
    ]
   },
@@ -171,21 +201,42 @@
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O parágrafo único do art. 94 proíbe as ondulações transversais e os sonorizadores como redutores de velocidade, salvo casos especiais definidos pelo órgão competente, nos padrões e critérios do CONTRAN. A alternativa do estudo técnico que dispensa os padrões do CONTRAN elimina justamente a condição da exceção, e a que proíbe em qualquer situação ignora a ressalva legal."
+     "justificativa": "O parágrafo único do art. 94 proíbe as ondulações transversais e os sonorizadores como redutores de velocidade, salvo casos especiais definidos pelo órgão competente, nos padrões e critérios do CONTRAN. A alternativa do estudo técnico que dispensa os padrões do CONTRAN elimina justamente a condição da exceção, e a que proíbe em qualquer situação ignora a ressalva legal.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "mantida",
+      "data": "2026-11-13",
+      "fundamento": "Gabarito literal do art. 94, parágrafo único; distratores plausíveis."
+     }
     },
     {
      "id": "AT-CTB-168",
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O § 1º do art. 95 põe a obrigação de sinalizar no responsável pela execução ou manutenção da obra ou do evento. A alternativa que a atribui ao órgão de trânsito com circunscrição sobre a via transfere ao fiscal um dever que a lei impõe ao empreendedor, e a da concessionária cria responsabilidade não prevista."
+     "justificativa": "O § 1º do art. 95 põe a obrigação de sinalizar no responsável pela execução ou manutenção da obra ou do evento. A alternativa que a atribui ao órgão de trânsito com circunscrição sobre a via transfere ao fiscal um dever que a lei impõe ao empreendedor, e a da concessionária cria responsabilidade não prevista.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "mantida",
+      "data": "2026-11-13",
+      "fundamento": "Gabarito literal do art. 95, § 1º; distratores plausíveis."
+     }
     },
     {
      "id": "AT-CTB-171",
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O § 4º do art. 95 manda aplicar ao servidor responsável multa diária de cinquenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade. As alternativas de valor fixo, aplicação única ou simples advertência escrita afastam a multa diária pessoal que o dispositivo impõe."
+     "justificativa": "O § 4º do art. 95 manda aplicar ao servidor responsável multa diária de cinquenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade. As alternativas de valor fixo, aplicação única ou simples advertência escrita afastam a multa diária pessoal que o dispositivo impõe.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "mantida",
+      "data": "2026-11-13",
+      "fundamento": "Gabarito literal do art. 95, § 4º; distratores plausíveis."
+     }
     }
    ]
   },
@@ -200,7 +251,14 @@
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O art. 102 e seu parágrafo único exigem que o veículo de carga esteja equipado para evitar o derramamento e atribuem ao CONTRAN os requisitos mínimos e a forma de proteção. A alternativa que remete a exigência à regulamentação municipal desloca competência já fixada em norma nacional; as demais exploram dispensas e isenções sem base legal, o que torna a correta reconhecível por exclusão."
+     "justificativa": "O art. 102 e seu parágrafo único exigem que o veículo de carga esteja equipado para evitar o derramamento e atribuem ao CONTRAN os requisitos mínimos e a forma de proteção. A alternativa que remete a exigência à regulamentação municipal desloca competência já fixada em norma nacional; as demais exploram dispensas e isenções sem base legal, o que torna a correta reconhecível por exclusão.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "mantida",
+      "data": "2026-11-13",
+      "fundamento": "Gabarito literal do art. 102; item classificado como fácil."
+     }
     }
    ]
   },
@@ -404,7 +462,14 @@
      "flags": [
       "DUPLICADA"
      ],
-     "justificativa": "A afirmativa de que o registro por equipamento com registrador de imagem independe de referendo é a incorreta, pois o art. 3º, § 3º, impõe o referendo por autoridade de trânsito ou seu agente. O ponto repete o já cobrado em AT-CON-067; as demais alternativas reproduzem os §§ 2º e 4º e o Capítulo XVIII do CTB."
+     "justificativa": "A afirmativa de que o registro por equipamento com registrador de imagem independe de referendo é a incorreta, pois o art. 3º, § 3º, impõe o referendo por autoridade de trânsito ou seu agente. O ponto repete o já cobrado em AT-CON-067; as demais alternativas reproduzem os §§ 2º e 4º e o Capítulo XVIII do CTB.",
+     "adjudicacao": {
+      "tipo": "DUPLICADA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "A afirmativa incorreta passou a cobrar o alcance da dispensa de assinatura (Res. 918/2022, art. 3º, § 2º), e não mais o referendo de AT-CON-067. A sinalização refere-se ao texto anterior."
+     }
     }
    ]
   },
@@ -454,7 +519,14 @@
      "flags": [
       "ERRO_MATERIAL"
      ],
-     "justificativa": "O parágrafo único do art. 2º veda instalar bagageiro em veículo cujo fabricante não recomende ou proíba, e recibo de loja não supera a restrição; as cinco alternativas, porém, repetem 'A instalação é...' com inicial maiúscula após o enunciado terminar em 'a instalação', defeito de redação a corrigir sem prejuízo do gabarito."
+     "justificativa": "O parágrafo único do art. 2º veda instalar bagageiro em veículo cujo fabricante não recomende ou proíba, e recibo de loja não supera a restrição; as cinco alternativas, porém, repetem 'A instalação é...' com inicial maiúscula após o enunciado terminar em 'a instalação', defeito de redação a corrigir sem prejuízo do gabarito.",
+     "adjudicacao": {
+      "tipo": "ERRO_MATERIAL",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "Alternativas deixaram de repetir \"A instalação é\"; \"não encobre\" corrigido para \"não encubra\"."
+     }
     }
    ]
   },
@@ -476,14 +548,28 @@
      "flags": [
       "AMBIGUA"
      ],
-     "justificativa": "O art. 4º, § 2º condiciona o limite de 28% do vigia à existência de espelho retrovisor em ambos os lados, e o veículo só tem o interno e o externo do motorista, o que torna a situação irregular. A alternativa que impõe 70% \"ainda que haja espelhos dos dois lados\" contraria o § 2º, embora conduza ao mesmo desfecho de autuação, o que gera dubiedade na escolha."
+     "justificativa": "O art. 4º, § 2º condiciona o limite de 28% do vigia à existência de espelho retrovisor em ambos os lados, e o veículo só tem o interno e o externo do motorista, o que torna a situação irregular. A alternativa que impõe 70% \"ainda que haja espelhos dos dois lados\" contraria o § 2º, embora conduza ao mesmo desfecho de autuação, o que gera dubiedade na escolha.",
+     "adjudicacao": {
+      "tipo": "AMBIGUA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "A alternativa que também levava à autuação foi trocada por distrator de liberação. A sinalização refere-se ao texto anterior."
+     }
     },
     {
      "id": "AT-CON-145",
      "flags": [
       "DUPLICADA"
      ],
-     "justificativa": "O § 3º do art. 4º exclui os vidros do teto dos limites, enquanto o inciso II fixa 28% para a porta traseira, que não é área indispensável. A alternativa que exige 28% do teto e 70% da porta traseira inverte as duas regras; o cenário de teto com percentual baixo e porta traseira com 30% repete o da questão do para-brisa de 68%."
+     "justificativa": "O § 3º do art. 4º exclui os vidros do teto dos limites, enquanto o inciso II fixa 28% para a porta traseira, que não é área indispensável. A alternativa que exige 28% do teto e 70% da porta traseira inverte as duas regras; o cenário de teto com percentual baixo e porta traseira com 30% repete o da questão do para-brisa de 68%.",
+     "adjudicacao": {
+      "tipo": "DUPLICADA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "Cenário reescrito com película (Res. 960/2022, art. 8º), diferente do de AT-CON-143. A sinalização refere-se ao texto anterior."
+     }
     }
    ]
   },
@@ -554,7 +640,14 @@
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O art. 49 pune falta de escrituração, atraso, fraude e recusa de exibição com a multa das infrações gravíssimas, independentemente das demais cominações; a alternativa da advertência por escrito é a única que destoa, mas as quatro demais repetem a mesma consequência, o que entrega a resposta sem exigir conhecimento da norma."
+     "justificativa": "O art. 49 pune falta de escrituração, atraso, fraude e recusa de exibição com a multa das infrações gravíssimas, independentemente das demais cominações; a alternativa da advertência por escrito é a única que destoa, mas as quatro demais repetem a mesma consequência, o que entrega a resposta sem exigir conhecimento da norma.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "Alternativas reescritas; não repetem a mesma consequência nem se contradizem. A sinalização refere-se ao texto anterior."
+     }
     }
    ]
   },
@@ -569,7 +662,14 @@
      "flags": [
       "OBVIA"
      ],
-     "justificativa": "O art. 4º, § 1º, adota a premissa de que o erro humano é inevitável, mas as mortes e os ferimentos graves no trânsito não são; a alternativa que trata as mortes como custo do desenvolvimento chega a negar a própria Visão Zero, o que torna o distrator pouco competitivo."
+     "justificativa": "O art. 4º, § 1º, adota a premissa de que o erro humano é inevitável, mas as mortes e os ferimentos graves no trânsito não são; a alternativa que trata as mortes como custo do desenvolvimento chega a negar a própria Visão Zero, o que torna o distrator pouco competitivo.",
+     "adjudicacao": {
+      "tipo": "OBVIA",
+      "status": "resolvida",
+      "decisao": "corrigida",
+      "data": "2026-11-13",
+      "fundamento": "Distrator pouco competitivo substituído. A sinalização refere-se ao texto anterior."
+     }
     }
    ]
   },

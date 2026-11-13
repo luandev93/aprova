@@ -16,6 +16,9 @@ OUT = os.path.join(ROOT, "validacao")
 def main():
     only = set(sys.argv[1:])
     index = json.load(open(os.path.join(ROOT, "briefs", "_indice.json"), encoding="utf-8"))
+    # Decisões editoriais já tomadas: anexadas ao item, sem alterar o registro do revisor.
+    adj_path = os.path.join(BASE, "adjudicacoes.json")
+    adj = json.load(open(adj_path, encoding="utf-8")).get("itens", {}) if os.path.exists(adj_path) else {}
     resultados = []
     total = acertos = 0
     for it in index:
@@ -65,6 +68,9 @@ def main():
                     "comentario": q["explanation"],
                     "dispositivo": q.get("device"),
                 })
+        for item in divergencias + flags_lote:
+            if item["id"] in adj:
+                item["adjudicacao"] = adj[item["id"]]
         total += n
         acertos += a
         resultados.append({"lote": lid, "questoes": n, "acertos": a, "divergencias": divergencias, "flags": flags_lote})
@@ -75,6 +81,8 @@ def main():
         "total_questoes": total,
         "acertos": acertos,
         "concordancia": round(acertos / total, 4) if total else None,
+        "divergencias_em_aberto": [d["id"] for r in resultados for d in r["divergencias"] if d.get("adjudicacao", {}).get("status") != "resolvida"],
+        "sinalizacoes_em_aberto": [f["id"] for r in resultados for f in r["flags"] if f.get("adjudicacao", {}).get("status") != "resolvida"],
         "lotes": resultados,
     }, open(os.path.join(OUT, "revisao-cega.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"total {total}; concordância {acertos}/{total} = {round(100*acertos/total,1) if total else 0}%")
