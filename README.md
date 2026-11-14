@@ -2,7 +2,7 @@
 
 > **Harrison 22E — implantação técnica (12/11/2026):** API/web publicados com o módulo **inativo**, sem conteúdo ou concessões. Resultado, rollback e decisão pendente de ativação em [DEPLOY_TECNICO_2026-11-12.md](docs/harrison-22e/DEPLOY_TECNICO_2026-11-12.md). Revisões médico-editoriais e direitos continuam sem aprovação. Os checkpoints abaixo conservam suas datas históricas.
 
-> **Harrison's 22E — leitura publicada e acabamento (14/11/2026):** o leitor está no ar. Os ajustes de ícone instalável, índice recolhido, âncora mobile e tipografia estão na branch isolada `fix/harrison-frontend-polish-2026-11-14`, sem deploy, migration ou alteração de histórico de alunos. Plano e verificações em [AJUSTES_FRONTEND_2026-11-14.md](docs/harrison-22e/AJUSTES_FRONTEND_2026-11-14.md).
+> **Harrison's 22E — leitura publicada e acabamento no ar (14/11/2026):** ícone instalável, índice recolhido, âncora mobile e tipografia foram publicados. Web `aprova-web-00155-zoq`, API `aprova-api-00152-gih`, build `70b2ca39-b851-456b-8034-7557f04abc83`; revisões anteriores preservadas para rollback. Sem migration, importação ou alteração de histórico de alunos. Plano, evidências e rollback em [AJUSTES_FRONTEND_2026-11-14.md](docs/harrison-22e/AJUSTES_FRONTEND_2026-11-14.md).
 
 Plataforma SaaS de preparação para concursos, com trilhas por curso, disciplinas, aulas, questões, correção, simulados, acompanhamento de progresso e administração de alunos.
 

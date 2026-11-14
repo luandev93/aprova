@@ -99,6 +99,31 @@ O renderer agora interpreta o subconjunto de Markdown presente na fonte:
 - tabelas continuam com rolagem horizontal e células alinhadas à esquerda;
 - figuras mantêm a janela editorial e o SHA-256, agora com legenda mais legível.
 
+## Resultado do deploy — 14/11/2026
+
+- Cloud Build candidato: `70b2ca39-b851-456b-8034-7557f04abc83` (SUCCESS).
+- API: revisão `aprova-api-00152-gih`, tag `h22polish-api`; 10% → 100%.
+- Web: revisão `aprova-web-00155-zoq`, tag `h22polish-web`; 10% → 100%.
+- Revisões anteriores preservadas para rollback: API `aprova-api-00150-hup`,
+  Web `aprova-web-home-5563dd5`.
+- O tráfego foi promovido após smoke de `/health`, páginas `/`, `/login` e
+  `/harrison-22e`, manifest, ícones, service worker v4 e CORS.
+- Logs das revisões novas sem 5xx e sem `severity>=ERROR` na janela observada.
+- Nenhuma migration, importação, concessão ou escrita em banco foi executada.
+
+Validação autenticada do leitor (login real, índice, âncora e figura privada)
+continua pendente de conta de teste; o smoke público e o build/testes cobrem o
+restante.
+
+### Rollback
+
+```bash
+gcloud run services update-traffic aprova-web --region=us-central1 \
+  --project=aprova-33 --to-revisions=aprova-web-home-5563dd5=100
+gcloud run services update-traffic aprova-api --region=us-central1 \
+  --project=aprova-33 --to-revisions=aprova-api-00150-hup=100
+```
+
 ## Verificações executadas
 
 | Verificação | Resultado |
