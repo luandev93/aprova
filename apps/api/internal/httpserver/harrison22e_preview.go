@@ -197,7 +197,7 @@ func harrison22ePreviewRouter(pool *pgxpool.Pool) chi.Router {
         w.Header().Set("Cache-Control", "private, no-store")
         writeJSON(w, http.StatusOK, map[string]any{
             "id":id, "title":title, "content_markdown":reading.ContentMarkdown,
-            "page":reading.Page, "total_pages":reading.TotalPages,
+            "page":reading.Page, "start_line":reading.StartLine, "total_pages":reading.TotalPages,
             "total_lines":reading.TotalLines, "figure_captions":harrison22eCaptionsForPage(content,reading.ContentMarkdown), "next_page":reading.NextPage,
             "media_access":"not_published_assets_staged_separately",
         })

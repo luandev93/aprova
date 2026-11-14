@@ -80,7 +80,39 @@ assert.ok(!html.includes("&lt;br&gt;") && !html.includes("&lt;br/&gt;"),
 assert.ok(html.includes("&lt;script&gt;evil()&lt;/script&gt;"),
   "Untrusted text must remain HTML-escaped");
 assert.ok(!html.includes("<script>"), "Reader must never inject source HTML");
-console.log("Harrison 22E TSX rendering PASS: clinical table breaks, bold text, XSS escaping");
+const formatted = [
+  "### 131 Pneumonia",
+  "",
+  "**958**",
+  "",
+  "**TREATMENT**",
+  "",
+  "Parágrafo com _ênfase_, _**destaque**_ e ~~rótulo~~, além de https://example.org/CDC_AAref_Val.",
+  "",
+  "Campo em branco: ____",
+].join("\n");
+const formattedHtml = renderToStaticMarkup(React.createElement(Harrison22EReading, {
+  content: formatted,
+  mediaBasePath: "/private",
+  startLine: 40,
+}));
+assert.ok(formattedHtml.includes('<em>ênfase</em>'), "Underscore emphasis must become italic text");
+assert.ok(formattedHtml.includes('<em><strong>destaque</strong></em>'), "Nested bold/italic must render");
+assert.ok(formattedHtml.includes('harrison-source-strike') && !formattedHtml.includes('~~rótulo~~'),
+  "Extraction strikethrough markers must not appear literally");
+assert.ok(!formattedHtml.includes('_ênfase_') && !formattedHtml.includes('_**destaque**_'),
+  "Literal underscore markers must not survive");
+assert.ok(formattedHtml.includes('CDC_AAref_Val'), "Literal URL underscores must be preserved");
+assert.ok(formattedHtml.includes('Campo em branco: ____'), "Clinical blanks must not be eaten as emphasis");
+assert.ok(formattedHtml.includes('harrison-chapter-title') && formattedHtml.includes('Capítulo 131'),
+  "Source chapter headings must keep the chapter hierarchy");
+assert.ok(formattedHtml.includes('harrison-folio') && formattedHtml.includes('>958<'),
+  "Printed folios must render as page markers");
+assert.ok(formattedHtml.includes('harrison-section-heading'),
+  "All-caps source headings must render as section headings");
+assert.ok(formattedHtml.includes('data-line="40"') && formattedHtml.includes('harrison-paragraph'),
+  "Blocks must expose their global source line for anchoring");
+console.log("Harrison 22E TSX rendering PASS: clinical table breaks, bold text, XSS escaping, emphasis, folios, anchors");
 
 async function checkViewports() {
   assert.equal(Object.keys(HARRISON22E_FIGURE_VIEWPORTS).length, 3);

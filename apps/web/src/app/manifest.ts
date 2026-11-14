@@ -12,8 +12,9 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: "#f5f8fc",
     theme_color: "#0055ed",
     icons: [
-      { src: "/brand/aprova-mark.svg?v=3", sizes: "any", type: "image/svg+xml", purpose: "any" },
-      { src: "/brand/aprova-mark.svg?v=3", sizes: "any", type: "image/svg+xml", purpose: "maskable" },
+      { src: "/brand/icon-app-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
+      { src: "/brand/icon-app-512.png", sizes: "512x512", type: "image/png", purpose: "any" },
+      { src: "/brand/icon-app-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
   };
 }

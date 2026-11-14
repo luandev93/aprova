@@ -46,7 +46,6 @@ export default function Harrison22EPreview() {
   useEffect(() => {
     if (!selected) return;
     let mounted = true;
-    setLoadProgress(0);
     load<Article>("/api/admin/harrison-22e/lessons/" + selected + "?page=" + page,
       (percent) => { if (mounted) setLoadProgress(percent); })
       .then(async (value) => {
@@ -68,6 +67,7 @@ export default function Harrison22EPreview() {
         "/api/admin/harrison-22e/lessons/" + selected + "?find=" + encodeURIComponent(term.trim()),
       );
       if (result.line_index < 0) { setError("Termo não encontrado nesta parte."); return; }
+      setLoadProgress(0);
       setPage(result.page);
       setError("");
     } catch (err) { setError(String(err)); }
@@ -81,6 +81,7 @@ export default function Harrison22EPreview() {
         "/api/admin/harrison-22e/lessons/" + lesson.id + "?chapter=" + chapter.number,
       );
       setDetail(null);
+      setLoadProgress(0);
       setSelected(lesson.id);
       setPage(target.page);
       setReloadKey((value) => value + 1);
@@ -91,7 +92,7 @@ export default function Harrison22EPreview() {
   return <div className="space-y-4 px-2">
     <header>
       <p className="text-xs font-semibold uppercase tracking-wide text-blue-700">Medicina</p>
-      <h2 className="mt-1 text-2xl font-bold">Harrison's 22E</h2>
+      <h2 className="mt-1 text-2xl font-bold">Harrison&apos;s 22E</h2>
       <p className="mt-2 text-sm text-slate-500">Explore as partes e os capítulos para iniciar a leitura.</p>
     </header>
     {catalog && <p className="text-sm text-slate-500">
@@ -119,7 +120,7 @@ export default function Harrison22EPreview() {
               <h3 className="text-xs font-semibold text-slate-500">{part.title}</h3>
               {part.lessons.map((item) =>
                 <button type="button" key={item.id} aria-current={selected === item.id ? "page" : undefined}
-                  onClick={() => { setSelected(item.id); setPage(0); setDetail(null); setReloadKey((value) => value + 1); setError(""); }}
+                  onClick={() => { setLoadProgress(0); setSelected(item.id); setPage(0); setDetail(null); setReloadKey((value) => value + 1); setError(""); }}
                   className={"my-1 block w-full rounded-md px-2 py-2 text-left text-sm " +
                     (selected === item.id ? "bg-blue-100 font-semibold text-blue-900" : "hover:bg-slate-100 dark:hover:bg-slate-800")}>
                   {item.title}
@@ -166,10 +167,10 @@ export default function Harrison22EPreview() {
           <nav aria-label="Paginação da leitura" className="mt-5 flex justify-between border-t pt-4">
             <button type="button" disabled={page === 0 && selectedIndex <= 0}
               className="rounded-md border px-3 py-2 text-sm disabled:opacity-40"
-              onClick={() => page > 0 ? setPage(page - 1) : (setSelected(all[selectedIndex - 1].id), setPage(0), setDetail(null))}>Anterior</button>
+              onClick={() => { setLoadProgress(0); if (page > 0) setPage(page - 1); else { setSelected(all[selectedIndex - 1].id); setPage(0); setDetail(null); } }}>Anterior</button>
             <button type="button" disabled={page + 1 >= pages && selectedIndex + 1 >= all.length}
               className="rounded-md bg-blue-700 px-3 py-2 text-sm text-white disabled:opacity-40"
-              onClick={() => page + 1 < pages ? setPage(page + 1) : (setSelected(all[selectedIndex + 1].id), setPage(0), setDetail(null))}>Próximo</button>
+              onClick={() => { setLoadProgress(0); if (page + 1 < pages) setPage(page + 1); else { setSelected(all[selectedIndex + 1].id); setPage(0); setDetail(null); } }}>Próximo</button>
           </nav>
         </> : error ? <p className="text-sm text-slate-500">Não foi possível carregar a leitura.</p> : all.length === 0 ? <p className="text-sm text-slate-500">Nenhuma leitura disponível.</p> : <ReadingLoading progress={loadProgress} />}
       </main>

@@ -15,8 +15,12 @@ export const metadata: Metadata = {
   description: "Plataforma de preparação para concursos com módulos, aulas, questões e acompanhamento de progresso.",
   manifest: "/manifest.webmanifest",
   icons: {
-    icon: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
-    shortcut: [{ url: "/icon.svg?v=3", type: "image/svg+xml" }],
+    icon: [
+      { url: "/icon.svg?v=4", type: "image/svg+xml" },
+      { url: "/brand/icon-app-192.png", sizes: "192x192", type: "image/png" },
+    ],
+    shortcut: [{ url: "/brand/icon-app-192.png", sizes: "192x192", type: "image/png" }],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
 };
 

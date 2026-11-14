@@ -13,6 +13,7 @@ const harrison22eMaxSearchCharacters = 120
 type harrison22eReadingPage struct {
     ContentMarkdown string `json:"content_markdown"`
     Page int `json:"page"`
+    StartLine int `json:"start_line"`
     TotalPages int `json:"total_pages"`
     TotalLines int `json:"total_lines"`
     NextPage *int `json:"next_page"`
@@ -98,7 +99,7 @@ func harrison22ePaginate(content string, page int) (harrison22eReadingPage, erro
     }
     out := harrison22eReadingPage{
         ContentMarkdown:strings.Join(lines[bounds[page]:bounds[page+1]],"\n"),
-        Page:page, TotalPages:pages, TotalLines:len(lines),
+        Page:page, StartLine:bounds[page], TotalPages:pages, TotalLines:len(lines),
     }
     if page+1<pages { next:=page+1; out.NextPage=&next }
     return out,nil

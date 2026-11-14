@@ -50,6 +50,11 @@ async function main() {
   const res = await studentContext.request.get(API+path,{headers:{Authorization:studentToken}});
   return res;
  }
+ async function openIndex() {
+  const toggle=student.getByRole('button',{name:/Conteúdo/});
+  if(await toggle.getAttribute('aria-expanded')!=='true') await toggle.click();
+  await student.getByRole('textbox',{name:'Filtrar partes e capítulos'}).waitFor();
+ }
  try {
   await login(student,cfg.accounts.student); await refreshMenu();
   await student.waitForTimeout(1500);
@@ -76,14 +81,16 @@ async function main() {
     await new Promise(resolve=>setTimeout(resolve,2000));await route.continue();
   });
   const slowRequest=student.waitForRequest(request=>request.url()===slowBookmark);
+  await openIndex();
   await student.getByRole('button',{name:second.title,exact:true}).click();await slowRequest;
   await student.getByRole('button',{name:third.title,exact:true}).click();
-  await student.locator('h2.text-lg').filter({hasText:third.title}).waitFor();
+  await student.locator('h2.harrison-reader-title').filter({hasText:third.title}).waitFor();
   await student.waitForTimeout(2500);
-  assert.equal(await student.locator('h2.text-lg').innerText(),third.title);
+  assert.equal(await student.locator('h2.harrison-reader-title').innerText(),third.title);
   await student.unroute(slowBookmark);
+  await openIndex();
   await student.getByRole('button',{name:catalog.parts[0].lessons[0].title,exact:true}).click();
-  await student.locator('h2.text-lg').filter({hasText:catalog.parts[0].lessons[0].title}).waitFor();
+  await student.locator('h2.harrison-reader-title').filter({hasText:catalog.parts[0].lessons[0].title}).waitFor();
   pass('troca rápida de partes ignora resposta antiga de posição');
   // Source search navigates to an existing figure without exposing book content
   // in logs. Choose the first source image from a bounded API page scan.
@@ -99,7 +106,7 @@ async function main() {
   // Follow the real reader controls to the same block.
   for(let page=0;page<imagePage;page++) {
    await student.getByRole('button',{name:'Próximo',exact:true}).click();
-   await student.getByText('Bloco '+(page+2)+' de ',{exact:false}).waitFor();
+   await student.getByText('Trecho '+(page+2)+' de ',{exact:false}).waitFor();
   }
   await student.locator('figure img').first().waitFor({timeout:60000});
   await student.waitForFunction(()=>{const img=document.querySelector('figure img');return img?.complete&&img.naturalWidth>0;});
@@ -196,8 +203,9 @@ async function main() {
   ];
   async function findFigure(test) {
    const lesson=catalog.parts[test.part-1].lessons[0];
+   await openIndex();
    await student.getByRole('button',{name:lesson.title,exact:true}).click();
-   await student.locator('h2.text-lg').filter({hasText:lesson.title}).waitFor();
+   await student.locator('h2.harrison-reader-title').filter({hasText:lesson.title}).waitFor();
    await student.getByRole('textbox',{name:'Pesquisar na leitura'}).fill(test.file);
    await student.getByRole('button',{name:'Buscar',exact:true}).click();
   }
@@ -225,10 +233,31 @@ async function main() {
   assert.equal(await student.getByRole('img',{name:changed.label,exact:true}).count(),0);
   await student.unroute(assetURL);
   pass('fonte divergente: hash rejeitado, sem exibir composição ou aplicar janela antiga');
+  // Mobile: the index must start closed, open on demand, and land the chosen
+  // chapter at the corresponding source block before closing the panel.
+  await student.setViewportSize({width:390,height:844});
+  await student.goto(WEB+'/harrison-22e');
+  await student.getByRole('progressbar',{name:'Posição de leitura',exact:true}).waitFor();
+  const indexToggle=student.getByRole('button',{name:/Conteúdo/});
+  assert.equal(await indexToggle.getAttribute('aria-expanded'),'false');
+  assert.equal(await student.getByRole('textbox',{name:'Filtrar partes e capítulos'}).count(),0);
+  await indexToggle.click();
+  await student.getByRole('textbox',{name:'Filtrar partes e capítulos'}).waitFor();
+  await student.locator('.harrison-chapter-summary').first().click();
+  await student.getByRole('button',{name:/^Ir para o capítulo 1:/}).first().click();
+  await student.locator('.harrison-active-chapter').filter({hasText:'Capítulo 1'}).waitFor();
+  await student.waitForFunction(()=>{
+    const target=document.querySelector('[data-harrison-anchor]');
+    if(!target) return false;
+    const bounds=target.getBoundingClientRect();
+    return bounds.top>=-4 && bounds.top<window.innerHeight;
+  },null,{timeout:30000});
+  assert.equal(await indexToggle.getAttribute('aria-expanded'),'false');
+  pass('celular: índice nasce recolhido, abre, fecha e ancora o capítulo');
   assert.equal(commerceCalls.length,0);
   completed=true;
  } finally {
-  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===13?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
+  writeFileSync(process.env.H22_E2E_REPORT || '/tmp/h22-browser-report.json', JSON.stringify({result:completed&&results.length===14?'PASS':'INCOMPLETE',checks:results,commerce_calls:commerceCalls.length,...accessStatus,script_sha256:scriptHash,browser:'Firefox '+browser.version(),viewports:[{width:1280,height:900},{width:390,height:844}],web:WEB,firebase_test_project:cfg.firebase.projectId,production_accessed:false,credentials_reported:false,licensed_content_published:false},null,2));
   await browser.close();
  }
 }

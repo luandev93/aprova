@@ -17,10 +17,12 @@ type Part = { id: string; title: string; position: number; lessons: LessonIndex[
 type Catalog = { course_id: string; title: string; parts: Part[] };
 type ReadingPage = {
   id: string; title: string; content_markdown: string;
-  page: number; total_pages: number; total_lines: number;
+  page: number; total_pages: number; total_lines: number; start_line?: number;
   figure_captions?: Record<string, string>;
 };
 type Position = { id: string; page: number };
+type PendingAnchor = { lessonId: string; line: number };
+type ActiveChapter = { partId: string; chapter: number; title: string };
 const BASE = "/api/student/harrison-22e";
 
 async function query<T>(url: string): Promise<T> {
@@ -43,6 +45,10 @@ async function queryReading<T>(url: string, onProgress: (percent: number) => voi
   return data;
 }
 
+function isMobileViewport() {
+  return typeof window !== "undefined" && window.matchMedia("(max-width: 650px)").matches;
+}
+
 export default function Harrison22EStudy() {
   const { user, loading: authLoading } = useAuth();
   const [catalog, setCatalog] = useState<Catalog | null>(null);
@@ -50,14 +56,17 @@ export default function Harrison22EStudy() {
   const [reading, setReading] = useState<ReadingPage | null>(null);
   const [filter, setFilter] = useState("");
   const [term, setTerm] = useState("");
-  const [expanded, setExpanded] = useState(true);
+  const [expanded, setExpanded] = useState(false);
   const [error, setError] = useState("");
   const [loadProgress, setLoadProgress] = useState(0);
   const [saveStatus, setSaveStatus] = useState("");
   const [completedIds, setCompletedIds] = useState<Set<string>>(() => new Set());
   const [completionBusy, setCompletionBusy] = useState(false);
+  const [pendingAnchor, setPendingAnchor] = useState<PendingAnchor | null>(null);
+  const [activeChapter, setActiveChapter] = useState<ActiveChapter | null>(null);
   const navigationVersion = useRef(0);
   const bookmarkWrites = useRef<Promise<unknown>>(Promise.resolve());
+  const readingRef = useRef<HTMLDivElement>(null);
 
   async function saveBookmark(id: string, page: number) {
     const owner = user?.uid;
@@ -69,13 +78,22 @@ export default function Harrison22EStudy() {
     await operation;
   }
   const allLessons = useMemo(() => catalog?.parts.flatMap((p) => p.lessons) ?? [], [catalog]);
+  const chapterCount = useMemo(() =>
+    catalog?.parts.reduce((total, part) => total + part.chapter_index.length, 0) ?? 0, [catalog]);
   const currentIndex = allLessons.findIndex((x) => x.id === position?.id);
 
   async function chooseLesson(id: string) {
     const version = ++navigationVersion.current;
     setReading(null);
+    setLoadProgress(0);
     setError("");
     setSaveStatus("");
+    setPendingAnchor(null);
+    setActiveChapter(null);
+    if (isMobileViewport()) {
+      setExpanded(false);
+      setPendingAnchor({ lessonId: id, line: 0 });
+    }
     try {
       const last = await getHarrison22EReadingPosition(id);
       if (version === navigationVersion.current) setPosition({ id, page: last.page });
@@ -105,7 +123,6 @@ export default function Harrison22EStudy() {
   useEffect(() => {
     if (!user || !position) return;
     let live = true;
-    setLoadProgress(0);
     (async () => {
       try {
         const page = await queryReading<ReadingPage>(
@@ -123,10 +140,41 @@ export default function Harrison22EStudy() {
     return () => { live = false; };
   }, [user, position]);
 
-  async function goPage(page: number) {
+  const currentValid = Boolean(reading && position && reading.id === position.id && reading.page === position.page);
+
+  useEffect(() => {
+    if (!pendingAnchor || !currentValid || !reading || !position) return;
+    if (reading.id !== pendingAnchor.lessonId || reading.id !== position.id) return;
+    const root = readingRef.current;
+    if (!root) return;
+    const blocks = Array.from(root.querySelectorAll<HTMLElement>("[data-line]"));
+    if (!blocks.length) return;
+    let target: HTMLElement = blocks[0];
+    if (typeof reading.start_line === "number") {
+      for (const block of blocks) {
+        const line = Number(block.dataset.line);
+        if (!Number.isFinite(line)) continue;
+        if (line > pendingAnchor.line) break;
+        target = block;
+      }
+    }
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const frame = window.requestAnimationFrame(() => {
+      target.dataset.harrisonAnchor = String(pendingAnchor.line);
+      target.setAttribute("tabindex", "-1");
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
+      setPendingAnchor(null);
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [pendingAnchor, currentValid, reading, position]);
+
+  async function goPage(page: number, anchorLine?: number) {
     if (!position) return;
     const version = ++navigationVersion.current;
     setReading(null);
+    setLoadProgress(0);
+    setPendingAnchor(anchorLine == null ? null : { lessonId: position.id, line: anchorLine });
     setPosition({ id: position.id, page });
     setSaveStatus("Salvando posição…");
     try {
@@ -149,7 +197,7 @@ export default function Harrison22EStudy() {
       if (version !== navigationVersion.current) return;
       if (found.line_index < 0) { setError("Termo não encontrado nesta leitura."); return; }
       setError("");
-      await goPage(found.page);
+      await goPage(found.page, found.line_index);
     } catch (err) { if (version === navigationVersion.current) setError(String(err)); }
   }
 
@@ -159,13 +207,20 @@ export default function Harrison22EStudy() {
     const version = ++navigationVersion.current;
     setError("");
     try {
-      const location = await query<{ page: number; approximate: boolean; basis: string }>(
+      const location = await query<{ page: number; line_index: number; approximate: boolean; basis: string }>(
         BASE + "/lessons/" + lesson.id + "?chapter=" + chapter.number,
       );
       if (version !== navigationVersion.current) return;
-      setReading(null);
-      setPosition({ id: lesson.id, page: location.page });
-      setSaveStatus("Localização aproximada pela página impressa");
+      const samePage = currentValid && position?.id === lesson.id && position.page === location.page;
+      setActiveChapter({ partId: part.id, chapter: chapter.number, title: chapter.title });
+      setPendingAnchor({ lessonId: lesson.id, line: location.line_index });
+      if (!samePage) {
+        setReading(null);
+        setLoadProgress(0);
+        setPosition({ id: lesson.id, page: location.page });
+      }
+      if (isMobileViewport()) setExpanded(false);
+      setSaveStatus(location.approximate ? "Localização aproximada pela página impressa" : "Capítulo localizado");
       await saveBookmark(lesson.id, location.page);
     } catch (err) { if (version === navigationVersion.current) setError(String(err)); }
   }
@@ -191,38 +246,43 @@ export default function Harrison22EStudy() {
   if (authLoading) return <LoadingScreen />;
   if (!user) return <div className="p-8 text-sm">Entre na sua conta para estudar.</div>;
 
-  const currentValid = reading && position && reading.id === position.id && reading.page === position.page;
-  const pages = currentValid ? reading.total_pages : 1;
+  const pages = currentValid && reading ? reading.total_pages : 1;
 
   return <AppShell user={user}>
-    <div className="space-y-5">
-      <header>
-        <Link className="text-xs text-blue-700 underline" href="/courses">Meus cursos</Link>
-        <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-blue-700">Medicina · Material de estudo</p>
-        <h1 className="mt-1 text-2xl font-bold">{catalog?.title ?? "Harrison's 22E"}</h1>
+    <div className="harrison-page">
+      <header className="harrison-page-header">
+        <Link className="harrison-back-link" href="/courses">Meus cursos</Link>
+        <p className="harrison-eyebrow">Medicina · Material de estudo</p>
+        <h1 className="harrison-page-title">{catalog?.title ?? "Harrison's 22E"}</h1>
       </header>
-      {error && <p role="alert" className="rounded-md border border-red-300 p-3 text-sm text-red-700">{error}</p>}
-      {!catalog && !error && <p className="text-sm text-slate-500">Carregando curso...</p>}
-      {catalog && allLessons.length > 0 && <div>
-        <div className="mb-1 flex justify-between text-xs text-slate-500">
-          <span>Leituras de partes concluídas</span>
+      {error && <p role="alert" className="harrison-error">{error}</p>}
+      {!catalog && !error && <p className="harrison-muted">Carregando curso...</p>}
+      {catalog && allLessons.length > 0 && <div className="harrison-overall-progress">
+        <div className="harrison-progress-label">
+          <span>Partes concluídas</span>
           <span>{completedIds.size} de {allLessons.length}</span>
         </div>
-        <div className="h-2 overflow-hidden rounded-full bg-slate-200" role="progressbar"
+        <div className="harrison-progress-track" role="progressbar"
           aria-label="Leituras concluídas" aria-valuemin={0} aria-valuemax={allLessons.length} aria-valuenow={completedIds.size}>
-          <div className="h-full bg-blue-600" style={{ width: (100 * completedIds.size / allLessons.length) + "%" }} />
+          <div className="harrison-progress-fill" style={{ width: (100 * completedIds.size / allLessons.length) + "%" }} />
         </div>
       </div>}
-      {catalog && <div className="grid min-w-0 gap-4 md:grid-cols-[265px_minmax(0,1fr)]">
-        <aside className="min-w-0 rounded-xl border p-3 dark:border-slate-700">
+      {catalog && <div className="harrison-layout">
+        <aside className="harrison-index" aria-label="Índice do Harrison's 22E">
           <button type="button" onClick={() => setExpanded((x) => !x)}
-            aria-expanded={expanded} className="mb-3 text-sm font-semibold text-blue-700">
-            Conteúdo {expanded ? "−" : "+"}
+            aria-expanded={expanded} aria-controls={expanded ? "harrison-index-body" : undefined} className="harrison-index-toggle">
+            <span className="harrison-index-toggle-copy">
+              <span className="harrison-index-toggle-title">Conteúdo</span>
+              <span className="harrison-index-toggle-meta">{allLessons.length} partes · {chapterCount} capítulos</span>
+            </span>
+            <svg className={expanded ? "harrison-chevron is-open" : "harrison-chevron"} width="18" height="18"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"
+              strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
           </button>
-          {expanded && <>
+          {expanded && <div id="harrison-index-body" className="harrison-index-body">
             <input value={filter} onChange={(e) => setFilter(e.target.value)}
-              aria-label="Filtrar partes" placeholder="Pesquisar no índice"
-              className="mb-3 w-full rounded-md border bg-transparent px-3 py-2 text-sm" />
+              aria-label="Filtrar partes e capítulos" placeholder="Pesquisar no índice"
+              className="harrison-index-search" />
             {catalog.parts.map((part) => {
               const needle = filter.toLocaleLowerCase("pt-BR");
               const matchesPart = part.title.toLocaleLowerCase("pt-BR").includes(needle);
@@ -230,82 +290,97 @@ export default function Harrison22EStudy() {
                 String(ch.number).includes(needle) || ch.title.toLocaleLowerCase("pt-BR").includes(needle));
               if (needle && !matchesPart && matchedChapters.length === 0 &&
                   !part.lessons.some((l) => l.title.toLocaleLowerCase("pt-BR").includes(needle))) return null;
-              return <section key={part.id} className="mb-3">
-                <h2 className="text-xs font-semibold text-slate-500">{part.title}</h2>
+              return <section key={part.id} className="harrison-index-part">
+                <h2 className="harrison-index-part-title">{part.title}</h2>
                 {part.lessons.map((lesson) =>
                   <button key={lesson.id} type="button" onClick={() => void chooseLesson(lesson.id)}
                     aria-current={position?.id === lesson.id ? "page" : undefined}
-                    className={"my-1 block w-full rounded px-2 py-2 text-left text-sm " +
-                    (position?.id === lesson.id ? "bg-blue-100 font-semibold text-blue-900" :
-                      "hover:bg-slate-100 dark:hover:bg-slate-800")}>
-                    <span className="flex items-center justify-between gap-2">
-                      <span>{lesson.title}</span>
-                      {completedIds.has(lesson.id) && <span aria-label="Leitura concluída" className="text-blue-700">✓</span>}
-                    </span>
+                    className={"harrison-lesson" + (position?.id === lesson.id ? " is-active" : "")}>
+                    <span className="harrison-lesson-title">{lesson.title}</span>
+                    {completedIds.has(lesson.id) && <span aria-label="Leitura concluída" className="harrison-lesson-check">✓</span>}
                   </button>)}
-                {part.chapter_index.length > 0 && <details open={Boolean(needle)} className="mt-2 text-xs text-slate-600 dark:text-slate-300">
-                  <summary className="cursor-pointer py-1 font-medium">
+                {part.chapter_index.length > 0 && <details
+                  key={`${part.id}-${needle ? "search" : "idle"}`}
+                  open={needle ? true : undefined}
+                  className="harrison-chapter-details">
+                  <summary className="harrison-chapter-summary">
                     Índice dos capítulos ({part.chapter_index.length})
                   </summary>
-                  <p className="py-1 text-[11px] opacity-70">
-                    Toque no capítulo para navegar pela página original.
+                  <p className="harrison-chapter-hint">
+                    Toque em um capítulo para abrir o ponto correspondente no texto.
                   </p>
-                  <ol className="ml-1 max-h-64 space-y-1 overflow-y-auto border-l pl-2">
-                    {(needle && !matchesPart ? matchedChapters : part.chapter_index).map((chapter) =>
-                      <li key={chapter.number} className="py-1">
+                  <ol className="harrison-chapter-list">
+                    {(needle && !matchesPart ? matchedChapters : part.chapter_index).map((chapter) => {
+                      const isActive = activeChapter?.partId === part.id && activeChapter.chapter === chapter.number;
+                      return <li key={chapter.number}>
                         <button type="button" onClick={() => void jumpToChapter(part, chapter)}
                           disabled={part.lessons.length === 0}
-                          aria-label={"Ir para a região aproximada do capítulo " + chapter.number}
-                          className="w-full rounded px-1 py-1 text-left hover:bg-blue-50 focus-visible:outline-blue-600 disabled:opacity-40 dark:hover:bg-slate-800">
-                          <span className="font-medium">{chapter.number}. {chapter.title}</span>
-                          <span className="ml-1 opacity-60">(p. {chapter.source_page})</span>
+                          aria-current={isActive ? "location" : undefined}
+                          aria-label={`Ir para o capítulo ${chapter.number}: ${chapter.title} (página ${chapter.source_page})`}
+                          className={"harrison-chapter" + (isActive ? " is-active" : "")}>
+                          <span className="harrison-chapter-title">{chapter.number}. {chapter.title}</span>
+                          <span className="harrison-chapter-page">p. {chapter.source_page}</span>
                         </button>
-                      </li>)}
+                      </li>;
+                    })}
                   </ol>
                 </details>}
               </section>;
             })}
-          </>}
+          </div>}
         </aside>
-        <section className="min-w-0 rounded-xl border p-4 dark:border-slate-700">
-          {currentValid ? <>
-            <h2 className="text-lg font-semibold">{reading.title}</h2>
-            <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-200" role="progressbar"
+        <section className="harrison-reader" aria-label="Leitura">
+          {currentValid && reading && position ? <>
+            <div className="harrison-reader-head">
+              <div className="harrison-reader-heading">
+                <p className="harrison-reader-eyebrow">Parte em leitura</p>
+                <h2 className="harrison-reader-title">{reading.title}</h2>
+                {activeChapter && <p className="harrison-active-chapter">
+                  <span>Capítulo {activeChapter.chapter}</span>
+                  <span>{activeChapter.title}</span>
+                </p>}
+              </div>
+              <span className="harrison-reader-position">Trecho {position.page+1} de {pages}</span>
+            </div>
+            <div className="harrison-progress-track" role="progressbar"
               aria-label="Posição de leitura" aria-valuenow={position.page+1}
               aria-valuemin={1} aria-valuemax={pages}>
-              <div className="h-full bg-blue-600" style={{ width: ((position.page+1)/pages*100) + "%" }}/>
+              <div className="harrison-progress-fill" style={{ width: ((position.page+1)/pages*100) + "%" }}/>
             </div>
-            <div className="mt-2 flex flex-wrap items-center justify-between gap-1 text-xs text-slate-500">
-              <span>Bloco {position.page+1} de {pages}</span>
-              <span aria-live="polite">{saveStatus}</span>
+            <div className="harrison-reader-meta">
+              <span className="harrison-save-status" aria-live="polite">{saveStatus}</span>
             </div>
-            <div className="my-4 flex gap-2">
+            <div className="harrison-search">
               <input value={term} onChange={(e) => setTerm(e.target.value)}
                 onKeyDown={(e) => { if (e.key === "Enter") void findInCurrentLesson(); }}
-                aria-label="Pesquisar na leitura" placeholder="Buscar nesta parte"
-                className="min-w-0 flex-1 rounded-md border bg-transparent px-3 py-2 text-sm" />
+                aria-label="Pesquisar na leitura" placeholder="Buscar neste trecho"
+                className="harrison-search-input" />
               <button type="button" onClick={() => void findInCurrentLesson()}
-                className="rounded-md border px-3 py-2 text-sm">Buscar</button>
+                className="harrison-search-button">Buscar</button>
             </div>
-            <Harrison22EReading content={reading.content_markdown}
-              mediaBasePath="/api/student/harrison-22e/assets" figureCaptions={reading.figure_captions ?? {}}/>
-            <div className="mt-5 flex items-center justify-between gap-3 border-t pt-4">
-              <span className="text-xs text-slate-500">
+            <div className="harrison-reading-shell" ref={readingRef}>
+              <Harrison22EReading content={reading.content_markdown}
+                mediaBasePath="/api/student/harrison-22e/assets"
+                figureCaptions={reading.figure_captions ?? {}}
+                startLine={reading.start_line ?? 0} />
+            </div>
+            <div className="harrison-completion">
+              <span className="harrison-completion-state">
                 {completedIds.has(position.id) ? "Leitura desta parte concluída" : "Leitura desta parte em andamento"}
               </span>
               <button type="button" disabled={completionBusy}
                 onClick={() => void setReadingComplete(!completedIds.has(position.id))}
-                className="rounded-md border border-blue-600 px-3 py-2 text-sm font-medium text-blue-700 disabled:opacity-40">
+                className="harrison-complete-button">
                 {completedIds.has(position.id) ? "Desfazer conclusão" : "Marcar como concluída"}
               </button>
             </div>
-            <nav className="mt-5 flex justify-between gap-2 border-t pt-4" aria-label="Navegação de estudo">
+            <nav className="harrison-reader-nav" aria-label="Navegação de estudo">
               <button type="button" disabled={position.page===0 && currentIndex<=0}
-                className="rounded-md border px-3 py-2 text-sm disabled:opacity-40"
+                className="harrison-nav-button"
                 onClick={() => position.page > 0 ? void goPage(position.page-1) :
                   void chooseLesson(allLessons[currentIndex-1].id)}>Anterior</button>
               <button type="button" disabled={position.page+1>=pages && currentIndex+1>=allLessons.length}
-                className="rounded-md bg-blue-700 px-3 py-2 text-sm text-white disabled:opacity-40"
+                className="harrison-nav-button harrison-nav-button--primary"
                 onClick={() => position.page+1 < pages ? void goPage(position.page+1) :
                   void chooseLesson(allLessons[currentIndex+1].id)}>Próximo</button>
             </nav>

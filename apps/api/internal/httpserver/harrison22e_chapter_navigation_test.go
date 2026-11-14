@@ -56,3 +56,31 @@ func TestHarrison22EChapterPageJumpPreservesSource(t *testing.T) {
         if source!=before {t.Fatal("chapter anchor modified original Markdown")}
     }
 }
+
+func TestHarrison22EChapterHeadingAnchor(t *testing.T) {
+    lines := make([]string, 1400)
+    for i := range lines { lines[i] = "Parágrafo sintético" }
+    lines[0] = "## Resumo da Parte"
+    lines[1] = "---"
+    lines[300] = "**1307**"
+    lines[430] = "### 170 Infecções Devido a"
+    lines[520] = "**1308**"
+    lines[900] = "### 170 Repetição distante"
+    text := strings.Join(lines, "\n")
+
+    line, ok := harrison22eChapterHeadingLine(text, 170, 1350)
+    if !ok || line != 430 {
+        t.Fatalf("expected source heading at 430, got %d (found=%v)", line, ok)
+    }
+    if _, ok := harrison22eChapterHeadingLine(text, 171, 1350); ok {
+        t.Fatal("heading for another chapter must not be accepted")
+    }
+    // A heading without a matching printed folio still resolves to a
+    // candidate instead of falling back to the start of the part.
+    lines[300] = "Sem marcador de página"
+    lines[520] = "Sem marcador de página"
+    line, ok = harrison22eChapterHeadingLine(strings.Join(lines, "\n"), 170, 1350)
+    if !ok || (line != 430 && line != 900) {
+        t.Fatalf("heading without folio not resolved: %d (found=%v)", line, ok)
+    }
+}

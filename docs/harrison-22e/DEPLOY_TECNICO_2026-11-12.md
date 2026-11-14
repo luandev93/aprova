@@ -1,5 +1,11 @@
 # Harrison 22E — implantação técnica em produção
 
+> Atualização de 14/11/2026: conforme informado pelo proprietário, o Harrison's
+> 22E já está publicado e acessível. O histórico abaixo registra a implantação
+> inicial; os ajustes de leitura desta data estão em
+> [AJUSTES_FRONTEND_2026-11-14.md](AJUSTES_FRONTEND_2026-11-14.md), em branch
+> isolada e sem deploy nesta rodada.
+
 Autorização do proprietário em 12/11/2026: “pode colocar em produção”.
 A implementação técnica foi publicada com o Harrison **inativo,
 não publicado, sem conteúdo carregado e sem concessões**. A pergunta sobre

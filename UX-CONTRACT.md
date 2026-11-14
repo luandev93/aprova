@@ -118,3 +118,23 @@ Figuras com janela editorial dependem da verificação do original antes de
 exibir. Fonte divergente produz estado indisponível e não volta à composição
 incorreta. A janela preserva os pixels existentes; não comprova integridade
 contra a obra paginada nem aprovação médica/editorial.
+
+### Acabamento de leitura Harrison's 22E — 14/11/2026
+
+- No leitor do aluno, o painel "Conteúdo" e o índice de capítulos nascem recolhidos; no celular,
+  escolher um capítulo fecha o painel antes de posicionar a leitura.
+- A âncora usa a linha global da fonte e um `data-line` por bloco. O servidor
+  devolve `start_line` e prefere o cabeçalho explícito `### <número> ...`;
+  sem cabeçalho, mantém o fallback pela página impressa e informa que a
+  localização é aproximada.
+- Busca textual e salto de capítulo compartilham o mesmo posicionamento, com
+  `scroll-margin-top` para não ficar sob o topbar e destaque do capítulo ativo.
+- O corpo usa 16px, entrelinha ampla, largura de 78ch e parágrafos/listas
+  justificados com hifenização automática. Tabelas e legendas permanecem
+  alinhadas à esquerda.
+- Marcadores `_`, `*`, `**` e `~~` da fonte são interpretados; underscores de
+  URL e campos em branco não são removidos. `<br>` continua allowlisted.
+- O ícone instalável é um tile full-bleed da marca com maskable separado; a
+  marca crua não deve voltar ao manifest. Cache do service worker versionado.
+- O leitor do admin reutiliza o mesmo renderer; a correção de lint do preview
+  não altera permissões nem publicação.

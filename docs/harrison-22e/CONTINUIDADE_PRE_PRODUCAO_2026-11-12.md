@@ -1,5 +1,11 @@
 # Harrison 22E — continuidade para produção
 
+> Atualização de 14/11/2026: conforme informado pelo proprietário, o Harrison's
+> 22E já está publicado e acessível. O histórico abaixo registra a implantação
+> inicial; os ajustes de leitura desta data estão em
+> [AJUSTES_FRONTEND_2026-11-14.md](AJUSTES_FRONTEND_2026-11-14.md), em branch
+> isolada e sem deploy nesta rodada.
+
 Atualização posterior: [implantação técnica autorizada em produção, módulo inativo](DEPLOY_TECNICO_2026-11-12.md). O histórico abaixo conserva o estado anterior; aprovação médico-editorial e direitos não foram presumidos.
 
 Atualização das três figuras: [correção de apresentação e aceite 13/13](CORRECAO_FIGURAS_2026-11-12.md). Fonte paginada, revisão médica/editorial e direitos continuam pendentes.

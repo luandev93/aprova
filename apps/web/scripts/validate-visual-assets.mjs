@@ -37,24 +37,49 @@ function publicFile(src) {
 
 assertFile("public/mascot/support/support-fox-official-192.png", "Ícone oficial de suporte");
 
-// Canonical brand source. Browser/PWA metadata must now use the approved gradient mark,
-// not the retired rounded-square monogram.
-for (const asset of ["src/app/icon.svg", "public/brand/aprova-mark.svg"]) {
+// Canonical brand source remains the approved gradient mark. The installable
+// app icon is a full-bleed brand tile so launchers never show a white frame or
+// clip the mark; the manifest keeps separate any/maskable entries.
+for (const asset of ["public/brand/aprova-mark.svg"]) {
   assertFile(asset, "Marca oficial");
 }
 const iconSource = read("src/app/icon.svg");
 const canonicalSource = read("public/brand/aprova-mark.svg");
+assert(iconSource.includes('viewBox="0 0 64 64"'), "src/app/icon.svg deve ser quadrado e full-bleed.");
 assert(iconSource.includes('viewBox="0 0 858 710"'), "src/app/icon.svg não usa a geometria canônica da marca.");
 assert(canonicalSource.includes('viewBox="0 0 858 710"'), "aprova-mark.svg inválido.");
+assert(!iconSource.includes('<rect width="64" height="64" fill="#ffffff"'), "Ícone não pode voltar ao fundo branco com moldura.");
 
 const manifestSource = read("src/app/manifest.ts");
-assert(manifestSource.includes("/brand/aprova-mark.svg?v=3"), "Manifest deve usar aprova-mark.svg versionado.");
+assert(manifestSource.includes("/brand/icon-app-192.png"), "Manifest deve usar o PNG 192.");
+assert(manifestSource.includes("/brand/icon-app-512.png"), "Manifest deve usar o PNG 512.");
+assert(manifestSource.includes("/brand/icon-app-maskable-512.png"), "Manifest deve manter um maskable separado.");
+assert(!manifestSource.includes("/brand/aprova-mark.svg"), "Manifest não deve usar a marca crua como ícone instalável.");
 const layoutSource = read("src/app/layout.tsx");
-assert(layoutSource.includes("/icon.svg?v=3"), "Metadata deve usar o favicon SVG versionado.");
+assert(layoutSource.includes("/icon.svg?v=4"), "Metadata deve usar o favicon SVG versionado.");
+assert(layoutSource.includes("/apple-icon.png"), "Metadata deve declarar o ícone Apple 180.");
 const logoSource = read("src/components/logo.tsx");
 assert(logoSource.includes('viewBox="0 0 858 710"'), "LogoMark ainda não usa a marca aprovada.");
 const swSource = read("public/sw.js");
-assert(swSource.includes("aprova-shell-v3-brand"), "Service Worker precisa invalidar o cache visual antigo.");
+assert(swSource.includes("aprova-shell-v4-brand"), "Service Worker precisa invalidar o cache visual antigo.");
+for (const asset of ["/brand/icon-app-192.png", "/brand/icon-app-512.png", "/brand/icon-app-maskable-512.png"]) {
+  assert(swSource.includes(asset), `Service Worker não pré-cacheia ${asset}.`);
+}
+
+function pngDimensions(relativePath) {
+  const buffer = fs.readFileSync(path.join(root, relativePath));
+  assert(buffer.length > 24 && buffer.slice(1, 4).toString() === "PNG", `PNG inválido: ${relativePath}`);
+  return { width: buffer.readUInt32BE(16), height: buffer.readUInt32BE(20) };
+}
+for (const [relativePath, expected] of [
+  ["public/brand/icon-app-192.png", 192],
+  ["public/brand/icon-app-512.png", 512],
+  ["public/brand/icon-app-maskable-512.png", 512],
+  ["src/app/apple-icon.png", 180],
+]) {
+  const { width, height } = pngDimensions(relativePath);
+  assert(width === expected && height === expected, `${relativePath} deve ser ${expected}x${expected}; obtido ${width}x${height}.`);
+}
 
 const audio = configuredAssets("src/lib/audio-feedback.ts");
 assertFile("public/home/trilha-hu-brasil.webp", "Banner HU Brasil com jaleco branco");
