@@ -17,6 +17,20 @@ isolado em uma worktree/branch e **não foi promovido**.
   resolução do cabeçalho explícito do capítulo. Não altera tabelas, permissões
   ou histórico.
 
+## Base de produção usada
+
+A revisão ativa `aprova-web-home-5563dd5` foi gerada pelo Cloud Build
+`fa44184e-c8e0-4dac-a979-b128f71bb54c` a partir do source
+`home-5563dd5333ca457287fc94e2c04fa73202490764`. O source foi baixado do bucket
+de builds e comparado com a base `5bd2ade7`: em `apps/web`, além da nossa frente,
+as únicas diferenças eram `public-home.tsx`, `public-home.css` e o script
+`qa-preview-public-home.cjs` (frente de motion da home). Em `apps/api`, o source
+é idêntico à base.
+
+Esses três arquivos foram incorporados à branch antes do build candidato para
+não regredir a home publicada. O API de produção em `aprova-api-00150-hup` usa o
+commit `da5b0de9`; nossa mudança é aditiva e não substitui o conteúdo existente.
+
 ## Correções entregues
 
 ### 1. Ícone do aplicativo
