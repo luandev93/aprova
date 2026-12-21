@@ -9,6 +9,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
+import { BranchProgress, isQuestionsFirst, mostAskedFirst } from "@/lib/teaching-method";
 import { apiFetch } from "@/lib/api";
 import {
   completeLesson,
@@ -29,7 +30,7 @@ type Lesson = {
   completed: boolean;
   questions: { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer: StudyAnswer | null }[];
 };
-type Subject = { id: string; course_id: string; title: string; lessons: Lesson[] };
+type Subject = { id: string; course_id: string; title: string; teaching_method?: string; lessons: Lesson[] };
 
 export default function SubjectStudyPage({ params }: PageProps<"/materias/[subjectId]">) {
   const { subjectId } = use(params);
@@ -52,7 +53,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
         return r.json() as Promise<Subject>;
       })
       .then((data) => {
-        setSubject(data);
+        setSubject(isQuestionsFirst(data.teaching_method) ? { ...data, lessons: mostAskedFirst(data.lessons) } : data);
         setCompletedIds(new Set(data.lessons.filter((l) => l.completed).map((l) => l.id)));
       })
       .catch((e) => setError(toUserMessage(e)));
@@ -117,7 +118,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
         <p style={{ marginTop: 20 }}>Carregando matéria...</p>
       ) : (
         <>
-          <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Matéria</p>
+          <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>{isQuestionsFirst(subject.teaching_method) ? "Disciplina" : "Matéria"}</p>
           <h1 style={{ fontSize: 30, fontWeight: 900, margin: "5px 0" }}>{subject.title}</h1>
 
           {subject.lessons.length > 0 && (
@@ -137,8 +138,9 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                 <article key={lesson.id} className="panel">
                   <div style={{ display: "flex", justifyContent: "space-between", gap: 12, alignItems: "flex-start" }}>
                     <div>
-                      <div className="eyebrow" style={{ color: "var(--primary)" }}>Aula {i + 1}</div>
+                      <div className="eyebrow" style={{ color: "var(--primary)" }}>{isQuestionsFirst(subject.teaching_method) ? "Assunto" : "Aula"} {i + 1}</div>
                       <h2 style={{ fontSize: 20, fontWeight: 800, margin: "5px 0" }}>{lesson.title}</h2>
+                      {isQuestionsFirst(subject.teaching_method) && <BranchProgress questions={lesson.questions} />}
                     </div>
                     <div style={{ display: "flex", gap: 8, flex: "none" }}>
                       {initialAnswers.length > 0 && (
@@ -154,13 +156,15 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                         title={done ? "Desmarcar como concluída" : undefined}
                       >
                         <CheckIcon size={16} />
-                        {done ? "Concluída" : "Concluir aula"}
+                        {done ? "Concluída" : isQuestionsFirst(subject.teaching_method) ? "Concluir assunto" : "Concluir aula"}
                       </button>
                     </div>
                   </div>
-                  <div style={{ marginTop: 16 }}>
-                    <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
-                  </div>
+                  {!isQuestionsFirst(subject.teaching_method) && (
+                    <div style={{ marginTop: 16 }}>
+                      <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+                    </div>
+                  )}
                   <LessonQuestionCarousel
                     key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
                     courseId={subject.course_id}
@@ -168,6 +172,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                     hideAnswered={hideAnswered}
                     onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
                   />
+
                 </article>
               );
             })}

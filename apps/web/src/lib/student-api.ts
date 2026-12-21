@@ -19,7 +19,7 @@ export type StudyAnswer = { correct: boolean; selected_position: number; correct
 export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
 export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[] };
 export type StudySubject = { id: string; title: string; position: number; lessons: StudyLesson[] };
-export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[]; official_topics: number };
+export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[]; official_topics: number; teaching_method?: "AULA_PRIMEIRO" | "QUESTOES_PRIMEIRO" };
 export type DashboardStats = {
   total_lessons: number; completed_lessons: number; total_questions: number; answered_questions: number; correct_answers: number;
   progress_percent: number; remaining_lessons: number; remaining_questions: number; days_until_exam: number | null; exam_date: string | null;

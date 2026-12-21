@@ -10,6 +10,7 @@ import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components
 import { FoxReaction } from "@/components/fox-reaction";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
+import { BranchProgress, isQuestionsFirst, mostAskedFirst } from "@/lib/teaching-method";
 import { SubjectIcon } from "@/components/subject-icon";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
@@ -35,9 +36,11 @@ function LessonCard({
   onComplete,
   onRequestReset,
   onAnswerSaved,
+  questionsFirst = false,
 }: {
   courseId: string;
   lesson: StudyLesson;
+  questionsFirst?: boolean;
   number: number;
   open: boolean;
   active?: boolean;
@@ -138,10 +141,11 @@ function LessonCard({
             {completed ? <CheckIcon size={15} /> : <span style={{ fontSize: 12, fontWeight: 800 }}>{number}</span>}
           </div>
           <div style={{ minWidth: 0 }}>
-            <div className="eyebrow" style={{ color: "var(--primary)" }}>Aula {number}</div>
+            <div className="eyebrow" style={{ color: "var(--primary)" }}>{questionsFirst ? "Assunto" : "Aula"} {number}</div>
             <strong style={{ fontSize: 15, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", display: "block" }}>
               {lesson.title}
             </strong>
+            {questionsFirst && <BranchProgress questions={lesson.questions} />}
           </div>
         </div>
         <ChevronRightIcon
@@ -167,11 +171,11 @@ function LessonCard({
               title={completed ? "Desmarcar como concluída" : undefined}
             >
               <CheckIcon size={16} />
-              {saving ? "Salvando..." : completed ? "Concluída" : "Concluir aula"}
+              {saving ? "Salvando..." : completed ? "Concluída" : questionsFirst ? "Concluir assunto" : "Concluir aula"}
             </button>
           </div>
-          <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
-          <div style={{ marginTop: 20 }}>
+          {!questionsFirst && <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />}
+          <div style={{ marginTop: questionsFirst ? 0 : 20 }}>
               <LessonQuestionCarousel
                 key={`${lesson.id}-${resetVersion}-${hideAnswered}`}
                 courseId={courseId}
@@ -204,7 +208,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     if (!user) return;
     getStudyCourse(courseId)
       .then((data) => {
-        setCourse(data);
+        setCourse(isQuestionsFirst(data.teaching_method) ? { ...data, subjects: data.subjects.map((subject) => ({ ...subject, lessons: mostAskedFirst(subject.lessons) })) } : data);
         let saved: string | null = null;
         try {
           saved = window.localStorage.getItem(`aprova:harrison:section:${courseId}:${user.uid}`);
@@ -347,7 +351,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           <div className="harrison-sections__filters">
             <label>
               <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
-              Ocultar aulas já concluídas
+              {isQuestionsFirst(course.teaching_method) ? "Ocultar assuntos já concluídos" : "Ocultar aulas já concluídas"}
             </label>
             <label>
               <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
@@ -383,7 +387,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                       <span className="harrison-section__eyebrow">Seção {index + 1}</span>
                       <strong>{subject.title}</strong>
                       <span className="harrison-section__meta">
-                        Aulas {doneLessons}/{totalLessons} ({lessonsPercent}%) · Questões {answeredQuestions}/{totalQuestions} ({questionsPercent}%)
+                        {isQuestionsFirst(course.teaching_method) ? "Assuntos" : "Aulas"} {doneLessons}/{totalLessons} ({lessonsPercent}%) · Questões {answeredQuestions}/{totalQuestions} ({questionsPercent}%)
                       </span>
                     </span>
                     <span className="harrison-section__progress" aria-hidden="true">
@@ -414,6 +418,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                               <LessonCard
                                 courseId={courseId}
                                 lesson={displayLesson}
+                                questionsFirst={isQuestionsFirst(course.teaching_method)}
                                 number={number}
                                 active={openLessonId === lesson.id}
                                 completed={completedIds.has(lesson.id)}
@@ -465,7 +470,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 16 }}>
                   <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
                     <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
-                    Ocultar aulas já concluídas
+                    {isQuestionsFirst(course.teaching_method) ? "Ocultar assuntos já concluídos" : "Ocultar aulas já concluídas"}
                   </label>
                   <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
                     <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
@@ -487,6 +492,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         key={lesson.id}
                         courseId={courseId}
                         lesson={lesson}
+                        questionsFirst={isQuestionsFirst(course.teaching_method)}
                         number={number}
                         completed={completedIds.has(lesson.id)}
                         hideAnswered={hideAnswered}

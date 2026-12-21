@@ -18,7 +18,9 @@ import (
 
 func main() {
 	filePath := flag.String("file", "", "path to the content JSON manifest")
-	replace := flag.Bool("replace", false, "replace an existing course with the same slug")
+	replace := flag.Bool("replace", false, "DESTRUCTIVE: delete and recreate an existing course with the same slug (refused when students have progress)")
+	allowProgressLoss := flag.Bool("allow-progress-loss", false, "with -replace: really delete a course that has student answers and completed lessons")
+	syncMode := flag.Bool("sync", false, "update an existing course in place by stable question keys, keeping student progress (recommended for every content edit)")
 	dryRun := flag.Bool("dry-run", false, "validate the manifest without writing to PostgreSQL")
 	databaseURL := flag.String("database-url", os.Getenv("DATABASE_URL"), "PostgreSQL connection URL (default: DATABASE_URL)")
 	timeout := flag.Duration("timeout", 20*time.Minute, "deadline for the whole import (raise this when connecting through a slow tunnel)")
@@ -58,7 +60,15 @@ func main() {
 	}
 	fmt.Printf("Manifest valid: %d subject(s), %d lesson(s), %d question(s), %d option(s)\n", len(payload.Subjects), lessonCount, questionCount, optionCount)
 
-	if *dryRun {
+	if *syncMode && *replace {
+		log.Fatal("-sync and -replace are mutually exclusive")
+	}
+	if *syncMode {
+		if err := contentimport.ValidateForSync(payload); err != nil {
+			log.Fatalf("manifest not ready for -sync: %v", err)
+		}
+	}
+	if *dryRun && !*syncMode {
 		return
 	}
 	if *databaseURL == "" {
@@ -78,7 +88,21 @@ func main() {
 		log.Fatalf("ping database: %v", err)
 	}
 
-	stats, err := contentimport.Import(ctx, pool, payload, *replace)
+	if *syncMode {
+		s, err := contentimport.Sync(ctx, pool, payload, *dryRun)
+		if err != nil {
+			log.Fatalf("sync failed: %v", err)
+		}
+		verb := "Sync complete"
+		if *dryRun {
+			verb = "Sync dry-run (rolled back)"
+		}
+		fmt.Printf("%s (run %s): %d subject(s); lessons %d updated, %d created; questions %d created, %d updated, %d adopted (no key yet), %d archived, %d reactivated, %d challenge-only kept; %d with alternatives reordered, %d saved answer(s) remapped; %d answer key change(s); %d topic(s) created\n",
+			verb, s.RunID, s.Subjects, s.LessonsUpdated, s.LessonsCreated, s.QuestionsCreated, s.QuestionsUpdated, s.QuestionsAdopted, s.QuestionsArchived, s.QuestionsRevived, s.ChallengeQuestionsKept, s.QuestionsReordered, s.AttemptsRemapped, s.AnswerKeysChanged, s.TopicsCreated)
+		return
+	}
+
+	stats, err := contentimport.ImportWithOptions(ctx, pool, payload, contentimport.ImportOptions{Replace: *replace, AllowProgressLoss: *allowProgressLoss})
 	if err != nil {
 		log.Fatalf("import failed: %v", err)
 	}

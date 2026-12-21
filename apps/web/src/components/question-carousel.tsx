@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { AwardIcon, ChevronLeftIcon, ChevronRightIcon } from "@/components/icons";
 import { FoxReaction } from "@/components/fox-reaction";
 import { HarrisonQuestionFigures } from "@/components/harrison-question-figures";
+import { LessonMarkdown } from "@/components/lesson-markdown";
 import { playFeedbackSound } from "@/lib/audio-feedback";
 import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
@@ -13,8 +14,13 @@ function describeSource(source: QuestionSource | null): { label: string; officia
   if (!source) return { label: "Questão inédita APROVA", official: false };
   switch (source.type) {
     case "OFICIAL_IGEDUC":
-    case "OFICIAL_OUTRA_BANCA":
-      return { label: "Já caiu em prova", official: true };
+    case "OFICIAL_OUTRA_BANCA": {
+      // Método APROVADO: mostrar de qual prova a questão saiu (banca, órgão, ano).
+      const exam = [source.board, source.organization, source.year ? String(source.year) : null]
+        .filter((part): part is string => Boolean(part && part.trim()))
+        .join(" · ");
+      return { label: exam ? `Já caiu em prova · ${exam}` : "Já caiu em prova", official: true };
+    }
     case "LEGADO_NAO_OFICIAL":
       return { label: "Questão de referência (não oficial)", official: false };
     case "MATERIAL_REFERENCIA_ADAPTADO":
@@ -274,7 +280,11 @@ export function QuestionCarousel({ questions, courseId, onAnswer, title = "Quest
         >
           <div>
             <strong>{outcome.result.correct ? "Você acertou." : "Você errou."}</strong>
-            <p style={{ margin: "6px 0 0", fontSize: 13, lineHeight: 1.6 }}>{outcome.result.explanation}</p>
+            {/* Comentário no formato de aula (gabarito, explicação e análise das alternativas). */}
+            <div style={{ display: "grid", gap: 8, marginTop: 8, fontSize: 13, lineHeight: 1.6 }}>
+              <span className="eyebrow" style={{ color: "var(--primary)" }}>Comentário</span>
+              <LessonMarkdown content={outcome.result.explanation} fontScale={0.8} />
+            </div>
           </div>
           {reaction && (
             <div style={{ animation: "rise .16s ease both" }}>

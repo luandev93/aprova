@@ -67,7 +67,7 @@ def verify_staging(root: Path, ledger: Path, dsn: str, expect: str) -> dict:
         with conn.cursor() as cur:
             cur.execute("SELECT version,dirty FROM schema_migrations")
             versions = cur.fetchall()
-            if versions != [(35, False)]:
+            if versions != [(37, False)]:
                 raise ValueError(f"unexpected or dirty database schema version: {versions}")
             cur.execute("""
                 SELECT c.id, c.is_published, m.is_active
@@ -130,7 +130,7 @@ def verify_staging(root: Path, ledger: Path, dsn: str, expect: str) -> dict:
     return {
         "status": "PASS",
         "environment": "ISOLATED_NEON_STAGING",
-        "postgres_schema_version": 35,
+        "postgres_schema_version": 37,
         "original_zip_count": 4,
         "parts": len(parts),
         "source_readings_verified": len(lessons),
