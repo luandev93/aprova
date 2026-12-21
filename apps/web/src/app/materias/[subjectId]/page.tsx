@@ -9,6 +9,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
+import { LessonSummaryDetails, isQuestionsFirst } from "@/components/lesson-summary-details";
 import { apiFetch } from "@/lib/api";
 import {
   completeLesson,
@@ -29,7 +30,7 @@ type Lesson = {
   completed: boolean;
   questions: { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer: StudyAnswer | null }[];
 };
-type Subject = { id: string; course_id: string; title: string; lessons: Lesson[] };
+type Subject = { id: string; course_id: string; title: string; teaching_method?: string; lessons: Lesson[] };
 
 export default function SubjectStudyPage({ params }: PageProps<"/materias/[subjectId]">) {
   const { subjectId } = use(params);
@@ -158,9 +159,11 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                       </button>
                     </div>
                   </div>
-                  <div style={{ marginTop: 16 }}>
-                    <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
-                  </div>
+                  {!isQuestionsFirst(subject.teaching_method) && (
+                    <div style={{ marginTop: 16 }}>
+                      <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+                    </div>
+                  )}
                   <LessonQuestionCarousel
                     key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
                     courseId={subject.course_id}
@@ -168,6 +171,9 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                     hideAnswered={hideAnswered}
                     onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
                   />
+                  {isQuestionsFirst(subject.teaching_method) && (
+                    <LessonSummaryDetails content={lesson.content_markdown} title={lesson.title} />
+                  )}
                 </article>
               );
             })}

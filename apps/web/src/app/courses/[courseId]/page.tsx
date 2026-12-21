@@ -10,6 +10,7 @@ import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components
 import { FoxReaction } from "@/components/fox-reaction";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
+import { LessonSummaryDetails, isQuestionsFirst } from "@/components/lesson-summary-details";
 import { SubjectIcon } from "@/components/subject-icon";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
@@ -35,9 +36,11 @@ function LessonCard({
   onComplete,
   onRequestReset,
   onAnswerSaved,
+  questionsFirst = false,
 }: {
   courseId: string;
   lesson: StudyLesson;
+  questionsFirst?: boolean;
   number: number;
   open: boolean;
   active?: boolean;
@@ -170,8 +173,8 @@ function LessonCard({
               {saving ? "Salvando..." : completed ? "Concluída" : "Concluir aula"}
             </button>
           </div>
-          <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
-          <div style={{ marginTop: 20 }}>
+          {!questionsFirst && <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />}
+          <div style={{ marginTop: questionsFirst ? 0 : 20 }}>
               <LessonQuestionCarousel
                 key={`${lesson.id}-${resetVersion}-${hideAnswered}`}
                 courseId={courseId}
@@ -180,6 +183,7 @@ function LessonCard({
                 onAnswerSaved={onAnswerSaved}
               />
           </div>
+          {questionsFirst && <LessonSummaryDetails content={lesson.content_markdown} title={lesson.title} />}
         </div>
       )}
     </article>
@@ -414,6 +418,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                               <LessonCard
                                 courseId={courseId}
                                 lesson={displayLesson}
+                                questionsFirst={isQuestionsFirst(course.teaching_method)}
                                 number={number}
                                 active={openLessonId === lesson.id}
                                 completed={completedIds.has(lesson.id)}
@@ -487,6 +492,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         key={lesson.id}
                         courseId={courseId}
                         lesson={lesson}
+                        questionsFirst={isQuestionsFirst(course.teaching_method)}
                         number={number}
                         completed={completedIds.has(lesson.id)}
                         hideAnswered={hideAnswered}

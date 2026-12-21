@@ -13,8 +13,13 @@ function describeSource(source: QuestionSource | null): { label: string; officia
   if (!source) return { label: "Questão inédita APROVA", official: false };
   switch (source.type) {
     case "OFICIAL_IGEDUC":
-    case "OFICIAL_OUTRA_BANCA":
-      return { label: "Já caiu em prova", official: true };
+    case "OFICIAL_OUTRA_BANCA": {
+      // Método APROVADO: mostrar de qual prova a questão saiu (banca, órgão, ano).
+      const exam = [source.board, source.organization, source.year ? String(source.year) : null]
+        .filter((part): part is string => Boolean(part && part.trim()))
+        .join(" · ");
+      return { label: exam ? `Já caiu em prova · ${exam}` : "Já caiu em prova", official: true };
+    }
     case "LEGADO_NAO_OFICIAL":
       return { label: "Questão de referência (não oficial)", official: false };
     case "MATERIAL_REFERENCIA_ADAPTADO":

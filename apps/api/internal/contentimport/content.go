@@ -26,6 +26,10 @@ type Course struct {
 	Description string `json:"description"`
 	IsPublished bool   `json:"is_published"`
 	ModuleSlug  string `json:"module_slug,omitempty"`
+	// TeachingMethod: "" or AULA_PRIMEIRO keeps the lesson-first layout;
+	// QUESTOES_PRIMEIRO is the APROVADO method (past-exam questions, each
+	// followed by its comment, with the lesson summary collapsed).
+	TeachingMethod string `json:"teaching_method,omitempty"`
 }
 
 type Subject struct {
@@ -45,6 +49,10 @@ type Lesson struct {
 }
 
 type Question struct {
+	// Key is the question's stable identity across edits, reorders and
+	// regenerations. Required for -sync; never reuse a key for a different
+	// question. See docs/conteudo-edicao-sem-perder-progresso.md.
+	Key         string   `json:"key,omitempty"`
 	Statement   string   `json:"statement"`
 	Explanation string   `json:"explanation"`
 	Options     []Option `json:"options"`
@@ -123,6 +131,10 @@ func Validate(payload Payload) error {
 	if len(payload.Subjects) == 0 {
 		return errors.New("course must contain at least one subject")
 	}
+	if m := payload.Course.TeachingMethod; m != "" && m != "AULA_PRIMEIRO" && m != "QUESTOES_PRIMEIRO" {
+		return fmt.Errorf("course.teaching_method must be AULA_PRIMEIRO or QUESTOES_PRIMEIRO")
+	}
+	questionKeys := map[string]string{}
 
 	positions := make(map[int32]struct{}, len(payload.Subjects))
 	for si, subject := range payload.Subjects {
@@ -199,6 +211,16 @@ func Validate(payload Payload) error {
 				for qi, question := range lesson.Questions {
 					if err := validateQuestion(fmt.Sprintf("%s.questions[%d]", lpref, qi), question); err != nil {
 						return err
+					}
+					if question.Key != "" {
+						qpref := fmt.Sprintf("%s.questions[%d]", lpref, qi)
+						if strings.TrimSpace(question.Key) != question.Key {
+							return fmt.Errorf("%s.key must not have surrounding spaces", qpref)
+						}
+						if previous, ok := questionKeys[question.Key]; ok {
+							return fmt.Errorf("%s.key %q duplicates %s", qpref, question.Key, previous)
+						}
+						questionKeys[question.Key] = qpref
 					}
 					if payload.SchemaVersion == 3 {
 						qpref := fmt.Sprintf("%s.questions[%d]", lpref, qi)
@@ -289,6 +311,23 @@ func validateRequired(field, value string) error {
 // original subject -> questions structure; schema v2 persists explicit
 // lessons and links each question to its lesson.
 func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bool) (Stats, error) {
+	return ImportWithOptions(ctx, pool, payload, ImportOptions{Replace: replace})
+}
+
+// ImportOptions controls the destructive import. AllowProgressLoss must be
+// set explicitly to -replace a course that already has student answers or
+// completed lessons: replacing deletes the course and, by cascade, every
+// attempt. Routine content edits should use Sync instead.
+type ImportOptions struct {
+	Replace           bool
+	AllowProgressLoss bool
+}
+
+// ErrCourseHasProgress is returned when -replace would delete student data.
+var ErrCourseHasProgress = errors.New("course has student progress; use -sync to update content in place (or -allow-progress-loss to really delete it)")
+
+func ImportWithOptions(ctx context.Context, pool *pgxpool.Pool, payload Payload, opts ImportOptions) (Stats, error) {
+	replace := opts.Replace
 	if err := Validate(payload); err != nil {
 		return Stats{}, err
 	}
@@ -309,6 +348,18 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 			return Stats{}, fmt.Errorf("course slug %q already exists; rerun with --replace to replace it", payload.Course.Slug)
 		}
 		replacingExisting = true
+		if !opts.AllowProgressLoss {
+			var progress int64
+			if err := tx.QueryRow(ctx, `
+				SELECT (SELECT count(*) FROM user_question_attempts a JOIN questions q ON q.id = a.question_id JOIN subjects s ON s.id = q.subject_id WHERE s.course_id = $1)
+				     + (SELECT count(*) FROM user_lesson_progress p JOIN lessons l ON l.id = p.lesson_id JOIN subjects s ON s.id = l.subject_id WHERE s.course_id = $1)
+			`, existing).Scan(&progress); err != nil {
+				return Stats{}, fmt.Errorf("check student progress: %w", err)
+			}
+			if progress > 0 {
+				return Stats{}, fmt.Errorf("course %q: %w", payload.Course.Slug, ErrCourseHasProgress)
+			}
+		}
 		if _, err := tx.Exec(ctx, `DELETE FROM courses WHERE id = $1`, existing); err != nil {
 			return Stats{}, fmt.Errorf("remove existing course: %w", err)
 		}
@@ -341,10 +392,10 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 
 	var courseID uuid.UUID
 	err = tx.QueryRow(ctx, `
-		INSERT INTO courses (title, slug, description, is_published, module_id)
-		VALUES ($1, $2, $3, $4, $5)
+		INSERT INTO courses (title, slug, description, is_published, module_id, teaching_method)
+		VALUES ($1, $2, $3, $4, $5, $6)
 		RETURNING id
-	`, payload.Course.Title, payload.Course.Slug, payload.Course.Description, isPublished, moduleID).Scan(&courseID)
+	`, payload.Course.Title, payload.Course.Slug, payload.Course.Description, isPublished, moduleID, teachingMethod(payload.Course.TeachingMethod)).Scan(&courseID)
 	if err != nil {
 		return Stats{}, fmt.Errorf("create course: %w", err)
 	}
@@ -376,9 +427,9 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 					}
 					var topicID uuid.UUID
 					if err := tx.QueryRow(ctx, `
-						INSERT INTO curriculum_topics (subject_id, parent_id, title, position, priority)
-						VALUES ($1, $2, $3, $4, $5) RETURNING id
-					`, subjectID, parentID, topic.Title, topic.Position, topicPriority(topic.Priority)).Scan(&topicID); err != nil {
+						INSERT INTO curriculum_topics (subject_id, parent_id, title, position, priority, external_key)
+						VALUES ($1, $2, $3, $4, $5, $6) RETURNING id
+					`, subjectID, parentID, topic.Title, topic.Position, topicPriority(topic.Priority), topic.Key).Scan(&topicID); err != nil {
 						return Stats{}, fmt.Errorf("create topic %q: %w", topic.Title, err)
 					}
 					topicIDs[topic.Key] = topicID
@@ -427,6 +478,13 @@ func Import(ctx context.Context, pool *pgxpool.Pool, payload Payload, replace bo
 	return stats, nil
 }
 
+func teachingMethod(method string) string {
+	if method == "" {
+		return "AULA_PRIMEIRO"
+	}
+	return method
+}
+
 func topicPriority(priority string) string {
 	if priority == "" {
 		return "OFICIAL"
@@ -453,9 +511,9 @@ func importQuestions(ctx context.Context, tx pgx.Tx, schemaVersion int, subjectI
 			if err == nil {
 				stats.Sources++
 				err = tx.QueryRow(ctx, `
-					INSERT INTO questions (subject_id, statement, explanation, source_id, difficulty, review_status)
-					VALUES ($1, $2, $3, $4, $5, $6) RETURNING id
-				`, subjectID, question.Statement, question.Explanation, sourceID, question.Difficulty, question.ReviewStatus).Scan(&questionID)
+					INSERT INTO questions (subject_id, statement, explanation, source_id, difficulty, review_status, external_key)
+					VALUES ($1, $2, $3, $4, $5, $6, NULLIF($7, '')) RETURNING id
+				`, subjectID, question.Statement, question.Explanation, sourceID, question.Difficulty, question.ReviewStatus, question.Key).Scan(&questionID)
 			}
 		} else {
 			err = tx.QueryRow(ctx, `

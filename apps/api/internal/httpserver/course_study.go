@@ -14,6 +14,10 @@ import (
 
 type studyCourseResponse struct {
 	ID uuid.UUID `json:"id"`; Title string `json:"title"`; Slug string `json:"slug"`; Description string `json:"description"`; Subjects []studySubject `json:"subjects"`
+	// TeachingMethod: AULA_PRIMEIRO (lesson text, then questions) or
+	// QUESTOES_PRIMEIRO (APROVADO method: past-exam questions with their
+	// comments first; the lesson summary is collapsed for reference).
+	TeachingMethod string `json:"teaching_method"`
 	// OfficialTopics counts curriculum_topics rows with priority = 'OFICIAL'
 	// (top-level only, not the finer-grained tags derived from question
 	// topic_tags) — the topics expressly named in the edital's own matrix,
@@ -92,7 +96,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		courseID, err := uuid.Parse(chi.URLParam(r, "courseID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return }
 		user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
 		var out studyCourseResponse
-		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
+		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description, c.teaching_method FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description, &out.TeachingMethod); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
 		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL,
 				q.id, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
 				correct_opt.position, latest.selected_position, latest.is_correct,
@@ -113,6 +117,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			LEFT JOIN LATERAL (
 				SELECT selected_position, is_correct FROM user_question_attempts
 				WHERE user_id = u.id AND question_id = q.id
+				  AND (q.answer_key_changed_at IS NULL OR answered_at > q.answer_key_changed_at)
 				ORDER BY answered_at DESC LIMIT 1
 			) latest ON true
 			LEFT JOIN question_options qo ON qo.question_id = q.id

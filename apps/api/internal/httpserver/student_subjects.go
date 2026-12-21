@@ -12,12 +12,12 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
   return func(w http.ResponseWriter, r *http.Request) {
     user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w,http.StatusUnauthorized,"unauthenticated"); return }
     subjectID, err := uuid.Parse(chi.URLParam(r,"subjectID")); if err != nil { writeError(w,http.StatusBadRequest,"invalid subject id"); return }
-    var courseID uuid.UUID; var subjectTitle string
-    if err := pool.QueryRow(r.Context(), `SELECT s.course_id,s.title FROM subjects s JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id WHERE s.id=$1 AND u.firebase_uid=$2`,subjectID,user.UID).Scan(&courseID,&subjectTitle); err != nil { writeError(w,http.StatusNotFound,"subject not found"); return }
+    var courseID uuid.UUID; var subjectTitle, teachingMethod string
+    if err := pool.QueryRow(r.Context(), `SELECT s.course_id,s.title,c.teaching_method FROM subjects s JOIN courses c ON c.id=s.course_id AND c.is_published=true JOIN modules m ON m.id=c.module_id AND m.is_active=true JOIN user_modules um ON um.module_id=m.id JOIN users u ON u.id=um.user_id WHERE s.id=$1 AND u.firebase_uid=$2`,subjectID,user.UID).Scan(&courseID,&subjectTitle,&teachingMethod); err != nil { writeError(w,http.StatusNotFound,"subject not found"); return }
     type option struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
     type question struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []option `json:"options"`; Source *studyQuestionSource `json:"source"`; Answer *studyAnswerResponse `json:"answer"` }
     type lesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []question `json:"questions"` }
-    out := struct { ID uuid.UUID `json:"id"`; CourseID uuid.UUID `json:"course_id"`; Title string `json:"title"`; Lessons []lesson `json:"lessons"` }{ID:subjectID,CourseID:courseID,Title:subjectTitle,Lessons:[]lesson{}}
+    out := struct { ID uuid.UUID `json:"id"`; CourseID uuid.UUID `json:"course_id"`; Title string `json:"title"`; TeachingMethod string `json:"teaching_method"`; Lessons []lesson `json:"lessons"` }{ID:subjectID,CourseID:courseID,Title:subjectTitle,TeachingMethod:teachingMethod,Lessons:[]lesson{}}
     rows, err := pool.Query(r.Context(), `SELECT l.id,l.title,l.position,l.content_markdown,ulp.lesson_id IS NOT NULL,
             q.id,q.statement,q.explanation,qsrc.source_type,qsrc.board,qsrc.organization,qsrc.exam_year,qsrc.question_ref,
             correct_opt.position,latest.selected_position,latest.is_correct,
@@ -38,6 +38,9 @@ func studentSubjectHandler(pool *pgxpool.Pool) http.HandlerFunc {
         LEFT JOIN LATERAL (
             SELECT selected_position, is_correct FROM user_question_attempts
             WHERE user_id=u.id AND question_id=q.id
+              -- an answer given before the answer key changed is kept for history
+              -- but no longer shown as the student's current answer
+              AND (q.answer_key_changed_at IS NULL OR answered_at > q.answer_key_changed_at)
             ORDER BY answered_at DESC LIMIT 1
         ) latest ON true
         LEFT JOIN question_options qo ON qo.question_id=q.id
