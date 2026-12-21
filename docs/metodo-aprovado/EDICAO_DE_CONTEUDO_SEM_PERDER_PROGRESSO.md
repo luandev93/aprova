@@ -26,11 +26,29 @@ concluídas (`user_lesson_progress`) de todos os alunos. Agora:
 Regra de ouro: **nunca reutilize uma `key` para outra questão** e nunca troque
 a `key` de uma questão existente. Para questão nova, use uma chave nova.
 
-Questões importadas antes das chaves são "adotadas" uma única vez, no primeiro
-`-sync`, quando enunciado **e** alternativas são idênticos (enunciados genéricos
-como "Assinale a alternativa correta." não bastam sozinhos). Por isso o
-primeiro `-sync` de cada curso deve ser feito com o conteúdo como está em
-produção mais as chaves, antes de editar texto dessas questões.
+### Primeiro `-sync` de um curso já publicado (questões ainda sem chave)
+
+As questões de aula importadas antes das chaves são "adotadas" uma única vez,
+pelo enunciado igual mais as alternativas, nesta ordem de confiança:
+
+1. alternativas idênticas nas mesmas posições;
+2. mesmas alternativas (texto e gabarito), só em outra ordem;
+3. mesmo texto na alternativa correta (distratores reescritos);
+4. enunciado único dos dois lados e na mesma aula.
+
+Enunciado genérico repetido ("Assinale a alternativa correta.") sozinho nunca
+adota. Na questão adotada, cada alternativa é casada pelo texto com a linha que
+já existe, e a resposta salva do aluno é movida para a nova posição da
+alternativa que ele escolheu; o certo continua certo e o errado continua errado.
+Se a alternativa correta deixar de ser a mesma linha, conta como troca de
+gabarito (fica auditada e a questão volta em aberto).
+
+As questões do canal de desafio/simulado (sem aula e sem chave, carregadas por
+`insert-challenge-questions`) não são do manifesto: o `-sync` não as adota nem
+arquiva.
+
+Antes do primeiro `-sync` em produção, ensaie numa cópia do backup e só siga
+com **0 arquivadas** e todas as respostas em questões ativas.
 
 ## Passo a passo (o operador executa; o dono só aprova)
 

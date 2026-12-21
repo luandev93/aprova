@@ -97,8 +97,8 @@ func main() {
 		if *dryRun {
 			verb = "Sync dry-run (rolled back)"
 		}
-		fmt.Printf("%s (run %s): %d subject(s); lessons %d updated, %d created; questions %d created, %d updated, %d adopted by statement, %d archived, %d reactivated; %d answer key change(s); %d topic(s) created\n",
-			verb, s.RunID, s.Subjects, s.LessonsUpdated, s.LessonsCreated, s.QuestionsCreated, s.QuestionsUpdated, s.QuestionsAdopted, s.QuestionsArchived, s.QuestionsRevived, s.AnswerKeysChanged, s.TopicsCreated)
+		fmt.Printf("%s (run %s): %d subject(s); lessons %d updated, %d created; questions %d created, %d updated, %d adopted (no key yet), %d archived, %d reactivated, %d challenge-only kept; %d with alternatives reordered, %d saved answer(s) remapped; %d answer key change(s); %d topic(s) created\n",
+			verb, s.RunID, s.Subjects, s.LessonsUpdated, s.LessonsCreated, s.QuestionsCreated, s.QuestionsUpdated, s.QuestionsAdopted, s.QuestionsArchived, s.QuestionsRevived, s.ChallengeQuestionsKept, s.QuestionsReordered, s.AttemptsRemapped, s.AnswerKeysChanged, s.TopicsCreated)
 		return
 	}
 

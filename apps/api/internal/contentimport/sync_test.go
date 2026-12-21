@@ -156,3 +156,69 @@ func TestSyncAdoptsQuestionsImportedWithoutKeys(t *testing.T) {
 		t.Fatal("adopted question changed id")
 	}
 }
+
+// Production case (ensaio de 21/12): questions imported before keys, whose
+// alternatives were later reordered or reworded in the manifest, plus
+// challenge-channel questions with no lesson. The sync must adopt them, keep
+// every saved answer on the alternative the student picked, and leave the
+// challenge questions alone.
+func TestSyncAdoptsReorderedQuestionsAndRemapsAnswers(t *testing.T) {
+	pool := testPool(t)
+	ctx := context.Background()
+	slug := "test-sync-reordered"
+	pool.Exec(ctx, `DELETE FROM courses WHERE slug=$1`, slug)
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM courses WHERE slug=$1`, slug) })
+
+	legacy := keyedPayload(slug)
+	for i := range legacy.Subjects[0].Lessons[0].Questions {
+		legacy.Subjects[0].Lessons[0].Questions[i].Key = ""
+	}
+	if _, err := Import(ctx, pool, legacy, false); err != nil {
+		t.Fatalf("import: %v", err)
+	}
+	challenge := validQuestion()
+	challenge.Statement = "Questão só de simulado"
+	challenge.Difficulty = "DIFICIL"
+	challenge.Explanation = "Comentário"
+	if _, err := ImportChallengeQuestions(ctx, pool, ChallengePayload{CourseSlug: slug, Batches: []ChallengeBatch{{SubjectTitle: "Disciplina", Questions: []Question{challenge}}}}, false); err != nil {
+		t.Fatalf("challenge: %v", err)
+	}
+
+	var q1, q2 uuid.UUID
+	pool.QueryRow(ctx, `SELECT q.id FROM questions q JOIN subjects s ON s.id=q.subject_id JOIN courses c ON c.id=s.course_id WHERE c.slug=$1 AND q.statement='Questão válida'`, slug).Scan(&q1)
+	pool.QueryRow(ctx, `SELECT q.id FROM questions q JOIN subjects s ON s.id=q.subject_id JOIN courses c ON c.id=s.course_id WHERE c.slug=$1 AND q.statement='Segunda questão'`, slug).Scan(&q2)
+	userID := uuid.New()
+	pool.Exec(ctx, `INSERT INTO users (id, firebase_uid, email) VALUES ($1,$2,$3)`, userID, "re-"+userID.String(), userID.String()+"@test.local")
+	t.Cleanup(func() { pool.Exec(context.Background(), `DELETE FROM users WHERE id=$1`, userID) })
+	// Student picked "D" (position 4, wrong) on q-1 and "B" (position 2, right) on q-2.
+	pool.Exec(ctx, `INSERT INTO user_question_attempts (user_id, question_id, selected_position, is_correct) VALUES ($1,$2,4,false),($1,$3,2,true)`, userID, q1, q2)
+
+	edited := keyedPayload(slug)
+	qs := edited.Subjects[0].Lessons[0].Questions
+	// q-1: same alternatives, new order (E, D, C, B, A).
+	qs[0].Options = []Option{{Body: "E", Position: 1}, {Body: "D", Position: 2}, {Body: "C", Position: 3}, {Body: "B", Position: 4, IsCorrect: true}, {Body: "A", Position: 5}}
+	// q-2: distractor "D" reworded, correct answer kept.
+	qs[1].Options[3].Body = "D reescrita"
+	stats, err := Sync(ctx, pool, edited, false)
+	if err != nil {
+		t.Fatalf("sync: %v", err)
+	}
+	if stats.QuestionsAdopted != 2 || stats.QuestionsArchived != 0 || stats.ChallengeQuestionsKept != 1 || stats.AnswerKeysChanged != 0 {
+		t.Fatalf("unexpected stats %+v", stats)
+	}
+	var body string
+	pool.QueryRow(ctx, `SELECT o.body FROM user_question_attempts a JOIN question_options o ON o.question_id=a.question_id AND o.position=a.selected_position WHERE a.user_id=$1 AND a.question_id=$2`, userID, q1).Scan(&body)
+	if body != "D" {
+		t.Fatalf("answer on q-1 now points at %q, want D", body)
+	}
+	var correct bool
+	pool.QueryRow(ctx, `SELECT o.is_correct FROM user_question_attempts a JOIN question_options o ON o.question_id=a.question_id AND o.position=a.selected_position WHERE a.user_id=$1 AND a.question_id=$2`, userID, q2).Scan(&correct)
+	if !correct {
+		t.Fatal("right answer on q-2 no longer points at the correct alternative")
+	}
+	var active bool
+	pool.QueryRow(ctx, `SELECT is_active FROM questions q JOIN subjects s ON s.id=q.subject_id JOIN courses c ON c.id=s.course_id WHERE c.slug=$1 AND q.statement='Questão só de simulado'`, slug).Scan(&active)
+	if !active {
+		t.Fatal("challenge question was archived")
+	}
+}

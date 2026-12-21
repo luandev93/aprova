@@ -4,6 +4,7 @@ import (
 	"context"
 	"errors"
 	"fmt"
+	"sort"
 	"strings"
 
 	"github.com/google/uuid"
@@ -16,9 +17,12 @@ import (
 // what students saved. Unlike Import with -replace it never deletes a course,
 // subject, lesson or question:
 //
-//   - questions are matched by their stable Key (questions imported before
-//     keys existed are adopted once, by identical statement and alternatives,
-//     and get the key);
+//   - questions are matched by their stable Key; lesson questions imported
+//     before keys existed are adopted once by statement plus alternatives
+//     (see adoptionScore) and get the key; challenge-channel questions (no
+//     lesson, no key) are left alone;
+//   - alternatives are matched by text, and saved answers are remapped to
+//     the new position of the alternative the student actually picked;
 //   - an edited question keeps its id, so attempts, mock exams and quick quiz
 //     state keep pointing at it;
 //   - a question missing from the manifest is archived (is_active=false) and
@@ -39,7 +43,12 @@ type SyncStats struct {
 	QuestionsArchived int
 	QuestionsRevived  int
 	AnswerKeysChanged int
-	RunID             uuid.UUID
+	// QuestionsReordered counts matched questions whose alternatives moved;
+	// AttemptsRemapped counts saved answers moved with them.
+	QuestionsReordered     int
+	AttemptsRemapped       int
+	ChallengeQuestionsKept int
+	RunID                  uuid.UUID
 }
 
 func normalizeStatement(s string) string {
@@ -248,6 +257,89 @@ type existingQuestion struct {
 	statement    string
 	isActive     bool
 	reviewStatus string
+	// linked: the question is shown in a lesson. Questions added through the
+	// challenge channel (ImportChallengeQuestions) have no lesson link and no
+	// key; they belong to mock exams only, so sync never adopts or archives them.
+	linked    bool
+	lessonPos int32
+}
+
+type optionRow struct {
+	id        uuid.UUID
+	position  int32
+	body      string
+	isCorrect bool
+}
+
+type manifestRef struct {
+	lessonPos int32
+	question  Question
+}
+
+func foldText(s string) string {
+	return strings.ToLower(normalizeStatement(s))
+}
+
+// adoptionScore rates how sure we are that an old unkeyed question is the
+// manifest question (same statement already established):
+//
+//	4 identical alternatives in identical positions
+//	3 same alternatives (text and answer), only reordered
+//	2 same text in the correct alternative (distractors were edited)
+//	1 statement is unique on both sides and sits in the same lesson
+//	0 no adoption (e.g. generic stems like "Assinale a alternativa correta.")
+func adoptionScore(old []optionRow, q Question, oldLesson, newLesson int32, uniquePair bool) int {
+	if len(old) == len(q.Options) {
+		exact := true
+		byPos := map[int32]optionRow{}
+		for _, o := range old {
+			byPos[o.position] = o
+		}
+		for _, o := range q.Options {
+			e, ok := byPos[o.Position]
+			if !ok || e.body != o.Body || e.isCorrect != o.IsCorrect {
+				exact = false
+				break
+			}
+		}
+		if exact {
+			return 4
+		}
+		oldSet := map[string]int{}
+		for _, o := range old {
+			oldSet[fmt.Sprintf("%t|%s", o.isCorrect, foldText(o.body))]++
+		}
+		same := true
+		for _, o := range q.Options {
+			k := fmt.Sprintf("%t|%s", o.IsCorrect, foldText(o.Body))
+			if oldSet[k] == 0 {
+				same = false
+				break
+			}
+			oldSet[k]--
+		}
+		if same {
+			return 3
+		}
+	}
+	oldCorrect, newCorrect := "", ""
+	for _, o := range old {
+		if o.isCorrect {
+			oldCorrect = foldText(o.body)
+		}
+	}
+	for _, o := range q.Options {
+		if o.IsCorrect {
+			newCorrect = foldText(o.Body)
+		}
+	}
+	if oldCorrect != "" && oldCorrect == newCorrect {
+		return 2
+	}
+	if uniquePair && oldLesson == newLesson {
+		return 1
+	}
+	return 0
 }
 
 func syncLessonsAndQuestions(ctx context.Context, tx pgx.Tx, courseID, subjectID uuid.UUID, subject Subject, topicIDs map[string]uuid.UUID, stats *SyncStats) error {
@@ -278,11 +370,8 @@ func syncLessonsAndQuestions(ctx context.Context, tx pgx.Tx, courseID, subjectID
 
 	existing := map[uuid.UUID]*existingQuestion{}
 	byKey := map[string]uuid.UUID{}
-	unkeyedByStatement := map[string][]uuid.UUID{}
-	// Ordered like the course itself so that, when an old unkeyed question
-	// shares its statement with another, adoption follows the lesson order.
 	qrows, err := tx.Query(ctx, `
-		SELECT q.id, q.external_key, q.statement, q.is_active, q.review_status
+		SELECT q.id, q.external_key, q.statement, q.is_active, q.review_status, lq.lesson_id IS NOT NULL, COALESCE(l.position, 0)
 		FROM questions q
 		LEFT JOIN lesson_questions lq ON lq.question_id = q.id
 		LEFT JOIN lessons l ON l.id = lq.lesson_id
@@ -293,19 +382,21 @@ func syncLessonsAndQuestions(ctx context.Context, tx pgx.Tx, courseID, subjectID
 	}
 	for qrows.Next() {
 		q := &existingQuestion{}
-		if err := qrows.Scan(&q.id, &q.key, &q.statement, &q.isActive, &q.reviewStatus); err != nil {
+		if err := qrows.Scan(&q.id, &q.key, &q.statement, &q.isActive, &q.reviewStatus, &q.linked, &q.lessonPos); err != nil {
 			qrows.Close()
 			return err
 		}
 		existing[q.id] = q
 		if q.key != nil {
 			byKey[*q.key] = q.id
-		} else {
-			norm := normalizeStatement(q.statement)
-			unkeyedByStatement[norm] = append(unkeyedByStatement[norm], q.id)
 		}
 	}
 	qrows.Close()
+
+	resolved, err := resolveQuestions(ctx, tx, subject, existing, byKey, stats)
+	if err != nil {
+		return err
+	}
 
 	if _, err := tx.Exec(ctx, `DELETE FROM lesson_questions WHERE lesson_id IN (SELECT id FROM lessons WHERE subject_id=$1)`, subjectID); err != nil {
 		return fmt.Errorf("clear lesson links: %w", err)
@@ -336,21 +427,7 @@ func syncLessonsAndQuestions(ctx context.Context, tx pgx.Tx, courseID, subjectID
 		}
 
 		for position, question := range lesson.Questions {
-			questionID, found := byKey[question.Key]
-			if !found {
-				norm := normalizeStatement(question.Statement)
-				if candidates := unkeyedByStatement[norm]; len(candidates) > 0 {
-					pick, err := pickAdoptionCandidate(ctx, tx, candidates, question)
-					if err != nil {
-						return fmt.Errorf("question %q: %w", question.Key, err)
-					}
-					if pick >= 0 {
-						questionID, found = candidates[pick], true
-						unkeyedByStatement[norm] = append(append([]uuid.UUID{}, candidates[:pick]...), candidates[pick+1:]...)
-						stats.QuestionsAdopted++
-					}
-				}
-			}
+			questionID, found := resolved[question.Key]
 			if found {
 				if seen[questionID] {
 					return fmt.Errorf("question %q resolves to a question already used in this sync", question.Key)
@@ -385,6 +462,10 @@ func syncLessonsAndQuestions(ctx context.Context, tx pgx.Tx, courseID, subjectID
 		if seen[id] || !q.isActive {
 			continue
 		}
+		if !q.linked && q.key == nil {
+			stats.ChallengeQuestionsKept++
+			continue // challenge-channel question (mock exams only): not managed by the manifest
+		}
 		if _, err := tx.Exec(ctx, `
 			INSERT INTO question_rectification_audit (run_id, course_id, question_id, reason, previous_is_active, previous_review_status)
 			VALUES ($1,$2,$3,'Arquivada: ausente do manifesto (content-import -sync)', true, $4)
@@ -399,36 +480,98 @@ func syncLessonsAndQuestions(ctx context.Context, tx pgx.Tx, courseID, subjectID
 	return nil
 }
 
-// pickAdoptionCandidate chooses, among old unkeyed questions with the same
-// statement, the one whose alternatives (text and correct answer) are exactly
-// the manifest's. Generic stems such as "Assinale a alternativa correta." are
-// shared by unrelated questions, so a statement alone never adopts: -1 means
-// no candidate matches and the manifest question is created as new.
-func pickAdoptionCandidate(ctx context.Context, tx pgx.Tx, candidates []uuid.UUID, question Question) (int, error) {
-	for i, id := range candidates {
-		options, err := loadOptions(ctx, tx, id)
-		if err != nil {
-			return -1, err
-		}
-		if len(options) != len(question.Options) {
-			continue
-		}
-		existing := map[int32]existingOptionRow{}
-		for _, o := range options {
-			existing[o.position] = o
-		}
-		same := true
-		for _, o := range question.Options {
-			if e, ok := existing[o.Position]; !ok || e.body != o.Body || e.isCorrect != o.IsCorrect {
-				same = false
-				break
+// resolveQuestions maps manifest keys to existing question ids: first by
+// stored key, then (once per old question) by adoption of lesson questions
+// imported before keys existed, best matches first across the whole subject.
+func resolveQuestions(ctx context.Context, tx pgx.Tx, subject Subject, existing map[uuid.UUID]*existingQuestion, byKey map[string]uuid.UUID, stats *SyncStats) (map[string]uuid.UUID, error) {
+	resolved := map[string]uuid.UUID{}
+	used := map[uuid.UUID]bool{}
+	var pending []manifestRef
+	manifestByStatement := map[string]int{}
+	for _, lesson := range subject.Lessons {
+		for _, q := range lesson.Questions {
+			if id, ok := byKey[q.Key]; ok {
+				resolved[q.Key] = id
+				used[id] = true
+				continue
 			}
-		}
-		if same {
-			return i, nil
+			pending = append(pending, manifestRef{lessonPos: lesson.Position, question: q})
+			manifestByStatement[normalizeStatement(q.Statement)]++
 		}
 	}
-	return -1, nil
+	candidatesByStatement := map[string][]*existingQuestion{}
+	var candidateIDs []uuid.UUID
+	for _, q := range existing {
+		if q.key != nil || !q.linked || used[q.id] {
+			continue
+		}
+		norm := normalizeStatement(q.statement)
+		if manifestByStatement[norm] == 0 {
+			continue
+		}
+		candidatesByStatement[norm] = append(candidatesByStatement[norm], q)
+		candidateIDs = append(candidateIDs, q.id)
+	}
+	if len(candidateIDs) == 0 {
+		return resolved, nil
+	}
+	options := map[uuid.UUID][]optionRow{}
+	rows, err := tx.Query(ctx, `SELECT question_id, id, position, body, is_correct FROM question_options WHERE question_id = ANY($1)`, candidateIDs)
+	if err != nil {
+		return nil, fmt.Errorf("load candidate options: %w", err)
+	}
+	for rows.Next() {
+		var qid uuid.UUID
+		var o optionRow
+		if err := rows.Scan(&qid, &o.id, &o.position, &o.body, &o.isCorrect); err != nil {
+			rows.Close()
+			return nil, err
+		}
+		options[qid] = append(options[qid], o)
+	}
+	rows.Close()
+
+	type pair struct {
+		key   string
+		id    uuid.UUID
+		score int
+		order int
+	}
+	var pairs []pair
+	for i, ref := range pending {
+		norm := normalizeStatement(ref.question.Statement)
+		candidates := candidatesByStatement[norm]
+		unique := len(candidates) == 1 && manifestByStatement[norm] == 1
+		for _, c := range candidates {
+			score := adoptionScore(options[c.id], ref.question, c.lessonPos, ref.lessonPos, unique)
+			if score == 0 {
+				continue
+			}
+			weighted := score * 10
+			if c.lessonPos == ref.lessonPos {
+				weighted++
+			}
+			pairs = append(pairs, pair{key: ref.question.Key, id: c.id, score: weighted, order: i})
+		}
+	}
+	sort.SliceStable(pairs, func(a, b int) bool {
+		if pairs[a].score != pairs[b].score {
+			return pairs[a].score > pairs[b].score
+		}
+		return pairs[a].order < pairs[b].order
+	})
+	for _, p := range pairs {
+		if used[p.id] {
+			continue
+		}
+		if _, done := resolved[p.key]; done {
+			continue
+		}
+		resolved[p.key] = p.id
+		used[p.id] = true
+		stats.QuestionsAdopted++
+	}
+	return resolved, nil
 }
 
 func upsertSource(ctx context.Context, tx pgx.Tx, s *Source) (uuid.UUID, error) {
@@ -465,41 +608,99 @@ func insertQuestion(ctx context.Context, tx pgx.Tx, subjectID uuid.UUID, questio
 	return id, nil
 }
 
+// updateQuestion rewrites a matched question in place. Alternatives are
+// matched to the existing option rows by text (exact, then ignoring case and
+// spacing, then by order), so a reordered or lightly edited alternative keeps
+// its row, and each student's saved answer is remapped to the new position of
+// the alternative they actually picked.
 func updateQuestion(ctx context.Context, tx pgx.Tx, id uuid.UUID, question Question, previous *existingQuestion, stats *SyncStats) error {
-	options, err := loadOptions(ctx, tx, id)
+	var rows []optionRow
+	r, err := tx.Query(ctx, `SELECT id, position, body, is_correct FROM question_options WHERE question_id=$1 ORDER BY position`, id)
 	if err != nil {
 		return fmt.Errorf("load options: %w", err)
 	}
-	if len(options) != len(question.Options) {
-		return fmt.Errorf("has %d alternatives in the database and %d in the manifest; sync only edits alternatives in place", len(options), len(question.Options))
+	for r.Next() {
+		var o optionRow
+		if err := r.Scan(&o.id, &o.position, &o.body, &o.isCorrect); err != nil {
+			r.Close()
+			return err
+		}
+		rows = append(rows, o)
 	}
-	oldCorrect, newCorrect := int32(0), int32(0)
-	byPosition := map[int32]existingOptionRow{}
-	for _, o := range options {
-		byPosition[o.position] = o
-		if o.isCorrect {
-			oldCorrect = o.position
+	r.Close()
+	if len(rows) != len(question.Options) {
+		return fmt.Errorf("has %d alternatives in the database and %d in the manifest; sync only edits alternatives in place", len(rows), len(question.Options))
+	}
+
+	newOpts := append([]Option(nil), question.Options...)
+	sort.Slice(newOpts, func(a, b int) bool { return newOpts[a].Position < newOpts[b].Position })
+	target := map[uuid.UUID]int{} // row id -> index in newOpts
+	taken := make([]bool, len(newOpts))
+	match := func(eq func(a, b string) bool) {
+		for _, row := range rows {
+			if _, ok := target[row.id]; ok {
+				continue
+			}
+			for i, o := range newOpts {
+				if !taken[i] && eq(row.body, o.Body) {
+					target[row.id], taken[i] = i, true
+					break
+				}
+			}
 		}
 	}
-	for _, o := range question.Options {
-		if o.IsCorrect {
-			newCorrect = o.Position
+	match(func(a, b string) bool { return a == b })
+	match(func(a, b string) bool { return foldText(a) == foldText(b) })
+	match(func(a, b string) bool { return true }) // remaining rows, in position order
+
+	oldCorrect := uuid.Nil
+	for _, row := range rows {
+		if row.isCorrect {
+			oldCorrect = row.id
 		}
-		current, ok := byPosition[o.Position]
-		if !ok {
-			return fmt.Errorf("alternative position %d not found", o.Position)
+	}
+	answerKeyChanged := false
+	remap := map[int32]int32{}
+	for _, row := range rows {
+		o := newOpts[target[row.id]]
+		if row.id == oldCorrect && !o.IsCorrect {
+			answerKeyChanged = true
 		}
-		if current.body != o.Body || current.isCorrect != o.IsCorrect {
-			if _, err := tx.Exec(ctx, `UPDATE question_options SET body=$2, is_correct=$3 WHERE id=$1`, current.id, o.Body, o.IsCorrect); err != nil {
+		if row.position != o.Position {
+			remap[row.position] = o.Position
+		}
+		if row.position != o.Position || row.body != o.Body || row.isCorrect != o.IsCorrect {
+			if _, err := tx.Exec(ctx, `UPDATE question_options SET position=$2, body=$3, is_correct=$4 WHERE id=$1`, row.id, o.Position, o.Body, o.IsCorrect); err != nil {
 				return fmt.Errorf("update option: %w", err)
 			}
 		}
 	}
+	if oldCorrect == uuid.Nil {
+		answerKeyChanged = false
+	}
+	if len(remap) > 0 {
+		from := make([]int32, 0, len(remap))
+		to := make([]int32, 0, len(remap))
+		for f, t := range remap {
+			from = append(from, f)
+			to = append(to, t)
+		}
+		tag, err := tx.Exec(ctx, `
+			UPDATE user_question_attempts a SET selected_position = m.new_pos
+			FROM unnest($2::int[], $3::int[]) AS m(old_pos, new_pos)
+			WHERE a.question_id = $1 AND a.selected_position = m.old_pos
+		`, id, from, to)
+		if err != nil {
+			return fmt.Errorf("remap attempts: %w", err)
+		}
+		stats.AttemptsRemapped += int(tag.RowsAffected())
+		stats.QuestionsReordered++
+	}
+
 	sourceID, err := upsertSource(ctx, tx, question.Source)
 	if err != nil {
 		return fmt.Errorf("source: %w", err)
 	}
-	answerKeyChanged := oldCorrect != 0 && oldCorrect != newCorrect
 	if _, err := tx.Exec(ctx, `
 		UPDATE questions SET statement=$2, explanation=$3, source_id=$4, difficulty=$5, review_status=$6, external_key=$7,
 			is_active=true, updated_at=now(),
@@ -509,8 +710,19 @@ func updateQuestion(ctx context.Context, tx pgx.Tx, id uuid.UUID, question Quest
 		return fmt.Errorf("update: %w", err)
 	}
 	if answerKeyChanged {
+		var oldPos, newPos int32
+		for _, row := range rows {
+			if row.id == oldCorrect {
+				oldPos = row.position
+			}
+		}
+		for _, o := range newOpts {
+			if o.IsCorrect {
+				newPos = o.Position
+			}
+		}
 		if _, err := tx.Exec(ctx, `INSERT INTO question_answer_key_changes (run_id, question_id, previous_correct_position, new_correct_position) VALUES ($1,$2,$3,$4)`,
-			stats.RunID, id, oldCorrect, newCorrect); err != nil {
+			stats.RunID, id, oldPos, newPos); err != nil {
 			return fmt.Errorf("record answer key change: %w", err)
 		}
 		stats.AnswerKeysChanged++
