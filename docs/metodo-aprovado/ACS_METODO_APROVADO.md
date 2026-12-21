@@ -1,9 +1,19 @@
 # ACS no método APROVADO
 
-Método: o aluno estuda por **questões de provas anteriores, cada uma seguida
-do comentário**. O texto da aula vira "Resumo da aula para consulta",
-recolhido abaixo das questões. Visual, paleta e componentes do APROVA não
-mudaram; o curso usa `teaching_method: QUESTOES_PRIMEIRO`.
+Método (padrão definido pelo LUAN em 21/12): **matéria → submatéria → banco
+de questões**. Não há texto de aula antes das questões. O aluno escolhe a
+alternativa, clica em **Responder**, e embaixo aparecem o resultado e o
+**comentário em formato de aula**: gabarito, **Regra** (o porquê da
+resposta), análise das alternativas (quando o comentário de origem a traz) e
+**Macete e dicas** (quando houver). O progresso de cada submatéria
+(respondidas e acertos) aparece na lista. Visual, paleta e componentes do APROVA não mudaram; o curso
+usa `teaching_method: QUESTOES_PRIMEIRO`, e as submatérias são os tópicos do
+edital (as antigas "Aula 01 — ..." sem o prefixo).
+
+O formato é aplicado pelo script, sem acrescentar conteúdo. Dos 3.259
+comentários, 306 não trazem regra (só analisam as alternativas), 1.672 têm
+menos de 200 caracteres de explicação e 21 trazem macete ou dica explícitos: para virarem uma aula de verdade precisam ser
+ampliados por um autor (com revisão do RT), o que ainda não foi feito.
 
 ## Números (manifesto `content/acs-trindade-pe-2026-v3.json`)
 

@@ -186,6 +186,80 @@ def reject_reason(q):
     return None
 
 
+ALT_MARK = re.compile(r"\(([a-eA-E])\)\s*")
+TRAILING_KEY = re.compile(r"[\s(]*(?:gabarito[:\s]*)?(?:letra|alternativa)\s*[A-E][)\s]*\.?\s*$", re.IGNORECASE)
+GABARITO_HEADER = "**Gabarito: letra "
+# Frases de macete/dica já escritas no comentário de origem (nada é inventado).
+TIP_SENTENCE = re.compile(
+    r"(?:(?<=^)|(?<=[.!?]\s))((?:Macete|Dica|Bizu|Cuidado|Aten[cç][aã]o|Lembre-se|Pegadinha|Fique atento|Memorize)\b[^.!?]*[.!?])"
+)
+
+
+def aula_comment(explanation, options):
+    """Põe o comentário no formato de aula, sem acrescentar conteúdo:
+    gabarito no topo, explicação em parágrafos e, quando o comentário analisa
+    alternativa por alternativa, uma lista "Análise das alternativas"."""
+    text = (explanation or "").strip()
+    if not text or text.startswith(GABARITO_HEADER):
+        return text
+    correct = next(LETTERS[o["position"] - 1] for o in options if o["is_correct"])
+    marks = list(ALT_MARK.finditer(text))
+    intro, items = text, []
+    if len(marks) >= 3:
+        intro = text[: marks[0].start()]
+        for i, m in enumerate(marks):
+            end = marks[i + 1].start() if i + 1 < len(marks) else len(text)
+            body = " ".join(text[m.end():end].split()).rstrip(" ;")
+            if body:
+                items.append(f"- **{m.group(1).upper()})** {body}")
+    intro = TRAILING_KEY.sub("", intro.strip()).strip()
+    if items:
+        items[-1] = TRAILING_KEY.sub("", items[-1]).rstrip(" ;") or items[-1]
+        if not items[-1].endswith((".", "!", "?", ")")):
+            items[-1] += "."
+    def tidy(p):
+        p = " ".join(p.split())
+        p = p[:1].upper() + p[1:]
+        return p + "." if p[-1:].isalnum() else p
+
+    paragraphs, tips = [], []
+    for p in re.split(r"\n\s*\n|\n", intro):
+        p = " ".join(p.split())
+        if not p:
+            continue
+        found = [m.group(1) for m in TIP_SENTENCE.finditer(p)]
+        # "Atenção" no meio do texto ("ganhar nossa atenção") não é dica: só
+        # frases que começam com a palavra, seguida de ":", "!", "," ou espaço.
+        # "Cuidado"/"Atenção" também são substantivos ("Cuidado compartilhado
+        # incorpora a pessoa"): só contam como dica no uso de alerta.
+        alert = re.compile(r"^(?:Cuidado|Aten[cç][aã]o)(?:\s*[,:!]|\s+(?:com|para|que|a|ao|à|às|aos)\b)")
+        found = [
+            f for f in found
+            if len(f.split()) >= 4 and (not re.match(r"^(?:Cuidado|Aten[cç][aã]o)\b", f) or alert.match(f))
+        ]
+        for f in found:
+            p = p.replace(f, "").strip()
+            tips.append(f)
+        if p:
+            paragraphs.append(tidy(p))
+    if not items:
+        # Comentários que já analisam em parágrafos "A) ...", "B) ...".
+        lettered = [p for p in paragraphs if re.match(r"^[A-E]\)\s", p)]
+        if len(lettered) >= 2:
+            items = [f"- **{p[0]})** {p[2:].strip()}" for p in lettered]
+            paragraphs = [p for p in paragraphs if p not in lettered]
+    parts = [f"{GABARITO_HEADER}{correct}.**"]
+    if paragraphs:
+        # Padrão do LUAN: o comentário traz a regra, o porquê da resposta.
+        parts.append("### Regra\n" + paragraphs[0])
+        parts += paragraphs[1:]
+    if items:
+        parts.append("### Análise das alternativas\n" + "\n".join(items))
+    if tips:
+        parts.append("### Macete e dicas\n" + "\n".join(f"- {t}" for t in tips))
+    return "\n\n".join(parts)
+
+
 def convert(q, key, topic_key):
     src = parse_source(q.get("source"))
     source = {
@@ -345,6 +419,30 @@ def main():
             totals.update(row)
     report["totals"] = dict(totals)
     report["previous_aprovado_questions_replaced"] = removed_prev
+
+    # Padrão do LUAN (21/12): matéria -> submatéria -> banco de questões; todo
+    # comentário no formato de aula, com macete e dicas quando houver.
+    for s in manifest["subjects"]:
+        for l in s["lessons"]:
+            l["title"] = re.sub(r"^Aula\s+\d+\s*[—–-]\s*", "", l["title"])
+            for q in l["questions"]:
+                q["explanation"] = aula_comment(q["explanation"], q["options"])
+    short = sum(
+        1 for s in manifest["subjects"] for l in s["lessons"] for q in l["questions"]
+        if len(q["explanation"].split("\n\n", 1)[-1]) < 200
+    )
+    report["comentarios_curtos_menos_de_200_caracteres"] = short
+    report["comentarios_sem_bloco_regra"] = sum(
+        1 for s in manifest["subjects"] for l in s["lessons"] for q in l["questions"]
+        if "### Regra" not in q["explanation"]
+    )
+    report["comentarios_com_macete_ou_dica"] = sum(
+        1 for s in manifest["subjects"] for l in s["lessons"] for q in l["questions"]
+        if "### Macete e dicas" in q["explanation"]
+    )
+    with open(args.report, "w", encoding="utf-8") as fh:
+        json.dump(report, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
 
     with open(args.manifest, "w", encoding="utf-8") as fh:
         json.dump(manifest, fh, ensure_ascii=False, indent=2)
