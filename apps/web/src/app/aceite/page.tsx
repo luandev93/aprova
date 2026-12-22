@@ -57,7 +57,7 @@ export default function LegalAcceptancePage() {
             cursor: "pointer",
           }}
         >
-          Continuar para o APROVA
+          Continuar para O APROVADO
         </button>
       </section>
     </main>

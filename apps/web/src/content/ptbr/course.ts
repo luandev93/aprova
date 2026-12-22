@@ -32,7 +32,7 @@ export const ptBrCourse: PtBrCourse = {
   id: "aula-ptbr",
   title: "Gramática Essencial: O Guia Prático",
   description:
-    "Curso de português do APROVA, organizado para estudo progressivo, revisão rápida e aplicação em provas.",
+    "Curso de português do APROVADO, organizado para estudo progressivo, revisão rápida e aplicação em provas.",
   modules: [
     {
       id: "fundamentos",

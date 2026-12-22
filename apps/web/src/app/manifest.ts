@@ -3,8 +3,8 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "APROVA — Preparação para concursos",
-    short_name: "APROVA",
+    name: "O APROVADO — Questões comentadas para concursos",
+    short_name: "O APROVADO",
     description: "Estudo orientado, metas, progresso e questões em um único lugar.",
     start_url: "/",
     scope: "/",
