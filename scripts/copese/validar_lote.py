@@ -9,7 +9,7 @@ lote = json.load(open(os.path.join(BASE, 'lotes', f'lote-{num:02d}.json')))
 orig = {q['id']: q for q in json.load(open(os.path.join(BASE, 'questoes-copese.json')))}
 man = json.load(open(os.path.join(ROOT, 'content', 'acs-trindade-pe-2026-v3.json')))
 keys = {}
-for si, code in ((2, 'CP'), (3, 'SP')):
+for si, code in ((2, 'CP'), (3, 'SP'), (1, 'INF'), (0, 'LP')):
     s = man['subjects'][si]
     lessons = {L['topic_keys'][0] for L in s['lessons']}
     keys[code] = (lessons, {t['key']: t.get('parent_key') for t in s['topics']})

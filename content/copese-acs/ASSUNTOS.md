@@ -1,6 +1,6 @@
 # Aulas e assuntos para classificar as questões da COPESE
 
-Use `materia` = `CP` (Conhecimentos Profissionais) ou `SP` (Saúde Pública).
+Use `materia` = `CP` (Conhecimentos Profissionais), `SP` (Saúde Pública), `INF` (Informática) ou `LP` (Língua Portuguesa).
 `lesson_key` é a chave da aula (edital-NN). `topic_keys` = a chave da aula + 1 ou 2 subassuntos dela.
 
 ## CP — Conhecimentos Profissionais — Agente Comunitário de Saúde
@@ -111,3 +111,114 @@ Use `materia` = `CP` (Conhecimentos Profissionais) ou `SP` (Saúde Pública).
 
 ### edital-15 — Vigilância sanitária
 `edital-15-conceito` (Conceito), `edital-15-instrumentos` (Instrumentos), `edital-15-licenciamento` (Licenciamento), `edital-15-produtos` (Produtos), `edital-15-poder-de-policia` (Poder de polícia), `edital-15-precaucao` (Precaução), `edital-15-monitoramento` (Monitoramento), `edital-15-snvs` (SNVS), `edital-15-servicos` (Serviços), `edital-15-distincao` (Distinção), `edital-15-lei-8-080-1990` (Lei 8.080/1990), `edital-15-definicao-legal` (Definição legal), `edital-15-inspecao` (Inspeção), `edital-15-proporcionalidade` (Proporcionalidade), `edital-15-risco-sanitario` (Risco sanitário), `edital-15-anvisa` (Anvisa), `edital-15-sistema-nacional` (Sistema Nacional), `edital-15-abrangencia` (Abrangência), `edital-15-devido-processo` (Devido processo), `edital-15-vigilancia-epidemiologica` (Vigilância epidemiológica), `edital-15-distincoes` (Distinções), `edital-15-tecnovigilancia` (Tecnovigilância), `edital-15-queixa-tecnica` (Queixa técnica), `edital-15-prevencao` (Prevenção), `edital-15-saude-do-trabalhador` (Saúde do trabalhador), `edital-15-ambiente` (Ambiente), `edital-15-competencia` (Competência)
+
+## LP — Língua Portuguesa
+
+### edital-01 — Acentuação gráfica
+`edital-01-oxitonas` (Oxítonas), `edital-01-proparoxitonas` (Proparoxítonas), `edital-01-reforma-ortografica` (Reforma ortográfica), `edital-01-ditongos` (Ditongos), `edital-01-acento-diferencial` (Acento diferencial), `edital-01-pode-pode` (Pode/Pôde), `edital-01-hiato` (Hiato), `edital-01-ditongos-abertos` (Ditongos abertos), `edital-01-paroxitonas` (Paroxítonas)
+
+### edital-02 — Análise e interpretação de textos
+`edital-02-ideia-principal` (Ideia principal), `edital-02-finalidade` (Finalidade), `edital-02-inferencia` (Inferência), `edital-02-extrapolacao` (Extrapolação), `edital-02-conectores` (Conectores), `edital-02-relacao-de-sentido` (Relação de sentido), `edital-02-compreensao-global` (Compreensão global), `edital-02-estrategia-de-prova` (Estratégia de prova), `edital-02-contraste` (Contraste), `edital-02-finalidade-comunicativa` (Finalidade comunicativa), `edital-02-progressao-textual` (Progressão textual), `edital-02-informacoes-implicitas` (Informações implícitas), `edital-02-relacao-entre-ideias` (Relação entre ideias), `edital-02-proposicoes` (Proposições), `edital-02-texto-base` (Texto-base), `edital-02-informacao-explicita` (Informação explícita), `edital-02-relacao-de-causa-e-consequencia` (Relação de causa e consequência), `edital-02-papel-do-acs` (Papel do ACS)
+
+### edital-03 — Coerência textual
+`edital-03-unidade-de-sentido` (Unidade de sentido), `edital-03-contradicao` (Contradição), `edital-03-relacao-logica` (Relação lógica), `edital-03-conclusao` (Conclusão), `edital-03-progressao-textual` (Progressão textual), `edital-03-coesao-textual` (Coesão textual), `edital-03-diferenca-conceitual` (Diferença conceitual), `edital-03-unidade-tematica` (Unidade temática), `edital-03-causa-e-consequencia` (Causa e consequência), `edital-03-gramatica-x-sentido` (Gramática x sentido), `edital-03-generalizacao` (Generalização), `edital-03-extrapolacao` (Extrapolação), `edital-03-estrategia-de-prova` (Estratégia de prova)
+
+### edital-04 — Coesão textual
+`edital-04-conceito` (Conceito), `edital-04-coesao-referencial` (Coesão referencial), `edital-04-pronomes` (Pronomes), `edital-04-retomada` (Retomada), `edital-04-coesao-sequencial` (Coesão sequencial), `edital-04-marcador-temporal` (Marcador temporal), `edital-04-conectivos` (Conectivos), `edital-04-consequencia` (Consequência), `edital-04-retomada-nominal` (Retomada nominal), `edital-04-oposicao` (Oposição), `edital-04-estrategia-de-prova` (Estratégia de prova), `edital-04-sequencia` (Sequência), `edital-04-substituicao-lexical` (Substituição lexical), `edital-04-coerencia-textual` (Coerência textual), `edital-04-diferenca-conceitual` (Diferença conceitual)
+
+### edital-05 — Concordância nominal
+`edital-05-adjetivo` (Adjetivo), `edital-05-plural` (Plural), `edital-05-participio` (Particípio), `edital-05-feminino-plural` (Feminino plural), `edital-05-artigo` (Artigo), `edital-05-genero-e-numero` (Gênero e número), `edital-05-bastante` (Bastante), `edital-05-adverbio` (Advérbio), `edital-05-masculino-plural` (Masculino plural), `edital-05-identificacao-de-erro` (Identificação de erro), `edital-05-funcao-da-palavra` (Função da palavra), `edital-05-estrategia-de-prova` (Estratégia de prova)
+
+### edital-06 — Concordância verbal
+`edital-06-sujeito-simples` (Sujeito simples), `edital-06-plural` (Plural), `edital-06-sujeito-composto` (Sujeito composto), `edital-06-expressao-partitiva` (Expressão partitiva), `edital-06-sujeito` (Sujeito), `edital-06-indice-de-indeterminacao-do-sujeito` (Índice de indeterminação do sujeito), `edital-06-particula-se` (Partícula se), `edital-06-particula-apassivadora` (Partícula apassivadora), `edital-06-se` (Se), `edital-06-pronome-relativo` (Pronome relativo), `edital-06-quem` (Quem), `edital-06-identificacao-de-erro` (Identificação de erro), `edital-06-estrategia-de-prova` (Estratégia de prova), `edital-06-nucleo-do-sujeito` (Núcleo do sujeito), `edital-06-voz-passiva-sintetica` (Voz passiva sintética), `edital-06-indice-de-indeterminacao` (Índice de indeterminação)
+
+### edital-07 — Emprego da crase
+`edital-07-crase` (Crase), `edital-07-regencia-verbal` (Regência verbal), `edital-07-artigo-definido-feminino` (Artigo definido feminino), `edital-07-horas` (Horas), `edital-07-caso-obrigatorio` (Caso obrigatório), `edital-07-antes-de-verbo` (Antes de verbo), `edital-07-caso-proibido` (Caso proibido), `edital-07-padrao-igeduc` (Padrão IGEDUC), `edital-07-paralelismo` (Paralelismo), `edital-07-facultatividade` (Facultatividade), `edital-07-pronome-possessivo` (Pronome possessivo), `edital-07-nomes-de-lugar` (Nomes de lugar), `edital-07-teste-do-artigo` (Teste do artigo), `edital-07-locucao-conjuntiva` (Locução conjuntiva), `edital-07-pronomes-demonstrativos` (Pronomes demonstrativos), `edital-07-regencia-nominal` (Regência nominal)
+
+### edital-08 — Ortografia oficial
+`edital-08-fundamentos` (Fundamentos), `edital-08-aplicacao` (Aplicação), `edital-08-analise` (Análise)
+
+### edital-09 — Pontuação
+`edital-09-fundamentos` (Fundamentos), `edital-09-aplicacao` (Aplicação), `edital-09-analise` (Análise)
+
+### edital-10 — Regência nominal
+`edital-10-fundamentos` (Fundamentos), `edital-10-aplicacao` (Aplicação), `edital-10-analise` (Análise)
+
+### edital-11 — Regência verbal
+`edital-11-fundamentos` (Fundamentos), `edital-11-aplicacao` (Aplicação), `edital-11-analise` (Análise)
+
+### edital-12 — Significação das palavras
+`edital-12-fundamentos` (Fundamentos), `edital-12-aplicacao` (Aplicação), `edital-12-analise` (Análise)
+
+### edital-13 — Tipos e gêneros textuais
+`edital-13-fundamentos` (Fundamentos), `edital-13-aplicacao` (Aplicação), `edital-13-analise` (Análise)
+
+### edital-14 — Uso e colocação dos pronomes
+`edital-14-fundamentos` (Fundamentos), `edital-14-aplicacao` (Aplicação), `edital-14-analise` (Análise)
+
+### aprovado-portugues-classes — Classes de palavras
+
+
+### aprovado-portugues-verbos — Verbos e vozes verbais
+
+
+### aprovado-portugues-formacao — Formação de palavras
+
+
+### aprovado-portugues-sintaxe — Sintaxe
+
+
+### aprovado-portugues-figuras — Figuras de linguagem
+
+
+### aprovado-portugues-funcoes — Funções da linguagem
+
+
+### aprovado-portugues-variacao — Variação linguística
+
+## INF — Informática
+
+### edital-01 — Aplicativos de edição de texto
+`edital-01-arquivos` (Arquivos), `edital-01-area-de-transferencia` (Área de transferência), `edital-01-atalhos` (Atalhos), `edital-01-paragrafo` (Parágrafo), `edital-01-estilos` (Estilos), `edital-01-revisao` (Revisão), `edital-01-colaboracao` (Colaboração), `edital-01-localizar` (Localizar), `edital-01-paginacao` (Paginação), `edital-01-pegadinha` (Pegadinha)
+
+### edital-02 — Armazenamento em nuvem
+`edital-02-transferencia` (Transferência), `edital-02-sincronizacao` (Sincronização), `edital-02-sob-demanda` (Sob demanda), `edital-02-permissoes` (Permissões), `edital-02-compartilhamento` (Compartilhamento), `edital-02-seguranca` (Segurança), `edital-02-versoes` (Versões), `edital-02-cota` (Cota), `edital-02-criptografia` (Criptografia)
+
+### edital-03 — Backup de dados
+`edital-03-conceito` (Conceito), `edital-03-3-2-1` (3-2-1), `edital-03-completo` (Completo), `edital-03-incremental` (Incremental), `edital-03-diferencial` (Diferencial), `edital-03-rpo` (RPO), `edital-03-rto` (RTO), `edital-03-teste` (Teste), `edital-03-ransomware` (Ransomware), `edital-03-pegadinha` (Pegadinha)
+
+### edital-04 — Conceitos básicos de hardware e software
+`edital-04-fundamentos` (Fundamentos), `edital-04-memoria` (Memória), `edital-04-perifericos` (Periféricos), `edital-04-cache` (Cache), `edital-04-drivers` (Drivers), `edital-04-armazenamento` (Armazenamento), `edital-04-e-s` (E/S), `edital-04-licenciamento` (Licenciamento), `edital-04-desempenho` (Desempenho), `edital-04-boot` (Boot)
+
+### edital-05 — Correio eletrônico (e-mail)
+`edital-05-destinatarios` (Destinatários), `edital-05-protocolos` (Protocolos), `edital-05-organizacao` (Organização), `edital-05-imap` (IMAP), `edital-05-acoes` (Ações), `edital-05-compartilhamento` (Compartilhamento), `edital-05-phishing` (Phishing), `edital-05-criptografia` (Criptografia), `edital-05-privacidade` (Privacidade), `edital-05-verificacao` (Verificação)
+
+### edital-06 — Ferramentas de planilhas eletrônicas
+`edital-06-estrutura` (Estrutura), `edital-06-formulas` (Fórmulas), `edital-06-referencias` (Referências), `edital-06-copia` (Cópia), `edital-06-filtro` (Filtro), `edital-06-erros` (Erros), `edital-06-funcoes` (Funções), `edital-06-precedencia` (Precedência), `edital-06-referencia-mista` (Referência mista), `edital-06-protecao` (Proteção), `edital-06-media` (Média), `edital-06-indice-e-corresp` (ÍNDICE e CORRESP), `edital-06-procv` (PROCV)
+
+### edital-07 — Formatação de documentos
+`edital-07-caractere` (Caractere), `edital-07-paragrafo` (Parágrafo), `edital-07-paginacao` (Paginação), `edital-07-secoes` (Seções), `edital-07-estilos` (Estilos), `edital-07-espacamento` (Espaçamento), `edital-07-campos` (Campos), `edital-07-semantica` (Semântica), `edital-07-pegadinha` (Pegadinha), `edital-07-pdf` (PDF), `edital-07-sumario-automatico` (Sumário automático)
+
+### edital-08 — Internet e navegação em navegadores
+`edital-08-conceitos` (Conceitos), `edital-08-dns` (DNS), `edital-08-navegadores` (Navegadores), `edital-08-cookies` (Cookies), `edital-08-cache` (Cache), `edital-08-transferencia` (Transferência), `edital-08-privacidade` (Privacidade), `edital-08-https` (HTTPS), `edital-08-sessao` (Sessão), `edital-08-url` (URL)
+
+### edital-09 — Noções de segurança da informação
+`edital-09-cia` (CIA), `edital-09-autenticacao` (Autenticação), `edital-09-acesso` (Acesso), `edital-09-criptografia` (Criptografia), `edital-09-privilegios` (Privilégios), `edital-09-phishing` (Phishing), `edital-09-assinatura` (Assinatura), `edital-09-risco` (Risco), `edital-09-incidentes` (Incidentes), `edital-09-autenticacao-em-dois-fatores` (Autenticação em dois fatores), `edital-09-defesa-em-profundidade` (Defesa em profundidade)
+
+### edital-10 — Sistema operacional Windows
+`edital-10-janelas` (Janelas), `edital-10-explorador` (Explorador), `edital-10-lixeira` (Lixeira), `edital-10-arquivos` (Arquivos), `edital-10-atalhos` (Atalhos), `edital-10-processos` (Processos), `edital-10-sessao` (Sessão), `edital-10-exclusao` (Exclusão), `edital-10-diagnostico` (Diagnóstico), `edital-10-seguranca` (Segurança), `edital-10-prompt-de-comando` (Prompt de comando), `edital-10-sfc` (SFC)
+
+### edital-11 — Softwares de apresentação
+`edital-11-transicoes` (Transições), `edital-11-animacoes` (Animações), `edital-11-mestre` (Mestre), `edital-11-modos` (Modos), `edital-11-exibicao` (Exibição), `edital-11-atalhos` (Atalhos), `edital-11-objetos` (Objetos), `edital-11-estrutura` (Estrutura), `edital-11-agrupamento` (Agrupamento), `edital-11-midia` (Mídia)
+
+### edital-12 — Teclas de atalho
+`edital-12-edicao` (Edição), `edital-12-windows` (Windows), `edital-12-processos` (Processos), `edital-12-navegador` (Navegador), `edital-12-pegadinha` (Pegadinha), `edital-12-planilhas` (Planilhas), `edital-12-arquivos` (Arquivos)
+
+### edital-13 — Uso de periféricos (impressora, scanner, teclado e mouse)
+`edital-13-classificacao` (Classificação), `edital-13-ocr` (OCR), `edital-13-impressao` (Impressão), `edital-13-fila` (Fila), `edital-13-instalacao` (Instalação), `edital-13-digitalizacao` (Digitalização), `edital-13-seguranca` (Segurança)
+
+### edital-14 — Uso de pastas e gerenciamento de arquivos
+`edital-14-organizacao` (Organização), `edital-14-operacoes` (Operações), `edital-14-extensoes` (Extensões), `edital-14-selecao` (Seleção), `edital-14-exclusao` (Exclusão), `edital-14-exibicao` (Exibição), `edital-14-compactacao` (Compactação), `edital-14-atalhos` (Atalhos), `edital-14-propriedades` (Propriedades), `edital-14-seguranca` (Segurança), `edital-14-explorador-de-arquivos` (Explorador de Arquivos)
+
+### edital-15 — Vírus e malware
+`edital-15-conceitos` (Conceitos), `edital-15-virus` (Vírus), `edital-15-worm` (Worm), `edital-15-trojan` (Trojan), `edital-15-ransomware` (Ransomware), `edital-15-spyware` (Spyware), `edital-15-prevencao` (Prevenção), `edital-15-recuperacao` (Recuperação), `edital-15-resposta` (Resposta)

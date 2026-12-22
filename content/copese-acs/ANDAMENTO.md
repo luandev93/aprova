@@ -12,14 +12,22 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 04 (CP): 40 questões — **comentado**, 0 erros, 13 avisos.
 - Lote 05 (CP): 6 questões — **comentado**, 0 erros, 2 avisos.
 - Lote 06 (SP): 28 questões — **comentado**, 0 erros, 4 avisos.
-- Lote 07 (INF): 25 questões — aguardando comentários.
+- Lote 07 (INF): 21 questões — **comentado**, 0 erros, 3 avisos.
 
 ### Decisão sobre Demerval Lobão-PI 2017
 O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O LUAN decidiu **excluir o certame**. As 80 questões foram marcadas com a flag `texto_corrompido`, o gerador passou a bloqueá-las e os lotes 02-06 foram regenerados sem elas.
-Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 28, LP 80, INF 25, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6, o 06 com 28 e o 07 com 25.
+Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 28, LP 80, INF 21, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6, o 06 com 28 e o 07 com 21.
 
 ### Decisão sobre os básicos da Luís Correia 2016
-O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), com texto corrompido e fora do edital, ficam fora; as 5 de Informática (Q16–20) foram movidas para o lote 07 (INF). O lote 06 passou a ter 28 questões de SP e o 07 tem 25 de INF.
+O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), com texto corrompido e fora do edital, ficam fora; as 5 de Informática (Q16–20) foram movidas para o lote 07 (INF). O lote 06 passou a ter 28 questões de SP; o 07 ficou com 25 e, após a exclusão das imagens faltantes, com 21.
+
+### Decisão sobre imagens faltantes
+Quatro questões de Informática que dependem de figura sem imagem no lote ficaram de fora: Guaraí 2016 ACS 13 e FMS Teresina 2009 ACS 27, 29 e 30. O lote 07 ficou com 21 questões. O validador e o ASSUNTOS.md foram habilitados para INF e LP.
+
+### Avisos do lote 07
+- `porto-nacional-to-2019:acs:11` — texto quebrado: a alternativa D termina com o fragmento "munitário de Saúde".
+- `guarai-to-2016:acs:14` — texto quebrado: a alternativa D termina com o fragmento "munitário de Saúde".
+- `fms-teresina-pi-2009:acs:24` — texto quebrado: a alternativa E termina com o fragmento "7 Prefeitura Municipal de Teresina/Fundação Municipal de Saúde – Cargo: Agente Comunitário de Saúde".
 
 ### Avisos do lote 06
 - `palmas-to-saude-2024:acs:16` — texto quebrado: a palavra "predicamente" deve ser "periodicamente".
@@ -96,16 +104,14 @@ O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), co
 ### Próximo comando
 ```bash
 cd /mnt/ssd/work/copese-acs
-# antes do lote 07: habilitar INF e LP no validador e no ASSUNTOS.md
-python3 scripts/copese/validar_lote.py 07
+# próximo: extrair os textos-base dos PDFs de LP e gerar o lote 08
 ```
 
 ### A fazer na Etapa 1
-- [ ] Comentar lote 07 (INF, 25 questões) depois de habilitar INF no validador.
-- [ ] Comentar lote 07 (INF, 25 questões) depois de habilitar INF no validador.
 - [x] Revisão de saúde dos lotes 01-06 concluída.
-- [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
+- [x] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
 - [ ] Extrair o texto-base dos PDFs de Português para campo próprio do enunciado.
+- [ ] Comentar os lotes de LP (08 e seguintes).
 - [ ] Triar as 87 questões de Endemias pelo edital do ACS (após excluir Demerval 2017).
 - [ ] Deixar de fora anuladas, Oeiras/União 2022 (preliminar), Palmas 2014 (escaneado), questões quebradas ou com figura faltante.
 
