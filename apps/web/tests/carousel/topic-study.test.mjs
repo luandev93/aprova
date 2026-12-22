@@ -130,13 +130,54 @@ await test("Curso com muitas disciplinas troca a barra horizontal por cards",asy
   assert.equal(container.querySelectorAll(".subject-cards").length, 1, "cards presentes");
   assert.equal(container.querySelectorAll(".subject-tabs").length, 0, "sem barra horizontal");
   assert.equal(container.querySelectorAll(".subject-card").length, 7, "uma disciplina por card");
-  assert.equal(container.querySelectorAll(".subject-modal").length, 0, "página começa só com os cards");
+  const wins = () => [...document.querySelectorAll(".fw-window")];
+  assert.equal(wins().length, 0, "página começa só com os cards");
   assert.equal(container.querySelectorAll(".panel").length, 0, "sem aula inline na página de cards");
   await click(container.querySelectorAll(".subject-card")[6]);
-  assert.equal(container.querySelectorAll(".subject-modal").length, 1, "clique abre a janela da disciplina");
-  assert.ok(container.textContent.includes("Aula 7"), "janela mostra o conteúdo da disciplina");
-  assert.equal(container.querySelectorAll(".subject-card.is-active").length, 1, "card ativo");
+  assert.equal(wins().length, 1, "clique abre a janela da disciplina");
+  assert.ok(wins()[0].textContent.includes("Aula 7"), "janela mostra o conteúdo da disciplina");
+  assert.equal(wins()[0].getAttribute("role"), "dialog");
+  assert.equal(container.querySelectorAll(".subject-card.is-active").length, 1, "card da janela aberta destacado");
   assert.ok(container.querySelectorAll('[role="tab"]').length === 7, "cards seguem acessíveis como abas");
+
+  // Várias janelas ao mesmo tempo, em cascata, sem fechar a anterior.
+  await click(container.querySelectorAll(".subject-card")[0]);
+  assert.equal(wins().length, 2, "segunda disciplina abre sem fechar a primeira");
+  assert.equal(container.querySelectorAll(".subject-card.is-active").length, 2, "os dois cards ficam destacados");
+  assert.notEqual(wins()[0].style.getPropertyValue("--fw-x"), wins()[1].style.getPropertyValue("--fw-x"), "janelas abrem em cascata");
+  assert.ok(wins()[1].classList.contains("is-top"), "a última aberta fica na frente");
+  assert.equal(document.querySelectorAll(".fw-chip:not(.fw-chip--home)").length, 2, "barra de tarefas lista as janelas");
+
+  // Clicar no card de uma disciplina já aberta só traz a janela para a frente.
+  await click(container.querySelectorAll(".subject-card")[6]);
+  assert.equal(wins().length, 2, "não duplica janela");
+  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-top"), "janela existente vai para a frente");
+
+  // Minimizar esconde a janela e mantém o atalho; o atalho a restaura.
+  await click(document.querySelector('[aria-label="Minimizar Disciplina 7"]'));
+  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-min"), "janela minimizada");
+  assert.equal(document.querySelectorAll(".fw-chip:not(.fw-chip--home)").length, 2, "atalho continua na barra");
+  await click([...document.querySelectorAll(".fw-chip")].find((c) => c.textContent.includes("Disciplina 7")));
+  assert.ok(!wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-min"), "atalho restaura a janela");
+
+  // "Disciplinas" minimiza tudo; clicar num card restaura a janela já aberta.
+  await click(document.querySelector(".fw-chip--home"));
+  assert.equal(wins().filter((w) => !w.classList.contains("is-min")).length, 0, "mostrar disciplinas minimiza todas as janelas");
+  await click(container.querySelectorAll(".subject-card")[6]);
+  assert.ok(!wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-min"), "card restaura a janela minimizada");
+  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-top"), "e a coloca na frente");
+
+  // Maximizar e fechar.
+  await click(document.querySelector('[aria-label="Maximizar Disciplina 7"]'));
+  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-max"), "janela maximizada");
+  await click(document.querySelector('[aria-label="Fechar Disciplina 7"]'));
+  assert.equal(wins().length, 1, "fechar remove só aquela janela");
+
+  // Esc fecha a janela da frente (a restante estava minimizada; o card a traz de volta).
+  await click(container.querySelectorAll(".subject-card")[0]);
+  await act(async () => { window.dispatchEvent(new dom.window.KeyboardEvent("keydown", { key: "Escape" })); });
+  assert.equal(wins().length, 0, "Esc fecha a janela da frente");
+  assert.equal(document.querySelectorAll(".fw-taskbar").length, 0, "sem janelas, sem barra de tarefas");
 });
 
 await test("Aula conclui sozinha ao responder todas as questões",async()=>{

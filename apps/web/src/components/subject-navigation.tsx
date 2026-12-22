@@ -18,6 +18,7 @@ const CARD_THRESHOLD = 6;
 export function SubjectNavigation({
   subjects,
   activeId,
+  openIds,
   onSelect,
   ariaLabel,
   itemLabel = "aulas",
@@ -25,6 +26,8 @@ export function SubjectNavigation({
 }: {
   subjects: SubjectNavigationItem[];
   activeId?: string;
+  /** Cards: disciplinas com janela aberta (todas ficam destacadas). */
+  openIds?: string[];
   onSelect: (subjectId: string) => void;
   ariaLabel: string;
   itemLabel?: string;
@@ -62,7 +65,7 @@ export function SubjectNavigation({
         const total = subject.lessons.length;
         const done = subject.lessons.filter(lessonDone).length;
         const percentage = total > 0 ? Math.round((done / total) * 100) : 0;
-        const active = subject.id === activeId;
+        const active = openIds ? openIds.includes(subject.id) : subject.id === activeId;
         return (
           <button
             key={subject.id}
