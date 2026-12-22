@@ -281,3 +281,13 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .topic-picker__item.is-done .topic-picker__number{background:var(--success);color:#fff}
 .topic-picker__text{min-width:0;flex:1}.topic-picker__text strong{display:block;font-size:14px;line-height:1.3}
 .topic-back{border:0;background:none;padding:0;color:var(--primary);font-size:12.5px;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* Marca sempre numa linha só; no celular a fonte diminui até caber. */
+.aprova-wordmark>span{white-space:nowrap}
+@media(max-width:650px){
+  .topbar{grid-template-columns:auto minmax(0,1fr) auto;gap:6px}
+  .topbar .top-clock{justify-self:center}
+  .topbar .aprova-wordmark{gap:6px !important}
+  .topbar .aprova-wordmark svg{width:24px;height:auto}
+  .topbar .aprova-wordmark>span{font-size:clamp(11px,3.4vw,15px) !important;letter-spacing:.02em}
+}
