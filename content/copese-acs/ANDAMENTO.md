@@ -10,11 +10,12 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 02 (CP): 40 questões — aguardando comentários.
 - Lote 03 (CP): 40 questões — aguardando comentários.
 - Lote 04 (CP): 40 questões — aguardando comentários.
-- Lote 05 (CP): 36 questões — aguardando comentários.
-- Lote 06 (SP): 48 questões — aguardando comentários.
+- Lote 05 (CP): 6 questões — aguardando comentários.
+- Lote 06 (SP): 38 questões — aguardando comentários.
 
-### Pendência antes do lote 02
-O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O gerador incluiu 30 questões desse certame no lote 02 (CP), 10 no lote 06 (SP), além de 10 de LP e 30 de ACE. O plano manda deixar questões quebradas de fora, mas isso reduziria CP de 196 para 166 e SP de 48 para 38. Decisão pendente com o LUAN: excluir Demerval 2017, comentar mesmo assim marcando "texto quebrado" ou recuperar o texto por OCR antes de comentar.
+### Decisão sobre Demerval Lobão-PI 2017
+O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O LUAN decidiu **excluir o certame**. As 80 questões foram marcadas com a flag `texto_corrompido`, o gerador passou a bloqueá-las e os lotes 02-06 foram regenerados sem elas.
+Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6 e o 06 com 38.
 
 ### Avisos do lote 01
 - `palmas-to-saude-2024:acs:35` — texto quebrado: a alternativa E termina com o fragmento de cabeçalho "PREFEITURA MUNICIPAL DE P".
@@ -37,7 +38,7 @@ python3 scripts/copese/validar_lote.py 02
 - [ ] Fazer a revisão de saúde separada em todas as questões de saúde de cada lote (norma oficial vigente e aderência do gabarito).
 - [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
 - [ ] Extrair o texto-base dos PDFs de Português para campo próprio do enunciado.
-- [ ] Triar as 117 questões de Endemias pelo edital do ACS.
+- [ ] Triar as 87 questões de Endemias pelo edital do ACS (após excluir Demerval 2017).
 - [ ] Deixar de fora anuladas, Oeiras/União 2022 (preliminar), Palmas 2014 (escaneado), questões quebradas ou com figura faltante.
 
 ## Etapas seguintes (não iniciar sem GO)
