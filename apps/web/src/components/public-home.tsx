@@ -7,7 +7,7 @@ import { PublicBrand } from "@/components/public-brand";
 import { ProfessionIcon } from "@/components/profession-icon";
 import { StudyDemo } from "@/components/study-demo";
 import { AwardIcon, BookIcon, ChartIcon, CheckIcon, ChevronRightIcon, HeadsetSupportIcon, ListIcon, TargetIcon, UserIcon } from "@/components/icons";
-import { listedPreparations } from "@/lib/public-catalog";
+import { listedPreparations, preparationBoardLabel } from "@/lib/public-catalog";
 import { abrangenciaLabels, concursos2027, concursosConferidoEm, orcamentoFederal2027, situacaoLabels, type ConcursoAbrangencia, type ConcursoSituacao } from "@/data/concursos-2027";
 import "./public-home.css";
 
@@ -107,9 +107,9 @@ export function PublicHome() {
           <div className="public-home__hero-copy">
             <span className="public-home__badge public-home__enter"><span className="public-home__pulse" aria-hidden="true"/><strong>NOVO NOME</strong><span>·</span>Agora somos O APROVADO</span>
             <h1 id="home-title" className="public-home__enter public-home__enter--2">Questões de provas anteriores, <span>comentadas como uma aula.</span></h1>
-            <p className="public-home__lead public-home__enter public-home__enter--3">Escolha a matéria, o assunto e treine com questões que já caíram. Ao confirmar a resposta, você lê o comentário com a regra, a análise das alternativas e os macetes.</p>
+            <p className="public-home__lead public-home__enter public-home__enter--3">Preparação focada no seu cargo e na banca da sua prova. Escolha a matéria, o assunto e treine com questões que já caíram. Ao confirmar a resposta, você lê o comentário com a regra, a análise das alternativas e os macetes.</p>
             <div className="public-home__actions public-home__enter public-home__enter--4"><Link href="/login" className="public-home__button public-home__button--primary"><BookIcon/>Começar agora<ChevronRightIcon/></Link><a href="#concursos" className="public-home__button public-home__button--secondary"><ListIcon/>Ver concursos 2027<ChevronRightIcon/></a></div>
-            <div className="public-home__hero-features public-home__enter public-home__enter--5" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Questões anteriores</span><span><CheckIcon size={16}/>Comentário em formato de aula</span><span><CheckIcon size={16}/>Progresso por assunto</span></div>
+            <div className="public-home__hero-features public-home__enter public-home__enter--5" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Foco no cargo e na banca</span><span><CheckIcon size={16}/>Questões anteriores</span><span><CheckIcon size={16}/>Comentário em formato de aula</span><span><CheckIcon size={16}/>Progresso por assunto</span></div>
           </div>
           <div className="public-home__hero-art"><FoxArtwork size={560} variant="running" /></div>
         </section>
@@ -137,11 +137,11 @@ export function PublicHome() {
 
         <section className="public-home__section public-home__courses" id="cursos" aria-labelledby="courses-title">
           <div className="public-home__container">
-            <div className="public-home__section-head" data-reveal><h2 id="courses-title">Cursos disponíveis</h2><p>Escolha o seu cargo e veja os detalhes da preparação.</p></div>
+            <div className="public-home__section-head" data-reveal><h2 id="courses-title">Cursos disponíveis</h2><p>Cada preparação é focada no cargo e no estilo da banca que aplica a prova.</p></div>
             <div className="public-home__course-grid">
-              {listedPreparations.map((course) => <Link key={course.slug} href={`/preparatorios/${course.slug}`} className="public-home__course" data-reveal aria-label={`Ver curso: ${course.title} — ${course.location}`}>
+              {listedPreparations.map((course) => <Link key={course.slug} href={`/preparatorios/${course.slug}`} className="public-home__course" data-reveal aria-label={`Ver curso: ${course.title} — ${preparationBoardLabel(course)}`}>
                 <span className="public-home__course-icon"><ProfessionIcon slug={course.slug} name={course.title} size={26}/></span>
-                <span className="public-home__course-text"><small>{course.area} · {course.location}</small><strong>{course.title}</strong></span>
+                <span className="public-home__course-text"><small>{course.area} · {preparationBoardLabel(course)}</small><strong>{course.title}</strong></span>
                 <ChevronRightIcon size={18}/>
               </Link>)}
             </div>

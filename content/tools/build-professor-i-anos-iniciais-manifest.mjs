@@ -374,7 +374,7 @@ assert(totals.options === totals.questions * 5, "todas as questões devem possui
 const manifest = {
   schema_version: 3,
   course: {
-    title: `Preparação ${role} — Trindade/PE 2026`,
+    title: `Preparação ${role} — Banca Instituto IGEDUC`,
     slug: courseSlug,
     description: `Curso completo conforme o Edital nº 001/2026 de Trindade/PE para ${role}, com Língua Portuguesa, Legislação para Professores, Conhecimentos Profissionais e Conhecimentos Pedagógicos. Cada aula contém no mínimo 10 questões próprias do tópico, com cinco alternativas, gabarito único e identificação de fonte.`,
     is_published: false,
