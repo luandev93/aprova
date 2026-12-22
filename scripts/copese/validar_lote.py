@@ -40,7 +40,7 @@ for q in lote['questoes']:
     if len(ex) > 4500: E('comentário longo demais (> 4500 caracteres)')
     if re.search(r'estrat[eé]gia concursos|gran cursos|qconcursos|tec concursos|direção concursos', ex, re.I): E('cita cursinho/site comercial')
     mat = p.get('materia')
-    if mat not in keys: E('materia deve ser CP ou SP'); continue
+    if mat not in keys: E('materia deve ser CP, SP, INF ou LP'); continue
     lessons, tops = keys[mat]
     if p.get('lesson_key') not in lessons: E(f'lesson_key inválida para {mat}')
     tk = p.get('topic_keys') or []
@@ -48,6 +48,8 @@ for q in lote['questoes']:
     for t in tk[1:]:
         if tops.get(t) != p.get('lesson_key'): E(f'subassunto {t} não pertence à aula {p.get("lesson_key")}')
     if p.get('difficulty') not in ('FACIL', 'MEDIO', 'DIFICIL'): E('difficulty deve ser FACIL, MEDIO ou DIFICIL')
+    if lote.get('disciplina') == 'LP' and 'precisa_texto_base' in (q.get('flags') or []) and not (q.get('texto_base') or '').strip():
+        E('questão de LP com texto-base obrigatório e sem texto_base')
     if p.get('observacao'): avisos.append(f'{i}: observação: {p["observacao"][:160]}')
 print(f'Lote {num:02d}: {len(lote["questoes"])} questões, {len(erros)} erros, {len(avisos)} avisos')
 for e in erros: print('ERRO', e)

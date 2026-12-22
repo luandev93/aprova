@@ -101,19 +101,36 @@ Quatro questões de Informática que dependem de figura sem imagem no lote ficar
 - `fms-teresina-pi-2009:acs:49` — a direção federal do SUS é do Ministério da Saúde (alternativa B); os Conselhos de Saúde são controle social, não gestão.
 - `palmas-to-saude-2024:acs:25` — a CNDSS inclui fatores ambientais; todas as alternativas dizem que algum fator não faz parte, mas todos fazem parte.
 
+### Português — texto-base preparado
+O arquivo `content/copese-acs/textos-base-lp.json` reúne o texto-base das 8 provas de LP (Beneditinos, Bom Jesus, FMS Teresina, Guarai, Luís Correia, Palmas, Porto Nacional e Timon). O gerador e o conferidor já leem o campo `texto_base`; questões de LP marcadas com `precisa_texto_base` sem texto-base dão erro. Ficaram fora 10 questões de LP que dependem de imagem (Guarai 06–10 e ACE 08; Palmas 04–07). LP restante para lote futuro: 70 questões (65 com texto-base e 5 independentes).
+
+### Endemias — triagem
+As 87 questões ACE com gabarito definitivo foram triadas em `content/copese-acs/triagem-endemias.json`: 78 selecionadas e 9 excluídas por serem específicas de atribuições/operações do Agente de Combate a Endemias (Leis 11.350/2006, 13.595/2018 e 14.536/2023). Critério: o que cabe no edital do ACS.
+
+### Relatório final da Etapa 1
+- Lotes comentados: 01–05 CP (166), 06 SP (28) e 07 INF (21) — **215 questões**; 0 erros. O lote 07 INF foi além do previsto (a base do plano era 01–06).
+- AVISOS: **43** (lote 01: 4; 02: 7; 03: 10; 04: 13; 05: 2; 06: 4; 07: 3).
+- Conferir gabarito: **10** (lista abaixo).
+- Fora: Demerval Lobão 2017 (80); Oeiras/União 2022 (LP, gabarito preliminar); Palmas 2014 (PDF escaneado); 5 de Matemática da Luís Correia (texto corrompido/fora do edital); 4 de INF com imagem faltante; 10 de LP com imagem faltante. As 5 de Informática da Luís Correia foram movidas para INF.
+- Texto-base de LP: 8 provas preparadas; 70 questões de LP disponíveis.
+- Endemias: 78 selecionadas de 87.
+- Nada publicado, nada gravado no banco, nenhum merge.
+
+### Antes de qualquer publicação
+A Etapa 2 (`incorporar.py`, merge, PR, dry-run e publicação) só começa com GO do LUAN.
+
 ### Próximo comando
 ```bash
 cd /mnt/ssd/work/copese-acs
-# próximo: extrair os textos-base dos PDFs de LP e gerar o lote 08
+# aguardar GO para a Etapa 2
 ```
 
 ### A fazer na Etapa 1
 - [x] Revisão de saúde dos lotes 01-06 concluída.
 - [x] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
-- [ ] Extrair o texto-base dos PDFs de Português para campo próprio do enunciado.
-- [ ] Comentar os lotes de LP (08 e seguintes).
-- [ ] Triar as 87 questões de Endemias pelo edital do ACS (após excluir Demerval 2017).
-- [ ] Deixar de fora anuladas, Oeiras/União 2022 (preliminar), Palmas 2014 (escaneado), questões quebradas ou com figura faltante.
+- [x] Extrair o texto-base dos PDFs de Português para campo próprio do enunciado.
+- [x] Triar as 87 questões de Endemias pelo edital do ACS (após excluir Demerval 2017): 78 selecionadas, 9 fora.
+- [x] Deixar de fora anuladas, Oeiras/União 2022 (preliminar), Palmas 2014 (escaneado), questões quebradas ou com figura faltante.
 
 ## Etapas seguintes (não iniciar sem GO)
 - Etapa 2: `incorporar.py`, merge com a base, PR, dry-run do conteúdo e publicação.
