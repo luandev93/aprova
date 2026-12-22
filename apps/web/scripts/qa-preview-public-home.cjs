@@ -28,9 +28,16 @@ const { join } = require("node:path");
       const response = await page.goto("http://127.0.0.1:3000/", { waitUntil: "domcontentloaded", timeout: 45000 });
       assert.equal(response.status(), 200, "Home HTTP 200");
       await page.locator(".public-home__journey-demo .study-demo").waitFor({ timeout: 45000 });
-      assert.equal(await page.getByRole("heading", { name: /aula, questão, comentário/i }).count(), 1, "Headline exists");
+      assert.equal(await page.getByRole("heading", { name: /comentadas como uma aula/i }).count(), 1, "Headline exists");
+      assert.equal(await page.locator(".public-brand__type strong").first().innerText(), "O APROVADO", "Brand renamed");
       assert.equal(await page.locator(".public-home__hero-art svg").count(), 1, "Fox preserved");
-      assert.equal(await page.locator(".public-home__tracks .public-home__track").count(), 2, "Career cards preserved");
+      assert.ok(await page.locator(".public-home__course").count() > 0, "Course cards listed");
+      const allContests = await page.locator(".public-home__contest").count();
+      assert.ok(allContests > 0, "Contest cards listed");
+      await page.getByRole("button", { name: /sertão de pe/i }).click();
+      const sertao = await page.locator(".public-home__contest").count();
+      assert.ok(sertao > 0 && sertao < allContests, "Sertão filter narrows the list");
+      await page.getByRole("button", { name: /^todos/i }).click();
       await page.screenshot({ path: join(output, `${config.name}-home.png`), fullPage: true, animations: "disabled" });
       const before = await page.evaluate(() => ({
         scrollWidth: document.documentElement.scrollWidth,

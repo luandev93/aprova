@@ -439,7 +439,7 @@ export default function AccessPage() {
         title={statusTarget?.is_active ? "Desativar acesso?" : "Reativar acesso?"}
         description={
           statusTarget?.is_active
-            ? `${statusTarget.email} não poderá entrar no APROVA. Cadastro, pagamento e histórico serão preservados.`
+            ? `${statusTarget.email} não poderá entrar n’O APROVADO. Cadastro, pagamento e histórico serão preservados.`
             : `${statusTarget?.email ?? ""} poderá entrar novamente e continuará do ponto em que parou.`
         }
         confirmLabel={statusBusy ? "Salvando..." : statusTarget?.is_active ? "Desativar acesso" : "Reativar acesso"}

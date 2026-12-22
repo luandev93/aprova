@@ -196,7 +196,7 @@ export default function SimuladosPage() {
             <span style={{ fontSize: 10.5, color: "var(--muted)" }}>
               {feedbackMode === "traditional"
                 ? "As respostas são registradas sem mostrar acerto, erro, gabarito ou explicação durante a prova."
-                : "Após responder, o APROVA mostra acerto ou erro, alternativa correta e explicação."}
+                : "Após responder, O APROVADO mostra acerto ou erro, alternativa correta e explicação."}
             </span>
           </label>
           <label style={{ display: "grid", gap: 5, fontSize: 11 }}>

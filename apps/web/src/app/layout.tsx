@@ -11,8 +11,8 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "APROVA — Preparação para concursos",
-  description: "Plataforma de preparação para concursos com módulos, aulas, questões e acompanhamento de progresso.",
+  title: "O APROVADO — Questões comentadas para concursos",
+  description: "Questões de provas anteriores com comentário em formato de aula, concursos previstos para 2027 e acompanhamento do seu progresso.",
   manifest: "/manifest.webmanifest",
   icons: {
     icon: [

@@ -236,7 +236,7 @@ export function AppShell({ user, children }: { user: User; children: React.React
           >
             <MenuIcon size={18} />
           </button>
-          <Link href="/" aria-label="APROVA início">
+          <Link href="/" aria-label="O APROVADO — página inicial">
             <Logo size={30} />
           </Link>
         </div>

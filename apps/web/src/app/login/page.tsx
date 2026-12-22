@@ -19,7 +19,7 @@ import { toUserMessage } from "@/lib/errors";
 import { sendSupportMessage } from "@/lib/public-api";
 
 const SUPPORT_EMAIL = "contato@oaprovado.com.br";
-const SUPPORT_EMAIL_HREF = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Suporte APROVA")}`;
+const SUPPORT_EMAIL_HREF = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Suporte O APROVADO")}`;
 
 function Watermark() {
   return (
@@ -127,7 +127,7 @@ export default function LoginPage() {
 
   async function handleShare() {
     const url = window.location.origin;
-    const shareData = { title: "APROVA", text: "Estude para concursos com o APROVA.", url };
+    const shareData = { title: "O APROVADO", text: "Estude para concursos com O APROVADO.", url };
     if (navigator.share) {
       try {
         await navigator.share(shareData);

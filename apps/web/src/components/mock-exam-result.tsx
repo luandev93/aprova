@@ -14,14 +14,14 @@ export function MockExamResult({ result }: { result: MockExamResultData }) {
       return `• ${subject.subject_title}: ${subject.correct}/${subject.total} (${subjectPercent}%)`;
     });
     const text = [
-      `Meu resultado no APROVA: ${percent}% de aproveitamento.`,
+      `Meu resultado n’O APROVADO: ${percent}% de aproveitamento.`,
       `${result.correct} acertos, ${result.wrong} erros e ${result.unanswered} não respondidas em ${result.total} questões.`,
       ...subjectLines,
     ].join("\n");
 
     try {
       if (navigator.share) {
-        await navigator.share({ title: "Resultado do simulado — APROVA", text });
+        await navigator.share({ title: "Resultado do simulado — O APROVADO", text });
         setShareMessage("Resultado compartilhado.");
       } else {
         await navigator.clipboard.writeText(text);

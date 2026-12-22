@@ -111,7 +111,7 @@ export function FoxAvatarPicker({ onPick, disabled = false }: Props) {
       {open && (
         <div style={{ marginTop: 12 }}>
           <p style={{ margin: "0 0 10px", fontSize: 11.5, lineHeight: 1.5, color: "var(--muted)" }}>
-            Escolha um avatar genérico sem enviar foto pessoal. A seleção é salva no mesmo perfil privado do APROVA.
+            Escolha um avatar genérico sem enviar foto pessoal. A seleção é salva no mesmo perfil privado do APROVADO.
           </p>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(80px,1fr))", gap: 9 }}>
             {thumbnails.map(({ preset, src }) => {

@@ -25,7 +25,7 @@ export function PWAInstall() {
 
   if (installed || !promptEvent) return null;
   return (
-    <button type="button" onClick={async () => { await promptEvent.prompt(); await promptEvent.userChoice; setPromptEvent(null); }} className="icon-action" title="Instalar APROVA">
+    <button type="button" onClick={async () => { await promptEvent.prompt(); await promptEvent.userChoice; setPromptEvent(null); }} className="icon-action" title="Instalar O APROVADO">
       <DownloadIcon size={18} /><span>Instalar</span>
     </button>
   );

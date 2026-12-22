@@ -92,7 +92,7 @@ function pickNext(items: PortugueseQuizItem[], seen: Set<string>, currentId?: st
 function kindLabel(kind: PortugueseQuizItem["kind"]) {
   if (kind === "PEGADINHA_CLASSICA") return "Pegadinha clássica";
   if (kind === "COBRANCA_RECORRENTE") return "Cobrança recorrente";
-  return "Inédita APROVA";
+  return "Inédita O APROVADO";
 }
 
 function scoreHistory(history: AnswerRecord[]) {

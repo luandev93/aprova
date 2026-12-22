@@ -1,6 +1,6 @@
 type LogoProps = { size?: number; className?: string };
 
-/** Canonical APROVA mark. Keep all shell/loading surfaces on this asset. */
+/** Canonical O APROVADO mark. Keep all shell/loading surfaces on this asset. */
 export function LogoMark({ size = 32, className }: LogoProps & { checkPop?: boolean }) {
   const width = size;
   const height = Math.round(size * 0.828);
@@ -10,7 +10,7 @@ export function LogoMark({ size = 32, className }: LogoProps & { checkPop?: bool
       height={height}
       viewBox="0 0 858 710"
       role="img"
-      aria-label="APROVA"
+      aria-label="O APROVADO"
       className={className}
       style={{ display: "block", flex: "none" }}
     >
@@ -43,7 +43,7 @@ export function Logo({ size = 30, className }: LogoProps) {
   return (
     <span className={`aprova-wordmark${className ? ` ${className}` : ""}`} style={{ gap: Math.round(size * 0.32) }}>
       <LogoMark size={size} />
-      <span style={{ fontSize: Math.round(size * 0.62) }}>APROVA</span>
+      <span style={{ fontSize: Math.round(size * 0.62) }}>O APROVADO</span>
     </span>
   );
 }

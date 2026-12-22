@@ -16,13 +16,13 @@ export default function DemonstracaoPage() {
     <PublicGuideShell
       foxVariant="running"
       eyebrow="Demonstração pública"
-      title="Veja como o APROVA organiza sua preparação."
+      title="Veja como O APROVADO organiza sua preparação."
       description="Esta página mostra o fluxo da plataforma sem exigir login e sem usar dados reais de alunos. É uma demonstração visual da experiência de estudo."
     >
       <StudyDemo />
       <section className="public-guide__section">
         <h2 className="public-guide__section-title">Do edital ao acompanhamento diário.</h2>
-        <p className="public-guide__section-copy">O APROVA transforma o conteúdo do concurso em uma jornada simples: escolher o cargo, estudar as aulas, praticar, revisar e acompanhar o progresso.</p>
+        <p className="public-guide__section-copy">O APROVADO transforma o conteúdo do concurso em uma jornada simples: escolher o cargo, estudar as aulas, praticar, revisar e acompanhar o progresso.</p>
         <div className="public-guide__grid two">
           {flow.map(([index, title, text]) => (
             <article className="public-guide__card public-guide__step" key={index}>

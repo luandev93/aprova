@@ -1,98 +1,185 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { FoxArtwork } from "@/components/fox-artwork";
 import { PublicBrand } from "@/components/public-brand";
-import { PublicContestCard } from "@/components/public-contest-card";
+import { ProfessionIcon } from "@/components/profession-icon";
 import { StudyDemo } from "@/components/study-demo";
-import { HuBrasilAnnouncement } from "@/components/hu-brasil-announcement";
-import { BookIcon, ChartIcon, CheckIcon, ChevronRightIcon, CommunityHealthIcon, HeadsetSupportIcon, ListIcon, MonitorIcon, TargetIcon, UserIcon, AlertCircleIcon } from "@/components/icons";
-import { getPublicOffer } from "@/lib/public-api";
-import { PMPE_PREPARATION_SLUG } from "@/lib/public-catalog";
+import { AwardIcon, BookIcon, ChartIcon, CheckIcon, ChevronRightIcon, HeadsetSupportIcon, ListIcon, TargetIcon, UserIcon } from "@/components/icons";
+import { listedPreparations } from "@/lib/public-catalog";
+import { abrangenciaLabels, concursos2027, concursosConferidoEm, orcamentoFederal2027, situacaoLabels, type ConcursoAbrangencia, type ConcursoSituacao } from "@/data/concursos-2027";
 import "./public-home.css";
 
-const AOCP_CONTEST_URL = "https://www.institutoaocp.org.br/concursos/714";
-const SUPPORT_WHATSAPP = "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Preciso de ajuda com a plataforma APROVA.");
+const SUPPORT_WHATSAPP = "https://wa.me/5587992017029?text=" + encodeURIComponent("Olá! Preciso de ajuda com a plataforma O APROVADO.");
 const SUPPORT_EMAIL = "contato@oaprovado.com.br";
-const stats = [
-  { value: "1.320", label: "vagas", detail: "Soldado QPMG e cargos de Oficial", Icon: CommunityHealthIcon },
-  { value: "R$ 12.937,33", label: "soldo de até", detail: "Consulte os valores de cada cargo", Icon: ChartIcon },
-  { value: "21/02/2027", label: "Prova prevista em", detail: "Prepare-se com antecedência", Icon: CalendarIcon },
-  { value: "23/11/2026", label: "Inscrições prorrogadas até", detail: "Às 14h · horário de Brasília", Icon: ListIcon },
+const SITUACAO_ORDEM: ConcursoSituacao[] = ["edital", "banca", "autorizado", "comissao", "solicitado", "previsto"];
+const FILTROS: ("todos" | ConcursoAbrangencia)[] = ["todos", "federal", "pernambuco", "sertao"];
+
+const methodSteps = [
+  { title: "Escolha a matéria e o assunto", text: "Os assuntos aparecem do mais cobrado para o menos cobrado, para você começar pelo que mais cai." },
+  { title: "Responda questões que já caíram", text: "Treine com questões de provas anteriores, uma por vez, e confirme a sua alternativa." },
+  { title: "Leia o comentário em formato de aula", text: "Logo abaixo da questão: a regra que explica a resposta, a análise de cada alternativa e os macetes." },
 ];
 const benefits = [
-  { title: "Foco no que cai", text: "Trilhas organizadas a partir do edital e dos conteúdos de cada cargo.", Icon: TargetIcon },
-  { title: "Estudo organizado", text: "Aulas por matéria para orientar sua rotina e a próxima revisão.", Icon: ChartIcon },
-  { title: "Tecnologia a seu favor", text: "Questões, simulados e acompanhamento da sua evolução.", Icon: MonitorIcon },
-  { title: "Ajuda para continuar", text: "Guia de uso da plataforma e canal de atendimento para suas dúvidas.", Icon: HeadsetSupportIcon },
+  { title: "Prova real como ponto de partida", text: "Você estuda pelo jeito que a banca pergunta, não por apostilas soltas.", Icon: TargetIcon },
+  { title: "O porquê de cada resposta", text: "Cada comentário traz a regra, para o acerto não depender de sorte.", Icon: BookIcon },
+  { title: "Progresso por assunto", text: "Veja onde você já domina e onde precisa revisar.", Icon: ChartIcon },
+  { title: "Ajuda quando precisar", text: "Guia de uso e atendimento pelo WhatsApp e por e-mail.", Icon: HeadsetSupportIcon },
 ];
-const careers = [
-  { id: "soldado", title: "Soldado QPMG", image: "soldado", description: "Preparação orientada à prova objetiva e à redação da PMPE.", summary: "1.250 vagas · nível médio · soldo de R$ 5.617,92", details: ["Prova objetiva e redação previstas para 21/02/2027.", "Consulte a matriz de conteúdos do Edital 001/2026.", "Exames de saúde, TAF, avaliação psicológica e investigação social conforme o edital."] },
-  { id: "medico", title: "Oficial Médico", image: "medico", description: "Conteúdo específico para a carreira médica na PMPE.", summary: "Clínica Geral · 15 vagas · soldo de R$ 12.937,33", details: ["Prova prevista para 21/02/2027, no turno dos cargos de Oficial.", "Preparação direcionada a Clínica Geral, Saúde Pública e Gestão de Saúde.", "Consulte os requisitos profissionais e militares no edital oficial."] },
-];
-function CalendarIcon({ size = 24 }: { size?: number }) {
-  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M7 18h2M12 18h2"/></svg>;
-}
-export function PublicHome() {
-  const [pmpeAvailable, setPmpeAvailable] = useState(false);
+
+/** Mostra os blocos abaixo da dobra quando entram na tela. Acima da dobra nada some. */
+function useReveal(root: React.RefObject<HTMLElement | null>) {
   useEffect(() => {
-    let active = true;
-    getPublicOffer(PMPE_PREPARATION_SLUG).then((offer) => { if (active) setPmpeAvailable(offer !== null); }).catch(() => { if (active) setPmpeAvailable(false); });
-    return () => { active = false; };
-  }, []);
-  const pmpeRoute = `/preparatorios/${PMPE_PREPARATION_SLUG}`;
-  return <div className="public-home">
+    const container = root.current;
+    if (!container || typeof IntersectionObserver === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const fold = window.innerHeight;
+    const pending = Array.from(container.querySelectorAll<HTMLElement>("[data-reveal]")).filter((element) => element.getBoundingClientRect().top > fold * 0.92);
+    if (!pending.length) return;
+    pending.forEach((element) => element.classList.add("is-pending"));
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.remove("is-pending");
+        entry.target.classList.add("is-revealed");
+        observer.unobserve(entry.target);
+      }
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+    pending.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, [root]);
+}
+
+/** Contador que sobe até o valor real ao aparecer. Sem animação, mostra o número final. */
+function CountUp({ value }: { value: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const [shown, setShown] = useState(value);
+  useEffect(() => {
+    const element = ref.current;
+    if (!element || typeof IntersectionObserver === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let frame = 0;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry?.isIntersecting) return;
+      observer.disconnect();
+      const start = performance.now();
+      const duration = 900;
+      const tick = (now: number) => {
+        const progress = Math.min(1, (now - start) / duration);
+        setShown(Math.round(value * (1 - Math.pow(1 - progress, 3))));
+        if (progress < 1) frame = requestAnimationFrame(tick);
+      };
+      setShown(0);
+      frame = requestAnimationFrame(tick);
+    }, { threshold: 0.6 });
+    observer.observe(element);
+    return () => { observer.disconnect(); cancelAnimationFrame(frame); };
+  }, [value]);
+  return <span ref={ref} className="public-home__count">{shown.toLocaleString("pt-BR")}</span>;
+}
+
+export function PublicHome() {
+  const rootRef = useRef<HTMLDivElement>(null);
+  const [filtro, setFiltro] = useState<"todos" | ConcursoAbrangencia>("todos");
+  useReveal(rootRef);
+
+  const concursosVisiveis = useMemo(() => concursos2027
+    .filter((item) => filtro === "todos" || item.abrangencia === filtro)
+    .sort((a, b) => SITUACAO_ORDEM.indexOf(a.situacao) - SITUACAO_ORDEM.indexOf(b.situacao)), [filtro]);
+  const contagem = (abrangencia: ConcursoAbrangencia) => concursos2027.filter((item) => item.abrangencia === abrangencia).length;
+  const stats = [
+    { value: concursos2027.length, label: "concursos de 2027 no radar", Icon: ListIcon },
+    { value: concursos2027.filter((item) => item.situacao === "edital").length, label: "já com edital publicado", Icon: AwardIcon },
+    { value: contagem("sertao"), label: "no Sertão pernambucano", Icon: TargetIcon },
+    { value: listedPreparations.length, label: "preparatórios disponíveis", Icon: BookIcon },
+  ];
+
+  return <div className="public-home public-home--landing" ref={rootRef}>
     <div className="public-home__masthead">
       <header className="public-home__container public-home__header">
-        <Link href="/" className="public-home__brand-link" aria-label="APROVA — página inicial"><PublicBrand /></Link>
-        <nav className="public-home__quick-nav" aria-label="Navegação da página"><a href="#pmpe">Trilhas</a><a href="#experiencia">Como funciona</a><Link href="/preparatorios">Preparatórios</Link></nav>
+        <Link href="/" className="public-home__brand-link" aria-label="O APROVADO — página inicial"><PublicBrand /></Link>
+        <nav className="public-home__quick-nav" aria-label="Navegação da página"><a href="#metodo">Método</a><a href="#cursos">Cursos</a><a href="#concursos">Concursos 2027</a></nav>
         <nav aria-label="Acesso à plataforma"><Link href="/login" className="public-home__login"><UserIcon size={21}/>Entrar</Link></nav>
       </header>
       <main id="main-content" tabIndex={-1}>
         <section className="public-home__container public-home__hero" aria-labelledby="home-title">
           <div className="public-home__hero-copy">
-            <span className="public-home__badge"><AlertCircleIcon size={17}/><strong>EDITAL PUBLICADO</strong><span>·</span>PMPE 2026/2027</span>
-            <h1 id="home-title"><span className="public-home__vacancies">1.320</span> vagas.<br/>Uma preparação que<br className="public-home__desktop-break"/> começa pelo que <span>realmente cai.</span></h1>
-            <p className="public-home__lead">Conheça os cargos de Soldado QPMG e Oficial Médico da PMPE. Estude com foco, tecnologia e uma rotina orientada pelo edital.</p>
-            <div className="public-home__actions"><Link href={pmpeRoute} className="public-home__button public-home__button--primary"><BookIcon/>Conhecer preparatório<ChevronRightIcon/></Link><Link href="/login" className="public-home__button public-home__button--secondary"><UserIcon/>Já sou aluno<ChevronRightIcon/></Link></div>
-            <div className="public-home__hero-features" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Aulas por matéria</span><span><CheckIcon size={16}/>Questões comentadas</span><span><CheckIcon size={16}/>Acompanhamento do estudo</span></div>
-            <a href="#experiencia" className="public-home__discover">Descubra como é estudar no APROVA <ChevronRightIcon size={17}/></a>
+            <span className="public-home__badge public-home__enter"><span className="public-home__pulse" aria-hidden="true"/><strong>NOVO NOME</strong><span>·</span>Agora somos O APROVADO</span>
+            <h1 id="home-title" className="public-home__enter public-home__enter--2">Questões de provas anteriores, <span>comentadas como uma aula.</span></h1>
+            <p className="public-home__lead public-home__enter public-home__enter--3">Escolha a matéria, o assunto e treine com questões que já caíram. Ao confirmar a resposta, você lê o comentário com a regra, a análise das alternativas e os macetes.</p>
+            <div className="public-home__actions public-home__enter public-home__enter--4"><Link href="/login" className="public-home__button public-home__button--primary"><BookIcon/>Começar agora<ChevronRightIcon/></Link><a href="#concursos" className="public-home__button public-home__button--secondary"><ListIcon/>Ver concursos 2027<ChevronRightIcon/></a></div>
+            <div className="public-home__hero-features public-home__enter public-home__enter--5" aria-label="Recursos da plataforma"><span><CheckIcon size={16}/>Questões anteriores</span><span><CheckIcon size={16}/>Comentário em formato de aula</span><span><CheckIcon size={16}/>Progresso por assunto</span></div>
           </div>
           <div className="public-home__hero-art"><FoxArtwork size={560} variant="running" /></div>
         </section>
-        <div className="public-home__container public-home__stats" aria-label="Informações do edital de abertura">
-          {stats.map(({ value, label, detail, Icon }) => <div className="public-home__stat" key={value}><span className="public-home__icon"><Icon size={30}/></span><div>{label === "Prova prevista em" && <span>{label}</span>}<strong>{value}</strong>{label !== "Prova prevista em" && <span>{label}</span>}<small>{detail}</small></div></div>)}
+        <div className="public-home__container public-home__stats" aria-label="O APROVADO em números">
+          {stats.map(({ value, label, Icon }) => <div className="public-home__stat" key={label}><span className="public-home__icon"><Icon size={28}/></span><div><strong><CountUp value={value}/></strong><span>{label}</span></div></div>)}
         </div>
-        <section className="public-home__section public-home__trails" id="pmpe" aria-labelledby="trails-title">
-          <div className="public-home__container"><div className="public-home__section-head"><h2 id="trails-title">Escolha a sua trilha e conheça a proposta</h2><p>Conheça os cargos, os conteúdos e as condições de acesso ao preparatório.</p></div><div className="public-home__tracks">{careers.map(career => <PublicContestCard href={career.id === "medico" ? pmpeRoute : `#${career.id}`} note={career.id === "medico" ? (pmpeAvailable ? "Preparatório disponível" : "Consulte as condições de acesso") : "Conheça o cargo e o edital"} actionLabel={career.id === "medico" ? "Ver preparatório" : "Ver detalhes do cargo"} key={career.id} title={career.title} description={career.description} image={career.image as "soldado" | "medico"}/>)}</div></div>
-        </section>
-        <section className="public-home__section public-home__journey" id="experiencia" aria-labelledby="experience-title">
+
+        <section className="public-home__section public-home__journey" id="metodo" aria-labelledby="experience-title">
           <div className="public-home__container public-home__journey-layout">
-            <div className="public-home__journey-copy">
-              <span className="public-home__journey-kicker"><span aria-hidden="true"/> A EXPERIÊNCIA APROVA</span>
-              <h2 id="experience-title">Aula, questão, comentário. <span>O estudo faz sentido quando você pratica.</span></h2>
-              <p className="public-home__journey-lead">Descubra como funciona uma sessão de estudo. Você lê uma explicação objetiva, escolhe sua resposta e entende o raciocínio por trás da alternativa correta.</p>
+            <div className="public-home__journey-copy" data-reveal>
+              <span className="public-home__journey-kicker"><span aria-hidden="true"/> O MÉTODO O APROVADO</span>
+              <h2 id="experience-title">Matéria, assunto, questão. <span>E a resposta explicada logo abaixo.</span></h2>
+              <p className="public-home__journey-lead">Sem aula longa antes de começar. Você vai direto às questões de provas anteriores, e cada comentário ensina a regra para você acertar a próxima.</p>
               <ol className="public-home__journey-steps">
-                <li><span className="public-home__journey-index">01</span><div><strong>Aprenda o essencial</strong><p>Uma aula organizada para chegar ao ponto principal.</p></div></li>
-                <li><span className="public-home__journey-index">02</span><div><strong>Coloque à prova</strong><p>Responda à questão e confronte sua compreensão.</p></div></li>
-                <li><span className="public-home__journey-index">03</span><div><strong>Entenda o comentário</strong><p>Veja o gabarito explicado e acompanhe seu resultado.</p></div></li>
+                {methodSteps.map((step, index) => <li key={step.title}><span className="public-home__journey-index">{String(index + 1).padStart(2, "0")}</span><div><strong>{step.title}</strong><p>{step.text}</p></div></li>)}
               </ol>
-              <Link href="/preparatorios" className="public-home__journey-link">Conhecer todos os preparatórios <ChevronRightIcon size={18}/></Link>
+              <Link href="/demonstracao" className="public-home__journey-link">Ver a demonstração completa <ChevronRightIcon size={18}/></Link>
             </div>
-            <div className="public-home__journey-demo">
+            <div className="public-home__journey-demo" data-reveal>
               <div className="public-home__demo-window-label"><span className="public-home__demo-status" aria-hidden="true"/><span>Prévia interativa</span><span className="public-home__demo-window-tag">Sem cadastro</span></div>
               <StudyDemo />
             </div>
           </div>
         </section>
-        <HuBrasilAnnouncement/>
-        <section className="public-home__section" id="plataforma" aria-labelledby="benefits-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="benefits-title">Por que estudar com o APROVA?</h2><p>Conteúdo, prática e acompanhamento para organizar sua preparação.</p></div><div className="public-home__benefits">{benefits.map(({title,text,Icon})=><article className="public-home__benefit" key={title}><span className="public-home__icon"><Icon size={28}/></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></div></section>
-        <section className="public-home__section" aria-labelledby="catalog-title"><div className="public-home__container public-home__catalog-callout"><span className="public-home__icon"><BookIcon size={28}/></span><div><h3 id="catalog-title">Seu cargo já está por aqui?</h3><p>Conheça os preparatórios de Trindade e da PMPE. Compare as opções e veja os detalhes do seu curso.</p></div><Link href="/preparatorios" className="public-home__button public-home__button--primary">Ver todos os preparatórios<ChevronRightIcon/></Link></div></section>
-        <section className="public-home__section public-home__details" id="cargos" aria-labelledby="careers-title"><div className="public-home__container"><div className="public-home__section-head"><h2 id="careers-title">Informações para a sua escolha</h2><p>Confira a proposta de preparação e consulte os requisitos na banca oficial.</p></div><div className="public-home__career-grid">{careers.map(career=><article className="public-home__career" id={career.id} key={career.id}><span className="public-home__eyebrow">{career.id === "medico" ? (pmpeAvailable ? "Preparatório disponível" : "Consulte o preparatório") : "Concurso PMPE 2026/2027"}</span><h3>{career.title}</h3><p className="public-home__summary">{career.summary}</p><ul>{career.details.map(detail=><li key={detail}>{detail}</li>)}</ul><a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer" className="public-home__text-link">Inscrição no concurso e edital na AOCP<ChevronRightIcon size={17}/></a></article>)}</div><p className="public-home__source">Informações do Edital 001/2026 e do Primeiro Termo de Retificação. Inscrições no concurso até 23/11/2026, às 14h, horário de Brasília. A aquisição do preparatório APROVA não realiza a inscrição no concurso. Datas, vagas e requisitos seguem as publicações oficiais da banca.</p></div></section>
-        <section className="public-home__section public-home__help" aria-labelledby="home-help-title"><div className="public-home__container"><div><h2 id="home-help-title">Precisa de orientação?</h2><p>Conheça os recursos no guia de uso ou converse com nosso atendimento.</p></div><div className="public-home__actions"><Link href="/ajuda" className="public-home__button public-home__button--secondary">Abrir guia de uso<ChevronRightIcon/></Link><a href={SUPPORT_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__button public-home__button--primary"><HeadsetSupportIcon/>Falar com atendimento<ChevronRightIcon/></a></div></div></section>
+
+        <section className="public-home__section public-home__courses" id="cursos" aria-labelledby="courses-title">
+          <div className="public-home__container">
+            <div className="public-home__section-head" data-reveal><h2 id="courses-title">Cursos disponíveis</h2><p>Escolha o seu cargo e veja os detalhes da preparação.</p></div>
+            <div className="public-home__course-grid">
+              {listedPreparations.map((course) => <Link key={course.slug} href={`/preparatorios/${course.slug}`} className="public-home__course" data-reveal aria-label={`Ver curso: ${course.title} — ${course.location}`}>
+                <span className="public-home__course-icon"><ProfessionIcon slug={course.slug} name={course.title} size={26}/></span>
+                <span className="public-home__course-text"><small>{course.area} · {course.location}</small><strong>{course.title}</strong></span>
+                <ChevronRightIcon size={18}/>
+              </Link>)}
+            </div>
+            <div className="public-home__center" data-reveal><Link href="/preparatorios" className="public-home__button public-home__button--secondary">Ver todos os preparatórios<ChevronRightIcon/></Link></div>
+          </div>
+        </section>
+
+        <section className="public-home__section public-home__contests" id="concursos" aria-labelledby="contests-title">
+          <div className="public-home__container">
+            <div className="public-home__section-head" data-reveal><span className="public-home__journey-kicker"><span aria-hidden="true"/> RADAR 2027</span><h2 id="contests-title">Concursos previstos para 2027</h2><p>Federais, do estado de Pernambuco e dos municípios do Sertão. Cada card mostra a situação atual e, quando existe, o link do documento oficial.</p></div>
+            <div className="public-home__filters" role="group" aria-label="Filtrar concursos" data-reveal>
+              {FILTROS.map((id) => <button type="button" key={id} aria-pressed={filtro === id} onClick={() => setFiltro(id)} className="public-home__filter">{id === "todos" ? "Todos" : abrangenciaLabels[id]}<span>{id === "todos" ? concursos2027.length : contagem(id)}</span></button>)}
+            </div>
+            <div className="public-home__contest-grid" aria-live="polite">
+              {concursosVisiveis.map((item) => <article key={item.id} className={`public-home__contest public-home__contest--${item.situacao}`}>
+                <div className="public-home__contest-top"><span className={`public-home__status public-home__status--${item.situacao}`}>{item.situacao === "edital" && <span className="public-home__pulse" aria-hidden="true"/>}{situacaoLabels[item.situacao]}</span><span className="public-home__scope">{abrangenciaLabels[item.abrangencia]}</span></div>
+                <h3>{item.orgao}</h3>
+                {item.local && <p className="public-home__contest-local">{item.local}</p>}
+                <dl>
+                  {item.vagas && <div><dt>Vagas</dt><dd>{item.vagas}</dd></div>}
+                  {item.cargos && <div><dt>Cargos</dt><dd>{item.cargos}</dd></div>}
+                  {item.banca && <div><dt>Banca</dt><dd>{item.banca}</dd></div>}
+                  {item.datas && <div><dt>Datas</dt><dd>{item.datas}</dd></div>}
+                </dl>
+                {item.oficial.length ? <ul className="public-home__contest-sources" aria-label={`Fontes oficiais sobre ${item.orgao}`}>
+                  {item.oficial.map((fonte) => <li key={fonte.url}><a href={fonte.url} target="_blank" rel="noopener noreferrer">{fonte.nome}{fonte.publicadaEm ? ` · ${fonte.publicadaEm}` : ""} ↗</a></li>)}
+                </ul> : <p className="public-home__contest-nolink">Sem documento oficial publicado até agora.</p>}
+              </article>)}
+            </div>
+            <p className="public-home__source" data-reveal>Os links levam só a editais, Diário Oficial, órgãos e bancas organizadoras. {orcamentoFederal2027} Informações conferidas em {concursosConferidoEm}. Datas e vagas podem mudar: confirme sempre no edital e no site da banca. O APROVADO não faz inscrições e não tem vínculo com os órgãos ou as bancas.</p>
+          </div>
+        </section>
+
+        <section className="public-home__section" id="plataforma" aria-labelledby="benefits-title"><div className="public-home__container"><div className="public-home__section-head" data-reveal><h2 id="benefits-title">Por que estudar com O APROVADO?</h2><p>Um jeito de estudar que começa pela prova e termina no entendimento.</p></div><div className="public-home__benefits">{benefits.map(({title,text,Icon})=><article className="public-home__benefit" key={title} data-reveal><span className="public-home__icon"><Icon size={28}/></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></div></section>
+
+        <section className="public-home__section public-home__cta" aria-labelledby="cta-title"><div className="public-home__container public-home__cta-box" data-reveal><div><h2 id="cta-title">Seu próximo edital pode sair em 2027.</h2><p>Comece hoje pelas questões que já caíram.</p></div><div className="public-home__actions"><Link href="/login" className="public-home__button public-home__button--primary"><BookIcon/>Começar agora<ChevronRightIcon/></Link><a href={SUPPORT_WHATSAPP} target="_blank" rel="noopener noreferrer" className="public-home__button public-home__button--secondary"><HeadsetSupportIcon/>Falar com atendimento</a></div></div></section>
       </main>
     </div>
-    <footer className="public-home__footer"><div className="public-home__container"><div className="public-home__footer-grid"><div className="public-home__footer-brand"><PublicBrand/><p>Preparação para concursos com estudo orientado, prática e acompanhamento de progresso.</p></div><nav aria-label="Plataforma"><h2>Plataforma</h2><Link href="/preparatorios">Preparatórios</Link><Link href="/demonstracao">Demonstração</Link><Link href="/ajuda">Guia de uso</Link><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso (minuta)</Link><Link href="/login">Área do aluno</Link></nav><nav aria-label="Concurso PMPE"><h2>Concurso PMPE</h2><a href="#soldado">Soldado QPMG</a><Link href={pmpeRoute}>Oficial Médico</Link><a href={AOCP_CONTEST_URL} target="_blank" rel="noopener noreferrer">Portal oficial da AOCP ↗</a></nav><nav aria-label="Atendimento"><h2>Atendimento</h2><a href={SUPPORT_WHATSAPP} target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp ↗</a><a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a></nav></div><div className="public-home__footer-bottom"><span>© {new Date().getFullYear()} APROVA. Todos os direitos reservados.</span><p>O APROVA é uma plataforma independente de preparação. Não realiza inscrições no concurso nem possui vínculo com a PMPE ou com o Instituto AOCP.</p></div></div></footer>
+    <footer className="public-home__footer"><div className="public-home__container"><div className="public-home__footer-grid"><div className="public-home__footer-brand"><PublicBrand/><p>Questões de provas anteriores com comentário em formato de aula, para concursos federais, de Pernambuco e do Sertão.</p></div><nav aria-label="Plataforma"><h2>Plataforma</h2><Link href="/preparatorios">Preparatórios</Link><Link href="/demonstracao">Demonstração</Link><Link href="/ajuda">Guia de uso</Link><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso (minuta)</Link><Link href="/login">Área do aluno</Link></nav><nav aria-label="Concursos 2027"><h2>Concursos 2027</h2><a href="#concursos">Radar de concursos</a><Link href="/concursos/hu-brasil">EBSERH / HU Brasil</Link><Link href="/preparatorios">Preparatórios por cargo</Link></nav><nav aria-label="Atendimento"><h2>Atendimento</h2><a href={SUPPORT_WHATSAPP} target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp ↗</a><a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a></nav></div><div className="public-home__footer-bottom"><span>© {new Date().getFullYear()} O APROVADO. Todos os direitos reservados.</span><p>O APROVADO é uma plataforma independente de preparação. Não realiza inscrições em concursos nem tem vínculo com órgãos públicos ou bancas organizadoras.</p></div></div></footer>
   </div>;
 }

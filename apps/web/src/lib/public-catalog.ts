@@ -22,4 +22,4 @@ const preparationRecords: (Omit<PublicPreparation, "edition" | "listed" | "sales
 ];
 export const publicPreparations: PublicPreparation[] = preparationRecords.map(course => ({ ...course, edition: course.edition ?? "2026", listed: course.listed ?? true, salesStatus: course.salesStatus ?? "open" }));
 export const listedPreparations = publicPreparations.filter(course => course.listed && course.salesStatus === "open");
-export const preparationContact = (course: PublicPreparation) => "https://wa.me/5587992017029?text=" + encodeURIComponent(`Olá! Quero saber as condições de acesso ao preparatório ${course.title} — ${course.location} ${course.edition} no APROVA.`);
+export const preparationContact = (course: PublicPreparation) => "https://wa.me/5587992017029?text=" + encodeURIComponent(`Olá! Quero saber as condições de acesso ao preparatório ${course.title} — ${course.location} ${course.edition} no APROVADO.`);

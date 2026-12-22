@@ -39,7 +39,7 @@ export function PublicGuideShell({
 
       <div className="public-guide__container">
         <header className="public-guide__header">
-          <Link href="/" aria-label="APROVA início"><PublicBrand /></Link>
+          <Link href="/" aria-label="O APROVADO — página inicial"><PublicBrand /></Link>
           <PublicNavigation />
         </header>
 
@@ -58,7 +58,7 @@ export function PublicGuideShell({
       <footer className="public-guide__footer">
         <div className="public-guide__container public-guide__footer-row">
           <PublicBrand />
-          <div className="public-guide__footer-links"><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso (minuta)</Link><span>APROVA · estudo orientado, prática e progresso em um só fluxo.</span></div>
+          <div className="public-guide__footer-links"><Link href="/ajuda/instalacao">Como instalar</Link><Link href="/termos-de-uso">Termos de uso (minuta)</Link><span>O APROVADO · estudo orientado, prática e progresso em um só fluxo.</span></div>
         </div>
       </footer>
     </main>

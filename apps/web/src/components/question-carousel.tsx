@@ -11,7 +11,7 @@ import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswe
 import { toUserMessage } from "@/lib/errors";
 
 function describeSource(source: QuestionSource | null): { label: string; official: boolean } | null {
-  if (!source) return { label: "Questão inédita APROVA", official: false };
+  if (!source) return { label: "Questão inédita O APROVADO", official: false };
   switch (source.type) {
     case "OFICIAL_IGEDUC":
     case "OFICIAL_OUTRA_BANCA": {
@@ -28,7 +28,7 @@ function describeSource(source: QuestionSource | null): { label: string; officia
       // study UI must not surface the old "adapted reference material" badge.
       return null;
     default:
-      return { label: "Questão inédita APROVA", official: false };
+      return { label: "Questão inédita O APROVADO", official: false };
   }
 }
 
