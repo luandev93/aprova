@@ -1,3 +1,5 @@
+import { learningPaths, MOST_ASKED_SHARE, type LearningPath } from "@/data/trilha-aprendizado";
+
 export type TeachingMethod = "AULA_PRIMEIRO" | "QUESTOES_PRIMEIRO";
 
 /**
@@ -28,13 +30,93 @@ export function BranchProgress({ questions }: { questions: AnsweredQuestion[] })
   );
 }
 
-type BranchWithSources = { questions: { source?: { type: string } | null }[] };
+type BranchWithSources = { title: string; questions: { source?: { type: string } | null }[] };
 
-/** Assuntos mais cobrados em prova primeiro (mais questões de provas anteriores); empate mantém a ordem do edital. */
-export function mostAskedFirst<T extends BranchWithSources>(lessons: T[]): T[] {
-  const asked = (lesson: T) => lesson.questions.filter((q) => q.source?.type.startsWith("OFICIAL")).length;
+/** Título sem "Aula 01 —", sem acento, em minúsculas e com espaços simples. */
+export function normalizeTitle(title: string): string {
+  return title
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/^\s*aula\s*\d+\s*[—–-]\s*/, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+export function findLearningPath(subjectTitle: string): LearningPath | undefined {
+  const subject = normalizeTitle(subjectTitle);
+  return learningPaths.find((path) => path.match.some((term) => subject.includes(normalizeTitle(term))));
+}
+
+/** Posição do assunto na trilha (o trecho mais longo que casa vence) ou -1. */
+function trailIndex(path: LearningPath | undefined, lessonTitle: string): number {
+  if (!path) return -1;
+  const title = normalizeTitle(lessonTitle);
+  let best = -1;
+  let bestLength = 0;
+  path.topics.forEach((topic, index) => {
+    const key = normalizeTitle(topic);
+    if (title.startsWith(key) && key.length > bestLength) {
+      best = index;
+      bestLength = key.length;
+    }
+  });
+  return best;
+}
+
+const officialCount = (lesson: BranchWithSources) => lesson.questions.filter((q) => q.source?.type.startsWith("OFICIAL")).length;
+
+/** Posições dos assuntos com selo "Mais cobrado"; ver MOST_ASKED_SHARE. */
+export function mostAskedIndexes<T extends BranchWithSources>(lessons: T[]): Set<number> {
+  const counts = lessons.map(officialCount);
+  const ranked = counts.filter((count) => count > 0).sort((a, b) => b - a);
+  if (ranked.length === 0) return new Set();
+  const slots = Math.ceil(lessons.length * MOST_ASKED_SHARE);
+  const cutoff = ranked[Math.min(slots, ranked.length) - 1];
+  return new Set(counts.flatMap((count, index) => (count > 0 && count >= cutoff ? [index] : [])));
+}
+
+/**
+ * Trilha + selo: assuntos na ordem de aprendizado da matéria (do básico ao
+ * avançado) e selo "Mais cobrado" nos que mais caem. Assuntos fora da trilha
+ * vêm depois, na ordem do edital. A escolha continua livre.
+ */
+export function withLearningPath<T extends BranchWithSources>(subjectTitle: string, lessons: T[]): (T & { most_asked: boolean })[] {
+  const path = findLearningPath(subjectTitle);
+  const mostAsked = mostAskedIndexes(lessons);
   return lessons
-    .map((lesson, index) => ({ lesson, index, count: asked(lesson) }))
-    .sort((a, b) => b.count - a.count || a.index - b.index)
+    .map((lesson, index) => {
+      const trail = trailIndex(path, lesson.title);
+      return { lesson: { ...lesson, most_asked: mostAsked.has(index) }, index, trail: trail < 0 ? Number.MAX_SAFE_INTEGER : trail };
+    })
+    .sort((a, b) => a.trail - b.trail || a.index - b.index)
     .map(({ lesson }) => lesson);
+}
+
+/** Selo exibido ao lado do título do assunto. */
+export function MostAskedBadge({ inline = false }: { inline?: boolean }) {
+  return (
+    <span
+      title="Entre os assuntos com mais questões de provas anteriores nesta matéria"
+      style={{
+        display: inline ? "inline-flex" : "flex",
+        width: "fit-content",
+        alignItems: "center",
+        gap: 4,
+        margin: inline ? "0 0 0 8px" : "4px 0 2px",
+        padding: "2px 8px",
+        borderRadius: 999,
+        border: "1px solid color-mix(in srgb, var(--primary) 35%, transparent)",
+        background: "var(--primary-soft)",
+        color: "var(--primary)",
+        fontSize: 11,
+        fontWeight: 800,
+        letterSpacing: ".02em",
+        verticalAlign: "middle",
+        whiteSpace: "nowrap",
+      }}
+    >
+      Mais cobrado
+    </span>
+  );
 }

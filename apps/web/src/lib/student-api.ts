@@ -17,7 +17,8 @@ export type StudyAnswer = { correct: boolean; selected_position: number; correct
 // also accepts MockExamQuestion[], which never carries per-question answers —
 // a mock exam rehydrates via the separate initialAnswers prop instead.
 export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
-export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[] };
+/** most_asked existe só no cliente: selo "Mais cobrado" calculado em lib/teaching-method. */
+export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[]; most_asked?: boolean };
 export type StudySubject = { id: string; title: string; position: number; lessons: StudyLesson[] };
 export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[]; official_topics: number; teaching_method?: "AULA_PRIMEIRO" | "QUESTOES_PRIMEIRO" };
 export type DashboardStats = {

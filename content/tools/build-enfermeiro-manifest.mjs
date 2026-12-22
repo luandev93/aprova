@@ -177,7 +177,7 @@ assert(totals.options === totals.questions * 5, `esperadas ${totals.questions * 
 const manifest = {
   schema_version: 3,
   course: {
-    title: "Preparação Enfermeiro — Trindade/PE 2026",
+    title: "Preparação Enfermeiro — Banca Instituto IGEDUC",
     slug: "enfermeiro-trindade-pe-2026",
     description: "Curso completo conforme o Edital nº 001/2026 de Trindade/PE para os cargos de Enfermeiro da Atenção Básica, Atenção Primária à Saúde e Plantonista, com Língua Portuguesa, Legislação em Saúde, Conhecimentos Profissionais de Enfermagem e Saúde Pública.",
     is_published: false,

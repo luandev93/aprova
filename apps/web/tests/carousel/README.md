@@ -21,3 +21,6 @@ restrito à aula, simulados imediato/tradicional e aula toda respondida.
 Esses testes não substituem o smoke test no navegador do canário.
 
 `npm test` também executa `commercial.test.mjs`: preservação do cadastro histórico Exu com venda encerrada, exclusão da listagem, inclusão da PMPE e validação de ofertas antes de habilitar a compra. Preços e IDs usados são fixtures; nenhuma oferta real é criada.
+
+`learning-path.test.mjs` confere a trilha de aprendizado e o selo "Mais cobrado"
+contra o conteúdo real do ACS (`content/acs-trindade-pe-2026-v3.json`).
