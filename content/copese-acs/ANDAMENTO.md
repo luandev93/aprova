@@ -9,13 +9,28 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 01 (CP): 40 questões — **comentado**, 0 erros, 4 avisos. Commit `fcf4c881`.
 - Lote 02 (CP): 40 questões — **comentado**, 0 erros, 7 avisos.
 - Lote 03 (CP): 40 questões — **comentado**, 0 erros, 10 avisos.
-- Lote 04 (CP): 40 questões — aguardando comentários.
+- Lote 04 (CP): 40 questões — **comentado**, 0 erros, 13 avisos.
 - Lote 05 (CP): 6 questões — aguardando comentários.
 - Lote 06 (SP): 38 questões — aguardando comentários.
 
 ### Decisão sobre Demerval Lobão-PI 2017
 O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O LUAN decidiu **excluir o certame**. As 80 questões foram marcadas com a flag `texto_corrompido`, o gerador passou a bloqueá-las e os lotes 02-06 foram regenerados sem elas.
 Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6 e o 06 com 38.
+
+### Avisos do lote 04
+- `bom-jesus-pi-2015:acs:25` — conferir gabarito: o enunciado mistura universalidade e equidade; "as necessidades variam" aponta para equidade, mas a banca deu universalidade.
+- `bom-jesus-pi-2015:acs:26` — conferir gabarito: a alternativa C reproduz o texto da PNAB e é a que a banca marcou; a alternativa D é a efetivamente incorreta ao dizer que a Atenção Básica não é o contato preferencial.
+- `bom-jesus-pi-2015:acs:36` — desatualizada: o SIAB foi substituído pelo e-SUS APS (Siaps); a descrição é histórica.
+- `bom-jesus-pi-2015:acs:37` — desatualizada: a atribuição atual está na Lei 11.350/2006; o Decreto 3.189/1999 é referência histórica.
+- `bom-jesus-pi-2015:acs:40` — conferir gabarito: a alternativa B também está correta; o enunciado permite mais de uma situação de adiamento.
+- `bom-jesus-pi-2015:acs:45` — conferir gabarito: nuliparidade não é fator de risco reconhecido pelo INCA; o gabarito oficial é A, mas a questão não apresenta uma alternativa claramente correta.
+- `bom-jesus-pi-2015:acs:46` — desatualizada: não se recomenda afastar filhos de pessoas com hanseníase; a criança deve receber BCG e acompanhamento, sem separação familiar.
+- `bom-jesus-pi-2015:acs:48` — texto quebrado: a alternativa E termina com o fragmento "10 | P á g i n".
+- `bom-jesus-pi-2015:acs:50` — texto quebrado: a alternativa E termina com o fragmento "11 | P á g i n a".
+- `fms-teresina-pi-2009:acs:31` — conferir gabarito: a poliomielite não é transmitida pelo ar; a transmissão é fecal-oral. A gripe é aérea, mas o par não corresponde ao critério.
+- `fms-teresina-pi-2009:acs:32` — desatualizada: o calendário atual aos 2 meses inclui pentavalente, VIP, pneumocócica 10-valente e rotavírus; a VOP foi substituída por VIP nas primeiras doses e outras vacinas foram incorporadas.
+- `fms-teresina-pi-2009:acs:35` — texto quebrado: a alternativa E termina com o fragmento "10 Prefeitura Municipal de Teresina/Fundação Municipal de Saúde – Cargo: Agente Comunitário de Saúde".
+- `fms-teresina-pi-2009:acs:40` — texto quebrado: a alternativa E termina com o fragmento "11 Prefeitura Municipal de Teresina/Fundação Municipal de Saúde – Cargo: Agente Comunitário de Saúde".
 
 ### Avisos do lote 03
 - `luis-correia-pi-2016:acs:43` — conferir gabarito: o PNTN é o teste do pezinho; "orelhinha" e "olhinho" são triagens neonatais distintas, e atualmente a triagem neonatal inclui o "coraçãozinho".
@@ -48,20 +63,26 @@ Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20,
 - Lote 01: conferido; só a vacina contra dengue (lote 01, questão 41) está desatualizada. Nenhuma dúvida de gabarito.
 - Lote 02: conferido; PNTN entre o 3º e o 5º dia, NASF substituído por eMulti e novo cofinanciamento federal da APS (2024) foram sinalizados. Nenhuma dúvida de gabarito.
 - Lote 03: conferido; PNTN, tetravalente → pentavalente, BCG sem cicatriz e aposentadoria por invalidez → incapacidade permanente foram sinalizados. Três dúvidas de gabarito listadas abaixo.
+- Lote 04: conferido; SIAB substituído, Decreto 3.189/1999 histórico, separação de filhos de hansenianos não indicada e calendário vacinal aos 2 meses atualizado foram sinalizados. Cinco dúvidas de gabarito listadas abaixo.
 
 ### "Conferir gabarito"
 - `luis-correia-pi-2016:acs:43` — o PNTN é o teste do pezinho; "orelhinha" e "olhinho" são triagens neonatais distintas; atualmente a triagem neonatal inclui o "coraçãozinho".
 - `luis-correia-pi-2016:acs:49` — a alternativa E também está correta; o enunciado pede uma única opção correta.
 - `bom-jesus-pi-2015:acs:24` — a alternativa A também está incorreta; a leishmaniose visceral ocorre na África, Ásia e Europa, não apenas nas Américas.
+- `bom-jesus-pi-2015:acs:25` — o enunciado mistura universalidade e equidade; a banca deu universalidade.
+- `bom-jesus-pi-2015:acs:26` — a alternativa C reproduz a PNAB; a alternativa D é a que está incorreta.
+- `bom-jesus-pi-2015:acs:40` — a alternativa B também é situação de adiamento da vacinação.
+- `bom-jesus-pi-2015:acs:45` — nuliparidade não é fator de risco reconhecido pelo INCA.
+- `fms-teresina-pi-2009:acs:31` — a poliomielite não é transmitida pelo ar; a transmissão é fecal-oral.
 
 ### Próximo comando
 ```bash
 cd /mnt/ssd/work/copese-acs
-python3 scripts/copese/validar_lote.py 04
+python3 scripts/copese/validar_lote.py 05
 ```
 
 ### A fazer na Etapa 1
-- [ ] Comentar lotes 04 e 05 (CP).
+- [ ] Comentar lote 05 (CP).
 - [ ] Comentar lote 06 (SP).
 - [ ] Fazer a revisão de saúde separada nos lotes restantes (norma oficial vigente e aderência do gabarito).
 - [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
