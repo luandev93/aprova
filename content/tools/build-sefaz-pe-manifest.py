@@ -15,11 +15,43 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 BASE = os.path.join(ROOT, 'content', 'sefaz-pe')
 SOURCE = os.path.join(BASE, 'source')
 OUT = os.path.join(ROOT, 'content', 'sefaz-pe-auditor-fiscal-2026-v3.json')
+SKIPPED_REPORT = os.path.join(BASE, 'skipped-questions.json')
+PDF_ROOT = '/mnt/ssd/download ssd/SEFAZ PE - Auditor Fiscal - Estrategia - PDFs'
+PDF_FOLDERS = {
+ 'Auditoria Fiscal':'Auditoria Fiscal',
+ 'Contabilidade de Custos':'Contabilidade de Custos',
+ 'Contabilidade Geral — Prof. Gilmar Possati':'Contabilidade Geral Prof Gilmar Possati',
+ 'Contabilidade Geral — Profs. Júlio Cardozo, Luciano Rosa e Silvio Sande':'Contabilidade Geral Profs Júlio Cardozo Luciano Rosa e Silvio Sande',
+ 'Contabilidade Pública':'Contabilidade Pública',
+ 'Direito Administrativo':'Direito Administrativo',
+ 'Direito Civil':'Direito Civil',
+ 'Direito Constitucional':'Direito Constitucional',
+ 'Direito Empresarial':'Direito Empresarial',
+ 'Direito Financeiro':'Direito Financeiro',
+ 'Direito Penal':'Direito Penal',
+ 'Direito Tributário':'Direito Tributário',
+ 'Economia e Finanças Públicas':'Economia e Finanças Públicas',
+ 'Estatística':'Estatística',
+ 'Legislação Tributária I':'Legislação Tributária I',
+ 'Legislação Tributária II':'Legislação Tributária II',
+ 'Português':'Português',
+ 'Raciocínio Lógico Matemático':'Raciocínio Lógico Matemático',
+ 'Tecnologia da Informação':'Tecnologia da Informação',
+}
 COURSE_SLUG = 'sefaz-pe-auditor-fiscal-2026'
 MODULE_SLUG = 'sefaz-pe'
 COURSE_TITLE = 'Preparação SEFAZ PE — Auditor Fiscal'
 QUESTION_PAT = re.compile(r'^(\d+)\.\s*(.+)$')
+BANCA_NAMES = ('FCC','FGV','CESPE','CEBRASPE','VUNESP','CESGRANRIO','IBFC','AOCP','QUADRIX','IDECAN','CONSULPLAN','IESES','COPERVES','ESFCEx','ESAF','FAURGS','CEPERJ','FUNDATEC','FEPESE','FAFIPA','MAKIYAMA','IADES','SELECON','LEGALLE','FUNCAB','FADESP','FUNCERN','IBADE','CEPS','CAIP','RBO','EXATUS','METTA','FAPENAS','FUNDEP')
+SOURCE_HINTS = re.compile(r'\b(' + '|'.join(BANCA_NAMES) + r'|SEFAZ|TCE|TCM|DPE|MP|PC|TJ|TRF|TRT|TRE|STJ|STF|STM|TST|CNJ|AGU|PGFN|RFB|PRF|INSS|OAB|ENEM|ENADE|CNU|CONCURSO|EXAME|PROVA|BANCA|INSTITUTO|FUNDAÇÃO|FUNDACAO|UNIVERSIDADE|CÂMARA|CAMARA|ASSEMBLEIA|PREFEITURA|GOVERNO|TRIBUNAL|MINISTÉRIO|MINISTERIO|DEFENSORIA|POLÍCIA|POLICIA|HOSPITAL|ESCOLA|CONSELHO|ANALISTA|AUDITOR|TÉCNICO|TECNICO|PROFESSOR|DELEGADO|JUIZ|PROMOTOR|ESCRIVÃO|ESCRIVAO|OFICIAL|SOLDADO|AGENTE|FISCAL|CONTADOR|ECONOMISTA|ESTATÍSTICO|ESTATISTICO|PROCURADOR|ADVOGADO|CONSULTOR|ESPECIALISTA|ASSISTENTE|AUXILIAR|SECRETÁRIO|SECRETARIO|MÉDICO|MEDICO|ENFERMEIRO|DENTISTA|FARMACÊUTICO|FARMACEUTICO|BIÓLOGO|BIOLOGO|QUÍMICO|QUIMICO|FÍSICO|FISICO|MATEMÁTICO|MATEMATICO|PEDAGOGO|PSICÓLOGO|PSICOLOGO|NUTRICIONISTA|FISIOTERAPEUTA|VETERINÁRIO|VETERINARIO|ENGENHEIRO|ARQUITETO|TECNÓLOGO|TECNOLOGO|SERVIDOR|EMPREGADO|TRABALHADOR|PESQUISADOR|ADMINISTRADOR|ATUÁRIO|ATUARIO|BIBLIOTECÁRIO|BIBLIOTECARIO|ARQUIVISTA|PROGRAMADOR|DESENVOLVEDOR|SEGURANÇA|SEGURANCA|SUPORTE|REDES|CLOUD|GOVERNANÇA|GOVERNANCA|COMPLIANCE|LGPD|AUDITORIA|CONTROLADORIA|OUVIDORIA|CORREGEDORIA|TRANSPARÊNCIA|TRANSPARENCIA|LICITAÇÃO|LICITACAO|CONTRATO|CONVÊNIO|CONVENIO|ORÇAMENTO|ORCAMENTO|FINANÇAS|FINANCAS|TRIBUTÁRIO|TRIBUTARIO|COMISSÃO|COMISSAO|CONFERÊNCIA|CONFERENCIA|CONGRESSO|SIMPÓSIO|SIMPÓSIO|SEMINÁRIO|SEMINARIO|WORKSHOP|CURSO|TREINAMENTO|CAPACITAÇÃO|CAPACITACAO|FORMAÇÃO|FORMACAO|ESPECIALIZAÇÃO|ESPECIALIZACAO|MESTRADO|DOUTORADO|GRADUAÇÃO|GRADUACAO|BACHAREL|LICENCIATURA|ELABORADORA|ORGANIZADORA|INSTITUIÇÃO|INSTITUICAO|EMPRESA|SOCIEDADE|ASSOCIAÇÃO|ASSOCIACAO|COOPERATIVA|SINDICATO|FEDERAÇÃO|FEDERACAO|CONFEDERAÇÃO|CONFEDERACAO|ORDEM|CREA|CRM|CRO|CRF|CREFITO|CRN|CRP|CRESS|COREN|COFEN|CFM|CFO|CFF|CFBio|CRBio|CFC|CRC|CFP|CFESS|CFN|CFT|CRECI|CRA|CAU|INÉDITA|INEDITA|ADAPTADA|DIVERSAS)\b', re.I)
 OPTION_PAT = re.compile(r'^\(?([A-Ea-e])[\)\.\-]\s*(.*)$')
+SINGLE_OPTION_PAT = re.compile(r'^([A-E])\s+(.+)$')
+
+def option_match_line(line):
+    line=line.strip()
+    m=OPTION_PAT.match(line)
+    if m: return m
+    return SINGLE_OPTION_PAT.match(line)
 SOURCE_PAT = re.compile(r'^(?:\(([^)]+)\)|([^\n]*?\b(?:19|20)\d{2}\b))\s*(.*)$')
 COMMENT_PAT = re.compile(r'(?m)^(?:Comentários?|COMENTÁRIOS?|Comentário|COMENTÁRIO)\b[:\-]?\s*')
 GAB_LINE_PAT = re.compile(r'(?mi)^Gabarito\s*[:\-]\s*(.+?)\s*$')
@@ -50,6 +82,7 @@ def parse_source_label(text):
         m=re.match(r'^([^\n]*?\b(?:19|20)\d{2}\b)\s*(.*)$', t)
         if not m: return None
         label=m.group(1).strip(); rest=m.group(2).strip()
+        if not SOURCE_HINTS.search(label): return None
     low=label.lower()
     if not (re.search(r'\b(19|20)\d{2}\b',label) or 'inédita' in low or 'inedita' in low or 'adaptada' in low):
         return None
@@ -68,13 +101,13 @@ def closest_option_start(lines):
     """Return index of the first option in the final contiguous option sequence."""
     starts=[]
     for i,line in enumerate(lines):
-        if OPTION_PAT.match(line.strip()):
+        if option_match_line(line):
             starts.append(i)
     if len(starts)<2: return None
     # take the longest suffix chain whose labels start at A/a and go in order
     for k in range(len(starts)-1, -1, -1):
         block=starts[k:]
-        labels=[OPTION_PAT.match(lines[i].strip()).group(1).upper() for i in block]
+        labels=[option_match_line(lines[i]).group(1).upper() for i in block]
         if labels and labels[0]=='A' and labels==sorted(labels) and len(set(labels))==len(labels):
             # ensure no non-option, non-blank lines between the option starts
             if all(all(not lines[j].strip() or OPTION_PAT.match(lines[j].strip()) or True for j in []) for _ in [0]):
@@ -128,7 +161,7 @@ def parse_block(block):
         if opt_start is not None:
             parsed=[]; current=None
             for ln in qlines[opt_start:]:
-                om=OPTION_PAT.match(ln.strip())
+                om=option_match_line(ln)
                 if om:
                     if current: parsed.append(current)
                     current={'label':om.group(1).upper(),'body':om.group(2).strip()}
@@ -272,7 +305,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -284,8 +317,30 @@ def main():
             qs=build_questions(les,si,li,subject_title)
             qitems=[]
             for q in qs:
-                if not q['answer'] or not q['statement'] or not (2 <= len(q['options']) <= 5):
-                    skipped+=1; skip_reasons[q.get('_kind','?')]=skip_reasons.get(q.get('_kind','?'),0)+1
+                if q.get('answer') in ('CERTO','ERRADO') and not q.get('options'):
+                    q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                    q['answer']='A' if q['answer']=='CERTO' else 'B'
+                if q.get('answer') in ('C','E') and not q.get('options'):
+                    st=(q.get('statement') or '').lower()
+                    lab=(q.get('label') or '').upper()
+                    says_ce='julgue' in st or 'certo ou errado' in st or 'item a seguir' in st or 'proximo item' in st or 'próximo item' in st
+                    multiple=('assinale' in st or 'opção' in st or 'opcao' in st or 'alternativa' in st)
+                    if says_ce and not multiple:
+                        q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                        q['answer']='A' if q['answer']=='C' else 'B'
+                    elif ('CESPE' in lab or 'CEBRASPE' in lab) and not multiple:
+                        q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                        q['answer']='A' if q['answer']=='C' else 'B'
+                reason=''
+                if not q['statement']: reason='sem enunciado'
+                elif not q['answer']: reason='sem gabarito'
+                elif not (2 <= len(q['options']) <= 5): reason='opções fora de 2-5'
+                elif len(set(o['label'] for o in q['options'])) != len(q['options']): reason='alternativas com rótulo duplicado'
+                elif any(not o['body'].strip() for o in q['options']): reason='alternativa vazia'
+                elif q['answer'] not in [o['label'] for o in q['options']]: reason='gabarito fora das alternativas'
+                if reason:
+                    skipped+=1; skip_reasons[reason]=skip_reasons.get(reason,0)+1
+                    skipped_items.append({'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'num':q.get('num'),'label':q.get('label'),'statement':q.get('statement','')[:1200],'options':[o.get('body','')[:400] for o in q.get('options',[])],'answer':q.get('answer',''),'comment':bool(q.get('comment')),'reason':reason,'source':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title']})
                     continue
                 ans=q['answer']; opts=q['options']; letters=[o['label'] for o in opts]
                 if ans in ('CERTO','ERRADO') and not opts:
@@ -313,7 +368,10 @@ def main():
         'is_published':False,'module_slug':MODULE_SLUG,'teaching_method':'AULA_PRIMEIRO'},'subjects':subjects}
     with open(OUT,'w',encoding='utf-8') as f:
         json.dump(payload,f,ensure_ascii=False,indent=1)
-    print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}',file=sys.stderr)
+    report={'total':skipped,'by_reason':skip_reasons,'items':skipped_items}
+    with open(SKIPPED_REPORT,'w',encoding='utf-8') as f:
+        json.dump(report,f,ensure_ascii=False,indent=1)
+    print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':
     main()
