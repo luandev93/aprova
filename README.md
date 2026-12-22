@@ -1,66 +1,60 @@
-# APROVA
+# O APROVADO
 
-> **Harrison 22E — implantação técnica (12/11/2026):** API/web publicados com o módulo **inativo**, sem conteúdo ou concessões. Resultado, rollback e decisão pendente de ativação em [DEPLOY_TECNICO_2026-11-12.md](docs/harrison-22e/DEPLOY_TECNICO_2026-11-12.md). Revisões médico-editoriais e direitos continuam sem aprovação. Os checkpoints abaixo conservam suas datas históricas.
+Plataforma de preparação para concursos focada no cargo e na banca da prova.
+O método: questões de provas anteriores, cada uma seguida de comentário em
+formato de aula (a regra, a análise das alternativas e macetes). Nome nas telas:
+**O APROVADO** ([oaprovado.com.br](https://oaprovado.com.br)); o repositório e
+os serviços ainda se chamam APROVA.
 
-> **Harrison's 22E — leitura publicada e acabamento no ar (14/11/2026):** ícone instalável, índice recolhido, âncora mobile e tipografia foram publicados. Web `aprova-web-00155-zoq`, API `aprova-api-00152-gih`, build `70b2ca39-b851-456b-8034-7557f04abc83`; revisões anteriores preservadas para rollback. Sem migration, importação ou alteração de histórico de alunos. Plano, evidências e rollback em [AJUSTES_FRONTEND_2026-11-14.md](docs/harrison-22e/AJUSTES_FRONTEND_2026-11-14.md).
+Monorepo com backend em Go, frontend em Next.js e infraestrutura no Google Cloud.
+Instruções para agentes e colaboradores: [`AGENTS.md`](AGENTS.md).
 
-Plataforma SaaS de preparação para concursos, com trilhas por curso, disciplinas, aulas, questões, correção, simulados, acompanhamento de progresso e administração de alunos.
+## Estado atual — 22/12/2026
 
-Monorepo com backend em Go, frontend em Next.js e infraestrutura principal no Google Cloud.
+- **Base de produção:** ramo `fix/harrison-frontend-polish-2026-11-14` (não há `main`).
+- **Projeto GCP:** `aprova-33`, região `us-central1`. Serviços Cloud Run `aprova-web`
+  e `aprova-api`; health em `GET /health`.
+- **Banco:** PostgreSQL 16 na VM privada `aprova-db`, schema na migração 37
+  (`000037_stable_content_keys`: chaves estáveis para editar conteúdo sem perder progresso).
+- **Auth:** Firebase. **Pagamentos (Asaas):** ainda desabilitados (fail-closed).
 
-## Estado atual — 13/10/2026
+### Método APROVADO
 
-**Produção operacional.** O lote visual/comercial e o hotfix administrativo mais recente estão publicados.
+- Fluxo do aluno: matéria → assunto → banco de questões → confirma a resposta →
+  comentário em formato de aula logo abaixo (regra, alternativas, macete/dicas).
+- Assuntos em trilha do básico ao avançado, com selo **"Mais cobrado"** e escolha livre
+  ([`docs/trilha-aprendizado.md`](docs/trilha-aprendizado.md)).
+- Primeiro curso no método: **Preparação ACS — Banca Instituto IGEDUC**
+  (`content/acs-trindade-pe-2026-v3.json`, 3.349 questões ativas em 22/12/2026).
+  Detalhes em [`docs/metodo-aprovado/ACS_METODO_APROVADO.md`](docs/metodo-aprovado/ACS_METODO_APROVADO.md).
+- Cursos são nomeados por cargo + banca, nunca pela cidade.
 
-### Produção
+### Landing page
 
-- **Web:** `aprova-web`
-  - https://aprova-web-681658596417.us-central1.run.app
-  - revisão atual: `aprova-web-00115-jig`
-- **API:** `aprova-api`
-  - https://aprova-api-681658596417.us-central1.run.app
-  - revisão atual: `aprova-api-00128-taw`
-- **Health:** `GET /health` → `{"status":"ok"}`
-- **Projeto GCP:** `aprova-33`
-- **Região:** `us-central1`
-- **Banco:** PostgreSQL 16 em Compute Engine, VM privada `aprova-db`
-- **Firebase Auth:** autenticação de usuários
-- **Branch ativa:** `feat/mascote-raposa-visual-refresh`
-- **Último commit funcional validado:** `5d2aa116ce040f9125ed200e2f78eaee2ad29ef5`
-- **CI Web:** `Validate Web #160` — SUCCESS
+Página inicial com radar de concursos 2027 (federais, Pernambuco e Sertão), só com
+links oficiais (edital, diário oficial, órgão, prefeitura, banca). Nenhum cursinho
+concorrente é citado. Dados em `apps/web/src/data/concursos-2027.ts`.
 
-O status operacional detalhado está em [`docs/visual-refresh-release-status.md`](docs/visual-refresh-release-status.md).
+### Publicar
 
-## Frente paralela — Aula PT-BR / AVA
+```bash
+scripts/publicar.sh --dry-run      # plano, só leitura
+scripts/publicar.sh                # build só do que mudou + prévia sem tráfego + checagens
+scripts/publicar.sh --promover     # 100% para as revisões novas, por nome
+```
 
-Branch isolada: `feat/aula-ptbr-ava-aaa`.
+Opções de banco: `--titulos` (só títulos de curso) e `--conteudo <slug>`
+(`content-import -sync` com backup, ensaio e conferência). Build só em
+`E2_STANDARD_2` (franquia gratuita); migração tem passo próprio. Manual completo em
+[`docs/PUBLICAR.md`](docs/PUBLICAR.md). Editar conteúdo sem perder progresso:
+[`docs/metodo-aprovado/EDICAO_DE_CONTEUDO_SEM_PERDER_PROGRESSO.md`](docs/metodo-aprovado/EDICAO_DE_CONTEUDO_SEM_PERDER_PROGRESSO.md).
 
-Objetivo: criar uma experiência comum de estudo de Língua Portuguesa para todos os alunos autenticados, sem acoplar a feature a um preparatório específico.
+> O restante deste README descreve a arquitetura e registra marcos anteriores
+> (Harrison 22E, refresh visual de outubro/2026), com suas datas históricas.
 
-Direção visual definida pelo proprietário em 22/10/2026:
+> **Harrison 22E — implantação técnica (12/11/2026):** API/web publicados com o módulo **inativo**, sem conteúdo ou concessões. Resultado, rollback e decisão pendente de ativação em [DEPLOY_TECNICO_2026-11-12.md](docs/harrison-22e/DEPLOY_TECNICO_2026-11-12.md).
 
-- usar o **Canvas LMS como referência de frontend e arquitetura de informação**;
-- manter a identidade visual e a marca do APROVA;
-- AppShell permanece como navegação global;
-- o ambiente PT-BR possui navegação própria do curso, breadcrumbs, área central, sidebar contextual e módulos expansíveis;
-- aulas abrem como páginas do curso, com fluxo anterior/próxima;
-- visual mais denso e operacional, com menos cartões decorativos.
-
-A feature está em PR DRAFT e **não está publicada em produção**. Status e handoff: `docs/aula-ptbr-ava-status.md` e `docs/aula-ptbr-ava-handoff.md`.
-
-## Hotfix mais recente
-
-Publicado em 13/10/2026:
-
-- restaurado o status manual **Teste** no acompanhamento de pagamento dos alunos;
-- mantidos os estados **Efetuado**, **Pendente** e **Parcial**;
-- corrigido o feedback visual da seleção de avatar;
-- restaurado o CRUD administrativo de cadastros;
-- edição, ativação/desativação e exclusão voltaram a funcionar;
-- exclusão exige confirmação explícita;
-- conta administrativa permanece protegida;
-- lint e build Next.js passaram antes do deploy;
-- produção promovida a 100% em API e Web.
+> **Harrison's 22E — leitura publicada (14/11/2026):** detalhes em [AJUSTES_FRONTEND_2026-11-14.md](docs/harrison-22e/AJUSTES_FRONTEND_2026-11-14.md).
 
 ## Arquitetura
 
@@ -73,6 +67,8 @@ aprova/
 ├── docs/           # status, handoffs, auditorias e documentação operacional
 ├── infra/
 │   └── terraform/  # infraestrutura Google Cloud
+├── scripts/publicar.sh      # publica só o que mudou (docs/PUBLICAR.md)
+├── cloudbuild-publicar.yaml # build incremental em E2_STANDARD_2
 ├── cloudbuild.yaml
 └── cloudbuild-release.yaml
 ```
@@ -121,13 +117,13 @@ Página Inicial
   ↓
 Curso / Módulo
   ↓
-Disciplina
+Matéria
   ↓
-Aula
+Assunto (trilha básico → avançado, selo "Mais cobrado")
   ↓
-Questões
+Questões de provas anteriores
   ↓
-Correção
+Resposta + comentário em formato de aula
   ↓
 Progresso
 ```
@@ -182,52 +178,22 @@ Funcionalidades relevantes já implementadas:
 
 ## Banco de dados
 
-PostgreSQL 16 em produção.
-
-Estado conhecido:
-
-```text
-migration version: 30
-dirty: false
-```
-
-Migrations importantes recentes:
-
-- `000022_student_payment_status`
-- `000023_users_is_active`
-- `000024_mock_exam_feedback_mode`
-- `000025_single_active_login`
-- `000029_billing_legal_access`
-- `000030_quick_quiz_state`
+PostgreSQL 16 em produção, schema na migração 37 (`dirty = false`).
 
 ### Regra de produção
 
-Não usar `down` como rollback rotineiro em produção.
-
-Preferência operacional:
+Não usar `down` como rollback rotineiro em produção. Preferência:
 
 1. preservar banco e progresso;
-2. rollback de código para revisão estável;
+2. rollback de código para a revisão estável anterior;
 3. forward-fix para banco quando necessário.
 
 ## Cursos e conteúdo
 
-A plataforma já possui múltiplos cursos e frentes editoriais.
-
-Entre os cursos com conteúdo validado em produção estão:
-
-- Auxiliar Administrativo — Trindade/PE 2026
-- Farmacêutico — Trindade/PE 2026
-- Agente de Combate às Endemias — Trindade/PE 2026
-- Guarda Civil Municipal — Trindade/PE 2026
-
-Referências recentes:
-
-- Auxiliar Administrativo: 4 matérias, 59 aulas, 1.200 questões;
-- Farmacêutico: 4 matérias, 48 aulas, 1.200 questões;
-- Agente de Combate às Endemias: 4 matérias, 64 aulas, 832 questões.
-
-Documentação editorial específica permanece em `docs/` e `content/`.
+Manifestos em `content/*-v3.json` (schema v3). Os cursos de Trindade/PE (banca
+Instituto IGEDUC) e o PMPE (banca Instituto AOCP) estão em produção; só o ACS já
+usa o método APROVADO e o `-sync`. Os demais recebem o método por carga explícita,
+com ensaio antes do primeiro `-sync`. Documentação editorial em `docs/` e `content/`.
 
 ## Identidade visual
 
@@ -275,55 +241,17 @@ Sem credenciais, o sistema permanece **fail-closed**.
 
 ## Deploy seguro
 
-Princípio principal: **não quebrar produção**.
-
-Fluxo esperado:
-
-```text
-Alteração
-  ↓
-Commit na branch ativa
-  ↓
-CI / lint / build
-  ↓
-Build de imagem
-  ↓
-Nova revisão Cloud Run
-  ↓
-Health / smoke
-  ↓
-Promoção para 100%
-```
-
-Sempre preservar uma revisão anterior apta para rollback de código.
+Princípio principal: **não quebrar produção**. Use `scripts/publicar.sh`
+([`docs/PUBLICAR.md`](docs/PUBLICAR.md)): build só do que mudou, nova revisão sem
+tráfego, health/smoke na URL da tag, promoção a 100% por nome de revisão (nunca
+`--to-latest`) e comando de rollback impresso. Publicar exige GO do proprietário,
+com o custo dito antes.
 
 ## Continuidade do trabalho
 
-Antes de continuar esta frente, leia:
+Antes de continuar, leia [`AGENTS.md`](AGENTS.md), [`docs/PUBLICAR.md`](docs/PUBLICAR.md)
+e os documentos da área afetada (`docs/metodo-aprovado/`, `docs/trilha-aprendizado.md`,
+`docs/billing-legal-status.md`).
 
-1. [`AGENTS.md`](AGENTS.md)
-2. [`docs/visual-refresh-release-status.md`](docs/visual-refresh-release-status.md)
-3. [`docs/visual-refresh-handoff.md`](docs/visual-refresh-handoff.md)
-4. [`docs/visual-refresh-tasks.md`](docs/visual-refresh-tasks.md)
-5. [`docs/billing-legal-status.md`](docs/billing-legal-status.md)
-
-Regra de manutenção:
-
-> Atualizar README, status e handoff relevante a cada alteração significativa, para que outro chat ou outra sessão consiga retomar sem depender do histórico da conversa.
-
-## Situação resumida
-
-```text
-WEB............... PRODUÇÃO / OK
-API............... PRODUÇÃO / OK
-POSTGRES.......... OK / migration 30 clean
-FIREBASE AUTH..... OK
-ADMIN CRUD........ RESTAURADO
-STATUS TESTE...... RESTAURADO
-AVATAR............ CORRIGIDO
-QUIZ SYNC......... ATIVO
-QUIZ SOUND........ ATIVO
-SINGLE LOGIN...... ATIVO
-ASAAS REAL........ DESABILITADO
-CI WEB............ PASS
-```
+> Atualizar README, status e handoff relevante a cada alteração significativa, para que
+> outra sessão consiga retomar sem depender do histórico da conversa.
