@@ -7,7 +7,7 @@
   `content/tools/build-sefaz-pe-manifest.py`.
 - Curso híbrido (`AULA_PRIMEIRO`): `content_markdown` com a teoria e `questions`
   com o banco; os comentários são os do material original, sem reescrita.
-- 19 disciplinas, 321 aulas; após a recuperação de Certo/Errado e opções em linha, 13.507 questões com fonte e uma alternativa correta.
+- 19 disciplinas, 321 aulas; após a recuperação de Certo/Errado e opções em linha, 13.512 questões com fonte e uma alternativa correta.
 - Módulo `SEFAZ PE` (slug `sefaz-pe`) na migração
   `000038_sefaz_pe_module`.
 - Navegação de disciplinas em cards: com mais de 6 matérias, o `CoursePage`
@@ -22,7 +22,7 @@
 
 - `go test ./internal/contentimport -run TestValidate` — OK.
 - `go run ./cmd/content-import -file ../../content/sefaz-pe-auditor-fiscal-2026-v3.json -dry-run`
-  — revalidar com as 13.507 questões.
+  — revalidar com as 13.512 questões.
 - `npm run lint` e `npx tsc --noEmit` em `apps/web` — OK (2 avisos de `<img>`
   pré-existentes).
 - `npm test` em `apps/web/tests/carousel`: 10 cenários de persistência, commercial,
@@ -37,7 +37,7 @@
 - O curso está com `is_published: false`.
 - O módulo só aparece depois de migração + `content-import` (e liberação de
   acesso/compra), que exigem GO do proprietário.
-- O parser ainda deixa de fora 2.957 questões (2.116 sem gabarito, 705 com opções fora de 2-5, 102 com gabarito fora das alternativas e 34 por enunciado/rótulo vazio). O relatório `content/sefaz-pe/skipped-questions.json`
+- O parser ainda deixa de fora 2.952 questões (2.116 sem gabarito, 705 com opções fora de 2-5, 97 com gabarito fora das alternativas e 34 por enunciado/rótulo vazio). O relatório `content/sefaz-pe/skipped-questions.json`
   mapeia cada uma para o PDF de origem. O banco entregue é o conjunto com fonte,
   teoria e comentário. A fonte integral segue em `content/sefaz-pe/source/`.
 
@@ -49,10 +49,10 @@
 
 ## Rodada atual
 
-- 7.125 questões estavam fora; 13.507 entraram no manifesto no total. As 4.729
+- 7.125 questões estavam fora; 13.512 entraram no manifesto no total. As 4.729
   com "opções fora de 2-5" eram, em boa parte, Certo/Errado sem alternativas;
   o parser agora converte essas e também opções em linhas com rótulo A-E.
-- Restam 2.957 no relatório. A próxima etapa é decidir o que vai para simulado,
+- Restam 2.952 no relatório. A próxima etapa é decidir o que vai para simulado,
   porque o simulado do app exige uma alternativa correta para corrigir; as 2.116
   sem gabarito já foram conferidas nos PDFs.
 

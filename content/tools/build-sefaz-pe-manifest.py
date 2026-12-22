@@ -358,6 +358,15 @@ def main():
                     elif ('CESPE' in lab or 'CEBRASPE' in lab) and not multiple:
                         q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
                         q['answer']='A' if q['answer']=='C' else 'B'
+                # C/E cuja explicação veio com as alternativas da questão
+                # seguinte grudadas (ex.: "julgue o item" com 5 opções).
+                if q.get('answer') in ('CERTO','ERRADO') and q.get('options'):
+                    st=(q.get('statement') or '').lower()
+                    says_ce='julgue' in st or 'certo ou errado' in st or 'item a seguir' in st or 'próximo item' in st or 'proximo item' in st
+                    multiple=('assinale' in st or 'opção' in st or 'opcao' in st or 'alternativa' in st)
+                    if says_ce and not multiple:
+                        q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                        q['answer']='A' if q['answer']=='CERTO' else 'B'
                 reason=''
                 if not q['statement']: reason='sem enunciado'
                 elif not q['answer']: reason='sem gabarito'
