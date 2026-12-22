@@ -10,9 +10,11 @@
 - 19 disciplinas, 321 aulas; após a recuperação de Certo/Errado e opções em linha, 13.268 questões com fonte e uma alternativa correta.
 - Módulo `SEFAZ PE` (slug `sefaz-pe`) na migração
   `000038_sefaz_pe_module`.
-- Navegação de disciplinas em cards: `SubjectNavigation` passa a usar cards
-  quando o curso tem mais de 6 matérias; o ACS (4) continua com abas. Também
-  vale para `TopicStudy` (matérias em cards) quando houver mais de 6.
+- Navegação de disciplinas em cards: com mais de 6 matérias, o `CoursePage`
+  mostra os cards numa página isolada e o clique abre a disciplina numa janela
+  (modal) sobre os cards; o ACS (4) continua com abas.
+- O `SubjectNavigation` também usa cards no `TopicStudy` quando houver mais de 6
+  matérias (ainda inline; a janela foi aplicada ao CoursePage).
 - Aula sem banco de questões é aceita em curso `AULA_PRIMEIRO` (teoria); o
   método `QUESTOES_PRIMEIRO` continua exigindo pelo menos uma questão.
 

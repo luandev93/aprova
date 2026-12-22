@@ -130,8 +130,12 @@ await test("Curso com muitas disciplinas troca a barra horizontal por cards",asy
   assert.equal(container.querySelectorAll(".subject-cards").length, 1, "cards presentes");
   assert.equal(container.querySelectorAll(".subject-tabs").length, 0, "sem barra horizontal");
   assert.equal(container.querySelectorAll(".subject-card").length, 7, "uma disciplina por card");
+  assert.equal(container.querySelectorAll(".subject-modal").length, 0, "página começa só com os cards");
+  assert.equal(container.querySelectorAll(".panel").length, 0, "sem aula inline na página de cards");
   await click(container.querySelectorAll(".subject-card")[6]);
-  assert.ok(container.textContent.includes("Aula 7"), "card escolhe a disciplina");
+  assert.equal(container.querySelectorAll(".subject-modal").length, 1, "clique abre a janela da disciplina");
+  assert.ok(container.textContent.includes("Aula 7"), "janela mostra o conteúdo da disciplina");
+  assert.equal(container.querySelectorAll(".subject-card.is-active").length, 1, "card ativo");
   assert.ok(container.querySelectorAll('[role="tab"]').length === 7, "cards seguem acessíveis como abas");
 });
 
