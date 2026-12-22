@@ -14,6 +14,34 @@ export function subjectWeights(subjects: SubjectProgress[]) {
     : subjects.map(() => 100 / subjects.length);
 }
 
+/** Método APROVADO: o módulo usa só questões (sem aula antes das questões). */
+export function isQuestionsFirstModule(subjects: SubjectProgress[]) {
+  return subjects.some((subject) => subject.teaching_method === "QUESTOES_PRIMEIRO");
+}
+
+/** Questões respondidas sobre o total da matéria (mesma conta do painel "Matérias"). */
+export function subjectQuestionProgress(subject: SubjectProgress) {
+  if (subject.total_questions <= 0) return 0;
+  const answered = subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers);
+  return Math.min(100, Math.max(0, (Math.min(answered, subject.total_questions) / subject.total_questions) * 100));
+}
+
+/**
+ * Progresso do módulo pelas questões respondidas: total respondido sobre o
+ * total de questões, sem peso por matéria (curso de várias bancas, sem edital
+ * único; decisão do LUAN em 22/12/2026).
+ */
+export function moduleQuestionProgress(subjects: SubjectProgress[]) {
+  let answered = 0;
+  let total = 0;
+  for (const subject of subjects) {
+    const done = subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers);
+    total += Math.max(0, subject.total_questions);
+    answered += Math.min(Math.max(0, done), Math.max(0, subject.total_questions));
+  }
+  return total > 0 ? Math.min(100, Math.max(0, (answered / total) * 100)) : 0;
+}
+
 export function moduleLessonProgress(subjects: SubjectProgress[]) {
   if (subjects.length === 0) return 0;
 
@@ -58,6 +86,8 @@ export function moduleActivityProgress(subjects: SubjectProgress[]) {
 /** One decimal below 10% keeps small real progress visible; integers above. */
 export function formatProgressPercent(value: number) {
   const clamped = Math.min(100, Math.max(0, value));
+  // Progresso real, mas abaixo de 0,1%: não mostrar "0%" para quem já respondeu.
+  if (clamped > 0 && clamped < 0.1) return "<0,1%";
   if (clamped > 0 && clamped < 10) {
     return `${(Math.round(clamped * 10) / 10).toLocaleString("pt-BR")}%`;
   }

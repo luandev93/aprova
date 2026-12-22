@@ -1,10 +1,11 @@
 import { ChartIcon } from "@/components/icons";
 import { SubjectIcon } from "@/components/subject-icon";
 import type { SubjectProgress } from "@/lib/student-api";
-import { formatProgressPercent, moduleActivityProgress, moduleLessonProgress, subjectActivityProgress, subjectWeights } from "@/lib/module-progress";
+import { formatProgressPercent, isQuestionsFirstModule, moduleActivityProgress, moduleLessonProgress, moduleQuestionProgress, subjectActivityProgress, subjectQuestionProgress, subjectWeights } from "@/lib/module-progress";
 
 function shortTitle(title: string) {
   const normalized = title.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  if (normalized.startsWith("conhecimentos profissionais")) return "Conhecimentos Profissionais";
   if (normalized.includes("portugues")) return "Português";
   if (normalized.includes("informatica")) return "Informática";
   if (normalized.includes("legislacao") && normalized.includes("saude")) return "Legislação em Saúde";
@@ -22,8 +23,13 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
   if (subjects.length === 0) return null;
 
   const weights = subjectWeights(subjects);
+  // Método APROVADO: tudo pelas questões respondidas, a mesma fonte do painel
+  // "Matérias" e dos cartões. Resetar um assunto baixa os três juntos.
+  const questionsFirst = isQuestionsFirstModule(subjects);
   const progress = subjects.map((subject) =>
-    activityProgress
+    questionsFirst
+      ? subjectQuestionProgress(subject)
+      : activityProgress
       ? subjectActivityProgress(subject)
       : subject.total_lessons > 0
         ? Math.min(100, (subject.completed_lessons / subject.total_lessons) * 100)
@@ -31,8 +37,9 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
   );
   // Lesson-only modules keep the historical floor; the Harrison/PMPE module
   // shows the real combined activity percentage (lessons + answered questions).
-  const overall = activityProgress ? moduleActivityProgress(subjects) : Math.floor(moduleLessonProgress(subjects));
-  const overallLabel = activityProgress ? formatProgressPercent(overall) : `${overall}%`;
+  const overall = questionsFirst ? moduleQuestionProgress(subjects) : activityProgress ? moduleActivityProgress(subjects) : Math.floor(moduleLessonProgress(subjects));
+  const overallLabel = questionsFirst || activityProgress ? formatProgressPercent(overall) : `${overall}%`;
+  const unit = questionsFirst ? "% das questões respondidas" : activityProgress ? "% das atividades concluídas (aulas e questões)" : "% das aulas concluídas";
 
   return (
     <section className="panel" aria-labelledby="module-progress-title">
@@ -54,6 +61,7 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
         {subjects.map((subject, index) => {
           const weight = Math.round(weights[index]);
           const done = Math.round(progress[index]);
+          const doneLabel = questionsFirst ? formatProgressPercent(progress[index]) : `${done}%`;
           const color = BAR_COLORS[index % BAR_COLORS.length];
           // Below this fill width the "X%" label can't fit inside the bar
           // (it'd be clipped or overlap the track) — show it just outside
@@ -66,9 +74,14 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
                 <strong style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                   {shortTitle(subject.title)}
                 </strong>
-                <span style={{ color: "var(--muted)", fontSize: 11 }}>Peso {weight}%</span>
+                {!questionsFirst && <span style={{ color: "var(--muted)", fontSize: 11 }}>Peso {weight}%</span>}
               </div>
-              {activityProgress && (
+              {questionsFirst && (
+                <div style={{ fontSize: 10.5, color: "var(--muted)", marginBottom: 4 }}>
+                  Questões {subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers)}/{subject.total_questions}
+                </div>
+              )}
+              {activityProgress && !questionsFirst && (
                 <div style={{ fontSize: 10.5, color: "var(--muted)", marginBottom: 4 }}>
                   Aulas {subject.completed_lessons}/{subject.total_lessons} · Questões{" "}
                   {subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers)}/{subject.total_questions}
@@ -76,8 +89,8 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
               )}
               <div
                 role="img"
-                aria-label={shortTitle(subject.title) + ": " + done + (activityProgress ? "% das atividades concluídas (aulas e questões)" : "% das aulas concluídas") + " (peso " + weight + "% do edital)"}
-                title={done + (activityProgress ? "% das atividades concluídas" : "% das aulas concluídas")}
+                aria-label={shortTitle(subject.title) + ": " + done + unit + (questionsFirst ? "" : " (peso " + weight + "% do edital)")}
+                title={done + unit}
                 style={{ height: 22, borderRadius: 8, background: "var(--primary-soft)", overflow: "hidden", position: "relative" }}
               >
                 <div
@@ -93,7 +106,7 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
                     transition: "width 220ms ease",
                   }}
                 >
-                  {labelFitsInside && <span style={{ color: "#fff", fontSize: 11, fontWeight: 700 }}>{done}%</span>}
+                  {labelFitsInside && <span style={{ color: "#fff", fontSize: 11, fontWeight: 700 }}>{doneLabel}</span>}
                 </div>
                 {!labelFitsInside && (
                   <span
@@ -107,7 +120,7 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
                       color: "var(--foreground)",
                     }}
                   >
-                    {done}%
+                    {doneLabel}
                   </span>
                 )}
               </div>

@@ -13,7 +13,8 @@ import { PortugueseQuizCard } from "@/components/portuguese-quiz-card";
 import { SoundPreferenceToggle } from "@/components/sound-preference-toggle";
 import { AnswerBalanceBar } from "@/components/answer-balance-bar";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
-import { moduleStudyHref, useSelectedModule } from "@/lib/use-selected-module";
+import { isQuestionsFirstModule } from "@/lib/module-progress";
+import { isUpcomingExamDate, moduleStudyHref, useSelectedModule } from "@/lib/use-selected-module";
 import { useResource } from "@/lib/use-resource";
 import { ResourceState } from "@/components/resource-state";
 import { toUserMessage } from "@/lib/errors";
@@ -50,6 +51,9 @@ export function Dashboard({ user }: { user: User }) {
   const remainingLessons = hasSubjectInventory ? subjectRemainingLessons : (stats?.remaining_lessons ?? 0);
   const dailyLessonGoal = ceilDailyGoal(remainingLessons, stats?.days_until_exam, stats?.daily_lesson_goal ?? 0);
   const dailyQuestionGoal = ceilDailyGoal(remainingQuestions, stats?.days_until_exam, stats?.daily_question_goal ?? 0);
+  // Método APROVADO: não há aula antes das questões, então o painel fala só de questões.
+  const questionsFirst = isQuestionsFirstModule(subjects);
+  const examAhead = stats?.days_until_exam != null && stats.days_until_exam > 0;
 
   return <AppShell user={user}>
     <section className="hero" style={{ minHeight: 128 }}>
@@ -81,7 +85,7 @@ export function Dashboard({ user }: { user: User }) {
 
     <section style={{ marginTop: 18 }}>
       <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
-      {modulesLoading ? <ResourceState loading title="Carregando seus módulos" description="Buscando os preparatórios liberados para sua conta." /> : modulesError ? <ResourceState title="Não foi possível carregar seus módulos" description={toUserMessage(modulesError)} onRetry={retryModules} /> : modules.length === 0 ? <ResourceState title="Seu primeiro módulo aparecerá aqui" description="Se você já adquiriu acesso, confira a conta utilizada e consulte a central de ajuda." href="/ajuda" /> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={moduleStudyHref(module)} className="course-card"><div className="course-icon"><ProfessionIcon slug={module.slug} name={module.name} courseTitle={module.courses.map((course) => course.title).join(" ")} size={24}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
+      {modulesLoading ? <ResourceState loading title="Carregando seus módulos" description="Buscando os preparatórios liberados para sua conta." /> : modulesError ? <ResourceState title="Não foi possível carregar seus módulos" description={toUserMessage(modulesError)} onRetry={retryModules} /> : modules.length === 0 ? <ResourceState title="Seu primeiro módulo aparecerá aqui" description="Se você já adquiriu acesso, confira a conta utilizada e consulte a central de ajuda." href="/ajuda" /> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={moduleStudyHref(module)} className="course-card"><div className="course-icon"><ProfessionIcon slug={module.slug} name={module.name} courseTitle={module.courses.map((course) => course.title).join(" ")} size={24}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{isUpcomingExamDate(module.exam_date) && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
     </section>
 
     {modules.length > 1 && (
@@ -105,10 +109,16 @@ export function Dashboard({ user }: { user: User }) {
 
     {progressReady && <>
     <section className="grid-stats" aria-label="Resumo do módulo selecionado">
-      <article className="stat-card"><span className="stat-label">Aulas</span><div className="stat-value">{stats?.completed_lessons ?? "—"}</div><div className="stat-help">concluídas</div></article>
-      <article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats ? answeredQuestions : "—"}</div><div className="stat-help">{correctAnswers} acertos</div></article>
-      <article className="stat-card"><span className="stat-label">Aulas pendentes</span><div className="stat-value">{stats ? remainingLessons : "—"}</div><div className="stat-help">para concluir</div></article>
-      <article className="stat-card"><span className="stat-label">Aproveitamento</span><div className="stat-value">{stats && answeredQuestions > 0 ? `${((correctAnswers / answeredQuestions) * 100).toFixed(0)}%` : "—"}</div><div className="stat-help">questões respondidas</div></article>
+      {questionsFirst ? <>
+        <article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats ? answeredQuestions : "—"}</div><div className="stat-help">respondidas</div></article>
+        <article className="stat-card"><span className="stat-label">Acertos</span><div className="stat-value">{stats ? correctAnswers : "—"}</div><div className="stat-help">{stats ? `${answeredQuestions - correctAnswers} erros` : "—"}</div></article>
+        <article className="stat-card"><span className="stat-label">Questões restantes</span><div className="stat-value">{stats ? remainingQuestions : "—"}</div><div className="stat-help">para praticar</div></article>
+      </> : <>
+        <article className="stat-card"><span className="stat-label">Aulas</span><div className="stat-value">{stats?.completed_lessons ?? "—"}</div><div className="stat-help">concluídas</div></article>
+        <article className="stat-card"><span className="stat-label">Questões</span><div className="stat-value">{stats ? answeredQuestions : "—"}</div><div className="stat-help">{correctAnswers} acertos</div></article>
+        <article className="stat-card"><span className="stat-label">Aulas pendentes</span><div className="stat-value">{stats ? remainingLessons : "—"}</div><div className="stat-help">para concluir</div></article>
+      </>}
+      <article className="stat-card"><span className="stat-label">Aproveitamento</span><div className="stat-value">{stats && answeredQuestions > 0 ? `${((correctAnswers / answeredQuestions) * 100).toFixed(0)}%` : "—"}</div><div className="stat-help">de acertos nas respondidas</div></article>
     </section>
 
     <section className="dashboard-grid">
@@ -130,10 +140,10 @@ export function Dashboard({ user }: { user: User }) {
         {subjects.length === 0 && <div className="notice">Nenhuma matéria disponível.</div>}
       </div>
       <aside className="panel">
-        <div className="panel-title"><h2>Plano de estudo</h2><span>{stats?.days_until_exam != null && stats.days_until_exam > 0 ? "ritmo até a prova" : "revisão"}</span></div>
-        <div className="todo"><div className="todo-icon"><BookIcon size={18}/></div><div><strong>{dailyLessonGoal} aula(s)</strong><div className="stat-help">{stats?.days_until_exam != null && stats.days_until_exam > 0 ? `para concluir ${remainingLessons} restantes até a prova` : `${remainingLessons} aulas restantes para revisar`}</div></div></div>
-        <div className="todo"><div className="todo-icon"><TargetIcon size={18}/></div><div><strong>{dailyQuestionGoal} questão(ões)</strong><div className="stat-help">{stats?.days_until_exam != null && stats.days_until_exam > 0 ? `para concluir ${remainingQuestions} restantes até a prova` : `${remainingQuestions} questões restantes para praticar`}</div></div></div>
-        <div className="todo"><div className="todo-icon"><TimerIcon size={18}/></div><div><strong>{stats?.days_until_exam == null ? "Não informada" : stats.days_until_exam <= 0 ? "Data alcançada" : `${stats.days_until_exam} dias`}</strong><div className="stat-help">data oficial da prova</div></div></div>
+        <div className="panel-title"><h2>Plano de estudo</h2><span>{examAhead ? "ritmo até a prova" : "prática"}</span></div>
+        {!questionsFirst && <div className="todo"><div className="todo-icon"><BookIcon size={18}/></div><div><strong>{examAhead ? `${dailyLessonGoal} aula(s) por dia` : `${remainingLessons} aula(s)`}</strong><div className="stat-help">{examAhead ? `para concluir ${remainingLessons} restantes até a prova` : "restantes para revisar"}</div></div></div>}
+        <div className="todo"><div className="todo-icon"><TargetIcon size={18}/></div><div><strong>{examAhead ? `${dailyQuestionGoal} questão(ões) por dia` : `${remainingQuestions} questão(ões)`}</strong><div className="stat-help">{examAhead ? `para concluir ${remainingQuestions} restantes até a prova` : "restantes para praticar"}</div></div></div>
+        {examAhead && <div className="todo"><div className="todo-icon"><TimerIcon size={18}/></div><div><strong>{`${stats?.days_until_exam} dias`}</strong><div className="stat-help">data oficial da prova</div></div></div>}
       </aside>
     </section>
 

@@ -43,3 +43,11 @@ export function moduleStudyHref(module: { slug: string; courses: { id: string }[
   if (module.slug === "harrison-22e") return "/harrison-22e";
   return module.courses.length === 1 ? `/courses/${module.courses[0].id}` : `/modulos/${module.slug}`;
 }
+
+/** Data de prova só aparece enquanto não passou (cursos de várias bancas não têm uma data só). */
+export function isUpcomingExamDate(date: string | null | undefined): date is string {
+  if (!date) return false;
+  const today = new Date();
+  const iso = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+  return date.slice(0, 10) >= iso;
+}
