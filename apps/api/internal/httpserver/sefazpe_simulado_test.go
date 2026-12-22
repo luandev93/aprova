@@ -38,14 +38,14 @@ func TestSefazPeSimuladoRequiresModule(t *testing.T) {
 	if code != http.StatusOK {
 		t.Fatalf("with module: want 200, got %d", code)
 	}
-	if out["total"] != 1571.0 {
-		t.Fatalf("simulado total: want 1571, got %v", out["total"])
+	if out["total"] != 1638.0 {
+		t.Fatalf("simulado total: want 1638, got %v", out["total"])
 	}
-	if out["excluded"] != 1381.0 {
-		t.Fatalf("simulado excluded: want 1381, got %v", out["excluded"])
+	if out["excluded"] != 1314.0 {
+		t.Fatalf("simulado excluded: want 1314, got %v", out["excluded"])
 	}
 	questions, _ := out["questions"].([]any)
-	if len(questions) != 1571 {
-		t.Fatalf("simulado questions: want 1571, got %d", len(questions))
+	if len(questions) != 1638 {
+		t.Fatalf("simulado questions: want 1638, got %d", len(questions))
 	}
 }

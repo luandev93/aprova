@@ -126,7 +126,7 @@ export default function SefazPeSimuladoPage() {
           </div>
           <p className="stat-help" style={{ marginTop: 0 }}>
             {data.excluded.toLocaleString("pt-BR")} questões ficaram de fora por não terem alternativas ou enunciado válidos. A base é
-            formada por 1.474 questões sem gabarito e 97 com gabarito fora das alternativas.
+            formada por {data.sem_gabarito.toLocaleString("pt-BR")} questões sem gabarito e {data.gabarito_fora.toLocaleString("pt-BR")} com gabarito fora das alternativas.
           </p>
           <div className="simulado-filter-grid" style={{ marginTop: 14 }}>
             <label style={{ display: "grid", gap: 5, fontSize: 11 }}>

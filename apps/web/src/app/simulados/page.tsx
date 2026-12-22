@@ -175,7 +175,7 @@ export default function SimuladosPage() {
           <span>específico</span>
         </div>
         <p className="stat-help" style={{ marginTop: 0 }}>
-          1.571 questões do SEFAZ PE que ficaram sem gabarito no material. Simulado sem correção para não perder esse banco.
+          1.638 questões do SEFAZ PE que ficaram sem gabarito no material. Simulado sem correção para não perder esse banco.
         </p>
         <Link href="/simulados/sefaz-pe" className="btn-primary" style={{ marginTop: 12, display: "inline-flex" }}>
           Abrir simulado SEFAZ PE

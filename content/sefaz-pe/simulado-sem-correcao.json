@@ -2,8 +2,10 @@
  "course": "sefaz-pe-auditor-fiscal-2026",
  "title": "Simulado SEFAZ PE — questões sem gabarito",
  "description": "Simulado específico do SEFAZ PE com as questões que ficaram sem gabarito no material (sem correção) e as que ficaram com gabarito fora das alternativas. As questões sem alternativas válidas foram excluídas.",
- "total": 1571,
- "excluded": 1381,
+ "total": 1638,
+ "excluded": 1314,
+ "sem_gabarito": 1541,
+ "gabarito_fora": 97,
  "questions": [
   {
    "key": "sefaz-pe-simulado:01:12:1:7:7",
@@ -71478,6 +71480,2284 @@
    "source_file": "19-tecnologia-da-informacao.md",
    "pdf_folder": "Tecnologia da Informação",
    "pdf_lesson": "Aula 26 — CMMI 2.0: Introdução e Estrutura do Modelo"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:1",
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 05 — Demonstrações Contábeis e Balanço Patrimonial",
+   "kind": "list",
+   "number": 43,
+   "source_label": "CESPE/Técnico em Contabilidade/FUB/2014",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Técnico em Contabilidade/FUB/2014",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2014,
+    "question_ref": "sefaz-pe:03:16:c1:24:7",
+    "definitive_answer": "B"
+   },
+   "statement": "No ativo, as contas são classificadas em ordem crescente de grau de liquidez dos elementos nelas registrados.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "03-contabilidade-geral-prof-gilmar-possati.md",
+   "pdf_folder": "Contabilidade Geral Prof Gilmar Possati",
+   "pdf_lesson": "Aula 05 — Demonstrações Contábeis e Balanço Patrimonial"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:2",
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 05 — Demonstrações Contábeis e Balanço Patrimonial",
+   "kind": "list",
+   "number": 57,
+   "source_label": "CESPE/Analista Administrativo/Ciências Contábeis/ANTAQ/2014",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Analista Administrativo/Ciências Contábeis/ANTAQ/2014",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2014,
+    "question_ref": "sefaz-pe:03:16:c1:29:12",
+    "definitive_answer": "A"
+   },
+   "statement": "As obrigações exigíveis com prazo para liquidação dentro do ciclo operacional da entidade devem ser classificadas no grupo do passivo circulante.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "03-contabilidade-geral-prof-gilmar-possati.md",
+   "pdf_folder": "Contabilidade Geral Prof Gilmar Possati",
+   "pdf_lesson": "Aula 05 — Demonstrações Contábeis e Balanço Patrimonial"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:3",
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 18 — CPC 04: Ativo Intangível",
+   "kind": "list",
+   "number": 13,
+   "source_label": "CESPE/Contador/TJ-RR/2012",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Contador/TJ-RR/2012",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2012,
+    "question_ref": "sefaz-pe:05:15:c1:55:53",
+    "definitive_answer": "B"
+   },
+   "statement": "A respeito de alterações patrimoniais, julgue o item subsequente.\n\nTodas as contas de ativo intangível serão amortizadas a cada período, levando-se a contrapartida a débito de uma conta de resultado.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "03-contabilidade-geral-prof-gilmar-possati.md",
+   "pdf_folder": "Contabilidade Geral Prof Gilmar Possati",
+   "pdf_lesson": "Aula 18 — CPC 04: Ativo Intangível"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:4",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 44,
+   "source_label": "CEBRASPE/Perito/POLC-AL/2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE/Perito/POLC-AL/2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:05:14:c1:44:44",
+    "definitive_answer": "A"
+   },
+   "statement": "Mesmo que não venha a gerar entrada líquida de caixa, a entidade pública pode alcançar seus objetivos por meio do potencial de serviços.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:5",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 45,
+   "source_label": "CEBRASPE/Perito/POLC-AL/2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE/Perito/POLC-AL/2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:05:14:c1:45:45",
+    "definitive_answer": "B"
+   },
+   "statement": "A propriedade legal do recurso é uma característica essencial de um ativo.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:6",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 46,
+   "source_label": "CEBRASPE/Perito/POLC-AL/2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE/Perito/POLC-AL/2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:05:14:c1:46:46",
+    "definitive_answer": "B"
+   },
+   "statement": "Em se tratando de obrigações legais, a existência do poder soberano pode ser uma condição para concluir-se que uma obrigação do governo não satisfaz a definição de passivo.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:7",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 47,
+   "source_label": "CESPE/Auditor Fiscal/SEFAZ-AL/2020",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Auditor Fiscal/SEFAZ-AL/2020",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2020,
+    "question_ref": "sefaz-pe:05:14:c1:47:47",
+    "definitive_answer": "A"
+   },
+   "statement": "Conforme o disposto na NBC TSP – Estrutura Conceitual, julgue os itens a seguir, acerca das restrições da informação a ser incluída nos relatórios contábeis de propósito geral das entidades do setor público (RCPG).\n\nComo não é possível identificar todos os custos e benefícios da informação incluída nos RCPG, avaliar se os benefícios da informação justificam seus custos é frequentemente uma questão de julgamento de valor.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:8",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 48,
+   "source_label": "CESPE/Auditor Fiscal/SEFAZ-AL/2020",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Auditor Fiscal/SEFAZ-AL/2020",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2020,
+    "question_ref": "sefaz-pe:05:14:c1:48:48",
+    "definitive_answer": "B"
+   },
+   "statement": "É material a informação cujo valor seja superior a 10% do grupo contábil do qual essa informação faça parte.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:9",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 49,
+   "source_label": "CESPE/Auditor Fiscal/SEFAZ-DF/2020",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Auditor Fiscal/SEFAZ-DF/2020",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2020,
+    "question_ref": "sefaz-pe:05:14:c1:49:49",
+    "definitive_answer": "A"
+   },
+   "statement": "Relativamente à natureza e ao propósito dos ativos e passivos do setor público, julgue os itens que se seguem.\n\nPara que os objetivos da informação contábil sejam alcançados, pode-se reconhecer, nas demonstrações contábeis, recurso ou obrigação que não satisfaça a definição de elemento definido na estrutura conceitual.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:10",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 50,
+   "source_label": "CESPE/Auditor Fiscal/SEFAZ-DF/2020",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Auditor Fiscal/SEFAZ-DF/2020",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2020,
+    "question_ref": "sefaz-pe:05:14:c1:50:50",
+    "definitive_answer": "B"
+   },
+   "statement": "Relativamente à natureza e ao propósito dos ativos e passivos do setor público, julgue os itens que se seguem.\n\nPara que uma entidade do setor público seja capaz de acessar o potencial de serviços associado a um recurso, é necessário que essa entidade obtenha direitos jurídicos sobre ele.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:11",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 51,
+   "source_label": "CESPE/Auditor Fiscal/SEFAZ-DF/2020",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Auditor Fiscal/SEFAZ-DF/2020",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2020,
+    "question_ref": "sefaz-pe:05:14:c1:51:51",
+    "definitive_answer": "B"
+   },
+   "statement": "Relativamente à natureza e ao propósito dos ativos e passivos do setor público, julgue os itens que se seguem.\n\nPara que uma obrigação presente exista, é essencial conhecer a identidade dos terceiros antes da época da extinção do passivo.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:12",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 52,
+   "source_label": "CESPE/Oficial Técnico de Inteligência ABIN/2018",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Oficial Técnico de Inteligência ABIN/2018",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2018,
+    "question_ref": "sefaz-pe:05:14:c1:52:52",
+    "definitive_answer": "B"
+   },
+   "statement": "Os RCPGs se prestam a dar publicidade à prestação de contas da aplicação de recursos públicos, mas são desprovidos de poder comprobatório para a responsabilização de gestores.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:13",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 53,
+   "source_label": "CESPE/Oficial Técnico de Inteligência ABIN/2018",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Oficial Técnico de Inteligência ABIN/2018",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2018,
+    "question_ref": "sefaz-pe:05:14:c1:53:53",
+    "definitive_answer": "A"
+   },
+   "statement": "A respeito da estrutura conceitual que fundamenta a elaboração e a divulgação dos relatórios contábeis de propósitos gerais das entidades do setor público (RCPGs), julgue o item que se segue.\n\nConstantes dos RCPGs, as informações que podem subsidiar as decisões dos usuários incluem aquelas relativas à situação patrimonial, de desempenho do ente e de seus fluxos de caixa.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:14",
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "kind": "comment",
+   "number": 54,
+   "source_label": "CESPE/Oficial Técnico de Inteligência ABIN/2018",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE/Oficial Técnico de Inteligência ABIN/2018",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2018,
+    "question_ref": "sefaz-pe:05:14:c1:54:54",
+    "definitive_answer": "A"
+   },
+   "statement": "A respeito da estrutura conceitual que fundamenta a elaboração e a divulgação dos relatórios contábeis de propósitos gerais das entidades do setor público (RCPGs), julgue o item que se segue.\n\nA estrutura conceitual se aplica não somente aos governos federal, estadual, municipal e distrital, mas, também, às autarquias e às fundações mantidas pelo poder público, aos fundos e consórcios públicos.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "05-contabilidade-publica.md",
+   "pdf_folder": "Contabilidade Pública",
+   "pdf_lesson": "Aula 13 — NBC TSP: Estrutura Conceitual"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:15",
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 05 — Receita Pública: Conceitos, Classificações e Fontes",
+   "kind": "list",
+   "number": 177,
+   "source_label": "CESPE / Agente Administrativo / Polícia Federal / 2014",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CESPE",
+    "exam_title": "CESPE – Agente Administrativo – Polícia Federal – 2014",
+    "organization": "CESPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2014,
+    "question_ref": "sefaz-pe:10:13:3:52:52",
+    "definitive_answer": "A"
+   },
+   "statement": "Considere que uma universidade pública seja proprietária de uma fazenda de criação de gado e realize a venda de animais para abate, auferindo, na operação, receita tipicamente classificada como de atividade agropecuária. Nessa situação, tal receita, do ponto de vista orçamentário, deverá ser classificada como receita corrente.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "10-direito-financeiro.md",
+   "pdf_folder": "Direito Financeiro",
+   "pdf_lesson": "Aula 05 — Receita Pública: Conceitos, Classificações e Fontes"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:16",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 1,
+   "source_label": "CEBRASPE – TC-DF – 2024",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TC-DF – 2024",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2024,
+    "question_ref": "sefaz-pe:19:26:c1:1:1",
+    "definitive_answer": "A"
+   },
+   "statement": "O objetivo da prática específica para gerenciamento de projetos da ITIL v4 é garantir que todos os projetos da organização sejam entregues com sucesso, o qual pode ser alcançado por meio de planejamento, delegação, monitoramento e controle de todos os aspectos de um projeto.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:17",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 4,
+   "source_label": "CEBRASPE – CNMP– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – CNMP – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:4:4",
+    "definitive_answer": "A"
+   },
+   "statement": "As quatro dimensões do ITIL v4 estão agregadas por um elo central chamado valor, que se refere à entrega de valor dos produtos e serviços ao cliente.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:18",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 5,
+   "source_label": "CEBRASPE – CNMP– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – CNMP – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:5:5",
+    "definitive_answer": "B"
+   },
+   "statement": "O ITIL v4, apesar de sua prática geral voltada à gestão de serviços, carece de abordagens referentes a tecnologias emergentes, como computação em nuvem, aprendizagem por máquinas e blockchain.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:19",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 6,
+   "source_label": "CEBRASPE – SERPRO – 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – SERPRO – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:6:6",
+    "definitive_answer": "A"
+   },
+   "statement": "Conforme um dos princípios orientadores do ITIL v4, ao se fazer o design de um novo serviço ou processo, o recomendado é sempre analisar o que já está implementado.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:20",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 7,
+   "source_label": "CEBRASPE – SERPRO – 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – SERPRO – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:7:7",
+    "definitive_answer": "B"
+   },
+   "statement": "O ITIL v4 não recomenda a utilização do método ágil Lean para viabilizar a transformação digital dos clientes, uma vez que essa versão do ITIL não foca na otimização dos processos que envolvem tarefas repetitivas.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:21",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 8,
+   "source_label": "CEBRASPE – FUB – 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – FUB – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:8:8",
+    "definitive_answer": "A"
+   },
+   "statement": "O sistema de valor do serviço (SVS) é um modelo que representa o modo como todos os componentes e as atividades de uma organização funcionam em conjunto para facilitar a criação de valor.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:22",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 9,
+   "source_label": "CEBRASPE – FUB – 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – FUB – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:9:9",
+    "definitive_answer": "A"
+   },
+   "statement": "As quatro dimensões do gerenciamento de serviço descrevem perspectivas críticas para a promoção eficaz de valor para os clientes, na forma de produtos e serviços.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:23",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 10,
+   "source_label": "CEBRASPE – FUB – 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – FUB – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:10:10",
+    "definitive_answer": "A"
+   },
+   "statement": "As práticas ITIL, os princípios orientadores da ITIL e a governança são componentes do sistema de valor do serviço (SVS) da ITIL.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:24",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 11,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:11:11",
+    "definitive_answer": "A"
+   },
+   "statement": "A prática de gerenciamento de projetos da ITIL visa garantir que eles sejam entregues da forma esperada.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:25",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 12,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:12:12",
+    "definitive_answer": "A"
+   },
+   "statement": "A prática de gerenciamento de problema da ITIL visa diminuir o impacto de incidentes mediante a identificação de suas causas e o gerenciamento de soluções de contorno.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:26",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 13,
+   "source_label": "CEBRASPE – DATAPREV – 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV – 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:13:13",
+    "definitive_answer": "B"
+   },
+   "statement": "Assim como o COBIT 2019, a ITIL 4 também não possui prática que garanta a uma organização a compreensão e o tratamento eficaz dos riscos.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:27",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 14,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:14:14",
+    "definitive_answer": "B"
+   },
+   "statement": "Em relação à ITIL 4, julgue o item a seguir.\n\nNa ITIL 4, a prática de gerenciamento da arquitetura destina-se a verificar os níveis de desempenho previstos dos serviços que atendam à demanda futura de maneira eficaz.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:28",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 15,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:15:15",
+    "definitive_answer": "A"
+   },
+   "statement": "Em relação à ITIL 4, julgue o item a seguir.\n\nO objetivo do tempo de recuperação (OTR) descreve o tempo máximo aceitável que pode decorrer após a interrupção do serviço até que a sua falta cause impacto na organização.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:29",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 16,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:16:16",
+    "definitive_answer": "B"
+   },
+   "statement": "Em relação à ITIL 4, julgue o item a seguir.\n\nA ITIL 4 é baseada em princípios ágeis, logo não há prática específica para análise do negócio que vise definir suas necessidades, pois a análise deve ser realizada a cada entrega, de forma iterativa e incremental, do projeto do serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:30",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 17,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:17:17",
+    "definitive_answer": "B"
+   },
+   "statement": "Em relação à ITIL 4, julgue o item a seguir.\n\nNa ITIL 4, um serviço permite a cocriação de valor com a finalidade de obter os resultados desejados pelos clientes, sendo imprescindível que eles gerenciem custos e riscos específicos desse serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:31",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 18,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:18:18",
+    "definitive_answer": "B"
+   },
+   "statement": "Considerando a ITIL 4, julgue o item a seguir.\n\nA solicitação de um usuário que inicia uma ação de serviço acordada como parte regular da entrega de serviço deve ser gerenciada pela prática de gerenciamento de incidente, de modo que se restaure a operação normal do serviço o mais rápido possível.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:32",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 19,
+   "source_label": "CEBRASPE – DATAPREV– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – DATAPREV– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:19:19",
+    "definitive_answer": "B"
+   },
+   "statement": "Considerando a ITIL 4, julgue o item a seguir.\n\nA prática de gerenciamento de segurança da informação tem como objetivo principal a elaboração e manutenção da política de segurança da informação da organização.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:33",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 20,
+   "source_label": "CEBRASPE – POLC AL– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – POLC AL– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:20:20",
+    "definitive_answer": "B"
+   },
+   "statement": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue o item seguinte.\n\nO grande diferencial do ITIL v4, em relação às demais versões, é basear-se somente na entrega de valor para os clientes, o que otimiza o gerenciamento de serviços de TI na organização.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:34",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 21,
+   "source_label": "CEBRASPE – POLC AL– 2023",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – POLC AL– 2023",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2023,
+    "question_ref": "sefaz-pe:19:26:c1:21:21",
+    "definitive_answer": "A"
+   },
+   "statement": "Acerca de gerenciamento de projetos (PMBOK 7), gerenciamento de serviços (ITIL v4) e governança de TI (COBIT 2019), julgue o item seguinte.\n\nO surgimento do ITIL v4 teve como objetivo viabilizar às empresas uma jornada de transformação digital.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:35",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 21,
+   "source_label": "CEBRASPE – PG-DF – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – PG-DF – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:21:22",
+    "definitive_answer": "B"
+   },
+   "statement": "Há gerenciamento de incidentes na ITIL, mas não há processo específico para o gerenciamento de problemas cujo objetivo seja realizar a prevenção proativa da ocorrência de incidentes.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:36",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 22,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:22:23",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL 4, o gerenciamento de incidentes e o gerenciamento de problemas foram unidos em uma única prática que visa restaurar a operação normal do serviço o mais rapidamente possível, juntamente com a descoberta da causa raiz do problema.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:37",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 23,
+   "source_label": "CEBRASPE – CODEVASF – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – CODEVASF – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:23:24",
+    "definitive_answer": "A"
+   },
+   "statement": "Em uma reunião estratégica de determinada organização, foram elencadas as necessidades de TI a seguir.\n\nI Gerenciar as mudanças, de forma a autorizá-las com o objetivo de maximizar o seu sucesso. II Gerenciar os projetos, planejando-os e coordenando-os para que eles sejam entregues conforme o esperado. III Gerenciar riscos, a fim de que a organização compreenda e realize o seu tratamento eficaz. IV Gerenciar os fornecedores da organização, de modo que eles atendam às necessidades organizacionais com qualidade contínua.\n\nConsiderando as necessidades apresentadas, julgue o item que se segue, tendo como referência o PMBOK 6.a edição, a ITIL v4 e o COBIT 5.\n\nA necessidade II, ainda que verse sobre gerenciamento de projetos, pode ser atendida pela ITIL, uma vez que esta dispõe de prática específica para gerenciamento de projeto, que possibilita que os projetos sejam entregues a contento.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:38",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 24,
+   "source_label": "CEBRASPE – CODEVASF – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – CODEVASF – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:24:25",
+    "definitive_answer": "A"
+   },
+   "statement": "Em uma reunião estratégica de determinada organização, foram elencadas as necessidades de TI a seguir.\n\nI Gerenciar as mudanças, de forma a autorizá-las com o objetivo de maximizar o seu sucesso. II Gerenciar os projetos, planejando-os e coordenando-os para que eles sejam entregues conforme o esperado. III Gerenciar riscos, a fim de que a organização compreenda e realize o seu tratamento eficaz. IV Gerenciar os fornecedores da organização, de modo que eles atendam às necessidades organizacionais com qualidade contínua.\n\nConsiderando as necessidades apresentadas, julgue o item que se segue, tendo como referência o PMBOK 6.a edição, a ITIL v4 e o COBIT 5.\n\nA necessidade III pode ser atendida tanto pela ITIL, com a prática de gerenciamento de risco, que visa realizar tratamento eficaz dos riscos, quanto pelo PMBOK, que dispõe de uma área de conhecimento com processos que visam implementar e planejar as respostas aos riscos.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:39",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 25,
+   "source_label": "CEBRASPE – TCE-RJ – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TCE-RJ – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:25:26",
+    "definitive_answer": "A"
+   },
+   "statement": "A estrutura da ITIL 4 é composta pelo modelo de quatro dimensões e pelo sistema de valor de serviço; neste, incluem-se a governança e as práticas da ITIL.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:40",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 26,
+   "source_label": "CEBRASPE – TCE-RJ – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TCE-RJ – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:26:27",
+    "definitive_answer": "A"
+   },
+   "statement": "A cadeia de valor do serviço, um dos componentes principais da ITIL, pode ser adaptada para gerenciar serviços em organizações onde a tecnologia da informação (TI) é centralizada ou que implementem a abordagem DevOps.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:41",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 27,
+   "source_label": "CEBRASPE – TCE-RJ – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TCE-RJ – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:27:28",
+    "definitive_answer": "B"
+   },
+   "statement": "Quanto ao aspecto de abrangência, de forma similar ao COBIT 5, a ITIL 4 descreve uma abordagem holística no gerenciamento de serviços, nas seguintes dimensões: planejamento e estratégia do serviço; desenho e construção do serviço; entrega e suporte de serviços; monitoramento e melhoria contínua do serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:42",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 28,
+   "source_label": "CEBRASPE – SEFAZ/CE – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – SEFAZ/CE – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:28:29",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL 4, a cadeia de valor de serviço (CVS) é composta por práticas e pelo sistema de valores de serviço (SVS)",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:43",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 29,
+   "source_label": "CEBRASPE – BANESE – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – BANESE – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:29:30",
+    "definitive_answer": "A"
+   },
+   "statement": "O sistema de valor do serviço (SVS) considera as dimensões organizações e pessoas; informação e tecnologia; parceiros e fornecedores; e cadeias de valor e processos.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:44",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 30,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:30:31",
+    "definitive_answer": "A"
+   },
+   "statement": "De acordo com a ITIL 4, informação e tecnologia formam uma perspectiva para a entrega de serviços.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:45",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 31,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:31:32",
+    "definitive_answer": "B"
+   },
+   "statement": "O mesmo papel de consumidor de serviços é compartilhado entre consumidor, usuário e patrocinador.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:46",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 33,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:33:34",
+    "definitive_answer": "B"
+   },
+   "statement": "Em relação à organização do consumidor, o provedor do serviço deve ser uma entidade externa.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:47",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 34,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:34:35",
+    "definitive_answer": "A"
+   },
+   "statement": "Informação e tecnologia é uma das dimensões do gerenciamento de serviço e inclui os conhecimentos usados para fornecer serviços e as tecnologias usadas para gerenciar todos os aspectos do sistema de valor de serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:48",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 35,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:35:36",
+    "definitive_answer": "A"
+   },
+   "statement": "A prática de gerenciamento de arquitetura tem como objetivo fornecer uma compreensão de todos os diferentes elementos que compõem uma organização, a fim de permitir que a organização gerencie mudanças complexas em uma forma estruturada e ágil.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:49",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 37,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:37:38",
+    "definitive_answer": "B"
+   },
+   "statement": "Um dos objetivos das quatro dimensões do serviço é realizar a análise de negócios e recomendar soluções para se resolver um problema de negócios, visto que não há prática específica com essa finalidade na ITIL 4.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:50",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 38,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:22:23",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL 4, o gerenciamento de incidentes e o gerenciamento de problemas foram unidos em uma única prática que visa restaurar a operação normal do serviço o mais rapidamente possível, juntamente com a descoberta da causa raiz do problema.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:51",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 39,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:39:40",
+    "definitive_answer": "A"
+   },
+   "statement": "A ITIL 4 possui prática específica para o gerenciamento de infraestrutura, a qual visa supervisionar as plataformas usadas pela organização, estando preparada para tecnologias como chatbots, inteligência artificial e gerenciamento de dispositivos móveis.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:52",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 40,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:40:41",
+    "definitive_answer": "B"
+   },
+   "statement": "A prática de gerenciamento e desenvolvimento de software na ITIL 4 gerencia a implementação da solução embasada em práticas ágeis, especificamente no Scrum, organizando as entregas por meio de sprints entre uma e quatro semanas.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:53",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 41,
+   "source_label": "CEBRASPE – Ministério da Economia – 2021",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – Ministério da Economia – 2021",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:41:42",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL 4, os processos de gerenciamento do catálogo de serviços e gerenciamento da demanda fazem parte do estágio denominado estratégia de serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:54",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 44,
+   "source_label": "CEBRASPE – SEFAZ-AL – 2020",
+   "source": {
+    "source_type": "OFICIAL_OUTRA_BANCA",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – SEFAZ-AL – 2020",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2020,
+    "question_ref": "sefaz-pe:19:26:c1:44:45",
+    "definitive_answer": "B"
+   },
+   "statement": "A ITIL não possui processo específico que realize gerenciamento financeiro, da contabilidade ou de cobrança de um provedor de serviço de tecnologia da informação (TI); no entanto, no desenvolvimento do caso de negócio, é viável incluir informações sobre custos e benefícios financeiros acerca dos serviços de TI envolvidos.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:55",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 47,
+   "source_label": "CEBRASPE – TJ-AM – 2019 – Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TJ-AM – 2019 – Adaptada",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2019,
+    "question_ref": "sefaz-pe:19:26:c1:47:48",
+    "definitive_answer": "B"
+   },
+   "statement": "O gerenciamento de serviços é padronizado, uma vez que a ITIL é um conjunto de bibliotecas padrão, de modo que, independentemente do tamanho da empresa, a gestão dos serviços de TI deve ser a mesma.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:56",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 48,
+   "source_label": "CEBRASPE – TJ-AM – 2019 – Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TJ-AM – 2019 – Adaptada",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2019,
+    "question_ref": "sefaz-pe:19:26:c1:48:49",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL, há uma separação clara entre a área de TI e o negócio, o que facilita o processo de gerenciamento de serviços de TI.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:57",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 49,
+   "source_label": "CEBRASPE – TJ-AM – 2019 – Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "CEBRASPE",
+    "exam_title": "CEBRASPE – TJ-AM – 2019 – Adaptada",
+    "organization": "CEBRASPE",
+    "role": "Auditor Fiscal",
+    "exam_year": 2019,
+    "question_ref": "sefaz-pe:19:26:c1:49:50",
+    "definitive_answer": "B"
+   },
+   "statement": "Serviço, para a ITIL, é qualquer forma de entregar valor aos clientes de uma empresa, atribuindo-lhes a propriedade dos custos e riscos específicos, com o intuito de atingir os resultados esperados pelos clientes.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:58",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 27,
+   "source_label": "Quadrix - CFT - 2021 - Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "QUADRIX",
+    "exam_title": "Quadrix - CFT - 2021 - Adaptada",
+    "organization": "Quadrix",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:27:114",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL, o processo Gerenciamento Financeiro para os Serviços de TI pertence ao volume Desenho de Serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:59",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 28,
+   "source_label": "Quadrix - CFT - 2021 - Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "QUADRIX",
+    "exam_title": "Quadrix - CFT - 2021 - Adaptada",
+    "organization": "Quadrix",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:28:115",
+    "definitive_answer": "B"
+   },
+   "statement": "Os processos Gerenciamento de Mudanças e Gerenciamento de Liberação e Implantação fazem parte do volume Transição de Serviço do ITIL 4.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:60",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 31,
+   "source_label": "Quadrix / CORE-PR– 2021 – Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "QUADRIX",
+    "exam_title": "Quadrix / CORE-PR– 2021 – Adaptada",
+    "organization": "Quadrix",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:31:118",
+    "definitive_answer": "B"
+   },
+   "statement": "Na ITIL 4, Gerenciamento de Incidente, Gerenciamento de Problema e Cumprimento de Requisição são exemplos de práticas da Operação de Serviço.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:61",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 32,
+   "source_label": "Quadrix / CORE-PR– 2021 – Adaptada",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "QUADRIX",
+    "exam_title": "Quadrix / CORE-PR– 2021 – Adaptada",
+    "organization": "Quadrix",
+    "role": "Auditor Fiscal",
+    "exam_year": 2021,
+    "question_ref": "sefaz-pe:19:26:c1:32:119",
+    "definitive_answer": "B"
+   },
+   "statement": "O processo Gerenciamento de Eventos tem como objetivo principal restaurar a operação normal de um serviço dentro de um período mínimo de 24 horas.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:62",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 11,
+   "source_label": "Inédita – Prof. Paolla",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "",
+    "exam_title": "Inédita – Prof. Paolla",
+    "organization": "Inédita",
+    "role": "Auditor Fiscal",
+    "exam_year": null,
+    "question_ref": "sefaz-pe:19:26:c1:11:131",
+    "definitive_answer": "B"
+   },
+   "statement": "Princípios orientadores, Governança e Gestão são componentes do SVS.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:63",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 12,
+   "source_label": "Inédita – Prof. Paolla",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "",
+    "exam_title": "Inédita – Prof. Paolla",
+    "organization": "Inédita",
+    "role": "Auditor Fiscal",
+    "exam_year": null,
+    "question_ref": "sefaz-pe:19:26:c1:12:132",
+    "definitive_answer": "B"
+   },
+   "statement": "A ITIL se preocupa em realizar uma abordagem holística, e utilização de uma abordagem ágil, embora não prevê a utilização de DevOps.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:64",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 13,
+   "source_label": "Inédita – Prof. Paolla",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "",
+    "exam_title": "Inédita – Prof. Paolla",
+    "organization": "Inédita",
+    "role": "Auditor Fiscal",
+    "exam_year": null,
+    "question_ref": "sefaz-pe:19:26:c1:13:133",
+    "definitive_answer": "B"
+   },
+   "statement": "A ITIL define o ciclo de vida composto por 5 dimensões.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:65",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 17,
+   "source_label": "Inédita – Prof. Paolla",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "",
+    "exam_title": "Inédita – Prof. Paolla",
+    "organization": "Inédita",
+    "role": "Auditor Fiscal",
+    "exam_year": null,
+    "question_ref": "sefaz-pe:19:26:c1:17:137",
+    "definitive_answer": "B"
+   },
+   "statement": "As práticas da ITIL 4 são definidas como recomendações que podem orientar uma organização em todas as circunstâncias, independentemente das mudanças em suas metas, estratégias, tipo de trabalho ou estrutura de gerenciamento. Um princípio orientador é universal e duradouro",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:66",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 18,
+   "source_label": "Inédita – Prof. Paolla",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "",
+    "exam_title": "Inédita – Prof. Paolla",
+    "organization": "Inédita",
+    "role": "Auditor Fiscal",
+    "exam_year": null,
+    "question_ref": "sefaz-pe:19:26:c1:18:138",
+    "definitive_answer": "B"
+   },
+   "statement": "O Sistema de Valor de Serviço é o elemento central da Cadeia de Valor de Serviços que mostra as atividades-chave necessárias para atender à demanda e criar valor por meio do gerenciamento de produtos e serviços",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
+  },
+  {
+   "key": "sefaz-pe-simulado-recovered:67",
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "kind": "comment",
+   "number": 19,
+   "source_label": "Inédita – Prof. Paolla",
+   "source": {
+    "source_type": "LEGADO_NAO_OFICIAL",
+    "board": "",
+    "exam_title": "Inédita – Prof. Paolla",
+    "organization": "Inédita",
+    "role": "Auditor Fiscal",
+    "exam_year": null,
+    "question_ref": "sefaz-pe:19:26:c1:19:139",
+    "definitive_answer": "B"
+   },
+   "statement": "A ITIL 4 apresenta as práticas dividas em 3 grupos, Gerenciamento Administrativo, Gerenciamento de Serviços e Gerenciamento Operacional.",
+   "options": [
+    {
+     "position": 1,
+     "body": "Certo"
+    },
+    {
+     "position": 2,
+     "body": "Errado"
+    }
+   ],
+   "no_answer": true,
+   "reason": "sem gabarito",
+   "source_file": "19-tecnologia-da-informacao.md",
+   "pdf_folder": "Tecnologia da Informação",
+   "pdf_lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços"
   }
  ]
 }

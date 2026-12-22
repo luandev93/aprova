@@ -333,7 +333,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; simulado_items=[]
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; simulado_items=[]; all_qitems=[]
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -404,7 +404,7 @@ def main():
                     'options':[{'position':idx+1,'body':o['body'],'is_correct':o['label']==ans} for idx,o in enumerate(opts)],
                     'source':src,'difficulty':'MEDIO','review_status':'PENDENTE','topic_keys':[tkey]
                 })
-            total_q+=len(qitems); sq+=len(qitems)
+            total_q+=len(qitems); sq+=len(qitems); all_qitems.extend(qitems)
             content=les['theory'] or '### Teoria\n\nEsta aula não possui texto de teoria no material de origem; o conteúdo está nas questões comentadas.'
             slessons.append({'title':les['lesson_title'],'position':li,'content_markdown':content,'topic_keys':[tkey],'questions':qitems})
         subjects.append({'title':subject_title,'position':si,'topics':topics,'lessons':slessons})
@@ -417,7 +417,31 @@ def main():
     report={'total':skipped,'by_reason':skip_reasons,'items':skipped_items}
     with open(SKIPPED_REPORT,'w',encoding='utf-8') as f:
         json.dump(report,f,ensure_ascii=False,indent=1)
-    simulado={'course':COURSE_SLUG,'title':'Simulado SEFAZ PE — questões sem gabarito','description':'Simulado específico do SEFAZ PE com as questões que ficaram sem gabarito no material (sem correção) e as que ficaram com gabarito fora das alternativas. As questões sem alternativas válidas foram excluídas.','total':len(simulado_items),'excluded':skipped-len(simulado_items),'questions':simulado_items}
+    # Questões cujas opções existem numa versão idêntica já incluída (lista vs.
+    # comentário): completa as que ficaram sem alternativas na seção original.
+    included={}
+    for qitem in all_qitems:
+        src=qitem.get('source') or {}
+        key=(norm(qitem.get('statement','')), norm(src.get('exam_title','')))
+        if qitem.get('options'):
+            included.setdefault(key, qitem)
+    recovered=0
+    for item in skipped_items:
+        if item['reason'] not in ('sem gabarito','gabarito fora das alternativas') or item['options']:
+            continue
+        match=included.get((norm(item['statement']), norm(item['label'])))
+        if not match:
+            continue
+        recovered+=1
+        simulado_items.append({
+            'key':f'sefaz-pe-simulado-recovered:{recovered}',
+            'subject':item['subject'],'lesson':item['lesson'],'kind':item['kind'],'number':item['num'],
+            'source_label':item['label'],'source':match.get('source'),
+            'statement':match['statement'],'options':[{'position':i+1,'body':o.get('body','')} for i,o in enumerate(match.get('options',[]))],
+            'no_answer':item['reason']=='sem gabarito','reason':item['reason'],
+            'source_file':item['source'],'pdf_folder':item['pdf_folder'],'pdf_lesson':item['pdf_lesson'],
+        })
+    simulado={'course':COURSE_SLUG,'title':'Simulado SEFAZ PE — questões sem gabarito','description':'Simulado específico do SEFAZ PE com as questões que ficaram sem gabarito no material (sem correção) e as que ficaram com gabarito fora das alternativas. As questões sem alternativas válidas foram excluídas.','total':len(simulado_items),'excluded':skipped-len(simulado_items),'sem_gabarito':sum(1 for q in simulado_items if q['no_answer']),'gabarito_fora':sum(1 for q in simulado_items if not q['no_answer']),'questions':simulado_items}
     with open(SIMULADO_OUT,'w',encoding='utf-8') as f:
         json.dump(simulado,f,ensure_ascii=False,indent=1)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)

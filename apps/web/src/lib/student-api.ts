@@ -157,6 +157,8 @@ export type SefazPeSimulado = {
   description: string;
   total: number;
   excluded: number;
+  sem_gabarito: number;
+  gabarito_fora: number;
   questions: SefazPeSimuladoQuestion[];
 };
 export const getSefazPeSimulado = () => request<SefazPeSimulado>("/api/student/sefaz-pe-simulado");
