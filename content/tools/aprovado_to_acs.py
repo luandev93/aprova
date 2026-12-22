@@ -11,9 +11,11 @@ comentário sobre ela. Este script:
    tópico do edital correspondente, ANTES das questões inéditas;
 3. marca o curso como `teaching_method: QUESTOES_PRIMEIRO`.
 
-Só entram questões de múltipla escolha com 5 alternativas (formato da prova
-IGEDUC), pontuáveis, com gabarito A-E e comentário. Nada é inventado: o que
-não se encaixa fica fora e aparece no relatório.
+Desde 22/12/2026 o curso é do cargo (ACS), com provas de várias bancas: entram
+questões de múltipla escolha com 2 a 5 alternativas e de certo/errado,
+pontuáveis, com gabarito e comentário. As aulas do APROVADO que não têm
+assunto equivalente no curso viram assuntos novos (prioridade COMPLEMENTAR).
+Nada é inventado: o que não se encaixa fica fora e aparece no relatório.
 
 Rodar de novo é seguro: as questões do APROVADO são retiradas e recolocadas,
 mantendo a mesma chave (por id do APROVADO ou, se o id mudou, pelo enunciado).
@@ -63,7 +65,33 @@ def has(text, *words):
 # None = aula do APROVADO fora do edital de ACS.
 # ---------------------------------------------------------------------------
 
+# Assuntos novos de Português (aulas do APROVADO sem assunto equivalente no
+# curso). Posição fixa para a chave e a ordem ficarem estáveis a cada rodada.
+NEW_LESSONS = {
+    "portugues": [
+        ("classes", "Classes de palavras"),
+        ("verbos", "Verbos e vozes verbais"),
+        ("formacao", "Formação de palavras"),
+        ("sintaxe", "Sintaxe"),
+        ("figuras", "Figuras de linguagem"),
+        ("funcoes", "Funções da linguagem"),
+        ("variacao", "Variação linguística"),
+    ],
+    "informatica": [],
+}
+
+
 def route_portugues(aula, text):
+    if aula in (1, 2):
+        return "classes"
+    if aula in (4, 5):
+        return "verbos"
+    if aula == 6:
+        return "formacao"
+    if aula in (7, 8):
+        return "sintaxe"
+    if aula == 15:
+        return "variacao"
     if aula == 0:
         return 1 if has(text, "acent", "oxiton", "paroxiton", "proparoxiton", "hiato", "ditongo", "trema") else 8
     if aula == 3:
@@ -81,7 +109,7 @@ def route_portugues(aula, text):
     if aula == 13:
         if has(text, "figura de linguagem", "metafora", "metonimia", "hiperbole", "ironia", "eufemismo",
                "antitese", "paradoxo", "prosopopeia", "personificacao", "pleonasmo", "onomatopeia", "catacrese", "sinestesia"):
-            return None  # figuras de linguagem não estão no edital de ACS
+            return "figuras"
         return 12
     if aula == 14:
         if has(text, "genero textual", "generos textuais", "tipo textual", "tipos textuais", "tipologia", "dissertativ",
@@ -89,9 +117,9 @@ def route_portugues(aula, text):
             return 13
         if has(text, "funcao da linguagem", "funcoes da linguagem", "funcao referencial", "funcao emotiva",
                "funcao conativa", "funcao poetica", "funcao fatica", "metalinguistic"):
-            return None  # funções da linguagem não estão no edital de ACS
+            return "funcoes"
         return 2
-    return None  # 01, 02, 04-08, 15: conteúdo fora do edital de ACS
+    return None
 
 
 def route_informatica(aula, text):
@@ -166,18 +194,29 @@ def load_aprovado(data_dir, subject):
 def reject_reason(q):
     if q.get("archived") or q.get("excluded"):
         return "arquivada no APROVADO"
-    if q.get("type") != "mc":
-        return {"ce": "certo/errado (formato diferente da prova IGEDUC)", "open": "discursiva", "image": "depende de imagem"}.get(q.get("type"), "tipo " + str(q.get("type")))
+    kind = q.get("type")
+    if kind not in ("mc", "ce"):
+        return {"open": "discursiva", "image": "depende de imagem"}.get(kind, "tipo " + str(kind))
     alts = q.get("alternatives") or []
-    if len(alts) != 5:
-        return f"{len(alts)} alternativas (a prova de ACS tem 5)"
-    if [a.get("id") for a in alts] != list(LETTERS):
+    if kind == "ce":
+        if [a.get("id") for a in alts] != ["CERTO", "ERRADO"]:
+            return "certo/errado sem as duas opções"
+        if not q.get("scorable") or q.get("gabarito") not in ("CERTO", "ERRADO"):
+            return "sem gabarito confirmado"
+        if not norm(q.get("comment")):
+            return "sem comentário"
+        if not norm(q.get("statement")):
+            return "sem enunciado"
+        return None
+    if not 2 <= len(alts) <= 5:
+        return f"{len(alts)} alternativas"
+    if [a.get("id") for a in alts] != list(LETTERS[: len(alts)]):
         return "alternativas fora da ordem A-E"
     if any(not norm(a.get("text")) for a in alts):
         return "alternativa sem texto"
     if q.get("imageOnly"):
         return "depende de imagem"
-    if not q.get("scorable") or q.get("gabarito") not in LETTERS:
+    if not q.get("scorable") or q.get("gabarito") not in LETTERS[: len(alts)]:
         return "sem gabarito confirmado"
     if not norm(q.get("comment")):
         return "sem comentário"
@@ -189,6 +228,7 @@ def reject_reason(q):
 ALT_MARK = re.compile(r"\(([a-eA-E])\)\s*")
 TRAILING_KEY = re.compile(r"[\s(]*(?:gabarito[:\s]*)?(?:letra|alternativa)\s*[A-E][)\s]*\.?\s*$", re.IGNORECASE)
 GABARITO_HEADER = "**Gabarito: letra "
+GABARITO_PREFIX = "**Gabarito: "
 # Frases de macete/dica já escritas no comentário de origem (nada é inventado).
 TIP_SENTENCE = re.compile(
     r"(?:(?<=^)|(?<=[.!?]\s))((?:Macete|Dica|Bizu|Cuidado|Aten[cç][aã]o|Lembre-se|Pegadinha|Fique atento|Memorize)\b[^.!?]*[.!?])"
@@ -200,9 +240,11 @@ def aula_comment(explanation, options):
     gabarito no topo, explicação em parágrafos e, quando o comentário analisa
     alternativa por alternativa, uma lista "Análise das alternativas"."""
     text = (explanation or "").strip()
-    if not text or text.startswith(GABARITO_HEADER):
+    if not text or text.startswith(GABARITO_PREFIX):
         return text
-    correct = next(LETTERS[o["position"] - 1] for o in options if o["is_correct"])
+    true_false = [o["body"] for o in options] == ["Certo", "Errado"]
+    correct_option = next(o for o in options if o["is_correct"])
+    header = f"{GABARITO_PREFIX}{correct_option['body']}.**" if true_false else f"{GABARITO_HEADER}{LETTERS[correct_option['position'] - 1]}.**"
     marks = list(ALT_MARK.finditer(text))
     intro, items = text, []
     if len(marks) >= 3:
@@ -248,7 +290,7 @@ def aula_comment(explanation, options):
         if len(lettered) >= 2:
             items = [f"- **{p[0]})** {p[2:].strip()}" for p in lettered]
             paragraphs = [p for p in paragraphs if p not in lettered]
-    parts = [f"{GABARITO_HEADER}{correct}.**"]
+    parts = [header]
     if paragraphs:
         # Padrão do LUAN: o comentário traz a regra, o porquê da resposta.
         parts.append("### Regra\n" + paragraphs[0])
@@ -278,14 +320,21 @@ def convert(q, key, topic_key):
     if src.get("year"):
         source["exam_year"] = src["year"]
     source["definitive_answer"] = q["gabarito"]
+    if q.get("type") == "ce":
+        options = [
+            {"position": 1, "body": "Certo", "is_correct": q["gabarito"] == "CERTO"},
+            {"position": 2, "body": "Errado", "is_correct": q["gabarito"] == "ERRADO"},
+        ]
+    else:
+        options = [
+            {"position": i + 1, "body": a["text"].strip(), "is_correct": a["id"] == q["gabarito"]}
+            for i, a in enumerate(q["alternatives"])
+        ]
     return {
         "key": key,
         "statement": q["statement"].strip(),
         "explanation": q["comment"].strip(),
-        "options": [
-            {"position": i + 1, "body": a["text"].strip(), "is_correct": a["id"] == q["gabarito"]}
-            for i, a in enumerate(q["alternatives"])
-        ],
+        "options": options,
         "source": source,
         "difficulty": "MEDIO",
         "review_status": "VALIDADA",
@@ -305,8 +354,10 @@ def main():
     slug = manifest["course"]["slug"]
 
     manifest["course"]["teaching_method"] = "QUESTOES_PRIMEIRO"
+    # Curso do cargo, com questões de várias bancas (LUAN, 22/12/2026).
+    manifest["course"]["title"] = "Preparação ACS"
     manifest["course"]["description"] = (
-        "Questões de provas anteriores com comentário, organizadas pelo Edital nº 001/2026 de Trindade/PE: "
+        "Questões de provas anteriores de várias bancas, com comentário em formato de aula: "
         "Português, Informática, Conhecimentos Profissionais de ACS e Saúde Pública."
     )
 
@@ -365,18 +416,43 @@ def main():
     for akey, (title, router) in SUBJECTS.items():
         subject = next(s for s in manifest["subjects"] if s["title"] == title)
         lessons = {l["position"]: l for l in subject["lessons"]}
+        # Assuntos novos: posição fixa depois dos assuntos do edital.
+        new_pos = {}
+        base = 100
+        for i, (nkey, ntitle) in enumerate(NEW_LESSONS.get(akey, [])):
+            topic_key = f"aprovado-{akey}-{nkey}"
+            if not any(t["key"] == topic_key for t in subject["topics"]):
+                subject["topics"].append({"key": topic_key, "title": ntitle, "position": 200 + i, "priority": "COMPLEMENTAR"})
+            existing = next((l for l in subject["lessons"] if l["title"] == ntitle), None)
+            pos = existing["position"] if existing else base + i
+            new_pos[nkey] = pos
+            if not existing:
+                lessons[pos] = {
+                    "title": ntitle,
+                    "position": pos,
+                    "content_markdown": f"# {ntitle}\n\nQuestões de provas anteriores de várias bancas, com comentário.",
+                    "topic_keys": [topic_key],
+                    "questions": [],
+                }
         incoming = collections.defaultdict(list)
         outside = collections.Counter()
-        for aula, aula_title, q in load_aprovado(args.aprovado_data, akey):
+        rows = [(*row, index) for index, row in enumerate(load_aprovado(args.aprovado_data, akey))]
+        current_ids = {f"aprovado:{q['id']}" for _, _, q, _ in rows}
+        # Questões que já estão no curso primeiro: numa repetição (mesma
+        # questão em duas aulas do APROVADO), fica a que já tem progresso salvo.
+        rows.sort(key=lambda r: 0 if f"aprovado:{r[2]['id']}" in previous_keys else 1)
+        for aula, aula_title, q, index in rows:
             reason = reject_reason(q)
             if reason:
                 rejected[f"{akey}: {reason}"] += 1
                 continue
             target = router(aula, q["statement"] + " " + q.get("comment", ""))
+            if isinstance(target, str):
+                target = new_pos[target]
             if target is None:
                 outside[f"aula {aula:02d} {aula_title}"] += 1
                 continue
-            ident = identity(q["statement"], [a["text"] for a in q["alternatives"]])
+            ident = identity(q["statement"], [a["text"] for a in (q.get("alternatives") or [])])
             if ident in seen_statements:
                 rejected[f"{akey}: questão repetida"] += 1
                 continue
@@ -386,24 +462,30 @@ def main():
                 # O id do APROVADO mudou (aula renumerada): reaproveita a chave
                 # antiga pelo enunciado, para não perder o progresso salvo.
                 old = statement_to_key.get(norm(q["statement"]))
-                if old and old not in used_keys:
+                if old and old not in used_keys and old not in current_ids:
                     key = old
             if key in used_keys:
                 rejected[f"{akey}: chave repetida"] += 1
                 continue
             used_keys.add(key)
             lesson = lessons[target]
-            incoming[target].append(convert(q, key, lesson["topic_keys"][0]))
+            incoming[target].append((index, convert(q, key, lesson["topic_keys"][0])))
         per_lesson = {}
         for pos, lesson in sorted(lessons.items()):
-            past = incoming.get(pos, [])
+            # Ordem do material do APROVADO, igual a cada rodada.
+            past = [q for _, q in sorted(incoming.get(pos, []), key=lambda item: item[0])]
             lesson["questions"] = past + lesson["questions"]
+            if lesson not in subject["lessons"] and lesson["questions"]:
+                subject["lessons"].append(lesson)
             per_lesson[lesson["title"]] = {
                 "provas_anteriores": len(past),
                 "oficiais_outra_banca": sum(1 for q in past if q["source"]["source_type"] == "OFICIAL_OUTRA_BANCA"),
                 "ineditas_aprova": len(lesson["questions"]) - len(past),
             }
-        report["subjects"][title] = per_lesson
+        # Assunto novo que ficou sem questão não entra (o importador exige ao menos uma).
+        subject["lessons"] = [l for l in subject["lessons"] if l["questions"]]
+        subject["lessons"].sort(key=lambda l: l["position"])
+        report["subjects"][title] = {k: v for k, v in per_lesson.items() if any(l["title"] == k for l in subject["lessons"])}
         report["aprovado_lessons_outside_acs_edital"][akey] = dict(sorted(outside.items()))
 
     for s in manifest["subjects"]:

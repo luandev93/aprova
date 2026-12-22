@@ -112,9 +112,29 @@ func TestValidateAcceptsLegacyV2Payload(t *testing.T) {
 
 func TestValidateRejectsWrongOptionCount(t *testing.T) {
 	payload := validPayload()
-	payload.Subjects[0].Lessons[0].Questions[0].Options = payload.Subjects[0].Lessons[0].Questions[0].Options[:4]
+	payload.Subjects[0].Lessons[0].Questions[0].Options = payload.Subjects[0].Lessons[0].Questions[0].Options[:1]
 	if err := Validate(payload); err == nil {
 		t.Fatal("expected option-count validation error")
+	}
+	legacy := validV2Payload()
+	legacy.Subjects[0].Lessons[0].Questions[0].Options = legacy.Subjects[0].Lessons[0].Questions[0].Options[:4]
+	if err := Validate(legacy); err == nil {
+		t.Fatal("expected v2 to keep requiring 5 alternatives")
+	}
+}
+
+// Schema v3 aceita provas de várias bancas: 4 alternativas e certo/errado.
+func TestValidateV3AcceptsFourOptionsAndTrueFalse(t *testing.T) {
+	for _, n := range []int{2, 4} {
+		payload := validPayload()
+		q := &payload.Subjects[0].Lessons[0].Questions[0]
+		q.Options = q.Options[:n]
+		for i := range q.Options {
+			q.Options[i].IsCorrect = i == 0
+		}
+		if err := Validate(payload); err != nil {
+			t.Fatalf("v3 with %d alternatives rejected: %v", n, err)
+		}
 	}
 }
 

@@ -38,9 +38,8 @@ const compiled = new Module(path.join(webRoot, "tests", "carousel-bundle.cjs"));
 compiled.filename = path.join(webRoot, "tests", "carousel-bundle.cjs");
 compiled.paths = Module._nodeModulePaths(webRoot);
 compiled._compile(bundle.outputFiles[0].text, compiled.filename);
-const { CoursePage, SubjectPage, QuestionCarousel } = compiled.exports;
+const { CoursePage, SubjectPage } = compiled.exports;
 
-const result = (position) => ({correct:position===2,selected_position:position,correct_option_position:2,explanation:"Explicação confirmada pelo servidor."});
 const question = (id) => ({id,statement:`Questão ${id}`,source:{type:"OFICIAL_OUTRA_BANCA",board:null,organization:"BANCA",exam_title:null,exam_year:2020,question_ref:null},answer:null,options:[1,2,3,4,5].map(position=>({id:`${id}-${position}`,position,body:`Alternativa ${position}`}))});
 const lesson = (id, title, questions) => ({id,title,position:1,content_markdown:"Texto antigo da aula",completed:false,questions});
 let course, posts, completes;
