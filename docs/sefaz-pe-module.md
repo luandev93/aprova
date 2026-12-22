@@ -72,10 +72,3 @@
 - Recomendação: manter as 2.113 fora do banco corrigível; se houver interesse,
   criar um modo de "simulado sem correção" ou uma lista de questões sem gabarito.
 
-## Simulado específico SEFAZ PE
-
-- Base em `content/sefaz-pe/simulado-sem-correcao.json`: **1.638 questões** — 1.541 sem gabarito + 97 com gabarito fora das alternativas. 67 das 642 sem alternativas foram recuperadas por correspondência com a versão já incluída. Ficaram de fora 1.314 (575 sem gabarito e sem alternativas, 705 com opções fora de 2-5, 34 de enunciado/rótulo).
-- O arquivo não fica em `public/`: a API o embute no binário e serve em `GET /api/student/sefaz-pe-simulado` somente para usuário autenticado com acesso ao módulo `sefaz-pe` (não exige curso publicado, para permitir a prévia). Sem login: 401; sem módulo: 403.
-- Tela em `/simulados/sefaz-pe` com filtro de matéria, quantidade (10/20/30/50/80/todas) e carrossel **sem correção**; o resumo mostra respondidas/puladas/não respondidas, sem acerto/erro/desempenho. Link no topo de `/simulados`.
-- Testes: `TestSefazPeSimuladoRequiresModule` (401/403/200, total 1.638 e excluídas 1.314); `tsc`, lint (2 warnings pré-existentes), 5 `topic-study` e 10 de persistência passaram.
-- Layout ainda provisório: o `rascunho.jpeg` citado pelo LUAN não foi localizado no Drive acessível (Meu Drive com 28 itens sem ele, pasta “Projeto sem título” com 404, busca/recentes sem carregar). Pendente o link/anexo para aplicar o desenho.

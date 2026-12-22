@@ -136,29 +136,4 @@ export const submitMockExamAnswer = (examId: string, questionId: string, optionP
 export const submitMockExam = (examId: string) =>
   request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });
 
-export type SefazPeSimuladoSource = {
-  source_type: QuestionSourceType;
-  board: string | null;
-  organization: string | null;
-  exam_year: number | null;
-  question_ref: string | null;
-};
-export type SefazPeSimuladoQuestion = {
-  key: string;
-  subject: string;
-  lesson: string;
-  statement: string;
-  options: { position: number; body: string }[];
-  source: SefazPeSimuladoSource | null;
-  no_answer: boolean;
-};
-export type SefazPeSimulado = {
-  title: string;
-  description: string;
-  total: number;
-  excluded: number;
-  sem_gabarito: number;
-  gabarito_fora: number;
-  questions: SefazPeSimuladoQuestion[];
-};
-export const getSefazPeSimulado = () => request<SefazPeSimulado>("/api/student/sefaz-pe-simulado");
+;
