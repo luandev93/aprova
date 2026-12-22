@@ -10,12 +10,16 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 02 (CP): 40 questões — **comentado**, 0 erros, 7 avisos.
 - Lote 03 (CP): 40 questões — **comentado**, 0 erros, 10 avisos.
 - Lote 04 (CP): 40 questões — **comentado**, 0 erros, 13 avisos.
-- Lote 05 (CP): 6 questões — aguardando comentários.
+- Lote 05 (CP): 6 questões — **comentado**, 0 erros, 2 avisos.
 - Lote 06 (SP): 38 questões — aguardando comentários.
 
 ### Decisão sobre Demerval Lobão-PI 2017
 O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O LUAN decidiu **excluir o certame**. As 80 questões foram marcadas com a flag `texto_corrompido`, o gerador passou a bloqueá-las e os lotes 02-06 foram regenerados sem elas.
 Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6 e o 06 com 38.
+
+### Avisos do lote 05
+- `fms-teresina-pi-2009:acs:45` — texto quebrado: a alternativa E termina com o fragmento "12 Prefeitura Municipal de Teresina/Fundação Municipal de Saúde – Cargo: Agente Comunitário de Saúde".
+- `fms-teresina-pi-2009:acs:49` — conferir gabarito: no nível federal, a direção do SUS é do Ministério da Saúde (alternativa B); os Conselhos de Saúde são controle social, não gestão. O gabarito oficial é C.
 
 ### Avisos do lote 04
 - `bom-jesus-pi-2015:acs:25` — conferir gabarito: o enunciado mistura universalidade e equidade; "as necessidades variam" aponta para equidade, mas a banca deu universalidade.
@@ -64,6 +68,7 @@ Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20,
 - Lote 02: conferido; PNTN entre o 3º e o 5º dia, NASF substituído por eMulti e novo cofinanciamento federal da APS (2024) foram sinalizados. Nenhuma dúvida de gabarito.
 - Lote 03: conferido; PNTN, tetravalente → pentavalente, BCG sem cicatriz e aposentadoria por invalidez → incapacidade permanente foram sinalizados. Três dúvidas de gabarito listadas abaixo.
 - Lote 04: conferido; SIAB substituído, Decreto 3.189/1999 histórico, separação de filhos de hansenianos não indicada e calendário vacinal aos 2 meses atualizado foram sinalizados. Cinco dúvidas de gabarito listadas abaixo.
+- Lote 05: conferido; única dúvida é o comando federal do SUS (Ministério da Saúde x Conselhos de Saúde).
 
 ### "Conferir gabarito"
 - `luis-correia-pi-2016:acs:43` — o PNTN é o teste do pezinho; "orelhinha" e "olhinho" são triagens neonatais distintas; atualmente a triagem neonatal inclui o "coraçãozinho".
@@ -74,15 +79,16 @@ Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20,
 - `bom-jesus-pi-2015:acs:40` — a alternativa B também é situação de adiamento da vacinação.
 - `bom-jesus-pi-2015:acs:45` — nuliparidade não é fator de risco reconhecido pelo INCA.
 - `fms-teresina-pi-2009:acs:31` — a poliomielite não é transmitida pelo ar; a transmissão é fecal-oral.
+- `fms-teresina-pi-2009:acs:49` — a direção federal do SUS é do Ministério da Saúde (alternativa B); os Conselhos de Saúde são controle social, não gestão.
 
 ### Próximo comando
 ```bash
 cd /mnt/ssd/work/copese-acs
-python3 scripts/copese/validar_lote.py 05
+python3 scripts/copese/validar_lote.py 06
 ```
 
 ### A fazer na Etapa 1
-- [ ] Comentar lote 05 (CP).
+- [ ] Comentar lote 06 (SP).
 - [ ] Comentar lote 06 (SP).
 - [ ] Fazer a revisão de saúde separada nos lotes restantes (norma oficial vigente e aderência do gabarito).
 - [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
