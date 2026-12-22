@@ -53,7 +53,7 @@ func validPayload() Payload {
 	question.TopicKeys = []string{"topico-1"}
 	return Payload{
 		SchemaVersion: CurrentSchemaVersion,
-		Course: Course{Title: "Curso", Slug: "curso"},
+		Course:        Course{Title: "Curso", Slug: "curso"},
 		Subjects: []Subject{{
 			Title:    "Disciplina",
 			Position: 1,
@@ -72,7 +72,7 @@ func validPayload() Payload {
 func validV2Payload() Payload {
 	return Payload{
 		SchemaVersion: 2,
-		Course: Course{Title: "Curso V2", Slug: "curso-v2"},
+		Course:        Course{Title: "Curso V2", Slug: "curso-v2"},
 		Subjects: []Subject{{
 			Title: "Disciplina", Position: 1,
 			Lessons: []Lesson{{Title: "Aula", Position: 1, ContentMarkdown: "Teoria", Questions: []Question{validQuestion()}}},
@@ -83,7 +83,7 @@ func validV2Payload() Payload {
 func validV1Payload() Payload {
 	return Payload{
 		SchemaVersion: 1,
-		Course: Course{Title: "Curso V1", Slug: "curso-v1"},
+		Course:        Course{Title: "Curso V1", Slug: "curso-v1"},
 		Subjects: []Subject{{
 			Title:     "Disciplina",
 			Position:  1,
@@ -171,11 +171,21 @@ func TestValidateRejectsEmptyLessonContent(t *testing.T) {
 	}
 }
 
-func TestValidateRejectsLessonWithoutQuestions(t *testing.T) {
+func TestValidateRejectsLessonWithoutQuestionsInQuestionFirstCourse(t *testing.T) {
 	payload := validPayload()
+	payload.Course.TeachingMethod = "QUESTOES_PRIMEIRO"
 	payload.Subjects[0].Lessons[0].Questions = nil
 	if err := Validate(payload); err == nil {
 		t.Fatal("expected lesson-question validation error")
+	}
+}
+
+func TestValidateAcceptsTheoryOnlyLessonInLessonFirstCourse(t *testing.T) {
+	payload := validPayload()
+	payload.Course.TeachingMethod = "AULA_PRIMEIRO"
+	payload.Subjects[0].Lessons[0].Questions = nil
+	if err := Validate(payload); err != nil {
+		t.Fatalf("lesson-first theory-only lesson rejected: %v", err)
 	}
 }
 

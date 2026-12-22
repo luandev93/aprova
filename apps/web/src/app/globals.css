@@ -291,3 +291,14 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
   .topbar .aprova-wordmark svg{width:24px;height:auto}
   .topbar .aprova-wordmark>span{font-size:clamp(11px,3.4vw,15px) !important;letter-spacing:.02em}
 }
+
+/* Disciplinas em cards quando o curso tem muitas matérias (SEFAZ PE). */
+.subject-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-top:20px}
+.subject-card{display:flex;flex-direction:column;align-items:stretch;width:100%;height:100%;padding:14px;font:inherit;color:inherit;text-align:left;text-decoration:none;cursor:pointer;appearance:none}
+.subject-card.is-active{border-color:var(--primary);box-shadow:0 0 0 2px var(--primary-soft),var(--shadow)}
+.subject-card .course-icon{margin-bottom:0}
+.subject-card__title{display:block;margin-top:10px;font-size:14px;font-weight:800;line-height:1.3}
+.subject-card__meta{display:block;margin-top:4px;color:var(--muted);font-size:11.5px}
+.subject-card__progress{display:block;margin-top:10px}
+.subject-card .progress-bar{height:8px}
+@media(max-width:600px){.subject-cards{grid-template-columns:1fr}}

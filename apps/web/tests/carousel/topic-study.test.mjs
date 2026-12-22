@@ -115,4 +115,24 @@ await test("Matéria: mesma lista de assuntos e conclusão automática",async()=
   assert.deepEqual(completes,[["PUT","l-orto"]]);
 });
 
+await test("Curso com muitas disciplinas troca a barra horizontal por cards",async()=>{
+  course = {
+    ...course,
+    teaching_method: "AULA_PRIMEIRO",
+    subjects: Array.from({length: 7}, (_, i) => ({
+      id: `subject-${i + 1}`,
+      title: `Disciplina ${i + 1}`,
+      position: i + 1,
+      lessons: [lesson(`l-card-${i + 1}`, `Aula ${i + 1}`, [question(`q-card-${i + 1}`)])],
+    })),
+  };
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  assert.equal(container.querySelectorAll(".subject-cards").length, 1, "cards presentes");
+  assert.equal(container.querySelectorAll(".subject-tabs").length, 0, "sem barra horizontal");
+  assert.equal(container.querySelectorAll(".subject-card").length, 7, "uma disciplina por card");
+  await click(container.querySelectorAll(".subject-card")[6]);
+  assert.ok(container.textContent.includes("Aula 7"), "card escolhe a disciplina");
+  assert.ok(container.querySelectorAll('[role="tab"]').length === 7, "cards seguem acessíveis como abas");
+});
+
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);

@@ -52,14 +52,14 @@ type Question struct {
 	// Key is the question's stable identity across edits, reorders and
 	// regenerations. Required for -sync; never reuse a key for a different
 	// question. See docs/conteudo-edicao-sem-perder-progresso.md.
-	Key         string   `json:"key,omitempty"`
-	Statement   string   `json:"statement"`
-	Explanation string   `json:"explanation"`
-	Options     []Option `json:"options"`
-	Source      *Source  `json:"source,omitempty"`
-	Difficulty  string   `json:"difficulty,omitempty"`
-	ReviewStatus string  `json:"review_status,omitempty"`
-	TopicKeys   []string `json:"topic_keys,omitempty"`
+	Key          string   `json:"key,omitempty"`
+	Statement    string   `json:"statement"`
+	Explanation  string   `json:"explanation"`
+	Options      []Option `json:"options"`
+	Source       *Source  `json:"source,omitempty"`
+	Difficulty   string   `json:"difficulty,omitempty"`
+	ReviewStatus string   `json:"review_status,omitempty"`
+	TopicKeys    []string `json:"topic_keys,omitempty"`
 }
 
 type Topic struct {
@@ -159,26 +159,46 @@ func Validate(payload Payload) error {
 				topicPositions := map[int32]struct{}{}
 				for ti, topic := range subject.Topics {
 					tpref := fmt.Sprintf("%s.topics[%d]", prefix, ti)
-					if err := validateRequired(tpref+".key", topic.Key); err != nil { return err }
-					if err := validateRequired(tpref+".title", topic.Title); err != nil { return err }
-					if topic.Position < 1 { return fmt.Errorf("%s.position must be >= 1", tpref) }
-					if topic.Priority != "" && topic.Priority != "OFICIAL" && topic.Priority != "COMPLEMENTAR" { return fmt.Errorf("%s.priority must be OFICIAL or COMPLEMENTAR", tpref) }
-					if _, ok := topicKeys[topic.Key]; ok { return fmt.Errorf("duplicate topic key %q in %s", topic.Key, prefix) }
-					if _, ok := topicPositions[topic.Position]; ok { return fmt.Errorf("duplicate topic position %d in %s", topic.Position, prefix) }
+					if err := validateRequired(tpref+".key", topic.Key); err != nil {
+						return err
+					}
+					if err := validateRequired(tpref+".title", topic.Title); err != nil {
+						return err
+					}
+					if topic.Position < 1 {
+						return fmt.Errorf("%s.position must be >= 1", tpref)
+					}
+					if topic.Priority != "" && topic.Priority != "OFICIAL" && topic.Priority != "COMPLEMENTAR" {
+						return fmt.Errorf("%s.priority must be OFICIAL or COMPLEMENTAR", tpref)
+					}
+					if _, ok := topicKeys[topic.Key]; ok {
+						return fmt.Errorf("duplicate topic key %q in %s", topic.Key, prefix)
+					}
+					if _, ok := topicPositions[topic.Position]; ok {
+						return fmt.Errorf("duplicate topic position %d in %s", topic.Position, prefix)
+					}
 					topicKeys[topic.Key], topicPositions[topic.Position] = struct{}{}, struct{}{}
 				}
 				for ti, topic := range subject.Topics {
 					if topic.ParentKey != "" {
-						if _, ok := topicKeys[topic.ParentKey]; !ok { return fmt.Errorf("%s.topics[%d].parent_key references unknown topic %q", prefix, ti, topic.ParentKey) }
-						if topic.ParentKey == topic.Key { return fmt.Errorf("%s.topics[%d] cannot be its own parent", prefix, ti) }
+						if _, ok := topicKeys[topic.ParentKey]; !ok {
+							return fmt.Errorf("%s.topics[%d].parent_key references unknown topic %q", prefix, ti, topic.ParentKey)
+						}
+						if topic.ParentKey == topic.Key {
+							return fmt.Errorf("%s.topics[%d] cannot be its own parent", prefix, ti)
+						}
 					}
 				}
 				parents := map[string]string{}
-				for _, topic := range subject.Topics { parents[topic.Key] = topic.ParentKey }
+				for _, topic := range subject.Topics {
+					parents[topic.Key] = topic.ParentKey
+				}
 				for key := range parents {
 					seen := map[string]bool{}
 					for current := key; current != ""; current = parents[current] {
-						if seen[current] { return fmt.Errorf("%s.topics contains a parent cycle involving %q", prefix, current) }
+						if seen[current] {
+							return fmt.Errorf("%s.topics contains a parent cycle involving %q", prefix, current)
+						}
 						seen[current] = true
 					}
 				}
@@ -202,11 +222,15 @@ func Validate(payload Payload) error {
 					return fmt.Errorf("duplicate lesson position %d in %s", lesson.Position, prefix)
 				}
 				lessonPositions[lesson.Position] = struct{}{}
-				if len(lesson.Questions) == 0 {
+				// Aula-primeiro courses (teoria + banco) admit a lesson with no
+				// question bank. The question-first method still requires questions.
+				if len(lesson.Questions) == 0 && payload.Course.TeachingMethod == "QUESTOES_PRIMEIRO" {
 					return fmt.Errorf("%s must contain at least one question", lpref)
 				}
 				if payload.SchemaVersion == 3 {
-					if err := validateTopicKeys(lpref+".topic_keys", lesson.TopicKeys, topicKeys); err != nil { return err }
+					if err := validateTopicKeys(lpref+".topic_keys", lesson.TopicKeys, topicKeys); err != nil {
+						return err
+					}
 				}
 				for qi, question := range lesson.Questions {
 					minOptions := 5
@@ -230,7 +254,9 @@ func Validate(payload Payload) error {
 					}
 					if payload.SchemaVersion == 3 {
 						qpref := fmt.Sprintf("%s.questions[%d]", lpref, qi)
-						if err := validateV3Question(qpref, question, topicKeys); err != nil { return err }
+						if err := validateV3Question(qpref, question, topicKeys); err != nil {
+							return err
+						}
 					}
 				}
 			}
@@ -252,25 +278,39 @@ func Validate(payload Payload) error {
 }
 
 func validateTopicKeys(field string, keys []string, known map[string]struct{}) error {
-	if len(keys) == 0 { return fmt.Errorf("%s must contain at least one topic key", field) }
+	if len(keys) == 0 {
+		return fmt.Errorf("%s must contain at least one topic key", field)
+	}
 	seen := map[string]struct{}{}
 	for _, key := range keys {
-		if _, ok := known[key]; !ok { return fmt.Errorf("%s references unknown topic %q", field, key) }
-		if _, ok := seen[key]; ok { return fmt.Errorf("%s contains duplicate topic %q", field, key) }
+		if _, ok := known[key]; !ok {
+			return fmt.Errorf("%s references unknown topic %q", field, key)
+		}
+		if _, ok := seen[key]; ok {
+			return fmt.Errorf("%s contains duplicate topic %q", field, key)
+		}
 		seen[key] = struct{}{}
 	}
 	return nil
 }
 
 func validateV3Question(prefix string, question Question, topics map[string]struct{}) error {
-	if question.Source == nil { return fmt.Errorf("%s.source is required", prefix) }
-	validSource := map[string]bool{"OFICIAL_IGEDUC":true,"OFICIAL_OUTRA_BANCA":true,"INEDITA_APROVA_VALIDADA":true,"LEGADO_NAO_OFICIAL":true}
-	if !validSource[question.Source.SourceType] { return fmt.Errorf("%s.source.source_type is invalid", prefix) }
+	if question.Source == nil {
+		return fmt.Errorf("%s.source is required", prefix)
+	}
+	validSource := map[string]bool{"OFICIAL_IGEDUC": true, "OFICIAL_OUTRA_BANCA": true, "INEDITA_APROVA_VALIDADA": true, "LEGADO_NAO_OFICIAL": true}
+	if !validSource[question.Source.SourceType] {
+		return fmt.Errorf("%s.source.source_type is invalid", prefix)
+	}
 	if question.Source.SourceType != "INEDITA_APROVA_VALIDADA" && strings.TrimSpace(question.Source.QuestionRef) == "" && strings.TrimSpace(question.Source.SourceURL) == "" {
 		return fmt.Errorf("%s.source requires question_ref or source_url", prefix)
 	}
-	if question.Difficulty != "FACIL" && question.Difficulty != "MEDIO" && question.Difficulty != "DIFICIL" { return fmt.Errorf("%s.difficulty is invalid", prefix) }
-	if question.ReviewStatus != "PENDENTE" && question.ReviewStatus != "VALIDADA" && question.ReviewStatus != "BLOQUEADA" { return fmt.Errorf("%s.review_status is invalid", prefix) }
+	if question.Difficulty != "FACIL" && question.Difficulty != "MEDIO" && question.Difficulty != "DIFICIL" {
+		return fmt.Errorf("%s.difficulty is invalid", prefix)
+	}
+	if question.ReviewStatus != "PENDENTE" && question.ReviewStatus != "VALIDADA" && question.ReviewStatus != "BLOQUEADA" {
+		return fmt.Errorf("%s.review_status is invalid", prefix)
+	}
 	return validateTopicKeys(prefix+".topic_keys", question.TopicKeys, topics)
 }
 
@@ -438,7 +478,10 @@ func ImportWithOptions(ctx context.Context, pool *pgxpool.Pool, payload Payload,
 					var parentID any
 					if topic.ParentKey != "" {
 						id, ok := topicIDs[topic.ParentKey]
-						if !ok { next = append(next, topic); continue }
+						if !ok {
+							next = append(next, topic)
+							continue
+						}
 						parentID = id
 					}
 					var topicID uuid.UUID
@@ -452,7 +495,9 @@ func ImportWithOptions(ctx context.Context, pool *pgxpool.Pool, payload Payload,
 					stats.Topics++
 					progress = true
 				}
-				if !progress { return Stats{}, fmt.Errorf("topic hierarchy for subject %q contains a cycle", subject.Title) }
+				if !progress {
+					return Stats{}, fmt.Errorf("topic hierarchy for subject %q contains a cycle", subject.Title)
+				}
 				pending = next
 			}
 		}

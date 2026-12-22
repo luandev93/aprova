@@ -12,7 +12,7 @@ import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { BranchProgress, isQuestionsFirst, isTopicDone, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
 import { TopicStudy } from "@/components/topic-study";
-import { SubjectIcon } from "@/components/subject-icon";
+import { SubjectNavigation } from "@/components/subject-navigation";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage } from "@/lib/errors";
@@ -488,26 +488,13 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         </>
       ) : (
         <>
-          <div className="subject-tabs" role="tablist" aria-label="Disciplinas do curso">
-            {course.subjects.map((subject) => {
-              const total = subject.lessons.length;
-              const done = subject.lessons.filter((l) => completedIds.has(l.id)).length;
-              return (
-                <button
-                  key={subject.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={subject.id === activeSubject?.id}
-                  className={subject.id === activeSubject?.id ? "subject-tab active" : "subject-tab"}
-                  onClick={() => selectSubject(subject.id, subject.lessons[0]?.id ?? "")}
-                >
-                  <SubjectIcon title={subject.title} size={16} />
-                  {subject.title}
-                  <span className="subject-tab-count">{done}/{total}</span>
-                </button>
-              );
-            })}
-          </div>
+          <SubjectNavigation
+            subjects={course.subjects}
+            activeId={activeSubject?.id}
+            onSelect={(id) => selectSubject(id, course.subjects.find((s) => s.id === id)?.lessons[0]?.id ?? "")}
+            ariaLabel="Disciplinas do curso"
+            itemLabel="aulas"
+          />
 
           {activeSubject && (
             <>
