@@ -26,11 +26,20 @@ export function subjectQuestionProgress(subject: SubjectProgress) {
   return Math.min(100, Math.max(0, (Math.min(answered, subject.total_questions) / subject.total_questions) * 100));
 }
 
-/** Progresso do módulo pelas questões respondidas, com o peso de cada matéria. */
+/**
+ * Progresso do módulo pelas questões respondidas: total respondido sobre o
+ * total de questões, sem peso por matéria (curso de várias bancas, sem edital
+ * único; decisão do LUAN em 22/12/2026).
+ */
 export function moduleQuestionProgress(subjects: SubjectProgress[]) {
-  if (subjects.length === 0) return 0;
-  const weights = subjectWeights(subjects);
-  return Math.min(100, Math.max(0, subjects.reduce((sum, subject, index) => sum + subjectQuestionProgress(subject) * weights[index] / 100, 0)));
+  let answered = 0;
+  let total = 0;
+  for (const subject of subjects) {
+    const done = subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers);
+    total += Math.max(0, subject.total_questions);
+    answered += Math.min(Math.max(0, done), Math.max(0, subject.total_questions));
+  }
+  return total > 0 ? Math.min(100, Math.max(0, (answered / total) * 100)) : 0;
 }
 
 export function moduleLessonProgress(subjects: SubjectProgress[]) {

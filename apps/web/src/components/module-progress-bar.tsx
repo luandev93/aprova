@@ -74,7 +74,7 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
                 <strong style={{ overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                   {shortTitle(subject.title)}
                 </strong>
-                <span style={{ color: "var(--muted)", fontSize: 11 }}>Peso {weight}%</span>
+                {!questionsFirst && <span style={{ color: "var(--muted)", fontSize: 11 }}>Peso {weight}%</span>}
               </div>
               {questionsFirst && (
                 <div style={{ fontSize: 10.5, color: "var(--muted)", marginBottom: 4 }}>
@@ -89,7 +89,7 @@ export function ModuleProgressBar({ subjects, activityProgress = false }: { subj
               )}
               <div
                 role="img"
-                aria-label={shortTitle(subject.title) + ": " + done + unit + " (peso " + weight + "% do edital)"}
+                aria-label={shortTitle(subject.title) + ": " + done + unit + (questionsFirst ? "" : " (peso " + weight + "% do edital)")}
                 title={done + unit}
                 style={{ height: 22, borderRadius: 8, background: "var(--primary-soft)", overflow: "hidden", position: "relative" }}
               >
