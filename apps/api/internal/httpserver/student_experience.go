@@ -55,6 +55,10 @@ type studentSubjectProgress struct {
 	QuestionsPercent float64 `json:"questions_percent"`
 	ProgressPercent  float64 `json:"progress_percent"`
 	Completed        bool    `json:"completed"`
+	// TeachingMethod of the subject's course. In QUESTOES_PRIMEIRO (Método
+	// APROVADO) there is no lesson before the questions, so progress is the
+	// share of answered questions and an assunto completes by itself.
+	TeachingMethod string `json:"teaching_method"`
 }
 type studentTopicPerformanceItem struct {
 	SubjectTitle string `json:"subject_title"`
@@ -158,7 +162,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			moduleID = &id
 		}
 		rows, err := pool.Query(req.Context(), `
-			SELECT s.id, s.title, s.position, s.exam_weight_percent,
+			SELECT s.id, s.title, s.position, s.exam_weight_percent, c.teaching_method,
 				COUNT(DISTINCT l.id),
 				COUNT(DISTINCT ulp.lesson_id),
 				COUNT(DISTINCT q.id),
@@ -179,7 +183,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 				ORDER BY answered_at DESC LIMIT 1
 			) latest ON q.id IS NOT NULL
 			WHERE u.firebase_uid = $1 AND ($2::uuid IS NULL OR m.id = $2)
-			GROUP BY s.id, s.title, s.position
+			GROUP BY s.id, s.title, s.position, c.teaching_method
 			ORDER BY s.position ASC, s.created_at ASC`, user.UID, moduleID)
 		if err != nil {
 			writeError(w, http.StatusInternalServerError, "get student progress")
@@ -189,7 +193,7 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 		out := make([]studentSubjectProgress, 0)
 		for rows.Next() {
 			var item studentSubjectProgress
-			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TotalLessons, &item.CompletedLessons, &item.TotalQuestions, &item.AnsweredQuestions, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
+			if err := rows.Scan(&item.ID, &item.Title, &item.Position, &item.ExamWeightPercent, &item.TeachingMethod, &item.TotalLessons, &item.CompletedLessons, &item.TotalQuestions, &item.AnsweredQuestions, &item.CorrectAnswers, &item.WrongAnswers); err != nil {
 				writeError(w, http.StatusInternalServerError, "decode student progress")
 				return
 			}
@@ -208,6 +212,12 @@ func studentExperienceRouter(pool *pgxpool.Pool) chi.Router {
 			if totalActivities := item.TotalLessons + item.TotalQuestions; totalActivities > 0 {
 				item.ProgressPercent = float64(item.CompletedLessons+item.AnsweredQuestions) / float64(totalActivities) * 100
 				item.Completed = item.CompletedLessons >= item.TotalLessons && item.AnsweredQuestions >= item.TotalQuestions
+			}
+			if item.TeachingMethod == "QUESTOES_PRIMEIRO" && item.TotalQuestions > 0 {
+				// Método APROVADO: progress counts answered questions only, the
+				// same source as the "Matérias" panel and the stats cards.
+				item.ProgressPercent = item.QuestionsPercent
+				item.Completed = item.AnsweredQuestions >= item.TotalQuestions
 			}
 			out = append(out, item)
 		}

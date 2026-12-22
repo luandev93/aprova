@@ -11,7 +11,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { ChevronRightIcon } from "@/components/icons";
 import { ProfessionIcon } from "@/components/profession-icon";
 import { apiFetch } from "@/lib/api";
-import { moduleStudyHref } from "@/lib/use-selected-module";
+import { isUpcomingExamDate, moduleStudyHref } from "@/lib/use-selected-module";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage, UserFacingError } from "@/lib/errors";
 
@@ -61,7 +61,7 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
         <Link href="/" style={{ fontSize: 12, textDecoration: "underline" }}>← Página inicial</Link>
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Módulo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{selectedModule?.name ?? "Carregando módulo..."}</h1>
-        {selectedModule?.exam_date && <p style={{ margin: 0, fontSize: 13, color: "var(--muted)" }}>Prova: {selectedModule.exam_date.split("-").reverse().join("/")}</p>}
+        {isUpcomingExamDate(selectedModule?.exam_date) && <p style={{ margin: 0, fontSize: 13, color: "var(--muted)" }}>Prova: {selectedModule!.exam_date!.split("-").reverse().join("/")}</p>}
       </div>
 
       <div

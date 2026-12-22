@@ -32,6 +32,8 @@ export type SubjectProgress = {
   answered_questions: number;
   correct_answers: number; wrong_answers: number;
   lessons_percent: number; questions_percent: number; progress_percent: number; completed: boolean;
+  /** QUESTOES_PRIMEIRO = Método APROVADO: progresso pelas questões respondidas. */
+  teaching_method?: "AULA_PRIMEIRO" | "QUESTOES_PRIMEIRO";
 };
 export type Preferences = { theme: "system" | "light" | "dark"; avatar_url: string };
 export type StudyTimeDay = { date: string; seconds: number };

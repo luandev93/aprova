@@ -14,6 +14,25 @@ export function subjectWeights(subjects: SubjectProgress[]) {
     : subjects.map(() => 100 / subjects.length);
 }
 
+/** Método APROVADO: o módulo usa só questões (sem aula antes das questões). */
+export function isQuestionsFirstModule(subjects: SubjectProgress[]) {
+  return subjects.some((subject) => subject.teaching_method === "QUESTOES_PRIMEIRO");
+}
+
+/** Questões respondidas sobre o total da matéria (mesma conta do painel "Matérias"). */
+export function subjectQuestionProgress(subject: SubjectProgress) {
+  if (subject.total_questions <= 0) return 0;
+  const answered = subject.answered_questions ?? (subject.correct_answers + subject.wrong_answers);
+  return Math.min(100, Math.max(0, (Math.min(answered, subject.total_questions) / subject.total_questions) * 100));
+}
+
+/** Progresso do módulo pelas questões respondidas, com o peso de cada matéria. */
+export function moduleQuestionProgress(subjects: SubjectProgress[]) {
+  if (subjects.length === 0) return 0;
+  const weights = subjectWeights(subjects);
+  return Math.min(100, Math.max(0, subjects.reduce((sum, subject, index) => sum + subjectQuestionProgress(subject) * weights[index] / 100, 0)));
+}
+
 export function moduleLessonProgress(subjects: SubjectProgress[]) {
   if (subjects.length === 0) return 0;
 
@@ -58,6 +77,8 @@ export function moduleActivityProgress(subjects: SubjectProgress[]) {
 /** One decimal below 10% keeps small real progress visible; integers above. */
 export function formatProgressPercent(value: number) {
   const clamped = Math.min(100, Math.max(0, value));
+  // Progresso real, mas abaixo de 0,1%: não mostrar "0%" para quem já respondeu.
+  if (clamped > 0 && clamped < 0.1) return "<0,1%";
   if (clamped > 0 && clamped < 10) {
     return `${(Math.round(clamped * 10) / 10).toLocaleString("pt-BR")}%`;
   }
