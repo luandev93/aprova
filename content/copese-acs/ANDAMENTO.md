@@ -11,11 +11,15 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 03 (CP): 40 questões — **comentado**, 0 erros, 10 avisos.
 - Lote 04 (CP): 40 questões — **comentado**, 0 erros, 13 avisos.
 - Lote 05 (CP): 6 questões — **comentado**, 0 erros, 2 avisos.
-- Lote 06 (SP): 38 questões — aguardando comentários.
+- Lote 06 (SP): 28 questões — aguardando comentários.
+- Lote 07 (INF): 25 questões — aguardando comentários.
 
 ### Decisão sobre Demerval Lobão-PI 2017
 O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O LUAN decidiu **excluir o certame**. As 80 questões foram marcadas com a flag `texto_corrompido`, o gerador passou a bloqueá-las e os lotes 02-06 foram regenerados sem elas.
-Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6 e o 06 com 38.
+Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 28, LP 80, INF 25, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6, o 06 com 28 e o 07 com 25.
+
+### Decisão sobre os básicos da Luís Correia 2016
+O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), com texto corrompido e fora do edital, ficam fora; as 5 de Informática (Q16–20) foram movidas para o lote 07 (INF). O lote 06 passou a ter 28 questões de SP e o 07 tem 25 de INF.
 
 ### Avisos do lote 05
 - `fms-teresina-pi-2009:acs:45` — texto quebrado: a alternativa E termina com o fragmento "12 Prefeitura Municipal de Teresina/Fundação Municipal de Saúde – Cargo: Agente Comunitário de Saúde".
@@ -88,8 +92,10 @@ python3 scripts/copese/validar_lote.py 06
 ```
 
 ### A fazer na Etapa 1
-- [ ] Comentar lote 06 (SP).
-- [ ] Comentar lote 06 (SP).
+- [ ] Comentar lote 06 (SP, 28 questões).
+- [ ] Comentar lote 07 (INF, 25 questões) depois de habilitar INF no validador.
+- [ ] Comentar lote 06 (SP, 28 questões).
+- [ ] Comentar lote 07 (INF, 25 questões) depois de habilitar INF no validador.
 - [ ] Fazer a revisão de saúde separada nos lotes restantes (norma oficial vigente e aderência do gabarito).
 - [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
 - [ ] Extrair o texto-base dos PDFs de Português para campo próprio do enunciado.
