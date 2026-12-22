@@ -169,6 +169,19 @@ export default function SimuladosPage() {
     <AppShell user={user}>
       <PageHeading title="Simulados" description="Escolha o conteúdo, configure o treino e acompanhe seus resultados." eyebrow="Área de prova" />
 
+      <section className="panel" style={{ marginTop: 20, borderColor: "var(--primary)" }}>
+        <div className="panel-title">
+          <h2>Simulado SEFAZ PE</h2>
+          <span>específico</span>
+        </div>
+        <p className="stat-help" style={{ marginTop: 0 }}>
+          1.571 questões do SEFAZ PE que ficaram sem gabarito no material. Simulado sem correção para não perder esse banco.
+        </p>
+        <Link href="/simulados/sefaz-pe" className="btn-primary" style={{ marginTop: 12, display: "inline-flex" }}>
+          Abrir simulado SEFAZ PE
+        </Link>
+      </section>
+
       <section className="panel" style={{ marginTop: 20 }}>
         <div className="panel-title">
           <h2>Filtros</h2>

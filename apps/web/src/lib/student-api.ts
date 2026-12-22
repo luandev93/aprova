@@ -135,3 +135,28 @@ export const submitMockExamAnswer = (examId: string, questionId: string, optionP
   request<StudyAnswer | DeferredMockExamAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 export const submitMockExam = (examId: string) =>
   request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });
+
+export type SefazPeSimuladoSource = {
+  source_type: QuestionSourceType;
+  board: string | null;
+  organization: string | null;
+  exam_year: number | null;
+  question_ref: string | null;
+};
+export type SefazPeSimuladoQuestion = {
+  key: string;
+  subject: string;
+  lesson: string;
+  statement: string;
+  options: { position: number; body: string }[];
+  source: SefazPeSimuladoSource | null;
+  no_answer: boolean;
+};
+export type SefazPeSimulado = {
+  title: string;
+  description: string;
+  total: number;
+  excluded: number;
+  questions: SefazPeSimuladoQuestion[];
+};
+export const getSefazPeSimulado = () => request<SefazPeSimulado>("/api/student/sefaz-pe-simulado");

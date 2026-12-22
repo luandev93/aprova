@@ -359,8 +359,10 @@ function CarouselSummary({
   const wrong = values.filter((o) => o.state === "ERRADA").length;
   const skipped = values.filter((o) => o.state === "PULADA").length;
   const unanswered = values.filter((o) => o.state === "NAO_RESPONDIDA").length;
+  const responded = values.filter((o) => o.state === "RESPONDIDA").length;
   const graded = correct + wrong;
-  const percent = graded > 0 ? Math.round((correct / graded) * 100) : 0;
+  const hasGraded = graded > 0;
+  const percent = hasGraded ? Math.round((correct / graded) * 100) : 0;
   const tier =
     percent < 50
       ? { label: "dificuldade alta", recommendation: "revisar a aula e responder uma nova rodada" }
@@ -374,15 +376,24 @@ function CarouselSummary({
         <h2>Resumo da rodada</h2>
         <span>{total} questões</span>
       </div>
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4, minmax(0,1fr))", gap: 12, fontSize: 13 }}>
-        <div>
-          <div className="stat-help">Corretas</div>
-          <div style={{ fontSize: 20, fontWeight: 800, color: "var(--success)" }}>{correct}</div>
-        </div>
-        <div>
-          <div className="stat-help">Erradas</div>
-          <div style={{ fontSize: 20, fontWeight: 800, color: "var(--danger)" }}>{wrong}</div>
-        </div>
+      <div style={{ display: "grid", gridTemplateColumns: hasGraded ? "repeat(4, minmax(0,1fr))" : "repeat(3, minmax(0,1fr))", gap: 12, fontSize: 13 }}>
+        {hasGraded ? (
+          <>
+            <div>
+              <div className="stat-help">Corretas</div>
+              <div style={{ fontSize: 20, fontWeight: 800, color: "var(--success)" }}>{correct}</div>
+            </div>
+            <div>
+              <div className="stat-help">Erradas</div>
+              <div style={{ fontSize: 20, fontWeight: 800, color: "var(--danger)" }}>{wrong}</div>
+            </div>
+          </>
+        ) : (
+          <div>
+            <div className="stat-help">Respondidas</div>
+            <div style={{ fontSize: 20, fontWeight: 800 }}>{responded}</div>
+          </div>
+        )}
         <div>
           <div className="stat-help">Puladas</div>
           <div style={{ fontSize: 20, fontWeight: 800 }}>{skipped}</div>
@@ -392,12 +403,20 @@ function CarouselSummary({
           <div style={{ fontSize: 20, fontWeight: 800 }}>{unanswered}</div>
         </div>
       </div>
-      {graded > 0 && (
+      {hasGraded && (
         <div className="notice" style={{ marginTop: 14 }}>
           <strong>
             Desempenho: {percent}% ({tier.label})
           </strong>
           <p style={{ margin: "4px 0 0" }}>Recomendação: {tier.recommendation}.</p>
+        </div>
+      )}
+      {!hasGraded && responded > 0 && (
+        <div className="notice" style={{ marginTop: 14 }}>
+          <strong>Simulado sem correção.</strong>
+          <p style={{ margin: "4px 0 0" }}>
+            Estas questões não têm gabarito no material de origem. Suas respostas ficam registradas nesta rodada, mas não há acerto, erro ou desempenho para calcular.
+          </p>
         </div>
       )}
       <button type="button" className="btn-secondary" style={{ marginTop: 14 }} onClick={onReview}>
