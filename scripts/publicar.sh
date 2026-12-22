@@ -356,10 +356,11 @@ if [ $LIBERAR_CORS = 1 ] && [ $CORS_OK = 0 ]; then
   say "== CORS da API"
   novas="$ORIGENS_API"; [ -n "$novas" ] && novas="$novas,"; novas="$novas$CORS_PREVIA"
   # Mesma imagem que está no ar; muda só ALLOWED_ORIGINS. Delimitador ^|^ por causa das vírgulas.
+  # Tag fixa e sem hexadecimal: uma tag como cors-<sha> seria lida como o commit da API no ar.
   gc run services update "$API_SVC" --region="$REGION" --image="${A_IMG[$API_SVC]}" --no-traffic \
-    --tag="cors-${SHORT}" --update-env-vars="^|^ALLOWED_ORIGINS=$novas|RELEASE_COMMIT=${A_COMMIT[$API_SVC]}" \
+    --tag=cors-previa --update-env-vars="^|^ALLOWED_ORIGINS=$novas|RELEASE_COMMIT=${A_COMMIT[$API_SVC]}" \
     >"$TMP/cors.log" 2>&1 || { tail -20 "$TMP/cors.log" >&2; pare "não criei a revisão de CORS da API (tráfego não mudou)"; }
-  read -r CORS_REV CORS_URL <<<"$(url_tag "$API_SVC" "cors-${SHORT}")"
+  read -r CORS_REV CORS_URL <<<"$(url_tag "$API_SVC" cors-previa)"
   c=$(espera "$CORS_URL/health" 200) || pare "revisão de CORS $CORS_REV sem /health 200 ($c); tráfego não mudou"
   gc run services update-traffic "$API_SVC" --region="$REGION" --to-revisions="$CORS_REV=100" \
     >"$TMP/cors-traffic.log" 2>&1 || { tail -5 "$TMP/cors-traffic.log" >&2; pare "não pus a revisão de CORS a 100%"; }

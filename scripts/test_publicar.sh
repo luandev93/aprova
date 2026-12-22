@@ -42,7 +42,7 @@ case "$a" in
     [ -f "$ST/liberado-cors" ] && orig="$orig,https://*---aprova-web-ps6u3ou3qq-uc.a.run.app"
     echo "{\"spec\":{\"containers\":[{\"image\":\"us-central1-docker.pkg.dev/aprova-33/aprova/x:acs-${PROD:0:8}\",\"env\":[{\"name\":\"RELEASE_COMMIT\",\"value\":\"25a3b2fa\"},{\"name\":\"ALLOWED_ORIGINS\",\"value\":\"$orig\"}]}]}}" ;;
   *"run services update-traffic"*) case "$a" in *00998-cors*) touch "$ST/liberado-cors" ;; esac ;;
-  *"run services update"*"--tag=cors-"*) echo "$a" | grep -oE 'cors-[0-9a-f]{8}' | head -1 >"$ST/cors-$svc" ;;
+  *"run services update"*"--tag=cors-"*) echo "$a" | grep -oE 'cors-previa' | head -1 >"$ST/cors-$svc" ;;
   *"run services update"*) echo "$a" | grep -oE 'pub-[0-9a-f]{8}' | head -1 >"$ST/deployed-$svc" ;;
   *"artifacts docker images describe"*) exit 1 ;;
   *"builds list"*) echo '[]' ;;
