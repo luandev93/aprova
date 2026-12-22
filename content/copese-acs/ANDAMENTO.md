@@ -11,7 +11,7 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 03 (CP): 40 questões — **comentado**, 0 erros, 10 avisos.
 - Lote 04 (CP): 40 questões — **comentado**, 0 erros, 13 avisos.
 - Lote 05 (CP): 6 questões — **comentado**, 0 erros, 2 avisos.
-- Lote 06 (SP): 28 questões — aguardando comentários.
+- Lote 06 (SP): 28 questões — **comentado**, 0 erros, 4 avisos.
 - Lote 07 (INF): 25 questões — aguardando comentários.
 
 ### Decisão sobre Demerval Lobão-PI 2017
@@ -20,6 +20,12 @@ Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 28, LP 80, INF 25,
 
 ### Decisão sobre os básicos da Luís Correia 2016
 O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), com texto corrompido e fora do edital, ficam fora; as 5 de Informática (Q16–20) foram movidas para o lote 07 (INF). O lote 06 passou a ter 28 questões de SP e o 07 tem 25 de INF.
+
+### Avisos do lote 06
+- `palmas-to-saude-2024:acs:16` — texto quebrado: a palavra "predicamente" deve ser "periodicamente".
+- `palmas-to-saude-2024:acs:19` — texto quebrado: a alternativa E termina com o fragmento "PREFEITURA MUNICIPAL DE P".
+- `palmas-to-saude-2024:acs:23` — texto quebrado: o número da lei aparece como "8.80/90"; o correto é Lei 8.080/1990.
+- `palmas-to-saude-2024:acs:25` — texto quebrado: o enunciado termina com o fragmento "LEGISLAÇÃO PERTINENTE AO MUNICÍPIO DE PALMAS/TO"; conferir gabarito: a CNDSS inclui fatores ambientais e todas as alternativas dizem que algum fator não faz parte; o gabarito oficial é E.
 
 ### Avisos do lote 05
 - `fms-teresina-pi-2009:acs:45` — texto quebrado: a alternativa E termina com o fragmento "12 Prefeitura Municipal de Teresina/Fundação Municipal de Saúde – Cargo: Agente Comunitário de Saúde".
@@ -73,6 +79,7 @@ O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), co
 - Lote 03: conferido; PNTN, tetravalente → pentavalente, BCG sem cicatriz e aposentadoria por invalidez → incapacidade permanente foram sinalizados. Três dúvidas de gabarito listadas abaixo.
 - Lote 04: conferido; SIAB substituído, Decreto 3.189/1999 histórico, separação de filhos de hansenianos não indicada e calendário vacinal aos 2 meses atualizado foram sinalizados. Cinco dúvidas de gabarito listadas abaixo.
 - Lote 05: conferido; única dúvida é o comando federal do SUS (Ministério da Saúde x Conselhos de Saúde).
+- Lote 06: conferido; CNDSS inclui fatores ambientais e a questão não tem alternativa correta; os demais pontos são de texto. Nenhuma norma nova em conflito além do gabarito listado.
 
 ### "Conferir gabarito"
 - `luis-correia-pi-2016:acs:43` — o PNTN é o teste do pezinho; "orelhinha" e "olhinho" são triagens neonatais distintas; atualmente a triagem neonatal inclui o "coraçãozinho".
@@ -84,19 +91,19 @@ O LUAN decidiu: as 5 questões de Matemática (Luís Correia 2016, Q11–15), co
 - `bom-jesus-pi-2015:acs:45` — nuliparidade não é fator de risco reconhecido pelo INCA.
 - `fms-teresina-pi-2009:acs:31` — a poliomielite não é transmitida pelo ar; a transmissão é fecal-oral.
 - `fms-teresina-pi-2009:acs:49` — a direção federal do SUS é do Ministério da Saúde (alternativa B); os Conselhos de Saúde são controle social, não gestão.
+- `palmas-to-saude-2024:acs:25` — a CNDSS inclui fatores ambientais; todas as alternativas dizem que algum fator não faz parte, mas todos fazem parte.
 
 ### Próximo comando
 ```bash
 cd /mnt/ssd/work/copese-acs
-python3 scripts/copese/validar_lote.py 06
+# antes do lote 07: habilitar INF e LP no validador e no ASSUNTOS.md
+python3 scripts/copese/validar_lote.py 07
 ```
 
 ### A fazer na Etapa 1
-- [ ] Comentar lote 06 (SP, 28 questões).
 - [ ] Comentar lote 07 (INF, 25 questões) depois de habilitar INF no validador.
-- [ ] Comentar lote 06 (SP, 28 questões).
 - [ ] Comentar lote 07 (INF, 25 questões) depois de habilitar INF no validador.
-- [ ] Fazer a revisão de saúde separada nos lotes restantes (norma oficial vigente e aderência do gabarito).
+- [x] Revisão de saúde dos lotes 01-06 concluída.
 - [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
 - [ ] Extrair o texto-base dos PDFs de Português para campo próprio do enunciado.
 - [ ] Triar as 87 questões de Endemias pelo edital do ACS (após excluir Demerval 2017).
