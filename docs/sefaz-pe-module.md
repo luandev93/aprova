@@ -55,3 +55,19 @@
 - Restam 3.196 no relatório. A próxima etapa é cruzar as 2.113 sem gabarito com
   os PDFs e decidir o que vai para simulado, porque o simulado do app exige uma
   alternativa correta para corrigir.
+
+## Auditoria dos PDFs (rodada 2)
+
+- No PDF de Direito Administrativo (Aula 00), a seção "Questões Comentadas na
+  Aula" tem 337 itens sem comentário e sem gabarito no PDF; o "Gabarito" final
+  cobre só 16 itens da lista de 45; as respostas que aparecem inline estão em
+  "Questões para Fixação", que o parser trata como teoria.
+- A mesma estrutura se repete em outras disciplinas. Assim, as 2.113 questões
+  "sem gabarito" não têm resposta no PDF/Markdown de origem; as demais
+  pendências (710 com opções fora de 2-5, 209 com gabarito fora das alternativas
+  e 164 de enunciado/rótulo) ainda podem ser recuperadas do PDF.
+- O gerador de simulados do app só seleciona questão com alternativa correta.
+  As 2.113 sem gabarito não entram num simulado corrigível sem uma nova
+  funcionalidade (simulado/lista sem correção).
+- Recomendação: manter as 2.113 fora do banco corrigível; se houver interesse,
+  criar um modo de "simulado sem correção" ou uma lista de questões sem gabarito.
