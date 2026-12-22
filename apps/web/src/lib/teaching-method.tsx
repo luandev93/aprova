@@ -13,6 +13,14 @@ export const isQuestionsFirst = (method: string | null | undefined) => method ==
 type AnsweredQuestion = { answer?: { correct: boolean } | null };
 
 /**
+ * Assunto concluído = todas as questões respondidas (automático, sem botão).
+ * Assunto sem questões usa a marcação salva no servidor.
+ */
+export function isTopicDone(lesson: { completed: boolean; questions: AnsweredQuestion[] }): boolean {
+  return lesson.questions.length > 0 ? lesson.questions.every((q) => q.answer) : lesson.completed;
+}
+
+/**
  * Progresso do assunto, calculado das respostas já salvas do aluno (as
  * mesmas que o servidor guarda por questão): respondidas e acertos.
  */

@@ -9,7 +9,8 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
-import { BranchProgress, isQuestionsFirst, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
+import { isQuestionsFirst, isTopicDone, withLearningPath } from "@/lib/teaching-method";
+import { TopicStudy } from "@/components/topic-study";
 import { apiFetch } from "@/lib/api";
 import {
   completeLesson,
@@ -57,12 +58,32 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
       .then((data) => {
         setSubject(isQuestionsFirst(data.teaching_method) ? { ...data, lessons: withLearningPath(data.title, data.lessons) } : data);
         setCompletedIds(new Set(data.lessons.filter((l) => l.completed).map((l) => l.id)));
+        // Método APROVADO: assunto concluído = todas as questões respondidas.
+        if (isQuestionsFirst(data.teaching_method)) {
+          for (const lesson of data.lessons) {
+            if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
+          }
+        }
       })
       .catch((e) => setError(toUserMessage(e)));
   }, [subjectId, user]);
 
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
+
+  /** Marca ou desmarca o assunto no servidor quando ele fica (in)completo pelas respostas. */
+  function syncTopicCompletion(lessonId: string, done: boolean) {
+    (done ? completeLesson(lessonId) : uncompleteLesson(lessonId))
+      .then(() => setCompletedIds((prev) => {
+        const next = new Set(prev);
+        if (done) next.add(lessonId);
+        else next.delete(lessonId);
+        return next;
+      }))
+      .catch(() => {
+        // A marcação é só um espelho das respostas; a próxima resposta tenta de novo.
+      });
+  }
 
   async function toggleDone(lessonId: string, done: boolean) {
     if (done) {
@@ -94,6 +115,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
           : prev,
       );
       setResetVersions((prev) => ({ ...prev, [resetTarget.id]: (prev[resetTarget.id] ?? 0) + 1 }));
+      if (subject && isQuestionsFirst(subject.teaching_method) && completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
       setResetTarget(null);
     } finally {
       setResetting(false);
@@ -101,6 +123,10 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
   }
 
   function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
+    if (subject && isQuestionsFirst(subject.teaching_method)) {
+      const lesson = subject.lessons.find((l) => l.id === lessonId);
+      if (lesson && lesson.questions.every((q) => q.id === questionId || q.answer) && !completedIds.has(lessonId)) syncTopicCompletion(lessonId, true);
+    }
     setSubject((previous) => previous ? {
       ...previous,
       lessons: previous.lessons.map((lesson) => lesson.id === lessonId ? {
@@ -123,6 +149,15 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
           <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>{isQuestionsFirst(subject.teaching_method) ? "Disciplina" : "Matéria"}</p>
           <h1 style={{ fontSize: 30, fontWeight: 900, margin: "5px 0" }}>{subject.title}</h1>
 
+          {isQuestionsFirst(subject.teaching_method) ? (
+            <TopicStudy
+              courseId={subject.course_id}
+              subjects={[subject]}
+              resetVersions={resetVersions}
+              onAnswerSaved={saveAnswer}
+              onRequestReset={setResetTarget}
+            />
+          ) : (<>
           {subject.lessons.length > 0 && (
             <label style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 12, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
               <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
@@ -140,9 +175,8 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                 <article key={lesson.id} className="panel">
                   <div style={{ display: "flex", justifyContent: "space-between", gap: 12, alignItems: "flex-start" }}>
                     <div>
-                      <div className="eyebrow" style={{ color: "var(--primary)" }}>{isQuestionsFirst(subject.teaching_method) ? "Assunto" : "Aula"} {i + 1}</div>
-                      <h2 style={{ fontSize: 20, fontWeight: 800, margin: "5px 0" }}>{lesson.title}{isQuestionsFirst(subject.teaching_method) && lesson.most_asked && <MostAskedBadge inline />}</h2>
-                      {isQuestionsFirst(subject.teaching_method) && <BranchProgress questions={lesson.questions} />}
+                      <div className="eyebrow" style={{ color: "var(--primary)" }}>Aula {i + 1}</div>
+                      <h2 style={{ fontSize: 20, fontWeight: 800, margin: "5px 0" }}>{lesson.title}</h2>
                     </div>
                     <div style={{ display: "flex", gap: 8, flex: "none" }}>
                       {initialAnswers.length > 0 && (
@@ -158,15 +192,13 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                         title={done ? "Desmarcar como concluída" : undefined}
                       >
                         <CheckIcon size={16} />
-                        {done ? "Concluída" : isQuestionsFirst(subject.teaching_method) ? "Concluir assunto" : "Concluir aula"}
+                        {done ? "Concluída" : "Concluir aula"}
                       </button>
                     </div>
                   </div>
-                  {!isQuestionsFirst(subject.teaching_method) && (
-                    <div style={{ marginTop: 16 }}>
-                      <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
-                    </div>
-                  )}
+                  <div style={{ marginTop: 16 }}>
+                    <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+                  </div>
                   <LessonQuestionCarousel
                     key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
                     courseId={subject.course_id}
@@ -179,12 +211,13 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
               );
             })}
           </div>
+          </>)}
         </>
       )}
 
       <ConfirmDialog
         open={resetTarget !== null}
-        title="Resetar questões desta aula?"
+        title={subject && isQuestionsFirst(subject.teaching_method) ? "Resetar questões deste assunto?" : "Resetar questões desta aula?"}
         description={`As respostas que você já deu em "${resetTarget?.title ?? ""}" serão apagadas e as questões voltam a ficar em branco. As outras aulas não são afetadas.`}
         confirmLabel={resetting ? "Resetando..." : "Resetar questões"}
         onConfirm={() => {

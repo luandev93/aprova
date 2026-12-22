@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { use, useCallback } from "react";
+import { use, useCallback, useEffect } from "react";
+import { useRouter } from "next/navigation";
 import { useAuth } from "@/components/auth-provider";
 import { useResource } from "@/lib/use-resource";
 import { ResourceState } from "@/components/resource-state";
@@ -10,6 +11,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { ChevronRightIcon } from "@/components/icons";
 import { ProfessionIcon } from "@/components/profession-icon";
 import { apiFetch } from "@/lib/api";
+import { moduleStudyHref } from "@/lib/use-selected-module";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage, UserFacingError } from "@/lib/errors";
 
@@ -28,9 +30,16 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
   }, [moduleSlug]);
   const resource = useResource(user ? `selectedModule:${user.uid}:${moduleSlug}` : null, load);
   const selectedModule = resource.data ?? null;
+  const router = useRouter();
+  // Módulo com um curso só: abre o curso direto, sem pedir a escolha de novo.
+  const directHref = selectedModule && selectedModule.courses.length === 1 ? moduleStudyHref(selectedModule) : null;
+  useEffect(() => {
+    if (directHref) router.replace(directHref);
+  }, [directHref, router]);
 
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
+  if (directHref) return <LoadingScreen />;
 
   const professionText = selectedModule ? selectedModule.courses.map((course) => course.title).join(" ") : "";
 
@@ -82,7 +91,7 @@ export default function ModulePage({ params }: PageProps<"/modulos/[moduleSlug]"
 
     {selectedModule && <section style={{ marginTop: 22 }}>
       <div className="panel-title"><h2>Cursos</h2><span>{selectedModule.courses.length}</span></div>
-      {selectedModule.courses.length === 0 ? <div className="panel">Este módulo ainda não possui curso publicado.</div> : <div className="course-grid">{selectedModule.courses.map((course) => <Link key={course.id} href={moduleSlug === "harrison-22e" ? "/harrison-22e" : `/courses/${course.id}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={selectedModule.slug} name={selectedModule.name} courseTitle={course.title} size={24}/></div><h3>{course.title}</h3><p>{withoutEditorialNotices(course.description) || "Aulas seguidas de questões."}</p><div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Entrar no curso <ChevronRightIcon size={15}/></div></Link>)}</div>}
+      {selectedModule.courses.length === 0 ? <div className="panel">Este módulo ainda não possui curso publicado.</div> : <div className="course-grid">{selectedModule.courses.map((course) => <Link key={course.id} href={moduleSlug === "harrison-22e" ? "/harrison-22e" : `/courses/${course.id}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={selectedModule.slug} name={selectedModule.name} courseTitle={course.title} size={24}/></div><h3>{course.title}</h3><p>{withoutEditorialNotices(course.description) || "Questões comentadas e acompanhamento do progresso."}</p><div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Entrar no curso <ChevronRightIcon size={15}/></div></Link>)}</div>}
     </section>}
   </AppShell>;
 }

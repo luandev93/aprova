@@ -14,7 +14,7 @@ import { PortugueseQuizCard } from "@/components/portuguese-quiz-card";
 import { SoundPreferenceToggle } from "@/components/sound-preference-toggle";
 import { AnswerBalanceBar } from "@/components/answer-balance-bar";
 import { getDashboard, getSubjectProgress, type DashboardStats, type SubjectProgress } from "@/lib/student-api";
-import { useSelectedModule } from "@/lib/use-selected-module";
+import { moduleStudyHref, useSelectedModule } from "@/lib/use-selected-module";
 import { useResource } from "@/lib/use-resource";
 import { ResourceState } from "@/components/resource-state";
 import { toUserMessage } from "@/lib/errors";
@@ -35,7 +35,7 @@ export function Dashboard({ user }: { user: User }) {
   const stats: DashboardStats | null = resource.data?.stats ?? null;
   const subjects: SubjectProgress[] = resource.data?.subjects ?? [];
   const selectedModule = modules.find((module) => module.id === selectedId);
-  const studyHref = selectedModule ? `/modulos/${selectedModule.slug}` : null;
+  const studyHref = selectedModule ? moduleStudyHref(selectedModule) : null;
   const progressReady = Boolean(resource.data);
 
   const hasSubjectInventory = subjects.length > 0;
@@ -139,7 +139,7 @@ export function Dashboard({ user }: { user: User }) {
     </>}
     <section style={{ marginTop: 20 }}>
       <div className="panel-title"><h2>Módulos disponíveis</h2><span>{modules.length}</span></div>
-      {modulesLoading ? <ResourceState loading title="Carregando seus módulos" description="Buscando os preparatórios liberados para sua conta." /> : modulesError ? <ResourceState title="Não foi possível carregar seus módulos" description={toUserMessage(modulesError)} onRetry={retryModules} /> : modules.length === 0 ? <ResourceState title="Seu primeiro módulo aparecerá aqui" description="Se você já adquiriu acesso, confira a conta utilizada e consulte a central de ajuda." href="/ajuda" /> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={`/modulos/${module.slug}`} className="course-card"><div className="course-icon"><ProfessionIcon slug={module.slug} name={module.name} courseTitle={module.courses.map((course) => course.title).join(" ")} size={24}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
+      {modulesLoading ? <ResourceState loading title="Carregando seus módulos" description="Buscando os preparatórios liberados para sua conta." /> : modulesError ? <ResourceState title="Não foi possível carregar seus módulos" description={toUserMessage(modulesError)} onRetry={retryModules} /> : modules.length === 0 ? <ResourceState title="Seu primeiro módulo aparecerá aqui" description="Se você já adquiriu acesso, confira a conta utilizada e consulte a central de ajuda." href="/ajuda" /> : <div className="course-grid">{modules.map((module) => <Link key={module.id} href={moduleStudyHref(module)} className="course-card"><div className="course-icon"><ProfessionIcon slug={module.slug} name={module.name} courseTitle={module.courses.map((course) => course.title).join(" ")} size={24}/></div><h3>{module.name}</h3><p>{module.courses.length === 1 ? module.courses[0].title : `${module.courses.length} cursos disponíveis`}</p>{module.exam_date && <div className="stat-help" style={{ marginTop: 10 }}>Prova: {module.exam_date.split("-").reverse().join("/")}</div>}<div style={{ display: "flex", alignItems: "center", gap: 5, marginTop: 14, fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>Acessar módulo <span>→</span></div></Link>)}</div>}
     </section>
 
   </AppShell>;

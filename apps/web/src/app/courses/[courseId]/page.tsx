@@ -10,7 +10,8 @@ import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components
 import { FoxReaction } from "@/components/fox-reaction";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
-import { BranchProgress, isQuestionsFirst, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
+import { BranchProgress, isQuestionsFirst, isTopicDone, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
+import { TopicStudy } from "@/components/topic-study";
 import { SubjectIcon } from "@/components/subject-icon";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
@@ -226,9 +227,29 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         // Harrison sections have a single long lesson each; hiding a completed
         // lesson would hide the questions too. Keep them visible by default.
         if (data.slug === HARRISON_COURSE_SLUG) setHideCompleted(false);
+        // Método APROVADO: assunto concluído = todas as questões respondidas.
+        if (isQuestionsFirst(data.teaching_method) && data.slug !== HARRISON_COURSE_SLUG) {
+          for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
+            if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
+          }
+        }
       })
       .catch((e) => setError(toUserMessage(e)));
   }, [courseId, user]);
+
+  /** Marca ou desmarca o assunto no servidor quando ele fica (in)completo pelas respostas. */
+  function syncTopicCompletion(lessonId: string, done: boolean) {
+    (done ? completeLesson(lessonId) : uncompleteLesson(lessonId))
+      .then(() => setCompletedIds((prev) => {
+        const next = new Set(prev);
+        if (done) next.add(lessonId);
+        else next.delete(lessonId);
+        return next;
+      }))
+      .catch(() => {
+        // A marcação é só um espelho das respostas; a próxima resposta tenta de novo.
+      });
+  }
 
   // Restore/persist the last Harrison section opened. Empty selections are not
   // stored, so collapsing a section keeps the previous preference.
@@ -249,6 +270,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const activeSubject = course.subjects.find((s) => s.id === activeSubjectId) ?? course.subjects[0];
   const visibleLessons = activeSubject ? activeSubject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id)) : [];
   const isHarrison = course.slug === HARRISON_COURSE_SLUG;
+  const questionsFirstStudy = isQuestionsFirst(course.teaching_method) && !isHarrison;
 
   function selectSubject(id: string, firstLessonId: string) {
     setActiveSubjectId(id);
@@ -280,6 +302,11 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   }
 
   function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
+    if (course && isQuestionsFirst(course.teaching_method) && !isHarrison) {
+      const lesson = course.subjects.flatMap((s) => s.lessons).find((l) => l.id === lessonId);
+      const allAnswered = lesson ? lesson.questions.every((q) => q.id === questionId || q.answer) : false;
+      if (lesson && allAnswered && !completedIds.has(lessonId)) syncTopicCompletion(lessonId, true);
+    }
     setCourse((previous) => previous ? {
       ...previous,
       subjects: previous.subjects.map((subject) => ({
@@ -311,6 +338,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           : prev,
       );
       setResetVersions((prev) => ({ ...prev, [resetTarget.id]: (prev[resetTarget.id] ?? 0) + 1 }));
+      if (questionsFirstStudy && completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
       setResetTarget(null);
     } finally {
       setResetting(false);
@@ -320,11 +348,11 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   return (
     <AppShell user={user}>
       <div>
-        <Link href="/courses" style={{ fontSize: 12, textDecoration: "underline" }}>← Meus cursos</Link>
+        <Link href="/" style={{ fontSize: 12, textDecoration: "underline" }}>← Página inicial</Link>
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
         <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{withoutEditorialNotices(course.description)}</p>
-        {course.official_topics > 0 && (
+        {course.official_topics > 0 && !isQuestionsFirst(course.teaching_method) && (
           <span
             style={{
               display: "inline-flex",
@@ -347,6 +375,16 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
 
       {course.subjects.length === 0 ? (
         <div className="panel" style={{ marginTop: 20 }}>Este curso ainda não tem disciplinas publicadas.</div>
+      ) : questionsFirstStudy ? (
+        <TopicStudy
+          courseId={courseId}
+          subjects={course.subjects}
+          initialSubjectId={activeSubjectId}
+          resetVersions={resetVersions}
+          onSubjectChange={setActiveSubjectId}
+          onAnswerSaved={saveAnswer}
+          onRequestReset={setResetTarget}
+        />
       ) : isHarrison ? (
         <>
           <p className="harrison-sections__hint">
@@ -518,8 +556,8 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
 
       <ConfirmDialog
         open={resetTarget !== null}
-        title="Resetar questões desta aula?"
-        description={`As respostas que você já deu em "${resetTarget?.title ?? ""}" serão apagadas e as questões voltam a ficar em branco. As outras aulas não são afetadas.`}
+        title={questionsFirstStudy ? "Resetar questões deste assunto?" : "Resetar questões desta aula?"}
+        description={`As respostas que você já deu em "${resetTarget?.title ?? ""}" serão apagadas e as questões voltam a ficar em branco. ${questionsFirstStudy ? "Os outros assuntos" : "As outras aulas"} não são afetadas.`}
         confirmLabel={resetting ? "Resetando..." : "Resetar questões"}
         onConfirm={() => {
           if (!resetting) void confirmResetLesson();

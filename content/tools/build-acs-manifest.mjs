@@ -183,9 +183,9 @@ assert(
 const manifest = {
   schema_version: 3,
   course: {
-    title: "Preparação ACS — Banca Instituto IGEDUC",
+    title: "Preparação ACS",
     slug: "acs-trindade-pe-2026",
-    description: "Curso completo conforme o Edital nº 001/2026 de Trindade/PE, com Português, Informática, Conhecimentos Profissionais de ACS e Saúde Pública.",
+    description: "Questões de provas anteriores de várias bancas, com comentário em formato de aula: Português, Informática, Conhecimentos Profissionais de ACS e Saúde Pública.",
     is_published: false,
     module_slug: "acs",
   },

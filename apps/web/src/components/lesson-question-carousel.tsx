@@ -11,12 +11,16 @@ export function LessonQuestionCarousel({
   hideAnswered,
   onAnswerSaved,
   summaryAction,
+  title,
+  allAnsweredText = "Todas as questões desta aula já foram respondidas.",
 }: {
   courseId: string;
   questions: StudyQuestion[];
   hideAnswered: boolean;
   onAnswerSaved: (questionId: string, answer: StudyAnswer) => void;
   summaryAction?: ReactNode;
+  title?: string;
+  allAnsweredText?: string;
 }) {
   // The caller remounts on lesson/filter/reset changes. Newly answered items
   // stay in this round so their correction doesn't disappear after saving.
@@ -34,7 +38,7 @@ export function LessonQuestionCarousel({
   if (questions.length === 0) return null;
 
   if (roundQuestions.length === 0) {
-    return <div className="panel" style={{ marginTop: 16 }}>Todas as questões desta aula já foram respondidas.</div>;
+    return <div className="panel" style={{ marginTop: 16 }}>{allAnsweredText}</div>;
   }
 
   return (
@@ -48,6 +52,7 @@ export function LessonQuestionCarousel({
         return answer;
       }}
       summaryAction={summaryAction}
+      {...(title ? { title } : {})}
     />
   );
 }
