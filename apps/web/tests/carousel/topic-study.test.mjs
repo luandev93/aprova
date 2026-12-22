@@ -139,4 +139,21 @@ await test("Curso com muitas disciplinas troca a barra horizontal por cards",asy
   assert.ok(container.querySelectorAll('[role="tab"]').length === 7, "cards seguem acessíveis como abas");
 });
 
+await test("Aula conclui sozinha ao responder todas as questões",async()=>{
+  course = {
+    ...course,
+    teaching_method: "AULA_PRIMEIRO",
+    subjects: [{
+      id: "subject-auto",
+      title: "Disciplina Auto",
+      position: 1,
+      lessons: [lesson("l-auto", "Aula Auto", [question("q-auto")])],
+    }],
+  };
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await answer(2);
+  await settle();
+  assert.ok(completes.some(([method,id]) => method === "PUT" && id === "l-auto"), "aula concluída ao responder todas as questões");
+});
+
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);

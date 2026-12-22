@@ -56,10 +56,20 @@ function LessonCard({
   const [saving, setSaving] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
   const celebrationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const wasCompleted = useRef(completed);
 
   useEffect(() => () => {
     if (celebrationTimer.current) clearTimeout(celebrationTimer.current);
   }, []);
+
+  useEffect(() => {
+    if (completed && !wasCompleted.current) {
+      setCelebrating(true);
+      if (celebrationTimer.current) clearTimeout(celebrationTimer.current);
+      celebrationTimer.current = setTimeout(() => setCelebrating(false), 1200);
+    }
+    wasCompleted.current = completed;
+  }, [completed]);
 
   async function toggleDone(event: React.MouseEvent) {
     event.stopPropagation();
@@ -165,16 +175,18 @@ function LessonCard({
                 Resetar questões
               </button>
             )}
-            <button
-              type="button"
-              className={completed ? "btn-secondary" : "btn-primary"}
-              onClick={toggleDone}
-              disabled={saving}
-              title={completed ? "Desmarcar como concluída" : undefined}
-            >
-              <CheckIcon size={16} />
-              {saving ? "Salvando..." : completed ? "Concluída" : questionsFirst ? "Concluir assunto" : "Concluir aula"}
-            </button>
+            {lesson.questions.length === 0 && (
+              <button
+                type="button"
+                className={completed ? "btn-secondary" : "btn-primary"}
+                onClick={toggleDone}
+                disabled={saving}
+                title={completed ? "Desmarcar como concluída" : undefined}
+              >
+                <CheckIcon size={16} />
+                {saving ? "Salvando..." : completed ? "Concluída" : "Marcar aula como lida"}
+              </button>
+            )}
           </div>
           {!questionsFirst && <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />}
           <div style={{ marginTop: questionsFirst ? 0 : 20 }}>
@@ -228,11 +240,9 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         // Harrison sections have a single long lesson each; hiding a completed
         // lesson would hide the questions too. Keep them visible by default.
         if (data.slug === HARRISON_COURSE_SLUG) setHideCompleted(false);
-        // Método APROVADO: assunto concluído = todas as questões respondidas.
-        if (isQuestionsFirst(data.teaching_method) && data.slug !== HARRISON_COURSE_SLUG) {
-          for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
-            if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
-          }
+        // Aula concluída = todas as questões respondidas (vale también para AULA_PRIMEIRO).
+        for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
+          if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
         }
       })
       .catch((e) => setError(toUserMessage(e)));
@@ -322,9 +332,9 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   }
 
   function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
-    if (course && isQuestionsFirst(course.teaching_method) && !isHarrison) {
+    if (course) {
       const lesson = course.subjects.flatMap((s) => s.lessons).find((l) => l.id === lessonId);
-      const allAnswered = lesson ? lesson.questions.every((q) => q.id === questionId || q.answer) : false;
+      const allAnswered = lesson ? lesson.questions.length > 0 && lesson.questions.every((q) => q.id === questionId || q.answer) : false;
       if (lesson && allAnswered && !completedIds.has(lessonId)) syncTopicCompletion(lessonId, true);
     }
     setCourse((previous) => previous ? {
@@ -358,7 +368,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           : prev,
       );
       setResetVersions((prev) => ({ ...prev, [resetTarget.id]: (prev[resetTarget.id] ?? 0) + 1 }));
-      if (questionsFirstStudy && completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
+      if (completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
       setResetTarget(null);
     } finally {
       setResetting(false);
