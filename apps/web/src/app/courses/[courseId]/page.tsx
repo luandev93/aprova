@@ -10,7 +10,7 @@ import { AwardIcon, CheckIcon, ChevronRightIcon, RotateIcon } from "@/components
 import { FoxReaction } from "@/components/fox-reaction";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
-import { BranchProgress, isQuestionsFirst, mostAskedFirst } from "@/lib/teaching-method";
+import { BranchProgress, isQuestionsFirst, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
 import { SubjectIcon } from "@/components/subject-icon";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
@@ -145,6 +145,7 @@ function LessonCard({
             <strong style={{ fontSize: 15, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", display: "block" }}>
               {lesson.title}
             </strong>
+            {questionsFirst && lesson.most_asked && <MostAskedBadge />}
             {questionsFirst && <BranchProgress questions={lesson.questions} />}
           </div>
         </div>
@@ -208,14 +209,17 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     if (!user) return;
     getStudyCourse(courseId)
       .then((data) => {
-        setCourse(isQuestionsFirst(data.teaching_method) ? { ...data, subjects: data.subjects.map((subject) => ({ ...subject, lessons: mostAskedFirst(subject.lessons) })) } : data);
+        const ordered = isQuestionsFirst(data.teaching_method)
+          ? { ...data, subjects: data.subjects.map((subject) => ({ ...subject, lessons: withLearningPath(subject.title, subject.lessons) })) }
+          : data;
+        setCourse(ordered);
         let saved: string | null = null;
         try {
           saved = window.localStorage.getItem(`aprova:harrison:section:${courseId}:${user.uid}`);
         } catch {
           saved = null;
         }
-        const preferred = data.subjects.find((subject) => subject.id === saved) ?? data.subjects[0];
+        const preferred = ordered.subjects.find((subject) => subject.id === saved) ?? ordered.subjects[0];
         setActiveSubjectId(preferred?.id ?? "");
         setOpenLessonId(preferred?.lessons[0]?.id ?? "");
         setCompletedIds(new Set(data.subjects.flatMap((s) => s.lessons.filter((l) => l.completed).map((l) => l.id))));
