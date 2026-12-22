@@ -114,6 +114,32 @@ def closest_option_start(lines):
                 return block[0]
     return starts[0]
 
+
+def split_inline_first_option(qtext):
+    """Recupera a alternativa A quando ela vem na mesma linha do enunciado.
+
+    Ex.: "... respectivamente, A) variável; fixo." e depois "B) fixo; fixo.".
+    Sem isso, o "A" do início do enunciado (artigo) virava alternativa A.
+    """
+    lines=qtext.split('\n')
+    for i in range(len(lines)-1, -1, -1):
+        line=lines[i]
+        m=re.search(r'(?<!\w)(?:\(([Aa])\)|([Aa])\))\s*(.+)$', line)
+        if not m: continue
+        letter=(m.group(1) or m.group(2) or '').upper()
+        if letter!='A': continue
+        tail=lines[i+1:]
+        labels=[]
+        for t in tail:
+            om=option_match_line(t)
+            if om: labels.append(om.group(1).upper())
+        if not ('B' in labels and len(labels)>=2): continue
+        before=line[:m.start()].rstrip()
+        body=m.group(3).strip()
+        if not body: continue
+        return '\n'.join(lines[:i] + ([before] if before.strip() else []) + [f'A) {body}'] + tail)
+    return qtext
+
 def parse_block(block):
     starts=[]
     lines=block.split('\n'); pos=0
@@ -155,6 +181,7 @@ def parse_block(block):
             am=ANSWER_LINE_PAT.search(comment)
             if am:
                 answer=am.group(1).upper()
+        qtext=split_inline_first_option(qtext)
         qlines=qtext.split('\n')
         opt_start=closest_option_start(qlines)
         options=[]; statement=qtext
