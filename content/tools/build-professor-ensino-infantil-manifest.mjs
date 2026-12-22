@@ -169,7 +169,7 @@ assert(questions.length===660,`questões=${questions.length}`);
 assert(questions.every(q=>q.options.length===5&&q.options.filter(o=>o.is_correct).length===1),"Questão estruturalmente inválida");
 const manifest={
   schema_version:3,
-  course:{title:`Preparação ${role} — Trindade/PE 2026`,slug:courseSlug,description:`Curso conforme o Edital nº 001/2026 de Trindade/PE para ${role}, com teoria orientada às questões, 66 aulas e 660 questões-base.`,is_published:false,module_slug:"professor-ensino-infantil"},
+  course:{title:`Preparação ${role} — Banca Instituto IGEDUC`,slug:courseSlug,description:`Curso conforme o Edital nº 001/2026 de Trindade/PE para ${role}, com teoria orientada às questões, 66 aulas e 660 questões-base.`,is_published:false,module_slug:"professor-ensino-infantil"},
   subjects,
 };
 await writeFile(outputFile,JSON.stringify(manifest,null,2)+"\n","utf8");

@@ -103,7 +103,7 @@ const lessons = documents.map((document, documentIndex) => {
 const manifest = {
   schema_version: 3,
   course: {
-    title: "ACS Trindade/PE 2026",
+    title: "Preparação ACS — Banca Instituto IGEDUC",
     slug: "acs-trindade-pe-2026",
     description:
       "Preparação orientada pelo Edital nº 001/2026 do Município de Trindade/PE para Agente Comunitário de Saúde.",
