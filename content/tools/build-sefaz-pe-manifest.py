@@ -16,6 +16,7 @@ BASE = os.path.join(ROOT, 'content', 'sefaz-pe')
 SOURCE = os.path.join(BASE, 'source')
 OUT = os.path.join(ROOT, 'content', 'sefaz-pe-auditor-fiscal-2026-v3.json')
 SKIPPED_REPORT = os.path.join(BASE, 'skipped-questions.json')
+SIMULADO_OUT = os.path.join(BASE, 'simulado-sem-correcao.json')
 PDF_ROOT = '/mnt/ssd/download ssd/SEFAZ PE - Auditor Fiscal - Estrategia - PDFs'
 PDF_FOLDERS = {
  'Auditoria Fiscal':'Auditoria Fiscal',
@@ -332,7 +333,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; simulado_items=[]
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -377,6 +378,15 @@ def main():
                 if reason:
                     skipped+=1; skip_reasons[reason]=skip_reasons.get(reason,0)+1
                     skipped_items.append({'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'num':q.get('num'),'label':q.get('label'),'statement':q.get('statement','')[:1200],'options':[o.get('body','')[:400] for o in q.get('options',[])],'answer':q.get('answer',''),'comment':bool(q.get('comment')),'reason':reason,'source':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title']})
+                    if reason in ('sem gabarito','gabarito fora das alternativas') and q.get('options'):
+                        simulado_items.append({
+                            'key':f'sefaz-pe-simulado:{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q.get("num")}:{q.get("_ord",0)}',
+                            'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'number':q.get('num'),
+                            'source_label':q.get('label'),'source':source_metadata(q.get('label',''), '', q.get('source_type','LEGADO_NAO_OFICIAL'), ''),
+                            'statement':q.get('statement',''),'options':[{'position':i+1,'body':o.get('body','')} for i,o in enumerate(q.get('options',[]))],
+                            'no_answer':reason=='sem gabarito','reason':reason,
+                            'source_file':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title'],
+                        })
                     continue
                 ans=q['answer']; opts=q['options']; letters=[o['label'] for o in opts]
                 if ans in ('CERTO','ERRADO') and not opts:
@@ -407,6 +417,9 @@ def main():
     report={'total':skipped,'by_reason':skip_reasons,'items':skipped_items}
     with open(SKIPPED_REPORT,'w',encoding='utf-8') as f:
         json.dump(report,f,ensure_ascii=False,indent=1)
+    simulado={'course':COURSE_SLUG,'title':'Simulado SEFAZ PE — questões sem gabarito','description':'Simulado específico do SEFAZ PE com as questões que ficaram sem gabarito no material (sem correção) e as que ficaram com gabarito fora das alternativas. As questões sem alternativas válidas foram excluídas.','total':len(simulado_items),'excluded':skipped-len(simulado_items),'questions':simulado_items}
+    with open(SIMULADO_OUT,'w',encoding='utf-8') as f:
+        json.dump(simulado,f,ensure_ascii=False,indent=1)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':
