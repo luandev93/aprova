@@ -34,11 +34,15 @@ svc=$(echo "$a" | grep -oE 'aprova-(api|web)' | head -1)
 case "$a" in
   *"run services describe"*)
     extra=""
-    [ -f "$ST/deployed-$svc" ] && extra=",{\"revisionName\":\"$svc-00999-new\",\"percent\":0,\"tag\":\"$(cat "$ST/deployed-$svc")\",\"url\":\"https://tag---$svc.run.app\"}"
-    echo "{\"status\":{\"traffic\":[{\"revisionName\":\"$svc-00100-old\",\"percent\":100,\"tag\":\"acs-${PROD:0:8}\"}$extra]}}" ;;
+    [ -f "$ST/cors-$svc" ] && extra=",{\"revisionName\":\"$svc-00998-cors\",\"percent\":0,\"tag\":\"$(cat "$ST/cors-$svc")\",\"url\":\"https://cors---$svc.run.app\"}"
+    [ -f "$ST/deployed-$svc" ] && extra="$extra,{\"revisionName\":\"$svc-00999-new\",\"percent\":0,\"tag\":\"$(cat "$ST/deployed-$svc")\",\"url\":\"https://tag---$svc.run.app\"}"
+    echo "{\"status\":{\"url\":\"https://$svc-ps6u3ou3qq-uc.a.run.app\",\"traffic\":[{\"revisionName\":\"$svc-00100-old\",\"percent\":100,\"tag\":\"acs-${PROD:0:8}\"}$extra]}}" ;;
   *"run revisions describe"*)
-    echo "{\"spec\":{\"containers\":[{\"image\":\"us-central1-docker.pkg.dev/aprova-33/aprova/x:acs-${PROD:0:8}\",\"env\":[{\"name\":\"RELEASE_COMMIT\",\"value\":\"25a3b2fa\"}]}]}}" ;;
-  *"run services update-traffic"*) ;;
+    orig="https://oaprovado.com.br,https://aprova-web-ps6u3ou3qq-uc.a.run.app"
+    [ -f "$ST/liberado-cors" ] && orig="$orig,https://*---aprova-web-ps6u3ou3qq-uc.a.run.app"
+    echo "{\"spec\":{\"containers\":[{\"image\":\"us-central1-docker.pkg.dev/aprova-33/aprova/x:acs-${PROD:0:8}\",\"env\":[{\"name\":\"RELEASE_COMMIT\",\"value\":\"25a3b2fa\"},{\"name\":\"ALLOWED_ORIGINS\",\"value\":\"$orig\"}]}]}}" ;;
+  *"run services update-traffic"*) case "$a" in *00998-cors*) touch "$ST/liberado-cors" ;; esac ;;
+  *"run services update"*"--tag=cors-"*) echo "$a" | grep -oE 'cors-[0-9a-f]{8}' | head -1 >"$ST/cors-$svc" ;;
   *"run services update"*) echo "$a" | grep -oE 'pub-[0-9a-f]{8}' | head -1 >"$ST/deployed-$svc" ;;
   *"artifacts docker images describe"*) exit 1 ;;
   *"builds list"*) echo '[]' ;;
@@ -61,6 +65,10 @@ cat >"$W/bin/curl" <<'EOF'
 #!/usr/bin/env bash
 echo "curl $*" >>"$LOG"
 url="${*: -1}"
+if [[ "$*" == *"-D -"* ]]; then
+  origin=$(printf '%s\n' "$@" | sed -n 's/^Origin: //p')
+  printf 'HTTP/2 200\r\n'; [ -f "$ST/liberado-cors" ] && printf 'access-control-allow-origin: %s\r\n' "$origin"; exit 0
+fi
 case "$url" in
   *webApps/*/config) echo '{"apiKey":"AIzaFAKEFAKEFAKEFAKEFAKEFAKE"}' ;;
   *webApps) echo '{"apps":[{"appId":"1:1:web:abc","state":"ACTIVE"}]}' ;;
@@ -86,12 +94,12 @@ printf '#!/usr/bin/env bash\nexit 0\n' >"$W/bin/pg_restore"
 chmod +x "$W/bin/"*
 export PATH="$W/bin:$PATH" TUNNEL_PORT=25432
 P="$W/repo/scripts/publicar.sh"
-reset() { : >"$LOG"; rm -f "$ST"/deployed-* "$ST/exec" "$ST/titulos-aplicados"; }
+reset() { : >"$LOG"; rm -f "$ST"/deployed-* "$ST"/cors-* "$ST/exec" "$ST/titulos-aplicados"; }
 
 # 1. plano: só o web mudou, nada é escrito
 reset
 out=$("$P" --dry-run 2>&1) || true
-echo "$out" | grep -q 'Web .*nova revisão pub-' && echo "$out" | grep -q 'API .*sem mudança' && ok "plano detecta só o web" || erro "plano: $out"
+echo "$out" | grep -q 'Web .*prévia pub-' && echo "$out" | grep -q 'API .*sem mudança' && ok "plano detecta só o web" || erro "plano: $out"
 grep -qE 'builds submit|services update|update-traffic|jobs (update|execute)' "$LOG" && erro "plano escreveu algo" || ok "plano não escreve nada"
 
 # 2. migração nova: para
@@ -101,15 +109,29 @@ git -C "$W/repo" add -A; git -C "$W/repo" commit -qm mig; git -C "$W/repo" push 
 out=$("$P" --dry-run --ramo mig 2>&1) && erro "migração não parou" || { echo "$out" | grep -q 'migração nova' && ok "migração nova para o script" || erro "migração: $out"; }
 git -C "$W/repo" checkout -q fix/harrison-frontend-polish-2026-11-14
 
-# 3. publicação sem --promover: build, prévia, checagens, sem tráfego
+# 3a. sem CORS liberado: a prévia sobe, mas a checagem de CORS falha e nada é promovido
 reset
-out=$("$P" 2>&1) || erro "publicação falhou: $out"
+out=$("$P" 2>&1) && erro "não parou sem CORS" || { echo "$out" | grep -q 'FALHA API no ar não aceita a prévia' && ok "checagem de CORS pega a prévia sem dados" || erro "cors: $out"; }
+grep -q 'update-traffic' "$LOG" && erro "mexeu no tráfego sem CORS" || ok "sem CORS não mexe no tráfego"
+
+# 3c. --so-cors: só a revisão de CORS, sem build nem prévia
+reset
+out=$("$P" --so-cors 2>&1) || erro "so-cors: $out"
+grep -q 'update-traffic aprova-api.*--to-revisions=aprova-api-00998-cors=100' "$LOG" && ! grep -qE 'builds submit|services update aprova-web' "$LOG" && ok "--so-cors só libera o CORS" || erro "so-cors: $out"
+rm -f "$ST/liberado-cors"
+
+# 3b. com --liberar-cors-previa: revisão só de CORS na API (mesma imagem) a 100%, depois a prévia
+reset
+out=$("$P" --liberar-cors-previa 2>&1) || erro "publicação falhou: $out"
+grep -q 'run services update aprova-api.*--tag=cors-.*ALLOWED_ORIGINS=https://oaprovado.com.br,https://aprova-web-ps6u3ou3qq-uc.a.run.app,https://\*---aprova-web-ps6u3ou3qq-uc.a.run.app' "$LOG" && ok "CORS acrescenta o curinga das prévias e mantém as origens" || erro "cors env: $(grep cors "$LOG")"
+grep -q 'run services update aprova-api.*--image=us-central1-docker.pkg.dev/aprova-33/aprova/x:acs-' "$LOG" && ok "CORS usa a mesma imagem que está no ar" || erro "cors imagem"
+grep -q 'update-traffic aprova-api.*--to-revisions=aprova-api-00998-cors=100' "$LOG" && ok "CORS promovido por nome" || erro "cors tráfego"
 grep -q 'builds submit.*_BUILD_API=0,_BUILD_WEB=1,_BUILD_IMPORTER=0' "$LOG" && ok "build só do web" || erro "build: $(grep builds "$LOG")"
-grep -q 'machineType\|E2_STANDARD_2' "$W/repo/cloudbuild-publicar.yaml" && ok "config em E2_STANDARD_2" || erro "máquina"
+grep -q 'machineType: E2_STANDARD_2' "$W/repo/cloudbuild-publicar.yaml" && ok "config em E2_STANDARD_2" || erro "máquina"
 grep -q 'run services update aprova-web.*--no-traffic --tag=pub-' "$LOG" && grep -q 'RELEASE_COMMIT=' "$LOG" && ok "deploy sem tráfego com tag e RELEASE_COMMIT" || erro "deploy"
-grep -q 'update-traffic' "$LOG" && erro "promoveu sem --promover" || ok "sem --promover não mexe no tráfego"
-echo "$out" | grep -q 'ok   Web /login -> 200' && ok "checagens do web" || erro "checagens: $out"
-echo "$out" | grep -q 'to-revisions=aprova-web-00100-old=100' && ok "rollback impresso" || erro "rollback: $out"
+grep -q 'update-traffic aprova-web' "$LOG" && erro "promoveu o web sem --promover" || ok "sem --promover o web fica em 0%"
+echo "$out" | grep -q 'ok   Web /login -> 200' && echo "$out" | grep -q 'ok   API no ar aceita a prévia' && ok "checagens do web e de CORS" || erro "checagens: $out"
+echo "$out" | grep -q 'to-revisions=aprova-api-00100-old=100' && ok "rollback do CORS impresso" || erro "rollback: $out"
 
 # 4. --promover reaproveita a prévia e promove por nome
 : >"$LOG"; rm -f "$ST/exec"
@@ -142,5 +164,14 @@ reset
 out=$("$P" --titulos 2>&1) || erro "titulos real: $out"
 grep -q 'pg_dump' "$LOG" && grep -q 'psql.* -f ' "$LOG" && echo "$out" | grep -q 'todos iguais aos manifestos' && ok "títulos com backup e conferência" || erro "titulos real: $out"
 grep -q 'jobs execute' "$LOG" && erro "títulos mexeram em questões" || ok "títulos não rodam o importador"
+
+# 9. commit só de docs depois da prévia: reaproveita imagem e prévia (árvore igual)
+reset; touch "$ST/liberado-cors"
+"$P" >/dev/null 2>&1 || true
+echo doc >"$W/repo/LEIA.md"; git -C "$W/repo" add -A; git -C "$W/repo" commit -qm docs; git -C "$W/repo" push -q origin HEAD
+: >"$LOG"
+out=$("$P" 2>&1) || erro "após docs: $out"
+grep -q 'builds submit' "$LOG" && erro "rebuild só por causa de docs" || ok "commit só de docs não refaz o build"
+echo "$out" | grep -q 'reaproveitada' && ok "prévia reaproveitada pela árvore do web" || erro "reuso: $out"
 
 exit $FAIL

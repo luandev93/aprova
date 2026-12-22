@@ -23,7 +23,7 @@ LIMITE_MIN_MES=${LIMITE_MIN_MES:-2500}
 MIN_API=6; MIN_WEB=12; MIN_IMPORTADOR=5
 
 RAMO=fix/harrison-frontend-polish-2026-11-14
-PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0
+PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0; LIBERAR_CORS=0; SO_CORS=0
 CONTEUDO=""; COMMIT_API=""; COMMIT_WEB=""
 
 uso() {
@@ -34,6 +34,9 @@ Uso: scripts/publicar.sh [opções]
   --conteudo s1,s2          roda content-import -sync só nesses cursos (slug do manifesto)
   --primeiro-sync-ensaiado  permite -sync em curso que nunca teve -sync (só após ensaio)
   --titulos                 atualiza só o título dos cursos a partir dos manifestos
+  --so-cors                 faz só o passo de --liberar-cors-previa (sem build, prévia nem banco)
+  --liberar-cors-previa     autoriza a API no ar a responder às prévias do web
+                            (cria uma revisão da API só com essa configuração e a põe a 100%)
   --commit-api SHA          commit da API no ar, se o script não conseguir descobrir
   --commit-web SHA          idem para o web
   --ramo NOME               ramo base (padrão: fix/harrison-frontend-polish-2026-11-14)
@@ -46,6 +49,8 @@ while [ $# -gt 0 ]; do
     --promover) PROMOVER=1 ;;
     --titulos) TITULOS=1 ;;
     --primeiro-sync-ensaiado) PRIMEIRO_SYNC=1 ;;
+    --liberar-cors-previa) LIBERAR_CORS=1 ;;
+    --so-cors) LIBERAR_CORS=1; SO_CORS=1 ;;
     --conteudo) CONTEUDO=${2:?--conteudo pede slugs}; shift ;;
     --commit-api) COMMIT_API=${2:?}; shift ;;
     --commit-web) COMMIT_WEB=${2:?}; shift ;;
@@ -78,7 +83,11 @@ HEAD_SHA=$(git rev-parse HEAD)
 [ "$HEAD_SHA" = "$(git rev-parse FETCH_HEAD)" ] ||
   pare "HEAD local não é origin/$RAMO. Rode: git checkout $RAMO && git pull --ff-only"
 SHORT=${HEAD_SHA:0:8}
-TAG="pub-$SHORT"
+# Imagens e prévias da API e do web são identificadas pela árvore da pasta
+# (git rev-parse HEAD:apps/web), não pelo commit: um commit que só mexe em docs
+# ou scripts reaproveita a imagem e a prévia que já existem.
+TREE_API=$(git rev-parse "$HEAD_SHA:apps/api"); TREE_WEB=$(git rev-parse "$HEAD_SHA:apps/web")
+declare -A TAGS=(["$API_SVC"]="pub-${TREE_API:0:8}" ["$WEB_SVC"]="pub-${TREE_WEB:0:8}")
 
 # ------------------------------------------------- 1. o que está no ar agora
 # Grava em $TMP/<svc>.env: CUR_REV (revisão com 100%), CUR_IMG, candidatos a
@@ -87,9 +96,11 @@ TAG="pub-$SHORT"
 estado() {
   local svc=$1 rev
   gc run services describe "$svc" --region="$REGION" --format=json >"$TMP/$svc.json"
-  python3 - "$TMP/$svc.json" "$TAG" >"$TMP/$svc.env" <<'PY2'
+  python3 - "$TMP/$svc.json" "${TAGS[$svc]}" >"$TMP/$svc.env" <<'PY2'
 import json, re, sys
 s = json.load(open(sys.argv[1])); tag = sys.argv[2]
+host = s.get("status", {}).get("url", "").removeprefix("https://")
+if host: print(f"SVC_HOST={host}")
 tr = s.get("status", {}).get("traffic", [])
 full = [t for t in tr if t.get("percent") == 100]
 if len(full) != 1:
@@ -131,9 +142,9 @@ resolver_commit() {  # devolve o primeiro candidato que existe e é ancestral do
   return 0
 }
 
-declare -A A_REV A_COMMIT A_PREV A_URL
+declare -A A_REV A_COMMIT A_PREV A_URL A_IMG A_HOST
 for svc in "$API_SVC" "$WEB_SVC"; do
-  CUR_REV=""; CUR_IMG=""; CAND_TAG=""; CAND_IMG=""; CAND_ENV=""; TAG_REV=""; TAG_URL=""
+  CUR_REV=""; CUR_IMG=""; CAND_TAG=""; CAND_IMG=""; CAND_ENV=""; TAG_REV=""; TAG_URL=""; SVC_HOST=""
   estado "$svc"
   # shellcheck disable=SC1090
   . "$TMP/$svc.env"
@@ -142,8 +153,17 @@ for svc in "$API_SVC" "$WEB_SVC"; do
   c=$(resolver_commit "$forcado" "$CAND_TAG" "$CAND_IMG" "$CAND_ENV")
   [ -n "$c" ] || pare "$svc: não descobri o commit no ar (revisão $CUR_REV, imagem $CUR_IMG). Passe --commit-${svc#aprova-} SHA"
   A_REV[$svc]=$CUR_REV; A_COMMIT[$svc]=$c
-  A_PREV[$svc]=$TAG_REV; A_URL[$svc]=$TAG_URL
+  A_PREV[$svc]=$TAG_REV; A_URL[$svc]=$TAG_URL; A_IMG[$svc]=$CUR_IMG; A_HOST[$svc]=$SVC_HOST
 done
+
+# CORS: o web da prévia roda em https://<tag>---<host do web> e chama a API no ar.
+# A API só responde a origens em ALLOWED_ORIGINS; sem este curinga a prévia abre,
+# faz login, mas não carrega nenhum dado (alunos, módulos, progresso).
+[ -n "${A_HOST[$WEB_SVC]}" ] || pare "não li o endereço do serviço $WEB_SVC"
+CORS_PREVIA="https://*---${A_HOST[$WEB_SVC]}"
+ORIGENS_API=$(python3 -c 'import json,sys; e=json.load(open(sys.argv[1]))["spec"]["containers"][0].get("env",[]); print(next((x.get("value","") for x in e if x.get("name")=="ALLOWED_ORIGINS"),""))' "$TMP/$API_SVC.rev.json")
+CORS_OK=0
+case ",$ORIGENS_API," in *",$CORS_PREVIA,"*) CORS_OK=1 ;; esac
 
 # ------------------------------------------------------ 2. o que mudou
 mudou() { [ -n "$(git diff --name-only "$1" "$HEAD_SHA" -- "$2")" ]; }
@@ -168,18 +188,29 @@ fi
 FAZER_IMPORTADOR=0; [ ${#SLUGS[@]} -gt 0 ] && FAZER_IMPORTADOR=1
 
 imagem_existe() { gc artifacts docker images describe "$1" --format='value(image_summary.digest)' >/dev/null 2>&1; }
-IMG_API="$AR/api:pub-$HEAD_SHA"; IMG_WEB="$AR/web:pub-$HEAD_SHA"; IMG_IMP="$AR/course-import:pub-$HEAD_SHA"
+IMG_API="$AR/api:pub-$TREE_API"; IMG_WEB="$AR/web:pub-$TREE_WEB"; IMG_IMP="$AR/course-import:pub-$HEAD_SHA"
 B_API=0; B_WEB=0; B_IMP=0
 [ $FAZER_API = 1 ] && [ -z "${A_PREV[$API_SVC]}" ] && ! imagem_existe "$IMG_API" && B_API=1
 [ $FAZER_WEB = 1 ] && [ -z "${A_PREV[$WEB_SVC]}" ] && ! imagem_existe "$IMG_WEB" && B_WEB=1
 [ $FAZER_IMPORTADOR = 1 ] && ! imagem_existe "$IMG_IMP" && B_IMP=1
+if [ $SO_CORS = 1 ]; then
+  { [ $TITULOS = 0 ] && [ ${#SLUGS[@]} -eq 0 ] && [ $PROMOVER = 0 ]; } || pare "--so-cors não combina com --titulos, --conteudo ou --promover"
+  FAZER_API=0; FAZER_WEB=0; B_API=0; B_WEB=0; B_IMP=0
+fi
 MIN_EST=$(( B_API*MIN_API + B_WEB*MIN_WEB + B_IMP*MIN_IMPORTADOR ))
 
 # ------------------------------------------------------ 3. plano
 acao() { if [ "$1" = 1 ]; then echo "$2"; else echo "sem mudança"; fi; }
 say "== Plano  (HEAD $SHORT em $RAMO)"
-say "API  no ar: ${A_REV[$API_SVC]} @ ${A_COMMIT[$API_SVC]:0:8} -> $(acao $FAZER_API "nova revisão $TAG")"
-say "Web  no ar: ${A_REV[$WEB_SVC]} @ ${A_COMMIT[$WEB_SVC]:0:8} -> $(acao $FAZER_WEB "nova revisão $TAG")"
+say "API  no ar: ${A_REV[$API_SVC]} @ ${A_COMMIT[$API_SVC]:0:8} -> $(acao $FAZER_API "prévia ${TAGS[$API_SVC]}")"
+say "Web  no ar: ${A_REV[$WEB_SVC]} @ ${A_COMMIT[$WEB_SVC]:0:8} -> $(acao $FAZER_WEB "prévia ${TAGS[$WEB_SVC]}")"
+if [ $CORS_OK = 1 ]; then
+  say "CORS: a API no ar já aceita as prévias do web"
+elif [ $LIBERAR_CORS = 1 ]; then
+  say "CORS: incluir $CORS_PREVIA no ALLOWED_ORIGINS da API (mesma imagem, nova revisão a 100%)"
+elif [ $FAZER_WEB = 1 ]; then
+  say "CORS: a API no ar NÃO aceita as prévias; a prévia do web abre sem dados. Use --liberar-cors-previa (uma vez)"
+fi
 say "Build: api=$B_API web=$B_WEB importador=$B_IMP (~$MIN_EST min em E2_STANDARD_2)"
 [ -n "$MANIF_MUDARAM" ] && say "Manifestos alterados desde a API no ar: $MANIF_MUDARAM(carga só com --conteudo)"
 [ ${#SLUGS[@]} -gt 0 ] && say "Conteúdo (-sync): ${SLUGS[*]}"
@@ -302,25 +333,16 @@ if [ $MIN_EST -gt 0 ]; then
   STAGING="$BUCKET/publicar/fonte"
   gc builds submit "$TMP/fonte.tar.gz" --config=cloudbuild-publicar.yaml \
     --gcs-source-staging-dir="$STAGING" --suppress-logs \
-    --substitutions="_REVISION=$HEAD_SHA,_BUILD_API=$B_API,_BUILD_WEB=$B_WEB,_BUILD_IMPORTER=$B_IMP,_AR=$AR,_API_BASE_URL=$API_BASE_URL,_FIREBASE_API_KEY=$FB_KEY,_FIREBASE_APP_ID=$FB_APP" \
+    --substitutions="_REVISION=$HEAD_SHA,_API_TREE=$TREE_API,_WEB_TREE=$TREE_WEB,_BUILD_API=$B_API,_BUILD_WEB=$B_WEB,_BUILD_IMPORTER=$B_IMP,_AR=$AR,_API_BASE_URL=$API_BASE_URL,_FIREBASE_API_KEY=$FB_KEY,_FIREBASE_APP_ID=$FB_APP" \
     >"$TMP/build.log" 2>&1 || { tail -20 "$TMP/build.log" >&2; pare "build falhou (log completo no Cloud Build)"; }
   gc storage rm "$STAGING/**" >/dev/null 2>&1 || true   # não deixa fonte guardada no bucket
   say "  build ok"
 fi
 
-# ------------------------------------------------------ 5. prévia sem tráfego
+# ------------------------------------------------------ 5a. CORS das prévias
 url_tag() {
   gc run services describe "$1" --region="$REGION" --format=json |
-    python3 -c 'import json,sys; t=[x for x in json.load(sys.stdin)["status"]["traffic"] if x.get("tag")==sys.argv[1]]; print(t[0]["revisionName"], t[0].get("url","")) if t else print("")' "$TAG"
-}
-implantar() {  # $1 svc, $2 imagem
-  local svc=$1 img=$2
-  if [ -n "${A_PREV[$svc]}" ]; then say "  $svc: prévia $TAG já existe (${A_PREV[$svc]}), reaproveitada"; return; fi
-  gc run services update "$svc" --region="$REGION" --image="$img" --no-traffic --tag="$TAG" \
-    --update-env-vars="RELEASE_COMMIT=$HEAD_SHA" >"$TMP/deploy-$svc.log" 2>&1 ||
-    { tail -20 "$TMP/deploy-$svc.log" >&2; pare "deploy de $svc falhou (tráfego não mudou)"; }
-  read -r "A_PREV[$svc]" "A_URL[$svc]" <<<"$(url_tag "$svc")"
-  say "  $svc: ${A_PREV[$svc]} sem tráfego"
+    python3 -c 'import json,sys; t=[x for x in json.load(sys.stdin)["status"]["traffic"] if x.get("tag")==sys.argv[1]]; print(t[0]["revisionName"], t[0].get("url","")) if t else print("")' "$2"
 }
 http() { curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$1" || true; }
 espera() {  # $1 url, $2 código esperado (3 tentativas, cobre o cold start)
@@ -329,12 +351,39 @@ espera() {  # $1 url, $2 código esperado (3 tentativas, cobre o cold start)
   echo "$c"; return 1
 }
 
+CORS_REV=""
+if [ $LIBERAR_CORS = 1 ] && [ $CORS_OK = 0 ]; then
+  say "== CORS da API"
+  novas="$ORIGENS_API"; [ -n "$novas" ] && novas="$novas,"; novas="$novas$CORS_PREVIA"
+  # Mesma imagem que está no ar; muda só ALLOWED_ORIGINS. Delimitador ^|^ por causa das vírgulas.
+  gc run services update "$API_SVC" --region="$REGION" --image="${A_IMG[$API_SVC]}" --no-traffic \
+    --tag="cors-${SHORT}" --update-env-vars="^|^ALLOWED_ORIGINS=$novas|RELEASE_COMMIT=${A_COMMIT[$API_SVC]}" \
+    >"$TMP/cors.log" 2>&1 || { tail -20 "$TMP/cors.log" >&2; pare "não criei a revisão de CORS da API (tráfego não mudou)"; }
+  read -r CORS_REV CORS_URL <<<"$(url_tag "$API_SVC" "cors-${SHORT}")"
+  c=$(espera "$CORS_URL/health" 200) || pare "revisão de CORS $CORS_REV sem /health 200 ($c); tráfego não mudou"
+  gc run services update-traffic "$API_SVC" --region="$REGION" --to-revisions="$CORS_REV=100" \
+    >"$TMP/cors-traffic.log" 2>&1 || { tail -5 "$TMP/cors-traffic.log" >&2; pare "não pus a revisão de CORS a 100%"; }
+  CORS_OK=1
+  say "  $API_SVC: $CORS_REV a 100% (antes ${A_REV[$API_SVC]}), aceita $CORS_PREVIA"
+fi
+
+# ------------------------------------------------------ 5. prévia sem tráfego
+implantar() {  # $1 svc, $2 imagem
+  local svc=$1 img=$2
+  local tag=${TAGS[$svc]}
+  if [ -n "${A_PREV[$svc]}" ]; then say "  $svc: prévia $tag já existe (${A_PREV[$svc]}), reaproveitada"; return; fi
+  gc run services update "$svc" --region="$REGION" --image="$img" --no-traffic --tag="$tag" \
+    --update-env-vars="RELEASE_COMMIT=$HEAD_SHA" >"$TMP/deploy-$svc.log" 2>&1 ||
+    { tail -20 "$TMP/deploy-$svc.log" >&2; pare "deploy de $svc falhou (tráfego não mudou)"; }
+  read -r "A_PREV[$svc]" "A_URL[$svc]" <<<"$(url_tag "$svc" "$tag")"
+  say "  $svc: ${A_PREV[$svc]} sem tráfego"
+}
 CHECAGENS=(); FALHOU=0
 checar() {  # $1 rótulo, $2 url, $3 esperado
   local c; if c=$(espera "$2" "$3"); then CHECAGENS+=("ok   $1 -> $c"); else CHECAGENS+=("FALHA $1 -> $c (esperado $3)"); FALHOU=1; fi
 }
 if [ $FAZER_API = 1 ] || [ $FAZER_WEB = 1 ]; then
-  say "== Prévia ($TAG, 0% de tráfego)"
+  say "== Prévia (0% de tráfego)"
   if [ $FAZER_API = 1 ]; then
     implantar "$API_SVC" "$IMG_API"
     checar "API /health" "${A_URL[$API_SVC]}/health" 200
@@ -344,6 +393,14 @@ if [ $FAZER_API = 1 ] || [ $FAZER_WEB = 1 ]; then
     implantar "$WEB_SVC" "$IMG_WEB"
     checar "Web /" "${A_URL[$WEB_SVC]}/" 200
     checar "Web /login" "${A_URL[$WEB_SVC]}/login" 200
+    origem=${A_URL[$WEB_SVC]%/}
+    cab=$(curl -s -o /dev/null -D - --max-time 30 -H "Origin: $origem" "$API_BASE_URL/health" || true)
+    if grep -qi "^access-control-allow-origin: *$origem" <<<"$cab"; then
+      CHECAGENS+=("ok   API no ar aceita a prévia do web (CORS)")
+    else
+      CHECAGENS+=("FALHA API no ar não aceita a prévia do web (CORS): a prévia abre sem dados; rode com --liberar-cors-previa")
+      FALHOU=1
+    fi
   fi
   printf '  %s\n' "${CHECAGENS[@]}"
   [ $FALHOU = 0 ] || pare "checagem falhou; nada foi promovido e o banco não foi tocado"
@@ -466,6 +523,7 @@ PROMOVIVEIS=()
 for svc in "${PROMOVIVEIS[@]}"; do
     say "  gcloud run services update-traffic $svc --region=$REGION --project=$PROJECT --to-revisions=${A_REV[$svc]}=100"
 done
+[ -n "$CORS_REV" ] && say "  CORS: gcloud run services update-traffic $API_SVC --region=$REGION --project=$PROJECT --to-revisions=${A_REV[$API_SVC]}=100"
 [ -n "$BACKUP" ] && say "Rollback (banco): restaurar o dump acima com pg_restore, só se necessário e com GO"
 if [ $PROMOVER = 0 ] && [ ${#PROMOVIDO[@]} -eq 0 ] && { [ $FAZER_API = 1 ] || [ $FAZER_WEB = 1 ]; }; then
   say "Para promover estas prévias: scripts/publicar.sh --promover"
