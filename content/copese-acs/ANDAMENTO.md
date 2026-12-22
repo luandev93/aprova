@@ -13,6 +13,9 @@ Worktree: `/mnt/ssd/work/copese-acs`
 - Lote 05 (CP): 36 questões — aguardando comentários.
 - Lote 06 (SP): 48 questões — aguardando comentários.
 
+### Pendência antes do lote 02
+O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O gerador incluiu 30 questões desse certame no lote 02 (CP), 10 no lote 06 (SP), além de 10 de LP e 30 de ACE. O plano manda deixar questões quebradas de fora, mas isso reduziria CP de 196 para 166 e SP de 48 para 38. Decisão pendente com o LUAN: excluir Demerval 2017, comentar mesmo assim marcando "texto quebrado" ou recuperar o texto por OCR antes de comentar.
+
 ### Avisos do lote 01
 - `palmas-to-saude-2024:acs:35` — texto quebrado: a alternativa E termina com o fragmento de cabeçalho "PREFEITURA MUNICIPAL DE P".
 - `beneditinos-pi-2022:acs:27` — texto quebrado: alternativas B e C idênticas (duplicidade no PDF original).
