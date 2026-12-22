@@ -1,0 +1,104 @@
+# Build incremental usado por scripts/publicar.sh (ver docs/PUBLICAR.md).
+#
+# Só constrói e envia ao Artifact Registry as imagens marcadas com 1 em
+# _BUILD_API, _BUILD_WEB e _BUILD_IMPORTER. Não implanta, não mexe em tráfego,
+# não toca no banco. Máquina E2_STANDARD_2: é a que entra na franquia gratuita
+# do Cloud Build (o cloudbuild-candidate.yaml usa E2_HIGHCPU_8, que é pago).
+# As chaves públicas do Firebase entram por substituição no submit; nunca aqui.
+
+substitutions:
+  _REVISION: ''
+  _BUILD_API: '0'
+  _BUILD_WEB: '0'
+  _BUILD_IMPORTER: '0'
+  _AR: us-central1-docker.pkg.dev/aprova-33/aprova
+  _API_BASE_URL: https://aprova-api-681658596417.us-central1.run.app
+  _FIREBASE_API_KEY: ''
+  _FIREBASE_AUTH_DOMAIN: aprova-33.firebaseapp.com
+  _FIREBASE_PROJECT_ID: aprova-33
+  _FIREBASE_APP_ID: ''
+
+steps:
+  - id: validar
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: bash
+    env: ['FB_KEY=${_FIREBASE_API_KEY}', 'FB_APP=${_FIREBASE_APP_ID}']
+    args:
+      - -ceu
+      - |
+        echo '${_REVISION}' | grep -Eq '^[0-9a-f]{40}$$'
+        if [ '${_BUILD_WEB}' = 1 ]; then
+          case "$$FB_KEY" in AIza*) ;; *) echo 'ERRO: chave Firebase ausente ou fora do formato' >&2; exit 1 ;; esac
+          case "$$FB_APP" in 1:*:web:*) ;; *) echo 'ERRO: App ID Firebase fora do formato' >&2; exit 1 ;; esac
+          # Mesma checagem ao vivo do cloudbuild-release.yaml (incidente de 17/09/2026).
+          code=$$(curl -sS -o /tmp/fb.json -w '%{http_code}' --max-time 15 -X POST \
+            "https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=$$FB_KEY" \
+            -H 'Content-Type: application/json' -d '{"idToken":"aprova-publicar-validation-only"}')
+          if grep -q 'API key not valid' /tmp/fb.json || [ "$$code" != 400 ]; then
+            echo 'ERRO: o Firebase recusou a chave; build parado' >&2; exit 1
+          fi
+          echo 'Chave Firebase conferida ao vivo (valor não impresso).'
+        fi
+
+  - id: api
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        [ '${_BUILD_API}' = 1 ] || { echo 'api: sem mudança, pulando'; exit 0; }
+        docker build --label org.opencontainers.image.revision=${_REVISION} \
+          -t ${_AR}/api:pub-${_REVISION} apps/api
+        docker push ${_AR}/api:pub-${_REVISION}
+
+  - id: web
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        [ '${_BUILD_WEB}' = 1 ] || { echo 'web: sem mudança, pulando'; exit 0; }
+        docker build --label org.opencontainers.image.revision=${_REVISION} \
+          -t ${_AR}/web:pub-${_REVISION} \
+          --build-arg NEXT_PUBLIC_API_BASE_URL=${_API_BASE_URL} \
+          --build-arg NEXT_PUBLIC_FIREBASE_API_KEY=${_FIREBASE_API_KEY} \
+          --build-arg NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=${_FIREBASE_AUTH_DOMAIN} \
+          --build-arg NEXT_PUBLIC_FIREBASE_PROJECT_ID=${_FIREBASE_PROJECT_ID} \
+          --build-arg NEXT_PUBLIC_FIREBASE_APP_ID=${_FIREBASE_APP_ID} \
+          apps/web
+        docker push ${_AR}/web:pub-${_REVISION}
+
+  - id: importador-compilar
+    name: golang:1.25-bookworm
+    dir: apps/api
+    env: ['CGO_ENABLED=0', 'GOOS=linux', 'GOTOOLCHAIN=local']
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        [ '${_BUILD_IMPORTER}' = 1 ] || exit 0
+        mkdir -p /workspace/importador/content
+        go build -mod=vendor -trimpath -ldflags='-s -w' -o /workspace/importador/content-import ./cmd/content-import
+        cp ../../content/*-v3.json /workspace/importador/content/
+        cat > /workspace/importador/Dockerfile <<'DOCKERFILE'
+        FROM gcr.io/distroless/static-debian12:nonroot
+        COPY content-import /content-import
+        COPY content /content
+        ENTRYPOINT ["/content-import"]
+        DOCKERFILE
+
+  - id: importador
+    name: gcr.io/cloud-builders/docker
+    entrypoint: bash
+    args:
+      - -ceu
+      - |
+        [ '${_BUILD_IMPORTER}' = 1 ] || { echo 'importador: não pedido, pulando'; exit 0; }
+        docker build --label org.opencontainers.image.revision=${_REVISION} \
+          -t ${_AR}/course-import:pub-${_REVISION} /workspace/importador
+        docker push ${_AR}/course-import:pub-${_REVISION}
+
+timeout: 2400s
+options:
+  machineType: E2_STANDARD_2
+  logging: CLOUD_LOGGING_ONLY

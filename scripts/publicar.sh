@@ -1,0 +1,472 @@
+#!/usr/bin/env bash
+# Publica no Cloud Run só o que mudou desde a versão no ar.
+# Documentação e exemplos: docs/PUBLICAR.md. Sem segredos aqui: os serviços já
+# têm seus secrets ligados, e o DATABASE_URL é lido do Secret Manager em tempo
+# de execução e nunca impresso.
+set -Eeuo pipefail
+
+PROJECT=${PROJECT:-aprova-33}
+REGION=${REGION:-us-central1}
+ZONE=${ZONE:-us-central1-a}
+DB_VM=${DB_VM:-aprova-db}
+API_SVC=${API_SVC:-aprova-api}
+WEB_SVC=${WEB_SVC:-aprova-web}
+JOB=${JOB:-acs-content-sync}
+AR=${AR:-$REGION-docker.pkg.dev/$PROJECT/aprova}
+BUCKET=${BUCKET:-gs://aprova-33-db-backups-681658596417}
+API_BASE_URL=${APROVA_API_BASE_URL:-https://aprova-api-681658596417.us-central1.run.app}
+TUNNEL_PORT=${TUNNEL_PORT:-15432}
+# Franquia gratuita do Cloud Build para E2_STANDARD_2 (conservador: os dois limites).
+LIMITE_MIN_DIA=${LIMITE_MIN_DIA:-120}
+LIMITE_MIN_MES=${LIMITE_MIN_MES:-2500}
+# Estimativa de minutos de build por imagem (para cima, de propósito).
+MIN_API=6; MIN_WEB=12; MIN_IMPORTADOR=5
+
+RAMO=fix/harrison-frontend-polish-2026-11-14
+PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0
+CONTEUDO=""; COMMIT_API=""; COMMIT_WEB=""
+
+uso() {
+  cat <<'EOF'
+Uso: scripts/publicar.sh [opções]
+  --dry-run                 só mostra o plano (leituras, nada é criado ou alterado)
+  --promover                ao final, passa 100% do tráfego para as revisões novas
+  --conteudo s1,s2          roda content-import -sync só nesses cursos (slug do manifesto)
+  --primeiro-sync-ensaiado  permite -sync em curso que nunca teve -sync (só após ensaio)
+  --titulos                 atualiza só o título dos cursos a partir dos manifestos
+  --commit-api SHA          commit da API no ar, se o script não conseguir descobrir
+  --commit-web SHA          idem para o web
+  --ramo NOME               ramo base (padrão: fix/harrison-frontend-polish-2026-11-14)
+EOF
+}
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --dry-run) PLANO=1 ;;
+    --promover) PROMOVER=1 ;;
+    --titulos) TITULOS=1 ;;
+    --primeiro-sync-ensaiado) PRIMEIRO_SYNC=1 ;;
+    --conteudo) CONTEUDO=${2:?--conteudo pede slugs}; shift ;;
+    --commit-api) COMMIT_API=${2:?}; shift ;;
+    --commit-web) COMMIT_WEB=${2:?}; shift ;;
+    --ramo) RAMO=${2:?}; shift ;;
+    -h|--help) uso; exit 0 ;;
+    *) echo "opção desconhecida: $1" >&2; uso; exit 2 ;;
+  esac
+  shift
+done
+
+say()  { printf '%s\n' "$*"; }
+pare() { printf 'PAREI: %s\n' "$*" >&2; exit 1; }
+gc()   { gcloud --project="$PROJECT" --quiet "$@"; }
+
+TMP=$(mktemp -d)
+TUNNEL_PID=""
+limpar() {
+  if [ -n "$TUNNEL_PID" ]; then kill "$TUNNEL_PID" 2>/dev/null || true; fi
+  rm -rf "$TMP"
+}
+trap limpar EXIT
+
+# ---------------------------------------------------------------- 0. pré-voo
+for bin in gcloud git python3 curl; do
+  command -v "$bin" >/dev/null || pare "falta o comando $bin"
+done
+cd "$(git rev-parse --show-toplevel)"
+git fetch -q origin "$RAMO" || pare "não consegui buscar origin/$RAMO"
+HEAD_SHA=$(git rev-parse HEAD)
+[ "$HEAD_SHA" = "$(git rev-parse FETCH_HEAD)" ] ||
+  pare "HEAD local não é origin/$RAMO. Rode: git checkout $RAMO && git pull --ff-only"
+SHORT=${HEAD_SHA:0:8}
+TAG="pub-$SHORT"
+
+# ------------------------------------------------- 1. o que está no ar agora
+# Grava em $TMP/<svc>.env: CUR_REV (revisão com 100%), CUR_IMG, candidatos a
+# commit (CAND_TAG, CAND_IMG, CAND_ENV) e, se já existir, a prévia deste HEAD
+# (TAG_REV, TAG_URL).
+estado() {
+  local svc=$1 rev
+  gc run services describe "$svc" --region="$REGION" --format=json >"$TMP/$svc.json"
+  python3 - "$TMP/$svc.json" "$TAG" >"$TMP/$svc.env" <<'PY2'
+import json, re, sys
+s = json.load(open(sys.argv[1])); tag = sys.argv[2]
+tr = s.get("status", {}).get("traffic", [])
+full = [t for t in tr if t.get("percent") == 100]
+if len(full) != 1:
+    print("ERRO='tráfego dividido; deixe 100% numa revisão antes'"); sys.exit()
+rev = full[0]["revisionName"]
+print(f"CUR_REV={rev}")
+hexre = re.compile(r"(?:^|[-:_])([0-9a-f]{7,40})$")
+for t in tr:
+    if t.get("revisionName") == rev and t.get("tag"):
+        m = hexre.search(t["tag"])
+        if m: print(f"CAND_TAG={m.group(1)}"); break
+for t in tr:
+    if t.get("tag") == tag:
+        print(f"TAG_REV={t['revisionName']}"); print(f"TAG_URL={t.get('url','')}")
+PY2
+  rev=$(sed -n 's/^CUR_REV=//p' "$TMP/$svc.env")
+  if grep -q '^ERRO=' "$TMP/$svc.env"; then pare "$svc: tráfego dividido; deixe 100% numa revisão antes"; fi
+  gc run revisions describe "$rev" --region="$REGION" --format=json >"$TMP/$svc.rev.json"
+  python3 - "$TMP/$svc.rev.json" >>"$TMP/$svc.env" <<'PY2'
+import json, re, sys
+r = json.load(open(sys.argv[1]))
+c = r["spec"]["containers"][0]
+img = c["image"]; print(f"CUR_IMG={img}")
+m = re.search(r":(?:[a-z]+-)?([0-9a-f]{7,40})(?:@|$)", img)
+if m: print(f"CAND_IMG={m.group(1)}")
+for e in c.get("env", []):
+    if e.get("name") == "RELEASE_COMMIT" and re.fullmatch(r"[0-9a-f]{7,40}", e.get("value", "")):
+        print(f"CAND_ENV={e['value']}")
+PY2
+}
+
+resolver_commit() {  # devolve o primeiro candidato que existe e é ancestral do HEAD
+  local c full
+  for c in "$@"; do
+    [ -n "$c" ] || continue
+    full=$(git rev-parse -q --verify "$c^{commit}" 2>/dev/null) || continue
+    if git merge-base --is-ancestor "$full" "$HEAD_SHA"; then echo "$full"; return 0; fi
+  done
+  return 0
+}
+
+declare -A A_REV A_COMMIT A_PREV A_URL
+for svc in "$API_SVC" "$WEB_SVC"; do
+  CUR_REV=""; CUR_IMG=""; CAND_TAG=""; CAND_IMG=""; CAND_ENV=""; TAG_REV=""; TAG_URL=""
+  estado "$svc"
+  # shellcheck disable=SC1090
+  . "$TMP/$svc.env"
+  forcado=$COMMIT_API; [ "$svc" = "$WEB_SVC" ] && forcado=$COMMIT_WEB
+  # Ordem de confiança: --commit-*, tag de tráfego, tag da imagem, RELEASE_COMMIT.
+  c=$(resolver_commit "$forcado" "$CAND_TAG" "$CAND_IMG" "$CAND_ENV")
+  [ -n "$c" ] || pare "$svc: não descobri o commit no ar (revisão $CUR_REV, imagem $CUR_IMG). Passe --commit-${svc#aprova-} SHA"
+  A_REV[$svc]=$CUR_REV; A_COMMIT[$svc]=$c
+  A_PREV[$svc]=$TAG_REV; A_URL[$svc]=$TAG_URL
+done
+
+# ------------------------------------------------------ 2. o que mudou
+mudou() { [ -n "$(git diff --name-only "$1" "$HEAD_SHA" -- "$2")" ]; }
+NOVAS_MIG=$(git diff --name-only "${A_COMMIT[$API_SVC]}" "$HEAD_SHA" -- apps/api/db/migrations)
+[ -z "$NOVAS_MIG" ] || pare "há migração nova ou alterada desde a API no ar:
+$NOVAS_MIG
+Migração tem passo próprio, com backup e GO. Este script não roda migração."
+
+FAZER_API=0; FAZER_WEB=0
+[ "${A_COMMIT[$API_SVC]}" != "$HEAD_SHA" ] && mudou "${A_COMMIT[$API_SVC]}" apps/api && FAZER_API=1
+[ "${A_COMMIT[$WEB_SVC]}" != "$HEAD_SHA" ] && mudou "${A_COMMIT[$WEB_SVC]}" apps/web && FAZER_WEB=1
+MANIF_MUDARAM=$(git diff --name-only "${A_COMMIT[$API_SVC]}" "$HEAD_SHA" -- 'content/*-v3.json' | tr '\n' ' ')
+
+SLUGS=()
+if [ -n "$CONTEUDO" ]; then
+  IFS=, read -r -a SLUGS <<<"$CONTEUDO"
+  for s in "${SLUGS[@]}"; do
+    [[ "$s" =~ ^[a-z0-9-]+$ ]] || pare "slug inválido: $s"
+    [ -f "content/$s-v3.json" ] || pare "não existe content/$s-v3.json"
+  done
+fi
+FAZER_IMPORTADOR=0; [ ${#SLUGS[@]} -gt 0 ] && FAZER_IMPORTADOR=1
+
+imagem_existe() { gc artifacts docker images describe "$1" --format='value(image_summary.digest)' >/dev/null 2>&1; }
+IMG_API="$AR/api:pub-$HEAD_SHA"; IMG_WEB="$AR/web:pub-$HEAD_SHA"; IMG_IMP="$AR/course-import:pub-$HEAD_SHA"
+B_API=0; B_WEB=0; B_IMP=0
+[ $FAZER_API = 1 ] && [ -z "${A_PREV[$API_SVC]}" ] && ! imagem_existe "$IMG_API" && B_API=1
+[ $FAZER_WEB = 1 ] && [ -z "${A_PREV[$WEB_SVC]}" ] && ! imagem_existe "$IMG_WEB" && B_WEB=1
+[ $FAZER_IMPORTADOR = 1 ] && ! imagem_existe "$IMG_IMP" && B_IMP=1
+MIN_EST=$(( B_API*MIN_API + B_WEB*MIN_WEB + B_IMP*MIN_IMPORTADOR ))
+
+# ------------------------------------------------------ 3. plano
+acao() { if [ "$1" = 1 ]; then echo "$2"; else echo "sem mudança"; fi; }
+say "== Plano  (HEAD $SHORT em $RAMO)"
+say "API  no ar: ${A_REV[$API_SVC]} @ ${A_COMMIT[$API_SVC]:0:8} -> $(acao $FAZER_API "nova revisão $TAG")"
+say "Web  no ar: ${A_REV[$WEB_SVC]} @ ${A_COMMIT[$WEB_SVC]:0:8} -> $(acao $FAZER_WEB "nova revisão $TAG")"
+say "Build: api=$B_API web=$B_WEB importador=$B_IMP (~$MIN_EST min em E2_STANDARD_2)"
+[ -n "$MANIF_MUDARAM" ] && say "Manifestos alterados desde a API no ar: $MANIF_MUDARAM(carga só com --conteudo)"
+[ ${#SLUGS[@]} -gt 0 ] && say "Conteúdo (-sync): ${SLUGS[*]}"
+[ $TITULOS = 1 ] && say "Títulos: atualizar a partir dos manifestos"
+say "Promover a 100%: $([ $PROMOVER = 1 ] && echo sim || echo 'não (só prévia)')"
+
+# ------------------------------------------------------ banco (túnel IAP)
+abrir_banco() {
+  [ -n "$TUNNEL_PID" ] && return
+  command -v psql >/dev/null || pare "falta psql (cliente PostgreSQL 16)"
+  gc compute start-iap-tunnel "$DB_VM" 5432 --local-host-port="localhost:$TUNNEL_PORT" \
+    --zone="$ZONE" >"$TMP/tunel.log" 2>&1 &
+  TUNNEL_PID=$!
+  python3 - "$TUNNEL_PORT" <<'PY' || pare "túnel IAP não abriu (veja se a porta está livre)"
+import socket, sys, time
+for _ in range(40):
+    try: socket.create_connection(("127.0.0.1", int(sys.argv[1])), 1).close(); sys.exit(0)
+    except OSError: time.sleep(1)
+sys.exit(1)
+PY
+  DATABASE_URL=$(gc secrets versions access latest --secret=DATABASE_URL |
+    python3 -c 'import re,sys; print(re.sub(r"@[^/@?]+", "@localhost:"+sys.argv[1], sys.stdin.read().strip(), count=1))' "$TUNNEL_PORT")
+  export DATABASE_URL
+}
+sql() { psql "$DATABASE_URL" -X -v ON_ERROR_STOP=1 -At "$@"; }
+
+titulos_sql() {  # gera $TMP/titulos.tsv (slug, título novo) e o SQL de leitura
+  python3 - content/*-v3.json >"$TMP/titulos.tsv" <<'PY'
+import json, sys
+for f in sys.argv[1:]:
+    c = json.load(open(f, encoding="utf-8"))["course"]
+    print(f"{c['slug']}\t{c['title']}")
+PY
+}
+lit() { printf "'%s'" "${1//\'/\'\'}"; }
+
+mostrar_titulos() {  # antes -> depois, só os que mudam
+  local slug novo atual n=0
+  while IFS=$'\t' read -r slug novo; do
+    atual=$(sql -c "SELECT title FROM courses WHERE slug=$(lit "$slug")")
+    if [ -z "$atual" ]; then say "  $slug: curso não existe no banco (ignorado)"; continue; fi
+    [ "$atual" = "$novo" ] && continue
+    say "  $slug: \"$atual\" -> \"$novo\""; n=$((n+1))
+  done <"$TMP/titulos.tsv"
+  TITULOS_A_MUDAR=$n
+}
+
+checar_sync_anterior() {
+  local s k
+  for s in "${SLUGS[@]}"; do
+    k=$(sql -c "SELECT count(*) FROM questions q JOIN subjects su ON su.id=q.subject_id JOIN courses c ON c.id=su.course_id WHERE c.slug=$(lit "$s") AND q.external_key IS NOT NULL")
+    if [ "${k:-0}" = 0 ]; then
+      [ $PRIMEIRO_SYNC = 1 ] || pare "$s nunca teve -sync. Ensaie numa cópia do backup e rode de novo com --primeiro-sync-ensaiado"
+      say "  $s: primeiro -sync (ensaiado, confirmado por flag)"
+    else
+      say "  $s: já sincronizado antes ($k questões com chave)"
+    fi
+  done
+}
+
+if [ $TITULOS = 1 ] || [ ${#SLUGS[@]} -gt 0 ]; then
+  say "== Banco (somente leitura nesta etapa)"
+  abrir_banco
+  [ ${#SLUGS[@]} -gt 0 ] && checar_sync_anterior
+  if [ $TITULOS = 1 ]; then titulos_sql; mostrar_titulos; say "  títulos a mudar: $TITULOS_A_MUDAR"; fi
+fi
+
+if [ $PLANO = 1 ]; then say "== --dry-run: nada foi criado nem alterado."; exit 0; fi
+
+# ------------------------------------------------------ 4. custo e build
+custo_build() {
+  local ini_mes ini_dia
+  ini_mes=$(date -u +%Y-%m-01T00:00:00Z); ini_dia=$(date -u +%Y-%m-%dT00:00:00Z)
+  gc builds list --filter="create_time>=\"$ini_mes\"" --limit=1000 --format=json >"$TMP/builds.json" ||
+    pare "não consegui ler o uso do Cloud Build para estimar o custo"
+  python3 - "$TMP/builds.json" "$ini_dia" "$MIN_EST" "$LIMITE_MIN_DIA" "$LIMITE_MIN_MES" <<'PY'
+import json, math, sys
+from datetime import datetime
+b = json.load(open(sys.argv[1])); dia = sys.argv[2]; est = int(sys.argv[3])
+lim_d, lim_m = int(sys.argv[4]), int(sys.argv[5])
+import re
+p = lambda s: datetime.fromisoformat(re.sub(r"\.\d+", "", s).replace("Z", "+00:00"))
+mes = hoje = 0
+for x in b:
+    if x.get("options", {}).get("machineType", "") not in ("", "E2_STANDARD_2", "UNSPECIFIED"): continue
+    if not x.get("startTime") or not x.get("finishTime"): continue
+    m = math.ceil((p(x["finishTime"]) - p(x["startTime"])).total_seconds() / 60)
+    mes += m
+    if x.get("createTime", "") >= dia: hoje += m
+ok = hoje + est <= lim_d and mes + est <= lim_m
+print(f"Cloud Build E2_STANDARD_2: hoje {hoje}/{lim_d} min, mês {mes}/{lim_m} min, este build ~{est} min")
+print(f"Custo estimado do build: US$ {'0,00 (dentro da franquia)' if ok else 'acima de 0 (fora da franquia)'}")
+sys.exit(0 if ok else 3)
+PY
+}
+
+firebase_cfg() {
+  FB_KEY=${APROVA_FIREBASE_API_KEY:-}; FB_APP=${APROVA_FIREBASE_APP_ID:-}
+  [ -n "$FB_KEY" ] && [ -n "$FB_APP" ] && return
+  # Config pública do app web, lida da API do Firebase com o login do gcloud.
+  local tok; tok=$(gcloud auth print-access-token)
+  curl -fsS -H "Authorization: Bearer $tok" -H "x-goog-user-project: $PROJECT" \
+    "https://firebase.googleapis.com/v1beta1/projects/$PROJECT/webApps" >"$TMP/apps.json" ||
+    pare "não li o app web do Firebase; exporte APROVA_FIREBASE_API_KEY e APROVA_FIREBASE_APP_ID"
+  FB_APP=$(python3 -c 'import json,sys; a=[x for x in json.load(open(sys.argv[1])).get("apps",[]) if x.get("state","ACTIVE")=="ACTIVE"]; print(a[0]["appId"] if len(a)==1 else "")' "$TMP/apps.json")
+  [ -n "$FB_APP" ] || pare "achei zero ou vários apps web no Firebase; exporte APROVA_FIREBASE_APP_ID"
+  FB_KEY=$(curl -fsS -H "Authorization: Bearer $tok" -H "x-goog-user-project: $PROJECT" \
+    "https://firebase.googleapis.com/v1beta1/projects/$PROJECT/webApps/$FB_APP/config" |
+    python3 -c 'import json,sys; print(json.load(sys.stdin).get("apiKey",""))')
+  [ -n "$FB_KEY" ] || pare "não li a chave pública do Firebase; exporte APROVA_FIREBASE_API_KEY"
+}
+
+if [ $MIN_EST -gt 0 ]; then
+  say "== Build"
+  custo_build || pare "o build sairia da franquia gratuita; nada foi construído"
+  FB_KEY=""; FB_APP=""
+  [ $B_WEB = 1 ] && firebase_cfg
+  git archive --format=tar.gz -o "$TMP/fonte.tar.gz" "$HEAD_SHA" -- \
+    apps/api apps/web 'content/*-v3.json' cloudbuild-publicar.yaml
+  STAGING="$BUCKET/publicar/fonte"
+  gc builds submit "$TMP/fonte.tar.gz" --config=cloudbuild-publicar.yaml \
+    --gcs-source-staging-dir="$STAGING" --suppress-logs \
+    --substitutions="_REVISION=$HEAD_SHA,_BUILD_API=$B_API,_BUILD_WEB=$B_WEB,_BUILD_IMPORTER=$B_IMP,_AR=$AR,_API_BASE_URL=$API_BASE_URL,_FIREBASE_API_KEY=$FB_KEY,_FIREBASE_APP_ID=$FB_APP" \
+    >"$TMP/build.log" 2>&1 || { tail -20 "$TMP/build.log" >&2; pare "build falhou (log completo no Cloud Build)"; }
+  gc storage rm "$STAGING/**" >/dev/null 2>&1 || true   # não deixa fonte guardada no bucket
+  say "  build ok"
+fi
+
+# ------------------------------------------------------ 5. prévia sem tráfego
+url_tag() {
+  gc run services describe "$1" --region="$REGION" --format=json |
+    python3 -c 'import json,sys; t=[x for x in json.load(sys.stdin)["status"]["traffic"] if x.get("tag")==sys.argv[1]]; print(t[0]["revisionName"], t[0].get("url","")) if t else print("")' "$TAG"
+}
+implantar() {  # $1 svc, $2 imagem
+  local svc=$1 img=$2
+  if [ -n "${A_PREV[$svc]}" ]; then say "  $svc: prévia $TAG já existe (${A_PREV[$svc]}), reaproveitada"; return; fi
+  gc run services update "$svc" --region="$REGION" --image="$img" --no-traffic --tag="$TAG" \
+    --update-env-vars="RELEASE_COMMIT=$HEAD_SHA" >"$TMP/deploy-$svc.log" 2>&1 ||
+    { tail -20 "$TMP/deploy-$svc.log" >&2; pare "deploy de $svc falhou (tráfego não mudou)"; }
+  read -r "A_PREV[$svc]" "A_URL[$svc]" <<<"$(url_tag "$svc")"
+  say "  $svc: ${A_PREV[$svc]} sem tráfego"
+}
+http() { curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$1" || true; }
+espera() {  # $1 url, $2 código esperado (3 tentativas, cobre o cold start)
+  local c
+  for _ in 1 2 3; do c=$(http "$1"); [ "$c" = "$2" ] && { echo "$c"; return 0; }; sleep 5; done
+  echo "$c"; return 1
+}
+
+CHECAGENS=(); FALHOU=0
+checar() {  # $1 rótulo, $2 url, $3 esperado
+  local c; if c=$(espera "$2" "$3"); then CHECAGENS+=("ok   $1 -> $c"); else CHECAGENS+=("FALHA $1 -> $c (esperado $3)"); FALHOU=1; fi
+}
+if [ $FAZER_API = 1 ] || [ $FAZER_WEB = 1 ]; then
+  say "== Prévia ($TAG, 0% de tráfego)"
+  if [ $FAZER_API = 1 ]; then
+    implantar "$API_SVC" "$IMG_API"
+    checar "API /health" "${A_URL[$API_SVC]}/health" 200
+    checar "API /api/me" "${A_URL[$API_SVC]}/api/me" 401
+  fi
+  if [ $FAZER_WEB = 1 ]; then
+    implantar "$WEB_SVC" "$IMG_WEB"
+    checar "Web /" "${A_URL[$WEB_SVC]}/" 200
+    checar "Web /login" "${A_URL[$WEB_SVC]}/login" 200
+  fi
+  printf '  %s\n' "${CHECAGENS[@]}"
+  [ $FALHOU = 0 ] || pare "checagem falhou; nada foi promovido e o banco não foi tocado"
+fi
+
+# ------------------------------------------------------ 6. banco: backup, títulos, conteúdo
+BACKUP=""
+fazer_backup() {
+  command -v pg_dump >/dev/null || pare "falta pg_dump (PostgreSQL 16)"
+  local quando dest arq
+  quando=$(date -u +%Y-%m-%d); arq="$TMP/antes.dump"
+  dest="$BUCKET/publicar/$quando/$SHORT/antes-$(date -u +%H%M%S).dump"
+  pg_dump -Fc --no-owner "$DATABASE_URL" -f "$arq" || pare "pg_dump falhou; nada foi alterado no banco"
+  pg_restore -l "$arq" >/dev/null || pare "backup ilegível; nada foi alterado no banco"
+  sha256sum "$arq" | awk '{print $1}' >"$arq.sha256"
+  if ! gc storage cp "$arq" "$dest" >/dev/null || ! gc storage cp "$arq.sha256" "$dest.sha256" >/dev/null; then
+    pare "não consegui enviar o backup ao bucket; nada foi alterado no banco"
+  fi
+  BACKUP="$dest ($(wc -c <"$arq") bytes, sha256 $(cut -c1-12 "$arq.sha256")…)"
+  say "  backup: $BACKUP"
+}
+
+aplicar_titulos() {
+  local slug novo
+  {
+    echo "BEGIN;"
+    while IFS=$'\t' read -r slug novo; do
+      echo "UPDATE courses SET title=$(lit "$novo"), updated_at=now() WHERE slug=$(lit "$slug") AND title IS DISTINCT FROM $(lit "$novo");"
+    done <"$TMP/titulos.tsv"
+    echo "COMMIT;"
+  } >"$TMP/titulos.sql"
+  sql -q -f "$TMP/titulos.sql" >/dev/null || pare "UPDATE de títulos falhou (transação desfeita)"
+  say "  títulos aplicados; conferindo:"
+  mostrar_titulos
+  [ "$TITULOS_A_MUDAR" = 0 ] || pare "ainda há título diferente do manifesto"
+  say "  todos iguais aos manifestos"
+}
+
+# Roda o Job com os argumentos dados e grava a linha de resumo em $TMP/resumo.
+rodar_job() {
+  local args=$1 exe
+  exe=$(gc run jobs execute "$JOB" --region="$REGION" --args="$args" --wait \
+    --format='value(metadata.name)' 2>"$TMP/job.err") ||
+    { tail -5 "$TMP/job.err" >&2; pare "execução do Job $JOB falhou"; }
+  : >"$TMP/resumo"
+  for _ in 1 2 3 4 5 6 7 8; do   # os logs chegam com alguns segundos de atraso
+    gc logging read "resource.type=\"cloud_run_job\" AND resource.labels.job_name=\"$JOB\" AND labels.\"run.googleapis.com/execution_name\"=\"$exe\"" \
+      --freshness=1h --limit=200 --format='value(textPayload)' | grep -E '^Sync (complete|dry-run)' >"$TMP/resumo" || true
+    [ -s "$TMP/resumo" ] && break; sleep 5
+  done
+  [ -s "$TMP/resumo" ] || pare "não achei o resumo da execução $exe nos logs"
+  say "    $exe: $(cut -c1-400 "$TMP/resumo")"
+}
+num() { grep -oE "[0-9]+ $1" "$TMP/resumo" | head -1 | grep -oE '^[0-9]+' || echo 0; }
+
+sincronizar() {
+  local s f
+  gc run jobs update "$JOB" --region="$REGION" --image="$IMG_IMP" --command=/content-import --task-timeout=30m \
+    >"$TMP/job-update.log" 2>&1 || { tail -5 "$TMP/job-update.log" >&2; pare "não atualizei a imagem do Job $JOB"; }
+  for s in "${SLUGS[@]}"; do
+    f="/content/$s-v3.json"
+    say "  $s: ensaio (-dry-run)"
+    rodar_job "-file,$f,-sync,-dry-run"
+    if [ "$(num archived)" != 0 ] || [ "$(num 'answer key change')" != 0 ]; then
+      pare "$s: ensaio mostrou arquivadas=$(num archived) e trocas de gabarito=$(num 'answer key change'). Nada gravado."
+    fi
+    say "  $s: gravando (-sync)"
+    rodar_job "-file,$f,-sync"
+    say "  $s: conferindo idempotência (-dry-run de novo)"
+    rodar_job "-file,$f,-sync,-dry-run"
+    for k in 'created,' 'created;' 'adopted' 'archived' 'reactivated' 'answer key change' 'saved answer' 'topic\(s\) created'; do
+      [ "$(num "$k")" = 0 ] || pare "$s: segunda passada ainda mudaria '$k' ($(num "$k")). Veja os logs antes de seguir."
+    done
+    SYNC_OK+=("$s")
+  done
+}
+
+SYNC_OK=()
+if [ $TITULOS = 1 ] || [ ${#SLUGS[@]} -gt 0 ]; then
+  say "== Banco"
+  NEED_WRITE=0
+  [ ${#SLUGS[@]} -gt 0 ] && NEED_WRITE=1
+  [ $TITULOS = 1 ] && [ "${TITULOS_A_MUDAR:-0}" != 0 ] && NEED_WRITE=1
+  if [ $NEED_WRITE = 1 ]; then fazer_backup; fi
+  [ $TITULOS = 1 ] && [ "${TITULOS_A_MUDAR:-0}" != 0 ] && aplicar_titulos
+  [ ${#SLUGS[@]} -gt 0 ] && sincronizar
+fi
+
+# ------------------------------------------------------ 7. promoção
+PROMOVIDO=()
+promover() {  # por nome de revisão, nunca --to-latest
+  local svc=$1
+  gc run services update-traffic "$svc" --region="$REGION" --to-revisions="${A_PREV[$svc]}=100" \
+    >"$TMP/traffic-$svc.log" 2>&1 || { tail -5 "$TMP/traffic-$svc.log" >&2; pare "promoção de $svc falhou"; }
+  PROMOVIDO+=("$svc")
+}
+if [ $PROMOVER = 1 ]; then
+  [ $FAZER_API = 1 ] && promover "$API_SVC"   # API primeiro: o web novo pode depender dela
+  [ $FAZER_WEB = 1 ] && promover "$WEB_SVC"
+fi
+
+# ------------------------------------------------------ 8. resumo
+say "== Resumo"
+for svc in "$API_SVC" "$WEB_SVC"; do
+  novo=""
+  if { [ "$svc" = "$API_SVC" ] && [ $FAZER_API = 1 ]; } || { [ "$svc" = "$WEB_SVC" ] && [ $FAZER_WEB = 1 ]; }; then novo=${A_PREV[$svc]:-}; fi
+  if [ -z "$novo" ]; then say "$svc: sem mudança (${A_REV[$svc]})"; continue; fi
+  estado_t="prévia 0%: ${A_URL[$svc]}"
+  [[ " ${PROMOVIDO[*]} " == *" $svc "* ]] && estado_t="100%"
+  say "$svc: antiga ${A_REV[$svc]} | nova $novo ($estado_t)"
+done
+[ ${#CHECAGENS[@]} -gt 0 ] && say "Checagens: $( [ $FALHOU = 0 ] && echo todas ok || echo FALHA )"
+[ -n "$BACKUP" ] && say "Backup: $BACKUP"
+[ ${#SYNC_OK[@]} -gt 0 ] && say "Conteúdo sincronizado: ${SYNC_OK[*]}"
+say "Custo: build US$ 0 (franquia); +~US$ 0,02/mês por imagem nova guardada no Artifact Registry"
+PROMOVIVEIS=()
+[ $FAZER_API = 1 ] && PROMOVIVEIS+=("$API_SVC")
+[ $FAZER_WEB = 1 ] && PROMOVIVEIS+=("$WEB_SVC")
+[ ${#PROMOVIVEIS[@]} -gt 0 ] && say "Rollback (código):"
+for svc in "${PROMOVIVEIS[@]}"; do
+    say "  gcloud run services update-traffic $svc --region=$REGION --project=$PROJECT --to-revisions=${A_REV[$svc]}=100"
+done
+[ -n "$BACKUP" ] && say "Rollback (banco): restaurar o dump acima com pg_restore, só se necessário e com GO"
+if [ $PROMOVER = 0 ] && [ ${#PROMOVIDO[@]} -eq 0 ] && { [ $FAZER_API = 1 ] || [ $FAZER_WEB = 1 ]; }; then
+  say "Para promover estas prévias: scripts/publicar.sh --promover"
+fi
