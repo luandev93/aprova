@@ -3,8 +3,8 @@ import { FoxArtwork } from "@/components/fox-artwork";
 
 type Props = SVGProps<SVGSVGElement> & { size?: number };
 
-export function FoxRunningMark({ size = 210, ...props }: Props) {
-  return <FoxArtwork variant="running" size={size} {...props} />;
+export function FoxRunningMark({ size = 210, tone, ...props }: Props & { tone?: "blue" | "white" }) {
+  return <FoxArtwork variant="running" size={size} tone={tone} {...props} />;
 }
 
 export function FoxSupportMark({ size = 42, ...props }: Props) {

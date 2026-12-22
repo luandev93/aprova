@@ -105,7 +105,6 @@ export function PublicHome() {
       <main id="main-content" tabIndex={-1}>
         <section className="public-home__container public-home__hero" aria-labelledby="home-title">
           <div className="public-home__hero-copy">
-            <span className="public-home__badge public-home__enter"><span className="public-home__pulse" aria-hidden="true"/><strong>NOVO NOME</strong><span>·</span>Agora somos O APROVADO</span>
             <h1 id="home-title" className="public-home__enter public-home__enter--2">Questões de provas anteriores, <span>comentadas como uma aula.</span></h1>
             <p className="public-home__lead public-home__enter public-home__enter--3">Preparação focada no seu cargo e na banca da sua prova. Escolha a matéria, o assunto e treine com questões que já caíram. Ao confirmar a resposta, você lê o comentário com a regra, a análise das alternativas e os macetes.</p>
             <div className="public-home__actions public-home__enter public-home__enter--4"><Link href="/login" className="public-home__button public-home__button--primary"><BookIcon/>Começar agora<ChevronRightIcon/></Link><a href="#concursos" className="public-home__button public-home__button--secondary"><ListIcon/>Ver concursos 2027<ChevronRightIcon/></a></div>

@@ -64,6 +64,7 @@ export function Dashboard({ user }: { user: User }) {
         </div>
       </div>
       <FoxRunningMark
+        tone="white"
         style={{
           position: "absolute",
           right: 16,

@@ -5,11 +5,15 @@ export type FoxVariant = "running" | "standing";
 type Props = SVGProps<SVGSVGElement> & {
   size?: number;
   variant?: FoxVariant;
+  /** "white" redraws the blue line art in white, for blue backgrounds. */
+  tone?: "blue" | "white";
 };
 
 export function FoxArtwork({
   size = 210,
   variant = "running",
+  tone = "blue",
+  style,
   ...props
 }: Props) {
   const running = variant === "running";
@@ -21,6 +25,7 @@ export function FoxArtwork({
       viewBox={running ? "0 100 512 310" : "0 50 512 420"}
       fill="none"
       aria-hidden="true"
+      style={tone === "white" ? { ...style, filter: "brightness(0) invert(1)" } : style}
       {...props}
     >
       <image
