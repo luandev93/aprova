@@ -8,7 +8,7 @@ Worktree: `/mnt/ssd/work/copese-acs`
 ### Lotes gerados
 - Lote 01 (CP): 40 questões — **comentado**, 0 erros, 4 avisos. Commit `fcf4c881`.
 - Lote 02 (CP): 40 questões — **comentado**, 0 erros, 7 avisos.
-- Lote 03 (CP): 40 questões — aguardando comentários.
+- Lote 03 (CP): 40 questões — **comentado**, 0 erros, 10 avisos.
 - Lote 04 (CP): 40 questões — aguardando comentários.
 - Lote 05 (CP): 6 questões — aguardando comentários.
 - Lote 06 (SP): 38 questões — aguardando comentários.
@@ -16,6 +16,18 @@ Worktree: `/mnt/ssd/work/copese-acs`
 ### Decisão sobre Demerval Lobão-PI 2017
 O PDF de **Demerval Lobão-PI 2017** tem a camada de texto corrompida (perde letras como "B", "ú", "ô" e "õ": "Estratégia Sa de", "no rasil", "vacina CG"). O LUAN decidiu **excluir o certame**. As 80 questões foram marcadas com a flag `texto_corrompido`, o gerador passou a bloqueá-las e os lotes 02-06 foram regenerados sem elas.
 Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20, ACE 87. Os lotes 02-04 ficaram com 40, o 05 com 6 e o 06 com 38.
+
+### Avisos do lote 03
+- `luis-correia-pi-2016:acs:43` — conferir gabarito: o PNTN é o teste do pezinho; "orelhinha" e "olhinho" são triagens neonatais distintas, e atualmente a triagem neonatal inclui o "coraçãozinho".
+- `luis-correia-pi-2016:acs:44` — texto quebrado: a alternativa E termina com o fragmento "10 | P á g i n".
+- `luis-correia-pi-2016:acs:49` — conferir gabarito: a alternativa E também está correta; o enunciado pede uma única opção correta.
+- `luis-correia-pi-2016:acs:50` — texto quebrado: a alternativa E termina com o fragmento "11 | P á g i n a".
+- `timon-ma-2016:acs:38` — desatualizada: a vacina tetravalente (DTP+Hib) foi substituída pela pentavalente (DTP+Hib+hepatite B) no Calendário Nacional de Vacinação.
+- `timon-ma-2016:acs:39` — desatualizada: crianças vacinadas na faixa etária sem cicatriz de BCG não devem ser revacinadas, exceto em situações excepcionais de dose inválida.
+- `timon-ma-2016:acs:41` — texto quebrado: a alternativa E termina com o fragmento "10 | P á g i n".
+- `timon-ma-2016:acs:48` — texto quebrado: a alternativa E termina com o fragmento "11 | P á g i n".
+- `timon-ma-2016:acs:50` — texto quebrado: a alternativa E termina com o fragmento "12 | P á g i n a"; desatualizada: a aposentadoria por invalidez passou a ser denominada aposentadoria por incapacidade permanente (EC 103/2019).
+- `bom-jesus-pi-2015:acs:24` — conferir gabarito: a alternativa A também está incorreta; a leishmaniose visceral ocorre na África, Ásia e Europa, não apenas nas Américas.
 
 ### Avisos do lote 02
 - `porto-nacional-to-2019:acs:35` — texto quebrado: a alternativa D termina com o fragmento "munitário de Saúde".
@@ -35,18 +47,21 @@ Saldo após a exclusão: CP 166 (lote 01 + 126 restantes), SP 38, LP 80, INF 20,
 ### Revisão de saúde (segunda passada)
 - Lote 01: conferido; só a vacina contra dengue (lote 01, questão 41) está desatualizada. Nenhuma dúvida de gabarito.
 - Lote 02: conferido; PNTN entre o 3º e o 5º dia, NASF substituído por eMulti e novo cofinanciamento federal da APS (2024) foram sinalizados. Nenhuma dúvida de gabarito.
+- Lote 03: conferido; PNTN, tetravalente → pentavalente, BCG sem cicatriz e aposentadoria por invalidez → incapacidade permanente foram sinalizados. Três dúvidas de gabarito listadas abaixo.
 
 ### "Conferir gabarito"
-- Nenhum até o lote 02.
+- `luis-correia-pi-2016:acs:43` — o PNTN é o teste do pezinho; "orelhinha" e "olhinho" são triagens neonatais distintas; atualmente a triagem neonatal inclui o "coraçãozinho".
+- `luis-correia-pi-2016:acs:49` — a alternativa E também está correta; o enunciado pede uma única opção correta.
+- `bom-jesus-pi-2015:acs:24` — a alternativa A também está incorreta; a leishmaniose visceral ocorre na África, Ásia e Europa, não apenas nas Américas.
 
 ### Próximo comando
 ```bash
 cd /mnt/ssd/work/copese-acs
-python3 scripts/copese/validar_lote.py 03
+python3 scripts/copese/validar_lote.py 04
 ```
 
 ### A fazer na Etapa 1
-- [ ] Comentar lotes 03, 04 e 05 (CP).
+- [ ] Comentar lotes 04 e 05 (CP).
 - [ ] Comentar lote 06 (SP).
 - [ ] Fazer a revisão de saúde separada nos lotes restantes (norma oficial vigente e aderência do gabarito).
 - [ ] Habilitar INF e LP em `validar_lote.py` e em `ASSUNTOS.md` (Informática = `subjects[1]`, Português = `subjects[0]`).
