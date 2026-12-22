@@ -83,6 +83,7 @@ await test("Curso: abas → lista de assuntos na trilha → carrossel direto, se
   await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
   const text = container.textContent;
   assert.ok(!text.includes("mapeados"), "sem selo de edital");
+  assert.ok(text.includes("Cada questão resolvida é um passo a mais rumo à sua vaga."), "frase de incentivo no lugar da descrição");
   assert.ok(text.includes("Escolha o assunto"));
   assert.equal(radios().length, 0, "nenhuma questão antes de escolher o assunto");
   const items=[...container.querySelectorAll(".topic-picker__item")].map(b=>b.textContent);
