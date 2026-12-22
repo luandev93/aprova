@@ -33,7 +33,7 @@ Uso: scripts/publicar.sh [opções]
   --promover                ao final, passa 100% do tráfego para as revisões novas
   --conteudo s1,s2          roda content-import -sync só nesses cursos (slug do manifesto)
   --primeiro-sync-ensaiado  permite -sync em curso que nunca teve -sync (só após ensaio)
-  --titulos                 atualiza só o título dos cursos a partir dos manifestos
+  --titulos                 atualiza título (e descrição, nos que mudam de título) a partir dos manifestos
   --so-cors                 faz só o passo de --liberar-cors-previa (sem build, prévia nem banco)
   --liberar-cors-previa     autoriza a API no ar a responder às prévias do web
                             (cria uma revisão da API só com essa configuração e a põe a 100%)
@@ -237,23 +237,24 @@ PY
 }
 sql() { psql "$DATABASE_URL" -X -v ON_ERROR_STOP=1 -At "$@"; }
 
-titulos_sql() {  # gera $TMP/titulos.tsv (slug, título novo) e o SQL de leitura
+titulos_sql() {  # gera $TMP/titulos.tsv (slug, título novo, descrição nova) e o SQL de leitura
   python3 - content/*-v3.json >"$TMP/titulos.tsv" <<'PY'
 import json, sys
 for f in sys.argv[1:]:
     c = json.load(open(f, encoding="utf-8"))["course"]
-    print(f"{c['slug']}\t{c['title']}")
+    desc = " ".join((c.get("description") or "").split())
+    print(f"{c['slug']}\t{c['title']}\t{desc}")
 PY
 }
 lit() { printf "'%s'" "${1//\'/\'\'}"; }
 
 mostrar_titulos() {  # antes -> depois, só os que mudam
   local slug novo atual n=0
-  while IFS=$'\t' read -r slug novo; do
+  while IFS=$'\t' read -r slug novo _desc; do
     atual=$(sql -c "SELECT title FROM courses WHERE slug=$(lit "$slug")")
     if [ -z "$atual" ]; then say "  $slug: curso não existe no banco (ignorado)"; continue; fi
     [ "$atual" = "$novo" ] && continue
-    say "  $slug: \"$atual\" -> \"$novo\""; n=$((n+1))
+    say "  $slug: \"$atual\" -> \"$novo\" (a descrição do curso também passa a ser a do manifesto)"; n=$((n+1))
   done <"$TMP/titulos.tsv"
   TITULOS_A_MUDAR=$n
 }
@@ -425,11 +426,17 @@ fazer_backup() {
 }
 
 aplicar_titulos() {
-  local slug novo
+  local slug novo desc
   {
     echo "BEGIN;"
-    while IFS=$'\t' read -r slug novo; do
-      echo "UPDATE courses SET title=$(lit "$novo"), updated_at=now() WHERE slug=$(lit "$slug") AND title IS DISTINCT FROM $(lit "$novo");"
+    # Só cursos cujo título muda: título e descrição vêm juntos do manifesto
+    # (ex.: ACS virou "Preparação ACS", de várias bancas). Questões não mudam.
+    while IFS=$'\t' read -r slug novo desc; do
+      if [ -n "$desc" ]; then
+        echo "UPDATE courses SET title=$(lit "$novo"), description=$(lit "$desc"), updated_at=now() WHERE slug=$(lit "$slug") AND title IS DISTINCT FROM $(lit "$novo");"
+      else
+        echo "UPDATE courses SET title=$(lit "$novo"), updated_at=now() WHERE slug=$(lit "$slug") AND title IS DISTINCT FROM $(lit "$novo");"
+      fi
     done <"$TMP/titulos.tsv"
     echo "COMMIT;"
   } >"$TMP/titulos.sql"

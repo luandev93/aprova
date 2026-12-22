@@ -20,7 +20,7 @@ const preparationRecords: (Omit<PublicPreparation, "edition" | "listed" | "sales
   { slug: "professor-i-anos-iniciais-trindade-pe-2026", title: "Professor I dos Anos Iniciais", location: "Trindade/PE", board: "Instituto IGEDUC", area: "Educação", description: "Preparação para o cargo de Professor I, do 1º ao 5º ano, com conteúdo organizado por matéria." },
   { slug: "enfermeiro-trindade-pe-2026", title: "Enfermeiro", location: "Trindade/PE", board: "Instituto IGEDUC", area: "Saúde", description: "Direcione sua preparação para Enfermeiro com aulas, questões e acompanhamento da evolução." },
   { slug: "agente-endemias-trindade-pe-2026", title: "Agente de Combate às Endemias", location: "Trindade/PE", board: "Instituto IGEDUC", area: "Saúde", description: "Preparação para Agente de Combate às Endemias com uma sequência de estudo e prática por matéria." },
-  { slug: "acs-trindade-pe-2026", title: "Agente Comunitário de Saúde (ACS)", location: "Trindade/PE", board: "Instituto IGEDUC", area: "Saúde", description: "Estude para ACS com conteúdo organizado, questões comentadas e acompanhamento de progresso." },
+  { slug: "acs-trindade-pe-2026", title: "Agente Comunitário de Saúde (ACS)", location: "Várias bancas", area: "Saúde", description: "Estude para ACS com questões de provas anteriores de várias bancas, comentadas como uma aula, e acompanhamento de progresso." },
 ];
 export const publicPreparations: PublicPreparation[] = preparationRecords.map(course => ({ ...course, edition: course.edition ?? "2026", listed: course.listed ?? true, salesStatus: course.salesStatus ?? "open" }));
 /** Rótulo público do curso: a banca; a cidade só aparece se a banca não estiver cadastrada. */

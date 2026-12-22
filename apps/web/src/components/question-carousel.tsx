@@ -203,12 +203,14 @@ export function QuestionCarousel({ questions, courseId, onAnswer, title = "Quest
             </span>
           );
         })()}
-        <p style={{ fontWeight: 700, fontSize: 14, margin: "10px 0 12px" }}>{question.statement}</p>
+        <p style={{ fontWeight: 700, fontSize: 14, margin: "10px 0 12px", whiteSpace: "pre-line" }}>{question.statement}</p>
         {courseId && question.source?.type === "MATERIAL_REFERENCIA_ADAPTADO" && <HarrisonQuestionFigures key={question.id} courseId={courseId} questionId={question.id}/>}
 
         <fieldset style={{ display: "grid", gap: 8, border: 0, padding: 0, margin: 0 }} disabled={submitting}>
           <legend className="sr-only">Alternativas</legend>
-          {question.options.map((option) => {
+          {question.options.map((option, _index, options) => {
+            // Certo/errado: mostra só "Certo" e "Errado", sem letra.
+            const trueFalse = options.length === 2 && options.every((o) => /^(certo|errado)$/i.test(o.body.trim()));
             const isSelected = selectedPosition === option.position;
             const isCorrectOption = isLocked && outcome.result?.correct_option_position === option.position;
             const isWrongSelected = isLocked && isSelected && !isCorrectOption;
@@ -242,7 +244,7 @@ export function QuestionCarousel({ questions, courseId, onAnswer, title = "Quest
                   style={{ marginTop: 3 }}
                 />
                 <span>
-                  {String.fromCharCode(64 + option.position)}. {option.body}
+                  {trueFalse ? option.body : `${String.fromCharCode(64 + option.position)}. ${option.body}`}
                 </span>
               </label>
             );

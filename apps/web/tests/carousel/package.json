@@ -2,6 +2,6 @@
   "name": "aprova-carousel-regression-tests",
   "private": true,
   "type": "module",
-  "scripts": { "test": "node persistence.test.mjs && node commercial.test.mjs && node learning-path.test.mjs && node harrison-admin-release.test.mjs" },
+  "scripts": { "test": "node persistence.test.mjs && node commercial.test.mjs && node learning-path.test.mjs && node topic-study.test.mjs && node harrison-admin-release.test.mjs" },
   "devDependencies": { "esbuild": "0.28.2", "jsdom": "30.1.1" }
 }

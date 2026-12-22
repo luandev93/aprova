@@ -1,0 +1,117 @@
+import assert from "node:assert/strict";
+import Module, { createRequire } from "node:module";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { build } from "esbuild";
+import { JSDOM } from "jsdom";
+
+const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+const requireWeb = createRequire(path.join(webRoot, "package.json"));
+const { createElement, act } = requireWeb("react");
+const dom = new JSDOM("<!doctype html><html><body></body></html>", { url: "http://localhost" });
+for (const name of ["window", "document", "HTMLElement", "Event", "MouseEvent"]) globalThis[name] = dom.window[name];
+globalThis.IS_REACT_ACT_ENVIRONMENT = true;
+const { createRoot } = requireWeb("react-dom/client");
+
+const mocks = {
+  "next/link": 'export default function Link({children}) { return children; }',
+  "@/components/auth-provider": 'const user = {uid:"test-student"}; export function useAuth() {return {user,loading:false};}',
+  "@/components/app-shell": 'export function AppShell({children}) {return children;}',
+  "@/components/loading-screen": 'export function LoadingScreen() {return null;}',
+  "@/components/lesson-markdown": 'export function LessonMarkdown() {return null;}',
+  "@/components/confirm-dialog": 'import {createElement} from "react"; export function ConfirmDialog(p) {return p.open ? createElement("button", {onClick:p.onConfirm}, p.confirmLabel) : null;}',
+  "@/lib/api": 'export function apiFetch(path,init) {return globalThis.__carouselTestApi(path,init);}',
+};
+const bundle = await build({
+  stdin: {
+    contents: 'export {default as CoursePage} from "./src/app/courses/[courseId]/page"; export {default as SubjectPage} from "./src/app/materias/[subjectId]/page"; export {QuestionCarousel} from "./src/components/question-carousel";',
+    resolveDir: webRoot, loader: "tsx",
+  },
+  absWorkingDir: webRoot, tsconfig: path.join(webRoot, "tsconfig.json"),
+  bundle: true, platform: "node", format: "cjs", packages: "external", write: false,
+  plugins: [{ name: "isolated-api-and-shell", setup(b) {
+    b.onResolve({filter: /^(next\/link|@\/components\/(auth-provider|app-shell|loading-screen|lesson-markdown|confirm-dialog)|@\/lib\/api)$/}, ({path}) => ({path,namespace:"mock"}));
+    b.onLoad({filter: /.*/, namespace:"mock"}, ({path}) => ({contents:mocks[path],loader:"js",resolveDir:webRoot}));
+  }}],
+});
+const compiled = new Module(path.join(webRoot, "tests", "carousel-bundle.cjs"));
+compiled.filename = path.join(webRoot, "tests", "carousel-bundle.cjs");
+compiled.paths = Module._nodeModulePaths(webRoot);
+compiled._compile(bundle.outputFiles[0].text, compiled.filename);
+const { CoursePage, SubjectPage } = compiled.exports;
+
+const question = (id) => ({id,statement:`Questão ${id}`,source:{type:"OFICIAL_OUTRA_BANCA",board:null,organization:"BANCA",exam_title:null,exam_year:2020,question_ref:null},answer:null,options:[1,2,3,4,5].map(position=>({id:`${id}-${position}`,position,body:`Alternativa ${position}`}))});
+const lesson = (id, title, questions) => ({id,title,position:1,content_markdown:"Texto antigo da aula",completed:false,questions});
+let course, posts, completes;
+function resetFixture() {
+  course = {id:"course-1",title:"Preparação ACS",slug:"acs",description:"",official_topics:59,teaching_method:"QUESTOES_PRIMEIRO",subjects:[
+    {id:"subject-1",title:"Língua Portuguesa",position:1,lessons:[lesson("l-crase","Emprego da crase",[question("q1"),question("q2")]),lesson("l-orto","Ortografia oficial",[question("q3")])]},
+    {id:"subject-2",title:"Informática",position:2,lessons:[lesson("l-win","Sistema operacional Windows",[question("q4")])]},
+  ]};
+  posts=[]; completes=[];
+}
+globalThis.__carouselTestApi = async (url, init) => {
+  const method = init?.method ?? "GET";
+  if (method === "POST" && url.endsWith("/answer")) {
+    const id = url.split("/").at(-2); const position = JSON.parse(init.body).option_position; posts.push([id,position]);
+    const answer = {correct:position===2,selected_position:position,correct_option_position:2,explanation:"Regra explicada."};
+    course.subjects.flatMap(s=>s.lessons).flatMap(l=>l.questions).find(q=>q.id===id).answer=answer;
+    return Response.json(answer);
+  }
+  if (url.endsWith("/complete")) { completes.push([method,url.split("/").at(-2)]); return Response.json({completed:method==="PUT"}); }
+  if (url.startsWith("/api/student/subjects/")) {const subject=course.subjects.find(s=>s.id===url.split("/").at(-1)); return Response.json({...subject,course_id:course.id,teaching_method:course.teaching_method});}
+  if (url === "/api/courses/course-1") return Response.json(course);
+  throw new Error(`Unexpected endpoint: ${method} ${url}`);
+};
+let root, container;
+async function mount(Page, props) {
+  if (root) await act(async()=>root.unmount());
+  container=document.createElement("div"); document.body.replaceChildren(container);
+  root=createRoot(container);
+  await act(async()=>{root.render(createElement(Page,props)); await new Promise(r=>setTimeout(r,0));});
+}
+const settle = () => act(async()=>{await new Promise(r=>setTimeout(r,0));});
+const buttons = () => [...container.querySelectorAll("button")];
+const byText = (text) => buttons().find(b=>b.textContent.includes(text));
+const radios = () => [...container.querySelectorAll('input[type="radio"]')];
+async function click(element) {assert.ok(element,"Control must exist"); await act(async()=>element.click());}
+async function answer(position) {await click(radios()[position-1]); await click(buttons().find(b=>b.textContent.trim()==="Responder")); await settle();}
+let passed=0;
+async function test(name, run) {resetFixture();await run();passed++;console.log(`PASS ${name}`);}
+
+await test("Curso: abas → lista de assuntos na trilha → carrossel direto, sem aula nem selo de edital",async()=>{
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  const text = container.textContent;
+  assert.ok(!text.includes("mapeados"), "sem selo de edital");
+  assert.ok(text.includes("Escolha o assunto"));
+  assert.equal(radios().length, 0, "nenhuma questão antes de escolher o assunto");
+  const items=[...container.querySelectorAll(".topic-picker__item")].map(b=>b.textContent);
+  assert.ok(items[0].includes("Ortografia oficial") && items[1].includes("Emprego da crase"), "ordem da trilha");
+  assert.ok(!text.includes("Concluir"), "sem botão de concluir");
+  await click(byText("Emprego da crase"));
+  assert.ok(container.textContent.includes("Questão q1"));
+  assert.ok(!container.textContent.includes("Texto antigo da aula"), "sem aula antes das questões");
+  assert.ok(!container.textContent.includes("Questões da aula"));
+  await click(byText("Assuntos de Língua Portuguesa"));
+  await click([...container.querySelectorAll('[role="tab"]')][1]);
+  assert.ok(container.textContent.includes("Sistema operacional Windows") && radios().length===0);
+});
+
+await test("Curso: assunto conclui sozinho ao responder todas as questões",async()=>{
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await click(byText("Emprego da crase"));
+  await answer(2); assert.equal(completes.length,0,"falta uma questão");
+  await click(buttons().find(b=>b.textContent.trim()==="Próxima")); await answer(1);
+  assert.deepEqual(completes,[["PUT","l-crase"]]);
+  assert.ok([...container.querySelectorAll('[role="tab"]')][0].textContent.includes("1/2"));
+});
+
+await test("Matéria: mesma lista de assuntos e conclusão automática",async()=>{
+  await mount(SubjectPage,{params:Promise.resolve({subjectId:"subject-1"})});
+  assert.ok(container.textContent.includes("Escolha o assunto") && radios().length===0);
+  assert.ok(!container.textContent.includes("Concluir"));
+  await click(byText("Ortografia oficial")); await answer(2);
+  assert.deepEqual(completes,[["PUT","l-orto"]]);
+});
+
+console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);

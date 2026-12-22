@@ -37,7 +37,7 @@ const byTitle = Object.fromEntries(subjects.map((s) => [s.title, withLearningPat
 const pt = byTitle["Língua Portuguesa"];
 assert.equal(pt[0].title, "Ortografia oficial");
 assert.equal(pt.at(-1).title, "Análise e interpretação de textos");
-assert.deepEqual(pt.filter((l) => l.most_asked).map((l) => l.title).sort(), ["Acentuação gráfica", "Análise e interpretação de textos", "Pontuação", "Significação das palavras"]);
+assert.deepEqual(pt.filter((l) => l.most_asked).map((l) => l.title).sort(), ["Análise e interpretação de textos", "Classes de palavras", "Concordância verbal", "Pontuação", "Sintaxe", "Verbos e vozes verbais"]);
 
 const info = byTitle["Informática"];
 assert.equal(info[0].title, "Conceitos básicos de hardware e software");

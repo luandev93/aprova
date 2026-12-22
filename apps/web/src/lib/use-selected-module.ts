@@ -34,3 +34,12 @@ export function useSelectedModule() {
   }
   return { modules, selectedId, select, loading: resource.loading, error: resource.error, retry: resource.retry };
 }
+
+/**
+ * Endereço de estudo de um módulo. Com um curso só, vai direto para ele:
+ * escolher o módulo já é escolher o curso, sem tela repetida.
+ */
+export function moduleStudyHref(module: { slug: string; courses: { id: string }[] }): string {
+  if (module.slug === "harrison-22e") return "/harrison-22e";
+  return module.courses.length === 1 ? `/courses/${module.courses[0].id}` : `/modulos/${module.slug}`;
+}

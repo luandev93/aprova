@@ -1,6 +1,7 @@
 # Trilha de aprendizado e selo "Mais cobrado"
 
-Vale para os cursos no Método APROVADO (`teaching_method = QUESTOES_PRIMEIRO`; hoje, o ACS).
+Vale para os cursos no Método APROVADO (`teaching_method = QUESTOES_PRIMEIRO`; hoje, o ACS, com
+questões de provas de várias bancas).
 Depois de escolher a matéria, os assuntos aparecem na ordem de aprendizado, do básico ao
 avançado. O aluno continua livre para abrir qualquer assunto.
 
@@ -21,10 +22,10 @@ Ganham o selo os 25% de assuntos da matéria com mais questões de provas anteri
 questão de prova anterior nunca ganha. O cálculo é feito com as questões que o app recebe,
 então o selo se ajusta sozinho quando entram novas questões de prova (ex.: COPESE).
 
-No ACS hoje (4 assuntos por matéria com selo):
+No ACS hoje:
 
-- Língua Portuguesa: Interpretação de textos (131), Significação das palavras (63), Pontuação (58), Acentuação (57).
-- Informática: Internet (333), Planilhas (232), E-mail (203), Segurança da informação (185).
+- Língua Portuguesa (6 de 21): Classes de palavras, Sintaxe, Verbos e vozes verbais, Interpretação de textos, Pontuação, Concordância verbal.
+- Informática (4 de 15): Internet, Planilhas, Segurança da informação, E-mail.
 - Conhecimentos Profissionais e Saúde Pública: sem selo (ainda sem questões de provas anteriores).
 
 ## Trilhas
@@ -32,21 +33,26 @@ No ACS hoje (4 assuntos por matéria com selo):
 ### Língua Portuguesa
 1. Ortografia oficial
 2. Acentuação gráfica
-3. Uso e colocação dos pronomes
-4. Sintaxe
-5. Concordância nominal
-6. Concordância verbal
-7. Regência nominal
-8. Regência verbal
-9. Emprego da crase
-10. Pontuação
-11. Significação das palavras
-12. Figuras de linguagem
-13. Tipos e gêneros textuais
-14. Coesão textual
-15. Coerência textual
-16. Análise e interpretação de textos
-17. Redação oficial
+3. Formação de palavras
+4. Classes de palavras
+5. Uso e colocação dos pronomes
+6. Verbos e vozes verbais
+7. Sintaxe
+8. Concordância nominal
+9. Concordância verbal
+10. Regência nominal
+11. Regência verbal
+12. Emprego da crase
+13. Pontuação
+14. Significação das palavras
+15. Figuras de linguagem
+16. Variação linguística
+17. Funções da linguagem
+18. Tipos e gêneros textuais
+19. Coesão textual
+20. Coerência textual
+21. Análise e interpretação de textos
+22. Redação oficial
 
 ### Informática
 1. Conceitos básicos de hardware e software

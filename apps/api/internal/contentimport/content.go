@@ -209,7 +209,13 @@ func Validate(payload Payload) error {
 					if err := validateTopicKeys(lpref+".topic_keys", lesson.TopicKeys, topicKeys); err != nil { return err }
 				}
 				for qi, question := range lesson.Questions {
-					if err := validateQuestion(fmt.Sprintf("%s.questions[%d]", lpref, qi), question); err != nil {
+					minOptions := 5
+					if payload.SchemaVersion == 3 {
+						// Schema v3 (Método APROVADO): provas de várias bancas, com 2
+						// (certo/errado) a 5 alternativas.
+						minOptions = 2
+					}
+					if err := validateQuestionOptions(fmt.Sprintf("%s.questions[%d]", lpref, qi), question, minOptions); err != nil {
 						return err
 					}
 					if question.Key != "" {
@@ -269,21 +275,31 @@ func validateV3Question(prefix string, question Question, topics map[string]stru
 }
 
 func validateQuestion(prefix string, question Question) error {
+	return validateQuestionOptions(prefix, question, 5)
+}
+
+// validateQuestionOptions exige de minOptions a 5 alternativas, nas posições
+// 1..n sem buracos, com exatamente uma correta.
+func validateQuestionOptions(prefix string, question Question, minOptions int) error {
 	if err := validateRequired(prefix+".statement", question.Statement); err != nil {
 		return err
 	}
-	if len(question.Options) != 5 {
-		return fmt.Errorf("%s.options must contain exactly 5 alternatives (A-E)", prefix)
+	n := len(question.Options)
+	if n < minOptions || n > 5 {
+		if minOptions == 5 {
+			return fmt.Errorf("%s.options must contain exactly 5 alternatives (A-E)", prefix)
+		}
+		return fmt.Errorf("%s.options must contain %d to 5 alternatives", prefix, minOptions)
 	}
-	optionPositions := make(map[int32]struct{}, 5)
+	optionPositions := make(map[int32]struct{}, n)
 	correct := 0
 	for oi, option := range question.Options {
 		oprefix := fmt.Sprintf("%s.options[%d]", prefix, oi)
 		if err := validateRequired(oprefix+".body", option.Body); err != nil {
 			return err
 		}
-		if option.Position < 1 || option.Position > 5 {
-			return fmt.Errorf("%s.position must be between 1 and 5", oprefix)
+		if option.Position < 1 || option.Position > int32(n) {
+			return fmt.Errorf("%s.position must be between 1 and %d", oprefix, n)
 		}
 		if _, exists := optionPositions[option.Position]; exists {
 			return fmt.Errorf("duplicate option position %d in %s", option.Position, prefix)
@@ -293,8 +309,8 @@ func validateQuestion(prefix string, question Question) error {
 			correct++
 		}
 	}
-	if len(optionPositions) != 5 || correct != 1 {
-		return fmt.Errorf("%s must have positions 1-5 and exactly one correct alternative", prefix)
+	if len(optionPositions) != n || correct != 1 {
+		return fmt.Errorf("%s must have positions 1-%d and exactly one correct alternative", prefix, n)
 	}
 	return nil
 }

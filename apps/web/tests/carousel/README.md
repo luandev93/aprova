@@ -24,3 +24,6 @@ Esses testes não substituem o smoke test no navegador do canário.
 
 `learning-path.test.mjs` confere a trilha de aprendizado e o selo "Mais cobrado"
 contra o conteúdo real do ACS (`content/acs-trindade-pe-2026-v3.json`).
+
+`topic-study.test.mjs` cobre o fluxo do Método APROVADO: abas de matéria, lista de assuntos na
+ordem da trilha, carrossel direto ao escolher o assunto e conclusão automática do assunto.
