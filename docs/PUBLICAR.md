@@ -95,7 +95,7 @@ os módulos aparecem vazios ("Progresso ainda indisponível").
 `https://*---<host do web>` ao `ALLOWED_ORIGINS` da API, mantendo as origens que
 já existem. O curinga só casa com etiquetas de revisão do próprio serviço web,
 que só quem administra o projeto cria. Isso cria uma revisão nova da API com a
-**mesma imagem** que está no ar, confere `/health` na tag `cors-<sha8>` e a põe
+**mesma imagem** que está no ar, confere `/health` na tag `cors-previa` e a põe
 a 100% por nome. O resumo imprime o rollback para a revisão anterior.
 
 Para conferir sem mudar nada (o resultado vazio significa bloqueado):
