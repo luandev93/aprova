@@ -53,6 +53,9 @@ scripts/publicar.sh --promover     # 100% para as revisões novas, por nome
   proprietário, passo a passo, com o custo dito antes.
 - **Migração** nunca vai pelo script: tem passo próprio, com backup e GO. Não use
   `down` como rollback rotineiro; prefira voltar o tráfego e corrigir para frente.
+- **Prévias:** a API no ar precisa aceitar a origem das prévias do web (CORS),
+  senão a prévia abre sem dados. `publicar.sh` confere e libera com
+  `--liberar-cors-previa` (ver `docs/PUBLICAR.md`).
 - **Tráfego:** promova sempre por nome de revisão
   (`update-traffic --to-revisions=<revisão>=100`). Nunca `--to-latest`.
   Guarde a revisão anterior para rollback.

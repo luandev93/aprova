@@ -35,6 +35,8 @@ Na primeira vez, se o script não descobrir sozinho o commit no ar, passe
 | `--dry-run` | mostra o plano e as leituras do banco; não escreve nada |
 | `--promover` | passa 100% para as revisões novas, por nome (API primeiro, depois web) |
 | `--conteudo s1,s2` | `content-import -sync` só nesses cursos (slug do manifesto `content/<slug>-v3.json`) |
+| `--liberar-cors-previa` | inclui o curinga das prévias no `ALLOWED_ORIGINS` da API no ar (ver CORS abaixo) |
+| `--so-cors` | faz só esse passo de CORS, sem build, prévia nem banco |
 | `--primeiro-sync-ensaiado` | libera `-sync` em curso que nunca teve `-sync` (só depois de ensaiar numa cópia) |
 | `--titulos` | `UPDATE` só do título dos cursos a partir dos manifestos; não toca em questões |
 | `--commit-api SHA`, `--commit-web SHA` | commit no ar, quando a descoberta automática falha |
@@ -57,11 +59,14 @@ Na primeira vez, se o script não descobrir sozinho o commit no ar, passe
    Registry não é refeita. A fonte vai num `git archive` do HEAD para um prefixo
    temporário do bucket regional e é apagada depois do build.
 4. **Prévia sem tráfego:** `gcloud run services update --no-traffic --tag
-   pub-<sha8>`, que preserva o template (secrets, VPC, recursos) e só troca a
-   imagem e o `RELEASE_COMMIT`. Se a prévia desse HEAD já existe, é reaproveitada.
+   pub-<árvore8>`, que preserva o template (secrets, VPC, recursos) e só troca a
+   imagem e o `RELEASE_COMMIT`. API e web são identificados pela árvore da pasta
+   (`git rev-parse HEAD:apps/web`), não pelo commit: um commit só de docs ou
+   scripts reaproveita a imagem e a prévia que já existem.
 5. **Checagens na URL da tag:** API `/health` 200 e `/api/me` 401; web `/` e
-   `/login` 200 (3 tentativas, para cobrir o cold start). Falhou: para, sem tocar
-   no banco nem no tráfego.
+   `/login` 200 (3 tentativas, para cobrir o cold start); e a **API no ar
+   responde à origem da prévia do web (CORS)**. Falhou: para, sem tocar no banco
+   nem no tráfego.
 6. **Banco**, só com `--titulos` ou `--conteudo`:
    - backup lógico `pg_dump -Fc` pelo túnel, conferido com `pg_restore -l`, em
      `gs://aprova-33-db-backups-681658596417/publicar/<data>/<sha8>/` com `.sha256`;
@@ -77,6 +82,28 @@ Na primeira vez, se o script não descobrir sozinho o commit no ar, passe
    Nunca `--to-latest`.
 8. **Resumo:** revisões antigas e novas, URLs da prévia, checagens, backup,
    custo e o comando exato de rollback.
+
+## CORS das prévias (incidente de 22/12/2026)
+
+O web da prévia roda em `https://<tag>---aprova-web-ps6u3ou3qq-uc.a.run.app` e chama
+a API **que está no ar** (o endereço da API entra no build). A API só responde a
+origens listadas em `ALLOWED_ORIGINS`; sem a origem da prévia, o navegador bloqueia
+as respostas: a prévia abre e faz login, mas o painel do admin, o acompanhamento e
+os módulos aparecem vazios ("Progresso ainda indisponível").
+
+`--liberar-cors-previa` (ou só `--so-cors`) resolve uma vez: acrescenta
+`https://*---<host do web>` ao `ALLOWED_ORIGINS` da API, mantendo as origens que
+já existem. O curinga só casa com etiquetas de revisão do próprio serviço web,
+que só quem administra o projeto cria. Isso cria uma revisão nova da API com a
+**mesma imagem** que está no ar, confere `/health` na tag `cors-<sha8>` e a põe
+a 100% por nome. O resumo imprime o rollback para a revisão anterior.
+
+Para conferir sem mudar nada (o resultado vazio significa bloqueado):
+
+```bash
+curl -s -o /dev/null -D - -H "Origin: https://pub-x---aprova-web-ps6u3ou3qq-uc.a.run.app" \
+  https://aprova-api-681658596417.us-central1.run.app/health | grep -i access-control-allow-origin
+```
 
 ## Custo
 
@@ -96,6 +123,7 @@ Na primeira vez, se o script não descobrir sozinho o commit no ar, passe
 ## Testes
 
 `bash scripts/test_publicar.sh` roda o script contra um repositório de brinquedo
-com `gcloud`, `curl`, `psql` e `pg_dump` falsos (21 checagens: plano sem escrita,
+com `gcloud`, `curl`, `psql` e `pg_dump` falsos (29 checagens: plano sem escrita,
 parada por migração, build só do que mudou, prévia sem tráfego, promoção por nome,
-recusa de curso sem `-sync`, parada por arquivadas, títulos com backup).
+recusa de curso sem `-sync`, parada por arquivadas, títulos com backup, CORS
+das prévias e reaproveitamento por árvore).
