@@ -38,7 +38,7 @@ Na primeira vez, se o script não descobrir sozinho o commit no ar, passe
 | `--liberar-cors-previa` | inclui o curinga das prévias no `ALLOWED_ORIGINS` da API no ar (ver CORS abaixo) |
 | `--so-cors` | faz só esse passo de CORS, sem build, prévia nem banco |
 | `--primeiro-sync-ensaiado` | libera `-sync` em curso que nunca teve `-sync` (só depois de ensaiar numa cópia) |
-| `--titulos` | `UPDATE` só do título dos cursos a partir dos manifestos; não toca em questões |
+| `--titulos` | `UPDATE` do título dos cursos a partir dos manifestos; nos cursos cujo título muda, a descrição também passa a ser a do manifesto. Não toca em questões |
 | `--commit-api SHA`, `--commit-web SHA` | commit no ar, quando a descoberta automática falha |
 | `--ramo NOME` | outro ramo base |
 
