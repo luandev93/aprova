@@ -17,7 +17,7 @@ const SITUACAO_ORDEM: ConcursoSituacao[] = ["edital", "banca", "autorizado", "co
 const FILTROS: ("todos" | ConcursoAbrangencia)[] = ["todos", "federal", "pernambuco", "sertao"];
 
 const methodSteps = [
-  { title: "Escolha a matéria e o assunto", text: "Os assuntos aparecem do mais cobrado para o menos cobrado, para você começar pelo que mais cai." },
+  { title: "Escolha a matéria e o assunto", text: "Os assuntos seguem uma trilha do básico ao avançado, e o selo “Mais cobrado” mostra o que mais cai. Você escolhe por onde começar." },
   { title: "Responda questões que já caíram", text: "Treine com questões de provas anteriores, uma por vez, e confirme a sua alternativa." },
   { title: "Leia o comentário em formato de aula", text: "Logo abaixo da questão: a regra que explica a resposta, a análise de cada alternativa e os macetes." },
 ];

@@ -9,7 +9,7 @@ import { LoadingScreen } from "@/components/loading-screen";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
-import { BranchProgress, isQuestionsFirst, mostAskedFirst } from "@/lib/teaching-method";
+import { BranchProgress, isQuestionsFirst, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
 import { apiFetch } from "@/lib/api";
 import {
   completeLesson,
@@ -28,6 +28,8 @@ type Lesson = {
   position: number;
   content_markdown: string;
   completed: boolean;
+  /** Só no cliente: selo "Mais cobrado" (Método APROVADO). */
+  most_asked?: boolean;
   questions: { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer: StudyAnswer | null }[];
 };
 type Subject = { id: string; course_id: string; title: string; teaching_method?: string; lessons: Lesson[] };
@@ -53,7 +55,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
         return r.json() as Promise<Subject>;
       })
       .then((data) => {
-        setSubject(isQuestionsFirst(data.teaching_method) ? { ...data, lessons: mostAskedFirst(data.lessons) } : data);
+        setSubject(isQuestionsFirst(data.teaching_method) ? { ...data, lessons: withLearningPath(data.title, data.lessons) } : data);
         setCompletedIds(new Set(data.lessons.filter((l) => l.completed).map((l) => l.id)));
       })
       .catch((e) => setError(toUserMessage(e)));
@@ -139,7 +141,7 @@ export default function SubjectStudyPage({ params }: PageProps<"/materias/[subje
                   <div style={{ display: "flex", justifyContent: "space-between", gap: 12, alignItems: "flex-start" }}>
                     <div>
                       <div className="eyebrow" style={{ color: "var(--primary)" }}>{isQuestionsFirst(subject.teaching_method) ? "Assunto" : "Aula"} {i + 1}</div>
-                      <h2 style={{ fontSize: 20, fontWeight: 800, margin: "5px 0" }}>{lesson.title}</h2>
+                      <h2 style={{ fontSize: 20, fontWeight: 800, margin: "5px 0" }}>{lesson.title}{isQuestionsFirst(subject.teaching_method) && lesson.most_asked && <MostAskedBadge inline />}</h2>
                       {isQuestionsFirst(subject.teaching_method) && <BranchProgress questions={lesson.questions} />}
                     </div>
                     <div style={{ display: "flex", gap: 8, flex: "none" }}>
