@@ -351,7 +351,10 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         <Link href="/" style={{ fontSize: 12, textDecoration: "underline" }}>← Página inicial</Link>
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
-        <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>{withoutEditorialNotices(course.description)}</p>
+        {/* Método APROVADO: o aluno já leu a descrição ao escolher o curso; aqui vai a frase de incentivo. */}
+        <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>
+          {questionsFirstStudy ? "Cada questão resolvida é um passo a mais rumo à sua vaga." : withoutEditorialNotices(course.description)}
+        </p>
         {course.official_topics > 0 && !isQuestionsFirst(course.teaching_method) && (
           <span
             style={{
