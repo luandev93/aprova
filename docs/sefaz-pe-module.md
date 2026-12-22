@@ -72,3 +72,23 @@
 - Recomendação: manter as 2.113 fora do banco corrigível; se houver interesse,
   criar um modo de "simulado sem correção" ou uma lista de questões sem gabarito.
 
+## Estado final (após remoção do simulado)
+
+- O simulado específico sem correção foi removido: não há conteúdo sem resposta e nem simulado avulso fora das aulas.
+- Manifesto: `content/sefaz-pe-auditor-fiscal-2026-v3.json` — 19 disciplinas, 321 aulas, 13.512 questões, 56.260 opções, 0 sem alternativa e 0 sem correta marcada. `content-import -dry-run` válido.
+- Regras aplicadas: só questões com resposta dentro da aula correspondente; pendentes do relatório `content/sefaz-pe/skipped-questions.json` (2.952 itens: 2.116 sem gabarito, 705 com opções fora de 2-5, 97 gabarito fora das alternativas, 34 enunciado/rótulo) seguem fora do conteúdo de estudo.
+- Layout de navegação do curso: cards para >6 disciplinas, isolados, clique abre a disciplina (modal removido por decisão do usuário).
+- Aula com questões conclui sozinha ao responder todas as questões; teoria pura usa "Marcar aula como lida".
+- Pendente do usuário: o `rascunho para pagina.pdf` foi localizado no Drive (id 108pZLmfh5wmg4l8XiXCXGmAGrV_kCbB1), baixado (1 página, imagem sem camada de texto). Não consegui ler o conteúdo nem exibir a imagem (falta `sharp`). Se o rascunho exigir mudança visual, me avise.
+- Prévia oficial: parada no `publicar.sh` na migração `000038` (requer backup + GO). Nada foi escrito no banco.
+- Branch: `sefaz-pe-module`, commit `e35f047a`; PR #25 draft aberta contra `fix/harrison-frontend-polish-2026-11-14`.
+
+## Gabarito das questões "sem gabarito" (2.116)
+
+Análise das 2.116 (números do manifesto atual):
+
+- **466 repetidas**: o mesmo enunciado já está no curso com gabarito (a questão aparece em duas seções do PDF). Não há perda; o relatório as marca como `repetida de questão já incluída`.
+- **390 recuperadas do próprio comentário** (ex.: "Portanto, a alternativa correta é a letra A"). Só entram padrões que acertaram ≥98% quando testados nas questões que já tinham gabarito. Lista em `content/sefaz-pe/derived-answers.json` para revisão; seguem `review_status: PENDENTE`.
+- **1.260 continuam sem resposta no material**: 728 de múltipla escolha (121 com comentário, 607 sem), 362 sem alternativas mas com comentário e 170 sem alternativas nem comentário. Só teriam gabarito se alguém os resolvesse (IA ou revisor) — não vêm do PDF.
+- Manifesto atual: 13.902 questões, 58.130 alternativas; `content-import -dry-run` válido.
+

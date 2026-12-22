@@ -16,7 +16,7 @@ BASE = os.path.join(ROOT, 'content', 'sefaz-pe')
 SOURCE = os.path.join(BASE, 'source')
 OUT = os.path.join(ROOT, 'content', 'sefaz-pe-auditor-fiscal-2026-v3.json')
 SKIPPED_REPORT = os.path.join(BASE, 'skipped-questions.json')
-SIMULADO_OUT = os.path.join(BASE, 'simulado-sem-correcao.json')
+DERIVED_REPORT = os.path.join(BASE, 'derived-answers.json')
 PDF_ROOT = '/mnt/ssd/download ssd/SEFAZ PE - Auditor Fiscal - Estrategia - PDFs'
 PDF_FOLDERS = {
  'Auditoria Fiscal':'Auditoria Fiscal',
@@ -277,6 +277,66 @@ def source_metadata(label,answer,source_type,key):
     org=parts[0] if parts else ''
     return {'source_type':source_type,'board':banca,'exam_title':label,'organization':org,'role':'Auditor Fiscal','exam_year':year,'question_ref':key,'definitive_answer':answer}
 
+
+# --- Gabarito derivado do próprio comentário -------------------------------
+# Só vale quando o comentário diz explicitamente qual é a resposta. Os padrões
+# abaixo foram medidos contra as questões que já têm gabarito no material
+# (acerto ≥ 98%); ainda assim tudo vai para revisão (derived-answers.json).
+_Q=r'[\s"“”\(\)\*\']*'
+STRICT_LETTER={
+ 'nosso_gabarito': r'(?i)letra'+_Q+r'([A-E])'+_Q+r'\(?\s*nosso\s+gabarito',
+ 'gabarito_so_pode': r'(?i)gabarito\s+(?:só\s+pode\s+ser|é|seria|correto\s+é)\s+(?:a\s+)?(?:letra|alternativa)\s+'+_Q+r'([A-E])\b(?!\w)',
+ 'alt_correta_e': r'(?i)(?:alternativa|letra|op[cç][aã]o)\s+correta\s+(?:é|seria|:)\s+(?:a\s+)?(?:letra\s+|alternativa\s+)?'+_Q+r'([A-E])\b(?!\w)',
+ 'letra_gabarito': r'(?i)(?:letra|alternativa)'+_Q+r'([A-E])'+_Q+r'(?:é|seria|corresponde\s+a[o]?)\s+(?:o\s+)?gabarito',
+ 'gabarito_colon': r'(?i)\bgabarito\s*(?:oficial\s*)?[:\-–]\s*(?:letra\s+)?'+_Q+r'([A-E])\b(?!\w)',
+}
+_CE_WORD=r'(?:quest[aã]o|item|assertiva|afirmativa|afirma[cç][aã]o|proposi[cç][aã]o)'
+CE_END_ERR=re.compile(r'(?i)'+_CE_WORD+r'\s+(?:est[aá]\s+)?(?:incorret[ao]|errad[ao])\s*[\.\!]?\s*$')
+CE_END_OK=re.compile(r'(?i)'+_CE_WORD+r'\s+(?:est[aá]\s+)?(?:corret[ao]|cert[ao])\s*[\.\!]?\s*$')
+CE_GAB=re.compile(r'(?i)gabarito\s*[:\-–]?\s*(certo|errado)\b')
+
+def derive_letter(comment):
+    votes={}
+    for name,pat in STRICT_LETTER.items():
+        got={m.group(1).upper() for m in re.finditer(pat,comment)}
+        if len(got)>1: return None,None
+        if len(got)==1: votes[name]=next(iter(got))
+    letters=set(votes.values())
+    if len(letters)==1: return letters.pop(),'+'.join(sorted(votes))
+    return None,None
+
+def derive_certo_errado(comment):
+    c=comment.strip()
+    g={m.group(1).upper() for m in CE_GAB.finditer(c)}
+    if len(g)==1: return g.pop(),'gabarito_certo_errado'
+    if CE_END_ERR.search(c) and not CE_END_OK.search(c): return 'ERRADO','fecha_com_errada'
+    if CE_END_OK.search(c) and not CE_END_ERR.search(c): return 'CERTO','fecha_com_certa'
+    return None,None
+
+def says_certo_errado(q):
+    st=(q.get('statement') or '').lower()
+    lab=(q.get('label') or '').upper()
+    julga='julgue' in st or 'certo ou errado' in st or 'item a seguir' in st or 'próximo item' in st or 'proximo item' in st
+    multiple=('assinale' in st or 'opção' in st or 'opcao' in st or 'alternativa' in st)
+    return (julga or 'CESPE' in lab or 'CEBRASPE' in lab) and not multiple
+
+def is_certo_errado_options(options):
+    return len(options)==2 and options[0].get('body','').strip().lower()=='certo' and options[1].get('body','').strip().lower()=='errado'
+
+def derive_answer(q):
+    """Resposta explícita no comentário. Retorna (resposta, origem) ou (None, None)."""
+    comment=q.get('comment') or ''
+    if not comment.strip(): return None,None
+    opts=q.get('options') or []
+    if not opts or is_certo_errado_options(opts):
+        if not (is_certo_errado_options(opts) or says_certo_errado(q)): return None,None
+        ans,why=derive_certo_errado(comment)
+        return ans,why
+    if 2<=len(opts)<=5:
+        ans,why=derive_letter(comment)
+        if ans and ans in [o['label'] for o in opts]: return ans,why
+    return None,None
+
 def build_questions(lesson,subject_idx,lesson_idx,subject_title):
     # Lists and GABARITOs in order; comments independent of order.
     list_groups=[]; current=None
@@ -333,7 +393,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; simulado_items=[]; all_qitems=[]
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -368,6 +428,16 @@ def main():
                     if says_ce and not multiple:
                         q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
                         q['answer']='A' if q['answer']=='CERTO' else 'B'
+                if q['statement'] and not q['answer']:
+                    derived,origin=derive_answer(q)
+                    if derived:
+                        q['answer']=derived
+                        derived_items.append({'subject':subject_title,'lesson':les['title'],'num':q.get('num'),'label':q.get('label'),'answer':derived,'origin':origin,'key_hint':f'{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q.get("num")}:{q.get("_ord",0)}'})
+                        if derived in ('CERTO','ERRADO') and not q.get('options'):
+                            q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                            q['answer']='A' if derived=='CERTO' else 'B'
+                        elif derived in ('CERTO','ERRADO') and is_certo_errado_options(q['options']):
+                            q['answer']='A' if derived=='CERTO' else 'B'
                 reason=''
                 if not q['statement']: reason='sem enunciado'
                 elif not q['answer']: reason='sem gabarito'
@@ -377,16 +447,7 @@ def main():
                 elif q['answer'] not in [o['label'] for o in q['options']]: reason='gabarito fora das alternativas'
                 if reason:
                     skipped+=1; skip_reasons[reason]=skip_reasons.get(reason,0)+1
-                    skipped_items.append({'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'num':q.get('num'),'label':q.get('label'),'statement':q.get('statement','')[:1200],'options':[o.get('body','')[:400] for o in q.get('options',[])],'answer':q.get('answer',''),'comment':bool(q.get('comment')),'reason':reason,'source':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title']})
-                    if reason in ('sem gabarito','gabarito fora das alternativas') and q.get('options'):
-                        simulado_items.append({
-                            'key':f'sefaz-pe-simulado:{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q.get("num")}:{q.get("_ord",0)}',
-                            'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'number':q.get('num'),
-                            'source_label':q.get('label'),'source':source_metadata(q.get('label',''), '', q.get('source_type','LEGADO_NAO_OFICIAL'), ''),
-                            'statement':q.get('statement',''),'options':[{'position':i+1,'body':o.get('body','')} for i,o in enumerate(q.get('options',[]))],
-                            'no_answer':reason=='sem gabarito','reason':reason,
-                            'source_file':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title'],
-                        })
+                    skipped_items.append({'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'num':q.get('num'),'label':q.get('label'),'statement':q.get('statement','')[:1200],'statement_full':q.get('statement',''),'options':[o.get('body','')[:400] for o in q.get('options',[])],'answer':q.get('answer',''),'comment':bool(q.get('comment')),'reason':reason,'source':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title']})
                     continue
                 ans=q['answer']; opts=q['options']; letters=[o['label'] for o in opts]
                 if ans in ('CERTO','ERRADO') and not opts:
@@ -414,36 +475,21 @@ def main():
         'is_published':False,'module_slug':MODULE_SLUG,'teaching_method':'AULA_PRIMEIRO'},'subjects':subjects}
     with open(OUT,'w',encoding='utf-8') as f:
         json.dump(payload,f,ensure_ascii=False,indent=1)
+    # "Sem gabarito" que repete, com o mesmo enunciado, questão que já está no
+    # curso com gabarito: não é perda, só a mesma questão em outra seção.
+    included_statements={norm(item.get('statement','')) for item in all_qitems}
+    for item in skipped_items:
+        if item['reason']=='sem gabarito' and norm(item.get('statement_full',item['statement'])) in included_statements:
+            item['reason']='repetida de questão já incluída'
+    skip_reasons={}
+    for item in skipped_items:
+        item.pop('statement_full',None)
+        skip_reasons[item['reason']]=skip_reasons.get(item['reason'],0)+1
     report={'total':skipped,'by_reason':skip_reasons,'items':skipped_items}
     with open(SKIPPED_REPORT,'w',encoding='utf-8') as f:
         json.dump(report,f,ensure_ascii=False,indent=1)
-    # Questões cujas opções existem numa versão idêntica já incluída (lista vs.
-    # comentário): completa as que ficaram sem alternativas na seção original.
-    included={}
-    for qitem in all_qitems:
-        src=qitem.get('source') or {}
-        key=(norm(qitem.get('statement','')), norm(src.get('exam_title','')))
-        if qitem.get('options'):
-            included.setdefault(key, qitem)
-    recovered=0
-    for item in skipped_items:
-        if item['reason'] not in ('sem gabarito','gabarito fora das alternativas') or item['options']:
-            continue
-        match=included.get((norm(item['statement']), norm(item['label'])))
-        if not match:
-            continue
-        recovered+=1
-        simulado_items.append({
-            'key':f'sefaz-pe-simulado-recovered:{recovered}',
-            'subject':item['subject'],'lesson':item['lesson'],'kind':item['kind'],'number':item['num'],
-            'source_label':item['label'],'source':match.get('source'),
-            'statement':match['statement'],'options':[{'position':i+1,'body':o.get('body','')} for i,o in enumerate(match.get('options',[]))],
-            'no_answer':item['reason']=='sem gabarito','reason':item['reason'],
-            'source_file':item['source'],'pdf_folder':item['pdf_folder'],'pdf_lesson':item['pdf_lesson'],
-        })
-    simulado={'course':COURSE_SLUG,'title':'Simulado SEFAZ PE — questões sem gabarito','description':'Simulado específico do SEFAZ PE com as questões que ficaram sem gabarito no material (sem correção) e as que ficaram com gabarito fora das alternativas. As questões sem alternativas válidas foram excluídas.','total':len(simulado_items),'excluded':skipped-len(simulado_items),'sem_gabarito':sum(1 for q in simulado_items if q['no_answer']),'gabarito_fora':sum(1 for q in simulado_items if not q['no_answer']),'questions':simulado_items}
-    with open(SIMULADO_OUT,'w',encoding='utf-8') as f:
-        json.dump(simulado,f,ensure_ascii=False,indent=1)
+    with open(DERIVED_REPORT,'w',encoding='utf-8') as f:
+        json.dump({'total':len(derived_items),'note':'Gabaritos extraídos do comentário da própria questão (não vieram de uma linha Gabarito). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':
