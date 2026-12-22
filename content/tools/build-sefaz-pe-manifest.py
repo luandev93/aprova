@@ -329,7 +329,14 @@ def derive_answer(q):
     if not comment.strip(): return None,None
     opts=q.get('options') or []
     if not opts or is_certo_errado_options(opts):
-        if not (is_certo_errado_options(opts) or says_certo_errado(q)): return None,None
+        if not is_certo_errado_options(opts) and not says_certo_errado(q):
+            # Sem a palavra "julgue": aceita só o veredito no fim do comentário e
+            # desde que o enunciado não pareça de múltipla escolha. Medido nas
+            # questões Certo/Errado já incluídas: 59 de 59 corretas.
+            st=q.get('statement') or ''
+            if re.search(r'(?i)\b(qual|quais|assinale|assinalar|op[cç][aã]o|alternativa|exceto|incorret[ao]s?|correto afirmar)\b',st) or st.strip().endswith('?'): return None,None
+            ans,why=derive_certo_errado(comment)
+            return (ans,why) if why and why.startswith('fecha_com') else (None,None)
         ans,why=derive_certo_errado(comment)
         return ans,why
     if 2<=len(opts)<=5:

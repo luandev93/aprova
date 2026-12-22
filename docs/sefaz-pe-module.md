@@ -87,8 +87,8 @@
 
 Análise das 2.116 (números do manifesto atual):
 
-- **466 repetidas**: o mesmo enunciado já está no curso com gabarito (a questão aparece em duas seções do PDF). Não há perda; o relatório as marca como `repetida de questão já incluída`.
-- **390 recuperadas do próprio comentário** (ex.: "Portanto, a alternativa correta é a letra A"). Só entram padrões que acertaram ≥98% quando testados nas questões que já tinham gabarito. Lista em `content/sefaz-pe/derived-answers.json` para revisão; seguem `review_status: PENDENTE`.
-- **1.260 continuam sem resposta no material**: 728 de múltipla escolha (121 com comentário, 607 sem), 362 sem alternativas mas com comentário e 170 sem alternativas nem comentário. Só teriam gabarito se alguém os resolvesse (IA ou revisor) — não vêm do PDF.
-- Manifesto atual: 13.902 questões, 58.130 alternativas; `content-import -dry-run` válido.
+- **469 repetidas**: o mesmo enunciado já está no curso com gabarito (a questão aparece em duas seções do PDF). Não há perda; o relatório as marca como `repetida de questão já incluída`.
+- **631 recuperadas do próprio comentário** (ex.: "Portanto, a alternativa correta é a letra A" ou comentário que fecha com "Questão incorreta."). Só entram padrões testados nas questões que já tinham gabarito (letras ≥98%; veredito Certo/Errado 59 de 59). Lista em `content/sefaz-pe/derived-answers.json` para revisão; seguem `review_status: PENDENTE`.
+- **1.016 continuam sem resposta no material** (a maioria de múltipla escolha sem comentário). Só teriam gabarito se alguém os resolvesse (IA ou revisor) — não vêm do PDF.
+- Manifesto atual: 14.143 questões, 58.612 alternativas; `content-import -dry-run` válido.
 
