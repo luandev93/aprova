@@ -1,136 +1,248 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { ReadingHighlights } from "@/components/reading-highlights";
 import { highlightsStorageKey } from "@/lib/highlights";
-import { paginateLesson, resumePage, type ReadingPoint } from "@/lib/lesson-pages";
+import { groupSections, readSet, resumeSection, sectionize, type ReadingPoint } from "@/lib/lesson-pages";
 
 /**
- * Teoria da aula em páginas, com barra de navegação, sumário e "onde parei".
- * A aula é dividida em páginas de tamanho confortável (ver `paginateLesson`);
- * a página atual é lembrada por aula (quem guarda é o pai, via `onPage`).
+ * Teoria da aula, uma SEÇÃO por vez, com trilho (mapa da aula) à esquerda.
  *
- * Use `key={lessonId}` no pai: a página inicial é lida só ao abrir a aula.
+ * - O trilho lista as seções agrupadas pelos títulos da aula; o grupo atual fica
+ *   aberto, ✓ marca o que já foi lido e o item atual fica em destaque.
+ * - "Próxima seção" marca a atual como lida; o ponto de leitura é lembrado por
+ *   aula (quem guarda é o pai, via `onProgress`).
+ * - Em janela estreita o trilho dá lugar a um seletor de seção.
+ *
+ * Use `key={lessonId}` no pai: o ponto inicial é lido só ao abrir a aula.
  */
 export function LessonReader({
   lessonId,
   title,
+  eyebrow,
   content,
   readingPoint,
-  onPage,
+  onProgress,
   highlightsKeyPrefix,
+  actions,
 }: {
   lessonId: string;
   title: string;
+  /** Linha acima do título da seção (ex.: "Aula 00"). */
+  eyebrow?: string;
   content: string;
-  /** Onde o aluno parou da última vez (se parou). */
+  /** Onde o aluno parou e o que já leu (se leu). */
   readingPoint?: ReadingPoint;
-  onPage: (page: number, total: number) => void;
+  onProgress: (point: ReadingPoint) => void;
   highlightsKeyPrefix?: string;
+  /** Botões e avisos da aula (concluída, marcar como lida, ir às questões). */
+  actions?: ReactNode;
 }) {
-  const paged = useMemo(() => paginateLesson(content, { title }), [content, title]);
-  const total = paged.pages.length;
-  const [page, setPage] = useState(() => resumePage(readingPoint, total));
+  const sections = useMemo(() => sectionize(content, { title }), [content, title]);
+  const groups = useMemo(() => groupSections(sections), [sections]);
+  const total = sections.length;
+  const [current, setCurrent] = useState(() => resumeSection(readingPoint, total));
+  const [read, setRead] = useState<Set<number>>(() => readSet(readingPoint, total));
   const [resumedFrom, setResumedFrom] = useState<number | null>(() => {
-    const start = resumePage(readingPoint, total);
+    const start = resumeSection(readingPoint, total);
     return start > 0 ? start : null;
   });
-  const root = useRef<HTMLDivElement>(null);
-  const anchor = useRef<string | null>(null);
+  const [opened, setOpened] = useState<Set<number>>(new Set());
+  const mainRef = useRef<HTMLDivElement>(null);
+  const railRef = useRef<HTMLElement>(null);
   const moved = useRef(false);
 
-  // Depois de trocar de página (ou ir a uma seção), mostra o começo dela. Na abertura
-  // da aula não rola: a página lembrada simplesmente aparece.
-  useEffect(() => {
-    if (!moved.current) return;
-    const el = root.current;
-    if (!el) return;
-    const wanted = anchor.current;
-    anchor.current = null;
-    if (wanted) {
-      const heading = [...el.querySelectorAll("h3, h4, h5")].find((node) => node.textContent?.trim() === wanted);
-      if (heading) {
-        heading.scrollIntoView({ block: "start" });
-        return;
-      }
-    }
-    el.scrollIntoView({ block: "start" });
-  }, [page]);
+  const section = sections[Math.min(current, total - 1)];
+  const multi = total > 1;
+  const readCount = read.size;
+  const percent = total > 0 ? Math.round((readCount / total) * 100) : 0;
+  const currentGroup = groups.findIndex((group) => group.sections.includes(current));
 
-  function go(next: number, toTitle?: string) {
-    const clamped = Math.min(Math.max(0, next), total - 1);
-    moved.current = true;
-    anchor.current = toTitle ?? null;
-    setResumedFrom(null);
-    setPage(clamped);
-    onPage(clamped, total);
+  // Ao trocar de seção: volta ao topo do texto e mantém o item atual à vista no trilho.
+  useEffect(() => {
+    const rail = railRef.current;
+    const item = rail?.querySelector<HTMLElement>('[aria-current="true"]');
+    if (rail && item) {
+      const top = item.offsetTop;
+      const bottom = top + item.offsetHeight;
+      if (top < rail.scrollTop) rail.scrollTop = Math.max(0, top - 40);
+      else if (bottom > rail.scrollTop + rail.clientHeight) rail.scrollTop = bottom - rail.clientHeight + 40;
+    }
+    if (!moved.current) return;
+    const main = mainRef.current;
+    if (main) main.scrollTop = 0;
+    const el = main?.parentElement;
+    if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" });
+  }, [current]);
+
+  function persist(nextSection: number, nextRead: Set<number>) {
+    onProgress({ section: nextSection, total, read: [...nextRead].sort((a, b) => a - b) });
   }
 
-  const text = paged.pages[Math.min(page, total - 1)] ?? "";
-  const multi = total > 1;
-  const percent = total > 0 ? Math.round(((page + 1) / total) * 100) : 100;
-  const tocHere = paged.toc.findIndex((entry) => entry.page === page);
+  function go(next: number, markCurrentRead = false) {
+    const clamped = Math.min(Math.max(0, next), total - 1);
+    const nextRead = new Set(read);
+    if (markCurrentRead) nextRead.add(current);
+    moved.current = true;
+    setResumedFrom(null);
+    setRead(nextRead);
+    setCurrent(clamped);
+    persist(clamped, nextRead);
+  }
 
-  const nav = (position: "top" | "bottom") => (
-    <nav className={`lr-nav lr-nav--${position}`} aria-label={position === "top" ? "Páginas da aula" : "Páginas da aula (fim)"}>
-      <button type="button" className="lr-btn" onClick={() => go(page - 1)} disabled={page <= 0} aria-label="Página anterior">
-        ‹ Anterior
-      </button>
-      <span className="lr-count" aria-live="polite">
-        Página {page + 1} de {total}
-      </span>
-      <button type="button" className="lr-btn lr-btn--next" onClick={() => go(page + 1)} disabled={page >= total - 1} aria-label="Próxima página">
-        Próxima ›
-      </button>
-      {position === "top" && paged.toc.length > 1 && (
-        <select
-          className="select-field lr-toc"
-          aria-label="Ir para a seção"
-          value={tocHere >= 0 ? String(tocHere) : ""}
-          onChange={(event) => {
-            const entry = paged.toc[Number(event.target.value)];
-            if (entry) go(entry.page, entry.title);
-          }}
-        >
-          <option value="" disabled>
-            Sumário da aula…
-          </option>
-          {paged.toc.map((entry, index) => (
-            <option key={`${index}-${entry.title}`} value={String(index)}>
-              {entry.level >= 4 ? "– " : ""}
-              {entry.title.length > 70 ? `${entry.title.slice(0, 69)}…` : entry.title} · pág. {entry.page + 1}
-            </option>
-          ))}
-        </select>
-      )}
-      {position === "top" && (
-        <div className="lr-progress" role="progressbar" aria-label="Progresso de leitura da aula" aria-valuemin={1} aria-valuemax={total} aria-valuenow={page + 1}>
-          <span style={{ width: `${percent}%` }} />
-        </div>
-      )}
-    </nav>
-  );
+  function finish() {
+    const nextRead = new Set(read).add(current);
+    setRead(nextRead);
+    persist(current, nextRead);
+  }
+
+  function toggleGroup(index: number) {
+    setOpened((previous) => {
+      const next = new Set(previous);
+      if (next.has(index)) next.delete(index);
+      else next.add(index);
+      return next;
+    });
+  }
+
+  const item = (position: number) => {
+    const s = sections[position];
+    const active = position === current;
+    const done = read.has(position);
+    return (
+      <li key={position}>
+        <button type="button" className={`lr-item${active ? " is-active" : ""}${done ? " is-read" : ""}`} aria-current={active ? "true" : undefined} onClick={() => go(position)}>
+          <span className="lr-item__mark" aria-hidden="true">
+            {done ? "✓" : position + 1}
+          </span>
+          <span className="lr-item__text">
+            <span className="lr-item__title">{s.title}</span>
+            <small>{s.minutes} min</small>
+          </span>
+        </button>
+      </li>
+    );
+  };
+
+  const flat = groups.length <= 1;
+  const lastSection = current >= total - 1;
+  const finished = read.size >= total && total > 0;
 
   return (
-    <div className="lr" ref={root}>
-      {multi && nav("top")}
-      {multi && resumedFrom !== null && (
-        <p className="lr-resume" role="status">
-          Continuando de onde você parou: página {resumedFrom + 1} de {total}.{" "}
-          <button type="button" className="sw-link" onClick={() => go(0)}>
-            Voltar ao início
-          </button>
-        </p>
+    <div className={multi ? "lr lr--rail" : "lr"}>
+      {multi && (
+        <aside className="lr-rail" ref={railRef} aria-label="Seções da aula">
+          <p className="lr-rail__title">Nesta aula</p>
+          <ol className="lr-rail__list">
+            {flat
+              ? sections.map((_, position) => item(position))
+              : groups.map((group) => {
+                  if (group.sections.length === 1) return item(group.sections[0]);
+                  const expanded = opened.has(group.index) || group.index === groups[currentGroup]?.index;
+                  const doneInGroup = group.sections.filter((position) => read.has(position)).length;
+                  return (
+                    <li key={group.index} className="lr-group">
+                      <button type="button" className="lr-group__head" aria-expanded={expanded} onClick={() => toggleGroup(group.index)}>
+                        <span className="lr-group__caret" aria-hidden="true">
+                          {expanded ? "▾" : "▸"}
+                        </span>
+                        <span className="lr-group__title">{group.title}</span>
+                        <span className="lr-group__count">
+                          {doneInGroup}/{group.sections.length}
+                        </span>
+                      </button>
+                      {expanded && <ol className="lr-group__list">{group.sections.map((position) => item(position))}</ol>}
+                    </li>
+                  );
+                })}
+          </ol>
+          <div className="lr-rail__foot">
+            <span>
+              {readCount} de {total} seções · {percent}%
+            </span>
+            <div className="lr-progress" role="progressbar" aria-label="Seções lidas" aria-valuemin={0} aria-valuemax={total} aria-valuenow={readCount}>
+              <span style={{ width: `${percent}%` }} />
+            </div>
+          </div>
+        </aside>
       )}
-      <ReadingHighlights
-        key={page}
-        storageKey={highlightsKeyPrefix ? `${highlightsStorageKey(highlightsKeyPrefix, lessonId)}:p${page}` : undefined}
-        contentKey={`${lessonId}:${page}:${text.length}`}
-      >
-        <LessonMarkdown content={text} skipLeadingTitle={page === 0 ? title : undefined} />
-      </ReadingHighlights>
-      {multi && nav("bottom")}
+
+      <div className="lr-main" ref={mainRef}>
+        {multi && (
+          <label className="lr-picker">
+            <span>Seção</span>
+            <select className="select-field" aria-label="Ir para a seção" value={String(current)} onChange={(event) => go(Number(event.target.value))}>
+              {groups.map((group) =>
+                flat || group.sections.length === 1 ? (
+                  group.sections.map((position) => (
+                    <option key={position} value={position}>
+                      {read.has(position) ? "✓ " : ""}
+                      {position + 1}. {sections[position].title}
+                    </option>
+                  ))
+                ) : (
+                  <optgroup key={group.index} label={group.title}>
+                    {group.sections.map((position) => (
+                      <option key={position} value={position}>
+                        {read.has(position) ? "✓ " : ""}
+                        {position + 1}. {sections[position].title}
+                      </option>
+                    ))}
+                  </optgroup>
+                ),
+              )}
+            </select>
+          </label>
+        )}
+
+        <header className="lr-head">
+          <p className="sw-eyebrow">
+            {eyebrow ? `${eyebrow} · ` : ""}
+            {multi ? `Seção ${current + 1} de ${total}` : "Leitura"}
+            {multi && section.group !== section.title && groups.length > 1 ? ` · ${section.group}` : ""}
+          </p>
+          <h1 className="lr-title">{section.title}</h1>
+          {actions && <div className="lr-actions">{actions}</div>}
+        </header>
+
+        {multi && resumedFrom !== null && (
+          <p className="lr-resume" role="status">
+            Continuando de onde você parou: seção {resumedFrom + 1} de {total}.{" "}
+            <button type="button" className="sw-link" onClick={() => go(0)}>
+              Voltar ao início
+            </button>
+          </p>
+        )}
+
+        <ReadingHighlights
+          key={current}
+          storageKey={highlightsKeyPrefix ? `${highlightsStorageKey(highlightsKeyPrefix, lessonId)}:s${current}` : undefined}
+          contentKey={`${lessonId}:${current}:${section.body.length}`}
+        >
+          {section.body ? <LessonMarkdown content={section.body} /> : <p className="sw-empty">Esta seção não tem texto.</p>}
+        </ReadingHighlights>
+
+        {multi && (
+          <nav className="lr-foot" aria-label="Navegação entre seções">
+            <button type="button" className="lr-btn" onClick={() => go(current - 1)} disabled={current <= 0} aria-label="Seção anterior">
+              ‹ Seção anterior
+            </button>
+            <span className="lr-count" aria-live="polite">
+              {finished ? "✓ Leitura completa" : `${current + 1} / ${total}`}
+            </span>
+            {lastSection ? (
+              <button type="button" className="lr-btn lr-btn--next" onClick={finish} disabled={read.has(current)} aria-label="Concluir a leitura">
+                {read.has(current) ? "✓ Lida" : "Concluir leitura ✓"}
+              </button>
+            ) : (
+              <button type="button" className="lr-btn lr-btn--next" onClick={() => go(current + 1, true)} aria-label="Próxima seção">
+                Próxima seção ›
+              </button>
+            )}
+          </nav>
+        )}
+      </div>
     </div>
   );
 }

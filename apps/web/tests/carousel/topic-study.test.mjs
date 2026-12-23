@@ -169,7 +169,8 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo: barra de sel
   assert.ok(aulas().options[aulas().selectedIndex].textContent.includes("Tema 1A"), "aula selecionada no seletor");
   assert.ok($(".sw-lesson-view h1").textContent.includes("Tema 1A"), "aula aberta na janela central");
   assert.ok($(".sw-lesson-view .sw-eyebrow").textContent.includes("Aula 00"), "número da aula acima do título");
-  assert.ok($(".sw-crumbs").textContent.includes("Disciplina 1"), "caminho mostra a disciplina");
+  assert.ok(!$(".sw-crumbs"), "sem linha de migalhas: a altura vai para a leitura");
+  assert.ok($(".sw-picker .sw-reset"), "'Restaurar janelas' fica na barra de seleção");
 
   // Janela de questões acompanha a aula; botão com o rótulo do desenho.
   assert.ok($(".sw-win--questions").textContent.includes("Questões da aula"), "título da janela de questões");

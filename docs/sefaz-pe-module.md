@@ -164,13 +164,16 @@ O aluno seleciona um trecho da aula e escolhe uma cor (amarelo, verde ou rosa) n
 - **Escopo:** teoria da aula do ambiente de 3 janelas (SEFAZ PE). Questões e comentários não têm marca-texto. Em navegadores sem a API (Firefox antigo) a barra aparece e a marca é guardada, mas não é pintada.
 - **Testes:** `tests/carousel/highlights.test.mjs` (11 cenários) e verificação em Chromium real no computador e no celular.
 
-## Páginas da aula e "onde parei"
+## Aula em seções, com trilho ("onde parei")
 
-Aulas longas (mediana de 66 mil caracteres, a maior com 374 mil) são divididas em páginas de ~6.000 caracteres (máx. 10.000), cortadas só entre blocos e, de preferência, antes de um título; um título nunca fica sozinho no fim de uma página. A divisão é determinística (mesmo texto, mesmas páginas).
+Cada aula é lida **uma seção por vez**, com um **trilho** à esquerda (o mapa da aula). Escolhido pelo proprietário entre 4 desenhos; o objetivo é acabar com a rolagem longa e responder "onde parei?".
 
-- **Barra de páginas** no topo da aula: Anterior · "Página 3 de 11" · Próxima, **sumário** ("Ir para a seção…", com a página de cada seção) e barra de progresso. Fixa no topo no computador; no celular fica no começo da aula. Repetida no fim da página.
-- **Onde parei:** a página em que o aluno está é lembrada por aula neste navegador (`aprova:reading:v1:<curso>:<usuário>`). Ao reabrir, a aula abre nessa página com o aviso "Continuando de onde você parou… Voltar ao início", e o seletor de aulas mostra "· pág. 7/11".
-- **Marca-texto por página:** a marca passa a ser guardada por página (`aprova:highlights:v1:<curso>:<usuário>:<aula>:p<página>`), para a marca de uma página nunca aparecer em outra com o mesmo trecho. Marcas feitas antes desta versão (chave sem `:p`) não são mais mostradas.
-- **Barra de cores:** passou a ser desenhada no `<body>` (portal). As janelas usam container queries, que fazem `position: fixed` valer em relação à janela e não à tela, e a barra aparecia longe da seleção. Agora fica ~10 px acima do trecho (conferido em Chromium, computador e celular) e acompanha a rolagem.
-- Testes: `tests/carousel/lesson-pages.test.mjs` (14 cenários).
-
+- **Seções:** seguem os títulos da aula (`sectionize` em `apps/web/src/lib/lesson-pages.ts`). Alvo de 2.200 caracteres, máximo de 3.600; seção curta se junta à seguinte, longa é partida entre parágrafos ("… (cont.)"). Nunca corta parágrafo, lista ou tabela; título nunca fica sozinho no fim; o título repetido da aula sai. Mediana de 23 seções por aula (p90 46). Determinístico: a mesma aula rende sempre as mesmas seções.
+- **Trilho:** seções agrupadas pelos títulos de nível 3 (mediana de 4 grupos); o grupo da seção atual fica aberto; ✓ marca o lido; o item atual fica em destaque e visível; rodapé "N de M seções · X%" e barra de progresso. Em janela estreita o trilho vira um seletor de seção; no celular a aula corre como página.
+- **Lido × visitado:** "Próxima seção" marca a atual como lida; pular pelo trilho não marca. Na última seção o botão vira "Concluir leitura ✓".
+- **Onde parei:** guardado por aula neste navegador (`aprova:reading:v2:<curso>:<usuário>`: seção atual, total, lidas). Ao reabrir, a aula abre na seção com o aviso "Continuando de onde você parou… Voltar ao início"; o seletor de aulas mostra "· lidas 7/26".
+- **Marca-texto por seção:** `aprova:highlights:v2:<curso>:<usuário>:<aula>:s<seção>`. As chaves `v1` (por página) não são lidas mais.
+- **Mais altura para ler:** removida a linha de migalhas (repetia os seletores); "Restaurar janelas" foi para a barra de seleção; a janela cresce de `100vh − 290px` para `100vh − 245px`.
+- **Medido em Chromium** (primeiras 25 seções de uma aula real): monitor 1500×900, área de leitura de 606 px, **mediana de 2,3 telas por seção** (maior 3,8); notebook 1366×768, 491 px, mediana 3,2. Antes das seções, as páginas de 6.000 caracteres davam média de 4,7 telas. Maximizar a janela da aula leva a mediana a 1,5, mas o texto passa de 1.200 px de largura (≈140 caracteres por linha).
+- **Limite conhecido:** progresso e marcações ficam só no navegador. Levar para a conta exige tabela no banco e migração, com backup e GO.
+- Testes: `tests/carousel/lesson-pages.test.mjs` (19 cenários).
