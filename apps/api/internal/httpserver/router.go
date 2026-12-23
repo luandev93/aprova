@@ -28,6 +28,7 @@ func NewRouterWithAsaas(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrig
 func newRouter(pool *pgxpool.Pool, verifier *auth.Verifier, allowedOrigins []string, checkout *checkoutRuntime) http.Handler {
 	q := sqlc.New(pool); r := chi.NewRouter()
 	r.Use(middleware.RequestID); r.Use(middleware.RealIP); r.Use(middleware.Logger); r.Use(middleware.Recoverer)
+	r.Use(compressMiddleware())
 	r.Use(cors.Handler(cors.Options{AllowedOrigins: allowedOrigins, AllowedMethods: []string{"GET","POST","PUT","PATCH","DELETE","OPTIONS"}, AllowedHeaders: []string{"Authorization","Content-Type","asaas-access-token"}, AllowCredentials: true}))
 	r.Get("/health", healthHandler(pool))
 	r.Route("/api", func(r chi.Router) {
