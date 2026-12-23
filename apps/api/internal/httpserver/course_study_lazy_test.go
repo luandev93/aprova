@@ -92,6 +92,13 @@ func TestLessonDetailReturnsOneLesson(t *testing.T) {
 	if opts := q["options"].([]any); len(opts) != 2 {
 		t.Fatalf("esperava 2 alternativas, vieram %d", len(opts))
 	}
+	// A chave estável vai junto: o site liga o marcador [[questao:<chave>]] da aula a esta questão.
+	if _, err := pool.Exec(ctx, `UPDATE questions SET external_key = 'teste:chave:1' WHERE id = $1`, fx.questionID); err != nil {
+		t.Fatalf("seed key: %v", err)
+	}
+	if _, again := doAuthedJSONAs(t, r, fx.firebaseUID, http.MethodGet, path, nil); again["questions"].([]any)[0].(map[string]any)["key"] != "teste:chave:1" {
+		t.Fatalf("a chave estável não veio na questão: %v", again["questions"])
+	}
 	answer, _ := q["answer"].(map[string]any)
 	if answer == nil || answer["correct"] != true || answer["selected_position"] != 1.0 {
 		t.Fatalf("resposta não reidratada: %v", q["answer"])

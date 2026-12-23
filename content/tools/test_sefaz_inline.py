@@ -59,6 +59,35 @@ p = lesson('## Aula', 'Texto.', '### QUESTÕES PARA FIXAÇÃO', '1. (FCC/TRT/201
 b = I.find_blocks(p, psl)
 check('título vazio removido', I.remove_blocks(p, b), '## Aula\n\nTexto.\n\n### Outro\n\nConteúdo.')
 
+# ---- bloco "limpo": só enunciado e alternativas, até a próxima questão ----
+p = lesson('(FCC/TRT/2016) Qual a correta?', 'a) um.', 'b) dois.', 'c) três.', '2. (FCC/TRT/2017) Outra?', 'a) x', 'b) y', 'Gabarito: A')
+b = I.find_blocks(p, psl)
+check('limpo: primeiro bloco', (b[0]['kind'], b[0]['i'], b[0]['j']), ('limpo', 0, 4))
+check('limpo: o seguinte, fechado por gabarito', b[1]['kind'], 'gab')
+# alternativas + texto depois (poderia ser teoria): NÃO é limpo
+p = lesson('(FCC/TRT/2016) Qual a correta?', 'a) um.', 'b) dois.', 'Agora, passando ao próximo assunto, veremos o conceito de autarquia.', '(FCC/TRT/2017) Outra?', 'a) x', 'b) y', 'Gabarito: A')
+check('texto depois das alternativas não é limpo', I.find_blocks(p, psl)[0]['kind'], 'aberto')
+# com "Comentário:" e sem fim explícito: NÃO é limpo (o que vem depois pode ser teoria)
+p = lesson('(FCC/TRT/2016) Qual a correta?', 'a) um.', 'b) dois.', 'Comentário:', 'Porque sim.', 'Teoria que continua depois.', '### Próximo título')
+check('comentário sem fim explícito não é limpo', I.find_blocks(p, psl)[0]['kind'], 'aberto')
+# só uma alternativa: não é questão
+p = lesson('(FCC/TRT/2016) Qual?', 'a) única.', '### Título')
+check('uma alternativa só não é limpo', I.find_blocks(p, psl)[0]['kind'], 'aberto')
+
+# ---- "Gabarito 🡪 C" fecha bloco que antes era aberto ----
+p = lesson('(FUNDATEC/Auditor Fiscal/RS/2009) Em relação ao custeio:', 'a) um.', 'b) dois.', 'Gabarito 🡪 B', 'Texto seguinte da aula.', '(FCC/TRT/2016) Outra?', 'a) x', 'b) y', 'Gabarito: A')
+b = I.find_blocks(p, psl)
+check('seta fecha o bloco', (b[0]['kind'], b[0]['j']), ('gab', 4))
+check('o bloco seguinte continua na mesma posição', (b[1]['i'], b[1]['kind']), (5, 'gab'))
+
+# ---- marcador no lugar do bloco ----
+p = lesson('Teoria antes.', '1. (FCC/TRT/2016) Qual a correta?', 'a) um.', 'b) dois.', 'Gabarito: B', 'Teoria depois.')
+b = I.find_blocks(p, psl)
+out = I.replace_blocks(p, [(b[0], 'sefaz-pe:01:02:i:1:1')])
+check('marcador no lugar do bloco', out, 'Teoria antes.\n\n[[questao:sefaz-pe:01:02:i:1:1]]\n\nTeoria depois.')
+check('marker_keys lê de volta', I.marker_keys(out), ['sefaz-pe:01:02:i:1:1'])
+check('título com marcador embaixo não some', I.replace_blocks(lesson('### Questões', '1. (FCC/TRT/2016) Q?', 'a) x', 'b) y', 'Gabarito: A'), [(I.find_blocks(lesson('### Questões', '1. (FCC/TRT/2016) Q?', 'a) x', 'b) y', 'Gabarito: A'), psl)[0], 'k')]), '### Questões\n\n[[questao:k]]')
+
 if fails:
     print('FALHAS:\n  ' + '\n  '.join(fails)); sys.exit(1)
 print('extrator de questões soltas: todos os casos passaram')

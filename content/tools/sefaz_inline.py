@@ -4,12 +4,17 @@ Parte do material de origem traz as questões no meio do texto da aula. Aqui
 elas são encontradas, entregues ao gerador (que as transforma em questões do
 carrossel) e, só se foram aproveitadas, tiradas da teoria.
 
-Regra de ouro: **só sai da aula o que tem começo e fim explícitos.**
+Regra de ouro: **só sai da aula o que tem começo e fim claros.**
 - Começo: parágrafo que abre com a etiqueta da prova, p. ex. "(FGV/2022/TRT13)"
   ou "12. (FCC – TRT 9/2015)".
 - Fim: uma linha "Gabarito: …", "Gabarito letra B." ou o veredito do comentário
-  ("Questão incorreta."). Sem isso o bloco fica na aula, intacto, para nunca
-  apagar teoria por engano.
+  ("Questão incorreta."). Sem fim explícito, só sai o bloco "limpo": enunciado
+  seguido das alternativas a)…e) e mais nada até a próxima questão ou título (não
+  há o que confundir com teoria). Qualquer outro bloco aberto fica na aula,
+  intacto, para nunca esconder teoria atrás de uma resposta.
+
+  No lugar do bloco entra um marcador de uma linha, `[[questao:<chave>]]`, e o
+  site desenha ali um cartão interativo (a resposta só aparece ao confirmar).
 """
 import re
 
@@ -36,6 +41,9 @@ _GAB = re.compile(
     r'|gabarito\s*(?:[:\-–]|letra|alternativa)?\s*\(?[A-E]\)?\.?\s*$'
     r'|(?:^|\s)gabarito\s*[:\-–]?\s*(?:certo|errado|correto|incorreto)\s*[\.\!]?\s*$')
 _GAB_LETTER_AT_END = re.compile(r'(?is)gabarito\s*(?:[:\-–]|letra|alternativa)?\s*\(?([A-E])\)?\.?\s*$')
+_GAB_ARROW = re.compile(
+    r'(?is)\bgabarito\s*(?:🡪|→|➔|=>|->|=)\s*(?:letra\s+|alternativa\s+)?\(?([A-E])\)?(?![\wÀ-ÿ])'
+    r'|\bgabarito\s*(?:🡪|→|➔|=>|->|=)\s*(certo|errado|correto|incorreto)\b')
 _COMENT = re.compile(r'(?i)^\s*coment[aá]rios?\s*[:\-–]?\s*$|^\s*coment[aá]rios?\s*[:\-–]\s*\S')
 _VEREDITO = re.compile(
     r'(?is)(?:quest[aã]o|item|assertiva|afirmativa|afirma[cç][aã]o|proposi[cç][aã]o|alternativa)\s+'
@@ -45,6 +53,7 @@ _OPTION = re.compile(r'^\s*\(?[a-eA-E][\)\.]\s+\S')
 
 MAX_BLOCK = 45  # parágrafos; acima disso é suspeito de ter engolido teoria
 MAX_SCAN = 70
+MAX_CLEAN_CHARS = 4500  # bloco "limpo" maior que isso fica na aula
 
 
 def block_start(paragraph, parse_source_label):
@@ -99,7 +108,24 @@ def find_blocks(paragraphs, parse_source_label):
                 break
             k += 1
         if end is None:
-            blocks.append({'i': i, 'j': k, 'st': st, 'kind': 'aberto', 'nopt': 0})
+            # Só em bloco que hoje é aberto: "Gabarito 🡪 C" também fecha.
+            for m in range(i + 1, k):
+                if _GAB_ARROW.search(paragraphs[m]):
+                    end, kind = m, 'gab'
+                    break
+        if end is None:
+            body = paragraphs[i + 1:k]
+            opt_at = [idx for idx, p in enumerate(body) if _OPTION.match(p)]
+            clean = (
+                k - i <= MAX_SCAN
+                and len(opt_at) >= 2
+                and not any(_COMENT.match(p) for p in body)
+                and opt_at == list(range(opt_at[0], opt_at[0] + len(opt_at)))
+                and opt_at[-1] == len(body) - 1                 # nada depois da última alternativa
+                and sum(len(p) for p in paragraphs[i:k]) <= MAX_CLEAN_CHARS
+                and (k >= n or paragraphs[k].lstrip().startswith('#') or block_start(paragraphs[k], parse_source_label))
+            )
+            blocks.append({'i': i, 'j': k, 'st': st, 'kind': 'limpo' if clean else 'aberto', 'nopt': len(opt_at)})
             i = max(k, i + 1)
             continue
         stop = coment if coment is not None else end
@@ -149,3 +175,41 @@ def remove_blocks(paragraphs, blocks_to_drop):
 def _level(heading):
     m = re.match(r'^\s*(#+)', heading)
     return len(m.group(1)) if m else 99
+
+
+
+MARKER = re.compile(r'^\[\[questao:([^\]\s]+)\]\]$')
+
+
+def marker(key):
+    return f'[[questao:{key}]]'
+
+
+def replace_blocks(paragraphs, markers):
+    """Teoria com cada bloco de `markers` ({índice do bloco: chave}) trocado por um marcador.
+
+    `markers` é uma lista de (bloco, chave). O título que ficaria sem nada embaixo
+    continua, porque agora tem o marcador. Retorna o texto.
+    """
+    first = {}
+    drop = set()
+    for block, key in markers:
+        first[block['i']] = key
+        drop.update(range(block['i'], block['j']))
+    out = []
+    for idx, p in enumerate(paragraphs):
+        if idx in first:
+            out.append(marker(first[idx]))
+        elif idx not in drop:
+            out.append(p)
+    return '\n\n'.join(out)
+
+
+def marker_keys(text):
+    """Chaves citadas por marcadores num texto de aula (para conferência)."""
+    keys = []
+    for line in text.split('\n'):
+        m = MARKER.match(line.strip())
+        if m:
+            keys.append(m.group(1))
+    return keys

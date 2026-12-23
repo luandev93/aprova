@@ -8,6 +8,9 @@
  * split used to swallow everything after the first heading into one
  * literal-text paragraph.
  */
+import type { ReactNode } from "react";
+import { markerKey } from "@/lib/question-markers";
+
 const ORDERED_ITEM = /^\d+\.\s+(.*)$/;
 function renderInline(text: string): React.ReactNode[] {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
@@ -19,10 +22,13 @@ export function LessonMarkdown({
   content,
   skipLeadingTitle,
   fontScale = 1,
+  renderQuestion,
 }: {
   content: string;
   skipLeadingTitle?: string;
   fontScale?: number;
+  /** Desenha o cartão de uma questão citada por `[[questao:<chave>]]`; sem isso o marcador some. */
+  renderQuestion?: (key: string) => ReactNode;
 }) {
   const elements: React.ReactNode[] = [];
   let paragraphLines: string[] = [];
@@ -57,6 +63,15 @@ export function LessonMarkdown({
     if (!line) {
       flushParagraph();
       flushList();
+      continue;
+    }
+
+    const questionKey = markerKey(line);
+    if (questionKey) {
+      flushParagraph();
+      flushList();
+      const card = renderQuestion?.(questionKey);
+      if (card) elements.push(<div key={key++}>{card}</div>);
       continue;
     }
 

@@ -31,7 +31,15 @@ export type Section = {
   cont: boolean;
 };
 
+import { markerKey } from "@/lib/question-markers";
+
+/** Um cartão de questão ocupa ~2 telas curtas: pesa como este tanto de texto. */
+export const CARD_WEIGHT = 1400;
 const HEADING = /^\s{0,3}(#{1,6})\s+(.*\S)\s*$/;
+
+function weightOf(block: string): number {
+  return markerKey(block) ? CARD_WEIGHT : block.length;
+}
 
 function headingOf(block: string): { level: number; title: string } | null {
   const m = HEADING.exec(block);
@@ -52,7 +60,7 @@ function toBlocks(content: string): string[] {
     };
     for (const line of chunk.split("\n")) {
       if (!line.trim()) continue;
-      if (HEADING.test(line)) {
+      if (HEADING.test(line) || markerKey(line)) {
         flush();
         out.push(line.trim());
       } else pending.push(line);
@@ -108,7 +116,8 @@ export function sectionize(
     }
 
     let draft: Draft = current ?? (current = open(title ? clean(title) : "Introdução", false));
-    if (draft.size > 0 && draft.size + block.length > max) {
+    const weight = weightOf(block);
+    if (draft.size > 0 && draft.size + weight > max) {
       // Partir por tamanho. Um título que ficou no fim da seção vai para a nova.
       const last = draft.blocks[draft.blocks.length - 1];
       const orphan = draft.blocks.length > 1 && headingOf(last) ? draft.blocks.pop() : undefined;
@@ -118,7 +127,7 @@ export function sectionize(
       if (orphan) draft.blocks.push(orphan);
     }
     draft.blocks.push(block);
-    draft.size += block.length;
+    draft.size += weight;
   }
 
   // Última seção sem corpo (só um título): anexa à anterior.
@@ -134,13 +143,14 @@ export function sectionize(
     const firstHeading = first ? headingOf(first) : null;
     const rest = firstHeading && firstHeading.title === draft.title && !draft.cont ? draft.blocks.slice(1) : draft.blocks;
     const body = rest.join("\n\n");
+    const chars = rest.reduce((sum, block) => sum + (headingOf(block) ? 0 : weightOf(block)), 0);
     return {
       title: draft.cont ? `${draft.title} (cont.)` : draft.title,
       group: draft.group,
       groupIndex: draft.groupIndex,
       body,
-      chars: body.length,
-      minutes: Math.max(1, Math.round(body.length / CHARS_PER_MINUTE)),
+      chars,
+      minutes: Math.max(1, Math.round(chars / CHARS_PER_MINUTE)),
       cont: draft.cont,
     };
   });
