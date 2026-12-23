@@ -256,7 +256,7 @@ conferir_migracao() {
   [ -n "$MIG_CONFERIR" ] || return 0
   abrir_banco
   local v; v=$(sql -c "SELECT version||'|'||dirty FROM schema_migrations") || pare "não consegui ler schema_migrations"
-  [ "${v#*|}" = f ] || pare "schema_migrations está dirty ($v); corrija antes de publicar"
+  case "${v#*|}" in f|false) ;; *) pare "schema_migrations está dirty ($v); corrija antes de publicar" ;; esac
   case "${v%%|*}" in ''|*[!0-9]*) pare "versão de schema ilegível: $v" ;; esac
   [ "${v%%|*}" -ge "$MIG_CONFERIR" ] || pare "o banco está na versão ${v%%|*}, abaixo da migração $MIG_CONFERIR. Aplique a migração (com backup e GO) antes de publicar."
   say "Migração: o banco já está na versão ${v%%|*} (exigida: $MIG_CONFERIR)"
