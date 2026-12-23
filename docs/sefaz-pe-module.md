@@ -124,3 +124,14 @@ O material de origem traz a marca e os professores do curso de onde veio, inclus
 - **Fora do escopo, mas visto:** um comentário do curso `acs-trindade-pe-2026` (já em produção) cita a marca.
 - Limite: o texto continua escrito na voz de professor ("vamos", "nosso curso"). Foram removidas identificações, não o estilo.
 
+## Carregamento por aula (curso grande)
+
+O endpoint do curso devolvia tudo numa resposta só. Para o SEFAZ PE (14.764 questões) isso dava **44,5 MB e ~2 min** num teste local, com a API de produção limitada a 512 MB e 80 requisições simultâneas por instância.
+
+- `GET /api/courses/{id}`: acima de `lazyCourseQuestionThreshold` (3.000 questões) devolve `lazy: true` com disciplinas e aulas (título, posição, conclusão, `question_count`, `answered_count`), sem teoria nem questões: **0,06 MB em < 1 s**. Nenhum curso anterior passa do limite; a resposta deles não muda.
+- `GET /api/courses/{id}/lessons/{lessonId}`: uma aula completa (teoria, questões, alternativas e respostas já dadas), mesmo controle de acesso. A maior aula do curso (283 questões) tem 0,32 MB e abre em ~1,7 s.
+- O site busca a aula ao abri-la, guarda em memória, mostra "Carregando a aula…" e, se falhar, "Tentar de novo".
+- A proteção é do servidor: mesmo um site antigo recebe a resposta leve.
+- Testes: 4 de integração novos (curso comum inalterado, índice lazy, aula isolada, acesso) e 1 do site (carga por aula, cache, falha e nova tentativa). Na cópia local do banco de produção 7 testes do Harrison falham, e falham igual na base (a cópia já contém o Harrison).
+- Pendência conhecida: a página de matéria (`/materias/{id}`) carrega a disciplina inteira (a maior tem 2.846 questões); não foi tratada.
+

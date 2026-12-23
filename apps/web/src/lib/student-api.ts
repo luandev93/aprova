@@ -18,9 +18,13 @@ export type StudyAnswer = { correct: boolean; selected_position: number; correct
 // a mock exam rehydrates via the separate initialAnswers prop instead.
 export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
 /** most_asked existe só no cliente: selo "Mais cobrado" calculado em lib/teaching-method. */
-export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[]; most_asked?: boolean };
+export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[]; most_asked?: boolean;
+  /** Só em cursos grandes (modo lazy): o índice traz contagens; a aula completa vem de getStudyLesson. */
+  question_count?: number; answered_count?: number };
 export type StudySubject = { id: string; title: string; position: number; lessons: StudyLesson[] };
-export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[]; official_topics: number; teaching_method?: "AULA_PRIMEIRO" | "QUESTOES_PRIMEIRO" };
+export type StudyCourse = { id: string; title: string; slug: string; description: string; subjects: StudySubject[]; official_topics: number; teaching_method?: "AULA_PRIMEIRO" | "QUESTOES_PRIMEIRO";
+  /** Curso grande: aulas vêm sem teoria nem questões até serem abertas. */
+  lazy?: boolean };
 export type DashboardStats = {
   total_lessons: number; completed_lessons: number; total_questions: number; answered_questions: number; correct_answers: number;
   progress_percent: number; remaining_lessons: number; remaining_questions: number; days_until_exam: number | null; exam_date: string | null;
@@ -103,6 +107,8 @@ export const saveHarrison22EReadingPosition = (lessonId: string, page: number) =
 
 
 export const getStudyCourse = (courseId: string) => request<StudyCourse>(`/api/courses/${courseId}`);
+/** Uma aula completa (teoria, questões e respostas já dadas) de um curso em modo lazy. */
+export const getStudyLesson = (courseId: string, lessonId: string) => request<StudyLesson>(`/api/courses/${courseId}/lessons/${lessonId}`);
 export const submitStudyAnswer = (courseId: string, questionId: string, optionPosition: number) => request<StudyAnswer>(`/api/courses/${courseId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 // moduleId scopes the figures to one module — an account with more than one
 // module must always pass it (see components/module-selector.tsx), or

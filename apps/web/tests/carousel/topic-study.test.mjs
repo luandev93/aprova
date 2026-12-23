@@ -42,13 +42,13 @@ const { CoursePage, SubjectPage } = compiled.exports;
 
 const question = (id) => ({id,statement:`Questão ${id}`,source:{type:"OFICIAL_OUTRA_BANCA",board:null,organization:"BANCA",exam_title:null,exam_year:2020,question_ref:null},answer:null,options:[1,2,3,4,5].map(position=>({id:`${id}-${position}`,position,body:`Alternativa ${position}`}))});
 const lesson = (id, title, questions) => ({id,title,position:1,content_markdown:"Texto antigo da aula",completed:false,questions});
-let course, posts, completes;
+let course, posts, completes, lessonFetches, failLesson;
 function resetFixture() {
   course = {id:"course-1",title:"Preparação ACS",slug:"acs",description:"",official_topics:59,teaching_method:"QUESTOES_PRIMEIRO",subjects:[
     {id:"subject-1",title:"Língua Portuguesa",position:1,lessons:[lesson("l-crase","Emprego da crase",[question("q1"),question("q2")]),lesson("l-orto","Ortografia oficial",[question("q3")])]},
     {id:"subject-2",title:"Informática",position:2,lessons:[lesson("l-win","Sistema operacional Windows",[question("q4")])]},
   ]};
-  posts=[]; completes=[];
+  posts=[]; completes=[]; lessonFetches=[]; failLesson=null;
 }
 globalThis.__carouselTestApi = async (url, init) => {
   const method = init?.method ?? "GET";
@@ -60,6 +60,16 @@ globalThis.__carouselTestApi = async (url, init) => {
   }
   if (url.endsWith("/complete")) { completes.push([method,url.split("/").at(-2)]); return Response.json({completed:method==="PUT"}); }
   if (url.startsWith("/api/student/subjects/")) {const subject=course.subjects.find(s=>s.id===url.split("/").at(-1)); return Response.json({...subject,course_id:course.id,teaching_method:course.teaching_method});}
+  const lessonUrl = url.match(/^\/api\/courses\/course-1\/lessons\/(.+)$/);
+  if (lessonUrl) {
+    lessonFetches.push(lessonUrl[1]);
+    if (failLesson === lessonUrl[1]) return Response.json({error:"falha de teste"},{status:500});
+    const found = course.subjects.flatMap(s=>s.lessons).find(l=>l.id===lessonUrl[1]);
+    return Response.json({...found,question_count:found.questions.length,answered_count:found.questions.filter(q=>q.answer).length});
+  }
+  if (url === "/api/courses/course-1" && course.lazy) {
+    return Response.json({...course,subjects:course.subjects.map(s=>({...s,lessons:s.lessons.map(l=>({...l,content_markdown:"",questions:[],question_count:l.questions.length,answered_count:l.questions.filter(q=>q.answer).length}))}))});
+  }
   if (url === "/api/courses/course-1") return Response.json(course);
   throw new Error(`Unexpected endpoint: ${method} ${url}`);
 };
@@ -209,6 +219,57 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas"
   assert.equal($$(".sw-tab").length, 3, "abas Conteúdo, Aula e Questões");
   await click($$(".sw-tab")[2]);
   assert.ok($(".sw-win--questions").classList.contains("is-shown"), "aba Questões mostra a janela de questões");
+});
+
+await test("Curso grande em modo lazy: o índice vem leve e cada aula é buscada ao abrir",async()=>{
+  window.localStorage.clear();
+  course = {
+    ...course, lazy: true, teaching_method: "AULA_PRIMEIRO",
+    subjects: Array.from({length: 7}, (_, i) => ({
+      id: `subject-${i + 1}`, title: `Disciplina ${i + 1}`, position: i + 1,
+      lessons: [
+        lesson(`lz-${i + 1}-a`, `Aula 0${i} — Tema ${i + 1}A`, [question(`lzq-${i + 1}-a1`), question(`lzq-${i + 1}-a2`)]),
+        lesson(`lz-${i + 1}-b`, `Aula 0${i + 1} — Tema ${i + 1}B`, [question(`lzq-${i + 1}-b1`)]),
+      ],
+    })),
+  };
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await settle();
+  const $$ = (selector) => [...container.querySelectorAll(selector)];
+  // O índice mostra as contagens sem ter baixado nenhuma questão.
+  assert.ok($$(".sw-lesson__meta")[0].textContent.includes("2 questões"), "contagem vem do índice");
+  assert.ok($$(".sw-lesson__meta")[1].textContent.includes("1 questão"), "contagem de 1 questão");
+  // A primeira aula é buscada sozinha e suas questões aparecem.
+  assert.deepEqual(lessonFetches, ["lz-1-a"], "só a aula aberta é buscada");
+  assert.equal(container.querySelectorAll(".sw-questions input[type=radio]").length, 5, "questões da aula carregada");
+  // Trocar de aula busca a nova; voltar para a já carregada não busca de novo.
+  await click($$(".sw-lesson")[1]);
+  await settle();
+  assert.deepEqual(lessonFetches, ["lz-1-a", "lz-1-b"], "segunda aula buscada ao abrir");
+  await click($$(".sw-lesson")[0]);
+  await settle();
+  assert.deepEqual(lessonFetches, ["lz-1-a", "lz-1-b"], "aula já carregada não é buscada de novo");
+  assert.equal(container.querySelectorAll(".sw-questions input[type=radio]").length, 5, "questões voltam sem nova busca");
+  // Responder todas as questões conclui a aula, também no modo lazy.
+  await answer(2);
+  await click(buttons().find((b) => b.textContent.trim() === "Próxima"));
+  await answer(2);
+  await settle();
+  assert.ok(completes.some(([method,id]) => method === "PUT" && id === "lz-1-a"), "aula lazy concluída ao responder tudo");
+  // Falha ao carregar: mensagem, tentar de novo e recuperação.
+  failLesson = "lz-2-a";
+  await act(async () => {
+    const select = container.querySelector('select[aria-label="Disciplina"]');
+    Object.getOwnPropertyDescriptor(dom.window.HTMLSelectElement.prototype, "value").set.call(select, "subject-2");
+    select.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
+  });
+  await settle();
+  assert.ok(container.textContent.includes("Não consegui carregar esta aula"), "mostra a falha");
+  failLesson = null;
+  await click(buttons().find((b) => b.textContent.includes("Tentar de novo")));
+  await settle();
+  assert.ok(!container.textContent.includes("Não consegui carregar esta aula"), "falha some após tentar de novo");
+  assert.equal(container.querySelectorAll(".sw-questions input[type=radio]").length, 5, "aula carregada após a nova tentativa");
 });
 
 await test("Aula conclui sozinha ao responder todas as questões (curso grande, 3 janelas)",async()=>{
