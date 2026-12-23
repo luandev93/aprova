@@ -81,6 +81,7 @@ cat >"$W/bin/psql" <<'EOF'
 echo "psql $*" >>"$LOG"
 case "$*" in
   *" -f "*) touch "$ST/titulos-aplicados" ;;
+  *"schema_migrations"*) echo "${SCHEMA_VER:-37}|${SCHEMA_DIRTY:-f}" ;;
   *"count(*)"*) echo "${SYNCED:-0}" ;;
   *"SELECT title"*"curso-a"*) if [ -f "$ST/titulos-aplicados" ]; then echo "Curso A focado no cargo"; else echo "Curso A Trindade/PE 2026"; fi ;;
   *"SELECT title"*"curso-b"*) echo "Curso B" ;;
@@ -107,6 +108,13 @@ reset
 git -C "$W/repo" checkout -q -b mig; echo 2 >"$W/repo/apps/api/db/migrations/000038_y.up.sql"
 git -C "$W/repo" add -A; git -C "$W/repo" commit -qm mig; git -C "$W/repo" push -q origin mig
 out=$("$P" --dry-run --ramo mig 2>&1) && erro "migração não parou" || { echo "$out" | grep -q 'migração nova' && ok "migração nova para o script" || erro "migração: $out"; }
+# 2b. migração nova com --migracao-aplicada: só segue se o banco já estiver na versão
+reset
+out=$(SCHEMA_VER=37 "$P" --dry-run --ramo mig --migracao-aplicada 38 2>&1) && erro "banco sem a migração não parou" || { echo "$out" | grep -q 'abaixo da migração 38' && ok "banco na versão 37 não passa com --migracao-aplicada 38" || erro "versão baixa: $out"; }
+out=$(SCHEMA_VER=38 SCHEMA_DIRTY=t "$P" --dry-run --ramo mig --migracao-aplicada 38 2>&1) && erro "dirty não parou" || { echo "$out" | grep -q 'dirty' && ok "schema_migrations dirty para o script" || erro "dirty: $out"; }
+out=$("$P" --dry-run --ramo mig --migracao-aplicada 37 2>&1) && erro "versão errada não parou" || { echo "$out" | grep -q 'não é a versão mais alta' && ok "--migracao-aplicada precisa ser a versão mais alta" || erro "versão errada: $out"; }
+out=$(SCHEMA_VER=38 "$P" --dry-run --ramo mig --migracao-aplicada 38 2>&1) && echo "$out" | grep -q 'o banco já está na versão 38' && ok "banco na versão 38 libera o plano" || erro "banco ok: $out"
+grep -qE 'builds submit|services update|update-traffic|jobs (update|execute)|pg_dump' "$LOG" && erro "dry-run com migração escreveu algo" || ok "dry-run com migração aplicada não escreve nada"
 git -C "$W/repo" checkout -q fix/harrison-frontend-polish-2026-11-14
 
 # 3a. sem CORS liberado: a prévia sobe, mas a checagem de CORS falha e nada é promovido

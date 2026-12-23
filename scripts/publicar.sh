@@ -24,6 +24,7 @@ MIN_API=6; MIN_WEB=12; MIN_IMPORTADOR=5
 
 RAMO=fix/harrison-frontend-polish-2026-11-14
 PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0; LIBERAR_CORS=0; SO_CORS=0
+MIG_APLICADA=""
 CONTEUDO=""; COMMIT_API=""; COMMIT_WEB=""
 
 uso() {
@@ -37,6 +38,8 @@ Uso: scripts/publicar.sh [opções]
   --so-cors                 faz só o passo de --liberar-cors-previa (sem build, prévia nem banco)
   --liberar-cors-previa     autoriza a API no ar a responder às prévias do web
                             (cria uma revisão da API só com essa configuração e a põe a 100%)
+  --migracao-aplicada N     migração nova já aplicada no banco (N = versão mais alta); o script confere
+                            schema_migrations antes de seguir e continua sem rodar migração
   --commit-api SHA          commit da API no ar, se o script não conseguir descobrir
   --commit-web SHA          idem para o web
   --ramo NOME               ramo base (padrão: fix/harrison-frontend-polish-2026-11-14)
@@ -52,6 +55,7 @@ while [ $# -gt 0 ]; do
     --liberar-cors-previa) LIBERAR_CORS=1 ;;
     --so-cors) LIBERAR_CORS=1; SO_CORS=1 ;;
     --conteudo) CONTEUDO=${2:?--conteudo pede slugs}; shift ;;
+    --migracao-aplicada) MIG_APLICADA=${2:?--migracao-aplicada pede a versão}; shift ;;
     --commit-api) COMMIT_API=${2:?}; shift ;;
     --commit-web) COMMIT_WEB=${2:?}; shift ;;
     --ramo) RAMO=${2:?}; shift ;;
@@ -168,9 +172,16 @@ case ",$ORIGENS_API," in *",$CORS_PREVIA,"*) CORS_OK=1 ;; esac
 # ------------------------------------------------------ 2. o que mudou
 mudou() { [ -n "$(git diff --name-only "$1" "$HEAD_SHA" -- "$2")" ]; }
 NOVAS_MIG=$(git diff --name-only "${A_COMMIT[$API_SVC]}" "$HEAD_SHA" -- apps/api/db/migrations)
-[ -z "$NOVAS_MIG" ] || pare "há migração nova ou alterada desde a API no ar:
+MIG_CONFERIR=""
+if [ -n "$NOVAS_MIG" ]; then
+  MAIOR_MIG=$(printf '%s\n' "$NOVAS_MIG" | sed -n 's#.*/0*\([0-9][0-9]*\)_.*#\1#p' | sort -n | tail -1)
+  [ -n "$MIG_APLICADA" ] || pare "há migração nova ou alterada desde a API no ar:
 $NOVAS_MIG
-Migração tem passo próprio, com backup e GO. Este script não roda migração."
+Migração tem passo próprio, com backup e GO. Este script não roda migração.
+Depois de aplicá-la, rode de novo com --migracao-aplicada $MAIOR_MIG (o script confere o banco)."
+  [ "$MIG_APLICADA" = "$MAIOR_MIG" ] || pare "--migracao-aplicada $MIG_APLICADA não é a versão mais alta das migrações novas ($MAIOR_MIG)"
+  MIG_CONFERIR=$MAIOR_MIG
+fi
 
 FAZER_API=0; FAZER_WEB=0
 [ "${A_COMMIT[$API_SVC]}" != "$HEAD_SHA" ] && mudou "${A_COMMIT[$API_SVC]}" apps/api && FAZER_API=1
@@ -236,6 +247,18 @@ PY
   export DATABASE_URL
 }
 sql() { psql "$DATABASE_URL" -X -v ON_ERROR_STOP=1 -At "$@"; }
+
+# Migração nova só passa se o banco já estiver nela (aplicada à parte, com backup e GO).
+conferir_migracao() {
+  [ -n "$MIG_CONFERIR" ] || return 0
+  abrir_banco
+  local v; v=$(sql -c "SELECT version||'|'||dirty FROM schema_migrations") || pare "não consegui ler schema_migrations"
+  [ "${v#*|}" = f ] || pare "schema_migrations está dirty ($v); corrija antes de publicar"
+  case "${v%%|*}" in ''|*[!0-9]*) pare "versão de schema ilegível: $v" ;; esac
+  [ "${v%%|*}" -ge "$MIG_CONFERIR" ] || pare "o banco está na versão ${v%%|*}, abaixo da migração $MIG_CONFERIR. Aplique a migração (com backup e GO) antes de publicar."
+  say "Migração: o banco já está na versão ${v%%|*} (exigida: $MIG_CONFERIR)"
+}
+conferir_migracao
 
 titulos_sql() {  # gera $TMP/titulos.tsv (slug, título novo, descrição nova) e o SQL de leitura
   python3 - content/*-v3.json >"$TMP/titulos.tsv" <<'PY'
