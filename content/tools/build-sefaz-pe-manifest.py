@@ -10,6 +10,8 @@ com os comentários originais. Não altera enunciados, alternativas ou gabaritos
 Aulas sem questão são permitidas (teoria).
 """
 import json, re, glob, os, sys, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sefaz_inline
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 BASE = os.path.join(ROOT, 'content', 'sefaz-pe')
@@ -410,12 +412,30 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
         q['_list']=0; q['_keypart']=f'c{q.get("_comment",0)}'
         q['_kind']='comment'
         out.append(q)
+    # Questões soltas na teoria (só as que têm começo e fim explícitos).
+    paras=re.split(r'\n\s*\n',lesson['theory'])
+    blocks=sefaz_inline.find_blocks(paras,parse_source_label)
+    lesson['_inline']={'paras':paras,'blocks':blocks,'taken':set()}
+    seen={norm(q['statement']) for q in out if q.get('statement')}
+    for bi,b in enumerate(blocks):
+        if b['kind']=='aberto' or (b['j']-b['i'])>sefaz_inline.MAX_BLOCK: continue
+        parsed=parse_block(sefaz_inline.block_text(paras,b))
+        if not parsed: continue
+        q=parsed[0]
+        if not q.get('answer'):
+            q['answer']=sefaz_inline.answer_at_end(paras,b)
+        if norm(q.get('statement',''))in seen:
+            lesson['_inline']['taken'].add(bi)      # já existe no carrossel desta aula
+            continue
+        seen.add(norm(q.get('statement','')))
+        q['_ord']=bi+1; q['_list']=0; q['_keypart']='i'; q['_kind']='inline'; q['_block']=bi
+        out.append(q)
     return out
 
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers()
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers(); inline_taken=0; inline_left=0; inline_removed=0
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -479,6 +499,9 @@ def main():
                 elif len(set(o['label'] for o in q['options'])) != len(q['options']): reason='alternativas com rótulo duplicado'
                 elif any(not o['body'].strip() for o in q['options']): reason='alternativa vazia'
                 elif q['answer'] not in [o['label'] for o in q['options']]: reason='gabarito fora das alternativas'
+                if reason and q.get('_kind')=='inline':
+                    inline_left+=1                       # sem resposta/opções válidas: continua na aula
+                    continue
                 if reason:
                     skipped+=1; skip_reasons[reason]=skip_reasons.get(reason,0)+1
                     if reason=='sem gabarito':
@@ -496,13 +519,20 @@ def main():
                 key=f'sefaz-pe:{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q["num"]}:{q.get("_ord",0)}'
                 src=source_metadata(q['label'],ans,q['source_type'],key)
                 # with CERTO/ERRADO, the original options are absent; answer = A/B
+                if q.get('_kind')=='inline': les['_inline']['taken'].add(q['_block']); inline_taken+=1
                 qitems.append({
                     'key':key,'statement':q['statement'],'explanation':q['comment'],
                     'options':[{'position':idx+1,'body':o['body'],'is_correct':o['label']==ans} for idx,o in enumerate(opts)],
                     'source':src,'difficulty':'MEDIO','review_status':'PENDENTE','topic_keys':[tkey]
                 })
             total_q+=len(qitems); sq+=len(qitems); all_qitems.extend(qitems)
-            content=les['theory'] or '### Teoria\n\nEsta aula não possui texto de teoria no material de origem; o conteúdo está nas questões comentadas.'
+            inl=les.get('_inline')
+            if inl and inl['taken']:
+                theory_now=sefaz_inline.remove_blocks(inl['paras'],[inl['blocks'][bi] for bi in sorted(inl['taken'])])
+                inline_removed+=len(inl['taken'])
+            else:
+                theory_now=les['theory']
+            content=clean_md(theory_now) or '### Teoria\n\nEsta aula não possui texto de teoria no material de origem; o conteúdo está nas questões comentadas.'
             slessons.append({'title':les['lesson_title'],'position':li,'content_markdown':content,'topic_keys':[tkey],'questions':qitems})
         subjects.append({'title':subject_title,'position':si,'topics':topics,'lessons':slessons})
         print(f'{si:02d} {subject_title}: {len(slessons)} aulas, {sq} questões',file=sys.stderr)
@@ -537,6 +567,7 @@ def main():
     derived_items=[d for d in derived_items if 'sefaz-pe:'+d['key_hint'] in included_keys]
     with open(DERIVED_REPORT,'w',encoding='utf-8') as f:
         json.dump({'total':len(derived_items),'note':'Gabaritos que NÃO vieram de uma linha Gabarito do material: extraídos do comentário da própria questão ou propostos por IA (origem ia_dupla_resolucao). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
+    print(f'questões soltas: {inline_taken} viraram questões do carrossel; {inline_removed} blocos saíram da teoria (inclui repetidas); {inline_left} ficaram na aula (sem resposta/opções válidas)',file=sys.stderr)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':
