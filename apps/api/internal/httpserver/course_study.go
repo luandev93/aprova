@@ -24,9 +24,14 @@ type studyCourseResponse struct {
 	// as opposed to complementary content kept for study but outside its
 	// literal text. Shown as a trust/coverage signal on the course page.
 	OfficialTopics int `json:"official_topics"`
+	// Lazy: cursos muito grandes (SEFAZ PE) vão sem o conteúdo das aulas;
+	// o aluno carrega cada aula ao abri-la (GET /{courseID}/lessons/{lessonID}).
+	Lazy bool `json:"lazy,omitempty"`
 }
 type studySubject struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; Lessons []studyLesson `json:"lessons"` }
-type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []studyQuestion `json:"questions"` }
+type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []studyQuestion `json:"questions"`
+	// Só no modo lazy: contagens no lugar das questões.
+	QuestionCount int `json:"question_count,omitempty"`; AnsweredCount int `json:"answered_count,omitempty"` }
 type studyQuestion struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []studyQuestionOption `json:"options"`; Source *studyQuestionSource `json:"source"`; Answer *studyAnswerResponse `json:"answer"` }
 type studyQuestionOption struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
 // studyQuestionSource is nil for questions with no linked question_sources row (source_id IS NULL) —
@@ -97,6 +102,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
 		var out studyCourseResponse
 		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description, c.teaching_method FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description, &out.TeachingMethod); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
+		if total, err := courseQuestionTotal(r, pool, courseID); err != nil { writeError(w, http.StatusInternalServerError, "count course questions"); return } else if total > lazyCourseQuestionThreshold { serveLazyCourse(w, r, pool, user.UID, courseID, out); return }
 		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL,
 				q.id, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
 				correct_opt.position, latest.selected_position, latest.is_correct,
@@ -124,36 +130,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 			WHERE s.course_id = $2 AND c.is_published = true
 			ORDER BY s.position ASC, s.created_at ASC, l.position ASC, l.created_at ASC, lq.position ASC, qo.position ASC`, user.UID, courseID)
 		if err != nil { writeError(w, http.StatusInternalServerError, "list course content"); return }; defer rows.Close()
-		subjectIndex := make(map[uuid.UUID]int); lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
-		for rows.Next() {
-			var subjectID, lessonID uuid.UUID
-			var questionID, optionID *uuid.UUID
-			var subjectTitle, lessonTitle, lessonContent string
-			var questionStatement, explanation, optionBody *string
-			var subjectPosition, lessonPosition int32
-			var optionPosition *int32
-			var completed bool
-			var sourceType, sourceBoard, sourceOrg, sourceRef *string
-			var sourceYear *int32
-			var correctOptionPosition, latestSelectedPosition *int32
-			var latestIsCorrect *bool
-			if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionStatement, &explanation, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &correctOptionPosition, &latestSelectedPosition, &latestIsCorrect, &optionID, &optionBody, &optionPosition); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
-			si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
-			li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Completed: completed, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
-			// Aulas teóricas podem não ter questões; manter a aula acessível e sem questões fictícias.
-			if questionID == nil || optionID == nil || optionBody == nil || optionPosition == nil || questionStatement == nil || explanation == nil { continue }
-			qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == *questionID { qi=i; break } }
-			if qi == -1 {
-				var source *studyQuestionSource
-				if sourceType != nil { source = &studyQuestionSource{Type: *sourceType, Board: sourceBoard, Organization: sourceOrg, Year: sourceYear, Ref: sourceRef} }
-				var answer *studyAnswerResponse
-				if latestSelectedPosition != nil && correctOptionPosition != nil {
-					answer = &studyAnswerResponse{Correct: latestIsCorrect != nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: *explanation}
-				}
-				*qs = append(*qs, studyQuestion{ID: *questionID, Statement: *questionStatement, Options: []studyQuestionOption{}, Source: source, Answer: answer}); qi=len(*qs)-1
-			}
-			(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: *optionID, Body: *optionBody, Position: *optionPosition})
-		}
+		if err := scanStudyRows(rows, &out); err != nil { writeError(w, http.StatusInternalServerError, "decode course content"); return }
 		if err := rows.Err(); err != nil { writeError(w, http.StatusInternalServerError, "iterate course content"); return }; if out.Subjects == nil { out.Subjects=[]studySubject{} }
 		if err := pool.QueryRow(r.Context(), `
 			SELECT COUNT(*) FROM curriculum_topics ct
@@ -163,6 +140,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		writeJSON(w, http.StatusOK, out)
 	})
 
+	r.Get("/{courseID}/lessons/{lessonID}", lessonDetailHandler(pool))
 	r.Post("/{courseID}/questions/{questionID}/answer", func(w http.ResponseWriter, r *http.Request) {
 		courseID, err := uuid.Parse(chi.URLParam(r, "courseID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid course id"); return }; questionID, err := uuid.Parse(chi.URLParam(r, "questionID")); if err != nil { writeError(w, http.StatusBadRequest, "invalid question id"); return }; user, ok := auth.UserFromContext(r.Context()); if !ok { writeError(w, http.StatusUnauthorized, "unauthenticated"); return }
 		var input studyAnswerInput; if err := json.NewDecoder(r.Body).Decode(&input); err != nil { writeError(w, http.StatusBadRequest, "invalid body"); return }; if input.OptionPosition < 1 || input.OptionPosition > 5 { writeError(w, http.StatusBadRequest, "option_position must be between 1 and 5"); return }
@@ -175,4 +153,41 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		writeJSON(w, http.StatusOK, studyAnswerResponse{Correct: correct, SelectedPosition: input.OptionPosition, CorrectOptionPosition: correctPosition, Explanation: explanation})
 	})
 	return r
+}
+
+// scanStudyRows monta as disciplinas, aulas, questões e alternativas a partir
+// das linhas da consulta de conteúdo do curso (compartilhado pelo endpoint do
+// curso inteiro e pelo da aula isolada).
+func scanStudyRows(rows pgx.Rows, out *studyCourseResponse) error {
+	subjectIndex := make(map[uuid.UUID]int); lessonIndex := make(map[uuid.UUID]struct{ subject, lesson int })
+	for rows.Next() {
+		var subjectID, lessonID uuid.UUID
+		var questionID, optionID *uuid.UUID
+		var subjectTitle, lessonTitle, lessonContent string
+		var questionStatement, explanation, optionBody *string
+		var subjectPosition, lessonPosition int32
+		var optionPosition *int32
+		var completed bool
+		var sourceType, sourceBoard, sourceOrg, sourceRef *string
+		var sourceYear *int32
+		var correctOptionPosition, latestSelectedPosition *int32
+		var latestIsCorrect *bool
+		if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionStatement, &explanation, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &correctOptionPosition, &latestSelectedPosition, &latestIsCorrect, &optionID, &optionBody, &optionPosition); err != nil { return err }
+		si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
+		li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Completed: completed, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
+		// Aulas teóricas podem não ter questões; manter a aula acessível e sem questões fictícias.
+		if questionID == nil || optionID == nil || optionBody == nil || optionPosition == nil || questionStatement == nil || explanation == nil { continue }
+		qs := &out.Subjects[li.subject].Lessons[li.lesson].Questions; qi := -1; for i := range *qs { if (*qs)[i].ID == *questionID { qi=i; break } }
+		if qi == -1 {
+			var source *studyQuestionSource
+			if sourceType != nil { source = &studyQuestionSource{Type: *sourceType, Board: sourceBoard, Organization: sourceOrg, Year: sourceYear, Ref: sourceRef} }
+			var answer *studyAnswerResponse
+			if latestSelectedPosition != nil && correctOptionPosition != nil {
+				answer = &studyAnswerResponse{Correct: latestIsCorrect != nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: *explanation}
+			}
+			*qs = append(*qs, studyQuestion{ID: *questionID, Statement: *questionStatement, Options: []studyQuestionOption{}, Source: source, Answer: answer}); qi=len(*qs)-1
+		}
+		(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: *optionID, Body: *optionBody, Position: *optionPosition})
+	}
+	return nil
 }

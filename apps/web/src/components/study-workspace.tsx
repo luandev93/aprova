@@ -39,7 +39,7 @@ export function splitLessonTitle(title: string): { tag: string; name: string } {
 }
 
 function questionCount(lesson: Lesson) {
-  const total = lesson.questions.length;
+  const total = lesson.question_count ?? lesson.questions.length;
   return total === 0 ? "Só teoria" : `${total} ${total === 1 ? "questão" : "questões"}`;
 }
 
@@ -92,6 +92,10 @@ export function StudyWorkspace({
   onComplete,
   onRequestReset,
   onAnswerSaved,
+  lazy = false,
+  loadedLessonIds,
+  lessonError = "",
+  onRetryLesson,
 }: {
   courseId: string;
   courseTitle: string;
@@ -109,6 +113,11 @@ export function StudyWorkspace({
   onComplete: (lessonId: string, completed: boolean) => void;
   onRequestReset: (lesson: { id: string; title: string }) => void;
   onAnswerSaved: (lessonId: string, questionId: string, answer: StudyAnswer) => void;
+  /** Curso grande: a aula só chega do servidor quando é aberta. */
+  lazy?: boolean;
+  loadedLessonIds?: Set<string>;
+  lessonError?: string;
+  onRetryLesson?: () => void;
 }) {
   const [tab, setTab] = useState<PaneId>("lesson");
   const [layout, setLayout] = useState<Layout>(() => readLayout(layoutKey));
@@ -134,7 +143,26 @@ export function StudyWorkspace({
   const current = lesson ? splitLessonTitle(lesson.title) : null;
   const lessonNumber = lesson ? subject.lessons.findIndex((item) => item.id === lesson.id) + 1 : 0;
   const completed = lesson ? completedIds.has(lesson.id) : false;
-  const answered = lesson ? lesson.questions.filter((question) => question.answer).length : 0;
+  // Em curso grande a aula ainda pode estar a caminho: não mostrar "sem questões" nem "0/0".
+  const lessonReady = !lazy || (lesson ? Boolean(loadedLessonIds?.has(lesson.id)) : true);
+  const totalQuestions = lesson ? (lessonReady ? lesson.questions.length : lesson.question_count ?? 0) : 0;
+  const answered = lesson ? (lessonReady ? lesson.questions.filter((question) => question.answer).length : lesson.answered_count ?? 0) : 0;
+  const waiting = (
+    <p className="sw-empty" role="status">
+      {lessonError ? (
+        <>
+          Não consegui carregar esta aula. {lessonError}{" "}
+          {onRetryLesson && (
+            <button type="button" className="sw-link" onClick={onRetryLesson}>
+              Tentar de novo
+            </button>
+          )}
+        </>
+      ) : (
+        "Carregando a aula…"
+      )}
+    </p>
+  );
 
   function chooseLesson(id: string) {
     onSelectLesson(id);
@@ -374,13 +402,13 @@ export function StudyWorkspace({
                   <h1>{current.name}</h1>
                   <div className="sw-lesson-view__actions">
                     {completed && <span className="sw-done">✓ Aula concluída</span>}
-                    {lesson.questions.length === 0 && (
+                    {lessonReady && lesson.questions.length === 0 && (
                       <button type="button" className={completed ? "btn-secondary" : "btn-primary"} onClick={() => onComplete(lesson.id, !completed)}>
                         <CheckIcon size={16} />
                         {completed ? "Concluída" : "Marcar aula como lida"}
                       </button>
                     )}
-                    {lesson.questions.length > 0 && (
+                    {totalQuestions > 0 && (
                       <button type="button" className="btn-secondary sw-to-questions" onClick={() => setTab("questions")}>
                         Ir para as questões
                       </button>
@@ -388,7 +416,7 @@ export function StudyWorkspace({
                   </div>
                 </header>
                 <div className="sw-lesson-view__body">
-                  <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+                  {lessonReady ? <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} /> : waiting}
                 </div>
               </>
             ) : (
@@ -400,21 +428,23 @@ export function StudyWorkspace({
 
         {/* Janela 3 — questões */}
         <section {...windowProps("questions")} aria-label="Questões da aula">
-          {chrome("questions", `${answered}/${lesson?.questions.length ?? 0} respondidas`)}
+          {chrome("questions", `${answered}/${totalQuestions} respondidas`)}
           <div className="sw-win__body sw-questions">
             <div className="sw-questions__tools">
               <label>
                 <input type="checkbox" checked={hideAnswered} onChange={(event) => onHideAnsweredChange(event.target.checked)} />
                 Ocultar questões já respondidas
               </label>
-              {lesson && answered > 0 && (
+              {lesson && lessonReady && answered > 0 && (
                 <button type="button" className="sw-link" onClick={() => onRequestReset({ id: lesson.id, title: lesson.title })}>
                   <RotateIcon size={14} /> Resetar questões
                 </button>
               )}
             </div>
             <div className="sw-questions__body">
-              {lesson && lesson.questions.length > 0 ? (
+              {lesson && !lessonReady ? (
+                waiting
+              ) : lesson && lesson.questions.length > 0 ? (
                 <LessonQuestionCarousel
                   key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
                   courseId={courseId}

@@ -14,7 +14,7 @@ import { BranchProgress, isQuestionsFirst, isTopicDone, MostAskedBadge, withLear
 import { TopicStudy } from "@/components/topic-study";
 import { StudyWorkspace } from "@/components/study-workspace";
 import { SubjectNavigation } from "@/components/subject-navigation";
-import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { completeLesson, getStudyCourse, getStudyLesson, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage } from "@/lib/errors";
 
@@ -232,6 +232,10 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
   const [resetVersions, setResetVersions] = useState<Record<string, number>>({});
   const [resetTarget, setResetTarget] = useState<{ id: string; title: string } | null>(null);
+  // Curso grande (modo lazy): cada aula é buscada ao ser aberta.
+  const [loadedLessonIds, setLoadedLessonIds] = useState<Set<string>>(new Set());
+  const [lessonErrors, setLessonErrors] = useState<Record<string, string>>({});
+  const [lessonRetry, setLessonRetry] = useState(0);
   const [resetting, setResetting] = useState(false);
   useEffect(() => {
     if (!user) return;
@@ -301,6 +305,37 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
       // Storage may be unavailable (private mode/quota); navigation still works.
     }
   }, [activeSubjectId, course, courseId, user]);
+
+  const lazyCourse = Boolean(course?.lazy);
+  useEffect(() => {
+    if (!user || !lazyCourse || !openLessonId || loadedLessonIds.has(openLessonId)) return;
+    let cancelled = false;
+    getStudyLesson(courseId, openLessonId)
+      .then((detail) => {
+        if (cancelled) return;
+        setCourse((previous) => previous ? {
+          ...previous,
+          subjects: previous.subjects.map((subject) => ({
+            ...subject,
+            lessons: subject.lessons.map((lesson) => lesson.id === detail.id ? {
+              ...lesson,
+              content_markdown: detail.content_markdown,
+              questions: detail.questions,
+              question_count: detail.question_count,
+              answered_count: detail.answered_count,
+            } : lesson),
+          })),
+        } : previous);
+        setLoadedLessonIds((previous) => new Set(previous).add(detail.id));
+      })
+      .catch((e) => {
+        if (!cancelled) setLessonErrors((previous) => ({ ...previous, [openLessonId]: toUserMessage(e) }));
+      });
+    return () => {
+      cancelled = true;
+    };
+    // loadedLessonIds muda só depois de uma carga concluída; lessonRetry reabre uma tentativa que falhou.
+  }, [user, lazyCourse, courseId, openLessonId, lessonRetry]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     if (!user || !course || course.slug === HARRISON_COURSE_SLUG || isQuestionsFirst(course.teaching_method) || course.subjects.length <= WORKSPACE_MIN_SUBJECTS || !activeSubjectId) return;
@@ -613,6 +648,13 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           onComplete={setLessonCompleted}
           onRequestReset={setResetTarget}
           onAnswerSaved={saveAnswer}
+          lazy={lazyCourse}
+          loadedLessonIds={loadedLessonIds}
+          lessonError={lessonErrors[openLessonId] ?? ""}
+          onRetryLesson={() => {
+            setLessonErrors((previous) => ({ ...previous, [openLessonId]: "" }));
+            setLessonRetry((value) => value + 1);
+          }}
         />
       ) : (
         <>
