@@ -57,6 +57,7 @@ case "$a" in
   *"run jobs execute"*) n=$(( $(cat "$ST/exec" 2>/dev/null || echo 0) + 1 )); echo $n >"$ST/exec"; echo "exe-$n" ;;
   *"logging read"*)
     arch=${ARCHIVED:-0}
+    echo "Import complete: 1 course, 1 subject(s), 3 lesson(s), 5 question(s), 20 option(s)"
     echo "Sync dry-run (rolled back) (run x): 1 subject(s); lessons 0 updated, 0 created; questions 0 created, 5 updated, 0 adopted (no key yet), $arch archived, 0 reactivated, 0 challenge-only kept; 0 with alternatives reordered, 0 saved answer(s) remapped; 0 answer key change(s); 0 topic(s) created" ;;
   *) echo "gcloud falso: chamada inesperada: $a" >&2; exit 9 ;;
 esac
@@ -82,6 +83,7 @@ echo "psql $*" >>"$LOG"
 case "$*" in
   *" -f "*) touch "$ST/titulos-aplicados" ;;
   *"schema_migrations"*) echo "${SCHEMA_VER:-37}|${SCHEMA_DIRTY:-f}" ;;
+  *"count(*) FROM courses WHERE slug"*) echo "${COURSE_EXISTS:-1}" ;;
   *"count(*)"*) echo "${SYNCED:-0}" ;;
   *"SELECT title"*"curso-a"*) if [ -f "$ST/titulos-aplicados" ]; then echo "Curso A focado no cargo"; else echo "Curso A Trindade/PE 2026"; fi ;;
   *"SELECT title"*"curso-b"*) echo "Curso B" ;;
@@ -163,6 +165,17 @@ grep -n 'pg_dump\|jobs execute' "$LOG" | head -1 | grep -q pg_dump && ok "backup
 # 7. ensaio com arquivadas > 0: para antes de gravar
 reset
 out=$(SYNCED=40 ARCHIVED=2 "$P" --conteudo curso-a 2>&1) && erro "não parou com arquivadas" || { [ "$(grep -c 'jobs execute' "$LOG")" = 1 ] && ok "arquivadas > 0 param antes de gravar" || erro "arquivadas: $out"; }
+
+# 7b. curso que ainda não existe: só com --primeira-carga; importa sem -sync e confere com -sync -dry-run
+reset
+out=$(COURSE_EXISTS=0 "$P" --dry-run --conteudo curso-a 2>&1) && erro "aceitou curso inexistente sem flag" || { echo "$out" | grep -q 'não existe no banco' && ok "curso inexistente exige --primeira-carga" || erro "primeira carga sem flag: $out"; }
+reset
+out=$(COURSE_EXISTS=0 "$P" --conteudo curso-a --primeira-carga 2>&1) || erro "primeira carga falhou: $out"
+[ "$(grep -c 'jobs execute' "$LOG")" = 2 ] && ok "primeira carga: import + conferência" || erro "execuções da primeira carga: $(grep -c 'jobs execute' "$LOG")"
+first=$(grep 'jobs execute' "$LOG" | head -1); second=$(grep 'jobs execute' "$LOG" | tail -1)
+{ echo "$first" | grep -q -- '--args=-file,/content/curso-a-v3.json ' && ! echo "$first" | grep -q -- ',-sync'; } && ok "primeira carga roda sem -sync" || erro "primeira execução: $first"
+echo "$second" | grep -q -- '-sync,-dry-run' && ok "conferência pós-carga com -sync -dry-run" || erro "segunda execução: $second"
+grep -n 'pg_dump\|jobs execute' "$LOG" | head -1 | grep -q pg_dump && ok "backup antes da primeira carga" || erro "ordem da primeira carga"
 
 # 8. --titulos: mostra antes/depois, aplica só o que difere
 reset

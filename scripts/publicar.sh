@@ -23,7 +23,7 @@ LIMITE_MIN_MES=${LIMITE_MIN_MES:-2500}
 MIN_API=6; MIN_WEB=12; MIN_IMPORTADOR=5
 
 RAMO=fix/harrison-frontend-polish-2026-11-14
-PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0; LIBERAR_CORS=0; SO_CORS=0
+PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0; PRIMEIRA_CARGA=0; LIBERAR_CORS=0; SO_CORS=0
 MIG_APLICADA=""
 CONTEUDO=""; COMMIT_API=""; COMMIT_WEB=""
 
@@ -34,6 +34,8 @@ Uso: scripts/publicar.sh [opções]
   --promover                ao final, passa 100% do tráfego para as revisões novas
   --conteudo s1,s2          roda content-import -sync só nesses cursos (slug do manifesto)
   --primeiro-sync-ensaiado  permite -sync em curso que nunca teve -sync (só após ensaio)
+  --primeira-carga          com --conteudo: importa SEM -sync um curso que ainda não existe no banco
+                            (só após ensaio numa cópia do backup); depois confere com -sync -dry-run
   --titulos                 atualiza título (e descrição, nos que mudam de título) a partir dos manifestos
   --so-cors                 faz só o passo de --liberar-cors-previa (sem build, prévia nem banco)
   --liberar-cors-previa     autoriza a API no ar a responder às prévias do web
@@ -52,6 +54,7 @@ while [ $# -gt 0 ]; do
     --promover) PROMOVER=1 ;;
     --titulos) TITULOS=1 ;;
     --primeiro-sync-ensaiado) PRIMEIRO_SYNC=1 ;;
+    --primeira-carga) PRIMEIRA_CARGA=1 ;;
     --liberar-cors-previa) LIBERAR_CORS=1 ;;
     --so-cors) LIBERAR_CORS=1; SO_CORS=1 ;;
     --conteudo) CONTEUDO=${2:?--conteudo pede slugs}; shift ;;
@@ -224,7 +227,7 @@ elif [ $FAZER_WEB = 1 ]; then
 fi
 say "Build: api=$B_API web=$B_WEB importador=$B_IMP (~$MIN_EST min em E2_STANDARD_2)"
 [ -n "$MANIF_MUDARAM" ] && say "Manifestos alterados desde a API no ar: $MANIF_MUDARAM(carga só com --conteudo)"
-[ ${#SLUGS[@]} -gt 0 ] && say "Conteúdo (-sync): ${SLUGS[*]}"
+[ ${#SLUGS[@]} -gt 0 ] && say "Conteúdo ($([ $PRIMEIRA_CARGA = 1 ] && echo "primeira carga/-sync" || echo -sync)): ${SLUGS[*]}"
 [ $TITULOS = 1 ] && say "Títulos: atualizar a partir dos manifestos"
 say "Promover a 100%: $([ $PROMOVER = 1 ] && echo sim || echo 'não (só prévia)')"
 
@@ -282,9 +285,16 @@ mostrar_titulos() {  # antes -> depois, só os que mudam
   TITULOS_A_MUDAR=$n
 }
 
+NOVOS=()
 checar_sync_anterior() {
-  local s k
+  local s k existe
   for s in "${SLUGS[@]}"; do
+    existe=$(sql -c "SELECT count(*) FROM courses WHERE slug=$(lit "$s")")
+    if [ "${existe:-0}" = 0 ]; then
+      [ $PRIMEIRA_CARGA = 1 ] || pare "$s não existe no banco. O -sync só atualiza curso existente: ensaie numa cópia do backup e use --primeira-carga"
+      say "  $s: curso novo, primeira carga sem -sync (ensaiada, confirmada por flag)"
+      NOVOS+=("$s"); continue
+    fi
     k=$(sql -c "SELECT count(*) FROM questions q JOIN subjects su ON su.id=q.subject_id JOIN courses c ON c.id=su.course_id WHERE c.slug=$(lit "$s") AND q.external_key IS NOT NULL")
     if [ "${k:-0}" = 0 ]; then
       [ $PRIMEIRO_SYNC = 1 ] || pare "$s nunca teve -sync. Ensaie numa cópia do backup e rode de novo com --primeiro-sync-ensaiado"
@@ -472,14 +482,14 @@ aplicar_titulos() {
 
 # Roda o Job com os argumentos dados e grava a linha de resumo em $TMP/resumo.
 rodar_job() {
-  local args=$1 exe
+  local args=$1 padrao=${2:-^Sync (complete|dry-run)} exe
   exe=$(gc run jobs execute "$JOB" --region="$REGION" --args="$args" --wait \
     --format='value(metadata.name)' 2>"$TMP/job.err") ||
     { tail -5 "$TMP/job.err" >&2; pare "execução do Job $JOB falhou"; }
   : >"$TMP/resumo"
   for _ in 1 2 3 4 5 6 7 8; do   # os logs chegam com alguns segundos de atraso
     gc logging read "resource.type=\"cloud_run_job\" AND resource.labels.job_name=\"$JOB\" AND labels.\"run.googleapis.com/execution_name\"=\"$exe\"" \
-      --freshness=1h --limit=200 --format='value(textPayload)' | grep -E '^Sync (complete|dry-run)' >"$TMP/resumo" || true
+      --freshness=1h --limit=200 --format='value(textPayload)' | grep -E "$padrao" >"$TMP/resumo" || true
     [ -s "$TMP/resumo" ] && break; sleep 5
   done
   [ -s "$TMP/resumo" ] || pare "não achei o resumo da execução $exe nos logs"
@@ -493,6 +503,17 @@ sincronizar() {
     >"$TMP/job-update.log" 2>&1 || { tail -5 "$TMP/job-update.log" >&2; pare "não atualizei a imagem do Job $JOB"; }
   for s in "${SLUGS[@]}"; do
     f="/content/$s-v3.json"
+    case " ${NOVOS[*]} " in
+      *" $s "*)
+        say "  $s: primeira carga (sem -sync)"
+        rodar_job "-file,$f" '^Import complete'
+        say "  $s: conferindo com -sync -dry-run (nada pode mudar)"
+        rodar_job "-file,$f,-sync,-dry-run"
+        for k in 'created,' 'created;' 'adopted' 'archived' 'reactivated' 'answer key change' 'saved answer' 'topic\(s\) created'; do
+          [ "$(num "$k")" = 0 ] || pare "$s: após a primeira carga, o -sync ainda mudaria '$k' ($(num "$k")). Veja os logs."
+        done
+        SYNC_OK+=("$s"); continue ;;
+    esac
     say "  $s: ensaio (-dry-run)"
     rodar_job "-file,$f,-sync,-dry-run"
     if [ "$(num archived)" != 0 ] || [ "$(num 'answer key change')" != 0 ]; then
