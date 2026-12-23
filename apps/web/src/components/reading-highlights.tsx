@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import {
   addHighlight,
@@ -9,6 +9,7 @@ import {
   loadHighlights,
   locate,
   makeHighlight,
+  mergeHighlights,
   offsetsOfRange,
   overlapping,
   rangeFor,
@@ -41,15 +42,35 @@ type Pending = { start: number; end: number; top: number; left: number; hitIds: 
 export function ReadingHighlights({
   storageKey,
   contentKey,
+  initial,
+  onSave,
   children,
 }: {
   storageKey?: string;
   contentKey: string;
+  /** Marcações vindas da conta: chegam depois da abertura e são mescladas com as locais. */
+  initial?: StoredHighlight[];
+  /** Chamado a cada mudança (marcar, remover, limpar) com a lista inteira da seção. */
+  onSave?: (items: StoredHighlight[]) => void;
   children: ReactNode;
 }) {
   const root = useRef<HTMLDivElement>(null);
-  const [list, setList] = useState<StoredHighlight[]>(() => loadHighlights(storageKey));
+  const [stored, setStored] = useState<StoredHighlight[]>(() => loadHighlights(storageKey));
+  // Depois de o aluno mexer nas marcações, a lista dele passa a valer (a da conta já foi absorvida).
+  const [edited, setEdited] = useState(false);
+  const list = useMemo(() => (initial && !edited ? mergeHighlights(initial, stored).merged : stored), [initial, edited, stored]);
   const [pending, setPending] = useState<Pending | null>(null);
+
+  // As marcações da conta chegam depois de a seção abrir: o navegador guarda a cópia mesclada
+  // e, se havia marcas só locais, a conta também recebe.
+  useEffect(() => {
+    if (!initial || edited) return;
+    const { merged, localOnly } = mergeHighlights(initial, stored);
+    saveHighlights(storageKey, merged);
+    if (localOnly > 0) onSave?.(merged);
+    // só quando as marcações da conta chegam
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [initial]);
 
   // Pinta as marcas: uma "Highlight" por cor, registrada com nome próprio desta instância.
   useEffect(() => {
@@ -132,8 +153,10 @@ export function ReadingHighlights({
   }, [readSelection]);
 
   function commit(next: StoredHighlight[]) {
-    setList(next);
+    setStored(next);
+    setEdited(true);
     saveHighlights(storageKey, next);
+    onSave?.(next);
   }
 
   function clearSelection() {

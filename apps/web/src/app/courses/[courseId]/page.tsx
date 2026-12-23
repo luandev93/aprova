@@ -643,8 +643,8 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           hideAnswered={hideAnswered}
           resetVersions={resetVersions}
           layoutKey={`aprova:workspace-layout:v2:${courseId}:${user.uid}`}
-          highlightsKeyPrefix={`aprova:highlights:v2:${courseId}:${user.uid}`}
-          readingKey={`aprova:reading:v2:${courseId}:${user.uid}`}
+          highlightsKeyPrefix={`aprova:highlights:v3:${courseId}:${user.uid}`}
+          readingKey={`aprova:reading:v3:${courseId}:${user.uid}`}
           onSelectSubject={selectWorkspaceSubject}
           onSelectLesson={setOpenLessonId}
           onHideAnsweredChange={setHideAnswered}

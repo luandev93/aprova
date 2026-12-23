@@ -50,6 +50,9 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 	r := chi.NewRouter()
 	// Every figure is served by authenticated API, never as a public static asset.
 	r.Mount("/{courseID}/questions/{questionID}/figures", harrisonFiguresRouter(pool))
+	// Onde o aluno parou e marcações de texto (na conta) e o banco de questões do curso.
+	registerStudyStateRoutes(r, pool)
+	registerQuestionBankRoutes(r, pool)
 	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {

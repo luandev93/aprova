@@ -42,13 +42,13 @@ const { CoursePage, SubjectPage } = compiled.exports;
 
 const question = (id) => ({id,statement:`Questão ${id}`,source:{type:"OFICIAL_OUTRA_BANCA",board:null,organization:"BANCA",exam_title:null,exam_year:2020,question_ref:null},answer:null,options:[1,2,3,4,5].map(position=>({id:`${id}-${position}`,position,body:`Alternativa ${position}`}))});
 const lesson = (id, title, questions) => ({id,title,position:1,content_markdown:"Texto antigo da aula",completed:false,questions});
-let course, posts, completes, lessonFetches, failLesson;
+let course, posts, completes, lessonFetches, failLesson, serverReading, serverHighlights, readingPuts, highlightPuts;
 function resetFixture() {
   course = {id:"course-1",title:"Preparação ACS",slug:"acs",description:"",official_topics:59,teaching_method:"QUESTOES_PRIMEIRO",subjects:[
     {id:"subject-1",title:"Língua Portuguesa",position:1,lessons:[lesson("l-crase","Emprego da crase",[question("q1"),question("q2")]),lesson("l-orto","Ortografia oficial",[question("q3")])]},
     {id:"subject-2",title:"Informática",position:2,lessons:[lesson("l-win","Sistema operacional Windows",[question("q4")])]},
   ]};
-  posts=[]; completes=[]; lessonFetches=[]; failLesson=null;
+  posts=[]; completes=[]; lessonFetches=[]; failLesson=null; serverReading={}; serverHighlights={}; readingPuts=[]; highlightPuts=[];
 }
 globalThis.__carouselTestApi = async (url, init) => {
   const method = init?.method ?? "GET";
@@ -60,6 +60,14 @@ globalThis.__carouselTestApi = async (url, init) => {
   }
   if (url.endsWith("/complete")) { completes.push([method,url.split("/").at(-2)]); return Response.json({completed:method==="PUT"}); }
   if (url.startsWith("/api/student/subjects/")) {const subject=course.subjects.find(s=>s.id===url.split("/").at(-1)); return Response.json({...subject,course_id:course.id,teaching_method:course.teaching_method});}
+  // Estado de estudo na conta (onde parou e marcações).
+  if (url === "/api/courses/course-1/study-state") return Response.json({reading: serverReading});
+  const hlGet = url.match(/^\/api\/courses\/course-1\/lessons\/([^/]+)\/highlights$/);
+  if (hlGet && method === "GET") return Response.json({sections: serverHighlights[hlGet[1]] ?? {}});
+  const hlPut = url.match(/^\/api\/courses\/course-1\/lessons\/([^/]+)\/highlights\/(\d+)$/);
+  if (hlPut && method === "PUT") { highlightPuts.push([hlPut[1], Number(hlPut[2]), JSON.parse(init.body).items]); return Response.json({ok:true}); }
+  const rdPut = url.match(/^\/api\/courses\/course-1\/lessons\/([^/]+)\/reading$/);
+  if (rdPut && method === "PUT") { readingPuts.push([rdPut[1], JSON.parse(init.body)]); return Response.json({ok:true}); }
   const lessonUrl = url.match(/^\/api\/courses\/course-1\/lessons\/(.+)$/);
   if (lessonUrl) {
     lessonFetches.push(lessonUrl[1]);
@@ -356,6 +364,45 @@ await test("Questões no meio do texto viram cartões e não se repetem na janel
   await click([...$$(".sw-win--questions button")].find(b=>b.textContent.includes("Ver gabarito e comentário")));
   await settle();
   assert.deepEqual(completes, [["PUT","l-1-a"]], "a aula conclui sozinha quando as 3 foram respondidas");
+});
+
+await test("Conta: 'onde parei' e marcações vêm da conta, e o que mudar sobe para ela",async()=>{
+  window.localStorage.clear();
+  const filler = (n) => `Parágrafo ${n}. ` + "palavra ".repeat(120);
+  const body = ["### Parte A", filler(1), "### Parte B", filler(2), "### Parte C", filler(3)].join("\n\n");
+  course = {...course, title:"Preparação SEFAZ PE", official_topics:321, teaching_method:"AULA_PRIMEIRO",
+    subjects: Array.from({length:7},(_, i)=>({id:`subject-${i+1}`,title:`Disciplina ${i+1}`,position:i+1,lessons:[
+      {...lesson(`l-${i+1}-a`,`Aula 0${i} — Tema ${i+1}A`,[question(`q-${i+1}-a1`)]),content_markdown:body}]}))};
+  serverReading = {"l-1-a": {section: 2, total: 3, read: [0, 1], updated_at: "2026-12-23T10:00:00Z"}};
+  serverHighlights = {"l-1-a": {"2": [{id:"h-conta-1", color:"yellow", quote:"palavra palavra", prefix:"", suffix:"", start:0}]}};
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await settle(); await settle();
+  const $ = (s) => container.querySelector(s);
+  assert.ok($(".lr .sw-eyebrow").textContent.includes("Seção 3 de 3"), "abre na seção em que parou, vinda da conta: " + $(".lr .sw-eyebrow")?.textContent);
+  assert.ok($(".lr-resume").textContent.includes("seção 3 de 3"), "avisa que está continuando");
+  assert.ok($(".lr-rail__foot").textContent.includes("2 de 3"), "as lidas da conta aparecem no progresso");
+  assert.ok($(".hl-bar").textContent.includes("1 marcação"), "a marcação guardada na conta aparece");
+  assert.equal(JSON.parse(window.localStorage.getItem("aprova:reading:v3:course-1:test-student"))["l-1-a"].section, 2, "cópia no navegador");
+  // concluir a leitura sobe para a conta, depois do pequeno atraso
+  await click(buttons().find(b=>b.getAttribute("aria-label")==="Concluir a leitura"));
+  assert.equal(readingPuts.length, 0, "ainda no atraso (junta vários toques)");
+  await act(async()=>{await new Promise(r=>setTimeout(r,800));});
+  assert.deepEqual(readingPuts.at(-1), ["l-1-a", {section:2, total:3, read:[0,1,2]}], "enviou a seção atual e as lidas");
+});
+
+await test("Conta: o que só existe neste navegador sobe para a conta na primeira abertura",async()=>{
+  window.localStorage.clear();
+  const filler = (n) => `Parágrafo ${n}. ` + "palavra ".repeat(120);
+  const body = ["### Parte A", filler(1), "### Parte B", filler(2)].join("\n\n");
+  course = {...course, title:"Preparação SEFAZ PE", official_topics:321, teaching_method:"AULA_PRIMEIRO",
+    subjects: Array.from({length:7},(_, i)=>({id:`subject-${i+1}`,title:`Disciplina ${i+1}`,position:i+1,lessons:[
+      {...lesson(`l-${i+1}-a`,`Aula 0${i} — Tema ${i+1}A`,[question(`q-${i+1}-a1`)]),content_markdown:body}]}))};
+  window.localStorage.setItem("aprova:reading:v3:course-1:test-student", JSON.stringify({"l-1-a": {section: 1, total: 2, read: [0]}}));
+  serverReading = {};
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await settle(); await settle();
+  await act(async()=>{await new Promise(r=>setTimeout(r,50));});
+  assert.deepEqual(readingPuts.at(-1), ["l-1-a", {section:1, total:2, read:[0]}], "o progresso local subiu para a conta");
 });
 
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);

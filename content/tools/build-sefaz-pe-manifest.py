@@ -9,7 +9,7 @@ Curso híbrido (AULA_PRIMEIRO): teoria em content_markdown + banco de questões
 com os comentários originais. Não altera enunciados, alternativas ou gabaritos.
 Aulas sem questão são permitidas (teoria).
 """
-import json, re, glob, os, sys, unicodedata
+import collections, json, re, glob, os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sefaz_inline
 
@@ -361,6 +361,41 @@ def load_ai_answers():
     data=json.load(open(AI_ANSWERS_FILE,encoding='utf-8'))
     return {item['key_hint']:item for item in data.get('items',[])}
 
+_INLINE_OPT=re.compile(r'(?:(?<=\s)|^)\(?([a-eA-E])\)\s*(?=\S)')
+_MC_WORDS=re.compile(r'(?i)assinale|indique|aponte|marque|escolha|alternativa|op[cç][aã]o|qual\b|quais\b|respectivamente|complete|preencha|lacuna|a seguir|abaixo|tabela|quadro|considere|aten[cç][aã]o|afirmativas|assertivas|proposi[cç][oõ]es|julgue os itens')
+_ROMAN_ITEMS=re.compile(r'(?m)(?:^|\s)(?:II|III|IV|V)\s*[\.\)\-–:]\s|\bI\s*[\.\)]\s+[A-ZÁÉÍÓÚ]')
+
+def split_inline_options(statement):
+    """Alternativas escritas na mesma linha do enunciado: "... a) x b) y c) z".
+
+    Só vale com uma sequência a, b, c… (no mínimo a–c) no fim do texto, na ordem.
+    Retorna (enunciado, [opções]) ou None.
+    """
+    marks=[(m.start(),m.end(),m.group(1).upper()) for m in _INLINE_OPT.finditer(statement)]
+    for k in range(len(marks)-1,-1,-1):
+        if marks[k][2]!='A': continue
+        chain=[marks[k]]
+        for nxt in marks[k+1:]:
+            if ord(nxt[2])==ord(chain[-1][2])+1: chain.append(nxt)
+            else: break
+        if len(chain)<3: continue
+        head=statement[:chain[0][0]].strip()
+        if len(head)<20: continue
+        opts=[]
+        for i,mk in enumerate(chain):
+            end=chain[i+1][0] if i+1<len(chain) else len(statement)
+            body=statement[mk[1]:end].strip()
+            if not body or len(body)>700: return None
+            opts.append({'label':mk[2],'body':clean_md(body)})
+        return head,opts
+    return None
+
+def looks_like_mc(statement):
+    st=statement.strip()
+    # Lista de itens (I., II., III.) ou texto longo demais para uma afirmação única: é múltipla
+    # escolha que perdeu as alternativas, não Certo/Errado.
+    return bool(_MC_WORDS.search(st)) or bool(_ROMAN_ITEMS.search(st)) or len(st)>900 or st.endswith((':','?'))
+
 def build_questions(lesson,subject_idx,lesson_idx,subject_title):
     # Lists and GABARITOs in order; comments independent of order.
     list_groups=[]; current=None
@@ -440,7 +475,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers(); inline_taken=0; inline_left=0; inline_removed=0
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers(); inline_taken=0; inline_left=0; inline_removed=0; recovered=collections.Counter()
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -466,6 +501,15 @@ def main():
                     elif ('CESPE' in lab or 'CEBRASPE' in lab) and not multiple:
                         q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
                         q['answer']='A' if q['answer']=='C' else 'B'
+                # Recuperação (só para o que ficaria de fora): alternativas escritas numa linha só
+                # e afirmações de Certo/Errado cujo gabarito vem como "C"/"E".
+                if q.get('statement') and q.get('answer') and not q.get('options'):
+                    sp=split_inline_options(q['statement'])
+                    if sp and q['answer'] in [o['label'] for o in sp[1]]:
+                        q['statement'],q['options']=sp[0],sp[1]; recovered['alternativas na mesma linha']+=1
+                if q.get('answer') in ('C','E') and not q.get('options') and q.get('statement') and not looks_like_mc(q['statement']):
+                    q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                    q['answer']='A' if q['answer']=='C' else 'B'; recovered['Certo/Errado com gabarito C/E']+=1
                 # C/E cuja explicação veio com as alternativas da questão
                 # seguinte grudadas (ex.: "julgue o item" com 5 opções).
                 if q.get('answer') in ('CERTO','ERRADO') and q.get('options'):
@@ -581,6 +625,7 @@ def main():
     with open(DERIVED_REPORT,'w',encoding='utf-8') as f:
         json.dump({'total':len(derived_items),'note':'Gabaritos que NÃO vieram de uma linha Gabarito do material: extraídos do comentário da própria questão ou propostos por IA (origem ia_dupla_resolucao). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
     print(f'questões soltas: {inline_taken} viraram questões do carrossel; {inline_removed} blocos viraram marcador na teoria (inclui repetidas); {inline_left} ficaram na aula (sem resposta/opções válidas)',file=sys.stderr)
+    print('recuperadas por correção do leitor:',dict(recovered),file=sys.stderr)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':

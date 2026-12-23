@@ -210,3 +210,29 @@ export function overlapping(text: string, list: StoredHighlight[], start: number
     return where !== null && where.start < end && where.end > start;
   });
 }
+
+/** Seções de uma aula que têm marcações guardadas neste navegador (chave `<prefixo>:<aula>:s<seção>`). */
+export function localHighlightSections(keyPrefix: string, lessonId: string): number[] {
+  if (typeof window === "undefined") return [];
+  const base = `${highlightsStorageKey(keyPrefix, lessonId)}:s`;
+  const sections: number[] = [];
+  try {
+    for (let i = 0; i < window.localStorage.length; i += 1) {
+      const key = window.localStorage.key(i);
+      if (key && key.startsWith(base)) {
+        const n = Number(key.slice(base.length));
+        if (Number.isInteger(n) && n >= 0) sections.push(n);
+      }
+    }
+  } catch {
+    return [];
+  }
+  return sections.sort((a, b) => a - b);
+}
+
+/** Une as marcações do servidor com as locais: o servidor manda, e o que só existe aqui é mantido. */
+export function mergeHighlights(remote: StoredHighlight[], local: StoredHighlight[]): { merged: StoredHighlight[]; localOnly: number } {
+  const ids = new Set(remote.map((item) => item.id));
+  const extra = local.filter((item) => !ids.has(item.id));
+  return { merged: [...remote, ...extra].slice(0, MAX_PER_LESSON), localOnly: extra.length };
+}
