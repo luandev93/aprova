@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import {
   addHighlight,
   fullTextOf,
@@ -27,7 +28,7 @@ function paintApi(): { registry: HighlightRegistry; Highlight: HighlightCtor } |
   return { registry: g.CSS.highlights, Highlight: g.Highlight };
 }
 
-type Pending = { start: number; end: number; top: number; left: number; hitIds: string[] };
+type Pending = { start: number; end: number; top: number; left: number; hitIds: string[]; host: HTMLElement };
 
 /**
  * Marca-texto: o aluno seleciona um trecho da aula e escolhe uma cor. As marcas
@@ -101,6 +102,7 @@ export function ReadingHighlights({
       top: above > 8 ? above : rect.bottom + 10,
       left: Math.min(Math.max(8, rect.left + rect.width / 2 - 110), Math.max(8, width - 232)),
       hitIds: overlapping(text, list, offsets.start, offsets.end).map((item) => item.id),
+      host: el.ownerDocument.body,
     });
   }, [list]);
 
@@ -114,8 +116,11 @@ export function ReadingHighlights({
       timer = setTimeout(readSelection, 60);
     };
     doc.addEventListener("selectionchange", onChange);
+    // Rolar a aula move o trecho: reposiciona a barra junto dele.
+    doc.addEventListener("scroll", onChange, true);
     return () => {
       doc.removeEventListener("selectionchange", onChange);
+      doc.removeEventListener("scroll", onChange, true);
       clearTimeout(timer);
     };
   }, [readSelection]);
@@ -150,7 +155,7 @@ export function ReadingHighlights({
       {list.length > 0 && (
         <div className="hl-bar">
           <span>
-            {list.length} {list.length === 1 ? "marcação" : "marcações"} nesta aula
+            {list.length} {list.length === 1 ? "marcação" : "marcações"} nesta página
           </span>
           <button type="button" className="sw-link" onClick={() => commit([])}>
             Limpar marcações
@@ -158,18 +163,22 @@ export function ReadingHighlights({
         </div>
       )}
       <div ref={root}>{children}</div>
-      {pending && (
-        <div className="hl-toolbar" role="toolbar" aria-label="Marcar texto" style={{ top: pending.top, left: pending.left }} onMouseDown={(event) => event.preventDefault()}>
-          {HIGHLIGHT_COLORS.map((color) => (
-            <button key={color.id} type="button" className={`hl-swatch hl-swatch--${color.id}`} aria-label={`Marcar de ${color.label}`} title={`Marcar de ${color.label}`} onClick={() => mark(color.id)} />
-          ))}
-          {pending.hitIds.length > 0 && (
-            <button type="button" className="hl-remove" onClick={remove}>
-              Remover
-            </button>
-          )}
-        </div>
-      )}
+      {pending &&
+        // Fora da janela da aula: as janelas usam "container queries", que fazem
+        // `position: fixed` valer em relação a elas e não à tela (a barra aparecia longe).
+        createPortal(
+          <div className="hl-toolbar" role="toolbar" aria-label="Marcar texto" style={{ top: pending.top, left: pending.left }} onMouseDown={(event) => event.preventDefault()}>
+            {HIGHLIGHT_COLORS.map((color) => (
+              <button key={color.id} type="button" className={`hl-swatch hl-swatch--${color.id}`} aria-label={`Marcar de ${color.label}`} title={`Marcar de ${color.label}`} onClick={() => mark(color.id)} />
+            ))}
+            {pending.hitIds.length > 0 && (
+              <button type="button" className="hl-remove" onClick={remove}>
+                Remover
+              </button>
+            )}
+          </div>,
+          pending.host,
+        )}
     </div>
   );
 }

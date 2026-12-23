@@ -2,10 +2,9 @@
 
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import { CheckIcon, RotateIcon } from "@/components/icons";
-import { LessonMarkdown } from "@/components/lesson-markdown";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
-import { ReadingHighlights } from "@/components/reading-highlights";
-import { highlightsStorageKey } from "@/lib/highlights";
+import { LessonReader } from "@/components/lesson-reader";
+import { loadReading, saveReading, type ReadingMap } from "@/lib/lesson-pages";
 import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
 
 type Subject = StudyCourse["subjects"][number];
@@ -87,6 +86,7 @@ export function StudyWorkspace({
   resetVersions,
   layoutKey,
   highlightsKeyPrefix,
+  readingKey,
   onSelectSubject,
   onSelectLesson,
   onHideAnsweredChange,
@@ -110,6 +110,8 @@ export function StudyWorkspace({
   layoutKey?: string;
   /** Prefixo da chave do localStorage das marcações de texto (uma por aula). */
   highlightsKeyPrefix?: string;
+  /** Chave do localStorage onde a página em que o aluno parou é lembrada (por aula). */
+  readingKey?: string;
   onSelectSubject: (subjectId: string) => void;
   onSelectLesson: (lessonId: string) => void;
   onHideAnsweredChange: (hide: boolean) => void;
@@ -126,6 +128,7 @@ export function StudyWorkspace({
   const [layout, setLayout] = useState<Layout>(() => readLayout(layoutKey));
   const [stack, setStack] = useState<PaneId[]>(["lesson", "questions"]);
   const [maximized, setMaximized] = useState<PaneId | null>(null);
+  const [reading, setReading] = useState<ReadingMap>(() => loadReading(readingKey));
   const canvas = useRef<HTMLDivElement>(null);
   const gesture = useRef<Gesture | null>(null);
 
@@ -167,6 +170,12 @@ export function StudyWorkspace({
       )}
     </p>
   );
+
+  function rememberPage(lessonKey: string, page: number, pages: number) {
+    const next = { ...reading, [lessonKey]: { page, total: pages } };
+    setReading(next);
+    saveReading(readingKey, next);
+  }
 
   function chooseLesson(id: string) {
     onSelectLesson(id);
@@ -363,6 +372,7 @@ export function StudyWorkspace({
                     {completedIds.has(item.id) ? "✓ " : ""}
                     {parts.tag ? `${parts.tag} — ` : ""}
                     {parts.name} · {questionCount(item)}
+                    {reading[item.id] && reading[item.id].page > 0 ? ` · pág. ${reading[item.id].page + 1}/${reading[item.id].total}` : ""}
                   </option>
                 );
               })}
@@ -425,13 +435,15 @@ export function StudyWorkspace({
                 </header>
                 <div className="sw-lesson-view__body">
                   {lessonReady ? (
-                    <ReadingHighlights
+                    <LessonReader
                       key={lesson.id}
-                      storageKey={highlightsKeyPrefix ? highlightsStorageKey(highlightsKeyPrefix, lesson.id) : undefined}
-                      contentKey={`${lesson.id}:${lesson.content_markdown.length}`}
-                    >
-                      <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
-                    </ReadingHighlights>
+                      lessonId={lesson.id}
+                      title={lesson.title}
+                      content={lesson.content_markdown}
+                      readingPoint={reading[lesson.id]}
+                      onPage={(page, pages) => rememberPage(lesson.id, page, pages)}
+                      highlightsKeyPrefix={highlightsKeyPrefix}
+                    />
                   ) : (
                     waiting
                   )}

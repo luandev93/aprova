@@ -164,3 +164,13 @@ O aluno seleciona um trecho da aula e escolhe uma cor (amarelo, verde ou rosa) n
 - **Escopo:** teoria da aula do ambiente de 3 janelas (SEFAZ PE). Questões e comentários não têm marca-texto. Em navegadores sem a API (Firefox antigo) a barra aparece e a marca é guardada, mas não é pintada.
 - **Testes:** `tests/carousel/highlights.test.mjs` (11 cenários) e verificação em Chromium real no computador e no celular.
 
+## Páginas da aula e "onde parei"
+
+Aulas longas (mediana de 66 mil caracteres, a maior com 374 mil) são divididas em páginas de ~6.000 caracteres (máx. 10.000), cortadas só entre blocos e, de preferência, antes de um título; um título nunca fica sozinho no fim de uma página. A divisão é determinística (mesmo texto, mesmas páginas).
+
+- **Barra de páginas** no topo da aula: Anterior · "Página 3 de 11" · Próxima, **sumário** ("Ir para a seção…", com a página de cada seção) e barra de progresso. Fixa no topo no computador; no celular fica no começo da aula. Repetida no fim da página.
+- **Onde parei:** a página em que o aluno está é lembrada por aula neste navegador (`aprova:reading:v1:<curso>:<usuário>`). Ao reabrir, a aula abre nessa página com o aviso "Continuando de onde você parou… Voltar ao início", e o seletor de aulas mostra "· pág. 7/11".
+- **Marca-texto por página:** a marca passa a ser guardada por página (`aprova:highlights:v1:<curso>:<usuário>:<aula>:p<página>`), para a marca de uma página nunca aparecer em outra com o mesmo trecho. Marcas feitas antes desta versão (chave sem `:p`) não são mais mostradas.
+- **Barra de cores:** passou a ser desenhada no `<body>` (portal). As janelas usam container queries, que fazem `position: fixed` valer em relação à janela e não à tela, e a barra aparecia longe da seleção. Agora fica ~10 px acima do trecho (conferido em Chromium, computador e celular) e acompanha a rolagem.
+- Testes: `tests/carousel/lesson-pages.test.mjs` (14 cenários).
+
