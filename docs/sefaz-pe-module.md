@@ -1,0 +1,114 @@
+# Módulo SEFAZ PE — handoff
+
+## O que entrou
+
+- Fonte Markdown em `content/sefaz-pe/source/` (19 disciplinas, 321 aulas).
+- Manifesto `content/sefaz-pe-auditor-fiscal-2026-v3.json` gerado por
+  `content/tools/build-sefaz-pe-manifest.py`.
+- Curso híbrido (`AULA_PRIMEIRO`): `content_markdown` com a teoria e `questions`
+  com o banco; os comentários são os do material original, sem reescrita.
+- 19 disciplinas, 321 aulas; após a recuperação de Certo/Errado e opções em linha, 13.512 questões com fonte e uma alternativa correta.
+- Módulo `SEFAZ PE` (slug `sefaz-pe`) na migração
+  `000038_sefaz_pe_module`.
+- Navegação de disciplinas em cards: com mais de 6 matérias, o `CoursePage`
+  mostra os cards numa página isolada e o clique abre a disciplina numa janela
+  (modal) sobre os cards; o ACS (4) continua com abas.
+- O `SubjectNavigation` também usa cards no `TopicStudy` quando houver mais de 6
+  matérias (ainda inline; a janela foi aplicada ao CoursePage).
+- Aula sem banco de questões é aceita em curso `AULA_PRIMEIRO` (teoria); o
+  método `QUESTOES_PRIMEIRO` continua exigindo pelo menos uma questão.
+
+## Validação local
+
+- `go test ./internal/contentimport -run TestValidate` — OK.
+- `go run ./cmd/content-import -file ../../content/sefaz-pe-auditor-fiscal-2026-v3.json -dry-run`
+  — revalidar com as 13.512 questões.
+- `npm run lint` e `npx tsc --noEmit` em `apps/web` — OK (2 avisos de `<img>`
+  pré-existentes).
+- `npm test` em `apps/web/tests/carousel`: 10 cenários de persistência, commercial,
+  learning path, 4 cenários de topic-study (incluindo cards) e 2 cenários de
+  Harrison. O `harrison-admin-release.test.mjs` falha em uma asserção já
+  existente na base (`Material de referência adaptado`), porque o componente
+  hoje oculta esse selo; não foi alterado por este módulo.
+
+## O que NÃO foi feito
+
+- Nenhuma importação no banco, nenhuma publicação, nenhum merge.
+- O curso está com `is_published: false`.
+- O módulo só aparece depois de migração + `content-import` (e liberação de
+  acesso/compra), que exigem GO do proprietário.
+- O parser ainda deixa de fora 2.952 questões (2.116 sem gabarito, 705 com opções fora de 2-5, 97 com gabarito fora das alternativas e 34 por enunciado/rótulo vazio). O relatório `content/sefaz-pe/skipped-questions.json`
+  mapeia cada uma para o PDF de origem. O banco entregue é o conjunto com fonte,
+  teoria e comentário. A fonte integral segue em `content/sefaz-pe/source/`.
+
+## Próximo passo (com GO)
+
+1. Backup lógico e `-sync -dry-run` antes da carga.
+2. Aplicar a migração `000038` e importar o curso.
+3. Liberar o módulo para o usuário e revisar a publicação.
+
+## Rodada atual
+
+- 7.125 questões estavam fora; 13.512 entraram no manifesto no total. As 4.729
+  com "opções fora de 2-5" eram, em boa parte, Certo/Errado sem alternativas;
+  o parser agora converte essas e também opções em linhas com rótulo A-E.
+- Restam 2.952 no relatório. A próxima etapa é decidir o que vai para simulado,
+  porque o simulado do app exige uma alternativa correta para corrigir; as 2.116
+  sem gabarito já foram conferidas nos PDFs.
+
+## Auditoria dos PDFs (rodada 2)
+
+- No PDF de Direito Administrativo (Aula 00), a seção "Questões Comentadas na
+  Aula" tem 337 itens sem comentário e sem gabarito no PDF; o "Gabarito" final
+  cobre só 16 itens da lista de 45; as respostas que aparecem inline estão em
+  "Questões para Fixação", que o parser trata como teoria.
+- A mesma estrutura se repete em outras disciplinas. Assim, as 2.113 questões
+  "sem gabarito" não têm resposta no PDF/Markdown de origem; as demais
+  pendências (710 com opções fora de 2-5, 209 com gabarito fora das alternativas
+  e 164 de enunciado/rótulo) ainda podem ser recuperadas do PDF.
+- O gerador de simulados do app só seleciona questão com alternativa correta.
+  As 2.113 sem gabarito não entram num simulado corrigível sem uma nova
+  funcionalidade (simulado/lista sem correção).
+- Recomendação: manter as 2.113 fora do banco corrigível; se houver interesse,
+  criar um modo de "simulado sem correção" ou uma lista de questões sem gabarito.
+
+## Estado final (após remoção do simulado)
+
+- O simulado específico sem correção foi removido: não há conteúdo sem resposta e nem simulado avulso fora das aulas.
+- Manifesto: `content/sefaz-pe-auditor-fiscal-2026-v3.json` — 19 disciplinas, 321 aulas, 13.512 questões, 56.260 opções, 0 sem alternativa e 0 sem correta marcada. `content-import -dry-run` válido.
+- Regras aplicadas: só questões com resposta dentro da aula correspondente; pendentes do relatório `content/sefaz-pe/skipped-questions.json` (2.952 itens: 2.116 sem gabarito, 705 com opções fora de 2-5, 97 gabarito fora das alternativas, 34 enunciado/rótulo) seguem fora do conteúdo de estudo.
+- Layout de navegação do curso: cards para >6 disciplinas, isolados, clique abre a disciplina (modal removido por decisão do usuário).
+- Aula com questões conclui sozinha ao responder todas as questões; teoria pura usa "Marcar aula como lida".
+- Pendente do usuário: o `rascunho para pagina.pdf` foi localizado no Drive (id 108pZLmfh5wmg4l8XiXCXGmAGrV_kCbB1), baixado (1 página, imagem sem camada de texto). Não consegui ler o conteúdo nem exibir a imagem (falta `sharp`). Se o rascunho exigir mudança visual, me avise.
+- Prévia oficial: parada no `publicar.sh` na migração `000038` (requer backup + GO). Nada foi escrito no banco.
+- Branch: `sefaz-pe-module`, commit `e35f047a`; PR #25 draft aberta contra `fix/harrison-frontend-polish-2026-11-14`.
+
+## Gabarito das questões "sem gabarito" (2.116)
+
+Situação atual das 2.116:
+
+- **473 repetidas**: o mesmo enunciado já está no curso com gabarito. Não há perda.
+- **631 recuperadas do próprio comentário** ("a alternativa correta é a letra A" ou comentário que fecha com "Questão incorreta."). Só entram padrões testados nas questões que já tinham gabarito (letras ≥98%; veredito Certo/Errado 59 de 59).
+- **621 com gabarito proposto por IA** (`content/sefaz-pe/ai-answers.json`). Cada questão foi resolvida duas vezes de forma independente (A direto; B com alternativas embaralhadas e avaliando cada uma) e só entrou quando as duas concordaram com confiança mínima ≥ 4. **Não vêm do material de origem.**
+  - Medição: 110 questões de gabarito oficial conhecido foram misturadas às cegas. Cada resolvedor sozinho acertou ~82%; quando os dois concordam com confiança ≥ 4, **95%** (76 de 80). Ou seja, estimam-se ~5% erradas entre as 621.
+  - Cada uma mostra, no comentário, o aviso "Gabarito sugerido por inteligência artificial… ainda em revisão".
+  - Ficaram de fora: respostas discordantes ou INDETERMINADA (164), confiança < 4 (160), e 67 com alternativas perdidas na extração (não resolvidas).
+- **390 continuam sem gabarito** e fora do curso (inclui as com alternativas perdidas e as sem comentário não resolvidas).
+- Origem de todo gabarito não vindo de uma linha "Gabarito" do material: `content/sefaz-pe/derived-answers.json` (campo `origin`), para revisão.
+- O hash do enunciado em `ai-answers.json` impede aplicar uma resposta a uma questão que mudou.
+- Manifesto atual: **14.764 questões, 61.317 alternativas**; `content-import -dry-run` válido.
+
+## Ambiente de estudo em 3 janelas (módulo SEFAZ PE)
+
+Segue o `pagina certa.png` do LUAN (Drive). Em cursos com mais de 6 disciplinas (SEFAZ PE) a página do curso mostra:
+
+- **Conteúdo** (esquerda): seletor de *Disciplina* e lista de *Aulas da disciplina* com progresso; a aula ativa fica em azul.
+- **Aula** (centro): número e título da aula + teoria.
+- **Questões da aula** (direita): carrossel com botão "Ver gabarito e comentário" e contador de respondidas.
+- As três são **janelas**: arrastam pelo título, redimensionam pelas bordas/cantos (8 alças), maximizam (botão ou duplo clique) e vão para a frente ao clicar. "Restaurar janelas" volta ao desenho.
+- O layout é guardado por aluno no navegador (`aprova:workspace-layout:<curso>:<uid>`) como fração do quadro, então acompanha o tamanho da tela. A última disciplina/aula também é lembrada.
+- O conteúdo de cada janela é responsivo (container queries por janela) e o texto de aula e questões é **justificado**, com hifenização em português (`lang="pt-BR"`).
+- Abaixo de ~900px de largura útil as janelas viram abas (Conteúdo · Aula · Questões).
+- Cursos com até 6 disciplinas (ACS) continuam como antes. O texto justificado vale por ora só neste módulo.
+- Não replicado do desenho: a barra superior (Início/Disciplinas/Simulados/Desempenho) e o seletor "Matéria", porque o SEFAZ PE só tem disciplina → aula.
+

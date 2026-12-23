@@ -12,6 +12,7 @@ export function LessonQuestionCarousel({
   onAnswerSaved,
   summaryAction,
   title,
+  confirmLabel,
   allAnsweredText = "Todas as questões desta aula já foram respondidas.",
 }: {
   courseId: string;
@@ -20,6 +21,7 @@ export function LessonQuestionCarousel({
   onAnswerSaved: (questionId: string, answer: StudyAnswer) => void;
   summaryAction?: ReactNode;
   title?: string;
+  confirmLabel?: string;
   allAnsweredText?: string;
 }) {
   // The caller remounts on lesson/filter/reset changes. Newly answered items
@@ -53,6 +55,7 @@ export function LessonQuestionCarousel({
       }}
       summaryAction={summaryAction}
       {...(title ? { title } : {})}
+      {...(confirmLabel ? { confirmLabel } : {})}
     />
   );
 }

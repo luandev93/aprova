@@ -135,3 +135,5 @@ export const submitMockExamAnswer = (examId: string, questionId: string, optionP
   request<StudyAnswer | DeferredMockExamAnswer>(`/api/student/mock-exams/${examId}/questions/${questionId}/answer`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ option_position: optionPosition }) });
 export const submitMockExam = (examId: string) =>
   request<MockExamResult>(`/api/student/mock-exams/${examId}/submit`, { method: "POST" });
+
+;

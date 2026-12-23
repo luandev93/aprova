@@ -169,6 +169,8 @@ export default function SimuladosPage() {
     <AppShell user={user}>
       <PageHeading title="Simulados" description="Escolha o conteúdo, configure o treino e acompanhe seus resultados." eyebrow="Área de prova" />
 
+      
+
       <section className="panel" style={{ marginTop: 20 }}>
         <div className="panel-title">
           <h2>Filtros</h2>

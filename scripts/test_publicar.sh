@@ -57,6 +57,7 @@ case "$a" in
   *"run jobs execute"*) n=$(( $(cat "$ST/exec" 2>/dev/null || echo 0) + 1 )); echo $n >"$ST/exec"; echo "exe-$n" ;;
   *"logging read"*)
     arch=${ARCHIVED:-0}
+    echo "Import complete: 1 course, 1 subject(s), 3 lesson(s), 5 question(s), 20 option(s)"
     echo "Sync dry-run (rolled back) (run x): 1 subject(s); lessons 0 updated, 0 created; questions 0 created, 5 updated, 0 adopted (no key yet), $arch archived, 0 reactivated, 0 challenge-only kept; 0 with alternatives reordered, 0 saved answer(s) remapped; 0 answer key change(s); 0 topic(s) created" ;;
   *) echo "gcloud falso: chamada inesperada: $a" >&2; exit 9 ;;
 esac
@@ -81,6 +82,8 @@ cat >"$W/bin/psql" <<'EOF'
 echo "psql $*" >>"$LOG"
 case "$*" in
   *" -f "*) touch "$ST/titulos-aplicados" ;;
+  *"schema_migrations"*) echo "${SCHEMA_VER:-37}|${SCHEMA_DIRTY:-f}" ;;
+  *"count(*) FROM courses WHERE slug"*) echo "${COURSE_EXISTS:-1}" ;;
   *"count(*)"*) echo "${SYNCED:-0}" ;;
   *"SELECT title"*"curso-a"*) if [ -f "$ST/titulos-aplicados" ]; then echo "Curso A focado no cargo"; else echo "Curso A Trindade/PE 2026"; fi ;;
   *"SELECT title"*"curso-b"*) echo "Curso B" ;;
@@ -107,6 +110,13 @@ reset
 git -C "$W/repo" checkout -q -b mig; echo 2 >"$W/repo/apps/api/db/migrations/000038_y.up.sql"
 git -C "$W/repo" add -A; git -C "$W/repo" commit -qm mig; git -C "$W/repo" push -q origin mig
 out=$("$P" --dry-run --ramo mig 2>&1) && erro "migração não parou" || { echo "$out" | grep -q 'migração nova' && ok "migração nova para o script" || erro "migração: $out"; }
+# 2b. migração nova com --migracao-aplicada: só segue se o banco já estiver na versão
+reset
+out=$(SCHEMA_VER=37 "$P" --dry-run --ramo mig --migracao-aplicada 38 2>&1) && erro "banco sem a migração não parou" || { echo "$out" | grep -q 'abaixo da migração 38' && ok "banco na versão 37 não passa com --migracao-aplicada 38" || erro "versão baixa: $out"; }
+out=$(SCHEMA_VER=38 SCHEMA_DIRTY=t "$P" --dry-run --ramo mig --migracao-aplicada 38 2>&1) && erro "dirty não parou" || { echo "$out" | grep -q 'dirty' && ok "schema_migrations dirty para o script" || erro "dirty: $out"; }
+out=$("$P" --dry-run --ramo mig --migracao-aplicada 37 2>&1) && erro "versão errada não parou" || { echo "$out" | grep -q 'não é a versão mais alta' && ok "--migracao-aplicada precisa ser a versão mais alta" || erro "versão errada: $out"; }
+out=$(SCHEMA_VER=38 "$P" --dry-run --ramo mig --migracao-aplicada 38 2>&1) && echo "$out" | grep -q 'o banco já está na versão 38' && ok "banco na versão 38 libera o plano" || erro "banco ok: $out"
+grep -qE 'builds submit|services update|update-traffic|jobs (update|execute)|pg_dump' "$LOG" && erro "dry-run com migração escreveu algo" || ok "dry-run com migração aplicada não escreve nada"
 git -C "$W/repo" checkout -q fix/harrison-frontend-polish-2026-11-14
 
 # 3a. sem CORS liberado: a prévia sobe, mas a checagem de CORS falha e nada é promovido
@@ -155,6 +165,17 @@ grep -n 'pg_dump\|jobs execute' "$LOG" | head -1 | grep -q pg_dump && ok "backup
 # 7. ensaio com arquivadas > 0: para antes de gravar
 reset
 out=$(SYNCED=40 ARCHIVED=2 "$P" --conteudo curso-a 2>&1) && erro "não parou com arquivadas" || { [ "$(grep -c 'jobs execute' "$LOG")" = 1 ] && ok "arquivadas > 0 param antes de gravar" || erro "arquivadas: $out"; }
+
+# 7b. curso que ainda não existe: só com --primeira-carga; importa sem -sync e confere com -sync -dry-run
+reset
+out=$(COURSE_EXISTS=0 "$P" --dry-run --conteudo curso-a 2>&1) && erro "aceitou curso inexistente sem flag" || { echo "$out" | grep -q 'não existe no banco' && ok "curso inexistente exige --primeira-carga" || erro "primeira carga sem flag: $out"; }
+reset
+out=$(COURSE_EXISTS=0 "$P" --conteudo curso-a --primeira-carga 2>&1) || erro "primeira carga falhou: $out"
+[ "$(grep -c 'jobs execute' "$LOG")" = 2 ] && ok "primeira carga: import + conferência" || erro "execuções da primeira carga: $(grep -c 'jobs execute' "$LOG")"
+first=$(grep 'jobs execute' "$LOG" | head -1); second=$(grep 'jobs execute' "$LOG" | tail -1)
+{ echo "$first" | grep -q -- '--args=-file,/content/curso-a-v3.json ' && ! echo "$first" | grep -q -- ',-sync'; } && ok "primeira carga roda sem -sync" || erro "primeira execução: $first"
+echo "$second" | grep -q -- '-sync,-dry-run' && ok "conferência pós-carga com -sync -dry-run" || erro "segunda execução: $second"
+grep -n 'pg_dump\|jobs execute' "$LOG" | head -1 | grep -q pg_dump && ok "backup antes da primeira carga" || erro "ordem da primeira carga"
 
 # 8. --titulos: mostra antes/depois, aplica só o que difere
 reset

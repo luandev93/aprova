@@ -1,0 +1,437 @@
+"use client";
+
+import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
+import { CheckIcon, RotateIcon } from "@/components/icons";
+import { LessonMarkdown } from "@/components/lesson-markdown";
+import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
+import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
+
+type Subject = StudyCourse["subjects"][number];
+type Lesson = Subject["lessons"][number];
+type PaneId = "menu" | "lesson" | "questions";
+/** Posição e tamanho como fração do quadro (0–1): o layout acompanha o tamanho da tela. */
+type Rect = { x: number; y: number; w: number; h: number };
+type Layout = Record<PaneId, Rect>;
+type Edge = "n" | "s" | "e" | "w" | "ne" | "nw" | "se" | "sw";
+
+const PANES: { id: PaneId; tab: string; title: string }[] = [
+  { id: "menu", tab: "Conteúdo", title: "Selecione o conteúdo" },
+  { id: "lesson", tab: "Aula", title: "Aula" },
+  { id: "questions", tab: "Questões", title: "Questões da aula" },
+];
+
+// Mesma divisão do desenho: conteúdo · aula · questões, lado a lado.
+const DEFAULT_LAYOUT: Layout = {
+  menu: { x: 0, y: 0, w: 0.225, h: 1 },
+  lesson: { x: 0.235, y: 0, w: 0.43, h: 1 },
+  questions: { x: 0.675, y: 0, w: 0.325, h: 1 },
+};
+const EDGES: Edge[] = ["n", "s", "e", "w", "ne", "nw", "se", "sw"];
+const MIN_W_PX = 260;
+const MIN_H_PX = 200;
+const KEEP_VISIBLE = 0.12;
+
+/** "Aula 02 — Planejamento…" vira { tag: "Aula 02", name: "Planejamento…" }. */
+export function splitLessonTitle(title: string): { tag: string; name: string } {
+  const match = title.match(/^\s*(Aula\s*\d+)\s*[—–-]\s*(.+)$/i);
+  if (!match) return { tag: "", name: title };
+  return { tag: match[1].replace(/\s+/g, " "), name: match[2].trim() };
+}
+
+function questionCount(lesson: Lesson) {
+  const total = lesson.questions.length;
+  return total === 0 ? "Só teoria" : `${total} ${total === 1 ? "questão" : "questões"}`;
+}
+
+function clamp(value: number, min: number, max: number) {
+  return Math.min(max, Math.max(min, value));
+}
+
+function readLayout(key: string | undefined): Layout {
+  if (!key) return DEFAULT_LAYOUT;
+  try {
+    const raw = window.localStorage.getItem(key);
+    if (!raw) return DEFAULT_LAYOUT;
+    const parsed = JSON.parse(raw) as Partial<Layout>;
+    const next = { ...DEFAULT_LAYOUT };
+    for (const pane of PANES) {
+      const rect = parsed[pane.id];
+      if (rect && [rect.x, rect.y, rect.w, rect.h].every((n) => typeof n === "number" && Number.isFinite(n)) && rect.w > 0.05 && rect.h > 0.05) {
+        next[pane.id] = rect;
+      }
+    }
+    return next;
+  } catch {
+    return DEFAULT_LAYOUT;
+  }
+}
+
+type Gesture =
+  | { kind: "move"; pane: PaneId; startX: number; startY: number; origin: Rect }
+  | { kind: "resize"; pane: PaneId; edge: Edge; startX: number; startY: number; origin: Rect };
+
+/**
+ * Ambiente de estudo do módulo SEFAZ PE: três janelas — conteúdo, aula e
+ * questões — que o aluno arrasta pelo título e redimensiona pelas bordas.
+ * O conteúdo de cada janela se adapta ao tamanho dela. Em telas estreitas as
+ * janelas viram abas.
+ */
+export function StudyWorkspace({
+  courseId,
+  courseTitle,
+  subjects,
+  subjectId,
+  lessonId,
+  completedIds,
+  hideAnswered,
+  resetVersions,
+  layoutKey,
+  onSelectSubject,
+  onSelectLesson,
+  onHideAnsweredChange,
+  onComplete,
+  onRequestReset,
+  onAnswerSaved,
+}: {
+  courseId: string;
+  courseTitle: string;
+  subjects: Subject[];
+  subjectId: string;
+  lessonId: string;
+  completedIds: Set<string>;
+  hideAnswered: boolean;
+  resetVersions: Record<string, number>;
+  /** Chave do localStorage onde o layout das janelas é lembrado. */
+  layoutKey?: string;
+  onSelectSubject: (subjectId: string) => void;
+  onSelectLesson: (lessonId: string) => void;
+  onHideAnsweredChange: (hide: boolean) => void;
+  onComplete: (lessonId: string, completed: boolean) => void;
+  onRequestReset: (lesson: { id: string; title: string }) => void;
+  onAnswerSaved: (lessonId: string, questionId: string, answer: StudyAnswer) => void;
+}) {
+  const [tab, setTab] = useState<PaneId>("lesson");
+  const [layout, setLayout] = useState<Layout>(() => readLayout(layoutKey));
+  const [stack, setStack] = useState<PaneId[]>(["menu", "lesson", "questions"]);
+  const [maximized, setMaximized] = useState<PaneId | null>(null);
+  const canvas = useRef<HTMLDivElement>(null);
+  const gesture = useRef<Gesture | null>(null);
+
+  useEffect(() => {
+    if (!layoutKey) return;
+    try {
+      window.localStorage.setItem(layoutKey, JSON.stringify(layout));
+    } catch {
+      // Sem armazenamento (modo privado/cota): as janelas só não lembram a posição.
+    }
+  }, [layout, layoutKey]);
+
+  const subject = subjects.find((item) => item.id === subjectId) ?? subjects[0];
+  const lesson = subject?.lessons.find((item) => item.id === lessonId) ?? subject?.lessons[0];
+  if (!subject) return null;
+
+  const doneLessons = subject.lessons.filter((item) => completedIds.has(item.id)).length;
+  const current = lesson ? splitLessonTitle(lesson.title) : null;
+  const lessonNumber = lesson ? subject.lessons.findIndex((item) => item.id === lesson.id) + 1 : 0;
+  const completed = lesson ? completedIds.has(lesson.id) : false;
+  const answered = lesson ? lesson.questions.filter((question) => question.answer).length : 0;
+
+  function chooseLesson(id: string) {
+    onSelectLesson(id);
+    setTab("lesson");
+  }
+
+  function bringToFront(pane: PaneId) {
+    setStack((previous) => (previous[previous.length - 1] === pane ? previous : [...previous.filter((id) => id !== pane), pane]));
+  }
+
+  function begin(event: ReactPointerEvent<HTMLElement>, next: Gesture) {
+    gesture.current = next;
+    event.currentTarget.setPointerCapture?.(event.pointerId);
+    bringToFront(next.pane);
+    event.preventDefault();
+  }
+
+  function startMove(event: ReactPointerEvent<HTMLElement>, pane: PaneId) {
+    if ((event.target as HTMLElement).closest("button")) return;
+    if (maximized) return;
+    begin(event, { kind: "move", pane, startX: event.clientX, startY: event.clientY, origin: layout[pane] });
+  }
+
+  function startResize(event: ReactPointerEvent<HTMLElement>, pane: PaneId, edge: Edge) {
+    if (maximized) return;
+    begin(event, { kind: "resize", pane, edge, startX: event.clientX, startY: event.clientY, origin: layout[pane] });
+  }
+
+  function onGesture(event: ReactPointerEvent<HTMLElement>) {
+    const active = gesture.current;
+    const box = canvas.current?.getBoundingClientRect();
+    if (!active || !box || box.width === 0 || box.height === 0) return;
+    const dx = (event.clientX - active.startX) / box.width;
+    const dy = (event.clientY - active.startY) / box.height;
+    const o = active.origin;
+    let next: Rect;
+    if (active.kind === "move") {
+      next = {
+        ...o,
+        x: clamp(o.x + dx, KEEP_VISIBLE - o.w, 1 - KEEP_VISIBLE),
+        y: clamp(o.y + dy, 0, Math.max(0, 1 - o.h)),
+      };
+    } else {
+      const minW = Math.min(0.9, MIN_W_PX / box.width);
+      const minH = Math.min(0.9, MIN_H_PX / box.height);
+      let { x, y, w, h } = o;
+      if (active.edge.includes("e")) w = clamp(o.w + dx, minW, 1.5 - o.x);
+      if (active.edge.includes("s")) h = clamp(o.h + dy, minH, Math.max(minH, 1 - o.y));
+      if (active.edge.includes("w")) {
+        const right = o.x + o.w;
+        x = clamp(o.x + dx, right - 1.5, right - minW);
+        w = right - x;
+      }
+      if (active.edge === "n" || active.edge === "ne" || active.edge === "nw") {
+        const bottom = o.y + o.h;
+        y = clamp(o.y + dy, 0, bottom - minH);
+        h = bottom - y;
+      }
+      next = { x, y, w, h };
+    }
+    setLayout((previous) => ({ ...previous, [active.pane]: next }));
+  }
+
+  function endGesture(event: ReactPointerEvent<HTMLElement>) {
+    if (!gesture.current) return;
+    gesture.current = null;
+    event.currentTarget.releasePointerCapture?.(event.pointerId);
+  }
+
+  function resetLayout() {
+    setLayout(DEFAULT_LAYOUT);
+    setMaximized(null);
+    setStack(["menu", "lesson", "questions"]);
+  }
+
+  function windowProps(pane: PaneId) {
+    const rect = maximized === pane ? { x: 0, y: 0, w: 1, h: 1 } : layout[pane];
+    const hidden = maximized !== null && maximized !== pane;
+    return {
+      className: [
+        "sw-win",
+        `sw-win--${pane}`,
+        tab === pane ? "is-shown" : "",
+        maximized === pane ? "is-max" : "",
+        hidden ? "is-behind" : "",
+        stack[stack.length - 1] === pane ? "is-top" : "",
+      ]
+        .filter(Boolean)
+        .join(" "),
+      style: {
+        "--l": `${rect.x * 100}%`,
+        "--t": `${rect.y * 100}%`,
+        "--w": `${rect.w * 100}%`,
+        "--h": `${rect.h * 100}%`,
+        zIndex: 1 + stack.indexOf(pane),
+      } as CSSProperties,
+      onPointerDownCapture: () => bringToFront(pane),
+    };
+  }
+
+  function chrome(pane: PaneId, extra?: ReactNode) {
+    const meta = PANES.find((item) => item.id === pane)!;
+    return (
+      <div
+        className="sw-win__bar"
+        onPointerDown={(event) => startMove(event, pane)}
+        onPointerMove={onGesture}
+        onPointerUp={endGesture}
+        onPointerCancel={endGesture}
+        onDoubleClick={() => setMaximized((value) => (value === pane ? null : pane))}
+        title="Arraste para mover · duplo clique para maximizar"
+      >
+        <span className="sw-win__grip" aria-hidden="true">
+          ⋮⋮
+        </span>
+        <h2 className="sw-win__title">{meta.title}</h2>
+        {extra && <span className="sw-win__extra">{extra}</span>}
+        <button
+          type="button"
+          className="sw-win__btn"
+          onClick={() => setMaximized((value) => (value === pane ? null : pane))}
+          aria-label={maximized === pane ? `Restaurar janela ${meta.title}` : `Maximizar janela ${meta.title}`}
+          title={maximized === pane ? "Restaurar" : "Maximizar"}
+        >
+          {maximized === pane ? "❐" : "□"}
+        </button>
+      </div>
+    );
+  }
+
+  function handles(pane: PaneId) {
+    return EDGES.map((edge) => (
+      <span
+        key={edge}
+        className={`sw-resize sw-resize--${edge}`}
+        aria-hidden="true"
+        onPointerDown={(event) => startResize(event, pane, edge)}
+        onPointerMove={onGesture}
+        onPointerUp={endGesture}
+        onPointerCancel={endGesture}
+      />
+    ));
+  }
+
+  return (
+    <div className="sw" lang="pt-BR">
+      <div className="sw-top">
+        <nav className="sw-crumbs" aria-label="Você está em">
+          <span>{courseTitle}</span>
+          <span aria-hidden="true">›</span>
+          <span>{subject.title}</span>
+          {current && (
+            <>
+              <span aria-hidden="true">›</span>
+              <strong>{current.tag ? `${current.tag} — ${current.name}` : current.name}</strong>
+            </>
+          )}
+        </nav>
+        <button type="button" className="sw-reset" onClick={resetLayout} title="Voltar as janelas à posição inicial">
+          Restaurar janelas
+        </button>
+      </div>
+
+      <div className="sw-tabs" role="tablist" aria-label="Painéis de estudo">
+        {PANES.map((item) => (
+          <button
+            key={item.id}
+            type="button"
+            role="tab"
+            aria-selected={tab === item.id}
+            className={tab === item.id ? "sw-tab is-active" : "sw-tab"}
+            onClick={() => setTab(item.id)}
+          >
+            {item.tab}
+          </button>
+        ))}
+      </div>
+
+      <div className="sw-canvas" ref={canvas}>
+        {/* Janela 1 — conteúdo */}
+        <aside {...windowProps("menu")} aria-label="Selecione o conteúdo">
+          {chrome("menu")}
+          <div className="sw-win__body sw-menu">
+            <label className="sw-field">
+              <span>Disciplina</span>
+              <select className="select-field" value={subject.id} onChange={(event) => onSelectSubject(event.target.value)} aria-label="Disciplina">
+                {subjects.map((item) => (
+                  <option key={item.id} value={item.id}>
+                    {item.title}
+                  </option>
+                ))}
+              </select>
+            </label>
+
+            <div className="sw-menu__head">
+              <h3>Aulas da disciplina</h3>
+              <span className="sw-pill">
+                {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
+              </span>
+            </div>
+            <ol className="sw-lessons">
+              {subject.lessons.map((item, index) => {
+                const parts = splitLessonTitle(item.title);
+                const done = completedIds.has(item.id);
+                const active = item.id === lesson?.id;
+                return (
+                  <li key={item.id}>
+                    <button type="button" className={active ? "sw-lesson is-active" : "sw-lesson"} aria-current={active ? "true" : undefined} onClick={() => chooseLesson(item.id)}>
+                      <span className="sw-lesson__mark" aria-hidden="true">
+                        {done ? <CheckIcon size={14} /> : index + 1}
+                      </span>
+                      <span className="sw-lesson__text">
+                        <span className="sw-lesson__title">{parts.name}</span>
+                        <span className="sw-lesson__meta">
+                          {parts.tag ? `${parts.tag} · ` : ""}
+                          {questionCount(item)}
+                          {done ? " · concluída" : ""}
+                        </span>
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+          {handles("menu")}
+        </aside>
+
+        {/* Janela 2 — aula */}
+        <main {...windowProps("lesson")} aria-label="Aula">
+          {chrome("lesson")}
+          <div className="sw-win__body sw-lesson-view">
+            {lesson && current ? (
+              <>
+                <header className="sw-lesson-view__head">
+                  <p className="sw-eyebrow">{current.tag || `Aula ${lessonNumber}`}</p>
+                  <h1>{current.name}</h1>
+                  <div className="sw-lesson-view__actions">
+                    {completed && <span className="sw-done">✓ Aula concluída</span>}
+                    {lesson.questions.length === 0 && (
+                      <button type="button" className={completed ? "btn-secondary" : "btn-primary"} onClick={() => onComplete(lesson.id, !completed)}>
+                        <CheckIcon size={16} />
+                        {completed ? "Concluída" : "Marcar aula como lida"}
+                      </button>
+                    )}
+                    {lesson.questions.length > 0 && (
+                      <button type="button" className="btn-secondary sw-to-questions" onClick={() => setTab("questions")}>
+                        Ir para as questões
+                      </button>
+                    )}
+                  </div>
+                </header>
+                <div className="sw-lesson-view__body">
+                  <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+                </div>
+              </>
+            ) : (
+              <p className="sw-empty">Esta disciplina ainda não tem aulas publicadas.</p>
+            )}
+          </div>
+          {handles("lesson")}
+        </main>
+
+        {/* Janela 3 — questões */}
+        <section {...windowProps("questions")} aria-label="Questões da aula">
+          {chrome("questions", `${answered}/${lesson?.questions.length ?? 0} respondidas`)}
+          <div className="sw-win__body sw-questions">
+            <div className="sw-questions__tools">
+              <label>
+                <input type="checkbox" checked={hideAnswered} onChange={(event) => onHideAnsweredChange(event.target.checked)} />
+                Ocultar questões já respondidas
+              </label>
+              {lesson && answered > 0 && (
+                <button type="button" className="sw-link" onClick={() => onRequestReset({ id: lesson.id, title: lesson.title })}>
+                  <RotateIcon size={14} /> Resetar questões
+                </button>
+              )}
+            </div>
+            <div className="sw-questions__body">
+              {lesson && lesson.questions.length > 0 ? (
+                <LessonQuestionCarousel
+                  key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
+                  courseId={courseId}
+                  questions={lesson.questions}
+                  hideAnswered={hideAnswered}
+                  onAnswerSaved={(questionId, answer) => onAnswerSaved(lesson.id, questionId, answer)}
+                  title="Questão"
+                  confirmLabel="Ver gabarito e comentário"
+                />
+              ) : (
+                <p className="sw-empty">Esta aula não tem questões. Leia a teoria e marque a aula como lida.</p>
+              )}
+            </div>
+          </div>
+          {handles("questions")}
+        </section>
+      </div>
+    </div>
+  );
+}

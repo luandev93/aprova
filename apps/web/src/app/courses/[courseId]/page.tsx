@@ -12,7 +12,8 @@ import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { BranchProgress, isQuestionsFirst, isTopicDone, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
 import { TopicStudy } from "@/components/topic-study";
-import { SubjectIcon } from "@/components/subject-icon";
+import { StudyWorkspace } from "@/components/study-workspace";
+import { SubjectNavigation } from "@/components/subject-navigation";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage } from "@/lib/errors";
@@ -56,10 +57,20 @@ function LessonCard({
   const [saving, setSaving] = useState(false);
   const [celebrating, setCelebrating] = useState(false);
   const celebrationTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const wasCompleted = useRef(completed);
 
   useEffect(() => () => {
     if (celebrationTimer.current) clearTimeout(celebrationTimer.current);
   }, []);
+
+  useEffect(() => {
+    if (completed && !wasCompleted.current) {
+      setCelebrating(true);
+      if (celebrationTimer.current) clearTimeout(celebrationTimer.current);
+      celebrationTimer.current = setTimeout(() => setCelebrating(false), 1200);
+    }
+    wasCompleted.current = completed;
+  }, [completed]);
 
   async function toggleDone(event: React.MouseEvent) {
     event.stopPropagation();
@@ -165,16 +176,18 @@ function LessonCard({
                 Resetar questões
               </button>
             )}
-            <button
-              type="button"
-              className={completed ? "btn-secondary" : "btn-primary"}
-              onClick={toggleDone}
-              disabled={saving}
-              title={completed ? "Desmarcar como concluída" : undefined}
-            >
-              <CheckIcon size={16} />
-              {saving ? "Salvando..." : completed ? "Concluída" : questionsFirst ? "Concluir assunto" : "Concluir aula"}
-            </button>
+            {lesson.questions.length === 0 && (
+              <button
+                type="button"
+                className={completed ? "btn-secondary" : "btn-primary"}
+                onClick={toggleDone}
+                disabled={saving}
+                title={completed ? "Desmarcar como concluída" : undefined}
+              >
+                <CheckIcon size={16} />
+                {saving ? "Salvando..." : completed ? "Concluída" : "Marcar aula como lida"}
+              </button>
+            )}
           </div>
           {!questionsFirst && <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />}
           <div style={{ marginTop: questionsFirst ? 0 : 20 }}>
@@ -205,7 +218,6 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [resetVersions, setResetVersions] = useState<Record<string, number>>({});
   const [resetTarget, setResetTarget] = useState<{ id: string; title: string } | null>(null);
   const [resetting, setResetting] = useState(false);
-
   useEffect(() => {
     if (!user) return;
     getStudyCourse(courseId)
@@ -221,17 +233,28 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           saved = null;
         }
         const preferred = ordered.subjects.find((subject) => subject.id === saved) ?? ordered.subjects[0];
-        setActiveSubjectId(preferred?.id ?? "");
-        setOpenLessonId(preferred?.lessons[0]?.id ?? "");
+        let lastLesson = "";
+        let lastSubject = "";
+        try {
+          const raw = window.localStorage.getItem(`aprova:workspace:${courseId}:${user.uid}`);
+          const parsed = raw ? (JSON.parse(raw) as { s?: string; l?: string }) : null;
+          const subject = ordered.subjects.find((item) => item.id === parsed?.s);
+          if (subject && subject.lessons.some((item) => item.id === parsed?.l)) {
+            lastSubject = subject.id;
+            lastLesson = parsed?.l ?? "";
+          }
+        } catch {
+          // Sem armazenamento disponível: começa pela primeira disciplina.
+        }
+        setActiveSubjectId(lastSubject || (preferred?.id ?? ""));
+        setOpenLessonId(lastLesson || (preferred?.lessons[0]?.id ?? ""));
         setCompletedIds(new Set(data.subjects.flatMap((s) => s.lessons.filter((l) => l.completed).map((l) => l.id))));
         // Harrison sections have a single long lesson each; hiding a completed
         // lesson would hide the questions too. Keep them visible by default.
         if (data.slug === HARRISON_COURSE_SLUG) setHideCompleted(false);
-        // Método APROVADO: assunto concluído = todas as questões respondidas.
-        if (isQuestionsFirst(data.teaching_method) && data.slug !== HARRISON_COURSE_SLUG) {
-          for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
-            if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
-          }
+        // Aula concluída = todas as questões respondidas (vale también para AULA_PRIMEIRO).
+        for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
+          if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
         }
       })
       .catch((e) => setError(toUserMessage(e)));
@@ -262,19 +285,33 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     }
   }, [activeSubjectId, course, courseId, user]);
 
+  useEffect(() => {
+    if (!user || !course || course.slug === HARRISON_COURSE_SLUG || isQuestionsFirst(course.teaching_method) || course.subjects.length <= 6 || !activeSubjectId) return;
+    try {
+      window.localStorage.setItem(`aprova:workspace:${courseId}:${user.uid}`, JSON.stringify({ s: activeSubjectId, l: openLessonId }));
+    } catch {
+      // Storage may be unavailable (private mode/quota); navigation still works.
+    }
+  }, [activeSubjectId, openLessonId, course, courseId, user]);
+
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
   if (error) return <AppShell user={user}><div className="notice">{error}</div></AppShell>;
   if (!course) return <AppShell user={user}><LoadingScreen inline /></AppShell>;
 
   const activeSubject = course.subjects.find((s) => s.id === activeSubjectId) ?? course.subjects[0];
-  const visibleLessons = activeSubject ? activeSubject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id)) : [];
   const isHarrison = course.slug === HARRISON_COURSE_SLUG;
   const questionsFirstStudy = isQuestionsFirst(course.teaching_method) && !isHarrison;
+  const cardsMode = !isHarrison && !questionsFirstStudy && course.subjects.length > 6;
 
   function selectSubject(id: string, firstLessonId: string) {
     setActiveSubjectId(id);
     setOpenLessonId(firstLessonId);
+  }
+
+  function selectWorkspaceSubject(id: string) {
+    setActiveSubjectId(id);
+    setOpenLessonId(course?.subjects.find((subject) => subject.id === id)?.lessons[0]?.id ?? "");
   }
 
   function toggleSection(subject: StudySubject) {
@@ -302,9 +339,9 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   }
 
   function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
-    if (course && isQuestionsFirst(course.teaching_method) && !isHarrison) {
+    if (course) {
       const lesson = course.subjects.flatMap((s) => s.lessons).find((l) => l.id === lessonId);
-      const allAnswered = lesson ? lesson.questions.every((q) => q.id === questionId || q.answer) : false;
+      const allAnswered = lesson ? lesson.questions.length > 0 && lesson.questions.every((q) => q.id === questionId || q.answer) : false;
       if (lesson && allAnswered && !completedIds.has(lessonId)) syncTopicCompletion(lessonId, true);
     }
     setCourse((previous) => previous ? {
@@ -338,11 +375,65 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           : prev,
       );
       setResetVersions((prev) => ({ ...prev, [resetTarget.id]: (prev[resetTarget.id] ?? 0) + 1 }));
-      if (questionsFirstStudy && completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
+      if (completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
       setResetTarget(null);
     } finally {
       setResetting(false);
     }
+  }
+
+  function renderSubjectContent(
+    subject: StudySubject,
+    openId: string,
+    setOpenId: (updater: (current: string) => string) => void,
+  ) {
+    const lessonsToShow = subject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id));
+    return (
+      <>
+              {subject.lessons.length > 0 && (
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 16 }}>
+                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
+                    <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
+                    {questionsFirstStudy ? "Ocultar assuntos já concluídos" : "Ocultar aulas já concluídas"}
+                  </label>
+                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
+                    <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
+                    Ocultar questões já respondidas
+                  </label>
+                </div>
+              )}
+
+              <div style={{ display: "grid", gap: 14, marginTop: 14 }}>
+                {subject.lessons.length === 0 ? (
+                  <div className="panel">Esta disciplina ainda não tem aulas publicadas.</div>
+                ) : lessonsToShow.length === 0 ? (
+                  <div className="panel">Todas as aulas desta disciplina já foram concluídas.</div>
+                ) : (
+                  lessonsToShow.map((lesson) => {
+                    const number = subject.lessons.findIndex((l) => l.id === lesson.id) + 1;
+                    return (
+                      <LessonCard
+                        key={lesson.id}
+                        courseId={courseId}
+                        lesson={lesson}
+                        questionsFirst={questionsFirstStudy}
+                        number={number}
+                        completed={completedIds.has(lesson.id)}
+                        hideAnswered={hideAnswered}
+                        resetVersion={resetVersions[lesson.id] ?? 0}
+                        open={openId === lesson.id}
+                        onToggle={() => setOpenId((current) => (current === lesson.id ? "" : lesson.id))}
+                        onComplete={(completed) => setLessonCompleted(lesson.id, completed)}
+                        onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
+                        onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
+                      />
+                    );
+                  })
+                )}
+              </div>
+
+      </>
+    );
   }
 
   return (
@@ -486,74 +577,35 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
             })}
           </div>
         </>
+      ) : cardsMode ? (
+        <StudyWorkspace
+          courseId={courseId}
+          courseTitle={course.title}
+          subjects={course.subjects}
+          subjectId={activeSubject?.id ?? ""}
+          lessonId={openLessonId}
+          completedIds={completedIds}
+          hideAnswered={hideAnswered}
+          resetVersions={resetVersions}
+          layoutKey={`aprova:workspace-layout:${courseId}:${user.uid}`}
+          onSelectSubject={selectWorkspaceSubject}
+          onSelectLesson={setOpenLessonId}
+          onHideAnsweredChange={setHideAnswered}
+          onComplete={setLessonCompleted}
+          onRequestReset={setResetTarget}
+          onAnswerSaved={saveAnswer}
+        />
       ) : (
         <>
-          <div className="subject-tabs" role="tablist" aria-label="Disciplinas do curso">
-            {course.subjects.map((subject) => {
-              const total = subject.lessons.length;
-              const done = subject.lessons.filter((l) => completedIds.has(l.id)).length;
-              return (
-                <button
-                  key={subject.id}
-                  type="button"
-                  role="tab"
-                  aria-selected={subject.id === activeSubject?.id}
-                  className={subject.id === activeSubject?.id ? "subject-tab active" : "subject-tab"}
-                  onClick={() => selectSubject(subject.id, subject.lessons[0]?.id ?? "")}
-                >
-                  <SubjectIcon title={subject.title} size={16} />
-                  {subject.title}
-                  <span className="subject-tab-count">{done}/{total}</span>
-                </button>
-              );
-            })}
-          </div>
+          <SubjectNavigation
+            subjects={course.subjects}
+            activeId={activeSubject?.id}
+            onSelect={(id) => selectSubject(id, course.subjects.find((s) => s.id === id)?.lessons[0]?.id ?? "")}
+            ariaLabel="Disciplinas do curso"
+            itemLabel="aulas"
+          />
 
-          {activeSubject && (
-            <>
-              {activeSubject.lessons.length > 0 && (
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 18, marginTop: 16 }}>
-                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
-                    <input type="checkbox" checked={hideCompleted} onChange={(e) => setHideCompleted(e.target.checked)} />
-                    {isQuestionsFirst(course.teaching_method) ? "Ocultar assuntos já concluídos" : "Ocultar aulas já concluídas"}
-                  </label>
-                  <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12.5, color: "var(--muted)", cursor: "pointer" }}>
-                    <input type="checkbox" checked={hideAnswered} onChange={(e) => setHideAnswered(e.target.checked)} />
-                    Ocultar questões já respondidas
-                  </label>
-                </div>
-              )}
-
-              <div style={{ display: "grid", gap: 14, marginTop: 14 }}>
-                {activeSubject.lessons.length === 0 ? (
-                  <div className="panel">Esta disciplina ainda não tem aulas publicadas.</div>
-                ) : visibleLessons.length === 0 ? (
-                  <div className="panel">Todas as aulas desta disciplina já foram concluídas.</div>
-                ) : (
-                  visibleLessons.map((lesson) => {
-                    const number = activeSubject.lessons.findIndex((l) => l.id === lesson.id) + 1;
-                    return (
-                      <LessonCard
-                        key={lesson.id}
-                        courseId={courseId}
-                        lesson={lesson}
-                        questionsFirst={isQuestionsFirst(course.teaching_method)}
-                        number={number}
-                        completed={completedIds.has(lesson.id)}
-                        hideAnswered={hideAnswered}
-                        resetVersion={resetVersions[lesson.id] ?? 0}
-                        open={openLessonId === lesson.id}
-                        onToggle={() => setOpenLessonId((current) => (current === lesson.id ? "" : lesson.id))}
-                        onComplete={(completed) => setLessonCompleted(lesson.id, completed)}
-                        onRequestReset={() => setResetTarget({ id: lesson.id, title: lesson.title })}
-                        onAnswerSaved={(questionId, answer) => saveAnswer(lesson.id, questionId, answer)}
-                      />
-                    );
-                  })
-                )}
-              </div>
-            </>
-          )}
+          {activeSubject && renderSubjectContent(activeSubject, openLessonId, setOpenLessonId)}
         </>
       )}
 

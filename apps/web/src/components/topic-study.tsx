@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CheckIcon, ChevronRightIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
-import { SubjectIcon } from "@/components/subject-icon";
+import { SubjectNavigation } from "@/components/subject-navigation";
 import { BranchProgress, isTopicDone, MostAskedBadge } from "@/lib/teaching-method";
 import type { StudyAnswer, StudyQuestion } from "@/lib/student-api";
 
@@ -58,22 +58,14 @@ export function TopicStudy({
   return (
     <div ref={topRef} style={{ scrollMarginTop: 80 }}>
       {subjects.length > 1 && (
-        <div className="subject-tabs" role="tablist" aria-label="Matérias do curso">
-          {subjects.map((s) => (
-            <button
-              key={s.id}
-              type="button"
-              role="tab"
-              aria-selected={s.id === subject.id}
-              className={s.id === subject.id ? "subject-tab active" : "subject-tab"}
-              onClick={() => chooseSubject(s.id)}
-            >
-              <SubjectIcon title={s.title} size={16} />
-              {s.title}
-              <span className="subject-tab-count">{s.lessons.filter(isTopicDone).length}/{s.lessons.length}</span>
-            </button>
-          ))}
-        </div>
+        <SubjectNavigation
+          subjects={subjects}
+          activeId={subject.id}
+          onSelect={chooseSubject}
+          ariaLabel="Matérias do curso"
+          itemLabel="assuntos"
+          isLessonDone={isTopicDone}
+        />
       )}
 
       {!topic ? (
