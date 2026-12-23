@@ -143,3 +143,14 @@ O menu à esquerda ocupava ~22% da largura só para listar disciplinas e aulas. 
 - Em tela estreita, o seletor empilha e as abas ficam Aula · Questões.
 - Removidos do curso grande: o selo "N tópicos mapeados 1:1 com o edital oficial" e a descrição sob o título. A descrição do curso virou "Teoria e banco de questões das 19 disciplinas do concurso de Auditor Fiscal da SEFAZ PE."
 
+## Questões soltas na teoria → carrossel
+
+Parte do material trazia questões coladas no meio da teoria das aulas (5.435 inícios detectados). `content/tools/sefaz_inline.py` as encontra e o gerador as transforma em questões do carrossel; só então saem do texto da aula.
+
+- **Regra de ouro:** só sai da aula o que tem começo e fim explícitos. Começo = parágrafo que abre com a etiqueta da prova, como "(FGV/2022/TRT13)" ou "12. (FCC – TRT 9/2015)". Fim = "Gabarito: …", "Gabarito letra B." ou o veredito do comentário ("Questão incorreta."). Sem fim claro o bloco fica na aula, intacto.
+- **Resultado:** +1.941 questões novas (16.705 no total); 2.895 blocos saíram da teoria (inclui as repetidas de questões que já estavam no carrossel da mesma aula); a teoria encolheu 12%.
+- **Conferido:** 0 questões existentes mudaram; 0 questões novas com outra questão embutida; todas as novas têm alternativa correta; só 51 grupos repetidos entre aulas (774 já existiam antes).
+- **Ensaio em cópia do banco:** `-sync` com 1.941 criadas, 0 arquivadas, 0 gabaritos trocados; segunda passada sem mudança; resposta de aluno preservada.
+- **Ficaram na aula (2.536 inícios):** Direito Penal (486, só enunciado e alternativas, sem resposta), Direito Financeiro (443), Direito Administrativo (251), Direito Tributário (239) etc. São blocos sem marcador de fim. Para levá-los ao carrossel falta resolvê-los (IA) ou achar o fim de cada um à mão.
+- Testes: `content/tools/test_sefaz_inline.py` (inclui o rodapé "51 No mesmo sentido, no STF…" que enganava a primeira versão).
+
