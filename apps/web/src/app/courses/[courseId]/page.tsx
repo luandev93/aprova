@@ -497,10 +497,12 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         <p className="eyebrow" style={{ color: "var(--primary)", marginTop: 18 }}>Sala de estudo</p>
         <h1 style={{ fontSize: 32, fontWeight: 900, margin: "5px 0" }}>{course.title}</h1>
         {/* Método APROVADO: o aluno já leu a descrição ao escolher o curso; aqui vai a frase de incentivo. */}
-        <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>
+        {!cardsMode && (
+          <p style={{ fontSize: 13, color: "var(--muted)", maxWidth: 820 }}>
           {questionsFirstStudy ? "Cada questão resolvida é um passo a mais rumo à sua vaga." : withoutEditorialNotices(course.description)}
         </p>
-        {course.official_topics > 0 && !isQuestionsFirst(course.teaching_method) && (
+        )}
+        {course.official_topics > 0 && !isQuestionsFirst(course.teaching_method) && !cardsMode && (
           <span
             style={{
               display: "inline-flex",
@@ -641,7 +643,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           completedIds={completedIds}
           hideAnswered={hideAnswered}
           resetVersions={resetVersions}
-          layoutKey={`aprova:workspace-layout:${courseId}:${user.uid}`}
+          layoutKey={`aprova:workspace-layout:v2:${courseId}:${user.uid}`}
           onSelectSubject={selectWorkspaceSubject}
           onSelectLesson={setOpenLessonId}
           onHideAnsweredChange={setHideAnswered}

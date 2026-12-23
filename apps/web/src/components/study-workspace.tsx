@@ -8,23 +8,21 @@ import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
 
 type Subject = StudyCourse["subjects"][number];
 type Lesson = Subject["lessons"][number];
-type PaneId = "menu" | "lesson" | "questions";
+type PaneId = "lesson" | "questions";
 /** Posição e tamanho como fração do quadro (0–1): o layout acompanha o tamanho da tela. */
 type Rect = { x: number; y: number; w: number; h: number };
 type Layout = Record<PaneId, Rect>;
 type Edge = "n" | "s" | "e" | "w" | "ne" | "nw" | "se" | "sw";
 
 const PANES: { id: PaneId; tab: string; title: string }[] = [
-  { id: "menu", tab: "Conteúdo", title: "Selecione o conteúdo" },
   { id: "lesson", tab: "Aula", title: "Aula" },
   { id: "questions", tab: "Questões", title: "Questões da aula" },
 ];
 
-// Mesma divisão do desenho: conteúdo · aula · questões, lado a lado.
+// Seletor de disciplina e aula numa barra no topo; as duas janelas dividem a largura toda.
 const DEFAULT_LAYOUT: Layout = {
-  menu: { x: 0, y: 0, w: 0.225, h: 1 },
-  lesson: { x: 0.235, y: 0, w: 0.43, h: 1 },
-  questions: { x: 0.675, y: 0, w: 0.325, h: 1 },
+  lesson: { x: 0, y: 0, w: 0.585, h: 1 },
+  questions: { x: 0.595, y: 0, w: 0.405, h: 1 },
 };
 const EDGES: Edge[] = ["n", "s", "e", "w", "ne", "nw", "se", "sw"];
 const MIN_W_PX = 260;
@@ -121,7 +119,7 @@ export function StudyWorkspace({
 }) {
   const [tab, setTab] = useState<PaneId>("lesson");
   const [layout, setLayout] = useState<Layout>(() => readLayout(layoutKey));
-  const [stack, setStack] = useState<PaneId[]>(["menu", "lesson", "questions"]);
+  const [stack, setStack] = useState<PaneId[]>(["lesson", "questions"]);
   const [maximized, setMaximized] = useState<PaneId | null>(null);
   const canvas = useRef<HTMLDivElement>(null);
   const gesture = useRef<Gesture | null>(null);
@@ -141,7 +139,8 @@ export function StudyWorkspace({
 
   const doneLessons = subject.lessons.filter((item) => completedIds.has(item.id)).length;
   const current = lesson ? splitLessonTitle(lesson.title) : null;
-  const lessonNumber = lesson ? subject.lessons.findIndex((item) => item.id === lesson.id) + 1 : 0;
+  const lessonIndex = lesson ? subject.lessons.findIndex((item) => item.id === lesson.id) : -1;
+  const lessonNumber = lessonIndex + 1;
   const completed = lesson ? completedIds.has(lesson.id) : false;
   // Em curso grande a aula ainda pode estar a caminho: não mostrar "sem questões" nem "0/0".
   const lessonReady = !lazy || (lesson ? Boolean(loadedLessonIds?.has(lesson.id)) : true);
@@ -235,7 +234,7 @@ export function StudyWorkspace({
   function resetLayout() {
     setLayout(DEFAULT_LAYOUT);
     setMaximized(null);
-    setStack(["menu", "lesson", "questions"]);
+    setStack(["lesson", "questions"]);
   }
 
   function windowProps(pane: PaneId) {
@@ -326,6 +325,59 @@ export function StudyWorkspace({
         </button>
       </div>
 
+      <section className="sw-picker" aria-label="Selecione o conteúdo">
+        <label className="sw-picker__field">
+          <span>Disciplina</span>
+          <select className="select-field" value={subject.id} onChange={(event) => onSelectSubject(event.target.value)} aria-label="Disciplina">
+            {subjects.map((item) => (
+              <option key={item.id} value={item.id}>
+                {item.title}
+              </option>
+            ))}
+          </select>
+        </label>
+        <div className="sw-picker__lesson">
+          <button
+            type="button"
+            className="sw-step"
+            aria-label="Aula anterior"
+            disabled={lessonIndex <= 0}
+            onClick={() => chooseLesson(subject.lessons[lessonIndex - 1].id)}
+          >
+            ‹
+          </button>
+          <label className="sw-picker__field sw-picker__field--grow">
+            <span>
+              Aula {lessonIndex + 1} de {subject.lessons.length}
+            </span>
+            <select className="select-field" value={lesson?.id ?? ""} onChange={(event) => chooseLesson(event.target.value)} aria-label="Aula">
+              {subject.lessons.map((item) => {
+                const parts = splitLessonTitle(item.title);
+                return (
+                  <option key={item.id} value={item.id}>
+                    {completedIds.has(item.id) ? "✓ " : ""}
+                    {parts.tag ? `${parts.tag} — ` : ""}
+                    {parts.name} · {questionCount(item)}
+                  </option>
+                );
+              })}
+            </select>
+          </label>
+          <button
+            type="button"
+            className="sw-step"
+            aria-label="Próxima aula"
+            disabled={lessonIndex < 0 || lessonIndex >= subject.lessons.length - 1}
+            onClick={() => chooseLesson(subject.lessons[lessonIndex + 1].id)}
+          >
+            ›
+          </button>
+        </div>
+        <span className="sw-pill" title="Aulas concluídas nesta disciplina">
+          {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
+        </span>
+      </section>
+
       <div className="sw-tabs" role="tablist" aria-label="Painéis de estudo">
         {PANES.map((item) => (
           <button
@@ -342,56 +394,7 @@ export function StudyWorkspace({
       </div>
 
       <div className="sw-canvas" ref={canvas}>
-        {/* Janela 1 — conteúdo */}
-        <aside {...windowProps("menu")} aria-label="Selecione o conteúdo">
-          {chrome("menu")}
-          <div className="sw-win__body sw-menu">
-            <label className="sw-field">
-              <span>Disciplina</span>
-              <select className="select-field" value={subject.id} onChange={(event) => onSelectSubject(event.target.value)} aria-label="Disciplina">
-                {subjects.map((item) => (
-                  <option key={item.id} value={item.id}>
-                    {item.title}
-                  </option>
-                ))}
-              </select>
-            </label>
-
-            <div className="sw-menu__head">
-              <h3>Aulas da disciplina</h3>
-              <span className="sw-pill">
-                {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
-              </span>
-            </div>
-            <ol className="sw-lessons">
-              {subject.lessons.map((item, index) => {
-                const parts = splitLessonTitle(item.title);
-                const done = completedIds.has(item.id);
-                const active = item.id === lesson?.id;
-                return (
-                  <li key={item.id}>
-                    <button type="button" className={active ? "sw-lesson is-active" : "sw-lesson"} aria-current={active ? "true" : undefined} onClick={() => chooseLesson(item.id)}>
-                      <span className="sw-lesson__mark" aria-hidden="true">
-                        {done ? <CheckIcon size={14} /> : index + 1}
-                      </span>
-                      <span className="sw-lesson__text">
-                        <span className="sw-lesson__title">{parts.name}</span>
-                        <span className="sw-lesson__meta">
-                          {parts.tag ? `${parts.tag} · ` : ""}
-                          {questionCount(item)}
-                          {done ? " · concluída" : ""}
-                        </span>
-                      </span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
-          {handles("menu")}
-        </aside>
-
-        {/* Janela 2 — aula */}
+        {/* Janela 1 — aula */}
         <main {...windowProps("lesson")} aria-label="Aula">
           {chrome("lesson")}
           <div className="sw-win__body sw-lesson-view">
@@ -426,7 +429,7 @@ export function StudyWorkspace({
           {handles("lesson")}
         </main>
 
-        {/* Janela 3 — questões */}
+        {/* Janela 2 — questões */}
         <section {...windowProps("questions")} aria-label="Questões da aula">
           {chrome("questions", `${answered}/${totalQuestions} respondidas`)}
           <div className="sw-win__body sw-questions">
