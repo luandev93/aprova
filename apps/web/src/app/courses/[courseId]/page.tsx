@@ -644,6 +644,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           hideAnswered={hideAnswered}
           resetVersions={resetVersions}
           layoutKey={`aprova:workspace-layout:v2:${courseId}:${user.uid}`}
+          highlightsKeyPrefix={`aprova:highlights:v1:${courseId}:${user.uid}`}
           onSelectSubject={selectWorkspaceSubject}
           onSelectLesson={setOpenLessonId}
           onHideAnsweredChange={setHideAnswered}

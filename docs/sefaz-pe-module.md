@@ -154,3 +154,13 @@ Parte do material trazia questões coladas no meio da teoria das aulas (5.435 in
 - **Ficaram na aula (2.536 inícios):** Direito Penal (486, só enunciado e alternativas, sem resposta), Direito Financeiro (443), Direito Administrativo (251), Direito Tributário (239) etc. São blocos sem marcador de fim. Para levá-los ao carrossel falta resolvê-los (IA) ou achar o fim de cada um à mão.
 - Testes: `content/tools/test_sefaz_inline.py` (inclui o rodapé "51 No mesmo sentido, no STF…" que enganava a primeira versão).
 
+## Marca-texto na aula
+
+O aluno seleciona um trecho da aula e escolhe uma cor (amarelo, verde ou rosa) numa barra que aparece junto à seleção. Selecionar um trecho já marcado oferece "Remover"; marcar por cima substitui; "Limpar marcações" apaga todas as da aula.
+
+- **Pintura sem mexer no texto:** usa a CSS Custom Highlight API do navegador. O HTML da aula não muda (conferido em Chromium: 390 parágrafos, mesmos caracteres e mesmo HTML antes e depois). Por isso o React nunca desfaz a marcação.
+- **Onde fica guardado:** neste navegador (`localStorage`, chave `aprova:highlights:v1:<curso>:<usuário>:<aula>`), por aula. **Limite conhecido:** não passa do computador para o celular. Levar para a conta exige uma tabela no banco e um passo de migração.
+- **Como reencontra a marca:** guarda o trecho, 32 caracteres de contexto antes e depois e a posição. Se o texto da aula mudar, procura o trecho e escolhe a ocorrência de contexto mais parecido; se o trecho sumiu, a marca some (não marca o lugar errado).
+- **Escopo:** teoria da aula do ambiente de 3 janelas (SEFAZ PE). Questões e comentários não têm marca-texto. Em navegadores sem a API (Firefox antigo) a barra aparece e a marca é guardada, mas não é pintada.
+- **Testes:** `tests/carousel/highlights.test.mjs` (11 cenários) e verificação em Chromium real no computador e no celular.
+

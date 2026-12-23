@@ -399,3 +399,20 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
   .sw-win__body{overflow:visible}
   .sw-to-questions{display:inline-flex}
 }
+
+/* Marca-texto da aula (CSS Custom Highlight API: pinta sem mexer no DOM). */
+::highlight(sw-hl-yellow){background-color:#fde68a;color:inherit}
+::highlight(sw-hl-green){background-color:#bbf7d0;color:inherit}
+::highlight(sw-hl-pink){background-color:#fbcfe8;color:inherit}
+:root[data-theme="dark"]::highlight(sw-hl-yellow){background-color:#854d0e;color:#fff}
+:root[data-theme="dark"]::highlight(sw-hl-green){background-color:#166534;color:#fff}
+:root[data-theme="dark"]::highlight(sw-hl-pink){background-color:#9d174d;color:#fff}
+.hl-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px;padding:6px 12px;font-size:12px;color:var(--muted);background:var(--primary-soft);border-radius:10px}
+.hl-toolbar{position:fixed;z-index:1500;display:flex;align-items:center;gap:8px;padding:7px 10px;background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 28px rgba(8,17,31,.28)}
+.hl-swatch{width:26px;height:26px;border-radius:50%;border:2px solid var(--surface);box-shadow:0 0 0 1px var(--line);cursor:pointer}
+.hl-swatch:hover,.hl-swatch:focus-visible{box-shadow:0 0 0 2px var(--primary)}
+.hl-swatch--yellow{background:#fde047}
+.hl-swatch--green{background:#86efac}
+.hl-swatch--pink{background:#f9a8d4}
+.hl-remove{padding:4px 10px;font:inherit;font-size:12px;font-weight:700;color:var(--danger);background:transparent;border:1px solid var(--line);border-radius:999px;cursor:pointer}
+.hl-remove:hover{border-color:var(--danger)}

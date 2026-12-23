@@ -250,7 +250,6 @@ await test("Curso grande em modo lazy: o índice vem leve e cada aula é buscada
   };
   await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
   await settle();
-  const $$ = (selector) => [...container.querySelectorAll(selector)];
   // O índice mostra as contagens sem ter baixado nenhuma questão.
   const opts = () => [...container.querySelector('select[aria-label="Aula"]').options].map((o) => o.textContent);
   assert.ok(opts()[0].includes("2 questões"), "contagem vem do índice");
