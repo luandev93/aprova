@@ -112,16 +112,16 @@ const para = (n) => container.querySelectorAll("p")[n].firstChild;
 await test("selecionar texto mostra a barra; escolher a cor marca e guarda", async () => {
   window.localStorage.clear();
   await mount({ storageKey: "aula-1", contentKey: "a:1" }, body());
-  assert.ok(!container.querySelector(".hl-toolbar"), "sem seleção, sem barra");
+  assert.ok(!document.querySelector(".hl-toolbar"), "sem seleção, sem barra");
   select(para(0), 2, 25);                                   // "princípio da legalidade"
   await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
   await settle();
-  const bar = container.querySelector(".hl-toolbar");
+  const bar = document.querySelector(".hl-toolbar");
   assert.ok(bar, "a barra aparece ao selecionar");
   assert.equal(bar.querySelectorAll(".hl-swatch").length, 3, "três cores");
   assert.ok(!bar.querySelector(".hl-remove"), "sem 'Remover' fora de marca existente");
   await act(async () => bar.querySelector(".hl-swatch--green").click());
-  assert.ok(!container.querySelector(".hl-toolbar"), "barra some após marcar");
+  assert.ok(!document.querySelector(".hl-toolbar"), "barra some após marcar");
   const saved = H.loadHighlights("aula-1");
   assert.equal(saved.length, 1);
   assert.equal(saved[0].quote, "princípio da legalidade");
@@ -147,7 +147,7 @@ await test("selecionar um trecho marcado oferece 'Remover'; remover apaga", asyn
   select(para(0), 6, 15);
   await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
   await settle();
-  const bar = container.querySelector(".hl-toolbar");
+  const bar = document.querySelector(".hl-toolbar");
   assert.ok(bar && bar.querySelector(".hl-remove"), "oferece remover sobre trecho marcado");
   await act(async () => bar.querySelector(".hl-remove").click());
   assert.deepEqual(H.loadHighlights("aula-1"), [], "marca removida do armazenamento");
@@ -161,7 +161,7 @@ await test("cada aula tem as suas marcas", async () => {
   select(para(1), 2, 12);
   await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
   await settle();
-  await act(async () => container.querySelector(".hl-swatch--yellow").click());
+  await act(async () => document.querySelector(".hl-swatch--yellow").click());
   assert.equal(H.loadHighlights("aula-A").length, 1);
   assert.equal(H.loadHighlights("aula-B").length, 0, "outra aula não recebe a marca");
   await mount({ storageKey: "aula-B", contentKey: "b:1" }, body());
@@ -184,7 +184,7 @@ await test("seleção fora da aula não mostra a barra", async () => {
   select(outside.firstChild, 0, 5);
   await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
   await settle();
-  assert.ok(!container.querySelector(".hl-toolbar"), "só texto da aula pode ser marcado");
+  assert.ok(!document.querySelector(".hl-toolbar"), "só texto da aula pode ser marcado");
 });
 
 console.log(`${passed} highlight scenarios passed; no production service or database accessed.`);
