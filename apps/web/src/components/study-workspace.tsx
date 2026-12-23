@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as R
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonReader } from "@/components/lesson-reader";
-import { loadReading, saveReading, type ReadingMap } from "@/lib/lesson-pages";
+import { loadReading, saveReading, type ReadingMap, type ReadingPoint } from "@/lib/lesson-pages";
 import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
 
 type Subject = StudyCourse["subjects"][number];
@@ -77,7 +77,6 @@ type Gesture =
  */
 export function StudyWorkspace({
   courseId,
-  courseTitle,
   subjects,
   subjectId,
   lessonId,
@@ -99,7 +98,6 @@ export function StudyWorkspace({
   onRetryLesson,
 }: {
   courseId: string;
-  courseTitle: string;
   subjects: Subject[];
   subjectId: string;
   lessonId: string;
@@ -171,8 +169,8 @@ export function StudyWorkspace({
     </p>
   );
 
-  function rememberPage(lessonKey: string, page: number, pages: number) {
-    const next = { ...reading, [lessonKey]: { page, total: pages } };
+  function rememberReading(lessonKey: string, point: ReadingPoint) {
+    const next = { ...reading, [lessonKey]: point };
     setReading(next);
     saveReading(readingKey, next);
   }
@@ -322,23 +320,6 @@ export function StudyWorkspace({
 
   return (
     <div className="sw" lang="pt-BR">
-      <div className="sw-top">
-        <nav className="sw-crumbs" aria-label="Você está em">
-          <span>{courseTitle}</span>
-          <span aria-hidden="true">›</span>
-          <span>{subject.title}</span>
-          {current && (
-            <>
-              <span aria-hidden="true">›</span>
-              <strong>{current.tag ? `${current.tag} — ${current.name}` : current.name}</strong>
-            </>
-          )}
-        </nav>
-        <button type="button" className="sw-reset" onClick={resetLayout} title="Voltar as janelas à posição inicial">
-          Restaurar janelas
-        </button>
-      </div>
-
       <section className="sw-picker" aria-label="Selecione o conteúdo">
         <label className="sw-picker__field">
           <span>Disciplina</span>
@@ -372,7 +353,7 @@ export function StudyWorkspace({
                     {completedIds.has(item.id) ? "✓ " : ""}
                     {parts.tag ? `${parts.tag} — ` : ""}
                     {parts.name} · {questionCount(item)}
-                    {reading[item.id] && reading[item.id].page > 0 ? ` · pág. ${reading[item.id].page + 1}/${reading[item.id].total}` : ""}
+                    {reading[item.id] && reading[item.id].read.length > 0 ? ` · lidas ${reading[item.id].read.length}/${reading[item.id].total}` : ""}
                   </option>
                 );
               })}
@@ -391,6 +372,9 @@ export function StudyWorkspace({
         <span className="sw-pill" title="Aulas concluídas nesta disciplina">
           {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
         </span>
+        <button type="button" className="sw-reset" onClick={resetLayout} title="Voltar as janelas à posição inicial">
+          Restaurar janelas
+        </button>
       </section>
 
       <div className="sw-tabs" role="tablist" aria-label="Painéis de estudo">
@@ -412,43 +396,38 @@ export function StudyWorkspace({
         {/* Janela 1 — aula */}
         <main {...windowProps("lesson")} aria-label="Aula">
           {chrome("lesson")}
-          <div className="sw-win__body sw-lesson-view">
+          <div className="sw-win__body sw-lesson-view sw-lesson-view--reader">
             {lesson && current ? (
-              <>
-                <header className="sw-lesson-view__head">
-                  <p className="sw-eyebrow">{current.tag || `Aula ${lessonNumber}`}</p>
-                  <h1>{current.name}</h1>
-                  <div className="sw-lesson-view__actions">
-                    {completed && <span className="sw-done">✓ Aula concluída</span>}
-                    {lessonReady && lesson.questions.length === 0 && (
-                      <button type="button" className={completed ? "btn-secondary" : "btn-primary"} onClick={() => onComplete(lesson.id, !completed)}>
-                        <CheckIcon size={16} />
-                        {completed ? "Concluída" : "Marcar aula como lida"}
-                      </button>
-                    )}
-                    {totalQuestions > 0 && (
-                      <button type="button" className="btn-secondary sw-to-questions" onClick={() => setTab("questions")}>
-                        Ir para as questões
-                      </button>
-                    )}
-                  </div>
-                </header>
-                <div className="sw-lesson-view__body">
-                  {lessonReady ? (
-                    <LessonReader
-                      key={lesson.id}
-                      lessonId={lesson.id}
-                      title={lesson.title}
-                      content={lesson.content_markdown}
-                      readingPoint={reading[lesson.id]}
-                      onPage={(page, pages) => rememberPage(lesson.id, page, pages)}
-                      highlightsKeyPrefix={highlightsKeyPrefix}
-                    />
-                  ) : (
-                    waiting
-                  )}
-                </div>
-              </>
+              lessonReady ? (
+                <LessonReader
+                  key={lesson.id}
+                  lessonId={lesson.id}
+                  title={lesson.title}
+                  eyebrow={current.tag || `Aula ${lessonNumber}`}
+                  content={lesson.content_markdown}
+                  readingPoint={reading[lesson.id]}
+                  onProgress={(point) => rememberReading(lesson.id, point)}
+                  highlightsKeyPrefix={highlightsKeyPrefix}
+                  actions={
+                    <>
+                      {completed && <span className="sw-done">✓ Aula concluída</span>}
+                      {lesson.questions.length === 0 && (
+                        <button type="button" className={completed ? "btn-secondary" : "btn-primary"} onClick={() => onComplete(lesson.id, !completed)}>
+                          <CheckIcon size={16} />
+                          {completed ? "Concluída" : "Marcar aula como lida"}
+                        </button>
+                      )}
+                      {totalQuestions > 0 && (
+                        <button type="button" className="btn-secondary sw-to-questions" onClick={() => setTab("questions")}>
+                          Ir para as questões
+                        </button>
+                      )}
+                    </>
+                  }
+                />
+              ) : (
+                <div className="sw-lesson-view__body">{waiting}</div>
+              )
             ) : (
               <p className="sw-empty">Esta disciplina ainda não tem aulas publicadas.</p>
             )}

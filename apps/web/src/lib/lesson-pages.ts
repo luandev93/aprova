@@ -1,82 +1,167 @@
 /**
- * Divide a teoria de uma aula em páginas e guarda onde o aluno parou.
+ * Divide a teoria de uma aula em SEÇÕES (uma por vez na tela) e guarda onde o
+ * aluno parou e o que já leu.
  *
- * As páginas são cortadas só entre blocos (separados por linha em branco) e,
- * de preferência, antes de um título, para nunca partir um parágrafo, lista
- * ou tabela no meio. A divisão é determinística: o mesmo texto sempre rende as
- * mesmas páginas, então "página 3" continua sendo a mesma página ao voltar.
+ * Uma seção começa num título da aula e vai até o próximo. Seção muito curta
+ * se junta à seguinte (não vira tela de uma linha); seção muito longa é
+ * partida entre parágrafos. Nunca se corta no meio de um parágrafo, lista ou
+ * tabela. A divisão é determinística: o mesmo texto rende sempre as mesmas
+ * seções, então "seção 3" continua sendo a mesma ao voltar.
  */
 
-/** Tamanho-alvo de uma página, em caracteres (≈ 1 a 2 telas). */
-export const PAGE_TARGET = 6000;
-/** Nunca passa disso sem cortar (corta no próximo limite de bloco). */
-export const PAGE_MAX = 10000;
+/** Tamanho-alvo de uma seção, em caracteres (≈ 1 a 2 telas de leitura). */
+export const SECTION_TARGET = 2200;
+/** Passando disso, parte a seção no próximo limite de parágrafo. */
+export const SECTION_MAX = 3600;
+/** Velocidade de leitura usada na estimativa de minutos (caracteres por minuto). */
+const CHARS_PER_MINUTE = 1100;
 
-export type PageEntry = { title: string; level: number; page: number };
-export type PagedLesson = { pages: string[]; toc: PageEntry[] };
+export type Section = {
+  /** Título mostrado (o do primeiro título da seção). */
+  title: string;
+  /** Título do grupo (título de nível 1–3 a que a seção pertence). */
+  group: string;
+  /** Número do grupo, na ordem; seções vizinhas do mesmo grupo repetem o número. */
+  groupIndex: number;
+  /** Markdown da seção, sem o título principal (a tela o mostra como cabeçalho). */
+  body: string;
+  chars: number;
+  minutes: number;
+  /** Continuação de uma seção partida por tamanho ("… (cont.)"). */
+  cont: boolean;
+};
 
 const HEADING = /^\s{0,3}(#{1,6})\s+(.*\S)\s*$/;
 
 function headingOf(block: string): { level: number; title: string } | null {
-  const first = block.split("\n", 1)[0];
-  const m = HEADING.exec(first);
-  return m ? { level: m[1].length, title: m[2].replace(/[*_`]/g, "").trim() } : null;
+  const m = HEADING.exec(block);
+  return m ? { level: m[1].length, title: clean(m[2]) } : null;
 }
 
-export function paginateLesson(
+/**
+ * Blocos de texto, com cada título como bloco próprio. O material às vezes
+ * escreve "#### Título" e o texto na linha seguinte, sem linha em branco.
+ */
+function toBlocks(content: string): string[] {
+  const out: string[] = [];
+  for (const chunk of content.split(/\n\s*\n/)) {
+    let pending: string[] = [];
+    const flush = () => {
+      if (pending.length) out.push(pending.join("\n"));
+      pending = [];
+    };
+    for (const line of chunk.split("\n")) {
+      if (!line.trim()) continue;
+      if (HEADING.test(line)) {
+        flush();
+        out.push(line.trim());
+      } else pending.push(line);
+    }
+    flush();
+  }
+  return out;
+}
+
+function clean(text: string): string {
+  return text.replace(/[*_`]/g, "").trim();
+}
+
+type Draft = { title: string; group: string; groupIndex: number; blocks: string[]; size: number; cont: boolean };
+
+export function sectionize(
   content: string,
-  { title, target = PAGE_TARGET, max = PAGE_MAX }: { title?: string; target?: number; max?: number } = {},
-): PagedLesson {
-  const blocks = content.split(/\n\s*\n/).filter((b) => b.trim().length > 0);
-  if (blocks.length === 0) return { pages: [content], toc: [] };
+  { title, target = SECTION_TARGET, max = SECTION_MAX }: { title?: string; target?: number; max?: number } = {},
+): Section[] {
+  const blocks = toBlocks(content);
+  const drafts: Draft[] = [];
+  let group = "Introdução";
+  let groupIndex = 0;
+  let current = null as Draft | null;
+  let skippedLessonTitle = false;
 
-  const pages: string[][] = [[]];
-  const sizes: number[] = [0];
-  const toc: PageEntry[] = [];
-
-  const startNewPage = () => {
-    pages.push([]);
-    sizes.push(0);
+  const open = (sectionTitle: string, cont: boolean): Draft => {
+    const draft: Draft = { title: sectionTitle, group, groupIndex, blocks: [], size: 0, cont };
+    drafts.push(draft);
+    return draft;
   };
 
-  blocks.forEach((block) => {
+  for (const block of blocks) {
     const heading = headingOf(block);
-    const current = pages.length - 1;
-    const size = sizes[current];
-    // Título: corta antes dele quando a página já tem corpo suficiente. Títulos
-    // mais altos (nível 3) cortam mais cedo que os mais baixos (4 e 5).
-    if (heading && size > 0) {
-      const threshold = heading.level <= 3 ? target * 0.55 : heading.level === 4 ? target * 0.8 : target;
-      if (size >= threshold) startNewPage();
-    }
-    // Sem título à vista: só corta no limite máximo.
-    else if (size > 0 && size + block.length > max) {
-      startNewPage();
-    }
-    const at = pages.length - 1;
-    pages[at].push(block);
-    sizes[at] += block.length + 2;
-    // O título da aula, repetido como 1º cabeçalho, já aparece acima do texto: fora do sumário.
-    if (heading && heading.level <= 4 && heading.title !== title) toc.push({ title: heading.title, level: heading.level, page: at });
-  });
 
-  // Título órfão no fim de uma página passa para a seguinte.
-  for (let p = 0; p < pages.length - 1; p += 1) {
-    const last = pages[p][pages[p].length - 1];
-    if (pages[p].length > 1 && headingOf(last)) {
-      const moved = pages[p].pop() as string;
-      pages[p + 1].unshift(moved);
-      const entry = toc.find((e) => e.page === p && e.title === headingOf(moved)?.title);
-      if (entry) entry.page = p + 1;
+    // O título da aula, repetido como 1º cabeçalho, já está no seletor: fora.
+    if (heading && !skippedLessonTitle && !current && title && heading.title === clean(title)) {
+      skippedLessonTitle = true;
+      continue;
     }
+
+    if (heading && heading.level <= 5) {
+      const threshold = heading.level <= 3 ? 500 : heading.level === 4 ? target * 0.7 : target;
+      if (!current || current.size >= threshold) {
+        if (heading.level <= 3) {
+          if (current) groupIndex += 1;
+          group = heading.title;
+        }
+        current = open(heading.title, false);
+      }
+      current.blocks.push(block);
+      continue;
+    }
+
+    let draft: Draft = current ?? (current = open(title ? clean(title) : "Introdução", false));
+    if (draft.size > 0 && draft.size + block.length > max) {
+      // Partir por tamanho. Um título que ficou no fim da seção vai para a nova.
+      const last = draft.blocks[draft.blocks.length - 1];
+      const orphan = draft.blocks.length > 1 && headingOf(last) ? draft.blocks.pop() : undefined;
+      const orphanHeading = orphan ? headingOf(orphan) : null;
+      draft = open(orphanHeading ? orphanHeading.title : draft.title, !orphanHeading);
+      current = draft;
+      if (orphan) draft.blocks.push(orphan);
+    }
+    draft.blocks.push(block);
+    draft.size += block.length;
   }
 
-  return { pages: pages.map((blocksOfPage) => blocksOfPage.join("\n\n")), toc };
+  // Última seção sem corpo (só um título): anexa à anterior.
+  if (drafts.length > 1 && drafts[drafts.length - 1].size === 0) {
+    const tail = drafts.pop() as Draft;
+    drafts[drafts.length - 1].blocks.push(...tail.blocks);
+  }
+  if (drafts.length === 0) drafts.push({ title: title ? clean(title) : "Aula", group, groupIndex: 0, blocks: [], size: 0, cont: false });
+
+  return drafts.map((draft) => {
+    // O título principal vira cabeçalho da tela: sai do corpo.
+    const first = draft.blocks[0];
+    const firstHeading = first ? headingOf(first) : null;
+    const rest = firstHeading && firstHeading.title === draft.title && !draft.cont ? draft.blocks.slice(1) : draft.blocks;
+    const body = rest.join("\n\n");
+    return {
+      title: draft.cont ? `${draft.title} (cont.)` : draft.title,
+      group: draft.group,
+      groupIndex: draft.groupIndex,
+      body,
+      chars: body.length,
+      minutes: Math.max(1, Math.round(body.length / CHARS_PER_MINUTE)),
+      cont: draft.cont,
+    };
+  });
 }
 
-// ---- onde o aluno parou ----------------------------------------------------
+/** Grupos do trilho: seções consecutivas do mesmo grupo. */
+export type RailGroup = { index: number; title: string; sections: number[] };
 
-export type ReadingPoint = { page: number; total: number };
+export function groupSections(sections: Section[]): RailGroup[] {
+  const groups: RailGroup[] = [];
+  sections.forEach((section, position) => {
+    const last = groups[groups.length - 1];
+    if (last && last.index === section.groupIndex) last.sections.push(position);
+    else groups.push({ index: section.groupIndex, title: section.group, sections: [position] });
+  });
+  return groups;
+}
+
+// ---- onde o aluno parou e o que já leu --------------------------------------
+
+export type ReadingPoint = { section: number; total: number; read: number[] };
 export type ReadingMap = Record<string, ReadingPoint>;
 
 export function loadReading(key: string | undefined): ReadingMap {
@@ -88,9 +173,16 @@ export function loadReading(key: string | undefined): ReadingMap {
     if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return {};
     const out: ReadingMap = {};
     for (const [lessonId, value] of Object.entries(parsed as Record<string, unknown>)) {
-      const point = value as ReadingPoint;
-      if (point && Number.isInteger(point.page) && Number.isInteger(point.total) && point.page >= 0 && point.total >= 1) {
-        out[lessonId] = { page: point.page, total: point.total };
+      const point = value as Partial<ReadingPoint> | null;
+      if (
+        point && Number.isInteger(point.section) && Number.isInteger(point.total) &&
+        (point.section as number) >= 0 && (point.total as number) >= 1 && Array.isArray(point.read)
+      ) {
+        out[lessonId] = {
+          section: point.section as number,
+          total: point.total as number,
+          read: point.read.filter((n): n is number => Number.isInteger(n) && n >= 0),
+        };
       }
     }
     return out;
@@ -104,12 +196,17 @@ export function saveReading(key: string | undefined, map: ReadingMap): void {
   try {
     window.localStorage.setItem(key, JSON.stringify(map));
   } catch {
-    // Sem armazenamento: a página só é lembrada até fechar.
+    // Sem armazenamento: o ponto só é lembrado até fechar a página.
   }
 }
 
-/** Página a abrir: a guardada, limitada ao total atual (o texto pode ter mudado). */
-export function resumePage(point: ReadingPoint | undefined, total: number): number {
+/** Seção a abrir: a guardada, limitada ao total atual (o texto pode ter mudado). */
+export function resumeSection(point: ReadingPoint | undefined, total: number): number {
   if (!point) return 0;
-  return Math.min(Math.max(0, point.page), Math.max(0, total - 1));
+  return Math.min(Math.max(0, point.section), Math.max(0, total - 1));
+}
+
+/** Seções lidas que ainda existem no texto atual. */
+export function readSet(point: ReadingPoint | undefined, total: number): Set<number> {
+  return new Set((point?.read ?? []).filter((n) => n < total));
 }
