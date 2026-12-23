@@ -203,4 +203,22 @@ await test("seleção dentro de um cartão de questão não mostra a barra; fora
   assert.ok(document.querySelector(".hl-toolbar"), "fora do cartão a barra aparece");
 });
 
+await test("barra de cores: acima do trecho no computador; abaixo das alças no toque (não briga com o menu nativo)", async () => {
+  const run = async () => {
+    await mount({ storageKey: "aula-pos", contentKey: "pos:1" }, body());
+    select(para(0), 2, 22);
+    await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
+    await settle();
+    return parseFloat(document.querySelector(".hl-toolbar").style.top);
+  };
+  window.matchMedia = () => ({ matches: false });
+  assert.equal(await run(), 200 - 52, "computador: 52 px acima do trecho (topo = 200)");
+  window.matchMedia = (q) => ({ matches: q.includes("coarse") });
+  window.innerHeight = 800;
+  assert.equal(await run(), 220 + 44, "toque: 44 px abaixo do trecho (fim = 220), longe do menu nativo que fica em cima");
+  window.innerHeight = 250;
+  assert.ok((await run()) < 200, "toque sem espaço embaixo: sobe para bem acima do menu nativo");
+  delete window.matchMedia;
+});
+
 console.log(`${passed} highlight scenarios passed; no production service or database accessed.`);
