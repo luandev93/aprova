@@ -4,6 +4,8 @@ import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as R
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
+import { ReadingHighlights } from "@/components/reading-highlights";
+import { highlightsStorageKey } from "@/lib/highlights";
 import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
 
 type Subject = StudyCourse["subjects"][number];
@@ -84,6 +86,7 @@ export function StudyWorkspace({
   hideAnswered,
   resetVersions,
   layoutKey,
+  highlightsKeyPrefix,
   onSelectSubject,
   onSelectLesson,
   onHideAnsweredChange,
@@ -105,6 +108,8 @@ export function StudyWorkspace({
   resetVersions: Record<string, number>;
   /** Chave do localStorage onde o layout das janelas é lembrado. */
   layoutKey?: string;
+  /** Prefixo da chave do localStorage das marcações de texto (uma por aula). */
+  highlightsKeyPrefix?: string;
   onSelectSubject: (subjectId: string) => void;
   onSelectLesson: (lessonId: string) => void;
   onHideAnsweredChange: (hide: boolean) => void;
@@ -419,7 +424,17 @@ export function StudyWorkspace({
                   </div>
                 </header>
                 <div className="sw-lesson-view__body">
-                  {lessonReady ? <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} /> : waiting}
+                  {lessonReady ? (
+                    <ReadingHighlights
+                      key={lesson.id}
+                      storageKey={highlightsKeyPrefix ? highlightsStorageKey(highlightsKeyPrefix, lesson.id) : undefined}
+                      contentKey={`${lesson.id}:${lesson.content_markdown.length}`}
+                    >
+                      <LessonMarkdown content={lesson.content_markdown} skipLeadingTitle={lesson.title} />
+                    </ReadingHighlights>
+                  ) : (
+                    waiting
+                  )}
                 </div>
               </>
             ) : (
