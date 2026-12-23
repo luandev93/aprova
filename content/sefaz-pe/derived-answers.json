@@ -1,7 +1,3647 @@
 {
- "total": 631,
- "note": "Gabaritos extraídos do comentário da própria questão (não vieram de uma linha Gabarito). Revisar antes de publicar.",
+ "total": 1252,
+ "note": "Gabaritos que NÃO vieram de uma linha Gabarito do material: extraídos do comentário da própria questão ou propostos por IA (origem ia_dupla_resolucao). Revisar antes de publicar.",
  "items": [
+  {
+   "subject": "Contabilidade de Custos",
+   "lesson": "Aula 05 — Margem de Contribuição, Ponto de Equilíbrio e Alavancagem",
+   "num": 17,
+   "label": "FBC/Exame Suficiência/CFC/2017.2",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "02:06:c14:17:120"
+  },
+  {
+   "subject": "Contabilidade de Custos",
+   "lesson": "Aula 05 — Margem de Contribuição, Ponto de Equilíbrio e Alavancagem",
+   "num": 2,
+   "label": "VUNESP/CM SOB/CONTADOR/2023",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "02:06:c15:2:131"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 08 — Demonstração das Mutações do Patrimônio Líquido (DMPL)",
+   "num": 37,
+   "label": "FBC/Exame de Suficiência CFC/Bacharel/2014.1",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "03:09:1:37:37"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 10 — Demonstração dos Fluxos de Caixa (DFC)",
+   "num": 34,
+   "label": "FCC/Auditor/SEFIN-RO/2010",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "03:11:1:34:37"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 15 — Tópicos Selecionados da Lei 6.404/76",
+   "num": 2,
+   "label": "FCC/Agente Fiscal de Rendas/ICMS SP/2009",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "03:16:1:2:2"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 15 — Tópicos Selecionados da Lei 6.404/76",
+   "num": 5,
+   "label": "FUNDATEC/Auditor do Estado/CAGE-RS/Reaplicação/2014",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "03:16:1:5:4"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 15 — Tópicos Selecionados da Lei 6.404/76",
+   "num": 14,
+   "label": "FCC/Analista/TCE-AM/2008/Adaptada",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "03:16:1:14:7"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 15 — Tópicos Selecionados da Lei 6.404/76",
+   "num": 16,
+   "label": "FGV/Auditor da Receita Estadual/SEFAZ-AP/2010",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "03:16:1:16:8"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 15 — Tópicos Selecionados da Lei 6.404/76",
+   "num": 17,
+   "label": "CESGRANRIO/Profissional Básico/Ciências Contábeis/BNDES/2009",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "03:16:1:17:9"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 16 — CPC 16: Estoques",
+   "num": 42,
+   "label": "FBC/Exame CFC/Técnico/2013.1",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "03:17:1:42:42"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 16 — CPC 16: Estoques",
+   "num": 45,
+   "label": "FBC/Exame CFC/Técnico/2012.2",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "03:17:1:45:45"
+  },
+  {
+   "subject": "Contabilidade Geral — Prof. Gilmar Possati",
+   "lesson": "Aula 18 — CPC 04: Ativo Intangível",
+   "num": 46,
+   "label": "ESAF/Analista de Finanças e Controle/Contábil/STN/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "03:19:1:46:45"
+  },
+  {
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 01 — Princípios Orçamentários e Receita Pública",
+   "num": 37,
+   "label": "FCC/Técnico/TRF4/2010",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "05:02:2:37:37"
+  },
+  {
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 07 — Balanço Orçamentário: Estrutura e Elaboração",
+   "num": 8,
+   "label": "FGV/Auditor/MPE-AL/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "05:08:1:8:8"
+  },
+  {
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 09 — Balanço Patrimonial do Setor Público",
+   "num": 38,
+   "label": "CESPE/Especialista/ANTT/2013",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "05:10:1:38:38"
+  },
+  {
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 10 — Demonstração das Variações Patrimoniais",
+   "num": 21,
+   "label": "FCC/Analista/TRE-PR/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "05:11:1:21:21"
+  },
+  {
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 10 — Demonstração das Variações Patrimoniais",
+   "num": 22,
+   "label": "FCC/Especialista/ARTESP/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "05:11:1:22:22"
+  },
+  {
+   "subject": "Contabilidade Pública",
+   "lesson": "Aula 13 — NBC TSP: Estrutura Conceitual",
+   "num": 56,
+   "label": "CESPE/Assistente/FUNPRESP/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "05:14:c2:56:126"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 1,
+   "label": "FCC – Prefeitura de São José do Rio Preto - SP/2021",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:1:1"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 2,
+   "label": "FCC – MANAUSPREV/2021",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:2:2"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 3,
+   "label": "FCC – AL AP/2020",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:3:3"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 4,
+   "label": "FCC – AL AP/2020",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 5,
+   "label": "FCC – SPPREV/ 2019",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:5:5"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 6,
+   "label": "FCC – Câmara de Fortaleza - CE/2019",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 7,
+   "label": "FCC – SANASA/2019",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 8,
+   "label": "FCC – Prefeitura de Manaus - AM/2019",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 9,
+   "label": "FCC – Prefeitura de Recife - PE/2019",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:9:9"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 10,
+   "label": "FCC – Prefeitura de São José do Rio Preto - SP/2019",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:10:10"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 11,
+   "label": "FCC – RIOPRETOPREV/2019",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:11:11"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 12,
+   "label": "FCC – Prefeitura de Recife - PE/2019",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 13,
+   "label": "FCC – AGED MA/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:13:13"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 14,
+   "label": "FCC – AGED MA/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 15,
+   "label": "FCC – PGE TO/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:15:15"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 17,
+   "label": "FCC – TRT 21ª Região - RN/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 18,
+   "label": "FCC – PC AP/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 19,
+   "label": "FCC – TRE PR/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:19:19"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 20,
+   "label": "FCC – TRE PR/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:20:20"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 21,
+   "label": "FCC – TRT MS/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:21:21"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 22,
+   "label": "FCC – TRT 11/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:22:22"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 23,
+   "label": "FCC – TRE SP/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:23:23"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 24,
+   "label": "FCC – TRT 23ª Região/2016",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 25,
+   "label": "FCC – TRT 23ª Região/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:25:25"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 26,
+   "label": "FCC – Manausprev/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:26:26"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 27,
+   "label": "FCC – TCE CE/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:27:27"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 28,
+   "label": "FCC – MPE PB/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:28:28"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 29,
+   "label": "FCC – MPE PB/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 30,
+   "label": "FCC – TRT 3ª Região/2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 32,
+   "label": "FCC – TRE RR/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:32:32"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 33,
+   "label": "FCC – CNMP/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:33:33"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 35,
+   "label": "FCC – TRE RR/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:35:35"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 36,
+   "label": "FCC – Copergás/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:36:36"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 37,
+   "label": "FCC – Copergás/2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:37:37"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 38,
+   "label": "FCC – Copergás/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:38:38"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 39,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:39:39"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 40,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:40:40"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 41,
+   "label": "FCC – TRT 1/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:41:41"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 42,
+   "label": "FCC – TRT 20/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:42:42"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 43,
+   "label": "FCC – TRT 9/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:43:43"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 44,
+   "label": "FCC – TRT 9/2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:44:44"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 45,
+   "label": "FCC – TRE SE/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:45:45"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 47,
+   "label": "FCC – TRT 19/2014",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:47:47"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 48,
+   "label": "FCC – TRE RO/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:48:48"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 49,
+   "label": "FCC – TRT 1/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:01:c1:49:49"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 50,
+   "label": "FCC – TRF 5/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:50:50"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 00 — Regime Jurídico Administrativo: Princípios Expressos e Implícitos",
+   "num": 51,
+   "label": "FCC – MPE MA/2013",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:01:c1:51:51"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 1,
+   "label": "FCC – TJ SC/2021",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:1:1"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 4,
+   "label": "FCC – TRT PE/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 5,
+   "label": "FCC – ALESE/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:5:5"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 6,
+   "label": "FCC – AGED MA/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 7,
+   "label": "FCC – ALESE/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 8,
+   "label": "FCC – DPE AM/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 9,
+   "label": "FCC – TRT SP/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:9:9"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 10,
+   "label": "FCC – ALESE/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:10:10"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 11,
+   "label": "FCC – DPE AM/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:11:11"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 12,
+   "label": "FCC – DPE RS/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 14,
+   "label": "FCC – TRT PE/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 15,
+   "label": "FCC – TRF 5ª REGIÃO/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:15:15"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 17,
+   "label": "FCC – TRF 5ª REGIÃO/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 18,
+   "label": "FCC – DPE RS/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 20,
+   "label": "FCC – TRE PR/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:20:20"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 22,
+   "label": "FCC – ARTESP/2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:22:22"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 23,
+   "label": "FCC – TRT 24ª Região (MS)/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:23:23"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 24,
+   "label": "FCC – TRT 24ª Região (MS)/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 25,
+   "label": "FCC – TRT 11ª Região (AM e RR)/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:25:25"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 26,
+   "label": "FCC – TRE SP/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:26:26"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 27,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:27:27"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 28,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:28:28"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 29,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 30,
+   "label": "FCC – TRT 23/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:02:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 01 — Organização Administrativa: Direta, Indireta e Autarquias",
+   "num": 32,
+   "label": "FCC – TRT 3ª Região/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:02:c1:32:32"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 3,
+   "label": "FCC – PGE TO/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:3:3"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 4,
+   "label": "FCC – DPE AM/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 5,
+   "label": "FCC – TRT PE/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:5:5"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 6,
+   "label": "FCC – ALESE/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 7,
+   "label": "FCC – ALESE/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 8,
+   "label": "FCC – TRT SP/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 10,
+   "label": "FCC – DETRAN MA/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:10:10"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 12,
+   "label": "FCC – DPE RS/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 14,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 15,
+   "label": "FCC – Prefeitura de Teresina - PI/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:15:15"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 16,
+   "label": "FCC – TRF 1/2011",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:16:16"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 17,
+   "label": "FCC – TCE AP/2012",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 18,
+   "label": "FCC – TCE AP/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 22,
+   "label": "FCC – TST/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:22:22"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 23,
+   "label": "FCC – TRT 6/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:23:23"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 24,
+   "label": "FCC – TRT 1/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 26,
+   "label": "FCC – TRT 1/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:26:26"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 27,
+   "label": "FCC – TRF 2/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:27:27"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 28,
+   "label": "FCC – TRE RO/2013",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:28:28"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 29,
+   "label": "FCC – DPE RS/2013",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 30,
+   "label": "FCC – DPE RS/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 31,
+   "label": "FCC – DPE RS/2013",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:31:31"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 32,
+   "label": "FCC – DP AM/2013",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:32:32"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 33,
+   "label": "FCC – DPE SP/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:03:c1:33:33"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 02 — Empresas Públicas, Sociedades de Economia Mista e Fundações",
+   "num": 34,
+   "label": "FCC – DPE PR/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:03:c1:34:34"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 1,
+   "label": "FCC – TJ SC/2021",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:1:1"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 2,
+   "label": "FCC – PGE GO/2021",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:2:2"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 4,
+   "label": "FCC – SEFAZ GO/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 5,
+   "label": "FCC – TRT SP/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:5:5"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 7,
+   "label": "FCC – DPE RS/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 8,
+   "label": "FCC – TRT PE/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 9,
+   "label": "FCC – ALESE/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:9:9"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 10,
+   "label": "FCC – ALESE/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:10:10"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 12,
+   "label": "FCC – SEGEP MA/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 13,
+   "label": "FCC – SEGEP MA/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:13:13"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 14,
+   "label": "FCC – SEGEP MA/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 16,
+   "label": "FCC – TRT RN/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:16:16"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 17,
+   "label": "FCC – TRT RN/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 18,
+   "label": "FCC – TRF 5ª REGIÃO/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 19,
+   "label": "FCC – TRF 5ª REGIÃO/2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:19:19"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 20,
+   "label": "FCC – TRF 5ª REGIÃO/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:20:20"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 21,
+   "label": "FCC – TST/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:21:21"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 22,
+   "label": "FCC – FUNAPE/2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:22:22"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 24,
+   "label": "FCC – TRE SP/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 25,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:25:25"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 26,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:26:26"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 27,
+   "label": "FCC – Prefeitura de Teresina - PI/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:27:27"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 29,
+   "label": "FCC – TRT 23/2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 30,
+   "label": "FCC – TRE RR/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 31,
+   "label": "FCC – TRE RR/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:31:31"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 32,
+   "label": "FCC – TRT 6/2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:32:32"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 33,
+   "label": "FCC – CNMP/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:33:33"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 34,
+   "label": "FCC – TRT 9/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:34:34"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 35,
+   "label": "FCC – TRT 9/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:35:35"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 36,
+   "label": "FCC – TRE SE/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:36:36"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 37,
+   "label": "FCC – Manausprev/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:37:37"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 38,
+   "label": "FCC – INSS/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:38:38"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 40,
+   "label": "FCC – TRT 6/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:40:40"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 41,
+   "label": "FCC – TRT 6/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:41:41"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 42,
+   "label": "FCC – TRT 6/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:42:42"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 43,
+   "label": "FCC – TRT 5/2013",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:43:43"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 44,
+   "label": "FCC – TRT 19/2014",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:44:44"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 47,
+   "label": "FCC – TRE SP/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:47:47"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 48,
+   "label": "FCC – TST/2012",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:48:48"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 49,
+   "label": "FCC – TRT 1/2013",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:05:c1:49:49"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 50,
+   "label": "FCC – TRF 5/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:50:50"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 04 — Deveres e Poderes Administrativos",
+   "num": 52,
+   "label": "FCC – TST/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:05:c1:52:52"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 1,
+   "label": "FCC – TRT SP/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:1:1"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 2,
+   "label": "FCC – TRT SP/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:2:2"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 3,
+   "label": "FCC – DPE AM/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:3:3"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 4,
+   "label": "FCC – TRT PE/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 6,
+   "label": "FCC – DPE AM/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 7,
+   "label": "FCC – DPE AM/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 8,
+   "label": "FCC – SEFAZ SC/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 11,
+   "label": "FCC – CLDF/2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:11:11"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 12,
+   "label": "FCC – CLDF/2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 15,
+   "label": "FCC – TRF - 5ª REGIÃO/2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:15:15"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 16,
+   "label": "FCC – TRF - 5ª REGIÃO/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:16:16"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 17,
+   "label": "FCC – PROCON MA/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 18,
+   "label": "FCC – DPE RS/2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 20,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:20:20"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 21,
+   "label": "FCC – SEFAZ MA/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:21:21"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 24,
+   "label": "FCC – TRT-23/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 28,
+   "label": "FCC – TRT-2/2014",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:28:28"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 29,
+   "label": "FCC – TRT6/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 30,
+   "label": "FCC – TRT 6/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 31,
+   "label": "FCC – TRT 6/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:31:31"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 32,
+   "label": "FCC – TRT 1/2013",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:32:32"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 33,
+   "label": "FCC – TRT 4/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:33:33"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 34,
+   "label": "FCC – TRT 5/2013",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:34:34"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 35,
+   "label": "FCC – TRT 6/2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:10:c1:35:35"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 09 — Serviços Públicos: Concessão e Regime Jurídico",
+   "num": 36,
+   "label": "FCC – DPE RS/2013",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:10:c1:36:36"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 2,
+   "label": "FCC – MPE PE/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:2:2"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 3,
+   "label": "FCC – SEAD AP/2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:3:3"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 7,
+   "label": "FCC – Prefeitura de Macapá AP/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 10,
+   "label": "FCC – TRT 15ª Região – Campinas/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:10:10"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 11,
+   "label": "FCC – TRT 6ª Região (PE)/2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:11:11"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 13,
+   "label": "FCC – TRE PR/2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:13:13"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 14,
+   "label": "FCC – FUNAPE/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 17,
+   "label": "FCC – TRE SP/2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 18,
+   "label": "FCC – TRT 23/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 19,
+   "label": "FCC – SEFAZ-MA/2016",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:19:19"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 20,
+   "label": "FCC – SEFAZ-MA/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:20:20"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 21,
+   "label": "FCC – TRT 23/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:21:21"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 22,
+   "label": "FCC – TRE-RR/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:22:22"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 23,
+   "label": "FCC – TRT 3/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:23:23"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 24,
+   "label": "FCC – TRT 9/2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 25,
+   "label": "FCC – TRF 2/2007",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:25:25"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 26,
+   "label": "FCC – BACEN/2006",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:26:26"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 27,
+   "label": "FCC – TCE-SP/2005",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:27:27"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 28,
+   "label": "FCC – TCE-SP/2005",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:28:28"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 29,
+   "label": "FCC – TCE-AP/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 30,
+   "label": "FCC – TRT-6/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 32,
+   "label": "FCC – PMSP/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:32:32"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 33,
+   "label": "FCC – TCE-PR/2011",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:33:33"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 34,
+   "label": "FCC – TCE-PR/2011",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:34:34"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 36,
+   "label": "FCC – TCE-SP/2011",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:36:36"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 37,
+   "label": "FCC – TCE-SP/2011",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:37:37"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 38,
+   "label": "FCC – TCE-AP/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:38:38"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 39,
+   "label": "FCC – TCE-SP/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:39:39"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 40,
+   "label": "FCC – TCE-PR/2011",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:40:40"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 41,
+   "label": "FCC – TCE-AP/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:41:41"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 42,
+   "label": "FCC – TCE-PR/2011",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:11:c1:42:42"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 43,
+   "label": "FCC – TCE-AP/2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:43:43"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 44,
+   "label": "FCC – TCE-PR/2011",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:44:44"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 10 — Controle da Administração Pública: Legislativo e Judicial",
+   "num": 45,
+   "label": "FCC – TCE-PR/2011",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:11:c1:45:45"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 1,
+   "label": "FCC – DPE-RS/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:1:1"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 5,
+   "label": "FCC – TRT-23ª REGIÃO (MT)/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:5:5"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 6,
+   "label": "FCC – TCE-AM/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 7,
+   "label": "FCC – TJ-AL/2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:13:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 9,
+   "label": "FCC – TJ-SC/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:9:9"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 11,
+   "label": "FCC – TCE-CE/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:11:11"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 12,
+   "label": "FCC – SEFAZ-PI/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:13:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 13,
+   "label": "FCC – TCM-GO/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:13:13"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 16,
+   "label": "FCC – TCE-PI/2014",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:16:16"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 17,
+   "label": "FCC – TCE-PI/2014",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:13:c1:17:17"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 18,
+   "label": "FCC – AL-PE/2014",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:18:18"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 20,
+   "label": "FCC – TCE-CE/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:20:20"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 21,
+   "label": "FCC – Prefeitura de Recife-PE/2014",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:21:21"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 22,
+   "label": "FCC – TRF 2/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:22:22"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 24,
+   "label": "FCC – TRE SP/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:24:24"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 25,
+   "label": "FCC – DPE RS/2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:13:c1:25:25"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 26,
+   "label": "FCC – TCE-RO/2010",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:26:26"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 27,
+   "label": "FCC – TRF 2/2007",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:13:c1:27:27"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 28,
+   "label": "FCC – TRF 2/2007",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:28:28"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 29,
+   "label": "FCC – BACEN/2006",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:29:29"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 30,
+   "label": "FCC – TRT1/2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:13:c1:30:30"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 12 — Bens Públicos: Regime e Classificação",
+   "num": 31,
+   "label": "FCC – Administrativa/2003",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:13:c1:31:31"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 2,
+   "label": "FCC – PC-AP/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:2:2"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 3,
+   "label": "FCC – DPE-SC/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:3:3"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 4,
+   "label": "FCC – PGE-MT/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 5,
+   "label": "FCC – SEGEP-MA/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:5:5"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 6,
+   "label": "FCC – DPE-BA/2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 7,
+   "label": "FCC – Prefeitura de Teresina-PI/2016",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 8,
+   "label": "FCC – Prefeitura de Teresina-PI/2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 9,
+   "label": "FCC – Prefeitura de Teresina-PI/2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:14:c1:9:9"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 12,
+   "label": "FCC – DPE-SP/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 13,
+   "label": "FCC – DPE-MA/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:13:13"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 13 — Intervenção do Estado na Propriedade Privada",
+   "num": 14,
+   "label": "FCC – TCE-AM/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:14:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 1,
+   "label": "FCC – Prefeitura de São Luís/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c1:1:46"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 3,
+   "label": "FCC – TRT 14/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c1:3:48"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 2,
+   "label": "FGV – CGE PB/2024",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:2:50"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 3,
+   "label": "FGV – CVM/2024",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:3:51"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 4,
+   "label": "Cebraspe – ANAC/2024",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:4:52"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 5,
+   "label": "Cebraspe – Depen/2015",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:5:53"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 6,
+   "label": "Cebraspe – Depen/2015",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:6:54"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 8,
+   "label": "Cebraspe – Depen/2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:8:56"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 9,
+   "label": "Cebraspe – Depen/2015",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:9:57"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 10,
+   "label": "Cebraspe – Telebras/2015",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:10:58"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 11,
+   "label": "FGV – TCM SP/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:11:59"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 12,
+   "label": "FGV – ISS Niterói/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:12:60"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 13,
+   "label": "FGV – TJ PI/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:13:61"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 14,
+   "label": "MPE PR – MPE PR/2014",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:14:62"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 16,
+   "label": "PUC PR – PGE PR/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:16:64"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 17,
+   "label": "Fundatec – PGE RS/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:17:65"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 18,
+   "label": "FCC – MPE PE/2014",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:18:66"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 19,
+   "label": "MPE BA – MPE BA/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:19:67"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 20,
+   "label": "Vunesp – DPE MS/2014",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:17:c2:20:68"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 16 — Improbidade Administrativa e Lei Anticorrupção",
+   "num": 21,
+   "label": "FCC – TJ PE/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:17:c2:21:69"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 2,
+   "label": "FCC – ARTESP/2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:18:c1:2:2"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 3,
+   "label": "FCC – TJ-PI/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:3:3"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 4,
+   "label": "FCC – DPE-SP/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:4:4"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 6,
+   "label": "FCC – TJ-AL/2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:6:6"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 7,
+   "label": "FCC – TJ-SC/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:18:c1:7:7"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 8,
+   "label": "FCC – TCE-CE/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:18:c1:8:8"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 9,
+   "label": "FCC – SEFAZ-PE/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:9:9"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 10,
+   "label": "FCC – CNMP/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:10:10"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 11,
+   "label": "FCC – CNMP/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:11:11"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 12,
+   "label": "FCC – TCM-GO/2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:18:c1:12:12"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 13,
+   "label": "FCC – SEFAZ-PI/2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:13:13"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 14,
+   "label": "FCC – SEFAZ-SP/2013",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "06:18:c1:14:14"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 15,
+   "label": "FCC – TRT-6/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:18:c1:15:15"
+  },
+  {
+   "subject": "Direito Administrativo",
+   "lesson": "Aula 17 — Lei de Acesso à Informação: Lei 12.527/2011",
+   "num": 16,
+   "label": "FCC – TRT-6/2012",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "06:18:c1:16:16"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 3,
+   "label": "FCC - 2021 - MANAUSPREV - Procurador Autárquico",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:01:c1:3:3"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 8,
+   "label": "FCC - 2022 - TRT - 5ª Região - Analista Judiciário",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:01:c1:8:8"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 9,
+   "label": "FCC - 2022 - SEFAZ-AP - Fiscal da Receita Estadual",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:01:c1:9:9"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 11,
+   "label": "FCC - 2022 - TRT - 22ª Região - Técnico Judiciário",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:01:c1:11:11"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 14,
+   "label": "FCC - Prefeitura de Caruaru - PE - Procurador do Município- 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:01:c1:14:14"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 15,
+   "label": "FCC / PREFEITURA DE CARUARU-PE – 2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:01:c1:15:15"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 00 — Lei de Introdução às Normas do Direito Brasileiro",
+   "num": 16,
+   "label": "FCC / SEFAZ-SC – 2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:01:c1:16:16"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 4,
+   "label": "FCC - 2022 - TRT - 17ª Região - Analista Judiciário",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:4:4"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 5,
+   "label": "FCC - 2022 - TRT - 22ª Região - Analista Judiciário",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:5:5"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 7,
+   "label": "FCC - 2022 - TRIBUNAL REGIONAL DO TRABALHO DO PIAUÍ",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:7:7"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 9,
+   "label": "FCC - 2021 - TJ-SC - Técnico Judiciário Auxiliar",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:9:9"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 10,
+   "label": "FCC/ AFAP – 2019",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:10:10"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 14,
+   "label": "FCC/ PREFEITURA DE CARUARU - PE – 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:14:14"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 15,
+   "label": "FCC/ SEFAZ-SC – 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:15:15"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 16,
+   "label": "FCC/ TRT - 15ª REGIÃO – 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:16:16"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 17,
+   "label": "FCC/ TRT - 6ª REGIÃO – 2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:17:17"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 18,
+   "label": "FCC/ TRE-SP—2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:18:18"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 19,
+   "label": "FCC/TRT – 21ª REGIÃO – 2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:19:19"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 20,
+   "label": "FCC/ TST – 2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:20:20"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 21,
+   "label": "FCC/ FUNAPE – 2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:21:21"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 23,
+   "label": "FCC/ ARTESP – 2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:23:23"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 24,
+   "label": "FCC/ SEGEP-MA – 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:24:24"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 25,
+   "label": "FCC/ SEGEP-MA – 2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:25:25"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 28,
+   "label": "FCC/ PGE-MT – 2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c1:28:28"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 34,
+   "label": "FCC/ SEFAZ-PE – 2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c1:34:34"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 6,
+   "label": "FCC/ TRE-SP—2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c3:6:61"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 10,
+   "label": "FCC/ PREFEITURA DE TERESINA – PI – 2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c3:10:65"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 4,
+   "label": "FCC - 2022 - TRT - 17ª Região - Analista Judiciário",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c4:4:71"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 5,
+   "label": "FCC - 2022 - TRT - 22ª Região - Analista Judiciário",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:5:72"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 8,
+   "label": "FCC - 2021 - MANAUSPREV - Técnico Previdenciário Especialidade",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:8:74"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 10,
+   "label": "FCC/ AFAP – 2019",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:10:75"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 14,
+   "label": "FCC/ PREFEITURA DE CARUARU - PE – 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:14:79"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 15,
+   "label": "FCC/ SEFAZ-SC – 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:15:80"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 16,
+   "label": "FCC/ TRT - 15ª REGIÃO – 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:16:81"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 17,
+   "label": "FCC/ TRT - 6ª REGIÃO – 2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c4:17:82"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 18,
+   "label": "FCC/ TRE-SP—2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:18:83"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 19,
+   "label": "FCC/TRT – 21ª REGIÃO – 2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:19:84"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 20,
+   "label": "FCC/ TST – 2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:20:85"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 21,
+   "label": "FCC/ FUNAPE – 2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:21:86"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 23,
+   "label": "FCC/ ARTESP – 2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:23:88"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 24,
+   "label": "FCC/ SEGEP-MA – 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:24:89"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 25,
+   "label": "FCC/ SEGEP-MA – 2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:25:90"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 28,
+   "label": "FCC/ PGE-MT – 2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:28:93"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 30,
+   "label": "FCC/ TRT – 9° REGIÃO – 2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:02:c4:30:95"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 01 — Pessoas Naturais: Personalidade, Capacidade, Ausência, Domicílio e Direitos da Personalidade",
+   "num": 34,
+   "label": "FCC/ SEFAZ-PE – 2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:02:c4:34:99"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 2,
+   "label": "FCC - 2022 - TJ-CE - Oficial de Justiça",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:2:2"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 7,
+   "label": "FCC / SEAD-AP – 2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:7:7"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 8,
+   "label": "FCC / PREFEITURA DE CARUARU-PE – 2018",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:8:8"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 9,
+   "label": "FCC / ALESE – 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:05:2:9:9"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 10,
+   "label": "FCC / DPE-AP – 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:05:2:10:10"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 11,
+   "label": "FCC - ARTESP - Especialista em Regulação de Transporte III - Direito- 2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:05:2:11:11"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 14,
+   "label": "FCC / PROCON-MA – 2017",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:14:14"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 15,
+   "label": "FCC / TRE-PR – 2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:05:2:15:15"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 16,
+   "label": "FCC / SEGEP-MA – 2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:16:16"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 17,
+   "label": "FCC / DPE-BA – 2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:17:17"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 18,
+   "label": "FCC / PGE-MT – 2016",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:05:2:18:18"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 19,
+   "label": "FCC / TRT - 1ª REGIÃO – 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:19:19"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 22,
+   "label": "FCC / TRT - 23ª REGIÃO – 2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:2:22:22"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 23,
+   "label": "FCC / TRT - 3ª REGIÃO – 2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:05:2:23:23"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 24,
+   "label": "FCC / TRT - 3ª REGIÃO – 2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:3:24:19"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 26,
+   "label": "FCC / TCE-CE – 2015",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:3:26:21"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 2,
+   "label": "FCC - 2021 - TJ-SC - Técnico Judiciário Auxiliar",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:c1:2:2"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 1,
+   "label": "FCC - 2023 - TRT - 18ª Região (GO) - Analista Judiciário - Área Judiciária",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:c2:1:10"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 5,
+   "label": "FCC / PREFEITURA DE TERESINA-PI – 2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:c2:5:14"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 6,
+   "label": "FCC / TJ-PI – 2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:c2:6:15"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 04 — Fato Jurídico: Representação, Defeitos e Invalidade do Negócio",
+   "num": 5,
+   "label": "FCC - 2021 - TJ-SC - Técnico Judiciário Auxiliar",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:05:c4:5:45"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 08 — Responsabilidade Civil: Teoria Geral e Questões Comentadas",
+   "num": 52,
+   "label": "FCC - 2022 - TRT - 17ª Região (ES) - Analista Judiciário - Área Judiciária",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:09:c1:52:52"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 08 — Responsabilidade Civil: Teoria Geral e Questões Comentadas",
+   "num": 53,
+   "label": "FCC - 2022 - DETRAN-AP - Analista Jurídico em Trânsito",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:09:c1:53:53"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 08 — Responsabilidade Civil: Teoria Geral e Questões Comentadas",
+   "num": 56,
+   "label": "FCC - 2021 - TJ-SC - Técnico Judiciário Auxiliar",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:09:c1:56:56"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 08 — Responsabilidade Civil: Teoria Geral e Questões Comentadas",
+   "num": 57,
+   "label": "FCC - 2019 - SANASA Campinas - Analista Administrativo - Serviços Jurídicos",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:09:c1:57:57"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 10 — Superfície, Servidões, Usufruto e Direitos Reais de Garantia",
+   "num": 1,
+   "label": "FCC / PREFEITURA DE CARUARU-PE – 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:11:c1:1:32"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 10 — Superfície, Servidões, Usufruto e Direitos Reais de Garantia",
+   "num": 2,
+   "label": "FCC / PGE-TO – 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:11:c1:2:33"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 3,
+   "label": "FCC/ MPE-PB – 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:12:c1:3:7"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 4,
+   "label": "FCC/ MPE-PB – 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:12:c1:4:8"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 5,
+   "label": "FCC/ DPE-AP – 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:12:c1:5:9"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 7,
+   "label": "FCC/ DPE-SC – 2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:12:c1:7:11"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 8,
+   "label": "FCC/ TJ-SC – 2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:12:c1:8:12"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 9,
+   "label": "FCC/ DPE-ES – 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:12:c1:9:13"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 10,
+   "label": "FCC/ PREFEITURA DE SÃO LUIZ-MA – 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:12:c1:10:14"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 11,
+   "label": "FCC/ TJ-AL – 2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "07:12:c1:11:15"
+  },
+  {
+   "subject": "Direito Civil",
+   "lesson": "Aula 11 — Direito de Família: Casamento, Filiação, Alimentos, União Estável e Tutela",
+   "num": 13,
+   "label": "FCC/ MANAUSPREV – 2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "07:12:c1:13:17"
+  },
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 00 — Teoria da Constituição: Sentidos, Classificação, Aplicabilidade e Poder Constituinte",
@@ -248,6 +3888,16 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 02 — Direitos Individuais e Coletivos: Art. 5º, I a XXXI",
+   "num": 92,
+   "label": "FCC / AL-PB - 2013",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:03:1:92:92"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 02 — Direitos Individuais e Coletivos: Art. 5º, I a XXXI",
    "num": 93,
    "label": "FCC / TRF 2ª Região - 2012",
    "answer": "ERRADO",
@@ -419,6 +4069,16 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 02 — Direitos Individuais e Coletivos: Art. 5º, I a XXXI",
+   "num": 117,
+   "label": "FCC / TJ-SE - 2009",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:03:1:117:117"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 02 — Direitos Individuais e Coletivos: Art. 5º, I a XXXI",
    "num": 119,
    "label": "FCC / TRF 2ª Região - 2007",
    "answer": "CERTO",
@@ -509,11 +4169,41 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 12 — Poder Judiciário: Estrutura, Garantias, Tribunais e Precatórios",
+   "num": 95,
+   "label": "FCC / TRE-AL – 2010",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:13:1:95:95"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 12 — Poder Judiciário: Estrutura, Garantias, Tribunais e Precatórios",
    "num": 14,
    "label": "FCC/ TRF 3ª Região -2019",
    "answer": "C",
    "origin": "gabarito_so_pode",
    "key_hint": "08:13:c1:14:14"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 14 — Sistema Tributário Nacional: Tributos, Princípios e Imunidades",
+   "num": 10,
+   "label": "FCC / ARCE – 2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:15:1:10:10"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 14 — Sistema Tributário Nacional: Tributos, Princípios e Imunidades",
+   "num": 11,
+   "label": "FCC / ALEPE – 2014",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:15:c1:11:11"
   },
   {
    "subject": "Direito Constitucional",
@@ -577,6 +4267,26 @@
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "08:16:1:26:26"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 17 — Ordem Social: Seguridade, Educação e Meio Ambiente",
+   "num": 56,
+   "label": "FCC / TRT 19ª Região – 2011",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:18:1:56:56"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 8,
+   "label": "FCC / AL-PB – 2013",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:19:1:8:8"
   },
   {
    "subject": "Direito Constitucional",
@@ -725,6 +4435,16 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 31,
+   "label": "FCC / MPE-PE – 2006",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:19:1:31:31"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
    "num": 32,
    "label": "FCC / PGE-AM – 2010",
    "answer": "ERRADO",
@@ -788,11 +4508,31 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 39,
+   "label": "FCC / TCE-AM – 2006",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:19:1:39:39"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
    "num": 47,
    "label": "FCC / AL-PB – 2013",
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "08:19:1:47:47"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 51,
+   "label": "FCC / TCE-AP – 2012",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:19:1:51:50"
   },
   {
    "subject": "Direito Constitucional",
@@ -874,6 +4614,16 @@
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "08:19:1:62:61"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 63,
+   "label": "FCC / Casa Civil – 2010",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:19:1:63:62"
   },
   {
    "subject": "Direito Constitucional",
@@ -973,6 +4723,26 @@
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "08:19:1:76:75"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 77,
+   "label": "FCC / MPE-SE – 2010",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:19:1:77:76"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 78,
+   "label": "FCC / MPE-SE – 2010",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:19:1:78:77"
   },
   {
    "subject": "Direito Constitucional",
@@ -1117,6 +4887,16 @@
    "answer": "CERTO",
    "origin": "fecha_com_certa",
    "key_hint": "08:19:1:96:95"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 97,
+   "label": "FCC / TRE-AP – 2009",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:19:1:97:96"
   },
   {
    "subject": "Direito Constitucional",
@@ -1328,6 +5108,16 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 132,
+   "label": "FCC / TCE-PB – 2006",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:19:1:132:131"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
    "num": 139,
    "label": "FCC / TRE-SP – 2012",
    "answer": "ERRADO",
@@ -1481,11 +5271,641 @@
   {
    "subject": "Direito Constitucional",
    "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
+   "num": 160,
+   "label": "FCC / TCE-RO – 2010",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:19:1:160:159"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 18 — Controle de Constitucionalidade: Difuso, Concentrado e Ações Diretas",
    "num": 162,
    "label": "FCC / TCE-MG – 2007",
    "answer": "CERTO",
    "origin": "fecha_com_certa",
    "key_hint": "08:19:1:162:161"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 3,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:3:3"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 5,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:5:5"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 6,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:6:6"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 8,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:8:8"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 10,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:10:10"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 11,
+   "label": "ICMS-SP/2006 - adaptada",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:11:11"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 12,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:12:12"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 15,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:15:15"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 17,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:17:17"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 18,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:18:18"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 19,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:19:19"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 21,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:21:21"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 22,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:22:22"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 23,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:23:23"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 26,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:26:26"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 27,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:27:27"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 28,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:28:28"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 29,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:29:29"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 30,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:30:30"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 33,
+   "label": "APOFP-SP/2010",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:33:33"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 35,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:35:35"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 37,
+   "label": "Questão Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "08:20:1:37:37"
+  },
+  {
+   "subject": "Direito Constitucional",
+   "lesson": "Aula 19 — Constituição do Estado de Pernambuco: Parte I",
+   "num": 39,
+   "label": "Questão Inédita",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "08:20:1:39:39"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 00 — Empresa e Empresário: Conceitos Iniciais e Histórico",
+   "num": 10,
+   "label": "FCC/ALE-RN/ Assessoria Técnica do Controle Interno/2013",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "09:01:1:10:42"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 02 — Sociedades em Comum, Conta de Participação, Comanditas e Cooperativa",
+   "num": 20,
+   "label": "CESPE/DPE-RN/Defensor/2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:03:1:20:20"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 02 — Sociedades em Comum, Conta de Participação, Comanditas e Cooperativa",
+   "num": 13,
+   "label": "FCC/SEFAZ-RJ/Auditor Fiscal/2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "09:03:2:13:13"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 03 — Sociedade Simples e Limitada: Regime Jurídico",
+   "num": 19,
+   "label": "CESPE/AGU/Advogado/2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:04:1:19:19"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 03 — Sociedade Simples e Limitada: Regime Jurídico",
+   "num": 12,
+   "label": "MPE-PR/MPE-PR/Promotor/2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:04:5:12:12"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 03 — Sociedade Simples e Limitada: Regime Jurídico",
+   "num": 14,
+   "label": "IESES/TJ-RO/Notário/2012",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "09:04:5:14:14"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 04 — Sociedade Anônima: Constituição, Capital, Ações e Valores Mobiliários",
+   "num": 23,
+   "label": "ESAF/SMF-RJ/Fiscal de Rendas/2010",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:05:5:23:23"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 06 — Dissolução, Operações Societárias e Desconsideração da Personalidade",
+   "num": 28,
+   "label": "TJ-RS/TJ-RS/Notário/2013",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:07:2:28:28"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 1,
+   "label": "CEBRASPE (CESPE) - Promotor de Justiça (MPE SC)/2021",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:08:1:1:1"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 2,
+   "label": "CEBRASPE (CESPE) - Promotor de Justiça (MPE SC)/2021",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "09:08:1:2:2"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 18,
+   "label": "CESPE/AGU/Procurador/2013",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:08:1:18:17"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 27,
+   "label": "FCC/DPE-MA/Defensor/2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:08:1:27:26"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 29,
+   "label": "FCC/MPE-PA/Promotor/2014",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:08:1:29:28"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 30,
+   "label": "FCC/SEFAZ-RJ/Auditor Fiscal/2014",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:08:1:30:29"
+  },
+  {
+   "subject": "Direito Empresarial",
+   "lesson": "Aula 07 — Falência: Teoria Geral e Questões Comentadas",
+   "num": 43,
+   "label": "VUNESP/TJ-SP/Notário/2011",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "09:08:1:43:42"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 01 — Princípios Orçamentários: Conceito e Aplicação",
+   "num": 119,
+   "label": "CESPE/Analista Judiciário/Administração e Contábeis/TJ CE/2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:02:1:119:119"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 05 — Receita Pública: Conceitos, Classificações e Fontes",
+   "num": 84,
+   "label": "CESPE / Consultor de Orçamentos / Câmara dos Deputados / 2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:06:1:84:84"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 05 — Receita Pública: Conceitos, Classificações e Fontes",
+   "num": 146,
+   "label": "CESPE / Auditor de Contas Públicas - TCE/PB / 2018",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:06:1:146:146"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 05 — Receita Pública: Conceitos, Classificações e Fontes",
+   "num": 208,
+   "label": "CESPE / Técnico Municipal de Controle Interno - CGM/JP / 2018",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:06:1:208:207"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 08 — Despesa Pública: Classificação Institucional, Funcional e Programática",
+   "num": 26,
+   "label": "CESPE / Analista Administrativo / Ciências Contábeis / ANTAQ / 2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:09:1:26:25"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 08 — Despesa Pública: Classificação Institucional, Funcional e Programática",
+   "num": 51,
+   "label": "CESPE / Técnico de Nível Superior / ENAP - 2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:09:1:51:50"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 09 — Estágios da Receita e da Despesa Públicas",
+   "num": 9,
+   "label": "VUNESP/PB Saúde/2021",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:10:2:9:9"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 10 — Restos a Pagar, DEA e Suprimento de Fundos",
+   "num": 32,
+   "label": "CESPE – Analista – IPHAN - 2018",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:11:1:32:32"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 10 — Restos a Pagar, DEA e Suprimento de Fundos",
+   "num": 41,
+   "label": "CESPE – Analista Judiciário – Administrativo - TRE/GO – 2015",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:11:1:41:41"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 10 — Restos a Pagar, DEA e Suprimento de Fundos",
+   "num": 49,
+   "label": "CESPE – Analista – Orçamento, Gestão Financeira e Controle/Serviços Técnicos e Administrativos – TCDF – 2014",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:11:1:49:49"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 10 — Restos a Pagar, DEA e Suprimento de Fundos",
+   "num": 113,
+   "label": "CESPE – Administrador – FUB - 2018",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:11:1:113:105"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 10 — Restos a Pagar, DEA e Suprimento de Fundos",
+   "num": 85,
+   "label": "CESPE – Analista Judiciário – Administrativa - TRE/PE - 2017",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:11:c1:85:82"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 11 — Programação e Execução Orçamentária: Cotas, Descentralização e TED",
+   "num": 67,
+   "label": "CESPE – Técnico Judiciário – Administrativa – TRT/8 - 2013",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:12:c1:67:66"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 14 — LRF: Despesa Obrigatória de Caráter Continuado e Despesa com Pessoal",
+   "num": 52,
+   "label": "CESPE Analista Contabilidade - ECB 2011",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:15:1:52:51"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 14 — LRF: Despesa Obrigatória de Caráter Continuado e Despesa com Pessoal",
+   "num": 78,
+   "label": "CESPE Analista Judiciário Administração e Contábeis TJ/CE 2014",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:15:1:78:77"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 14 — LRF: Despesa Obrigatória de Caráter Continuado e Despesa com Pessoal",
+   "num": 123,
+   "label": "CESPE - Analista Administrativo - ANATEL - 2009",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:15:c1:123:122"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 15 — LRF: Transparência, Controle, Fiscalização, Receita Pública e Gestão Patrimonial",
+   "num": 38,
+   "label": "CESPE - Analista Administrativo - Contabilidade - EBSERH - 2018",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:16:1:38:38"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 15 — LRF: Transparência, Controle, Fiscalização, Receita Pública e Gestão Patrimonial",
+   "num": 65,
+   "label": "CESPE - Analista de Planejamento, Gestão e Infraestrutura em Propriedade Industrial – Gestão Financeira - INPI – 2013",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:16:1:65:65"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 15 — LRF: Transparência, Controle, Fiscalização, Receita Pública e Gestão Patrimonial",
+   "num": 92,
+   "label": "CESPE – Administrador – Ministério da Integração - 2013",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:16:1:92:92"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 15 — LRF: Transparência, Controle, Fiscalização, Receita Pública e Gestão Patrimonial",
+   "num": 119,
+   "label": "CESPE – Auditor Federal de Controle Externo – TCU - 2015",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "10:16:1:119:119"
+  },
+  {
+   "subject": "Direito Financeiro",
+   "lesson": "Aula 16 — LRF: Dívida Pública, Operações de Crédito e Vedações",
+   "num": 73,
+   "label": "CESPE - Analista Técnico Administrativo - MI - 2009",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "10:17:c1:73:69"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 00 — Aplicação da Lei Penal no Tempo e no Espaço",
+   "num": 20,
+   "label": "FCC – 2017 – PC-AP – DELEGADO DE POLÍCIA – ADAPTADA",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:01:1:20:19"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 00 — Aplicação da Lei Penal no Tempo e no Espaço",
+   "num": 21,
+   "label": "FCC – 2017 – PC-AP – DELEGADO DE POLÍCIA – ADAPTADA",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:01:1:21:20"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 00 — Aplicação da Lei Penal no Tempo e no Espaço",
+   "num": 22,
+   "label": "FCC – 2017 – PC-AP – DELEGADO DE POLÍCIA – ADAPTADA",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:01:1:22:21"
   },
   {
    "subject": "Direito Penal",
@@ -1513,6 +5933,26 @@
    "answer": "CERTO",
    "origin": "fecha_com_certa",
    "key_hint": "11:01:1:45:44"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 00 — Aplicação da Lei Penal no Tempo e no Espaço",
+   "num": 46,
+   "label": "VUNESP – 2017 – TJM-SP – ESCREVENTE TÉCNICO JUDICIÁRIO – ADAPTADA",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:01:1:46:45"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 00 — Aplicação da Lei Penal no Tempo e no Espaço",
+   "num": 47,
+   "label": "VUNESP – 2017 – TJM-SP – ESCREVENTE TÉCNICO JUDICIÁRIO – ADAPTADA",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:01:1:47:46"
   },
   {
    "subject": "Direito Penal",
@@ -2210,6 +6650,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 02 — Culpabilidade: Imputabilidade e Erro de Tipo e de Proibição",
+   "num": 32,
+   "label": "FCC – 2015 – DPE-MA – DEFENSOR PÚBLICO",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:03:c2:32:86"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 02 — Culpabilidade: Imputabilidade e Erro de Tipo e de Proibição",
    "num": 33,
    "label": "FCC – 2015 - TCE-CE - Procurador de Contas",
    "answer": "B",
@@ -2561,6 +7011,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 03 — Extinção da Punibilidade: Prescrição e Outras Causas",
+   "num": 29,
+   "label": "FGV – 2015 – OAB – XVI EXAME DE ORDEM",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:04:c1:29:29"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 03 — Extinção da Punibilidade: Prescrição e Outras Causas",
    "num": 30,
    "label": "FGV – 2014 – OAB – EXAME DE ORDEM",
    "answer": "B",
@@ -2687,6 +7147,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 03 — Extinção da Punibilidade: Prescrição e Outras Causas",
+   "num": 47,
+   "label": "FCC – 2014 – TRF3 – ANALISTA JUDICIÁRIO",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:04:c1:47:47"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 03 — Extinção da Punibilidade: Prescrição e Outras Causas",
    "num": 48,
    "label": "FCC – 2015 – TJ-RR – JUIZ",
    "answer": "E",
@@ -2701,6 +7171,16 @@
    "answer": "E",
    "origin": "alt_correta_e",
    "key_hint": "11:04:c1:49:49"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 03 — Extinção da Punibilidade: Prescrição e Outras Causas",
+   "num": 50,
+   "label": "FCC - 2011 - TRE-AP - ANALISTA JUDICIÁRIO - ÁREA JUDICIÁRIA",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:04:c1:50:50"
   },
   {
    "subject": "Direito Penal",
@@ -3272,6 +7752,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 63,
+   "label": "FCC – 2015 – MP-PB – TÉCNICO MINISTERIAL",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:05:c1:63:63"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
    "num": 64,
    "label": "FCC – 2015 – MP-PB – TÉCNICO MINISTERIAL",
    "answer": "B",
@@ -3286,6 +7776,16 @@
    "answer": "C",
    "origin": "alt_correta_e",
    "key_hint": "11:05:c1:66:66"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 67,
+   "label": "FCC – 2015 – TRE-PB – ANALISTA JUDICIÁRIO – ÁREA ADMINISTRATIVA",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:05:c1:67:67"
   },
   {
    "subject": "Direito Penal",
@@ -3313,6 +7813,16 @@
    "answer": "D",
    "origin": "alt_correta_e",
    "key_hint": "11:05:c1:72:72"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 73,
+   "label": "FCC – 2015 – DPE-SP – OFICIAL DA DP",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:05:c1:73:73"
   },
   {
    "subject": "Direito Penal",
@@ -3439,6 +7949,16 @@
    "answer": "C",
    "origin": "alt_correta_e",
    "key_hint": "11:05:c1:88:88"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 89,
+   "label": "FCC – 2015 – SEFAZ-PE – JULGADOR TRIBUTÁRIO",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:05:c1:89:89"
   },
   {
    "subject": "Direito Penal",
@@ -3614,6 +8134,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 128,
+   "label": "FGV – 2018 – TJ-AL – TÉCNICO JUDICIÁRIO",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:05:c1:128:111"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
    "num": 129,
    "label": "FGV – 2018 – TJ-AL – TÉCNICO JUDICIÁRIO",
    "answer": "D",
@@ -3677,6 +8207,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 136,
+   "label": "FGV - 2013 - MPE-MS - ANALISTA",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:05:c1:136:119"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
    "num": 137,
    "label": "FGV – 2010 – SEAD-AP – AUDITOR",
    "answer": "C",
@@ -3700,6 +8240,16 @@
    "answer": "C",
    "origin": "alt_correta_e",
    "key_hint": "11:05:c1:139:122"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 140,
+   "label": "FGV - 2013 - PC-MA - DELEGADO DE POLÍCIA",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:05:c1:140:123"
   },
   {
    "subject": "Direito Penal",
@@ -3745,6 +8295,16 @@
    "answer": "C",
    "origin": "alt_correta_e",
    "key_hint": "11:05:c1:145:128"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 146,
+   "label": "FGV – 2015 – TJ/SC – TÉCNICO",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:05:c1:146:129"
   },
   {
    "subject": "Direito Penal",
@@ -3817,6 +8377,16 @@
    "answer": "D",
    "origin": "alt_correta_e",
    "key_hint": "11:05:c1:155:138"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 04 — Crimes de Funcionário Público contra a Administração em Geral",
+   "num": 156,
+   "label": "FGV – 2011 – TRE/PA – ANALISTA JUDICIÁRIO",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:05:c1:156:139"
   },
   {
    "subject": "Direito Penal",
@@ -4055,6 +8625,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
+   "num": 22,
+   "label": "VUNESP – 2014 – DESENVOLVESP – ADVOGADO",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:06:c1:22:22"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
    "num": 23,
    "label": "VUNESP – 2015 – MPE/SP – ANALISTA DE PROMOTORIA - ADAPTADA",
    "answer": "CERTO",
@@ -4069,6 +8649,16 @@
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "11:06:c1:24:24"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
+   "num": 25,
+   "label": "VUNESP – 2015 – MPE/SP – ANALISTA DE PROMOTORIA - ADAPTADA",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:06:c1:25:25"
   },
   {
    "subject": "Direito Penal",
@@ -4105,6 +8695,16 @@
    "answer": "C",
    "origin": "alt_correta_e",
    "key_hint": "11:06:c1:30:30"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
+   "num": 31,
+   "label": "VUNESP – 2015 – MPE/SP – ANALISTA DE PROMOTORIA",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:06:c1:31:31"
   },
   {
    "subject": "Direito Penal",
@@ -4181,11 +8781,31 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
+   "num": 43,
+   "label": "FCC – 2017 – TRF5 – TÉCNICO JUDICIÁRIO",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:06:c1:43:43"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
    "num": 44,
    "label": "FCC – 2017 – TRF5 – TÉCNICO JUDICIÁRIO",
    "answer": "C",
    "origin": "alt_correta_e",
    "key_hint": "11:06:c1:44:44"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
+   "num": 45,
+   "label": "FCC – 2017 – TRF5 – TÉCNICO JUDICIÁRIO",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:06:c1:45:45"
   },
   {
    "subject": "Direito Penal",
@@ -4240,6 +8860,16 @@
    "answer": "D",
    "origin": "alt_correta_e",
    "key_hint": "11:06:c1:51:51"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 05 — Crimes de Particular contra a Administração em Geral",
+   "num": 52,
+   "label": "FCC – 2007 – AUDITOR -FISCAL DE TRIBUTOS DO MUNICÍPIO DE SÃO PAULO",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:06:c1:52:52"
   },
   {
    "subject": "Direito Penal",
@@ -4667,6 +9297,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
+   "num": 59,
+   "label": "FCC - 2011 - TRT - 1ª REGIÃO (RJ) - TÉCNICO JUDICIÁRIO - SEGURANÇA",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:07:c1:59:44"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
    "num": 60,
    "label": "FCC - 2011 - TRF - 1ª REGIÃO - ANALISTA JUDICIÁRIO - EXECUÇÃO DE MANDADOS",
    "answer": "A",
@@ -4766,11 +9406,31 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
+   "num": 71,
+   "label": "FCC - 2013 - TCE-SP - AUDITOR DO TRIBUNAL DE CONTAS",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:07:c1:71:56"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
    "num": 72,
    "label": "FCC – 2012 – TJ/PE – ANALISTA JUDICIÁRIO – ÁREA JUDICIÁRIA",
    "answer": "B",
    "origin": "alt_correta_e",
    "key_hint": "11:07:c1:72:57"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
+   "num": 73,
+   "label": "FCC – 2012 – TJ/PE – ANALISTA JUDICIÁRIO – ÁREA JUDICIÁRIA",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "11:07:c1:73:58"
   },
   {
    "subject": "Direito Penal",
@@ -4892,6 +9552,16 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
+   "num": 17,
+   "label": "FCC - 2011 - TCM-BA - PROCURADOR ESPECIAL DE CONTAS",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:07:c2:17:79"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
    "num": 18,
    "label": "FCC - 2010 - TCE-RO - AUDITOR",
    "answer": "D",
@@ -4982,11 +9652,121 @@
   {
    "subject": "Direito Penal",
    "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
+   "num": 29,
+   "label": "FCC - 2015 - SEFAZ/PI – AUDITOR FISCAL DA FAZENDA ESTADUAL",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "11:07:c2:29:91"
+  },
+  {
+   "subject": "Direito Penal",
+   "lesson": "Aula 06 — Crimes contra a Administração da Justiça e as Finanças Públicas",
    "num": 30,
    "label": "FCC - 2015 - SEFAZ/PI – AUDITOR FISCAL DA FAZENDA ESTADUAL",
    "answer": "B",
    "origin": "alt_correta_e",
    "key_hint": "11:07:c2:30:92"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 00 — ICMS na Constituição Federal: Incidência, Alíquotas e Repartição",
+   "num": 25,
+   "label": "SEFAZ-AL/CESPE/2008",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:01:1:25:25"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 00 — ICMS na Constituição Federal: Incidência, Alíquotas e Repartição",
+   "num": 26,
+   "label": "SEFAZ-AL/CESPE/2002",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "16:01:1:26:26"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 00 — ICMS na Constituição Federal: Incidência, Alíquotas e Repartição",
+   "num": 27,
+   "label": "Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:01:1:27:27"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 00 — ICMS na Constituição Federal: Incidência, Alíquotas e Repartição",
+   "num": 41,
+   "label": "SEFAZ-ES/CESPE/2008",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:01:1:41:41"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 00 — ICMS na Constituição Federal: Incidência, Alíquotas e Repartição",
+   "num": 42,
+   "label": "SEFAZ-ES/CESPE/2008",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "16:01:1:42:42"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 00 — ICMS na Constituição Federal: Incidência, Alíquotas e Repartição",
+   "num": 43,
+   "label": "SEFAZ-ES/CESPE/2008",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:01:1:43:43"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 01 — Guerra Fiscal: LC 24/75 e LC 160/2017",
+   "num": 36,
+   "label": "Inédita",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:02:1:36:35"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 05 — Incidência, Suspensão, Diferimento e Sujeição Passiva do ICMS",
+   "num": 1,
+   "label": "SEFAZ-RN/ESAF/2005/Adaptada",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:06:1:1:1"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 13 — IPVA: Fato Gerador, Contribuinte, Base de Cálculo e Alíquotas",
+   "num": 7,
+   "label": "SEFAZ-AL/CESPE/2002/Adaptada",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "16:12:1:7:7"
+  },
+  {
+   "subject": "Legislação Tributária II",
+   "lesson": "Aula 13 — IPVA: Fato Gerador, Contribuinte, Base de Cálculo e Alíquotas",
+   "num": 8,
+   "label": "SEFAZ-AL/CESPE/2002",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "16:12:1:8:8"
   },
   {
    "subject": "Português",
@@ -5045,6 +9825,16 @@
   {
    "subject": "Português",
    "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 11,
+   "label": "FCC / TRT-MG / 2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:01:1:11:9"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
    "num": 14,
    "label": "FCC / HEMOBRAS / 2013",
    "answer": "CERTO",
@@ -5099,6 +9889,16 @@
   {
    "subject": "Português",
    "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 13,
+   "label": "FCC / DEFENSORIA PÚBLICA DO RIO GRANDE DO SUL / 2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:01:4:13:10"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
    "num": 1,
    "label": "FCC / PREFEITURA DE RECIFE / 2019",
    "answer": "ERRADO",
@@ -5145,10 +9945,40 @@
    "subject": "Português",
    "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
    "num": 4,
+   "label": "FCC / TRT-SP - 2a REGIÃO / 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:01:c1:4:4"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 1,
+   "label": "FCC / MP-PE / 2019",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:01:c4:1:18"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 4,
    "label": "FCC / BANRISUL / 2019",
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "17:01:c4:4:21"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 9,
+   "label": "FCC / ALESE / 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:01:c4:9:26"
   },
   {
    "subject": "Português",
@@ -5171,11 +10001,91 @@
   {
    "subject": "Português",
    "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 3,
+   "label": "FCC / DEFENSORIA PÚBLICA DO RIO GRANDE DO SUL / 2014",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:01:c5:3:36"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 4,
+   "label": "FCC / TRF 2ª REGIÃO / 2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:01:c5:4:37"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
    "num": 5,
    "label": "FCC / TST / 2012",
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "17:01:c5:5:38"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 00 — Ortografia e Acentuação: Hífen e Emprego das Letras",
+   "num": 8,
+   "label": "FCC / TRIBUNAL DE JUSTIÇA-AP / 2014",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:01:c6:8:46"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 01 — Classes de Palavras I: Substantivos, Adjetivos e Advérbios",
+   "num": 2,
+   "label": "FCC / SEGEP-MA / ANALISTA AMBIENTAL / 2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:02:3:2:2"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 01 — Classes de Palavras I: Substantivos, Adjetivos e Advérbios",
+   "num": 4,
+   "label": "FCC / SEGEP-MA / ANALISTA AMBIENTAL / 2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:02:c3:4:9"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 02 — Classes de Palavras II: Preposições e Conjunções",
+   "num": 10,
+   "label": "FCC / BANRISUL / ESCRITURÁRIO / 2019",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:03:1:10:10"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 02 — Classes de Palavras II: Preposições e Conjunções",
+   "num": 33,
+   "label": "FCC / TCE RS / AUDITOR / 2018",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:03:2:33:33"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 02 — Classes de Palavras II: Preposições e Conjunções",
+   "num": 47,
+   "label": "FCC / CLFD / Técnico Legislativo / 2018",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:03:2:47:47"
   },
   {
    "subject": "Português",
@@ -5305,6 +10215,36 @@
   },
   {
    "subject": "Português",
+   "lesson": "Aula 03 — Pronomes e Colocação Pronominal",
+   "num": 8,
+   "label": "FCC / AFAP / ASS. ADMINISTRATIVO DE FOMENTO / 2019",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:04:c2:8:44"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 03 — Pronomes e Colocação Pronominal",
+   "num": 11,
+   "label": "UNIRIO/Assistente em Administração/2019",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:04:c2:11:47"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 03 — Pronomes e Colocação Pronominal",
+   "num": 12,
+   "label": "UNIRIO/Assistente em Administração/2019",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:04:c2:12:48"
+  },
+  {
+   "subject": "Português",
    "lesson": "Aula 04 — Verbos: Tempos, Modos, Transitividade e Particularidades",
    "num": 1,
    "label": "FCC / SEFAZ-GO /2018",
@@ -5351,11 +10291,101 @@
   {
    "subject": "Português",
    "lesson": "Aula 04 — Verbos: Tempos, Modos, Transitividade e Particularidades",
+   "num": 3,
+   "label": "FCC / SEPLAG RECIFE / 2019",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:05:c1:3:3"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 04 — Verbos: Tempos, Modos, Transitividade e Particularidades",
+   "num": 4,
+   "label": "FCC / ISS-MANAUS / 2019",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:05:c1:4:4"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 04 — Verbos: Tempos, Modos, Transitividade e Particularidades",
+   "num": 8,
+   "label": "FCC / ALESE / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:05:c1:8:8"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 04 — Verbos: Tempos, Modos, Transitividade e Particularidades",
    "num": 10,
    "label": "FCC / METRÔ-SP / 2018",
    "answer": "E",
    "origin": "gabarito_so_pode",
    "key_hint": "17:05:c1:10:10"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 1,
+   "label": "FCC / TRT 4ª REGIÃO / 2022",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c2:1:9"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 2,
+   "label": "FCC / PREF. RECIFE / 2022",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c2:2:10"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 3,
+   "label": "FCC / PGE-AM / 2022",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:3:11"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 4,
+   "label": "FCC / ALAP / 2020",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:4:12"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 5,
+   "label": "FCC / BANRISUL / 2019",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c2:5:13"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 7,
+   "label": "FCC / ISS MANAUS / 2019",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:7:14"
   },
   {
    "subject": "Português",
@@ -5374,6 +10404,286 @@
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "17:06:c2:9:16"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 11,
+   "label": "FCC / DETRAN-MA / 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:11:18"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 12,
+   "label": "FCC / TRT 6ª REGIÃO / 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:12:19"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 13,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:13:20"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 14,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:14:21"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 15,
+   "label": "FCC / DETRAN-MA / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:15:22"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 16,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:16:23"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 17,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c2:17:24"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 18,
+   "label": "FCC / TRT 24ª Região / 2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:18:25"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 19,
+   "label": "FCC / ELETROBRAS / 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c2:19:26"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 20,
+   "label": "FCC / ELETROBRAS / 2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c2:20:27"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 21,
+   "label": "FCC / SEFAZ-PI / 2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c2:21:28"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 1,
+   "label": "FCC / TRT 4ª REGIÃO / 2022",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:1:29"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 2,
+   "label": "FCC / PREF. RECIFE / 2022",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:2:30"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 3,
+   "label": "FCC / PGE-AM / 2022",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:3:31"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 4,
+   "label": "FCC / ALAP / 2020",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:4:32"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 5,
+   "label": "FCC / BANRISUL / 2019",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:5:33"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 7,
+   "label": "FCC / ISS MANAUS / 2019",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:7:34"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 12,
+   "label": "FCC / TRT 6ª REGIÃO / 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:12:38"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 13,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:13:39"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 14,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:14:40"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 15,
+   "label": "FCC / DETRAN-MA / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:15:41"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 16,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:16:42"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 17,
+   "label": "FCC / DPE-AM / 2018",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:17:43"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 18,
+   "label": "FCC / TRT 24ª Região / 2017",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:06:c3:18:44"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 19,
+   "label": "FCC / ELETROBRAS / 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:19:45"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 20,
+   "label": "FCC / ELETROBRAS / 2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:20:46"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 05 — Correlação Verbal, Locução Verbal e Vozes Verbais",
+   "num": 21,
+   "label": "FCC / SEFAZ-PI / 2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:06:c3:21:47"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 06 — Sintaxe: Funções Sintáticas e Termos da Oração",
+   "num": 15,
+   "label": "FCC / TCE-RS / Auditor Público Externo / 2018",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:07:c1:15:15"
   },
   {
    "subject": "Português",
@@ -5410,6 +10720,16 @@
    "answer": "CERTO",
    "origin": "fecha_com_certa",
    "key_hint": "17:09:1:16:16"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 08 — Pontuação: Vírgula, Dois-Pontos, Aspas e Travessão",
+   "num": 18,
+   "label": "FCC / SEMEF MANAUS-AM / 2019",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:09:1:18:18"
   },
   {
    "subject": "Português",
@@ -5512,6 +10832,16 @@
   },
   {
    "subject": "Português",
+   "lesson": "Aula 08 — Pontuação: Vírgula, Dois-Pontos, Aspas e Travessão",
+   "num": 35,
+   "label": "FCC / TRF 3ª REGIÃO / 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:09:c1:35:35"
+  },
+  {
+   "subject": "Português",
    "lesson": "Aula 09 — Concordância Verbal e Nominal: Sujeito Simples e Composto",
    "num": 15,
    "label": "FCC / ISS MANAUS / 2019",
@@ -5585,6 +10915,16 @@
   {
    "subject": "Português",
    "lesson": "Aula 10 — Regência Verbal e Nominal e Uso da Crase",
+   "num": 15,
+   "label": "FCC / SEFAZ-BA / AUDITOR FISCAL / 2019",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:11:1:15:15"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 10 — Regência Verbal e Nominal e Uso da Crase",
    "num": 16,
    "label": "FCC / BANRISUL / ESCRITURÁRIO / 2019",
    "answer": "ERRADO",
@@ -5626,6 +10966,16 @@
    "answer": "ERRADO",
    "origin": "fecha_com_errada",
    "key_hint": "17:11:2:13:13"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 10 — Regência Verbal e Nominal e Uso da Crase",
+   "num": 15,
+   "label": "FCC / SEFAZ-BA / AUDITOR FISCAL / 2019",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:11:2:15:15"
   },
   {
    "subject": "Português",
@@ -5675,11 +11025,871 @@
   {
    "subject": "Português",
    "lesson": "Aula 11 — Coesão, Coerência e Reescritura de Textos",
+   "num": 17,
+   "label": "FCC / DPE-AM / ANALISTA DE BANCO DE DADOS / 2018",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:12:1:17:15"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 11 — Coesão, Coerência e Reescritura de Textos",
+   "num": 22,
+   "label": "FCC / SEFAZ-PE / Julgador Tributário / 2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:12:1:22:20"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 11 — Coesão, Coerência e Reescritura de Textos",
+   "num": 25,
+   "label": "FCC / SEFAZ-PE / Julgador Tributário / 2015",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:12:1:25:23"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 11 — Coesão, Coerência e Reescritura de Textos",
    "num": 26,
    "label": "FCC / SEFAZ-PE / Julgador Tributário / 2015",
    "answer": "CERTO",
    "origin": "fecha_com_certa",
    "key_hint": "17:12:1:26:24"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 11 — Coesão, Coerência e Reescritura de Textos",
+   "num": 17,
+   "label": "FCC / TRT 14ª REGIÃO / ANALISTA / 2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:12:c2:17:43"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 12 — Semântica e Figuras de Linguagem",
+   "num": 38,
+   "label": "FCC / SEFAZ-GO / AUDITOR / 2018",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "17:13:c2:38:40"
+  },
+  {
+   "subject": "Português",
+   "lesson": "Aula 13 — Tipologia Textual e Interpretação de Textos",
+   "num": 7,
+   "label": "FCC / SEDU-ES / 2022",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "17:14:c2:7:16"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 10 — Teoria dos Conjuntos e Princípio da Inclusão-Exclusão",
+   "num": 22,
+   "label": "FCC/TJ-PE/2012",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:11:c1:22:3"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 10 — Teoria dos Conjuntos e Princípio da Inclusão-Exclusão",
+   "num": 30,
+   "label": "FCC/CREMESP/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:11:c1:30:5"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 11 — Conjuntos Numéricos e Resolução de Problemas",
+   "num": 4,
+   "label": "FCC/SEDU-ES/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "18:12:c1:4:3"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 12 — Operações Fundamentais, Potenciação, Radiciação e Expressões",
+   "num": 3,
+   "label": "FCC/SABESP/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:13:c1:3:3"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 12 — Operações Fundamentais, Potenciação, Radiciação e Expressões",
+   "num": 4,
+   "label": "FCC/SEDU-ES/2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:13:c1:4:4"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 12 — Operações Fundamentais, Potenciação, Radiciação e Expressões",
+   "num": 2,
+   "label": "FCC/SABESP/2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:13:c3:2:7"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 12 — Operações Fundamentais, Potenciação, Radiciação e Expressões",
+   "num": 4,
+   "label": "FCC/ELETROBRÁS/2016",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:13:c3:4:9"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 12 — Operações Fundamentais, Potenciação, Radiciação e Expressões",
+   "num": 5,
+   "label": "FCC/DPE-RR/2015",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:13:c3:5:10"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 16 — Regra de Três Simples e Composta",
+   "num": 7,
+   "label": "FCC/TRT-12/2018",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:17:c1:7:2"
+  },
+  {
+   "subject": "Raciocínio Lógico Matemático",
+   "lesson": "Aula 17 — Porcentagem: Cálculo, Aumentos, Descontos e Variações",
+   "num": 3,
+   "label": "FCC / ARSETE - 2016",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "18:18:c6:3:48"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 01 — LGPD: Lei Geral de Proteção de Dados Pessoais",
+   "num": 43,
+   "label": "IADES / BRB – 2019",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:02:c6:43:13"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 03 — Metodologias de Desenvolvimento: Modelos Iterativo e Incremental",
+   "num": 47,
+   "label": "CESPE / SERPRO – 2008",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:04:c5:47:18"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 03 — Metodologias de Desenvolvimento: Modelos Iterativo e Incremental",
+   "num": 60,
+   "label": "CESPE / SERPRO – 2004",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:04:c5:60:21"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 88,
+   "label": "CESPE / TJ-ES – 2011",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:05:2:88:13"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 93,
+   "label": "CESPE / MPU – 2010",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:05:2:93:16"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 96,
+   "label": "CESPE / MPU – 2010",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:05:2:96:18"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 104,
+   "label": "CESPE / STJ – 2008",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:05:2:104:24"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 105,
+   "label": "CESPE / SERPRO – 2008",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:05:2:105:25"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 106,
+   "label": "CESPE / MPE-RR – 2008",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:05:2:106:26"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 42,
+   "label": "FCC / TRT7 – 2009",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:05:3:42:5"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 04 — Engenharia de Requisitos: Conceitos e Classificação",
+   "num": 57,
+   "label": "ESAF / AFRFB – 2005",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:05:5:57:5"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 06 — Web Services e REST: Arquitetura e Padrões",
+   "num": 9,
+   "label": "CESPE / Petrobrás - 2022",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:07:c5:9:17"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 06 — Web Services e REST: Arquitetura e Padrões",
+   "num": 29,
+   "label": "CESPE / TRE-MT – 2016",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:07:c5:29:18"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 06 — Web Services e REST: Arquitetura e Padrões",
+   "num": 39,
+   "label": "CESPE / CNJ – 2013",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:07:c5:39:19"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 06 — Web Services e REST: Arquitetura e Padrões",
+   "num": 64,
+   "label": "CESPE / ANATEL – 2009",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:07:c5:64:20"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 06 — Web Services e REST: Arquitetura e Padrões",
+   "num": 20,
+   "label": "FGV / Senado Federal – 2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:07:c6:20:23"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 06 — Web Services e REST: Arquitetura e Padrões",
+   "num": 17,
+   "label": "CESGRANRIO / REFAP-ES – 2007",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:07:c7:17:27"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 40,
+   "label": "CESPE / BASA – 2010",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:12:1:40:10"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 44,
+   "label": "FCC / SABESP - 2014",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:2:44:2"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 45,
+   "label": "FCC / TJ-AP – 2014",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:2:45:3"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 49,
+   "label": "FCC / TRT 20 - 2010",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:2:49:5"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 50,
+   "label": "FCC / TCE-SP – 2009",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:12:2:50:6"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 73,
+   "label": "INSTITUTO AOCP / EBSERH - 2015",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:12:4:73:3"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 77,
+   "label": "VUNESP / DESENVOLVESP - 2014",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:4:77:6"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 88,
+   "label": "ESAF / MF - 2013",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:4:88:10"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 89,
+   "label": "COPEVE-UFAL/ MPE-AL - 2012",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:4:89:11"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 90,
+   "label": "CESGRANRIO / CHESF - 2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:12:4:90:12"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 98,
+   "label": "COSEAC / DATAPREV - 2009",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:4:98:16"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 11 — Banco de Dados: Conceitos, Arquitetura e Projeto",
+   "num": 99,
+   "label": "CESGRANRIO / CASA DA MOEDA - 2009",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:12:4:99:17"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 12 — Modelagem Conceitual: Entidade-Relacionamento e Notação Crow's Foot",
+   "num": 51,
+   "label": "FCC / MPE RN – 2010",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:13:2:51:2"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 12 — Modelagem Conceitual: Entidade-Relacionamento e Notação Crow's Foot",
+   "num": 73,
+   "label": "FEPESE / ISS-Criciúma – 2022",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:13:4:73:2"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 13 — Modelo Relacional: Álgebra Relacional, Chaves e Índices",
+   "num": 87,
+   "label": "FGV / BADESC – 2010",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:14:3:87:3"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 18,
+   "label": "CESPE / SEFAZ-CE – 2021",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:1:18:3"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 36,
+   "label": "CESPE / CGM JOÃO PESSOA – 2018",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:1:36:6"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 45,
+   "label": "CESPE / ANTAQ – 2014",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:1:45:10"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 74,
+   "label": "FCC / DPE - AM – 2018",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:2:74:3"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 76,
+   "label": "FCC / TRT 14ª REGIÃO – 2016",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:2:76:5"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 79,
+   "label": "FCC / DPE - RS – 2017",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:2:79:8"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 81,
+   "label": "FCC / TRT 3ª REGIÃO – 2015",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:2:81:10"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 82,
+   "label": "FCC / TRT 3ª REGIÃO – 2015",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:2:82:11"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 85,
+   "label": "FCC / TST – 2012",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:2:85:13"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 87,
+   "label": "FCC / TRE-PE – 2011",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:2:87:15"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 88,
+   "label": "FCC / TRT 21ª REGIÃO – 2003",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:2:88:16"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 120,
+   "label": "QUADRIX / CFO – 2017",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:120:4"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 122,
+   "label": "IBFC / TJ - PE – 2017",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:4:122:5"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 132,
+   "label": "INSTITUTO AOCP / IFN-MG – 2014",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:132:9"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 133,
+   "label": "FUNDEP / IFN-MG – 2014",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:133:10"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 134,
+   "label": "ESAF / MF - 2013",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:134:11"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 135,
+   "label": "FMP CONCURSOS / MPE - AC – 2013",
+   "answer": "C",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:135:12"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 136,
+   "label": "ESPP / MPE-PR – 2013",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:136:13"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 138,
+   "label": "QUADRIX / DATAPREV – 2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:138:15"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 141,
+   "label": "OBJETIVA / EPCT – 2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:141:17"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 145,
+   "label": "AOCP / TCE-PA – 2012",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:4:145:19"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 146,
+   "label": "ESAF / MPOG - 2010",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:4:146:20"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 147,
+   "label": "CETAP / DETRAN RR - 2010",
+   "answer": "E",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:4:147:21"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 151,
+   "label": "CESGRANRIO / EPE – 2007",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:16:4:151:23"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 15 — BI e Data Warehouse: Sistemas de Suporte à Decisão",
+   "num": 152,
+   "label": "UEG / TJ – GO – 2006",
+   "answer": "B",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:16:4:152:24"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 16 — Mineração de Dados: Conceitos e Técnicas",
+   "num": 19,
+   "label": "CESPE / TCE-RJ – 2021",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:17:1:19:4"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 16 — Mineração de Dados: Conceitos e Técnicas",
+   "num": 96,
+   "label": "CESPE / SERPRO – 2008",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:17:1:96:11"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 16 — Mineração de Dados: Conceitos e Técnicas",
+   "num": 119,
+   "label": "FGV / SMF-RJ – 2023",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:17:3:119:2"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 16 — Mineração de Dados: Conceitos e Técnicas",
+   "num": 136,
+   "label": "FGV / TJDFT – 2022",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:17:3:136:7"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 17 — Big Data: Conceitos, Premissas e Analytics",
+   "num": 40,
+   "label": "CESPE / TJ-SE – 2014",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:18:c5:40:15"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 32,
+   "label": "CEBRASPE – Ministério da Economia – 2021",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 5,
+   "key_hint": "19:26:c2:32:173"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 36,
+   "label": "CEBRASPE – Ministério da Economia – 2021",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:26:c2:36:177"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 15,
+   "label": "FGV – TRT 13ª Região – 2022",
+   "answer": "D",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:26:c2:15:206"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 21,
+   "label": "FGV –COMPESA – 2018 – Adaptada",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:26:c2:21:212"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 3,
+   "label": "FCC – COPERGÁS– 2023",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:26:c2:3:224"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 8,
+   "label": "FUNDATEC – BRDE– 2023",
+   "answer": "A",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:26:c2:8:234"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 25 — ITIL 4: Sistemas de Valor e Gestão de Serviços",
+   "num": 5,
+   "label": "Inédita – Prof. Paolla",
+   "answer": "CERTO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:26:c2:5:264"
+  },
+  {
+   "subject": "Tecnologia da Informação",
+   "lesson": "Aula 26 — CMMI 2.0: Introdução e Estrutura do Modelo",
+   "num": 1,
+   "label": "Inédita – Prof. Paolla Ramos",
+   "answer": "ERRADO",
+   "origin": "ia_dupla_resolucao",
+   "confidence": 4,
+   "key_hint": "19:27:c1:1:3"
   }
  ]
 }

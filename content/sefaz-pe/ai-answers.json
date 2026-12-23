@@ -1,0 +1,4360 @@
+{
+ "note": "Gabaritos propostos por IA: duas resoluções independentes (A direto; B com alternativas embaralhadas) concordaram e a confiança mínima foi >= 4. NÃO vêm do material de origem. Revisar.",
+ "min_confidence": 4,
+ "items": [
+  {
+   "key_hint": "06:03:c1:17:17",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "a8e8593357d6"
+  },
+  {
+   "key_hint": "06:13:c1:26:26",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "ac0786d57104"
+  },
+  {
+   "key_hint": "06:11:c1:39:39",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "537ee1fa9b10"
+  },
+  {
+   "key_hint": "06:01:c1:51:51",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "b4d48b6433c6"
+  },
+  {
+   "key_hint": "06:05:c1:4:4",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "72e578710593"
+  },
+  {
+   "key_hint": "08:20:1:11:11",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "8d8bb714e383"
+  },
+  {
+   "key_hint": "07:02:c4:30:95",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "020ad68a4448"
+  },
+  {
+   "key_hint": "06:13:c1:12:12",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "f6f62e40e66e"
+  },
+  {
+   "key_hint": "06:13:c1:27:27",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "9f94c9cbefca"
+  },
+  {
+   "key_hint": "06:10:c1:20:20",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "b24b2150f0c4"
+  },
+  {
+   "key_hint": "06:11:c1:19:19",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "5b1c6d180357"
+  },
+  {
+   "key_hint": "19:12:4:73:3",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "8f1940c9593d"
+  },
+  {
+   "key_hint": "07:02:c1:16:16",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "4d84184e02c1"
+  },
+  {
+   "key_hint": "06:10:c1:24:24",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "7dd7f9dd5446"
+  },
+  {
+   "key_hint": "06:05:c1:38:38",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "60e9b4db7e7b"
+  },
+  {
+   "key_hint": "11:07:c1:73:58",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "2a6d9afa429c"
+  },
+  {
+   "key_hint": "06:01:c1:18:18",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "20a7f519ecc3"
+  },
+  {
+   "key_hint": "07:11:c1:1:32",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "4fb67cca4dd4"
+  },
+  {
+   "key_hint": "17:06:c2:4:12",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "0b3654c86501"
+  },
+  {
+   "key_hint": "08:19:1:77:76",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "a0968468ed16"
+  },
+  {
+   "key_hint": "06:10:c1:33:33",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "e49189b4bb40"
+  },
+  {
+   "key_hint": "08:20:1:3:3",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "8ed8f79f9ed2"
+  },
+  {
+   "key_hint": "19:26:c2:21:212",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "d6970aeff9c7"
+  },
+  {
+   "key_hint": "06:13:c1:28:28",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "aaa17bb27057"
+  },
+  {
+   "key_hint": "06:02:c1:20:20",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "39a06e127381"
+  },
+  {
+   "key_hint": "17:01:c5:4:37",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "eea69794dd88"
+  },
+  {
+   "key_hint": "06:03:c1:5:5",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "a5066225ef26"
+  },
+  {
+   "key_hint": "06:01:c1:25:25",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "60041480cd63"
+  },
+  {
+   "key_hint": "07:02:c1:21:21",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "2ee29a22d3e9"
+  },
+  {
+   "key_hint": "06:05:c1:31:31",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "26849a1c0644"
+  },
+  {
+   "key_hint": "17:03:2:33:33",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "48b1554de2cd"
+  },
+  {
+   "key_hint": "19:16:4:151:23",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "e6f69d93d566"
+  },
+  {
+   "key_hint": "17:06:c3:16:42",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "2b47e9d9ddd6"
+  },
+  {
+   "key_hint": "07:02:c1:18:18",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "e1b67cae22d5"
+  },
+  {
+   "key_hint": "06:18:c1:8:8",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "0ea5ccc1ec87"
+  },
+  {
+   "key_hint": "06:02:c1:23:23",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "06761fdbb77e"
+  },
+  {
+   "key_hint": "19:12:4:88:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "c90cfbb6dec6"
+  },
+  {
+   "key_hint": "17:06:c2:20:27",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "b5d89b389732"
+  },
+  {
+   "key_hint": "06:02:c1:7:7",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "f28e355479fe"
+  },
+  {
+   "key_hint": "17:06:c3:2:30",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "e3148fd7297c"
+  },
+  {
+   "key_hint": "06:17:c2:20:68",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "d5cbfdbb344c"
+  },
+  {
+   "key_hint": "07:02:c3:6:61",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "ebeff30f4fd9"
+  },
+  {
+   "key_hint": "06:05:c1:27:27",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "5d0d84b4be11"
+  },
+  {
+   "key_hint": "03:19:1:46:45",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "fd0d8b58b6b1"
+  },
+  {
+   "key_hint": "05:11:1:21:21",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "7ee0ea060315"
+  },
+  {
+   "key_hint": "11:03:c2:32:86",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "9e74749f7849"
+  },
+  {
+   "key_hint": "17:06:c2:2:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "e3148fd7297c"
+  },
+  {
+   "key_hint": "03:17:1:45:45",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "9344b548c8a8"
+  },
+  {
+   "key_hint": "06:01:c1:29:29",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "8d25bdc50bcb"
+  },
+  {
+   "key_hint": "07:01:c1:3:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "156557946264"
+  },
+  {
+   "key_hint": "06:17:c2:2:50",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "0f317c24149e"
+  },
+  {
+   "key_hint": "17:06:c2:15:22",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "daa07c826c74"
+  },
+  {
+   "key_hint": "06:02:c1:10:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "d04974e09f75"
+  },
+  {
+   "key_hint": "19:16:4:146:20",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "d5e2d13538f7"
+  },
+  {
+   "key_hint": "06:17:c2:17:65",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "799b3962ec36"
+  },
+  {
+   "key_hint": "19:12:1:40:10",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "b4d15d884c5b"
+  },
+  {
+   "key_hint": "03:17:1:42:42",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "5ef21fe05e90"
+  },
+  {
+   "key_hint": "07:02:c1:20:20",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "e60ad770a561"
+  },
+  {
+   "key_hint": "08:20:1:39:39",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "bcb88a7e76e5"
+  },
+  {
+   "key_hint": "03:16:1:16:8",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "367be1fb53c7"
+  },
+  {
+   "key_hint": "06:02:c1:17:17",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "c5032ee77cec"
+  },
+  {
+   "key_hint": "06:14:c1:9:9",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "65f460846c8a"
+  },
+  {
+   "key_hint": "06:05:c1:19:19",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "98d6e37b828f"
+  },
+  {
+   "key_hint": "19:05:3:42:5",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "dc732b4ad123"
+  },
+  {
+   "key_hint": "19:16:1:18:3",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "1bfc14ea3b8d"
+  },
+  {
+   "key_hint": "10:16:1:38:38",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "b9f791131fa0"
+  },
+  {
+   "key_hint": "07:12:c1:10:14",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "a7e4ac2e15b2"
+  },
+  {
+   "key_hint": "06:05:c1:32:32",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "8ae08ef34c53"
+  },
+  {
+   "key_hint": "06:05:c1:41:41",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "3696d98ecf4e"
+  },
+  {
+   "key_hint": "06:05:c1:20:20",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "2b80dcd03400"
+  },
+  {
+   "key_hint": "11:04:c1:29:29",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "4837054c1f35"
+  },
+  {
+   "key_hint": "06:05:c1:14:14",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "fad4665a5c87"
+  },
+  {
+   "key_hint": "07:05:2:7:7",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "e6179597f72a"
+  },
+  {
+   "key_hint": "17:06:c2:7:14",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "8b4b3ca5cc28"
+  },
+  {
+   "key_hint": "06:17:c1:3:48",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "5f5da5139ee4"
+  },
+  {
+   "key_hint": "07:05:c2:6:15",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "0c390ad6f6e0"
+  },
+  {
+   "key_hint": "11:06:c1:25:25",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "c56b874db556"
+  },
+  {
+   "key_hint": "06:17:c1:2:47",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "5472e859bf79"
+  },
+  {
+   "key_hint": "06:05:c1:40:40",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "c275cf8e9455"
+  },
+  {
+   "key_hint": "06:11:c1:24:24",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "5498c92f9b86"
+  },
+  {
+   "key_hint": "19:16:2:79:8",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "1eae219cc95e"
+  },
+  {
+   "key_hint": "06:11:c1:23:23",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "c4c030d004f8"
+  },
+  {
+   "key_hint": "06:18:c1:10:10",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "df5383e6fb00"
+  },
+  {
+   "key_hint": "08:20:1:22:22",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "c2783c246248"
+  },
+  {
+   "key_hint": "06:03:c1:14:14",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "2f2e68c2f631"
+  },
+  {
+   "key_hint": "19:12:2:45:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "f25f0091a9f5"
+  },
+  {
+   "key_hint": "09:03:1:20:20",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "52f80436fa89"
+  },
+  {
+   "key_hint": "08:19:1:63:62",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "35385b272e73"
+  },
+  {
+   "key_hint": "11:05:c1:73:73",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "bcd0814de94f"
+  },
+  {
+   "key_hint": "07:05:2:17:17",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "30951c3296da"
+  },
+  {
+   "key_hint": "06:05:c1:10:10",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "48dff7746424"
+  },
+  {
+   "key_hint": "06:18:c1:4:4",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "940a00d4c267"
+  },
+  {
+   "key_hint": "17:06:c3:17:43",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "58bd6d90610d"
+  },
+  {
+   "key_hint": "10:15:1:78:77",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "db8b65bfa5a2"
+  },
+  {
+   "key_hint": "06:14:c1:7:7",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "c9caaac7a873"
+  },
+  {
+   "key_hint": "06:02:c1:6:6",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "9108da4d699f"
+  },
+  {
+   "key_hint": "17:03:1:10:10",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "95603943d427"
+  },
+  {
+   "key_hint": "07:12:c1:5:9",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "650b6655bd7c"
+  },
+  {
+   "key_hint": "06:18:c1:3:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "8e778efcf133"
+  },
+  {
+   "key_hint": "06:10:c1:21:21",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "4f46d2d2181c"
+  },
+  {
+   "key_hint": "17:06:c3:4:32",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "0b3654c86501"
+  },
+  {
+   "key_hint": "17:06:c2:19:26",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "6a136aacdaab"
+  },
+  {
+   "key_hint": "07:02:c1:28:28",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "eab04846d7ca"
+  },
+  {
+   "key_hint": "06:11:c1:27:27",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "d53acca9f51a"
+  },
+  {
+   "key_hint": "17:12:1:25:23",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "88b7a1f717bc"
+  },
+  {
+   "key_hint": "06:05:c1:49:49",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "b154ed434e0a"
+  },
+  {
+   "key_hint": "19:16:4:138:15",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "a8f220ff0d9f"
+  },
+  {
+   "key_hint": "06:10:c1:16:16",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "ecc7491686d4"
+  },
+  {
+   "key_hint": "07:01:c1:9:9",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "906409617cc8"
+  },
+  {
+   "key_hint": "06:11:c1:34:34",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "cb2d8df9ad22"
+  },
+  {
+   "key_hint": "06:01:c1:33:33",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "709943889783"
+  },
+  {
+   "key_hint": "10:10:2:9:9",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "a80cda47792c"
+  },
+  {
+   "key_hint": "06:10:c1:36:36",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "eaba281f938d"
+  },
+  {
+   "key_hint": "07:05:2:2:2",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "2fa2d0a60875"
+  },
+  {
+   "key_hint": "19:27:c1:1:3",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "7d0ed5be4c6d"
+  },
+  {
+   "key_hint": "07:05:2:14:14",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "af45d0c71383"
+  },
+  {
+   "key_hint": "07:05:c2:5:14",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "7ac78bc954b5"
+  },
+  {
+   "key_hint": "16:12:1:8:8",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "daeed9ee1add"
+  },
+  {
+   "key_hint": "06:17:c2:14:62",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "63e62ee91074"
+  },
+  {
+   "key_hint": "06:11:c1:21:21",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "4a40561f929c"
+  },
+  {
+   "key_hint": "06:01:c1:20:20",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "f1c815f52eb7"
+  },
+  {
+   "key_hint": "06:01:c1:27:27",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "8fdd4c603a0e"
+  },
+  {
+   "key_hint": "10:02:1:119:119",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "2fc5c684d406"
+  },
+  {
+   "key_hint": "19:05:2:106:26",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "cd206feb5184"
+  },
+  {
+   "key_hint": "08:18:1:56:56",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "3ac03b4bfd42"
+  },
+  {
+   "key_hint": "19:26:c2:3:224",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "df763d363de2"
+  },
+  {
+   "key_hint": "06:01:c1:1:1",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "281c21c71afa"
+  },
+  {
+   "key_hint": "06:11:c1:26:26",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "75e1a020b172"
+  },
+  {
+   "key_hint": "06:01:c1:17:17",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "66359d408a88"
+  },
+  {
+   "key_hint": "07:09:c1:52:52",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "370fa2eb05cf"
+  },
+  {
+   "key_hint": "06:11:c1:43:43",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "55ae0f9b202b"
+  },
+  {
+   "key_hint": "06:03:c1:34:34",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "c2921c6822c2"
+  },
+  {
+   "key_hint": "19:16:2:88:16",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "e9174ef1ab7f"
+  },
+  {
+   "key_hint": "19:07:c6:20:23",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "e739e2d1c44e"
+  },
+  {
+   "key_hint": "07:02:c4:8:74",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "a036f4984ae6"
+  },
+  {
+   "key_hint": "06:13:c1:21:21",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "493cc26c1bb5"
+  },
+  {
+   "key_hint": "11:04:c1:47:47",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "a8b14643cb7e"
+  },
+  {
+   "key_hint": "06:17:c1:1:46",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "0bedb6bd965c"
+  },
+  {
+   "key_hint": "17:06:c2:5:13",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "ebc217c3224c"
+  },
+  {
+   "key_hint": "06:03:c1:33:33",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "7e94fbb98e5c"
+  },
+  {
+   "key_hint": "06:18:c1:16:16",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "a1c8ed22bcb1"
+  },
+  {
+   "key_hint": "19:16:4:152:24",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "2c5bc4eb2829"
+  },
+  {
+   "key_hint": "06:01:c1:50:50",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "b95c6bbea558"
+  },
+  {
+   "key_hint": "08:20:1:30:30",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "6dc46157324b"
+  },
+  {
+   "key_hint": "06:01:c1:45:45",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "3d25eb050eb9"
+  },
+  {
+   "key_hint": "08:19:1:132:131",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "b26a44044c37"
+  },
+  {
+   "key_hint": "19:26:c2:5:264",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "62d013d46e69"
+  },
+  {
+   "key_hint": "19:26:c2:36:177",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "fb1bf30ac13b"
+  },
+  {
+   "key_hint": "19:12:4:98:16",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "56d7b8d1a198"
+  },
+  {
+   "key_hint": "17:06:c2:14:21",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "fb941431a373"
+  },
+  {
+   "key_hint": "06:10:c1:17:17",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "c4c9284fd564"
+  },
+  {
+   "key_hint": "06:05:c1:33:33",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "1d84f8eeff4f"
+  },
+  {
+   "key_hint": "06:01:c1:28:28",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "c8318a0cf523"
+  },
+  {
+   "key_hint": "18:13:c3:5:10",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "624ad04c3e04"
+  },
+  {
+   "key_hint": "19:16:1:36:6",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "78823575f04f"
+  },
+  {
+   "key_hint": "09:07:2:28:28",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "904a4e4d2d33"
+  },
+  {
+   "key_hint": "07:12:c1:3:7",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "1acc67cff15d"
+  },
+  {
+   "key_hint": "19:16:4:122:5",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "6df146086947"
+  },
+  {
+   "key_hint": "07:05:3:26:21",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "4573f3db76ec"
+  },
+  {
+   "key_hint": "09:04:5:14:14",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "df39f848b34f"
+  },
+  {
+   "key_hint": "06:17:c2:12:60",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "163572e8683f"
+  },
+  {
+   "key_hint": "07:11:c1:2:33",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "dea75a79998b"
+  },
+  {
+   "key_hint": "19:12:2:44:2",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "5aac6fe872a5"
+  },
+  {
+   "key_hint": "17:01:c4:9:26",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "634096bc7d50"
+  },
+  {
+   "key_hint": "07:02:c1:9:9",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "f9ba0890a643"
+  },
+  {
+   "key_hint": "11:05:c1:140:123",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "ec9024e82501"
+  },
+  {
+   "key_hint": "06:10:c1:34:34",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "e6b25b6a3f56"
+  },
+  {
+   "key_hint": "17:06:c3:21:47",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "52aeaec66e94"
+  },
+  {
+   "key_hint": "09:08:1:2:2",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "948964063442"
+  },
+  {
+   "key_hint": "06:10:c1:32:32",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "f891d6b24a79"
+  },
+  {
+   "key_hint": "06:05:c1:29:29",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "4df9d9d49758"
+  },
+  {
+   "key_hint": "19:04:c5:47:18",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "fb9a71199a08"
+  },
+  {
+   "key_hint": "19:16:4:147:21",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "4f42c865be91"
+  },
+  {
+   "key_hint": "06:02:c1:29:29",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "7347cb6e91af"
+  },
+  {
+   "key_hint": "19:16:4:141:17",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "e1ad5577a240"
+  },
+  {
+   "key_hint": "06:05:c1:25:25",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "8606653de041"
+  },
+  {
+   "key_hint": "18:12:c1:4:3",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "0dde25978f55"
+  },
+  {
+   "key_hint": "10:15:c1:123:122",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "3b3c4ce73b57"
+  },
+  {
+   "key_hint": "16:01:1:42:42",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "369983250e74"
+  },
+  {
+   "key_hint": "16:01:1:41:41",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "aa0ffd2f656e"
+  },
+  {
+   "key_hint": "06:10:c1:1:1",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "4fa70bc8baa9"
+  },
+  {
+   "key_hint": "02:06:c15:2:131",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "9f271ceedd1f"
+  },
+  {
+   "key_hint": "11:01:1:22:21",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "4b7a5024d727"
+  },
+  {
+   "key_hint": "19:17:1:19:4",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "adf35bf6e105"
+  },
+  {
+   "key_hint": "17:06:c3:3:31",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "476efd24042e"
+  },
+  {
+   "key_hint": "16:02:1:36:35",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "aee624ef440d"
+  },
+  {
+   "key_hint": "07:02:c4:25:90",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "d6cd0a781326"
+  },
+  {
+   "key_hint": "17:12:c2:17:43",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "60fc9107bb9f"
+  },
+  {
+   "key_hint": "07:02:c4:10:75",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "3af5cf086810"
+  },
+  {
+   "key_hint": "17:06:c2:18:25",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "205a5b870995"
+  },
+  {
+   "key_hint": "17:06:c3:14:40",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "fb941431a373"
+  },
+  {
+   "key_hint": "06:02:c1:5:5",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "10a2180a98e1"
+  },
+  {
+   "key_hint": "08:20:1:26:26",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "ea90931a412a"
+  },
+  {
+   "key_hint": "06:10:c1:7:7",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "67d71ec8e13f"
+  },
+  {
+   "key_hint": "06:05:c1:42:42",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "738978512f25"
+  },
+  {
+   "key_hint": "06:13:c1:17:17",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "e10c371a6a87"
+  },
+  {
+   "key_hint": "09:08:1:29:28",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "9f1b04ed86c6"
+  },
+  {
+   "key_hint": "06:01:c1:32:32",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "b6ad1b5fbe6c"
+  },
+  {
+   "key_hint": "07:05:2:19:19",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "1b0fea49e865"
+  },
+  {
+   "key_hint": "07:02:c1:23:23",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "394dd6eaad70"
+  },
+  {
+   "key_hint": "07:01:c1:14:14",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "144dd466f07d"
+  },
+  {
+   "key_hint": "11:01:1:20:19",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "b0f0841f1ef6"
+  },
+  {
+   "key_hint": "06:01:c1:13:13",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "f28e24730813"
+  },
+  {
+   "key_hint": "08:20:1:37:37",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "7b713180f707"
+  },
+  {
+   "key_hint": "07:02:c4:21:86",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "2ee29a22d3e9"
+  },
+  {
+   "key_hint": "07:02:c1:34:34",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "03e778c9900b"
+  },
+  {
+   "key_hint": "11:07:c2:29:91",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "950127b7887e"
+  },
+  {
+   "key_hint": "05:08:1:8:8",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "0383a34b5fb6"
+  },
+  {
+   "key_hint": "06:10:c1:3:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "c2f6e8a8de79"
+  },
+  {
+   "key_hint": "08:20:1:29:29",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "c15f0ec6153e"
+  },
+  {
+   "key_hint": "11:06:c1:52:52",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "66719c7b7837"
+  },
+  {
+   "key_hint": "06:02:c1:12:12",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "e625c0753949"
+  },
+  {
+   "key_hint": "06:17:c2:9:57",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "ebeb3756198b"
+  },
+  {
+   "key_hint": "07:02:c4:16:81",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "4d84184e02c1"
+  },
+  {
+   "key_hint": "06:01:c1:26:26",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "ffe3b558872f"
+  },
+  {
+   "key_hint": "06:01:c1:39:39",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "14335529a64e"
+  },
+  {
+   "key_hint": "06:18:c1:2:2",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "2d7441d98fd0"
+  },
+  {
+   "key_hint": "09:08:1:27:26",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "d81bcf0c2988"
+  },
+  {
+   "key_hint": "06:10:c1:29:29",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "32dcbab90675"
+  },
+  {
+   "key_hint": "05:10:1:38:38",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "73e114a3790a"
+  },
+  {
+   "key_hint": "06:05:c1:37:37",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "ba67a56db82f"
+  },
+  {
+   "key_hint": "17:06:c3:12:38",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "e318c3f2ef6e"
+  },
+  {
+   "key_hint": "06:17:c2:18:66",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "5345b6ce7f45"
+  },
+  {
+   "key_hint": "06:13:c1:11:11",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "d69ef7439425"
+  },
+  {
+   "key_hint": "06:01:c1:36:36",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "e2908c2150a3"
+  },
+  {
+   "key_hint": "07:05:2:8:8",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "07271bf4dcd6"
+  },
+  {
+   "key_hint": "06:01:c1:35:35",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "6a0089240678"
+  },
+  {
+   "key_hint": "06:18:c1:12:12",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "ed82d8aa6b7c"
+  },
+  {
+   "key_hint": "06:11:c1:36:36",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "082a8b2146a7"
+  },
+  {
+   "key_hint": "17:06:c3:15:41",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "daa07c826c74"
+  },
+  {
+   "key_hint": "08:19:1:160:159",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "791186ecb757"
+  },
+  {
+   "key_hint": "07:02:c4:24:89",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "eb8ac19eb897"
+  },
+  {
+   "key_hint": "17:04:c2:11:47",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "31ee01881a97"
+  },
+  {
+   "key_hint": "06:14:c1:13:13",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "b233f4d3798f"
+  },
+  {
+   "key_hint": "06:13:c1:6:6",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "13c76257002a"
+  },
+  {
+   "key_hint": "19:26:c2:15:206",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "b63d7547a932"
+  },
+  {
+   "key_hint": "19:26:c2:32:173",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "c7cf8bac24c7"
+  },
+  {
+   "key_hint": "06:02:c1:14:14",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "91ea4bafabe9"
+  },
+  {
+   "key_hint": "06:03:c1:7:7",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "b39cf0a594be"
+  },
+  {
+   "key_hint": "11:06:c1:43:43",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "ac5d45a136c7"
+  },
+  {
+   "key_hint": "18:17:c1:7:2",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "7cae60d53f17"
+  },
+  {
+   "key_hint": "10:11:1:113:105",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "89d5b72c2efc"
+  },
+  {
+   "key_hint": "08:03:1:117:117",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "39deaf9758e3"
+  },
+  {
+   "key_hint": "11:07:c2:17:79",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "b6fed6af482a"
+  },
+  {
+   "key_hint": "18:13:c1:3:3",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "7ab29ccb56ea"
+  },
+  {
+   "key_hint": "06:05:c1:47:47",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "66bd72587baa"
+  },
+  {
+   "key_hint": "08:20:1:28:28",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "0cf4ff0d31bc"
+  },
+  {
+   "key_hint": "17:13:c2:38:40",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "23b9a355a97b"
+  },
+  {
+   "key_hint": "10:12:c1:67:66",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "c27ff05c1395"
+  },
+  {
+   "key_hint": "07:12:c1:4:8",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "1acc67cff15d"
+  },
+  {
+   "key_hint": "17:06:c2:17:24",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "58bd6d90610d"
+  },
+  {
+   "key_hint": "17:01:c1:4:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "342f2f7763ff"
+  },
+  {
+   "key_hint": "07:02:c1:19:19",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "2b4a9fa29c90"
+  },
+  {
+   "key_hint": "08:19:1:8:8",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "692790872154"
+  },
+  {
+   "key_hint": "08:13:1:95:95",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "f732e28147ae"
+  },
+  {
+   "key_hint": "06:01:c1:21:21",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "f8313373c10b"
+  },
+  {
+   "key_hint": "03:16:1:17:9",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "52afce196697"
+  },
+  {
+   "key_hint": "19:12:4:90:12",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "4ba26b12c966"
+  },
+  {
+   "key_hint": "17:06:c3:18:44",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "205a5b870995"
+  },
+  {
+   "key_hint": "19:17:1:96:11",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "8251f2103cfe"
+  },
+  {
+   "key_hint": "07:02:c1:17:17",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "bbfef30023bd"
+  },
+  {
+   "key_hint": "19:05:2:96:18",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "45cdb00f5b3b"
+  },
+  {
+   "key_hint": "08:03:1:92:92",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "d9cba31b09ae"
+  },
+  {
+   "key_hint": "07:02:c4:28:93",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "eab04846d7ca"
+  },
+  {
+   "key_hint": "16:06:1:1:1",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "e04cfd991c46"
+  },
+  {
+   "key_hint": "16:01:1:27:27",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "46c3ff6fbfb1"
+  },
+  {
+   "key_hint": "06:03:c1:29:29",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "693f9f616ba7"
+  },
+  {
+   "key_hint": "07:05:c4:5:45",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "e3283c53cb10"
+  },
+  {
+   "key_hint": "06:11:c1:3:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "4b74b5323a1e"
+  },
+  {
+   "key_hint": "16:01:1:25:25",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "f1cddaa8aba3"
+  },
+  {
+   "key_hint": "06:18:c1:7:7",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "2f6ef4ffa0d7"
+  },
+  {
+   "key_hint": "08:19:1:39:39",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "3e551381083c"
+  },
+  {
+   "key_hint": "19:16:4:133:10",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "687e23090975"
+  },
+  {
+   "key_hint": "06:05:c1:36:36",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "3da1b94d49e3"
+  },
+  {
+   "key_hint": "08:20:1:5:5",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "e7de1fdef5ae"
+  },
+  {
+   "key_hint": "06:05:c1:13:13",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "e0ece4b420d5"
+  },
+  {
+   "key_hint": "07:02:c4:34:99",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "03e778c9900b"
+  },
+  {
+   "key_hint": "07:02:c4:5:72",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "3003bf76ed9c"
+  },
+  {
+   "key_hint": "06:14:c1:14:14",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "29967398809c"
+  },
+  {
+   "key_hint": "06:13:c1:16:16",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "8b8d6d26a5f0"
+  },
+  {
+   "key_hint": "06:02:c1:30:30",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "130720b69078"
+  },
+  {
+   "key_hint": "06:13:c1:25:25",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "0a656797ab1b"
+  },
+  {
+   "key_hint": "06:02:c1:9:9",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "676c5e3aa913"
+  },
+  {
+   "key_hint": "06:17:c2:16:64",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "eb5f9f8bcb63"
+  },
+  {
+   "key_hint": "06:02:c1:28:28",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "77e864284eab"
+  },
+  {
+   "key_hint": "06:01:c1:19:19",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "5a8aeaa46b27"
+  },
+  {
+   "key_hint": "06:10:c1:8:8",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "53c707c23682"
+  },
+  {
+   "key_hint": "06:05:c1:26:26",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "b0445168f2d3"
+  },
+  {
+   "key_hint": "06:11:c1:41:41",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "1456d23325e8"
+  },
+  {
+   "key_hint": "17:09:c1:35:35",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "2b03ecd7b26e"
+  },
+  {
+   "key_hint": "06:14:c1:8:8",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "797678e389e6"
+  },
+  {
+   "key_hint": "07:05:2:16:16",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "5c0a7a477050"
+  },
+  {
+   "key_hint": "17:02:3:2:2",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "721569445435"
+  },
+  {
+   "key_hint": "06:11:c1:13:13",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "d08bae0d73a0"
+  },
+  {
+   "key_hint": "06:18:c1:11:11",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "f0213978296d"
+  },
+  {
+   "key_hint": "17:04:c2:12:48",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "ff76b686ab62"
+  },
+  {
+   "key_hint": "06:01:c1:12:12",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "5ead4db4ba2a"
+  },
+  {
+   "key_hint": "06:14:c1:5:5",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "41d8134d4d97"
+  },
+  {
+   "key_hint": "06:03:c1:15:15",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "4e8c2d0b4cae"
+  },
+  {
+   "key_hint": "06:03:c1:30:30",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "d2501c107d98"
+  },
+  {
+   "key_hint": "10:09:1:51:50",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "e1a89114f320"
+  },
+  {
+   "key_hint": "06:01:c1:8:8",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "018dc17a6123"
+  },
+  {
+   "key_hint": "17:06:c3:5:33",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "709a58cf469a"
+  },
+  {
+   "key_hint": "11:01:1:46:45",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "de3b8c456579"
+  },
+  {
+   "key_hint": "06:02:c1:1:1",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "6b93b12de0b5"
+  },
+  {
+   "key_hint": "17:06:c2:21:28",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "52aeaec66e94"
+  },
+  {
+   "key_hint": "06:17:c2:19:67",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "1f7cf4efcbad"
+  },
+  {
+   "key_hint": "19:04:c5:60:21",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "e82f171efda0"
+  },
+  {
+   "key_hint": "10:15:1:52:51",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "860a5863e84d"
+  },
+  {
+   "key_hint": "06:01:c1:41:41",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "033604ae61bc"
+  },
+  {
+   "key_hint": "06:11:c1:25:25",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "a7f8f6bff2be"
+  },
+  {
+   "key_hint": "06:05:c1:16:16",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "f04c7630c747"
+  },
+  {
+   "key_hint": "06:11:c1:42:42",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "4bd80f1df396"
+  },
+  {
+   "key_hint": "10:06:1:208:207",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "d2de80c4ba7b"
+  },
+  {
+   "key_hint": "06:02:c1:26:26",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "271ef8241f8e"
+  },
+  {
+   "key_hint": "09:05:5:23:23",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "e36ee0d6bd7c"
+  },
+  {
+   "key_hint": "06:13:c1:30:30",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "5915659459e5"
+  },
+  {
+   "key_hint": "10:06:1:146:146",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "789d2bdf875c"
+  },
+  {
+   "key_hint": "07:09:c1:57:57",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "1806ed909138"
+  },
+  {
+   "key_hint": "06:05:c1:21:21",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "b13832fdd037"
+  },
+  {
+   "key_hint": "19:16:4:136:13",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "57b773db936f"
+  },
+  {
+   "key_hint": "06:05:c1:35:35",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "ae90f0239093"
+  },
+  {
+   "key_hint": "17:07:c1:15:15",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "cf1664fe0a65"
+  },
+  {
+   "key_hint": "08:20:1:21:21",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "6d29c8dee108"
+  },
+  {
+   "key_hint": "06:03:c1:10:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "aad16a0d9990"
+  },
+  {
+   "key_hint": "06:17:c2:8:56",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "0068f7334402"
+  },
+  {
+   "key_hint": "17:06:c2:13:20",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "a65216a84353"
+  },
+  {
+   "key_hint": "06:10:c1:15:15",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "2a61494e3abe"
+  },
+  {
+   "key_hint": "07:02:c1:25:25",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "d6cd0a781326"
+  },
+  {
+   "key_hint": "07:12:c1:9:13",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "537ae926bde7"
+  },
+  {
+   "key_hint": "09:01:1:10:42",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "57c274827381"
+  },
+  {
+   "key_hint": "07:02:c1:15:15",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "dfe68d0add90"
+  },
+  {
+   "key_hint": "07:02:c1:24:24",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "eb8ac19eb897"
+  },
+  {
+   "key_hint": "10:16:1:92:92",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "df31c7f1e40d"
+  },
+  {
+   "key_hint": "06:14:c1:12:12",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "5cffa1ddc1ab"
+  },
+  {
+   "key_hint": "06:18:c1:14:14",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "7e2a97464682"
+  },
+  {
+   "key_hint": "06:03:c1:24:24",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "4a6debf7e4e3"
+  },
+  {
+   "key_hint": "07:05:2:15:15",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "74376cbb76e5"
+  },
+  {
+   "key_hint": "03:16:1:5:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "6f0c90883b88"
+  },
+  {
+   "key_hint": "07:02:c4:17:82",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "bbfef30023bd"
+  },
+  {
+   "key_hint": "07:02:c4:14:79",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "04fb2721b73c"
+  },
+  {
+   "key_hint": "06:02:c1:8:8",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "13f8056f4859"
+  },
+  {
+   "key_hint": "06:05:c1:7:7",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "35ae30c7b741"
+  },
+  {
+   "key_hint": "17:01:4:13:10",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "3681cdb949c5"
+  },
+  {
+   "key_hint": "06:05:c1:5:5",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "360652a7aabe"
+  },
+  {
+   "key_hint": "06:17:c2:6:54",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "726c28ed2d83"
+  },
+  {
+   "key_hint": "08:20:1:23:23",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "a4da31c11c53"
+  },
+  {
+   "key_hint": "11:07:c1:59:44",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "ea4a1dc80799"
+  },
+  {
+   "key_hint": "07:02:c4:4:71",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "2c3f8e2a77c7"
+  },
+  {
+   "key_hint": "06:03:c1:3:3",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "2a1270ae4658"
+  },
+  {
+   "key_hint": "11:05:c1:146:129",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "46f704924c69"
+  },
+  {
+   "key_hint": "07:05:c2:1:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "51d02cbafacd"
+  },
+  {
+   "key_hint": "08:20:1:18:18",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "e048fc3fcade"
+  },
+  {
+   "key_hint": "07:05:3:24:19",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "5bfbe289038e"
+  },
+  {
+   "key_hint": "06:01:c1:23:23",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "fa6780709fa8"
+  },
+  {
+   "key_hint": "06:10:c1:31:31",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "539b33e3fc2a"
+  },
+  {
+   "key_hint": "06:03:c1:6:6",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "cbcaedaa8c78"
+  },
+  {
+   "key_hint": "07:09:c1:53:53",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "11c0cb1372cf"
+  },
+  {
+   "key_hint": "06:01:c1:3:3",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "a1b8d136e3a8"
+  },
+  {
+   "key_hint": "06:17:c2:4:52",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "f2821a5afea7"
+  },
+  {
+   "key_hint": "06:02:c1:15:15",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "4cfba8a969d7"
+  },
+  {
+   "key_hint": "06:05:c1:22:22",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "c63399483135"
+  },
+  {
+   "key_hint": "19:07:c5:29:18",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "29f348710722"
+  },
+  {
+   "key_hint": "17:01:c5:3:36",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "46d5c551e1c6"
+  },
+  {
+   "key_hint": "08:20:1:17:17",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "8f8e5391b2bf"
+  },
+  {
+   "key_hint": "09:04:5:12:12",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "c1dd57d0846a"
+  },
+  {
+   "key_hint": "09:08:1:30:29",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "56f4e925f66d"
+  },
+  {
+   "key_hint": "06:02:c1:27:27",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "2e751c25f3fe"
+  },
+  {
+   "key_hint": "06:03:c1:28:28",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "dc450b3990eb"
+  },
+  {
+   "key_hint": "06:01:c1:30:30",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "4f01ab61a99d"
+  },
+  {
+   "key_hint": "10:11:c1:85:82",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "63657e4f44dd"
+  },
+  {
+   "key_hint": "06:01:c1:11:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "b61075c787e0"
+  },
+  {
+   "key_hint": "08:19:1:31:31",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "54a2adf61ff9"
+  },
+  {
+   "key_hint": "06:01:c1:15:15",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "df9857cc2587"
+  },
+  {
+   "key_hint": "19:07:c5:64:20",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "ec47ec42f00d"
+  },
+  {
+   "key_hint": "06:13:c1:18:18",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "e20f782808b2"
+  },
+  {
+   "key_hint": "17:06:c2:12:19",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "e318c3f2ef6e"
+  },
+  {
+   "key_hint": "06:11:c1:20:20",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "28ece442ea3b"
+  },
+  {
+   "key_hint": "07:02:c4:23:88",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "394dd6eaad70"
+  },
+  {
+   "key_hint": "06:01:c1:44:44",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "4dccd5f15226"
+  },
+  {
+   "key_hint": "07:05:c1:2:2",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "a05c1807652f"
+  },
+  {
+   "key_hint": "06:11:c1:33:33",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "cca697cb7bac"
+  },
+  {
+   "key_hint": "17:06:c3:20:46",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "b5d89b389732"
+  },
+  {
+   "key_hint": "18:11:c1:30:5",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "996a69337475"
+  },
+  {
+   "key_hint": "11:05:c1:67:67",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "5803125c415c"
+  },
+  {
+   "key_hint": "17:09:1:18:18",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "4aeab55ba088"
+  },
+  {
+   "key_hint": "11:05:c1:128:111",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "864cff17e8c6"
+  },
+  {
+   "key_hint": "06:01:c1:2:2",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "d309ab0cfffd"
+  },
+  {
+   "key_hint": "06:03:c1:16:16",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "b407f532db8e"
+  },
+  {
+   "key_hint": "03:16:1:14:7",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "efcb7fb87075"
+  },
+  {
+   "key_hint": "06:03:c1:22:22",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "8ef8dc043602"
+  },
+  {
+   "key_hint": "07:05:2:18:18",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "998615e2d23a"
+  },
+  {
+   "key_hint": "11:04:c1:50:50",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "7cbfeb03cc05"
+  },
+  {
+   "key_hint": "06:11:c1:30:30",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "e15a16af1bbd"
+  },
+  {
+   "key_hint": "06:02:c1:32:32",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "d67aee336c76"
+  },
+  {
+   "key_hint": "19:12:2:50:6",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "c2e32d32a08a"
+  },
+  {
+   "key_hint": "07:09:c1:56:56",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "0c3c04cc11ef"
+  },
+  {
+   "key_hint": "05:02:2:37:37",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "3d35f408f26b"
+  },
+  {
+   "key_hint": "06:01:c1:38:38",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "e678bb3153cf"
+  },
+  {
+   "key_hint": "06:11:c1:32:32",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "cbd7b24a0ea2"
+  },
+  {
+   "key_hint": "06:01:c1:5:5",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "56737349fba9"
+  },
+  {
+   "key_hint": "07:01:c1:15:15",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "770d6c3c64ea"
+  },
+  {
+   "key_hint": "07:02:c1:14:14",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "04fb2721b73c"
+  },
+  {
+   "key_hint": "19:07:c5:9:17",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "234e7dd1b767"
+  },
+  {
+   "key_hint": "19:05:2:88:13",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "9a95e317f2b1"
+  },
+  {
+   "key_hint": "06:01:c1:14:14",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "9bfd1a97a0d0"
+  },
+  {
+   "key_hint": "11:05:c1:156:139",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "0faa65bf32a4"
+  },
+  {
+   "key_hint": "06:03:c1:31:31",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "bf235f79007a"
+  },
+  {
+   "key_hint": "06:13:c1:24:24",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "509370072b1a"
+  },
+  {
+   "key_hint": "06:18:c1:13:13",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "cc750afa058f"
+  },
+  {
+   "key_hint": "07:05:2:11:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "50377002d52a"
+  },
+  {
+   "key_hint": "06:05:c1:52:52",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "b537218e47b5"
+  },
+  {
+   "key_hint": "03:16:1:2:2",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "c7c9594857d7"
+  },
+  {
+   "key_hint": "17:11:2:15:15",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "f17ee4f16bb6"
+  },
+  {
+   "key_hint": "06:17:c2:21:69",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "86e698cb07d4"
+  },
+  {
+   "key_hint": "06:02:c1:4:4",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "dafad7b3b219"
+  },
+  {
+   "key_hint": "17:06:c3:13:39",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "a65216a84353"
+  },
+  {
+   "key_hint": "06:13:c1:22:22",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "cd7ee0c3c132"
+  },
+  {
+   "key_hint": "06:01:c1:10:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "1b264ce782e4"
+  },
+  {
+   "key_hint": "06:10:c1:18:18",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "72bf395d8317"
+  },
+  {
+   "key_hint": "08:20:1:35:35",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "6dc46157324b"
+  },
+  {
+   "key_hint": "06:03:c1:4:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "bf7f03562dc7"
+  },
+  {
+   "key_hint": "08:20:1:33:33",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "bcff16675c8f"
+  },
+  {
+   "key_hint": "06:11:c1:45:45",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "c8f5360eb910"
+  },
+  {
+   "key_hint": "06:13:c1:20:20",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "21a09d8f7abd"
+  },
+  {
+   "key_hint": "06:11:c1:29:29",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "4fb3d2adf2ae"
+  },
+  {
+   "key_hint": "19:12:2:49:5",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "359463e3977c"
+  },
+  {
+   "key_hint": "06:03:c1:23:23",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "ed732c454fcd"
+  },
+  {
+   "key_hint": "17:01:c4:1:18",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "0f4f5fbfe401"
+  },
+  {
+   "key_hint": "19:05:5:57:5",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "ca0c8a72c572"
+  },
+  {
+   "key_hint": "07:12:c1:7:11",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "c4ab6feeafe9"
+  },
+  {
+   "key_hint": "17:02:c3:4:9",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "721569445435"
+  },
+  {
+   "key_hint": "19:16:4:145:19",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "d7fc245eab13"
+  },
+  {
+   "key_hint": "11:07:c1:71:56",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "3b3ab6072aac"
+  },
+  {
+   "key_hint": "17:12:1:17:15",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "1552d1531903"
+  },
+  {
+   "key_hint": "06:02:c1:22:22",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "e9c1ade18a60"
+  },
+  {
+   "key_hint": "17:06:c2:1:9",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "1ec07634a6cc"
+  },
+  {
+   "key_hint": "06:13:c1:7:7",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "fcedfd6abb1a"
+  },
+  {
+   "key_hint": "09:08:1:1:1",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "098028fcdfa0"
+  },
+  {
+   "key_hint": "06:05:c1:44:44",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "257af1a85fb7"
+  },
+  {
+   "key_hint": "06:05:c1:50:50",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "4252d1d4f331"
+  },
+  {
+   "key_hint": "06:14:c1:6:6",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "eb27f5706b65"
+  },
+  {
+   "key_hint": "07:12:c1:8:12",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "4ed8069d744d"
+  },
+  {
+   "key_hint": "17:14:c2:7:16",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "723c0dd30546"
+  },
+  {
+   "key_hint": "07:02:c4:18:83",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "e1b67cae22d5"
+  },
+  {
+   "key_hint": "06:10:c1:4:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "682931ba4fff"
+  },
+  {
+   "key_hint": "06:11:c1:38:38",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "8e498086a6b7"
+  },
+  {
+   "key_hint": "06:01:c1:6:6",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "a4f0ad804582"
+  },
+  {
+   "key_hint": "06:11:c1:7:7",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "cd8339a1df69"
+  },
+  {
+   "key_hint": "11:05:c1:136:119",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "e0030bdd3294"
+  },
+  {
+   "key_hint": "06:03:c1:27:27",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "3987087f29ff"
+  },
+  {
+   "key_hint": "06:10:c1:12:12",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "83c481b501a5"
+  },
+  {
+   "key_hint": "07:02:c4:19:84",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "2b4a9fa29c90"
+  },
+  {
+   "key_hint": "19:12:4:99:17",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "50cab9b95f73"
+  },
+  {
+   "key_hint": "17:01:c6:8:46",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "8f2f57ac96ad"
+  },
+  {
+   "key_hint": "06:10:c1:35:35",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "32dcbab90675"
+  },
+  {
+   "key_hint": "06:01:c1:42:42",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "f731ed135450"
+  },
+  {
+   "key_hint": "06:13:c1:9:9",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "3d8f8eec4294"
+  },
+  {
+   "key_hint": "07:02:c1:4:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "2c3f8e2a77c7"
+  },
+  {
+   "key_hint": "06:10:c1:6:6",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "21f7f38d427e"
+  },
+  {
+   "key_hint": "06:11:c1:10:10",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "3a2479a6868a"
+  },
+  {
+   "key_hint": "06:11:c1:37:37",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "ddfb498279be"
+  },
+  {
+   "key_hint": "17:06:c3:1:29",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "1ec07634a6cc"
+  },
+  {
+   "key_hint": "07:02:c3:10:65",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "b5e50bdfe509"
+  },
+  {
+   "key_hint": "06:01:c1:4:4",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "ed7dc7e471d6"
+  },
+  {
+   "key_hint": "06:11:c1:2:2",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "d7e5d61a3103"
+  },
+  {
+   "key_hint": "17:05:c1:8:8",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "ed4e3aec3c8d"
+  },
+  {
+   "key_hint": "06:01:c1:49:49",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "be59ed1f04f8"
+  },
+  {
+   "key_hint": "06:17:c2:13:61",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "34af7f60cec8"
+  },
+  {
+   "key_hint": "06:17:c2:5:53",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "493b19b5b227"
+  },
+  {
+   "key_hint": "06:02:c1:11:11",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "20bb2ac43f72"
+  },
+  {
+   "key_hint": "06:05:c1:17:17",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "029c34f4a0c9"
+  },
+  {
+   "key_hint": "06:02:c1:18:18",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "c4190677bba5"
+  },
+  {
+   "key_hint": "17:12:1:22:20",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "86c4f5e72c04"
+  },
+  {
+   "key_hint": "06:01:c1:9:9",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "1e86e15c1c2e"
+  },
+  {
+   "key_hint": "08:15:c1:11:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "2a6ad716584b"
+  },
+  {
+   "key_hint": "17:04:c2:8:44",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "870c68ebb640"
+  },
+  {
+   "key_hint": "06:05:c1:8:8",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "06432c293c5c"
+  },
+  {
+   "key_hint": "08:19:1:78:77",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "a9537a3d4ca4"
+  },
+  {
+   "key_hint": "06:11:c1:11:11",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "af7081bbd3e1"
+  },
+  {
+   "key_hint": "06:01:c1:40:40",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "0c48096149ae"
+  },
+  {
+   "key_hint": "06:14:c1:3:3",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "b952ced11cf6"
+  },
+  {
+   "key_hint": "19:16:2:85:13",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "41b4386ed0ac"
+  },
+  {
+   "key_hint": "10:11:1:32:32",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "2dc20b66cd07"
+  },
+  {
+   "key_hint": "19:07:c5:39:19",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "3f1d32bd0f62"
+  },
+  {
+   "key_hint": "06:10:c1:28:28",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "f3ab83c41cfd"
+  },
+  {
+   "key_hint": "07:01:c1:11:11",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "cecf88c53c99"
+  },
+  {
+   "key_hint": "19:05:2:104:24",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "bc984fb64af0"
+  },
+  {
+   "key_hint": "16:01:1:43:43",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "3d08d674f355"
+  },
+  {
+   "key_hint": "19:02:c6:43:13",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "370bd45f4f70"
+  },
+  {
+   "key_hint": "07:05:2:10:10",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "1b1e7918daeb"
+  },
+  {
+   "key_hint": "06:05:c1:18:18",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "316649a04472"
+  },
+  {
+   "key_hint": "19:16:2:81:10",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "cc2c98da558d"
+  },
+  {
+   "key_hint": "06:17:c2:11:59",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "37f532ac4a76"
+  },
+  {
+   "key_hint": "11:06:c1:22:22",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "e1d372302d3f"
+  },
+  {
+   "key_hint": "06:01:c1:48:48",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "5a1993bfa5de"
+  },
+  {
+   "key_hint": "19:17:3:119:2",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "6b8a8da340c5"
+  },
+  {
+   "key_hint": "19:16:1:45:10",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "f17181be6baf"
+  },
+  {
+   "key_hint": "19:16:2:87:15",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "6f8b9209fb18"
+  },
+  {
+   "key_hint": "06:11:c1:44:44",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "967927c24152"
+  },
+  {
+   "key_hint": "08:19:1:97:96",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "48b868b7fbcd"
+  },
+  {
+   "key_hint": "06:10:c1:30:30",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "8ed868e22405"
+  },
+  {
+   "key_hint": "11:01:1:47:46",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "23ca9b17b6d4"
+  },
+  {
+   "key_hint": "06:18:c1:15:15",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "b2ebdb7e5d61"
+  },
+  {
+   "key_hint": "19:13:2:51:2",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "604899848ddc"
+  },
+  {
+   "key_hint": "06:10:c1:11:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "b370a5c61294"
+  },
+  {
+   "key_hint": "06:10:c1:2:2",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "754d890890a7"
+  },
+  {
+   "key_hint": "06:18:c1:9:9",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "2915b980cbd3"
+  },
+  {
+   "key_hint": "19:07:c7:17:27",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "6ee4bb21abdd"
+  },
+  {
+   "key_hint": "19:14:3:87:3",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "28cac161dfdb"
+  },
+  {
+   "key_hint": "09:08:1:18:17",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "93d87e3caaa6"
+  },
+  {
+   "key_hint": "11:06:c1:45:45",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "de51256ccd0b"
+  },
+  {
+   "key_hint": "03:09:1:37:37",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "516bb440201c"
+  },
+  {
+   "key_hint": "07:01:c1:8:8",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "c5fa34564fd0"
+  },
+  {
+   "key_hint": "06:17:c2:3:51",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "8968611ba426"
+  },
+  {
+   "key_hint": "05:11:1:22:22",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "aea12dfe829d"
+  },
+  {
+   "key_hint": "07:05:2:23:23",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "e80c20c84d93"
+  },
+  {
+   "key_hint": "17:03:2:47:47",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "f27a6d17d016"
+  },
+  {
+   "key_hint": "19:16:4:134:11",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "04fcaca5e8f4"
+  },
+  {
+   "key_hint": "06:17:c2:10:58",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "13c1283b80bd"
+  },
+  {
+   "key_hint": "16:01:1:26:26",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "236be85ae784"
+  },
+  {
+   "key_hint": "19:18:c5:40:15",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "66cbadc30d7f"
+  },
+  {
+   "key_hint": "17:06:c3:19:45",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "6a136aacdaab"
+  },
+  {
+   "key_hint": "19:16:4:120:4",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "5629da6175eb"
+  },
+  {
+   "key_hint": "11:05:c1:89:89",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "39eaf744606b"
+  },
+  {
+   "key_hint": "10:11:1:49:49",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "d336862b7a0d"
+  },
+  {
+   "key_hint": "06:13:c1:13:13",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "52414a1ab8be"
+  },
+  {
+   "key_hint": "10:17:c1:73:69",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 5,
+   "hash": "e30946b1de43"
+  },
+  {
+   "key_hint": "05:14:c2:56:126",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "c88d9df4e2bd"
+  },
+  {
+   "key_hint": "19:16:2:82:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "5e092c5efb60"
+  },
+  {
+   "key_hint": "10:06:1:84:84",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "f2cc8de3c854"
+  },
+  {
+   "key_hint": "08:20:1:8:8",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "4ae52188c73a"
+  },
+  {
+   "key_hint": "18:13:c3:2:7",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "5eded7bb2a06"
+  },
+  {
+   "key_hint": "18:18:c6:3:48",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "addfa9badb5b"
+  },
+  {
+   "key_hint": "06:11:c1:22:22",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "a29cac576d8c"
+  },
+  {
+   "key_hint": "19:17:3:136:7",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "79d78debcc45"
+  },
+  {
+   "key_hint": "08:20:1:27:27",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "6668bb078f87"
+  },
+  {
+   "key_hint": "18:13:c1:4:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "b6cef08abf26"
+  },
+  {
+   "key_hint": "07:05:2:9:9",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "4b8cbad5496f"
+  },
+  {
+   "key_hint": "07:02:c4:15:80",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "dfe68d0add90"
+  },
+  {
+   "key_hint": "19:16:4:135:12",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "0ce1e794c486"
+  },
+  {
+   "key_hint": "06:11:c1:18:18",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "3ac7fc4556db"
+  },
+  {
+   "key_hint": "08:20:1:6:6",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "d67d17d18326"
+  },
+  {
+   "key_hint": "06:01:c1:43:43",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "9648a7079f5f"
+  },
+  {
+   "key_hint": "06:05:c1:9:9",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "e4ff4e7c547d"
+  },
+  {
+   "key_hint": "07:02:c1:10:10",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "3af5cf086810"
+  },
+  {
+   "key_hint": "07:12:c1:13:17",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "62c4638f1980"
+  },
+  {
+   "key_hint": "06:13:c1:5:5",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "75d8a207be46"
+  },
+  {
+   "key_hint": "06:03:c1:18:18",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "8cb7a8cff8a9"
+  },
+  {
+   "key_hint": "06:13:c1:29:29",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "8ef9715cfbb3"
+  },
+  {
+   "key_hint": "06:13:c1:31:31",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "ba54d90dba47"
+  },
+  {
+   "key_hint": "06:01:c1:22:22",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "e29d09e20a61"
+  },
+  {
+   "key_hint": "19:26:c2:8:234",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "73cdf829b0d6"
+  },
+  {
+   "key_hint": "10:16:1:65:65",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "73dde81054fc"
+  },
+  {
+   "key_hint": "06:14:c1:4:4",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "361f44f09590"
+  },
+  {
+   "key_hint": "08:15:1:10:10",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "a21c482b827f"
+  },
+  {
+   "key_hint": "07:02:c1:5:5",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "3003bf76ed9c"
+  },
+  {
+   "key_hint": "09:03:2:13:13",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "b66b635e2e72"
+  },
+  {
+   "key_hint": "06:03:c1:8:8",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "edd2b27ad4d0"
+  },
+  {
+   "key_hint": "19:13:4:73:2",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "fbf5f67f14b8"
+  },
+  {
+   "key_hint": "19:05:2:93:16",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "5d90b42be64a"
+  },
+  {
+   "key_hint": "06:11:c1:14:14",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "b891f92ea0a8"
+  },
+  {
+   "key_hint": "06:13:c1:1:1",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "a7eda9133a64"
+  },
+  {
+   "key_hint": "19:12:4:77:6",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "5dc72795a987"
+  },
+  {
+   "key_hint": "17:06:c2:3:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "476efd24042e"
+  },
+  {
+   "key_hint": "11:01:1:21:20",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "1cab47ab377e"
+  },
+  {
+   "key_hint": "07:02:c1:7:7",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 4,
+   "hash": "cb78d687884a"
+  },
+  {
+   "key_hint": "19:05:2:105:25",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "ef1d97c0f804"
+  },
+  {
+   "key_hint": "03:11:1:34:37",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "afec9f6307d5"
+  },
+  {
+   "key_hint": "11:06:c1:31:31",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "efb50a8fcb1c"
+  },
+  {
+   "key_hint": "07:12:c1:11:15",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "edb3f1bab727"
+  },
+  {
+   "key_hint": "06:05:c1:1:1",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "e629f9f4ecd0"
+  },
+  {
+   "key_hint": "06:05:c1:2:2",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "4c2c00638b53"
+  },
+  {
+   "key_hint": "06:02:c1:24:24",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "74b50c28aa1b"
+  },
+  {
+   "key_hint": "08:20:1:15:15",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "d6396c06474b"
+  },
+  {
+   "key_hint": "08:19:1:51:50",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "a38b342a3303"
+  },
+  {
+   "key_hint": "17:06:c2:16:23",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "2b47e9d9ddd6"
+  },
+  {
+   "key_hint": "10:16:1:119:119",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "15a78602d64f"
+  },
+  {
+   "key_hint": "09:08:1:43:42",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "f5e848dde0dd"
+  },
+  {
+   "key_hint": "06:01:c1:37:37",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "bfccab19488f"
+  },
+  {
+   "key_hint": "17:05:c1:4:4",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "cd945dfc1e08"
+  },
+  {
+   "key_hint": "11:05:c1:63:63",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "551f407e9f72"
+  },
+  {
+   "key_hint": "06:05:c1:34:34",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "b6475d8d045b"
+  },
+  {
+   "key_hint": "02:06:c14:17:120",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "127706f84d47"
+  },
+  {
+   "key_hint": "06:05:c1:43:43",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "cbe50495fcb2"
+  },
+  {
+   "key_hint": "06:18:c1:6:6",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "defb756da1f0"
+  },
+  {
+   "key_hint": "06:05:c1:30:30",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "fc3d4e3e7b7e"
+  },
+  {
+   "key_hint": "06:01:c1:7:7",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "3ea2f6ba969f"
+  },
+  {
+   "key_hint": "06:03:c1:12:12",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "e5ac2580ff28"
+  },
+  {
+   "key_hint": "06:14:c1:2:2",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "4c4e00e6678b"
+  },
+  {
+   "key_hint": "18:13:c3:4:9",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 5,
+   "hash": "514997f8e945"
+  },
+  {
+   "key_hint": "18:11:c1:22:3",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "e3e59515c457"
+  },
+  {
+   "key_hint": "06:01:c1:24:24",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "b9c314072781"
+  },
+  {
+   "key_hint": "07:02:c4:20:85",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "e60ad770a561"
+  },
+  {
+   "key_hint": "06:05:c1:48:48",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "6b1773650989"
+  },
+  {
+   "key_hint": "06:01:c1:47:47",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "e3b23ef927fc"
+  },
+  {
+   "key_hint": "06:11:c1:28:28",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "14923bd72336"
+  },
+  {
+   "key_hint": "06:11:c1:17:17",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 4,
+   "hash": "2e7a041fe9ab"
+  },
+  {
+   "key_hint": "17:05:c1:3:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "21877edb997a"
+  },
+  {
+   "key_hint": "10:09:1:26:25",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "9cdc699553e6"
+  },
+  {
+   "key_hint": "10:11:1:41:41",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "cc4908b2c7d0"
+  },
+  {
+   "key_hint": "17:11:1:15:15",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "1ab2ebb94679"
+  },
+  {
+   "key_hint": "06:11:c1:40:40",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "9255c5a02de2"
+  },
+  {
+   "key_hint": "07:05:2:22:22",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 5,
+   "hash": "a952e089fb18"
+  },
+  {
+   "key_hint": "17:06:c2:11:18",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "54326d95885f"
+  },
+  {
+   "key_hint": "07:01:c1:16:16",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "3c807358da63"
+  },
+  {
+   "key_hint": "08:20:1:12:12",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "327cb6a65f25"
+  },
+  {
+   "key_hint": "06:02:c1:25:25",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "f3930a15ad24"
+  },
+  {
+   "key_hint": "19:16:2:76:5",
+   "type": "MC",
+   "answer": "D",
+   "confidence": 5,
+   "hash": "573582b9abcb"
+  },
+  {
+   "key_hint": "17:01:1:11:9",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 5,
+   "hash": "ff93127cce87"
+  },
+  {
+   "key_hint": "06:05:c1:12:12",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "18e675ec10ff"
+  },
+  {
+   "key_hint": "06:03:c1:32:32",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "6453da809de4"
+  },
+  {
+   "key_hint": "19:12:4:89:11",
+   "type": "MC",
+   "answer": "E",
+   "confidence": 5,
+   "hash": "b5c57ea7f82d"
+  },
+  {
+   "key_hint": "16:12:1:7:7",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "734568a91792"
+  },
+  {
+   "key_hint": "19:16:4:132:9",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "0c08a6dc724a"
+  },
+  {
+   "key_hint": "19:16:2:74:3",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 5,
+   "hash": "6fc3f11f7feb"
+  },
+  {
+   "key_hint": "06:03:c1:26:26",
+   "type": "MC",
+   "answer": "B",
+   "confidence": 4,
+   "hash": "2b7c3d8183e3"
+  },
+  {
+   "key_hint": "09:04:1:19:19",
+   "type": "CE",
+   "answer": "ERRADO",
+   "confidence": 4,
+   "hash": "54d4e8fc872e"
+  },
+  {
+   "key_hint": "08:20:1:10:10",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "63133a04049d"
+  },
+  {
+   "key_hint": "17:06:c3:7:34",
+   "type": "MC",
+   "answer": "C",
+   "confidence": 4,
+   "hash": "8b4b3ca5cc28"
+  },
+  {
+   "key_hint": "08:20:1:19:19",
+   "type": "CE",
+   "answer": "CERTO",
+   "confidence": 4,
+   "hash": "8c2b15e2a56d"
+  },
+  {
+   "key_hint": "06:05:c1:24:24",
+   "type": "MC",
+   "answer": "A",
+   "confidence": 4,
+   "hash": "b7911a1a31c9"
+  }
+ ]
+}

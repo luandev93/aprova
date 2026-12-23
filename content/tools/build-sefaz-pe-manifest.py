@@ -17,6 +17,7 @@ SOURCE = os.path.join(BASE, 'source')
 OUT = os.path.join(ROOT, 'content', 'sefaz-pe-auditor-fiscal-2026-v3.json')
 SKIPPED_REPORT = os.path.join(BASE, 'skipped-questions.json')
 DERIVED_REPORT = os.path.join(BASE, 'derived-answers.json')
+AI_ANSWERS_FILE = os.path.join(BASE, 'ai-answers.json')
 PDF_ROOT = '/mnt/ssd/download ssd/SEFAZ PE - Auditor Fiscal - Estrategia - PDFs'
 PDF_FOLDERS = {
  'Auditoria Fiscal':'Auditoria Fiscal',
@@ -344,6 +345,20 @@ def derive_answer(q):
         if ans and ans in [o['label'] for o in opts]: return ans,why
     return None,None
 
+
+AI_NOTICE='> **Gabarito sugerido por inteligência artificial.** O material de origem não traz a resposta desta questão; ela foi resolvida duas vezes de forma independente e as duas concordaram, mas ainda está em revisão.\n\n'
+
+def statement_hash(text):
+    import hashlib
+    return hashlib.sha1(norm(text).encode('utf-8')).hexdigest()[:12]
+
+def load_ai_answers():
+    """Gabaritos propostos por IA (duas resoluções independentes que concordaram).
+    Só valem se o enunciado ainda for o mesmo (hash) e seguem marcados para revisão."""
+    if not os.path.exists(AI_ANSWERS_FILE): return {}
+    data=json.load(open(AI_ANSWERS_FILE,encoding='utf-8'))
+    return {item['key_hint']:item for item in data.get('items',[])}
+
 def build_questions(lesson,subject_idx,lesson_idx,subject_title):
     # Lists and GABARITOs in order; comments independent of order.
     list_groups=[]; current=None
@@ -400,7 +415,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers()
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -445,6 +460,18 @@ def main():
                             q['answer']='A' if derived=='CERTO' else 'B'
                         elif derived in ('CERTO','ERRADO') and is_certo_errado_options(q['options']):
                             q['answer']='A' if derived=='CERTO' else 'B'
+                if q['statement'] and not q['answer']:
+                    hint=f'{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q.get("num")}:{q.get("_ord",0)}'
+                    ai=ai_answers.get(hint)
+                    if ai and ai.get('hash')==statement_hash(q['statement']):
+                        if ai['type']=='CE' and not q.get('options') and ai['answer'] in ('CERTO','ERRADO'):
+                            q['options']=[{'label':'A','body':'Certo'},{'label':'B','body':'Errado'}]
+                            q['answer']='A' if ai['answer']=='CERTO' else 'B'
+                        elif ai['type']=='MC' and ai['answer'] in [o['label'] for o in q.get('options',[])]:
+                            q['answer']=ai['answer']
+                        if q['answer']:
+                            q['comment']=AI_NOTICE+(q.get('comment') or '')
+                            derived_items.append({'subject':subject_title,'lesson':les['title'],'num':q.get('num'),'label':q.get('label'),'answer':ai['answer'],'origin':'ia_dupla_resolucao','confidence':ai.get('confidence'),'key_hint':hint})
                 reason=''
                 if not q['statement']: reason='sem enunciado'
                 elif not q['answer']: reason='sem gabarito'
@@ -454,6 +481,8 @@ def main():
                 elif q['answer'] not in [o['label'] for o in q['options']]: reason='gabarito fora das alternativas'
                 if reason:
                     skipped+=1; skip_reasons[reason]=skip_reasons.get(reason,0)+1
+                    if reason=='sem gabarito':
+                        pending_raw.append({'key_hint':f'{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q.get("num")}:{q.get("_ord",0)}','subject':subject_title,'lesson':les['title'],'label':q.get('label'),'statement':q.get('statement',''),'options':[{'label':o.get('label'),'body':o.get('body','')} for o in q.get('options',[])],'comment':q.get('comment','')})
                     skipped_items.append({'subject':subject_title,'lesson':les['title'],'kind':q.get('_kind'),'num':q.get('num'),'label':q.get('label'),'statement':q.get('statement','')[:1200],'statement_full':q.get('statement',''),'options':[o.get('body','')[:400] for o in q.get('options',[])],'answer':q.get('answer',''),'comment':bool(q.get('comment')),'reason':reason,'source':os.path.basename(f),'pdf_folder':PDF_FOLDERS.get(subject_title,''),'pdf_lesson':les['title']})
                     continue
                 ans=q['answer']; opts=q['options']; letters=[o['label'] for o in opts]
@@ -488,6 +517,9 @@ def main():
     for item in skipped_items:
         if item['reason']=='sem gabarito' and norm(item.get('statement_full',item['statement'])) in included_statements:
             item['reason']='repetida de questão já incluída'
+    if os.environ.get('SEFAZ_PENDING_OUT'):
+        pending=[x for x in pending_raw if norm(x['statement']) not in included_statements]
+        json.dump(pending,open(os.environ['SEFAZ_PENDING_OUT'],'w',encoding='utf-8'),ensure_ascii=False)
     skip_reasons={}
     for item in skipped_items:
         item.pop('statement_full',None)
@@ -495,8 +527,10 @@ def main():
     report={'total':skipped,'by_reason':skip_reasons,'items':skipped_items}
     with open(SKIPPED_REPORT,'w',encoding='utf-8') as f:
         json.dump(report,f,ensure_ascii=False,indent=1)
+    included_keys={item['key'] for item in all_qitems}
+    derived_items=[d for d in derived_items if 'sefaz-pe:'+d['key_hint'] in included_keys]
     with open(DERIVED_REPORT,'w',encoding='utf-8') as f:
-        json.dump({'total':len(derived_items),'note':'Gabaritos extraídos do comentário da própria questão (não vieram de uma linha Gabarito). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
+        json.dump({'total':len(derived_items),'note':'Gabaritos que NÃO vieram de uma linha Gabarito do material: extraídos do comentário da própria questão ou propostos por IA (origem ia_dupla_resolucao). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':

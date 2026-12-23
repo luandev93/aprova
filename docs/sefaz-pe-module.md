@@ -85,12 +85,18 @@
 
 ## Gabarito das questões "sem gabarito" (2.116)
 
-Análise das 2.116 (números do manifesto atual):
+Situação atual das 2.116:
 
-- **469 repetidas**: o mesmo enunciado já está no curso com gabarito (a questão aparece em duas seções do PDF). Não há perda; o relatório as marca como `repetida de questão já incluída`.
-- **631 recuperadas do próprio comentário** (ex.: "Portanto, a alternativa correta é a letra A" ou comentário que fecha com "Questão incorreta."). Só entram padrões testados nas questões que já tinham gabarito (letras ≥98%; veredito Certo/Errado 59 de 59). Lista em `content/sefaz-pe/derived-answers.json` para revisão; seguem `review_status: PENDENTE`.
-- **1.016 continuam sem resposta no material** (a maioria de múltipla escolha sem comentário). Só teriam gabarito se alguém os resolvesse (IA ou revisor) — não vêm do PDF.
-- Manifesto atual: 14.143 questões, 58.612 alternativas; `content-import -dry-run` válido.
+- **473 repetidas**: o mesmo enunciado já está no curso com gabarito. Não há perda.
+- **631 recuperadas do próprio comentário** ("a alternativa correta é a letra A" ou comentário que fecha com "Questão incorreta."). Só entram padrões testados nas questões que já tinham gabarito (letras ≥98%; veredito Certo/Errado 59 de 59).
+- **621 com gabarito proposto por IA** (`content/sefaz-pe/ai-answers.json`). Cada questão foi resolvida duas vezes de forma independente (A direto; B com alternativas embaralhadas e avaliando cada uma) e só entrou quando as duas concordaram com confiança mínima ≥ 4. **Não vêm do material de origem.**
+  - Medição: 110 questões de gabarito oficial conhecido foram misturadas às cegas. Cada resolvedor sozinho acertou ~82%; quando os dois concordam com confiança ≥ 4, **95%** (76 de 80). Ou seja, estimam-se ~5% erradas entre as 621.
+  - Cada uma mostra, no comentário, o aviso "Gabarito sugerido por inteligência artificial… ainda em revisão".
+  - Ficaram de fora: respostas discordantes ou INDETERMINADA (164), confiança < 4 (160), e 67 com alternativas perdidas na extração (não resolvidas).
+- **390 continuam sem gabarito** e fora do curso (inclui as com alternativas perdidas e as sem comentário não resolvidas).
+- Origem de todo gabarito não vindo de uma linha "Gabarito" do material: `content/sefaz-pe/derived-answers.json` (campo `origin`), para revisão.
+- O hash do enunciado em `ai-answers.json` impede aplicar uma resposta a uma questão que mudou.
+- Manifesto atual: **14.764 questões, 61.317 alternativas**; `content-import -dry-run` válido.
 
 ## Ambiente de estudo em 3 janelas (módulo SEFAZ PE)
 
