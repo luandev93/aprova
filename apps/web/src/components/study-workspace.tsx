@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
@@ -7,7 +8,8 @@ import { InlineQuestionCard } from "@/components/inline-question-card";
 import { LessonReader } from "@/components/lesson-reader";
 import { markerKeys } from "@/lib/question-markers";
 import { loadReading, saveReading, type ReadingMap, type ReadingPoint } from "@/lib/lesson-pages";
-import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
+import type { StoredHighlight } from "@/lib/highlights";
+import { getLessonHighlights, getStudyState, putLessonHighlights, putLessonReading, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 
 type Subject = StudyCourse["subjects"][number];
 type Lesson = Subject["lessons"][number];
@@ -131,6 +133,44 @@ export function StudyWorkspace({
   const [reading, setReading] = useState<ReadingMap>(() => loadReading(readingKey));
   const canvas = useRef<HTMLDivElement>(null);
   const gesture = useRef<Gesture | null>(null);
+  // Envio do "onde parei" para a conta, com pequeno atraso (um toque em "Próxima seção" por vez).
+  const pendingReading = useRef(new Map<string, ReadingPoint>());
+  const readingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  function flushReading() {
+    if (readingTimer.current) clearTimeout(readingTimer.current);
+    readingTimer.current = null;
+    for (const [lessonKey, point] of pendingReading.current) {
+      putLessonReading(courseId, lessonKey, { section: point.section, total: point.total, read: point.read }).catch(() => {});
+    }
+    pendingReading.current.clear();
+  }
+
+  // Ao abrir: o que está na conta manda; o que só existe neste navegador sobe para a conta.
+  useEffect(() => {
+    let alive = true;
+    getStudyState(courseId)
+      .then(({ reading: remote }) => {
+        if (!alive) return;
+        setReading((local) => {
+          const merged: ReadingMap = { ...local };
+          for (const [lessonKey, point] of Object.entries(remote)) merged[lessonKey] = { section: point.section, total: point.total, read: point.read ?? [] };
+          saveReading(readingKey, merged);
+          for (const [lessonKey, point] of Object.entries(local)) {
+            if (!remote[lessonKey]) pendingReading.current.set(lessonKey, point);
+          }
+          if (pendingReading.current.size > 0) setTimeout(flushReading, 0);
+          return merged;
+        });
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+      flushReading();
+    };
+    // só ao abrir o curso
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [courseId]);
 
   useEffect(() => {
     if (!layoutKey) return;
@@ -180,6 +220,9 @@ export function StudyWorkspace({
     const next = { ...reading, [lessonKey]: point };
     setReading(next);
     saveReading(readingKey, next);
+    pendingReading.current.set(lessonKey, point);
+    if (readingTimer.current) clearTimeout(readingTimer.current);
+    readingTimer.current = setTimeout(flushReading, 700);
   }
 
   function chooseLesson(id: string) {
@@ -379,6 +422,9 @@ export function StudyWorkspace({
         <span className="sw-pill" title="Aulas concluídas nesta disciplina">
           {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
         </span>
+        <Link href={`/courses/${courseId}/banco`} className="sw-reset sw-bank-link" title="Resolver questões de todo o curso, com filtros">
+          Banco de questões
+        </Link>
         <button type="button" className="sw-reset" onClick={resetLayout} title="Voltar as janelas à posição inicial">
           Restaurar janelas
         </button>
@@ -415,6 +461,15 @@ export function StudyWorkspace({
                   readingPoint={reading[lesson.id]}
                   onProgress={(point) => rememberReading(lesson.id, point)}
                   highlightsKeyPrefix={highlightsKeyPrefix}
+                  loadRemoteHighlights={async () => {
+                    const { sections } = await getLessonHighlights(courseId, lesson.id);
+                    const out: Record<number, StoredHighlight[]> = {};
+                    for (const [n, items] of Object.entries(sections)) out[Number(n)] = items;
+                    return out;
+                  }}
+                  saveRemoteHighlights={(section, items) => {
+                    putLessonHighlights(courseId, lesson.id, section, items).catch(() => {});
+                  }}
                   renderQuestion={(key) => {
                     const question = questionsByKey.get(key);
                     return question ? <InlineQuestionCard key={question.id} courseId={courseId} question={question} onAnswerSaved={(questionId, answer) => onAnswerSaved(lesson.id, questionId, answer)} /> : null;

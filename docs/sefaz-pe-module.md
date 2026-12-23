@@ -191,3 +191,18 @@ As questões que o material trazia coladas na teoria agora são **cartões inter
 - **Ensaio em cópia do banco de produção:** `-sync` com 158 criadas, 16.705 atualizadas, 0 arquivadas, 0 gabaritos trocados; segunda passada sem mudança.
 - **Testes:** `tests/carousel/inline-questions.test.mjs` (9 cenários), cenário novo em `topic-study.test.mjs`, `highlights.test.mjs` (seleção dentro do cartão não marca), `content/tools/test_sefaz_inline.py` (bloco limpo, seta, marcador) e o teste da API que confere a `key` na resposta.
 
+## Estado de estudo na conta, banco de questões e seções menores
+
+**Guardado na conta** (migração `000039_study_state`, tabelas `user_lesson_reading` e `user_lesson_highlights`): a seção em que o aluno parou, as seções lidas e as marcações de texto passam a ser gravadas por aluno e aula, e valem em qualquer aparelho. O navegador continua guardando uma cópia (chaves `aprova:reading:v3:…` e `aprova:highlights:v3:…`) e funciona sem rede.
+- API (`study_state.go`): `GET /api/courses/{id}/study-state`, `GET …/lessons/{id}/highlights`, `PUT …/lessons/{id}/reading`, `PUT …/lessons/{id}/highlights/{seção}`. Acesso igual ao da aula (curso publicado, módulo ativo, aula do curso); fora disso, 404. Validações: seção 0–9999, até 400 marcações por seção, texto marcado até 1.500 caracteres, corpo até 256 KB.
+- Site: ao abrir o curso busca o "onde parei" (o que está na conta manda; o que só existe no navegador sobe uma vez). Mudanças sobem com pequeno atraso (700 ms). A posição da conta chega depois de a aula abrir e é aplicada se o aluno ainda não navegou (`LessonReader`).
+- A chave do navegador subiu para `v3` porque as seções mudaram de tamanho. **Mudar o tamanho das seções de novo desloca a numeração e faz o "onde parei" e as marcações apontarem para outro trecho** (as marcações somem em vez de aparecer no lugar errado, pois a busca é pelo trecho marcado).
+
+**Seções menores:** alvo de 1.500 e máximo de 2.600 caracteres por seção (cartão de questão pesa 1.000). Mediana de 35 seções por aula e ~2.300 caracteres por seção (≈1,5 tela no monitor).
+
+**Banco de questões** (`/courses/<curso>/banco`, botão "Banco de questões" na barra da sala de estudo): todas as questões do curso, 10 por página, com filtros por disciplina, aula, banca, ano, situação (não respondidas, respondidas, que acertei, que errei) e busca no enunciado. Responde-se ali mesmo, com o cartão interativo (gabarito só ao confirmar).
+- API (`question_bank.go`): `GET /api/courses/{id}/question-bank?subject=&lesson=&board=&year=&status=&q=&limit=&offset=` com `total`, `items` (com disciplina e aula) e `facets` (bancas e anos do curso). O gabarito e o comentário só vêm em questão que o aluno já respondeu.
+- Uma questão respondida no banco conta para a aula; a conclusão automática é reavaliada na próxima vez que a sala de estudo abre.
+
+**Questões recuperadas** (`build-sefaz-pe-manifest.py`): +1.119 questões que antes ficavam fora: 339 com as alternativas escritas na mesma linha do enunciado ("a) … b) … c) …", exige a, b e c em sequência) e 780 afirmações de Certo/Errado com gabarito "C"/"E" (só quando o enunciado não é de múltipla escolha: sem "assinale…", sem lista de itens I, II, III, sem ":" ou "?" no fim, até 900 caracteres). Ficam de fora, por não terem resposta confiável: 389 sem gabarito (a dupla resolução por IA não fechou), 97 com gabarito fora das alternativas e 120 de leitura duvidosa. Nenhuma questão existente mudou (enunciado, alternativas, gabarito e comentário idênticos).
+

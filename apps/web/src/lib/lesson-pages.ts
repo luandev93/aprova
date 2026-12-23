@@ -10,9 +10,9 @@
  */
 
 /** Tamanho-alvo de uma seção, em caracteres (≈ 1 a 2 telas de leitura). */
-export const SECTION_TARGET = 2200;
+export const SECTION_TARGET = 1500;
 /** Passando disso, parte a seção no próximo limite de parágrafo. */
-export const SECTION_MAX = 3600;
+export const SECTION_MAX = 2600;
 /** Velocidade de leitura usada na estimativa de minutos (caracteres por minuto). */
 const CHARS_PER_MINUTE = 1100;
 
@@ -34,7 +34,7 @@ export type Section = {
 import { markerKey } from "@/lib/question-markers";
 
 /** Um cartão de questão ocupa ~2 telas curtas: pesa como este tanto de texto. */
-export const CARD_WEIGHT = 1400;
+export const CARD_WEIGHT = 1000;
 const HEADING = /^\s{0,3}(#{1,6})\s+(.*\S)\s*$/;
 
 function weightOf(block: string): number {

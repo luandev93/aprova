@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { ReadingHighlights } from "@/components/reading-highlights";
-import { highlightsStorageKey } from "@/lib/highlights";
+import { highlightsStorageKey, loadHighlights, localHighlightSections, type StoredHighlight } from "@/lib/highlights";
 import { groupSections, readSet, resumeSection, sectionize, type ReadingPoint } from "@/lib/lesson-pages";
 
 /**
@@ -27,6 +27,8 @@ export function LessonReader({
   highlightsKeyPrefix,
   actions,
   renderQuestion,
+  loadRemoteHighlights,
+  saveRemoteHighlights,
 }: {
   lessonId: string;
   title: string;
@@ -41,6 +43,9 @@ export function LessonReader({
   actions?: ReactNode;
   /** Cartão de uma questão citada no texto por `[[questao:<chave>]]`. */
   renderQuestion?: (key: string) => ReactNode;
+  /** Marcações guardadas na conta (todas as seções da aula); falha silenciosa: o navegador guarda a cópia. */
+  loadRemoteHighlights?: () => Promise<Record<number, StoredHighlight[]>>;
+  saveRemoteHighlights?: (section: number, items: StoredHighlight[]) => void;
 }) {
   const sections = useMemo(() => sectionize(content, { title }), [content, title]);
   const groups = useMemo(() => groupSections(sections), [sections]);
@@ -52,6 +57,19 @@ export function LessonReader({
     return start > 0 ? start : null;
   });
   const [opened, setOpened] = useState<Set<number>>(new Set());
+  // A posição da conta chega depois de a aula abrir: vale enquanto o aluno ainda não navegou.
+  const [touched, setTouched] = useState(false);
+  const [seenPoint, setSeenPoint] = useState(readingPoint);
+  if (readingPoint !== seenPoint) {
+    setSeenPoint(readingPoint);
+    if (!touched && readingPoint) {
+      const start = resumeSection(readingPoint, total);
+      setCurrent(start);
+      setRead(readSet(readingPoint, total));
+      setResumedFrom(start > 0 ? start : null);
+    }
+  }
+  const [remote, setRemote] = useState<Record<number, StoredHighlight[]> | null>(null);
   const mainRef = useRef<HTMLDivElement>(null);
   const railRef = useRef<HTMLElement>(null);
   const moved = useRef(false);
@@ -79,6 +97,30 @@ export function LessonReader({
     if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" });
   }, [current]);
 
+  // Marcações da conta: busca uma vez ao abrir a aula e envia o que só existe neste navegador.
+  useEffect(() => {
+    if (!loadRemoteHighlights) return;
+    let alive = true;
+    loadRemoteHighlights()
+      .then((sections) => {
+        if (!alive) return;
+        setRemote(sections);
+        if (!saveRemoteHighlights || !highlightsKeyPrefix) return;
+        for (const n of localHighlightSections(highlightsKeyPrefix, lessonId)) {
+          if (sections[n] === undefined) {
+            const local = loadHighlights(`${highlightsStorageKey(highlightsKeyPrefix, lessonId)}:s${n}`);
+            if (local.length > 0) saveRemoteHighlights(n, local);
+          }
+        }
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+    // só ao abrir a aula
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [lessonId]);
+
   function persist(nextSection: number, nextRead: Set<number>) {
     onProgress({ section: nextSection, total, read: [...nextRead].sort((a, b) => a - b) });
   }
@@ -88,6 +130,7 @@ export function LessonReader({
     const nextRead = new Set(read);
     if (markCurrentRead) nextRead.add(current);
     moved.current = true;
+    setTouched(true);
     setResumedFrom(null);
     setRead(nextRead);
     setCurrent(clamped);
@@ -96,6 +139,7 @@ export function LessonReader({
 
   function finish() {
     const nextRead = new Set(read).add(current);
+    setTouched(true);
     setRead(nextRead);
     persist(current, nextRead);
   }
@@ -222,6 +266,8 @@ export function LessonReader({
           key={current}
           storageKey={highlightsKeyPrefix ? `${highlightsStorageKey(highlightsKeyPrefix, lessonId)}:s${current}` : undefined}
           contentKey={`${lessonId}:${current}:${section.body.length}`}
+          initial={remote?.[current]}
+          onSave={saveRemoteHighlights ? (items) => saveRemoteHighlights(current, items) : undefined}
         >
           {section.body ? <LessonMarkdown content={section.body} renderQuestion={renderQuestion} /> : <p className="sw-empty">Esta seção não tem texto.</p>}
         </ReadingHighlights>

@@ -122,6 +122,35 @@ export const getTopicPerformance = (moduleIds: string[] = []) => {
   const query = params.toString();
   return request<TopicPerformance>(`/api/student/progress/topics${query ? `?${query}` : ""}`);
 };
+// ---- Estado de estudo na conta: onde parou de ler e marcações de texto -------------------------
+export type RemoteReading = { section: number; total: number; read: number[]; updated_at?: string };
+export type RemoteHighlight = { id: string; color: "yellow" | "green" | "pink"; quote: string; prefix: string; suffix: string; start: number };
+export const getStudyState = (courseId: string) => request<{ reading: Record<string, RemoteReading> }>(`/api/courses/${courseId}/study-state`);
+export const getLessonHighlights = (courseId: string, lessonId: string) => request<{ sections: Record<string, RemoteHighlight[]> }>(`/api/courses/${courseId}/lessons/${lessonId}/highlights`);
+export const putLessonReading = (courseId: string, lessonId: string, point: { section: number; total: number; read: number[] }) =>
+  request<{ ok: boolean }>(`/api/courses/${courseId}/lessons/${lessonId}/reading`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(point) });
+export const putLessonHighlights = (courseId: string, lessonId: string, section: number, items: RemoteHighlight[]) =>
+  request<{ ok: boolean }>(`/api/courses/${courseId}/lessons/${lessonId}/highlights/${section}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ items }) });
+
+// ---- Banco de questões do curso -------------------------------------------------------------
+export type BankStatus = "all" | "unanswered" | "answered" | "correct" | "wrong";
+export type BankQuestion = StudyQuestion & { subject: { id: string; title: string }; lesson: { id: string; title: string; position: number } };
+export type BankResponse = { total: number; items: BankQuestion[]; facets: { boards: { name: string; count: number }[]; years: { year: number; count: number }[] } };
+export type BankQuery = { subject?: string; lesson?: string; board?: string; year?: number | null; status?: BankStatus; q?: string; limit?: number; offset?: number };
+export function bankQueryString(query: BankQuery): string {
+  const params = new URLSearchParams();
+  if (query.subject) params.set("subject", query.subject);
+  if (query.lesson) params.set("lesson", query.lesson);
+  if (query.board) params.set("board", query.board);
+  if (query.year) params.set("year", String(query.year));
+  if (query.status && query.status !== "all") params.set("status", query.status);
+  if (query.q?.trim()) params.set("q", query.q.trim());
+  params.set("limit", String(query.limit ?? 10));
+  params.set("offset", String(query.offset ?? 0));
+  return params.toString();
+}
+export const getQuestionBank = (courseId: string, query: BankQuery) => request<BankResponse>(`/api/courses/${courseId}/question-bank?${bankQueryString(query)}`);
+
 export const completeLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "PUT" });
 export const uncompleteLesson = (lessonId: string) => request<{ completed: boolean }>(`/api/student/lessons/${lessonId}/complete`, { method: "DELETE" });
 /** Clears only this lesson's answered questions — narrower than resetAllAnswers, which wipes the whole account. */

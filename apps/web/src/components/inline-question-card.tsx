@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { AwardIcon } from "@/components/icons";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { describeSource } from "@/components/question-carousel";
@@ -17,10 +17,13 @@ export function InlineQuestionCard({
   courseId,
   question,
   onAnswerSaved,
+  context,
 }: {
   courseId: string;
   question: StudyQuestion;
   onAnswerSaved: (questionId: string, answer: StudyAnswer) => void;
+  /** Onde a questão está (ex.: "Direito Penal › Culpabilidade"), mostrado acima do enunciado. */
+  context?: ReactNode;
 }) {
   const [pending, setPending] = useState<number | null>(null);
   const [local, setLocal] = useState<StudyAnswer | null>(null);
@@ -58,6 +61,7 @@ export function InlineQuestionCard({
           </span>
         )}
       </header>
+      {context && <p className="iq__context">{context}</p>}
       <p className="iq__statement">{question.statement}</p>
       <fieldset className="iq__options" disabled={submitting}>
         <legend className="sr-only">Alternativas</legend>

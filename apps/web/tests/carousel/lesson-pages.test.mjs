@@ -188,7 +188,7 @@ await test("leitor: o seletor de seção (janela estreita) leva à seção e rol
 await test("leitor: abre onde o aluno parou, com o que já leu, e avisa", async () => {
   await mount({ ...base, readingPoint: { section: 3, total, read: [0, 1, 2] } });
   assert.ok(eyebrow().includes(`Seção 4 de ${total}`));
-  assert.equal($$(".lr-item.is-read").length >= 1, true, "✓ nas lidas que estão visíveis");
+  assert.ok($(".lr-rail__foot").textContent.includes("3 de"), "as 3 lidas contam no progresso do trilho");
   assert.ok($(".lr-resume").textContent.includes(`seção 4 de ${total}`));
   await click($$(".lr-resume button")[0]);
   assert.ok(eyebrow().includes(`Seção 1 de ${total}`), "'Voltar ao início'");
