@@ -85,6 +85,12 @@ const buttons = () => [...container.querySelectorAll("button")];
 const byText = (text) => buttons().find(b=>b.textContent.includes(text));
 const radios = () => [...container.querySelectorAll('input[type="radio"]')];
 async function click(element) {assert.ok(element,"Control must exist"); await act(async()=>element.click());}
+async function setSelect(element, value) {
+  await act(async () => {
+    Object.getOwnPropertyDescriptor(dom.window.HTMLSelectElement.prototype, "value").set.call(element, value);
+    element.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
+  });
+}
 async function answer(position) {await click(radios()[position-1]); await click(buttons().find(b=>["Responder","Ver gabarito e comentário"].includes(b.textContent.trim()))); await settle();}
 let passed=0;
 async function test(name, run) {resetFixture();await run();passed++;console.log(`PASS ${name}`);}
@@ -125,11 +131,13 @@ await test("Matéria: mesma lista de assuntos e conclusão automática",async()=
   assert.deepEqual(completes,[["PUT","l-orto"]]);
 });
 
-await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas",async()=>{
+await test("Curso com muitas disciplinas abre o ambiente de estudo: barra de seleção e 2 janelas",async()=>{
   window.localStorage.clear();
   course = {
     ...course,
     title: "Preparação SEFAZ PE",
+    description: "Descrição que não deve aparecer",
+    official_topics: 321,
     teaching_method: "AULA_PRIMEIRO",
     subjects: Array.from({length: 7}, (_, i) => ({
       id: `subject-${i + 1}`,
@@ -145,15 +153,20 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas"
   const $ = (selector) => container.querySelector(selector);
   const $$ = (selector) => [...container.querySelectorAll(selector)];
   assert.equal($$(".subject-cards, .subject-tabs, .fw-window").length, 0, "sem cards nem barra horizontal de disciplinas");
-  assert.equal($$(".sw-win").length, 3, "três janelas: conteúdo, aula e questões");
+  assert.equal($$(".sw-win").length, 2, "duas janelas: aula e questões");
+  assert.ok($(".sw-picker"), "barra de seleção de disciplina e aula no topo");
+  assert.ok(!container.textContent.includes("tópicos mapeados"), "sem o selo de tópicos mapeados");
+  assert.ok(!container.textContent.includes("Descrição que não deve aparecer"), "sem a descrição do curso");
   assert.equal($(".sw").getAttribute("lang"), "pt-BR", "idioma definido para hifenizar o texto justificado");
-  assert.ok($(".sw-win--menu .sw-menu") && $(".sw-win--lesson .sw-lesson-view") && $(".sw-win--questions .sw-questions"));
+  assert.ok($(".sw-win--lesson .sw-lesson-view") && $(".sw-win--questions .sw-questions"));
 
   // Janela de conteúdo: seletor de disciplina e lista de aulas.
   const select = $('select[aria-label="Disciplina"]');
+  const aulas = () => $('select[aria-label="Aula"]');
   assert.equal(select.options.length, 7, "todas as disciplinas no seletor");
-  assert.equal($$(".sw-lesson").length, 2, "aulas da disciplina escolhida");
-  assert.ok($(".sw-lesson.is-active").textContent.includes("Tema 1A"), "primeira aula selecionada");
+  assert.equal(aulas().options.length, 2, "aulas da disciplina escolhida");
+  assert.equal(aulas().value, "l-1-a", "primeira aula selecionada");
+  assert.ok(aulas().options[aulas().selectedIndex].textContent.includes("Tema 1A"), "aula selecionada no seletor");
   assert.ok($(".sw-lesson-view h1").textContent.includes("Tema 1A"), "aula aberta na janela central");
   assert.ok($(".sw-lesson-view .sw-eyebrow").textContent.includes("Aula 00"), "número da aula acima do título");
   assert.ok($(".sw-crumbs").textContent.includes("Disciplina 1"), "caminho mostra a disciplina");
@@ -164,27 +177,29 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas"
   assert.ok($$(".sw-questions button").some((b) => b.textContent.includes("Ver gabarito e comentário")), "botão 'Ver gabarito e comentário'");
 
   // Trocar a aula e a disciplina atualiza as janelas sem sair da página.
-  await click($$(".sw-lesson")[1]);
+  await setSelect(aulas(), "l-1-b");
   assert.ok($(".sw-lesson-view h1").textContent.includes("Tema 1B"), "aula trocada");
+  assert.ok(buttons().find((b) => b.getAttribute("aria-label") === "Próxima aula").disabled, "última aula: sem próxima");
+  await click(buttons().find((b) => b.getAttribute("aria-label") === "Aula anterior"));
+  assert.equal(aulas().value, "l-1-a", "seta volta uma aula");
+  await click(buttons().find((b) => b.getAttribute("aria-label") === "Próxima aula"));
+  assert.equal(aulas().value, "l-1-b", "seta avança uma aula");
   assert.ok($(".sw-win--questions").textContent.includes("0/1 respondidas"), "contador acompanha a aula");
-  await act(async () => {
-    const setter = Object.getOwnPropertyDescriptor(dom.window.HTMLSelectElement.prototype, "value").set;
-    setter.call(select, "subject-7");
-    select.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
-  });
-  assert.ok($(".sw-lesson.is-active").textContent.includes("Tema 7A"), "disciplina nova abre a primeira aula");
+  await setSelect(select, "subject-7");
+  assert.equal(aulas().value, "l-7-a", "disciplina nova abre a primeira aula");
 
   // Arrastar pelo título move a janela; soltar encerra o gesto.
   const canvas = $(".sw-canvas");
   canvas.getBoundingClientRect = () => ({ width: 1000, height: 600, left: 0, top: 0, right: 1000, bottom: 600, x: 0, y: 0 });
   const fire = (target, type, x, y) => act(async () => { target.dispatchEvent(new dom.window.MouseEvent(type, { bubbles: true, cancelable: true, clientX: x, clientY: y })); });
   const win = $(".sw-win--lesson");
-  assert.equal(win.style.getPropertyValue("--l"), "23.5%", "posição inicial lado a lado, como no desenho");
+  assert.equal(win.style.getPropertyValue("--l"), "0%", "a aula começa na esquerda");
+  assert.equal($(".sw-win--questions").style.getPropertyValue("--l"), "59.5%", "as questões ocupam o resto da largura");
   const bar = win.querySelector(".sw-win__bar");
   await fire(bar, "pointerdown", 400, 20);
   await fire(bar, "pointermove", 500, 80);
   await fire(bar, "pointerup", 500, 80);
-  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--l")) - 33.5) < 1e-6, "arrastar move a janela para a direita (+100px de 1000)");
+  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--l")) - 10) < 1e-6, "arrastar move a janela para a direita (+100px de 1000)");
   assert.equal(parseFloat(win.style.getPropertyValue("--t")), 0, "janela de altura total não sai do quadro na vertical");
   assert.ok(win.classList.contains("is-top"), "janela arrastada vai para a frente");
 
@@ -193,7 +208,7 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas"
   await fire(grip, "pointerdown", 700, 500);
   await fire(grip, "pointermove", 800, 440);
   await fire(grip, "pointerup", 800, 440);
-  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--w")) - 53) < 1e-6, "largura +100px (43% → 53%)");
+  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--w")) - 68.5) < 1e-6, "largura +100px (58,5% → 68,5%)");
   assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--h")) - 90) < 1e-6, "altura -60px (100% → 90%)");
   // Agora que sobra espaço, ela pode descer dentro do quadro.
   await fire(bar, "pointerdown", 400, 20);
@@ -202,22 +217,22 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas"
   assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--t")) - 10) < 1e-6, "desce até o limite do quadro (100% - 90%)");
 
   // O layout fica salvo por aluno e volta ao recarregar.
-  const saved = JSON.parse(window.localStorage.getItem("aprova:workspace-layout:course-1:test-student"));
-  assert.ok(Math.abs(saved.lesson.x - 0.335) < 1e-9, "layout salvo no navegador");
+  const saved = JSON.parse(window.localStorage.getItem("aprova:workspace-layout:v2:course-1:test-student"));
+  assert.ok(Math.abs(saved.lesson.x - 0.1) < 1e-9, "layout salvo no navegador");
   await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
-  assert.ok(Math.abs(parseFloat($(".sw-win--lesson").style.getPropertyValue("--l")) - 33.5) < 1e-6, "posição lembrada ao reabrir");
+  assert.ok(Math.abs(parseFloat($(".sw-win--lesson").style.getPropertyValue("--l")) - 10) < 1e-6, "posição lembrada ao reabrir");
 
   // Maximizar e restaurar; "Restaurar janelas" volta ao desenho original.
   await click($('[aria-label="Maximizar janela Aula"]'));
   assert.ok($(".sw-win--lesson").classList.contains("is-max"), "janela maximizada");
-  assert.ok($(".sw-win--menu").classList.contains("is-behind"), "demais janelas recuam");
+  assert.ok($(".sw-win--questions").classList.contains("is-behind"), "a outra janela recua");
   await click($('[aria-label="Restaurar janela Aula"]'));
   await click($$("button").find((b) => b.textContent.includes("Restaurar janelas")));
-  assert.equal($(".sw-win--lesson").style.getPropertyValue("--l"), "23.5%", "layout restaurado");
+  assert.equal($(".sw-win--lesson").style.getPropertyValue("--l"), "0%", "layout restaurado");
 
   // Abas (espaço estreito) alternam a janela visível.
-  assert.equal($$(".sw-tab").length, 3, "abas Conteúdo, Aula e Questões");
-  await click($$(".sw-tab")[2]);
+  assert.equal($$(".sw-tab").length, 2, "abas Aula e Questões");
+  await click($$(".sw-tab")[1]);
   assert.ok($(".sw-win--questions").classList.contains("is-shown"), "aba Questões mostra a janela de questões");
 });
 
@@ -237,16 +252,17 @@ await test("Curso grande em modo lazy: o índice vem leve e cada aula é buscada
   await settle();
   const $$ = (selector) => [...container.querySelectorAll(selector)];
   // O índice mostra as contagens sem ter baixado nenhuma questão.
-  assert.ok($$(".sw-lesson__meta")[0].textContent.includes("2 questões"), "contagem vem do índice");
-  assert.ok($$(".sw-lesson__meta")[1].textContent.includes("1 questão"), "contagem de 1 questão");
+  const opts = () => [...container.querySelector('select[aria-label="Aula"]').options].map((o) => o.textContent);
+  assert.ok(opts()[0].includes("2 questões"), "contagem vem do índice");
+  assert.ok(opts()[1].includes("1 questão"), "contagem de 1 questão");
   // A primeira aula é buscada sozinha e suas questões aparecem.
   assert.deepEqual(lessonFetches, ["lz-1-a"], "só a aula aberta é buscada");
   assert.equal(container.querySelectorAll(".sw-questions input[type=radio]").length, 5, "questões da aula carregada");
   // Trocar de aula busca a nova; voltar para a já carregada não busca de novo.
-  await click($$(".sw-lesson")[1]);
+  await setSelect(container.querySelector('select[aria-label="Aula"]'), "lz-1-b");
   await settle();
   assert.deepEqual(lessonFetches, ["lz-1-a", "lz-1-b"], "segunda aula buscada ao abrir");
-  await click($$(".sw-lesson")[0]);
+  await setSelect(container.querySelector('select[aria-label="Aula"]'), "lz-1-a");
   await settle();
   assert.deepEqual(lessonFetches, ["lz-1-a", "lz-1-b"], "aula já carregada não é buscada de novo");
   assert.equal(container.querySelectorAll(".sw-questions input[type=radio]").length, 5, "questões voltam sem nova busca");
@@ -258,11 +274,7 @@ await test("Curso grande em modo lazy: o índice vem leve e cada aula é buscada
   assert.ok(completes.some(([method,id]) => method === "PUT" && id === "lz-1-a"), "aula lazy concluída ao responder tudo");
   // Falha ao carregar: mensagem, tentar de novo e recuperação.
   failLesson = "lz-2-a";
-  await act(async () => {
-    const select = container.querySelector('select[aria-label="Disciplina"]');
-    Object.getOwnPropertyDescriptor(dom.window.HTMLSelectElement.prototype, "value").set.call(select, "subject-2");
-    select.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
-  });
+  await setSelect(container.querySelector('select[aria-label="Disciplina"]'), "subject-2");
   await settle();
   assert.ok(container.textContent.includes("Não consegui carregar esta aula"), "mostra a falha");
   failLesson = null;

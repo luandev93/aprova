@@ -135,3 +135,11 @@ O endpoint do curso devolvia tudo numa resposta só. Para o SEFAZ PE (14.764 que
 - Testes: 4 de integração novos (curso comum inalterado, índice lazy, aula isolada, acesso) e 1 do site (carga por aula, cache, falha e nova tentativa). Na cópia local do banco de produção 7 testes do Harrison falham, e falham igual na base (a cópia já contém o Harrison).
 - Pendência conhecida: a página de matéria (`/materias/{id}`) carrega a disciplina inteira (a maior tem 2.846 questões); não foi tratada.
 
+## Seleção de disciplina e aula em barra horizontal
+
+O menu à esquerda ocupava ~22% da largura só para listar disciplinas e aulas. Agora é uma **barra no topo**: seletor de disciplina, seletor de aula com setas ‹ › e contador de aulas concluídas. Sobram duas janelas (aula e questões) que dividem a largura toda (58,5% / 40,5% por padrão; na tela de 1671 px, 957 e 663 px contra 703 e 532 antes).
+
+- O layout salvo passou a ter chave `v2` (o antigo tinha 3 janelas).
+- Em tela estreita, o seletor empilha e as abas ficam Aula · Questões.
+- Removidos do curso grande: o selo "N tópicos mapeados 1:1 com o edital oficial" e a descrição sob o título. A descrição do curso virou "Teoria e banco de questões das 19 disciplinas do concurso de Auditor Fiscal da SEFAZ PE."
+
