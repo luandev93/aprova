@@ -10,7 +10,7 @@ import { playFeedbackSound } from "@/lib/audio-feedback";
 import type { DeferredMockExamAnswer, MockExamAnswer, QuestionSource, StudyAnswer, StudyQuestion } from "@/lib/student-api";
 import { toUserMessage } from "@/lib/errors";
 
-function describeSource(source: QuestionSource | null): { label: string; official: boolean } | null {
+export function describeSource(source: QuestionSource | null): { label: string; official: boolean } | null {
   if (!source) return { label: "Questão inédita O APROVADO", official: false };
   switch (source.type) {
     case "OFICIAL_IGEDUC":

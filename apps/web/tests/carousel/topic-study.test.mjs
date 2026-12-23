@@ -18,7 +18,7 @@ const mocks = {
   "@/components/auth-provider": 'const user = {uid:"test-student"}; export function useAuth() {return {user,loading:false};}',
   "@/components/app-shell": 'export function AppShell({children}) {return children;}',
   "@/components/loading-screen": 'export function LoadingScreen() {return null;}',
-  "@/components/lesson-markdown": 'export function LessonMarkdown() {return null;}',
+  "@/components/lesson-markdown": 'import {createElement, Fragment} from "react"; export function LessonMarkdown(p) {return createElement(Fragment, null, String(p.content || "").split("\\n").map((l, i) => { const m = /^\\[\\[questao:(\\S+?)\\]\\]$/.exec(l.trim()); return m && p.renderQuestion ? createElement("div", {key: i}, p.renderQuestion(m[1])) : null; }));}',
   "@/components/confirm-dialog": 'import {createElement} from "react"; export function ConfirmDialog(p) {return p.open ? createElement("button", {onClick:p.onConfirm}, p.confirmLabel) : null;}',
   "@/lib/api": 'export function apiFetch(path,init) {return globalThis.__carouselTestApi(path,init);}',
 };
@@ -320,6 +320,42 @@ await test("Curso de aula-primeiro comum continua com conclusão manual e não r
   await answer(2);
   await settle();
   assert.deepEqual(completes, [], "responder todas as questões não conclui sozinho neste tipo de curso");
+});
+
+await test("Questões no meio do texto viram cartões e não se repetem na janela de questões; a aula conclui ao responder todas",async()=>{
+  window.localStorage.clear();
+  const withKey = (id, key) => ({...question(id), key});
+  const body = "### Parte\n\nTexto da parte.\n\n[[questao:k-texto-1]]\n\n[[questao:k-texto-2]]";
+  course = {...course, title:"Preparação SEFAZ PE", official_topics:321, teaching_method:"AULA_PRIMEIRO",
+    subjects: Array.from({length:7},(_, i)=>({id:`subject-${i+1}`,title:`Disciplina ${i+1}`,position:i+1,lessons:[
+      {...lesson(`l-${i+1}-a`,`Aula 0${i} — Tema ${i+1}A`,[withKey(`q-${i+1}-t1`,"k-texto-1"),withKey(`q-${i+1}-t2`,"k-texto-2"),withKey(`q-${i+1}-l1`,"k-lista-1")]),content_markdown:body},
+    ]}))};
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  const $ = (s) => container.querySelector(s); const $$ = (s) => [...container.querySelectorAll(s)];
+  assert.equal($$(".sw-win--lesson .iq").length, 2, "as duas questões do texto aparecem como cartões, na aula");
+  assert.equal($$(".sw-win--questions .sw-questions__body input[type=radio]").length, 5, "a janela de questões mostra só a questão que NÃO está no texto (uma questão, 5 alternativas)");
+  assert.ok($(".sw-win--questions").textContent.includes("0/3 respondidas"), "o contador soma as 3 questões da aula");
+  assert.ok(!$(".sw-win--lesson").textContent.includes("[[questao"), "o marcador nunca aparece cru");
+  assert.ok(!$(".sw-win--lesson .iq__result"), "gabarito e comentário escondidos antes de responder");
+  // responde o 1º cartão
+  const card1 = $$(".sw-win--lesson .iq")[0];
+  await click(card1.querySelectorAll("input[type=radio]")[1]);
+  await click([...card1.querySelectorAll("button")].find(b=>b.textContent.includes("Ver gabarito e comentário")));
+  await settle();
+  assert.ok($$(".sw-win--lesson .iq")[0].querySelector(".iq__result .iq__comment"), "gabarito e comentário aparecem depois de confirmar");
+  assert.deepEqual(posts.at(-1), ["q-1-t1", 2]);
+  assert.equal(completes.length, 0, "ainda faltam 2");
+  const card2 = $$(".sw-win--lesson .iq")[1];
+  await click(card2.querySelectorAll("input[type=radio]")[1]);
+  await click([...card2.querySelectorAll("button")].find(b=>b.textContent.includes("Ver gabarito e comentário")));
+  await settle();
+  assert.equal(completes.length, 0, "falta a da janela de questões");
+  assert.ok($(".sw-win--questions").textContent.includes("2/3 respondidas"));
+  // responde a da janela de questões: conclui a aula
+  await click($$(".sw-win--questions .sw-questions__body input[type=radio]")[1]);
+  await click([...$$(".sw-win--questions button")].find(b=>b.textContent.includes("Ver gabarito e comentário")));
+  await settle();
+  assert.deepEqual(completes, [["PUT","l-1-a"]], "a aula conclui sozinha quando as 3 foram respondidas");
 });
 
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);

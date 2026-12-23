@@ -116,7 +116,7 @@ func lessonDetailHandler(pool *pgxpool.Pool) http.HandlerFunc {
 			return
 		}
 		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL,
-				q.id, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
+				q.id, q.external_key, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
 				correct_opt.position, latest.selected_position, latest.is_correct,
 				qo.id, qo.body, qo.position
 			FROM subjects s

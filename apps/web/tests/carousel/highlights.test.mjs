@@ -187,4 +187,20 @@ await test("seleção fora da aula não mostra a barra", async () => {
   assert.ok(!document.querySelector(".hl-toolbar"), "só texto da aula pode ser marcado");
 });
 
+await test("seleção dentro de um cartão de questão não mostra a barra; fora dele, sim", async () => {
+  const withCard = () => createElement("div", null,
+    createElement("p", null, "Texto da aula fora do cartão, com bastante conteúdo."),
+    createElement("section", { "data-hl-skip": "" }, createElement("p", null, "Enunciado dentro do cartão da questão.")));
+  await mount({ storageKey: "aula-card", contentKey: "card:1" }, withCard());
+  const inside = container.querySelector("section p").firstChild;
+  select(inside, 0, 12);
+  await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
+  await settle();
+  assert.ok(!document.querySelector(".hl-toolbar"), "dentro do cartão não há barra de cores");
+  select(container.querySelector("p").firstChild, 0, 12);
+  await act(async () => { document.dispatchEvent(new window.Event("selectionchange")); });
+  await settle();
+  assert.ok(document.querySelector(".hl-toolbar"), "fora do cartão a barra aparece");
+});
+
 console.log(`${passed} highlight scenarios passed; no production service or database accessed.`);

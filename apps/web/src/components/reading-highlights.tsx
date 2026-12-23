@@ -87,6 +87,12 @@ export function ReadingHighlights({
       return;
     }
     const range = selection.getRangeAt(0);
+    // Não se marca texto dentro de um cartão de questão (o comentário muda ao responder).
+    const inCard = (node: Node) => Boolean((node.nodeType === 1 ? (node as Element) : node.parentElement)?.closest("[data-hl-skip]"));
+    if (inCard(range.startContainer) || inCard(range.endContainer)) {
+      setPending(null);
+      return;
+    }
     const offsets = offsetsOfRange(el, range);
     if (!offsets) {
       setPending(null);

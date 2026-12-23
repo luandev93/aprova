@@ -16,7 +16,7 @@ export type StudyAnswer = { correct: boolean; selected_position: number; correct
 // answer is optional (not just nullable) because QuestionCarouselProps.questions
 // also accepts MockExamQuestion[], which never carries per-question answers —
 // a mock exam rehydrates via the separate initialAnswers prop instead.
-export type StudyQuestion = { id: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
+export type StudyQuestion = { id: string; /** Chave estável (liga o marcador [[questao:…]] do texto à questão). */ key?: string; statement: string; options: StudyQuestionOption[]; source: QuestionSource | null; answer?: StudyAnswer | null };
 /** most_asked existe só no cliente: selo "Mais cobrado" calculado em lib/teaching-method. */
 export type StudyLesson = { id: string; title: string; position: number; content_markdown: string; completed: boolean; questions: StudyQuestion[]; most_asked?: boolean;
   /** Só em cursos grandes (modo lazy): o índice traz contagens; a aula completa vem de getStudyLesson. */

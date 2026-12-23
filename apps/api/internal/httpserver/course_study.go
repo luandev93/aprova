@@ -32,7 +32,7 @@ type studySubject struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`
 type studyLesson struct { ID uuid.UUID `json:"id"`; Title string `json:"title"`; Position int32 `json:"position"`; ContentMarkdown string `json:"content_markdown"`; Completed bool `json:"completed"`; Questions []studyQuestion `json:"questions"`
 	// Só no modo lazy: contagens no lugar das questões.
 	QuestionCount int `json:"question_count,omitempty"`; AnsweredCount int `json:"answered_count,omitempty"` }
-type studyQuestion struct { ID uuid.UUID `json:"id"`; Statement string `json:"statement"`; Options []studyQuestionOption `json:"options"`; Source *studyQuestionSource `json:"source"`; Answer *studyAnswerResponse `json:"answer"` }
+type studyQuestion struct { ID uuid.UUID `json:"id"`; Key string `json:"key,omitempty"`; Statement string `json:"statement"`; Options []studyQuestionOption `json:"options"`; Source *studyQuestionSource `json:"source"`; Answer *studyAnswerResponse `json:"answer"` }
 type studyQuestionOption struct { ID uuid.UUID `json:"id"`; Body string `json:"body"`; Position int32 `json:"position"` }
 // studyQuestionSource is nil for questions with no linked question_sources row (source_id IS NULL) —
 // the frontend treats a missing source the same as an unbranded/inédita APROVA question.
@@ -104,7 +104,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 		if err := pool.QueryRow(r.Context(), `SELECT c.id, c.title, c.slug, c.description, c.teaching_method FROM courses c JOIN modules m ON m.id = c.module_id AND m.is_active = true JOIN user_modules um ON um.module_id = m.id JOIN users u ON u.id = um.user_id AND u.firebase_uid = $2 WHERE c.id = $1 AND c.is_published = true`, courseID, user.UID).Scan(&out.ID, &out.Title, &out.Slug, &out.Description, &out.TeachingMethod); err != nil { if err == pgx.ErrNoRows { writeError(w, http.StatusNotFound, "course not found"); return }; writeError(w, http.StatusInternalServerError, "get course"); return }
 		if total, err := courseQuestionTotal(r, pool, courseID); err != nil { writeError(w, http.StatusInternalServerError, "count course questions"); return } else if total > lazyCourseQuestionThreshold { serveLazyCourse(w, r, pool, user.UID, courseID, out); return }
 		rows, err := pool.Query(r.Context(), `SELECT s.id, s.title, s.position, l.id, l.title, l.position, l.content_markdown, ulp.lesson_id IS NOT NULL,
-				q.id, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
+				q.id, q.external_key, q.statement, q.explanation, qsrc.source_type, qsrc.board, qsrc.organization, qsrc.exam_year, qsrc.question_ref,
 				correct_opt.position, latest.selected_position, latest.is_correct,
 				qo.id, qo.body, qo.position
 			FROM subjects s
@@ -164,7 +164,7 @@ func scanStudyRows(rows pgx.Rows, out *studyCourseResponse) error {
 		var subjectID, lessonID uuid.UUID
 		var questionID, optionID *uuid.UUID
 		var subjectTitle, lessonTitle, lessonContent string
-		var questionStatement, explanation, optionBody *string
+		var questionStatement, explanation, optionBody, questionKey *string
 		var subjectPosition, lessonPosition int32
 		var optionPosition *int32
 		var completed bool
@@ -172,7 +172,7 @@ func scanStudyRows(rows pgx.Rows, out *studyCourseResponse) error {
 		var sourceYear *int32
 		var correctOptionPosition, latestSelectedPosition *int32
 		var latestIsCorrect *bool
-		if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionStatement, &explanation, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &correctOptionPosition, &latestSelectedPosition, &latestIsCorrect, &optionID, &optionBody, &optionPosition); err != nil { return err }
+		if err := rows.Scan(&subjectID, &subjectTitle, &subjectPosition, &lessonID, &lessonTitle, &lessonPosition, &lessonContent, &completed, &questionID, &questionKey, &questionStatement, &explanation, &sourceType, &sourceBoard, &sourceOrg, &sourceYear, &sourceRef, &correctOptionPosition, &latestSelectedPosition, &latestIsCorrect, &optionID, &optionBody, &optionPosition); err != nil { return err }
 		si, ok := subjectIndex[subjectID]; if !ok { out.Subjects = append(out.Subjects, studySubject{ID: subjectID, Title: subjectTitle, Position: subjectPosition, Lessons: []studyLesson{}}); si = len(out.Subjects)-1; subjectIndex[subjectID] = si }
 		li, ok := lessonIndex[lessonID]; if !ok { out.Subjects[si].Lessons = append(out.Subjects[si].Lessons, studyLesson{ID: lessonID, Title: lessonTitle, Position: lessonPosition, ContentMarkdown: lessonContent, Completed: completed, Questions: []studyQuestion{}}); li = struct{subject, lesson int}{si, len(out.Subjects[si].Lessons)-1}; lessonIndex[lessonID] = li }
 		// Aulas teóricas podem não ter questões; manter a aula acessível e sem questões fictícias.
@@ -185,7 +185,8 @@ func scanStudyRows(rows pgx.Rows, out *studyCourseResponse) error {
 			if latestSelectedPosition != nil && correctOptionPosition != nil {
 				answer = &studyAnswerResponse{Correct: latestIsCorrect != nil && *latestIsCorrect, SelectedPosition: *latestSelectedPosition, CorrectOptionPosition: *correctOptionPosition, Explanation: *explanation}
 			}
-			*qs = append(*qs, studyQuestion{ID: *questionID, Statement: *questionStatement, Options: []studyQuestionOption{}, Source: source, Answer: answer}); qi=len(*qs)-1
+			key := ""; if questionKey != nil { key = *questionKey }
+			*qs = append(*qs, studyQuestion{ID: *questionID, Key: key, Statement: *questionStatement, Options: []studyQuestionOption{}, Source: source, Answer: answer}); qi=len(*qs)-1
 		}
 		(*qs)[qi].Options=append((*qs)[qi].Options, studyQuestionOption{ID: *optionID, Body: *optionBody, Position: *optionPosition})
 	}

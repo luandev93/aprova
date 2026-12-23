@@ -412,22 +412,27 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
         q['_list']=0; q['_keypart']=f'c{q.get("_comment",0)}'
         q['_kind']='comment'
         out.append(q)
-    # Questões soltas na teoria (só as que têm começo e fim explícitos).
+    # Questões soltas na teoria (só as que têm começo e fim claros, ou o bloco "limpo").
     paras=re.split(r'\n\s*\n',lesson['theory'])
     blocks=sefaz_inline.find_blocks(paras,parse_source_label)
-    lesson['_inline']={'paras':paras,'blocks':blocks,'taken':set()}
-    seen={norm(q['statement']) for q in out if q.get('statement')}
-    for bi,b in enumerate(blocks):
+    lesson['_inline']={'paras':paras,'blocks':blocks,'keys':{},'dups':{}}
+    seen={norm(q['statement']):q for q in out if q.get('statement')}
+    # Primeiro os blocos com resposta/fim claro, depois os "limpos" (em geral sem resposta):
+    # se o mesmo enunciado aparece nos dois, vale o que tem resposta.
+    order=[bi for bi,b in enumerate(blocks) if b['kind']!='limpo']+[bi for bi,b in enumerate(blocks) if b['kind']=='limpo']
+    for bi in order:
+        b=blocks[bi]
         if b['kind']=='aberto' or (b['j']-b['i'])>sefaz_inline.MAX_BLOCK: continue
         parsed=parse_block(sefaz_inline.block_text(paras,b))
         if not parsed: continue
         q=parsed[0]
         if not q.get('answer'):
             q['answer']=sefaz_inline.answer_at_end(paras,b)
-        if norm(q.get('statement',''))in seen:
-            lesson['_inline']['taken'].add(bi)      # já existe no carrossel desta aula
+        target=seen.get(norm(q.get('statement','')))
+        if target is not None:
+            lesson['_inline']['dups'][bi]=target      # a mesma questão já está no curso: o marcador aponta para ela
             continue
-        seen.add(norm(q.get('statement','')))
+        seen[norm(q.get('statement',''))]=q
         q['_ord']=bi+1; q['_list']=0; q['_keypart']='i'; q['_kind']='inline'; q['_block']=bi
         out.append(q)
     return out
@@ -501,6 +506,8 @@ def main():
                 elif q['answer'] not in [o['label'] for o in q['options']]: reason='gabarito fora das alternativas'
                 if reason and q.get('_kind')=='inline':
                     inline_left+=1                       # sem resposta/opções válidas: continua na aula
+                    if reason=='sem gabarito':
+                        pending_raw.append({'key_hint':f'{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q.get("num")}:{q.get("_ord",0)}','subject':subject_title,'lesson':les['title'],'label':q.get('label'),'statement':q.get('statement',''),'options':[{'label':o.get('label'),'body':o.get('body','')} for o in q.get('options',[])],'comment':q.get('comment',''),'inline':True})
                     continue
                 if reason:
                     skipped+=1; skip_reasons[reason]=skip_reasons.get(reason,0)+1
@@ -519,19 +526,25 @@ def main():
                 key=f'sefaz-pe:{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q["num"]}:{q.get("_ord",0)}'
                 src=source_metadata(q['label'],ans,q['source_type'],key)
                 # with CERTO/ERRADO, the original options are absent; answer = A/B
-                if q.get('_kind')=='inline': les['_inline']['taken'].add(q['_block']); inline_taken+=1
+                les.setdefault('_keymap',{})[id(q)]=key
+                if q.get('_kind')=='inline': les['_inline']['keys'][q['_block']]=key; inline_taken+=1
                 qitems.append({
                     'key':key,'statement':q['statement'],'explanation':q['comment'],
                     'options':[{'position':idx+1,'body':o['body'],'is_correct':o['label']==ans} for idx,o in enumerate(opts)],
                     'source':src,'difficulty':'MEDIO','review_status':'PENDENTE','topic_keys':[tkey]
                 })
             total_q+=len(qitems); sq+=len(qitems); all_qitems.extend(qitems)
-            inl=les.get('_inline')
-            if inl and inl['taken']:
-                theory_now=sefaz_inline.remove_blocks(inl['paras'],[inl['blocks'][bi] for bi in sorted(inl['taken'])])
-                inline_removed+=len(inl['taken'])
-            else:
-                theory_now=les['theory']
+            inl=les.get('_inline'); theory_now=les['theory']
+            if inl:
+                marks=[(inl['blocks'][bi],key) for bi,key in sorted(inl['keys'].items())]
+                keymap=les.get('_keymap',{})
+                for bi,target in sorted(inl['dups'].items()):
+                    key=keymap.get(id(target))
+                    if key: marks.append((inl['blocks'][bi],key))      # só se a questão de destino ficou no curso
+                marks.sort(key=lambda m:m[0]['i'])
+                if marks:
+                    theory_now=sefaz_inline.replace_blocks(inl['paras'],marks)
+                    inline_removed+=len(marks)
             content=clean_md(theory_now) or '### Teoria\n\nEsta aula não possui texto de teoria no material de origem; o conteúdo está nas questões comentadas.'
             slessons.append({'title':les['lesson_title'],'position':li,'content_markdown':content,'topic_keys':[tkey],'questions':qitems})
         subjects.append({'title':subject_title,'position':si,'topics':topics,'lessons':slessons})
@@ -567,7 +580,7 @@ def main():
     derived_items=[d for d in derived_items if 'sefaz-pe:'+d['key_hint'] in included_keys]
     with open(DERIVED_REPORT,'w',encoding='utf-8') as f:
         json.dump({'total':len(derived_items),'note':'Gabaritos que NÃO vieram de uma linha Gabarito do material: extraídos do comentário da própria questão ou propostos por IA (origem ia_dupla_resolucao). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
-    print(f'questões soltas: {inline_taken} viraram questões do carrossel; {inline_removed} blocos saíram da teoria (inclui repetidas); {inline_left} ficaram na aula (sem resposta/opções válidas)',file=sys.stderr)
+    print(f'questões soltas: {inline_taken} viraram questões do carrossel; {inline_removed} blocos viraram marcador na teoria (inclui repetidas); {inline_left} ficaram na aula (sem resposta/opções válidas)',file=sys.stderr)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 
 if __name__=='__main__':

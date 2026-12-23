@@ -26,6 +26,7 @@ export function LessonReader({
   onProgress,
   highlightsKeyPrefix,
   actions,
+  renderQuestion,
 }: {
   lessonId: string;
   title: string;
@@ -38,6 +39,8 @@ export function LessonReader({
   highlightsKeyPrefix?: string;
   /** Botões e avisos da aula (concluída, marcar como lida, ir às questões). */
   actions?: ReactNode;
+  /** Cartão de uma questão citada no texto por `[[questao:<chave>]]`. */
+  renderQuestion?: (key: string) => ReactNode;
 }) {
   const sections = useMemo(() => sectionize(content, { title }), [content, title]);
   const groups = useMemo(() => groupSections(sections), [sections]);
@@ -220,7 +223,7 @@ export function LessonReader({
           storageKey={highlightsKeyPrefix ? `${highlightsStorageKey(highlightsKeyPrefix, lessonId)}:s${current}` : undefined}
           contentKey={`${lessonId}:${current}:${section.body.length}`}
         >
-          {section.body ? <LessonMarkdown content={section.body} /> : <p className="sw-empty">Esta seção não tem texto.</p>}
+          {section.body ? <LessonMarkdown content={section.body} renderQuestion={renderQuestion} /> : <p className="sw-empty">Esta seção não tem texto.</p>}
         </ReadingHighlights>
 
         {multi && (

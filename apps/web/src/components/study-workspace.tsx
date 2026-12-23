@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import { CheckIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
+import { InlineQuestionCard } from "@/components/inline-question-card";
 import { LessonReader } from "@/components/lesson-reader";
+import { markerKeys } from "@/lib/question-markers";
 import { loadReading, saveReading, type ReadingMap, type ReadingPoint } from "@/lib/lesson-pages";
 import type { StudyAnswer, StudyCourse } from "@/lib/student-api";
 
@@ -151,6 +153,11 @@ export function StudyWorkspace({
   // Em curso grande a aula ainda pode estar a caminho: não mostrar "sem questões" nem "0/0".
   const lessonReady = !lazy || (lesson ? Boolean(loadedLessonIds?.has(lesson.id)) : true);
   const totalQuestions = lesson ? (lessonReady ? lesson.questions.length : lesson.question_count ?? 0) : 0;
+  // Questões que aparecem no meio do texto (cartões) não se repetem na janela de questões.
+  const inTextKeys = lesson && lessonReady ? new Set(markerKeys(lesson.content_markdown)) : new Set<string>();
+  const questionsByKey = new Map((lesson && lessonReady ? lesson.questions : []).filter((question) => question.key).map((question) => [question.key as string, question]));
+  const listedQuestions = lesson && lessonReady ? lesson.questions.filter((question) => !question.key || !inTextKeys.has(question.key)) : [];
+  const listedCount = lesson ? (lessonReady ? listedQuestions.length : lesson.question_count ?? 0) : 0;
   const answered = lesson ? (lessonReady ? lesson.questions.filter((question) => question.answer).length : lesson.answered_count ?? 0) : 0;
   const waiting = (
     <p className="sw-empty" role="status">
@@ -408,6 +415,10 @@ export function StudyWorkspace({
                   readingPoint={reading[lesson.id]}
                   onProgress={(point) => rememberReading(lesson.id, point)}
                   highlightsKeyPrefix={highlightsKeyPrefix}
+                  renderQuestion={(key) => {
+                    const question = questionsByKey.get(key);
+                    return question ? <InlineQuestionCard key={question.id} courseId={courseId} question={question} onAnswerSaved={(questionId, answer) => onAnswerSaved(lesson.id, questionId, answer)} /> : null;
+                  }}
                   actions={
                     <>
                       {completed && <span className="sw-done">✓ Aula concluída</span>}
@@ -417,7 +428,7 @@ export function StudyWorkspace({
                           {completed ? "Concluída" : "Marcar aula como lida"}
                         </button>
                       )}
-                      {totalQuestions > 0 && (
+                      {listedCount > 0 && (
                         <button type="button" className="btn-secondary sw-to-questions" onClick={() => setTab("questions")}>
                           Ir para as questões
                         </button>
@@ -453,16 +464,18 @@ export function StudyWorkspace({
             <div className="sw-questions__body">
               {lesson && !lessonReady ? (
                 waiting
-              ) : lesson && lesson.questions.length > 0 ? (
+              ) : lesson && listedQuestions.length > 0 ? (
                 <LessonQuestionCarousel
                   key={`${lesson.id}-${resetVersions[lesson.id] ?? 0}-${hideAnswered}`}
                   courseId={courseId}
-                  questions={lesson.questions}
+                  questions={listedQuestions}
                   hideAnswered={hideAnswered}
                   onAnswerSaved={(questionId, answer) => onAnswerSaved(lesson.id, questionId, answer)}
                   title="Questão"
                   confirmLabel="Ver gabarito e comentário"
                 />
+              ) : lesson && lesson.questions.length > 0 ? (
+                <p className="sw-empty">As questões desta aula estão no meio do texto, em cartões. Responda lá, ao longo da leitura.</p>
               ) : (
                 <p className="sw-empty">Esta aula não tem questões. Leia a teoria e marque a aula como lida.</p>
               )}
