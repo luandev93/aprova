@@ -68,9 +68,11 @@ export type QuestionCarouselProps = {
   onComplete?: () => void;
   initialAnswers?: MockExamAnswer[];
   summaryAction?: ReactNode;
+  /** Texto do botão que confirma a resposta (padrão: "Responder"). */
+  confirmLabel?: string;
 };
 
-export function QuestionCarousel({ questions, courseId, onAnswer, title = "Questões da aula", onComplete, initialAnswers, summaryAction }: QuestionCarouselProps) {
+export function QuestionCarousel({ questions, courseId, onAnswer, title = "Questões da aula", onComplete, initialAnswers, summaryAction, confirmLabel = "Responder" }: QuestionCarouselProps) {
   const [index, setIndex] = useState(0);
   const [outcomes, setOutcomes] = useState<Record<string, Outcome>>(() => initialOutcomes(questions, initialAnswers));
   const [pending, setPending] = useState<number | null>(null);
@@ -329,7 +331,7 @@ export function QuestionCarousel({ questions, courseId, onAnswer, title = "Quest
           )}
           {!isLocked && (
             <button type="button" className="btn-primary" onClick={confirm} disabled={!pending || submitting}>
-              {submitting ? "Enviando..." : "Responder"}
+              {submitting ? "Enviando..." : confirmLabel}
             </button>
           )}
           {isLast && (

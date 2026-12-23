@@ -115,69 +115,100 @@ await test("Matéria: mesma lista de assuntos e conclusão automática",async()=
   assert.deepEqual(completes,[["PUT","l-orto"]]);
 });
 
-await test("Curso com muitas disciplinas troca a barra horizontal por cards",async()=>{
+await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas",async()=>{
+  window.localStorage.clear();
   course = {
     ...course,
+    title: "Preparação SEFAZ PE",
     teaching_method: "AULA_PRIMEIRO",
     subjects: Array.from({length: 7}, (_, i) => ({
       id: `subject-${i + 1}`,
       title: `Disciplina ${i + 1}`,
       position: i + 1,
-      lessons: [lesson(`l-card-${i + 1}`, `Aula ${i + 1}`, [question(`q-card-${i + 1}`)])],
+      lessons: [
+        lesson(`l-${i + 1}-a`, `Aula 0${i} — Tema ${i + 1}A`, [question(`q-${i + 1}-a1`), question(`q-${i + 1}-a2`)]),
+        lesson(`l-${i + 1}-b`, `Aula 0${i + 1} — Tema ${i + 1}B`, [question(`q-${i + 1}-b1`)]),
+      ],
     })),
   };
   await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
-  assert.equal(container.querySelectorAll(".subject-cards").length, 1, "cards presentes");
-  assert.equal(container.querySelectorAll(".subject-tabs").length, 0, "sem barra horizontal");
-  assert.equal(container.querySelectorAll(".subject-card").length, 7, "uma disciplina por card");
-  const wins = () => [...document.querySelectorAll(".fw-window")];
-  assert.equal(wins().length, 0, "página começa só com os cards");
-  assert.equal(container.querySelectorAll(".panel").length, 0, "sem aula inline na página de cards");
-  await click(container.querySelectorAll(".subject-card")[6]);
-  assert.equal(wins().length, 1, "clique abre a janela da disciplina");
-  assert.ok(wins()[0].textContent.includes("Aula 7"), "janela mostra o conteúdo da disciplina");
-  assert.equal(wins()[0].getAttribute("role"), "dialog");
-  assert.equal(container.querySelectorAll(".subject-card.is-active").length, 1, "card da janela aberta destacado");
-  assert.ok(container.querySelectorAll('[role="tab"]').length === 7, "cards seguem acessíveis como abas");
+  const $ = (selector) => container.querySelector(selector);
+  const $$ = (selector) => [...container.querySelectorAll(selector)];
+  assert.equal($$(".subject-cards, .subject-tabs, .fw-window").length, 0, "sem cards nem barra horizontal de disciplinas");
+  assert.equal($$(".sw-win").length, 3, "três janelas: conteúdo, aula e questões");
+  assert.equal($(".sw").getAttribute("lang"), "pt-BR", "idioma definido para hifenizar o texto justificado");
+  assert.ok($(".sw-win--menu .sw-menu") && $(".sw-win--lesson .sw-lesson-view") && $(".sw-win--questions .sw-questions"));
 
-  // Várias janelas ao mesmo tempo, em cascata, sem fechar a anterior.
-  await click(container.querySelectorAll(".subject-card")[0]);
-  assert.equal(wins().length, 2, "segunda disciplina abre sem fechar a primeira");
-  assert.equal(container.querySelectorAll(".subject-card.is-active").length, 2, "os dois cards ficam destacados");
-  assert.notEqual(wins()[0].style.getPropertyValue("--fw-x"), wins()[1].style.getPropertyValue("--fw-x"), "janelas abrem em cascata");
-  assert.ok(wins()[1].classList.contains("is-top"), "a última aberta fica na frente");
-  assert.equal(document.querySelectorAll(".fw-chip:not(.fw-chip--home)").length, 2, "barra de tarefas lista as janelas");
+  // Janela de conteúdo: seletor de disciplina e lista de aulas.
+  const select = $('select[aria-label="Disciplina"]');
+  assert.equal(select.options.length, 7, "todas as disciplinas no seletor");
+  assert.equal($$(".sw-lesson").length, 2, "aulas da disciplina escolhida");
+  assert.ok($(".sw-lesson.is-active").textContent.includes("Tema 1A"), "primeira aula selecionada");
+  assert.ok($(".sw-lesson-view h1").textContent.includes("Tema 1A"), "aula aberta na janela central");
+  assert.ok($(".sw-lesson-view .sw-eyebrow").textContent.includes("Aula 00"), "número da aula acima do título");
+  assert.ok($(".sw-crumbs").textContent.includes("Disciplina 1"), "caminho mostra a disciplina");
 
-  // Clicar no card de uma disciplina já aberta só traz a janela para a frente.
-  await click(container.querySelectorAll(".subject-card")[6]);
-  assert.equal(wins().length, 2, "não duplica janela");
-  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-top"), "janela existente vai para a frente");
+  // Janela de questões acompanha a aula; botão com o rótulo do desenho.
+  assert.ok($(".sw-win--questions").textContent.includes("Questões da aula"), "título da janela de questões");
+  assert.equal($$(".sw-questions input[type=radio]").length, 5, "questão da aula atual no carrossel");
+  assert.ok($$(".sw-questions button").some((b) => b.textContent.includes("Ver gabarito e comentário")), "botão 'Ver gabarito e comentário'");
 
-  // Minimizar esconde a janela e mantém o atalho; o atalho a restaura.
-  await click(document.querySelector('[aria-label="Minimizar Disciplina 7"]'));
-  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-min"), "janela minimizada");
-  assert.equal(document.querySelectorAll(".fw-chip:not(.fw-chip--home)").length, 2, "atalho continua na barra");
-  await click([...document.querySelectorAll(".fw-chip")].find((c) => c.textContent.includes("Disciplina 7")));
-  assert.ok(!wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-min"), "atalho restaura a janela");
+  // Trocar a aula e a disciplina atualiza as janelas sem sair da página.
+  await click($$(".sw-lesson")[1]);
+  assert.ok($(".sw-lesson-view h1").textContent.includes("Tema 1B"), "aula trocada");
+  assert.ok($(".sw-win--questions").textContent.includes("0/1 respondidas"), "contador acompanha a aula");
+  await act(async () => {
+    const setter = Object.getOwnPropertyDescriptor(dom.window.HTMLSelectElement.prototype, "value").set;
+    setter.call(select, "subject-7");
+    select.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
+  });
+  assert.ok($(".sw-lesson.is-active").textContent.includes("Tema 7A"), "disciplina nova abre a primeira aula");
 
-  // "Disciplinas" minimiza tudo; clicar num card restaura a janela já aberta.
-  await click(document.querySelector(".fw-chip--home"));
-  assert.equal(wins().filter((w) => !w.classList.contains("is-min")).length, 0, "mostrar disciplinas minimiza todas as janelas");
-  await click(container.querySelectorAll(".subject-card")[6]);
-  assert.ok(!wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-min"), "card restaura a janela minimizada");
-  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-top"), "e a coloca na frente");
+  // Arrastar pelo título move a janela; soltar encerra o gesto.
+  const canvas = $(".sw-canvas");
+  canvas.getBoundingClientRect = () => ({ width: 1000, height: 600, left: 0, top: 0, right: 1000, bottom: 600, x: 0, y: 0 });
+  const fire = (target, type, x, y) => act(async () => { target.dispatchEvent(new dom.window.MouseEvent(type, { bubbles: true, cancelable: true, clientX: x, clientY: y })); });
+  const win = $(".sw-win--lesson");
+  assert.equal(win.style.getPropertyValue("--l"), "23.5%", "posição inicial lado a lado, como no desenho");
+  const bar = win.querySelector(".sw-win__bar");
+  await fire(bar, "pointerdown", 400, 20);
+  await fire(bar, "pointermove", 500, 80);
+  await fire(bar, "pointerup", 500, 80);
+  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--l")) - 33.5) < 1e-6, "arrastar move a janela para a direita (+100px de 1000)");
+  assert.equal(parseFloat(win.style.getPropertyValue("--t")), 0, "janela de altura total não sai do quadro na vertical");
+  assert.ok(win.classList.contains("is-top"), "janela arrastada vai para a frente");
 
-  // Maximizar e fechar.
-  await click(document.querySelector('[aria-label="Maximizar Disciplina 7"]'));
-  assert.ok(wins().find((w) => w.getAttribute("aria-label") === "Disciplina 7").classList.contains("is-max"), "janela maximizada");
-  await click(document.querySelector('[aria-label="Fechar Disciplina 7"]'));
-  assert.equal(wins().length, 1, "fechar remove só aquela janela");
+  // Redimensionar pela alça do canto inferior direito (encolhe: +100px de largura, -60px de altura).
+  const grip = win.querySelector(".sw-resize--se");
+  await fire(grip, "pointerdown", 700, 500);
+  await fire(grip, "pointermove", 800, 440);
+  await fire(grip, "pointerup", 800, 440);
+  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--w")) - 53) < 1e-6, "largura +100px (43% → 53%)");
+  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--h")) - 90) < 1e-6, "altura -60px (100% → 90%)");
+  // Agora que sobra espaço, ela pode descer dentro do quadro.
+  await fire(bar, "pointerdown", 400, 20);
+  await fire(bar, "pointermove", 400, 380);
+  await fire(bar, "pointerup", 400, 380);
+  assert.ok(Math.abs(parseFloat(win.style.getPropertyValue("--t")) - 10) < 1e-6, "desce até o limite do quadro (100% - 90%)");
 
-  // Esc fecha a janela da frente (a restante estava minimizada; o card a traz de volta).
-  await click(container.querySelectorAll(".subject-card")[0]);
-  await act(async () => { window.dispatchEvent(new dom.window.KeyboardEvent("keydown", { key: "Escape" })); });
-  assert.equal(wins().length, 0, "Esc fecha a janela da frente");
-  assert.equal(document.querySelectorAll(".fw-taskbar").length, 0, "sem janelas, sem barra de tarefas");
+  // O layout fica salvo por aluno e volta ao recarregar.
+  const saved = JSON.parse(window.localStorage.getItem("aprova:workspace-layout:course-1:test-student"));
+  assert.ok(Math.abs(saved.lesson.x - 0.335) < 1e-9, "layout salvo no navegador");
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  assert.ok(Math.abs(parseFloat($(".sw-win--lesson").style.getPropertyValue("--l")) - 33.5) < 1e-6, "posição lembrada ao reabrir");
+
+  // Maximizar e restaurar; "Restaurar janelas" volta ao desenho original.
+  await click($('[aria-label="Maximizar janela Aula"]'));
+  assert.ok($(".sw-win--lesson").classList.contains("is-max"), "janela maximizada");
+  assert.ok($(".sw-win--menu").classList.contains("is-behind"), "demais janelas recuam");
+  await click($('[aria-label="Restaurar janela Aula"]'));
+  await click($$("button").find((b) => b.textContent.includes("Restaurar janelas")));
+  assert.equal($(".sw-win--lesson").style.getPropertyValue("--l"), "23.5%", "layout restaurado");
+
+  // Abas (espaço estreito) alternam a janela visível.
+  assert.equal($$(".sw-tab").length, 3, "abas Conteúdo, Aula e Questões");
+  await click($$(".sw-tab")[2]);
+  assert.ok($(".sw-win--questions").classList.contains("is-shown"), "aba Questões mostra a janela de questões");
 });
 
 await test("Aula conclui sozinha ao responder todas as questões",async()=>{

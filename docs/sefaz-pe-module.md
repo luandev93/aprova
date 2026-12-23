@@ -92,3 +92,17 @@ Análise das 2.116 (números do manifesto atual):
 - **1.016 continuam sem resposta no material** (a maioria de múltipla escolha sem comentário). Só teriam gabarito se alguém os resolvesse (IA ou revisor) — não vêm do PDF.
 - Manifesto atual: 14.143 questões, 58.612 alternativas; `content-import -dry-run` válido.
 
+## Ambiente de estudo em 3 janelas (módulo SEFAZ PE)
+
+Segue o `pagina certa.png` do LUAN (Drive). Em cursos com mais de 6 disciplinas (SEFAZ PE) a página do curso mostra:
+
+- **Conteúdo** (esquerda): seletor de *Disciplina* e lista de *Aulas da disciplina* com progresso; a aula ativa fica em azul.
+- **Aula** (centro): número e título da aula + teoria.
+- **Questões da aula** (direita): carrossel com botão "Ver gabarito e comentário" e contador de respondidas.
+- As três são **janelas**: arrastam pelo título, redimensionam pelas bordas/cantos (8 alças), maximizam (botão ou duplo clique) e vão para a frente ao clicar. "Restaurar janelas" volta ao desenho.
+- O layout é guardado por aluno no navegador (`aprova:workspace-layout:<curso>:<uid>`) como fração do quadro, então acompanha o tamanho da tela. A última disciplina/aula também é lembrada.
+- O conteúdo de cada janela é responsivo (container queries por janela) e o texto de aula e questões é **justificado**, com hifenização em português (`lang="pt-BR"`).
+- Abaixo de ~900px de largura útil as janelas viram abas (Conteúdo · Aula · Questões).
+- Cursos com até 6 disciplinas (ACS) continuam como antes. O texto justificado vale por ora só neste módulo.
+- Não replicado do desenho: a barra superior (Início/Disciplinas/Simulados/Desempenho) e o seletor "Matéria", porque o SEFAZ PE só tem disciplina → aula.
+

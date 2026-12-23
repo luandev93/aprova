@@ -12,7 +12,7 @@ import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { LessonMarkdown } from "@/components/lesson-markdown";
 import { BranchProgress, isQuestionsFirst, isTopicDone, MostAskedBadge, withLearningPath } from "@/lib/teaching-method";
 import { TopicStudy } from "@/components/topic-study";
-import { FloatingWindows } from "@/components/floating-windows";
+import { StudyWorkspace } from "@/components/study-workspace";
 import { SubjectNavigation } from "@/components/subject-navigation";
 import { completeLesson, getStudyCourse, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
@@ -218,13 +218,6 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const [resetVersions, setResetVersions] = useState<Record<string, number>>({});
   const [resetTarget, setResetTarget] = useState<{ id: string; title: string } | null>(null);
   const [resetting, setResetting] = useState(false);
-  // Cards (cursos com muitas disciplinas): cada disciplina abre em uma janela
-  // flutuante; várias podem ficar abertas ao mesmo tempo. O último id da lista
-  // é a janela da frente.
-  const [windowOrder, setWindowOrder] = useState<string[]>([]);
-  const [windowLessons, setWindowLessons] = useState<Record<string, string>>({});
-  const [focusRequest, setFocusRequest] = useState<{ id: string; nonce: number } | null>(null);
-
   useEffect(() => {
     if (!user) return;
     getStudyCourse(courseId)
@@ -240,8 +233,21 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           saved = null;
         }
         const preferred = ordered.subjects.find((subject) => subject.id === saved) ?? ordered.subjects[0];
-        setActiveSubjectId(preferred?.id ?? "");
-        setOpenLessonId(preferred?.lessons[0]?.id ?? "");
+        let lastLesson = "";
+        let lastSubject = "";
+        try {
+          const raw = window.localStorage.getItem(`aprova:workspace:${courseId}:${user.uid}`);
+          const parsed = raw ? (JSON.parse(raw) as { s?: string; l?: string }) : null;
+          const subject = ordered.subjects.find((item) => item.id === parsed?.s);
+          if (subject && subject.lessons.some((item) => item.id === parsed?.l)) {
+            lastSubject = subject.id;
+            lastLesson = parsed?.l ?? "";
+          }
+        } catch {
+          // Sem armazenamento disponível: começa pela primeira disciplina.
+        }
+        setActiveSubjectId(lastSubject || (preferred?.id ?? ""));
+        setOpenLessonId(lastLesson || (preferred?.lessons[0]?.id ?? ""));
         setCompletedIds(new Set(data.subjects.flatMap((s) => s.lessons.filter((l) => l.completed).map((l) => l.id))));
         // Harrison sections have a single long lesson each; hiding a completed
         // lesson would hide the questions too. Keep them visible by default.
@@ -279,6 +285,15 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     }
   }, [activeSubjectId, course, courseId, user]);
 
+  useEffect(() => {
+    if (!user || !course || course.slug === HARRISON_COURSE_SLUG || isQuestionsFirst(course.teaching_method) || course.subjects.length <= 6 || !activeSubjectId) return;
+    try {
+      window.localStorage.setItem(`aprova:workspace:${courseId}:${user.uid}`, JSON.stringify({ s: activeSubjectId, l: openLessonId }));
+    } catch {
+      // Storage may be unavailable (private mode/quota); navigation still works.
+    }
+  }, [activeSubjectId, openLessonId, course, courseId, user]);
+
   if (loading) return <LoadingScreen />;
   if (!user) return <p className="p-8">Entre para estudar.</p>;
   if (error) return <AppShell user={user}><div className="notice">{error}</div></AppShell>;
@@ -288,34 +303,15 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const isHarrison = course.slug === HARRISON_COURSE_SLUG;
   const questionsFirstStudy = isQuestionsFirst(course.teaching_method) && !isHarrison;
   const cardsMode = !isHarrison && !questionsFirstStudy && course.subjects.length > 6;
-  const navSubjects = course.subjects.map((subject) => ({
-    ...subject,
-    lessons: subject.lessons.map((lesson) => ({ ...lesson, completed: completedIds.has(lesson.id) })),
-  }));
 
   function selectSubject(id: string, firstLessonId: string) {
     setActiveSubjectId(id);
     setOpenLessonId(firstLessonId);
   }
 
-  function openSubjectWindow(id: string) {
-    setFocusRequest((current) => ({ id, nonce: (current?.nonce ?? 0) + 1 }));
+  function selectWorkspaceSubject(id: string) {
     setActiveSubjectId(id);
-    setWindowOrder((current) => [...current.filter((windowId) => windowId !== id), id]);
-    setWindowLessons((current) => (current[id] !== undefined ? current : { ...current, [id]: course?.subjects.find((subject) => subject.id === id)?.lessons[0]?.id ?? "" }));
-  }
-
-  function focusSubjectWindow(id: string) {
-    setActiveSubjectId(id);
-    setWindowOrder((current) => [...current.filter((windowId) => windowId !== id), id]);
-  }
-
-  function closeSubjectWindow(id: string) {
-    setWindowOrder((current) => {
-      const next = current.filter((windowId) => windowId !== id);
-      setActiveSubjectId(next[next.length - 1] ?? "");
-      return next;
-    });
+    setOpenLessonId(course?.subjects.find((subject) => subject.id === id)?.lessons[0]?.id ?? "");
   }
 
   function toggleSection(subject: StudySubject) {
@@ -582,42 +578,23 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           </div>
         </>
       ) : cardsMode ? (
-        <>
-          <div className="subject-cards-page">
-            <div className="subject-cards-page__head">
-              <p className="eyebrow" style={{ margin: 0, color: "var(--primary)" }}>Disciplinas</p>
-              <h2 style={{ margin: "4px 0", fontSize: 20, fontWeight: 900 }}>Escolha a disciplina para estudar</h2>
-              <p style={{ margin: 0, fontSize: 12.5, color: "var(--muted)" }}>
-                Cada card abre a disciplina em uma janela. Você pode abrir várias, arrastar, minimizar e alternar entre elas.
-              </p>
-            </div>
-            <SubjectNavigation
-              subjects={navSubjects}
-              activeId={windowOrder[windowOrder.length - 1]}
-              openIds={windowOrder}
-              onSelect={openSubjectWindow}
-              ariaLabel="Disciplinas do curso"
-              itemLabel="aulas"
-            />
-          </div>
-          <FloatingWindows
-            items={windowOrder.flatMap((id) => {
-              const subject = course.subjects.find((s) => s.id === id);
-              if (!subject) return [];
-              const openId = windowLessons[id] ?? subject.lessons[0]?.id ?? "";
-              return [{
-                id,
-                title: subject.title,
-                eyebrow: "Disciplina",
-                content: renderSubjectContent(subject, openId, (updater) => setWindowLessons((current) => ({ ...current, [id]: updater(current[id] ?? openId) }))),
-              }];
-            })}
-            order={windowOrder}
-            focusRequest={focusRequest}
-            onFocus={focusSubjectWindow}
-            onClose={closeSubjectWindow}
-          />
-        </>
+        <StudyWorkspace
+          courseId={courseId}
+          courseTitle={course.title}
+          subjects={course.subjects}
+          subjectId={activeSubject?.id ?? ""}
+          lessonId={openLessonId}
+          completedIds={completedIds}
+          hideAnswered={hideAnswered}
+          resetVersions={resetVersions}
+          layoutKey={`aprova:workspace-layout:${courseId}:${user.uid}`}
+          onSelectSubject={selectWorkspaceSubject}
+          onSelectLesson={setOpenLessonId}
+          onHideAnsweredChange={setHideAnswered}
+          onComplete={setLessonCompleted}
+          onRequestReset={setResetTarget}
+          onAnswerSaved={saveAnswer}
+        />
       ) : (
         <>
           <SubjectNavigation
