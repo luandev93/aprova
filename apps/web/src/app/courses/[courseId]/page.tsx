@@ -24,6 +24,19 @@ type StudySubject = StudyCourse["subjects"][number];
 // Harrison's 20th is the only course that uses the vertical, expandable
 // section navigator. Every other course keeps the historical horizontal tabs.
 const HARRISON_COURSE_SLUG = "pmpe-qom-clinica-geral-2026";
+// Cursos com mais disciplinas que isso estudam no ambiente de 3 janelas.
+const WORKSPACE_MIN_SUBJECTS = 6;
+
+/**
+ * Conclusão automática: a aula fecha sozinha quando todas as questões foram
+ * respondidas. Vale no Método APROVADO (como sempre foi) e nos cursos grandes
+ * do ambiente de 3 janelas (SEFAZ PE). Nos demais cursos, e no Harrison, a
+ * conclusão continua manual e o progresso já salvo não é reescrito.
+ */
+function usesAutoCompletion(course: Pick<StudyCourse, "slug" | "teaching_method" | "subjects">) {
+  if (course.slug === HARRISON_COURSE_SLUG) return false;
+  return isQuestionsFirst(course.teaching_method) || course.subjects.length > WORKSPACE_MIN_SUBJECTS;
+}
 
 function LessonCard({
   courseId,
@@ -39,10 +52,12 @@ function LessonCard({
   onRequestReset,
   onAnswerSaved,
   questionsFirst = false,
+  autoComplete = false,
 }: {
   courseId: string;
   lesson: StudyLesson;
   questionsFirst?: boolean;
+  autoComplete?: boolean;
   number: number;
   open: boolean;
   active?: boolean;
@@ -176,7 +191,7 @@ function LessonCard({
                 Resetar questões
               </button>
             )}
-            {lesson.questions.length === 0 && (
+            {(!autoComplete || lesson.questions.length === 0) && (
               <button
                 type="button"
                 className={completed ? "btn-secondary" : "btn-primary"}
@@ -185,7 +200,7 @@ function LessonCard({
                 title={completed ? "Desmarcar como concluída" : undefined}
               >
                 <CheckIcon size={16} />
-                {saving ? "Salvando..." : completed ? "Concluída" : "Marcar aula como lida"}
+                {saving ? "Salvando..." : completed ? "Concluída" : autoComplete ? "Marcar aula como lida" : questionsFirst ? "Concluir assunto" : "Concluir aula"}
               </button>
             )}
           </div>
@@ -252,9 +267,11 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
         // Harrison sections have a single long lesson each; hiding a completed
         // lesson would hide the questions too. Keep them visible by default.
         if (data.slug === HARRISON_COURSE_SLUG) setHideCompleted(false);
-        // Aula concluída = todas as questões respondidas (vale también para AULA_PRIMEIRO).
-        for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
-          if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
+        // Aula concluída = todas as questões respondidas, só onde a conclusão é automática.
+        if (usesAutoCompletion(data)) {
+          for (const lesson of data.subjects.flatMap((s) => s.lessons)) {
+            if (lesson.questions.length > 0 && isTopicDone(lesson) !== lesson.completed) syncTopicCompletion(lesson.id, isTopicDone(lesson));
+          }
         }
       })
       .catch((e) => setError(toUserMessage(e)));
@@ -286,7 +303,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   }, [activeSubjectId, course, courseId, user]);
 
   useEffect(() => {
-    if (!user || !course || course.slug === HARRISON_COURSE_SLUG || isQuestionsFirst(course.teaching_method) || course.subjects.length <= 6 || !activeSubjectId) return;
+    if (!user || !course || course.slug === HARRISON_COURSE_SLUG || isQuestionsFirst(course.teaching_method) || course.subjects.length <= WORKSPACE_MIN_SUBJECTS || !activeSubjectId) return;
     try {
       window.localStorage.setItem(`aprova:workspace:${courseId}:${user.uid}`, JSON.stringify({ s: activeSubjectId, l: openLessonId }));
     } catch {
@@ -302,7 +319,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   const activeSubject = course.subjects.find((s) => s.id === activeSubjectId) ?? course.subjects[0];
   const isHarrison = course.slug === HARRISON_COURSE_SLUG;
   const questionsFirstStudy = isQuestionsFirst(course.teaching_method) && !isHarrison;
-  const cardsMode = !isHarrison && !questionsFirstStudy && course.subjects.length > 6;
+  const cardsMode = !isHarrison && !questionsFirstStudy && course.subjects.length > WORKSPACE_MIN_SUBJECTS;
 
   function selectSubject(id: string, firstLessonId: string) {
     setActiveSubjectId(id);
@@ -339,7 +356,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
   }
 
   function saveAnswer(lessonId: string, questionId: string, answer: StudyAnswer) {
-    if (course) {
+    if (course && usesAutoCompletion(course)) {
       const lesson = course.subjects.flatMap((s) => s.lessons).find((l) => l.id === lessonId);
       const allAnswered = lesson ? lesson.questions.length > 0 && lesson.questions.every((q) => q.id === questionId || q.answer) : false;
       if (lesson && allAnswered && !completedIds.has(lessonId)) syncTopicCompletion(lessonId, true);
@@ -375,7 +392,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
           : prev,
       );
       setResetVersions((prev) => ({ ...prev, [resetTarget.id]: (prev[resetTarget.id] ?? 0) + 1 }));
-      if (completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
+      if (course && usesAutoCompletion(course) && completedIds.has(resetTarget.id)) syncTopicCompletion(resetTarget.id, false);
       setResetTarget(null);
     } finally {
       setResetting(false);
@@ -388,6 +405,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     setOpenId: (updater: (current: string) => string) => void,
   ) {
     const lessonsToShow = subject.lessons.filter((l) => !hideCompleted || !completedIds.has(l.id));
+    const autoComplete = course ? usesAutoCompletion(course) : false;
     return (
       <>
               {subject.lessons.length > 0 && (
@@ -417,6 +435,7 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
                         courseId={courseId}
                         lesson={lesson}
                         questionsFirst={questionsFirstStudy}
+                        autoComplete={autoComplete}
                         number={number}
                         completed={completedIds.has(lesson.id)}
                         hideAnswered={hideAnswered}

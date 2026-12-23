@@ -75,7 +75,7 @@ const buttons = () => [...container.querySelectorAll("button")];
 const byText = (text) => buttons().find(b=>b.textContent.includes(text));
 const radios = () => [...container.querySelectorAll('input[type="radio"]')];
 async function click(element) {assert.ok(element,"Control must exist"); await act(async()=>element.click());}
-async function answer(position) {await click(radios()[position-1]); await click(buttons().find(b=>b.textContent.trim()==="Responder")); await settle();}
+async function answer(position) {await click(radios()[position-1]); await click(buttons().find(b=>["Responder","Ver gabarito e comentário"].includes(b.textContent.trim()))); await settle();}
 let passed=0;
 async function test(name, run) {resetFixture();await run();passed++;console.log(`PASS ${name}`);}
 
@@ -211,21 +211,42 @@ await test("Curso com muitas disciplinas abre o ambiente de estudo em 3 janelas"
   assert.ok($(".sw-win--questions").classList.contains("is-shown"), "aba Questões mostra a janela de questões");
 });
 
-await test("Aula conclui sozinha ao responder todas as questões",async()=>{
+await test("Aula conclui sozinha ao responder todas as questões (curso grande, 3 janelas)",async()=>{
   course = {
     ...course,
     teaching_method: "AULA_PRIMEIRO",
-    subjects: [{
-      id: "subject-auto",
-      title: "Disciplina Auto",
-      position: 1,
-      lessons: [lesson("l-auto", "Aula Auto", [question("q-auto")])],
-    }],
+    subjects: Array.from({length: 7}, (_, i) => ({
+      id: `subject-${i + 1}`, title: `Disciplina ${i + 1}`, position: i + 1,
+      lessons: [lesson(i === 0 ? "l-auto" : `l-x-${i}`, `Aula 0${i} — Tema`, [question(i === 0 ? "q-auto" : `q-x-${i}`)])],
+    })),
   };
   await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
   await answer(2);
   await settle();
   assert.ok(completes.some(([method,id]) => method === "PUT" && id === "l-auto"), "aula concluída ao responder todas as questões");
+});
+
+await test("Curso de aula-primeiro comum continua com conclusão manual e não reescreve o progresso",async()=>{
+  course = {
+    ...course,
+    teaching_method: "AULA_PRIMEIRO",
+    subjects: [{
+      id: "subject-man", title: "Disciplina", position: 1,
+      lessons: [
+        lesson("l-nova", "Aula nova", [question("q-nova")]),
+        {...lesson("l-feita", "Aula feita à mão", [question("q-feita")]), completed: true},
+      ],
+    }],
+  };
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await settle();
+  assert.deepEqual(completes, [], "ao abrir, nenhuma aula é concluída nem desmarcada automaticamente");
+  const manual = buttons().filter((b) => /Concluída|Concluir aula/.test(b.textContent));
+  assert.ok(manual.length >= 1, "botão manual de conclusão segue disponível mesmo com questões");
+  assert.ok(!buttons().some((b) => b.textContent.includes("Marcar aula como lida")), "sem o texto da conclusão automática");
+  await answer(2);
+  await settle();
+  assert.deepEqual(completes, [], "responder todas as questões não conclui sozinho neste tipo de curso");
 });
 
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);
