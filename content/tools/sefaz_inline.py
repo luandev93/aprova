@@ -185,12 +185,9 @@ def marker(key):
     return f'[[questao:{key}]]'
 
 
-def replace_blocks(paragraphs, markers):
-    """Teoria com cada bloco de `markers` ({índice do bloco: chave}) trocado por um marcador.
-
-    `markers` é uma lista de (bloco, chave). O título que ficaria sem nada embaixo
-    continua, porque agora tem o marcador. Retorna o texto.
-    """
+def replace_blocks_indexed(paragraphs, markers):
+    """Como replace_blocks, mas devolve [(índice original do parágrafo, texto)]; o marcador herda
+    o índice do primeiro parágrafo do bloco. Serve para chaves que não dependem de reordenações."""
     first = {}
     drop = set()
     for block, key in markers:
@@ -199,10 +196,17 @@ def replace_blocks(paragraphs, markers):
     out = []
     for idx, p in enumerate(paragraphs):
         if idx in first:
-            out.append(marker(first[idx]))
+            out.append((idx, marker(first[idx])))
         elif idx not in drop:
-            out.append(p)
-    return '\n\n'.join(out)
+            out.append((idx, p))
+    return out
+
+
+def replace_blocks(paragraphs, markers):
+    """Teoria com cada bloco de `markers` ([(bloco, chave)]) trocado por um marcador.
+
+    O título que ficaria sem nada embaixo continua, porque agora tem o marcador."""
+    return '\n\n'.join(text for _, text in replace_blocks_indexed(paragraphs, markers))
 
 
 def marker_keys(text):

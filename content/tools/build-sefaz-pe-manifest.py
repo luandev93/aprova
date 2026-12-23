@@ -12,6 +12,7 @@ Aulas sem questão são permitidas (teoria).
 import collections, json, re, glob, os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sefaz_inline
+import sefaz_text_structure
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 BASE = os.path.join(ROOT, 'content', 'sefaz-pe')
@@ -20,6 +21,7 @@ OUT = os.path.join(ROOT, 'content', 'sefaz-pe-auditor-fiscal-2026-v3.json')
 SKIPPED_REPORT = os.path.join(BASE, 'skipped-questions.json')
 DERIVED_REPORT = os.path.join(BASE, 'derived-answers.json')
 AI_ANSWERS_FILE = os.path.join(BASE, 'ai-answers.json')
+TEXT_STRUCTURE_FILE = os.path.join(BASE, 'text-structure.json')
 PDF_ROOT = '/mnt/ssd/download ssd/SEFAZ PE - Auditor Fiscal - Estrategia - PDFs'
 PDF_FOLDERS = {
  'Auditoria Fiscal':'Auditoria Fiscal',
@@ -396,6 +398,12 @@ def looks_like_mc(statement):
     # escolha que perdeu as alternativas, não Certo/Errado.
     return bool(_MC_WORDS.search(st)) or bool(_ROMAN_ITEMS.search(st)) or len(st)>900 or st.endswith((':','?'))
 
+def load_text_structure():
+    """Decisões de limites (IA) para as questões que ficaram como texto; ver sefaz_text_structure.py."""
+    if not os.path.exists(TEXT_STRUCTURE_FILE): return {}
+    data=json.load(open(TEXT_STRUCTURE_FILE,encoding='utf-8'))
+    return {item['id']:item for item in data.get('items',[])}
+
 def build_questions(lesson,subject_idx,lesson_idx,subject_title):
     # Lists and GABARITOs in order; comments independent of order.
     list_groups=[]; current=None
@@ -475,7 +483,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
-    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers(); inline_taken=0; inline_left=0; inline_removed=0; recovered=collections.Counter()
+    subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers(); inline_taken=0; inline_left=0; inline_removed=0; recovered=collections.Counter(); text_decisions=load_text_structure(); text_rejected=collections.Counter(); text_taken=0; text_dups=0; text_dump=[] if os.environ.get('SEFAZ_TEXTBLOCKS_OUT') else None
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
         subject_title,lessons=split_subject(raw)
@@ -578,7 +586,9 @@ def main():
                     'source':src,'difficulty':'MEDIO','review_status':'PENDENTE','topic_keys':[tkey]
                 })
             total_q+=len(qitems); sq+=len(qitems); all_qitems.extend(qitems)
-            inl=les.get('_inline'); theory_now=les['theory']
+            inl=les.get('_inline')
+            paras_all=inl['paras'] if inl else re.split(r'\n\s*\n',les['theory'])
+            marks=[]
             if inl:
                 marks=[(inl['blocks'][bi],key) for bi,key in sorted(inl['keys'].items())]
                 keymap=les.get('_keymap',{})
@@ -586,9 +596,46 @@ def main():
                     key=keymap.get(id(target))
                     if key: marks.append((inl['blocks'][bi],key))      # só se a questão de destino ficou no curso
                 marks.sort(key=lambda m:m[0]['i'])
-                if marks:
-                    theory_now=sefaz_inline.replace_blocks(inl['paras'],marks)
-                    inline_removed+=len(marks)
+                inline_removed+=len(marks)
+            items=sefaz_inline.replace_blocks_indexed(paras_all,marks) if marks else list(enumerate(paras_all))
+            # Questões que ainda estão como texto: limites decididos por IA e validados por regra.
+            existing={norm(q['statement']):q['key'] for q in qitems}
+            replacements=[]
+            for blk in sefaz_text_structure.candidate_blocks(items,parse_source_label):
+                bid=sefaz_text_structure.block_id(si,li,blk)
+                if text_dump is not None:
+                    text_dump.append({'id':bid,'subject':subject_title,'lesson':les['title'],'hash':sefaz_text_structure.para_hash(blk['paras'][0]),'capped':blk['capped'],'paragraphs':blk['paras']})
+                dec=text_decisions.get(bid)
+                if not dec: continue
+                if dec.get('hash')!=sefaz_text_structure.para_hash(blk['paras'][0]): text_rejected['texto mudou desde a decisão']+=1; continue
+                q,why=sefaz_text_structure.build_from_decision(blk,dec,split_inline_options)
+                if not q: text_rejected[why]+=1; continue
+                ia=dec.get('answer_source')=='ia'
+                if not q['answer']: text_rejected['sem resposta']+=1; continue
+                if ia and not dec.get('ia_ok'): text_rejected['resposta de IA sem dupla resolução']+=1; continue
+                key='sefaz-pe:'+bid
+                if norm(q['statement']) in existing:
+                    replacements.append((blk['pos'],q['taken'],existing[norm(q['statement'])])); text_dups+=1; continue
+                if q['kind']=='ce':
+                    opts=[{'position':1,'body':'Certo','is_correct':q['answer']=='CERTO'},{'position':2,'body':'Errado','is_correct':q['answer']=='ERRADO'}]
+                else:
+                    opts=[{'position':k+1,'body':b,'is_correct':chr(65+k)==q['answer']} for k,b in enumerate(q['options'])]
+                lab=q['label']; low=lab.lower()
+                stype='LEGADO_NAO_OFICIAL' if ('inédita' in low or 'inedita' in low or 'adaptada' in low) else 'OFICIAL_OUTRA_BANCA'
+                letter='A' if q['answer'] in ('CERTO','A') else ('B' if q['answer']=='ERRADO' else q['answer'])
+                src=source_metadata(lab,letter,stype,key)
+                qitems.append({'key':key,'statement':q['statement'],'explanation':(AI_NOTICE if ia else '')+q['comment'],
+                    'options':opts,'source':src,'difficulty':'MEDIO','review_status':'PENDENTE','topic_keys':[tkey]})
+                all_qitems.append(qitems[-1]); total_q+=1; sq+=1
+                existing[norm(q['statement'])]=key
+                replacements.append((blk['pos'],q['taken'],key)); text_taken+=1
+                if ia: derived_items.append({'subject':subject_title,'lesson':les['title'],'num':q['num'],'label':lab,'answer':q['answer'],'origin':'ia_dupla_resolucao','confidence':dec.get('confidence'),'key_hint':bid})
+            if replacements:
+                out_items=[]; cursor=0
+                for pos,taken,key in sorted(replacements):
+                    out_items.extend(items[cursor:pos]); out_items.append((items[pos][0],sefaz_inline.marker(key))); cursor=pos+taken
+                out_items.extend(items[cursor:]); items=out_items
+            theory_now='\n\n'.join(t for _,t in items)
             content=clean_md(theory_now) or '### Teoria\n\nEsta aula não possui texto de teoria no material de origem; o conteúdo está nas questões comentadas.'
             slessons.append({'title':les['lesson_title'],'position':li,'content_markdown':content,'topic_keys':[tkey],'questions':qitems})
         subjects.append({'title':subject_title,'position':si,'topics':topics,'lessons':slessons})
@@ -625,6 +672,10 @@ def main():
     with open(DERIVED_REPORT,'w',encoding='utf-8') as f:
         json.dump({'total':len(derived_items),'note':'Gabaritos que NÃO vieram de uma linha Gabarito do material: extraídos do comentário da própria questão ou propostos por IA (origem ia_dupla_resolucao). Revisar antes de publicar.','items':derived_items},f,ensure_ascii=False,indent=1)
     print(f'questões soltas: {inline_taken} viraram questões do carrossel; {inline_removed} blocos viraram marcador na teoria (inclui repetidas); {inline_left} ficaram na aula (sem resposta/opções válidas)',file=sys.stderr)
+    if text_dump is not None:
+        json.dump(text_dump,open(os.environ['SEFAZ_TEXTBLOCKS_OUT'],'w',encoding='utf-8'),ensure_ascii=False)
+        print(f'blocos de texto despejados: {len(text_dump)}',file=sys.stderr)
+    print(f'questões em texto: {text_taken} viraram questões ({text_dups} repetidas viraram marcador); recusadas: {dict(text_rejected)}',file=sys.stderr)
     print('recuperadas por correção do leitor:',dict(recovered),file=sys.stderr)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
 

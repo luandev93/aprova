@@ -150,11 +150,14 @@ export function StudyWorkspace({
   useEffect(() => {
     let alive = true;
     getStudyState(courseId)
-      .then(({ reading: remote }) => {
+      .then((state) => {
         if (!alive) return;
+        const remote = state?.reading && typeof state.reading === "object" ? state.reading : {};
         setReading((local) => {
           const merged: ReadingMap = { ...local };
-          for (const [lessonKey, point] of Object.entries(remote)) merged[lessonKey] = { section: point.section, total: point.total, read: point.read ?? [] };
+          for (const [lessonKey, point] of Object.entries(remote)) {
+            if (point && Number.isInteger(point.section) && Number.isInteger(point.total)) merged[lessonKey] = { section: point.section, total: point.total, read: Array.isArray(point.read) ? point.read : [] };
+          }
           saveReading(readingKey, merged);
           for (const [lessonKey, point] of Object.entries(local)) {
             if (!remote[lessonKey]) pendingReading.current.set(lessonKey, point);
@@ -462,9 +465,9 @@ export function StudyWorkspace({
                   onProgress={(point) => rememberReading(lesson.id, point)}
                   highlightsKeyPrefix={highlightsKeyPrefix}
                   loadRemoteHighlights={async () => {
-                    const { sections } = await getLessonHighlights(courseId, lesson.id);
+                    const state = await getLessonHighlights(courseId, lesson.id);
                     const out: Record<number, StoredHighlight[]> = {};
-                    for (const [n, items] of Object.entries(sections)) out[Number(n)] = items;
+                    for (const [n, items] of Object.entries(state?.sections ?? {})) if (Array.isArray(items)) out[Number(n)] = items;
                     return out;
                   }}
                   saveRemoteHighlights={(section, items) => {

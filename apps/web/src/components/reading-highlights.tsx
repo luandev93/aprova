@@ -123,13 +123,24 @@ export function ReadingHighlights({
     const rect = range.getBoundingClientRect();
     const view = el.ownerDocument.defaultView;
     const width = view?.innerWidth ?? 1024;
-    const above = rect.top - 52;
+    // No toque, o próprio navegador abre o menu dele (Copiar, Compartilhar…) logo ACIMA da seleção e
+    // põe as alças de seleção logo abaixo: a nossa barra fica mais abaixo das alças, para as duas
+    // não se sobreporem. No computador não há menu nativo: fica acima do trecho, como antes.
+    const height = view?.innerHeight ?? 800;
+    const touch = Boolean(view?.matchMedia?.("(pointer: coarse)").matches);
+    let top: number;
+    if (touch) {
+      top = rect.bottom + 44;
+      if (top > height - 64) top = Math.max(8, rect.top - 120); // sem espaço embaixo: bem acima do menu nativo
+    } else {
+      top = rect.top - 52 > 8 ? rect.top - 52 : rect.bottom + 10;
+    }
     setPending({
       ...offsets,
-      top: above > 8 ? above : rect.bottom + 10,
-      left: Math.min(Math.max(8, rect.left + rect.width / 2 - 110), Math.max(8, width - 232)),
+      top,
       hitIds: overlapping(text, list, offsets.start, offsets.end).map((item) => item.id),
       host: el.ownerDocument.body,
+      left: Math.min(Math.max(8, rect.left + rect.width / 2 - 110), Math.max(8, width - 232)),
     });
   }, [list]);
 

@@ -405,4 +405,18 @@ await test("Conta: o que só existe neste navegador sobe para a conta na primeir
   assert.deepEqual(readingPuts.at(-1), ["l-1-a", {section:1, total:2, read:[0]}], "o progresso local subiu para a conta");
 });
 
+await test("Conta: resposta inesperada da API (corpo vazio) não derruba a sala de estudo",async()=>{
+  window.localStorage.clear();
+  const orig=globalThis.__carouselTestApi;
+  globalThis.__carouselTestApi = async (url, init) => (url.includes("/study-state") || url.includes("/highlights")) ? Response.json({}) : orig(url, init);
+  course = {...course, title:"Preparação SEFAZ PE", official_topics:321, teaching_method:"AULA_PRIMEIRO",
+    subjects: Array.from({length:7},(_, i)=>({id:`subject-${i+1}`,title:`Disciplina ${i+1}`,position:i+1,lessons:[lesson(`l-${i+1}-a`,`Aula 0${i} — Tema ${i+1}A`,[question(`q-${i+1}-a1`)])]}))};
+  try {
+    await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+    await settle(); await settle();
+    assert.ok(container.querySelector(".lr-title"), "a aula continua na tela");
+    assert.ok(container.querySelector(".sw-win--questions"), "e a janela de questões também");
+  } finally { globalThis.__carouselTestApi = orig; }
+});
+
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);
