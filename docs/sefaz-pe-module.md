@@ -112,3 +112,15 @@ Segue o `pagina certa.png` do LUAN (Drive). Em cursos com mais de 6 disciplinas 
 - Cursos com até 6 disciplinas (ACS) continuam como antes. O texto justificado vale por ora só neste módulo.
 - Não replicado do desenho: a barra superior (Início/Disciplinas/Simulados/Desempenho) e o seletor "Matéria", porque o SEFAZ PE só tem disciplina → aula.
 
+## Saneamento do conteúdo (marca e professores do curso de origem)
+
+O material de origem traz a marca e os professores do curso de onde veio, inclusive dentro de exemplos. Isso não vai para o aluno. `content/tools/sefaz_sanitize.py` roda ao final de `build-sefaz-pe-manifest.py` e é testado por `content/tools/test_sefaz_sanitize.py`.
+
+- **Removido:** etiquetas de origem com nome de professor ("(Prof. X – Inédita)" vira "(Inédita)"), apresentações e biografias dos autores, despedidas e assinaturas, perfis de redes sociais, convites ao "fórum de dúvidas" e a marca em enunciados e rótulos de fonte.
+- **Reescrito:** exemplos montados com a marca ("220 alunos do …" vira "220 alunos de um curso preparatório"), tabelas SQL (`ALUNO_ESTRATEGIA` vira `ALUNO_CURSO`), nomes de professores usados como dados de exemplo (trocados de forma consistente) e vocativos ("Da Rocha" vira "professor"). O exemplo de MD5 teve o hash recalculado.
+- **Preservado:** citações de autores acadêmicos (Eliseu Martins, Di Pietro, Giacomoni etc.) e termos comuns ("estratégia global de auditoria").
+- **Disciplinas renomeadas:** "Contabilidade Geral — Parte 1" e "— Parte 2" (antes traziam nomes de professores). O `-sync` identifica disciplina pelo título, então a renomeação em bancos já carregados é feita por `UPDATE` à parte, antes do `-sync`.
+- **Conferência:** varredura do arquivo gerado sem nenhuma ocorrência de marca, equipe, perfis ou "fórum"; no banco, 0 ocorrências no curso SEFAZ PE.
+- **Fora do escopo, mas visto:** um comentário do curso `acs-trindade-pe-2026` (já em produção) cita a marca.
+- Limite: o texto continua escrito na voz de professor ("vamos", "nosso curso"). Foram removidas identificações, não o estilo.
+

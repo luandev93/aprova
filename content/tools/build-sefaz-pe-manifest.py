@@ -509,6 +509,12 @@ def main():
     payload={'schema_version':3,'course':{'title':COURSE_TITLE,'slug':COURSE_SLUG,
         'description':'Curso híbrido do SEFAZ PE (Auditor Fiscal): teoria das 19 disciplinas e banco de questões com os comentários originais do material.',
         'is_published':False,'module_slug':MODULE_SLUG,'teaching_method':'AULA_PRIMEIRO'},'subjects':subjects}
+    # O material de origem traz a marca e os professores do curso de onde veio:
+    # nada disso vai para o aluno (ver sefaz_sanitize.py).
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import sefaz_sanitize
+    san=sefaz_sanitize.sanitize_manifest(payload)
+    print('saneamento:',dict(sorted(san.items(),key=lambda x:-x[1])),file=sys.stderr)
     with open(OUT,'w',encoding='utf-8') as f:
         json.dump(payload,f,ensure_ascii=False,indent=1)
     # "Sem gabarito" que repete, com o mesmo enunciado, questão que já está no
