@@ -11,6 +11,33 @@ function isTrueFalse(question: StudyQuestion) {
   return question.options.length === 2 && question.options.every((option) => /^(certo|errado)$/i.test(option.body.trim()));
 }
 
+/** Junta, SÓ na impressão, parágrafos seguidos de uma palavra (exemplos de sílaba, listas) em uma
+ * linha separada por "·"; títulos, marcadores, tabelas, listas e citações ficam como estão. */
+export function compactPrintContent(content: string): string {
+  const blocks = content.split(/\n\s*\n/);
+  const isPlainSingle = (block: string) => {
+    const s = block.trim();
+    if (!s || /\s/.test(s)) return false;
+    return !/^(#{1,6}\s|>|[-*+]\s|\d+[.)]\s|\||```|\[\[questao:)/.test(s);
+  };
+  const out: string[] = [];
+  let run: string[] = [];
+  const flush = () => {
+    if (run.length > 1) out.push(run.join(" · "));
+    else if (run.length === 1) out.push(run[0]);
+    run = [];
+  };
+  for (const block of blocks) {
+    if (isPlainSingle(block)) run.push(block.trim());
+    else {
+      flush();
+      out.push(block);
+    }
+  }
+  flush();
+  return out.join("\n\n");
+}
+
 /** Questão para o papel: número, enunciado e alternativas. A resposta NÃO sai aqui: fica no gabarito do fim. */
 function PrintQuestion({ question, number }: { question: StudyQuestion; number: number }) {
   return (
@@ -72,7 +99,7 @@ export function PrintableLesson({
         <p className="print-head__meta">O APROVADO · impresso em {today}</p>
       </header>
       <LessonMarkdown
-        content={content}
+        content={compactPrintContent(content)}
         renderQuestion={(key) => {
           const question = byKey.get(key);
           return question ? <PrintQuestion question={question} number={numberOf.get(key) ?? 0} /> : null;
