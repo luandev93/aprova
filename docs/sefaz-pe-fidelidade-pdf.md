@@ -74,8 +74,8 @@ mudanças de forma com mudanças de conteúdo.
 - **Piloto:** Português — Aula 00 (comparar com o PDF, restaurar tabelas/exemplos, aplicar
   destaque e corrigir erros). É a aula apontada pelo proprietário e a que tem mais tabelas
   didáticas visíveis. **Feito:** 16 tabelas + quadros, renderização de tabela na tela/impressão,
-  correção de erros de extração e manifest preservando as 20.021 questões. **Falta:** negrito/itálico
-  do PDF e limpeza formal.
+  correção de erros de extração, 88 trechos em negrito do PDF e manifest preservando as 20.021
+  questões. **Falta:** itálico e limpeza formal.
 - **Fechar Português:** as 15 aulas.
 - **Depois, por peso do último edital SEFAZ PE (AFTE 2022):**
   1. Legislação Tributária I e II
@@ -129,14 +129,16 @@ juntos e não rodar o gerador sem conferir.
 - Backup da carga: `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/85dbdab6/antes-200623.dump` (39.356.393 bytes; sha256 `346932d003db…`).
 - Testes: leitor 19 cenários, impressão 11, seções 18, tópicos 13; Chromium real confirmou
   16 tabelas no papel e rolagem/estrutura na tela.
-- Pendente na mesma aula: negrito/itálico do PDF e limpeza formal; o remapeamento completo do
-  gerador (incluindo marcadores de duplicatas) segue como item de infraestrutura.
+- Negrito: 88 trechos em negrito do PDF restaurados na teoria (88 de 98 trechos únicos cruzados;
+  ficaram de fora os trechos com linguagem pessoal que serão reescritos). Questões não foram
+  alteradas. Pendente: itálico, limpeza formal e o remapeamento completo do gerador (incluindo
+  marcadores de duplicatas).
 
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
-| — | Português — Aula 00 (piloto) | tabelas restauradas (16 tabelas; 43 páginas); falta ênfase e linguagem formal |
+| — | Português — Aula 00 (piloto) | tabelas e negrito restaurados (16 tabelas; 88 trechos); falta itálico e linguagem formal |
 | 1 | Legislação Tributária I | pendente |
 | 1 | Legislação Tributária II | pendente |
 | 2 | Direito Tributário | pendente |

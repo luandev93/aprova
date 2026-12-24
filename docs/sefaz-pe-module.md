@@ -116,7 +116,7 @@ O conteúdo do curso usa Markdown com tabelas GFM (`| ... |`), negrito (`**`) e 
 
 - **Tela:** a tabela fica num contêiner com rolagem horizontal; não estoura a janela.
 - **Impressão:** bordas finas, cabeçalho repetido quando a tabela atravessa página, `break-inside:avoid` por linha e fonte de 7,4 pt.
-- **Aula 00 de Português:** as 16 tabelas extraídas do PDF (dígrafos, sílabas, acentuação, acentos diferenciais, hífen e “por que”) foram restauradas a partir do original, mais os quadros de acento tônico/gráfico e o quadro-resumo; o corpo achatado foi substituído pela tabela. A regra de questões e chaves não mudou.
+- **Aula 00 de Português:** as 16 tabelas extraídas do PDF (dígrafos, sílabas, acentuação, acentos diferenciais, hífen e “por que”) foram restauradas a partir do original, mais os quadros de acento tônico/gráfico e o quadro-resumo; o corpo achatado foi substituído pela tabela. O negrito do PDF também foi restaurado em 88 trechos da teoria (itálico e limpeza formal ficam para a próxima etapa). A regra de questões e chaves não mudou.
 
 ## Saneamento do conteúdo (marca e professores do curso de origem)
 
