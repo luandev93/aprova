@@ -227,8 +227,11 @@ questões que estão no meio do texto, numeradas e sem resposta — e abre o di�
   com a resposta certa (letra + texto, ou Certo/Errado) e o comentário de cada questão, na ordem
   delas. A rota `POST /api/courses/{id}/lessons/{id}/answer-key` (só leitura, mesmo acesso da aula)
   entrega os gabaritos das questões citadas no texto; não registra tentativa nem mexe no progresso.
-- **Compacta:** fonte 8,4 pt, linha 1,2, margens de página 8/9 mm, alternativas sem espaço extra,
-  gabarito em 3 colunas. A mesma aula de Português caiu de 65 para 49 páginas A4.
+- **Compacta:** fonte 8,4 pt, linha 1,1, alternativas sem espaço extra e gabarito em 3 colunas.
+  Margem esquerda de 20 mm para o fichário de dois furos (sem furar o texto), direita 10 mm,
+  topo 7 mm, rodapé 9 mm. A mesma aula de Português ficou em 49 páginas A4 (era 65).
+- **Numeração:** cada página leva no rodapé “Página N de M” (via `@page @bottom-center`, que o
+  Chromium respeita; não depende das opções de cabeçalho/rodapé do navegador).
 - **Na tela** o botão só pede o gabarito ao clicar; a aula continua em seções, sem peso extra. O
   papel usa a aula inteira.
 
