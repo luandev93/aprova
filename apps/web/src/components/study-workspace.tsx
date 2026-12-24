@@ -26,7 +26,7 @@ const PANES: { id: PaneId; tab: string; title: string }[] = [
   { id: "questions", tab: "Questões", title: "Questões da aula" },
 ];
 
-// Seletor de disciplina e aula numa barra no topo; as duas janelas dividem a largura toda.
+// Seletor de disciplina e aula no topo; abaixo, uma janela grande por aba (como no celular).
 const DEFAULT_LAYOUT: Layout = {
   lesson: { x: 0, y: 0, w: 0.585, h: 1 },
   questions: { x: 0.595, y: 0, w: 0.405, h: 1 },
@@ -76,10 +76,9 @@ type Gesture =
   | { kind: "resize"; pane: PaneId; edge: Edge; startX: number; startY: number; origin: Rect };
 
 /**
- * Ambiente de estudo do módulo SEFAZ PE: três janelas — conteúdo, aula e
- * questões — que o aluno arrasta pelo título e redimensiona pelas bordas.
- * O conteúdo de cada janela se adapta ao tamanho dela. Em telas estreitas as
- * janelas viram abas.
+ * Ambiente de estudo do módulo SEFAZ PE: menus de disciplina e aula no topo e
+ * uma janela grande e centralizada abaixo, alternada por abas (Aula / Questões),
+ * como no celular. O conteúdo se adapta à largura da janela.
  */
 export function StudyWorkspace({
   courseId,
@@ -474,7 +473,7 @@ export function StudyWorkspace({
         <Link href={`/courses/${courseId}/banco`} className="sw-reset sw-bank-link" title="Resolver questões de todo o curso, com filtros">
           Banco de questões
         </Link>
-        <button type="button" className="sw-reset" onClick={resetLayout} title="Voltar as janelas à posição inicial">
+        <button type="button" className="sw-reset sw-reset--layout" onClick={resetLayout} title="Voltar as janelas à posição inicial">
           Restaurar janelas
         </button>
       </section>

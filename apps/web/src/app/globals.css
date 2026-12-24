@@ -307,12 +307,13 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .subject-cards-page{margin-top:20px}
 .subject-cards-page__head{margin-bottom:14px}
 /* Ambiente de estudo do módulo SEFAZ PE: 3 janelas (conteúdo · aula · questões) */
-.sw{margin-top:18px;container:sw/inline-size}
+.sw{--sw-window:1180px;margin-top:18px;container:sw/inline-size}
 .sw-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
 .sw-crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;color:var(--muted)}
 .sw-crumbs strong{color:var(--foreground);font-weight:800}
 .sw-reset{padding:6px 12px;font:inherit;font-size:12px;font-weight:700;color:var(--primary);background:var(--surface);border:1px solid var(--line);border-radius:999px;cursor:pointer}
 .sw-reset:hover{border-color:var(--primary);background:var(--primary-soft)}
+.sw-reset--layout{display:none}
 .sw-picker{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px 16px;margin-bottom:12px;padding:12px 14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
 .sw-picker__field{display:grid;gap:4px;min-width:0;font-size:11px;font-weight:700;color:var(--muted)}
 .sw-picker__field>.select-field{max-width:100%}
@@ -323,13 +324,16 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .sw-step:hover:not(:disabled){border-color:var(--primary);background:var(--primary-soft)}
 .sw-step:disabled{opacity:.4;cursor:default}
 .sw-pill{padding:5px 12px;border-radius:999px;background:var(--primary-soft);color:var(--primary);font-size:11.5px;font-weight:800;white-space:nowrap;align-self:center}
-.sw-tabs{display:none}
-.sw-canvas{position:relative;height:max(540px,calc(100vh - 245px))}
-.sw-win{position:absolute;left:var(--l);top:var(--t);width:var(--w);height:var(--h);display:flex;flex-direction:column;container:swin/inline-size;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.sw-tabs{position:sticky;top:60px;z-index:5;display:flex;gap:6px;max-width:var(--sw-window);margin:0 auto 12px;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.sw-tab{flex:1;padding:9px 10px;font:inherit;font-size:13px;font-weight:800;color:var(--muted);background:transparent;border:0;border-radius:10px;cursor:pointer}
+.sw-tab.is-active{background:var(--primary);color:#fff}
+.sw-canvas{position:relative;height:auto}
+.sw-win{position:static;display:none;width:100%;max-width:var(--sw-window);height:auto;margin:0 auto;flex-direction:column;container:swin/inline-size;overflow:visible;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.sw-win.is-shown{display:flex}
 .sw-win.is-top{border-color:color-mix(in srgb,var(--primary) 55%,var(--line));box-shadow:0 0 0 1px color-mix(in srgb,var(--primary) 35%,transparent),0 18px 44px rgba(16,35,63,.18)}
 .sw-win.is-behind{visibility:hidden}
-.sw-win__bar{display:flex;flex:none;align-items:center;gap:8px;padding:9px 8px 9px 12px;background:var(--primary-soft);border-bottom:1px solid var(--line);cursor:grab;touch-action:none;user-select:none}
-.sw-win__bar:active{cursor:grabbing}
+.sw-win__bar{display:flex;flex:none;align-items:center;gap:8px;padding:9px 8px 9px 12px;background:var(--primary-soft);border-bottom:1px solid var(--line);cursor:default;touch-action:auto;user-select:none}
+.sw-win__grip,.sw-win__btn,.sw-resize{display:none}
 .sw-win.is-max .sw-win__bar{cursor:default}
 .sw-win__grip{flex:none;color:var(--muted);font-size:13px;letter-spacing:-2px;line-height:1}
 .sw-win__title{min-width:0;margin:0;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:14px;font-weight:900}
@@ -339,7 +343,7 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .sw-win--questions .sw-win__bar{background:var(--primary-strong);color:#fff;border-bottom-color:transparent}
 .sw-win--questions .sw-win__grip{color:rgba(255,255,255,.7)}
 .sw-win--questions .sw-win__btn:hover{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3)}
-.sw-win__body{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+.sw-win__body{flex:1;min-height:0;overflow:visible}
 .sw-resize{position:absolute;z-index:4;touch-action:none}
 .sw-resize--n{top:0;left:12px;right:12px;height:6px;cursor:ns-resize}
 .sw-resize--s{bottom:0;left:12px;right:12px;height:6px;cursor:ns-resize}
@@ -350,6 +354,7 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .sw-resize--se{bottom:0;right:0;width:16px;height:16px;cursor:nwse-resize;background:linear-gradient(135deg,transparent 55%,color-mix(in srgb,var(--muted) 55%,transparent) 55%,color-mix(in srgb,var(--muted) 55%,transparent) 62%,transparent 62%,transparent 74%,color-mix(in srgb,var(--muted) 55%,transparent) 74%,color-mix(in srgb,var(--muted) 55%,transparent) 81%,transparent 81%)}
 .sw-resize--sw{bottom:0;left:0;width:14px;height:14px;cursor:nesw-resize}
 .sw-win.is-max .sw-resize{display:none}
+.sw-win .sw-win__btn,.sw-win .sw-win__grip,.sw-win .sw-resize{display:none}
 
 /* Janela da aula */
 .sw-lesson-view__head{padding:20px clamp(14px,5cqi,30px) 6px}
@@ -357,7 +362,7 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .sw-lesson-view__head h1{margin:4px 0 0;font-size:clamp(20px,4.2cqi,30px);font-weight:900;line-height:1.2;overflow-wrap:anywhere}
 .sw-lesson-view__actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
 .sw-done{padding:4px 11px;border-radius:999px;background:color-mix(in srgb,var(--success) 12%,transparent);color:var(--success);font-size:12px;font-weight:800}
-.sw-to-questions{display:none}
+.sw-to-questions{display:inline-flex}
 .sw-lesson-view__body{padding:8px clamp(14px,5cqi,30px) 30px;font-size:clamp(13.5px,2cqi,15.5px)}
 .sw-empty{margin:0;padding:18px;color:var(--muted);font-size:13px}
 
