@@ -247,9 +247,25 @@ questões que estão no meio do texto, numeradas e sem resposta — e abre o di�
   (14 da correção de blocos da etapa 1, 2 de texto re-chaveadas e 3 retiradas acima), **4 gabaritos
   trocados**. Nenhuma questão arquivada tinha tentativa de aluno. Nenhuma questão existente mudou a
   quantidade de alternativas. A carga entra com `--aceito-arquivadas 19 --aceito-troca-gabarito 4`.
-- **Pendência conhecida:** em 41 listas o GABARITO que aparece *antes* da lista desloca o pareamento
-  (a chave vem da lista errada). A correção em massa foi testada e descartada nesta carga porque exigia
-  mudar a quantidade de alternativas de questões já existentes, o que o importador recusa. Só a questão
-  `sefaz-pe:06:17:1:1:1` foi corrigida por override. As demais ficam para uma carga própria, sem
-  reutilizar chaves.
+## Pareamento de listas: correção das 41 listas (segunda carga, 24/12/2026)
+
+O pareamento agora é: cada lista usa o **primeiro GABARITO depois dela**; se não houver depois, o
+último antes. Antes era pela ordem das listas, e um GABARITO de outra seção que aparecia antes
+deslocava a resposta da lista inteira.
+
+- **51 gabaritos corrigidos** em questões existentes (mesma chave e mesma quantidade de alternativas;
+  uma delas, `sefaz-pe:19:05:2:32:3`, também teve o enunciado separado da questão seguinte). Só 4
+  discordâncias sem defeito apareceram nas duas revisões cegas; as 4 foram conferidas no GABARITO
+  original e mantidas.
+- **4 questões novas e limpas** entraram (confirmadas por duas resoluções cegas).
+- **29 questões novas de lista foram recusadas** porque o enunciado de origem engoliu a questão
+  seguinte, repetiu as alternativas ou depende de imagem/tabela que não vem no texto. A regra só vale
+  para chave nova; questão antiga não é arquivada em massa.
+- **1 questão retirada**: `sefaz-pe:19:05:2:24:2`, que tinha duas questões coladas e alternativas da
+  questão seguinte; sem tentativa de aluno.
+- **0 alternativas mudaram de quantidade**; 0 perda de progresso. Carga:
+  `--aceito-arquivadas 1 --aceito-troca-gabarito 51`.
+- Testes: `test_sefaz_parse.py` (pareamento depois/antes, GABARITO compartilhado, filtro de questão
+  nova e linha de base) e `test_sefaz_overrides.py`.
+
 
