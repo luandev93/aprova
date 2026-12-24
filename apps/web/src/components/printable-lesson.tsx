@@ -19,6 +19,7 @@ export function compactPrintContent(content: string): string {
   const STARTS_CONNECTOR = /^(de|do|da|dos|das|em|no|na|nos|nas|com|para|por|pelo|pela)\b/i;
   // Alternativas e rótulos são blocos de propósito; não devem ser engolidos por uma frase anterior.
   const SEPARATE_BLOCK = /^(\(?[a-eA-E]\)|[a-eA-E][.)]|[IVX]+[.)]|[0-9]+[.)]|Comentários?:|Gabarito:|Resposta:|Questão\b)/i;
+  const LABEL = (block: string) => short(block) && /:$/.test(block.trim());
   const plain = (block: string) => block.trim() && !STRUCTURAL.test(block.trim());
   const short = (block: string) => plain(block) && block.trim().split(/\s+/).length <= 3;
   let blocks = content.split(/\n\s*\n/);
@@ -34,7 +35,7 @@ export function compactPrintContent(content: string): string {
       plain(block) &&
       plain(blocks[i + 1]) &&
       !SEPARATE_BLOCK.test(blocks[i + 1].trim()) &&
-      (CONNECTOR.test(block.trim()) || (short(block) && STARTS_CONNECTOR.test(blocks[i + 1].trim())))
+      (CONNECTOR.test(block.trim()) || (short(block) && STARTS_CONNECTOR.test(blocks[i + 1].trim())) || LABEL(block))
     ) {
       block = `${block.trim()} ${blocks[i + 1].trim()}`;
       i++;

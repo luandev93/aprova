@@ -238,8 +238,10 @@ questões que estão no meio do texto, numeradas e sem resposta — e abre o di�
   sílaba, listas) em uma linha com “·” e junta frases que terminam em preposição com o parágrafo
   seguinte, sem engolir alternativas (`a)`, `A)`, `I.`) nem rótulos (`Comentários:`, `Gabarito:`).
   `text-wrap: pretty` evita a última palavra sozinha no fim do parágrafo. Varredura das 321 aulas:
-  1.816 frases/quadros quebrados juntados, 1.289 listas de uma palavra juntadas, 0 quebras
-  remanescentes; 46 enunciados antes de alternativas ficaram separados de propósito. A tela continua igual.
+  3.370 frases/quadros quebrados juntados, 1.238 listas de uma palavra juntadas, 0 quebras de
+  frase remanescentes; 46 enunciados antes de alternativas ficaram separados de propósito. Rótulos com
+  dois-pontos (Comentários:, Gabarito:, etc.) são colados ao texto seguinte; exemplos e palavras
+  isoladas de conteúdo (Jiló, Jeca, Oxítonas…) continuam como estão. A tela continua igual.
 - **Na tela** o botão só pede o gabarito ao clicar; a aula continua em seções, sem peso extra. O
   papel usa a aula inteira.
 

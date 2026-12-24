@@ -160,7 +160,8 @@ await test("botão: aula sem questões no texto não pede gabarito; aula ainda c
 await test("impressão: parágrafos seguidos de uma palavra viram uma linha", async () => {
   const input = "### Título\n\nU-RU-GUAI\n\nI-GUAIS\n\nSA-GUÃO\n\n[[questao:k1]]\n\nTexto normal.";
   assert.equal(compactPrintContent(input), "### Título\n\nU-RU-GUAI · I-GUAIS · SA-GUÃO\n\n[[questao:k1]]\n\nTexto normal.");
-  assert.equal(compactPrintContent("Comentários:\n\nTexto normal."), "Comentários:\n\nTexto normal.", "uma palavra isolada não é juntada");
+  assert.equal(compactPrintContent("Comentários:\n\nTexto normal."), "Comentários: Texto normal.", "rótulo com dois-pontos é juntado ao texto");
+  assert.equal(compactPrintContent("Oxítonas\n\nTexto normal."), "Oxítonas\n\nTexto normal.", "palavra isolada que não é rótulo fica separada");
   assert.equal(compactPrintContent("Um.\n\n- item"), "Um.\n\n- item");
   assert.equal(compactPrintContent("Contabilidade de\n\nCustos\n\nApuração do custo Controle Informações para\n\ndecisão"), "Contabilidade de Custos\n\nApuração do custo Controle Informações para decisão");
   assert.equal(compactPrintContent("Isto termina em de\n\nUm parágrafo normal com muitas palavras."), "Isto termina em de Um parágrafo normal com muitas palavras.", "junta frase quebrada em preposição, mesmo com parágrafo longo");
