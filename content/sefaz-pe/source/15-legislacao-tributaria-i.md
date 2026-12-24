@@ -15,19 +15,19 @@
 
 ### INTRODUÇÃO
 
-Falaaaa, pessoal! Tudo tranquilo?
+O ITCD é o imposto estadual sobre transmissão causa mortis e doação de quaisquer bens ou direitos.
 
-Vamos lá...Hoje vamos estudar o Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos, ITCMD, ITD, ICD ou ITCD, como queira. Nosso edital fez menção à lei 13.974/09 e ao regulamento (decreto nº 35.985/10). Mas já adianto que temos pouquíssimas diferenças. Quando se fizer necessário, acrescentarei e indicarei que o dispositivo está contido no regulamento. De regra, seguiremos pela lei. Olha que maravilha !
+Nesta aula, estuda-se o Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos, também denominado ITCMD, ITD, ICD ou ITCD. O edital faz menção à Lei 13.974/09 e ao regulamento (Decreto nº 35.985/10). As diferenças são poucas. Quando necessário, será indicado o dispositivo contido no regulamento. Em regra, segue-se a lei.
 
-Vamos com tudo !
+Passa-se ao exame do ITCD na Constituição Federal.
 
 #### 1. O ITCD na Constituição Federal
 
 No Brasil o ICD é cobrado desde a época de D. João VI. Em 1809, foi criada a décima de heranças e legados, a sisa dos bens de raiz e a meia sisa dos escravos (5% sobre o valor do escravo herdado ou doado), tendo sido consideradas as primeiras formas de tributação sobre a transmissão da propriedade. Ainda há alguns advogados “da velha guarda” que se referem ao ICD como sisa.
 
-Ao longo das nossas Constituições houve diversas alterações nos impostos sobre a transmissão da propriedade. Com a promulgação da atual Carta Magna de 1988, houve a manutenção do previsto no texto constitucional antecessor, relativamente à competência estadual e distrital para a exação sobre a transmissão causa mortis e inter vivos a título gratuito (doação) de bens imóveis, abarcando inclusive a tributação dos bens móveis. Aos Municípios foi conferida a competência para tributar as transmissões imobiliárias inter vivos a título oneroso (que, antes da atual Constituição, também estavam sujeita à tributação pelo Estado).
+Ao longo das Constituições brasileiras houve diversas alterações nos impostos sobre a transmissão da propriedade. Com a promulgação da atual Carta Magna de 1988, houve a manutenção do previsto no texto constitucional antecessor, relativamente à competência estadual e distrital para a exação sobre a transmissão causa mortis e inter vivos a título gratuito (doação) de bens imóveis, abarcando inclusive a tributação dos bens móveis. Aos Municípios foi conferida a competência para tributar as transmissões imobiliárias inter vivos a título oneroso (que, antes da atual Constituição, também estavam sujeita à tributação pelo Estado).
 
-Diferentemente do ICMS, que possui diversos dispositivos no texto constitucional, o ICD possui pouca coisa prevista na nossa Carta Magna. Vejamos:
+Diferentemente do ICMS, que possui diversos dispositivos no texto constitucional, o ICD tem pouca previsão na Constituição Federal. A seguir, transcreve-se o dispositivo:
 
 Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre:
 
@@ -39,7 +39,7 @@ I - relativamente a bens imóveis e respectivos direitos, compete ao Estado da s
 
 II - relativamente a bens móveis, títulos e créditos, compete ao Estado onde se processar o inventário ou arrolamento, ou tiver domicílio o doador, ou ao Distrito Federal;
 
-Comecemos falando da competência para exigir o imposto. Ou, mais especificamente, falaremos sobre qual Estado pode exigir o ITCD nas transmissões causa mortis e doação, de acordo com o tipo do bem a ser transmitido.
+Inicia-se o exame da competência para exigir o imposto. Mais especificamente, examina-se qual Estado pode exigir o ITCD nas transmissões causa mortis e doação, de acordo com o tipo do bem a ser transmitido.
 
 Apenas um esclarecimento para poupá-los de dúvidas simples sobre o assunto:
 
@@ -47,7 +47,7 @@ Apenas um esclarecimento para poupá-los de dúvidas simples sobre o assunto:
 
 2) arrolamento: forma mais simples e rápida de partilhar os bens do falecido, onde alguns atos processuais realizados no inventário são dispensados (depende da concordância dos herdeiros quanto à partilha dos bens).
 
-Feita essa diferenciação, vamos a um resumo do que dispõe o § 1º do art. 155, da CF/88.
+Feita essa diferenciação, resume-se o disposto no § 1º do art. 155 da CF/88.
 
 Exemplo) Dimulé, morador de Recife-PE, doou um carro registrado no Rio de Janeiro a um amigo morador de Porto Velho-RO. Como o doador está em PE será esse o Estado competente para cobrar e fiscalizar o ICD.
 
@@ -67,13 +67,13 @@ específico que foi reservado à lei complementar pelo texto constitucional. Dif
 
 Quanto à modulação de efeitos da decisão, também por maioria, ficou decidido que o acórdão produzirá efeitos a contar de sua publicação, ressalvando as ações ajuizadas pendentes de julgamento. Ou seja, os contribuintes que possuíam ações ajuizadas sobre a matéria, cujo mérito ainda esteja pendente de análise judicial, terão direito a pleitear a repetição do indébito tributário.
 
-Não obstante essa informação, na nossa disciplina, vocês devem considerar os dispositivos vigentes e válidos na nossa lei.
+Não obstante essa informação, nesta disciplina, devem ser considerados os dispositivos vigentes e válidos na lei.
 
 IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
 Diferentemente do IPVA, em que o Senado até hoje não estipulou alíquota mínima conforme mandamento constitucional, o ICD teve sua alíquota máxima fixada em 8% pela Resolução do Senado nº 9/92. Desta forma, nenhum Estado pode estabelecer alíquotas maiores que 8%.
 
-Vamos agora ao estudo da legislação que rege o ICD em Pernambuco.
+Passa-se ao estudo da legislação que rege o ICD em Pernambuco.
 
 #### 2. Incidência
 
@@ -89,7 +89,7 @@ III - direito real sobre bem móvel ou imóvel;
 
 II – móveis, os bens suscetíveis de movimento próprio, ou de remoção por força alheia, sem alteração da substância ou da destinação econômico-social, compreendendo-se neste conceito os semoventes, direitos, títulos e créditos.
 
-Para o estudo no ICD, precisaremos adentrar em alguns pontos do Direito Civil e, já na incidência, precisamos definir institutos para melhor esclarecer os dispositivos.
+Para o estudo do ICD, será necessário adentrar em alguns pontos do Direito Civil e, já na incidência, é necessário definir institutos para melhor esclarecer os dispositivos.
 
 O domínio sobre uma propriedade se desdobra em útil e direto. O primeiro diz respeito ao desfrute da propriedade, cujo exercício se opera de forma ampla, na qual o titular do domínio útil pode inclusive efetivar a transmissão do bem; ao passo que o domínio direto representa desdobramento do direito de propriedade, em que o dominus se vê privado do gozo, uso e disposição do bem. Em outras palavras, domínio útil é aquele que confere ao enfiteuta ou foreiro o direito de fruir de todas as qualidades da coisa enfitêutica, sem destruir a sua substância, mediante a obrigação de pagar ao proprietário (senhorio direto) uma pensão invariável (foro) sendo chamado por alguns de “aluguel eterno”. Sobre a transferência tanto da propriedade quanto do domínio útil da mesma incide ICD seja por doação ou causa mortis.
 
@@ -121,7 +121,7 @@ Tanto quando da morte comprovada quanto da morte presumida, nos termos do Códig
 
 I - da instituição de usufruto convencional ou de qualquer outro direito real;
 
-Para entendermos com propriedade esse parágrafo, faz-se necessário definir em pormenores o usufruto.
+Para compreender com propriedade esse parágrafo, faz-se necessário definir em pormenores o usufruto.
 
 Trata-se de um direito real sobre coisa alheia em que se transfere a posse de um bem mantendo-se a propriedade; ou transfere-se a propriedade, mantendo-se o usufruto. Aquele que fica com a posse, chamado de usufrutuário, pode usufruir do bem sem vendê-lo. Aquele que detém a propriedade se chama nu-proprietário.
 
@@ -139,7 +139,7 @@ a) a transmissão a título de antecipação de herança;
 
 A sucessão legítima ocorre na ausência de testamento, deferindo-se o patrimônio do morto (de cujus) aos seus herdeiros eleitos pela lei. Ainda que haja testamento, é reservado 50% do patrimônio do de cujus, de maneira que ele não possa dispor da maneira que bem entender, uma vez que a partilha desse percentual (parte chamada de legítima) será feita de acordo com a lei.
 
-Já a sucessão testamentária é aquela que se dá por ato de última vontade através de um testamento, dentro dos limites da lei. São aqueles famosos casos em que uma pessoa deixa um testamento transmitindo uma fortuna para um parente distante ou até mesmo a um empregado seu ou amigo. Chamamos de legatários aqueles que recebem herança certa, determinada, específica, através de testamento.
+Já a sucessão testamentária é aquela que se dá por ato de última vontade através de um testamento, dentro dos limites da lei. São aqueles famosos casos em que uma pessoa deixa um testamento transmitindo uma fortuna para um parente distante ou até mesmo a um empregado seu ou amigo. Denominam-se legatários aqueles que recebem herança certa, determinada, específica, através de testamento.
 
 Existe ainda a sucessão provisória, que se dá nos casos em que uma pessoa natural se ausenta sem que se saiba seu paradeiro. A lei determina prazos, dependendo da situação, para que a pessoa apareça e, até lá, pode atribuir seus bens a terceiros de maneira provisória.
 
@@ -179,7 +179,7 @@ Nessa devolução ao monte por parte de Dimulé, não incide ICD.
 
 Exemplo 191) Vovó Dimulé faleceu e deixou R$ 100.000 de herança para seus 4 filhos. Como Dimulé estava muito bem de vida resolveu não aceitar sua parte da herança (R$ 25.000) entregando sua parte ao seu irmão, o “Filho mais feio”.
 
-Repare que agora a situação é diferente! Dimulé recusou a herança, mas o fez em favor do seu irmão e por isso a legislação considera como uma doação. Então, temos 5 fatos geradores nesse caso: uma transmissão da Vovó Dimulé para cada filho (causa mortis) e uma doação de Dimulé para o “Filho mais feio”.
+Observe que agora a situação é diferente. Dimulé recusou a herança, mas o fez em favor do seu irmão e por isso a legislação considera como uma doação. Então, há 5 fatos geradores nesse caso: uma transmissão da Vovó Dimulé para cada filho (causa mortis) e uma doação de Dimulé para o “Filho mais feio”.
 
 Vovó Dimulé
 
@@ -205,13 +205,13 @@ I – doações, qualquer ato ou fato não-oneroso, "intervivos", que importe ou
 
 c) a transmissão de bens e direitos que, na divisão de patrimônio comum, na partilha ou na adjudicação, forem atribuídos a um dos cônjuges, a um dos companheiros ou a qualquer herdeiro, acima do valor da meação ou do respectivo quinhão;
 
-Primeiramente, vamos definir quinhão como a parte da herança que cabe a cada pessoa. Assim, se os pais de dois filhos falecem e deixam somente os dois como herdeiros, cada um terá direito ao seu quinhão (que é a sua parte na herança).
+Primeiramente, define-se quinhão como a parte da herança que cabe a cada pessoa. Assim, se os pais de dois filhos falecem e deixam somente os dois como herdeiros, cada um terá direito ao seu quinhão (que é a sua parte na herança).
 
 Já meação é a metade do patrimônio compartilhado com alguém. São os casos de casamento com comunhão de bens onde, na separação ou falecimento, cada um fica com sua metade, ou seja, sua meação.
 
-Sempre que a divisão for desigual, em excesso para uma das partes, esse excesso será tido como doação e, consequentemente, haverá incidência do ICD. Veja:
+Sempre que a divisão for desigual, em excesso para uma das partes, esse excesso será tido como doação e, consequentemente, haverá incidência do ICD. Observe:
 
-Exemplo 192) Dimulé e Dona Maria haviam casado em comunhão total de bens e durante seus anos de matrimônio acumularam um patrimônio de R$ 200.000. Um belo dia Dimulé faleceu e, ao se efetuar a partilha de bens, Dona Maria ficou com R$ 120.000. Ora, o correto seria que ela recebesse a metade dos bens, ou seja, R$ 100.000. Como ficou com R$ 120.000, a diferença (R$ 20.000) é tida como doação, incidindo ICD sobre esse valor.
+Exemplo 192) Dimulé e Dona Maria haviam casado em comunhão total de bens e durante seus anos de matrimônio acumularam um patrimônio de R$ 200.000. Em determinado momento, Dimulé faleceu e, ao se efetuar a partilha de bens, Dona Maria ficou com R$ 120.000. O correto seria que ela recebesse a metade dos bens, ou seja, R$ 100.000. Como ficou com R$ 120.000, a diferença (R$ 20.000) é tida como doação, incidindo ICD sobre esse valor.
 
 Seus 2 filhos deveriam receber R$ 50.000 cada, mas pela divisão um deles ficou com R$ 60.000, sendo R$ 10.000 de excesso de quinhão. Sobre esse excesso deverá incidir ICD.
 
@@ -221,7 +221,7 @@ A transmissão de bens móveis como cotas de participação de empresas também 
 
 VI - do ato ou negócio jurídico que crie ou extinga direitos.
 
-Como vimos, também ocorre o fato gerador quando da transmissão de direitos sobre bens móveis ou imóveis. O momento será o do ato ou do negócio que cria ou extinga o direito sobre os bens móveis ou imóveis.
+Como visto, também ocorre o fato gerador quando da transmissão de direitos sobre bens móveis ou imóveis. O momento será o do ato ou do negócio que cria ou extinga o direito sobre os bens móveis ou imóveis.
 
 § 2º Nas transmissões “causa mortis” e nas doações ocorrem tantos fatos geradores quantos forem os herdeiros, legatários, donatários, cessionários e usufrutuários, ainda que o bem ou direito seja indivisível.
 
@@ -269,11 +269,11 @@ c) era domiciliado ou residente no exterior;
 
 d) possuía bens no exterior, independentemente de onde residia o mencionado autor.
 
-Diferentemente da transmissão de bens imóveis, temos algumas regrinhas mais complexas (mas que não são difíceis) para os bens móveis.
+Diferentemente da transmissão de bens imóveis, há algumas regras mais complexas (mas não difíceis) para os bens móveis.
 
-Primeiramente, nossa lei repetiu algumas regras constitucionais: o imposto será devido ao domicílio do doador ou onde se processar o inventário ou arrolamento (Art. 4º, inciso II, a e b). Num segundo momento, aproveitando a ausência de lei complementar sobre a matéria, definiu as regras para quando o doador residir no exterior (Art. 4º, parágrafo único, I). Por fim definiu regras para a sucessão processada no exterior (parágrafo único, II, a) e para quando o de cujus possuir bens ou residir no exterior (parágrafo único, alíneas c e d).
+Primeiramente, a lei repetiu algumas regras constitucionais: o imposto será devido ao domicílio do doador ou onde se processar o inventário ou arrolamento (Art. 4º, inciso II, a e b). Num segundo momento, aproveitando a ausência de lei complementar sobre a matéria, definiu as regras para quando o doador residir no exterior (Art. 4º, parágrafo único, I). Por fim definiu regras para a sucessão processada no exterior (parágrafo único, II, a) e para quando o de cujus possuir bens ou residir no exterior (parágrafo único, alíneas c e d).
 
-Isso não é uma parte complicada da matéria: basta memorizar o esquema abaixo proposto que você matará todas as questões sobre esse assunto.
+Isso não é uma parte complicada da matéria: basta memorizar o esquema abaixo proposto que permite resolver todas as questões sobre esse assunto.
 
 ### Local
 
@@ -309,13 +309,13 @@ Se de cujus no exterior, com bens no exterior ou inventário/ arrolamento no ext
 
 #### 3. Não Incidência
 
-Os casos de não incidência e isenção sempre são muito cobrados em prova e por isso não deixe de decorar todos! Vamos nessa?
+Os casos de não incidência e isenção são frequentemente cobrados em prova, razão pela qual todos devem ser memorizados.
 
-Ah, antes de tudo, duas dicas:
+Antes de tudo, duas observações:
 
-1ª) Saibam distinguir as hipóteses de não incidência das isenções;
+1ª) Deve-se distinguir as hipóteses de não incidência das isenções;
 
-2ª) Saibam as isenções que só se aplicam às transmissões causa mortis e aquelas que são aplicáveis, somente, às doações.
+2ª) Devem ser conhecidas as isenções que só se aplicam às transmissões causa mortis e aquelas que são aplicáveis, somente, às doações.
 
 Art. 2º O ICD não incide sobre as transmissões de bens ou direitos:
 
@@ -353,13 +353,13 @@ III – manutenção da escrituração de suas receitas e despesas em livros rev
 
 Tal como feito na lei do IPVA, a lei do ICD pernambucana estipulou em seu art. 2º hipóteses de não incidência que na verdade se classificam como imunidades, por estarem previstas na própria Constituição. Além da transcrição dos dispositivos constitucionais, transcreveu nos §§ 2º, 3º, 4º e 5º requisitos para a não incidência (imunidade) insculpidos no art. 9º, § 1º e no art. 12 e 14 do CTN.
 
-Chamo especial atenção para o inciso III do § 1º. A não incidência (imunidade) só ocorre quando os órgãos e entes agraciados com a isenção forem receptores (donatário ou legatário). Significa dizer que se os mesmos estiverem na posição de doadores o ICD incidirá normalmente e veremos que o donatário será o contribuinte.
+Destaca-se especialmente o inciso III do § 1º. A não incidência (imunidade) só ocorre quando os órgãos e entes agraciados com a isenção forem receptores (donatário ou legatário). Significa dizer que se os mesmos estiverem na posição de doadores o ICD incidirá normalmente e verifica-se que o donatário será o contribuinte.
 
 Art. 2º O ICD não incide sobre as transmissões de bens ou direitos:
 
 III – decorrentes da extinção de usufruto, quando o nu-proprietário tenha sido o instituidor.
 
-Vimos que ocorre o fato gerador do ICD na instituição do usufruto. Entretanto, para nossa lei, se o nu-proprietário tiver sido o instituidor do usufruto, ocorrerá não incidência.
+Verificou-se que ocorre o fato gerador do ICD na instituição do usufruto. Entretanto, para a lei, se o nu-proprietário tiver sido o instituidor do usufruto, ocorrerá não incidência.
 
 Exemplo 195) Titia Dimulé possuía um apartamento em Recife-PE o qual não utilizava e, por isso, decidiu estabelecer o usufruto do apartamento para um amigo morar por 30 anos. Titia Dimulé se tornou a nu-proprietária e o seu amigo o usufrutuário, que pode inclusive alugar o apartamento e ficar com o aluguel. Na instituição do usufruto, ocorre o fato gerador do ICD, porém ao término
 
@@ -373,21 +373,21 @@ a) sejam feitas sem ressalva, em benefício do monte;
 
 b) não tenha o desistente ou renunciante praticado qualquer ato que demonstre a intenção de aceitar a herança ou legado;
 
-Vimos no capítulo anterior que, para que ocorra a não incidência na renúncia à herança ou legado, ela deve ser feita sem ressalva, em benefício do monte (sem que seja feita à pessoa determinada). Além disso, o renunciante não pode praticar nenhuma ação que demonstre que queira aceitar a herança ou legado. Se ele praticar atos no sentido de demonstrar que quer a herança e posteriormente desistir, incidirá ICD normalmente.
+Como visto no capítulo anterior, para que ocorra a não incidência na renúncia à herança ou legado, ela deve ser feita sem ressalva, em benefício do monte (sem que seja feita à pessoa determinada). Além disso, o renunciante não pode praticar nenhuma ação que demonstre que queira aceitar a herança ou legado. Se ele praticar atos no sentido de demonstrar que quer a herança e posteriormente desistir, incidirá ICD normalmente.
 
 Art. 1º. § 5º As aquisições por meio de usucapião não se encontram no campo de incidência do imposto.
 
-Usucapião, do latim, significa adquirir pelo uso. São os casos em que o cidadão mora por diversos anos em um imóvel e requer para si a propriedade do mesmo, que é concedida se satisfeitos diversos requisitos. Para nossa lei, não há que se falar em ICD quando da aquisição da propriedade por meio desse instituto.
+Usucapião, do latim, significa adquirir pelo uso. São os casos em que o cidadão mora por diversos anos em um imóvel e requer para si a propriedade do mesmo, que é concedida se satisfeitos diversos requisitos. Para a lei, não há que se falar em ICD quando da aquisição da propriedade por meio desse instituto.
 
 #### 4. Isenção
 
-A isenção é sempre um assunto recorrente em provas. Assim como falei do IPVA, sugiro que todas as isenções dispostas em nossa lei sejam decoradas. Infelizmente, em Pernambuco temos várias e várias isenções. Vamos a elas.
+A isenção é sempre um assunto recorrente em provas. Assim como no IPVA, recomenda-se que todas as isenções previstas na lei sejam memorizadas. Em Pernambuco, há diversas isenções. A seguir, elas são relacionadas.
 
 Art. 3º. § 5º As isenções previstas neste artigo serão reconhecidas por despacho concessivo da Secretaria da Fazenda - SEFAZ, em requerimento do beneficiário, instruído com os documentos comprobatórios do preenchimento das respectivas condições ou requisitos.
 
 § 6º O despacho concessivo de que trata o § 5º deve ser revogado de ofício, quando for apurado que o beneficiário não satisfazia ou deixou de satisfazer às condições ou de cumprir os requisitos para a respectiva concessão, cobrando-se o crédito tributário com os correspondentes acréscimos legais, sem prejuízo das sanções penais cabíveis.
 
-Todas as concessões que mencionaremos (com exceção das previstas nos incisos IX, XIV e XIX) necessitam ser reconhecidas pela SEFAZ. Isso se dá através de requerimento em que o contribuinte deve juntar todos os documentos que provem que preencheu as condições necessárias à concessão da isenção. A partir do momento que se verifica que o contribuinte não satisfazia à época do requerimento ou que deixou de satisfazer às condições posteriormente, deve-se cobrar do mesmo o crédito tributário juntamente com os devidos acréscimos legais, o que não afasta as possíveis sanções na esfera penal.
+Todas as concessões mencionadas (com exceção das previstas nos incisos IX, XIV e XIX) necessitam ser reconhecidas pela SEFAZ. Isso se dá através de requerimento em que o contribuinte deve juntar todos os documentos que provem que preencheu as condições necessárias à concessão da isenção. A partir do momento que se verifica que o contribuinte não satisfazia à época do requerimento ou que deixou de satisfazer às condições posteriormente, deve-se cobrar do mesmo o crédito tributário juntamente com os devidos acréscimos legais, o que não afasta as possíveis sanções na esfera penal.
 
 Art. 3º São isentas do ICD as transmissões "causa mortis" ou doações dos seguintes bens ou direitos, observado o disposto no art. 21 desta Lei, relativamente à atualização de valores expressos em moeda corrente, quando for o caso:
 
@@ -399,13 +399,13 @@ X - bens móveis ou direitos, adquiridos por meio de doação, cujo valor não u
 
 b) a partir de 1º de janeiro de 2016, R$ 50.000,00 (cinquenta mil reais);
 
-Nossa primeira isenção se refere a transmissões de pequeno valor, tendo sido estipulado como R$ 50.000 para efeitos de ICD. Mas eu te pergunto: e se alguém tiver R$ 52.000 reais para doar e fizer
+A primeira isenção se refere a transmissões de pequeno valor, tendo sido estipulado como R$ 50.000 para efeitos de ICD. Surge a questão: e se alguém tiver R$ 52.000 reais para doar e fizer
 
 10 doações de R$ 5.200? Pensando nisso, a lei pernambucana dispôs que deve-se levar por base o somatório anual.
 
 II - renúncia pelo fideicomissário de herança ou legado, caducado o fideicomisso, ficando o bem na propriedade pura do fiduciário;
 
-O instituto do fideicomisso é uma operação em que o de cujus nomeia um fiduciário para receber uma herança que, posteriormente, será repassada a uma terceira pessoa, o fideicomissário. O fiduciário foi eleito pela lei, como veremos adiante, contribuinte do ICD (na instituição do fideicomisso, no caso). Caso o fideicomissário renuncie à herança ou legado ocorrerá isenção.
+O instituto do fideicomisso é uma operação em que o de cujus nomeia um fiduciário para receber uma herança que, posteriormente, será repassada a uma terceira pessoa, o fideicomissário. O fiduciário foi eleito pela lei como contribuinte do ICD, conforme será examinado adiante (na instituição do fideicomisso, no caso). Caso o fideicomissário renuncie à herança ou legado ocorrerá isenção.
 
 Exemplo 196) Vovô Dimulé faleceu de cirrose em julho do ano passado, deixando um apartamento em Recife-PE para seu neto que não havia sequer nascido ainda. Para tal, estabeleceu em testamento que, enquanto Dimulé Neto não nascesse, a propriedade do apartamento deveria ficar com Dimulé Pai. Nessa situação, Dimulé Pai é o fiduciário e, Dimulé Neto, o fideicomissário. Há incidência do ICD na instituição do fideicomisso, porém caso Dimulé Neto (fideicomissário) renuncie à herança, ficando o imóvel na propriedade de Dimulé Pai (fiduciário), haverá hipótese de isenção.
 
@@ -413,7 +413,7 @@ III - bem legado ou doado a ex-combatentes da Segunda Guerra Mundial, quando a a
 
 § 1º Relativamente ao disposto no inciso III do caput deste artigo, consideram-se ex-combatentes as pessoas que tenham participado das operações bélicas como integrantes do Exército, da Aeronáutica, da Marinha de Guerra e da Marinha Mercante do Brasil, nos termos da lei.
 
-Àqueles que defenderam nossa bandeira na Segunda Grande Guerra possuem isenção na aquisição por doação ou legado de imóvel para residência própria por uma única vez.
+Àqueles que defenderam a bandeira nacional na Segunda Grande Guerra possuem isenção na aquisição por doação ou legado de imóvel para residência própria por uma única vez.
 
 IV - bem imóvel de residência do cônjuge e filhos de servidor público ou autárquico deste Estado, adquirido por meio de transmissão "causa mortis", desde que aqueles individualmente comprovem que não possuem outro bem imóvel, observado o disposto no § 2º;
 
@@ -431,7 +431,7 @@ Se um imóvel for objeto de herança ou legado aos filhos ou cônjuge de um serv
 
 De forma semelhante, se um servidor público ou autárquico que não possuir outro imóvel estiver na posição de herdeiro, legatário ou donatário de um imóvel destinado à sua residência, haverá isenção de ICD.
 
-Apesar de serem incisos parecidos, perceba que, enquanto no inciso IV o servidor encontra-se na posição de transmitente (apenas por causa mortis), no inciso V o servidor encontra-se na posição de recebedor do bem, tanto por causa mortis ou doação.
+Apesar de serem incisos parecidos, observe-se que, enquanto no inciso IV o servidor encontra-se na posição de transmitente (apenas por causa mortis), no inciso V o servidor encontra-se na posição de recebedor do bem, tanto por causa mortis ou doação.
 
 Em que pese a obrigatoriedade de não possuir outro imóvel para gozarem do benefício, permite-se que o servidor ou seu herdeiro/cônjuge possuam: (i) imóvel desde que ele esteja vendido ou cedido de maneira irretratável ou irrevogável e (ii) seja um imóvel cuja posse se dê em regime de condomínio. Por condomínio, entende-se quando a coisa indivisível pertence a mais de uma pessoa, cabendo a todas elas os mesmos direitos.
 
@@ -459,7 +459,7 @@ Também são isentos os imóveis para projetos de reassentamento para formação
 
 XVII – valor, não recebido em vida pelo "de cujus", correspondente a remuneração, rendimento de aposentadoria ou pensão, honorário, PIS, PASEP ou FGTS, mencionados na Lei Federal nº 6.858, de 24 de novembro de 1980.
 
-Todos os institutos acima não podem ser considerados herança, uma vez que não foram recebidos em vida pelo de cujus e, por isso, não deveriam sequer se sujeitar ao ICD. O próprio TJ-PE em sua súmula 25 dispôs que “Não incide o imposto de transmissão causa mortis sobre resíduo salarial, nem sobre saldos de FGTS, PIS ou PASEP, não recebidos em vida pelo titular” (grifo meu). Em que pese essa pequena discussão, a lei pernambucana relegou ao plano da isenção esses valores não recebidos em vida.
+Todos os institutos acima não podem ser considerados herança, uma vez que não foram recebidos em vida pelo de cujus e, por isso, não deveriam sequer se sujeitar ao ICD. O próprio TJ-PE em sua súmula 25 dispôs que “Não incide o imposto de transmissão causa mortis sobre resíduo salarial, nem sobre saldos de FGTS, PIS ou PASEP, não recebidos em vida pelo titular” (grifo do autor). Em que pese essa pequena discussão, a lei pernambucana relegou ao plano da isenção esses valores não recebidos em vida.
 
 XII – bem móvel ou imóvel legado ou doado a organizações sociais ou a organizações da sociedade civil de interesse público, localizadas neste Estado, cujas atividades institucionais sejam a promoção da cultura ou a proteção e preservação do meio ambiente, observados, quanto a essas entidades, os requisitos previstos no § 3º, I a III, do art. 2º e o disposto no § 3º deste artigo;
 
@@ -497,21 +497,21 @@ XIX – a partir de 1º de setembro de 2011, bens doados por Município do Estad
 
 § 8º Nas hipóteses dos incisos IX, XIV e XIX do caput, em se tratando de imóvel doado no âmbito do Programa de Regularização Fundiária – PRF, fica dispensado o despacho concessivo previsto no § 5º.
 
-Nossas últimas 3 isenções dispensam o despacho concessivo, desde que se trate de imóvel doado para o PRF. São os casos de doações para populações de baixa renda, para a Administração Indireta de PE com o intuito de participação na política estadual de habitação e nas doações por Municípios pernambucanos ou por órgãos e entidades a órgãos ou entidades vinculados ao Poder Público Estadual.
+As últimas três isenções dispensam o despacho concessivo, desde que se trate de imóvel doado para o PRF. São os casos de doações para populações de baixa renda, para a Administração Indireta de PE com o intuito de participação na política estadual de habitação e nas doações por Municípios pernambucanos ou por órgãos e entidades a órgãos ou entidades vinculados ao Poder Público Estadual.
 
-Por fim, vejamos um dispositivo interessante do RICD:
+Por fim, examina-se um dispositivo interessante do RICD:
 
 Art. 3º, X - bens móveis ou direitos, adquiridos por meio de doação, cujo valor não ultrapasse o limite de R$ 5.000,00 (cinco mil reais), no mesmo ano civil;
 
 § 7º Ultrapassado o limite anual estipulado no inciso X do caput, apenas o excedente é tributado;
 
-O problema é que o limite de isenção previsto no decreto é diferente do previsto na lei (que não fala nada sobre o abatimento). Então, recomendo o seguinte:
+O problema é que o limite de isenção previsto no decreto é diferente do previsto na lei (que não dispõe sobre o abatimento). Assim, recomenda-se o seguinte:
 
-a) Se a questão se basear na lei, ignorem qualquer possibilidade de dedução para qualquer transmissão sujeita ao ICD; => assim que considerarei nas questões da nossa aula.
+a) Se a questão se basear na lei, deve-se ignorar qualquer possibilidade de dedução para qualquer transmissão sujeita ao ICD; => assim será considerado nas questões desta aula.
 
-b) Se a questão se basear no decerto, considerem a possibilidade de dedução do limite de R$ 5.000,00 (e não dos R$ 50.000,00), para um eventual cálculo do imposto nas transmissões por doação;
+b) Se a questão se basear no decerto, deve-se considerar a possibilidade de dedução do limite de R$ 5.000,00 (e não dos R$ 50.000,00), para um eventual cálculo do imposto nas transmissões por doação;
 
-c) Se a questão não falar nada, considerem a possibilidade de dedução do limite de R$ 50.000,00, para um eventual cálculo do imposto nas transmissões por doação.
+c) Se a questão não falar nada, deve-se considerar a possibilidade de dedução do limite de R$ 50.000,00, para um eventual cálculo do imposto nas transmissões por doação.
 
 #### 5. Base de Cálculo
 
@@ -543,7 +543,7 @@ II - contestar a avaliação de que trata o inciso I, nos termos da Lei nº 10.6
 
 A regra básica da base de cálculo é o valor venal do bem e seus direitos expresso em moeda nacional. Mas como se chegar ao valor venal? O valor venal é declarado pelo contribuinte e é obtido apurando-se o valor do bem ou direito na data em que forem apresentadas ao Fisco as informações relativas ao lançamento do imposto. Também pode-se obter o valor venal para fins de ICD de duas outras formas: mediante avaliação administrativa (Portaria 36/2010) ou mediante avaliação judicial, hipótese essa em que, para o lançamento do imposto pela Secretaria da Fazenda, é necessário que o Procurador do Estado concorde com os cálculos.
 
-Para os casos de avaliação administrativa ou declaração do valor venal pelo contribuinte, a base de cálculo não poderá ser inferior ao valor utilizado como BC do ITR ou do IPTU. Percebam que tais valores servirão como piso para o ICD, mas não necessariamente serão a base de cálculo do nosso imposto. Mas e se o contribuinte não concordar com o valor apurado na avaliação administrativa? Ele pode, dentro do mesmo prazo previsto para o pagamento do imposto (até o vencimento), entrar com pedido de uma nova avaliação e, caso continue não concordando, terá o prazo de 15 dias da ciência da avaliação para interpor recurso contestando-a (prazo previsto no art. 13 do PAT).
+Para os casos de avaliação administrativa ou declaração do valor venal pelo contribuinte, a base de cálculo não poderá ser inferior ao valor utilizado como BC do ITR ou do IPTU. Observe-se que tais valores servirão como piso para o ICD, mas não necessariamente serão a base de cálculo do imposto. Mas e se o contribuinte não concordar com o valor apurado na avaliação administrativa? Ele pode, dentro do mesmo prazo previsto para o pagamento do imposto (até o vencimento), entrar com pedido de uma nova avaliação e, caso continue não concordando, terá o prazo de 15 dias da ciência da avaliação para interpor recurso contestando-a (prazo previsto no art. 13 do PAT).
 
 § 5º A base de cálculo do imposto é:
 
@@ -567,7 +567,7 @@ II – nas demais hipóteses:
 
 b) a partir de 1º de abril de 2013, o montante resultante da aplicação do percentual correspondente à quantidade de parcelas ou quotas pagas sobre o valor total de mercado do bem à data do respectivo lançamento.
 
-Em regra, quando o bem a ser transmitido está financiado ou consorciado a base de cálculo é somente o percentual das prestações pagas sobre o valor de mercado na data do lançamento. Em casos específicos, mesmo quando o bem for objeto de consórcio ou financiamento, a base de cálculo será o valor integral do bem. É o caso dos bens com seguro total. Repare que nesses casos o bem está totalmente “pago” não por terem acabadas as parcelas, mas sim porque existe um seguro que garante o bem ou o seu pagamento.
+Em regra, quando o bem a ser transmitido está financiado ou consorciado a base de cálculo é somente o percentual das prestações pagas sobre o valor de mercado na data do lançamento. Em casos específicos, mesmo quando o bem for objeto de consórcio ou financiamento, a base de cálculo será o valor integral do bem. É o caso dos bens com seguro total. Observe que nesses casos o bem está totalmente “pago” não por terem acabadas as parcelas, mas sim porque existe um seguro que garante o bem ou o seu pagamento.
 
 Art. 6º Nas hipóteses a seguir mencionadas, a base de cálculo do imposto é reduzida, correspondendo à fração respectivamente indicada do valor venal do bem:
 
@@ -575,7 +575,7 @@ III - na instituição do usufruto por ato não-oneroso: 1/3 (um terço);
 
 IV - na transmissão não-onerosa da nua-propriedade: 2/3 (dois terços).
 
-A base de cálculo será reduzida nos casos de instituição de usufruto e transmissão da nua-propriedade desde que não onerosa. Veja:
+A base de cálculo será reduzida nos casos de instituição de usufruto e transmissão da nua-propriedade desde que não onerosa. Observe:
 
 Exemplo 197) Titia Dimulé possuía um apartamento em Boa Viagem, Recife-PE, o qual não utilizava e por isso decidiu estabelecer o usufruto do mesmo para um amigo morar por 30 anos. Titia Dimulé se tornou a nua proprietária e o seu amigo o usufrutuário, que pode inclusive alugar o apartamento e ficar com o aluguel. Na instituição do usufruto ocorre o fato gerador do ICD (direito real) e a base de cálculo é de 1/3 do valor venal do imóvel.
 
@@ -595,15 +595,15 @@ IV - na transmissão não-onerosa da nua-propriedade: 2/3 (dois terços);
 
 V . na extinção do usufruto, quando o nu-proprietário não tenha sido o instituidor: 1/3 (um terço).
 
-Percebam que o RICD é mais completo e traz outras situações de redução de base de cálculo:
+Observe-se que o RICD é mais completo e traz outras situações de redução de base de cálculo:
 
-Memorizem assim: UM TERÇO => USUFRUTO ou DOMÍNIO ÚTIL. Nesse caso, para a nua-propriedade e o domínio direto, a base de cálculo fica sendo 2/3.
+Deve-se memorizar: UM TERÇO => USUFRUTO ou DOMÍNIO ÚTIL. Nesse caso, para a nua-propriedade e o domínio direto, a base de cálculo fica sendo 2/3.
 
-Cuidado com o inciso V, pois a redução (a 1/3) só se aplica à extinção do usufruto, se o nu-proprietário não tenha sido o instituidor. E se ele tiver sido o instituidor ? Nesse caso, estaremos diante de não incidência (como vimos no art. 2º, III, da lei).
+Atenção ao inciso V, pois a redução (a 1/3) só se aplica à extinção do usufruto, se o nu-proprietário não tenha sido o instituidor. E se ele tiver sido o instituidor ? Nesse caso, estará configurada a não incidência (como visto no art. 2º, III, da lei).
 
 § 2º Excluem-se da base de cálculo do imposto as dívidas do falecido, desde que sejam comprovadas a origem, autenticidade e preexistência à morte.
 
-As dívidas do de cujus anteriores à morte não são computadas na BC do ICD. Vamos ver?
+As dívidas do de cujus anteriores à morte não são computadas na BC do ICD. A seguir, examina-se um exemplo.
 
 Exemplo 199) Vovó Dimulé faleceu deixando R$ 100.000 em herança distribuídos da seguinte forma:
 
@@ -617,7 +617,7 @@ No curso do inventário, verificou-se R$ 20.000 em dívidas pré-existentes do c
 
 A partilha, portanto, ficou da seguinte forma:
 
-Repare que as dívidas do de cujus não farão parte da BC.
+Observe que as dívidas do de cujus não farão parte da BC.
 
 § 4º Na hipótese em que a universalidade do patrimônio da sociedade conjugal ou da união estável for composta de bens e direitos situados em mais de uma Unidade da Federação, a tributação do excedente de meação deve ser proporcional ao valor:
 
@@ -625,11 +625,11 @@ I - dos bens móveis, em relação ao valor da universalidade do patrimônio com
 
 II - dos bens imóveis situados neste Estado, em relação ao valor da universalidade do patrimônio comum.
 
-Vimos como se dá a incidência do imposto sobre excesso de meação. Mas e se esse excesso tiver bens que são tributados em diferentes unidades da Federação? Como fazemos? A tributação para Pernambuco se dará de maneira proporcional. Vamos exemplificar para facilitar?
+Examina-se a incidência do imposto sobre excesso de meação. Mas e se esse excesso tiver bens que são tributados em diferentes unidades da Federação? Como se resolve? A tributação para Pernambuco se dará de maneira proporcional. Um exemplo facilita a compreensão.
 
-Exemplo 200) Dimulé e Dona Maria, moradores de Recife, haviam casado em comunhão total de bens e durante seus anos de matrimônio acumularam um patrimônio de R$ 500.000 em 5 imóveis de R$ 100.000 cada, 3 em PE e 2 no RJ. Um belo dia o matrimônio acabou, pois Dimulé foi pego por Dona Maria em flagrante em uma casa de show. Ao efetuar a meação Dimulé, todo errado e querendo agradar, ficou com apenas 1 apartamento de PE. Dona Maria ficou então com 2 apartamento no RJ e 2 em PE. Houve excesso de meação? Sim. De qual valor? Ora, o correto seria que cada um recebesse R$ 250.000 (metade do valor dos bens). Como Dona Maria ficou com R$ 400.000 (4 apartamento de R$ 100.000) a diferença (R$ 150.000) é tida como doação, incidindo ICD. Até aí nenhuma novidade. Ocorre que precisamos “corrigir essa BC” e para tal devemos dividir o valor total de imóveis em PE pelo valor total do patrimônio comum = R$ 300.000/R$
+Exemplo 200) Dimulé e Dona Maria, moradores de Recife, haviam casado em comunhão total de bens e durante seus anos de matrimônio acumularam um patrimônio de R$ 500.000 em 5 imóveis de R$ 100.000 cada, 3 em PE e 2 no RJ. Em determinado momento, o matrimônio terminou, pois Dimulé foi encontrado por Dona Maria em uma casa de espetáculos. Ao efetuar a meação, Dimulé, de forma equivocada e buscando agradar, ficou com apenas 1 apartamento em PE. Dona Maria ficou então com 2 apartamento no RJ e 2 em PE. Houve excesso de meação? Sim. De qual valor? O correto seria que cada um recebesse R$ 250.000 (metade do valor dos bens). Como Dona Maria ficou com R$ 400.000 (4 apartamento de R$ 100.000) a diferença (R$ 150.000) é tida como doação, incidindo ICD. Até esse ponto, não há novidade. Ocorre que é necessário “corrigir essa BC” e, para tanto, dividir o valor total de imóveis em PE pelo valor total do patrimônio comum = R$ 300.000/R$
 
-500.000 = 60%. Multiplicando-se 60% por R$ 150.000 temos a BC corrigida de R$ 90.000 para incidir o ICD por excesso de meação para PE.
+500.000 = 60%. Multiplicando-se 60% por R$ 150.000 obtém-se a BC corrigida de R$ 90.000 para incidir o ICD por excesso de meação para PE.
 
 #### 6. Alíquotas
 
@@ -647,7 +647,7 @@ Exemplo 202) Dimulé doou R$ 420.000 a um amigo. Como a BC é superior a R$ 400.
 
 Detalhe: a alíquota é definida com base no valor do quinhão dos herdeiros.
 
-Temos o seguinte:
+O quadro é o seguinte:
 
 - o espólio, que é total de bens comuns do falecido e de seu cônjuge;
 
@@ -673,7 +673,7 @@ VI - no fideicomisso, o fiduciário.
 
 O contribuinte do ICD é sempre quem recebe o bem ou direito. Se for doação, o donatário (e não o doador). Se for transmissão causa mortis, o herdeiro ou legatário e o fiduciário (e não o de cujus).
 
-Se for cessão não onerosa, o cessionário (e não o cedente). Perceba mais atentamente que, no caso da instituição do usufruto, é o beneficiário o contribuinte, pois o bem está sendo recebido por ele (inciso IV). Quando extingue-se o usufruto e o bem retorna para o nu-proprietário, este será o último a estar recebendo o bem e, portanto, o contribuinte do ICD. Simples e fácil, não é?
+Se for cessão não onerosa, o cessionário (e não o cedente). Observe-se mais atentamente que, no caso da instituição do usufruto, é o beneficiário o contribuinte, pois o bem está sendo recebido por ele (inciso IV). Quando extingue-se o usufruto e o bem retorna para o nu-proprietário, este será o último a estar recebendo o bem e, portanto, o contribuinte do ICD. Trata-se de regra simples.
 
 Art. 13. Respondem solidariamente com o contribuinte, nos atos em que intervierem ou pelas omissões de que forem responsáveis:
 
@@ -685,7 +685,7 @@ III – o administrador de bens de terceiro, pelo imposto devido por este;
 
 VII – pelos tributos devidos pelo espólio, o inventariante e, a partir de 1º de janeiro de 2013, o testamenteiro;
 
-Para começarmos a ver as responsabilidades, os 4 incisos acima transcritos trouxeram redação semelhante ao contido no art. 134 em seus incisos I a IV. Novidade fica por conta da inclusão do testamenteiro, fato não previsto no CTN. Por testamenteiro entende-se como aquele que o testador incumbiu de cumprir suas últimas vontades.
+Para examinar as responsabilidades, os 4 incisos acima transcritos trouxeram redação semelhante ao contido no art. 134 em seus incisos I a IV. Novidade fica por conta da inclusão do testamenteiro, fato não previsto no CTN. Por testamenteiro entende-se como aquele que o testador incumbiu de cumprir suas últimas vontades.
 
 VIII – o cessionário, na cessão onerosa, em relação ao imposto devido pela transmissão causa mortis dos direitos hereditários a ele cedidos;
 
@@ -693,9 +693,9 @@ A cessão de direitos hereditários consiste na transferência ou da parte que c
 
 Como dito, na transmissão causa mortis ao herdeiro esse se torna contribuinte do ICD. Caso ele efetue uma cessão não onerosa a terceiros, esse recebedor (cessionário) torna-se contribuinte do ICD. Caso seja realizada uma cessão onerosa a terceiros, não incidirá ICD nessa transmissão, porém o recebedor passa a ser responsável solidário pelo ICD devido pelo cedente, quando do recebimento da herança ou legado.
 
-Exemplo 203) Vovô Dimulé faleceu deixando 1 apartamento a cada um de seus filhos, porém um deles cedeu onerosamente a um terceiro o direito sobre sua parte da herança. Vimos que ocorre um fato gerador do ICD para cada recebimento de apartamento, por cada filho, e esses são os
+Exemplo 203) Vovô Dimulé faleceu deixando 1 apartamento a cada um de seus filhos, porém um deles cedeu onerosamente a um terceiro o direito sobre sua parte da herança. Verificou-se que ocorre um fato gerador do ICD para cada recebimento de apartamento, por cada filho, e esses são os
 
-contribuintes do imposto. Como houve cessão onerosa a um terceiro, este responde juntamente com o cedente pelo ICD devido no recebimento do apartamento, por ocasião do falecimento de Vovô Dimulé. Então, se Dimulé recebeu de seu pai um apartamento, ocorreu fato gerador do imposto e, o terceiro que recebeu de Dimulé o direito sobre a herança, será responsável solidário juntamente com Dimulé, recebedor original da herança. Reparem que houve uma “passagem” do apartamento de maneira onerosa a um terceiro e, nessa “passagem”, não há incidência do ICD, mas no recebimento da herança por Dimulé, em razão do falecimento de seu pai, houve incidência do ICD e ambos, o herdeiro (Dimulé) e o terceiro a quem foi “repassado” onerosamente o apartamento, respondem solidariamente pelo ICD devido.
+contribuintes do imposto. Como houve cessão onerosa a um terceiro, este responde juntamente com o cedente pelo ICD devido no recebimento do apartamento, por ocasião do falecimento de Vovô Dimulé. Então, se Dimulé recebeu de seu pai um apartamento, ocorreu fato gerador do imposto e, o terceiro que recebeu de Dimulé o direito sobre a herança, será responsável solidário juntamente com Dimulé, recebedor original da herança. Observe-se que houve uma “passagem” do apartamento de maneira onerosa a um terceiro e, nessa “passagem”, não há incidência do ICD, mas no recebimento da herança por Dimulé, em razão do falecimento de seu pai, houve incidência do ICD e ambos, o herdeiro (Dimulé) e o terceiro a quem foi “repassado” onerosamente o apartamento, respondem solidariamente pelo ICD devido.
 
 IX – o doador e o cedente.
 
@@ -709,7 +709,7 @@ Também são responsáveis aqueles que tenham algum interesse comum na constitui
 
 VI – o servidor público, o tabelião, o escrivão, o oficial de registro de imóvel e demais serventuários de ofício, pelo imposto devido, e não-recolhido, por inobservância do disposto no art. 17 desta Lei;
 
-Todos aqueles que de alguma forma tiverem, em razão de seus cargos, a obrigação de verificar o pagamento do imposto ou o reconhecimento da isenção ou imunidade tornam-se responsáveis solidários. Vejamos:
+Todos aqueles que de alguma forma tiverem, em razão de seus cargos, a obrigação de verificar o pagamento do imposto ou o reconhecimento da isenção ou imunidade tornam-se responsáveis solidários. A seguir, examina-se:
 
 Art. 17. O servidor público, o tabelião, o escrivão, o oficial de registro de imóvel e demais serventuários de ofício, em razão de seus cargos, não devem lavrar, registrar, inscrever, autenticar, averbar ou praticar qualquer outro ato relativo à transmissão ou à tradição de bens ou de direitos a eles relativos, sem a prova de pagamento do imposto devido ou do reconhecimento do direito à respectiva isenção, observado o disposto no parágrafo único deste artigo.
 
@@ -717,7 +717,7 @@ Parágrafo único. A Junta Comercial de Pernambuco – JUCEPE fica obrigada a co
 
 Após o arquivamento de qualquer ato referente à transmissão de bens, fica a JUCEPE obrigada a informar a SEFAZ-PE em até 60 dias.
 
-Terminada a responsabilidade solidária, passemos à responsabilidade pessoal.
+Terminada a responsabilidade solidária, passa-se à responsabilidade pessoal.
 
 Art. 12. Relativamente ao ICD, consideram-se responsáveis:
 
@@ -727,7 +727,7 @@ a) o sucessor a qualquer título, quanto ao imposto devido pelo "de cujus" até 
 
 b) espólio, quanto ao imposto devido pelo falecido, até a data da abertura da sucessão;
 
-Perceba que os dispositivos acima foram retirados do CTN (art. 131, II e III) e se referem à responsabilidade pessoal. Veja que o espólio só é responsável pelo ICCD devido pelo de cujus até a data da abertura da sucessão. O ICD devido pelo de cujus até a data da partilha ou adjudicação é de responsabilidade do sucessor ou cônjuge meeiro, mas apenas até o montante que ele recebeu. Se o ICD devido pelo de cujus for de R$ 2.000, mas o quinhão recebido pelo herdeiro for de R$ 500 ele somente será responsável por R$ 500 e não por todo os R$ 2.000.
+Observe que os dispositivos acima foram retirados do CTN (art. 131, II e III) e se referem à responsabilidade pessoal. Observe-se que o espólio só é responsável pelo ICCD devido pelo de cujus até a data da abertura da sucessão. O ICD devido pelo de cujus até a data da partilha ou adjudicação é de responsabilidade do sucessor ou cônjuge meeiro, mas apenas até o montante que ele recebeu. Se o ICD devido pelo de cujus for de R$ 2.000, mas o quinhão recebido pelo herdeiro for de R$ 500 ele somente será responsável por R$ 500 e não por todo os R$ 2.000.
 
 II - pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de poderes ou infração de lei, contrato social ou estatutos:
 
@@ -757,7 +757,7 @@ IV - da data da ocorrência do fato gerador, nos demais casos.
 
 § 4º O descumprimento dos prazos previstos nos §§ 2º e 3º implica lançamento de ofício, sujeitando-se o contribuinte às penalidades legais.
 
-A regra para o pagamento do ICD é bem simples: 30 dias a partir da ciência da notificação do lançamento. Se, após o vencimento, o contribuinte não recolher dentro desses 30 dias e nem impugnar o lançamento, o crédito tributário poderá ser inscrito em DA. Repare que se o contribuinte estiver em atraso de 29 dias não pode o crédito ser inscrito em DA.
+A regra para o pagamento do ICD é bem simples: 30 dias a partir da ciência da notificação do lançamento. Se, após o vencimento, o contribuinte não recolher dentro desses 30 dias e nem impugnar o lançamento, o crédito tributário poderá ser inscrito em DA. Observe que se o contribuinte estiver em atraso de 29 dias não pode o crédito ser inscrito em DA.
 
 Para que haja o lançamento e sua consequente notificação para corrimento do prazo para recolhimento do imposto, o contribuinte deve solicitar à SEFAZ em 60 dias o lançamento do ICD. Tal prazo começa a correr a depender da maneira como se dê a transmissão dos bens e dos direitos a eles relativos e o seu descumprimento implica em lançamento de ofício e sujeita o contribuinte a penalidades.
 
@@ -861,11 +861,11 @@ Art. 19. Ao contribuinte que reconhecer a procedência de medida fiscal e efetua
 
 Art. 20. Aplicam-se ao parcelamento de débito de ICD todas as disposições relativas ao parcelamento dos débitos do ICMS, desde que compatíveis com as normas estabelecidas neste Decreto.
 
-Sinceramente, acho mínima a chance de algo sobre o parcelamento do ICD seja cobrado na nossa prova. Portanto, optei por apresentar todos os dispositivos de uma vez e farei alguns destaques abaixo:
+A probabilidade de cobrança do parcelamento do ICD na prova é baixa. Por essa razão, todos os dispositivos são apresentados de uma vez, com alguns destaques a seguir:
 
-ð Enquanto não inscritos em dívida ativa, os débitos de ICD serão parcelados junto à SEFAZ.
+- Enquanto não inscritos em dívida ativa, os débitos de ICD serão parcelados junto à SEFAZ.
 
-Após a referida inscrição, eles deverão ser parcelados junto à PFE-PE. ð O parcelamento pode ser concedido em até 12 vezes, mensais e sucessivas, respeitado o valor mínimo de R$ 100,00 para a parcela, sendo possível haver apenas um na esfera administrativa e outro na esfera judicial de cobrança. ð Importa na perda imediata e automática do direito ao parcelamento:
+Após a referida inscrição, eles deverão ser parcelados junto à PFE-PE. O parcelamento pode ser concedido em até 12 vezes, mensais e sucessivas, respeitado o valor mínimo de R$ 100,00 para a parcela, sendo possível haver apenas um na esfera administrativa e outro na esfera judicial de cobrança. Importa na perda imediata e automática do direito ao parcelamento:
 
 - a falta de pagamento de 4 parcelas, consecutivas ou não; - o não-pagamento do saldo devedor remanescente, após 30 dias do termo final do prazo para pagamento da última parcela do parcelamento;
 
@@ -891,7 +891,7 @@ IV - 15% (quinze por cento) do valor do imposto, quando do recolhimento intempes
 
 V - R$ 100,00 (cem reais), sendo este valor dobrado a cada reincidência, na hipótese de descumprimento de obrigação acessória, observado o disposto no art. 21 desta Lei.
 
-As multas devem ser decoradas, não adianta. São poucas e não podemos perder pontos fáceis na prova portanto vamos a mais um mapa mental.
+As multas devem ser memorizadas; são poucas e correspondem a pontos de fácil obtenção. Apresenta-se, a seguir, mais um mapa mental.
 
 Art. 15. O débito decorrente de multa fica também sujeito à incidência dos juros de mora e atualização monetária, quando não pago no prazo fixado em procedimento de ofício, nos termos da Lei nº 10.654, de 1991, e alterações, ou de outra que vier a substituí-la na sua finalidade, observadas, no respectivo cálculo, as disposições estabelecidas na presente Lei.
 
@@ -917,7 +917,7 @@ Com o intuito de permitir a correta e efetiva fiscalização do imposto a lei pe
 
 Art. 22. Aplicam-se ao ICD as normas relativas ao processo administrativo-tributário previstas na legislação do Estado, inclusive quanto às reduções das multas aplicadas em razão de procedimento fiscal de ofício.
 
-As normas do PAT que veremos em aula específica também se aplicam ao ICD.
+As normas do PAT que serão examinadas em aula específica também se aplicam ao ICD.
 
 Art. 21. Os valores em moeda corrente previstos nesta Lei devem ser atualizados anualmente, com base na variação acumulada do Índice Nacional de Preços ao
 
@@ -927,9 +927,9 @@ Art. 22 – A. A Secretaria da Fazenda, mediante portaria, pode autorizar o tabe
 
 Art. 23. Para os fins e efeitos da aplicação imediata desta Lei é irrelevante o encerramento do processo de inventário ou arrolamento.
 
-Nossos últimos dispositivos são bem intuitivos, bastando uma rápida leitura. Atenção especial se dá para o art. 21 que determina a atualização anual pelo IPCA dos valores constantes na lei do ICD. Tal fato se dá por portaria do Secretário de Fazenda.
+Os últimos dispositivos são intuitivos, bastando uma leitura rápida. Atenção especial se dá para o art. 21 que determina a atualização anual pelo IPCA dos valores constantes na lei do ICD. Tal fato se dá por portaria do Secretário de Fazenda.
 
-Bom, pessoal, por hoje é só. Vamos ver se aprendemos?
+A seguir, são propostas questões de fixação.
 
 Um abraço.
 
@@ -947,7 +947,7 @@ d) O ICD incide apenas sobre a transmissão de propriedade.
 
 Comentários:
 
-(a) Correto. Esse é nosso gabarito. É a definição trazida no § 4º do art.1º.
+(a) Correto. Esse é o gabarito. É a definição trazida no § 4º do art.1º.
 
 Art. 1º. § 4º Para os efeitos desta Lei, consideram-se:
 
@@ -1053,7 +1053,7 @@ I - a qualificação da entidade como organização social ou como organização
 
 II - os bens ou direitos, objeto do legado ou da doação, devem ser destinados ao atendimento das respectivas atividades institucionais.
 
-(III) Falso. Essa você não pode errar! Quem recebe que é contribuinte (herdeiro, legatário, donatário....).
+(III) Falso. Esse ponto não pode ser equivocado. Quem recebe é o contribuinte (herdeiro, legatário, donatário....).
 
 (IV) Correto. Excesso de meação ou quinhão é considerado doação e por isso há a incidência do ICD.
 
@@ -1063,7 +1063,7 @@ I – doações, (...), inclusive:
 
 c) a transmissão de bens e direitos que, na divisão de patrimônio comum, na partilha ou na adjudicação, forem atribuídos a um dos cônjuges, a um dos companheiros ou a qualquer herdeiro, acima do valor da meação ou do respectivo quinhão;
 
-(V) Correto. Se o de cujus residia no exterior e o herdeiro em PE, tratando-se de um bem móvel o ICD é devido à PE, conforme vimos no esquema na questão anterior.
+(V) Correto. Se o de cujus residia no exterior e o herdeiro em PE, tratando-se de um bem móvel o ICD é devido à PE, conforme examinado no esquema na questão anterior.
 
 Gabarito: Letra C.
 
@@ -1119,7 +1119,7 @@ VII - bem imóvel que servir de residência e que constituir o único mbem do es
 
 XIII - bem móvel ou imóvel legado ou doado a museu, público ou privado, bem como a instituição cultural, sem fins lucrativos, situados neste Estado; (letra e)
 
-Perceba que não há necessidade que o museu seja necessariamente público para receber isenção no legado ou doação.
+Observe que não há necessidade que o museu seja necessariamente público para receber isenção no legado ou doação.
 
 Gabarito: Letra E.
 
@@ -1143,7 +1143,7 @@ Comentários:
 
 (c) Correto. A regra do local para bens imóveis é bem simples: onde ele estiver.
 
-(d) Correto. Se você decorar o esquema não vai errar uma questão de local!
+(d) Correto. Memorizando o esquema, não se errará uma questão de local.
 
 (e) Correto. Pode-se adiantar a parte da legítima ainda em vida através de doação aos herdeiros necessários. É algo como “não esperar morrer” para dividir rs. A divisão que seria feita da parte legítima, obrigatória, é adiantada. Como considera-se uma doação há incidência do ICD.
 
@@ -1207,13 +1207,13 @@ Essa é uma questão bem difícil onde é preciso, além de tudo, de conheciment
 
 Caso os filhos não renunciassem a divisão seria R$ 200.000 para a viúva Afrodite, R$ 100.000 para Oranos e R$ 100.000 para Hemera. Na meação não incide ITCMD, pois não haveria excesso. Entretanto ocorreria 1 fato gerador na transmissão para Oranos e outro na transmissão para Hemera.
 
-A dificuldade da questão é que tanto Oranos quanto Hemera recusaram a herança! Veja o que diz o Código Civil.
+A dificuldade da questão é que tanto Oranos quanto Hemera recusaram a herança! Observe o que diz o Código Civil.
 
 Art. 1.811. Ninguém pode suceder, representando herdeiro renunciante. Se, porém, ele for o único legítimo da sua classe, ou se todos os outros da mesma classe renunciarem a herança, poderão os filhos vir à sucessão, por direito próprio, e por cabeça.
 
-Como os dois filhos renunciaram a “classe dos filhos” ficou vazia e por isso os netos podem suceder, recebendo a herança. Perceba que se apenas um filho tivesse renunciado os netos não sucederiam, pois é necessário que toda a classe renuncie.
+Como os dois filhos renunciaram a “classe dos filhos” ficou vazia e por isso os netos podem suceder, recebendo a herança. Observe que se apenas um filho tivesse renunciado os netos não sucederiam, pois é necessário que toda a classe renuncie.
 
-Com as 2 renúncias temos então de herança R$ 100.000 para Theia e R$ 100.000 para Brontes. Aplicando-se a alíquota de 2% sobre a BC temos 2% x R$ 100.000 = R$ 2.000 de ICD para cada neto.
+Com as 2 renúncias, há então R$ 100.000 de herança para Theia e R$ 100.000 para Brontes. Aplicando-se a alíquota de 2% sobre a BC, obtêm-se 2% x R$ 100.000 = R$ 2.000 de ICD para cada neto.
 
 Obs: a alíquota utilizada de 2% deve-se ao fato de a BC estar na faixa de 0 a R$ 200k.
 
@@ -1243,9 +1243,9 @@ Comentários:
 
 (I) Não há qualquer vedação a um menor ser contribuinte. Mesmo Daniel sendo menor ele é contribuinte do imposto! Incorreta a alternativa (c).
 
-(II) Célia realmente é contribuinte no que tange à transmissão causa mortis. Marco também é contribuinte no recebimento da doação (donatário). Precisamos ter atenção, pois mesmo Marco sendo domiciliado em Recife ele é contribuinte no Espírito Santo, pois é lá o domicílio da doadora. Marco não é responsável pelo ICD de sua irmã na transmissão causa mortis de seus pai à Célia. Incorreta as alternativas (a) e (e).
+(II) Célia realmente é contribuinte no que tange à transmissão causa mortis. Marco também é contribuinte no recebimento da doação (donatário). Deve-se atentar, pois, mesmo sendo Marco domiciliado em Recife ele é contribuinte no Espírito Santo, pois é lá o domicílio da doadora. Marco não é responsável pelo ICD de sua irmã na transmissão causa mortis de seus pai à Célia. Incorreta as alternativas (a) e (e).
 
-(III) O donatário (Miguel) é o contribuinte e o doador, conforme vimos em aula, é o responsável solidário, uma vez que o donatário é domiciliado fora de Pernambuco. Incorreta a alternativa (d) e correta a letra (b).
+(III) O donatário (Miguel) é o contribuinte e o doador, conforme examinado em aula, é o responsável solidário, uma vez que o donatário é domiciliado fora de Pernambuco. Incorreta a alternativa (d) e correta a letra (b).
 
 Gabarito: Letra B.
 
@@ -1263,7 +1263,7 @@ e) é de competência dos Estados, do Distrito Federal e concorrentemente dos Mu
 
 Comentários:
 
-Questão bem fácil! Vimos no início da aula que a CF/88 atribuiu competência aos Estados e ao DF para instituir o ICD.
+Questão de fácil resolução. Como visto no início da aula, a CF/88 atribuiu competência aos Estados e ao DF para instituir o ICD.
 
 Art. 155. Compete aos Estados e ao Distrito Federal instituir impostos sobre:
 
@@ -1285,7 +1285,7 @@ e) todas as alternativas estão falsas.
 
 Comentários:
 
-(a) Falso. Vimos que o excesso de quinhão ou meação é fato gerador do ICD.
+(a) Falso. Verificou-se que o excesso de quinhão ou meação é fato gerador do ICD.
 
 (b) Falso. De onde o examinador tirou isso não sei rs. Houve doação ou sucessão, em regra, há incidência do ICD. O legislador não concedeu qualquer isenção ou afirmou não incidência para semoventes.
 
@@ -1335,7 +1335,7 @@ XIII - bem móvel ou imóvel legado ou doado a museu, público ou privado, bem c
 
 VI - propriedade rural ou urbana de área não superior ao módulo determinado pela legislação pertinente para cada região, quando adquirida em virtude de legado, herança ou doação por trabalhador urbano ou rural que não possua outro imóvel; (item VI correto)
 
-Agora vamos ver os erros dos outros itens:
+A seguir, examinam-se os erros dos outros itens:
 
 (III) Examinador embaralhou dois incisos: o IV e o IV.
 
@@ -1375,7 +1375,7 @@ e) não haverá imposto a pagar ao Estado de Pernambuco, porque o doador reside 
 
 Comentários:
 
-Por se tratar de um imóvel temos que o local da operação é onde ele estiver, que no caso é Pernambuco e por isso o ICD é devido a esse Estado. Apenas com isso já eliminamos as alternativas (a) e (e).
+Por se tratar de um imóvel, o local da operação é onde ele estiver, que no caso é Pernambuco e por isso o ICD é devido a esse Estado. Apenas com isso já eliminamos as alternativas (a) e (e).
 
 A base de cálculo do ICD é o valor venal do imóvel, que no caso da questão foi declarado pelo contribuinte em R$ 1.000.000.
 
@@ -1383,11 +1383,11 @@ Art. 5º A base de cálculo do imposto é o valor venal dos bens ou direitos, tr
 
 III – declarado pelo contribuinte do imposto, em substituição àquele previsto no inciso II, a critério da SEFAZ.
 
-Para calcularmos o ICD precisamos saber a alíquota. Veja:
+Para calcular o ICD, é necessário saber a alíquota. Observe:
 
-Como a BC é maior que R$ 400.000 (R$ 1.000.000) devemos utilizar a alíquota de 8%.
+Como a BC é maior que R$ 400.000 (R$ 1.000.000) deve-se utilizar a alíquota de 8%.
 
-Então temos: ICD = BC x alíquota. ICD = R$ 1.000.000 x 8% = R$ 80.000.
+Então: ICD = BC x alíquota. ICD = R$ 1.000.000 x 8% = R$ 80.000.
 
 Gabarito: Letra D.
 
@@ -1419,7 +1419,7 @@ e) III, IV e VI.
 
 Comentários:
 
-A questão quer saber em qual dos itens o local da operação é o Estado de Pernambuco. Vamos analisar?
+A questão quer saber em qual dos itens o local da operação é o Estado de Pernambuco. Passa-se à análise.
 
 (I) Na doação de bem móvel a regra é o domicílio do doador (Alagoas).
 
@@ -1665,11 +1665,11 @@ e) III, IV e VI.
 
 ### 1. INTRODUÇÃO
 
-Falaaaaa, galera! Prontos para mais uma batalha? Hoje entraremos na lei 10.654/91 que trata do Processo Administrativo Tributário (PAT).
+Nesta aula, inicia-se o estudo da Lei 10.654/91, que disciplina o Processo Administrativo Tributário (PAT).
 
-Considero uma aula bem importante uma vez que trata de assunto bastante utilizado no dia a dia.
+O tema é relevante, por ser de aplicação frequente.
 
-O PAT pode se iniciar sob 3 formas: (i) de ofício, (ii) voluntariamente ou (iii) por meio de notificação de débitos. Vamos vê-las?
+O PAT pode se iniciar sob 3 formas: (i) de ofício, (ii) voluntariamente ou (iii) por meio de notificação de débitos. A seguir, elas são apresentadas.
 
 ### 2. DO PAT DE OFÍCIO
 
@@ -1677,7 +1677,7 @@ O ICMS é um imposto lançado por homologação e, por isso, o contribuinte efet
 
 O PAT de ofício tem por objetivo apurar as ações ou omissões contrárias à legislação e constituir o crédito tributário não apurado pelos contribuintes.
 
-É de suma importância definir o átimo temporal de início do PAT uma vez que faz com que o contribuinte perca a espontaneidade, conforme veremos mais adiante. A denúncia espontânea se caracteriza quando o próprio sujeito passivo avisa o Fisco de uma irregularidade cometida antes que este último inicie algum procedimento fiscal, ficando livre de penalidades. Após o início do PAT não pode o contribuinte se autodenunciar sobre aquela matéria prevista no PAT para garantir o benefício.
+É de suma importância definir o átimo temporal de início do PAT uma vez que faz com que o contribuinte perca a espontaneidade, conforme será examinado mais adiante. A denúncia espontânea se caracteriza quando o próprio sujeito passivo avisa o Fisco de uma irregularidade cometida antes que este último inicie algum procedimento fiscal, ficando livre de penalidades. Após o início do PAT não pode o contribuinte se autodenunciar sobre aquela matéria prevista no PAT para garantir o benefício.
 
 Art. 2º O processo administrativo-tributário inicia-se:
 
@@ -1693,7 +1693,7 @@ Art. 24. A apuração das ações ou omissões contrárias à legislação relat
 
 I – Auto de Infração ou Auto de Apreensão, objetivando identificar a infração e o seu responsável, apurar o crédito tributário devido e propor a penalidade cabível;
 
-Se um Auditor fiscaliza uma empresa e verifica que ocorreu uma saída tributável sem lançamento do crédito tributário (venda sem nota, por exemplo) constituiu o crédito através de um auto de infração (AI). Caso verifique mercadorias em trânsito na BR 101 sem nota fiscal lavra o Auto de Apreensão (AA) constituindo o crédito tributário e propondo a penalidade. Caso perceba que um caminhoneiro deixou de parar no Posto Fiscal de Goiana, por exemplo, lavra um auto de infração tendo em vista a obrigatoriedade de parada imposta por lei.
+Se um Auditor fiscaliza uma empresa e verifica que ocorreu uma saída tributável sem lançamento do crédito tributário (venda sem nota, por exemplo) constituiu o crédito através de um auto de infração (AI). Caso verifique mercadorias em trânsito na BR 101 sem nota fiscal lavra o Auto de Apreensão (AA) constituindo o crédito tributário e propondo a penalidade. Caso observe que um caminhoneiro deixou de parar no Posto Fiscal de Goiana, por exemplo, lavra um auto de infração tendo em vista a obrigatoriedade de parada imposta por lei.
 
 Além dos autos com penalidade (AA e AI) exemplificados acima, o PAT de ofício também pode se iniciar através de um auto de lançamento sem penalidades, que deve ser lavrado nos casos em que haja impedimento judicial para a exigência do crédito (para cobrança, não impedindo o lançamento para garantir a decadência).
 
@@ -1815,17 +1815,17 @@ II - na hipótese do inciso IV, do “caput”, inclusive na respectiva medida p
 
 § 1º A exclusão da espontaneidade de que trata este artigo abrange, tão-somente, o período identificado em qualquer das medidas indicadas nos incisos do “caput”.
 
-Uma das formas de iniciar a ação fiscal e excluir a espontaneidade do contribuinte é a intimação para entrega de livros e documentos. Fazemos essa intimação de duas formas no dia a dia: em uma folha separada, entregando uma cópia ao contribuinte, ou lavrando termo diretamente no RUDFTO (Registro de Utilização de Documentos Fiscais e Termos de Ocorrência).
+Uma das formas de iniciar a ação fiscal e excluir a espontaneidade do contribuinte é a intimação para entrega de livros e documentos. Essa intimação é feita de duas formas na prática: em uma folha separada, entregando uma cópia ao contribuinte, ou lavrando termo diretamente no RUDFTO (Registro de Utilização de Documentos Fiscais e Termos de Ocorrência).
 
 Nos casos de intimação para apresentar livros ou documentos, lavratura de medida preliminar ao AI, ao AA ou ao AL sem Penalidade ou lavratura do AA deverão ser entregues cópias destes documentos (intimação, TIF ou AA) ao contribuinte.
 
 Quando se tratar de AI ou AL sem penalidade ou suas respectivas medidas preliminares, além da entrega de cópia dos documentos ao contribuinte deve-se lavar termo (se possível) em livro fiscal do intimado e caso não seja possível deve-se expressamente indicar no processo os motivos que inviabilizaram essa lavratura.
 
-Vimos que o sujeito passivo perde a espontaneidade após o início da ação fiscal, devendo recolher o imposto e as devidas multas. Caso mesmo após o início do procedimento fiscal o contribuinte “de uma de bobo” e recolha somente o crédito tributário sem a multa mesmo assim fica sujeito à aplicação de penalidade e ainda perde o direito à redução do valor da multa descrita no anexo 2 da lei do PAT. Essa redução de multa varia de acordo com o momento do recolhimento da mesma. Veja:
+Verificou-se que o sujeito passivo perde a espontaneidade após o início da ação fiscal, devendo recolher o imposto e as devidas multas. Caso, mesmo após o início do procedimento fiscal, o contribuinte recolha somente o crédito tributário sem a multa mesmo assim fica sujeito à aplicação de penalidade e ainda perde o direito à redução do valor da multa descrita no anexo 2 da lei do PAT. Essa redução de multa varia de acordo com o momento do recolhimento da mesma. Observe:
 
 § 6º Após iniciado o procedimento fiscal, na forma prevista neste artigo, o sujeito passivo que recolher o crédito tributário sem a multa a que estaria obrigado, se autuado fosse, ficará sujeito à aplicação da penalidade apurada no respectivo auto, vedadas as reduções referidas no artigo 42.
 
-Perceba que dependendo de quando e como (à vista ou parcelado) a multa for paga haverá um percentual de desconto. Como afirmado essa regra de redução não vale para quando o sujeito passivo que estiver sofrendo ação fiscal recolher o crédito tributário sem a multa a que estaria obrigado se autuado fosse. Ou seja, de nada adianta pagar apenas o crédito tributário sem a multa após início de procedimento fiscal.
+Observe que dependendo de quando e como (à vista ou parcelado) a multa for paga haverá um percentual de desconto. Como afirmado essa regra de redução não vale para quando o sujeito passivo que estiver sofrendo ação fiscal recolher o crédito tributário sem a multa a que estaria obrigado se autuado fosse. Ou seja, de nada adianta pagar apenas o crédito tributário sem a multa após início de procedimento fiscal.
 
 § 7º Iniciada a fiscalização, o funcionário ou autoridade fiscal competente terá, para concluí-la, o prazo de até 60 (sessenta) dias, contados a partir da ciência da intimação feita na forma prevista neste artigo.
 
@@ -1833,7 +1833,7 @@ Perceba que dependendo de quando e como (à vista ou parcelado) a multa for paga
 
 O fiscal que receber uma Ordem de Serviço o designando para uma ação fiscal não pode terminá-la a seu bel prazer. Por isso a lei do PAT estipulou o prazo de 60 dias para a conclusão da ação, contados a partir da data de intimação do contribuinte. Ocorre que muitas vezes esse prazo é insuficiente para que se faça todo o trabalho pretendido na ação fiscal. Para essas situações prevê-se que ocorra, mediante ato fundamento, a prorrogação do tempo para término de ação fiscal. Essa prorrogação pode ser por mais 60 dias, se autorizada pelo Gerente da Unidade, ou por um outro prazo determinado pelo Secretário da Fazenda, se por ele for autorizada a prorrogação.
 
-Esses prazos são de grande importância uma vez que a partir do momento que terminam o contribuinte tem novamente o direito à denúncia espontânea. Então, se um Fiscal for fiscalizar uma empresa e se passarem 60 dias sem que seja terminada a ação e nem solicitada prorrogação o contribuinte volta a poder recolher o ICMS sem as devidas multas, inclusive do período que você fiscalizou.
+Esses prazos são de grande importância uma vez que a partir do momento que terminam o contribuinte tem novamente o direito à denúncia espontânea. Então, se um Fiscal for fiscalizar uma empresa e se passarem 60 dias sem que seja terminada a ação e nem solicitada prorrogação o contribuinte volta a poder recolher o ICMS sem as devidas multas, inclusive do período fiscalizado.
 
 Importante atentar para o fato de esses prazos não abrangerem os casos de contribuintes que estão sujeito à regime especial de fiscalização, que se sujeitam a prazos específicos.
 
@@ -1909,15 +1909,15 @@ III - o termo de liberação, se ocorrer, do objeto apreendido.
 
 § 2º O funcionário fiscal responsável pela lavratura do auto deverá apor, na inicial, sua assinatura e matrícula.
 
-Os atos que iniciam o PAT que vimos até agora (AI, AA, AL sem penalidades) bem como outros 2 que veremos (Notificação de Lançamento e Notificação de lançamento sem penalidades) devem respeitar algumas regras de formação como clareza, ausência de rasuras, entrelinhas etc.
+Os atos que iniciam o PAT que foram examinados até agora (AI, AA, AL sem penalidades) bem como outros 2 que serão examinados (Notificação de Lançamento e Notificação de lançamento sem penalidades) devem respeitar algumas regras de formação como clareza, ausência de rasuras, entrelinhas etc.
 
 Os atos também possuem outras formalidades, descritas nos dispositivos acima. Não há como, por exemplo, lavrar um Auto de Apreensão sem descrever qual a irregularidade cometida pelo contribuinte bem como quais os dispositivos legais que embasam a autuação. Apura-se também o valor do crédito levantado e intima-se para que o contribuinte realize o pagamento ou apresente sua defesa. No caso específico de AA deve-se também fazer a contagem das mercadorias e, se houver depositário ou fiador identificá-lo. Ocorrendo a liberação das mercadorias deve-se emitir termo para formalizar o ato.
 
-Existem casos em que o Auditor constata a irregularidade mas faz a capitulação de maneira errônea. Suponha que o Auditor verifique que determinado contribuinte “furou” o Posto Fiscal de Goiana e tenha enquadrado a infração erroneamente no dispositivo legal de “não recolhimento de imposto” (apesar de ter feito a narrativa de furada corretamente), ao invés do enquadramento como “descumprimento de obrigação de parada obrigatória nos Postos Fiscais”. Tendo o TATE identificado tal incorreção não será o Auto de Infração considerado nulo desde que, pela descrição dos fatos narrados no Auto, possa se identificar que a irregularidade foi a “furada de posto”.
+Existem casos em que o Auditor constata a irregularidade mas faz a capitulação de maneira errônea. Suponha-se que o Auditor verifique que determinado contribuinte deixou de parar no Posto Fiscal de Goiana e tenha enquadrado a infração erroneamente no dispositivo legal de “não recolhimento de imposto” (apesar de ter feito a narrativa de furada corretamente), ao invés do enquadramento como “descumprimento de obrigação de parada obrigatória nos Postos Fiscais”. Tendo o TATE identificado tal incorreção não será o Auto de Infração considerado nulo desde que, pela descrição dos fatos narrados no Auto, possa se identificar que a irregularidade foi a “furada de posto”.
 
 Maneira divergente ocorre quando a própria denúncia é errônea.
 
-“Como assim, professor?” Suponha que o mesmo Auditor, em um caso semelhante tenha verificado que determinado contribuinte não tenha parado no Posto Fiscal de Goiana e tenha narrado no Auto de Infração uma falta de recolhimento de imposto pelo contribuinte. Perceba que não foi feito apenas o enquadramento legal incorretamente mas sim a própria denúncia pois de fato o contribuinte não deixou de recolher imposto como
+Para ilustrar, suponha-se que o mesmo Auditor, em um caso semelhante tenha verificado que determinado contribuinte não tenha parado no Posto Fiscal de Goiana e tenha narrado no Auto de Infração uma falta de recolhimento de imposto pelo contribuinte. Observe que não foi feito apenas o enquadramento legal incorretamente mas sim a própria denúncia pois de fato o contribuinte não deixou de recolher imposto como
 
 § 3º As irregularidades observadas quanto à indicação do dispositivo legal infringido e da penalidade proposta não implicarão em nulidade se, pela descrição da infração, a autoridade julgadora entender qual o dispositivo legal infringido e a penalidade cabível.
 
@@ -1957,7 +1957,7 @@ e) quando o funcionário fiscal competente entender existir indício:
 
 O TIF é um instrumento preliminar ao AA, AI e AL sem penalidades utilizado com o intuito de marcar o início da fiscalização e fazer cessar a espontaneidade do contribuinte.
 
-Perceba que, excetuando-se os casos de crédito tributário inferior a 1.00 UFEPE, em todos os casos previstos como possibilidade de lavratura do TIF há uma necessidade de melhor apuração dos fatos. Veja que a palavra “indícios” está descrita em vários dispositivos do inciso II. Se um contribuinte diz ser inscrito no CACEPE mas não apresenta a comprovação não significa que ele não seja inscrito, precisando então de uma melhor
+Observe que, excetuando-se os casos de crédito tributário inferior a 1.00 UFEPE, em todos os casos previstos como possibilidade de lavratura do TIF há uma necessidade de melhor apuração dos fatos. Observe que a palavra “indícios” está descrita em vários dispositivos do inciso II. Se um contribuinte diz ser inscrito no CACEPE mas não apresenta a comprovação não significa que ele não seja inscrito, precisando então de uma melhor
 
 averiguação. Na prática, verificada uma possível infração que
 
@@ -2001,9 +2001,9 @@ I - encontrados sem observação dos requisitos exigidos na legislação tribut�
 
 II - houver vinculação com a infração apurada.
 
-Para se lavrar o Auto de Apreensão a legislação afirma ser necessária a constatação de irregularidade de mercadorias, máquinas, documentos e livros. O Auto de Infração, conforme veremos, é utilizado por exclusão nos casos em que não puder ser utilizado o AA.
+Para se lavrar o Auto de Apreensão a legislação afirma ser necessária a constatação de irregularidade de mercadorias, máquinas, documentos e livros. O Auto de Infração, conforme será examinado, é utilizado por exclusão nos casos em que não puder ser utilizado o AA.
 
-Mas quais são as situações em que se considera irregular uma mercadoria, máquinas, livros e documentos? Vejamos:
+Mas quais são as situações em que se considera irregular uma mercadoria, máquinas, livros e documentos? A seguir, examina-se:
 
 Exemplo 204) Nas proximidades do Posto Fiscal de Goiana Dimulé flagrou um caminhoneiro transportando cimento sem nota fiscal, considerando a mercadoria irregular e lavrando o Auto de Apreensão.
 
@@ -2037,7 +2037,7 @@ Uma observação importante deve ser feita: no caso de venda a ordem (§ 2º) n�
 
 Exemplo 206) A empresa BRINKS efetuou uma venda online de uma bola para o Sr. Dimulé, morador de Boa Viagem, em Recife. Como não possuía tal bola a empresa BRINKS adquiri 1 de um terceiro, a empresa TEMTUDO, e pediu que a bola fosse entregue diretamente no endereço do Sr. Dimulé.
 
-Perceba que a BRINKS realizou uma aquisição e uma venda, tendo direito ao crédito da entrada mesmo a bola não tendo entrado no estabelecimento da BRINKS. Diz-se que a entrada foi simbólica pois fisicamente não transitou pelo estabelecimento da empresa. Tal fato não é considerado desvio de destino.
+Observe que a BRINKS realizou uma aquisição e uma venda, tendo direito ao crédito da entrada mesmo a bola não tendo entrado no estabelecimento da BRINKS. Diz-se que a entrada foi simbólica pois fisicamente não transitou pelo estabelecimento da empresa. Tal fato não é considerado desvio de destino.
 
 Para evitar uma possível remoção clandestina, deve-se promover a busca e apreensão se houver suspeita ou prova que mercadorias irregulares se encontrem em residência particular ou outro local utilizado como moradia se mesmo após intimado o detentor recusar-se a entregar.
 
@@ -2067,7 +2067,7 @@ entende-se o acervo do ativo e passivo de bens e interesses do falido, que passa
 
 Nas situações em que a mercadoria esteja em depósito da SEFAZ ou com empresa eleita fiel depositária, que não se tratar de Auto de Apreensão, por mais de 90 dias sem que sejam tomadas as providências cabíveis deve-se intimar os responsáveis para em 30 dias tomarem medidas em 30 dias para a liberação de mercadorias. Caso nada se faça nesse prazo poderá se determinar a utilização no serviço público bem como a sua doação a entidades de assistência social, entidades da Administração Indireta ou, ainda, a fundações instituídas ou mantidas pelo Estado.
 
-Também pode a mercadoria ser destinada à leilão, conforme veremos em item específico. Veja um exemplo:
+Também pode a mercadoria ser destinada à leilão, conforme será examinado em item específico. Observe um exemplo:
 
 Exemplo 207) A empresa BRINKS adquiriu de São Paulo mercadoria
 
@@ -2149,7 +2149,7 @@ IV - for apresentado depositário fiel, que poderá ser o infrator ou terceiro, 
 
 § 1º Aplica-se às quantias depositadas o disposto no “caput”, do artigo 50.
 
-Se o sujeito passivo se mantiver inerte, sem recolher ou pelo menos iniciar o pagamento (em um parcelamento) ou ainda sem apresentar defesa no prazo legal, será publicado edital determinando prazo para que sejam retiradas as mercadorias apreendidas mediante pagamento do tributo devido bem como os acréscimos legais (SELIC) e multas. Caso ainda sim o sujeito passivo se mantenha inerte o Fisco alienará as mercadorias, em situação bem semelhante ao que vimos no art. 35.
+Se o sujeito passivo se mantiver inerte, sem recolher ou pelo menos iniciar o pagamento (em um parcelamento) ou ainda sem apresentar defesa no prazo legal, será publicado edital determinando prazo para que sejam retiradas as mercadorias apreendidas mediante pagamento do tributo devido bem como os acréscimos legais (SELIC) e multas. Caso ainda sim o sujeito passivo se mantenha inerte o Fisco alienará as mercadorias, em situação bem semelhante ao que foi examinado no art. 35.
 
 § 2º Na hipótese de o sujeito passivo da obrigação tributária não efetuar ou iniciar o pagamento ou não apresentar defesa dentro do prazo legal, serão obedecidas as seguintes normas:
 
@@ -2173,7 +2173,7 @@ Mercadorias de fácil deterioração são aquelas sujeitas à ruína (danificaç
 
 Quando se tratar de mercadorias de fácil deterioração pode-se dispensar a sua apreensão, não eximindo o sujeito passivo do pagamento do tributo e seus acréscimos. Para tal consigna-se, minuciosamente, no termo de entrega da mercadoria, com a assinatura do interessado, o estado da mercadoria e as infrações determinantes da apreensão. Em resumo, a mercadoria não fica sob o poder do Estado.
 
-O que vimos acima não é a realidade. Na prática faz-se o auto de apreensão, lavra-se o termo de perdimento (para livrar o Fisco em caso de deterioração) e intima-se o contribuinte a recolher o tributo em 24 horas, podendo também (ocorre de maneira mais rara) efetuar o depósito do montante integral, oferecer fiança ou apresentar depositário fiel. Além
+O que foi exposto acima não é a realidade. Na prática, faz-se o auto de apreensão, lavra-se o termo de perdimento (para livrar o Fisco em caso de deterioração) e intima-se o contribuinte a recolher o tributo em 24 horas, podendo também (ocorre de maneira mais rara) efetuar o depósito do montante integral, oferecer fiança ou apresentar depositário fiel. Além
 
 disso é muito comum de ocorrer impetração de mandados de segurança para liberação de mercadoria apreendida.
 
@@ -2239,7 +2239,7 @@ IV - a lavratura da medida automática, nos termos do inciso I, não impedirá a
 
 Normalmente o Auto de Infração é lavrado e o contribuinte, através de DAE, realiza o pagamento na rede bancária (ou impugna o lançamento).
 
-Entretanto existe uma situação específica em que o contribuinte é autuado por deixar de recolher o ICMS por ter utilizado crédito de incentivo fiscal que não deveria ter utilizado. Nesses casos, se for constatado indevido registro de valor redutor na escrita fiscal do sujeito passivo ou em documento de informação econômico-fiscal o Auto de Infração será lavrado por meio da glosa do crédito fiscal utilizado de maneira automática, sem precisar designar ninguém especificamente para glosar. Isso não impede que a Fazenda realize novas ações fiscais para apurar outras infrações cometidas no mesmo período. Veja um exemplo para clarear.
+Entretanto existe uma situação específica em que o contribuinte é autuado por deixar de recolher o ICMS por ter utilizado crédito de incentivo fiscal que não deveria ter utilizado. Nesses casos, se for constatado indevido registro de valor redutor na escrita fiscal do sujeito passivo ou em documento de informação econômico-fiscal o Auto de Infração será lavrado por meio da glosa do crédito fiscal utilizado de maneira automática, sem precisar designar ninguém especificamente para glosar. Isso não impede que a Fazenda realize novas ações fiscais para apurar outras infrações cometidas no mesmo período. Um exemplo esclarece.
 
 Exemplo 211) A empresa ABC utilizou em sua escrita fiscal crédito de benefício fiscal indevido no valor de R$ 90.000. Além de pagar a multa de 90% do valor do imposto o Fisco irá glosar (anular) o crédito indevidamente utilizado.
 
@@ -2295,7 +2295,7 @@ III – os débitos decorrentes dos processos mencionados no inciso anterior ser
 
 Quando determinado processo estiver correndo no TATE e o sujeito passivo convocado por edital a sanar irregularidades dentro de determinado prazo não o fizer, será publicado um novo edital concedendo 30 dias para que o sujeito passivo regularize a situação. Se mesmo assim nada for feito o processo será encerrado sem julgamento e os débitos inscritos em Dívida Ativa.
 
-Como já havia adiantado, a lei do PAT pernambucana concede descontos sobre a multa e juros para pagamentos sob determinadas condições. Trata-se de uma medida com o intuito de influenciar os contribuintes a pagarem seus débitos o quanto antes. Repare que se o contribuinte quitar sua dívida dentro do prazo de defesa terá direito a 50%
+Como já havia adiantado, a lei do PAT pernambucana concede descontos sobre a multa e juros para pagamentos sob determinadas condições. Trata-se de uma medida com o intuito de influenciar os contribuintes a pagarem seus débitos o quanto antes. Observe que se o contribuinte quitar sua dívida dentro do prazo de defesa terá direito a 50%
 
 Art. 42. Ao sujeito passivo que reconhecer, total ou parcialmente, a procedência da medida fiscal e efetuar ou iniciar o recolhimento do crédito tributário será concedida redução do valor da multa incidente sobre a infração reconhecida, nos seguintes percentuais:
 
@@ -2309,7 +2309,7 @@ c) na hipótese de pagamento integral à vista:
 
 de redução do valor da multa e 50% do valor do juros de mora, desde que pagos à vista. Se realizar o parcelamento em 12 vezes dentro do prazo de defesa terá direito a 35% de redução do valor da multa.
 
-Alguns atos praticados pelo sujeito passivo fazem com que o crédito tributário seja reconhecido, renunciando à impugnação ou desistindo da mesma (caso já tenha sido impetrada). Tal abdicação da impugnação não impede que seja instaurado o PAT quando iniciado por impugnação a indeferimento de pedido de restituição que veremos adiante. Significa dizer que mesmo renunciando à impugnação pode o contribuinte ainda assim requerer restituição de quantias pagar indevidamente (em duplicidade, por exemplo).
+Alguns atos praticados pelo sujeito passivo fazem com que o crédito tributário seja reconhecido, renunciando à impugnação ou desistindo da mesma (caso já tenha sido impetrada). Tal abdicação da impugnação não impede que seja instaurado o PAT quando iniciado por impugnação a indeferimento de pedido de restituição que será examinado adiante. Significa dizer que mesmo renunciando à impugnação pode o contribuinte ainda assim requerer restituição de quantias pagar indevidamente (em duplicidade, por exemplo).
 
 A desistência ou renúncia ao direito de impugnação pode se dar tanto por escrito como por qualquer ato que implique a extinção do crédito tributário, como o pagamento, por exemplo. Quanto ao parcelamento, entende-se que a partir do momento que o contribuinte faz o requerimento está confessando sua dívida e, assim, renunciando à impugnação.
 
@@ -2343,7 +2343,7 @@ encaminhar-se-á o processo, dentro de 10 (dez) dias, à autoridade competente, 
 
 ### 3. DO PAT VOLUNTÁRIO
 
-Como o próprio nome diz, o PAT de ofício é instaurado independentemente da vontade do sujeito passivo. Perceba que todos os atos que dão início ao PAT de ofício são “automáticos”. Tanto o AI quanto o AA e o AL sem penalidades são atos que instauram o PAT porém sem qualquer atuação do sujeito passivo. Entretanto, o PAT também pode ser iniciado voluntariamente, por vontade do próprio sujeito passivo como nos casos que vamos estudar detalhadamente a partir de agora.
+Como o próprio nome diz, o PAT de ofício é instaurado independentemente da vontade do sujeito passivo. Observe que todos os atos que dão início ao PAT de ofício são “automáticos”. Tanto o AI quanto o AA e o AL sem penalidades são atos que instauram o PAT porém sem qualquer atuação do sujeito passivo. Entretanto, o PAT também pode ser iniciado voluntariamente, por vontade do próprio sujeito passivo como nos casos que serão estudados detalhadamente a partir de agora.
 
 Art. 2º O processo administrativo-tributário inicia-se:
 
@@ -2415,7 +2415,7 @@ partir da data......
 
 ### que se tornar definitiva decisão que reforme ou anule decisão condenatória
 
-Agora que já sabemos “quando” e “onde” solicitar a restituição faz- se necessário saber a quem compete julgar o pedido de restituição.
+Agora que já se sabe “quando” e “onde” solicitar a restituição faz-se necessário saber a quem compete julgar o pedido de restituição.
 
 A regra geral é que a própria unidade da SEFAZ responsável pelo atendimento ao contribuinte conceda a restituição (hoje compete à
 
@@ -2449,7 +2449,7 @@ o § 3º vedou a divisão. Na prática isso evite que um contribuinte que possua
 
 exemplo.
 
-Por fim, como já vimos, se o pedido de restituição for indeferido cabe impugnação, instaurando o PAT.
+Por fim, como já foi examinado, se o pedido de restituição for indeferido cabe impugnação, instaurando o PAT.
 
 Art. 49. A restituição será efetuada nas formas a seguir indicadas:
 
@@ -2475,7 +2475,7 @@ dinheiro optar também por compensar o valor a ser restituído com débitos não
 
 Em não se tratando de ICMS a restituição se dá em dinheiro uma vez que não há outros impostos estaduais que adotam o mecanismo de débitos e créditos.
 
-Quando o valor a ser restituído for inferior a 1.000 UFIR vimos que o contribuinte pode se creditar diretamente em sua escrita fiscal de valores de ICMS lançados a maior. Para outras situações há que realizar o requerimento e após a autorização da restituição dada pela DAS ou decisão na esfera administrativa (TATE) ou judicial o contribuinte pode imediatamente se creditar do valor a ser restituído.
+Quando o valor a ser restituído for inferior a 1.000 UFIR verificou-se que o contribuinte pode se creditar diretamente em sua escrita fiscal de valores de ICMS lançados a maior. Para outras situações há que realizar o requerimento e após a autorização da restituição dada pela DAS ou decisão na esfera administrativa (TATE) ou judicial o contribuinte pode imediatamente se creditar do valor a ser restituído.
 
 Mas e se o contribuinte tiver fechado as portas do estabelecimento que pleiteou a restituição? Pode-se fazer requerimento para transferir o valor para outros estabelecimento do mesmo titular ou a sucessores (pessoa jurídica que resultar de fusão, transformação ou incorporação).
 
@@ -2491,7 +2491,7 @@ b) ao sucessor, nas hipóteses do art. 132 do Código Tributário Nacional.
 
 Quando determinado sujeito passivo entra com pedido de restituição de um crédito parcelado em nada afeta as prestações que ainda estão por vir. É necessário aguardar a decisão final do pedido para que, aí sim, afete tanto as prestações vencidas quanto as que estão por vencer com possível compensação de créditos.
 
-Também é preciso ficar atento ao fato de que se o pedido de restituição for indeferido o sujeito passivo perde o direito das reduções de multas conforme vimos no anexo 2.
+Também é preciso ficar atento ao fato de que se o pedido de restituição for indeferido o sujeito passivo perde o direito das reduções de multas conforme examinado no anexo 2.
 
 Art. 42. § 3º O pedido de restituição de que trata o parágrafo anterior não tem efeito suspensivo relativamente ao pagamento das prestações vincendas do crédito tributário parcelado.
 
@@ -2519,7 +2519,7 @@ definitivamente o direito do contribuinte à restituição.
 
 Caso o contribuinte tenha seu pedido de restituição negado na esfera administrativa (mesmo após impugnar via TATE) pode-se ingressar com ação anulatória. Respeitando o princípio da segurança jurídica o sujeito passivo tem o prazo de 2 anos para entrar na justiça tentando derrubar a decisão do Fisco.
 
-Já o parágrafo único trata da contagem de prazo na prescrição intercorrente (dentro do processo) que, assim como o caput, você já deve ter estudado em direito tributário no art. 169 do CTN.
+Já o parágrafo único trata da contagem de prazo na prescrição intercorrente (dentro do processo) que, assim como o caput, já foi estudado em Direito Tributário no art. 169 do CTN.
 
 Art. 53. Prescreve em 02 (dois) anos a ação anulatória da decisão administrativa que denegar a restituição.
 
@@ -2537,17 +2537,17 @@ fundamentada em laudo técnico que instruirá o processo, podendo o Poder Execut
 
 § 3º Aplica-se, no que couber, aos pedidos de revisão de reavaliação, o disposto nesta lei.
 
-Na aula sobre ICD vimos que a avaliação de bens pode se dar judicialmente, administrativamente ou por declaração do próprio contribuinte. Quando se der administrativamente pode-se solicitar segunda avaliação dentro do prazo de recolhimento do imposto se não houver concordância com a primeira. Caso o contribuinte ainda não concordar pode contestar com laudo técnico dirigido ao diretor da respectiva unidade da SEFAZ responsável pela referida avaliação, começando a contar o prazo de defesa somente a partir da data da ciência do despacho que denegar o pedido da segunda avaliação.
+Na aula sobre ICD, verificou-se que a avaliação de bens pode se dar judicialmente, administrativamente ou por declaração do próprio contribuinte. Quando se der administrativamente pode-se solicitar segunda avaliação dentro do prazo de recolhimento do imposto se não houver concordância com a primeira. Caso o contribuinte ainda não concordar pode contestar com laudo técnico dirigido ao diretor da respectiva unidade da SEFAZ responsável pela referida avaliação, começando a contar o prazo de defesa somente a partir da data da ciência do despacho que denegar o pedido da segunda avaliação.
 
-Atente para a possibilidade de depósito do valor contestado, assegurando o contribuinte o direito a juros e correção caso lhe seja restituído.
+Deve-se atentar para a possibilidade de depósito do valor contestado, assegurando o contribuinte o direito a juros e correção caso lhe seja restituído.
 
 ### 3.3. DA CONSULTA
 
-Entraremos agora em um importantíssimo instituto utilizado para esclarecimento sobre a interpretação e aplicação da legislação tributária: a consulta.
+Examina-se, agora, um importante instituto utilizado para esclarecimento sobre a interpretação e aplicação da legislação tributária: a consulta.
 
-O direito posto tem por base um plano textual de comandos que deve ser interpretado por seus operadores. Nessa interpretação é muito comum que o contribuinte tenha dúvidas de como agir diante de um fato concreto e para isso se vale da consulta. Além do sujeito passivo as entidades representativas de categorias econômicas ou profissionais também podem realizar consultas de interesse geral da categoria que legalmente represente. Veja o que diz a legislação:
+O direito posto tem por base um plano textual de comandos que deve ser interpretado por seus operadores. Nessa interpretação é muito comum que o contribuinte tenha dúvidas de como agir diante de um fato concreto e para isso se vale da consulta. Além do sujeito passivo as entidades representativas de categorias econômicas ou profissionais também podem realizar consultas de interesse geral da categoria que legalmente represente. A legislação dispõe:
 
-Vamos ver os demais dispositivos sobre a consulta?
+A seguir, examinam-se os demais dispositivos sobre a consulta.
 
 Em regra cada consulta deve se referir a apenas um assunto, uma matérias. Digo em regra pois existem casos em que uma matéria leva a outra e, sendo assim (conexas), admite-se que em uma mesma consulta
 
@@ -2573,17 +2573,17 @@ Art. 59. A consulta será respondida no prazo de 60 (sessenta) dias, contados da
 
 Parágrafo único. Para os efeitos desta Lei, a consulta somente será considerada como tal a partir da data da publicação do extrato da decisão contendo o respectivo acolhimento, que deverá ocorrer no prazo de 3 (três) dias úteis contados da data da mencionada decisão.
 
-As consultas não podem “encher linguiça”. Devem ser feitas de maneira clara, completa, exata e sucinta. O consulente pode até indicar qual a sua interpretação dos dispositivos. Seria algo como: “olha, Fisco, sobre o art. X nesse caso concreto eu penso desta forma. É isso mesmo?”
+As consultas não podem conter conteúdo desnecessário. Devem ser feitas de maneira clara, completa, exata e sucinta. O consulente pode até indicar qual a sua interpretação dos dispositivos. Seria algo como: “Sobre o art. X, neste caso concreto, a interpretação é esta. Está correto?”
 
 Se a consulta não obedecer os critério estabelecidos ou tiver o claro condão de retardar o cumprimento da obrigação tributária acessória será liminarmente arquivada sem ter seu mérito julgado.
 
 Em que pese competir ao TATE o julgamento das consultas, elas podem ser protocoladas em qualquer repartição fiscal.
 
-Ao chegar ao TATE a consulta, é distribuída a um relator e este deve levar à primeira sessão do Pleno para que decida-se sobre o acolhimento ou não da consulta mesmo que não esteja na pauta! Após a distribuição ao relator o TATE possui 60 dias para responder a consulta, que somente passa a produzir seus efeitos (que veremos no próximo tópico) a partir da data da publicação do extrato da decisão contendo o acolhimento, que deverá ocorrer no prazo de 3 dias úteis contados da decisão.
+Ao chegar ao TATE a consulta, é distribuída a um relator e este deve levar à primeira sessão do Pleno para que decida-se sobre o acolhimento ou não da consulta mesmo que não esteja na pauta! Após a distribuição ao relator o TATE possui 60 dias para responder a consulta, que somente passa a produzir seus efeitos (que será examinado no próximo tópico) a partir da data da publicação do extrato da decisão contendo o acolhimento, que deverá ocorrer no prazo de 3 dias úteis contados da decisão.
 
 ### 3.3.1. DOS EFEITOS DA CONSULTA
 
-Acabamos de ver que a partir da data da publicação do extrato da decisão contendo o acolhimento da consulta esta passa a produzir seus efeitos. Mas que efeitos são esses?
+Como visto, a partir da data da publicação do extrato da decisão contendo o acolhimento da consulta esta passa a produzir seus efeitos. Mas que efeitos são esses?
 
 Art. 60. Decidindo o Tribunal Pleno pelo acolhimento, nos termos do artigo anterior, a consulta produzirá os seguintes efeitos, a partir da data da protocolização do processo na Secretaria da Fazenda:
 
@@ -2605,9 +2605,9 @@ II - reconhecido definitivamente pelo órgão julgador, será corrigido monetari
 
 O primeiro efeito da consulta é a suspensão do prazo para o recolhimento do imposto em relação ao caso que se pede a interpretação.
 
-Perceba que não suspende o prazo de todos os impostos devidos mas somente dos que se relacionam com a consulta.
+Observe que não suspende o prazo de todos os impostos devidos mas somente dos que se relacionam com a consulta.
 
-O segundo é a impossibilidade de o consulente sofrer qualquer procedimento fiscal relativo à matéria consultada. Repito: em relação à matéria consultada! Isso não significa que a consulente não possa sofrer nenhum tipo de ação fiscal! Se o examinador perguntar se é vedado todo e qualquer procedimento fiscal no consulente você deve assinalar como falso! O Fisco continua podendo adotar procedimento fiscal contra o consulente mas não pode adotar procedimento fiscal em relação à matéria consultada.
+O segundo é a impossibilidade de o consulente sofrer qualquer procedimento fiscal relativo à matéria consultada. Reitera-se: em relação à matéria consultada. Isso não significa que a consulente não possa sofrer nenhum tipo de ação fiscal. Se o examinador perguntar se é vedado todo e qualquer procedimento fiscal no consulente, deve-se assinalar como falso. O Fisco continua podendo adotar procedimento fiscal contra o consulente mas não pode adotar procedimento fiscal em relação à matéria consultada.
 
 O terceiro efeito refere-se a dúvidas quanto ao aproveitamento de determinado crédito fiscal, que não pode ser aproveitado pela consulente enquanto não houver manifestação nesse sentido. Se já tiver aproveitado deve realizar o estorno. Já se for reconhecido pelo TATE deve ser escriturada com correção.
 
@@ -2627,7 +2627,7 @@ V – alterando a verdade dos fatos;
 
 VI – sobre a constitucionalidade ou a legalidade de normas em vigor.
 
-Os incisos do § 3º trazem situações (bem autoexplicativas) de quando a consulta não será eficaz, não produzindo efeitos. Para resumir tudo isso vamos colocar em um mapa mental?
+Os incisos do § 3º trazem situações (bem autoexplicativas) de quando a consulta não será eficaz, não produzindo efeitos. Para resumir, as hipóteses são consolidadas em um mapa mental.
 
 Em desacordo com a lei
 
@@ -2765,7 +2765,7 @@ VI - conclusão, como resultado do julgamento;
 
 VIII - número, data do acórdão e identificação do órgão julgador.
 
-Os recursos conta decisões das Turmas do TATE bem como nos casos em que for houver reexame necessário (o qual veremos adiante) serão submetidos ao plenário do TATE, que realizarão o julgamento em até 30 dias contados do recebimento do processo.
+Os recursos conta decisões das Turmas do TATE bem como nos casos em que for houver reexame necessário (o qual será examinado adiante) serão submetidos ao plenário do TATE, que realizarão o julgamento em até 30 dias contados do recebimento do processo.
 
 Nos casos em que a defesa possuir mais de um fundamento, a Turma Julgadora pode acolher apenas alguns, situações nas quais o Pleno também deve tomar conhecimento dos fundamentos não aceitos, observando-se que o recurso de apenas parte de decisão implica o
 
@@ -2831,7 +2831,7 @@ Quando não houver interposição de recurso da decisão e nem o pagamento ou se
 
 Por vezes a legislação, nas decisões contrárias ao Fisco, a legislação determina que se proceda um reexame da decisão. Em situações em que toda a decisão seja contrária ao Fisco a própria Turma julgadora tem 2 dias para encaminhar o processo ao Presidente do TATE. Se houver dentro de um processo decisões favoráveis e desfavoráveis ao Fisco, após a cobrança pela repartição competente o processo deve voltar ao TATE para reexame necessário, caso a legislação assim exija.
 
-Por falar em recursos e reexames necessários vamos ver esses institutos de maneira mais detalhada.
+A seguir, esses institutos são examinados de maneira detalhada.
 
 ### 4.1. DO REEXAME NECESSÁRIO E DOS RECURSOS
 
@@ -2877,7 +2877,7 @@ conhecimento da matéria impugnada da decisão contra a qual tenha sido interpos
 
 Tanto o Procurador que trabalha no TATE quanto o próprio sujeito passivo podem interpor recurso ordinário a decisões desfavoráveis, respectivamente, à Fazenda e ao sujeito passivo.
 
-Apesar de o reexame necessário só ocorrer em determinadas situações as quais veremos adiante, nos casos em que esse não for obrigatório pode o Procurador, mesmo assim, interpor recurso de decisão contrária à Fazenda.
+Apesar de o reexame necessário só ocorrer em determinadas situações as quais serão examinadas adiante, nos casos em que esse não for obrigatório pode o Procurador, mesmo assim, interpor recurso de decisão contrária à Fazenda.
 
 As multas regulamentares decorrentes de obrigações acessórias são de responsabilidade (cabendo delegação) do gerente responsável (i) pela ação fiscal no estabelecimento do contribuinte, (ii) pela ação fiscal no trânsito e (iii) pela gestão da antecipação tributária e dos sistemas tributárias (DAS). Após a primeira instância nas Turmas do TATE o processo segue em grau de recurso para o Pleno, que decide sobre o conhecimento
 
@@ -2895,13 +2895,13 @@ I - da decisão não-unânime de Turma Julgadora na hipótese em que:
 
 a) seja favorável ao sujeito passivo, quando considerá-lo parcial ou integralmente desobrigado do pagamento de tributo ou de penalidade pecuniária;
 
-Falamos algumas vezes sobre o reexame necessário, instituto que consiste na exigência da lei para dar eficácia a determinadas sentenças.
+Já se falou algumas vezes sobre o reexame necessário, instituto que consiste na exigência da lei para dar eficácia a determinadas sentenças.
 
 Trata-se da necessidade de que determinadas sentenças sejam
 
 confirmadas pelo Tribunal ainda que não tenha havido nenhum recurso interposto pelas partes.
 
-Nem sempre há a obrigatoriedade de reexame necessário quando da sentença desfavorável ao Fisco. Vejamos então os casos em que a lei exige o reexame necessário, lembrando sempre que ele pode abranger tanto a decisão por completo (quando for totalmente desfavorável ao Fisco) ou apenas parte dela (quando nem toda a decisão é desfavorável ao Fisco).
+Nem sempre há a obrigatoriedade de reexame necessário quando da sentença desfavorável ao Fisco. A seguir, examinam-se os casos em que a lei exige o reexame necessário, lembrando sempre que ele pode abranger tanto a decisão por completo (quando for totalmente desfavorável ao Fisco) ou apenas parte dela (quando nem toda a decisão é desfavorável ao Fisco).
 
 Pode abranger toda ou parte da decisão
 
@@ -2973,7 +2973,7 @@ A Notificação de Débito é emitida, quando se tratar de ICMS, para os imposto
 
 Para os demais tributos estaduais (IPVA e ICD) qualquer não recolhimento enseja a emissão de ND.
 
-Vamos aos exercícios?
+Passa-se aos exercícios.
 
 Um grande abraço!
 
@@ -2991,7 +2991,7 @@ d) de ofício, por meio de impugnação específica contra o indeferimento de pe
 
 e) voluntariamente, por meio de contestação de reavaliação de bens sujeitos ao Imposto Sobre a Transmissão “Causa Mortis” e Doação de Quaisquer Bens e Direitos.
 
-O PAT pode ser iniciado de ofício, voluntariamente ou por meio de Notificação de Débito ou Notificação de Débito sem penalidades. Vejamos os quadros a respeito do início voluntário ou de ofício.
+O PAT pode ser iniciado de ofício, voluntariamente ou por meio de Notificação de Débito ou Notificação de Débito sem penalidades. A seguir, examinam-se os quadros a respeito do início voluntário ou de ofício.
 
 Impugnação de indeferimento de pedido de restituição
 
@@ -2999,7 +2999,7 @@ Impugnação de indeferimento de pedido de restituição
 
 Contestação de reavaliação de bens sujeitos ao ICD
 
-Vamos agora às alternativas:
+Analisam-se, a seguir, as alternativas:
 
 (a) Falso. O Auto de lançamento instaura o PAT de ofício.
 
@@ -3007,7 +3007,7 @@ Vamos agora às alternativas:
 
 (c) Falso. Consulta também é um ato do sujeito passivo, que instaura o PAT de forma voluntária. Entretanto não cabe consulta sobre direito em tese, ou seja, sobre algo hipotético. A consulta deve ser feita sobre um caso concreto.
 
-(d) Falso. Sempre que estivermos falando de impugnação não se trata de ato de ofício mas sim voluntário.
+(d) Falso. Sempre que se tratar de impugnação, não se cuida de ato de ofício, mas sim de ato voluntário.
 
 ### AI
 
@@ -3139,7 +3139,7 @@ II - recurso previsto no § 11, III, do art. 4º desta Lei.
 
 fundamentado a resposta anteriormente prolatada e produzirá efeitos a partir da vigência da legislação tributária superveniente.
 
-A questão trata da modificação de entendimento dado em consulta. Em resumo temos o seguinte esquema, que é suficiente para matarmos a questão.
+A questão trata da modificação de entendimento dado em consulta. Em resumo, o esquema é o seguinte, suficiente para resolver a questão.
 
 ### Modificação de entendimento
 
@@ -3157,11 +3157,9 @@ A partir de 30 dias da publicação da
 
 Súmula
 
-Perceba que nenhuma modificação passa a produzir efeitos a partir do mês subsequente ou ano subsequente, o que já nos faz eliminar as alternativas (a), (b), (c) e (d).
+Observe que nenhuma modificação passa a produzir efeitos a partir do mês subsequente ou ano subsequente, o que já nos faz eliminar as alternativas (a), (b), (c) e (d).
 
-A única alternativa correta é a letra (e), conforme vemos no esquema
-
-acima.
+A única alternativa correta é a letra (e), conforme se verifica no esquema acima.
 
 Gabarito: Letra E.
 
@@ -3209,7 +3207,7 @@ posteriores à data de sua comunicação ao autuado; excedido esse prazo, a refe
 
 e) o reexame necessário deverá abranger toda a decisão, vedado, em qualquer caso, o reexame parcial.
 
-(a) Correto. Já achamos nossa resposta. Segundo o nosso esquema e o art. 75, II, haverá reexame necessário nos casos de decisão que autorizar a restituição de quantias pagas a título de tributo, multa e seus acessórios (b) Falso. Na verdade os prazos são de 2 e 30 dias e não 10 e 15 conforme informado na questão.
+(a) Correto. Já achamos a resposta. Segundo o o esquema e o art. 75, II, haverá reexame necessário nos casos de decisão que autorizar a restituição de quantias pagas a título de tributo, multa e seus acessórios (b) Falso. Na verdade os prazos são de 2 e 30 dias e não 10 e 15 conforme informado na questão.
 
 (c) Falso. Para os casos de decisão favorável ao sujeito passivo, por considerá-lo parcial ou integralmente desobrigado do pagamento de tributo ou de penalidade pecuniária só será objeto de reexame necessário se a mesma for não unânime. Em caso de unanimidade não há que se falar em reexame necessário.
 
@@ -3425,11 +3423,11 @@ e) intimação escrita ou verbal para o intimado apresentar livros fiscais, come
 
 ### 1 – INTRODUÇÃO
 
-Olá, pessoal! Tudo beleza? Vamos à nossa segunda aula sobre o Processo Administrativo Tributário (PAT) no Estado de Pernambuco, ainda com base na lei 10.654/91 que trata do assunto.
+Esta é a segunda aula sobre o Processo Administrativo Tributário (PAT) no Estado de Pernambuco, ainda com base na Lei 10.654/91.
 
-Na presente aula, veremos dispositivos que considero menos relevantes, em geral, do que os que foram estudados na aula anterior. Mesmo assim, como teremos uma quantidade considerável de questões sobre a nossa disciplina, recomendo que estejam atentos ao conteúdo da aula, a fim de que não percam um ponto precioso no dia da prova.
+Na presente aula, serão examinados dispositivos menos relevantes, em geral, do que os estudados na aula anterior. Ainda assim, como há quantidade considerável de questões sobre a disciplina, recomenda-se atenção ao conteúdo, para que não se perca ponto na prova.
 
-Vamos com tudo !
+Passa-se às disposições gerais.
 
 ### 2 – DISPOSIÇÕES GERAIS
 
@@ -3445,7 +3443,7 @@ há exigências formais no processo administrativo, como há no processo judicia
 
 - Verdade material: a administração não pode exigir que determinada afirmação sobre um
 
-fato só se considera provada através de um meio de prova, se através de outros meios é possível chegar á certeza de que aquele mesmo fato ocorreu. Ou seja, podem ser usados todos os meios lícitos para comprovar determinado fato. A busca da verdade material (= verdade dos fatos) é o norte central do processo administrativo. Portanto, o fiscal não pode, ao visitar o estabelecimento para entregar uma intimação pessoal, “pegar escondido” o HD externo, conectado ao PC, que contém o movimento do “caixa 2” do sujeito passivo. Ele tem que dar ciência ao sujeito passivo de que está levando/apreendendo o equipamento.
+fato só se considera provada através de um meio de prova, se através de outros meios é possível chegar á certeza de que aquele mesmo fato ocorreu. Ou seja, podem ser usados todos os meios lícitos para comprovar determinado fato. A busca da verdade material (= verdade dos fatos) é o norte central do processo administrativo. Portanto, o fiscal não pode, ao visitar o estabelecimento para entregar uma intimação pessoal, apreender, sem ciência do sujeito passivo, o HD externo conectado ao computador que contém os valores não escriturados do sujeito passivo. Deve ser dada ciência ao sujeito passivo de que o equipamento está sendo levado ou apreendido.
 
 O art. 4º tem relação com outro princípio que rege o PAT: o do livre convencimento do julgador (ou da não submissão do órgão julgador ao poder hierárquico). Os agentes fiscais, quando no exercício de sua atividade típica, ou seja, administrativa, estão vinculados à estrutura hierárquica.
 
@@ -3453,7 +3451,7 @@ Contudo, ao exercerem julgamento em instância administrativa, não podem estar 
 
 Basicamente, eles não são obrigados a proferir uma decisão pró-Fisco (senão, nem haveria razão de existir um órgão de julgamento administrativo).
 
-Na sequência, a nossa lei fala sobre “perícias” e “diligências” (que podem ser determinadas com base em pedido da parte, ou de ofício, pela autoridade julgadora). Primeiramente, vale destacar que, tanto a diligência, quanto a perícia, são realizadas para esclarecer algo não muito claro no processo (na visão do julgador). Justamente por esse motivo, quando o julgador entender não ser necessária a realização de perícia ou de diligência, ele poderá rejeitar – de forma fundamentada – o pedido feito pela parte.
+Na sequência, a lei dispõe sobre “perícias” e “diligências” (que podem ser determinadas com base em pedido da parte, ou de ofício, pela autoridade julgadora). Primeiramente, vale destacar que, tanto a diligência, quanto a perícia, são realizadas para esclarecer algo não muito claro no processo (na visão do julgador). Justamente por esse motivo, quando o julgador entender não ser necessária a realização de perícia ou de diligência, ele poderá rejeitar – de forma fundamentada – o pedido feito pela parte.
 
 Por exemplo: quando o julgador não consegue fazer a relação entre as provas apresentadas e o relato feito pelo fiscal, por ocasião do lançamento, ele pode determinar diligência para que seja esclarecida essa dúvida.
 
@@ -3461,9 +3459,9 @@ A principal diferença entre a perícia e a diligência é que a primeira requer
 
 Art. 4º, § 10. A autoridade julgadora não deixará de aplicar ato normativo, ainda que sob alegação de ilegalidade ou inconstitucionalidade, salvo quando houver decisão do Plenário do Supremo Tribunal Federal-STF, em sede de recurso extraordinário com repercussão geral ou em controle concentrado de constitucionalidade, ouvida a Procuradoria Geral do Estado. § 11. Contra a decisão de Turma Julgadora que não observar o disposto no § 10, caberá recurso especial dirigido ao Pleno do TATE, que implicará a análise de todas as questões dirimidas na decisão recorrida.
 
-Não custa dar uma revisada nesses dispositivos, que vimos na aula anterior.
+É válido rever esses dispositivos, que foram examinados na aula anterior.
 
-O parágrafo 10 fala que não é dado ao julgador administrativo deixar de aplicar ato normativo por entendê-lo ilegal ou inconstitucional (quem decide isso é o Judiciário). Todavia, no próprio dispositivo há uma ressalva que permite que o julgador deixe de aplicar ato normativo, após ouvida a PGE, quando houver prévia decisão do Plenário do STF, (i) em sede de recurso extraordinário com repercussão geral ou (ii) em controle concentrado de constitucionalidade (ADI e ADC, por exemplo).
+O parágrafo 10 dispõe que não é dado ao julgador administrativo deixar de aplicar ato normativo por entendê-lo ilegal ou inconstitucional (quem decide isso é o Judiciário). Todavia, no próprio dispositivo há uma ressalva que permite que o julgador deixe de aplicar ato normativo, após ouvida a PGE, quando houver prévia decisão do Plenário do STF, (i) em sede de recurso extraordinário com repercussão geral ou (ii) em controle concentrado de constitucionalidade (ADI e ADC, por exemplo).
 
 Nesse caso, quando (i) o julgador afastar a aplicação de ato normativo por inconstitucionalidade/ilegalidade sem decisão anterior do pleno do STF em RE-RG ou controle concentrado de constitucionalidade ou quando (ii) não afastar a aplicação de ato normativo por
 
@@ -3471,7 +3469,7 @@ inconstitucionalidade/ilegalidade havendo decisão anterior do pleno do STF em R
 
 Art. 5º O julgamento proferido por qualquer instância julgadora produzirá efeitos jurídicos a partir da data de sua publicação no Diário Oficial do Estado, observado o disposto no artigo 63. § 1º Enquanto não interposto o reexame necessário de que trata o art. 75, a decisão não produzirá efeitos jurídicos. § 2º Os efeitos jurídicos de que trata este artigo ficarão suspensos com a interposição de recurso no prazo legal.
 
-Esse dispositivo também tem relação com outro que vimos na aula anterior. Vejamos:
+Esse dispositivo também tem relação com outro examinado na aula anterior. A seguir, examina-se:
 
 Art. 76. O reexame necessário será ordenado na decisão de primeira instância ou de Turma Julgadora, mediante expressa declaração no ato em que for proferida. II – (...)
 
@@ -3489,7 +3487,7 @@ II - nos casos de processo voluntário, mediante autuação dos documentos refer
 
 Poucos destaques a serem feitos nessa parte.
 
-Os processos físicos dever ser devidamente numerados e rubricados. Isso serve para garantir que não foi subtraído ou incluído, indevidamente, algum documento. Além disso, eles serão divididos em volumes de 200 folhas. Isso serve para evitar aquele processo gigante, pesado, que mal dá para “furar” e colocar algo para prender as folhas. Todavia, o parágrafo 6º prevê como exceção a essa regra, a possibilidade de retirada de documentos dos autos, por meio do desentranhamento, caso ela seja legalmente justificada e feita por autoridade competente. Atenção: não há exceção quanto à inclusão de documentos intercalados, “a posteriori”. Se for incluir algum documento, a referida inclusão deverá ser feita ao final dos autos, dando sequência na numeração.
+Os processos físicos dever ser devidamente numerados e rubricados. Isso serve para garantir que não foi subtraído ou incluído, indevidamente, algum documento. Além disso, eles serão divididos em volumes de 200 folhas. Isso serve para evitar processo volumoso e pesado, de difícil manuseio. Todavia, o parágrafo 6º prevê como exceção a essa regra, a possibilidade de retirada de documentos dos autos, por meio do desentranhamento, caso ela seja legalmente justificada e feita por autoridade competente. Atenção: não há exceção quanto à inclusão de documentos intercalados, “a posteriori”. Se for incluir algum documento, a referida inclusão deverá ser feita ao final dos autos, dando sequência na numeração.
 
 O parágrafo 5º é interessante, pois ele fornece o conceito de “embaraço à fiscalização”.
 
@@ -3511,31 +3509,31 @@ Art. 12-A. A formação, a tramitação e o julgamento do processo administrativ
 
 e transmissão de dados da Secretaria da Fazenda, utilizando-se, preferencialmente, a rede mundial de computadores- Internet e o acesso por meio de redes internas e externas. § 1º Para os fins desta Lei, considera-se: I - meio eletrônico: qualquer forma de armazenamento ou tráfego de documentos e arquivos digitais; II - transmissão eletrônica: toda forma de comunicação à distância com a utilização de redes de comunicação; e III - assinatura eletrônica: assinatura digital baseada em certificado digital emitido por autoridade certificadora credenciada, na forma de lei específica. § 2º A Secretaria da Fazenda poderá manter, vinculado à inscrição do estabelecimento, cartão de autógrafo digitalizado, para conferência da legitimidade de petição não assinada eletronicamente. § 3º A exibição e a transmissão de dados e de documentos resultantes das diligências necessárias à instrução do processo poderão ser realizados por meio eletrônico, na forma desta Lei.
 
-Acho válido o aluno memorizar os conceitos de “meio eletrônico”, “transmissão eletrônica” e “assinatura eletrônica”.
+É válido que o aluno memorize os conceitos de “meio eletrônico”, “transmissão eletrônica” e “assinatura eletrônica”.
 
-ð Meio eletrônico: forma de armazenamento ou tráfego de documentos e arquivos digitais.
+- Meio eletrônico: forma de armazenamento ou tráfego de documentos e arquivos digitais.
 
-ð Transmissão eletrônica: forma de comunicação à distância com a utilização de redes de comunicação (preferencialmente a "www").
+- Transmissão eletrônica: forma de comunicação à distância com a utilização de redes de comunicação (preferencialmente a "www").
 
-ð Assinatura eletrônica: possibilita a identificação inequívoca do signatário e utiliza um certificado digital.
+- Assinatura eletrônica: possibilita a identificação inequívoca do signatário e utiliza um certificado digital.
 
 Art. 12-B. Relativamente à prática de atos processuais realizados pelo interessado por meio do sistema referido no art. 12-A, observar-se-á: I - considerar-se-ão efetivados no dia e hora da correspondente transmissão eletrônica; II - serão admitidos mediante uso de assinatura eletrônica, na forma desta Lei; e III - serão consideradas como vista pessoal do interessado, para todos os efeitos legais, as intimações, notificações e remessas que viabilizem o acesso à íntegra do processo correspondente. Art. 12-C. A apresentação e a juntada das impugnações, dos recursos e das petições em geral todos em formato digital, nos autos de processo eletrônico, podem ser feitas diretamente pelos interessados, sem necessidade da intervenção de órgãos da Secretaria da Fazenda, hipótese em que a autuação deverá se dar de forma automática, fornecendo-se o correspondente recibo eletrônico de protocolo.
 
 Parágrafo único. Os órgãos da Secretaria da Fazenda deverão manter equipamentos de digitalização e de acesso à Internet à disposição dos interessados para protocolização eletrônica de peças processuais.
 
-O art. 12-B fala que a comunicação é considerada efetuada no dia e hora de seu envio (= momento da transmissão). Cuidado, uma coisa é o envio da comunicação e outra é a ciência dela (veremos esse prazo quando estudarmos a comunicação dos atos processuais).
+O art. 12-B dispõe que a comunicação é considerada efetuada no dia e hora de seu envio (= momento da transmissão). Atenção: o envio da comunicação é distinto da ciência dela (esse prazo será examinado quando se estudar a comunicação dos atos processuais).
 
 Além disso, é importante saber que a vista processual eletrônica é equiparada à vista pessoal.
 
-Sempre destaco esse ponto, para evitar que vocês associem “transmissão eletrônica” a “e-mail” e pensem em comunicação por via postal.
+Destaca-se este ponto, para evitar que se associe “transmissão eletrônica” a “e-mail” e se pense em comunicação por via postal.
 
-Já o art. 12-C fala que a juntada de documentos/petições pelo sujeito passivo ou seu representante independe de qualquer participação de órgãos da SEAFZ e que estes deverão manter em suas repartições equipamentos que permitam que o sujeito passivo faça a digitalização e o envio de documentos, via internet (para aqueles que não disponham ou que precisem, “de última hora”, providenciar alguma juntada).
+Já o art. 12-C dispõe que a juntada de documentos/petições pelo sujeito passivo ou seu representante independe de qualquer participação de órgãos da SEAFZ e que estes deverão manter em suas repartições equipamentos que permitam que o sujeito passivo faça a digitalização e o envio de documentos, via internet (para aqueles que não disponham ou que precisem, “de última hora”, providenciar alguma juntada).
 
 Art. 12-D. Os documentos produzidos eletronicamente e juntados ao processo eletrônico, com garantia da origem e de seu signatário, serão considerados originais para todos os efeitos legais. § 1º Os extratos digitais e os documentos digitalizados e juntados aos autos pelos órgãos da Secretaria da Fazenda, pelos Órgãos da Justiça e seus auxiliares, pelo Ministério Público e seus auxiliares, pelas Procuradorias das Fazendas Públicas, pelas autoridades policiais, pelas repartições públicas em geral e por advogados públicos e privados têm a mesma força probante dos originais, ressalvada a alegação motivada e fundamentada de adulteração antes ou durante o processo de digitalização. § 2º Relativamente aos originais dos documentos digitalizados a que se refere o § 1º: I - deverão ser preservados pelo seu detentor até a data em que for proferida decisão irrecorrível, podendo ser requerida a sua juntada aos autos pelas partes e pelos órgãos de julgamento, a qualquer tempo; II - na hipótese de inviabilidade técnica da correspondente digitalização, devido ao grande volume ou por motivo de ilegibilidade, deverão ser apresentados ao órgão competente da Secretaria da Fazenda, no prazo de 10 (dez) dias, contados da transmissão de petição eletrônica comunicando o fato, sendo devolvidos à parte apôs decisão irrecorrível; e III - quando se tratar cópia digital de documento relevante à instrução do processo, o órgão julgador poderá determinar o respectivo depósito em órgão da Secretaria da Fazenda.
 
 § 3º Os documentos digitalizados juntados em processo eletrônico somente estarão disponíveis para acesso por meio da Internet aos interessados.
 
-O art. 12-D fala que todos os documentos que foram produzidos de maneira eletrônica e juntados aos processos eletrônicos, na forma da lei, são considerados como se originais fossem. Em se tratando de impossibilidade de digitalização de documentos, em razão do grande volume de documentos ou por motivo de ilegibilidade (sabe aquele seu extrato bancário que ficou guardado 5 anos na carteira ?), deve-se comunicar o fato na própria petição eletrônica e entregar em os referidos documentos fisicamente à SEFAZ no prazo de 10 dias.
+O art. 12-D dispõe que todos os documentos que foram produzidos de maneira eletrônica e juntados aos processos eletrônicos, na forma da lei, são considerados como se originais fossem. Em se tratando de impossibilidade de digitalização de documentos, em razão do grande volume de documentos ou por motivo de ilegibilidade (como um extrato bancário guardado por cinco anos), deve-se comunicar o fato na própria petição eletrônica e entregar em os referidos documentos fisicamente à SEFAZ no prazo de 10 dias.
 
 Os documentos que forem digitalizados somente estarão disponíveis para os interessados, ou seja, para as partes do processo.
 
@@ -3543,7 +3541,7 @@ Art. 12-E. A conservação dos autos do processo poderá ser efetuada total ou p
 
 Parágrafo único. O acesso aos dados e documentos de que trata este artigo dar-se-á por qualquer meio tecnológico disponível, preferencialmente o de menor custo, considerada sua eficiência. Art. 12-G. Os processos físicos em tramitação ou já encerrados, a critério do Poder Executivo, poderão ser digitalizados para armazenamento no sistema referido no art. 12-A. Art. 12-H. O sujeito passivo poderá utilizar funcionalidade própria do sistema referido no art. 12-A para outorgar procuração eletrônica ao seu representante, conferindo-lhe poderes para a prática de atos no processo eletrônico. § 1º A pessoa física ou empresa individual sem advogado constituído nos autos poderá constituir procurador, mediante instrumento impresso em meio físico. § 2º Na hipótese do § 1º, quando da prática do primeiro ato processual como representante do sujeito passivo, o procurador deverá apresentar o instrumento de procuração à repartição competente da Secretária da Fazenda para a correspondente digitalização e inserção no sistema mencionado.
 
-A parte final fala de algumas formalidades sobre a conservação dos processos, mas nada que seja relevante ou que mereça maior explicação.
+A parte final trata de algumas formalidades sobre a conservação dos processos, mas nada que seja relevante ou que mereça maior explicação.
 
 ### 4 – DOS PRAZOS. DAS NULIDADES.
 
@@ -3561,27 +3559,27 @@ d) outras hipóteses e atos para os quais não houver previsão de prazo especí
 
 Parágrafo único. O termo inicial para contagem do prazo previsto no inciso I será a data da ciência, nos termos do art. 19
 
-O art. 13 traz a tradicional regra sobre a contagem de prazos no direito tributário. Vejamos o disposto no art. 210 do CTN, a saber:
+O art. 13 traz a tradicional regra sobre a contagem de prazos no direito tributário. A seguir, examina-se o disposto no art. 210 do CTN, a saber:
 
 Art. 210. Os prazos fixados nesta Lei ou legislação tributária serão contínuos, excluindo-se na sua contagem o dia de início e incluindo-se o de vencimento.
 
 Parágrafo único. Os prazos só se iniciam ou vencem em dia de expediente normal na repartição em que corra o processo ou deva ser praticado o ato.
 
-A regra é simples: suponhamos que o sujeito passivo tenha 30 dias para apresentar sua defesa contra um auto de infração, acerca do qual ele foi notificado no dia 23/11/20 (segunda-feira). Logo, o prazo de 30 dias teria a sua contagem iniciada a partir do dia 24/11/20 (terça-feira) e findaria no dia 23/12/20, uma quarta-feira.
+A regra é simples: suponha-se que o sujeito passivo tenha 30 dias para apresentar sua defesa contra um auto de infração, acerca do qual ele foi notificado no dia 23/11/20 (segunda-feira). Logo, o prazo de 30 dias teria a sua contagem iniciada a partir do dia 24/11/20 (terça-feira) e findaria no dia 23/12/20, uma quarta-feira.
 
-E reparem que os prazos só́ se iniciam e vencem em dias de expediente normal na repartição em que se deva praticar o ato. Logo, os referidos prazos nunca se iniciarão ou vencerão em: (i) finais de semana; (ii) feriados nacionais; (iii) feriados regionais (estaduais ou municipais) que afetem o funcionamento normal da repartição; (iv) dias de “meio-expediente” na repartição (por exemplo:
+E observe-se que os prazos só́ se iniciam e vencem em dias de expediente normal na repartição em que se deva praticar o ato. Logo, os referidos prazos nunca se iniciarão ou vencerão em: (i) finais de semana; (ii) feriados nacionais; (iii) feriados regionais (estaduais ou municipais) que afetem o funcionamento normal da repartição; (iv) dias de “meio-expediente” na repartição (por exemplo:
 
 quarta-feira de cinzas, em várias repartições) e (v) demais dias em que, por algum motivo, a repartição não funcione no seu horário normal (como ocorrerá nos dias de jogo do Brasil em Copa do Mundo, nas diversas repartições).
 
-É tipo o seu cartão de crédito... Quando o vencimento cai num domingo, o que acontece ? Ele, automaticamente, passa para a segunda-feira.
+A situação é semelhante à do vencimento de um cartão de crédito: quando o vencimento recai em domingo, ele é automaticamente prorrogado para a segunda-feira.
 
-Já sabemos que a comunicação é considerada efetuada no dia e hora de seu envio. O parágrafo 2º do art. 13 deixa claro que o sujeito passivo poderá praticar atos eletrônicos até o final do dia, ou
+Já se sabe que a comunicação é considerada efetuada no dia e hora de seu envio. O parágrafo 2º do art. 13 deixa claro que o sujeito passivo poderá praticar atos eletrônicos até o final do dia, ou
 
 seja, até às 24h. Dentro desse prazo o ato será considerado tempestivo, não tendo que se falar em “horário de funcionamento da repartição” ou algo parecido.
 
 Por fim, havendo algum problema técnico no sistema de acesso ao PAF-e, o prazo fica automaticamente prorrogado para o primeiro dia útil seguinte ao da resolução do problema.
 
-Exemplo) Suponhamos que o contribuinte tenha até uma sexta-feira para apresentar sua defesa junto ao PAF-e. Todavia, o sistema sai do ar na quinta e só retorna ao pleno funcionamento no sábado. Nesse caso, o sujeito passivo terá até segunda-feira (1º dia útil seguinte ao dia em que o problema foi solucionado) para apresentar a referida defesa.
+Exemplo) Suponha-se que o contribuinte tenha até uma sexta-feira para apresentar sua defesa junto ao PAF-e. Todavia, o sistema sai do ar na quinta e só retorna ao pleno funcionamento no sábado. Nesse caso, o sujeito passivo terá até segunda-feira (1º dia útil seguinte ao dia em que o problema foi solucionado) para apresentar a referida defesa.
 
 Já o art. 14 traz alguns prazos para serem decorados. Vou deixar, abaixo, um quadro com com
 
@@ -3613,21 +3611,19 @@ o Elemento cerceador do direito de defesa (que constitui situação de nulidade,
 
 A prorrogação poderá ser concedida por uma única vez, pelo mesmo prazo, desde que o interessado a requeira antes de expirado o prazo original. Por exemplo) O sujeito passivo tem o prazo de 30 dias para apresentar sua defesa. Ele prepara sua petição, separa os documentos a serem apresentados e deixa tudo salvo no seu pc. No 28º dia de prazo, a sua residência sofre um incêndio
 
-e ele perde seu computador nas chamas. Nesse caso, desde que o faça até o 30º dia, ele poderá requerer à autoridade julgadora a prorrogação do prazo por motivo de caso fortuito. Agora, se ele ficar “se remoendo” pelo incêndio e deixar para requerer a prorrogação depois do 30º, aí já era.
+e ele perde seu computador nas chamas. Nesse caso, desde que o faça até o 30º dia, ele poderá requerer à autoridade julgadora a prorrogação do prazo por motivo de caso fortuito. Caso o contribuinte deixe para requerer a prorrogação após o 30º dia, o prazo estará esgotado.
 
-Caramba, mas não seria pouco tempo, já que o incêndio ocorreu quase no fim do prazo ? Sim.
+O prazo é reduzido, pois o incêndio ocorreu quase no fim do prazo. Além disso, o contribuinte poderá ter de registrar boletim de ocorrência. Nesse caso, em vez de solicitar a prorrogação, o ideal é que ele peça a reabertura do prazo. Esta pode ser requerida dentro de 8 dias, contados a partir da cessação da causa que tenha motivado o pedido.
 
-Até porque ele poderá ter que registrar um B.O. Nesse caso, em vez de solicitar a prorrogação, o ideal é que ele peça a reabertura do prazo. Esta pode ser requerida dentro de 8 dias, contados a partir da cessação da causa que tenha motivado o pedido.
+O art. 16 dispõe que a inobservância dos prazos processuais não acarreta a nulidade do PAT (mas, naturalmente, o servidor que tiver dado causa ao atraso poderá ser responsabilidade administrativamente pelo seu atraso).
 
-O art. 16 fala que a inobservância dos prazos processuais não acarreta a nulidade do PAT (mas, naturalmente, o servidor que tiver dado causa ao atraso poderá ser responsabilidade administrativamente pelo seu atraso).
-
-Por fim, temos no art. 18 o prazo de 3 dias para a lavratura de acórdão após julgamento do processo pelo TATE e, após, o mesmo prazo para que o acórdão seja enviado para publicação no DOE.
+Por fim, o art. 18 estabelece o prazo de 3 dias para a lavratura de acórdão após julgamento do processo pelo TATE e, após, o mesmo prazo para que o acórdão seja enviado para publicação no DOE.
 
 Art. 22. São nulos os atos, termos, despachos e decisões lavrados ou proferidos por pessoa incompetente ou com preterição do direito de defesa ou, ainda, quando praticados em desobediência a dispositivos expressos em lei. § 1º A nulidade de que trata o "caput" somente prejudica os atos, termos, despachos e decisões que diretamente dependam ou sejam conseqüência daqueles anulados. § 2º Na declaração de nulidade, a autoridade julgadora dirá os atos, termos, despachos e decisões alcançados e determinará, sempre que possível, as providências necessárias ao saneamento e regular instrução do processo. § 3º A nulidade constitui matéria preliminar ao mérito e deverá ser apreciada de ofício ou a requerimento da parte interessada. § 4º A autoridade julgadora deverá votar, no mérito, mesmo quando vencida quanto à nulidade argüida. Art. 23. As irregularidades, incorreções e omissões não previstas no artigo anterior não importarão em nulidade e serão sanadas, de ofício ou a requerimento da parte, quando resultarem em prejuízo para o sujeito passivo, salvo se este lhes houver dado causa ou quando não influírem no julgamento do processo.
 
-Sobre as nulidades, nada de novo, mas acho válido revermos alguns pontos explicados na primeira aula sobre a lei do PAT.
+Sobre as nulidades, não há novidade, mas é válido rever alguns pontos explicados na primeira aula sobre a lei do PAT.
 
-O art. 46 fala sobre situações que ensejam a nulidade ABSOLUTA dos atos praticados a) Com vício de competência.
+O art. 46 dispõe sobre situações que ensejam a nulidade ABSOLUTA dos atos praticados a) Com vício de competência.
 
 b) Com preterição do direito de defesa (por exemplo: uma decisão não fundamentada ou um auto que tenha sido lavrado e não tenha sido dada ciência ao sujeito passivo. É óbvio, pois está sendo violado um dos princípios que regem qualquer PAT: o da ampla defesa).
 
@@ -3639,13 +3635,13 @@ Outros pontos sobre as nulidades:
 
 do ato nulo.
 
-2) Nenhum ato será declarado nulo se tal declaração não causa prejuízo a ninguém. Nesse caso “segue o baile”. Afinal, o importante é a verdade material, lembrem-se disso. Como não há prejuízo a ninguém, não há razão para declarar a nulidade do ato. Basta que seja sanada a irregularidade ou omissão.
+2) Nenhum ato será declarado nulo se tal declaração não causa prejuízo a ninguém. Nesse caso, o processo prossegue. Afinal, o importante é a verdade material, isso deve ser lembrado. Como não há prejuízo a ninguém, não há razão para declarar a nulidade do ato. Basta que seja sanada a irregularidade ou omissão.
 
 3) A parte que tiver contribuído para a incorreção/omissão não poderá alegá-la em seu
 
 proveito.
 
-Imaginem, por exemplo, que houve um erro de grafia na indicação do nome do sujeito passivo.
+Considere-se, por exemplo, que houve um erro de grafia na indicação do nome do sujeito passivo.
 
 Todos os dados do processo não deixam dúvida de que foi ele o autuado. Mas o fiscal “deu mole” e escreveu o nome de outro sujeito passivo (mas usou o CNPJ correto). Nesse caso, não há que se falar em nulidade. Esse erro será sanado e o processo seguirá seu trâmite normalmente.
 
@@ -3665,9 +3661,9 @@ Art. 21. As intimações, para efeito da perícia de que trata o § 3º, do arti
 
 processual deverá ser realizado por outro meio que atinja a sua finalidade, conforme determinado pela Corregedoria do TATE; e V - quando procedidas na forma deste artigo, serão consideradas pessoais para todos os efeitos legais. Art. 21-C. Todas as comunicações oficiais, relativas ao processo administrativo-tributário, que transitem entre órgãos da Secretaria da Fazenda, serão feitas, preferencialmente, por meio eletrônico.
 
-O presente capítulo fala das intimações no âmbito do PAT.
+O presente capítulo dispõe sobre as intimações no âmbito do PAT.
 
-O art. 19 fala das intimações “modo geral”, o art. 20 fala das intimações sobre decisões proferidas pelos órgãos de julgamento, o art. 21 fala sobre a intimação feita à parte interessada no caso de perícia (para que ela formule quesitos e, caso queira, apresente assistente técnico) e os arts.
+O art. 19 dispõe sobre as intimações “modo geral”, o art. 20 dispõe sobre as intimações sobre decisões proferidas pelos órgãos de julgamento, o art. 21 dispõe sobre a intimação feita à parte interessada no caso de perícia (para que ela formule quesitos e, caso queira, apresente assistente técnico) e os arts.
 
 21-A, 21-B e 21-C falam das intimações eletrônicas.
 
@@ -3679,27 +3675,27 @@ Vale lembrar que a intimação eletrônica é equiparada à pessoal.
 
 Ainda na intimação eletrônica, considera-se ciente o contribuinte no dia em que ele efetivar a consulta eletrônica ao teor da intimação, certificando-se nos autos a sua realização. Se essa consulta for efetivada em dia não útil, a intimação será considerada como realizada no primeiro dia útil seguinte.
 
-“Ah, e se o contribuinte nunca consultar ?”. Nesse caso, para se prevenir desse “migué”, a nossa lei prevê que a consulta deverá ser feita em até 10 dias, contados da data do envio da intimação, sob pena de considerar-se a intimação automaticamente realizada na data do término desse prazo. É o que conhecemos como ciência tácita ou presumida.
+Caso o contribuinte não consulte, a lei prevê que a consulta deverá ser feita em até 10 dias, contados da data do envio da intimação, sob pena de considerar-se a intimação automaticamente realizada na data do término desse prazo. É o que se denomina ciência tácita ou presumida.
 
 Esta modalidade também é a utilizada, preferencialmente, quando é necessário intimar um sujeito passivo localizado em outro estado da Federação.
 
 2) Intimação pessoal:
 
-Será utilizada pelo servidor responsável pelo procedimento quando não for possível fazer a intimação eletrônica (ou por motivo técnico ou com o intuito de assegurar maior eficácia à ação fiscal), como vimos anteriormente. A sua ciência se dará por meio da aposição do “ciente” do sujeito passivo. Importante saber que esse “ciente” não representa confissão de débito e nem a recusa em dar o “ciente” implica agravamento da penalidade aplicada.
+Será utilizada pelo servidor responsável pelo procedimento quando não for possível fazer a intimação eletrônica (ou por motivo técnico ou com o intuito de assegurar maior eficácia à ação fiscal), como visto anteriormente. A sua ciência se dará por meio da aposição do “ciente” do sujeito passivo. Importante saber que esse “ciente” não representa confissão de débito e nem a recusa em dar o “ciente” implica agravamento da penalidade aplicada.
 
 Detalhe final: apesar de a preferência ser pela intimação eletrônica, a pessoal, quando regular e comprovadamente feita, suprirá qualquer outra.
 
 3) Intimação por via postal:
 
-Será utilizada pelo chefe da repartição fiscal competente pelo procedimento em situações específicas. Vejamos:
+Será utilizada pelo chefe da repartição fiscal competente pelo procedimento em situações específicas. A seguir, examina-se:
 
-Ø Quando não for possível fazer a intimação eletrônica e a pessoal ou;
+- Quando não for possível fazer a intimação eletrônica e a pessoal ou;
 
-Ø Quando o sujeito passivo tiver sua inscrição junto ao CACEPE inapta ou quando tiver formalizado o pedido de baixa (nesse caso, ela deverá ser feita pelo chefe da repartição fazendária competente pelo procedimento) ou;
+- Quando o sujeito passivo tiver sua inscrição junto ao CACEPE inapta ou quando tiver formalizado o pedido de baixa (nesse caso, ela deverá ser feita pelo chefe da repartição fazendária competente pelo procedimento) ou;
 
-Ø Quando se tratar de publicação de decisão proferida pelos órgãos administrativos de julgamento relativamente a sujeito passivo localizado em outro estado da Federação (art. 20, § 1º);
+- Quando se tratar de publicação de decisão proferida pelos órgãos administrativos de julgamento relativamente a sujeito passivo localizado em outro estado da Federação (art. 20, § 1º);
 
-Ø Quando se tratar de determinação de ofício para realização de perícia em que a parte interessada é intimada para formular questões e apresentar assistente técnico (art. 21, caput), exceto quando se tratar de processo eletrônico (será utilizada a intimação eletrônica, se o contribuinte possuir o DT-e) ou se houver dúvida quanto ao recebimento ou for impossível efetivar a intimação por via postal (será utilizada a intimação por edital).
+- Quando se tratar de determinação de ofício para realização de perícia em que a parte interessada é intimada para formular questões e apresentar assistente técnico (art. 21, caput), exceto quando se tratar de processo eletrônico (será utilizada a intimação eletrônica, se o contribuinte possuir o DT-e) ou se houver dúvida quanto ao recebimento ou for impossível efetivar a intimação por via postal (será utilizada a intimação por edital).
 
 A intimação via postal é considerada como efetuada na data que constar do AR. Sendo omitida esta data, a intimação é considerada como efetuada no 8º dia seguinte à data comprovada da postagem.
 
@@ -3707,21 +3703,21 @@ A intimação via postal é considerada como efetuada na data que constar do AR.
 
 É a última modalidade, na ordem de preferência. Ela será utilizada quando:
 
-Ø A intimação postal não puder ser efetivada;
+- A intimação postal não puder ser efetivada;
 
-Ø A intimação pessoal for considerada irregular ou insuficiente a intimação pessoal;
+- A intimação pessoal for considerada irregular ou insuficiente a intimação pessoal;
 
-Ø Se tratar de publicação de decisão proferida pelos órgãos administrativos de julgamento, relativa a sujeito passivo localizado em PE (art. 20);
+- Se tratar de publicação de decisão proferida pelos órgãos administrativos de julgamento, relativa a sujeito passivo localizado em PE (art. 20);
 
-Ø Quando não se exigir forma específica de intimação;
+- Quando não se exigir forma específica de intimação;
 
-Não há um momento expresso para a ciência no caso da intimação por edital. Mesmo assim, creio que podemos considerar o que prevê o art. 68.
+Não há um momento expresso para a ciência no caso da intimação por edital. Mesmo assim, é possível considerar o que prevê o art. 68.
 
 Art. 5º O julgamento proferido por qualquer instância julgadora produzirá efeitos jurídicos a partir da data de sua publicação no Diário Oficial do Estado, observado o disposto no artigo 63. Art. 68. O sujeito passivo ficará intimado da decisão com a sua publicação no Diário Oficial do Estado.
 
-Todavia, não creio que o examinador vá perguntar sobre o assunto. De qualquer forma, recomendo que assim considerem.
+Não é provável que o examinador pergunte sobre o assunto. De qualquer forma, recomenda-se que assim se considere.
 
-Por fim, vejamos um esquema com as modalidades de intimação e o momento em que elas são efetivadas:
+Por fim, examina-se um esquema com as modalidades de intimação e o momento em que elas são efetivadas:
 
 Art. 44. Apresentada, tempestivamente, a defesa, deverá cópia da mesma ser encaminhada para informação fiscal. § 2º A unidade da Secretaria da Fazenda responsável pelo arquivo dos processos fiscais encaminhará cópia da defesa, com comprovação do respectivo recebimento, para o funcionário fiscal autuante ou outro indicado pela autoridade competente como responsável pela informação, que deverá ser prestada no prazo de 15 (quinze) dias, contado do recebimento do mencionado comprovante. § 3º Decorrido o prazo previsto no parágrafo anterior, o processo seguirá seu trâmite normal, ainda que a informação fiscal não tenha sido prestada. § 4º No prazo previsto para a informação fiscal, o funcionário poderá solicitar prorrogação, por idêntico período e uma única vez, à autoridade a que estiver subordinado, nos termos do § 9º do art. 15. § 5º Na hipótese de apresentação de provas e argumentos novos pelo sujeito passivo quando da impugnação, deverá ser encaminhada para nova informação fiscal, antes do julgamento do processo, cópia das razões, observado o disposto nos parágrafos anteriores. § 6º Verificada a intempestividade na apresentação da defesa, o processo será remetido para o CATE, ficando, nesta hipótese, dispensada a informação fiscal prevista neste artigo.
 
@@ -3741,7 +3737,7 @@ Edital data da publicação
 
 § 7º Na hipótese do parágrafo anterior, ocorrendo a concessão de prorrogação ou reabertura de prazo, pela autoridade julgadora, conforme previstas no artigo 15, o processo deverá ser encaminhado para a respectiva informação fiscal.
 
-O que é preciso saber daqui ? Apenas que a informação fiscal – que é a manifestação feita pelo fiscal autuante ou outro indicado pela autoridade competente – deve ser elaborada no prazo de 15 dias. Essa manifestação é tipo uma “tréplica” por parte do Fisco. O autuante faz o auto, o sujeito passivo apresenta a defesa (réplica) e o autuante volta a se manifestar, produzindo a informação fiscal (a tréplica). Depois disso é que o processo vai a julgamento. Se a defesa não for apresentada ?
+A informação relevante é que a informação fiscal – que é a manifestação feita pelo fiscal autuante ou outro indicado pela autoridade competente – deve ser elaborada no prazo de 15 dias. Essa manifestação funciona como uma “tréplica” por parte do Fisco. O autuante faz o auto, o sujeito passivo apresenta a defesa (réplica) e o autuante volta a se manifestar, produzindo a informação fiscal (a tréplica). Depois disso é que o processo vai a julgamento. Se a defesa não for apresentada ?
 
 Naturalmente também não haverá necessidade de produzir a informação fiscal.
 
@@ -3759,9 +3755,7 @@ b) a partir de 1º de maio de 2019, os recursos especiais interpostos na forma p
 
 VII - o reexame necessário das decisões proferidas pelas Turmas Julgadoras, nas hipóteses previstas no art. 75; e VIII - quaisquer incidentes ou requerimentos relativos a matéria de sua competência.
 
-Vimos, na aula anterior, competências do TATE, de forma geral. Agora, veremos de forma
-
-detalhada:
+Como visto na aula anterior, as competências do TATE foram examinadas de forma geral. Agora, examinam-se de forma detalhada:
 
 - julgar recursos ordinários;
 - julgar reexames necessários de decisões proferidas pelos JATTEs;
@@ -3787,9 +3781,9 @@ Competências do Tribunal Pleno
 
 O parágrafo 1º do art. 83 nos explica o que é considerado “conflito de competência”. Ele ocorre quando:
 
-Ø Dois ou mais órgãos julgadores se declararem competentes ou incompetentes para o mesmo feito (ou “todo mundo quer julgar” ou “ninguém quer julgar”);
+- Dois ou mais órgãos julgadores se declararem competentes ou incompetentes para o mesmo feito (ou “todo mundo quer julgar” ou “ninguém quer julgar”);
 
-Ø Entre dois ou mais órgãos julgadores surgir controvérsia acerca da reunião ou separação de processos (um entende que devem ser separados os processos e o outro entende que não).
+- Entre dois ou mais órgãos julgadores surgir controvérsia acerca da reunião ou separação de processos (um entende que devem ser separados os processos e o outro entende que não).
 
 Quem pode suscitar o conflito de competência ? JATTE, Presidente de Turma Julgadora, Procurador do Estado a parte.
 
@@ -3799,7 +3793,7 @@ I - o Presidente do TATE; II - o Procurador do Estado; III - o Presidente de Tur
 
 Parágrafo único. Os pedidos de revisão de que trata este artigo deverão, sob pena de não conhecimento, ser devidamente fundamentados. Art. 85. A matéria jurídica julgada, quando sumulada pelo TATE e devidamente homologada, vinculará os órgãos julgadores administrativos na apreciação de processos semelhantes.
 
-Por fim, temos as súmulas ! Um breve resumo sobre o assunto é mais do que suficiente:
+Por fim, examinam-se as súmulas. Um breve resumo sobre o assunto é mais do que suficiente:
 
 ### Quem pode pedir revisão
 
@@ -3843,7 +3837,7 @@ e) Apenas III.
 
 Comentários:
 
-Vejamos o art. 6º:
+A seguir, examina-se o art. 6º:
 
 “Art. 6º (...)
 
@@ -3853,11 +3847,11 @@ Vejamos o art. 6º:
 
 § 7º No recinto da repartição fazendária onde se encontrar o processo e atendendo a pedido escrito que constará dos autos, a autoridade competente dará vistas à parte interessada ou seu representante legal durante a fluência dos prazos.”
 
-Vamos agora aos itens:
+Passa-se aos itens:
 
 (I) Correto. É o que prevê o parágrafo 5º.
 
-(II) Falso. Pegaram a maldade do item ? Falei pra vocês que, em regra, nada pode ser intercalado “a posterior” e nem retirado do processo. Todavia, há exceção na situação de “retirada”. Se esta for legalmente justificada e feita, mediante lavratura de termo de desentranhamento, por autoridade competente, tudo bem. Mas, em relação à inclusão intercalada, não há exceção.
+(II) Falso. Pegaram a maldade do item ? Como se disse, em regra, nada pode ser intercalado “a posteriori” e nem retirado do processo. Todavia, há exceção na situação de “retirada”. Se esta for legalmente justificada e feita, mediante lavratura de termo de desentranhamento, por autoridade competente, tudo bem. Mas, em relação à inclusão intercalada, não há exceção.
 
 (III) Correto. É o que prevê o parágrafo 7º.
 
@@ -3877,7 +3871,7 @@ e) 15 dias.
 
 Comentários:
 
-O art. 12-D, parágrafo 2º, inciso II, fala num prazo de 10 dias.
+O art. 12-D, § 2º, II, estabelece o prazo de 10 dias.
 
 Gabarito: letra D.
 
@@ -3919,7 +3913,7 @@ Comentários:
 
 (c) Correta. É o que prevê o art. 22, parágrafo 4º.
 
-(e) Errada. O art. 16 fala justamente o contrário:
+(e) Errada. O art. 16 dispõe justamente o contrário:
 
 “Art. 16. A não observância dos prazos legais por servidor fazendário, inclusive os previstos no art.
 
@@ -3941,11 +3935,11 @@ e) A intimação pessoal somente deverá ser feita como última opção, após e
 
 Comentários:
 
-(a) Errada. Na verdade, a intimação por edital considera-se feita quando da sua publicação. Mostrei isso a vocês na aula, ao mencionar o art. 68 da nossa lei.
+(a) Errada. Na verdade, a intimação por edital considera-se feita quando da sua publicação. Isso foi mostrado na aula, ao mencionar o art. 68 da lei.
 
 Art. 68. O sujeito passivo ficará intimado da decisão com a sua publicação no Diário Oficial do Estado.
 
-(b) e (e) Erradas. “Pode ser feita via postal ou pessoalmente”. Isso já está incorreto. Vimos que a intimação pessoal tem uma preferência sobre a posta. Outro erro está em dizer que, na impossibilidade de usar esses meios, a intimação poderá ser feita por edital ou DT-e, alternativamente. Na verdade, a por edital que fica em segundo plano..
+(b) e (e) Erradas. “Pode ser feita via postal ou pessoalmente”. Isso já está incorreto. Verificou-se que a intimação pessoal tem uma preferência sobre a posta. Outro erro está em dizer que, na impossibilidade de usar esses meios, a intimação poderá ser feita por edital ou DT-e, alternativamente. Na verdade, a por edital que fica em segundo plano..
 
 (c) Correta. É o que prevê o art. 20, § 2º.
 
@@ -3967,7 +3961,7 @@ e) de 4/5 de seus membros.
 
 Comentários:
 
-O art. 83, V, fala que o Pleno poderá rever suas súmulas por decisão da maioria absoluta de seus membros Gabarito: letra D.
+O art. 83, V, dispõe que o Pleno poderá rever suas súmulas por decisão da maioria absoluta de seus membros Gabarito: letra D.
 
 07. (Inédita) Caso uma das Turmas Julgadores deixe de aplicar ato normativo, por alegada inconstitucionalidade que tenha sido reconhecida pelo STF em controle incidental de constitucionalidade, é possível afirmar que:
 
@@ -3989,7 +3983,7 @@ Art. 4º, § 10. A autoridade julgadora não deixará de aplicar ato normativo, 
 
 § 11. Contra a decisão de Turma Julgadora que não observar o disposto no § 10, caberá recurso especial dirigido ao Pleno do TATE, que implicará a análise de todas as questões dirimidas na decisão recorrida.
 
-Percebam que, nesse caso, a decisão proferida estará sujeita ao recurso especial, em razão de o reconhecimento de inconstitucionalidade por via incidental não é suficiente para que o órgão de julgamento administrativo deixe de aplicar ato normativo.
+Observe-se que, nesse caso, a decisão proferida estará sujeita ao recurso especial, em razão de o reconhecimento de inconstitucionalidade por via incidental não é suficiente para que o órgão de julgamento administrativo deixe de aplicar ato normativo.
 
 Gabarito: letra C.
 
@@ -4013,9 +4007,7 @@ Art. 13. Os prazos serão contínuos, excluindo-se, em sua contagem, o dia do in
 
 § 1º Os prazos só se iniciam ou se vencem em dia de expediente normal na repartição em que corra o processo ou deva ser praticado o ato.
 
-Percebam que esse dispositivo é semelhante ao que vocês estudaram em Direito Tributário, no art.
-
-210 do CTN.
+Observe-se que esse dispositivo é semelhante ao estudado em Direito Tributário, no art. 210 do CTN.
 
 Gabarito: letra B.
 
@@ -4137,13 +4129,13 @@ e) serão contínuos, incluindo-se na sua contagem o dia de início e o de venci
 
 ### 1 – INTRODUÇÃO
 
-Olá, pessoal! Tudo beleza? Vamos à nossa última aula sobre o Processo Administrativo Tributário (PAT) no Estado de Pernambuco. Agora, nosso estudo terá por base a lei nº 15.683/15 que dispõe sobre a organização e o funcionamento do Contencioso Administrativo-Tributário do Estado (CATE).
+Esta é a última aula sobre o Processo Administrativo Tributário (PAT) no Estado de Pernambuco. O estudo terá por base a Lei nº 15.683/15, que dispõe sobre a organização e o funcionamento do Contencioso Administrativo-Tributário do Estado (CATE).
 
-Na presente aula, não tem muito o que ensinar. Ela se baseia em estruturas orgânicas e competências. Então, é muita decoreba mesmo. O lado bom é que a lei é bem curtinha. Creio que teremos uma única questão na prova sobre a presente lei. No máááximo, duas.
+O conteúdo é eminentemente estrutural e de competências, com necessidade de memorização. A lei é curta. Estima-se uma única questão na prova sobre a presente lei; no máximo, duas.
 
-Veremos, basicamente, esquemas que facilitem a visualização dos dispositivos, pois, como falei, nada demanda raciocínio.
+Serão apresentados, basicamente, esquemas que facilitem a visualização dos dispositivos; o conteúdo é estrutural e não demanda raciocínio.
 
-Vamos com tudo !
+Inicia-se o estudo da estrutura do CATE e do TATE.
 
 ### 2 – ESTRUTURA DO CATE E DO TATE.
 
@@ -4161,9 +4153,7 @@ Art. 5° Os titulares dos cargos efetivos de JATTE são lotados nos órgãos do 
 
 Parágrafo único. A lotação dos titulares do cargo de JATTE no TATE é definitiva e feita pela aplicação sucessiva de cada um dos seguintes critérios: I - maior tempo de exercício na referência; II - maior tempo de exercício no cargo; III - melhor classificação no concurso; IV - maior tempo em cargo efetivo do serviço público estadual; e V - maior idade.
 
-Vamos começar com um esquema sobre a composição do CATE (não vai confundir com o
-
-TATE):
+Apresenta-se, a seguir, um esquema sobre a composição do CATE (a distinguir do TATE):
 
 Requisitos dos integrantes do CATE:
 
@@ -4189,7 +4179,7 @@ Art. 8° O Presidente do TATE será designado pelo Secretário da Fazenda, dentr
 
 Parágrafo único. Em suas ausências e impedimentos, o Presidente da Turma será substituído pelo JATTE integrante da Turma mais antigo no exercício do cargo e, ocorrendo igualdade desta condição, pelo de maior idade.
 
-Agora, passaremos à estrutura do TATE:
+Agora, passa-se à estrutura do TATE:
 
 Membros do
 
@@ -4203,7 +4193,7 @@ Direito
 
 aprovados em concurso público para JATTE
 
-Percebam que a estrutura do tribunal administrativo de PE é diferente do que é visto em outros estados, onde os integrantes da 2ª são compostos por representantes do Fisco e dos contribuintes (a famosa representação paritária). Em PE, na 1ª e na 2ª instância, temos, apenas, julgadores do Fisco. Todos eles foram aprovados em concurso específico para o cargo de JATTE.
+Observe-se que a estrutura do tribunal administrativo de PE é diferente do que é visto em outros estados, onde os integrantes da 2ª são compostos por representantes do Fisco e dos contribuintes (a chamada representação paritária). Em Pernambuco, na 1ª e na 2ª instância, há apenas julgadores do Fisco. Todos eles foram aprovados em concurso específico para o cargo de JATTE.
 
 O Presidente do TATE será um dentre os JATTEs efetivos e estáveis.
 
@@ -4235,9 +4225,9 @@ I - dirigir o CATE, zelando pelo regular desempenho das autoridades e órgãos j
 
 Parágrafo único. O Presidente do Tribunal não integrará Turma Julgadora nem relatará ou revisará processos administrativos-tributários. Art. 10. Ocorrendo a ausência ou impedimento do Presidente, a Presidência do órgão será exercida pelo Julgador Corregedor, de que trata o parágrafo único do art. 17, e estando este também ausente ou impedido, pelo JATTE efetivo lotado há mais tempo no Tribunal e, em igualdade de condições, pelo de maior idade.
 
-Sobre as competências do Presidente do TATE, no esquema abaixo, irei destacar as que considero relevantes.
+No esquema a seguir, destacam-se as competências do Presidente do TATE consideradas relevantes.
 
-No caso de ausência ou impedimento do Presidente do TATE (cuidado, pois já vimos a regrinha para a substituição do Presidente da Turma Julgadora), a função será exercida pelo Julgador Corregedor e caso este também esteja ausente ou impedido, a substituição dar-se-á pelo JATTE efetivo lotado há mais tempo no Tribunal (se houver empate, assuma a função o mais idoso).
+No caso de ausência ou impedimento do Presidente do TATE (atenção, pois já foi examinada a regra para a substituição do Presidente da Turma Julgadora), a função será exercida pelo Julgador Corregedor e caso este também esteja ausente ou impedido, a substituição dar-se-á pelo JATTE efetivo lotado há mais tempo no Tribunal (se houver empate, assuma a função o mais idoso).
 
 Art. 11. Compete ao Tribunal Pleno: I - processar e julgar, em grau de recurso especial, os processos administrativo-tributários julgados pelas Turmas e os que lhe sejam submetidos na forma que dispuser a lei que discipline o processo administrativo-tributário; II - uniformizar a jurisprudência administrativo-tributária, quando ocorrerem divergências na interpretação da legislação entre as Turmas Julgadoras, ou entre essas e o Tribunal
 
@@ -4259,7 +4249,7 @@ Pleno, nos termos em que dispuser a lei que discipline o processo administrativo
 
 § 2° O JATTE lotado definitivamente no TATE poderá propor fundamentadamente ao Tribunal Pleno, como incidente de julgamento, a revisão da jurisprudência sumulada, sobrestando o julgamento do feito.
 
-Já vimos as competências do Pleno na aula anterior.
+As competências do Pleno já foram examinadas na aula anterior.
 
 A proposta de revisão de súmula deve ser aprovada pela maioria absoluta do Pleno, mas pode ser apresentada por qualquer JATTE lotado definitivamente no TATE (não pode ser algum de 1ª instância, portanto).
 
@@ -4310,9 +4300,7 @@ Parágrafo único. O dirigente da Corregedoria Administrativo-Tributária será 
 
 § 3° O Julgador Corregedor será substituído, em suas ausências ou impedimentos pelo JATTE efetivo lotado há mais tempo no Tribunal e, em igualdade de condições, pelo de maior idade, excluído da substituição o Presidente.
 
-Pessoal, sinceramente, daqui para frente, acho muuuuito improvável que tenhamos algo na
-
-prova.
+A probabilidade de cobrança deste ponto na prova é muito baixa.
 
 Os arts. 17 e 18 falam da figura do Julgador Corregedor que será o chefe da Corregedoria Administrativo-Tributária. Ele será escolhido dentre um dos JATTEs lotados no TATE.
 
@@ -4326,9 +4314,9 @@ Art. 19. A representação do Estado será exercida por Procuradores do Estado.
 
 Parágrafo único. A representação do Estado funcionará junto ao CATE, com voz e sem direito a voto, competindo-lhe: I - participar das discussões, nas mesmas condições facultadas aos demais advogados atuantes no CATE, inclusive para fins de realizar sustentação oral, quando do julgamento dos feitos; II - solicitar diligências e perícias; III - oferecer memoriais; IV - solicitar vista dos processos pelo prazo máximo de 30 (trinta) dias; V - propor, ao Tribunal Pleno, a adoção de medidas julgadas necessárias ao bom andamento dos trabalhos; VI - representar ao Julgador Corregedor sobre quaisquer irregularidades encontradas nos processos em curso no CATE; VII - requerer, ao respectivo Presidente, a juntada aos processos de elementos de prova ou a adoção de medidas que objetivem esclarecer o julgamento; e VIII - interpor recursos contra as decisões proferidas por quaisquer dos órgãos julgadores do CATE.
 
-O art. 19 fala dos Procuradores do Estado. Basta saber que eles podem fazer quaaase tudo o que os JATTEs fazem. O que eles não podem fazer ? Votar !
+O art. 19 dispõe sobre os Procuradores do Estado. Eles podem exercer quase todas as atribuições dos JATTEs; não podem, contudo, votar.
 
-Não custa lembrar que eles poderão apresentar recursos ordinário e especial.
+Cabe lembrar que eles poderão apresentar recursos ordinário e especial.
 
 ### 5 – DISPOSIÇÕES FINAIS.
 
@@ -4352,9 +4340,9 @@ Parágrafo único. Os servidores dos órgãos integrantes dos serviços auxiliar
 
 IV - a Assessoria de Apoio será dirigida por um Gerente, portador de diploma de bacharel em direito, e integrada por bacharéis em direito, competindo-lhe assessorar os JATTES em matéria tributária e legislativa, e executar pesquisas e estudos determinados pela Presidência; V - o Núcleo de Distribuição e Estatística será dirigido por um Gerente, competindo-lhe auxiliar o Julgador Corregedor na realização da distribuição dos feitos aos órgãos julgadores da primeira e da segunda instância, bem como elaborar e analisar dados estatísticos pertinentes; e VI - a Divisão de Expediente e Protocolo será dirigida por um Gerente, competindo-lhe manter em ordem os serviços de recebimento e expedição de documentos e controle do prazo de devolução dos processos.
 
-O art. 21 fala dos órgãos responsáveis pelos serviços auxiliares do CATE. São eles:
+O art. 21 dispõe sobre os órgãos responsáveis pelos serviços auxiliares do CATE. São eles:
 
-Com isso, fechamos o PAT.
+Com isso, encerra-se o PAT.
 
 Vinculados à
 
@@ -4392,7 +4380,7 @@ D) TATE, Corregedoria Administrativo-Tributária e 9 JATTEs.
 
 E) TATE, Corregedoria Administrativo-Tributária e 3 JATTEs Comentários:
 
-Vejamos o art. 3º:
+A seguir, examina-se o art. 3º:
 
 “Art. 3° O CATE, com sede na capital do Estado e jurisdição sobre todo o seu território, é integrado pelos seguintes órgãos:
 
@@ -4418,7 +4406,7 @@ E) Tribunal Pleno e 3 Turmas Julgadoras.
 
 Comentários:
 
-O art. 7º responde a nossa questão:
+O art. 7º responde a a questão:
 
 Art. 7° O TATE é composto pelos seguintes órgãos:
 
@@ -4462,7 +4450,7 @@ e) JATTE há mais tempo lotado no TATE.
 
 Comentários:
 
-O art. 13, parágrafo único, fala sobre o assunto:
+O art. 13, parágrafo único, dispõe sobre o assunto:
 
 “Art. 13. Cada Turma Julgadora do TATE é constituída por 3 (três) JATTEs e será presidida por um deles, eleito, anualmente, na primeira sessão de cada exercício, pelo voto secreto da maioria dos membros integrantes da respectiva Turma, competindo-lhe a direção dos trabalhos.
 
@@ -4484,7 +4472,7 @@ e) 2/3 dos seus membros.
 
 Comentários:
 
-Cuidado para não fazer confusão:
+Atenção para não confundir:
 
 “Art. 15. Cada Turma Julgadora reunir-se-á com a presença, no mínimo, de 2/3 (dois terços) dos seus membros, realizando os julgamentos pelo voto da maioria dos presentes.”
 

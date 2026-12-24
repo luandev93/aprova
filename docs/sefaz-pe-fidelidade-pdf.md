@@ -72,6 +72,18 @@ narrativa, reescrever em terceira pessoa; onde for frase técnica, preservar o c
 pode ir no mesmo lote de cada matéria, depois da restauração de estrutura, para não misturar
 mudanças de forma com mudanças de conteúdo.
 
+**Primeiro lote formal — Legislação Tributária I (4 aulas, 36 questões, ~268 mil caracteres):**
+removidos os trechos citados pelo proprietário (`Falaaaa, pessoal! Tudo tranquilo?`,
+`Vamos lá...Hoje vamos estudar`, `Olha que maravilha`, `Vamos com tudo`, `Falaaaaa, galera!
+Prontos para mais uma batalha?`), os `Vamos`/`Vejamos`, a primeira pessoa singular/plural, os
+vocativos, os imperativos diretos, `nossa/nosso`, símbolos de bullet quebrados e gírias
+(`migué`, `linguiça`, `bebe...`, `B.O.`, `Caramba`, etc.). As 15 ocorrências de `pessoal` que
+restaram são técnicas (responsabilidade/intimação/vista pessoal) e ficaram. A fonte e o manifesto
+foram limpos; as 36 questões mantiveram chaves, alternativas e gabaritos, com apenas uma
+explicação ajustada (`Esse é nosso gabarito` → `Esse é o gabarito`). Comentários da fonte que
+não estavam no manifesto também foram formalizados. Legislação Tributária II (14 aulas, ~765 mil
+caracteres) é o próximo lote formal.
+
 ## Ordem de ataque
 
 - **Piloto:** Português — Aula 00 (comparar com o PDF, restaurar tabelas/exemplos, aplicar
@@ -80,6 +92,8 @@ mudanças de forma com mudanças de conteúdo.
   correção de erros de extração, 94 trechos em negrito do PDF, 559 trechos com letras/termos
   coloridos e manifest preservando as 20.021 questões. **Falta:** itálico e limpeza formal.
 - **Fechar Português:** as 15 aulas.
+- **Frente formal:** começou em Legislação Tributária I (4 aulas); segue Legislação Tributária II
+  e depois as demais matérias, em paralelo à restauração de tabelas/ênfase.
 - **Depois, por peso do último edital SEFAZ PE (AFTE 2022):**
   1. Legislação Tributária I e II
   2. Direito Tributário
@@ -154,7 +168,7 @@ juntos e não rodar o gerador sem conferir.
 | Ordem | Matéria | Estado |
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
-| 1 | Legislação Tributária I | pendente |
+| 1 | Legislação Tributária I | teoria formalizada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | pendente |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
