@@ -130,6 +130,11 @@ juntos e não rodar o gerador sem conferir.
   gabarito, 0 alternativas reordenadas; 321 aulas e 20.021 questões regravadas sem mudança de
   chave (dry-run e idempotência verdes).
 - Backup da carga: `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/85dbdab6/antes-200623.dump` (39.356.393 bytes; sha256 `346932d003db…`).
+- Publicação da cor/letras: web `aprova-web-00197-tec` em 100% (renderização de `<span class="pdf-hl">`,
+  `pdf-hl-red`, `<em>` e CSS de impressão preservando as cores); carga colorida concluída com backup
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/f2e940b4/antes-213810.dump`
+  (39.439.513 bytes; sha256 `4a7cbffa6753…`). A carga terminou com 321 aulas e 20.021 questões
+  atualizadas, 0 criadas, 0 arquivadas e 0 trocas de gabarito; a segunda passada não mudou nada.
 - Testes: leitor 20 cenários, impressão 12, seções 18, tópicos 13; Chromium real confirmou
   16 tabelas no papel e rolagem/estrutura na tela. O renderizador real da Aula 00 foi exercitado
   com o conteúdo final: 559 `<span>` coloridos, 0 marcações literais e nenhum cruzamento de tags.
