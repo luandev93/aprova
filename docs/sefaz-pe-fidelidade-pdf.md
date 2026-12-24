@@ -90,6 +90,16 @@ conversacionais (`Fala, galera!`, `Tudo beleza`, `Olha que maravilha`, `Vamos ne
 contém voz pessoal (`você`, `Vamos`, `nossa/nosso`) e os comentários das questões ainda não
 foram formalizados; esse é o próximo lote. Foram preservados 20.021 chaves, 20.021 questões
 (sem nenhuma alteração de objeto), 22 marcadores no conteúdo e alternativas/gabaritos.
+- Publicação do 1º lote formal da II: carga concluída com backup
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/f94f41d9/antes-231426.dump`
+  (39.595.210 bytes; sha256 `4c9d73e01079…`). Foram 321 aulas e 20.021 questões atualizadas,
+  0 criadas, 0 arquivadas e 0 trocas de gabarito; a segunda passada não mudou nada.
+- Decisão: não aplicar substituição cega de `você`/`Vamos` no corpo da II. O teste em cópia
+  mostrou que diálogos e exemplos ficariam artificiais; o corpo será reescrito por contexto,
+  aula a aula, preservando citações e exemplos. O mesmo vale para os comentários das questões.
+- Ainda no corpo da II: 134 `você`, 80 `Vamos`, 41 `nossa` e 26 `nosso` (parte são nomes de
+  empresas em exemplos), além de 13 `pessoal` técnicos e diálogos de questões. O próximo lote
+  formal da II deve começar por esse corpo.
 - Publicação do lote formal: carga concluída com backup
   `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/c04ed564/antes-222814.dump`
   (39.603.233 bytes; sha256 `d83a2b61db5a…`). Foram 321 aulas e 20.021 questões atualizadas,
@@ -181,7 +191,7 @@ juntos e não rodar o gerador sem conferir.
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
-| 1 | Legislação Tributária II | aberturas e fechamentos formalizados; corpo e questões ainda com voz pessoal |
+| 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
