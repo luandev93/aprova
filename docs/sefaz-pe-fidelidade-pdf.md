@@ -83,6 +83,14 @@ foram limpos; as 36 questões mantiveram chaves, alternativas e gabaritos, com a
 explicação ajustada (`Esse é nosso gabarito` → `Esse é o gabarito`). Comentários da fonte que
 não estavam no manifesto também foram formalizados. Legislação Tributária II (14 aulas, ~765 mil
 caracteres) é o próximo lote formal.
+Comentários da fonte que
+não estavam no manifesto também foram formalizados. Legislação Tributária II (14 aulas, ~765 mil
+caracteres) é o próximo lote formal.
+- Publicação do lote formal: carga concluída com backup
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/c04ed564/antes-222814.dump`
+  (39.603.233 bytes; sha256 `d83a2b61db5a…`). Foram 321 aulas e 20.021 questões atualizadas,
+  0 criadas, 0 arquivadas e 0 trocas de gabarito; a segunda passada não mudou nada. Web segue
+  `aprova-web-00197-tec`.
 
 ## Ordem de ataque
 
@@ -168,7 +176,7 @@ juntos e não rodar o gerador sem conferir.
 | Ordem | Matéria | Estado |
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
-| 1 | Legislação Tributária I | teoria formalizada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
+| 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
 | 1 | Legislação Tributária II | pendente |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
