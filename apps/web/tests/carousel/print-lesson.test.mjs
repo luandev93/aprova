@@ -30,7 +30,7 @@ globalThis.__carouselTestApi = async (url, init) => {
 };
 const mocks = { "@/lib/api": "export function apiFetch(path,init){return globalThis.__carouselTestApi(path,init);}", "@/lib/audio-feedback": "export function playFeedbackSound(){}" };
 const bundle = await build({
-  stdin: { contents: 'export {PrintableLesson} from "./src/components/printable-lesson"; export {StudyWorkspace} from "./src/components/study-workspace";', resolveDir: webRoot, loader: "tsx" },
+  stdin: { contents: 'export {PrintableLesson, compactPrintContent} from "./src/components/printable-lesson"; export {StudyWorkspace} from "./src/components/study-workspace";', resolveDir: webRoot, loader: "tsx" },
   absWorkingDir: webRoot, tsconfig: path.join(webRoot, "tsconfig.json"), bundle: true, platform: "node", format: "cjs", packages: "external", write: false,
   plugins: [{ name: "isolated", setup(b) {
     b.onResolve({ filter: /^(next\/link|@\/lib\/(api|audio-feedback))$/ }, ({ path }) => ({ path, namespace: "mock" }));
@@ -42,7 +42,7 @@ const compiled = new Module(path.join(webRoot, "tests", "print-bundle.cjs"));
 compiled.filename = path.join(webRoot, "tests", "print-bundle.cjs");
 compiled.paths = Module._nodeModulePaths(webRoot);
 compiled._compile(bundle.outputFiles[0].text, compiled.filename);
-const { PrintableLesson, StudyWorkspace } = compiled.exports;
+const { PrintableLesson, StudyWorkspace, compactPrintContent } = compiled.exports;
 
 let passed = 0, root, container;
 async function test(name, run) { await run(); passed++; console.log(`PASS ${name}`); }
@@ -155,6 +155,13 @@ await test("botão: aula sem questões no texto não pede gabarito; aula ainda c
   await act(async () => { window.dispatchEvent(new window.Event("afterprint")); });
   await mount(createElement(StudyWorkspace, props({ lazy: true, loadedLessonIds: new Set() })));
   assert.ok($(".sw-win__print").disabled, "lazy e ainda não carregou: botão desligado");
+});
+
+await test("impressão: parágrafos seguidos de uma palavra viram uma linha", async () => {
+  const input = "### Título\n\nU-RU-GUAI\n\nI-GUAIS\n\nSA-GUÃO\n\n[[questao:k1]]\n\nTexto normal.";
+  assert.equal(compactPrintContent(input), "### Título\n\nU-RU-GUAI · I-GUAIS · SA-GUÃO\n\n[[questao:k1]]\n\nTexto normal.");
+  assert.equal(compactPrintContent("Comentários:\n\nTexto normal."), "Comentários:\n\nTexto normal.", "uma palavra isolada não é juntada");
+  assert.equal(compactPrintContent("Um.\n\n- item"), "Um.\n\n- item");
 });
 
 console.log(`${passed} print scenarios passed; no production service or database accessed.`);
