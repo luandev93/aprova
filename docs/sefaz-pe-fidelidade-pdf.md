@@ -98,8 +98,11 @@ gerador antigo perdia as decisões (na Aula 00, 33 questões). Neste lote o mani
 trava que **recusa gravar** se alguma chave existente sumir (`SEFAZ_PERMITIR_PERDA_DE_CHAVE=1`
 só para retirada autorizada). Antes de rodar o gerador para o próximo lote, é preciso casar as
 decisões de `text-structure.json` com os novos parágrafos (hash + conteúdo do enunciado) e manter
-o campo de chave original. Esse é o próximo item de infraestrutura; até lá, editar fonte e
-manifesto juntos e não rodar o gerador sem conferir.
+o campo de chave original. Um teste de remapeamento das 33 decisões da Aula 00 recuperou as
+chaves, mas deixou uma ocorrência duplicada sem marcador (o bloco “ELETROBRAS / ELETROSUL”); o
+lote publicado usa o manifesto correto, com os marcadores originais. Próximo item de
+infraestrutura: preservar também os marcadores de duplicatas. Até lá, editar fonte e manifesto
+juntos e não rodar o gerador sem conferir.
 
 ## Critérios de aceite por lote
 
@@ -115,11 +118,25 @@ manifesto juntos e não rodar o gerador sem conferir.
 - [ ] Testes de leitor/impressão verdes; conferência visual no Chromium.
 - [ ] Registro de progresso no fim deste arquivo.
 
+## Lote 1 — Português, Aula 00 (publicado em 24/12/2026)
+
+- 16 tabelas do PDF restauradas (dígrafos, classificação de sílabas, acentuação, acentos
+  diferenciais, hífen, “por que”), mais os quadros de acento tônico/gráfico e o quadro-resumo.
+- Tabela GFM renderizada na tela e no papel; a aula em PDF passou a 43 páginas, com 16 tabelas.
+- Questões preservadas: 20.021 questões, 20.021 chaves; 0 criadas, 0 arquivadas, 0 trocas de
+  gabarito, 0 alternativas reordenadas; 321 aulas e 20.021 questões regravadas sem mudança de
+  chave (dry-run e idempotência verdes).
+- Backup da carga: `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/85dbdab6/antes-200623.dump` (39.356.393 bytes; sha256 `346932d003db…`).
+- Testes: leitor 19 cenários, impressão 11, seções 18, tópicos 13; Chromium real confirmou
+  16 tabelas no papel e rolagem/estrutura na tela.
+- Pendente na mesma aula: negrito/itálico do PDF e limpeza formal; o remapeamento completo do
+  gerador (incluindo marcadores de duplicatas) segue como item de infraestrutura.
+
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
-| — | Português — Aula 00 (piloto) | tabelas restauradas; falta ênfase e linguagem formal |
+| — | Português — Aula 00 (piloto) | tabelas restauradas (16 tabelas; 43 páginas); falta ênfase e linguagem formal |
 | 1 | Legislação Tributária I | pendente |
 | 1 | Legislação Tributária II | pendente |
 | 2 | Direito Tributário | pendente |

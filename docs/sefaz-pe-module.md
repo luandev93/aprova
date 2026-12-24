@@ -239,7 +239,7 @@ questões que estão no meio do texto, numeradas e sem resposta — e abre o di�
 - **Compacta:** fonte 8,4 pt, linha 1,0, sem margem entre parágrafos, itens ou cartões; o respiro
   vertical fica só antes/depois de títulos e subtítulos. Margem esquerda de 20 mm para o fichário de
   dois furos (sem furar o texto), direita 10 mm, topo 8 mm, rodapé 12 mm. A aula de Português ficou
-  em 46 páginas A4 (era 65).
+  em 43 páginas A4 com as tabelas restauradas (era 65).
 - **Rodapé direito:** cada página leva, no canto direito do rodapé, o nome da seção (disciplina ·
   aula · título) e “Página N de M”. É gerado pelo próprio componente da impressão (`@bottom-center`
   com largura total e alinhamento à direita); o Chromium não aceita `@bottom-right`.
