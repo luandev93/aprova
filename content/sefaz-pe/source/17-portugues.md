@@ -3799,49 +3799,17 @@ O substantivo é a classe que dá nome a seres, coisas, sentimentos, qualidades,
 
 Relembremos rapidamente as classificações dos substantivos.
 
-CLASSIFICAÇÃO DEFINIÇÃO EXEMPLOS
-
-PRIMITIVO Não se origina de outra palavra da língua e, portanto, não traz afixos (prefixo ou sufixo).
-
-pedra, mulher, felicidade
-
-DERIVADO Deriva de uma palavra primitiva, traz afixos (sufixos ou prefixos).
-
-pedreiro, mulherão, infelicidade
-
-SIMPLES É constituído por uma única palavra, possui apenas um radical.
-
-homem, pombo, arco
-
-COMPOSTO É constituído por mais de uma palavra, possui mais de um radical.
-
-homem-bomba, pombo- correio, arco-íris
-
-COMUM Designa uma espécie ou um ser qualquer representativo de uma.
-
-mulher, cidade, cigarro
-
-PRÓPRIO Designa um indivíduo específico da espécie.
-
-Maria, Paris, Malboro
-
-CONCRETO Designa um ser que existe por si só, de existência autônoma e concreta, seja material, espiritual, real ou imaginário.
-
-pedra, menino, carro, Deus, fada
-
-ABSTRATO Designa ação, estado, sentimento, qualidade, conceito.
-
-criação, coragem, liberalismo
-
-COLETIVOS Designa uma pluralidade de seres da mesma espécie.
-
-tropa (soldados),
-
-cardume (peixes),
-
-alcateia (lobos, animais ferozes),
-
-frota (veículos).
+| CLASSIFICAÇÃO | DEFINIÇÃO | EXEMPLOS |
+|---|---|---|
+| PRIMITIVO | Não se origina de outra palavra da língua e, portanto, não traz afixos (prefixo ou sufixo). | pedra, mulher, felicidade |
+| DERIVADO | Deriva de uma palavra primitiva, traz afixos (sufixos ou prefixos). | pedreiro, mulherão, infelicidade |
+| SIMPLES | É constituído por uma única palavra, possui apenas um radical. | homem, pombo, arco |
+| COMPOSTO | É constituído por mais de uma palavra, possui mais de um radical. | homem-bomba, pombo-correio, arco-íris |
+| COMUM | Designa uma espécie ou um ser qualquer representativo de uma. | mulher, cidade, cigarro |
+| PRÓPRIO | Designa um indivíduo específico da espécie. | Maria, Paris, Malboro |
+| CONCRETO | Designa um ser que existe por si só, de existência autônoma e concreta, seja material, espiritual, real ou imaginário. | pedra, menino, carro, Deus, fada |
+| ABSTRATO | Designa ação, estado, sentimento, qualidade, conceito. | criação, coragem, liberalismo |
+| COLETIVOS | Designa uma pluralidade de seres da mesma espécie. | tropa (soldados), cardume (peixes), alcateia (lobos, animais ferozes), frota (veículos). |
 
 A classificação de um substantivo não é fixa e absoluta, depende do contexto. Observe:
 
@@ -3849,41 +3817,18 @@ Ex: Judas foi um apóstolo (Próprio) x O amigo revelou-se um judas (Comum => tr
 
 Os substantivos ainda podem ser classificados de acordo com a sua flexão de gênero (masculino/ feminino).
 
-BIFORMES Mudam de forma para indicar gêneros diferentes.
-
-lobo x loba
-
-capitão x capitã
-
-ateu x ateia
-
-boi x vaca
-
-UNIFORMES São os que possuem apenas uma forma para indicar ambos os gêneros.
-
-o estudante / a estudante
-
-o artista famoso/ a artista famosa
+| CLASSIFICAÇÃO | DEFINIÇÃO | EXEMPLOS |
+|---|---|---|
+| BIFORMES | Mudam de forma para indicar gêneros diferentes. | lobo x loba; capitão x capitã; ateu x ateia; boi x vaca |
+| UNIFORMES | São os que possuem apenas uma forma para indicar ambos os gêneros. | o estudante / a estudante; o artista famoso / a artista famosa |
 
 Os substantivos uniformes ainda subdividem-se em:
 
-EPICENOS Referem-se a animais que só têm um gênero para designar tanto o masculino quanto o feminino.
-
-A águia, A cobra, O gavião.
-
-A variação de gênero se dá com acréscimo de “macho/fêmea”: a cobra macho, o gavião fêmea...
-
-SOBRECOMUNS Referem-se a pessoas de ambos os sexos.
-
-A criança, O cônjuge, O carrasco,
-
-A pessoa, O monstro, O algoz, A vítima.
-
-COMUNS DE DOIS GÊNEROS Apresentam uma forma única para masculino e feminino e a distinção é feita pelo “artigo” (ou
-
-O chefe, A chefe, O cliente, A cliente, O suicida, A suicida.
-
-outro determinante, como pronome, numeral...).
+| CLASSIFICAÇÃO | DEFINIÇÃO | EXEMPLOS |
+|---|---|---|
+| EPICENOS | Referem-se a animais que só têm um gênero para designar tanto o masculino quanto o feminino. | A águia, A cobra, O gavião.<br>A variação de gênero se dá com acréscimo de “macho/fêmea”: a cobra macho, o gavião fêmea... |
+| SOBRECOMUNS | Referem-se a pessoas de ambos os sexos. | A criança, O cônjuge, O carrasco, A pessoa, O monstro, O algoz, A vítima. |
+| COMUNS DE DOIS GÊNEROS | Apresentam uma forma única para masculino e feminino e a distinção é feita pelo “artigo” (ou outro determinante, como pronome, numeral...). | O chefe, A chefe, O cliente, A cliente, O suicida, A suicida. |
 
 #### Formação de substantivos
 
@@ -3909,61 +3854,15 @@ corromper > corrupção.
 
 Veja um quadro com as mais comuns terminações formadoras de substantivos.
 
-Faca>facada
-
-Sorvete>sorveteria
-
-Banco>bancário
-
-Contabilidade>contabilista
-
-Açougue>açougueiro
-
-Obra>operário
-
-Folha>folhagem
-
-Pena>penugem
-
-Advogado>advocacia
-
-Delegado>delegacia
-
-Apêndice>apendicite
-
-Brônquios>bronquite
-
-Dinheiro>dinheirama
-
-Negro>negrume
-
-Bom>bondade
-
-Velho>velhice
-
-Grato>gratidão
-
-Calvo>calvície
-
-Imundo>imundície
-
-Insensato>insensatez
-
-Belo>beleza
-
-Avaro>avareza
-
-Alto>altitude
-
-Jovem>juventude
-
-Eufórico>euforia
-
-Feio>feiura
-
-Alegre>alegria
-
-Amargo>Amargor
+| Exemplo | Exemplo | Exemplo | Exemplo |
+|---|---|---|---|
+| Faca>facada | Pena>penugem | Bom>bondade | Avaro>avareza |
+| Sorvete>sorveteria | Advogado>advocacia | Velho>velhice | Alto>altitude |
+| Banco>bancário | Delegado>delegacia | Grato>gratidão | Jovem>juventude |
+| Contabilidade>contabilista | Apêndice>apendicite | Calvo>calvície | Eufórico>euforia |
+| Açougue>açougueiro | Brônquios>bronquite | Imundo>imundície | Feio>feiura |
+| Obra>operário | Dinheiro>dinheirama | Insensato>insensatez | Alegre>alegria |
+| Folha>folhagem | Negro>negrume | Belo>beleza | Amargo>Amargor |
 
 Há também o processo inverso, chamado derivação regressiva, em que um substantivo abstrato indicativo de ação é formado por uma redução:
 
@@ -4041,33 +3940,9 @@ De modo geral, palavras terminadas em “ão” basicamente recebem o /S/ de plu
 
 Contudo, há palavras que admitem duas e até três formas de plural:
 
-Charlatão: charlatões — charlatães
-
-Corrimão: corrimãos — corrimões
-
-Cortesão: cortesãos — cortesões
-
-Anão: anãos— anões
-
-Guardião: guardiões — guardiães
-
-Refrão: refrãos — refrães
-
-Sacristão: sacristãos — sacristães
-
-Zangão: zangãos — zangões
-
-Vilão: vilãos — vilões — vilães
-
-Aldeão: aldeãos — aldeões — aldeães
-
-Ancião: anciãos — anciões — anciães
-
-Ermitão: ermitãos — ermitões — ermitães
-
-Cirurgião: — cirurgiões— cirurgiães
-
-Vulcão: vulcãos — vulcões
+| Plural | Plural |
+|---|---|
+| Charlatão: charlatões — charlatães<br>Corrimão: corrimãos — corrimões<br>Cortesão: cortesãos — cortesões<br>Anão: anãos — anões<br>Guardião: guardiões — guardiães<br>Refrão: refrãos — refrães<br>Sacristão: sacristãos — sacristães<br>Zangão: zangãos — zangões | Vilão: vilãos — vilões — vilães<br>Aldeão: aldeãos — aldeões — aldeães<br>Ancião: anciãos — anciões — anciães<br>Ermitão: ermitãos — ermitões — ermitães<br>Cirurgião: cirurgiões — cirurgiães<br>Vulcão: vulcãos — vulcões |
 
 #### Plural dos substantivos compostos
 
@@ -4305,33 +4180,16 @@ Ex: “Cidadão inglês”x “Cidadão da Inglaterra” x “Cidadão que é na
 
 #### Classificação dos adjetivos
 
-CLASSIFICAÇÃO DEFINIÇÃO EXEMPLOS
-
-SIMPLES Possui apenas um radical. Estilo literário.
-
-COMPOSTO Possui mais de um radical. Estilo lítero-musical.
-
-PRIMITIVO Forma original, não derivado de outra palavra.
-
-Homem bom.
-
-DERIVADO É formado a partir de outra palavra.
-
-Ele é bondoso.
-
-EXPLICATIVO Indica característica inerente e geral do ser.
-
-Homem mortal.
-
-RESTRITIVO Indica característica que não é própria do ser.
-
-Homem valente.
-
-GENTÍLICO Relativos a povos e raças. israelita
-
-PÁTRIO Relativos a cidades, estados, países e continentes.
-
-israelense
+| CLASSIFICAÇÃO | DEFINIÇÃO | EXEMPLOS |
+|---|---|---|
+| SIMPLES | Possui apenas um radical. | Estilo literário. |
+| COMPOSTO | Possui mais de um radical. | Estilo lítero-musical. |
+| PRIMITIVO | Forma original, não derivado de outra palavra. | Homem bom. |
+| DERIVADO | É formado a partir de outra palavra. | Ele é bondoso. |
+| EXPLICATIVO | Indica característica inerente e geral do ser. | Homem mortal. |
+| RESTRITIVO | Indica característica que não é própria do ser. | Homem valente. |
+| GENTÍLICO | Relativos a povos e raças. | israelita |
+| PÁTRIO | Relativos a cidades, estados, países e continentes. | israelense |
 
 Vejamos alguns exemplos de adjetivos pátrios, atenção à formação.
 
@@ -4517,43 +4375,9 @@ Ex: Candidato pobre x Pobre candidato (Sub. + Adj.) (Adj. + Sub.) Mudança no se
 
 Vejam os pares principais que se encaixam nesse segundo caso.
 
-simples questão (mera questão)
-
-questão simples (não complexa)
-
-grande homem (grandeza moral)
-
-homem grande (grandeza física)
-
-novas roupas (roupas diferentes)
-
-roupas novas (roupas não usadas)
-
-nova mulher (outra mulher)
-
-mulher nova (mulher jovem)
-
-velho amigo (de longa data)
-
-único sabor (não há outro, só um)
-
-sabor único (sabor inigualável)
-
-alto funcionário (patente)
-
-funcionário alto (altura física)
-
-pobre homem (coitado)
-
-homem pobre (sem recursos)
-
-bravo soldado (valente)
-
-soldado bravo (irritado)
-
-falso médico (não é médico)
-
-amigo velho (idoso) médico falso (não é verdadeiro)
+| Exemplo | Exemplo |
+|---|---|
+| simples questão (mera questão)<br>questão simples (não complexa)<br>grande homem (grandeza moral)<br>homem grande (grandeza física)<br>novas roupas (roupas diferentes)<br>roupas novas (roupas não usadas)<br>nova mulher (outra mulher)<br>mulher nova (mulher jovem)<br>velho amigo (de longa data)<br>amigo velho (idoso) | único sabor (não há outro, só um)<br>sabor único (sabor inigualável)<br>alto funcionário (patente)<br>funcionário alto (altura física)<br>pobre homem (coitado)<br>homem pobre (sem recursos)<br>bravo soldado (valente)<br>soldado bravo (irritado)<br>falso médico (não é médico)<br>médico falso (não é verdadeiro) |
 
 3) Muda a classe, e muda necessariamente o sentido.
 
