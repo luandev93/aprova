@@ -25,13 +25,8 @@
 
 ### APRESENTAÇÃO E CONTEÚDO PROGRAMÁTICO
 
-Fala, galera! Tudo beleza? Sejam muito bem-vindos a este curso de Legislação Tributária Estadual para a Secretaria da Fazenda do Estado de Pernambuco!
 
-Para enfrentarmos a legislação e ficarmos afiados, compus o curso completo em PDF, formado inicialmente por 14 aulas em que são explicados todos os pontos teóricos do seu edital além de apresentar um leque de questões resolvidas, sempre priorizando as questões mais tradicionais e mais recentes. Além disso, estarei disponível no fórum de dúvidas, onde você pode entrar em contato quando julgar necessário.
-
-Mas eu nunca estudei legislação tributária! Esse curso também serve para mim? Claro! Serve tanto para os iniciantes quanto para quem já tem uma noção de legislação. É plenamente possível que, mesmo sem ter estudado este conteúdo anteriormente, você consiga um ótimo desempenho na sua prova.
-
-Para fecharmos todo o conteúdo exigido referente à legislação, iniciaremos pelos dispositivos constitucionais acerca do ICMS e depois veremos as leis complementares pertinentes e a lei 15.730/16. Veremos também a legislação acerca do IPVA e ITCD. Assim, neste curso estudaremos os seguintes dispositivos, tomando por base o último edital na sequência transcrito.
+O curso de Legislação Tributária Estadual para a Secretaria da Fazenda do Estado de Pernambuco é composto por 14 aulas, com os pontos teóricos do edital e questões resolvidas, priorizando as questões mais tradicionais e recentes. O material se destina tanto aos iniciantes quanto a quem já possui noções de legislação tributária. O conteúdo será estudado na seguinte ordem, com base no último edital:
 
 1. Aspectos Constitucionais relativos ao ICMS (CF/88) 2. Leis Complementares
 
@@ -249,7 +244,7 @@ e) quando de sua entrada tributada, não se conhecer a situação tributária de
 
 Comentários:
 
-Pessoal, se uma empresa der entrada em uma operação tributada sem saber a situação tributária de saída, deve se creditar do ICMS. Caso posteriormente se verifique que a saída será ser isenta/imune/hipótese de não incidência, o adquirente será obrigado a efetuar o estorno (devolução) desse crédito.
+se uma empresa der entrada em uma operação tributada sem saber a situação tributária de saída, deve se creditar do ICMS. Caso posteriormente se verifique que a saída será ser isenta/imune/hipótese de não incidência, o adquirente será obrigado a efetuar o estorno (devolução) desse crédito.
 
 Chamo atenção à pegadinha da letra D, pois a CF/88 traz a possibilidade de se manter o crédito das entradas cujas operações de saída são para o exterior. Entretanto, no caso em voga, não há crédito a aproveitar, porque a operação de entrada também veio acobertada por uma não incidência, não gerando crédito para adquirente poder se aproveitar.
 
@@ -925,7 +920,7 @@ Gabarito: Letra C.
 
 ##### 2.6 Reserva de Lei Complementar
 
-Existem algumas regulações acerca do ICMS que só podem ser criadas ou alteradas através de Lei Complementar. Com relação a esses temas, o legislador procurou dar maior proteção às normas atinentes ao assunto. As leis complementares que cumprem essa missão serão vistas de forma detalhada mais adiante. Vamos nessa!
+Existem algumas regulações acerca do ICMS que só podem ser criadas ou alteradas através de Lei Complementar. Com relação a esses temas, o legislador procurou dar maior proteção às normas atinentes ao assunto. As leis complementares que cumprem essa missão serão vistas de forma detalhada mais adiante. Prossegue-se.
 
 Art. 155. § 2º. XII - cabe à lei complementar:
 
@@ -1505,7 +1500,7 @@ ICMS pela saída Interestadual: 7% x R$ 1.000 = R$ 70.
 
 Diferencial de alíquota: (20%-7%) x R$ 1.000 = R$ 130. Todo devido ao MS.
 
-Pessoal, espero que tenham gostado nessa nossa aula inicial. É assim que trarei os dispositivos de nossa legislação durante todo o curso: muitos exemplos, exercícios, cores e esquemas. Estou à disposição no e-mail, no fórum ou nas redes sociais.
+Os dispositivos da legislação serão apresentados ao longo do curso com exemplos, exercícios e esquemas. Estou à disposição no e-mail, no fórum ou nas redes sociais.
 
 Até a próxima!
 
@@ -2277,7 +2272,7 @@ e) R$ 127.000,00.
 
 Comentários:
 
-Nesse tipo de questão com um texto bem longo, sugerimos que você divida as contas em itens e depois façam o somatório. Vamos nessa então.
+Nesse tipo de questão com um texto bem longo, sugerimos que você divida as contas em itens e depois façam o somatório. Passa-se à resolução.
 
 Situação 1- Venda interestadual por R$ 600.000 para clientes que irão comercializar.
 
@@ -3173,13 +3168,10 @@ e) o ICMS relativo à operação deveria ter sido pago ao Estado de destino, poi
 
 ### INTRODUÇÃO
 
-Olá! Tudo tranquilo na primeira aula? Sei que ela foi extensa, mas trata-se de um assunto que é fundamental, juntamente com a lei Kandir, para o entendimento de toda a legislação tributária de qualquer Estado.
 
-Mesmo que lhe pareça um pouco confuso no início, aos poucos você vai entender melhor como funciona o ICMS. É como um quebra-cabeça de muitas peças que deve ser construído com paciência. Para preencher mais um pedaço desse quebra-cabeça, hoje veremos a lei complementar 24/75, que trata dos convênios do ICMS e a LC 160/2017, que aborda a remissão de créditos tributários objeto de incentivos fiscais concedidos à revelia do CONFAZ.
+A aula anterior foi extensa, mas o assunto é fundamental, juntamente com a Lei Kandir, para o entendimento da legislação tributária de qualquer Estado.
 
-Persista. Lute. Sustente. Sei que a vida de concurseiro não é fácil, porém também sei dos benefícios que uma aprovação lhe proporcionará. Foco, força e fé.
-
-Sem mais delongas.... vamos nessa?
+Mesmo que o tema pareça confuso no início, o estudo do ICMS se torna mais claro à medida que suas peças são compreendidas. Nesta aula, examinam-se a Lei Complementar 24/75, que dispõe sobre os convênios do ICMS, e a LC 160/2017, que trata da remissão de créditos tributários relativos a incentivos fiscais concedidos à revelia do CONFAZ.
 
 #### 1 - Guerra Fiscal, uma Breve Introdução
 
@@ -3531,7 +3523,7 @@ e) Poderá ser concedido por ato do chefe do poder Executivo Federal.
 
 Comentários:
 
-Pessoal, falou em isenção do ICMS ou qualquer outro benefício que diminua o valor arrecadado aos cofres públicos, então automaticamente você deve associar aos convênios. É o disposto no artigo 1º da LC 24/75.
+falou em isenção do ICMS ou qualquer outro benefício que diminua o valor arrecadado aos cofres públicos, então automaticamente você deve associar aos convênios. É o disposto no artigo 1º da LC 24/75.
 
 Gabarito: Letra C.
 
@@ -3599,7 +3591,7 @@ e) Não é válida, salvo se a norma concessiva de isenção do ICMS constar do 
 
 Comentários:
 
-Pessoal, nossa CF é nossa Lei Maior e nenhuma outra norma pode contrariá-la. Se a CF/88 em seu art. 155 determinou que cabe a lei complementar regular os benefícios fiscais, não pode o Estado, mesmo que seja através de sua Constituição Estadual (CE), dispor de forma diversa.
+nossa CF é nossa Lei Maior e nenhuma outra norma pode contrariá-la. Se a CF/88 em seu art. 155 determinou que cabe a lei complementar regular os benefícios fiscais, não pode o Estado, mesmo que seja através de sua Constituição Estadual (CE), dispor de forma diversa.
 
 XII - Cabe à Lei Complementar:
 
@@ -3757,7 +3749,7 @@ Comentários:
 
 (b) Correto. Após a aprovação unânime na reunião do CONFAZ, publica-se no DOU o convênio aprovado. A partir dessa publicação os Estados e o DF têm 15 dias para ratificar ou rejeitar o convênio. Relembramos que inclusive aqueles que não foram na reunião podem rejeitar o convênio.
 
-(c) Falso. Olha a maldade imperando na cabeça do examinador. Galera, são todos os tributos estaduais que ter seus benefícios regulados pelo CONFAZ? Não! Apenas o ICMS!
+(c) Falso. Olha a maldade imperando na cabeça do examinador. são todos os tributos estaduais que ter seus benefícios regulados pelo CONFAZ? Não! Apenas o ICMS!
 
 (d) Correto. Pode sim! Já usei esse exemplo antes, mas não custa repetir. Exemplo: um Convênio pode autorizar 20% de crédito presumido para transportadoras apenas para os Estados de MS, SP, PE e RJ (isso não dispensa a votação unânime para todos os Estados da Federação, mesmo o benefício estando limitado a apenas 4 Estados).
 
@@ -4957,17 +4949,14 @@ e) este convênio é inconstitucional, porque é vedado celebrar convênios que 
 
 ### INTRODUÇÃO
 
-Olá, tudo bem? O que acharam da última aula? Caso tenha ficado alguma dúvida, estou à disposição no fórum, ok?
 
-Nesta aula iremos iniciar um dos assuntos mais importantes (se não o mais importante) de todo o nosso estudo. Aprenderemos sobre a incidência, não incidência, momento, local e sujeição passiva do ICMS dentro da LC 87/96, a famosa lei Kandir. Tal lei traz as normas gerais de ICMS, que devem ser respeitadas por todas as unidades da Federação.
-
-Vamos conhecê-la?
+Nesta aula, inicia-se o estudo da incidência, não incidência, momento, local e sujeição passiva do ICMS na LC 87/96 (Lei Kandir), que traz as normas gerais do ICMS a serem observadas por todas as unidades da Federação.
 
 #### 1 - Introdução à Lei Kandir
 
 Como dito, a lei Kandir estabelece as normais gerais aplicáveis ao ICMS. Por ser uma lei complementar nacional, ela tem vigência em todas as unidades da Federação. Costuma-se dizer que a LC 87/96 é a “espinha dorsal” da regra matriz de incidência (RMIT) do ICMS pois traz os 5 elementos do fato gerador do tributo, os quais veremos de forma detalhada.
 
-Meus amigos, vocês vão perceber que muitos dispositivos da CF/88 serão reproduzidos aqui na lei Kandir e os dispositivos dessa lei também estarão reproduzidos na legislação ordinária do nosso Estado. Por isso repito: é essencial formar uma base sólida de conhecimento tendo como fonte a lei que começaremos a estudar hoje.
+vocês vão perceber que muitos dispositivos da CF/88 serão reproduzidos aqui na lei Kandir e os dispositivos dessa lei também estarão reproduzidos na legislação ordinária do nosso Estado. Por isso repito: é essencial formar uma base sólida de conhecimento tendo como fonte a lei que começaremos a estudar hoje.
 
 Lembra que em aulas anteriores estudamos que a nossa Constituição prevê que várias matérias relativas ao ICMS devem ser reguladas por lei complementar? Caso não lembre vou refrescar a sua memória.
 
@@ -5309,7 +5298,7 @@ I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte
 
 II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto.
 
-Pessoal, em regra, o contribuinte deve se revestir de duas características: habitualidade e intuito comercial. Entretanto, a lei Kandir traz exceções que fazem com que aqueles que praticarem tais atos, mesmo que essas duas características estejam ausentes, sejam considerados contribuintes, independente de qualquer outra exigência ou situação. São eles: o importador de bens ou serviços, o arrematante de bens apreendidos ou abandonados e o consumidor final de combustíveis derivados de petróleo e energia elétrica. São os chamados contribuintes incondicionais!
+em regra, o contribuinte deve se revestir de duas características: habitualidade e intuito comercial. Entretanto, a lei Kandir traz exceções que fazem com que aqueles que praticarem tais atos, mesmo que essas duas características estejam ausentes, sejam considerados contribuintes, independente de qualquer outra exigência ou situação. São eles: o importador de bens ou serviços, o arrematante de bens apreendidos ou abandonados e o consumidor final de combustíveis derivados de petróleo e energia elétrica. São os chamados contribuintes incondicionais!
 
 Recentemente, a LC 190/2022 incluiu o parágrafo segundo, definindo, nas operações sujeitas ao DIFAL, o contribuinte do imposto. Tal conceito já tinha sido por nós explicado na aula 00, mas hoje encontra-se também positivado na lei Kandir e trata da definição de quem irá recolher o DIFAL. Relembre:
 
@@ -5411,7 +5400,7 @@ Agora passemos a uma observação muito importante.
 
 § 1º O disposto na alínea c do inciso I não se aplica às mercadorias recebidas em regime de depósito de contribuinte de Estado que não o do depositário.
 
-Pessoal, muita atenção a isso... Quando todos estiverem no mesmo Estado, a regra é a alínea c que acabei de explicar (local da operação é o do estabelecimento que transfira a propriedade). Entretanto, se a empresa depositante da mercadoria e o armazém geral (depositário) estiverem localizados em estados distintos, a regra da alínea c não será aplicada, sendo considerado assim o local de operação o do estabelecimento onde estiver depositada a mercadoria.
+muita atenção a isso... Quando todos estiverem no mesmo Estado, a regra é a alínea c que acabei de explicar (local da operação é o do estabelecimento que transfira a propriedade). Entretanto, se a empresa depositante da mercadoria e o armazém geral (depositário) estiverem localizados em estados distintos, a regra da alínea c não será aplicada, sendo considerado assim o local de operação o do estabelecimento onde estiver depositada a mercadoria.
 
 Exemplo 54) Agora imagine que a empresa MANDARINOW, localizada em Recife-PE, tenha vendido 300 televisores para a empresa SRN. Porém, como a SRN não possuía espaço para armazenar em sua empresa, manteve a mercadoria no mesmo depósito, que se localizava em Recife-PE. Neste caso, o local da operação é o próprio depósito, por se localizar em Estado diverso da empresa depositante.
 
@@ -5579,7 +5568,7 @@ Exemplo 64) Dimulé foi ao restaurante com Dona Maria e pediu 3 porções de lul
 
 Exemplo 65) A transportadora QUEBRATUDO saiu de Recife-PE com destino ao Rio de Janeiro para levar mercadorias para uma empresa. O momento da ocorrência do fato gerador é o início da prestação, ou seja, quando ele ligou o motor e começou a se locomover para o Rio.
 
-Exemplo 66) Agora a transportadora QUEBRATUDO pegou uma carga em Pedro Juan Caballero, Paraguai, e a entregou em Pernambuco. O momento da ocorrência não pode ser no exterior, né pessoal? Então a lei Kandir deslocou esse momento do início da prestação para a o final da prestação, ou seja, na chegada ao destino em Pernambuco.
+Exemplo 66) Agora a transportadora QUEBRATUDO pegou uma carga em Pedro Juan Caballero, Paraguai, e a entregou em Pernambuco. O momento da ocorrência não pode ser no exterior. Então a lei Kandir deslocou esse momento do início da prestação para a o final da prestação, ou seja, na chegada ao destino em Pernambuco.
 
 Exemplo 67) Dimulé importou 2 caixas de bolas de futevôlei. O momento da operação não é a entrada em sua residência, não é a entrada no seu estado! É o desembaraço aduaneiro.
 
@@ -5781,7 +5770,7 @@ e) é tributada, pela alíquota interna, porém, como se trata de bem usado, goz
 
 Comentários:
 
-Pessoal, como foi inadimplemento de uma alienação fiduciária, apenas a posse do bem está sendo alterada. A propriedade do bem é da financeira, pelo menos até que Johnny pague todas as parcelas. Por isso não há que se falar em incidência do ICMS (artigo 3º, VII, da LC 87/96).
+como foi inadimplemento de uma alienação fiduciária, apenas a posse do bem está sendo alterada. A propriedade do bem é da financeira, pelo menos até que Johnny pague todas as parcelas. Por isso não há que se falar em incidência do ICMS (artigo 3º, VII, da LC 87/96).
 
 Gabarito: letra A.
 
@@ -6095,7 +6084,7 @@ Comentários:
 
 (b) Correto. O ICMS sobre transporte incide nas operações interestaduais e intermunicipais. Não incide no transporte intramunicipal! Por favor não se esqueça disso!
 
-(c) Incorreto. Pessoal, pelo amor de Deus. Importou, se lascou! Não importa se é contribuinte habitual ou não! Não importa a quantidade que importar! Não importa nada. ICMS neles!
+(c) Incorreto. pelo amor de Deus. Importou, se lascou! Não importa se é contribuinte habitual ou não! Não importa a quantidade que importar! Não importa nada. ICMS neles!
 
 (d) Incorreto. Questão quase correta, mas escorregou no final! Se o serviço está descrito na Lista Anexa à LC 116/03 sem ressalva, incidirá o ISS sobre o serviço e sobre a mercadoria, não incidindo o ICMS. Assim,
 
@@ -6251,7 +6240,7 @@ e) do estabelecimento onde ocorrer a entrada física.
 
 Comentários:
 
-Questão simples e batida, né pessoal? Nas importações o local será o estabelecimento ocorrer a entrada física da mercadoria ou do domicílio do importador quando ele não tiver estabelecimento (pessoas físicas, por exemplo).
+Questão simples e batida, . Nas importações o local será o estabelecimento ocorrer a entrada física da mercadoria ou do domicílio do importador quando ele não tiver estabelecimento (pessoas físicas, por exemplo).
 
 Gabarito: Letra E.
 
@@ -7019,13 +7008,8 @@ d) na hipótese de prestação de serviço de transporte interestadual ou intern
 
 ### INTRODUÇÃO
 
-Fala, galera! Tudo na mais perfeita paz? Correria danada, né? A prova se aproxima! Vamos estudar para colhermos nossos frutos em breve.
 
-Iniciaremos hoje com os dispositivos da Lei Kandir que tratam da Base de Cálculo (BC) do ICMS e finalizaremos com as normas sobre o Crédito Tributário (CT).
-
-Não deixem de revisar tudo que vimos até agora! Refaça os exercícios que você errou e mantenha sempre a Legislação em mãos. Após o entendimento dos dispositivos, o melhor caminho é sempre fixar os conceitos através da revisão da lei seca.
-
-Vamos lá!
+Nesta aula, examinam-se os dispositivos da Lei Kandir sobre a base de cálculo do ICMS e, ao final, as normas sobre o crédito tributário. Recomenda-se revisar o conteúdo anterior e refazer os exercícios incorretos; a fixação dos conceitos ocorre pela revisão da lei seca.
 
 #### 1 – Base de Cálculo
 
@@ -7057,7 +7041,7 @@ Os incisos I, III e VIII do art. 13 trazem a regra geral da BC: o valor da opera
 
 Se uma mercadoria for vendida por R$ 100, essa será a base de cálculo que se multiplicada por uma alíquota hipotética de 18% resultará em um débito de ICMS de R$ 18. Se uma prestação de serviço de transporte interestadual for contratada por R$ 5.600, essa será a base de cálculo, que se multiplicada por uma alíquota hipotética de 10% resultará em um débito de R$ 560.
 
-Veja que essas bases de cálculo são bem simples! Não tem mistério, né pessoal?
+Essas bases de cálculo são simples; não há dificuldade.
 
 ##### 1.2 Base de Cálculo com Serviços
 
@@ -7306,7 +7290,7 @@ Tributos Federais + R$ 500 Subtotal = R$ 3.500 ICMS + ??? BCIMP = ???
 
 Se o ICMS integra a sua própria base de cálculo na importação, como calculá-lo? Simples! Basta utilizar a fórmula abaixo:
 
-Por subtotal entende-se todas as parcelas da BC exceto o próprio ICMS, beleza? Então vamos lá calcular:
+Por subtotal entende-se todas as parcelas da BC exceto o próprio ICMS, beleza? Calcula-se, a seguir:
 
 Logo a BCIMP será 3.500/82% = R$ 4.268,29.
 
@@ -7352,7 +7336,7 @@ Já vimos isso na Constituição, lembra? Relembre:
 
 § 5º Nas operações e prestações interestaduais entre estabelecimentos de contribuintes diferentes, caso haja reajuste do valor depois da remessa ou da prestação, a diferença fica sujeita ao imposto no estabelecimento do remetente ou do prestador.
 
-Pessoal, existem certos contratos que possuem previsão de reajuste do preço mesmo após a saída da mercadoria. Nesses casos, em se tratando de operações interestaduais, deve-se emitir uma nova nota fiscal para complementar o imposto e recolher a diferença.
+existem certos contratos que possuem previsão de reajuste do preço mesmo após a saída da mercadoria. Nesses casos, em se tratando de operações interestaduais, deve-se emitir uma nova nota fiscal para complementar o imposto e recolher a diferença.
 
 Exemplo 77) A empresa CABOBELI, localizada em Recife-PE, efetuou venda de 10 microfones para a empresa ISSOÉQUETEDÓI, localizada em Porto Grande-AP. No contrato de compra e venda havia uma cláusula de reajuste no mesmo percentual do aumento do dólar entre a data da saída e a data do pagamento. Realizadas as contas, a ISSOÉQUETEDÓI pagou os R$ 500 reais relativos ao preço inicial mais R$ 35 a título de variação do dólar. Como na Nota Fiscal inicial constava apenas o valor de R$ 500, a CABOBELI deverá recolher para Pernambuco o ICMS referente aos R$ 35 de reajuste (12% x R$ 35 = R$ 4,20).
 
@@ -7436,7 +7420,7 @@ II - uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio c
 
 III - uma delas locar ou transferir a outra, a qualquer título, veículo destinado ao transporte de mercadorias.
 
-Galera, este artigo é importantíssimo para sua prova. Na tentativa de burlar o Fisco, algumas empresas transferem o preço das mercadorias para o preço do frete para com isso pagar menos imposto. Entretanto, quando essas empresas são consideradas interdependentes e o valor do frete exceder níveis normais este (o frete) será incorporado ao valor da mercadoria. Como isso funciona?
+este artigo é importantíssimo para sua prova. Na tentativa de burlar o Fisco, algumas empresas transferem o preço das mercadorias para o preço do frete para com isso pagar menos imposto. Entretanto, quando essas empresas são consideradas interdependentes e o valor do frete exceder níveis normais este (o frete) será incorporado ao valor da mercadoria. Como isso funciona?
 
 Exemplo 81) Imagine que a empresa CRF venda 10 camisas por R$ 100 cada para um consumidor final dentro do mesmo Estado. Além do preço, o frete custou R$ 200, tendo a venda totalizado R$ 1.200. Tendo em vista que o ICMS neste Estado possui alíquota de 25% para essa mercadoria e 12% para o frete, como forma de pagar menos tributo, a CRF fundou a CRF Transportes, com os mesmos diretores. Assim, ao invés de pagar 25% sobre os R$ 1.200, desmembra em duas operações: uma Nota Fiscal das mercadorias no valor de R$ 1.000 incidindo 25% e um Conhecimento de Transporte no valor de R$ 200, incidindo 12%. Repare que antes da fundação da CRF Transportes a empresa iria recolher na mesma operação R$ 300 (25% x R$ 1200). Após o desmembramento o ICMS a recolher será de R$ 250 pela CRF (25% de R$ 1.000) mais R$ 24 pela CRF Transportes (12% de R$ 200), totalizando R$ 274. Perceba que antes da fundação da CRF Transportes o valor a recolher a título de ICMS seria de R$ 300 e após a fundação o valor passou para R$ 274. Até agora nada se tem de ilegal: isso se chama planejamento tributário! Entretanto, querendo burlar o Fisco, a CRF decide desmembrar a operação de maneira incorreta. Ao invés de fazer o relatado, colocando o real valor do frete no Conhecimento de Transporte, decide desmembrar os R$ 1.200 do valor total da operação em R$ 300 de mercadoria e R$ 900 de transporte. Ora, se a alíquota do transporte é menor, quanto maior for sua BC (e consequentemente menor a BC da mercadoria) menor será o valor recolhido de ICMS. Nessa situação a CRF pagaria R$ 75 (25% x 300) e a CRF Transportes pagaria R$ 108, totalizando apenas R$ 183. Nesse caso, ao verificar que o preço do frete está superfaturado, pode o Fisco “realocar” o valor do frete para a mercadoria, autuar e cobrar o imposto correto devido.
 
@@ -7836,7 +7820,7 @@ Para os combustíveis, a energia elétrica e o gás natural, tomou-se um cuidado
 
 Por sim, segundo a LC 192, também de 2022, a alíquota dos combustíveis será ad rem, ou seja, por unidade (R$ 0,10 por litro, por exemplo) e não mais ad valorem (18% x valor). Assim, o valor ad rem não pode ser tal que supere a alíquota máxima (geral). Não pode, então, ser superior a R$ 0,18 o litro, se o livro custar R$ 1).
 
-Bom pessoal, fechamos mais uma aula! Espero que tenham gostado! Contem comigo no fórum ou em qualquer outro canal.
+Encerra-se mais uma aula.
 
 Forte Abraço!
 
@@ -8768,13 +8752,8 @@ e) Não se estornam créditos fiscais relativos às mercadorias e serviços que 
 
 ### INTRODUÇÃO
 
-Fala pessoal! Tudo tranquilo por aí? Entendendo tudo de ICMS?
 
-Hoje fecharemos a parte teórica geral do ICMS. enfrentando um dos assuntos mais importantes (e temidos) da nossa matéria: a tal da Substituição Tributária (ST) do ICMS.
-
-Sinceramente?! Não tem pelo que se desesperar. Vou te ensinar o passo a passo para você vencer esse medo que os concurseiros têm desse assunto. De uma vez por todas você vai superar a ST! Ela poderá ser o diferencial na sua prova pois tem sido muito exigida nos concursos tendo em vista que as Administrações Fazendárias vêm utilizando essa sistemática de forma cada vez mais frequente.
-
-Vamos nessa?
+Nesta aula, conclui-se a parte teórica geral do ICMS com o estudo da substituição tributária (ST), um dos temas mais relevantes e recorrentes em provas. A ST será examinada passo a passo, com o objetivo de demonstrar sua sistemática e sua aplicação, considerada essencial para o desempenho na prova.
 
 #### 1 - Introdução à Substituição Tributária
 
@@ -9086,7 +9065,7 @@ Exemplo 107) Uma indústria de suco vendeu 2.000 litros para um atacadista que r
 
 Exemplo 108) Analisando um processo parecido, Dimulé deferiu um outro requerimento. O varejista nesse caso requereu restituição de ICMS pago por uma venda que não havia sido concretizada pois decidiu dar uma festa e consumir todo o seu estoque de cerveja comprada. Obviamente nesse caso o fato gerador presumido (saída por venda da cerveja) não ocorreu uma vez que o varejista utilizou a cerveja para consumo (é muito suspeito afirmar que consumiu isso tudo de cerveja...rs).
 
-Entenderam esse negócio de restituição de ICMSST? Então delete tudo da cabeça pois tudo mudou! Brincadeira, pessoal! A lei Kandir não mudou e por isso, mais uma vez, peço que vocês tenham atenção ao que a banca pede no enunciado. De acordo com a lei Kandir é tudo isso aí mesmo que acabamos de explicar. Mas a vida não é só flores né, galera? Dá uma olhada na novidade na decisão do STF no julgamento do RE 593.849:
+Entenderam esse negócio de restituição de ICMSST? A Lei Kandir não mudou. Reitera-se a necessidade de atenção ao que a banca pede no enunciado. De acordo com a lei Kandir é tudo isso aí mesmo que acabamos de explicar. Há, contudo, uma novidade relevante na decisão do STF no julgamento do RE 593.849:
 
 “É devida a restituição da diferença do Imposto sobre Circulação de Mercadorias e Serviços (ICMS) pago a mais no regime de substituição tributária para a frente se a base de cálculo efetiva da operação for inferior à presumida.”
 
@@ -9100,9 +9079,9 @@ Isso posto, dou provimento ao recurso extraordinário (art. 21, § 2°, do RISTF
 
 § 7° do art. 150 da Constituição Federal, a possibilidade de exigir-se a restituição de quantia cobrada a maior, nas hipóteses de substituição tributária para frente, em que a operação final resultou em valores inferiores àqueles utilizados para efeito de incidência do ICMS. É como voto.”
 
-Por hoje é só pessoal! A partir da próxima aula entraremos na legislação específica do Estado. Você verá que tudo se baseará na Lei Kandir (e não poderia ser diferente). Portanto, um entendimento solidificado de tudo que foi visto até agora é essencial!
+Encerra-se, assim, o estudo deste tópico. A partir da próxima aula, estuda-se a legislação específica do Estado, que se baseará na Lei Kandir. Portanto, um entendimento solidificado de tudo que foi visto até agora é essencial!
 
-Contem comigo no fórum ou em qualquer outro canal.
+
 
 Um abraço,
 
@@ -10120,13 +10099,8 @@ e) subsequentes, o preço a consumidor final usualmente praticado no mercado mun
 
 ### INTRODUÇÃO
 
-Fala, pessoal! Como é bom estar com vocês novamente! Hoje finalmente entraremos na parte específica da legislação do Estado pernambucano.
 
-Em Pernambuco tanto a lei como o Decreto são recentíssimos, datados de 2016 e 2017 respectivamente, e vieram para corrigir algumas incongruências dos antigos dispositivos e deixá-los um pouco menos bagunçado rs. Digo isso pois a lei 15.730 revogou as leis 10.259/89 e 11.408/96, agrupando em um único texto normativo as normas previstas em lei sobre o ICMS.
-
-Tomarei como base nas aulas a lei 15.730/2016, fazendo menção ao Decreto quando for conveniente para a explanação do conteúdo abordado. Após o estudo do ICMS partiremos para aulas de ICD, PAT e Penalidades, finalizando com a Taxa.
-
-Ressalto a importância de possuirmos muito bem sedimentados os conceitos das aulas anteriores. Compreender a LC 24/75, a LC 116/03 e, principalmente, a lei Kandir e as disposições constitucionais são de extrema importância para o prosseguimento do curso. Você verá que, principalmente nessa aula 05, diversos dispositivos da lei são simples cópias da lei Kandir. Peguei pesado nas aulas anteriores justamente para ficarmos mais confortáveis nesse momento. Nesses casos em que o regulamento se limitar a copiar a lei Kandir, me resumirei a listar os dispositivos para que você revise o assunto já estudado. Isso tem por fundamento não fazer um curso com explicações repetitivas. Caso possua dúvidas volte nas aulas anteriores e faça perguntas no fórum! “Simbora!”
+Nesta aula, inicia-se o estudo da legislação específica do Estado de Pernambuco. A Lei 15.730/2016 e o Decreto de 2017 corrigiram incongruências dos dispositivos anteriores; a Lei 15.730/2016 revogou as Leis 10.259/89 e 11.408/96 e reuniu em um único texto normativo as normas sobre o ICMS. O estudo terá como base a Lei 15.730/2016, com menção ao Decreto quando conveniente. Após o ICMS, serão estudados ICD, PAT, Penalidades e Taxa. Recomenda-se dominar os conceitos das aulas anteriores, especialmente a LC 24/75, a LC 116/03, a Lei Kandir e as disposições constitucionais; em vários pontos, os dispositivos reproduzem a Lei Kandir, razão pela qual serão indicados para revisão, sem repetição desnecessária.
 
 #### 1 - Incidência
 
@@ -10318,7 +10292,7 @@ a) companhias seguradoras; ou
 
 b) qualquer destinatário, desde que a saída seja efetuada por companhias seguradoras;
 
-Olha que interessante pessoal! Quando estudamos a lei Kandir tínhamos não incidência apenas para transferência de bens salvados de sinistro para as companhias seguradoras. Nossa lei estendeu a não incidência para qualquer destinatário desde que seja realizada pelas seguradoras. Sabe por quê? Para se alinhar à Súmula Vinculante 32 cujo teor segue.
+É relevante observar que, ao estudar a Lei Kandir, havia não incidência apenas para a transferência de bens salvados de sinistro para as companhias seguradoras. Nossa lei estendeu a não incidência para qualquer destinatário desde que seja realizada pelas seguradoras. Sabe por quê? Para se alinhar à Súmula Vinculante 32 cujo teor segue.
 
 O ICMS não incide sobre alienação de salvados de sinistro pelas seguradoras.
 
@@ -11014,9 +10988,7 @@ Cálculo do ICMS nas operações com computadores para ativo fixo:
 
 2) Diferencial de alíquota devido na entrada (não haverá posterior saída): (18%-12%) * R$ 3.000 = R$ 180.
 
-Bom pessoal, por hoje é só! Sei que a aula não foi leve, mas se quisermos conquistar nosso lugar ao sol precisamos enfrentar as dificuldades!
-
-Vamos treinar um pouquinho?
+A aula não foi leve, mas as dificuldades devem ser enfrentadas. A seguir, propõem-se questões de fixação.
 
 ### QUESTÕES COMENTADAS
 
@@ -12062,13 +12034,8 @@ e) é um local, que pode ser público ou privado, edificado ou não, onde pessoa
 
 ### INTRODUÇÃO
 
-Fala pessoal! Como estamos nessa caminhada? Segundo um ditado popular, mares calmos não fazem bons marinheiros. Se você está encontrando dificuldades no seu caminho de estudos é sinal de que você está no caminho certo! É uma jornada cansativa, porém recompensadora! Força!
 
-Até aqui já trabalhamos as disposições constitucionais acerca do ICMS, a lei 116/03, a LC 24/75, a LC 160/2017 e a lei Kandir. Foram 125 exemplos, cerca de 150 questões comentadas e diversos esquemas!
-
-Hoje vamos continuar com os dispositivos da nossa lei do ICMS. Iniciarei com os dispositivos atinentes à base de cálculo, item no qual aproveitaremos bastante coisa do que já estudamos na lei Kandir. Por fim, veremos as alíquotas do ICMS na lei pernambucana.
-
-Vamos nessa!
+Nesta aula, continua-se o estudo da Lei do ICMS de Pernambuco, com os dispositivos sobre base de cálculo e alíquotas. Até aqui foram estudados as disposições constitucionais, a LC 116/03, a LC 24/75, a LC 160/2017 e a Lei Kandir, com 125 exemplos, cerca de 150 questões comentadas e esquemas. A base de cálculo aproveitará conceitos já estudados na Lei Kandir; em seguida, serão examinadas as alíquotas.
 
 #### 1 - Base de Cálculo - Regras Gerais na Lei 15.730/16
 
@@ -12122,7 +12089,7 @@ XXXXX/MG, Rel. Ministro HUMBERTO GOMES DE BARROS, PRIMEIRA TURMA, julgado em 04/
 
 Reparem que segundo esse RE não deveria incidir ICMS sobre o serviço de assinatura, posição a qual eu não compactuo. A meu ver, a assinatura telefônica sofre a incidência de ICMS pois difere-se dos procedimentos preparatórios para a prestação do serviço de comunicação. O pagamento da assinatura é o ato que consubstancia a onerosidade da prestação do serviço de comunicação que mantém o canal disponível para o usuário. Se de maneira diversa fosse, somente a efetiva comunicação (quando um usuário liga para outro, por exemplo) seria tributável. Isso não é verdade uma vez que por “prestação de serviços de comunicação” entende-se a disponibilização a título oneroso através de um ato ou negócio jurídico, por um terceiro não parte na comunicação, de um canal apto a permitir que um emissor consiga transmitir sua mensagem codificada a um receptor determinado. Assim, acompanho a decisão tomada no julgamento do Recurso Extraordinário 912888, com repercussão geral reconhecida, no qual o Estado do Rio Grande do Sul questionava acórdão do Tribunal de Justiça local (TJ-RS) favorável à Oi S/A.
 
-Pessoal, em que pese a minha opinião e o discorrido sobre o assunto o que importa para nossa prova é o que a legislação afirma: incide ICMS sobre a assinatura! Beleza?
+Em que pese a divergência doutrinária, prevalece para a prova o que a legislação afirma: incide ICMS sobre a assinatura.
 
 Art. 12. § 17. Relativamente às importâncias pagas, mencionadas na alínea “a” do inciso II do § 1º, na hipótese de acréscimo financeiro não cobrado pelo sujeito passivo no momento da ocorrência do respectivo fato gerador e decorrente de fator superveniente, a referida importância deve ser tributada no período fiscal em que for cobrada do destinatário da mercadoria ou serviço.
 
@@ -12314,7 +12281,7 @@ f) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras, assi
 
 VII - no recebimento, pelo destinatário, de serviço prestado ou iniciado no exterior, o valor da prestação do serviço, acrescido, se for o caso, de todos os encargos relacionados com a sua utilização, bem como do valor do ICMS devido na prestação;
 
-Pessoal, considero a importação (juntamente com a EC 87) a parte mais importante no que tange à base de cálculo. Em aulas anteriores trouxe diversos exemplos para solidificação do conhecimento. Releia-os, bem como os dispositivos acima transcritos, que são exatamente os mesmos trazidos pela lei Kandir.
+A importação, juntamente com a EC 87, é a parte mais importante da base de cálculo. Em aulas anteriores trouxe diversos exemplos para solidificação do conhecimento. Releia-os, bem como os dispositivos acima transcritos, que são exatamente os mesmos trazidos pela lei Kandir.
 
 Art. 12. § 14. Na hipótese prevista no inciso VI do caput, quando a mencionada operação de importação for relativa ao retorno de mercadoria ou bem remetidos para conserto ou industrialização efetuada por encomenda de outro estabelecimento, em outro país:
 
@@ -12848,7 +12815,7 @@ I - cujo preço final a consumidor, sugerido pelo importador, seja superior a R$
 
 II - inexistindo o valor de que trata o inciso I, cuja base de cálculo do imposto devido por substituição tributária seja superior a R$ 50.000,00 (cinquenta mil reais).
 
-A primeira alíquota reduzida na lei 15.730/16 é a de 12%. Muito recentemente algumas montadoras de veículos vieram se instalar em Pernambuco por conta dos benefícios fiscais concedidos (Fiat, Jeep...). Além da alíquota reduzida para 12% nos veículos automotores novos descritos no Anexo 6 da lei (não precisa decorar), o crédito na entrada é mantido de maneira integral! Olha que maravilha....
+A primeira alíquota reduzida na lei 15.730/16 é a de 12%. Muito recentemente algumas montadoras de veículos vieram se instalar em Pernambuco por conta dos benefícios fiscais concedidos (Fiat, Jeep...). Além da alíquota reduzida para 12% nos veículos automotores novos descritos no Anexo 6 da lei (não precisa decorar), o crédito na entrada é mantido de maneira integral! 
 
 A segunda operação atingida pela redução de alíquota para 12% na lei pernambucana se refere às operações internas promovidas por empresa concessionária estadual de gás canalizado com GNV para posto revendedor de combustíveis ou distribuidora de combustíveis e com GNC para utilização veicular com destino a empresa distribuidora de GNC a granel. Tal redução tem por escopo claro o incentivo à utilização desses tipos de combustíveis considerados limpos e só deve vigorar se o abatimento por repassado ao consumidor final em forma de preço mais barato.
 
@@ -12872,7 +12839,7 @@ O inciso II do art. 18 é a base legal para a utilização da alíquota de 8,5% 
 
 Por fim, ressalto a importante lição trazida pelo inciso II do § 2º: mesmo que as saídas de óleo diesel sejam promovidas por refinaria de petróleo ou suas bases com destino à distribuidora de combustível, se a destinação final do óleo diesel for o consumo na prestação de serviço público de transporte coletivo de passageiros haverá redução da alíquota para 8,5%. Isso significa que o óleo diesel não precisa ser vendido diretamente para a concessionária para que a redução seja aplicada. Se uma refinaria vender para uma distribuidora, mas a operação subsequente da distribuidora for destinada a quem for consumir na prestação de serviço público de transporte coletivo de passageiros, aquela operação anterior (da refinaria para a distribuidora) também será beneficiada com a redução.
 
-É isso pessoal! Chegamos ao fim de mais uma aula. Colocarei um quadro resumo com todas as alíquotas para facilitar a sua memorização.
+Encerra-se mais uma aula. O quadro-resumo a seguir reúne as alíquotas para facilitar a memorização.
 
 Um forte abraço,
 
@@ -14085,11 +14052,8 @@ e) 132,00.
 
 ### INTRODUÇÃO
 
-Falaaaaa, galera! Prontos para mais uma batalha? Hoje falaremos sobre o crédito fiscal e a apuração do imposto.
 
-Considero uma aula bem importante, uma vez que trata de assunto que vemos bastante no dia a dia na fiscalização.
-
-Vamos nessa? Simbooooora!
+Nesta aula, examinam-se o crédito fiscal e a apuração do imposto. O tema é relevante para a fiscalização.
 
 #### 1 - Não Cumulatividade - O Direito ao Crédito
 
@@ -14955,7 +14919,7 @@ b) utilizado para pagamento de débito do imposto:
 
 É muito importante saber que somente pode-se “passar” para o inciso II caso se transfira os saldos para os estabelecimentos do mesmo titular em Pernambuco e mesmo assim ainda restem créditos, ok? Repare também que as únicas possibilidades de transferência são dentro de PE!
 
-Vamos aos exercícios?
+Passa-se aos exercícios.
 
 Um grande abraço!
 
@@ -16361,9 +16325,8 @@ e) V - V - F.
 
 ### INTRODUÇÃO
 
-E aí, pessoal! Vamos finalizar o ICMS hoje? A Aula será bem light! Falaremos da Substituição Tributária na lei do ICMS pernambucana e sobre a Antecipação do ICMS, um instituto muito, mas muito usado mesmo aqui em Pernambuco.
 
-Vem comigo!
+Nesta aula, conclui-se o estudo do ICMS com a substituição tributária na legislação pernambucana e com a antecipação do ICMS, instituto de uso frequente em Pernambuco.
 
 #### 1 - Imposto Antecipado - Disposições Gerais
 
@@ -17307,15 +17270,8 @@ e) V – F – F.
 
 ### INTRODUÇÃO
 
-Fala, pessoal! Prontos para mais uma aula? O que estão achando do curso?
 
-Costumo dizer que a legislação tributária é como um novelo de lã embolado, em que meu objetivo é desenrolar as partes que as bancas querem que você desenrole.
-
-Não é uma legislação trivial, tendo diversos entendimentos jurisprudenciais e doutrinários antagônicos. Minha missão é trazer o que normalmente as bancas cobram para acertarmos questões do concurso.
-
-Muitos concurseiros pecam por não saber fazer provas de concurso público. Em um concurso não passa quem sabe mais, mas sim quem marcou o X no lugar certo na hora da prova. Meu objeto é justamente esse: que você marque o X onde o examinador quer que você marque, sendo isso adotado pelo STF, pelo STJ, por doutrinadores ou não! Se a banca quer que você marque aqui, marque aqui e deixe os desavisados ficarem correndo atrás de recursos.
-
-Vamos à lei 11.514/97, a lei de penalidades!
+Nesta aula, examinam-se as infrações tributárias e as multas na Lei 11.514/97. A legislação tributária apresenta entendimentos jurisprudenciais e doutrinários divergentes; o estudo prioriza o que as bancas cobram. Muitos candidatos têm dificuldade em provas de concurso; o objetivo é orientar a marcação da alternativa conforme o entendimento adotado pelo STF, pelo STJ ou pela doutrina.
 
 #### 1. Infração Tributária
 
@@ -17437,9 +17393,7 @@ a) falta de renovação, no respectivo prazo, de inscrição no CACEPE, apurada 
 
 b) falta de comunicação de qualquer ato ou fato que venha a modificar as informações cadastrais - 500 (quinhentas) UFIRs;
 
-Pessoal, o art. 10 traz diversas multas e julgo totalmente desnecessário decorar. São páginas e páginas de multas diferentes que dificilmente estarão na sua prova e, mesmo que esteja, acho o custo-benefício de
-
-estudar tudo isso baixíssimo.
+O art. 10 traz diversas multas cuja memorização é dispensável, pois são numerosas e dificilmente serão cobradas na prova; o custo-benefício de estudar todas é baixo.
 
 Vamos ver os dispositivos que realmente importam desse artigo.
 
@@ -17953,7 +17907,7 @@ poltronas. Sem saber dessa aquisição a SEIDENADA afirmou que nunca comprou aqu
 
 Exemplo Penalidades 8) A empresa paulista TODERRADA emitiu nota fiscal de mercadoria no valor de R$ 20.000 tendo como destinatário a empresa pernambucana OXI. Ocorre que a OXI desistiu da compra, mas a TODERRADA esqueceu de cancelar a nota fiscal e por isso a mercadoria foi considerada internada em PE. Obviamente como havia provas que demonstravam que a venda foi cancelada a presunção de internalização foi ilidida.
 
-Bom, pessoal, por hoje é só. Vamos ver se aprendemos?
+Encerra-se a parte teórica. A seguir, são propostas questões de fixação.
 
 Um abraço,
 
@@ -19199,21 +19153,8 @@ e) V – V – F.
 
 ### INTRODUÇÃO
 
-Olá, concurseiro (a)! Hoje disponibilizo nossa última aula para a SEFAZ-PE! Falta pouco para você ser meu colega de trabalho, hein?
 
-Preparei hoje uma aula que eu costumo chamar de "aula de segurança". Isso porque trataremos do RICMS-PE.
-
-Como vocês já puderam perceber, a legislação do ICMS em Pernambuco é bem organizada. Desta forma, traz na lei 15.730 os aspectos que são realmente importantes. No RICMS, traz assuntos mais detalhados, menos cobrados em provas.
-
-Normalmente as legislações dos Estados trazem sim na lei os aspectos relevantes, mas replicam no RICMS tudo novamente, e ainda sim com partes diferentes do que foi citado na lei. Resultado: fica uma bagunça!
-
-Ao longo do curso já trouxe diversos aspectos do RICMS. Quando falava de exportação na lei, por exemplo, já buscava no RICMS algo relevante sobre o tema e disponibilizava junto com os dizeres da lei. Isso tem por fundamento deixar seu estudo organizado, fazendo com que você conecte informações importantes de um mesmo tema (nesse caso "exportação") sem muito esforço.
-
-Hoje busquei os assuntos do RICMS passíveis de cobrança em prova. Repare que o RICMS detalha demais (e esse é seu papel) alguns tópicos. Não é viável estudarmos, por exemplo, os detalhes das operações com gesso, com gipsita, com gado... Focaremos no que realmente importa!
-
-Não fique preocupado por não estudar todo os RICMS! Em NENHUM curso meu (e nem no mercado) você encontrará o estudo do RICMS completo! Isso seria impossível em um ano, quem dirá em 60 dias, tempo entre o edital e a prova. Use nossa experiência para estudar apenas os assuntos mais importantes!
-
-Então vamos nessa?!
+Nesta aula, examinam-se os documentos fiscais eletrônicos e os livros fiscais, com base no RICMS-PE. A legislação do ICMS em Pernambuco organiza os aspectos relevantes na Lei 15.730 e os detalhes no RICMS. O curso prioriza os assuntos do RICMS suscetíveis de cobrança em prova; não é viável estudar todos os detalhes do regulamento.
 
 #### 1. Documentos de Arrecadação
 
@@ -20361,7 +20302,7 @@ Art. 269-G. A Sefaz, mediante portaria, deve estabelecer os termos e prazos da e
 
 Após o envio da EFD via SPED no prazo determinado, os livros vão ser considerados escriturados não no momento do envio, mas sim quando for emitido o recibo de entrada pelo ambiente SPED.
 
-Bom, pessoal, por hoje é só.
+Encerra-se a parte teórica.
 
 Um abraço,
 
@@ -21303,11 +21244,8 @@ e) Todos os itens estão corretos.
 
 ### INTRODUÇÃO
 
-Olá, pessoal! Tudo beleza? Preparados para o estudo do IPVA?
 
-A boa notícia de hoje fica por conta da facilidade desse imposto. Os comandos do IPVA não trazem dificuldades para o nosso estudo, apesar de ser um assunto muito recorrente em provas de legislação tributária estadual. Por ser um assunto simples e fácil recomendo que decorem ao máximo os dispositivos acerca do assunto para garantir pontos valiosos na prova.
-
-Preparados???
+Nesta aula, estuda-se o IPVA: fato gerador, contribuinte, base de cálculo e alíquotas. O imposto é de fácil compreensão, embora recorrente em provas; recomenda-se memorizar os dispositivos.
 
 #### 1 - O IPVA na Constituição Federal
 
@@ -22321,7 +22259,7 @@ Art.21. O Poder Executivo poderá firmar convênios com o Departamento Estadual 
 
 Tudo que vimos na aula de hoje de nada adiantará se a SEFIN não souber os dados dos veículos licenciados no Estado. Como saber que Seu João adquiriu um veículo? Para isso deve-se manter intercâmbio com o DETRAN, com a Marinha e com a Aeronáutica.
 
-Bom, pessoal, por hoje é só. Bem tranquila a aula de IPVA, não é? Vamos ver se aprendemos?
+Encerra-se a parte teórica. A aula de IPVA é de fácil compreensão. A seguir, são propostas questões de fixação.
 
 Um abraço,
 
@@ -23355,17 +23293,8 @@ e) Automóveis com menor emissão de poluentes fazem jus à alíquota reduzida, 
 
 ### INTRODUÇÃO
 
-Eaí, pessoal! Como estamos? Finalzinho do curso chegando, hein? O assunto (taxas) de hoje é bem simples, apesar de conter alguns dispositivos que exigem memorização, sem muitas explicações mais rebuscadas.
 
-O assunto não é dos mais cobrados em prova, o que não significa que possamos ignorar, pois o edital previu expressamente os dispositivos aqui estudados.
-
-Você que chegou até essa parte do curso deve ter percebido que procuro sempre explicar o motivo das coisas, evitando ao máximo a decoreba, pois acredito que quando entendemos, a memorização acontece com maior fluidez.
-
-A aula de hoje, como dito, exige um grande número de memorizações que não carecem de maiores explicações e, por esse motivo, não me privarei de tentar transformar a decoreba, quando necessária, em algo mais leve. Farei isso através de quadros e esquemas.
-
-Por fim, fique bem tranquilo! Ler o PDF e revisar na véspera da prova será suficiente para acertar a questão da prova.
-
-Vamos lá!
+Nesta aula, estuda-se a Taxa de Serviços Públicos (Lei 7.550/77). O assunto é simples, mas exige memorização de dispositivos, e o edital prevê expressamente o conteúdo. O estudo procura explicar a lógica dos institutos e, quando necessária a memorização, utiliza quadros e esquemas. Recomenda-se a leitura do PDF e a revisão na véspera da prova.
 
 #### 1. Lei 7.550/77
 
@@ -23643,7 +23572,7 @@ Art. 26. Aplica-se à Taxa de Fiscalização e Utilização de Serviços Públic
 
 Por fim, o PAT deve ser aplicado à taxa sempre que não contrariar o CTN.
 
-Por hoje é só, pessoal!
+Encerra-se a aula.
 
 Um abraço,
 

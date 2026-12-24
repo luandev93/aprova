@@ -81,11 +81,15 @@ vocativos, os imperativos diretos, `nossa/nosso`, símbolos de bullet quebrados 
 restaram são técnicas (responsabilidade/intimação/vista pessoal) e ficaram. A fonte e o manifesto
 foram limpos; as 36 questões mantiveram chaves, alternativas e gabaritos, com apenas uma
 explicação ajustada (`Esse é nosso gabarito` → `Esse é o gabarito`). Comentários da fonte que
-não estavam no manifesto também foram formalizados. Legislação Tributária II (14 aulas, ~765 mil
-caracteres) é o próximo lote formal.
-Comentários da fonte que
-não estavam no manifesto também foram formalizados. Legislação Tributária II (14 aulas, ~765 mil
-caracteres) é o próximo lote formal.
+não estavam no manifesto também foram formalizados.
+
+**Segundo lote formal — Legislação Tributária II (14 aulas, ~765 mil caracteres):** as 14
+introduções foram substituídas por textos formais e foram removidos fechamentos e interjeições
+conversacionais (`Fala, galera!`, `Tudo beleza`, `Olha que maravilha`, `Vamos nessa`,
+`Por hoje é só`, `Pessoal`/`Galera`, `Contem comigo no fórum` etc.). O corpo da aula ainda
+contém voz pessoal (`você`, `Vamos`, `nossa/nosso`) e os comentários das questões ainda não
+foram formalizados; esse é o próximo lote. Foram preservados 20.021 chaves, 20.021 questões
+(sem nenhuma alteração de objeto), 22 marcadores no conteúdo e alternativas/gabaritos.
 - Publicação do lote formal: carga concluída com backup
   `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/c04ed564/antes-222814.dump`
   (39.603.233 bytes; sha256 `d83a2b61db5a…`). Foram 321 aulas e 20.021 questões atualizadas,
@@ -177,7 +181,7 @@ juntos e não rodar o gerador sem conferir.
 |---:|---|---|
 | — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
-| 1 | Legislação Tributária II | pendente |
+| 1 | Legislação Tributária II | aberturas e fechamentos formalizados; corpo e questões ainda com voz pessoal |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
