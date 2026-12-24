@@ -14,12 +14,36 @@ function isTrueFalse(question: StudyQuestion) {
 /** Junta, SÓ na impressão, parágrafos seguidos de uma palavra (exemplos de sílaba, listas) em uma
  * linha separada por "·"; títulos, marcadores, tabelas, listas e citações ficam como estão. */
 export function compactPrintContent(content: string): string {
-  const blocks = content.split(/\n\s*\n/);
-  const isPlainSingle = (block: string) => {
-    const s = block.trim();
-    if (!s || /\s/.test(s)) return false;
-    return !/^(#{1,6}\s|>|[-*+]\s|\d+[.)]\s|\||```|\[\[questao:)/.test(s);
-  };
+  const STRUCTURAL = /^(#{1,6}\s|>|[-*+]\s|\d+[.)]\s|\||```|\[\[questao:)/;
+  const CONNECTOR = /(?:^|\s)(de|do|da|dos|das|em|no|na|nos|nas|com|para|por|pelo|pela)\s*$/i;
+  const STARTS_CONNECTOR = /^(de|do|da|dos|das|em|no|na|nos|nas|com|para|por|pelo|pela)\b/i;
+  // Alternativas e rótulos são blocos de propósito; não devem ser engolidos por uma frase anterior.
+  const SEPARATE_BLOCK = /^(\(?[a-eA-E]\)|[a-eA-E][.)]|[IVX]+[.)]|[0-9]+[.)]|Comentários?:|Gabarito:|Resposta:|Questão\b)/i;
+  const plain = (block: string) => block.trim() && !STRUCTURAL.test(block.trim());
+  const short = (block: string) => plain(block) && block.trim().split(/\s+/).length <= 3;
+  let blocks = content.split(/\n\s*\n/);
+
+  // Diagramas e quadros achatados em parágrafos: "Contabilidade de" + "Custos",
+  // "Contabilidade" + "de Custos", "Informações para" + "decisão". Junta quando um dos lados
+  // traz a preposição e o trecho é curto; não junta com parágrafo longo.
+  const merged: string[] = [];
+  for (let i = 0; i < blocks.length; i++) {
+    let block = blocks[i];
+    while (
+      i + 1 < blocks.length &&
+      plain(block) &&
+      plain(blocks[i + 1]) &&
+      !SEPARATE_BLOCK.test(blocks[i + 1].trim()) &&
+      (CONNECTOR.test(block.trim()) || (short(block) && STARTS_CONNECTOR.test(blocks[i + 1].trim())))
+    ) {
+      block = `${block.trim()} ${blocks[i + 1].trim()}`;
+      i++;
+    }
+    merged.push(block);
+  }
+  blocks = merged;
+
+  const isPlainSingle = (block: string) => plain(block) && !/\s/.test(block.trim());
   const out: string[] = [];
   let run: string[] = [];
   const flush = () => {
@@ -88,8 +112,10 @@ export function PrintableLesson({
   for (const key of markerKeys(content)) if (byKey.has(key) && !order.includes(key)) order.push(key);
   const numberOf = new Map(order.map((key, index) => [key, index + 1]));
   const today = new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "long", year: "numeric" });
+  const footer = [discipline, tag, title].filter(Boolean).join(" · ").replace(/\s+/g, " ").trim();
   return (
     <article className="print-root" lang="pt-BR" aria-hidden="true">
+      <style>{`@media print{@page{@bottom-center{content:${JSON.stringify(footer)} "  ·  Página " counter(page) " de " counter(pages);font-family:Georgia,"Times New Roman",serif;font-size:6.5pt;color:#000;width:100%;text-align:right}}}`}</style>
       <header className="print-head">
         <p className="print-head__eyebrow">
           {discipline}

@@ -162,6 +162,19 @@ await test("impressão: parágrafos seguidos de uma palavra viram uma linha", as
   assert.equal(compactPrintContent(input), "### Título\n\nU-RU-GUAI · I-GUAIS · SA-GUÃO\n\n[[questao:k1]]\n\nTexto normal.");
   assert.equal(compactPrintContent("Comentários:\n\nTexto normal."), "Comentários:\n\nTexto normal.", "uma palavra isolada não é juntada");
   assert.equal(compactPrintContent("Um.\n\n- item"), "Um.\n\n- item");
+  assert.equal(compactPrintContent("Contabilidade de\n\nCustos\n\nApuração do custo Controle Informações para\n\ndecisão"), "Contabilidade de Custos\n\nApuração do custo Controle Informações para decisão");
+  assert.equal(compactPrintContent("Isto termina em de\n\nUm parágrafo normal com muitas palavras."), "Isto termina em de Um parágrafo normal com muitas palavras.", "junta frase quebrada em preposição, mesmo com parágrafo longo");
+  assert.equal(compactPrintContent("A denominação de\n\na) analítica.\n\nb) integralizada."), "A denominação de\n\na) analítica.\n\nb) integralizada.", "não engole alternativa");
+  assert.equal(compactPrintContent("Contabilidade\n\nde Custos"), "Contabilidade de Custos");
+});
+
+await test("rodapé da impressão: seção e página no canto direito", async () => {
+  await mount(createElement(PrintableLesson, { discipline: "Direito Penal", tag: "Aula 03", title: "Culpabilidade", content: "### A\n\nTexto.", questions: [], answerKey: new Map() }));
+  const style = $(".print-root style");
+  assert.ok(style, "tem o style do rodapé");
+  assert.ok(style.textContent.includes('"Direito Penal · Aula 03 · Culpabilidade"'), "seção no rodapé");
+  assert.ok(style.textContent.includes("Página "), "numeração no rodapé");
+  assert.ok(style.textContent.includes("text-align:right"), "no canto direito");
 });
 
 console.log(`${passed} print scenarios passed; no production service or database accessed.`);
