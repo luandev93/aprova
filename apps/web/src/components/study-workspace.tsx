@@ -2,14 +2,14 @@
 
 import Link from "next/link";
 import { createPortal } from "react-dom";
-import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import { CheckIcon, PrinterIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { InlineQuestionCard } from "@/components/inline-question-card";
-import { LessonReader } from "@/components/lesson-reader";
+import { LessonReader, type LessonReaderHandle } from "@/components/lesson-reader";
 import { PrintableLesson, type PrintAnswerKey } from "@/components/printable-lesson";
 import { markerKeys } from "@/lib/question-markers";
-import { loadReading, saveReading, type ReadingMap, type ReadingPoint } from "@/lib/lesson-pages";
+import { loadReading, readSet, saveReading, sectionize, type ReadingMap, type ReadingPoint } from "@/lib/lesson-pages";
 import type { StoredHighlight } from "@/lib/highlights";
 import { getLessonAnswerKey, getLessonHighlights, getStudyState, putLessonHighlights, putLessonReading, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 
@@ -134,6 +134,7 @@ export function StudyWorkspace({
   const [reading, setReading] = useState<ReadingMap>(() => loadReading(readingKey));
   const canvas = useRef<HTMLDivElement>(null);
   const gesture = useRef<Gesture | null>(null);
+  const readerRef = useRef<LessonReaderHandle>(null);
   // Impressão da aula inteira: busca o gabarito comentado, monta a área de papel e chama o diálogo do navegador.
   const [print, setPrint] = useState<{ status: "idle" | "loading" | "ready"; lessonId: string; key: PrintAnswerKey | null }>({ status: "idle", lessonId: "", key: null });
   useEffect(() => {
@@ -200,6 +201,15 @@ export function StudyWorkspace({
 
   const subject = subjects.find((item) => item.id === subjectId) ?? subjects[0];
   const lesson = subject?.lessons.find((item) => item.id === lessonId) ?? subject?.lessons[0];
+  // Em curso grande a aula ainda pode estar a caminho: não mostrar "sem questões" nem "0/0".
+  const lessonReady = !lazy || (lesson ? Boolean(loadedLessonIds?.has(lesson.id)) : true);
+  const legislacao = (subject?.title ?? "").toLocaleLowerCase("pt-BR").includes("legislação tributária");
+  const lessonSections = useMemo(
+    () => (lesson && lessonReady ? sectionize(lesson.content_markdown, { title: lesson.title, legislacao, splitAtHeadings: legislacao }) : []),
+    [lesson, lessonReady, legislacao],
+  );
+  const sectionRead = lesson ? readSet(reading[lesson.id], lessonSections.length) : new Set<number>();
+  const sectionCurrent = lesson ? Math.min(Math.max(0, reading[lesson.id]?.section ?? 0), Math.max(0, lessonSections.length - 1)) : 0;
   if (!subject) return null;
 
   const doneLessons = subject.lessons.filter((item) => completedIds.has(item.id)).length;
@@ -207,8 +217,6 @@ export function StudyWorkspace({
   const lessonIndex = lesson ? subject.lessons.findIndex((item) => item.id === lesson.id) : -1;
   const lessonNumber = lessonIndex + 1;
   const completed = lesson ? completedIds.has(lesson.id) : false;
-  // Em curso grande a aula ainda pode estar a caminho: não mostrar "sem questões" nem "0/0".
-  const lessonReady = !lazy || (lesson ? Boolean(loadedLessonIds?.has(lesson.id)) : true);
   const totalQuestions = lesson ? (lessonReady ? lesson.questions.length : lesson.question_count ?? 0) : 0;
   // Questões que aparecem no meio do texto (cartões) não se repetem na janela de questões.
   const inTextKeys = lesson && lessonReady ? new Set(markerKeys(lesson.content_markdown)) : new Set<string>();
@@ -467,12 +475,30 @@ export function StudyWorkspace({
             ›
           </button>
         </div>
-        <span className="sw-pill" title="Aulas concluídas nesta disciplina">
-          {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
-        </span>
+        {lessonSections.length > 1 && (
+          <label className="sw-picker__field">
+            <span>Seção</span>
+            <select
+              className="select-field"
+              aria-label="Ir para a seção"
+              value={String(sectionCurrent)}
+              onChange={(event) => readerRef.current?.selectSection(Number(event.target.value))}
+            >
+              {lessonSections.map((section, position) => (
+                <option key={position} value={position}>
+                  {sectionRead.has(position) ? "✓ " : ""}
+                  {position + 1}. {section.title}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <Link href={`/courses/${courseId}/banco`} className="sw-reset sw-bank-link" title="Resolver questões de todo o curso, com filtros">
           Banco de questões
         </Link>
+        <span className="sw-pill" title="Aulas concluídas nesta disciplina">
+          {doneLessons}/{subject.lessons.length} {subject.lessons.length === 1 ? "aula" : "aulas"}
+        </span>
         <button type="button" className="sw-reset sw-reset--layout" onClick={resetLayout} title="Voltar as janelas à posição inicial">
           Restaurar janelas
         </button>
@@ -501,11 +527,13 @@ export function StudyWorkspace({
             {lesson && current ? (
               lessonReady ? (
                 <LessonReader
+                  ref={readerRef}
                   key={lesson.id}
                   lessonId={lesson.id}
                   title={lesson.title}
                   eyebrow={current.tag || `Aula ${lessonNumber}`}
                   content={lesson.content_markdown}
+                  legislacao={legislacao}
                   readingPoint={reading[lesson.id]}
                   onProgress={(point) => rememberReading(lesson.id, point)}
                   highlightsKeyPrefix={highlightsKeyPrefix}

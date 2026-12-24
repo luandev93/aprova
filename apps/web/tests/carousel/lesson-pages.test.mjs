@@ -7,7 +7,7 @@ import { JSDOM } from "jsdom";
 
 const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const requireWeb = createRequire(path.join(webRoot, "package.json"));
-const { createElement, act } = requireWeb("react");
+const { createElement, act, createRef } = requireWeb("react");
 const { createRoot } = requireWeb("react-dom/client");
 
 const dom = new JSDOM("<!doctype html><html><body></body></html>", { url: "http://localhost" });
@@ -82,6 +82,16 @@ await test("título e texto na linha seguinte (sem linha em branco) também vira
   assert.ok(s[0].body.includes("Texto logo abaixo"));
 });
 
+await test("Legislação: títulos de célula e repetidos saem do menu, sem perder o corpo", () => {
+  const filler = "palavra ".repeat(100);
+  const content = ["### INTRODUÇÃO", filler, "### Sim", filler, "### Não", filler, "### 1. Tema", filler, "### Sim", filler, "### Fato Gerador ICMS", filler].join("\n\n");
+  const s = L.sectionize(content, { title: "Aula", legislacao: true });
+  assert.deepEqual(s.map((x) => x.title), ["INTRODUÇÃO", "1. Tema", "Fato gerador do ICMS"], "Sim/Não e repetição saem; título ruim é renomeado");
+  assert.ok(s[0].body.includes("**Sim**"), "o rótulo da célula continua no corpo");
+  assert.ok(s[0].body.includes("**Não**"), "o outro rótulo continua no corpo");
+  assert.ok(s[1].body.includes("**Sim**"), "a repetição também fica no corpo");
+});
+
 await test("determinístico: o mesmo texto dá as mesmas seções", () => {
   assert.deepEqual(sections(), sections());
 });
@@ -122,12 +132,12 @@ const saved = [];
 const total = sections().length;
 const base = { lessonId: "L1", title: TITLE, eyebrow: "Aula 00", content: lesson, onProgress: (p) => saved.push(p) };
 
-await test("leitor: abre na 1ª seção, com trilho e 'Seção 1 de N'", async () => {
+await test("leitor: abre na 1ª seção, sem trilho lateral e com 'Seção 1 de N'", async () => {
   await mount(base);
   assert.equal(titleNow(), "Grupo 1");
   assert.ok(eyebrow().startsWith(`Aula 00 · Seção 1 de ${total}`), eyebrow());
-  assert.ok($(".lr-rail"), "trilho presente");
-  assert.equal($(".lr-item.is-active .lr-item__title").textContent, "Grupo 1");
+  assert.ok(!$(".lr-rail"), "sem trilho lateral");
+  assert.ok(!$(".lr-picker"), "sem seletor de seção dentro da aula");
   assert.ok(!$(".lr-main").textContent.includes("Título da aula"), "o título repetido da aula não aparece de novo");
   assert.ok(btn("Seção anterior").disabled);
 });
@@ -136,32 +146,18 @@ await test("leitor: 'Próxima seção' avança, marca a anterior como lida e avi
   await mount(base);
   await click(btn("Próxima seção"));
   assert.equal(eyebrow().includes(`Seção 2 de ${total}`), true);
-  assert.equal($$(".lr-item.is-read").length, 1, "uma seção lida (✓)");
-  assert.equal($(".lr-item.is-read .lr-item__mark").textContent, "✓");
   assert.deepEqual(saved.at(-1), { section: 1, total, read: [0] });
-  assert.ok($(".lr-rail__foot").textContent.includes(`1 de ${total} seções`), "progresso no rodapé do trilho");
   await click(btn("Seção anterior"));
-  assert.equal($(".lr-item.is-active .lr-item__mark").textContent, "✓", "voltar não desmarca o que já li");
+  assert.ok(eyebrow().includes(`Seção 1 de ${total}`));
+  assert.deepEqual(saved.at(-1), { section: 0, total, read: [0] }, "voltar não desmarca o que já li");
 });
 
-await test("leitor: clicar no trilho vai à seção sem marcar a atual como lida", async () => {
-  await mount(base);
-  await click($$(".lr-group__head").at(-1));       // abre o último grupo
-  await click($$(".lr-item").at(-1));
+await test("leitor: comando externo (seletor do topo) pula seção sem marcar a atual", async () => {
+  const reader = createRef();
+  await mount({ ...base, ref: reader });
+  await act(async () => reader.current.selectSection(total - 1));
   assert.ok(eyebrow().includes(`Seção ${total} de ${total}`));
-  assert.deepEqual(saved.at(-1).read, [], "pular pelo trilho não conta como leitura");
-});
-
-await test("leitor: grupo atual aberto; os outros abrem ao clicar", async () => {
-  await mount(base);
-  const heads = $$(".lr-group__head");
-  assert.ok(heads.length >= 2, "grupos no trilho");
-  assert.equal(heads[0].getAttribute("aria-expanded"), "true", "grupo da seção atual aberto");
-  assert.equal(heads[1].getAttribute("aria-expanded"), "false", "os outros recolhidos");
-  const before = $$(".lr-item").length;
-  await click(heads[1]);
-  assert.ok($$(".lr-item").length > before, "abrir um grupo mostra as seções dele");
-  assert.equal($$(".lr-group__head")[1].getAttribute("aria-expanded"), "true");
+  assert.deepEqual(saved.at(-1).read, [], "pular pelo seletor não conta como leitura");
 });
 
 await test("leitor: última seção vira 'Concluir leitura' e fecha o ciclo", async () => {
@@ -174,21 +170,9 @@ await test("leitor: última seção vira 'Concluir leitura' e fecha o ciclo", as
   assert.equal(saved.at(-1).read.length, total, "todas as seções lidas");
 });
 
-await test("leitor: o seletor de seção (janela estreita) leva à seção e rola ao topo", async () => {
-  await mount(base);
-  const select = $('select[aria-label="Ir para a seção"]');
-  assert.ok(select.querySelectorAll("optgroup").length >= 2, "seções agrupadas por título");
-  await act(async () => {
-    Object.getOwnPropertyDescriptor(dom.window.HTMLSelectElement.prototype, "value").set.call(select, "4");
-    select.dispatchEvent(new dom.window.Event("change", { bubbles: true }));
-  });
-  assert.ok(eyebrow().includes(`Seção 5 de ${total}`));
-});
-
 await test("leitor: abre onde o aluno parou, com o que já leu, e avisa", async () => {
   await mount({ ...base, readingPoint: { section: 3, total, read: [0, 1, 2] } });
   assert.ok(eyebrow().includes(`Seção 4 de ${total}`));
-  assert.ok($(".lr-rail__foot").textContent.includes("3 de"), "as 3 lidas contam no progresso do trilho");
   assert.ok($(".lr-resume").textContent.includes(`seção 4 de ${total}`));
   await click($$(".lr-resume button")[0]);
   assert.ok(eyebrow().includes(`Seção 1 de ${total}`), "'Voltar ao início'");

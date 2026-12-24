@@ -8,6 +8,7 @@ import { InlineQuestionCard } from "@/components/inline-question-card";
 import { LoadingScreen } from "@/components/loading-screen";
 import { toUserMessage } from "@/lib/errors";
 import { getQuestionBank, getStudyCourse, type BankQuestion, type BankResponse, type BankStatus, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { orderSefazPeSubjects } from "@/lib/sefaz-pe-subject-order";
 
 const PAGE_SIZE = 10;
 const STATUS_LABELS: { id: BankStatus; label: string }[] = [
@@ -51,7 +52,7 @@ export default function QuestionBankPage({ params }: { params: Promise<{ courseI
   useEffect(() => {
     if (!user) return;
     getStudyCourse(courseId)
-      .then(setCourse)
+      .then((data) => setCourse({ ...data, subjects: orderSefazPeSubjects(data.slug, data.subjects) }))
       .catch(() => {});
   }, [courseId, user]);
 

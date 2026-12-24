@@ -15,6 +15,7 @@ import { TopicStudy } from "@/components/topic-study";
 import { StudyWorkspace } from "@/components/study-workspace";
 import { SubjectNavigation } from "@/components/subject-navigation";
 import { completeLesson, getStudyCourse, getStudyLesson, resetLessonAnswers, uncompleteLesson, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { orderSefazPeSubjects } from "@/lib/sefaz-pe-subject-order";
 import { withoutEditorialNotices } from "@/lib/editorial-notices";
 import { toUserMessage } from "@/lib/errors";
 
@@ -241,9 +242,10 @@ export default function CourseStudyPage({ params }: PageProps<"/courses/[courseI
     if (!user) return;
     getStudyCourse(courseId)
       .then((data) => {
+        const sorted = { ...data, subjects: orderSefazPeSubjects(data.slug, data.subjects) };
         const ordered = isQuestionsFirst(data.teaching_method)
-          ? { ...data, subjects: data.subjects.map((subject) => ({ ...subject, lessons: withLearningPath(subject.title, subject.lessons) })) }
-          : data;
+          ? { ...sorted, subjects: sorted.subjects.map((subject) => ({ ...subject, lessons: withLearningPath(subject.title, subject.lessons) })) }
+          : sorted;
         setCourse(ordered);
         let saved: string | null = null;
         try {
