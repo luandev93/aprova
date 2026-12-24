@@ -136,7 +136,7 @@ qualquer outro número:
 
 ```bash
 scripts/publicar.sh --conteudo sefaz-pe-auditor-fiscal-2026 \
-  --aceito-arquivadas 19 --aceito-troca-gabarito 4 --migracao-aplicada 39
+  --aceito-arquivadas 1 --aceito-troca-gabarito 51 --migracao-aplicada 39
 ```
 
 Sem os dois números, a carga para antes de gravar. A segunda passada continua tendo de dar zero em

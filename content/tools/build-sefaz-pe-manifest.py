@@ -449,6 +449,28 @@ def load_text_structure():
     data=json.load(open(TEXT_STRUCTURE_FILE,encoding='utf-8'))
     return {item['id']:item for item in data.get('items',[])}
 
+_NEW_Q_LABEL=re.compile(r'(?:\n\n|\s)\d{1,3}\.\s*\([A-Z][^()\n]{3,80}(?:19|20)\d{2}')
+_STMT_OPT=re.compile(r'(?:\n\s*|\s)[a-e]\)\s')
+_MISSING_DEP=re.compile(r'(?i)\b(imagem|figura|foto|gráfico|grafico|esquema)\b|sublinhad|destacad|tabelas?\s+(?:R|S|T|arvore|árvore)\b|tabelas?\s+.{0,40}(?:anteriormente|a seguir|abaixo)')
+
+def unusable_new_list_statement(statement):
+    """Questão nova de lista com enunciado que engoliu a questão seguinte, repetiu as
+    alternativas ou depende de imagem/tabela que não vem no texto. Não entra no curso."""
+    return bool(_NEW_Q_LABEL.search(statement) or _STMT_OPT.search(statement) or _MISSING_DEP.search(statement))
+
+def load_baseline_keys():
+    """Chaves que já estão na carga anterior (o próprio manifesto antes de ser reescrito).
+    Servem só para não acrescentar questão nova de lista com texto quebrado; questão antiga
+    continua como está (não queremos arquivar em massa)."""
+    try:
+        data=json.load(open(OUT,encoding='utf-8'))
+    except FileNotFoundError:
+        return set()
+    except Exception as e:
+        print(f'aviso: não li o manifesto anterior para as chaves existentes: {e}',file=sys.stderr)
+        return set()
+    return {q['key'] for s in data.get('subjects',[]) for l in s.get('lessons',[]) for q in l.get('questions',[])}
+
 def build_questions(lesson,subject_idx,lesson_idx,subject_title):
     # Lists and GABARITOs in order; comments independent of order.
     list_groups=[]; current=None
@@ -461,11 +483,18 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
         qs=parse_block(sec)
         lists.append({'title':title,'questions':qs,'gab':{}})
     if lists and lesson['gab_blocks']:
-        # pair GABARITO blocks to lists in order; some GABARITOs pair with the preceding list
-        gi=0
-        for lg in lists:
-            if gi < len(lesson['gab_blocks']):
-                lg['gab']=parse_answers(lesson['gab_blocks'][gi][1]); gi+=1
+        # Cada LISTA pega o GABARITO mais próximo DEPOIS dela; se não houver, o mais próximo ANTES.
+        # Antes o pareamento era pela ordem das listas (lista 2 -> 2º GABARITO do arquivo), e um
+        # GABARITO de outra seção, que aparecia antes da lista, deslocava a resposta da lista inteira.
+        gab_parsed=[parse_answers(sec) for _,sec in lesson['gab_blocks']]
+        g_order=lesson.get('gab_orders') or list(range(len(lesson['gab_blocks'])))
+        l_order=lesson.get('list_orders') or list(range(len(lesson['list_blocks'])))
+        for li,lg in enumerate(lists):
+            lo=l_order[li] if li<len(l_order) else -1
+            after=[k for k,o in enumerate(g_order) if o>lo]
+            before=[k for k,o in enumerate(g_order) if o<lo]
+            chosen=after[0] if after else (before[-1] if before else None)
+            if chosen is not None: lg['gab']=gab_parsed[chosen]
     # comments
     comments=[]
     for ci,(title,sec) in enumerate(lesson['comment_blocks'],1):
@@ -528,6 +557,7 @@ def build_questions(lesson,subject_idx,lesson_idx,subject_title):
 def main():
     files=sorted(glob.glob(os.path.join(SOURCE,'??-*.md')))
     files=[f for f in files if not os.path.basename(f).startswith('00-')]
+    baseline_keys=load_baseline_keys(); list_new_rejected=0
     subjects=[]; total_lessons=0; total_q=0; skipped=0; skip_reasons={}; skipped_items=[]; all_qitems=[]; derived_items=[]; pending_raw=[]; ai_answers=load_ai_answers(); inline_taken=0; inline_left=0; inline_removed=0; recovered=collections.Counter(); text_decisions=load_text_structure(); text_rejected=collections.Counter(); text_taken=0; text_dups=0; text_dump=[] if os.environ.get('SEFAZ_TEXTBLOCKS_OUT') else None; question_fixes=load_question_fixes(); fixes_applied=collections.Counter(); skipped_full=[]; text_remaining=[]
     for si,f in enumerate(files,1):
         raw=open(f,encoding='utf-8').read()
@@ -637,6 +667,9 @@ def main():
                     skipped+=1; skip_reasons['empty_option_or_answer_not_in_options']=skip_reasons.get('empty_option_or_answer_not_in_options',0)+1
                     continue
                 key=f'sefaz-pe:{si:02d}:{li:02d}:{q.get("_keypart", q.get("_list",0))}:{q["num"]}:{q.get("_ord",0)}'
+                if q.get('_kind')=='list' and key not in baseline_keys and unusable_new_list_statement(q.get('statement','')):
+                    list_new_rejected+=1
+                    continue
                 src=source_metadata(q['label'],ans,q['source_type'],key)
                 # with CERTO/ERRADO, the original options are absent; answer = A/B
                 les.setdefault('_keymap',{})[id(q)]=key
@@ -745,6 +778,7 @@ def main():
     if os.environ.get('SEFAZ_SKIPPED_OUT'): json.dump(skipped_full,open(os.environ['SEFAZ_SKIPPED_OUT'],'w',encoding='utf-8'),ensure_ascii=False)
     if os.environ.get('SEFAZ_TEXT_REMAINING_OUT'): json.dump(text_remaining,open(os.environ['SEFAZ_TEXT_REMAINING_OUT'],'w',encoding='utf-8'),ensure_ascii=False)
     print(f'correções por questão: {dict(fixes_applied)}',file=sys.stderr)
+    print(f'questões novas de lista recusadas por enunciado quebrado: {list_new_rejected}',file=sys.stderr)
     print(f'questões em texto: {text_taken} viraram questões ({text_dups} repetidas viraram marcador); recusadas: {dict(text_rejected)}',file=sys.stderr)
     print('recuperadas por correção do leitor:',dict(recovered),file=sys.stderr)
     print(f'OK {OUT}: {len(subjects)} disciplinas, {total_lessons} aulas, {total_q} questões; puladas {skipped} {skip_reasons}; relatório {SKIPPED_REPORT}',file=sys.stderr)
