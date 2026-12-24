@@ -378,6 +378,12 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .sw-questions__body p,.sw-questions__body li,.sw-questions__body .q-option>span{text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}
 .lr-main img,.sw-lesson-view__body img,.sw-questions__body img{max-width:100%;height:auto}
 .lr-main table,.sw-lesson-view__body table,.sw-questions__body table{display:block;max-width:100%;overflow-x:auto}
+.lesson-table-scroll{margin:14px 0;overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.lesson-table{display:table;width:100%;border-collapse:collapse;font-size:.92em;line-height:1.5}
+.lr-main .lesson-table,.sw-lesson-view__body .lesson-table{display:table;max-width:none;overflow:visible}
+.lesson-table th,.lesson-table td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:break-word}
+.lesson-table thead th{background:var(--primary-soft);font-weight:800}
+.lesson-table tbody tr:nth-child(even){background:color-mix(in srgb,var(--primary-soft) 35%,transparent)}
 .lr-main pre,.sw-lesson-view__body pre,.sw-questions__body pre{max-width:100%;overflow-x:auto}
 
 /* Janela estreita: o conteúdo se acomoda ao tamanho dela. */
@@ -543,6 +549,12 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
   .print-root ul,.print-root ol{margin:0}
   .print-root table{border-collapse:collapse;max-width:100%;font-size:8pt}
   .print-root td,.print-root th{border:.5pt solid #555;padding:1pt 3pt}
+  .print-root .lesson-table-scroll{overflow:visible;border:0;border-radius:0;margin:3pt 0;background:transparent}
+  .print-root .lesson-table{display:table;width:100%;max-width:none;border-collapse:collapse;font-size:7.4pt;line-height:1.15;table-layout:auto}
+  .print-root .lesson-table thead{display:table-header-group}
+  .print-root .lesson-table tr{break-inside:avoid;page-break-inside:avoid}
+  .print-root .lesson-table th,.print-root .lesson-table td{border:.5pt solid #555;padding:2pt 3pt;text-align:left;vertical-align:top;font-size:7.4pt;line-height:1.15;overflow-wrap:break-word}
+  .print-root .lesson-table thead th{background:#f1f1f1;font-weight:700}
   .pq{break-inside:avoid;page-break-inside:avoid;margin:0;padding:1pt 5pt;border:.5pt solid #555;border-left:2pt solid #000;text-align:left}
   .pq__tag{margin:0;font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
   .pq__statement{margin:0;font-weight:700;white-space:pre-line}

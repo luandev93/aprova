@@ -169,6 +169,14 @@ await test("impressão: parágrafos seguidos de uma palavra viram uma linha", as
   assert.equal(compactPrintContent("Contabilidade\n\nde Custos"), "Contabilidade de Custos");
 });
 
+await test("impressão: tabela do material sai como tabela de verdade", async () => {
+  await mount(createElement(PrintableLesson, { discipline: "Português", tag: "Aula 00", title: "Ortografia", content: "### Dígrafos\n\n| Dígrafo | Exemplo |\n|---|---|\n| CH | Chá |", questions: [], answerKey: new Map() }));
+  const table = $(".print-root .lesson-table");
+  assert.ok(table, "tabela no papel");
+  assert.equal(table.querySelector("thead th").textContent, "Dígrafo");
+  assert.equal(table.querySelector("tbody td").textContent, "CH");
+});
+
 await test("rodapé da impressão: seção e página no canto direito", async () => {
   await mount(createElement(PrintableLesson, { discipline: "Direito Penal", tag: "Aula 03", title: "Culpabilidade", content: "### A\n\nTexto.", questions: [], answerKey: new Map() }));
   const style = $(".print-root style");

@@ -110,6 +110,14 @@ Em cursos com mais de 6 disciplinas (SEFAZ PE) a página do curso mostra:
 - O conteúdo se adapta à largura da janela (container queries) e o texto da aula e das questões é **justificado**, com hifenização em português (`lang="pt-BR"`).
 - Cursos com até 6 disciplinas (ACS) continuam como antes.
 
+## Tabelas e ênfase do material
+
+O conteúdo do curso usa Markdown com tabelas GFM (`| ... |`), negrito (`**`) e `<br>` dentro de célula. O leitor em `LessonMarkdown` e a impressão em `PrintableLesson` mostram a tabela como tabela (não como linhas soltas); `LessonMarkdown` continua sendo um renderizador pequeno, não um Markdown completo.
+
+- **Tela:** a tabela fica num contêiner com rolagem horizontal; não estoura a janela.
+- **Impressão:** bordas finas, cabeçalho repetido quando a tabela atravessa página, `break-inside:avoid` por linha e fonte de 7,4 pt.
+- **Aula 00 de Português:** as 16 tabelas extraídas do PDF (dígrafos, sílabas, acentuação, acentos diferenciais, hífen e “por que”) foram restauradas a partir do original, mais os quadros de acento tônico/gráfico e o quadro-resumo; o corpo achatado foi substituído pela tabela. A regra de questões e chaves não mudou.
+
 ## Saneamento do conteúdo (marca e professores do curso de origem)
 
 O material de origem traz a marca e os professores do curso de onde veio, inclusive dentro de exemplos. Isso não vai para o aluno. `content/tools/sefaz_sanitize.py` roda ao final de `build-sefaz-pe-manifest.py` e é testado por `content/tools/test_sefaz_sanitize.py`.

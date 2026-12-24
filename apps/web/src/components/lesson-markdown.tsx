@@ -13,9 +13,53 @@ import { markerKey } from "@/lib/question-markers";
 
 const ORDERED_ITEM = /^\d+\.\s+(.*)$/;
 function renderInline(text: string): React.ReactNode[] {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
-    part.startsWith("**") && part.endsWith("**") ? <strong key={i}>{part.slice(2, -2)}</strong> : part,
-  );
+  return text.split(/(\*\*[^*]+\*\*|<br\s*\/?>)/gi).map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+    if (/^<br\s*\/?>$/i.test(part)) return <br key={i} />;
+    return part;
+  });
+}
+
+// Tabelas GFM (pipe tables). O material original tem muitas tabelas didáticas;
+// sem isto o leitor mostrava as linhas como texto corrido. Células aceitam
+// **negrito** e <br> (as tabelas do PDF usam quebra de linha dentro da célula).
+function splitTableRow(line: string): string[] {
+  let text = line.trim();
+  if (text.startsWith("|")) text = text.slice(1);
+  if (text.endsWith("|")) text = text.slice(0, -1);
+  const cells: string[] = [];
+  let current = "";
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === "\\" && text[i + 1] === "|") {
+      current += "|";
+      i++;
+      continue;
+    }
+    if (ch === "|") {
+      cells.push(current.trim());
+      current = "";
+      continue;
+    }
+    current += ch;
+  }
+  cells.push(current.trim());
+  return cells;
+}
+
+function isTableSeparator(line: string): boolean {
+  const cells = splitTableRow(line);
+  return cells.length > 0 && cells.every((cell) => /^:?-{3,}:?$/.test(cell));
+}
+
+function tableAlignments(line: string): ("left" | "center" | "right")[] {
+  return splitTableRow(line).map((cell) => {
+    const left = cell.startsWith(":");
+    const right = cell.endsWith(":");
+    if (left && right) return "center";
+    if (right) return "right";
+    return "left";
+  });
 }
 
 export function LessonMarkdown({
@@ -63,6 +107,51 @@ export function LessonMarkdown({
     if (!line) {
       flushParagraph();
       flushList();
+      continue;
+    }
+
+    // Tabela GFM: linha de cabeçalho, separador e linhas de dados.
+    if (line.startsWith("|") && i + 1 < rawLines.length && isTableSeparator(rawLines[i + 1].trim())) {
+      flushParagraph();
+      flushList();
+      const header = splitTableRow(line);
+      const alignments = tableAlignments(rawLines[i + 1].trim());
+      const rows: string[][] = [];
+      let j = i + 2;
+      while (j < rawLines.length) {
+        const rowLine = rawLines[j].trim();
+        if (!rowLine.startsWith("|")) break;
+        const cells = splitTableRow(rowLine);
+        rows.push(header.map((_, cell) => cells[cell] ?? ""));
+        j++;
+      }
+      elements.push(
+        <div className="lesson-table-scroll" key={key++}>
+          <table className="lesson-table">
+            <thead>
+              <tr>
+                {header.map((cell, cellIndex) => (
+                  <th key={cellIndex} style={{ textAlign: alignments[cellIndex] ?? "left" }}>
+                    {renderInline(cell)}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((row, rowIndex) => (
+                <tr key={rowIndex}>
+                  {row.map((cell, cellIndex) => (
+                    <td key={cellIndex} style={{ textAlign: alignments[cellIndex] ?? "left" }}>
+                      {renderInline(cell)}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>,
+      );
+      i = j - 1;
       continue;
     }
 

@@ -50,9 +50,9 @@ Ex.: Acumulo (verbo), Acúmulo (substantivo).
 
 É importante lembrar que o acento agudo marca o timbre aberto e o acento circunflexo marca o timbre fechado, como na oposição: Avó (aberto) e Avô (fechado).
 
-Acento Tônico: ocorre na fala. Nem sempre recai sobre uma sílaba originalmente tônica.
-
-Acento Gráfico: ocorre na escrita. Nem sempre se acentua a sílaba tônica.
+| Acento Tônico | Acento Gráfico |
+|---|---|
+| Ocorre na fala. Nem sempre recai sobre uma sílaba originalmente tônica. | Ocorre na escrita. Nem sempre se acentua a sílaba tônica. |
 
 ### SONS, LETRAS, FONEMAS, DÍGRAFOS
 
@@ -74,35 +74,21 @@ Portanto, essa diferença entre o número de fonemas e letras é resultado da ex
 
 Vejamos alguns: Chuva, Guerra, Assar, Lhama, Campo, Empresa, Onda Os dígrafos para consoantes são os seguintes:
 
-Dígrafo Exempl o
-
-Dígrafo Exempl o
-
-Dígrafo Exemplo Dígrafo Exempl o
-
-CH Chá SC Nascer XS Exsudar
-
-(def. transpirar)
-
-QU Quero
-
-LH Malha SÇ Nasça RR Carro GU Guerra
-
-NH Banha XC Exceto SS Passo XC Exceção
+| Dígrafo | Exemplo | Dígrafo | Exemplo | Dígrafo | Exemplo | Dígrafo | Exemplo |
+|---|---|---|---|---|---|---|---|
+| CH | Chá | SC | Nascer | XS | Exsudar<br>(def. transpirar) | QU | Quero |
+| LH | Malha | SÇ | Nasça | RR | Carro | GU | Guerra |
+| NH | Banha | XC | Exceto | SS | Passo | XC | Exceção |
 
 Também há dígrafos para as vogais nasais:
 
-Dígrafo Exemplo
-
-AM ou AN Campo, canto
-
-EM ou EN Tempo, vento
-
-IM ou IN Limbo, lindo
-
-OM ou ON Ombro, onda
-
-UM ou UN Tumba, tunda
+| Dígrafo | Exemplo |
+|---|---|
+| AM ou AN | Campo, canto |
+| EM ou EN | Tempo, vento |
+| IM ou IN | Limbo, lindo |
+| OM ou ON | Ombro, onda |
+| UM ou UN | Tumba, tunda |
 
 Para separarmos as sílabas, precisamos saber que cada sílaba tem que ter uma vogal.
 
@@ -212,27 +198,14 @@ IN-CLU-Í-RAM / SA-Ú-DE / PA-Í-SES / PRE-JU-Í-ZO / VE-Í-CU-LO / CA-Ó-TI-CO 
 
 Vale a pena relembrar também algumas classificações quanto ao número de sílabas:
 
-CLASSIFICAÇÃO QUANTO AO NÚMERO DE SÍLABAS
+**CLASSIFICAÇÃO QUANTO AO NÚMERO DE SÍLABAS**
 
-Categoria Número de sílabas Exemplos
-
-Monossílabas Apenas uma sílaba PÁ PÉ CHÁ
-
-SÓ BEM BENS
-
-Dissílabas Duas sílabas SO-FÁ
-
-CI-PÓ CA-SA
-
-A-TÉ TAM-BÉM HI-FENS
-
-Trissílabas Três sílabas VA-TA-PÁ TE-CLA-DO MÉ-DI-CO
-
-GAR-NI-ZÉ AR-MA-ZÉM PA-RA-BÉNS
-
-Polissílabas Mais de três sílabas JA-CA-RAN-DÁ CON-TRA-FI-LÉ
-
-EN-FE-ZA-DO JE-RU-SA-LÉM
+| Categoria | Número de sílabas | Exemplos |
+|---|---|---|
+| Monossílabas | Apenas uma sílaba | PÁ, PÉ, CHÁ, SÓ, BEM, BENS |
+| Dissílabas | Duas sílabas | SO-FÁ, CI-PÓ, CA-SA, A-TÉ, TAM-BÉM, HI-FENS |
+| Trissílabas | Três sílabas | VA-TA-PÁ, TE-CLA-DO, MÉ-DI-CO, GAR-NI-ZÉ, AR-MA-ZÉM, PA-RA-BÉNS |
+| Polissílabas | Mais de três sílabas | JA-CA-RAN-DÁ, CON-TRA-FI-LÉ, EN-FE-ZA-DO, JE-RU-SA-LÉM |
 
 (PREF. DE GRAMADO / 2019)
 
@@ -324,27 +297,30 @@ Portanto:
 
 Dígrafo, um som nasal (UM SOM): ã - AMplo X Ditongo, DOIS SONS: ChegAM: chegÃU
 
-DÍGRAFO NASAL DITONGO NASAL
+**DÍGRAFO NASAL** — duas letras que representam som vocálico nasal. **DITONGO NASAL** — duas letras (am / em) que representam dois sons, portanto dois fonemas. Ocorrem no final das palavras.
 
-Duas letras que representam som vocálico nasal
-
-Duas letras (am / em) que representam dois sons, portanto dois fonemas. Ocorrem no final das palavras AM Ampola Falam Batem Cantam Alguém
-
-Cem Ninguém Ontem
-
-EM Emprego IM Limpeza OM Ombro UM Jejum AN Canto EN Venda IN Mingau ON Ontem UN Mundo
+| Dígrafo nasal | Exemplo | Ditongo nasal |
+|---|---|---|
+| AM | Ampola | Falam<br>Batem<br>Cantam<br>Alguém<br>Cem<br>Ninguém<br>Ontem |
+| EM | Emprego | |
+| IM | Limpeza | |
+| OM | Ombro | |
+| UM | Jejum | |
+| AN | Canto | |
+| EN | Venda | |
+| IN | Mingau | |
+| ON | Ontem | |
+| UN | Mundo | |
 
 ### REGRAS GERAIS DE ACENTUAÇÃO
 
 As regras de acentuação levam em conta a classificação tônica (oxítona, paroxítona, proparoxítona...) e a terminação da palavra (terminação em A, E, O, ditongo...). Há três posições para uma sílaba tônica. Na língua portuguesa, a sílaba tônica é sempre uma das três últimas:
 
-Nomenclatura Definição Exemplo
-
-Oxítona Última sílaba tônica Vatapá, carrossel, devagar
-
-Paroxítona Penúltima sílaba tônica Escola, secretária, lavabo
-
-Proparoxítona Antepenúltima sílaba tônica Médico, lâmpada, específico
+| Nomenclatura | Definição | Exemplo |
+|---|---|---|
+| Oxítona | Última sílaba tônica | Vatapá, carrossel, devagar |
+| Paroxítona | Penúltima sílaba tônica | Escola, secretária, lavabo |
+| Proparoxítona | Antepenúltima sílaba tônica | Médico, lâmpada, específico |
 
 Observe que nem todas as palavras que aparecem no quadro acima estão acentuadas, embora as sílabas tônicas estejam destacadas. Isso acontece porque a acentuação segue algumas regras específicas.
 
@@ -356,43 +332,22 @@ São acentuados os monossílabos tônicos terminados em A, E, O, (primeira regra
 
 Então temos duas regras de acentuação dos monossílabos tônicos:
 
-Terminação em
-
-A, E, O
-
-Terminação em ditongo aberto
-
-ÉU, ÉI, ÓI
-
-Pá, dá, cá, más Céu, véu
-
-Pé, ré, mês, dê Réis
-
-Dó, pó, só, nós Dói, sóis
+| Terminação | Exemplos |
+|---|---|
+| A, E, O | Pá, dá, cá, más; Pé, ré, mês, dê; Dó, pó, só, nós |
+| ÉU, ÉI, ÓI | Céu, véu; Réis; Dói, sóis |
 
 #### Oxítonas
 
 Acentuam-se as oxítonas terminadas A, E, O, em, ens e também em ditongos abertos: éu, éi, ói.
 
-Regras de acentuação das oxítonas:
+**Regras de acentuação das oxítonas:**
 
-Terminação em
-
-A, E, O
-
-Terminação em
-
-ÉU, ÉI, ÓI
-
-Terminação em
-
-Em, ens (desde que haja duas ou mais sílabas)
-
-Sofá, gambá, Pará Chapéu, troféu Parabéns, armazéns
-
-Café, você, Tietê, português
-
-Papéis, fiéis, Alguém, mantém (singular), mantêm (plural) porém Avó, jiló, cipó, carijó Destrói, anzóis, Niterói, herói
+| Terminação | Exemplos |
+|---|---|
+| A, E, O | Sofá, gambá, Pará; Café, você, Tietê, português; Avó, jiló, cipó, carijó |
+| ÉU, ÉI, ÓI | Chapéu, troféu; Papéis, fiéis; Destrói, anzóis, Niterói, herói |
+| Em, ens (desde que haja duas ou mais sílabas) | Parabéns, armazéns; Alguém, mantém (singular), mantêm (plural), porém |
 
 As regras agrupam as palavras por tonicidade e terminação. Ou seja, uma oxítona não poderá ser acentuada pela mesma regra de um monossílabo tônico ou de uma paroxítona. Com esse raciocínio você acerta muitas questões, porque, se olhar duas palavras de tonicidade diferente e a banca disser que são acentuadas pela mesma regra, você já elimina a assertiva.
 
@@ -428,17 +383,12 @@ Portanto, não será acentuada a paroxítona que tiver as terminações de oxít
 
 Veja o quadro da acentuação das paroxítonas:
 
-ACENTUAÇÃO DAS PAROXÍTONAS
+**ACENTUAÇÃO DAS PAROXÍTONAS**
 
-REGRA GERAL REGRA ESPECÍFICA
-
-Acentuam-se todas exceto as terminadas em A, E, O, EM, ENS.
-
-Acentuam-se as terminadas em ditongo oral
-
-Fácil, hífen, álbum, cadáver, álbuns, tórax, júri, lápis, vírus, bíceps, órfão, ímã, próton.
-
-Indivíduos, precárias, série, história, homogênea, médio, bromélia, imóveis, água, distância, primário, indústria, rádio, Brasília, cenário, próprio, amáveis.
+| Regra geral | Regra específica |
+|---|---|
+| Acentuam-se todas, exceto as terminadas em A, E, O, EM, ENS. | Acentuam-se as terminadas em ditongo oral. |
+| Fácil, hífen, álbum, cadáver, álbuns, tórax, júri, lápis, vírus, bíceps, órfão, ímã, próton. | Indivíduos, precárias, série, história, homogênea, médio, bromélia, imóveis, água, distância, primário, indústria, rádio, Brasília, cenário, próprio, amáveis. |
 
 Cuidado: não pense que a palavra “água” termina em “a”, ela termina em “ua”, ditongo.
 
@@ -446,15 +396,9 @@ Por outro lado, já em consonância com a nova ortografia, as paroxítonas que t
 
 Novo Acordo Ortográfico
 
-Não são acentuadas São acentuadas
-
-Palavras com ditongo aberto (ei,oi) na posição paroxítona
-
-Palavras com ditongo aberto (ei,oi) na posição oxítona
-
-Ideia, plateia, colmeia, assembleia, colmeia Anéis, infiéis, papéis
-
-Heroico, asteroide, paranoico, estoico, jiboia Herói, corrói, constrói
+| Não são acentuadas | São acentuadas |
+|---|---|
+| Palavras com ditongo aberto (ei, oi) na posição paroxítona: Ideia, plateia, colmeia, assembleia; heroico, asteroide, paranoico, estoico, jiboia. | Palavras com ditongo aberto (ei, oi) na posição oxítona: Anéis, infiéis, papéis; herói, corrói, constrói. |
 
 OBS: Novamente, há exceções, como os verbos terminados em ditongo -AM. Palavras como Cantam e Choram não são acentuadas (e dificilmente um candidato pensaria que são). Anote também que o ditongo nasal “ão” faz parte da regra geral, a regra das paroxítonas terminadas em ditongo se refere aos ditongos orais.
 
@@ -570,45 +514,10 @@ E-VI-DÊN-CIAS é uma paroxítona terminada em ditongo, não uma proparoxítona.
 
 #### Quadro Resumo
 
-Monossílabos Tônicos
-
-Terminados em A(s),
-
-E(s), O(s)
-
-Ex: Pá, Ré, Pó
-
-Terminados em Ditongo Aberto Éu(s),
-
-Éi(s), Ói(s)
-
-Ex: Céu, Réis, Dói
-
-Oxítonas
-
-Terminadas em A(s),
-
-E(s), O(s), Em, Ens ex: Sofá, Café, Jiló, Também, Parabéns
-
-Terminadas em Ditongo
-
-Aberto Éu(s), Éi(s), Ói(s)
-
-Ex: Chapéu, Anéis,
-
-Heróis
-
-Paroxítonas
-
-Todas, EXCETO as terminadas em A(s), E(s),
-
-O(s), Em, Ens ex: fácil, hífen, álbum, cadáver, álbuns, tórax, júri, lápis, vírus, bíceps, órfão
-
-Terminadas em Ditongo
-
-Ex: Necessária, Ministério, Homogêneo,
-
-Imóveis
+| Monossílabos Tônicos | Oxítonas | Paroxítonas |
+|---|---|---|
+| Terminados em A(s), E(s), O(s). Ex.: Pá, Ré, Pó. | Terminadas em A(s), E(s), O(s), Em, Ens. Ex.: Sofá, Café, Jiló, Também, Parabéns. | Todas, exceto as terminadas em A(s), E(s), O(s), Em, Ens. Ex.: fácil, hífen, álbum, cadáver, álbuns, tórax, júri, lápis, vírus, bíceps, órfão. |
+| Terminados em ditongo aberto Éu(s), Éi(s), Ói(s). Ex.: Céu, Réis, Dói. | Terminadas em ditongo aberto Éu(s), Éi(s), Ói(s). Ex.: Chapéu, Anéis, Heróis. | Terminadas em ditongo. Ex.: Necessária, Ministério, Homogêneo, Imóveis. |
 
 ### ACENTUAÇÃO DO HIATO
 
@@ -736,53 +645,25 @@ RA-Í-ZES e PA-ÍS são acentuadas pela regra do hiato. Ar-TÍ-fi-ces é uma pro
 
 A maioria dos acentos diferenciais caiu com o advento definitivo da nova ortografia. Não aconselho nem mencionar como era antes, para não confundir. Guarde estes que permaneceram válidos com a nova ortografia e saiba que qualquer outro constituirá desvio da norma culta.
 
-Forma escrita Explicação Exemplo
+| Forma escrita | Explicação | Exemplo |
+|---|---|---|
+| Pôde | 3ª pessoa do singular do pretérito perfeito do indicativo do verbo PODER | Ele não pôde comparecer à festa ontem. |
+| Pode | 3ª pessoa do singular do presente do indicativo do verbo PODER | Ela não pode comparecer agora. |
+| Pôr | Forma verbal | A galinha não quer pôr ovos. |
+| Por | Preposição | A saída é por aqui. |
 
-Pôde 3ª pessoa do singular do pretérito perfeito do indicativo do verbo PODER
+**Acentos que marcam diferença de número (singular e plural)**
 
-Ele não pôde comparecer à festa ontem.
-
-Pode 3ª pessoa do singular do presente do indicativo do verbo PODER
-
-Ela não pode comparecer agora.
-
-Pôr Forma verbal A galinha não quer pôr ovos.
-
-Por Preposição A saída é por aqui.
-
-Acentos que marcam diferença de número (singular e plural)
-
-Tem Verbo TER flexionado na 3a pessoa singular do presente do indicativo
-
-Ele tem muitas amigos.
-
-Têm Verbo TER flexionado na 3a pessoa plural do presente do indicativo
-
-Eles não têm problemas com horários.
-
-Vem Verbo VIR flexionado na 3a pessoa singular do presente do indicativo
-
-Ela vem a pé
-
-Vêm Verbo VIR flexionado na 3a pessoa plural do presente do indicativo
-
-Elas vêm a pé
-
-Mantém (e derivados) Verbo MANTER flexionado na 3a pessoa singular do presente do indicativo
-
-Rubens mantém um relacionamento saudável com seus empregados.
-
-Mantêm (e derivados) Verbo MANTER flexionado na 3a pessoa plural do presente Os patrões mantêm um relacionamento saudável com seus
-
-do indicativo empregados.
-
-Intervém (e derivados) Verbo INTERVIR flexionado na 3a pessoa singular do presente do indicativo
-
-O governo do Estado não intervém nas regras gerias da economia.
-
-Intervêm (e derivados) Verbo INTERVIR flexionado na 3a pessoa plural do presente do indicativo
-
-As políticas públicas intervêm no sistema nacional de cotas das universidades públicas.
+| Forma escrita | Explicação | Exemplo |
+|---|---|---|
+| Tem | Verbo TER flexionado na 3ª pessoa do singular do presente do indicativo | Ele tem muitos amigos. |
+| Têm | Verbo TER flexionado na 3ª pessoa do plural do presente do indicativo | Eles não têm problemas com horários. |
+| Vem | Verbo VIR flexionado na 3ª pessoa do singular do presente do indicativo | Ela vem a pé. |
+| Vêm | Verbo VIR flexionado na 3ª pessoa do plural do presente do indicativo | Elas vêm a pé. |
+| Mantém (e derivados) | Verbo MANTER flexionado na 3ª pessoa do singular do presente do indicativo | Rubens mantém um relacionamento saudável com seus empregados. |
+| Mantêm (e derivados) | Verbo MANTER flexionado na 3ª pessoa do plural do presente do indicativo | Os patrões mantêm um relacionamento saudável com seus empregados. |
+| Intervém (e derivados) | Verbo INTERVIR flexionado na 3ª pessoa do singular do presente do indicativo | O governo do Estado não intervém nas regras gerais da economia. |
+| Intervêm (e derivados) | Verbo INTERVIR flexionado na 3ª pessoa do plural do presente do indicativo | As políticas públicas intervêm no sistema nacional de cotas das universidades públicas. |
 
 Há ainda acentos diferenciais facultativos, como nas palavras forma/fôrma, demos/dêmos.
 
@@ -1052,49 +933,26 @@ Por regra, o hífen usado na união de prefixos vai separar LETRAS IGUAIS (Ex.: 
 
 Essa é nossa regra geral, que dá conta da maioria das palavras formadas por esse processo de “prefixo+palavra”. Veremos também algumas exceções e regras especiais.
 
-NÃO se usa hífen
+**NÃO se usa hífen**
 
-Para unir vogais diferentes
+| Caso | Exemplos |
+|---|---|
+| Para unir vogais diferentes | autoestrada, agroindustrial, anteontem, extraoficial, videoaulas, autoaprendizagem, coautor, infraestrutura, semianalfabeto. Exceção: o prefixo “co” não tem hífen, mesmo que a próxima letra seja igual: cooperativa, coobrigado... |
+| Para unir consoantes diferentes | Hipermercado, superbactéria, intermunicipal. |
+| Para unir consoante com vogal | Hiperativo; interescolar; supereconômico; interação. |
 
-autoestrada, agroindustrial, anteontem, extraoficial, videoaulas, autoaprendizagem, coautor, infraestrutura, semianalfabeto
-
-Exceção: *Prefixo “CO”: não tem hífen, mesmo que a próxima letra seja igual: Ex.: Cooperativa, coobrigado...
-
-Para unir consoantes diferentes
-
-Hipermercado, superbactéria, intermunicipal
-
-Usa-se hífen para separar consoantes iguais:
-
-Super-romântico; hiper-resistente; sub-bibliotecário
-
-Para unir consoante com vogal
-
-Hiperativo; interescolar; supereconômico; interação
-
-Além disso, temos que saber que se a consoante após a vogal que termina o prefixo for S ou R, esta deve ser duplicada.
-
-Minissaia; contrarregra; contrarrazões; contrassenso;
-
-ultrassom
-
-Antissocial; antirracismo; antirrugas;
-
-corresponsável
+Além disso, se a consoante após a vogal que termina o prefixo for S ou R, esta deve ser duplicada: minissaia; contrarregra; contrarrazões; contrassenso; ultrassom; antissocial; antirracismo; antirrugas; corresponsável.
 
 Como a maioria dos prefixos termina em vogal, essas primeiras regras já resolvem a maioria das questões. Essa regra de “SS” e “RR” é uma das mais cobradas!!
 
-Como mnemônico, podemos chama-la de “regra do aRRoSS", em que após uma vogal temos RR ou SS.
+Como mnemônico, podemos chamá-la de “regra do aRRoSS", em que após uma vogal temos RR ou SS.
 
-Usa-se hífen
+**Usa-se hífen**
 
-Para separar vogais iguais Micro-ondas; contra-ataque; anti-inflamatório;
-
-auto-observação
-
-Para separar consoantes iguais
-
-Super-romântico; hiper-resistente; sub-bibliotecário
+| Caso | Exemplos |
+|---|---|
+| Para separar vogais iguais | Micro-ondas; contra-ataque; anti-inflamatório; auto-observação. |
+| Para separar consoantes iguais | Super-romântico; hiper-resistente; sub-bibliotecário. |
 
 Repetimos: essa regra se aplica de forma geral para a união de PREFIXOS. Não é uma regra universal para qualquer palavra composta. Então, palavras como “segunda-feira”, “mato-grossense”, “bem-te-vi”, “verde-amarelo”, “luso-francês”, “guarda-roupa” não estão nessa regra geral, porque esses termos destacados não são prefixos. Não saia por aí suprimindo o hífen dessas palavras!
 
@@ -2134,21 +1992,16 @@ Porquê: É substantivo, equivale a “motivo”, “razão”; vem com artigo. 
 
 Não foi aprovado e ninguém sabe o porquê. (ninguém sabe o motivo)
 
-Definição Exemplo POR QUE
-
-Interrogação - Direta: com ponto de interrogação. Ex.: Por que estudas? - Indireta: sem ponto de interrogação. Ex.: Gostaria de saber por que estudas. Observação: antes de pontuação virá acentuado. Ex.: Estudas tanto por quê? Preposição + Pronome Indefinido "que" Equivalente a “pelo qual”, “pela qual”.
-
-Não sei por que time você torce
-
-Por + Que (pron. Relativo)
-
-Só eu sei as esquinas por que passei (pelas quais)
-
-PORQUE Conjunção causal Fui aprovado porque estudei. Conjunção explicativa Estude, porque a prova vai ser difícil PORQUÊ
-
-Substantivo: sinônimo de motivo, razão, causa. Virá antecedido de um determinante (artigo, pronome, numeral...)
-
-Ainda não sei o porquê de toda essa confusão. Se fez isso, deve ter algum porquê.
+| Forma | Definição | Exemplo |
+|---|---|---|
+| POR QUE | Interrogação direta (com ponto de interrogação). | Por que estudas? |
+| POR QUE | Interrogação indireta (sem ponto de interrogação). | Gostaria de saber por que estudas. |
+| POR QUE | Antes de pontuação, acentua-se: POR QUÊ. | Estudas tanto por quê? |
+| POR QUE | Preposição + pronome indefinido “que”, equivalente a “pelo qual”, “pela qual”. | Não sei por que time você torce. |
+| POR QUE | Por + que (pronome relativo). | Só eu sei as esquinas por que passei (pelas quais). |
+| PORQUE | Conjunção causal. | Fui aprovado porque estudei. |
+| PORQUE | Conjunção explicativa. | Estude, porque a prova vai ser difícil. |
+| PORQUÊ | Substantivo: sinônimo de motivo, razão, causa. Virá antecedido de um determinante (artigo, pronome, numeral...). | Ainda não sei o porquê de toda essa confusão. Se fez isso, deve ter algum porquê. |
 
 (TRT 4ª REGIÃO / 2022 - Adaptado)
 
@@ -2534,13 +2387,11 @@ Acostume-se, então, a ler as palavras: arguir, cinquenta, delinquente, eloquent
 
 Além das regras que vimos acima, é importante salientar que os verbos terminados em –guar, - quar, e –quir admitem mais de uma pronúncia:
 
-Enxaguar pode ser pronunciado como Enxáguo ou Enxaguo (Sem acento e sem trema!) Delinquir pode ser pronunciado como Delínquo ou Delinquo (Sem acento e sem trema!) Antiquar pode ser pronunciado como Antíquo ou Antiquo (Sem acento e sem trema!) Novidades da nova ortografia:
+- Enxaguar pode ser pronunciado como Enxáguo ou Enxaguo (sem acento e sem trema!).
+- Delinquir pode ser pronunciado como Delínquo ou Delinquo (sem acento e sem trema!).
+- Antiquar pode ser pronunciado como Antíquo ou Antiquo (sem acento e sem trema!).
 
-O trema morreu!
-
-Morreram a maioria dos acentos diferenciais!
-
-Morreram os acentos de ditongo aberto em paroxítonas Também morreu o acento agudo no U tônico do verbo arguir e seu derivado redarguir. Agora devemos escrever: eles arguem, ele argui, sem trema e sem acento, como no verbo usufruir...
+> **Novidades da nova ortografia:** o trema morreu! Morreu a maioria dos acentos diferenciais! Morreram os acentos de ditongo aberto em paroxítonas. Também morreu o acento agudo no U tônico do verbo arguir e seu derivado redarguir. Agora devemos escrever: eles arguem, ele argui, sem trema e sem acento, como no verbo usufruir...
 
 ### QUESTÕES COMENTADAS - REGRAS GERAIS DE ACENTUAÇÃO - FCC
 

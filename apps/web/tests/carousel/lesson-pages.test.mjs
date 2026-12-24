@@ -186,6 +186,16 @@ await test("leitor: aula de uma seção só não mostra trilho nem navegação",
   assert.equal(titleNow(), "Curta");
 });
 
+await test("leitor: tabela GFM vira tabela de verdade (com negrito e <br> na célula)", async () => {
+  await mount({ ...base, content: "### Tabela\n\n| Dígrafo | Exemplo |\n|---|---|\n| CH | Chá |\n| XS | **Exsudar**<br>(def. transpirar) |" });
+  const table = $(".lesson-table");
+  assert.ok(table, "tabela renderizada");
+  assert.equal(table.querySelector("thead th").textContent, "Dígrafo");
+  assert.equal(table.querySelectorAll("tbody tr").length, 2);
+  assert.equal(table.querySelector("tbody strong").textContent, "Exsudar");
+  assert.equal(table.querySelectorAll("tbody br").length, 1);
+});
+
 await test("leitor: botões da aula (actions) aparecem junto do título", async () => {
   await mount({ ...base, actions: createElement("button", { className: "meu-botao" }, "Marcar aula como lida") });
   assert.equal($(".lr-actions .meu-botao").textContent, "Marcar aula como lida");
