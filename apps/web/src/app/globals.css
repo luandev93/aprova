@@ -510,3 +510,42 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .bank__pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:22px 0 8px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
 .iq__context{margin:0 0 6px;font-size:11.5px;font-weight:700;color:var(--muted);text-align:left}
 .sw-bank-link{text-decoration:none;display:inline-flex;align-items:center}
+
+/* Impressão da aula inteira: a área só existe no papel; no resto da tela nada aparece. */
+.print-root{display:none}
+.sw-win__print{flex:none;width:28px;height:28px;display:grid;place-items:center;color:inherit;background:transparent;border:1px solid transparent;border-radius:8px;cursor:pointer;opacity:.75}
+.sw-win__print:hover:not(:disabled),.sw-win__print:focus-visible{opacity:1;border-color:var(--line);background:var(--surface)}
+.sw-win__print:disabled{opacity:.35;cursor:default}
+@media print{
+  @page{size:A4;margin:8mm 7mm 9mm}
+  html,body{background:#fff!important;color:#000!important;height:auto!important;overflow:visible!important}
+  body>*:not(.print-root){display:none!important}
+  .print-root{display:block!important;font-family:Georgia,"Times New Roman",serif;font-size:8.4pt;line-height:1.2;color:#000;text-align:justify;hyphens:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .print-root *{box-shadow:none!important;color:#000!important;background:transparent!important;text-shadow:none!important}
+   .print-head{margin:0 0 4pt;padding-bottom:3pt;border-bottom:1pt solid #000}
+  .print-head h1{margin:0 0 2pt;font-size:14pt;line-height:1.12}
+  .print-head__eyebrow{margin:0;font-size:7.5pt;letter-spacing:.08em;text-transform:uppercase}
+  .print-head__meta{margin:0;font-size:7pt}
+  .print-root h3,.print-root h4,.print-root h5{break-after:avoid;page-break-after:avoid;margin:5pt 0 1pt!important;line-height:1.15;font-weight:700!important}
+  .print-root h3{font-size:10pt!important}
+  .print-root h4{font-size:9pt!important}
+  .print-root h5{font-size:8.4pt!important}
+  .print-root p,.print-root li{orphans:2;widows:2}
+  .print-root p{margin:0 0 3pt}
+  .print-root ul,.print-root ol{margin:2pt 0 4pt}
+  .print-root table{border-collapse:collapse;max-width:100%;font-size:8pt}
+  .print-root td,.print-root th{border:.5pt solid #555;padding:1pt 3pt}
+  .pq{break-inside:avoid;page-break-inside:avoid;margin:3pt 0;padding:2pt 5pt;border:.5pt solid #555;border-left:2pt solid #000;text-align:left}
+  .pq__tag{margin:0 0 1.5pt;font-size:7pt;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+  .pq__statement{margin:0 0 2pt;font-weight:700;white-space:pre-line}
+  .pq__options{margin:0;padding-left:14pt}
+  .pq__options li{margin:0;line-height:1.15}
+  .pq__ce{margin:1pt 0 0;font-size:8.4pt}
+  .print-key{break-before:page;page-break-before:always;text-align:left;columns:3;column-gap:6mm}
+  .print-key h2{margin:0 0 2pt;font-size:11pt;border-bottom:.75pt solid #000;padding-bottom:2pt;column-span:all}
+  .print-key__note,.print-key__error{margin:0 0 4pt;font-size:7pt;font-style:italic;column-span:all}
+  .print-key__item{break-inside:avoid-page;margin:0 0 3pt;font-size:7.5pt;line-height:1.18}
+  .print-key__head{margin:0 0 1pt;font-size:7.6pt;break-after:avoid}
+  .print-root blockquote{border-left:1.5pt solid #000!important;padding:1pt 5pt!important;font-size:7.5pt;margin:2pt 0}
+  .print-key .print-root h3,.print-key h3,.print-key h4,.print-key h5{font-size:8.4pt}
+}

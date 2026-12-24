@@ -66,6 +66,18 @@ export function LessonMarkdown({
       continue;
     }
 
+    // "> texto": aviso/citação (ex.: "Gabarito sugerido por inteligência artificial…").
+    if (line.startsWith("> ") || line === ">") {
+      flushParagraph();
+      flushList();
+      elements.push(
+        <blockquote key={key++} style={{ margin: 0, padding: "6px 12px", borderLeft: "3px solid var(--primary)", background: "var(--primary-soft)", borderRadius: "0 8px 8px 0" }}>
+          {renderInline(line.slice(2))}
+        </blockquote>,
+      );
+      continue;
+    }
+
     const questionKey = markerKey(line);
     if (questionKey) {
       flushParagraph();

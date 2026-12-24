@@ -132,6 +132,11 @@ export const putLessonReading = (courseId: string, lessonId: string, point: { se
 export const putLessonHighlights = (courseId: string, lessonId: string, section: number, items: RemoteHighlight[]) =>
   request<{ ok: boolean }>(`/api/courses/${courseId}/lessons/${lessonId}/highlights/${section}`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ items }) });
 
+// ---- Gabarito comentado da aula (para a impressão) ---------------------------------------------
+export type AnswerKeyItem = { key: string; correct_option_position: number; explanation: string };
+export const getLessonAnswerKey = (courseId: string, lessonId: string, keys: string[]) =>
+  request<{ items: AnswerKeyItem[] }>(`/api/courses/${courseId}/lessons/${lessonId}/answer-key`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ keys }) });
+
 // ---- Banco de questões do curso -------------------------------------------------------------
 export type BankStatus = "all" | "unanswered" | "answered" | "correct" | "wrong";
 export type BankQuestion = StudyQuestion & { subject: { id: string; title: string }; lesson: { id: string; title: string; position: number } };

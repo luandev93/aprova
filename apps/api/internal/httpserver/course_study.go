@@ -53,6 +53,7 @@ func courseStudyRouter(pool *pgxpool.Pool) chi.Router {
 	// Onde o aluno parou e marcações de texto (na conta) e o banco de questões do curso.
 	registerStudyStateRoutes(r, pool)
 	registerQuestionBankRoutes(r, pool)
+	registerLessonAnswerKeyRoute(r, pool)
 	r.Get("/", func(w http.ResponseWriter, req *http.Request) {
 		user, ok := auth.UserFromContext(req.Context())
 		if !ok {

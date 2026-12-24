@@ -1,15 +1,17 @@
 "use client";
 
 import Link from "next/link";
+import { createPortal } from "react-dom";
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
-import { CheckIcon, RotateIcon } from "@/components/icons";
+import { CheckIcon, PrinterIcon, RotateIcon } from "@/components/icons";
 import { LessonQuestionCarousel } from "@/components/lesson-question-carousel";
 import { InlineQuestionCard } from "@/components/inline-question-card";
 import { LessonReader } from "@/components/lesson-reader";
+import { PrintableLesson, type PrintAnswerKey } from "@/components/printable-lesson";
 import { markerKeys } from "@/lib/question-markers";
 import { loadReading, saveReading, type ReadingMap, type ReadingPoint } from "@/lib/lesson-pages";
 import type { StoredHighlight } from "@/lib/highlights";
-import { getLessonHighlights, getStudyState, putLessonHighlights, putLessonReading, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
+import { getLessonAnswerKey, getLessonHighlights, getStudyState, putLessonHighlights, putLessonReading, type StudyAnswer, type StudyCourse } from "@/lib/student-api";
 
 type Subject = StudyCourse["subjects"][number];
 type Lesson = Subject["lessons"][number];
@@ -133,6 +135,19 @@ export function StudyWorkspace({
   const [reading, setReading] = useState<ReadingMap>(() => loadReading(readingKey));
   const canvas = useRef<HTMLDivElement>(null);
   const gesture = useRef<Gesture | null>(null);
+  // Impressão da aula inteira: busca o gabarito comentado, monta a área de papel e chama o diálogo do navegador.
+  const [print, setPrint] = useState<{ status: "idle" | "loading" | "ready"; lessonId: string; key: PrintAnswerKey | null }>({ status: "idle", lessonId: "", key: null });
+  useEffect(() => {
+    if (print.status !== "ready") return;
+    const onAfter = () => setPrint({ status: "idle", lessonId: "", key: null });
+    window.addEventListener("afterprint", onAfter);
+    // Espera a área de impressão ir para a tela (e as fontes assentarem) antes de abrir o diálogo.
+    const timer = setTimeout(() => window.print(), 120);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("afterprint", onAfter);
+    };
+  }, [print.status, print.lessonId]);
   // Envio do "onde parei" para a conta, com pequeno atraso (um toque em "Próxima seção" por vez).
   const pendingReading = useRef(new Map<string, ReadingPoint>());
   const readingTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -218,6 +233,23 @@ export function StudyWorkspace({
       )}
     </p>
   );
+
+  async function printLesson() {
+    if (!lesson || !lessonReady || print.status === "loading") return;
+    const target = lesson;
+    setPrint({ status: "loading", lessonId: target.id, key: null });
+    const keys = [...new Set(markerKeys(target.content_markdown))].slice(0, 600);
+    let key: PrintAnswerKey = new Map();
+    if (keys.length > 0) {
+      try {
+        const { items } = await getLessonAnswerKey(courseId, target.id, keys);
+        key = new Map(items.map((item) => [item.key, item]));
+      } catch {
+        key = "indisponivel";
+      }
+    }
+    setPrint({ status: "ready", lessonId: target.id, key });
+  }
 
   function rememberReading(lessonKey: string, point: ReadingPoint) {
     const next = { ...reading, [lessonKey]: point };
@@ -344,6 +376,20 @@ export function StudyWorkspace({
         </span>
         <h2 className="sw-win__title">{meta.title}</h2>
         {extra && <span className="sw-win__extra">{extra}</span>}
+        {pane === "lesson" && (
+          <button
+            type="button"
+            className="sw-win__print"
+            onClick={printLesson}
+            onPointerDown={(event) => event.stopPropagation()}
+            disabled={!lesson || !lessonReady || print.status === "loading"}
+            aria-busy={print.status === "loading"}
+            aria-label="Imprimir a aula inteira"
+            title={print.status === "loading" ? "Preparando a impressão…" : "Imprimir a aula inteira, com o gabarito comentado no final"}
+          >
+            <PrinterIcon size={16} />
+          </button>
+        )}
         <button
           type="button"
           className="sw-win__btn"
@@ -542,6 +588,11 @@ export function StudyWorkspace({
           {handles("questions")}
         </section>
       </div>
+      {print.status === "ready" && lesson && current && print.lessonId === lesson.id &&
+        createPortal(
+          <PrintableLesson discipline={subject.title} tag={current.tag || `Aula ${lessonNumber}`} title={current.name} content={lesson.content_markdown} questions={lesson.questions} answerKey={print.key} />,
+          document.body,
+        )}
     </div>
   );
 }
