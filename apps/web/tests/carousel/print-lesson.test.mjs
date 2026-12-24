@@ -177,6 +177,13 @@ await test("impressão: tabela do material sai como tabela de verdade", async ()
   assert.equal(table.querySelector("tbody td").textContent, "CH");
 });
 
+await test("impressão: letras coloridas do PDF continuam destacadas no papel", async () => {
+  await mount(createElement(PrintableLesson, { discipline: "Português", tag: "Aula 00", title: "Ortografia", content: "### Letras\n\nA <span class=\"pdf-hl\">Ch</span>uva e **Ca-<span class=\"pdf-hl\">Í</span>**.", questions: [], answerKey: new Map() }));
+  const root_ = $(".print-root");
+  assert.equal(root_.querySelector("span.pdf-hl").textContent, "Ch");
+  assert.equal(root_.querySelector("strong span.pdf-hl").textContent, "Í");
+});
+
 await test("rodapé da impressão: seção e página no canto direito", async () => {
   await mount(createElement(PrintableLesson, { discipline: "Direito Penal", tag: "Aula 03", title: "Culpabilidade", content: "### A\n\nTexto.", questions: [], answerKey: new Map() }));
   const style = $(".print-root style");

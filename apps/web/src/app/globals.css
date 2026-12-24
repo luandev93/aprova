@@ -384,6 +384,12 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
 .lesson-table th,.lesson-table td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .lesson-table thead th{background:var(--primary-soft);font-weight:800}
 .lesson-table tbody tr:nth-child(even){background:color-mix(in srgb,var(--primary-soft) 35%,transparent)}
+/* Destaques de letras/termos preservados do PDF (cor original). */
+:root{--pdf-hl:#4231a4;--pdf-hl-red:#c00000}
+:root[data-theme="dark"]{--pdf-hl:#c4b5fd;--pdf-hl-red:#fca5a5}
+@media (prefers-color-scheme:dark){:root[data-theme="system"]{--pdf-hl:#c4b5fd;--pdf-hl-red:#fca5a5}}
+.pdf-hl{color:var(--pdf-hl)}
+.pdf-hl-red{color:var(--pdf-hl-red)}
 .lr-main pre,.sw-lesson-view__body pre,.sw-questions__body pre{max-width:100%;overflow-x:auto}
 
 /* Janela estreita: o conteúdo se acomoda ao tamanho dela. */
@@ -535,6 +541,8 @@ button:disabled{opacity:.6}.btn-primary,.btn-secondary{min-height:44px}dialog{ma
   body>*:not(.print-root){display:none!important}
   .print-root{display:block!important;font-family:Georgia,"Times New Roman",serif;font-size:8.4pt;line-height:1;color:#000;text-align:justify;hyphens:auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .print-root *{box-shadow:none!important;color:#000!important;background:transparent!important;text-shadow:none!important}
+  .print-root .pdf-hl{color:#4231a4!important}
+  .print-root .pdf-hl-red{color:#c00000!important}
    .print-head{margin:0 0 4pt;padding-bottom:3pt;border-bottom:1pt solid #000}
   .print-head h1{margin:0 0 2pt;font-size:14pt;line-height:1.12}
   .print-head__eyebrow{margin:0;font-size:7.5pt;letter-spacing:.08em;text-transform:uppercase}

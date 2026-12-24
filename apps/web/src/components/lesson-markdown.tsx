@@ -1,6 +1,7 @@
 /**
  * Minimal markdown-lite renderer for lesson content_markdown — headings,
- * "- " bullet lists, "1. " ordered lists, "**bold**" inline emphasis and
+ * "- " bullet lists, "1. " ordered lists, "**bold**" inline emphasis, the
+ * PDF color highlights (`<span class="pdf-hl">`/`pdf-hl-red`), `<em>` and
  * plain paragraphs. No external markdown library: lesson content is
  * authored in a small, known subset. Parses line-by-line (not
  * block-by-block) because authored lessons separate headings/bullets/
@@ -12,9 +13,23 @@ import type { ReactNode } from "react";
 import { markerKey } from "@/lib/question-markers";
 
 const ORDERED_ITEM = /^\d+\.\s+(.*)$/;
+const INLINE_TOKEN = /(\*\*[\s\S]*?\*\*|<em>[\s\S]*?<\/em>|<span class="[^"]+">[\s\S]*?<\/span>|<br\s*\/?>)/gi;
+
 function renderInline(text: string): React.ReactNode[] {
-  return text.split(/(\*\*[^*]+\*\*|<br\s*\/?>)/gi).map((part, i) => {
-    if (part.startsWith("**") && part.endsWith("**")) return <strong key={i}>{part.slice(2, -2)}</strong>;
+  return text.split(INLINE_TOKEN).map((part, i) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={i}>{renderInline(part.slice(2, -2))}</strong>;
+    }
+    if (part.startsWith("<em>") && part.endsWith("</em>")) {
+      return <em key={i}>{renderInline(part.slice(4, -5))}</em>;
+    }
+    if (part.startsWith("<span ")) {
+      const match = part.match(/^<span class="([^"]+)">([\s\S]*)<\/span>$/i);
+      if (match) {
+        const className = match[1].split(/\s+/).filter((name) => name.startsWith("pdf-")).join(" ");
+        return <span key={i} className={className || undefined}>{renderInline(match[2])}</span>;
+      }
+    }
     if (/^<br\s*\/?>$/i.test(part)) return <br key={i} />;
     return part;
   });

@@ -196,6 +196,16 @@ await test("leitor: tabela GFM vira tabela de verdade (com negrito e <br> na cé
   assert.equal(table.querySelectorAll("tbody br").length, 1);
 });
 
+await test("leitor: preserva letras coloridas do PDF (inclusive dentro do negrito) e itálico", async () => {
+  await mount({ ...base, content: "### Letras\n\n**Ca-<span class=\"pdf-hl\">Í</span> (vogal Í)** e <span class=\"pdf-hl-red\">RR</span> em <em>aRRoSS</em>." });
+  const strong = $(".lr-main p strong");
+  assert.ok(strong, "negrito renderizado");
+  assert.equal(strong.textContent, "Ca-Í (vogal Í)");
+  assert.equal(strong.querySelector("span.pdf-hl")?.textContent, "Í");
+  assert.equal($(".lr-main span.pdf-hl-red")?.textContent, "RR");
+  assert.equal($(".lr-main em")?.textContent, "aRRoSS");
+});
+
 await test("leitor: botões da aula (actions) aparecem junto do título", async () => {
   await mount({ ...base, actions: createElement("button", { className: "meu-botao" }, "Marcar aula como lida") });
   assert.equal($(".lr-actions .meu-botao").textContent, "Marcar aula como lida");
