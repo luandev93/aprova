@@ -380,7 +380,10 @@ await test("Conta: 'onde parei' e marcações vêm da conta, e o que mudar sobe 
   const $ = (s) => container.querySelector(s);
   assert.ok($(".lr .sw-eyebrow").textContent.includes("Seção 3 de 3"), "abre na seção em que parou, vinda da conta: " + $(".lr .sw-eyebrow")?.textContent);
   assert.ok($(".lr-resume").textContent.includes("seção 3 de 3"), "avisa que está continuando");
-  assert.ok($(".lr-rail__foot").textContent.includes("2 de 3"), "as lidas da conta aparecem no progresso");
+  const secSelect = $('select[aria-label="Ir para a seção"]');
+  assert.ok(secSelect && secSelect.closest(".sw-picker"), "seletor de seção no menu superior, ao lado de Aula");
+  assert.equal(secSelect.value, "2", "abre na seção salva");
+  assert.ok([...secSelect.options].some((option) => option.textContent.includes("✓ 2. Parte B")), "as lidas da conta aparecem no seletor");
   assert.ok($(".hl-bar").textContent.includes("1 marcação"), "a marcação guardada na conta aparece");
   assert.equal(JSON.parse(window.localStorage.getItem("aprova:reading:v3:course-1:test-student"))["l-1-a"].section, 2, "cópia no navegador");
   // concluir a leitura sobe para a conta, depois do pequeno atraso
@@ -388,6 +391,25 @@ await test("Conta: 'onde parei' e marcações vêm da conta, e o que mudar sobe 
   assert.equal(readingPuts.length, 0, "ainda no atraso (junta vários toques)");
   await act(async()=>{await new Promise(r=>setTimeout(r,800));});
   assert.deepEqual(readingPuts.at(-1), ["l-1-a", {section:2, total:3, read:[0,1,2]}], "enviou a seção atual e as lidas");
+});
+
+await test("Seção no topo: lista suspensa navega a aula sem trilho lateral", async () => {
+  const filler = (n) => `Parágrafo ${n}. ` + "palavra ".repeat(120);
+  const body = ["### Parte A", filler(1), "### Parte B", filler(2), "### Parte C", filler(3)].join("\n\n");
+  course = {...course, title:"Preparação SEFAZ PE", official_topics:321, teaching_method:"AULA_PRIMEIRO",
+    subjects: Array.from({length:7},(_, i)=>({id:`subject-${i+1}`, title:i===0?"Legislação Tributária":`Disciplina ${i+1}`, position:i+1, lessons:[
+      {...lesson(`l-${i+1}-a`,`Aula 0${i} — Tema ${i+1}`,[question(`q-${i+1}`)]), content_markdown:i===0?body:"Texto curto."}]}))};
+  window.localStorage.clear();
+  serverReading = {};
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await settle(); await settle();
+  const $ = (s) => container.querySelector(s);
+  assert.ok(!$(".lr-rail"), "sem menu lateral de seções");
+  const select = $('select[aria-label="Ir para a seção"]');
+  assert.ok(select, "seletor de seção no topo");
+  assert.equal(select.value, "0");
+  await setSelect(select, "1");
+  assert.ok($(".lr .sw-eyebrow").textContent.includes("Seção 2 de 3"), "o seletor do topo controla o leitor");
 });
 
 await test("Conta: o que só existe neste navegador sobe para a conta na primeira abertura",async()=>{
@@ -417,6 +439,18 @@ await test("Conta: resposta inesperada da API (corpo vazio) não derruba a sala 
     assert.ok(container.querySelector(".lr-title"), "a aula continua na tela");
     assert.ok(container.querySelector(".sw-win--questions"), "e a janela de questões também");
   } finally { globalThis.__carouselTestApi = orig; }
+});
+
+await test("SEFAZ PE: disciplinas ordenadas pelo peso do último edital", async () => {
+  window.localStorage.clear();
+  const titles = ["Português","Auditoria Fiscal","Direito Constitucional","Legislação Tributária II","Contabilidade de Custos","Direito Tributário","Tecnologia da Informação","Legislação Tributária I","Direito Administrativo"];
+  course = {...course, title:"Preparação SEFAZ PE", slug:"sefaz-pe-auditor-fiscal-2026", official_topics:321, teaching_method:"AULA_PRIMEIRO",
+    subjects: titles.map((title,i)=>({id:`s-${i}`,title,position:i+1,lessons:[lesson(`l-${i}`,`Aula 0${i} — Tema`,[question(`q-${i}`)])]}))};
+  await mount(CoursePage,{params:Promise.resolve({courseId:"course-1"})});
+  await settle(); await settle();
+  const select = container.querySelector('select[aria-label="Disciplina"]');
+  const labels = [...select.options].map((option) => option.textContent);
+  assert.deepEqual(labels.slice(0, 6), ["Legislação Tributária I","Legislação Tributária II","Direito Tributário","Auditoria Fiscal","Português","Direito Constitucional"], labels);
 });
 
 console.log(`${passed} topic-study scenarios passed; no production service or database accessed.`);

@@ -102,7 +102,8 @@ Situação atual das 2.116:
 
 Em cursos com mais de 6 disciplinas (SEFAZ PE) a página do curso mostra:
 
-- **Menu no topo:** seletor de *Disciplina*, seletor de *Aula* (com setas ‹ › e contador de aulas concluídas), pílula de aulas concluídas e link do Banco de questões.
+- **Menu no topo:** seletor de *Disciplina*, seletor de *Aula* (com setas ‹ ›), seletor de *Seção*, link do Banco de questões e pílula de aulas concluídas.
+- **Ordem das disciplinas:** a do último edital da SEFAZ PE (AFTE 2022): prova de 80 questões, Conhecimentos Específicos com peso 2. No ranking ponderado, Legislação Tributária (25×2) vem antes de Direito Tributário (20×2), Auditoria Fiscal (15×2), Contabilidade Pública e Direito Financeiro (10×2) e dos blocos de Conhecimentos Gerais (10×1), na ordem do edital. Legislação Tributária I/II ficam no topo do menu; blocos com mais de uma disciplina no curso seguem a ordem interna do edital. A ordem vale nas telas do curso e do Banco.
 - **Abas Aula / Questões** logo abaixo, em barra fixa sob o cabeçalho. Só a aba ativa aparece.
 - **Uma janela grande e centralizada** abaixo das abas (largura máxima de 1180 px), sem as 3 colunas laterais do desenho antigo. No celular o comportamento é o mesmo: seletor empilhado e uma janela por aba.
 - O cabeçalho da janela tem o título e o botão de impressão. Arrastar, redimensionar e maximizar janelas não fazem mais parte da interface (o modo é o de aba única); o código de gestos continua guardado para outra frente.
@@ -134,7 +135,7 @@ O endpoint do curso devolvia tudo numa resposta só. Para o SEFAZ PE (14.764 que
 
 ## Seleção de disciplina e aula em barra horizontal
 
-O menu à esquerda ocupava ~22% da largura só para listar disciplinas e aulas. Agora é uma **barra no topo**: seletor de disciplina, seletor de aula com setas ‹ › e contador de aulas concluídas. Abaixo dela, as abas Aula/Questões alternam uma única janela grande e centralizada; as duas janelas lado a lado foram retiradas.
+O menu à esquerda ocupava ~22% da largura só para listar disciplinas e aulas. Agora é uma **barra no topo**: seletor de disciplina, seletor de aula com setas ‹ ›, seletor de seção e link do Banco; a pílula de aulas concluídas fica no fim da barra. A ordem das disciplinas segue o peso do último edital SEFAZ PE 2022 (ver acima). Abaixo dela, as abas Aula/Questões alternam uma única janela grande e centralizada; as duas janelas lado a lado foram retiradas.
 
 - A chave de layout salva continua `v2`; o desenho de 3 janelas antigo fica só no histórico.
 - Em tela estreita o seletor empilha; as abas Aula · Questões continuam valendo em qualquer largura.
@@ -161,19 +162,19 @@ O aluno seleciona um trecho da aula e escolhe uma cor (amarelo, verde ou rosa) n
 - **Escopo:** teoria da aula do ambiente de janela única (SEFAZ PE). Questões e comentários não têm marca-texto. Em navegadores sem a API (Firefox antigo) a barra aparece e a marca é guardada, mas não é pintada.
 - **Testes:** `tests/carousel/highlights.test.mjs` (11 cenários) e verificação em Chromium real no computador e no celular.
 
-## Aula em seções, com trilho ("onde parei")
+## Aula em seções, com seletor no topo ("onde parei")
 
-Cada aula é lida **uma seção por vez**, com um **trilho** à esquerda (o mapa da aula). Escolhido pelo proprietário entre 4 desenhos; o objetivo é acabar com a rolagem longa e responder "onde parei?".
+Cada aula é lida **uma seção por vez**. O mapa de seções fica num **seletor no topo**, ao lado de Aula e antes do Banco; o trilho lateral foi removido e o texto usa a largura toda. O objetivo continua: acabar com a rolagem longa e responder "onde parei?".
 
-- **Seções:** seguem os títulos da aula (`sectionize` em `apps/web/src/lib/lesson-pages.ts`). Alvo de 2.200 caracteres, máximo de 3.600; seção curta se junta à seguinte, longa é partida entre parágrafos ("… (cont.)"). Nunca corta parágrafo, lista ou tabela; título nunca fica sozinho no fim; o título repetido da aula sai. Mediana de 23 seções por aula (p90 46). Determinístico: a mesma aula rende sempre as mesmas seções.
-- **Trilho:** seções agrupadas pelos títulos de nível 3 (mediana de 4 grupos); o grupo da seção atual fica aberto; ✓ marca o lido; o item atual fica em destaque e visível; rodapé "N de M seções · X%" e barra de progresso. Em janela estreita o trilho vira um seletor de seção; no celular a aula corre como página.
-- **Lido × visitado:** "Próxima seção" marca a atual como lida; pular pelo trilho não marca. Na última seção o botão vira "Concluir leitura ✓".
+- **Seções:** seguem os títulos da aula (`sectionize` em `apps/web/src/lib/lesson-pages.ts`). Alvo de 1.500 caracteres, máximo de 2.600; longa é partida entre parágrafos ("… (cont.)"). Nunca corta parágrafo, lista ou tabela; título nunca fica sozinho no fim; o título repetido da aula sai. Determinístico: a mesma aula rende sempre as mesmas seções. Na Legislação Tributária o material veio de tabelas/diagramas: títulos de célula ("Sim", "Não", "Local", "Destinatário" etc.) não viram menu, o corpo deles fica no texto como rótulo em negrito, títulos repetidos são unidos e nomes ruins são corrigidos; em h5 só seções numeradas (2.1, 4.3 etc.) viram seção.
+- **Seletor de seção:** lista suspensa no topo; ✓ marca a seção lida; o item atual fica selecionado. Em janela estreita o menu empilha; no celular a aula continua correndo como página. A navegação anterior/próxima e o "Concluir leitura" seguem no rodapé da aula; os "N de M" contam seções.
+- **Lido × visitado:** "Próxima seção" marca a atual como lida; pular pelo seletor do topo não marca. Na última seção o botão vira "Concluir leitura ✓".
 - **Onde parei:** guardado por aula neste navegador (`aprova:reading:v2:<curso>:<usuário>`: seção atual, total, lidas). Ao reabrir, a aula abre na seção com o aviso "Continuando de onde você parou… Voltar ao início"; o seletor de aulas mostra "· lidas 7/26".
 - **Marca-texto por seção:** `aprova:highlights:v2:<curso>:<usuário>:<aula>:s<seção>`. As chaves `v1` (por página) não são lidas mais.
 - **Mais altura para ler:** removida a linha de migalhas (repetia os seletores); "Restaurar janelas" foi para a barra de seleção; a janela cresce de `100vh − 290px` para `100vh − 245px`.
 - **Medido em Chromium** (primeiras 25 seções de uma aula real): monitor 1500×900, área de leitura de 606 px, **mediana de 2,3 telas por seção** (maior 3,8); notebook 1366×768, 491 px, mediana 3,2. Antes das seções, as páginas de 6.000 caracteres davam média de 4,7 telas. Maximizar a janela da aula leva a mediana a 1,5, mas o texto passa de 1.200 px de largura (≈140 caracteres por linha).
 - **Limite conhecido:** progresso e marcações ficam só no navegador. Levar para a conta exige tabela no banco e migração, com backup e GO.
-- Testes: `tests/carousel/lesson-pages.test.mjs` (19 cenários).
+- Testes: `tests/carousel/lesson-pages.test.mjs` (18 cenários) e `topic-study.test.mjs` (13 cenários, incluindo o seletor do topo e a ordem das disciplinas).
 
 ## Questões no meio do texto = cartões interativos
 

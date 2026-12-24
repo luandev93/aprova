@@ -29,6 +29,8 @@ export type Section = {
   minutes: number;
   /** Continuação de uma seção partida por tamanho ("… (cont.)"). */
   cont: boolean;
+  /** Nível do título que abriu a seção (2–5); 0 quando veio de texto sem título. */
+  level: number;
 };
 
 import { markerKey } from "@/lib/question-markers";
@@ -74,11 +76,76 @@ function clean(text: string): string {
   return text.replace(/[*_`]/g, "").trim();
 }
 
-type Draft = { title: string; group: string; groupIndex: number; blocks: string[]; size: number; cont: boolean };
+type Draft = { title: string; group: string; groupIndex: number; blocks: string[]; size: number; cont: boolean; level: number };
+
+// O material de Legislação Tributária veio de tabelas/diagramas e usa títulos de
+// células ("Sim", "Não", "Local", "Destinatário"...) como se fossem seções. Nada
+// disso deve virar menu. O texto continua no corpo (como rótulo em negrito); o
+// menu recebe só as seções de verdade, sem repetições.
+const LEGISLACAO_SPURIOUS = new Set([
+  "local", "ai", "aa", "mercadorias", "irregular", "máquinas, documentos e livros",
+  "ipva", "rmit", "material", "espacial", "sim", "não", "concomitante", "diferimento",
+  "destinatário", "remetente", "destinatário não contribuinte do", "quóruns", "prazo ato",
+  "1/3 de cada região", "ministro da fazenda 90 dias arquivamento declaração de infração",
+  "que não tenham similiar nacional", "icms será não- cumulativo poderá ser seletivo",
+  "gás natural", "comunicação não onerosa", "pós ec 87", "agendas", "documentos",
+  "aa, ai e al sem penalidades", "que se tornar definitiva decisão que reforme ou anule decisão condenatória",
+  "destaque a maior credita-se pelo valor correto", "documentos fiscais", "nfc-e",
+  "cooperativa de produtor", "valor igual ou superior a r$ 5.000", "pode-se parcelar em até 8 vezes",
+  "incorporado", "requerido no prazo", "fg dos 2 impostos",
+]);
+const LEGISLACAO_RENAMES = new Map([
+  ["início do pat voluntário consulta", "Início do PAT voluntário e consulta"],
+  ["4. dos órgão de julgamento", "4. DOS ÓRGÃOS DE JULGAMENTO"],
+  ["fato gerador icms", "Fato gerador do ICMS"],
+  ["início da ação fiscal", "Início da ação fiscal"],
+  ["consulta ineficaz", "Consulta ineficaz"],
+  ["sujeito passivo contribuinte", "Sujeito passivo contribuinte"],
+  ["responsável", "Responsável tributário"],
+  ["bc ipva", "Base de cálculo do IPVA"],
+  ["reduções de bc", "Reduções da base de cálculo"],
+  ["isenções de mobilidade", "Isenções de mobilidade"],
+]);
+
+function baseSectionTitle(title: string): string {
+  return title.replace(/ \(cont\.\)$/, "").trim();
+}
+
+function cleanLegislacaoSections(sections: Section[]): Section[] {
+  const out: Section[] = [];
+  const seen = new Set<string>();
+  for (const section of sections) {
+    const base = baseSectionTitle(section.title);
+    const key = base.toLocaleLowerCase("pt-BR");
+    const title = LEGISLACAO_RENAMES.get(key) ?? base;
+    // Em h5, só numeração de seção (2.1, 4.3...) é título de verdade; o resto é célula de tabela.
+    const h5Cell = section.level === 5 && !/^\d+(?:\.\d+)+/.test(base);
+    const spurious = LEGISLACAO_SPURIOUS.has(key) || h5Cell;
+    const duplicate = !section.cont && seen.has(key);
+    if (spurious || duplicate) {
+      // O título da célula vira rótulo comum; o corpo não se perde.
+      const label = section.cont ? "" : `**${title}**`;
+      const body = [label, section.body].filter(Boolean).join("\n\n");
+      const chars = section.chars + (label ? label.length : 0);
+      if (out.length > 0) {
+        const previous = out[out.length - 1];
+        previous.body = [previous.body, body].filter(Boolean).join("\n\n");
+        previous.chars += chars;
+        previous.minutes = Math.max(1, Math.round(previous.chars / CHARS_PER_MINUTE));
+      } else {
+        out.push({ ...section, title: "Introdução", body, chars, minutes: Math.max(1, Math.round(chars / CHARS_PER_MINUTE)), cont: false });
+      }
+      continue;
+    }
+    if (!section.cont) seen.add(key);
+    out.push({ ...section, title: section.cont ? `${title} (cont.)` : title });
+  }
+  return out;
+}
 
 export function sectionize(
   content: string,
-  { title, target = SECTION_TARGET, max = SECTION_MAX }: { title?: string; target?: number; max?: number } = {},
+  { title, target = SECTION_TARGET, max = SECTION_MAX, legislacao = false, splitAtHeadings = false }: { title?: string; target?: number; max?: number; legislacao?: boolean; splitAtHeadings?: boolean } = {},
 ): Section[] {
   const blocks = toBlocks(content);
   const drafts: Draft[] = [];
@@ -87,8 +154,8 @@ export function sectionize(
   let current = null as Draft | null;
   let skippedLessonTitle = false;
 
-  const open = (sectionTitle: string, cont: boolean): Draft => {
-    const draft: Draft = { title: sectionTitle, group, groupIndex, blocks: [], size: 0, cont };
+  const open = (sectionTitle: string, cont: boolean, level: number): Draft => {
+    const draft: Draft = { title: sectionTitle, group, groupIndex, blocks: [], size: 0, cont, level };
     drafts.push(draft);
     return draft;
   };
@@ -103,26 +170,26 @@ export function sectionize(
     }
 
     if (heading && heading.level <= 5) {
-      const threshold = heading.level <= 3 ? 500 : heading.level === 4 ? target * 0.7 : target;
+      const threshold = splitAtHeadings ? 0 : heading.level <= 3 ? 500 : heading.level === 4 ? target * 0.7 : target;
       if (!current || current.size >= threshold) {
         if (heading.level <= 3) {
           if (current) groupIndex += 1;
           group = heading.title;
         }
-        current = open(heading.title, false);
+        current = open(heading.title, false, heading.level);
       }
       current.blocks.push(block);
       continue;
     }
 
-    let draft: Draft = current ?? (current = open(title ? clean(title) : "Introdução", false));
+    let draft: Draft = current ?? (current = open(title ? clean(title) : "Introdução", false, 0));
     const weight = weightOf(block);
     if (draft.size > 0 && draft.size + weight > max) {
       // Partir por tamanho. Um título que ficou no fim da seção vai para a nova.
       const last = draft.blocks[draft.blocks.length - 1];
       const orphan = draft.blocks.length > 1 && headingOf(last) ? draft.blocks.pop() : undefined;
       const orphanHeading = orphan ? headingOf(orphan) : null;
-      draft = open(orphanHeading ? orphanHeading.title : draft.title, !orphanHeading);
+      draft = open(orphanHeading ? orphanHeading.title : draft.title, !orphanHeading, orphanHeading ? orphanHeading.level : draft.level);
       current = draft;
       if (orphan) draft.blocks.push(orphan);
     }
@@ -135,9 +202,9 @@ export function sectionize(
     const tail = drafts.pop() as Draft;
     drafts[drafts.length - 1].blocks.push(...tail.blocks);
   }
-  if (drafts.length === 0) drafts.push({ title: title ? clean(title) : "Aula", group, groupIndex: 0, blocks: [], size: 0, cont: false });
+  if (drafts.length === 0) drafts.push({ title: title ? clean(title) : "Aula", group, groupIndex: 0, blocks: [], size: 0, cont: false, level: 0 });
 
-  return drafts.map((draft) => {
+  const sections = drafts.map((draft) => {
     // O título principal vira cabeçalho da tela: sai do corpo.
     const first = draft.blocks[0];
     const firstHeading = first ? headingOf(first) : null;
@@ -152,8 +219,10 @@ export function sectionize(
       chars,
       minutes: Math.max(1, Math.round(chars / CHARS_PER_MINUTE)),
       cont: draft.cont,
+      level: draft.level,
     };
   });
+  return legislacao ? cleanLegislacaoSections(sections) : sections;
 }
 
 /** Grupos do trilho: seções consecutivas do mesmo grupo. */
