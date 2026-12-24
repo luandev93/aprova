@@ -39241,6 +39241,492 @@
    "confidence": 4,
    "hash": "675bd4f10403",
    "ia_ok": true
+  },
+  {
+   "id": "01:01:t:1:185",
+   "verdict": "mc",
+   "statement_end": 0,
+   "options": {
+    "mode": "paragraphs",
+    "first": 1,
+    "last": 5
+   },
+   "comment": {
+    "first": 6,
+    "last": 11,
+    "marker_in_paragraph": false
+   },
+   "end": 11,
+   "answer": "A",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "476a7bf4f3c8"
+  },
+  {
+   "id": "01:01:t:1:197",
+   "verdict": "ce",
+   "statement_end": 1,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 2,
+    "last": 4,
+    "marker_in_paragraph": false
+   },
+   "end": 4,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "396f13ffcde2"
+  },
+  {
+   "id": "01:04:t:1:445",
+   "verdict": "mc",
+   "statement_end": 0,
+   "options": {
+    "mode": "paragraphs",
+    "first": 1,
+    "last": 5
+   },
+   "comment": {
+    "first": 6,
+    "last": 8,
+    "marker_in_paragraph": false
+   },
+   "end": 8,
+   "answer": "C",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "eedc8747df90"
+  },
+  {
+   "id": "01:04:t:1:454",
+   "verdict": "ce",
+   "statement_end": 2,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 3,
+    "last": 5,
+    "marker_in_paragraph": false
+   },
+   "end": 5,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "bb718f44a9ac"
+  },
+  {
+   "id": "04:09:t:1:345",
+   "verdict": "mc",
+   "statement_end": 1,
+   "options": {
+    "mode": "paragraphs",
+    "first": 2,
+    "last": 6
+   },
+   "comment": {
+    "first": 7,
+    "last": 12,
+    "marker_in_paragraph": false
+   },
+   "end": 12,
+   "answer": "C",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "d7f2e4701678"
+  },
+  {
+   "id": "04:09:t:1:358",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "958f11d53616"
+  },
+  {
+   "id": "06:02:t:1:431",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 1,
+    "marker_in_paragraph": false
+   },
+   "end": 1,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "758dc1e9ec28"
+  },
+  {
+   "id": "06:02:t:1:442",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 1,
+    "marker_in_paragraph": false
+   },
+   "end": 1,
+   "answer": "CERTO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "e8a126fed484"
+  },
+  {
+   "id": "08:04:t:1:661",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "CERTO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "ccc7210937b0"
+  },
+  {
+   "id": "08:10:t:1:291",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "ERRADO",
+   "answer_source": "ia",
+   "confidence": 5,
+   "hash": "bfd682b9f005",
+   "ia_ok": false
+  },
+  {
+   "id": "08:10:t:1:294",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "7412e894dafe"
+  },
+  {
+   "id": "12:04:t:1:244",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 1,
+    "marker_in_paragraph": false
+   },
+   "end": 1,
+   "answer": "ERRADO",
+   "answer_source": "ia",
+   "confidence": 5,
+   "hash": "161b83994d0a",
+   "ia_ok": false
+  },
+  {
+   "id": "12:04:t:1:246",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "CERTO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "18edb0de59af"
+  },
+  {
+   "id": "12:04:t:1:487",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "8864a06545de"
+  },
+  {
+   "id": "12:12:t:1:212",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 1,
+    "last": 2,
+    "marker_in_paragraph": false
+   },
+   "end": 2,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "945797f7462d"
+  },
+  {
+   "id": "17:01:t:1:1072",
+   "verdict": "mc",
+   "statement_end": 2,
+   "options": {
+    "mode": "paragraphs",
+    "first": 3,
+    "last": 7
+   },
+   "comment": {
+    "first": 8,
+    "last": 9,
+    "marker_in_paragraph": false
+   },
+   "end": 9,
+   "answer": "E",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "313e37dadee0"
+  },
+  {
+   "id": "17:02:t:1:768",
+   "verdict": "mc",
+   "statement_end": 1,
+   "options": {
+    "mode": "paragraphs",
+    "first": 2,
+    "last": 6
+   },
+   "comment": {
+    "first": 7,
+    "last": 8,
+    "marker_in_paragraph": false
+   },
+   "end": 8,
+   "answer": "D",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "8a2d8651912e"
+  },
+  {
+   "id": "17:02:t:1:777",
+   "verdict": "ce",
+   "statement_end": 3,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 4,
+    "last": 5,
+    "marker_in_paragraph": false
+   },
+   "end": 5,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "d9b05feb6949"
+  },
+  {
+   "id": "17:08:t:1:630",
+   "verdict": "ce",
+   "statement_end": 3,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 4,
+    "last": 5,
+    "marker_in_paragraph": false
+   },
+   "end": 5,
+   "answer": "CERTO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "417e0b7ee824"
+  },
+  {
+   "id": "17:08:t:1:636",
+   "verdict": "ce",
+   "statement_end": 3,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 4,
+    "last": 5,
+    "marker_in_paragraph": false
+   },
+   "end": 5,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "99935fc535fe"
+  },
+  {
+   "id": "19:01:t:1:175",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 0,
+    "last": 0,
+    "marker_in_paragraph": true
+   },
+   "end": 0,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "ea7c3feb0ccb"
+  },
+  {
+   "id": "19:01:t:1:176",
+   "verdict": "mc",
+   "statement_end": 0,
+   "options": {
+    "mode": "paragraphs",
+    "first": 1,
+    "last": 5
+   },
+   "comment": {
+    "first": 5,
+    "last": 5,
+    "marker_in_paragraph": true
+   },
+   "end": 5,
+   "answer": "B",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "36163add467c"
+  },
+  {
+   "id": "19:14:t:1:260",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 0,
+    "last": 0,
+    "marker_in_paragraph": true
+   },
+   "end": 0,
+   "answer": "ERRADO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "6125556ec725"
+  },
+  {
+   "id": "19:14:t:1:262",
+   "verdict": "mc",
+   "statement_end": 0,
+   "options": {
+    "mode": "paragraphs",
+    "first": 1,
+    "last": 4
+   },
+   "comment": {
+    "first": 4,
+    "last": 4,
+    "marker_in_paragraph": true
+   },
+   "end": 4,
+   "answer": "B",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "3252cfaacb5b"
+  },
+  {
+   "id": "19:15:t:1:7",
+   "verdict": "ce",
+   "statement_end": 0,
+   "options": {
+    "mode": "none"
+   },
+   "comment": {
+    "first": 0,
+    "last": 0,
+    "marker_in_paragraph": true
+   },
+   "end": 0,
+   "answer": "CERTO",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "e2b8ed971824"
+  },
+  {
+   "id": "19:15:t:1:11",
+   "verdict": "mc",
+   "statement_end": 0,
+   "options": {
+    "mode": "paragraphs",
+    "first": 1,
+    "last": 4
+   },
+   "comment": {
+    "first": 4,
+    "last": 4,
+    "marker_in_paragraph": true
+   },
+   "end": 4,
+   "answer": "B",
+   "answer_source": "texto",
+   "confidence": null,
+   "hash": "33245ae5ca95"
   }
  ]
 }

@@ -56,6 +56,33 @@ MAX_SCAN = 70
 MAX_CLEAN_CHARS = 4500  # bloco "limpo" maior que isso fica na aula
 
 
+_ACRONYM = re.compile(r'[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}')
+_YEAR_OR_INEDITA = re.compile(r'\b(?:19|20)\d{2}\b|in[eé]dita|adaptada', re.I)
+
+
+def wide_start(paragraph, parse_source_label):
+    """Início de questão com detecção ampla (qualquer rótulo entre parênteses com sigla em maiúsculas e
+    ano ou "Inédita"). Serve só para PARAR a leitura de um bloco: quem começa um bloco continua sendo
+    block_start (as chaves publicadas dependem dele)."""
+    st = block_start(paragraph, parse_source_label)
+    if st:
+        return st
+    s = paragraph.strip()
+    if not s or s.startswith('#'):
+        return None
+    m = _NUM_PREFIX.match(s)
+    num, rest = (int(m.group(1)), m.group(2)) if m else (None, s)
+    if num is None and not s.startswith('('):
+        return None
+    parsed = parse_source_label(rest)
+    if not parsed:
+        return None
+    label, body = parsed
+    if len(label) > 130 or NOT_A_LABEL.search(label) or not _ACRONYM.search(label) or not _YEAR_OR_INEDITA.search(label):
+        return None
+    return num, label, body
+
+
 def block_start(paragraph, parse_source_label):
     """(número, etiqueta, resto) se o parágrafo abre uma questão; senão None."""
     s = paragraph.strip()
@@ -96,8 +123,8 @@ def find_blocks(paragraphs, parse_source_label):
         k = i + 1
         while k < n and k <= i + MAX_SCAN:
             p = paragraphs[k]
-            if p.lstrip().startswith('#') or block_start(p, parse_source_label):
-                break
+            if p.lstrip().startswith('#') or wide_start(p, parse_source_label):
+                break      # inclui rótulos que block_start não reconhece: não engole a questão seguinte
             if _GAB.search(p):
                 end, kind = k, 'gab'
                 break

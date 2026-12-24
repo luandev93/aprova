@@ -19,8 +19,6 @@ _COMENT_LEAD = re.compile(r'(?is)^\s*coment[aá]rios?\s*[:\-–]?\s*')
 _OPT = re.compile(r'^\s*\(?([a-eA-E])[\)\.]\s+(.*\S)\s*$', re.S)
 _OPT_BARE = re.compile(r'^\s*([A-E])\s+(.*\S)\s*$', re.S)  # "A R$ 315.000,00" (sem parêntese)
 VERDICTS = ('mc', 'ce', 'skip')
-_ACRONYM = re.compile(r'[A-ZÁÉÍÓÚÂÊÔÃÕÇ]{2,}')
-_YEAR_OR_INEDITA = re.compile(r'\b(?:19|20)\d{2}\b|in[eé]dita|adaptada', re.I)
 
 
 def _strip_rule(text):
@@ -33,27 +31,8 @@ def para_hash(text):
 
 
 def start_of(text, parse_source_label):
-    """Início de questão, com detecção mais ampla que a da etapa 1 (que não pode mudar: as chaves
-    das questões já publicadas dependem dela). Aceita qualquer rótulo entre parênteses com sigla
-    em maiúsculas e ano (ou "Inédita"): CONTADOR, FUB, EBSERH, CNJ, PREF. CIDADE, AL-MG… A IA descarta
-    o que não for questão."""
-    st = I.block_start(text, parse_source_label)
-    if st:
-        return st
-    s = text.strip()
-    if not s or s.startswith('#'):
-        return None
-    m = I._NUM_PREFIX.match(s)
-    num, rest = (int(m.group(1)), m.group(2)) if m else (None, s)
-    if num is None and not s.startswith('('):
-        return None
-    parsed = parse_source_label(rest)
-    if not parsed:
-        return None
-    label, body = parsed
-    if len(label) > 130 or I.NOT_A_LABEL.search(label) or not _ACRONYM.search(label) or not _YEAR_OR_INEDITA.search(label):
-        return None
-    return num, label, body
+    """Início de questão com a detecção ampla (a mesma que PARA os blocos da etapa 1)."""
+    return I.wide_start(text, parse_source_label)
 
 
 def candidate_blocks(items, parse_source_label):
