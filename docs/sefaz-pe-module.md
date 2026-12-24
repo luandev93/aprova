@@ -220,3 +220,18 @@ Depois dos cartões "limpos" (etapa 1, `sefaz_inline.py`), restavam **2.590 iní
 
 No toque o navegador abre o menu dele (Copiar | Selecionar tudo) logo acima da seleção; a barra de cores agora fica **44 px abaixo** do fim da seleção (longe do menu e das alças) e só sobe se não houver espaço. No computador continua 10 px acima. Teste: `highlights.test.mjs`; medido em Chromium com `pointer: coarse`.
 
+## Impressão da aula (botão discreto, aula inteira, gabarito no fim)
+
+Na barra da janela da aula, no canto superior direito (ao lado de maximizar), um botão de impressora
+("Imprimir a aula inteira") monta a aula completa — título, TODAS as seções em sequência e as
+questões que estão no meio do texto, numeradas e sem resposta — e abre o diálogo do navegador.
+
+- **Gabarito comentado segregado:** no fim, em seção própria e em três colunas, "Gabarito comentado"
+  com a resposta certa (letra + texto, ou Certo/Errado) e o comentário de cada questão, na ordem
+  delas. A rota `POST /api/courses/{id}/lessons/{id}/answer-key` (só leitura, mesmo acesso da aula)
+  entrega os gabaritos das questões citadas no texto; não registra tentativa nem mexe no progresso.
+- **Compacta:** fonte 8,4 pt, linha 1,2, margens de página 8/9 mm, alternativas sem espaço extra,
+  gabarito em 3 colunas. A mesma aula de Português caiu de 65 para 49 páginas A4.
+- **Na tela** o botão só pede o gabarito ao clicar; a aula continua em seções, sem peso extra. O
+  papel usa a aula inteira.
+
