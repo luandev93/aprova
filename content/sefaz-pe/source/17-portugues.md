@@ -30,25 +30,25 @@ O estudo da pronúncia correta das palavras se chama ortoépia; o estudo da síl
 
 Antes de falar de sílaba tônica, precisamos saber o que é ser tônico e, por exclusão, o que é ser átono.
 
-Uma sílaba tônica é uma sílaba que é pronunciada com mais força, com mais estresse, ou seja, ela recebe um acento tônico, marcado na fala. A palavra “saci” tem acento tônico na última sílaba, mas não tem acento gráfico. Já a palavra “café” tem acento tônico e acento gráfico em sua sílaba final.
+Uma <span class="pdf-hl">sílaba</span> <span class="pdf-hl">tônica</span> <span class="pdf-hl">é</span> <span class="pdf-hl">uma</span> <span class="pdf-hl">sílaba</span> <span class="pdf-hl">que</span> <span class="pdf-hl">é</span> <span class="pdf-hl">pronunciada</span> <span class="pdf-hl">com</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">força</span>, com mais estresse, ou seja, ela recebe um acento tônico, marcado na fala. A palavra “saci” tem acento tônico na última sílaba, mas não tem acento gráfico. Já a palavra “café” tem acento tônico e acento gráfico em sua sílaba final.
 
 O acento gráfico e o acento tônico geralmente andam juntos, mas são conceitos diferentes.
 
 Os monossílabos tônicos têm autonomia fonética, são pronunciados com mais intensidade, sem se apoiar em outra palavra: meu, pé, seu, pó, dor.
 
-Os monossílabos átonos não têm autonomia fonética, pois se apoiam em outra palavra e são pronunciados com menor intensidade, como se fossem uma sílaba átona de uma palavra. Geralmente aparecem na forma de palavras vazias de sentido próprio, como artigos, preposições, conjunções, pronomes oblíquos: de, sem, em, a, com, de, em, por.
+Os <span class="pdf-hl">monossílabos</span> <span class="pdf-hl">átonos</span> não têm autonomia fonética, pois se apoiam em outra palavra e são <span class="pdf-hl">pronunciados</span> <span class="pdf-hl">com</span> <span class="pdf-hl">menor</span> <span class="pdf-hl">intensidade</span>, como se fossem uma sílaba átona de uma palavra. Geralmente aparecem na forma de palavras vazias de sentido próprio, como artigos, preposições, conjunções, pronomes oblíquos: de, sem, em, a, com, de, em, por.
 
-Veja: Embaixo estão as tarifas de hospedagem em baixa temporada.
+Veja: Em<span class="pdf-hl">bai</span>xo estão as tarifas de hospedagem em <span class="pdf-hl">bai</span>xa temporada.
 
-Na primeira palavra, a sílaba Em é átona em relação a bai, sílaba tônica da palavra. O mesmo ocorre com o monossílabo Em, que é átono em relação à sílaba bai.
+Na primeira palavra, a sílaba Em é átona em relação a <span class="pdf-hl">bai</span>, sílaba tônica da palavra. O mesmo ocorre com o monossílabo Em, que é átono em relação à sílaba <span class="pdf-hl">bai</span>.
 
 A banca também gosta de cobrar a finalidade da acentuação, que é diferenciar palavras. Um acento pode mudar a classe gramatical, veja:
 
-Ex.: Sabia (verbo), Sabiá (substantivo), Sábia (adjetivo)
+<span class="pdf-hl">Ex.:</span> Sabia (verbo), Sabiá (substantivo), Sábia (adjetivo)
 
-Ex.: Acumulo (verbo), Acúmulo (substantivo).
+<span class="pdf-hl">Ex.:</span> Acumulo (verbo), Acúmulo (substantivo).
 
-É importante lembrar que o acento agudo marca o timbre aberto e o acento circunflexo marca o timbre fechado, como na oposição: Avó (aberto) e Avô (fechado).
+É importante lembrar que o acento agudo marca o timbre aberto e o acento circunflexo marca o timbre fechado, como na oposição: Avó (aberto) e Av<span class="pdf-hl">ô</span> (fechado).
 
 | Acento Tônico | Acento Gráfico |
 |---|---|
@@ -64,7 +64,7 @@ P-A-T-O >>> 4 (sons) fonemas unidos formam a palavra “PATO”.
 
 Se eu trocar o fonema /p/ pelo /g/, teremos uma palavra distinta: GATO.
 
-Podemos formar várias palavras novas só trocando fonemas: moço / moça / maço / maçã…
+Podemos formar várias palavras novas só trocando fonemas: moç<span class="pdf-hl">o</span> / moç<span class="pdf-hl">a</span> / m<span class="pdf-hl">a</span>ço / maç<span class="pdf-hl">ã</span>…
 
 **Letra é a representação gráfica de um som, é o símbolo “visual” do fonema.**
 
@@ -72,7 +72,9 @@ Porém, nem sempre um fonema (som) corresponde exatamente a uma letra, pois exis
 
 Portanto, essa diferença entre o número de fonemas e letras é resultado da existência de dígrafos, isto é, encontros de 2 letras, vogais ou consoantes, com som de uma só.
 
-Vejamos alguns: Chuva, Guerra, Assar, Lhama, Campo, Empresa, Onda Os dígrafos para consoantes são os seguintes:
+Vejamos alguns: <span class="pdf-hl">Ch</span>uva, <span class="pdf-hl">Gu</span>erra, A<span class="pdf-hl">ss</span>ar, <span class="pdf-hl">Lh</span>ama, C<span class="pdf-hl">am</span>po, <span class="pdf-hl">Em</span>presa, <span class="pdf-hl">On</span>da
+
+Os **<span class="pdf-hl">dígrafos</span> <span class="pdf-hl">para</span> <span class="pdf-hl">consoantes</span>** são os seguintes:
 
 | Dígrafo | Exemplo | Dígrafo | Exemplo | Dígrafo | Exemplo | Dígrafo | Exemplo |
 |---|---|---|---|---|---|---|---|
@@ -92,11 +94,11 @@ Também há dígrafos para as vogais nasais:
 
 Para separarmos as sílabas, precisamos saber que cada sílaba tem que ter uma vogal.
 
-Reconhecer os dígrafos é importante em questões que pedem para contar quantos fonemas e quantas letras a palavra tem. Em havendo um dígrafo, a palavra terá menos fonemas do que letras. Além disso, identificar a vogal de cada sílaba ajuda a contar sílabas para efeito de classificação tônica. Por exemplo:
+Reconhecer os dígrafos é importante em questões que pedem para contar quantos fonemas e quantas letras a palavra tem. Em havendo um dígrafo, a palavra terá menos fonemas do que letras. Além disso, identificar a vogal de cada sílaba ajuda a contar <span class="pdf-hl">sílabas</span> para efeito de classificação tônica. Por exemplo:
 
 Cada sílaba deve ter sua vogal. Na palavra PA-ÍS, temos duas vogais, uma em cada sílaba. Portanto, temos um HIATO (separação de vogais). Já na palavra Pais, só temos uma vogal (“a”) e o “i” é semivogal. Portanto, temos um ditongo e somente uma sílaba.
 
-Os encontros consonantais, por outro lado, representam a sequência de dois fonemas (sons) consonantais numa palavra. Nesse caso, cada letra representará um som. Ex.: brado, claro, transtorno.
+Os <span class="pdf-hl">encontros</span> <span class="pdf-hl">consonantais</span>, por outro lado, representam a sequência de dois fonemas (sons) consonantais numa palavra. Nesse caso, cada letra representará um som. Ex.: brado, claro, transtorno.
 
 O encontro consonantal pode ocorrer:
 
@@ -158,19 +160,19 @@ e) As palavras como “cruz” e “mas” são pronunciadas com o som /S/. Gaba
 
 Além dos encontros consonantais, temos também encontros de sons vocálicos, os **ditongos, tritongos e hiatos**.
 
-DITONGO (sv + V) OU (V + sv): é o encontro de dois sons vocálicos na mesma sílaba, (uma vogal, pronunciada com mais intensidade e uma semivogal, pronunciada com menos intensidade). Ex.: Glória, Sai, Meu, Céu, Imóveis, Gíria...
+DITONGO (sv + <span class="pdf-hl">V</span>) OU (<span class="pdf-hl">V</span> + sv): é o encontro de dois sons vocálicos na mesma sílaba, (uma vogal, pronunciada com mais intensidade e uma semivogal, pronunciada com menos intensidade). Ex.: Glóri<span class="pdf-hl">a</span>, S<span class="pdf-hl">a</span>i, M<span class="pdf-hl">e</span>u, C<span class="pdf-hl">é</span>u, Imóv<span class="pdf-hl">e</span>is, Gíri<span class="pdf-hl">a</span>...
 
 Podem ser classificados em orais, nasais, crescentes, decrescentes, abertos, fechados. Veremos essas classificações ao longo da aula.
 
 #### Ditongo Crescente x Decrescente
 
-A banca normalmente não pede para distinguir os ditongos. Contudo, em algumas questões, pode ser necessário ter esse conhecimento. Observe que precárias e primário são paroxítonas terminadas em ditongo crescente, pois primeiro vem a semivogal (mais fraca) depois vem a vogal (mais forte), de modo que há um “crescimento” na entonação. Leia a palavra em voz alta e perceba que a última letra é pronunciada de forma mais clara e forte.
+A banca normalmente não pede para distinguir os ditongos. Contudo, em algumas questões, pode ser necessário ter esse conhecimento. Observe que <span class="pdf-hl">precárias</span> e <span class="pdf-hl">primário</span> são paroxítonas terminadas em ditongo crescente, pois primeiro vem a semivogal (mais fraca) depois vem a vogal (mais forte), de modo que há um “crescimento” na entonação. Leia a palavra em voz alta e perceba que a última letra é pronunciada de forma mais clara e forte.
 
-Ex.: precáriAs, históriA, primáriO, IndivíduOs, sériE, homogêneA, médiO, águA, nódoA (ditongos orais), enquAnto, cinquEnta (ditongos nasais).
+Ex.: **precáriAs, históriA, primáriO, IndivíduOs, sériE, homogêneA, médiO, águA, nódoA (ditongos orais), enq<span class="pdf-hl">uAn</span>to, cinq<span class="pdf-hl">uEn</span>ta <span class="pdf-hl">(ditongos</span> <span class="pdf-hl">nasais).</span>**
 
-De modo contrário, no ditongo decrescente, primeiro temos a vogal (forte), seguida da semivogal (fraca), de modo que a entonação “decresce”.
+De modo contrário, no ditongo <span class="pdf-hl">decrescente</span>, primeiro temos a vogal (forte), seguida da semivogal (fraca), de modo que a entonação “decresce”.
 
-Ex.: jóquEi, fôssEis, imóvEis, manAus, azEite, sAudade, vAidade, pAisagem, mEu, flUido (ditongos orais), cÂimbra, amAm, bebEm, sótÃo (ditongos nasais).
+Ex.: **<span class="pdf-hl">jóquEi,</span> <span class="pdf-hl">fôssEis,</span> <span class="pdf-hl">imóvEis,</span> <span class="pdf-hl">manAus,</span> <span class="pdf-hl">azEite,</span> <span class="pdf-hl">sAudade,</span> <span class="pdf-hl">vAidade,</span> <span class="pdf-hl">pAisagem,</span> <span class="pdf-hl">mEu,</span> <span class="pdf-hl">flUido</span> <span class="pdf-hl">(ditongos</span> <span class="pdf-hl">orais),</span> <span class="pdf-hl">c</span>Âim<span class="pdf-hl">bra,</span> <span class="pdf-hl">am</span>Am, <span class="pdf-hl">beb</span>Em, <span class="pdf-hl">sót</span>Ão <span class="pdf-hl">(ditongos</span> nasais).**
 
 Os ditongos abertos (timbre aberto) Éi, Ói, Éu são decrescentes, porque a primeira vogal é mais forte.
 
@@ -178,15 +180,15 @@ Os ditongos abertos (timbre aberto) Éi, Ói, Éu são decrescentes, porque a pr
 
 É o encontro de uma vogal entre duas semivogais, numa mesma sílaba.
 
-U-RU-GUAI
+U-RU-GU<span class="pdf-hl">A</span>I
 
-I-GUAIS
+I-GU<span class="pdf-hl">A</span>IS
 
-SA-GUÃO
+SA-GU<span class="pdf-hl">Ã</span>O
 
-Á-GUAM
+Á-GU<span class="pdf-hl">A</span>M
 
-DE-SÁ-GUEM
+DE-SÁ-GU<span class="pdf-hl">E</span>M
 
 Nas duas últimas palavras, o M funciona como semivogal, pois tem som de U e I, respectivamente: águAũ/ deságuEĩ
 
@@ -227,7 +229,7 @@ O substantivo “re-mé-dio” é acentuado por ser uma paroxítona terminada em
 
 verbal seria “remedeio”, não remedio. Questão incorreta.
 
-(SEDF / 2017)
+<span class="pdf-hl">(SEDF</span> / <span class="pdf-hl">2017)</span>
 
 Presentes no último parágrafo do texto, os vocábulos “qualidade”, “perspectiva”, “essas”, “conjunto” e “chamada” contêm grupos de duas letras que representam um só fonema, constituindo o que se denomina dígrafo ou digrama.
 
@@ -235,9 +237,9 @@ Comentários:
 
 A questão traz a definição correta de “dígrafo” (duas letras que representam um único som). Porém, a cobrança foi covarde, pois pediu uma palavra que não traz dígrafo, traz mero encontro consonantal (duas consoantes e dois sons).
 
-Veja os dígrafos: “essas”, “conjunto” e “chamada”.
+Veja os dígrafos: “e<span class="pdf-hl">ss</span>as”, “c<span class="pdf-hl">on</span>j<span class="pdf-hl">un</span>to” e “<span class="pdf-hl">ch</span>amada”.
 
-A pegadinha estava na palavra “pers-pec-ti-va”, pois “RS” não é dígrafo, não forma um som único. A maldade está no fato de que as pessoas geralmente não pronunciam esse “R”, apenas o “S”. Observe também que, na palavra “qualidade”, “qu” não é dígrafo, pois não é pronunciado com um som único. Na verdade, “quA” traz um ditongo. Já na palavra “quero”, “qu” representa um som único, som de /K/. Gravem essas palavras, já foram cobradas outras vezes. Questão incorreta.
+A pegadinha estava na palavra “pers-pec-ti-va”, pois “RS” não é dígrafo, não forma um som único. A maldade está no fato de que as pessoas geralmente não pronunciam esse “R”, apenas o “S”. Observe também que, na palavra “q<span class="pdf-hl">u</span>alidade”, “qu” não é dígrafo, pois não é pronunciado com um som único. Na verdade, “quA” traz um ditongo. Já na palavra “quero”, “qu” representa um som único, som de /K/. Gravem essas palavras, já foram cobradas outras vezes. Questão incorreta.
 
 (DESENBAHIA / 2017)
 
@@ -265,7 +267,7 @@ d) Não ocorre hiato, pois não há encontro de vogais em sílabas diferentes.
 
 e) Em “amadurecimento”, ocorre dígrafo nasal. Gabarito letra C.
 
-(UEPB / 2017)
+<span class="pdf-hl">(UEPB</span> / <span class="pdf-hl">2017)</span>
 
 Sobre a palavra **comprava**, podemos afirmar que
 
@@ -328,7 +330,7 @@ Observe que nem todas as palavras que aparecem no quadro acima estão acentuadas
 
 #### Monossílabos tônicos
 
-São acentuados os monossílabos tônicos terminados em A, E, O, (primeira regra) e também em ditongos abertos (segunda regra): éu, éi, ói (seguidos ou não de S, pois o plural não afeta a regra).
+<span class="pdf-hl">São</span> <span class="pdf-hl">acentuados</span> <span class="pdf-hl">os</span> <span class="pdf-hl">monossílabos</span> <span class="pdf-hl">tônicos</span> <span class="pdf-hl">terminados</span> <span class="pdf-hl">em</span> A, E, O, (primeira regra) e também em ditongos abertos (segunda regra): éu, éi, ói (seguidos ou não de S, pois o plural não afeta a regra).
 
 Então temos duas regras de acentuação dos monossílabos tônicos:
 
@@ -339,7 +341,7 @@ Então temos duas regras de acentuação dos monossílabos tônicos:
 
 #### Oxítonas
 
-Acentuam-se as oxítonas terminadas A, E, O, em, ens e também em ditongos abertos: éu, éi, ói.
+<span class="pdf-hl">Acentuam-se</span> <span class="pdf-hl">as</span> <span class="pdf-hl">oxítonas</span> <span class="pdf-hl">terminadas</span> A, E, O, em, ens e também em ditongos abertos: <span class="pdf-hl">éu,</span> <span class="pdf-hl">éi,</span> <span class="pdf-hl">ói.</span>
 
 **Regras de acentuação das oxítonas:**
 
@@ -355,7 +357,7 @@ Por exemplo: As palavras “parabéns” e “lúmen” são acentuadas pela mes
 
 Sem saber muito, você já pode marcar “errado”, pois PARABÉNS tem a sílaba tônica na última (oxítona) enquanto LÚMEN tem a tônica na penúltima (paroxítona). Logo, não podem ser acentuadas pela mesma regra.
 
-Porém, fique atento à regra do hiato. Como veremos à frente, as palavras Ju-í-zes e A-ça-í são acentuadas pela mesma regra, mesmo a primeira sendo uma paroxítona e a segunda oxítona. Isso ocorre com a regra do hiato que se aplicará às palavras paroxítonas e oxítonas.
+Porém, fique atento à regra do hiato. Como veremos à frente, as palavras Ju-í-zes e A-ça-í são acentuadas pela mesma regra, mesmo a primeira sendo uma paroxítona e a segunda oxítona. Isso ocorre com a regra do hiato que se aplicará às palavras <span class="pdf-hl">paroxítonas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">oxítonas.</span>
 
 (PREF. CARIACICA–ES / 2020)
 
@@ -377,9 +379,9 @@ Acentuam-se as oxítonas terminadas em “A(s), E(s), O(s), Em, Ens”. Questão
 
 #### Paroxítonas
 
-Na segunda linha, por oposição, teremos que todas as paroxítonas são acentuadas, exceto aquelas terminadas em A, E, O, EM, ENS. Ou seja, as outras terminações (l, n, um, om, r, ns, x, i, is, us, ps, ã, ão) são acentuadas. Essa é a regra geral, que engloba as diversas terminações de paroxítonas.
+Na segunda linha, por oposição, teremos que <span class="pdf-hl">todas</span> <span class="pdf-hl">as</span> <span class="pdf-hl">paroxítonas</span> <span class="pdf-hl">são</span> <span class="pdf-hl">acentuadas</span>, exceto aquelas terminadas em A, E, O, EM, ENS. Ou seja, as outras terminações (l, n, um, om, r, ns, x, i, is, us, ps, ã, ão) são acentuadas. Essa é a regra geral, que engloba as diversas terminações de paroxítonas.
 
-Portanto, não será acentuada a paroxítona que tiver as terminações de oxítona acentuada (A, E, O, EM, ENS - assim como as palavras MatA, AbadE, CopO, HomEM, HomENS, HifENS...). Além dessa regra geral, é importante saber que há uma OUTRA REGRA específica que despenca em prova: Acentuam-se as paroxítonas terminadas em ditongo!
+Portanto, não será acentuada a paroxítona que tiver as terminações de oxítona acentuada (A, E, O, EM, ENS - assim como as palavras MatA, AbadE, CopO, HomEM, HomENS, HifENS...). Além dessa regra geral, é importante saber que há uma OUTRA REGRA específica que despenca em prova: <span class="pdf-hl">Acentuam-se</span> <span class="pdf-hl">as</span> <span class="pdf-hl">paroxítonas</span> <span class="pdf-hl">terminadas</span> <span class="pdf-hl">em</span> <span class="pdf-hl">ditongo</span>!
 
 Veja o quadro da acentuação das paroxítonas:
 
@@ -392,7 +394,7 @@ Veja o quadro da acentuação das paroxítonas:
 
 Cuidado: não pense que a palavra “água” termina em “a”, ela termina em “ua”, ditongo.
 
-Por outro lado, já em consonância com a nova ortografia, as paroxítonas que tragam ditongo aberto não são acentuadas: heroico, assembleia, ideia, androide, debiloide, colmeia, boia, estoico, ideia, asteroide, paranoico...
+Por outro lado, já em consonância com a nova ortografia, as paroxítonas que tragam ditongo aberto <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">são</span> <span class="pdf-hl-red">acentuadas</span>: <span class="pdf-hl">heroico,</span> <span class="pdf-hl">assembleia,</span> <span class="pdf-hl">ideia,</span> <span class="pdf-hl">androide,</span> <span class="pdf-hl">debiloide,</span> <span class="pdf-hl">colmeia,</span> <span class="pdf-hl">boia,</span> <span class="pdf-hl">estoico,</span> <span class="pdf-hl">ideia,</span> <span class="pdf-hl">asteroide,</span> <span class="pdf-hl">paranoico</span>...
 
 Novo Acordo Ortográfico
 
@@ -424,7 +426,7 @@ Comentários:
 
 In-crí-vel é paroxítona e termina em L, então é acentuada pela regra geral das paroxítonas. Questão correta.
 
-(CRN 2ª REGIÃO / 2020)
+<span class="pdf-hl">(CRN</span> <span class="pdf-hl">2ª</span> <span class="pdf-hl">REGIÃO</span> / <span class="pdf-hl">2020)</span>
 
 No que concerne aos aspectos linguístico‐estruturais do texto, julgue o item.
 
@@ -438,11 +440,11 @@ Comentários:
 
 2) Já as paroxítonas terminadas em ditongo oral são acentuadas pela mesma regra específica. Então "história", "lírio", "palácio" e "jóquei" são acentuadas pela mesma regra específica.
 
-2) Item e itens não são acentuados porque são paroxítonas terminadas por Em e Ens
+2) Item e itens não são acentuados porque são paroxítonas terminadas por <span class="pdf-hl">Em</span> e <span class="pdf-hl">Ens</span>
 
-Hífen é acentuado porque é paroxítono terminado por En (Veja que não está no quadro)
+Hífen é acentuado porque é paroxítono terminado por <span class="pdf-hl">En</span> <span class="pdf-hl">(Veja</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">está</span> <span class="pdf-hl">no</span> <span class="pdf-hl">quadro)</span>
 
-Se estiver no plural, Hifens, sua terminação cai na regra acima (Em, Ens), e, portanto, não será acentuado.
+Se estiver no plural, Hifens, sua terminação cai na regra acima (Em, <span class="pdf-hl">Ens</span>), e, portanto, não será acentuado.
 
 #### Proparoxítonas
 
@@ -490,11 +492,11 @@ Registro também a opinião do gramático Cegalla:
 
 "Os encontros ia, ie, io, ua, ue, uo finais átonos, seguidos ou não de s, classificam-se quer como ditongos, quer como hiatos, uma vez que ambas as emissões existem no domínio da Língua Portuguesa: his-tó-ri-a e his-tó-ria; sé-ri-e e sé-rie; pá-ti-o e pá-tio; ár-du-a; tê-nue; vá·cu·o e vá-
 
-cuo" (NGB). Todavia, é preferível considerar tais grupos ditongos crescentes e, consequentemente, paroxítonos os vocábulos em que ocorrem. Na escrita, em final de linha, esses encontros vocálicos não devem ser partidos.
+cuo" (NGB). <span class="pdf-hl">Todavia,</span> <span class="pdf-hl">é</span> <span class="pdf-hl">preferível</span> <span class="pdf-hl">considerar</span> <span class="pdf-hl">tais</span> <span class="pdf-hl">grupos</span> <span class="pdf-hl">ditongos</span> <span class="pdf-hl">crescentes</span> <span class="pdf-hl">e,</span> <span class="pdf-hl">consequentemente,</span> <span class="pdf-hl">paroxítonos</span> <span class="pdf-hl">os</span> <span class="pdf-hl">vocábulos</span> <span class="pdf-hl">em</span> <span class="pdf-hl">que</span> <span class="pdf-hl">ocorrem.</span> <span class="pdf-hl">Na</span> <span class="pdf-hl">escrita,</span> <span class="pdf-hl">em</span> <span class="pdf-hl">final</span> <span class="pdf-hl">de</span> <span class="pdf-hl">linha,</span> <span class="pdf-hl">esses</span> <span class="pdf-hl">encontros</span> <span class="pdf-hl">vocálicos</span> <span class="pdf-hl">não</span> <span class="pdf-hl">devem</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">partidos.</span>
 
-QUAL É ENTÃO A REGRA QUE DEVO LEVAR PARA A PROVA??
+<span class="pdf-hl">QUAL</span> <span class="pdf-hl">É</span> <span class="pdf-hl">ENTÃO</span> <span class="pdf-hl">A</span> <span class="pdf-hl">REGRA</span> <span class="pdf-hl">QUE</span> <span class="pdf-hl">DEVO</span> <span class="pdf-hl">LEVAR</span> <span class="pdf-hl">PARA</span> <span class="pdf-hl">A</span> <span class="pdf-hl">PROVA??</span>
 
-Essas questões são raras, destaco. Pois bem, embora exista essa teoria (MINORITÁRIA), as bancas continuam cobrando essas palavras como PAROXÍTONAS TERMINADAS EM DITONGO CRESCENTE, não como proparoxítona! Essa regra cai demais e cai dessa forma!
+Essas questões são raras, destaco. Pois bem, embora exista essa teoria (MINORITÁRIA), <span class="pdf-hl">as</span> <span class="pdf-hl">bancas</span> <span class="pdf-hl">continuam</span> <span class="pdf-hl">cobrando</span> <span class="pdf-hl">essas</span> <span class="pdf-hl">palavras</span> <span class="pdf-hl">como</span> <span class="pdf-hl">PAROXÍTONAS</span> <span class="pdf-hl">TERMINADAS</span> <span class="pdf-hl">EM</span> <span class="pdf-hl">DITONGO</span> <span class="pdf-hl">CRESCENTE</span>, <span class="pdf-hl-red">não</span> <span class="pdf-hl-red">como</span> <span class="pdf-hl-red">proparoxítona</span>! Essa regra cai demais e cai dessa forma!
 
 No máximo, elas apenas pegam 3 palavras como essa e perguntam: “são acentuadas pela mesma razão”?? Aí você marca que SIM, pois, ainda que remotamente estivessem pensando na regra da proparoxítona aparente, ainda assim seria correto pensar que as 3 são do mesmo tipo, por uma divisão ou por outra!!
 
@@ -521,13 +523,13 @@ E-VI-DÊN-CIAS é uma paroxítona terminada em ditongo, não uma proparoxítona.
 
 ### ACENTUAÇÃO DO HIATO
 
-O hiato é o encontro de duas vogais em sílabas diferentes. Lembrando que vogal, para efeito de acentuação, é aquela que é pronunciada com tonicidade, em oposição a uma semivogal, que é átona, fraca. Observe a diferença: Eu Ca-**Í (vogal Í)**, ele c**Ai (vogal A)**. A razão do acento nesses hiatos é impedir que se leia como um ditongo, que é o encontro de vogal (som vocálico forte) com uma semivogal (som vocálico átono).
+O hiato é o encontro de duas vogais em sílabas diferentes. Lembrando que vogal, para efeito de acentuação, é aquela que é pronunciada com tonicidade, em oposição a uma semivogal, que é átona, fraca. Observe a diferença: Eu Ca-**<span class="pdf-hl">Í</span> <span class="pdf-hl">(vogal</span> <span class="pdf-hl">Í)</span>**, ele c**<span class="pdf-hl">Ai</span> <span class="pdf-hl">(vogal</span> <span class="pdf-hl">A)</span>**. A razão do acento nesses hiatos é impedir que se leia como um ditongo, que é o encontro de vogal (som vocálico forte) com uma semivogal (som vocálico átono).
 
 A regra do Hiato se baseia na separação silábica. Repetimos: hiato é um tipo de classificação; oxítona e paroxítona é outro tipo de classificação, baseada na posição da sílaba tônica. Então, por exemplo, a palavra “a-ça-í” é uma oxítona, mas traz um hiato, na separação entre “a” e “i”.
 
-**Regra:** Devemos acentuar o i e o u tônicos, em hiato, **formando sílaba sozinhos ou com s**: caí, faísca, Paraíba, egoísta, ruído, saúde, saúva, balaústre. Essa é a principal regra fora daquele quadro e NÃO CONSIDERA A CLASSIFICAÇÃO TÔNICA, pois vale para oxítonas (a-ça-í) ou paroxítonas (sa-ú-de).
+**Regra:** <span class="pdf-hl">Devemos</span> <span class="pdf-hl">acentuar</span> <span class="pdf-hl">o</span> <span class="pdf-hl">i</span> <span class="pdf-hl">e</span> <span class="pdf-hl">o</span> <span class="pdf-hl">u</span> <span class="pdf-hl">tônicos,</span> <span class="pdf-hl">em</span> <span class="pdf-hl">hiato,</span> **<span class="pdf-hl">formando</span> <span class="pdf-hl">sílaba</span> <span class="pdf-hl">sozinhos</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">com</span> <span class="pdf-hl">s</span>**<span class="pdf-hl">:</span> <span class="pdf-hl">caí,</span> <span class="pdf-hl">faísca,</span> <span class="pdf-hl">Paraíba,</span> <span class="pdf-hl">egoísta,</span> <span class="pdf-hl">ruído,</span> <span class="pdf-hl">saúde,</span> <span class="pdf-hl">saúva,</span> <span class="pdf-hl">balaústre</span>. Essa é a principal regra fora daquele quadro e NÃO CONSIDERA A CLASSIFICAÇÃO TÔNICA, pois vale para oxítonas (a-ça-í) ou paroxítonas (sa-ú-de).
 
-Em sentido contrário, os I OU U tônicos nos **hiatos não são acentuados** quando formam sílaba com letra que não seja s:
+Em sentido contrário, os I OU U tônicos nos **<span class="pdf-hl">hiatos</span> <span class="pdf-hl">não</span> <span class="pdf-hl">são</span> <span class="pdf-hl">acentuados</span>** quando formam sílaba com letra que não seja s:
 
 CA-IR
 
@@ -553,33 +555,33 @@ SA-IU
 
 CON-TRI-BU-IU
 
-**EXCEÇÃO1:**
+**<span class="pdf-hl">EXCEÇÃO1:</span>**
 
-A exceção que sempre cai em prova é o **Hiato seguido de NH na próxima sílaba, que não deve ser acentuado**: Rainha, Bainha, Moinho.
+A exceção que sempre cai em prova é o **<span class="pdf-hl">Hiato</span> <span class="pdf-hl">seguido</span> <span class="pdf-hl">de</span> <span class="pdf-hl">NH</span> <span class="pdf-hl">na</span> <span class="pdf-hl">próxima</span> <span class="pdf-hl">sílaba,</span> <span class="pdf-hl">que</span> <span class="pdf-hl">não</span> <span class="pdf-hl">deve</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">acentuado</span>**: Ra<span class="pdf-hl-red">i</span>nha, Ba<span class="pdf-hl-red">i</span>nha, Mo<span class="pdf-hl-red">i</span>nho.
 
-Não há como ser lido como um ditongo aqui, assim como nos casos de hiato de letras repetidas, como Saara, Mooca, semeemos, xiita, vadiice... por isso não há necessidade de acentuar esses hiatos.
+Não há como ser lido como um ditongo aqui, assim como nos casos de hiato de letras repetidas, como S<span class="pdf-hl">aa</span>ra, M<span class="pdf-hl">oo</span>ca, sem<span class="pdf-hl">ee</span>mos, x<span class="pdf-hl">ii</span>ta, vad<span class="pdf-hl">ii</span>ce... por isso não há necessidade de acentuar esses hiatos.
 
-**EXCEÇÃO2:**
+**<span class="pdf-hl">EXCEÇÃO2:</span>**
 
-O “U” OU “I” tônico que venha após um ditongo decrescente numa PAROXÍTONA não é acentuado: FEi-u-ra, BAi-u-ca, Bo-cAi-u-va, SAu-i-pe. Grave que essas palavras não são acentuadas, pela nova ortografia.
+O “U” OU “I” tônico que venha após um ditongo decrescente numa PAROXÍTONA não é acentuado: **<span class="pdf-hl">FEi-u-ra,</span> <span class="pdf-hl">BAi-u-ca,</span> <span class="pdf-hl">Bo-cAi-u-va,</span> <span class="pdf-hl">SAu-i-pe</span>**. Grave que essas palavras não são acentuadas, pela nova ortografia.
 
 Já GuAíra e GuAíba levam acento, pois o “i” e “u” tônicos ocorrem após ditongo crescente.
 
 Se a palavra for uma oxítona, ou seja, quando o “i” e “u” tônico após o ditongo estiver na última sílaba (Ex.: Piauí), **HAVERÁ ACENTO!**
 
-Observe que **a regra do hiato se sobrepõe à das oxítonas** nas palavras Piauí, tuiuiú, teiú, tuiuiús, o “u” está após ditongo, no final da palavra. Veja que, se fôssemos seguir a regra das oxítonas terminadas em **o(s), a(s), e(s), em, ens**, tais palavras não deveriam ser acentuadas, pois não têm as terminações acima. Mesmo assim, **são excepcionalmente acentuadas, por apresentarem hiato**.
+Observe que **<span class="pdf-hl">a</span> <span class="pdf-hl">regra</span> <span class="pdf-hl">do</span> <span class="pdf-hl">hiato</span> <span class="pdf-hl">se</span> <span class="pdf-hl">sobrepõe</span> <span class="pdf-hl">à</span> <span class="pdf-hl">das</span> <span class="pdf-hl">oxítonas</span>** nas palavras Piau<span class="pdf-hl">í</span>, tuiui<span class="pdf-hl">ú</span>, tei<span class="pdf-hl">ú</span>, tuiui<span class="pdf-hl">ú</span>s, o “u” está após ditongo, no final da palavra. Veja que, se fôssemos seguir a regra das oxítonas terminadas em **<span class="pdf-hl">o(s),</span> <span class="pdf-hl">a(s),</span> <span class="pdf-hl">e(s),</span> <span class="pdf-hl">em,</span> <span class="pdf-hl">ens</span>**, tais palavras não deveriam ser acentuadas, pois não têm as terminações acima. Mesmo assim, **são excepcionalmente acentuadas, por apresentarem hiato**.
 
-Dica estratégica: não se desespere analisando tipos de ditongo. Apenas grave:
+Dica estratégica: <span class="pdf-hl">não</span> <span class="pdf-hl">se</span> <span class="pdf-hl">desespere</span> <span class="pdf-hl">analisando</span> <span class="pdf-hl">tipos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">ditongo.</span> <span class="pdf-hl">Apenas</span> <span class="pdf-hl">grave:</span>
 
 **1Fei-u-ra, Bai-u-ca, Bo-cai-u-va, SAu-i-pe** não são acentuadas, pela nova ortografia.
 
 **2Guaíra e Guaíba** levam acento.
 
-3Piauí, tuiuiú, teiú, tuiuiús levam acento.
+3Piau<span class="pdf-hl">í</span>, tuiui<span class="pdf-hl">ú</span>, tei<span class="pdf-hl">ú</span>, tuiui<span class="pdf-hl">ú</span>s levam acento.
 
 4Não se acentuam os hiatos eem e oo(s): **Creem, deem, leem, enjoo, voo, doo, zoo.**
 
-**5Por não estarem sozinhos nem com S, não se acentuam os hiatos em Juiz, Ruim, Raul, Ainda...**
+**5Por <span class="pdf-hl">não</span> <span class="pdf-hl">estarem</span> <span class="pdf-hl">sozinhos</span> <span class="pdf-hl">nem</span> <span class="pdf-hl">com</span> <span class="pdf-hl">S</span>, não se acentuam os hiatos em Ju<span class="pdf-hl">iz</span>, Ru<span class="pdf-hl">im</span>, Ra<span class="pdf-hl">ul</span>, A<span class="pdf-hl">in</span>da...**
 
 (CIESP / 2021)
 
@@ -669,13 +671,13 @@ Há ainda acentos diferenciais facultativos, como nas palavras forma/fôrma, dem
 
 Agora segue uma lista de palavras que NÃO trazem mais acentos diferenciais e são cobradas em prova para confundir o candidato desatualizado:
 
-pela (do verbo pelar) e pela (a união da preposição com o artigo);
+<span class="pdf-hl">pela</span> (do verbo pelar) e pela (a união da preposição com o artigo);
 
-polo (o esporte) e polo (a união antiga e popular de por e lo);
+<span class="pdf-hl">polo</span> (o esporte) e polo (a união antiga e popular de por e lo);
 
-pelo (do verbo pelar) e pelo (o substantivo);
+<span class="pdf-hl">pelo</span> (do verbo pelar) e pelo (o substantivo);
 
-pera (a fruta) e pera (preposição arcaica)
+<span class="pdf-hl">pera</span> (a fruta) e pera (preposição arcaica)
 
 Vamos analisar questões recentes que cobraram vários aspectos da nova ortografia.
 
@@ -687,15 +689,15 @@ A maioria foi abolida pelo novo acordo ortográfico.
 
 Restaram só:
 
-Pôde (pretérito) Vs. Pode (presente)
+P<span class="pdf-hl">ô</span>de (pretérito) Vs. Pode (presente)
 
-Pôr (verbo) Vs. Por (preposição)
+P<span class="pdf-hl">ôr</span> (verbo) Vs. Por (preposição)
 
-Vêm/Têm (3ªplural) Vs. vem/tem (3ªsingular)
+V<span class="pdf-hl">ê</span>m/T<span class="pdf-hl">ê</span>m (3ªplural) Vs. vem/tem (3ªsingular)
 
-Facultativo: Fôrma (objeto) Vs.
+<span class="pdf-hl">Facultativo:</span> <span class="pdf-hl">Fôrma</span> <span class="pdf-hl">(objeto)</span> <span class="pdf-hl">Vs.</span>
 
-Forma (Verbo Formar)
+<span class="pdf-hl">Forma</span> <span class="pdf-hl">(Verbo</span> <span class="pdf-hl">Formar)</span>
 
 dos 8,45 milhões de estudantes possuem alguma deficiência, o assunto da inclusão social dessas pessoas no ambiente acadêmico ainda _____ muito o que avançar. Na Universidade Regional de Blumenau, a professora do Programa de Pós-Graduação em Educação, Andrea Soares Wuo, coordena pesquisas _____ a educação inclusiva dos estudantes, mas _____ a perspectiva das próprias pessoas com deficiência, e não apenas a partir da visão de professores ou da família dos estudantes. [...]
 
@@ -759,7 +761,7 @@ Comentários:
 
 Têm é acentuado pela regra do acento diferencial; “creem e veem” perderam o acento com a reforma ortográfica. Questão incorreta.
 
-(CRMV-DF / 2017)
+<span class="pdf-hl">(CRMV-DF</span> / <span class="pdf-hl">2017)</span>
 
 Considerando as ideias e os aspectos linguísticos desse texto, julgue o item a seguir.
 
@@ -887,9 +889,9 @@ Só conseguiremos aplicar as regras de acentuação se de fato conhecermos a pro
 
 São oxítonas: aloés, cateter, harém, Gibraltar, mister (=necessário), Nobel, novel, recém, refém, ruim, sutil, ureter.
 
-São paroxítonas: acórdão, âmbar, ambrosia, avaro, aziago, barbaria, cânon, caracteres, cartomancia, ciclope, edito (lei, decreto), epifania, exegese, filantropo, fluido (ui ditongo), fortuito (ui ditongo), gratuito (ui ditongo), ibero, inaudito, látex, maquinaria, misantropo, necropsia, Normandia, oximoro (tb. oximóron), pudico, quiromancia, simulacro.
+<span class="pdf-hl">São</span> <span class="pdf-hl">paroxítonas</span>: acórdão, âmbar, ambrosia, avaro, aziago, barbaria, cânon, caracteres, cartomancia, ciclope, edito (lei, decreto), epifania, exegese, filantropo, fluido (ui ditongo), fortuito (ui ditongo), gratuito (ui ditongo), ibero, inaudito, látex, maquinaria, misantropo, necropsia, Normandia, oximoro (tb. oximóron), pudico, quiromancia, simulacro.
 
-São proparoxítonas: aeródromo, aerólito, álcali, álcool, alcoólatra, álibi (lat.), alvíssaras, âmago, amálgama, ambrósia, anátema, andrógino, antídoto, arquétipo, autóctone, brâmane, cáfila, condômino, crisântemo, década, díptero, écloga, édito (ordem judicial), Éfeso, êmbolo, epíteto, épsilon, escâncaras (às), êxodo, fac-símile, fíbula, idólatra, ímprobo, ínclito, ínterim, máxime ou maxime (lat.), ômega, plêiade (-a), protótipo, Tâmisa, trânsfuga, vândalo.
+<span class="pdf-hl">São</span> <span class="pdf-hl">proparoxítonas</span>: aeródromo, aerólito, álcali, álcool, alcoólatra, álibi (lat.), alvíssaras, âmago, amálgama, ambrósia, anátema, andrógino, antídoto, arquétipo, autóctone, brâmane, cáfila, condômino, crisântemo, década, díptero, écloga, édito (ordem judicial), Éfeso, êmbolo, epíteto, épsilon, escâncaras (às), êxodo, fac-símile, fíbula, idólatra, ímprobo, ínclito, ínterim, máxime ou maxime (lat.), ômega, plêiade (-a), protótipo, Tâmisa, trânsfuga, vândalo.
 
 Palavras que admitem dupla prosódia (duas pronúncias e grafias corretas) acróbata ou acrobata; alópata ou alopata; ambrósia ou ambrosia; crisântemo ou crisantemo; hieróglifo ou hieroglifo; nefelíbata ou nefelibata; Oceânia ou Oceania; ortoépia ou ortoepia; projétil ou projetil; réptil ou reptil; reseda (ê) ou resedá; sóror ou soror; homília ou homilia; geodésia ou geodesia; zângão ou zangão.
 
@@ -919,13 +921,13 @@ O hífen é um sinal usado basicamente para formar palavras compostas (união de
 
 Há dezenas de regras para o uso do hífen, dezenas de sufixos e expressões cristalizadas. Não há muito custo-benefício em transcrevê-las todas aqui como se fosse uma gramática de mil páginas. Atenho-me, portanto, às principais regras e às novidades trazidas pelo novo acordo ortográfico. Ressalto que há exceções e divergências até entre dicionários, mas vamos focar no que ajuda a resolver questões na hora prova! Respire fundo, vamos lá!
 
-Nosso estudo vai focar no hífen usado para unir prefixos (ou palavras que possam funcionar como prefixos a radicais).
+Nosso estudo vai focar no hífen usado para unir <span class="pdf-hl">prefixos</span> (ou palavras que possam funcionar como prefixos a radicais).
 
 Veja os principais prefixos cobrados em prova.
 
-Para memorizar, vamos trabalhar aqui com o exemplo de alguns prefixos: Pseudo, Intra, Semi, Contra, Auto, Proto, Neo, Extra, Ultra, Super...
+Para memorizar, vamos trabalhar aqui com o exemplo de alguns prefixos: <span class="pdf-hl">P</span>seudo, <span class="pdf-hl">I</span>ntra, <span class="pdf-hl">S</span>emi, <span class="pdf-hl">C</span>ontra, <span class="pdf-hl">A</span>uto, <span class="pdf-hl">P</span>roto, <span class="pdf-hl">N</span>eo, <span class="pdf-hl">E</span>xtra, <span class="pdf-hl">U</span>ltra, <span class="pdf-hl">S</span>uper...
 
-Observem que formam um mnemônico, PiscaPneus, um macete muito bom, que não é de nossa autoria, mas ajuda a gravar alguns prefixos.
+Observem que formam um mnemônico, **<span class="pdf-hl">PiscaPneus</span>**, um macete muito bom, que não é de nossa autoria, mas ajuda a gravar alguns prefixos.
 
 Para entender a lógica do hífen na união de prefixos, pense o seguinte: **“os diferentes se atraem”.**
 
@@ -933,7 +935,7 @@ Por regra, o hífen usado na união de prefixos vai separar LETRAS IGUAIS (Ex.: 
 
 Essa é nossa regra geral, que dá conta da maioria das palavras formadas por esse processo de “prefixo+palavra”. Veremos também algumas exceções e regras especiais.
 
-**NÃO se usa hífen**
+**<span class="pdf-hl-red">NÃO</span> <span class="pdf-hl">se</span> <span class="pdf-hl">usa</span> <span class="pdf-hl">hífen</span>**
 
 | Caso | Exemplos |
 |---|---|
@@ -945,7 +947,7 @@ Além disso, se a consoante após a vogal que termina o prefixo for S ou R, esta
 
 Como a maioria dos prefixos termina em vogal, essas primeiras regras já resolvem a maioria das questões. Essa regra de “SS” e “RR” é uma das mais cobradas!!
 
-Como mnemônico, podemos chamá-la de “regra do aRRoSS", em que após uma vogal temos RR ou SS.
+Como mnemônico, podemos chamá-la de “regra do **aRRoSS**", em que após uma vogal temos RR ou SS.
 
 **Usa-se hífen**
 
@@ -1024,11 +1026,11 @@ Ex.: Mão de obra; dia a dia; café com leite; cão de guarda; pai dos burros; p
 
 Contrariamente, se não houver elemento de ligação, há hífen: boa-fé; arco-íris; guarda-chuva; vaga-lume; porta-malas; bate-boca; pega-pega; pingue-pongue; corre-corre...
 
-Como consequência, não usaremos hífen em locuções com palavras repetidas: dia a dia; corpo a corpo; face a face; porta em porta. Porém, se as palavras repetidas não tiverem elemento de ligação, aí sim **temos que separar com hífen**: Corre-corre; pega-pega; cri-cri; glu-glu...
+Como consequência, não usaremos hífen em locuções com palavras repetidas: dia a dia; corpo a corpo; face a face; porta em porta. <span class="pdf-hl">Porém</span>, se as palavras repetidas não tiverem elemento de ligação, aí sim **temos que separar com hífen**: Corre-corre; pega-pega; cri-cri; glu-glu...
 
-Exceções: arco-da-velha; mais-que-perfeito; cor-de-rosa; água-de-colônia; pé-de-meia; gota-d’água, ao deus-dará, à queima-roupa. Também recebem hífen espécies botânicas e zoológicas: bem-te-vi, erva-doce, pimenta-do-reino, cravo-da-índia; bico-de-papagaio...
+<span class="pdf-hl">Exceções</span>: arco-da-velha; mais-que-perfeito; cor-de-rosa; água-de-colônia; pé-de-meia; gota-d’água, ao deus-dará, à queima-roupa. Também recebem hífen espécies botânicas e zoológicas: bem-te-vi, erva-doce, pimenta-do-reino, cravo-da-índia; bico-de-papagaio...
 
-OBS: Outra hipótese de uso do hífen é o “Encadeamento”, que é a união de duas palavras que formam uma unidade de sentido particular, sem se tornar um substantivo composto:
+OBS: Outra hipótese de uso do hífen é o “<span class="pdf-hl">Encadeamento</span>”, que é a união de duas palavras que formam uma unidade de <span class="pdf-hl">sentido</span> <span class="pdf-hl">particular,</span> <span class="pdf-hl">sem</span> <span class="pdf-hl">se</span> <span class="pdf-hl">tornar</span> <span class="pdf-hl">um</span> <span class="pdf-hl">substantivo</span> <span class="pdf-hl">composto</span>:
 
 Encadeamentos: Ponte Rio-Niterói; Eixo Rio-São Paulo; Percurso casa-trabalho...
 
@@ -1036,7 +1038,7 @@ Então, apesar de não ser um substantivo composto propriamente dito, temos no c
 
 **Obs1**: Radical é a parte da palavra que tem seu sentido primitivo, original. Vejamos:
 
-**pedrinha, pedregulho, pedreiro, petrificar, empedrado, apedrejar, petrificação...**
+**pedr<span class="pdf-hl">inha</span>, pedr<span class="pdf-hl">egulho</span>, pedr<span class="pdf-hl">eiro</span>, petrif<span class="pdf-hl">icar</span>, <span class="pdf-hl">em</span>pedr<span class="pdf-hl">ado</span>, <span class="pdf-hl">a</span>pedre<span class="pdf-hl">jar</span>, petrific<span class="pdf-hl">ação</span>...**
 
 Retomando nossos exemplos acima, temos que o radical é “pedr”, a ele foram adicionados prefixos e sufixos, processo chamado de derivação prefixal ou sufixal. Podemos somar esse radical a outro para formar uma palavra composta. Ex: Pedra-pomes, Pedra-Azul.
 
@@ -1044,11 +1046,11 @@ Então, uma palavra formada por composição tem mais de um radical: homem-bomba
 
 composto. Contudo, algumas palavras são formadas por aglutinação, sem separação dos radicais com hífen:
 
-**Planalto** (plano+alto); **Lobisomem** (lobo+homem); **Petróleo** (pedra+óleo)
+**<span class="pdf-hl">Planalto</span>** (plano+alto); **<span class="pdf-hl">Lobisomem</span>** (lobo+homem); **<span class="pdf-hl">Petróleo</span>** (pedra+óleo)
 
 Enfim, nos interessa saber que a regra de formação de palavras por prefixação é outra e por isso o uso ou não do hífen vai depender dos detalhes que vimos acima (vogais e consoantes diferentes ou não). Por isso, “corre-corre” e “pega-pega”, por exemplo, não entram na análise das letras, já que “corre” e “pega” não são prefixos.
 
-POR FIM, VOCÊ DEVE MEMORIZAR: antes de palavra com H, HÁ HÍFEN!
+POR FIM, VOCÊ DEVE MEMORIZAR: antes de palavra com H, <span class="pdf-hl">HÁ</span> <span class="pdf-hl">HÍFEN</span>!
 
 Ex.: anti-higiênico, circum-hospitalar, contra-harmônico, extra-humano, pré-história, sobre-humano, sub-hepático, super-homem, ultra-hiperbólico, geo-história, neo-helênico, pan-helenismo, semi-hospitalar
 
@@ -1134,7 +1136,7 @@ O hífen funciona principalmente para separar letras iguais na união de prefixo
 
 Além das regras gerais que vimos, há algumas outras, que se referem a prefixos específicos. Vejamos as principais:
 
-**Com os prefixos Bem e Mal + Palavra iniciada por vogal (ou H): HÁ HÍFEN**
+**Com os prefixos <span class="pdf-hl">Bem</span> e <span class="pdf-hl">Mal</span> + Palavra iniciada por vogal (ou H): <span class="pdf-hl">HÁ</span> <span class="pdf-hl">HÍFEN</span>**
 
 Essa regra é polêmica, pois alguns dicionários ainda grafam palavras de forma conflitante; inclusive o “Vocabulário Ortográfico da Língua Portuguesa” traz mais de uma grafia para algumas palavras.
 
@@ -1142,9 +1144,9 @@ O texto do acordo ortográfico traz a regra geral acima (Bem e Mal juntos), mas 
 
 Para sanar as dúvidas, veja o parecer da autoridade máxima em grafia de vocábulos:
 
-Moral da História: para concursos, grave as exceções: com o prefixo **Bem, HÁ HÍFEN**, exceto em palavras derivadas de querer ou fazer.
+Moral da História: para concursos, grave as exceções: com o prefixo **Bem, <span class="pdf-hl">HÁ</span> <span class="pdf-hl">HÍFEN</span>**, <span class="pdf-hl-red">exceto</span> em palavras derivadas de <span class="pdf-hl-red">querer</span> ou <span class="pdf-hl-red">fazer</span>.
 
-Já com o prefixo **Mal, HÁ HÍFEN, exceto** se palavra seguinte se iniciar por *consoante, caso em que o “mal” se aglutina, sem hífen.
+Já com o prefixo **Mal, <span class="pdf-hl">HÁ</span> <span class="pdf-hl">HÍFEN,</span> <span class="pdf-hl-red">exceto</span>** se palavra seguinte se iniciar por *consoante, caso em que o “mal” se aglutina, sem hífen.
 
 Outra forma de gravar essa regra é a seguinte: o “Mal” não gosta de vogal, então não quer “encostar” nela e insere um “hífen”: Mal-Vogal. O “bem” não gosta de ninguém, pois deve vir com hífen antes de vogais ou consoantes.
 
@@ -1162,7 +1164,7 @@ Ex.: Recém-nascido, recém-casado, além-túmulo, vice-presidente, ex-president
 
 Ex.: Pré-escolar, pró-americano, pós-graduação.
 
-**Exceto se for átono, já aglutinado na palavra seguinte, que não é vista como “independente”.**
+**<span class="pdf-hl-red">Exceto</span> se for átono, já aglutinado na palavra seguinte, que não é vista como “independente”.**
 
 Ex.: Preestabelecer, preexistente, promover, pospor...
 
@@ -1342,31 +1344,31 @@ Dica fundamental: a palavra derivada geralmente mantém as letras da palavra pri
 
 Escrevem-se com **-ção** as palavras derivadas de vocábulos terminados em -to, **-tor**, **-tivo** e os substantivos derivados de ações.
 
-Erudito = erudição
+Erudito = erudi<span class="pdf-hl">ção</span>
 
-Exceto = exceção
+Exceto = exce<span class="pdf-hl">ção</span>
 
-Setor = seção
+Setor = se<span class="pdf-hl">ção</span>
 
-Intuitivo = intuição
+Intuitivo = intui<span class="pdf-hl">ção</span>
 
-Redator = redação
+Redator = reda<span class="pdf-hl">ção</span>
 
-Ereto = ereção
+Ereto = ere<span class="pdf-hl">ção</span>
 
-Educar - r + ção = educação
+Educar - r + ção = educa<span class="pdf-hl">ção</span>
 
-Exportar - r + ção = exportação
+Exportar - r + ção = exporta<span class="pdf-hl">ção</span>
 
-Repartir - r + ção = repartição
+Repartir - r + ção = reparti<span class="pdf-hl">ção</span>
 
 Escrevem-se **-tenção** os substantivos correspondentes aos verbos derivados do verbo ter
 
-Manter = manutenção Reter = retenção Deter = detenção
+Manter = manu<span class="pdf-hl">tenção</span> Reter = re<span class="pdf-hl">tenção</span> Deter = de<span class="pdf-hl">tenção</span>
 
 Escrevem-se com **-çar** os verbos derivados de substantivos terminados em -ce.
 
-Alcance = alcançar Lance = lançar
+Alcance = alcan<span class="pdf-hl">çar</span> Lance = lan<span class="pdf-hl">çar</span>
 
 (PREF. MANAUS / 2022)
 
@@ -1452,11 +1454,11 @@ Imergir = imersão
 
 Verbos terminados em **–pelir** formarão substantivos terminados em **–puls-**
 
-Expelir = expulsão Impelir = impulso Compelir = compulsório
+Expelir = expul<span class="pdf-hl">s</span>ão Impelir = impul<span class="pdf-hl">s</span>o Compelir = compul<span class="pdf-hl">s</span>ório
 
 Verbos terminados em **-correr** formarão substantivos terminados em **-curs-**
 
-Concorrer = concurso Discorrer = discurso Percorrer = percurso
+Concorrer = concur<span class="pdf-hl">s</span>o Discorrer = discur<span class="pdf-hl">s</span>o Percorrer = percur<span class="pdf-hl">s</span>o
 
 Usa-se -s- para grafar as palavras terminadas em **-oso** e **-osa**. Também se grafam com S palavras terminadas em **-ase**, **-ese**, **-ise**, **–ose**, -isa:
 
@@ -1496,7 +1498,7 @@ Eleição Neusa Coisa
 
 #### S ou Z
 
-Palavras terminadas em -ês e **-esa** que indicarem nacionalidades, títulos ou nomes próprios devem ser grafadas com –S.
+Palavras terminadas em -ês e **-esa** que indicarem nacionalidades, títulos ou nomes próprios devem ser grafadas com <span class="pdf-hl">–S</span>.
 
 Português
 
@@ -1526,7 +1528,7 @@ Acidez
 
 Pobreza
 
-Os verbos terminados em **-isar**, quando a **palavra primitiva já possuir o -s-**, também serão grafados com –S. Na verdade, receberam a terminação “-AR”. Se a palavra primitiva **não possuir –S**, grafa-se com -Z, pois a palavra recebeu terminação “IZAR”.
+Os verbos terminados em **<span class="pdf-hl">-isar</span>**, quando a **<span class="pdf-hl">palavra</span> <span class="pdf-hl">primitiva</span> <span class="pdf-hl">já</span> <span class="pdf-hl">possuir</span> <span class="pdf-hl">o</span> <span class="pdf-hl">-s-</span>**, também serão grafados com –S. Na verdade, receberam a terminação “-AR”. Se a palavra primitiva **não possuir –S**, grafa-se com -Z, pois a palavra recebeu terminação “IZAR”.
 
 Análise = analisar
 
@@ -1580,7 +1582,7 @@ Corzinha
 
 #### Palavras Grafadas com SS
 
-Palavras derivadas de verbos terminados em –ceder geram substantivos com terminação **- cess-** Anteceder = antecessor Exceder = excesso Conceder = concessão Fique muito atento à palavra: EXCEÇÃO!!!
+Palavras derivadas de verbos terminados em –ceder geram substantivos com terminação **- cess-** Anteceder = antecessor Exceder = excesso Conceder = concessão Fique muito atento à palavra: E<span class="pdf-hl">XC</span>EÇÃO!!!
 
 Vocábulos derivados de verbos terminados em –primir são grafados com -press-
 
@@ -1604,7 +1606,7 @@ Remeter = remessa
 
 São grafadas com SC: acrescentar, acréscimo, adolescência, adolescente, ascender (subir), ascensão, ascensor, ascensorista, ascese, ascetismo, ascético, consciência, crescer, descender, discernimento, discente, disciplina, discípulo, fascículo, fascínio, fascinante, piscina, piscicultura, imprescindível, intumescer, irascível, miscigenação, miscível, nascer, obsceno, oscilar, plebiscito, recrudescer, reminiscência, rescisão, ressuscitar, seiscentos, suscitar, transcender.
 
-Na conjugação desses verbos o SÇ permanece: nasço, nasça; cresço, cresça.
+Na conjugação desses verbos o SÇ permanece: na<span class="pdf-hl">sç</span>o, na<span class="pdf-hl">sç</span>a; cre<span class="pdf-hl">sç</span>o, cre<span class="pdf-hl">sç</span>a.
 
 (TJ-SP / 2019)
 
@@ -1636,15 +1638,15 @@ A tendência é a palavra derivada seguir a grafia da primitiva.
 
 Loja = lojista
 
-Gorja = **gorjeta**
+Gorja = **<span class="pdf-hl">gorjeta</span>**
 
 Canja = canjica
 
-Palavras de origem tupi, africana ou popular (desconhecida) devem ser grafadas com J.
+Palavras de origem tupi, africana ou popular (desconhecida) devem ser grafadas com <span class="pdf-hl-red">J</span>.
 
 Jeca
 
-Jibóia jiboia
+<span class="pdf-hl-red">Jibóia</span> <span class="pdf-hl">jiboia</span>
 
 Jiló
 
@@ -1664,19 +1666,19 @@ Relógio
 
 Refúgio
 
-A viagem
+A via<span class="pdf-hl">g</span>em
 
-A coragem
+A cora<span class="pdf-hl">g</span>em
 
-A personagem
+A persona<span class="pdf-hl">g</span>em
 
-A vernissagem
+A vernissa<span class="pdf-hl">g</span>em
 
-A ferrugem
+A ferru<span class="pdf-hl">g</span>em
 
-A penugem
+A penu<span class="pdf-hl">g</span>em
 
-Exceções: pajem, lambujem e a conjugação dos verbos terminados em –jar (que eles viajem). Grave também a palavra “Ojeriza”, cai muito em prova.
+<span class="pdf-hl-red">Exceções:</span> pajem, lambujem e a conjugação dos verbos terminados em –jar (que eles viajem). Grave também a palavra “Ojeriza”, cai muito em prova.
 
 (PREF. IRATI-SC / 2021)
 
@@ -1718,7 +1720,7 @@ Gabarito letra B.
 
 #### X ou Ch
 
-Palavras iniciadas por **mex-** ou **-enx**, com **exceção de mecha e enchova,** são escritas com X.
+Palavras iniciadas por **mex-** ou **-enx**, com **exceção de mecha e enchova,** são escritas com <span class="pdf-hl">X</span>.
 
 Mexilhão
 
@@ -1740,13 +1742,13 @@ Enxerido
 
 Enxurrada
 
-Palavra muuuuito cobrada: Enxergar!
+Palavra muuuuito cobrada: <span class="pdf-hl">Enxergar!</span>
 
 **Atenção:**
 
 Cheio = encher, enchente Charco = encharcar Chiqueiro = enchiqueirar
 
-**Ocorre -x- após ditongo:**
+**<span class="pdf-hl">Ocorre</span> <span class="pdf-hl">-x-</span> <span class="pdf-hl">após</span> <span class="pdf-hl">ditongo:</span>**
 
 Ameixa
 
@@ -1834,29 +1836,29 @@ A letra maiúscula serve para marcar a “particularidade” ou “notoriedade�
 
 Pois bem, usamos letras maiúsculas:
 
-Nos nomes próprios, de qualquer natureza: João, Maria, Senado Federal, Câmara dos Deputados, Terra, Sol, Lua, Netuno, Brasil, Portugal, Austrália, Oceano Atlântico, Cabo das Tormentas...
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">nomes</span> <span class="pdf-hl">próprios,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">qualquer</span> <span class="pdf-hl">natureza</span>: João, Maria, Senado Federal, Câmara dos Deputados, Terra, Sol, Lua, Netuno, Brasil, Portugal, Austrália, Oceano Atlântico, Cabo das Tormentas...
 
 Se o nome for composto, as iniciais dos componentes se grafam maiúsculas: Pró-Reitoria de Ensino e Graduação, Pós-Graduação em Linguística.
 
-Nos nomes comuns, quando personificados ou individualizados: O Estado (Rio de Janeiro), O Estado (Brasil); o País, a Nação (o Brasil), A Morte (como entidade, não como evento.)
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">nomes</span> <span class="pdf-hl">comuns,</span> <span class="pdf-hl">quando</span> <span class="pdf-hl">personificados</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">individualizados</span>: O Estado (Rio de Janeiro), O Estado (Brasil); o País, a Nação (o Brasil), A Morte (como entidade, não como evento.)
 
-Nos nomes de logradouros públicos: Avenida Brasil, Avenida Pastor Martin Luther King Júnior, Rua Ceará, Travessa dos Caetés, Parque Ary Barroso, Praça do Carmo.
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">nomes</span> <span class="pdf-hl">de</span> <span class="pdf-hl">logradouros</span> <span class="pdf-hl">públicos</span>: Avenida Brasil, Avenida Pastor Martin Luther King Júnior, Rua Ceará, Travessa dos Caetés, Parque Ary Barroso, Praça do Carmo.
 
-Nos pronomes de tratamento e nas suas abreviaturas: Vossa Excelência, Vossa Senhoria, Senhor, Senhora, Dom, Dona, V. Exa., V. Sa.
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">pronomes</span> <span class="pdf-hl">de</span> <span class="pdf-hl">tratamento</span> <span class="pdf-hl">e</span> <span class="pdf-hl">nas</span> <span class="pdf-hl">suas</span> <span class="pdf-hl">abreviaturas</span>: Vossa Excelência, Vossa Senhoria, Senhor, Senhora, Dom, Dona, V. Exa., V. Sa.
 
-No início de período ou citação. Exclamação, reticências e interrogação também encerram período. Após sinal de dois-pontos, use minúsculas.
+<span class="pdf-hl">No</span> <span class="pdf-hl">início</span> <span class="pdf-hl">de</span> <span class="pdf-hl">período</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">citação</span>. Exclamação, reticências e interrogação também encerram período. Após sinal de dois-pontos, use minúsculas.
 
-Nas datas oficiais e nomes de fatos ou épocas históricas, de festas religiosas, de atos solenes e de grandes empreendimentos públicos ou institucionais: Sete de Setembro, Quinze de Novembro, Ano Novo, Idade Média, Era Cristã, Antiguidade, Sexta-Feira Santa, Dia das Mães, Dia do Professor, Natal, Confraternização Universal, Corpus Christi, Finados.
+<span class="pdf-hl">Nas</span> <span class="pdf-hl">datas</span> <span class="pdf-hl">oficiais</span> <span class="pdf-hl">e</span> <span class="pdf-hl">nomes</span> <span class="pdf-hl">de</span> <span class="pdf-hl">fatos</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">épocas</span> <span class="pdf-hl">históricas,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">festas</span> <span class="pdf-hl">religiosas,</span> <span class="pdf-hl">de</span> <span class="pdf-hl">atos</span> <span class="pdf-hl">solenes</span> <span class="pdf-hl">e</span> <span class="pdf-hl">de</span> <span class="pdf-hl">grandes</span> <span class="pdf-hl">empreendimentos</span> <span class="pdf-hl">públicos</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">institucionais</span>: Sete de Setembro, Quinze de Novembro, Ano Novo, Idade Média, Era Cristã, Antiguidade, Sexta-Feira Santa, Dia das Mães, Dia do Professor, Natal, Confraternização Universal, Corpus Christi, Finados.
 
-Nos títulos de livros, teses, dissertações, monografias, jornais, revistas, artigos, filmes, peças, músicas, telas, etc.: Os Lusíadas, Memórias Póstumas de Brás Cubas, Sonata ao Luar, Monalisa, Medeia, Édipo Rei...
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">títulos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">livros,</span> <span class="pdf-hl">teses,</span> <span class="pdf-hl">dissertações,</span> <span class="pdf-hl">monografias,</span> <span class="pdf-hl">jornais,</span> <span class="pdf-hl">revistas,</span> <span class="pdf-hl">artigos,</span> <span class="pdf-hl">filmes,</span> <span class="pdf-hl">peças,</span> <span class="pdf-hl">músicas,</span> <span class="pdf-hl">telas,</span> <span class="pdf-hl">etc.</span>: Os Lusíadas, Memórias Póstumas de Brás Cubas, Sonata ao Luar, Monalisa, Medeia, Édipo Rei...
 
 As preposições, as conjunções e os advérbios desses títulos são grafados com minúsculas: Jornal do Comércio.
 
-Nos nomes dos pontos cardeais e dos colaterais quando indicam as grandes regiões do Brasil e do mundo: Sul, Nordeste, Leste Europeu, Oriente Médio...
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">nomes</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">pontos</span> <span class="pdf-hl">cardeais</span> <span class="pdf-hl">e</span> <span class="pdf-hl">dos</span> <span class="pdf-hl">colaterais</span> <span class="pdf-hl">quando</span> <span class="pdf-hl">indicam</span> <span class="pdf-hl">as</span> <span class="pdf-hl">grandes</span> <span class="pdf-hl">regiões</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Brasil</span> <span class="pdf-hl">e</span> <span class="pdf-hl">do</span> <span class="pdf-hl">mundo</span>: Sul, Nordeste, Leste Europeu, Oriente Médio...
 
 Se essas palavras designarem direções adjetivos, serão grafadas com minúscula: o nordeste do Rio Grande do Sul; percorreu o Brasil de norte a sul, de leste a oeste; o sudoeste de Santa Catarina; vento norte; litoral sul; zona leste, etc.
 
-Nos ramos do conhecimento humano, quando tomados em sua dimensão mais ampla: o Português, a Ética, a Linguística, a Filosofia, a Medicina, a Aeronáutica etc. Também se usa
+<span class="pdf-hl">Nos</span> <span class="pdf-hl">ramos</span> <span class="pdf-hl">do</span> <span class="pdf-hl">conhecimento</span> <span class="pdf-hl">humano,</span> <span class="pdf-hl">quando</span> <span class="pdf-hl">tomados</span> <span class="pdf-hl">em</span> <span class="pdf-hl">sua</span> <span class="pdf-hl">dimensão</span> <span class="pdf-hl">mais</span> <span class="pdf-hl">ampla</span>: o Português, a Ética, a Linguística, a Filosofia, a Medicina, a Aeronáutica etc. Também se usa
 
 maiúscula para nome de disciplinas: Matemática, Português, Estatística.
 
@@ -1924,7 +1926,7 @@ abreviativo, mantendo os acentos, se houver: Gramática: gram., Alemão: al., Nu
 
 - Se a segunda sílaba iniciar por duas consoantes, escrevem-se as duas. Pessoa: pess.
 
-/Construção: constr. /Secretário: secr.
+/Construção: <span class="pdf-hl">constr.</span> /Secretário: <span class="pdf-hl">secr.</span>
 
 Há diversas exceções:
 
@@ -1956,9 +1958,9 @@ Morreu de um mal súbito.
 
 É tanto mal que ela fala da amiga, que a considero uma falsa!
 
-Mau: oposto de “bom”. Adjetivo. Acompanha um substantivo, dando a ele a qualidade de “maligno”. Ex.:
+Ma<span class="pdf-hl">u</span>: oposto de “bom”. Adjetivo. Acompanha um substantivo, dando a ele a qualidade de “maligno”. Ex.:
 
-Não passou porque era um mau candidato.
+Não passou porque era um <span class="pdf-hl">mau</span> candidato.
 
 #### Há x a
 
@@ -1966,9 +1968,9 @@ Há: Verbo impessoal haver, sentido de existir; tempo passado. Ex.:
 
 Há dias em que sinto falta de fumar. Há dez anos não fumo.
 
-A: preposição, sentido de limite, distância ou futuro. Ex.:
+<span class="pdf-hl">A</span>: preposição, sentido de limite, distância ou futuro. Ex.:
 
-O cinema fica a 2km daqui. Chegaremos daqui a 15 minutos.
+O cinema fica <span class="pdf-hl">a</span> 2km daqui. Chegaremos daqui a 15 minutos.
 
 #### Porque x Por que x Por quê x Porquê
 
@@ -1984,7 +1986,7 @@ Não sei por que você se foi... (por que motivo)
 
 Só eu sei as esquinas por que passei. (pelas quais passei)
 
-Por quê: É o mesmo caso acima, quando ocorre em final de período ou antes de pausa. O macete é pensar que pontuação final atrai o circunflexo. Ex.:
+Por quê: É o mesmo caso acima, quando ocorre em final de período ou antes de pausa. O macete <span class="pdf-hl">é</span> <span class="pdf-hl">pensar</span> <span class="pdf-hl">que</span> <span class="pdf-hl">pontuação</span> <span class="pdf-hl">final</span> <span class="pdf-hl">atrai</span> <span class="pdf-hl">o</span> <span class="pdf-hl">circunflexo.</span> Ex.:
 
 Nunca fumou e morreu de câncer. Por quê?
 
@@ -2003,7 +2005,7 @@ Não foi aprovado e ninguém sabe o porquê. (ninguém sabe o motivo)
 | PORQUE | Conjunção explicativa. | Estude, porque a prova vai ser difícil. |
 | PORQUÊ | Substantivo: sinônimo de motivo, razão, causa. Virá antecedido de um determinante (artigo, pronome, numeral...). | Ainda não sei o porquê de toda essa confusão. Se fez isso, deve ter algum porquê. |
 
-(TRT 4ª REGIÃO / 2022 - Adaptado)
+<span class="pdf-hl">(TRT</span> <span class="pdf-hl">4ª</span> <span class="pdf-hl">REGIÃO</span> / <span class="pdf-hl">2022</span> - <span class="pdf-hl">Adaptado)</span>
 
 Está inteiramente adequado o emprego do elemento sublinhado na frase:
 
@@ -2119,11 +2121,11 @@ Acerca: Sobre, assunto.
 
 Ex.: Discutiremos acerca do aumento de seu salário.
 
-A cerca: Artigo a + substantivo cerca.
+A cerca: Artigo <span class="pdf-hl">a</span> + substantivo <span class="pdf-hl">cerca</span>.
 
 Ex.: A cerca não resistiu ao vento e desabou.
 
-“Cerca de” é expressão que indica medida aproximada. Aqui também cabe a combinação com verbo haver:
+“Cerca de” é expressão que indica medida aproximada. Aqui também cabe a combinação com verbo <span class="pdf-hl">haver</span>:
 
 Ex.: Chegou aqui há cerca de duas horas.
 
@@ -2289,17 +2291,17 @@ Ex.: Se tudo der certo, a decisão irá ao encontro de nossas expectativas.
 
 #### “Senão x Se não”
 
-A diferença entre “Senão x Se não” comporta diversas situações. Verifique sempre se o “não”
+A diferença entre “Senão x <span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>” comporta diversas situações. Verifique sempre se o “não”
 
 pode ser retirado e confirme que é uma palavra independente. Vejamos:
 
-Se não: Se (Conjunção Condicional) + Não (Adv. Negação) Ex.: Se não revisar regularmente, esquecerá o conteúdo.
+<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Conjunção Condicional) + Não (Adv. Negação) Ex.: Se não revisar regularmente, esquecerá o conteúdo.
 
-Se não: Se (Conjunção Integrante) + Não (Adv. Negação) Ex.: João perguntou se não haveria aula.
+<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Conjunção Integrante) + Não (Adv. Negação) Ex.: João perguntou se não haveria aula.
 
 Ex.: “Pensei em fazer alguma coisa, se não para ajudar, ao menos para distraí-lo.” (quando não ... ao menos)
 
-Se não: Se (Pronome apassivador) + Não (Adv. Negação)
+<span class="pdf-hl">Se</span> <span class="pdf-hl">não</span>: Se (Pronome apassivador) + Não (Adv. Negação)
 
 Ex.: Há verdades que se não dizem. (que não são ditas- Essa colocação pronominal “estranha” é muito formal e se chama apossínclise)
 
@@ -2385,7 +2387,7 @@ O trema morreu! Foi erradicado pelo novo acordo ortográfico. Apenas permanece e
 
 Acostume-se, então, a ler as palavras: arguir, cinquenta, delinquente, eloquente, ensanguentado, frequente, linguiça, quinquênio, sequestro e tranquilo, assim mesmo, sem trema!
 
-Além das regras que vimos acima, é importante salientar que os verbos terminados em –guar, - quar, e –quir admitem mais de uma pronúncia:
+Além das regras que vimos acima, é importante salientar que os verbos terminados em <span class="pdf-hl">–guar</span>, - <span class="pdf-hl">quar</span>, e <span class="pdf-hl">–quir</span> admitem mais de uma pronúncia:
 
 - Enxaguar pode ser pronunciado como Enxáguo ou Enxaguo (sem acento e sem trema!).
 - Delinquir pode ser pronunciado como Delínquo ou Delinquo (sem acento e sem trema!).

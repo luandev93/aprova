@@ -34,8 +34,9 @@ correto —, sem perder as chaves, as alternativas, os gabaritos ou o progresso 
 
 1. **Renderização de tabela** no `LessonMarkdown` e no `PrintableLesson`: tabela Markdown (GFM),
    com rolagem horizontal na tela, bordas/cabeçalho no papel, sem quebrar a paginação. Também
-   suportar **itálico** e **`<br>`** dentro de célula, que as tabelas e os quadros exigem.
-2. **Extração**: script com `pdfplumber` para tabelas e `pymupdf` para estilos (negrito/itálico)
+   suportar **itálico**, **destaque colorido de letras/termos** (`<span class="pdf-hl">` e
+   `pdf-hl-red`) e **`<br>`** dentro de célula, que as tabelas e os quadros exigem.
+2. **Extração**: script com `pdfplumber` para tabelas e `pymupdf` para estilos (negrito/itálico/cor)
    por aula. Filtrar tabelas de paginação/rodapé; juntar tabelas que continuam de uma página para
    outra; normalizar `Exempl o` e spans quebrados.
 3. **Confronto**: para cada aula, relatório do que o PDF tem e o Markdown não tem — tabelas,
@@ -43,8 +44,10 @@ correto —, sem perder as chaves, as alternativas, os gabaritos ou o progresso 
    do que está no Markdown e não está no PDF (para pegar erro de extração).
 4. **Conversão de tabela**: inserir a tabela real no ponto em que o texto achatado está hoje,
    removendo a versão achatada. O conteúdo textual não pode ser perdido.
-5. **Emphasis**: aplicar negrito/itálico conforme o PDF, sem transformar todo o texto em negrito.
-   Quadros de atenção/dica viram `>` (já renderizado) ou um bloco equivalente.
+5. **Emphasis**: aplicar negrito, itálico e cor (letras/termos) conforme o PDF, sem transformar
+   todo o texto em negrito. Quadros de atenção/dica viram `>` (já renderizado) ou um bloco equivalente.
+   A cor do PDF também marca letras dentro da palavra (ex.: `bai` em “baixa”, `Ch` em “Chuva”);
+   isso precisa ser preservado, não só o caixa-alta.
 
 ### Frente 2 — conteúdo, matéria por matéria
 
@@ -74,8 +77,8 @@ mudanças de forma com mudanças de conteúdo.
 - **Piloto:** Português — Aula 00 (comparar com o PDF, restaurar tabelas/exemplos, aplicar
   destaque e corrigir erros). É a aula apontada pelo proprietário e a que tem mais tabelas
   didáticas visíveis. **Feito:** 16 tabelas + quadros, renderização de tabela na tela/impressão,
-  correção de erros de extração, 88 trechos em negrito do PDF e manifest preservando as 20.021
-  questões. **Falta:** itálico e limpeza formal.
+  correção de erros de extração, 94 trechos em negrito do PDF, 559 trechos com letras/termos
+  coloridos e manifest preservando as 20.021 questões. **Falta:** itálico e limpeza formal.
 - **Fechar Português:** as 15 aulas.
 - **Depois, por peso do último edital SEFAZ PE (AFTE 2022):**
   1. Legislação Tributária I e II
@@ -127,18 +130,25 @@ juntos e não rodar o gerador sem conferir.
   gabarito, 0 alternativas reordenadas; 321 aulas e 20.021 questões regravadas sem mudança de
   chave (dry-run e idempotência verdes).
 - Backup da carga: `gs://aprova-33-db-backups-681658596417/publicar/2026-12-24/85dbdab6/antes-200623.dump` (39.356.393 bytes; sha256 `346932d003db…`).
-- Testes: leitor 19 cenários, impressão 11, seções 18, tópicos 13; Chromium real confirmou
-  16 tabelas no papel e rolagem/estrutura na tela.
-- Negrito: 88 trechos em negrito do PDF restaurados na teoria (88 de 98 trechos únicos cruzados;
-  ficaram de fora os trechos com linguagem pessoal que serão reescritos). Questões não foram
-  alteradas. Pendente: itálico, limpeza formal e o remapeamento completo do gerador (incluindo
-  marcadores de duplicatas).
+- Testes: leitor 20 cenários, impressão 12, seções 18, tópicos 13; Chromium real confirmou
+  16 tabelas no papel e rolagem/estrutura na tela. O renderizador real da Aula 00 foi exercitado
+  com o conteúdo final: 559 `<span>` coloridos, 0 marcações literais e nenhum cruzamento de tags.
+- Negrito: 94 trechos do PDF restaurados (88 do primeiro passe + 5 exemplos com maiúsculas
+  internas + a legenda “dígrafos para consoantes”); ficaram de fora os trechos com linguagem
+  pessoal que serão reescritos. Questões não foram alteradas.
+- Cor/letras: 559 trechos coloridos em 130 blocos da Aula 00 (541 no destaque principal e 18 no
+  vermelho), incluindo letras dentro de palavras (ex.: `bai` em “baixa”, `Ch` em “Chuva”, `ss` em
+  “Assar”). O renderizador e a impressão agora preservam cor e itálico aninhados.
+- Erro de extração corrigido: “Os dígrafos para consoantes são os seguintes:” estava colado na
+  linha anterior; virou parágrafo próprio, com a expressão destacada como no PDF.
+- Pendente: itálico (extração/aplicação), limpeza formal e o remapeamento completo do gerador
+  (incluindo marcadores de duplicatas).
 
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
-| — | Português — Aula 00 (piloto) | tabelas e negrito restaurados (16 tabelas; 88 trechos); falta itálico e linguagem formal |
+| — | Português — Aula 00 (piloto) | tabelas, negrito e letras coloridas restaurados (16 tabelas; 94 negritos; 559 coloridos); falta itálico e linguagem formal |
 | 1 | Legislação Tributária I | pendente |
 | 1 | Legislação Tributária II | pendente |
 | 2 | Direito Tributário | pendente |
