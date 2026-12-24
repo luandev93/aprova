@@ -58,7 +58,7 @@ Ex.: Acumulo (verbo), Acúmulo (substantivo).
 
 Para entender plenamente o assunto, é bom ter também uma noção de fonologia, isto é, da função dos sons na formação e distinção das palavras. Essas noções de encontros vocálicos ou consonantais fazem parte do entendimento da estrutura da palavra e ajuda na separação de sílabas e na consequente classificação da sílaba tônica. Vejamos o tema de modo objetivo, antes de entrarmos nas regras de acentuação propriamente ditas.
 
-Fonema é uma unidade sonora que serve para formar palavras e distinguir uma palavra da outra. Como assim? Observe:
+**Fonema é uma unidade sonora** que serve para formar palavras e distinguir uma palavra da outra. Como assim? Observe:
 
 P-A-T-O >>> 4 (sons) fonemas unidos formam a palavra “PATO”.
 
@@ -66,7 +66,7 @@ Se eu trocar o fonema /p/ pelo /g/, teremos uma palavra distinta: GATO.
 
 Podemos formar várias palavras novas só trocando fonemas: moço / moça / maço / maçã…
 
-Letra é a representação gráfica de um som, é o símbolo “visual” do fonema.
+**Letra é a representação gráfica de um som, é o símbolo “visual” do fonema.**
 
 Porém, nem sempre um fonema (som) corresponde exatamente a uma letra, pois existem dígrafos e letras que não têm som próprio, como o “h” em “machado”. Nesse último caso, há mais letra do que sons, pois o fonema é /x/ e há duas letras. O mesmo ocorre com a palavra “guia”, pois “GU” é um dígrafo: duas letras que formam um único fonema /g/.
 
@@ -156,7 +156,7 @@ e) As palavras como “cruz” e “mas” são pronunciadas com o som /S/. Gaba
 
 ### ENCONTROS VOCÁLICOS
 
-Além dos encontros consonantais, temos também encontros de sons vocálicos, os ditongos, tritongos e hiatos.
+Além dos encontros consonantais, temos também encontros de sons vocálicos, os **ditongos, tritongos e hiatos**.
 
 DITONGO (sv + V) OU (V + sv): é o encontro de dois sons vocálicos na mesma sílaba, (uma vogal, pronunciada com mais intensidade e uma semivogal, pronunciada com menos intensidade). Ex.: Glória, Sai, Meu, Céu, Imóveis, Gíria...
 
@@ -196,7 +196,7 @@ Cada sílaba deve ter uma única vogal, então o hiato é o encontro de duas vog
 
 IN-CLU-Í-RAM / SA-Ú-DE / PA-Í-SES / PRE-JU-Í-ZO / VE-Í-CU-LO / CA-Ó-TI-CO / SA-BÍ-A-MOS PE-RÍ-O-DO
 
-Vale a pena relembrar também algumas classificações quanto ao número de sílabas:
+Vale a pena relembrar também algumas classificações quanto ao **número de sílabas**:
 
 **CLASSIFICAÇÃO QUANTO AO NÚMERO DE SÍLABAS**
 
@@ -267,7 +267,7 @@ e) Em “amadurecimento”, ocorre dígrafo nasal. Gabarito letra C.
 
 (UEPB / 2017)
 
-Sobre a palavra comprava, podemos afirmar que
+Sobre a palavra **comprava**, podemos afirmar que
 
 a) tem o mesmo número de letras e fonemas.
 
@@ -521,13 +521,13 @@ E-VI-DÊN-CIAS é uma paroxítona terminada em ditongo, não uma proparoxítona.
 
 ### ACENTUAÇÃO DO HIATO
 
-O hiato é o encontro de duas vogais em sílabas diferentes. Lembrando que vogal, para efeito de acentuação, é aquela que é pronunciada com tonicidade, em oposição a uma semivogal, que é átona, fraca. Observe a diferença: Eu Ca-Í (vogal Í), ele cAi (vogal A). A razão do acento nesses hiatos é impedir que se leia como um ditongo, que é o encontro de vogal (som vocálico forte) com uma semivogal (som vocálico átono).
+O hiato é o encontro de duas vogais em sílabas diferentes. Lembrando que vogal, para efeito de acentuação, é aquela que é pronunciada com tonicidade, em oposição a uma semivogal, que é átona, fraca. Observe a diferença: Eu Ca-**Í (vogal Í)**, ele c**Ai (vogal A)**. A razão do acento nesses hiatos é impedir que se leia como um ditongo, que é o encontro de vogal (som vocálico forte) com uma semivogal (som vocálico átono).
 
 A regra do Hiato se baseia na separação silábica. Repetimos: hiato é um tipo de classificação; oxítona e paroxítona é outro tipo de classificação, baseada na posição da sílaba tônica. Então, por exemplo, a palavra “a-ça-í” é uma oxítona, mas traz um hiato, na separação entre “a” e “i”.
 
-Regra: Devemos acentuar o i e o u tônicos, em hiato, formando sílaba sozinhos ou com s: caí, faísca, Paraíba, egoísta, ruído, saúde, saúva, balaústre. Essa é a principal regra fora daquele quadro e NÃO CONSIDERA A CLASSIFICAÇÃO TÔNICA, pois vale para oxítonas (a-ça-í) ou paroxítonas (sa-ú-de).
+**Regra:** Devemos acentuar o i e o u tônicos, em hiato, **formando sílaba sozinhos ou com s**: caí, faísca, Paraíba, egoísta, ruído, saúde, saúva, balaústre. Essa é a principal regra fora daquele quadro e NÃO CONSIDERA A CLASSIFICAÇÃO TÔNICA, pois vale para oxítonas (a-ça-í) ou paroxítonas (sa-ú-de).
 
-Em sentido contrário, os I OU U tônicos nos hiatos não são acentuados quando formam sílaba com letra que não seja s:
+Em sentido contrário, os I OU U tônicos nos **hiatos não são acentuados** quando formam sílaba com letra que não seja s:
 
 CA-IR
 
@@ -553,33 +553,33 @@ SA-IU
 
 CON-TRI-BU-IU
 
-EXCEÇÃO1:
+**EXCEÇÃO1:**
 
-A exceção que sempre cai em prova é o Hiato seguido de NH na próxima sílaba, que não deve ser acentuado: Rainha, Bainha, Moinho.
+A exceção que sempre cai em prova é o **Hiato seguido de NH na próxima sílaba, que não deve ser acentuado**: Rainha, Bainha, Moinho.
 
 Não há como ser lido como um ditongo aqui, assim como nos casos de hiato de letras repetidas, como Saara, Mooca, semeemos, xiita, vadiice... por isso não há necessidade de acentuar esses hiatos.
 
-EXCEÇÃO2:
+**EXCEÇÃO2:**
 
 O “U” OU “I” tônico que venha após um ditongo decrescente numa PAROXÍTONA não é acentuado: FEi-u-ra, BAi-u-ca, Bo-cAi-u-va, SAu-i-pe. Grave que essas palavras não são acentuadas, pela nova ortografia.
 
 Já GuAíra e GuAíba levam acento, pois o “i” e “u” tônicos ocorrem após ditongo crescente.
 
-Se a palavra for uma oxítona, ou seja, quando o “i” e “u” tônico após o ditongo estiver na última sílaba (Ex.: Piauí), HAVERÁ ACENTO!
+Se a palavra for uma oxítona, ou seja, quando o “i” e “u” tônico após o ditongo estiver na última sílaba (Ex.: Piauí), **HAVERÁ ACENTO!**
 
-Observe que a regra do hiato se sobrepõe à das oxítonas nas palavras Piauí, tuiuiú, teiú, tuiuiús, o “u” está após ditongo, no final da palavra. Veja que, se fôssemos seguir a regra das oxítonas terminadas em o(s), a(s), e(s), em, ens, tais palavras não deveriam ser acentuadas, pois não têm as terminações acima. Mesmo assim, são excepcionalmente acentuadas, por apresentarem hiato.
+Observe que **a regra do hiato se sobrepõe à das oxítonas** nas palavras Piauí, tuiuiú, teiú, tuiuiús, o “u” está após ditongo, no final da palavra. Veja que, se fôssemos seguir a regra das oxítonas terminadas em **o(s), a(s), e(s), em, ens**, tais palavras não deveriam ser acentuadas, pois não têm as terminações acima. Mesmo assim, **são excepcionalmente acentuadas, por apresentarem hiato**.
 
 Dica estratégica: não se desespere analisando tipos de ditongo. Apenas grave:
 
-1Fei-u-ra, Bai-u-ca, Bo-cai-u-va, SAu-i-pe não são acentuadas, pela nova ortografia.
+**1Fei-u-ra, Bai-u-ca, Bo-cai-u-va, SAu-i-pe** não são acentuadas, pela nova ortografia.
 
-2Guaíra e Guaíba levam acento.
+**2Guaíra e Guaíba** levam acento.
 
 3Piauí, tuiuiú, teiú, tuiuiús levam acento.
 
-4Não se acentuam os hiatos eem e oo(s): Creem, deem, leem, enjoo, voo, doo, zoo.
+4Não se acentuam os hiatos eem e oo(s): **Creem, deem, leem, enjoo, voo, doo, zoo.**
 
-5Por não estarem sozinhos nem com S, não se acentuam os hiatos em Juiz, Ruim, Raul, Ainda...
+**5Por não estarem sozinhos nem com S, não se acentuam os hiatos em Juiz, Ruim, Raul, Ainda...**
 
 (CIESP / 2021)
 
@@ -927,7 +927,7 @@ Para memorizar, vamos trabalhar aqui com o exemplo de alguns prefixos: Pseudo, I
 
 Observem que formam um mnemônico, PiscaPneus, um macete muito bom, que não é de nossa autoria, mas ajuda a gravar alguns prefixos.
 
-Para entender a lógica do hífen na união de prefixos, pense o seguinte: “os diferentes se atraem”.
+Para entender a lógica do hífen na união de prefixos, pense o seguinte: **“os diferentes se atraem”.**
 
 Por regra, o hífen usado na união de prefixos vai separar LETRAS IGUAIS (Ex.: micro-ondas, anti-inflamatório, contra-ataque, super-resistente...). Vogais e consoantes diferentes se unem diretamente, não podendo ser “separadas” por hífen. Por serem “diferentes”, as vogais e consoantes também “se atraem” e não podemos inserir um hífen entre elas, ou separaríamos essa união, essa atração natural.
 
@@ -1024,7 +1024,7 @@ Ex.: Mão de obra; dia a dia; café com leite; cão de guarda; pai dos burros; p
 
 Contrariamente, se não houver elemento de ligação, há hífen: boa-fé; arco-íris; guarda-chuva; vaga-lume; porta-malas; bate-boca; pega-pega; pingue-pongue; corre-corre...
 
-Como consequência, não usaremos hífen em locuções com palavras repetidas: dia a dia; corpo a corpo; face a face; porta em porta. Porém, se as palavras repetidas não tiverem elemento de ligação, aí sim temos que separar com hífen: Corre-corre; pega-pega; cri-cri; glu-glu...
+Como consequência, não usaremos hífen em locuções com palavras repetidas: dia a dia; corpo a corpo; face a face; porta em porta. Porém, se as palavras repetidas não tiverem elemento de ligação, aí sim **temos que separar com hífen**: Corre-corre; pega-pega; cri-cri; glu-glu...
 
 Exceções: arco-da-velha; mais-que-perfeito; cor-de-rosa; água-de-colônia; pé-de-meia; gota-d’água, ao deus-dará, à queima-roupa. Também recebem hífen espécies botânicas e zoológicas: bem-te-vi, erva-doce, pimenta-do-reino, cravo-da-índia; bico-de-papagaio...
 
@@ -1034,9 +1034,9 @@ Encadeamentos: Ponte Rio-Niterói; Eixo Rio-São Paulo; Percurso casa-trabalho..
 
 Então, apesar de não ser um substantivo composto propriamente dito, temos no caso acima a regra geral das palavras formadas por composição (radical1+radical), pois são duas palavras independentes, encadeadas com hífen.
 
-Obs1: Radical é a parte da palavra que tem seu sentido primitivo, original. Vejamos:
+**Obs1**: Radical é a parte da palavra que tem seu sentido primitivo, original. Vejamos:
 
-pedrinha, pedregulho, pedreiro, petrificar, empedrado, apedrejar, petrificação...
+**pedrinha, pedregulho, pedreiro, petrificar, empedrado, apedrejar, petrificação...**
 
 Retomando nossos exemplos acima, temos que o radical é “pedr”, a ele foram adicionados prefixos e sufixos, processo chamado de derivação prefixal ou sufixal. Podemos somar esse radical a outro para formar uma palavra composta. Ex: Pedra-pomes, Pedra-Azul.
 
@@ -1044,7 +1044,7 @@ Então, uma palavra formada por composição tem mais de um radical: homem-bomba
 
 composto. Contudo, algumas palavras são formadas por aglutinação, sem separação dos radicais com hífen:
 
-Planalto (plano+alto); Lobisomem (lobo+homem); Petróleo (pedra+óleo)
+**Planalto** (plano+alto); **Lobisomem** (lobo+homem); **Petróleo** (pedra+óleo)
 
 Enfim, nos interessa saber que a regra de formação de palavras por prefixação é outra e por isso o uso ou não do hífen vai depender dos detalhes que vimos acima (vogais e consoantes diferentes ou não). Por isso, “corre-corre” e “pega-pega”, por exemplo, não entram na análise das letras, já que “corre” e “pega” não são prefixos.
 
@@ -1052,7 +1052,7 @@ POR FIM, VOCÊ DEVE MEMORIZAR: antes de palavra com H, HÁ HÍFEN!
 
 Ex.: anti-higiênico, circum-hospitalar, contra-harmônico, extra-humano, pré-história, sobre-humano, sub-hepático, super-homem, ultra-hiperbólico, geo-história, neo-helênico, pan-helenismo, semi-hospitalar
 
-Não se usa, no entanto, o hífen em formações que contêm em geral os prefixos des- e in- e nas quais o segundo elemento perdeu o h inicial: desumano, desumidificar, inábil, inumano, etc.
+**Não se usa, no entanto**, o hífen em formações que contêm em geral os prefixos des- e in- e nas quais o segundo elemento perdeu o h inicial: desumano, desumidificar, inábil, inumano, etc.
 
 (FURB-SC / 2021)
 
@@ -1134,7 +1134,7 @@ O hífen funciona principalmente para separar letras iguais na união de prefixo
 
 Além das regras gerais que vimos, há algumas outras, que se referem a prefixos específicos. Vejamos as principais:
 
-Com os prefixos Bem e Mal + Palavra iniciada por vogal (ou H): HÁ HÍFEN
+**Com os prefixos Bem e Mal + Palavra iniciada por vogal (ou H): HÁ HÍFEN**
 
 Essa regra é polêmica, pois alguns dicionários ainda grafam palavras de forma conflitante; inclusive o “Vocabulário Ortográfico da Língua Portuguesa” traz mais de uma grafia para algumas palavras.
 
@@ -1142,37 +1142,37 @@ O texto do acordo ortográfico traz a regra geral acima (Bem e Mal juntos), mas 
 
 Para sanar as dúvidas, veja o parecer da autoridade máxima em grafia de vocábulos:
 
-Moral da História: para concursos, grave as exceções: com o prefixo Bem, HÁ HÍFEN, exceto em palavras derivadas de querer ou fazer.
+Moral da História: para concursos, grave as exceções: com o prefixo **Bem, HÁ HÍFEN**, exceto em palavras derivadas de querer ou fazer.
 
-Já com o prefixo Mal, HÁ HÍFEN, exceto se palavra seguinte se iniciar por *consoante, caso em que o “mal” se aglutina, sem hífen.
+Já com o prefixo **Mal, HÁ HÍFEN, exceto** se palavra seguinte se iniciar por *consoante, caso em que o “mal” se aglutina, sem hífen.
 
 Outra forma de gravar essa regra é a seguinte: o “Mal” não gosta de vogal, então não quer “encostar” nela e insere um “hífen”: Mal-Vogal. O “bem” não gosta de ninguém, pois deve vir com hífen antes de vogais ou consoantes.
 
 Ex.: Bem-vindo; Bem-querer... Mal-educado; Mal-humorado; Malfeito; bem-aventurado, bem-estar, bem-humorado; mal-afortunado, mal-estar; bem-criado (malcriado), bem-ditoso (malditoso), bem-nascido (malnascido), bem-visto (malvisto), benfazejo, benfeito, benfeitor, benquerença.
 
-*Entre as consoantes, naturalmente, não se inclui o “H”, pois há uma regra básica de uso do hífen quando a próxima palavra começa por “H”. Além disso, o “H” acompanha as vogais nessa regra, por não ter som próprio, mas o som da vogal que acompanha.
+*Entre as consoantes, naturalmente, não se inclui o “H”, pois há **uma regra básica de uso do hífen quando a próxima palavra começa por “H”**. Além disso, o “H” acompanha as vogais nessa regra, por não ter som próprio, mas o som da vogal que acompanha.
 
 A nova ortografia também regula algumas outras regrinhas, vejamos:
 
-- Com os prefixos Recém, além, aquém, sem, ex, vice, HÁ HÍFEN!
+- Com os prefixos **Recém, além, aquém, sem, ex, vice, HÁ HÍFEN!**
 
 Ex.: Recém-nascido, recém-casado, além-túmulo, vice-presidente, ex-presidente, sem-terra...
 
-- Com os prefixos tônicos “pré”, “pró” e “pós”: HÁ HÍFEN!
+- **Com os prefixos tônicos “pré”, “pró” e “pós”: HÁ HÍFEN!**
 
 Ex.: Pré-escolar, pró-americano, pós-graduação.
 
-Exceto se for átono, já aglutinado na palavra seguinte, que não é vista como “independente”.
+**Exceto se for átono, já aglutinado na palavra seguinte, que não é vista como “independente”.**
 
 Ex.: Preestabelecer, preexistente, promover, pospor...
 
-- Com os prefixos: “Sub” e “sob” + R/B: HÁ HÍFEN!
+- **Com os prefixos: “Sub” e “sob” + R/B: HÁ HÍFEN!**
 
 Ex.: Sub-região, Sub-raça, Sub-reitor, sub-reptício
 
 Seguem a mesma regra os prefixos “AD/AB/OB”.
 
-- Com os prefixos: “Circum” e “pan” + Vogal/”m”/”n”: HÁ HÍFEN!
+- **Com os prefixos: “Circum” e “pan” + Vogal/”m”/”n”: HÁ HÍFEN!**
 
 Ex.: Pan-americano; Pan-europeu; Circum-adjacente; circum-navegação
 
@@ -1202,7 +1202,7 @@ Questão incorreta.
 
 ##### Palavras que perderam a “noção de composição”
 
-Eis a regra: “Certos compostos, em relação aos quais se perdeu, em certa medida, a noção de composição, grafam-se aglutinadamente: girassol, madressilva, mandachuva, pontapé, paraquedas, paraquedista etc.”
+Eis a regra: “Certos compostos, em relação aos quais se perdeu, em certa medida, a noção de composição, grafam-se aglutinadamente: **girassol, madressilva, mandachuva, pontapé, paraquedas, paraquedista** etc.”
 
 O hífen serve para unir palavras diferentes numa composição. Então, por exemplo, na palavra homem-bomba, é clara a noção de composição, pois percebemos os dois elementos isolados. Na palavra “girassol”, por outro lado, não percebemos mais a noção de “girar”, apenas
 
@@ -1212,7 +1212,7 @@ Essa regra é imprecisa até pelo seu próprio vocabulário “certos compostos�
 
 Se bater aquela dúvida, pense sempre na regra geral com prefixos: o hífen separa vogais e consoantes iguais! Os diferentes se atraem e não devem ser "separados" por hífen.
 
-Portanto: entre uma vogal e uma consoante ou entre vogais e consoantes diferentes não deve haver hífen.
+**Portanto: entre uma vogal e uma consoante ou entre vogais e consoantes diferentes não deve haver hífen.**
 
 (PM-BA / 2020)
 
@@ -1340,7 +1340,7 @@ Dica fundamental: a palavra derivada geralmente mantém as letras da palavra pri
 
 #### Uso da letra Ç
 
-Escrevem-se com -ção as palavras derivadas de vocábulos terminados em -to, -tor, -tivo e os substantivos derivados de ações.
+Escrevem-se com **-ção** as palavras derivadas de vocábulos terminados em -to, **-tor**, **-tivo** e os substantivos derivados de ações.
 
 Erudito = erudição
 
@@ -1360,11 +1360,11 @@ Exportar - r + ção = exportação
 
 Repartir - r + ção = repartição
 
-Escrevem-se -tenção os substantivos correspondentes aos verbos derivados do verbo ter
+Escrevem-se **-tenção** os substantivos correspondentes aos verbos derivados do verbo ter
 
 Manter = manutenção Reter = retenção Deter = detenção
 
-Escrevem-se com -çar os verbos derivados de substantivos terminados em -ce.
+Escrevem-se com **-çar** os verbos derivados de substantivos terminados em -ce.
 
 Alcance = alcançar Lance = lançar
 
@@ -1424,7 +1424,7 @@ e) ArdiloSo, frugal, engodar (enganar com engodo, farsa), corrupção. Gabarito 
 
 #### Uso da letra S
 
-Escrevem-se com -s- as palavras derivadas de verbos terminados em -nder e –ndir.
+Escrevem-se com -s- as palavras derivadas de verbos terminados em **-nder** e **–ndir.**
 
 Pretender = pretensão
 
@@ -1438,7 +1438,7 @@ Fundir = fusão
 
 Expandir = expansão
 
-Escrevem-se com -s- as palavras derivadas de verbos terminados em -erter, -ertir e -ergir.
+Escrevem-se com -s- as palavras derivadas de verbos terminados em **-erter**, **-ertir** e **-ergir**.
 
 Perverter = perversão Converter = conversão
 
@@ -1450,15 +1450,15 @@ Aspergir = aspersão
 
 Imergir = imersão
 
-Verbos terminados em –pelir formarão substantivos terminados em –puls-
+Verbos terminados em **–pelir** formarão substantivos terminados em **–puls-**
 
 Expelir = expulsão Impelir = impulso Compelir = compulsório
 
-Verbos terminados em -correr formarão substantivos terminados em -curs-
+Verbos terminados em **-correr** formarão substantivos terminados em **-curs-**
 
 Concorrer = concurso Discorrer = discurso Percorrer = percurso
 
-Usa-se -s- para grafar as palavras terminadas em -oso e -osa. Também se grafam com S palavras terminadas em -ase, -ese, -ise, –ose, -isa:
+Usa-se -s- para grafar as palavras terminadas em **-oso** e **-osa**. Também se grafam com S palavras terminadas em **-ase**, **-ese**, **-ise**, **–ose**, -isa:
 
 Exceções: gozo, gaze, deslize, baliza, coriza.
 
@@ -1490,13 +1490,13 @@ A conjugação dos verbos pôr, querer e usar se grafa com –S- (Cai muito!) Eu
 
 #### Ç ou S
 
-Após ditongo, escreveremos com -ç-, quando houver som de s, e escreveremos com -s-, quando houver som de z.
+Após ditongo, escreveremos com -ç-, quando houver **som de s**, e escreveremos com -s-, quando houver som de z.
 
 Eleição Neusa Coisa
 
 #### S ou Z
 
-Palavras terminadas em -ês e -esa que indicarem nacionalidades, títulos ou nomes próprios devem ser grafadas com –S.
+Palavras terminadas em -ês e **-esa** que indicarem nacionalidades, títulos ou nomes próprios devem ser grafadas com –S.
 
 Português
 
@@ -1510,7 +1510,7 @@ Inês
 
 Teresa
 
-Por outro lado, palavras terminadas em -ez e -eza, substantivos abstratos que provêm de adjetivos, ou seja, palavras que indicam a existência de uma qualidade devem ser grafadas com
+Por outro lado, palavras terminadas em -ez e **-eza**, substantivos abstratos que provêm de adjetivos, ou seja, palavras que indicam a existência de uma qualidade devem ser grafadas com
 
 –Z.
 
@@ -1526,7 +1526,7 @@ Acidez
 
 Pobreza
 
-Os verbos terminados em -isar, quando a palavra primitiva já possuir o -s-, também serão grafados com –S. Na verdade, receberam a terminação “-AR”. Se a palavra primitiva não possuir –S, grafa-se com -Z, pois a palavra recebeu terminação “IZAR”.
+Os verbos terminados em **-isar**, quando a **palavra primitiva já possuir o -s-**, também serão grafados com –S. Na verdade, receberam a terminação “-AR”. Se a palavra primitiva **não possuir –S**, grafa-se com -Z, pois a palavra recebeu terminação “IZAR”.
 
 Análise = analisar
 
@@ -1550,7 +1550,7 @@ Hipnose = hipnotizar
 
 Batismo = batizar
 
-Se palavra primitiva possuir –s, devem-se grafar com -s- os diminutivos terminados em -sinho e –sito.
+**Se palavra primitiva possuir –s**, devem-se grafar com -s- os diminutivos terminados em **-sinho** e **–sito**.
 
 Casinha
 
@@ -1580,19 +1580,19 @@ Corzinha
 
 #### Palavras Grafadas com SS
 
-Palavras derivadas de verbos terminados em –ceder geram substantivos com terminação - cess- Anteceder = antecessor Exceder = excesso Conceder = concessão Fique muito atento à palavra: EXCEÇÃO!!!
+Palavras derivadas de verbos terminados em –ceder geram substantivos com terminação **- cess-** Anteceder = antecessor Exceder = excesso Conceder = concessão Fique muito atento à palavra: EXCEÇÃO!!!
 
 Vocábulos derivados de verbos terminados em –primir são grafados com -press-
 
 Imprimir = impressão Comprimir = compressa Deprimir = depressivo
 
-Escrevem-se com -gress- as palavras derivadas de verbos terminados em –gredir
+Escrevem-se com **-gress-** as palavras derivadas de verbos terminados em **–gredir**
 
 Agredir = agressão Progredir = progresso
 
 Transgredir = transgressor
 
-Escrevem-se com -miss- ou -mess- as palavras derivadas de verbos terminados em -meter.
+Escrevem-se com **-miss-** ou **-mess-** as palavras derivadas de verbos terminados em **-meter**.
 
 Comprometer = compromisso
 
@@ -1636,7 +1636,7 @@ A tendência é a palavra derivada seguir a grafia da primitiva.
 
 Loja = lojista
 
-Gorja = gorjeta
+Gorja = **gorjeta**
 
 Canja = canjica
 
@@ -1650,7 +1650,7 @@ Jiló
 
 Pajé
 
-Por outro lado, palavras terminadas em -ágio, -égio, -ígio, -ógio, -úgio, -gem são grafadas com G.
+Por outro lado, palavras terminadas em **-ágio**, **-égio**, **-ígio**, **-ógio**, **-úgio**, **-gem** são grafadas com G.
 
 Pedágio
 
@@ -1718,7 +1718,7 @@ Gabarito letra B.
 
 #### X ou Ch
 
-Palavras iniciadas por mex- ou -enx, com exceção de mecha e enchova, são escritas com X.
+Palavras iniciadas por **mex-** ou **-enx**, com **exceção de mecha e enchova,** são escritas com X.
 
 Mexilhão
 
@@ -1742,11 +1742,11 @@ Enxurrada
 
 Palavra muuuuito cobrada: Enxergar!
 
-Atenção:
+**Atenção:**
 
 Cheio = encher, enchente Charco = encharcar Chiqueiro = enchiqueirar
 
-Ocorre -x- após ditongo:
+**Ocorre -x- após ditongo:**
 
 Ameixa
 
@@ -1760,7 +1760,7 @@ Peixe
 
 Gueixa
 
-Exceções: recauchutar e guache.
+**Exceções: recauchutar e guache.**
 
 (ALEPI / 2020)
 
