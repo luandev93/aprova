@@ -747,6 +747,19 @@ def main():
     import sefaz_sanitize
     san=sefaz_sanitize.sanitize_manifest(payload)
     print('saneamento:',dict(sorted(san.items(),key=lambda x:-x[1])),file=sys.stderr)
+    # Trava de segurança: editar teoria muda os índices de parágrafo e pode
+    # deslocar os IDs das questões em texto. Nunca gravar um manifesto que perca
+    # chave existente sem autorização explícita (as retiradas passam por
+    # key-overrides e precisam do aval de quem publica).
+    current_keys={q['key'] for s in payload['subjects'] for l in s['lessons'] for q in l.get('questions',[])}
+    lost_keys=sorted(baseline_keys-current_keys)
+    if lost_keys and not os.environ.get('SEFAZ_PERMITIR_PERDA_DE_CHAVE'):
+        raise SystemExit(
+            f'ERRO: {len(lost_keys)} chave(s) de questão existente sairiam do manifesto '
+            f'(ex.: {", ".join(lost_keys[:5])}). Nada foi gravado. Se for uma retirada '
+            f'consciente, rode com SEFAZ_PERMITIR_PERDA_DE_CHAVE=1; caso contrário, '
+            f'preserve as chaves ao editar a teoria.'
+        )
     with open(OUT,'w',encoding='utf-8') as f:
         json.dump(payload,f,ensure_ascii=False,indent=1)
     # "Sem gabarito" que repete, com o mesmo enunciado, questão que já está no

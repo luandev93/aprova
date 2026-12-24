@@ -1,0 +1,141 @@
+# Fidelidade das aulas SEFAZ PE aos PDFs originais
+
+Objetivo: cada aula do curso precisa ensinar o mesmo que a aula original em PDF — com as
+**tabelas**, os **exemplos**, os **destaques** (negrito, itálico, quadros de atenção) e o texto
+correto —, sem perder as chaves, as alternativas, os gabaritos ou o progresso dos alunos.
+
+## Diagnóstico (por que a versão atual parece "sem tabela" e "sem exemplo")
+
+- Os PDFs originais ficam em `/mnt/ssd/download ssd/SEFAZ PE - Auditor Fiscal - Estrategia - PDFs`,
+  uma pasta por disciplina e uma subpasta por aula.
+- `content/sefaz-pe/source/*.md` foi gerado por uma extração de PDF que **achatou tabelas** e
+  perdeu **ênfase**. Exemplo real da Aula 00 de Português: a tabela de dígrafos virou o texto
+  corrido "Dígrafo Exempl o / CH Chá SC Nascer..."; a tabela de vogais nasais virou
+  "AM ou AN Campo, canto...". O conteúdo está lá, mas não se apresenta como tabela.
+- Alguns títulos de célula de tabela viraram `###` (por exemplo "Sim", "Não", "Local",
+  "Destinatário"). Eles poluíam o menu de seções da Legislação Tributária; a correção de menu já
+  trata Legislação, mas o corpo ainda tem esse material achatado.
+- `LessonMarkdown` (`apps/web/src/components/lesson-markdown.tsx`) só entende títulos, listas,
+  citação, negrito (`**`) e marcador de questão. **Não renderiza tabela, itálico, sublinhado nem
+  quadro de destaque.** Mesmo que a fonte seja corrigida, a tela/impressão precisa da tabela
+  renderizada.
+- As questões que o PDF trazia no meio da teoria já são cartões interativos e vão para o banco;
+  isso é intencional. A comparação de fidelidade precisa ignorar os enunciados/comentários que já
+  estão nos cartões e cobrar o **texto teórico** que ficou de fora, incluindo exemplos dentro de
+  tabelas e quadros.
+- A extração também deixou erros de grafia/recorte (por exemplo "Exempl o", quebras de palavra no
+  meio, linhas de tabela fora de ordem). Esses erros precisam ser corrigidos no lote.
+- A fonte continua com voz de professor ("falaaaa pessoal", "Vamos lá", "você", "eu acho",
+  "nosso curso"). A limpeza formal é uma frente paralela, já pedida, e entra no mesmo lote.
+
+## Como vamos corrigir
+
+### Frente 1 — infraestrutura (uma vez, serve para todas as matérias)
+
+1. **Renderização de tabela** no `LessonMarkdown` e no `PrintableLesson`: tabela Markdown (GFM),
+   com rolagem horizontal na tela, bordas/cabeçalho no papel, sem quebrar a paginação. Também
+   suportar **itálico** e **`<br>`** dentro de célula, que as tabelas e os quadros exigem.
+2. **Extração**: script com `pdfplumber` para tabelas e `pymupdf` para estilos (negrito/itálico)
+   por aula. Filtrar tabelas de paginação/rodapé; juntar tabelas que continuam de uma página para
+   outra; normalizar `Exempl o` e spans quebrados.
+3. **Confronto**: para cada aula, relatório do que o PDF tem e o Markdown não tem — tabelas,
+   parágrafos/exemplos (excluindo os cartões), palavras em negrito e títulos. Também um relatório
+   do que está no Markdown e não está no PDF (para pegar erro de extração).
+4. **Conversão de tabela**: inserir a tabela real no ponto em que o texto achatado está hoje,
+   removendo a versão achatada. O conteúdo textual não pode ser perdido.
+5. **Emphasis**: aplicar negrito/itálico conforme o PDF, sem transformar todo o texto em negrito.
+   Quadros de atenção/dica viram `>` (já renderizado) ou um bloco equivalente.
+
+### Frente 2 — conteúdo, matéria por matéria
+
+Para cada aula:
+
+1. Rodar o confronto e listar tabelas/exemplos/destaques/erros.
+2. Corrigir a fonte em `content/sefaz-pe/source/<disciplina>.md` **sem mudar as chaves** nem a
+   ordem das questões; o texto pode mudar, o identificador não.
+3. Regenerar o manifesto com `content/tools/build-sefaz-pe-manifest.py`.
+4. Rodar validações: nenhuma questão nova/arquivada/trocada sem justificativa; contagem de
+   alternativas igual; nenhuma key reutilizada.
+5. Ensaio `content-import -sync -dry-run`; se passar, backup lógico, carga e segunda passada para
+   confirmar idempotência.
+6. Testar leitor (tela) e impressão; conferir a aula no Chromium.
+7. Registrar no relatório da matéria o que foi restaurado e o que sobrou.
+
+### Frente 3 — linguagem formal (frente anterior)
+
+Varredura por saudações/despedidas, `pessoal`/`galera`/`gente`, `vamos lá`, `hoje vamos`,
+`olha que maravilha`, `você`, `eu acho`, `nosso curso`, gírias e exemplos pessoais. Onde for
+narrativa, reescrever em terceira pessoa; onde for frase técnica, preservar o conteúdo. Isso
+pode ir no mesmo lote de cada matéria, depois da restauração de estrutura, para não misturar
+mudanças de forma com mudanças de conteúdo.
+
+## Ordem de ataque
+
+- **Piloto:** Português — Aula 00 (comparar com o PDF, restaurar tabelas/exemplos, aplicar
+  destaque e corrigir erros). É a aula apontada pelo proprietário e a que tem mais tabelas
+  didáticas visíveis. **Feito:** 16 tabelas + quadros, renderização de tabela na tela/impressão,
+  correção de erros de extração e manifest preservando as 20.021 questões. **Falta:** negrito/itálico
+  do PDF e limpeza formal.
+- **Fechar Português:** as 15 aulas.
+- **Depois, por peso do último edital SEFAZ PE (AFTE 2022):**
+  1. Legislação Tributária I e II
+  2. Direito Tributário
+  3. Auditoria Fiscal
+  4. Contabilidade Pública e Direito Financeiro
+  5. Blocos de Conhecimentos Gerais, na ordem do edital: Português (já), RLM/Estatística,
+     Constitucional, Administrativo, Empresarial/Penal/Civil, Contabilidade Geral e de Custos,
+     Tecnologia da Informação, Economia e Finanças Públicas.
+- **Não se restringir a Legislação:** a varredura de tabelas/destaques/exemplos vale para as 19
+  disciplinas; Legislação só foi a primeira porque o menu de seções dela estava visivelmente
+  quebrado.
+
+## Cuidado com o gerador (chaves das questões em texto)
+
+As questões extraídas do texto têm chave derivada do índice do parágrafo (`...:t:1:<n>`).
+Quando uma edição de teoria insere ou remove parágrafos antes da questão, o índice muda e o
+gerador antigo perdia as decisões (na Aula 00, 33 questões). Neste lote o manifesto foi editado
+**junto com a fonte**, preservando todos os objetos de questão e chaves; o gerador ganhou uma
+trava que **recusa gravar** se alguma chave existente sumir (`SEFAZ_PERMITIR_PERDA_DE_CHAVE=1`
+só para retirada autorizada). Antes de rodar o gerador para o próximo lote, é preciso casar as
+decisões de `text-structure.json` com os novos parágrafos (hash + conteúdo do enunciado) e manter
+o campo de chave original. Esse é o próximo item de infraestrutura; até lá, editar fonte e
+manifesto juntos e não rodar o gerador sem conferir.
+
+## Critérios de aceite por lote
+
+- [ ] Tabelas do PDF presentes como tabelas de verdade (não texto achatado), com cabeçalho e
+      linhas corretas; nenhuma linha de tabela vira título de seção.
+- [ ] Exemplos que estavam em tabela/quadro aparecem; nenhum exemplo do PDF foi omitido sem
+      justificativa.
+- [ ] Negrito/itálico/quadros de destaque restaurados nos pontos do PDF.
+- [ ] Erros de extração/recorte corrigidos.
+- [ ] Nenhuma questão arquivada, nenhuma troca de gabarito, nenhuma alternativa alterada; chaves
+      preservadas.
+- [ ] `-sync -dry-run` sem arquivar/trocar gabarito; segunda passada sem mudança.
+- [ ] Testes de leitor/impressão verdes; conferência visual no Chromium.
+- [ ] Registro de progresso no fim deste arquivo.
+
+## Progresso
+
+| Ordem | Matéria | Estado |
+|---:|---|---|
+| — | Português — Aula 00 (piloto) | tabelas restauradas; falta ênfase e linguagem formal |
+| 1 | Legislação Tributária I | pendente |
+| 1 | Legislação Tributária II | pendente |
+| 2 | Direito Tributário | pendente |
+| 3 | Auditoria Fiscal | pendente |
+| 4 | Contabilidade Pública | pendente |
+| 4 | Direito Financeiro | pendente |
+| 5 | Português (demais aulas) | pendente |
+| 5 | Raciocínio Lógico Matemático | pendente |
+| 5 | Estatística | pendente |
+| 5 | Direito Constitucional | pendente |
+| 5 | Direito Administrativo | pendente |
+| 5 | Direito Empresarial | pendente |
+| 5 | Direito Penal | pendente |
+| 5 | Direito Civil | pendente |
+| 5 | Contabilidade Geral — Parte 1 | pendente |
+| 5 | Contabilidade Geral — Parte 2 | pendente |
+| 5 | Contabilidade de Custos | pendente |
+| 5 | Tecnologia da Informação | pendente |
+| 5 | Economia e Finanças Públicas | pendente |
