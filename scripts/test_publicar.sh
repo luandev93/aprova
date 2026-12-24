@@ -56,9 +56,10 @@ case "$a" in
   *"run jobs update"*) ;;
   *"run jobs execute"*) n=$(( $(cat "$ST/exec" 2>/dev/null || echo 0) + 1 )); echo $n >"$ST/exec"; echo "exe-$n" ;;
   *"logging read"*)
-    arch=${ARCHIVED:-0}
+    arch=0; keych=0
+    if [ "$(cat "$ST/exec" 2>/dev/null || echo 0)" = 1 ]; then arch=${ARCHIVED:-0}; keych=${KEYCH:-0}; fi
     echo "Import complete: 1 course, 1 subject(s), 3 lesson(s), 5 question(s), 20 option(s)"
-    echo "Sync dry-run (rolled back) (run x): 1 subject(s); lessons 0 updated, 0 created; questions 0 created, 5 updated, 0 adopted (no key yet), $arch archived, 0 reactivated, 0 challenge-only kept; 0 with alternatives reordered, 0 saved answer(s) remapped; 0 answer key change(s); 0 topic(s) created" ;;
+    echo "Sync dry-run (rolled back) (run x): 1 subject(s); lessons 0 updated, 0 created; questions 0 created, 5 updated, 0 adopted (no key yet), $arch archived, 0 reactivated, 0 challenge-only kept; 0 with alternatives reordered, 0 saved answer(s) remapped; $keych answer key change(s); 0 topic(s) created" ;;
   *) echo "gcloud falso: chamada inesperada: $a" >&2; exit 9 ;;
 esac
 EOF
@@ -165,6 +166,30 @@ grep -n 'pg_dump\|jobs execute' "$LOG" | head -1 | grep -q pg_dump && ok "backup
 # 7. ensaio com arquivadas > 0: para antes de gravar
 reset
 out=$(SYNCED=40 ARCHIVED=2 "$P" --conteudo curso-a 2>&1) && erro "não parou com arquivadas" || { [ "$(grep -c 'jobs execute' "$LOG")" = 1 ] && ok "arquivadas > 0 param antes de gravar" || erro "arquivadas: $out"; }
+
+# 7a. troca de gabarito: sem a flag para tudo; com a flag aceita só o número exato
+reset
+out=$(SYNCED=40 KEYCH=3 "$P" --conteudo curso-a 2>&1) && erro "aceitou troca de gabarito sem flag" || { [ "$(grep -c 'jobs execute' "$LOG")" = 1 ] && echo "$out" | grep -q 'trocas de gabarito=3 (aceitas: 0)' && ok "troca de gabarito sem flag para antes de gravar" || erro "troca sem flag: $out"; }
+reset
+out=$(SYNCED=40 KEYCH=3 "$P" --conteudo curso-a --aceito-troca-gabarito 3 2>&1) || erro "troca aceita (3) falhou: $out"
+[ "$(grep -c 'jobs execute' "$LOG")" = 3 ] && ok "com --aceito-troca-gabarito 3 e 3 trocas: grava" || erro "execuções com flag: $(grep -c 'jobs execute' "$LOG")"
+reset
+out=$(SYNCED=40 KEYCH=4 "$P" --conteudo curso-a --aceito-troca-gabarito 3 2>&1) && erro "aceitou 4 trocas com flag 3" || { [ "$(grep -c 'jobs execute' "$LOG")" = 1 ] && ok "número de trocas diferente do aceito para" || erro "flag 3 com 4: $out"; }
+reset
+out=$(SYNCED=40 KEYCH=0 "$P" --conteudo curso-a --aceito-troca-gabarito 3 2>&1) && erro "aceitou 0 trocas com flag 3" || ok "a flag exige exatamente N (0 trocas também para)"
+reset
+out=$(SYNCED=40 KEYCH=3 ARCHIVED=1 "$P" --conteudo curso-a --aceito-troca-gabarito 3 2>&1) && erro "aceitou arquivada com flag" || ok "arquivadas continuam proibidas mesmo com a flag"
+out=$("$P" --dry-run --aceito-troca-gabarito abc 2>&1) && erro "aceitou N inválido" || ok "N precisa ser inteiro"
+
+# 7a2. questão arquivada: sem flag para tudo; com a flag aceita só o número exato
+reset
+out=$(SYNCED=40 ARCHIVED=2 "$P" --conteudo curso-a 2>&1) && erro "aceitou arquivada sem flag" || { [ "$(grep -c 'jobs execute' "$LOG")" = 1 ] && echo "$out" | grep -q 'arquivadas=2 (aceitas: 0)' && ok "arquivada sem flag para antes de gravar" || erro "arquivada sem flag: $out"; }
+reset
+out=$(SYNCED=40 ARCHIVED=2 "$P" --conteudo curso-a --aceito-arquivadas 2 2>&1) || erro "arquivadas aceitas (2) falhou: $out"
+[ "$(grep -c 'jobs execute' "$LOG")" = 3 ] && ok "com --aceito-arquivadas 2 e 2 arquivadas: grava" || erro "execuções com arquivadas: $(grep -c 'jobs execute' "$LOG")"
+reset
+out=$(SYNCED=40 ARCHIVED=3 "$P" --conteudo curso-a --aceito-arquivadas 2 2>&1) && erro "aceitou 3 arquivadas com flag 2" || ok "número de arquivadas diferente do aceito para"
+out=$("$P" --dry-run --aceito-arquivadas abc 2>&1) && erro "aceitou N de arquivadas inválido" || ok "N de arquivadas precisa ser inteiro"
 
 # 7b. curso que ainda não existe: só com --primeira-carga; importa sem -sync e confere com -sync -dry-run
 reset

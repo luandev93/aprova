@@ -1,0 +1,51 @@
+{
+ "note": "Correções declaradas após revisão humana/IA dirigida; cada item tem motivo e hash do enunciado. set_answer troca a alternativa correta; drop retira a questão do curso; note acrescenta aviso no comentário.",
+ "items": [
+  {
+   "key": "sefaz-pe:10:11:1:51:51",
+   "action": "set_answer",
+   "answer_position": 2,
+   "reason": "A revisão cega (2 de 3) e o comentário indicam Errado: restos a pagar cancelados e ainda devidos são pagos como despesas de exercícios anteriores, não como despesa orçamentária do exercício da liquidação.",
+   "hash": "304f5717410c"
+  },
+  {
+   "key": "sefaz-pe:14:01:4:1:1",
+   "action": "set_answer",
+   "answer_position": 5,
+   "reason": "O comentário do material (e a lista de gabaritos) aponta a letra E (Estatística Descritiva).",
+   "hash": "a5a5d5f86115"
+  },
+  {
+   "key": "sefaz-pe:17:06:1:8:8",
+   "action": "set_answer",
+   "answer_position": 5,
+   "reason": "O comentário do material conclui \"Gabarito letra E\"; a chave atual (A) estava deslocada.",
+   "hash": "dd30eece6421"
+  },
+  {
+   "key": "sefaz-pe:01:03:1:26:26",
+   "action": "drop",
+   "reason": "Questão anulada pela banca (o comentário registra a anulação: além de \"relacionados\", \"dependentes\" e \"sucessivos\" também estavam corretas).",
+   "hash": "75dfef7f7ffe"
+  },
+  {
+   "key": "sefaz-pe:01:03:1:44:44",
+   "action": "drop",
+   "reason": "Questão anulada pela banca (o comentário diz expressamente que a questão foi ANULADA).",
+   "hash": "742b9acc0d62"
+  },
+  {
+   "key": "sefaz-pe:19:17:1:1:1",
+   "action": "drop",
+   "reason": "Enunciado com duas questões coladas (começa com a definição de data mining e continua com a questão 2 de outro bloco).",
+   "hash": "982894d1cbed"
+  },
+  {
+   "key": "sefaz-pe:06:17:1:1:1",
+   "action": "set_answer",
+   "answer_position": 2,
+   "reason": "O comentário do material e o gabarito da lista dizem \"errado\": quem exerce função pública transitoriamente e sem remuneração é agente público (art. 2º da Lei 8.429/1992) e responde por improbidade. A chave antiga (Certo) veio de um gabarito de outra seção.",
+   "hash": "06c5a0f5836c"
+  }
+ ]
+}

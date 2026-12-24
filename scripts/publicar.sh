@@ -24,6 +24,8 @@ MIN_API=6; MIN_WEB=12; MIN_IMPORTADOR=5
 
 RAMO=fix/harrison-frontend-polish-2026-11-14
 PLANO=0; PROMOVER=0; TITULOS=0; PRIMEIRO_SYNC=0; PRIMEIRA_CARGA=0; LIBERAR_CORS=0; SO_CORS=0
+TROCAS_OK=0
+ARQ_OK=0
 MIG_APLICADA=""
 CONTEUDO=""; COMMIT_API=""; COMMIT_WEB=""
 
@@ -40,6 +42,9 @@ Uso: scripts/publicar.sh [opções]
   --so-cors                 faz só o passo de --liberar-cors-previa (sem build, prévia nem banco)
   --liberar-cors-previa     autoriza a API no ar a responder às prévias do web
                             (cria uma revisão da API só com essa configuração e a põe a 100%)
+  --aceito-troca-gabarito N  com --conteudo: aceita no ensaio EXATAMENTE N trocas de gabarito (revisão deliberada);
+  --aceito-arquivadas N      com --conteudo: aceita EXATAMENTE N questões arquivadas no ensaio (retiradas ou
+                            re-chaveadas); qualquer outro número, ou troca de gabarito fora do aceito, para tudo
   --migracao-aplicada N     migração nova já aplicada no banco (N = versão mais alta); o script confere
                             schema_migrations antes de seguir e continua sem rodar migração
   --commit-api SHA          commit da API no ar, se o script não conseguir descobrir
@@ -58,6 +63,8 @@ while [ $# -gt 0 ]; do
     --liberar-cors-previa) LIBERAR_CORS=1 ;;
     --so-cors) LIBERAR_CORS=1; SO_CORS=1 ;;
     --conteudo) CONTEUDO=${2:?--conteudo pede slugs}; shift ;;
+    --aceito-troca-gabarito) TROCAS_OK=${2:?--aceito-troca-gabarito pede N}; shift ;;
+    --aceito-arquivadas) ARQ_OK=${2:?--aceito-arquivadas pede N}; shift ;;
     --migracao-aplicada) MIG_APLICADA=${2:?--migracao-aplicada pede a versão}; shift ;;
     --commit-api) COMMIT_API=${2:?}; shift ;;
     --commit-web) COMMIT_WEB=${2:?}; shift ;;
@@ -67,6 +74,9 @@ while [ $# -gt 0 ]; do
   esac
   shift
 done
+
+case "$TROCAS_OK" in ''|*[!0-9]*) echo "--aceito-troca-gabarito pede um número inteiro" >&2; exit 2 ;; esac
+case "$ARQ_OK" in ''|*[!0-9]*) echo "--aceito-arquivadas pede um número inteiro" >&2; exit 2 ;; esac
 
 say()  { printf '%s\n' "$*"; }
 pare() { printf 'PAREI: %s\n' "$*" >&2; exit 1; }
@@ -516,8 +526,8 @@ sincronizar() {
     esac
     say "  $s: ensaio (-dry-run)"
     rodar_job "-file,$f,-sync,-dry-run"
-    if [ "$(num archived)" != 0 ] || [ "$(num 'answer key change')" != 0 ]; then
-      pare "$s: ensaio mostrou arquivadas=$(num archived) e trocas de gabarito=$(num 'answer key change'). Nada gravado."
+    if [ "$(num archived)" != "$ARQ_OK" ] || [ "$(num 'answer key change')" != "$TROCAS_OK" ]; then
+      pare "$s: ensaio mostrou arquivadas=$(num archived) (aceitas: $ARQ_OK) e trocas de gabarito=$(num 'answer key change') (aceitas: $TROCAS_OK). Nada gravado."
     fi
     say "  $s: gravando (-sync)"
     rodar_job "-file,$f,-sync"

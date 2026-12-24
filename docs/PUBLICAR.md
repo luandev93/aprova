@@ -127,3 +127,19 @@ com `gcloud`, `curl`, `psql` e `pg_dump` falsos (29 checagens: plano sem escrita
 parada por migração, build só do que mudou, prévia sem tráfego, promoção por nome,
 recusa de curso sem `-sync`, parada por arquivadas, títulos com backup, CORS
 das prévias e reaproveitamento por árvore).
+
+## Conteúdo com troca de gabarito ou questão arquivada (aprovado no PR)
+
+O padrão continua parando se o ensaio arquivar questões ou trocar gabaritos. Quando a mudança foi
+revisada e aprovada, o número exato vai na linha de comando — o script **para** se o ensaio mostrar
+qualquer outro número:
+
+```bash
+scripts/publicar.sh --conteudo sefaz-pe-auditor-fiscal-2026 \
+  --aceito-arquivadas 19 --aceito-troca-gabarito 4 --migracao-aplicada 39
+```
+
+Sem os dois números, a carga para antes de gravar. A segunda passada continua tendo de dar zero em
+tudo. As questões arquivadas devem ser conferidas antes (em produção, `user_question_attempts` por
+`questions.external_key`): se houver tentativa, não arquive.
+

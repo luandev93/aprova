@@ -235,3 +235,21 @@ questões que estão no meio do texto, numeradas e sem resposta — e abre o di�
 - **Na tela** o botão só pede o gabarito ao clicar; a aula continua em seções, sem peso extra. O
   papel usa a aula inteira.
 
+## Revisão de gabaritos e carga de 24/12/2026
+
+- **Questões de Direito:** 787 resolvidas às cegas; 203 tinham conflito entre o comentário e o gabarito;
+  17 com divergência de alta confiança foram adjudicadas por mais duas resoluções cegas. Resultado:
+  **4 gabaritos corrigidos** (`key-overrides.json`, cada um com o motivo) e **3 questões retiradas** —
+  duas anuladas pela banca e uma com duas questões coladas (`sefaz-pe:19:17:1:1:1`).
+- **286 questões que estavam fora** foram recuperadas por `question-fixes.json` (enunciado/alternativas/
+  gabarito conferidos contra o texto; aparece o aviso quando a resposta vem de IA).
+- **Carga final:** 20.018 questões; 307 criadas (286 recuperadas + 21 de texto que fecharam), 19 arquivadas
+  (14 da correção de blocos da etapa 1, 2 de texto re-chaveadas e 3 retiradas acima), **4 gabaritos
+  trocados**. Nenhuma questão arquivada tinha tentativa de aluno. Nenhuma questão existente mudou a
+  quantidade de alternativas. A carga entra com `--aceito-arquivadas 19 --aceito-troca-gabarito 4`.
+- **Pendência conhecida:** em 41 listas o GABARITO que aparece *antes* da lista desloca o pareamento
+  (a chave vem da lista errada). A correção em massa foi testada e descartada nesta carga porque exigia
+  mudar a quantidade de alternativas de questões já existentes, o que o importador recusa. Só a questão
+  `sefaz-pe:06:17:1:1:1` foi corrigida por override. As demais ficam para uma carga própria, sem
+  reutilizar chaves.
+
