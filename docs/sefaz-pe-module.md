@@ -98,19 +98,16 @@ Situação atual das 2.116:
 - O hash do enunciado em `ai-answers.json` impede aplicar uma resposta a uma questão que mudou.
 - Manifesto atual: **14.764 questões, 61.317 alternativas**; `content-import -dry-run` válido.
 
-## Ambiente de estudo em 3 janelas (módulo SEFAZ PE)
+## Ambiente de estudo em janela única (módulo SEFAZ PE)
 
-Segue o `pagina certa.png` do LUAN (Drive). Em cursos com mais de 6 disciplinas (SEFAZ PE) a página do curso mostra:
+Em cursos com mais de 6 disciplinas (SEFAZ PE) a página do curso mostra:
 
-- **Conteúdo** (esquerda): seletor de *Disciplina* e lista de *Aulas da disciplina* com progresso; a aula ativa fica em azul.
-- **Aula** (centro): número e título da aula + teoria.
-- **Questões da aula** (direita): carrossel com botão "Ver gabarito e comentário" e contador de respondidas.
-- As três são **janelas**: arrastam pelo título, redimensionam pelas bordas/cantos (8 alças), maximizam (botão ou duplo clique) e vão para a frente ao clicar. "Restaurar janelas" volta ao desenho.
-- O layout é guardado por aluno no navegador (`aprova:workspace-layout:<curso>:<uid>`) como fração do quadro, então acompanha o tamanho da tela. A última disciplina/aula também é lembrada.
-- O conteúdo de cada janela é responsivo (container queries por janela) e o texto de aula e questões é **justificado**, com hifenização em português (`lang="pt-BR"`).
-- Abaixo de ~900px de largura útil as janelas viram abas (Conteúdo · Aula · Questões).
-- Cursos com até 6 disciplinas (ACS) continuam como antes. O texto justificado vale por ora só neste módulo.
-- Não replicado do desenho: a barra superior (Início/Disciplinas/Simulados/Desempenho) e o seletor "Matéria", porque o SEFAZ PE só tem disciplina → aula.
+- **Menu no topo:** seletor de *Disciplina*, seletor de *Aula* (com setas ‹ › e contador de aulas concluídas), pílula de aulas concluídas e link do Banco de questões.
+- **Abas Aula / Questões** logo abaixo, em barra fixa sob o cabeçalho. Só a aba ativa aparece.
+- **Uma janela grande e centralizada** abaixo das abas (largura máxima de 1180 px), sem as 3 colunas laterais do desenho antigo. No celular o comportamento é o mesmo: seletor empilhado e uma janela por aba.
+- O cabeçalho da janela tem o título e o botão de impressão. Arrastar, redimensionar e maximizar janelas não fazem mais parte da interface (o modo é o de aba única); o código de gestos continua guardado para outra frente.
+- O conteúdo se adapta à largura da janela (container queries) e o texto da aula e das questões é **justificado**, com hifenização em português (`lang="pt-BR"`).
+- Cursos com até 6 disciplinas (ACS) continuam como antes.
 
 ## Saneamento do conteúdo (marca e professores do curso de origem)
 
@@ -137,10 +134,10 @@ O endpoint do curso devolvia tudo numa resposta só. Para o SEFAZ PE (14.764 que
 
 ## Seleção de disciplina e aula em barra horizontal
 
-O menu à esquerda ocupava ~22% da largura só para listar disciplinas e aulas. Agora é uma **barra no topo**: seletor de disciplina, seletor de aula com setas ‹ › e contador de aulas concluídas. Sobram duas janelas (aula e questões) que dividem a largura toda (58,5% / 40,5% por padrão; na tela de 1671 px, 957 e 663 px contra 703 e 532 antes).
+O menu à esquerda ocupava ~22% da largura só para listar disciplinas e aulas. Agora é uma **barra no topo**: seletor de disciplina, seletor de aula com setas ‹ › e contador de aulas concluídas. Abaixo dela, as abas Aula/Questões alternam uma única janela grande e centralizada; as duas janelas lado a lado foram retiradas.
 
-- O layout salvo passou a ter chave `v2` (o antigo tinha 3 janelas).
-- Em tela estreita, o seletor empilha e as abas ficam Aula · Questões.
+- A chave de layout salva continua `v2`; o desenho de 3 janelas antigo fica só no histórico.
+- Em tela estreita o seletor empilha; as abas Aula · Questões continuam valendo em qualquer largura.
 - Removidos do curso grande: o selo "N tópicos mapeados 1:1 com o edital oficial" e a descrição sob o título. A descrição do curso virou "Teoria e banco de questões das 19 disciplinas do concurso de Auditor Fiscal da SEFAZ PE."
 
 ## Questões soltas na teoria → carrossel
@@ -161,7 +158,7 @@ O aluno seleciona um trecho da aula e escolhe uma cor (amarelo, verde ou rosa) n
 - **Pintura sem mexer no texto:** usa a CSS Custom Highlight API do navegador. O HTML da aula não muda (conferido em Chromium: 390 parágrafos, mesmos caracteres e mesmo HTML antes e depois). Por isso o React nunca desfaz a marcação.
 - **Onde fica guardado:** neste navegador (`localStorage`, chave `aprova:highlights:v1:<curso>:<usuário>:<aula>`), por aula. **Limite conhecido:** não passa do computador para o celular. Levar para a conta exige uma tabela no banco e um passo de migração.
 - **Como reencontra a marca:** guarda o trecho, 32 caracteres de contexto antes e depois e a posição. Se o texto da aula mudar, procura o trecho e escolhe a ocorrência de contexto mais parecido; se o trecho sumiu, a marca some (não marca o lugar errado).
-- **Escopo:** teoria da aula do ambiente de 3 janelas (SEFAZ PE). Questões e comentários não têm marca-texto. Em navegadores sem a API (Firefox antigo) a barra aparece e a marca é guardada, mas não é pintada.
+- **Escopo:** teoria da aula do ambiente de janela única (SEFAZ PE). Questões e comentários não têm marca-texto. Em navegadores sem a API (Firefox antigo) a barra aparece e a marca é guardada, mas não é pintada.
 - **Testes:** `tests/carousel/highlights.test.mjs` (11 cenários) e verificação em Chromium real no computador e no celular.
 
 ## Aula em seções, com trilho ("onde parei")
