@@ -325,6 +325,20 @@ As próximas matérias exigem extração por contexto ou reextração que preser
 - A Aula 04 ficou pendente por ser a maior (84 mil caracteres) e conter muitas formas conjugadas
   que são exemplos. Faltam também comentários das questões e ênfase/cor dentro de tabelas.
 
+## Lote 11 — Português, Aulas 04 e 11 (formalização da teoria, publicado em 25/12/2026)
+
+- Aula 04: voz do autor removida (incluindo “Fala”, “Vamos/Vejamos/Veremos/Vimos”, “você”
+  dirigido ao leitor, primeira pessoa e “Fique atento”); exemplos de conjugação e citações
+  preservados. 61 marcadores, 24 tabelas, 607 marcações de cor e 17 itálicos.
+- Aula 11: removida a apresentação pessoal (“Fala, meus jovens! Aqui é o professor Luiz
+  Felipe…”), “Vamos com tudo”, “Fiquem calmos”, “Calma” e “Fique atento”; 12 marcadores e
+  169 marcações de cor preservados.
+- Preservados 20.021 chaves, 0 objetos de questão alterados. Carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/b84aeb66/antes-065340.dump`
+  (40.022.259 bytes; sha256 `9d0eadecc9a9…`).
+- Corrigido no ensaio um bug de substituição de “temos” dentro de “levantemos”; a versão final
+  mantém as tabelas de conjugação corretas.
+
 
 ## Progresso
 
