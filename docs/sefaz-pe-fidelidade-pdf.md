@@ -278,12 +278,26 @@ O PDF tem 4 tabelas nas 4 aulas, mas o texto já formalizado só alinhou 1 delas
 extração automática porque ela perderia 3 tabelas e não cobriria os destaques do texto reescrito.
 As próximas matérias exigem extração por contexto ou reextração que preserve a formalização.
 
+## Lote 8 — Português, Aula 00 (formalização da teoria, publicado em 25/12/2026)
+
+- Removida da teoria a voz do autor: “Vamos”, “Vejamos/Veremos/Vimos”, vocativos, primeira
+  pessoa do plural e “você” usado como fala do professor.
+- Os exemplos gramaticais que usam “você” ou “eu” foram preservados (por exemplo, “Por que você
+  é grosseiro?” e “Onde você mora?”), assim como “Nós usamos”, “Estamos a cerca” e “Chegaremos”.
+- Preservados 20.021 chaves, 0 objetos de questão alterados, 57 marcadores, 16 tabelas e 559
+  marcações de cor. Testes: leitor 20 cenários, impressão 12, tópicos 13.
+- Carga idempotente; backup:
+  `gs://aprova-33-db-backups-681658596417/publicar/2026-12-25/ddd22dc2/antes-044948.dump`
+  (39.917.063 bytes; sha256 `4d1751012204…`). Web `00197-tec`; API `00172-yem`.
+- Pendente: comentários das questões da Aula 00, ênfase/cor dentro de tabelas e formalização das
+  demais aulas de Português.
+
 
 ## Progresso
 
 | Ordem | Matéria | Estado |
 |---:|---|---|
-| — | Português — Aula 00 (piloto) | tabelas, negrito, cores e itálico restaurados (16 tabelas; 94 negritos; 559 coloridos); falta ênfase/cor dentro de tabelas e linguagem formal |
+| — | Português — Aula 00 (piloto) | tabelas, negrito, cores e itálico restaurados; teoria com voz do autor formalizada (exemplos preservados); faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | — | Português — Aula 01 (parcial) | 7 tabelas, 176 negritos, 428 cores e itálico restaurados e carregados; falta ênfase/cor dentro de tabelas e linguagem formal |
 | — | Português — Aula 02 (parcial) | 106 negritos e 209 cores restaurados e carregados; sem tabelas de grade; falta ênfase/cor dentro de tabelas e linguagem formal |
 | 1 | Legislação Tributária I | teoria formalizada e carregada (voz pessoal removida; chaves/alternativas preservadas); faltam tabelas/ênfase/gráficos do PDF |
