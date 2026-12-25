@@ -3813,7 +3813,7 @@ Relembremos rapidamente as classificações dos substantivos.
 
 A classificação de um substantivo não é fixa e absoluta, depende do contexto. Observe:
 
-Ex: Judas foi um apóstolo (Próprio) x O amigo revelou-se um judas (Comum => traidor) A saída é o estudo (Abstrato => solução) x A saída de incêndio é ali (Concreto => porta)
+Ex: Judas foi um apóstolo (**Próprio**) x O amigo revelou-se um judas (**Comum** => traidor) A saída é o estudo (**Abstrato** => solução) x A saída de incêndio é ali (**Concreto** => porta)
 
 Os substantivos ainda podem ser classificados de acordo com a sua flexão de gênero (masculino/ feminino).
 
@@ -3836,9 +3836,9 @@ Para reconhecer um substantivo, ajuda muito saber como podem ser formados e quai
 
 Quanto à sua formação, os substantivos podem ser classificados em primitivos e derivados:
 
-Os primitivos são a forma original daquele substantivo, sem afixos: pedra, fogo, terra, chuva.
+Os primitivos são a forma original daquele substantivo, **<span class="pdf-hl">sem</span> <span class="pdf-hl">afixos</span>**: pedra, fogo, terra, chuva.
 
-Os derivados se originam dos primitivos, com acréscimo de afixos (prefixos ou sufixos): pedreiro, fogareiro, terrestre, chuvisco. Esse processo é chamado de derivação sufixal e ocorre também com verbos que recebem sufixos substantivadores:
+Os derivados se originam dos primitivos, com acréscimo de afixos (prefixos ou sufixos): pedreiro, fogareiro, terrestre, chuvisco. Esse processo é chamado de derivação sufixal e ocorre também com verbos que recebem **sufixos substantivadores**:
 
 pescar > pescaria;
 
@@ -3866,21 +3866,21 @@ Veja um quadro com as mais comuns terminações formadoras de substantivos.
 
 Há também o processo inverso, chamado derivação regressiva, em que um substantivo abstrato indicativo de ação é formado por uma redução:
 
-CANTAR CANTO
+**CANTAR CANTO**
 
-ALMOÇAR ALMOÇO
+**ALMOÇAR ALMOÇO**
 
-Além disso, destaco que substantivos podem surgir por processos de nominalização de outras classes. Os verbos têm formas nominais:
+Além disso, destaco que substantivos podem surgir por processos de **nominalização** de outras classes. Os verbos têm formas nominais:
 
 Verbo Fazer: gerúndio (fazendo), infinitivo (fazer) e particípio (feito).
 
-Ex: Feito é melhor que perfeito.
+**Ex: Feito** é melhor que perfeito.
 
-Mesmo não fazendo perfeito, o fazer é melhor que não o fazer.
+<span class="pdf-hl">Mesmo</span> não fazendo perfeito, o fazer é melhor que não o fazer.
 
 Note que o artigo tem o poder de substantivar qualquer classe: Ex: O fazer é melhor que o esperar. (verbo “fazer” foi substantivado pelo artigo “o”) O porém deve vir após a vírgula. (conjunção “porém” foi substantivada pelo artigo “o”)
 
-Esse processo acima possibilitado pelo artigo se chama “derivação imprópria”, pois utiliza uma palavra de uma classe em outra classe, da qual não é “própria”, ou seja, à qual não pertence.
+Esse processo acima possibilitado pelo artigo se chama **“derivação imprópria”**, pois utiliza uma palavra de uma classe em outra classe, da qual não é “própria”, ou seja, à qual não pertence.
 
 Conhecer esses mecanismos ajuda a ‘reconhecer’ os substantivos nas questões de prova.
 
@@ -3930,11 +3930,11 @@ Contudo, também podem ter outras terminações:
 
 Reitores, Males, Xadrezes, Caracteres, Cônsules, Reais, Animais, Faróis, Fuzis, Répteis, Projéteis.
 
-Palavras como “ônix” e “tórax” não vão ao plural.
+Palavras como “**ônix**” e “**tórax**” <span class="pdf-hl-red">não</span> vão ao plural.
 
 Outras palavras, por sua vez, só são usadas no plural:
 
-NÚPCIAS FEZES FÉRIAS ARREDORES
+**NÚPCIAS FEZES FÉRIAS ARREDORES**
 
 De modo geral, palavras terminadas em “ão” basicamente recebem o /S/ de plural (mãos, irmãos, órgãos) ou fazem plural em “es” (capelães, capitães, escrivães, sacristães, tabeliães, catalães, alemães).
 
@@ -3948,7 +3948,7 @@ Contudo, há palavras que admitem duas e até três formas de plural:
 
 A regra geral é “quem varia varia; quem não varia não varia”. O que isso significa na prática?
 
-Significa que se o termo é formado por classes variáveis, como substantivos, adjetivos, numerais e pronomes (exceto o verbo), ambos variam.
+Significa que se o termo é formado por classes variáveis, como substantivos, adjetivos, numerais e pronomes (**exceto o verbo**), ambos variam.
 
 Ex: Substantivo + Substantivo: Couve-flor => Couves-flores
 
@@ -3956,19 +3956,19 @@ Numeral + Substantivo: Quarta-feira => Quartas-feiras Adjetivo + Substantivo: Ba
 
 Por consequência, as classes invariáveis (e os verbos) não variam em número:
 
-Ex: Verbo + Substantivo: Beija-flor => Beija-flores
+Ex: Verbo + <span class="pdf-hl">Substantivo:</span> Beija-flor => Beija-<span class="pdf-hl">flores</span>
 
 Advérbio + Adjetivo: Alto-falante => Alto-falantes
 
-Interjeição + Substantivo: Ave-maria => Ave-marias
+Interjeição + <span class="pdf-hl">Substantivo:</span> Ave-maria => Ave-<span class="pdf-hl">marias</span>
 
 Essa é a regra geral. Contudo, há exceções quando falamos em plural de nomes compostos. Vamos ver as mais importantes e que caem com mais frequência em sua prova:
 
 ##### Quando o segundo substantivo especifica o primeiro
 
-Na composição de dois substantivos, se o segundo especificar o primeiro por uma relação de tipo, semelhança ou finalidade, é mais comum que o segundo termo, por ser delimitador, não varie, fique no singular. Contudo, é também correto flexionar os dois!
+Na composição de dois substantivos, se o segundo especificar o primeiro por uma relação de tipo, semelhança ou finalidade, é mais comum que o segundo termo, por ser delimitador, não varie, fique no singular. Contudo, é também correto **<span class="pdf-hl">flexionar</span> <span class="pdf-hl">os</span> <span class="pdf-hl">dois!</span>**
 
-Ou seja, nesses casos são corretas as duas formas!
+Ou seja, nesses casos são <span class="pdf-hl">corretas</span> <span class="pdf-hl">as</span> <span class="pdf-hl">duas</span> <span class="pdf-hl">formas!</span>
 
 Ex: banhos-maria OU banhos-marias
 
@@ -3984,7 +3984,7 @@ Note que o “pombo” tem a finalidade de ser correio, o “peixe” parece uma
 
 ##### Estrutura “substantivo + preposição + substantivo”
 
-Se a estrutura for “substantivo+preposição+substantivo”, apenas o primeiro item da composição se flexiona:
+Se a estrutura for **“<span class="pdf-hl">substantivo+preposição+substantivo</span>”**, apenas o primeiro item da composição se flexiona:
 
 Ex: Pé de moleque => Pés de moleque
 
@@ -3994,15 +3994,15 @@ Mão de obra => Mãos de obra
 
 Pôr do sol => Pores do sol ( “pôr” é visto de forma substantivada, não como verbo)
 
-Guarda (verbo) x Guarda (substantivo)
+Guarda (verbo) **x Guarda** (substantivo)
 
-Em "Guarda-chuva" e "Guarda-roupa", "guarda" é verbo e por isso somente o segundo item se flexiona: Guarda-chuvas e Guarda-roupas.
+Em "Guarda-chuva" e "Guarda-roupa", "guarda" é verbo e por isso somente o segundo item se flexiona: <span class="pdf-hl">Guarda</span>-chuvas e <span class="pdf-hl">Guarda</span>-roupas.
 
 Em "Guarda-noturno", "Guarda-florestal" e "Guarda-civil", “guarda” é substantivo, ou seja, o próprio sujeito, o homem. Por isso, nesse caso, como temos substantivo + adjetivo, os dois termos são flexionados: Guardas-florestais, Guardas-civis e Guardas-noturnos.
 
 Lembre-se ainda que o plural de “mal-estar” é “mal-estares”, pois "estar", nesse caso, é sua forma substantivada (e não verbo). Assim, como temos a estrutura "advérbio + substantivo", o segundo termo é flexionado.
 
-Por outro lado, "louva-a-deus" não varia.
+Por outro lado, "louva-a-deus" <span class="pdf-hl-red">não</span> varia.
 
 Para finalizar, lembre-se que o plural de “arco-íris” é “arcos-íris”.
 
@@ -4034,7 +4034,7 @@ Não haveria prejuízo para o texto caso se efetuasse a referida troca, pois há
 
 #### Grau do Substantivo
 
-O substantivo também pode variar em grau, aumentativo e diminutivo.
+O substantivo também pode variar em grau, **aumentativo e diminutivo**.
 
 É importante lembrar que o diminutivo/aumentativo pode ter valores discursivos de afetividade e de depreciação irônica.
 
@@ -4044,15 +4044,15 @@ Que sujeitinho descarado esse! (pejorativo; depreciativo; irônico) Queridinho, 
 
 Há diversos outros sufixos de grau do substantivo. Vejamos também seus valores no discurso:
 
-Ex: Então... O sabichão aí se enganou de novo? (ironia)
+Ex: Então... O **sabichão** aí se enganou de novo? (ironia)
 
-Não trabalho tanto para dar dinheiro àquele padreco! (depreciação) O Porsche é um carrão! (admiração) Achei que aquilo era uma pousada, mas era um casebre! (depreciação) Titanic não é um filminho qualquer, é um filmaço. (depreciação/apreciação) Kiko, não se misture com essa gentalha! (desprezo)
+Não trabalho tanto para dar dinheiro àquele **padreco**! (depreciação) O Porsche é um **carrão**! (admiração) Achei que aquilo era uma pousada, mas era um **casebre**! (depreciação) Titanic não é um **filminho** qualquer, é um **filmaço**. (depreciação/apreciação) Kiko, não se misture com essa **gentalha**! (desprezo)
 
 O plural do diminutivo se faz apenas com o acréscimo de "ZINHOS" ou "ZITOS" ao plural da palavra, cortando-se o /S/. Assim:
 
-animalzinho = animais + zinhos => animaizinhos
+**animal**zinho = animais + zinhos => animaizinhos
 
-coraçãozinho = corações + zinhos => coraçõezinhos
+**coração**zinho = corações + zinhos => coraçõezinhos
 
 florzinha = flores + zinhas => florezinhas
 
@@ -4086,7 +4086,7 @@ Comentários:
 
 O aumentativo de "pata" é feito com o sufixo -orra, ou seja, é "patorra". Os demais aumentativos estão corretos. Gabarito: Letra E.
 
-(SEDF /2017)
+<span class="pdf-hl">(SEDF</span> <span class="pdf-hl">/2017)</span>
 
 O emprego do diminutivo no texto está relacionado à expressão de afeto e ao gênero textual: carta familiar.
 
@@ -4104,9 +4104,9 @@ Para identificar o substantivo, devemos saber: quando tivermos uma função sint
 
 Muito gramatiquês junto?! Vamos ver isso num exemplo:
 
-Os seus cinco patinhos amarelos nadam na lagoa
+**Os seus cinco patinhos amarelos nadam na lagoa**
 
-Sujeito Adj. Adv.
+**<span class="pdf-hl">Sujeito</span> <span class="pdf-hl">Adj.</span> <span class="pdf-hl">Adv.</span>**
 
 Vejamos as classes de cada uma das palavras do exemplo acima:
 
@@ -4114,33 +4114,33 @@ Os: artigo, variável, se refere ao substantivo "patinhos" e concorda com ele em
 
 Seus: pronome possessivo, variável, se refere ao substantivo "patinhos" e concorda com ele em gênero (masculino) e número (plural).
 
-Cinco: numeral adjetivo, variável, também se refere ao substantivo "patinhos".
+**Cinco**: numeral adjetivo, variável, também se refere ao substantivo "patinhos".
 
-Patinhos: substantivo, núcleo da função sintática "sujeito" e é responsável pela concordância das classes que se referem a ele.
+**Patinhos**: substantivo, núcleo da função sintática "sujeito" e é responsável pela concordância das classes que se referem a ele.
 
-Amarelos: adjetivo, variável, se refere ao substantivo "patinhos" e concorda com ele em gênero (masculino) e número (plural).
+**Amarelos**: adjetivo, variável, se refere ao substantivo "patinhos" e concorda com ele em gênero (masculino) e número (plural).
 
-Nadam: verbo, variável, se refere ao substantivo "patinhos" e concorda com ele em terceira pessoa (eles) e número (plural).
+**Nadam**: verbo, variável, se refere ao substantivo "patinhos" e concorda com ele em terceira pessoa (eles) e número (plural).
 
-Na lagoa: locução adverbial de lugar. Exprime circunstância e equivale a um advérbio (classe), que é invariável e tem função sintática de adjunto adverbial de lugar.
+**Na lagoa**: locução adverbial de lugar. Exprime circunstância e equivale a um advérbio (classe), que é invariável e tem função sintática de adjunto adverbial de lugar.
 
 Vejamos agora um segundo exemplo
 
 “O1 meu2 violão3 novo4 quebrou”.
 
-Qual termo dá nome ao objeto? A resposta deverá ser: Violão.
+Qual termo dá nome ao objeto? A resposta deverá ser: **Violão**.
 
 Se eu perguntar: “o que quebrou?”, a resposta será O1 meu2 violão3 novo4. Dessa expressão inteira, a palavra central é “violão”, que é especificada por termos acessórios (o, meu, novo). Por isso, “violão” é o núcleo do sujeito.
 
-O substantivo é classe nominal variável e ocupa sempre o núcleo de qualquer função sintática nominal. Na expressão: “tenho medo de bruxas”, o complemento nominal “de bruxas” tem como núcleo o substantivo “bruxas” e completa o sentido vago da palavra “medo”. Se o substantivo é “núcleo”, há classes que são “satélites” e “orbitam” em volta dele e concordam com ele. Essas classes que se referem ao substantivo são o artigo, o numeral, o adjetivo e o pronome (veremos essas classes adiante).
+O substantivo é classe nominal variável e ocupa sempre o núcleo de qualquer função sintática nominal. Na expressão: “tenho medo de <span class="pdf-hl">bruxas</span>”, o complemento nominal “de bruxas” tem como núcleo o substantivo “bruxas” e completa o sentido vago da palavra “medo”. Se o substantivo é “núcleo”, há classes que são “satélites” e “orbitam” em volta dele e concordam com ele. Essas classes que se referem ao substantivo são o artigo, o numeral, o adjetivo e o pronome (veremos essas classes adiante).
 
 Então, já podemos perceber que o “substantivo” é o núcleo dos termos sintáticos sublinhados nos exemplos abaixo:
 
-1As meninas ricas do Leblon compraram 2muitos vestidos.
+<span class="pdf-hl">1</span>As <span class="pdf-hl">meninas</span> ricas do Leblon compraram <span class="pdf-hl">2</span>muitos <span class="pdf-hl">vestidos</span>.
 
-O muro 3de concreto é resistente.
+O muro <span class="pdf-hl">3</span>de <span class="pdf-hl">concreto</span> é resistente.
 
-Eles têm consciência 4de meus defeitos.
+Eles têm consciência <span class="pdf-hl">4</span>de meus **<span class="pdf-hl">defeitos.</span>**
 
 Em 1, “meninas” é o núcleo do sujeito, que está sublinhado.
 
@@ -4150,7 +4150,7 @@ Em 3, o termo “de concreto” qualifica o substantivo “muro” e está “ju
 
 Em 4, o termo “de meus defeitos” complementa o nome “consciência”, porque "quem tem consciência tem consciência de alguma coisa". No caso, consciência “de meus defeitos”. Observe novamente como o núcleo é um substantivo.
 
-Por outro lado, algumas classes de palavras também podem vir classificadas como “substantivas” (função ou papel de substantivo), se puderem substituir um nome, ou seja, se puderem vir no lugar de um substantivo, como “núcleo”.
+Por outro lado, algumas classes de palavras também podem vir classificadas como “substantivas” (função ou **papel de substantivo**), se puderem substituir um nome, ou seja, se puderem vir no lugar de um substantivo, como “núcleo”.
 
 Vejamos o exemplo abaixo
 
@@ -4176,7 +4176,7 @@ O adjetivo pode também ser substantivado:
 
 É comum também substituir o adjetivo por “locução” ou “oração” adjetiva:
 
-Ex: “Cidadão inglês”x “Cidadão da Inglaterra” x “Cidadão que é nativo da Inglaterra”.
+Ex: “Cidadão <span class="pdf-hl">inglês</span>”x “Cidadão <span class="pdf-hl">da</span> <span class="pdf-hl">Inglaterra</span>” x “Cidadão <span class="pdf-hl">que</span> <span class="pdf-hl">é</span> <span class="pdf-hl">nativo</span> <span class="pdf-hl">da</span> <span class="pdf-hl">Inglaterra</span>”.
 
 #### Classificação dos adjetivos
 
@@ -4197,9 +4197,9 @@ Vou destacar as terminações típicas dos adjetivos que indicam origem.
 
 /ês/: português, inglês, francês, camaronês, norueguês
 
-/ano/: goiano, americano, africano, angolano, mexicano /ense/: estadunidense, fluminense, amazonense /ão/, /eiro/: afegão, alemão, catalão, brasileiro, mineiro /ol/, /eta/, /ita/: espanhol, mongol, lisboeta, vietnamita /ino/, /eu/: argentino londrino, europeu, judeu /tico/: asiático /enho/: panamenho, costa-riquenho, porto-riquenho Cuidado: esses adjetivos são grafados com letras minúsculas.
+/ano/: goiano, americano, africano, angolano, mexicano /ense/: estadunidense, fluminense, amazonense /ão/, /eiro/: afegão, alemão, catalão, brasileiro, mineiro /ol/, /eta/, /ita/: espanhol, mongol, lisboeta, vietnamita /ino/, /eu/: argentino londrino, europeu, judeu /tico/: asiático /enho/: panamenho, costa-riquenho, porto-riquenho <span class="pdf-hl-red">Cuidado:</span> esses adjetivos são grafados com letras minúsculas.
 
-Como apresentado na tabela, os adjetivos chamados de “uniformes” têm uma só forma para masculino ou feminino e normalmente são os terminados em /a/, /e/, /ar/, /or/, /s/, /z/ ou /m/:
+Como apresentado na tabela, os adjetivos chamados de <span class="pdf-hl">“uniformes”</span> têm uma só forma para masculino ou feminino e normalmente são os terminados em /a/, /e/, /ar/, /or/, /s/, /z/ ou /m/:
 
 Ex: hipócrita, homicida, asteca, agrícola, cosmopolita árabe, breve, doce, constante, pedinte, cearense superior, exemplar, ímpar simples, reles feliz, feroz ruim, comum
 
@@ -4211,7 +4211,7 @@ Essa é a regra para o plural dos adjetivos compostos em geral. Contudo, vejamos
 
 ##### Adjetivo composto formado por “adjetivo + substantivo”
 
-Se houver um substantivo na composição do adjetivo composto (adjetivo + substantivo), nenhuma das partes vai variar:
+Se houver um substantivo na composição do adjetivo composto (adjetivo + substantivo), <span class="pdf-hl-red">nenhuma</span> <span class="pdf-hl-red">das</span> <span class="pdf-hl-red">partes</span> <span class="pdf-hl-red">vai</span> <span class="pdf-hl-red">variar</span>:
 
 Ex: amarelo-ouro => camisa amarelo-ouro; camisas amarelo-ouro
 
@@ -4231,11 +4231,11 @@ Os adjetivos opinativos, por serem marca de expressão de uma opinião, são ace
 
 Veja:
 
-Adjetivos opinativos X Adjetivos objetivos carro bonito carro preto
+Adjetivos opinativos <span class="pdf-hl-red">X</span> Adjetivos objetivos carro bonito carro preto
 
 turista animado turista japonês
 
-Os adjetivos chamados “de relação” são objetivos e, por isso, não aceitam variação de grau e não podem ser deslocados livremente, posicionando-se normalmente após o substantivo.
+Os adjetivos chamados “de relação” são objetivos e, por isso, <span class="pdf-hl-red">não</span> aceitam variação de grau e <span class="pdf-hl-red">não</span> podem ser deslocados livremente, posicionando-se normalmente após o substantivo.
 
 São derivados de substantivos e estabelecem com o substantivo uma relação de tempo, espaço, matéria, finalidade, propriedade, procedência etc.
 
@@ -4269,7 +4269,7 @@ Entre os cinco adjetivos sublinhados, aqueles que mostram valor de opinião, sã
 
 Comentários:
 
-Aqui, "idoso" é um adjetivo meramente classificatório, objetivo, não tem "julgamento" embutido, não traz subjetividade, valoração. Só a título de curiosidade:
+Aqui, "idoso" é um adjetivo meramente classificatório, objetivo, não tem "julgamento" embutido, não traz subjetividade, valoração. <span class="pdf-hl">Só</span> a título de curiosidade:
 
 "Para a Organização Mundial da Saúde (OMS), idoso é todo indivíduo com 60 anos ou mais. O mesmo entendimento está presente na Política Nacional do Idoso (instituída pela lei federal 8.842), de 1994, e no Estatuto do Idoso (lei 10.741), de 2003."
 
@@ -4323,7 +4323,7 @@ Os termos 1, 2 e 3 têm “papel” adjetivo, pois se referem ao substantivo “
 
 Podemos dizer também que tais termos são “adjuntos adnominais” de “violão”, palavra substantiva que tem função de núcleo.
 
-Veja também que “papel” ou “função adjetiva” NÃO SIGNIFICA QUE A PALAVRA SEJA DA CLASSE DOS ADJETIVOS: os adjuntos "o", "meu" e "novo" são, respectivamente, artigo, pronome possessivo e adjetivo. Ou seja, somente “novo” é um adjetivo de fato.
+Veja também que “papel” ou “função adjetiva” <span class="pdf-hl-red">NÃO</span> SIGNIFICA QUE A PALAVRA SEJA DA CLASSE DOS ADJETIVOS: os adjuntos "o", "meu" e "novo" são, respectivamente, artigo, pronome possessivo e adjetivo. Ou seja, somente “novo” é um adjetivo de fato.
 
 Portanto, lembre-se que “papel adjetivo” está diretamente ligado a “adjunto adnominal”.
 
@@ -4345,7 +4345,7 @@ Ex: Dois irmãos estão doentes, ajudarei os dois [irmãos].
 
 Da mesma forma, o primeiro "dois" é um numeral adjetivo (tem papel adjetivo), o segundo "dois" é numeral substantivo, pois substitui o substantivo “irmãos”.
 
-Em algumas questões, a Banca pode pedir qual palavra tem “valor adjetivo” ou “exerce papel adjetivo”. Quando isso ocorrer, não se limite a procurar adjetivos propriamente ditos, pois a resposta pode estar em outra classe que modifique o substantivo, em função de adjunto adnominal.
+Em algumas questões, a Banca pode pedir qual palavra tem “valor adjetivo” ou “exerce papel adjetivo”. Quando isso ocorrer, <span class="pdf-hl-red">não</span> se limite a procurar adjetivos propriamente ditos, pois a resposta pode estar em outra classe que modifique o substantivo, em função de adjunto adnominal.
 
 Esse tipo de análise também é fundamental para estudarmos a função sintática dos termos, já que uma mesma palavra pode ter diferentes funções sintáticas, dependendo do termo a que ela se refere ou de funcionar ou não como núcleo da expressão. Fique ligado!
 
@@ -4367,11 +4367,11 @@ Uma expressão formada por substantivo + adjetivo é uma expressão nominal (ou 
 
 1) Não muda nem a classe nem o sentido.
 
-Ex: Cão bom x Bom cão (Sub. + Adj.) (Adj. + Sub.)
+Ex: **<span class="pdf-hl">Cão</span> bom x Bom <span class="pdf-hl">cão</span> (Sub. + Adj.) (Adj. + Sub.)**
 
 2) Muda o sentido sem mudar as classes.
 
-Ex: Candidato pobre x Pobre candidato (Sub. + Adj.) (Adj. + Sub.) Mudança no sentido: "pobre" é um adjetivo objetivo relativo a recursos financeiros. Na segunda expressão, "pobre" significa coitado, digno de pena.
+Ex: **<span class="pdf-hl">Candidato</span> pobre x Pobre <span class="pdf-hl">candidato</span> (Sub. + Adj.) (Adj. + Sub.) Mudança no sentido: "**pobre" é um adjetivo objetivo relativo a recursos financeiros. Na segunda expressão, "pobre" significa coitado, digno de pena.
 
 Vejam os pares principais que se encaixam nesse segundo caso.
 
@@ -4381,11 +4381,11 @@ Vejam os pares principais que se encaixam nesse segundo caso.
 
 3) Muda a classe, e muda necessariamente o sentido.
 
-Ex: alemão comunista x comunista alemão (Sub. + Adj.) (Sub. + Adj.) Mudança no sentido: "Alemão", no segundo sintagma, se tornou característica, especificação, do substantivo comunista, ou seja, um comunista nascido na Alemanha. No primeiro caso, temos um alemão que é "comunista" (em oposição, por exemplo, a um alemão guitarrista, turista, generoso).
+Ex: **<span class="pdf-hl">alemão</span> comunista x <span class="pdf-hl">comunista</span> alemão (Sub. + Adj.) (Sub. + Adj.) Mudança no sentido: "**Alemão", no segundo sintagma, se tornou característica, especificação, do substantivo comunista, ou seja, um comunista nascido na Alemanha. No primeiro caso, temos um alemão que é "comunista" (em oposição, por exemplo, a um alemão guitarrista, turista, generoso).
 
-Sempre que houver essa alteração morfológica, ou seja, troca de classes, haverá mudança de sentido, porque muda o foco, ainda que pareça coincidir bastante o sentido. Esse critério salva sua pele em questões em que fica difícil enxergar a sutil mudança semântica que ocorre. Lembre-se da famosa frase de Machado de Assis:
+Sempre que houver essa **alteração morfológica**, ou seja, troca de classes, haverá mudança de sentido, porque **<span class="pdf-hl">muda</span> <span class="pdf-hl">o</span> <span class="pdf-hl">foco</span>**, ainda que pareça coincidir bastante o sentido. Esse critério salva sua pele em questões em que fica difícil enxergar a sutil mudança semântica que ocorre. Lembre-se da famosa frase de Machado de Assis:
 
-“não sou propriamente um autor defunto, mas um defunto autor”. No primeiro caso, temos “um autor que veio a falecer”. No segundo, temos um “defunto que passou a escrever”.
+“**não sou propriamente um autor defunto, mas um defunto autor**”. No primeiro caso, temos “um autor que veio a falecer”. No segundo, temos um “defunto que passou a escrever”.
 
 Vejamos agora alguns pares desse tipo, para você reconhecer na hora da prova:
 
@@ -4401,23 +4401,23 @@ O carioca fumante soprou fumaça nas crianças. (substantivo + adjetivo)
 
 O fumante carioca soprou fumaça nas crianças. (substantivo + adjetivo)
 
-Em alguns casos, pode ser difícil detectar quem é o substantivo (Ex: sábio religioso), então a gramática nos diz que a tendência lógica é considerar o primeiro termo substantivo e o segundo adjetivo.
+Em alguns casos, pode ser difícil detectar quem é o substantivo (Ex: sábio religioso), então a gramática nos diz que a tendência lógica é considerar o **primeiro termo substantivo** e o **segundo adjetivo**.
 
 #### Locuções Adjetivas
 
 Como mencionei, locuções são grupos de palavras que equivalem a uma só.
 
-As locuções adjetivas são formadas geralmente de preposição+substantivo e substituem um adjetivo.
+As <span class="pdf-hl">locuções</span> <span class="pdf-hl">adjetivas</span> são formadas geralmente de preposição+substantivo e substituem um <span class="pdf-hl">adjetivo</span>.
 
 Essas locuções funcionam como um adjetivo, qualificam um substantivo, e desempenham normalmente uma função chamada adjunto adnominal.
 
-Ex: Homem covarde => Homem sem coragem
+Ex: Homem **<span class="pdf-hl">covarde</span>** => Homem **<span class="pdf-hl">sem</span> <span class="pdf-hl">coragem</span>**
 
-Cara angelical => Cara de anjo
+Cara **<span class="pdf-hl">angelical</span>** => Cara **<span class="pdf-hl">de</span> <span class="pdf-hl">anjo</span>**
 
-Porém, algumas expressões semelhantes, também formadas de preposição + substantivo não podem ser vistas como um adjetivo, nem substituídas por adjetivo, pois serão um complemento nominal, um termo obrigatório que completa o sentido de uma palavra.
+Porém, algumas expressões semelhantes, também formadas de preposição + substantivo <span class="pdf-hl-red">não</span> podem ser vistas como um <span class="pdf-hl-red">adjetivo</span>, nem substituídas por adjetivo, pois serão um complemento nominal, um termo obrigatório que completa o sentido de uma palavra.
 
-Ex: Construção do muro = ***múrica, murística, mural???
+Ex: Construção **<span class="pdf-hl-red"><em>do muro</em></span>** = * * *<span class="pdf-hl-red">**<em>múrica, murística, mural???</em>**</span>
 
 Por que falaremos disso agora?
 
@@ -4425,97 +4425,97 @@ Porque a Banca do seu concurso explora essa diferença entre adjunto adnominal (
 
 Esse assunto será detalhado na aula de Sintaxe. Contudo, vamos logo acabar com sua ansiedade e ver a diferença entre os dois nesse contexto das locuções adjetivas.
 
-Seguem exemplos de locuções adjetivas, expressões preposicionadas que tem função de adjetivo (vêm adjuntas ao substantivo, com função de adjunto adnominal).
+Seguem exemplos de <span class="pdf-hl">locuções</span> <span class="pdf-hl">adjetivas</span>, expressões preposicionadas que tem função de adjetivo (vêm adjuntas ao substantivo, com função de adjunto adnominal).
 
-Ex: A coluna tinha forma de ogiva x A coluna tinha forma ogival.
+Ex: A coluna tinha forma **de ogiva <span class="pdf-hl-red">x</span>** A coluna tinha forma **ogival**.
 
-Comi chocolates da Suíça x Comi chocolates suíços.
+Comi chocolates **da Suíça <span class="pdf-hl-red">x</span>** Comi chocolates **suíços**.
 
-Tenho hábitos de velho x Tenho hábitos senis
+Tenho hábitos **de velho <span class="pdf-hl-red">x</span>** Tenho hábitos **senis**
 
-As expressões preposicionadas acima são morfologicamente classificadas como locuções adjetivas (na função sintática de adjuntos adnominais), pois se referem a substantivo, podem normalmente ser substituídas por um adjetivo equivalente ou trazem uma relação de posse ou pertinência: a ogiva tem aquela forma, a Suíça tem aqueles chocolates e os hábitos são do velho.
+As expressões preposicionadas acima são morfologicamente classificadas como locuções adjetivas (na função sintática de adjuntos adnominais), pois se referem a substantivo, podem normalmente ser substituídas por um adjetivo equivalente ou trazem uma **<span class="pdf-hl">relação</span> <span class="pdf-hl">de</span> <span class="pdf-hl">posse</span>** ou **<span class="pdf-hl">pertinência</span>**: a ogiva tem aquela forma, a Suíça tem aqueles chocolates e os hábitos são do velho.
 
 Alguns exemplos de outras locuções e seus adjetivos correspondentes:
 
-de irmão fraternal
+de irmão **fraternal**
 
-de paixão passional
+de paixão **passional**
 
-de trás traseiro
+de trás **traseiro**
 
-de lago lacustre
+de lago **lacustre**
 
-de lebre leporino
+de lebre **leporino**
 
-de lobo lupino
+de lobo **lupino**
 
-de lua lunar ou selênico
+de lua **lunar** ou **selênico**
 
-de macaco simiesco, símio ou macacal
+de macaco **simiesco, símio** ou **macacal**
 
-de madeira lígneo
+de madeira **lígneo**
 
-de marfim ebúrneo ou ebóreo
+de marfim **ebúrneo** ou **ebóreo**
 
-de mestre magistral
+de mestre **magistral**
 
-de monge monacal
+de monge **monacal**
 
-de neve níveo ou nival
+de neve **níveo** ou **nival**
 
-de nuca occipital
+de nuca **occipital**
 
-de orelha auricular
+de orelha **auricular**
 
-de frente frontal
+de frente **frontal**
 
-de ouro áureo
+de ouro **áureo**
 
-de ovelha ovino
+de ovelha **ovino**
 
-de porco suíno ou porcino
+de porco **suíno** ou **porcino**
 
-de prata argênteo ou argírico
+de prata **argênteo** ou **argírico**
 
-de serpente viperino
+de serpente **viperino**
 
-de sonho onírico
+de sonho **onírico**
 
-de terra telúrico, terrestre ou terreno
+de terra **telúrico, terrestre** ou **terreno**
 
-de velho senil
+de velho **senil**
 
-de vento eólico
+de vento **eólico**
 
-de vidro vítreo ou hialino
+de vidro **vítreo** ou **hialino**
 
-de leão leonino
+de leão **leonino**
 
-de aluno discente
+de aluno **discente**
 
-de visão óptico
+de visão **óptico**
 
-Cuidado: nem sempre teremos ou saberemos um adjetivo perfeito para substituir a expressão nominal. Por isso, atente-se à relação ativa ou de posse entre o termo preposicionado e o substantivo a que se refere.
+<span class="pdf-hl-red">Cuidado</span>: nem sempre teremos ou saberemos um adjetivo perfeito para substituir a expressão nominal. Por isso, atente-se à **relação ativa** ou de posse entre o termo preposicionado e o substantivo a que se refere.
 
-Ex: As músicas do pianista são lindas.
+Ex: As músicas **<span class="pdf-hl">do</span> <span class="pdf-hl">pianista</span>** são lindas.
 
-Nesse exemplo, não podemos substituir propriamente por um adjetivo, mas observamos que temos uma locução adjetiva, pois temos termo com sentido ativo/de posse: o pianista toca/ tem as músicas). Além disso, músicas não pede complemento obrigatório, o que é acrescentado é apenas qualificação, determinante de valor adjetivo.
+Nesse exemplo, não podemos substituir propriamente por um adjetivo, mas observamos que temos uma locução adjetiva, pois temos termo com sentido **ativo/de posse:** o pianista toca/ tem as músicas). Além disso, músicas não pede complemento obrigatório, o que é acrescentado é apenas qualificação, determinante de valor adjetivo.
 
 Em outros casos, teremos uma expressão que “parecerá” uma locução adjetiva, mas será um termo de valor substantivo, complementando o sentido de um substantivo abstrato derivado de ação (Complemento Nominal), em vez de apenas dar a ele uma qualificação/especificação.
 
 Ex: A invenção do carro mudou o mundo.
 
-Nesse exemplo, a expressão “do carro” não é uma qualidade, é um complemento necessário de “invenção” (pois ficaríamos nos perguntando: “invenção do quê?”). O carro foi inventado, então temos sentido passivo e uma complementação de sentido. Portanto, não temos locução adjetiva e o termo não funciona como adjetivo.
+Nesse exemplo, a expressão “do carro” não é uma qualidade, é um complemento necessário de “invenção” (pois ficaríamos nos perguntando: “invenção do quê?”). O carro foi inventado, então temos sentido passivo e uma complementação de sentido. Portanto, <span class="pdf-hl-red">não</span> temos locução adjetiva e o termo <span class="pdf-hl-red">não</span> funciona como adjetivo.
 
-Então, se o termo preposicionado tiver valor de agente ou de posse, teremos uma locução adjetiva e o termo funcionará sim como um adjetivo.
+Então, se o termo preposicionado tiver **valor de agente ou de posse**, teremos uma locução adjetiva e o termo funcionará sim como um adjetivo.
 
-Ex: O processamento do computador é muito rápido.
+Ex: O processamento **<span class="pdf-hl">do</span> <span class="pdf-hl">computador</span>** é muito rápido.
 
-Temos aqui novamente o sentido de posse/agente: o computador processa os dados, então temos uma locução adjetiva (uma expressão que funciona como adjetivo).
+Temos aqui novamente o sentido de **posse/agente**: o computador processa os dados, então temos uma locução adjetiva (uma expressão que funciona como adjetivo).
 
-Essa distinção separa o Complemento Nominal (passivo/completa sentido) do Adjunto Adnominal (ativo/posse).
+Essa distinção separa o Complemento Nominal (passivo/completa sentido) do **Adjunto Adnominal** (ativo/posse).
 
-Ainda, como regra geral: com substantivo abstrato derivado de ação, o termo seguinte, iniciado pela preposição “de” e com sentido passivo, não será uma locução adjetiva, será um complemento nominal.
+<span class="pdf-hl">Ainda</span>, como regra geral: com **substantivo abstrato derivado de ação,** o termo seguinte, iniciado pela preposição “de” e com **sentido passivo,** não será uma locução adjetiva, será um **complemento nominal.**
 
 #### Grau dos adjetivos
 
@@ -4527,13 +4527,13 @@ Vejamos a divisão que cai em prova:
 
 O grau comparativo pode ser de superioridade, inferioridade ou igualdade.
 
-Ex: Sou mais/menos ágil (do) que você => grau comparativo de superioridade/inferioridade Sou tão ágil quanto/como você. => comparativo de igualdade
+Ex: Sou **mais/menos** ágil (do) que você => **grau comparativo de superioridade/inferioridade** Sou tão ágil quanto/como você. => **comparativo de igualdade**
 
-Perceba que o elemento "do" é facultativo nas estruturas comparativas.
+Perceba que o elemento **"do"** é facultativo nas estruturas comparativas.
 
-Algumas palavras têm sua forma comparativa terminada em /or/. No latim, essa terminação significava “mais”, por essa razão o “mais” não aparece nessas formas: “melhor”, “pior”, “maior”, “menor”, “superior”. Por suprimir essa palavra, a gramática o chama de comparativo sintético.
+Algumas palavras têm sua forma comparativa terminada em /or/. No latim, essa terminação significava “mais”, por essa razão o “mais” <span class="pdf-hl-red">não</span> aparece nessas formas: “melhor”, “pior”, “maior”, “menor”, “superior”. Por suprimir essa palavra, a gramática o chama de comparativo sintético.
 
-Temos que conhecer também o grau superlativo, que expressa uma qualidade em grau muito elevado.
+Temos que conhecer também o **grau superlativo**, que expressa uma qualidade em grau muito elevado.
 
 Divide-se em relativo e absoluto:
 
@@ -4543,47 +4543,47 @@ Ex: Sou o melhor do mundo.
 
 Senna é o melhor do Brasil!
 
-Gradua uma qualidade/característica (“bom”) em relação a outros seres que também têm ou podem ter aquela qualidade, ou seja, em relação à totalidade (o mundo todo).
+Gradua uma qualidade/característica (“bom”) em relação a outros seres que também têm ou podem ter aquela qualidade, ou seja, em **relação à totalidade** (o mundo todo).
 
 ##### Superlativo absoluto:
 
-Indica que um ser tem uma determinada qualidade em elevado grau. Não se relaciona ou compara a outro ser.
+Indica que um ser tem uma determinada qualidade em **elevado grau**. <span class="pdf-hl-red">Não</span> se relaciona ou <span class="pdf-hl-red">compara</span> a outro ser.
 
 Pode ocorrer com:
 
-1. uso de advérbios de intensidade (absoluto analítico): “sou muito esforçado” e 2. de sufixos (absoluto sintético):
+1. uso de **<span class="pdf-hl">advérbios</span> <span class="pdf-hl">de</span> <span class="pdf-hl">intensidade</span>** <span class="pdf-hl">(absoluto</span> <span class="pdf-hl">analítico)</span>: “sou muito esforçado” e 2. de sufixos (absoluto sintético):
 
-difícil => dificílimo;
+difícil => dific**ílimo**;
 
 comum => comuníssimo;
 
 bom => ótimo;
 
-magro => macérrimo.
+magro => mac**érrimo**.
 
-Assim, quando as Bancas falam em variação do adjetivo em grau, querem dizer que o adjetivo está sofrendo algum processo de intensificação, ou seja, terá seu sentido intensificado, por um advérbio (tão bonito), por um sufixo (caríssimo) ou por um substantivo (enxaqueca monstro), por exemplo.
+Assim, quando as Bancas falam em **variação do adjetivo em grau**, querem dizer que o adjetivo está sofrendo algum processo de intensificação, ou seja, terá seu sentido intensificado, por um advérbio (tão bonito), por um sufixo (caríssimo) ou por um substantivo (enxaqueca monstro), por exemplo.
 
-Há outros “recursos de superlativação”, formas estilísticas que também conferem a ideia de uma qualidade em alto grau.
+Há outros “**<span class="pdf-hl">recursos</span> <span class="pdf-hl">de</span> <span class="pdf-hl">superlativação</span>**”, formas estilísticas que também conferem a ideia de uma qualidade em alto grau.
 
 Vejamos alguns deles:
 
-1. Repetição: Maria é linda, linda, linda.
+<span class="pdf-hl">1.</span> Repetição: Maria é <span class="pdf-hl">linda,</span> <span class="pdf-hl">linda,</span> <span class="pdf-hl">linda</span>.
 
-2. Prefixos intensificadores: Maria é ultraexigente.
+<span class="pdf-hl">2.</span> Prefixos intensificadores: Maria é <span class="pdf-hl">ultra</span>exigente.
 
-3. Aumentativo ou diminutivo intensificador Ele é rapidinho/rapidão/rapidaço.
+<span class="pdf-hl">3.</span> Aumentativo ou diminutivo intensificador Ele é rapid<span class="pdf-hl">inho</span>/rapid<span class="pdf-hl">ão</span>/rapid<span class="pdf-hl">aço</span>.
 
-4. Comparação breve: Isso é claro como o dia.
+<span class="pdf-hl">4.</span> Comparação breve: Isso é <span class="pdf-hl">claro</span> <span class="pdf-hl">como</span> <span class="pdf-hl">o</span> <span class="pdf-hl">dia</span>.
 
-João é feio como um cão.
+João é <span class="pdf-hl">feio</span> <span class="pdf-hl">como</span> <span class="pdf-hl">um</span> <span class="pdf-hl">cão</span>.
 
-5. Expressões fixas, cristalizadas pelo uso: O sociólogo é podre de rico.
+<span class="pdf-hl">5.</span> Expressões fixas, cristalizadas pelo uso: O sociólogo é <span class="pdf-hl">podre</span> <span class="pdf-hl">de</span> <span class="pdf-hl">rico</span>.
 
-Esse é um pedreiro de mão cheia.
+Esse é um pedreiro <span class="pdf-hl">de</span> <span class="pdf-hl">mão</span> <span class="pdf-hl">cheia</span>.
 
-6. Artigo definido indicativo de “notoriedade”: Ele não é um médico qualquer, ele é o médico.
+<span class="pdf-hl">6.</span> Artigo definido indicativo de “notoriedade”: Ele não é um médico qualquer, ele é <span class="pdf-hl">o</span> médico.
 
-Para esquematizar, vejamos um quadro resumo:
+Para **esquematizar**, vejamos um quadro resumo:
 
 (TRT 9ª Região / 2022)
 
@@ -4675,35 +4675,35 @@ Vejam caso clássico de adjetivo com função de adjunto adnominal, pois está l
 
 ### ADVÉRBIO
 
-O advérbio é classe invariável que se refere essencialmente ao verbo, indicando a circunstância em que uma ação foi praticada, como “tempo, lugar, modo...” .
+O advérbio é classe invariável que se refere essencialmente ao <span class="pdf-hl">verbo</span>, indicando a <span class="pdf-hl">circunstância</span> em que uma ação foi praticada, como “**<span class="pdf-hl">tempo,</span> <span class="pdf-hl">lugar,</span> <span class="pdf-hl">modo</span>**...” .
 
-Porém, o advérbio também pode modificar adjetivos (você é muito linda), outros advérbios (você dança extremamente mal) e até mesmo orações inteiras (Infelizmente, o Brasil não vai bem).
+Porém, o advérbio também pode modificar <span class="pdf-hl">adjetivos</span> (você é <span class="pdf-hl">muito</span> linda), outros <span class="pdf-hl">advérbios</span> (você dança <span class="pdf-hl">extremamente</span> mal) e até mesmo <span class="pdf-hl">orações</span> <span class="pdf-hl">inteiras</span> (**<span class="pdf-hl">Infelizmente</span>,** o Brasil não vai bem).
 
-Quando modifica adjetivos e advérbios, o advérbio tem função de intensificar/acentuar o sentido.
+Quando modifica <span class="pdf-hl">adjetivos</span> e <span class="pdf-hl">advérbios</span>, o advérbio tem função de **<span class="pdf-hl">intensificar/acentuar</span> <span class="pdf-hl">o</span> <span class="pdf-hl">sentido</span>**.
 
-Quando se refere a uma oração inteira, normalmente indica uma opinião sobre o conteúdo daquela oração.
+Quando se refere a uma <span class="pdf-hl">oração</span> <span class="pdf-hl">inteira</span>, normalmente indica uma <span class="pdf-hl">opinião</span> sobre o conteúdo daquela oração.
 
-Apesar de invariável, existe um advérbio que aceita variação, é o advérbio TODO:
+Apesar de invariável, existe um advérbio que aceita variação, é o advérbio **<span class="pdf-hl">TODO</span>**:
 
-Ex: Chegou todo sujo e a esposa o recebeu toda paciente.
+Ex: Chegou <span class="pdf-hl">todo</span> sujo e a esposa o recebeu <span class="pdf-hl">toda</span> paciente.
 
 Em suma, o advérbio é termo invariável que se refere a verbo, adjetivo e advérbio:
 
-Quando se refere a verbo, traz a “circunstância” da ação.;
+Quando se refere a verbo, traz a “<span class="pdf-hl">circunstância</span>” da ação.;
 
-Quando ligado a adjetivo e advérbio, funciona como intensificador.
+Quando ligado a adjetivo e advérbio, funciona como <span class="pdf-hl">intensificador</span>.
 
-Usados em interrogativas, onde, como, quando, por que são advérbios interrogativos, justamente porque expressam circunstâncias como lugar, modo, tempo e causa, respectivamente.
+Usados em interrogativas, **<span class="pdf-hl">onde,</span> <span class="pdf-hl">como,</span> <span class="pdf-hl">quando,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">que</span>** são advérbios interrogativos, justamente porque expressam circunstâncias como <span class="pdf-hl">lugar,</span> <span class="pdf-hl">modo,</span> <span class="pdf-hl">tempo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">causa</span>, respectivamente.
 
-Vejamos esse uso nas interrogativas diretas (com ?) e indiretas (sem ?).
+Vejamos esse uso nas interrogativas **<span class="pdf-hl">diretas</span> <span class="pdf-hl">(com</span> ?)** e **indiretas (sem ?).**
 
-Onde você mora? => Ignoro onde você mora.
+<span class="pdf-hl">Onde</span> você mora? => Ignoro onde você mora.
 
-Quando teremos prova? => Não sei quando teremos prova.
+<span class="pdf-hl">Quando</span> teremos prova? => Não sei quando teremos prova.
 
-Como organizaram tudo? => Perguntei-lhes como organizaram tudo.
+<span class="pdf-hl">Como</span> organizaram tudo? => Perguntei-lhes como organizaram tudo.
 
-Por que tantos desistem? => Não disseram por que tantos desistem.
+<span class="pdf-hl">Por</span> <span class="pdf-hl">que</span> tantos desistem? => Não disseram por que tantos desistem.
 
 Rigorosamente, “por que” é considerada uma locução adverbial interrogativa de causa.
 
@@ -4733,65 +4733,65 @@ Observe: “muito prazer”. Aqui “muito” se refere a substantivo, é pronom
 
 #### Circunstâncias adverbiais (valor semântico)
 
-Quando uma ação for praticada, ou melhor, quando um verbo for conjugado, podemos perguntar como, onde, quando, por que aquele verbo foi praticado.
+Quando uma ação for praticada, ou melhor, quando um verbo for conjugado, podemos perguntar <span class="pdf-hl">como,</span> **<span class="pdf-hl">onde,</span> <span class="pdf-hl">quando,</span> <span class="pdf-hl">por</span> <span class="pdf-hl">que</span>** aquele verbo foi praticado.
 
-As respostas serão circunstâncias adverbiais, que podem ser expressas por advérbios, expressões com mais de uma palavra (as locuções adverbiais) e até orações (chamadas por isso de “orações adverbiais”).
+As respostas serão <span class="pdf-hl">circunstâncias</span> <span class="pdf-hl">adverbiais</span>, que podem ser expressas por advérbios, expressões com mais de uma palavra (as locuções adverbiais) e até orações (chamadas por isso de “orações adverbiais”).
 
 Veja:
 
 Ex: Estudo sempre (“advérbio” de tempo).
 
-Estudo a todo momento. (“locução adverbial” de tempo).
+Estudo **a todo momento**. (“locução adverbial” de tempo).
 
-Estudo sempre que posso. (“oração adverbial” de tempo).
+Estudo **sempre que posso**. (“oração adverbial” de tempo).
 
 * Locuções são expressões que possuem mais de uma palavra e equivalem a uma determinada classe. Uma locução prepositiva é expressão com mais de uma palavra que funciona como se fosse uma preposição. Por exemplo, “a respeito de” é uma locução prepositiva e equivale à preposição “sobre”, com sentido de assunto; “a fim de” é locução prepositiva e equivale à preposição “para”, com sentido de finalidade. “Contanto que” é uma locução conjuntiva, equivale à conjunção “caso”. Na mesma lógica, as locuções adverbiais são expressões que possuem mais de uma palavra e funcionam como um advérbio, com valor circunstancial. Por exemplo, em “Estudo sempre”, “sempre” é um mero advérbio. Em “Estudo todo dia”, “todo dia” é uma locução adverbial, pois tem valor de um advérbio.
 
-Vejamos como essas circunstâncias adicionam “sentidos” ao ato representado pelo verbo:
+Vejamos como essas circunstâncias adicionam “<span class="pdf-hl">sentidos</span>” ao ato representado pelo verbo:
 
 Viram como as expressões dão uma circunstância de como a ação é praticada?
 
 Vejamos mais algumas, muito cobradas:
 
-Dúvida: talvez, porventura, possivelmente, provavelmente, quiçá, casualmente, mesmo, por certo.
+**<span class="pdf-hl">Dúvida</span>:** talvez, porventura, possivelmente, provavelmente, quiçá, casualmente, mesmo, por certo.
 
-Intensidade: muito, demais, pouco, tão, bastante, mais, menos, demasiado, quanto, quão, tanto, assaz, que (= quão), tudo, nada, todo, quase, extremamente, intensamente, grandemente, bem...
+**<span class="pdf-hl">Intensidade</span>:** muito, demais, pouco, tão, bastante, mais, menos, demasiado, quanto, quão, tanto, assaz, que (= quão), tudo, nada, todo, quase, extremamente, intensamente, grandemente, bem...
 
-Negação: não, nem, nunca, jamais, de modo algum, de forma nenhuma, tampouco, de jeito nenhum.
+**<span class="pdf-hl">Negação</span>:** não, nem, nunca, jamais, de modo algum, de forma nenhuma, tampouco, de jeito nenhum.
 
-Afirmação: sim, certamente, realmente, decerto, efetivamente, certo, decididamente, deveras, indubitavelmente, com certeza.
+**<span class="pdf-hl">Afirmação</span>:** sim, certamente, realmente, decerto, efetivamente, certo, decididamente, deveras, indubitavelmente, com certeza.
 
-Lugar: aqui, antes, dentro, ali, adiante, fora, acolá, atrás, além, lá, detrás, aquém, cá, acima, onde, perto, aí, abaixo, aonde, longe, debaixo, algures (em algum lugar), defronte, nenhures (em nenhum lugar), adentro, afora, alhures (em outro lugar), embaixo, externamente, a distância, à distância de, de longe, de perto, em cima, à direita, à esquerda, ao lado, em volta.
+**<span class="pdf-hl">Lugar</span>:** aqui, antes, dentro, ali, adiante, fora, acolá, atrás, além, lá, detrás, aquém, cá, acima, onde, perto, aí, abaixo, aonde, longe, debaixo, algures (em algum lugar), defronte, nenhures (em nenhum lugar), adentro, afora, alhures (em outro lugar), embaixo, externamente, a distância, à distância de, de longe, de perto, em cima, à direita, à esquerda, ao lado, em volta.
 
-Tempo: hoje, logo, primeiro, ontem, tarde, outrora, amanhã, cedo, dantes, depois, ainda, antigamente, antes, doravante, nunca, então, ora, jamais, agora, sempre, já, enfim, afinal, amiúde (frequentemente), breve, constantemente, entrementes, imediatamente, primeiramente, provisoriamente, sucessivamente, às vezes, à tarde, à noite, de manhã, de repente, de vez em quando, de quando em quando, a qualquer momento, de tempos em tempos, em breve, hoje em dia.
+**<span class="pdf-hl">Tempo</span>:** hoje, logo, primeiro, ontem, tarde, outrora, amanhã, cedo, dantes, depois, ainda, antigamente, antes, doravante, nunca, então, ora, jamais, agora, sempre, já, enfim, afinal, amiúde (frequentemente), breve, constantemente, entrementes, imediatamente, primeiramente, provisoriamente, sucessivamente, às vezes, à tarde, à noite, de manhã, de repente, de vez em quando, de quando em quando, a qualquer momento, de tempos em tempos, em breve, hoje em dia.
 
-Modo: bem, mal, assim, adrede (de propósito), melhor, pior, depressa, acinte (de propósito), debalde (em vão), devagar, calmamente, tristemente, propositadamente, pacientemente, amorosamente, docemente, escandalosamente, bondosamente, generosamente.
+**<span class="pdf-hl">Modo</span>:** bem, mal, assim, adrede (de propósito), melhor, pior, depressa, acinte (de propósito), debalde (em vão), devagar, calmamente, tristemente, propositadamente, pacientemente, amorosamente, docemente, escandalosamente, bondosamente, generosamente.
 
 às pressas, às claras, às cegas, à toa, à vontade, às escondidas, aos poucos, desse jeito, desse modo, dessa maneira, em geral, frente a frente, lado a lado, a pé, de cor, em vão...
 
-Essa lista é apenas ilustrativa, mas não há como decorar o valor de cada advérbio, pois só o contexto dirá seu valor semântico.
+Essa lista é apenas **<span class="pdf-hl">ilustrativa</span>**, mas não há como decorar o valor de cada advérbio, pois só o contexto dirá seu valor semântico.
 
-Na sentença “nunca mais quero ser eliminado”, o advérbio “mais” tem sentido de tempo. Já na sentença “cheguei mais rápido”, o advérbio traz ideia de intensidade/comparação.
+Na sentença “nunca <span class="pdf-hl">mais</span> quero ser eliminado”, o advérbio “<span class="pdf-hl">mais</span>” tem sentido de <span class="pdf-hl">tempo</span>. Já na sentença “cheguei <span class="pdf-hl">mais</span> rápido”, o advérbio traz ideia de <span class="pdf-hl">intensidade/comparação</span>.
 
 Não decore, busque o sentido global, no contexto!!!
 
-99% dos advérbios terminados em "-mente" são de modo, mas nem todos.
+99% dos advérbios terminados em "**-<span class="pdf-hl">mente</span>"** são de <span class="pdf-hl">modo</span>, mas nem todos.
 
-“Atualmente”, por exemplo, é advérbio de “tempo”; “certamente” é de afirmação; “possivelmente” é de dúvida...
+“<span class="pdf-hl">Atualmente</span>”, por exemplo, é advérbio de “tempo”; “<span class="pdf-hl">certamente</span>” é de afirmação; “<span class="pdf-hl">possivelmente</span>” é de dúvida...
 
 Analise sempre o contexto.
 
-O advérbio também tem função coesiva, isto é, pode ligar partes do texto, fazendo referência a trechos do texto e ao tempo/espaço.
+O advérbio também tem <span class="pdf-hl">função</span> <span class="pdf-hl">coesiva</span>, isto é, pode ligar partes do texto, fazendo referência a trechos do texto e ao tempo/espaço.
 
-Ex: Embora não queira, ainda assim devo estudar.
+Ex: Embora não queira, ainda <span class="pdf-hl">assim</span> devo estudar.
 
-Fui à Europa e lá percebi que somos felizes aqui.
+Fui à Europa e <span class="pdf-hl">lá</span> percebi que somos felizes aqui.
 
-A terminação “-mente” é típica dos advérbios de modo, contudo pode ser omitida na primeira palavra quando temos dois advérbios modificando o mesmo verbo:
+A terminação “-<span class="pdf-hl">mente</span>” é típica dos advérbios de modo, contudo pode ser omitida na primeira palavra quando temos dois advérbios modificando o mesmo verbo:
 
-Ex: Ele fala rapidamente. Ele fala claramente => Ele fala rápida e claramente.
+Ex: Ele fala <span class="pdf-hl">rapidamente</span>. Ele fala **<span class="pdf-hl">claramente</span> =>** Ele fala <span class="pdf-hl">rápida</span> e <span class="pdf-hl">claramente</span>.
 
-Atenção! O “rápida” continua sendo advérbio. Não é adjetivo, pois não dá qualidade, mas sim modifica um verbo, dando a ele circunstância (de modo rápido).
+**Atenção!** O “rápida” continua sendo advérbio. Não é adjetivo, pois não dá qualidade, mas sim modifica um verbo, dando a ele circunstância (de modo rápido).
 
 #### Advérbio com “aparência” de adjetivo
 
@@ -4803,9 +4803,9 @@ Ele fala grosso.
 
 Para você ter certeza de que se trata de um advérbio, tente mudar o gênero ou número do substantivo para ver se atrai alguma concordância...
 
-Ex: As cervejas que descem redondo...
+Ex: As cervejas que desc**em <span class="pdf-hl">redondo</span>**...
 
-Elas falam grosso
+Elas fala**m <span class="pdf-hl">grosso</span>**
 
 Confirmado, a palavra em negrito é um advérbio e, portanto, permanece invariável.
 
@@ -4817,101 +4817,101 @@ ordem imposta ou dominante” (ℓ.3). Comentários: A banca quer que o candidat
 
 #### PALAVRAS E EXPRESSÕES DENOTATIVAS
 
-São palavras/expressões que parecem advérbios, muitas vezes até são classificadas como tal, mas não o são exatamente, porque não se referem a verbo, advérbio ou adjetivo.
+São palavras/expressões que <span class="pdf-hl">parecem</span> advérbios, muitas vezes até são classificadas como tal, mas não o são exatamente, porque **<span class="pdf-hl-red">não</span> <span class="pdf-hl-red">se</span> <span class="pdf-hl-red">referem</span> <span class="pdf-hl-red">a</span> <span class="pdf-hl-red">verbo,</span> <span class="pdf-hl-red">advérbio</span> <span class="pdf-hl-red">ou</span> <span class="pdf-hl-red">adjetivo</span>**.
 
-Adianto que é uma polêmica gramatical: as listas variam entre as gramáticas, alguns listam certas palavras denotativas como advérbios.... Porém, há algumas informações claras que precisamos saber e que caem em prova.
+Adianto que é uma **polêmica gramatical**: as listas variam entre as gramáticas, alguns listam certas palavras denotativas como advérbios.... Porém, há algumas <span class="pdf-hl">informações</span> <span class="pdf-hl">claras</span> que precisamos saber e que caem em prova.
 
 O sentido é a parte mais importante!
 
 Vamos aos exemplos:
 
-Designação: eis
+**<span class="pdf-hl">Designação:</span>** eis
 
-Ex: Eis o filho do homem.
+Ex: <span class="pdf-hl">Eis</span> o filho do homem.
 
-Explicação/Retificação: isto é, por exemplo, ou seja, a saber, qual seja, aliás, digo, ou antes, quer dizer etc. Essas expressões devem ser isoladas por vírgulas.
+**<span class="pdf-hl">Explicação/Retificação:</span>** isto é, por exemplo, ou seja, a saber, qual seja, aliás, digo, ou antes, quer dizer etc. Essas expressões devem ser isoladas por vírgulas.
 
-Ex: Comprei uma ferramenta, isto é, um martelo.
+Ex: Comprei uma ferramenta, <span class="pdf-hl">isto</span> <span class="pdf-hl">é</span>, um martelo.
 
-Vire à direita, ou melhor, à esquerda, aliás, melhor ir reto mesmo.
+Vire à direita, <span class="pdf-hl">ou</span> <span class="pdf-hl">melhor</span>, à esquerda, <span class="pdf-hl">aliás</span>, melhor ir reto mesmo.
 
-Os defeitos são dois; aliás, três.
+Os defeitos são dois; <span class="pdf-hl">aliás</span>, três.
 
-Expletiva ou de realce: é que (ser+que), cá, lá, não, mas, é porque etc. (CAI DEMAIS!)
+**<span class="pdf-hl">Expletiva</span> <span class="pdf-hl">ou</span> <span class="pdf-hl">de</span> <span class="pdf-hl">realce:</span>** é que (ser+que), cá, lá, não, mas, é porque etc. <span class="pdf-hl-red">(CAI</span> <span class="pdf-hl-red">DEMAIS!)</span>
 
-A característica principal das palavras denotativas expletivas é: podem ser retiradas, sem prejuízo sintático ou semântico. Sua função é apenas dar ênfase.
+A característica principal das palavras denotativas expletivas é: <span class="pdf-hl">podem</span> <span class="pdf-hl">ser</span> <span class="pdf-hl">retiradas</span>, sem prejuízo sintático ou semântico. Sua função é apenas dar ênfase.
 
-Ex: São os pais que bancam sua faculdade, mas têm lá seus arrependimentos.
+**Ex: <span class="pdf-hl">São</span>** os pais <span class="pdf-hl">que</span> bancam sua faculdade, mas têm <span class="pdf-hl">lá</span> seus arrependimentos.
 
-Eu é que faço as regras.
+Eu <span class="pdf-hl">é</span> <span class="pdf-hl">que</span> faço as regras.
 
-Sabe o que que é? É que eu tenho vergonha...
+Sabe o que <span class="pdf-hl">que</span> é? **<span class="pdf-hl">É</span> <span class="pdf-hl">que</span>** eu tenho vergonha...
 
-Quase que eu caio da laje.
+Quase <span class="pdf-hl">que</span> eu caio da laje.
 
-Naturalmente que eu neguei a proposta indecente.
+Naturalmente <span class="pdf-hl">que</span> eu neguei a proposta indecente.
 
-Quanto não vale um diamante desses?
+Quanto <span class="pdf-hl">não</span> vale um diamante desses?
 
-Vão-se os anéis, ficam os dedos.
+Vão-<span class="pdf-hl">se</span> os anéis, ficam os dedos.
 
-O homem chega a rir-se da desgraça alheia.
+O homem chega a rir-<span class="pdf-hl">se</span> da desgraça alheia.
 
-Ele riu-se e tremeu-se por dentro.
+Ele riu-<span class="pdf-hl">se</span> e tremeu-<span class="pdf-hl">se</span> por dentro.
 
-Não me venha com historinhas!
+Não <span class="pdf-hl">me</span> venha com historinhas!
 
 Reforço que a retirada dessas expressões não altera o sentido nem causa erro gramatical, apenas há uma perda de realce/ênfase.
 
-Situação: então, mas, se, agora, afinal etc.
+**<span class="pdf-hl">Situação:</span>** então, mas, se, agora, afinal etc.
 
 São verdadeiros marcadores discursivos, expressões que introduzem, situam um comentário, muito comuns na linguagem falada.
 
-Ex: Afinal, quem é você?
+**Ex: <span class="pdf-hl">Afinal</span>**, quem é você?
 
-Então, você vai ao cinema ou não?
+<span class="pdf-hl">Então</span>, você vai ao cinema ou não?
 
-Mas quem é essa pessoa que insiste em me ligar?
+<span class="pdf-hl">Mas</span> quem é essa pessoa que insiste em me ligar?
 
 Observem que “afinal e então” não têm sentido de tempo, tampouco o “mas” tem sentido de oposição; tais expressões apenas introduzem/situam uma fala.
 
-Exclusão: somente, só, salvo, exceto, senão, sequer, apenas etc.
+**<span class="pdf-hl">Exclusão:</span>** somente, só, salvo, exceto, senão, sequer, apenas etc.
 
-Ex: Só frutos do mar estão à venda, exceto lagosta, que ninguém compra.
+Ex: Só frutos do mar estão à venda, <span class="pdf-hl">exceto</span> lagosta, que ninguém compra.
 
-Todos morreram, salvo um.
+Todos morreram, <span class="pdf-hl">salvo</span> um.
 
-Inclusão: até, ainda, mesmo, também, inclusive etc.
+**<span class="pdf-hl">Inclusão:</span>** até, ainda, mesmo, também, inclusive etc.
 
-Ex: Qualquer pessoa, até/mesmo/ainda o mais ignorante, sabe isso!
+Ex: Qualquer pessoa, **<span class="pdf-hl">até/mesmo/ainda</span>** o mais ignorante, sabe isso!
 
-João é bombeiro, lutador também...
+João é bombeiro, lutador <span class="pdf-hl">também</span>...
 
-A posição da palavra pode determinar sua classe e seu sentido, de acordo com a “parte” da frase que está sendo modificada pela palavra. Compare:
+A <span class="pdf-hl">posição</span> da palavra pode determinar sua <span class="pdf-hl">classe</span> e seu <span class="pdf-hl">sentido</span>, de acordo com a “parte” da frase que está sendo modificada pela palavra. Compare:
 
-Só João fuma charutos. (palavra denotativa de exclusão) João só fuma charutos. (advérbio de exclusão) João fuma só charutos. (palavra denotativa de exclusão) João fuma charutos só. (adjetivo)
+Só João fuma charutos. (palavra denotativa de exclusão) João só fuma charutos. (**advérbio de exclusão)** João fuma só charutos. (palavra denotativa de exclusão) João fuma charutos só. (adjetivo)
 
-No primeiro caso, “só” restringe “João”, excluindo outras pessoas: apenas João faz isso, mais ninguém. Trata-se de palavra denotativa de exclusão.
+No primeiro caso, “só” restringe “João”, excluindo outras pessoas: apenas João faz isso, mais ninguém. Trata-se de <span class="pdf-hl">palavra</span> <span class="pdf-hl">denotativa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">exclusão</span>.
 
-No segundo, “só” restringe o verbo “fumar”, então João só pratica essa ação, apenas fuma, não faz outra coisa. Trata-se de advérbio de exclusão.
+No segundo, “só” restringe o verbo “fumar”, então João só pratica essa ação, apenas fuma, não faz outra coisa. Trata-se de **<span class="pdf-hl">advérbio</span> <span class="pdf-hl">de</span> <span class="pdf-hl">exclusão</span>.**
 
-No terceiro, “só” restringe “charutos”, então João apenas fuma “charutos”, não fuma outra coisa, não fuma cigarro, nem baseado, excluem-se outros “fumos”. Trata-se de palavra denotativa de exclusão.
+No terceiro, “só” restringe “charutos”, então João apenas fuma “charutos”, não fuma outra coisa, não fuma cigarro, nem baseado, excluem-se outros “fumos”. Trata-se de <span class="pdf-hl">palavra</span> <span class="pdf-hl">denotativa</span> <span class="pdf-hl">de</span> <span class="pdf-hl">exclusão</span>.
 
-No quarto, “só” indica que João fuma “sozinho”. Trata-se de adjetivo.
+No quarto, “só” indica que João fuma “sozinho”. Trata-se de <span class="pdf-hl">adjetivo</span>.
 
 Essa é a lógica que deve ser aplicada às questões, especialmente quando a Banca pede “deslocamento” de palavras.
 
 Veja mais exemplos, para “sedimentar”:
 
-Ex: Até o padre riu de mim. (pessoas riram, inclusive o Padre riu)
+Ex: <span class="pdf-hl"><span class="pdf-hl">Até</span></span> o padre riu de mim. (pessoas riram, inclusive o Padre riu)
 
-O padre até riu de mim. (inclusive riu)
+O padre <span class="pdf-hl">até</span> riu de mim. (inclusive riu)
 
-O padre riu até de mim. (riu inclusive de mim)
+O padre riu <span class="pdf-hl">até</span> de mim. (riu inclusive de mim)
 
-Isso não pode ser verdade. (certeza de que não é verdade) Isso pode não ser verdade. (dúvida, pode ser verdade ou não)
+Isso <span class="pdf-hl">não</span> pode ser verdade. (certeza de que não é verdade) Isso pode não ser verdade. (dúvida, pode ser verdade ou não)
 
-Como disse antes, há muita semelhança entre palavras denotativas e advérbios e mesmo grandes gramáticas e bancas misturam um pouco essas classificações. Não cabe ao candidato tentar resolver essa polêmica, mas sim estudar O SENTIDO das expressões. Certo?
+Como disse antes, há muita **<span class="pdf-hl">semelhança</span> <span class="pdf-hl">entre</span> <span class="pdf-hl">palavras</span> <span class="pdf-hl">denotativas</span> <span class="pdf-hl">e</span> <span class="pdf-hl">advérbios</span>** e mesmo grandes gramáticas e bancas misturam um pouco essas classificações. Não cabe ao candidato tentar resolver essa polêmica, mas sim estudar O SENTIDO das expressões. Certo?
 
 (PREF. SÃO JOSÉ DO RIO PRETO-SP / 2021) Expressão expletiva ou de realce: é uma expressão que não exerce função sintática. (Adaptado de: BECHARA, Evanildo. Moderna gramática portuguesa, 2009)
 
@@ -4923,15 +4923,15 @@ Constitui uma expressão expletiva a expressão sublinhada em: (A) Conheço-o de
 
 ### ARTIGO
 
-O artigo é classe variável em gênero e número que acompanha substantivos, indicando se o substantivo é masculino ou feminino, singular ou plural, definido ou indefinido.
+O artigo é classe variável em gênero e número que <span class="pdf-hl">acompanha</span> substantivos, indicando se o substantivo é masculino ou feminino, singular ou plural, definido ou indefinido.
 
-Por sempre estar modificando um substantivo, sempre exerce a função de adjunto adnominal. Pode ocorrer aglutinado com preposições (em e de): “no”, “na”, “dos”, “das”.
+Por sempre estar modificando um substantivo, sempre exerce a função de <span class="pdf-hl">adjunto</span> <span class="pdf-hl">adnominal</span>. Pode ocorrer aglutinado com preposições (em e de): “no”, “na”, “dos”, “das”.
 
-ARTIGOS DEFINIDOS ARTIGOS INDEFINIDOS
+**ARTIGOS DEFINIDOS ARTIGOS INDEFINIDOS**
 
-O, A, OS , AS UM, UMA, UNS, UMAS
+**O, A, OS , AS UM, UMA, UNS, UMAS**
 
-O artigo definido se refere a um substantivo de forma precisa, familiar: “o carro”, “a casa”, nesse caso, indicando que aquele “carro” ou aquela “casa” são conhecidos ou já foram mencionadas no texto.
+O <span class="pdf-hl">artigo</span> <span class="pdf-hl">definido</span> se refere a um substantivo de forma precisa, familiar: “<span class="pdf-hl">o</span> carro”, “<span class="pdf-hl">a</span> casa”, nesse caso, indicando que aquele “carro” ou aquela “casa” são <span class="pdf-hl">conhecidos</span> ou já foram <span class="pdf-hl">mencionadas</span> no texto.
 
 Ex: Na porta havia um policial parado. Assim que me viu, o policial sacou sua arma.
 
@@ -4939,65 +4939,65 @@ Observe que na segunda referência ao policial, ele já é conhecido, já foi me
 
 Por essa razão, a ausência do artigo deixa o enunciado indefinido, mais genérico:
 
-Ex: Não dou ouvidos ao político (com artigo definido: político específico, definido)
+Ex: Não dou ouvidos ao político (com artigo definido: **político específico, definido**)
 
-Não dou ouvidos a político (sem artigo definido: qualquer político, em geral)
+Não dou ouvidos a político (sem artigo definido: **qualquer político, em geral**)
 
-O artigo definido diante de um substantivo indica que este é familiar, conhecido ou que já foi mencionado. Por essa razão, quando tratamos de um nome em sentido geral, sem especificar, não deve haver artigo e, consequentemente, não haverá crase (artigo “a”+ preposição “a”).
+O <span class="pdf-hl">artigo</span> <span class="pdf-hl">definido</span> diante de um substantivo indica que este é <span class="pdf-hl">familiar,</span> <span class="pdf-hl">conhecido</span> ou que <span class="pdf-hl">já</span> <span class="pdf-hl">foi</span> <span class="pdf-hl">mencionado</span>. Por essa razão, quando tratamos de um nome em sentido geral, sem especificar, não deve haver artigo e, consequentemente, <span class="pdf-hl-red">não</span> haverá crase (artigo “a”+ preposição “a”).
 
 Por outro lado, se um termo já trouxer determinantes que o especifiquem, não poderemos considerá-lo genérico, então deve-se usar artigo definido.
 
-Esse fato explica várias regras de crase, como diante da palavra casa e de alguns nomes de lugares (topônimos) que não trazem artigo (Portugal, Roma, Atenas, Curitiba, Minas Gerais, Copacabana).
+Esse fato explica várias regras de <span class="pdf-hl">crase</span>, como diante da palavra casa e de alguns nomes de lugares (topônimos) que não trazem artigo (Portugal, Roma, Atenas, Curitiba, Minas Gerais, Copacabana).
 
 Observe:
 
 Ex: Estou em casa (sem artigo).
 
-Estou na casa de mamãe (a casa é determinada, então deve ter artigo definido).
+Estou <span class="pdf-hl">na</span> casa de mamãe (a casa é determinada, então **deve ter artigo definido**).
 
 Pelo mesmo raciocínio, temos:
 
 Ex: Vou a Paris (sem artigo).
 
-Vou à Paris dos meus sonhos (“Paris” está determinada => artigo definido)
+Vou <span class="pdf-hl">à</span> Paris dos meus sonhos (“Paris” está determinada => artigo definido)
 
 Após o pronome indefinido “todo”, o artigo definido indica “completude”, “inteireza”:
 
-Ex: Toda casa precisa de reforma. (todas as casas, qualquer casa, casas em geral) Toda a casa precisa de reforma. (a casa inteira)
+Ex: Toda casa precisa de reforma. (todas as casas, qualquer casa, casas em geral) Toda <span class="pdf-hl">a</span> casa precisa de reforma. (a casa inteira)
 
-Por sua vez, o artigo indefinido se refere ao substantivo de forma vaga, inespecífica:
+Por sua vez, o <span class="pdf-hl">artigo</span> <span class="pdf-hl">indefinido</span> se refere ao substantivo de <span class="pdf-hl">forma</span> <span class="pdf-hl">vaga,</span> <span class="pdf-hl">inespecífica</span>:
 
-“um carro qualquer”
+“<span class="pdf-hl">um</span> carro qualquer”
 
-“uma casa entre aquelas”
+“<span class="pdf-hl">uma</span> casa entre aquelas”
 
-Pode também expressa intensificação:
+Pode também expressa <span class="pdf-hl">intensificação</span>:
 
-“ela tem uma força!”
+“ela tem <span class="pdf-hl">uma</span> força!”
 
-Ou ainda aproximação:
+Ou ainda <span class="pdf-hl">aproximação</span>:
 
-“ela deve ter uns 57 anos”.
+“ela deve ter <span class="pdf-hl">uns</span> 57 anos”.
 
-Assim como os definidos, também pode ocorrer aglutinado com preposições (em e de): “duns”, “dumas”, “nuns”, “numas”.
+Assim como os definidos, também pode ocorrer aglutinado com preposições (em e de): “<span class="pdf-hl">duns”,</span> <span class="pdf-hl">“dumas”,</span> <span class="pdf-hl">“nuns”,</span> <span class="pdf-hl">“numas”</span>.
 
-Por outro lado, o artigo, ao lado de substantivo comum no singular, também pode ser usado para universalizar uma espécie, no sentido de “todo”:
+Por outro lado, o artigo, ao lado de substantivo comum no singular, também pode ser usado para **<span class="pdf-hl">universalizar</span>** uma espécie, no sentido de “todo”:
 
-“o (todo) homem é criativo”
+“<span class="pdf-hl">o</span> (todo) homem é criativo”
 
-“o (todo) brasileiro é passivo”
+“<span class="pdf-hl">o</span> (todo) brasileiro é passivo”
 
-“a (toda) mulher sofre com o machismo”
+“<span class="pdf-hl">a</span> (toda) mulher sofre com o machismo”
 
-“uma (toda) mulher deve ser respeitada”
+“<span class="pdf-hl">uma</span> (toda) mulher deve ser respeitada”
 
-“uma empresa deve ser lucrativa” (toda/qualquer empresa).
+“<span class="pdf-hl">uma</span> empresa deve ser lucrativa” (toda/**qualquer empresa**).
 
-O artigo definido, na linguagem mais moderna, também é um recurso de adjetivação, por meio de um realce na entoação de um termo que não é tônico:
+O artigo definido, na linguagem mais moderna, também é um **recurso de adjetivação**, por meio de um realce na entoação de um termo que não é tônico:
 
-Ex: Esse não é um médico, esse é o médico.
+Ex: Esse não é <span class="pdf-hl">um</span> médico, esse é <span class="pdf-hl">o</span> médico.
 
-O sentido é que não se trata de um médico qualquer, mas sim um grande médico, o melhor. Este é o chamado “artigo de notoriedade”.
+O sentido é que não se trata de um médico qualquer, mas sim um grande médico, o melhor. Este é o chamado “**<span class="pdf-hl">artigo</span> <span class="pdf-hl">de</span> <span class="pdf-hl">notoriedade</span>**”.
 
 (TJ-PB / 2022)
 
@@ -5059,9 +5059,9 @@ como Bahia, Recife, Brasília. Fique esperto! Questão correta.
 
 O numeral é mais um termo variável que se refere ao substantivo, indicando quantidade, ordem, sequência e posição.
 
-Como sabemos, ter “papel adjetivo é referir-se a substantivo”. Então, podemos ter numerais substantivos e adjetivos.
+Como sabemos, ter “papel adjetivo é referir-se a substantivo”. Então, podemos ter numerais <span class="pdf-hl">substantivos</span> e adjetivos.
 
-Ex: Duas meninas chegaram [numeral adjetivo, pois acompanha um substantivo], eu conheço as duas [numeral substantivo, pois substitui o substantivo "meninas"].
+Ex: **Duas** meninas chegaram [numeral adjetivo, pois acompanha um substantivo], eu conheço as <span class="pdf-hl">duas</span> [<span class="pdf-hl">numeral</span> <span class="pdf-hl">substantivo</span>, pois substitui o substantivo "meninas"].
 
 Os numerais são classificados em:
 
@@ -5075,19 +5075,19 @@ Multiplicativos: o dobro, o triplo, cabine dupla, duplo carpado...
 
 “Último, penúltimo, antepenúltimo, derradeiro, posterior, anterior” são considerados meros adjetivos, não numerais.
 
-Os numerais também podem sofrer derivação imprópria e funcionar como adjetivos em casos como:
+Os numerais também podem sofrer <span class="pdf-hl">derivação</span> <span class="pdf-hl">imprópria</span> e funcionar como adjetivos em casos como:
 
-“Este é um artigo de primeira/primeiríssima qualidade.”
+“Este é um artigo de **<span class="pdf-hl">primeira/primeiríssima</span>** qualidade.”
 
-“Teu clube é de segunda categoria.”
+“Teu clube é de <span class="pdf-hl">segunda</span> categoria.”
 
-Substantivos que expressam quantidade exata de seres/objetos são chamados de “numerais coletivos” ou “substantivos coletivos numéricos”:
+Substantivos que expressam quantidade exata de seres/objetos são chamados de **<span class="pdf-hl">“numerais</span> <span class="pdf-hl">coletivos”</span>** ou “**<span class="pdf-hl">substantivos</span> <span class="pdf-hl">coletivos</span> <span class="pdf-hl">numéricos</span>**”:
 
 a) par, dezena, década, dúzia, vintena, centena, centúria, grosa, milheiro, milhar...
 
 b) século, biênio, triênio, quadriênio, lustro ou quinquênio, década ou decênio, milênio, centenário (anos); tríduo e novena (dias); bimestre, trimestre, semestre (meses).
 
-Então, palavras como “milhão, bilhão, trilhão” podem ser classificadas como substantivos ou numerais.
+Então, palavras como “**<span class="pdf-hl">milhão,</span> <span class="pdf-hl">bilhão,</span> <span class="pdf-hl">trilhão</span>**” podem ser classificadas como <span class="pdf-hl">substantivos</span> ou <span class="pdf-hl">numerais</span>.
 
 Se indicar posição numa ordem, uma letra pode ser usada como um numeral ordinal:
 
@@ -5095,9 +5095,9 @@ Na opção a o erro de concordância é visível
 
 "a" => primeira letra, numeral ordinal
 
-Flexionam-se em gênero os numerais cardinais um, dois e as centenas a partir de duzentos (um, uma, dois, duas, duzentos, duzentas, trezentos, trezentas...).
+Flexionam-se em <span class="pdf-hl">gênero</span> os numerais cardinais <span class="pdf-hl">um</span>, <span class="pdf-hl">dois</span> e as **<span class="pdf-hl">centenas</span>** a partir de duzentos (um, um<span class="pdf-hl">a</span>, dois, du<span class="pdf-hl">as</span>, duzent<span class="pdf-hl">os</span>, duzent<span class="pdf-hl">as</span>, trezent<span class="pdf-hl">os</span>, trezent<span class="pdf-hl">as</span>...).
 
-Por fim, acrescento que “ambos” e “zero” são considerados numerais.
+Por fim, acrescento que “<span class="pdf-hl">ambos</span>” e “<span class="pdf-hl">zero</span>” são considerados <span class="pdf-hl">numerais</span>.
 
 (CÂMARA TABOÃO DA SERRA-SP / 2022)
 
@@ -5131,27 +5131,27 @@ Observem que na expressão "num almoço" ocorre, na verdade, a contração da pr
 
 ### INTERJEIÇÃO
 
-Interjeição é classe gramatical invariável que expressa emoções e estados de espírito. Servem também para fazer convencimento e normalmente sintetizam uma frase exclamatória (Puxa!) ou apelativa (Cuidado!):
+Interjeição é classe gramatical invariável que expressa <span class="pdf-hl">emoções</span> e **<span class="pdf-hl">estados</span> <span class="pdf-hl">de</span> <span class="pdf-hl">espírito</span>.** Servem também para fazer convencimento e normalmente sintetizam uma frase exclamatória (<span class="pdf-hl">Puxa!</span>) ou apelativa (<span class="pdf-hl">Cuidado!</span>):
 
 Olá! Oba! Nossa! Cruzes! Ai! Ui! Ah! Putz! Oxalá! Tomara! Pudera! Tchau!
 
-Não reproduzo aqui as tradicionais listas de interjeições e seus sentidos, porque não vale a pena decorar. Dependendo do contexto, o valor semântico da interjeição pode variar:
+Não reproduzo aqui as tradicionais listas de interjeições e seus sentidos, porque não vale a pena decorar. Dependendo do contexto, o <span class="pdf-hl">valor</span> <span class="pdf-hl">semântico</span> da interjeição <span class="pdf-hl">pode</span> <span class="pdf-hl">variar</span>:
 
-Ex: Psiu, venha aqui! (convite)
+**Ex: <span class="pdf-hl">Psiu</span>**, venha aqui! (convite)
 
-Psiu, faça silêncio! (ordem)
+<span class="pdf-hl">Psiu</span>, faça silêncio! (ordem)
 
-Puxa! Não passei. (lamentação)
+<span class="pdf-hl">Puxa</span>! Não passei. (lamentação)
 
-Puxa! Passou com 3 meses de estudo. (admiração)
+<span class="pdf-hl">Puxa</span>! Passou com 3 meses de estudo. (admiração)
 
-Ufa! (alívio/cansaço)
+<span class="pdf-hl">Ufa</span>! (alívio/cansaço)
 
 A lista é infinita, então é preciso verificar no contexto qual emoção é transmitida pela interjeição.
 
-As locuções interjetivas são grupos de palavras que equivalem a uma interjeição, como: Meu Deus! Ora bolas! Valha-me Deus!
+As **<span class="pdf-hl">locuções</span> <span class="pdf-hl">interjetivas</span>** são grupos de palavras que equivalem a uma interjeição, como: Meu Deus! Ora bolas! Valha-me Deus!
 
-Qualquer expressão exclamativa que expresse uma emoção, numa frase independente, com inflexão de apelo, pode funcionar como interjeição. Lembre-se dos palavrões, que são interjeições por excelência e variam de sentido em cada contexto.
+Qualquer expressão exclamativa que expresse uma emoção, numa frase independente, com inflexão de apelo, pode funcionar como <span class="pdf-hl">interjeição</span>. Lembre-se dos palavrões, que são interjeições por excelência e variam de sentido em cada contexto.
 
 (CRMV-MA / 2022)
 
@@ -5171,7 +5171,7 @@ Como vimos ao longo dessa aula, certas palavras podem apresentar mais de uma cla
 
 Classes como pronomes e preposições serão estudadas nas próximas aulas, mas é importante que já se familiarizem com elas.
 
-Nos exemplos com *, gramáticos como Bechara e Celso Pedro Luft consideram O, A, Os, As como artigo definido diante de palavra subentendida, em elipse.
+Nos exemplos com *, gramáticos como Bechara e Celso Pedro Luft consideram <span class="pdf-hl">O,</span> <span class="pdf-hl">A,</span> <span class="pdf-hl">Os,</span> <span class="pdf-hl">As</span> como artigo definido diante de palavra subentendida, em elipse.
 
 Vejam um questão com esse entendimento.
 
@@ -5179,37 +5179,37 @@ Vejam um questão com esse entendimento.
 
 No trecho “em uma época anterior à dos dinossauros”, o emprego do sinal indicativo de crase decorre da regência do adjetivo “anterior” (ℓ.3) e presença do artigo feminino antes do termo elíptico “época”.
 
-O, A, Os, As
+<span class="pdf-hl">O,</span> <span class="pdf-hl">A,</span> <span class="pdf-hl">Os,</span> <span class="pdf-hl">As</span>
 
 #### Substantivo
 
-O a é uma vogal. O o é uma letra redonda.
+O <span class="pdf-hl">a</span> é uma vogal. O <span class="pdf-hl">o</span> é uma letra redonda.
 
 Artigo definido
 
-A menina comeu as balas. O menino comeu os bolos.
+A menina comeu <span class="pdf-hl">as</span> balas. O menino comeu <span class="pdf-hl">os</span> bolos.
 
 Pronome oblíquo átono
 
-João não ama Maria. Ele a odeia! João não ama Mário. Ele o odeia!
+João não ama Maria. Ele <span class="pdf-hl">a</span> odeia! João não ama Mário. Ele <span class="pdf-hl">o</span> odeia!
 
 Pronome demonstrativo
 
-*Entre as camisas, comprei a que estava mais barata.
+*Entre as camisas, comprei <span class="pdf-hl">a</span> que estava mais barata.
 
-*Entre as camisas, comprei a de menor preço.
+*Entre as camisas, comprei <span class="pdf-hl">a</span> de menor preço.
 
-*Entre os ternos, comprei o que estava mais barato.
+*Entre os ternos, comprei <span class="pdf-hl">o</span> que estava mais barato.
 
-*Entre os ternos, comprei o de menor preço.
+*Entre os ternos, comprei <span class="pdf-hl">o</span> de menor preço.
 
-Fui reprovado algumas vezes, o que me fez valorizar a aprovação. João finge que é generoso, mas não o é!
+Fui reprovado algumas vezes, <span class="pdf-hl">o</span> que me fez valorizar a aprovação. João finge que é generoso, mas não <span class="pdf-hl">o</span> é!
 
-Preposição Ele se referiu a João.
+Preposição Ele se referiu <span class="pdf-hl">a</span> João.
 
-Você está disposto a sacrifícios?
+Você está disposto <span class="pdf-hl">a</span> sacrifícios?
 
-Faz compras a prazo.
+Faz compras <span class="pdf-hl">a</span> prazo.
 
 Comentários:
 
@@ -5257,27 +5257,27 @@ Ele até riu de mim.
 
 Ainda
 
-Sentido de tempo Depois de tanto tempo, você ainda não entendeu.
+Sentido de tempo Depois de tanto tempo, você <span class="pdf-hl">ainda</span> não entendeu.
 
-Valor enfático Cheguei ainda agora.
+Valor enfático Cheguei <span class="pdf-hl">ainda</span> agora.
 
 Sentido de adição
 
-= (Além disso)
+= (<span class="pdf-hl">Além</span> <span class="pdf-hl">disso</span>)
 
-Ela cuida de sete filhos e ainda faz faculdade de medicina.
+Ela cuida de sete filhos e <span class="pdf-hl">ainda</span> faz faculdade de medicina.
 
 Sentido de ressalva
 
-= (Ao menos)
+= (<span class="pdf-hl">Ao</span> <span class="pdf-hl">menos</span>)
 
-Ele vive atrasado, se ainda fosse competente, não o demitiria.
+Ele vive atrasado, se <span class="pdf-hl">ainda</span> fosse competente, não o demitiria.
 
 Sentido de oposição
 
-= (Apesar disso)
+= (<span class="pdf-hl">Apesar</span> <span class="pdf-hl">disso</span>)
 
-Seu filho só faz bobagem e você ainda o recompensa.
+Seu filho só faz bobagem e você <span class="pdf-hl">ainda</span> o recompensa.
 
 (TRT 4ª Região / 2022)
 
@@ -5345,11 +5345,11 @@ Nesse caso, temos “ainda” com mero valor enfático, como em: chegou ainda ag
 
 Evite usar “o mesmo” retomando pessoas/objetos, como se fosse “ele”, em construções como:
 
-Ex: O suspeito chegou ao local. O mesmo fugiu dos policiais sem que os mesmos pudessem perceber. (troque por “ele” e “eles”)
+Ex: O suspeito chegou ao local. <span class="pdf-hl-red">O</span> <span class="pdf-hl-red">mesmo</span> fugiu dos policiais sem que **<span class="pdf-hl-red">os</span> <span class="pdf-hl-red">mesmos</span>** pudessem perceber. (troque por “ele” e “eles”)
 
 Contudo, é correto usar “o mesmo”, invariável, quando significa “a mesma coisa/o mesmo fato”.
 
-Ex: Todos têm dificuldade com essa matéria, o mesmo ocorrerá com você. (a mesma coisa ocorrerá com você, isso também ocorrerá com você)
+Ex: Todos têm dificuldade com essa matéria, <span class="pdf-hl">o</span> <span class="pdf-hl">mesmo</span> ocorrerá com você. (a mesma coisa ocorrerá com você, isso também ocorrerá com você)
 
 Mesmo
 
