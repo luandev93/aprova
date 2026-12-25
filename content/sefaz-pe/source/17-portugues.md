@@ -12603,25 +12603,23 @@ E) Ele disse que nunca interessou-se em provar café sem açúcar.
 
 ### NOÇÕES INICIAIS
 
-Olá, pessoal! Tudo bem?
+Nesta aula, estuda-se essa classe gramatical importante e cheia de detalhes: o verbo.
 
-Vamos estudar juntos essa classe gramatical importante e cheia de detalhes: verbo.
+Verbo é um assunto muito cheio de detalhes e cai demais em provas. Aborda-se esse assunto de maneira mais prática, usando verbos conhecidos como referência. Esses verbos vão servir de modelos para a conjugação daqueles que mais caem na prova, então o candidato deve dominar a conjugação dos verbos modelo. **Pratica-se muito**.
 
-Verbo é um assunto muito cheio de detalhes e cai demais em provas. Abordaremos esse assunto de maneira mais prática, usando verbos conhecidos como referência. Esses verbos vão servir de modelos para a conjugação daqueles que mais caem na prova, então você tem que dominar a conjugação dos verbos modelo. **Praticaremos muito**!
+Há outra forma de estudar a matéria: concentrar-se mais nos exemplos do que tentar gravar as regras com todos aqueles nomes técnicos de tempos e modos verbais. O estudo evita o excesso de gramatiquês sempre que possível e enriquece a aula com mais exemplos, que o candidato deve ler e incorporar como uma possibilidade da língua. Isso vai te ajudar a reconhecer a alternativa correta na hora da prova.
 
-Há outra forma de estudar a matéria: concentrar-se mais nos exemplos do que tentar gravar as regras com todos aqueles nomes técnicos de tempos e modos verbais. Vamos economizar no gramatiquês sempre que possível e enriquecer a aula com mais exemplos, que você deve ler e incorporar como uma possibilidade da língua. Isso vai te ajudar a reconhecer a alternativa correta na hora da prova.
+Quando se trouxer a conjugação de um verbo, devem ser lidas com atenção e grifadas aquelas terminações que o candidato não conhecia ou que soaram “estranhas”. Elas devem ser escritas no canto do material, para revisão. Essas são as que podem causar confusão.
 
-Quando trouxermos a conjugação de um verbo, leia com atenção e grife aquelas terminações que você não conhecia ou que soaram “estranhas”. Escreva-as no canto do material, para poder revisar. Essas são as que podem te confundir.
+Verifica-se também que, embora os tempos e modos verbais tenham seus sentidos mais “clássicos”, muitas vezes, outros elementos do contexto podem dar a eles outras nuances semânticas. A banca explora muito isso.
 
-Aprenderemos também que, embora os tempos e modos verbais tenham seus sentidos mais “clássicos”, muitas vezes, outros elementos do contexto podem dar a eles outras nuances semânticas. A banca explora muito isso.
-
-Vamos começar, olho na vaga!!
+Inicia-se o estudo.
 
 ### EMPREGO DE TEMPOS E MODOS VERBAIS
 
-Todo dia, usamos **centenas de verbos** para expressar nossos pensamentos, nós os conjugamos em todos os tempos e modos, fazemos infinitas combinações, sem consultar dicionário nenhum. Isso porque a lógica dos verbos está em nossa mente desde a infância.
+Todo dia, usam-se **centenas de verbos** para expressar pensamentos, conjugam-se em todos os tempos e modos, fazem-se infinitas combinações, sem consultar dicionário nenhum. Isso porque a lógica dos verbos está em nossa mente desde a infância.
 
-No concurso, não aprenderemos a conjugar verbos guardando terminaçõezinhas infinitas, pois você não “monta” verbos juntando pedacinhos na sua cabeça (como em: **CANT+Á+SSE+MOS**); todos sabemos conjugar verbos, ao menos os que são mais correntes. O que veremos é uma terminologia técnica que é cobrada em prova e as exceções a essa lógica linguística que dominamos. Vamos lá!
+No concurso, não se aprenderá a conjugar verbos guardando terminações infinitas, pois não se “montam” verbos juntando pedacinhos na sua cabeça (como em: **CANT+Á+SSE+MOS**); todos sabem conjugar verbos, ao menos os que são mais correntes. O que será examinado é uma terminologia técnica que é cobrada em prova e as exceções a essa lógica linguística que se domina. Passa-se adiante.
 
 Verbo é a classe variável (varia em tempo, modo, número, pessoa) que expressa **ação, estado, fenômeno e processos em geral**.
 
@@ -12641,7 +12639,7 @@ Terceira pessoa: a pessoa de quem se fala (**ele (a)**/**eles (as)**)
 
 Então, aquela velha história de “**eu, tu, ele, nós, vós, eles**” nada mais é do que a lista das pessoas do discurso, representadas pelos **pronomes retos**. O verbo vai se flexionar para concordar com cada uma dessas pessoas.
 
-A propósito, o fato de ser “pessoa do discurso” não significa que sejam seres humanos e estejam “falando” de fato! Podemos dizer: “eles caíram e ficaram destruídos” e o “caíram” pode muito bem referir-se a **carros, homens, cachorros, gatos, charutos, figos, potes de Danone** ou qualquer substantivo que esteja na terceira pessoa do plural, ok?
+A propósito, o fato de ser “pessoa do discurso” não significa que sejam seres humanos e estejam “falando” de fato! Pode-se dizer: “eles caíram e ficaram destruídos” e o “caíram” pode muito bem referir-se a **carros, homens, cachorros, gatos, charutos, figos, potes de Danone** ou qualquer substantivo que esteja na terceira pessoa do plural.
 
 Veja o quadro resumo a seguir:
 
@@ -12653,9 +12651,9 @@ Pretérito Futuro <span class="pdf-hl">MODO</span> – diferentes maneiras em qu
 
 Indicativo – indica um fato certo. Subjuntivo – enuncia um fato hipotético, duvidoso, possível. Imperativo – exprime ordem, conselho, pedido, proibição. <span class="pdf-hl">PESSOA</span> – quem realiza a ação verbal **Singular** – eu (1ª), tu (2ª), ele (3ª) **Plural** – nós (1ª), vós (2ª), eles (3ª)
 
-Para trabalharmos com verbos, temos que dominar um verbo de cada conjugação, que nos sirva de modelo. Esse modelo vai nos dar a estrutura geral de qualquer conjugação e se aplicará à maioria dos verbos.
+Para se trabalhar com verbos, deve-se dominar um verbo de cada conjugação, que nos sirva de modelo. Esse modelo vai nos dar a estrutura geral de qualquer conjugação e se aplicará à maioria dos verbos.
 
-Depois estudaremos as exceções que as bancas mais gostam de cobrar, verbos que se parecem, enganam, mas não seguem uma determinada conjugação, como verbos **irregulares e anômalos**.
+Depois serão examinadas as exceções que as bancas mais gostam de cobrar, verbos que se parecem, enganam, mas não seguem uma determinada conjugação, como verbos **irregulares e anômalos**.
 
 Os verbos podem ser de:
 
@@ -12665,13 +12663,13 @@ Os verbos podem ser de:
 
 VERBOS **1ª CONJUGAÇÃO 2ª CONJUGAÇÃO 3ª CONJUGAÇÃO** AMAR BEBER SORRIR FALAR ESCREVER DORMIR ESTUDAR CORRER IMPRIMIR
 
-Temos então que saber um verbo de cada conjugação e usá-lo como modelo.
+Deve-se saber um verbo de cada conjugação e usá-lo como modelo.
 
-Por finalidade mnemônica, nesta aula vamos usar como modelo os verbos beber (2ª conjugação), cair (3ª conjugação) e levant<span class="pdf-hl">ar</span> (<span class="pdf-hl">1ª</span> conjugação) =). Essas vogais (<span class="pdf-hl">A</span>, E, I) são chamadas de vogal temática e vão aparecer na maioria das formas do verbo (Ex.: tap<span class="pdf-hl">A</span>r, tap<span class="pdf-hl">A</span>sse, tap<span class="pdf-hl">A</span>ram; olh<span class="pdf-hl">A</span>r, olh<span class="pdf-hl">A</span>sse, olh<span class="pdf-hl">A</span>ram).
+Por finalidade mnemônica, nesta aula, usam-se como modelo os verbos beber (2ª conjugação), cair (3ª conjugação) e levant<span class="pdf-hl">ar</span> (<span class="pdf-hl">1ª</span> conjugação) =). Essas vogais (<span class="pdf-hl">A</span>, E, I) são chamadas de vogal temática e vão aparecer na maioria das formas do verbo (Ex.: tap<span class="pdf-hl">A</span>r, tap<span class="pdf-hl">A</span>sse, tap<span class="pdf-hl">A</span>ram; olh<span class="pdf-hl">A</span>r, olh<span class="pdf-hl">A</span>sse, olh<span class="pdf-hl">A</span>ram).
 
-Então, se você souber conjugar um verbo de 1ª conjugação, poderá aplicar essa conjugação a outros verbos da mesma conjugação, pois seguirão o mesmo padrão.
+Então, se o candidato souber conjugar um verbo de 1ª conjugação, poderá aplicar essa conjugação a outros verbos da mesma conjugação, pois seguirão o mesmo padrão.
 
-Tomemos como exemplo o verbo LEVANT<span class="pdf-hl">A</span>R, de <span class="pdf-hl">1ª</span> conjugação. Vamos conjugá-lo em três tempos: **presente, pretérito perfeito** e **futuro,** respectivamente.
+Toma-se como exemplo o verbo LEVANT<span class="pdf-hl">A</span>R, de <span class="pdf-hl">1ª</span> conjugação. Conjuga-se o verbo em três tempos: **presente, pretérito perfeito** e **futuro,** respectivamente.
 
 LEVANT<span class="pdf-hl">AR</span> Modo indicativo **PRESENTE PRETÉRITO PERFEITO FUTURO** EU levant<span class="pdf-hl">o</span> EU levant<span class="pdf-hl">ei</span> EU levant<span class="pdf-hl">arei</span> TU levant<span class="pdf-hl">as</span> TU levant<span class="pdf-hl">aste</span> TU levant<span class="pdf-hl">arás</span> ELE levan<span class="pdf-hl">ta</span> ELE levant<span class="pdf-hl">ou</span> ELE levant<span class="pdf-hl">ará</span> NÓS levant<span class="pdf-hl">amos</span> NÓS levant<span class="pdf-hl">amos</span> <em>NÓS levanta</em>r<span class="pdf-hl">emos</span> VÓS levant<span class="pdf-hl">ais</span> VÓS levant<span class="pdf-hl">astes</span> VÓS levant<span class="pdf-hl">areis</span> ELES levant<span class="pdf-hl">am</span> ELES levant<span class="pdf-hl">aram</span> ELES levant<span class="pdf-hl">arão</span>
 
@@ -12841,7 +12839,7 @@ TER e HAVER serão chamados de VERBOS AUXILIARES.
 
 O verbo que fica no particípio será chamado de **VERBO PRINCIPAL**.
 
-Vejamos alguns exemplos:
+Passa-se a examinar alguns exemplos:
 
 Às 19h, o jogo não **haverá <span class="pdf-hl">começado</span>** ainda.
 
@@ -12926,7 +12924,7 @@ Para conjugar esse verbo, pense:
 
 Ex.: Antigamente eu bebia / eles caíam / elas levantavam...
 
-As desinências de pretérito imperfeito do indicativo que você deve procurar são “VA A IA INHA” (amaVA, compraVA, erA, pretendiA, IA, faZIA, vINHA, tINHA).
+As desinências de pretérito imperfeito do indicativo que devem ser procuradas são “VA A IA INHA” (amaVA, compraVA, erA, pretendiA, IA, faZIA, vINHA, tINHA).
 
 Veja os sentidos que seu uso pode implicar.
 
@@ -12954,7 +12952,7 @@ Comentários:
 
 Coroava e definia estão ambos conjugados no pretérito imperfeito do indicativo.
 
-Vejamos os demais:
+Passa-se a examinar os demais:
 
 b) o novo prêmio atenderia ao mercado (futuro do pretérito)
 
@@ -12997,7 +12995,7 @@ Quando cheguei ao ponto, o ônibus já passara.
 
 Já passara das dez quando o táxi chegou.
 
-Fique atento, sua desinência é –RA.
+Atenção: sua desinência é –RA.
 
 Esse tempo caiu em desuso na língua portuguesa. Hoje, sua principal função linguística é derrubar o combalido candidato de concurso público. Interessa-nos saber aqui que existe o pretérito **<span class="pdf-hl">mais-que-perfeito</span> <span class="pdf-hl">composto,</span> <span class="pdf-hl">que</span> <span class="pdf-hl">é</span> <span class="pdf-hl">semanticamente</span> <span class="pdf-hl">equivalente</span> <span class="pdf-hl">ao</span> <span class="pdf-hl">mais-que-perfeito</span> <span class="pdf-hl">simples.</span>**
 
@@ -13073,7 +13071,7 @@ Comentários:
 
 Indicação de um fato passado anterior a outro passado é definição do pretérito mais-que-perfeito, cuja terminação, na forma simples, é o "RA": pedira, comprara, saíra, estudara, comera.
 
-Vejamos as demais:
+Passa-se a examinar as demais:
 
 (A) “levasse” - pretérito imperfeito do subjuntivo: indica hipótese no passado.
 
@@ -13095,11 +13093,11 @@ Com o emprego da forma verbal “assumira”, exprime-se a anterioridade de uma 
 
 Comentários:
 
-Veja a terminação em -RA, indicativa do pretérito mais-que-perfeito composto, convertendo para a forma simples, teremos:
+Veja a terminação em -RA, indicativa do pretérito mais-que-perfeito composto, convertendo para a forma simples, haverá:
 
 A burguesia **TINHA/HAVIA ASSUMIDO** o poder havia pouco tempo e executava uma espécie de junção entre a moral e a natureza.
 
-O evento de “assumir o poder” é anterior à ação de “executar a junção”, então temos a anterioridade de uma ação em relação a outra. Questão correta.
+O evento de “assumir o poder” é anterior à ação de “executar a junção”, então há a anterioridade de uma ação em relação a outra. Questão correta.
 
 <span class="pdf-hl">(CGE-RO</span> / <span class="pdf-hl">2018)</span>
 
@@ -13121,7 +13119,7 @@ Dirigira é a forma simples no pretérito mais-que-perfeito. A forma composta é
 
 Ex.: Depois que viu (= vira) a confusão, achou melhor se afastar.
 
-Ressaltamos que tem que haver um contexto específico que permita essa equivalência.
+Ressalta-se que tem que haver um contexto específico que permita essa equivalência.
 
 #### Futuro Do Presente do Indicativo
 
@@ -13151,7 +13149,7 @@ INDICATIVO EXEMPLOS
 | Futuro considerado certo por quem fala | O táxi chegará às 23h.<br>Eu não me casarei na igreja. |
 | Pode indicar incerteza ou dúvida (geralmente em<br>perguntas) | Será que a prova virá fácil?<br>Não estaremos sendo muito rígidos com<br>nossos cônjuges? |
 
-Ressaltamos que, atualmente, praticamente não se usa o futuro do presente simples na linguagem falada. O falante normalmente substitui esse tempo por uma expressão verbal formada por **<span class="pdf-hl">Presente</span> <span class="pdf-hl">do</span> <span class="pdf-hl">verbo</span> <span class="pdf-hl">IR+Verbo</span> <span class="pdf-hl">no</span> <span class="pdf-hl">Infinitivo</span>**: “**eu vou fazer**” no lugar de “eu farei”.
+Ressalta-se que, atualmente, praticamente não se usa o futuro do presente simples na linguagem falada. O falante normalmente substitui esse tempo por uma expressão verbal formada por **<span class="pdf-hl">Presente</span> <span class="pdf-hl">do</span> <span class="pdf-hl">verbo</span> <span class="pdf-hl">IR+Verbo</span> <span class="pdf-hl">no</span> <span class="pdf-hl">Infinitivo</span>**: “**eu vou fazer**” no lugar de “eu farei”.
 
 O futuro também é usado com valor de imperativo, em frases categóricas como:
 
@@ -13171,9 +13169,9 @@ Terão chegado a tempo na escola?
 
 <span class="pdf-hl">(AFAP</span> / <span class="pdf-hl">2019)</span>
 
-A agência da ONU para informação e comunicação, a UIT, indicou que, até o final de 2018, 51,2% da população mundial estará usando a internet. “Até o final de 2018, teremos ultrapassado a marca de 50% do uso da internet”, afirmou o diretor da UIT, Houlin Zhou, em um comunicado. “Esse é um passo importante para uma sociedade global da informação mais inclusiva”, disse ele.
+A agência da ONU para informação e comunicação, a UIT, indicou que, até o final de 2018, 51,2% da população mundial estará usando a internet. “Até o final de 2018, haverá ultrapassado a marca de 50% do uso da internet”, afirmou o diretor da UIT, Houlin Zhou, em um comunicado. “Esse é um passo importante para uma sociedade global da informação mais inclusiva”, disse ele.
 
-O futuro do indicativo em estará usando e teremos ultrapassado serve ao propósito discursivo de a) constatar fatos ocorridos.
+O futuro do indicativo em estará usando e haverá ultrapassado serve ao propósito discursivo de a) constatar fatos ocorridos.
 
 b) retificar propósitos.
 
@@ -13185,7 +13183,7 @@ e) evocar experiências.
 
 Comentários:
 
-Temos duas locuções de futuro do presente composto, que foram usadas no texto para expressar as previsões do autor: a quantidade de pessoas usando a internet no final de 2018. Assim, o tempo foi usado para “sinalizar prognósticos” (previsões/projeções). Gabarito letra C.
+Há duas locuções de futuro do presente composto, que foram usadas no texto para expressar as previsões do autor: a quantidade de pessoas usando a internet no final de 2018. Assim, o tempo foi usado para “sinalizar prognósticos” (previsões/projeções). Gabarito letra C.
 
 <span class="pdf-hl">(IF-ES</span> / <span class="pdf-hl">2019)</span>
 
@@ -13205,7 +13203,7 @@ Grave que esse tempo traz terminação **<span class="pdf-hl">–RIA</span>. Par
 
 **“se eu pudesse, <span class="pdf-hl">eu_____”.</span>**
 
-Nessa lacuna você vai inserir verbos como
+Nessa lacuna, inserem-se verbos como
 
 <span class="pdf-hl">Ex.:</span> Levanta<span class="pdf-hl">ria</span>, bebe<span class="pdf-hl">ria</span>, cai<span class="pdf-hl">ria</span>, viaja<span class="pdf-hl">ria</span>...
 
@@ -13271,9 +13269,9 @@ Sobre um componente desse segmento de texto, é correto afirmar que: a forma ver
 
 Comentários:
 
-O futuro do pretérito indica dúvida/possibilidade, razão por que é usado frequentemente nas condicionais. Aqui, temos que a sociedade possivelmente se desenvolveria numa situação hipotética: caso não houvesse desigualdade social. Questão correta.
+O futuro do pretérito indica dúvida/possibilidade, razão por que é usado frequentemente nas condicionais. Aqui, deve-se a sociedade possivelmente se desenvolveria numa situação hipotética: caso não houvesse desigualdade social. Questão correta.
 
-Vejamos agora um quadro esquemático com as divisões vistas até aqui.
+Passa-se a examinar agora um quadro esquemático com as divisões vistas até aqui.
 
 <span class="pdf-hl">(PREF.</span> <span class="pdf-hl">SÃO</span> <span class="pdf-hl">ROQUE</span> / <span class="pdf-hl">2020)</span>
 
@@ -13354,7 +13352,7 @@ Suas terminações são <span class="pdf-hl">A/E</span>. Para reconhecer esse te
 
 **“Maria quer <span class="pdf-hl">que</span> <span class="pdf-hl">eu______”,</span>**
 
-Aí você terá um verbo no presente do subjuntivo: <em>que eu faç</em>a, que eu fale, que eu caia, que eu suba, que eu beba...
+Aí se terá um verbo no presente do subjuntivo: <em>que eu faç</em>a, que eu fale, que eu caia, que eu suba, que eu beba...
 
 - **Indica possibilidade no presente ou no futuro.** Ex.:
 
@@ -13378,7 +13376,7 @@ Comentários:
 
 A oração expressa um fato hipotético, incerto; daí a utilização do futuro do subjuntivo.
 
-Cuidado: o subjuntivo também pode indicar fatos considerados concretos; não podemos garantir que o mero uso do subjuntivo indica desejo ou fato hipotético. Por exemplo:
+Cuidado: o subjuntivo também pode indicar fatos considerados concretos; não se pode garantir que o mero uso do subjuntivo indica desejo ou fato hipotético. Por exemplo:
 
 Embora João seja carioca, não tem sotaque do RJ. (o subjuntivo foi utilizado por força da conjunção concessiva, numa oração que indica um fato concreto: ele é carioca). Questão incorreta.
 
@@ -13564,7 +13562,7 @@ O verbo “somos” está na primeira pessoa do plural, no presente do modo indi
 
 O verbo “sobrarem” está na terceira pessoa do plural, no futuro do presente do modo subjuntivo (Certo. Se eles/5 minutos sobrarem) e pertence à primeira conjugação (Certo. Vogal temática A, terminação em Ar, marca da primeira conjugação). Tudo certo! Questão correta.
 
-Vamos relembrar a matéria com alguns quadros esquemáticos sobre o modo subjuntivo:
+Relembra-se a matéria com alguns quadros esquemáticos sobre o modo subjuntivo:
 
 Presente Indivisível Ex: amE/façA
 
@@ -13594,7 +13592,7 @@ Expressa **ordem, conselho, pedido, convite, súplica**. Divide-se em afirmativo
 
 O **IMPERATIVO AFIRMATIVO** deriva quase inteiramente do presente do subjuntivo <span class="pdf-hl">(que</span> <span class="pdf-hl">eu</span> <span class="pdf-hl">beba,</span> <span class="pdf-hl">que</span> <span class="pdf-hl">eu</span> <span class="pdf-hl">caia,</span> <span class="pdf-hl">que</span> <span class="pdf-hl">eu</span> <span class="pdf-hl">levante)</span>, **exceto** nas pessoas “tu” e “vós”, que derivam do presente do indicativo (tu bebes, vós bebeis). Advinha o que cai mais na prova! A exceção! Naturalmente as exceções, que estão marcadas.
 
-Resumindo: Com “tu” e “vós”, teremos a mesma conjugação do presente do indicativo, só que sem o “S”: **Tu bebes** e **Vós bebeis** vai virar no imperativo **<span class="pdf-hl">bebe</span> <span class="pdf-hl">tu</span> <span class="pdf-hl">e</span> <span class="pdf-hl">bebei</span> <span class="pdf-hl">vós</span>**.
+Resumindo: Com “tu” e “vós”, haverá a mesma conjugação do presente do indicativo, só que sem o “S”: **Tu bebes** e **Vós bebeis** vai virar no imperativo **<span class="pdf-hl">bebe</span> <span class="pdf-hl">tu</span> <span class="pdf-hl">e</span> <span class="pdf-hl">bebei</span> <span class="pdf-hl">vós</span>**.
 
 | AFIRMATIVO | AFIRMATIVO | AFIRMATIVO | AFIRMATIVO |
 |---|---|---|---|
@@ -13607,7 +13605,7 @@ Resumindo: Com “tu” e “vós”, teremos a mesma conjugação do presente d
 
 **Não há imperativo na primeira pessoa**, pois não é possível dar uma ordem a si mesmo.
 
-Abaixo temos o **IMPERATIVO NEGATIVO**, que segue o padrão do presente do subjuntivo normalmente, sem aquelas exceções do “tu” e “vós” explicadas acima. Você conjuga o subjuntivo, depois insere o “não”. Simples!
+Abaixo há o **IMPERATIVO NEGATIVO**, que segue o padrão do presente do subjuntivo normalmente, sem aquelas exceções do “tu” e “vós” explicadas acima. Conjuga-se o subjuntivo, depois se insere o “não”. Simples!
 
 | NEGATIVO | NEGATIVO | NEGATIVO | NEGATIVO |
 |---|---|---|---|
@@ -13618,7 +13616,7 @@ Abaixo temos o **IMPERATIVO NEGATIVO**, que segue o padrão do presente do subju
 | Vós | não levanteis vós | não bebais vós | não caiais vós |
 | Eles | não levantem eles | não bebam eles | não caiam eles |
 
-<span class="pdf-hl">I</span>mportante é saber que não podemos misturar as pessoas, tu e você, pois a gramática exige uniformidade de tratamento.
+<span class="pdf-hl">I</span>mportante é saber que não se pode misturar as pessoas, tu e você, pois a gramática exige uniformidade de tratamento.
 
 Cuidado com verbos terminados em **<span class="pdf-hl">–ZER</span> <span class="pdf-hl">/-ZIR</span>**, pois geram um imperativo “meio estranho” aos ouvidos, mas correto: **<span class="pdf-hl">Faze</span> <span class="pdf-hl">tu</span>** ou Faz tu; **<span class="pdf-hl">Conduze</span>** ou **conduz** tu.
 
@@ -13642,7 +13640,7 @@ e) Imperativo.
 
 Comentários:
 
-Observem que temos um comando, uma ordem: Toque, clique e leia. O modo responsável por comandos em geral é imperativo e é nesse modo que os verbos estão conjugados. Gabarito letra E.
+Observem que há um comando, uma ordem: Toque, clique e leia. O modo responsável por comandos em geral é imperativo e é nesse modo que os verbos estão conjugados. Gabarito letra E.
 
 <span class="pdf-hl">(DETRAN-CE</span> / <span class="pdf-hl">2018)</span>
 
@@ -13662,7 +13660,7 @@ Nas pessoas Tu e Vós, o imperativo afirmativo deriva do presente do indicativo,
 
 Gabarito letra C.
 
-No imperativo negativo, apenas repetimos a forma do presente do subjuntivo. Logo, teremos: que tu cometas> não cometas tu (esse erro).
+No imperativo negativo, apenas repetimos a forma do presente do subjuntivo. Logo, haverá: que tu cometas> não cometas tu (esse erro).
 
 Imperativo
 
@@ -13730,7 +13728,7 @@ Veja o infinitivo pessoal do verbo “estudar”, em todas as pessoas:
 
 por estudarem eles
 
-O fato de estar no singular não quer dizer que seja impessoal, pois pode estar flexionado no singular porque seu sujeito é singular. Vejamos:
+O fato de estar no singular não quer dizer que seja impessoal, pois pode estar flexionado no singular porque seu sujeito é singular. Passa-se a examinar:
 
 É importante estudarmos para a prova.
 
@@ -13756,7 +13754,7 @@ O contexto quase sempre denuncia essa diferença. Porém, se bater aquela dúvid
 
 Quando eu vir o trabalho. (Quando eu fizer o trabalho: futuro do subjuntivo) Está na hora de vir o resultado. (Está na hora de fazer o resultado: Infinitivo)
 
-Repare que o futuro do subjuntivo do verbo “ver” é idêntico ao “infinitivo” do verbo "vir". Fique atento a esses verbos e teste a substituição!!!
+Repare que o futuro do subjuntivo do verbo “ver” é idêntico ao “infinitivo” do verbo "vir". Atenção a esses verbos; deve-se testar a substituição.
 
 <span class="pdf-hl">(SAAE</span> <span class="pdf-hl">BARRA</span> <span class="pdf-hl">BONITA-SP</span> / <span class="pdf-hl">2017)</span>
 
@@ -13929,13 +13927,13 @@ Vi no trabalho o servidor que bebe (apenas sabemos que bebe, não necessariament
 
 ### TRANSITIVIDADE VERBAL
 
-A TRANSITIVIDADE de um termo diz respeito à sua necessidade de ter um complemento. Na prática, se o verbo é “transitivo”, isso significa que “pede um complemento”. Isso é aprofundado nos tópicos de sintaxe e regência. Vejamos aqui de maneira objetiva:
+A TRANSITIVIDADE de um termo diz respeito à sua necessidade de ter um complemento. Na prática, se o verbo é “transitivo”, isso significa que “pede um complemento”. Isso é aprofundado nos tópicos de sintaxe e regência. Passa-se a examinar aqui de maneira objetiva:
 
 | TRANSITIVIDADE | EXPLICAÇÃO | EXEMPLO |
 |---|---|---|
 | VERBO TRANSITIVO<br>DIRETO | Pede um complemento e<br>“transita” até o seu<br>complemento diretamente,<br>SEM PREPOSIÇÃO | Comprei charutos.<br>Comprei alguma coisa; o quê? Faltou o<br>complemento. O complemento é ‘charutos’;<br>esse complemento foi introduzido<br>diretamente, sem preposição, então o verbo é<br>transitivo direto e o complemento (charutos) é<br>“objeto direto”. |
 | VERBO TRANSITIVO<br>INDIRETO | Pede um complemento e<br>“transita” até o seu<br>complemento diretamente,<br>COM PREPOSIÇÃO | Gosto DE fritura, açúcar e gordices em geral.<br>O verbo pede complemento também, gosto “de<br>algo”: de quê? Gosto DE fritura, açúcar e<br>gordices em geral. O verbo é Transitivo (pede<br>complemento) INdireto (complemento com<br>preposição). O complemento é chamado de<br>“objeto indireto”. |
-| VERBO TRANSITIVO<br>DIRETO E INDIRETO | Pede um complemento e<br>“transita” até o seu<br>complemento diretamente,<br>SEM E COM PREPOSIÇÃO | Mazinho deu balinhas A meninos da rua.<br>Temos um verbo que pede dois complementos,<br>um preposicionado e outro não. Mazinho dá<br>Algo A alguém. Em outras palavras, pede um<br>objeto direto e outro indireto. Valem as<br>mesmas análises acima. |
+| VERBO TRANSITIVO<br>DIRETO E INDIRETO | Pede um complemento e<br>“transita” até o seu<br>complemento diretamente,<br>SEM E COM PREPOSIÇÃO | Mazinho deu balinhas A meninos da rua.<br>Há um verbo que pede dois complementos,<br>um preposicionado e outro não. Mazinho dá<br>Algo A alguém. Em outras palavras, pede um<br>objeto direto e outro indireto. Valem as<br>mesmas análises acima. |
 | VERBO INTRANSITIVO | É aquele que não pede um<br>complemento sintático,<br>normalmente porque traz<br>sentido completo em si<br>mesmo. | Dercy morreu.<br>Nosso barco partiu.<br>Acidentes acontecem.<br>Observem que os verbos passam sua<br>mensagem completa sem necessidade de<br>nenhum complemento. |
 
 <span class="pdf-hl">(DPE-SC</span> / <span class="pdf-hl">2018)</span>
@@ -13962,7 +13960,7 @@ a) No hospital, todos gostavam dele. (intransitivo)
 
 b) As frutas despencaram das árvores. (transitivo direto e indireto) c) Os professores estavam na sala de aula. (de ligação) d) O povo não confiava mais em seu governo, naquele país distante. (transitivo indireto) e) O jornal da cidade de Friburgo dedicou uma página inteira ao episódio com os grevistas. (transitivo direto) Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
 a) INCORRETO. O verbo pede complemento preposicionado: Gostar DE alguém. Logo, não é instransitivo, é transitivo indireto.
 
@@ -13976,7 +13974,7 @@ e) INCORRETO. Aqui o verbo traz dois complementos: O jornal da cidade de Friburg
 
 ### VERBOS IMPESSOAIS
 
-Verbos impessoais são aqueles que não possuem “pessoa”, não possuem um sujeito. O efeito prático é que não vão ao plural. Vejamos os principais:
+Verbos impessoais são aqueles que não possuem “pessoa”, não possuem um sujeito. O efeito prático é que não vão ao plural. Passa-se a examinar os principais:
 
 Verbos que indicam fenômenos da natureza: chover, nevar, amanhecer, anoitecer, trovejar ou formas indicativas de tempo e aspectos climáticos, como “faz sol”, “está frio”, “está tarde”, "ainda é cedo”, ...
 
@@ -14182,7 +14180,7 @@ Os verbos que indicam ação são chamados de “nocionais". Os verbos de ligaç
 
 João é feliz / Maria está alegre / O Rio de Janeiro continua lindo.
 
-As bancas têm cobrado as “**variações semânticas**” dos estados expressos pelos verbos de ligação, como mudança e permanência. Vejamos:
+As bancas têm cobrado as “**variações semânticas**” dos estados expressos pelos verbos de ligação, como mudança e permanência. Passa-se a examinar:
 
 - **Estado permanente.** Ex.: Minha mãe é mal-humorada.
 - **Estado continuado.** Ex.: Minha mãe **continua/permanece** mal-humorada.
@@ -14240,24 +14238,24 @@ Exatamente. O verbo “continua” dá ideia de estado continuado, o que é refo
 
 ### VERBOS TRAIÇOEIROS, DISSIMULADOS E POLÊMICOS
 
-Nesta parte da aula veremos verbos que se comportam de maneira a enganar, iludir e criar problemas para o destemido candidato. Temos verbos que se parecem com outros, mas **não seguem a conjugação que aparentemente deveriam**. Há outros verbos que não têm conjugação completa, os defectivos. Muito cuidado com eles.
+Nesta parte da aula, serão examinados verbos que se comportam de maneira a enganar, iludir e criar problemas para o destemido candidato. Há verbos que se parecem com outros, mas **não seguem a conjugação que aparentemente deveriam**. Há outros verbos que não têm conjugação completa, os defectivos. Muito cuidado com eles.
 
-A maioria dos verbos segue os paradigmas apresentados ao longo da aula. Contudo, é possível que haja variações ou desvios no modelo. Vejamos algumas classificações:
+A maioria dos verbos segue os paradigmas apresentados ao longo da aula. Contudo, é possível que haja variações ou desvios no modelo. Passa-se a examinar algumas classificações:
 
 | VERBO | EXPLICAÇÃO | EXEMPLOS |
 |---|---|---|
 | Regulares | Mantêm a regularidade ao longo da<br>conjugação, o radical se mantém | Eu levanto, tu levantas, ele levanta, nós<br>levantamos, vós levantais, eles<br>levantam. |
 | Irregulares | Não mantêm a regularidade ao longo da<br>conjugação, o radical sofre modificações, não<br>segue o modelo da conjugação | Caber (caibo/cabe/coube); Dar (dou, dá,<br>dei); Dizer (digo, diz, disse, direi); Querer<br>(quero, quis, quererei); Ouvir (ouço,<br>ouve); Trazer (trago, trouxe). |
 | Anômalos<br>(Ser, Ir) | Apresentam total diversidade de radicais | Eu sou, tu és… eu fui… eu era… (que) eu<br>seja… (se) eu fosse… (quando) eu for… |
-| Defectivos | Apresentam algum defeito na conjugação,<br>faltam algumas formas (normalmente no<br>presente do indicativo e no presente do<br>subjuntivo). Veremos os principais em um<br>tópico separado. | Abolir, Precaver, Reaver... |
+| Defectivos | Apresentam algum defeito na conjugação,<br>faltam algumas formas (normalmente no<br>presente do indicativo e no presente do<br>subjuntivo). Os principais serão examinados em um<br>tópico separado. | Abolir, Precaver, Reaver... |
 
-A principal estratégia da banca para enganar o candidato é conjugar um verbo irregular como se fosse regular. Vejamos:
+A principal estratégia da banca para enganar o candidato é conjugar um verbo irregular como se fosse regular. Passa-se a examinar:
 
 #### Verbos terminados em EAR/IAR
 
-Os verbos terminados em IAR são regulares. Devem ser conjugados como o verbo criar: Eu crio, tu crias, ele cria... Seguem esse modelo os verbos “variar”, “copiar”, “espiar”. Há exceções conhecidas, que já veremos.
+Os verbos terminados em IAR são regulares. Devem ser conjugados como o verbo criar: Eu crio, tu crias, ele cria... Seguem esse modelo os verbos “variar”, “copiar”, “espiar”. Há exceções conhecidas, que já serão examinados.
 
-Os verbos terminados em EAR são irregulares, recebem um “i” em algumas formas. Sejamos práticos, vamos seguir a conjugação do verbo passear, NAS FORMAS EM QUE TEMOS **“I”.**
+Os verbos terminados em EAR são irregulares, recebem um “i” em algumas formas. Para fins práticos, segue-se a conjugação do verbo passear, NAS FORMAS EM QUE OCORRE **“I”.**
 
 | PRESENTE | PRESENTE | IMPERATIVO |
 |---|---|---|
@@ -14284,7 +14282,7 @@ O verbo “mobiliar” se pronuncia da seguinte maneira no presente do indicativ
 
 #### Verbos terminados em UAR / UIR / OAR
 
-Vejamos as informações relevante sobre tais verbos.
+Passa-se a examinar as informações relevante sobre tais verbos.
 
 Os verbos terminados em UAR são regulares. Siga como exemplo o verbo “aguar” (águo, aguei, aguamos, aguássemos....). Há duas possibilidades de grafia e pronúncia: AveriGU-E ou AveRÍgue.
 
@@ -14316,13 +14314,13 @@ Então, acostume-se com sentenças como: ele conveio, ele interveio, se ele prov
 
 "ver" nos tempos presentes (vejo/provejo; vê/provê; veem/proveem) e futuros (verei/proverei), (veria/proveria). Também segue o verbo “ver” no pretérito imperfeito (via/provia) e no presente do subjuntivo. O verbo “prover” é regular nos outros tempos (se eu prov<span class="pdf-hl">esse</span>).
 
-Em suma, **<span class="pdf-hl">“PROVER”</span>** funciona como **<span class="pdf-hl">“VER”</span>** nos **<span class="pdf-hl">Presentes</span> <span class="pdf-hl">(do</span> <span class="pdf-hl">Indicativo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Subjuntivo).</span>** Nos **<span class="pdf-hl">outros</span> <span class="pdf-hl">tempos,</span>** siga o verbo **<span class="pdf-hl">“BEBER”</span>**. Fique ligado!!
+Em suma, **<span class="pdf-hl">“PROVER”</span>** funciona como **<span class="pdf-hl">“VER”</span>** nos **<span class="pdf-hl">Presentes</span> <span class="pdf-hl">(do</span> <span class="pdf-hl">Indicativo</span> <span class="pdf-hl">e</span> <span class="pdf-hl">do</span> <span class="pdf-hl">Subjuntivo).</span>** Nos **<span class="pdf-hl">outros</span> <span class="pdf-hl">tempos,</span>** siga o verbo **<span class="pdf-hl">“BEBER”</span>**. Atenção.
 
 Cuidado com o futuro do subjuntivo: **prover, proveres, prover, provermos, proverdes, proverem**.
 
 **<span class="pdf-hl">"Provir"</span>** significa “ter origem de”, "descender", "derivar", "resultar", conjuga-se pelo verbo **"vir" (vem/provém; veio/proveio; vêm/provêm; viesse/proviesse).**
 
-Temos absoluta necessidade de conhecer a conjugação do verbo “ver”, pois isso vai facilitar o contraste com a conjugação do verbo <span class="pdf-hl">“vir”</span>, assunto cobrado em muitas questões! Trazemos aqui a conjugação mais cobrada, a do futuro do subjuntivo do verbo “ver”, recite-a como um mantra!
+Há absoluta necessidade de conhecer a conjugação do verbo “ver”, pois isso vai facilitar o contraste com a conjugação do verbo <span class="pdf-hl">“vir”</span>, assunto cobrado em muitas questões! Trazemos aqui a conjugação mais cobrada, a do futuro do subjuntivo do verbo “ver”, recite-a como um mantra!
 
 **FUTURO DO <span class="pdf-hl">SUBJUNTIVO</span>**
 
@@ -14400,7 +14398,7 @@ Por isso, a forma errada está na letra A.
 
 **<span class="pdf-hl">E</span>ntrever**
 
-Os demais verbos terminados em <span class="pdf-hl">VER</span> são regulares. Porém, teremos a seguinte diferença: Se eu visse, se eu antevisse, se eu prescrevesse...
+Os demais verbos terminados em <span class="pdf-hl">VER</span> são regulares. Porém, haverá a seguinte diferença: Se eu visse, se eu antevisse, se eu prescrevesse...
 
 <span class="pdf-hl">D</span>eter
 
@@ -14463,7 +14461,7 @@ e) esperava que ela se contivesse diante dele.
 
 Comentários:
 
-“Entreter” se conjuga como “ter”, então teremos “tiveram/entretiveram”.
+“Entreter” se conjuga como “ter”, então haverá “tiveram/entretiveram”.
 
 “Ater”, “Deter”, “Reter” e “Conter” também são derivados de “ter”, daí as formas: atinha (tinha), detenham (tenham), retê-lo (tê-lo) e contivesse (tivesse). Gabarito letra B.
 
@@ -14501,7 +14499,7 @@ Aderir
 
 O “E” do radical vai virar “I” na primeira pessoa do singular do presente do indicativo (Eu “firo”, “Adiro”, “Repilo”, “Transfiro”). Como o presente do subjuntivo deriva da primeira pessoa do indicativo, esse “I” também aparecerá naquele tempo, em todas as pessoas: (que eu eu “fira”, “Adira”, “Repila”, “Transfira”).
 
-Vamos relembrar: **<span class="pdf-hl">Eu</span> <span class="pdf-hl">firo,</span> <span class="pdf-hl">tu</span> <span class="pdf-hl">feres,</span> <span class="pdf-hl">ele</span> <span class="pdf-hl">fere,</span> <span class="pdf-hl">nós</span> <span class="pdf-hl">ferimos,</span> <span class="pdf-hl">vós</span> <span class="pdf-hl">feris,</span> <span class="pdf-hl">eles</span> <span class="pdf-hl">ferem...</span> / <span class="pdf-hl">Que...</span> <span class="pdf-hl">eu</span> <span class="pdf-hl">fira,</span> <span class="pdf-hl">tu</span> <span class="pdf-hl">firas,</span> <span class="pdf-hl">ele</span> <span class="pdf-hl">fira,</span> <span class="pdf-hl">eles</span> <span class="pdf-hl">firam,</span> <span class="pdf-hl">vós</span> <span class="pdf-hl">firais,</span> <span class="pdf-hl">eles</span> <span class="pdf-hl">firam...</span>**
+Relembra-se: **<span class="pdf-hl">Eu</span> <span class="pdf-hl">firo,</span> <span class="pdf-hl">tu</span> <span class="pdf-hl">feres,</span> <span class="pdf-hl">ele</span> <span class="pdf-hl">fere,</span> <span class="pdf-hl">nós</span> <span class="pdf-hl">ferimos,</span> <span class="pdf-hl">vós</span> <span class="pdf-hl">feris,</span> <span class="pdf-hl">eles</span> <span class="pdf-hl">ferem...</span> / <span class="pdf-hl">Que...</span> <span class="pdf-hl">eu</span> <span class="pdf-hl">fira,</span> <span class="pdf-hl">tu</span> <span class="pdf-hl">firas,</span> <span class="pdf-hl">ele</span> <span class="pdf-hl">fira,</span> <span class="pdf-hl">eles</span> <span class="pdf-hl">firam,</span> <span class="pdf-hl">vós</span> <span class="pdf-hl">firais,</span> <span class="pdf-hl">eles</span> <span class="pdf-hl">firam...</span>**
 
 Também seguem essa conjugação os verbos **<span class="pdf-hl">advertir,</span> <span class="pdf-hl">competir,</span> <span class="pdf-hl">convergir,</span> <span class="pdf-hl">divergir,</span> <span class="pdf-hl">despir,</span> <span class="pdf-hl">digerir,</span> <span class="pdf-hl">gerir,</span> <span class="pdf-hl">mentir,</span> <span class="pdf-hl">perseguir,</span> <span class="pdf-hl">sugerir,</span> <span class="pdf-hl">vestir</span>**.
 
@@ -14589,7 +14587,7 @@ No presente do subjuntivo, a forma do verbo ‘diferir’ vai ser “difirA” (
 
 #### Querer X requerer
 
-Vamos relembrar um verbo parcialmente regular.
+Relembra-se um verbo parcialmente regular.
 
 Requerer não é derivado de “querer”, ele segue, de modo geral, as terminações do verbo “beber”. Porém tem um detalhe: ele recebe um “i” na primeira pessoa do presente do indicativo (requeIro) e também no presente do subjuntivo, que deriva do indicativo (que eu requeIra; que tu requeI<em>ras; que ele reque</em>Ira...)
 
@@ -14699,11 +14697,11 @@ e) Quando algum consumidor querer comprar o último modelo de smartphone, pode a
 
 Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
-a) “Conferir” segue a conjugação de “ferir”, no presente do subjuntivo, temos: que nós firAmos/ que nós confirAmos.
+a) “Conferir” segue a conjugação de “ferir”, no presente do subjuntivo, há: que nós firAmos/ que nós confirAmos.
 
-b) “Caber” é um verbo irregular, então tem formas como “coube e caiba”. No pretérito imperfeito do subjuntivo, teremos: que as informações “coubessem”.
+b) “Caber” é um verbo irregular, então tem formas como “coube e caiba”. No pretérito imperfeito do subjuntivo, haverá: que as informações “coubessem”.
 
 c) Correto. Reter deriva de “ter”: que os estudantes tenham/retenham.
 
@@ -14769,9 +14767,9 @@ e) Nada poderei fazer em reparo a fragilidade de uma amizade que não advir de u
 
 Comentários:
 
-Estudamos crase separadamente na aula de regência, mas essa questão é essencialmente sobre conjugação dos verbos que temos estudado. Então, vamos focar na conjugação. A letra A está perfeita, observe a conjugação de “conter”, derivado de “ter”: ter-tivermos>conter-contivermos.
+Estudamos crase separadamente na aula de regência, mas essa questão é essencialmente sobre conjugação dos verbos que há estudado. Então, vamos focar na conjugação. A letra A está perfeita, observe a conjugação de “conter”, derivado de “ter”: ter-tivermos>conter-contivermos.
 
-Vejamos as demais:
+Passa-se a examinar as demais:
 
 b) Ele acabará se desfazendo dos amigos à medida que eles vierem a contrariar seus ímpetos caprichosos. (a forma de futuro do subjuntivo do verbo “vir” é “vierem”)
 
@@ -14853,17 +14851,17 @@ Obs.: O presente do subjuntivo é derivado do radical da primeira pessoa do sing
 
 Por não trazerem a primeira pessoa do singular do presente do indicativo, são defectivos os verbos: **<span class="pdf-hl">abolir,</span> <span class="pdf-hl">banir,</span> <span class="pdf-hl">brandir,</span> <span class="pdf-hl">carpir,</span> <span class="pdf-hl">colorir,</span> <span class="pdf-hl">computar,</span> <span class="pdf-hl">delir,</span> <span class="pdf-hl">explodir,</span> <span class="pdf-hl">ruir,</span> <span class="pdf-hl">exaurir,</span> <span class="pdf-hl">demolir,</span> <span class="pdf-hl">puir,</span> <span class="pdf-hl">delinquir,</span> <span class="pdf-hl">fulgir</span> <span class="pdf-hl">(resplandecer),</span> <span class="pdf-hl">feder,</span> <span class="pdf-hl">aturdir,</span> <span class="pdf-hl">bramir,</span> <span class="pdf-hl">esculpir,</span> <span class="pdf-hl">extorquir,</span> <span class="pdf-hl">retorquir,</span> <span class="pdf-hl">soer</span> <span class="pdf-hl">(costumar:</span> <span class="pdf-hl">ter</span> <span class="pdf-hl">costume</span> <span class="pdf-hl">de).</span>**
 
-Há certa controvérsia entre esses verbos, pois alguns gramáticos e dicionários listam verbos defectivos como regulares. Não podemos entrar nessa discussão, então vamos destacar alguns que já foram cobrados em prova.
+Há certa controvérsia entre esses verbos, pois alguns gramáticos e dicionários listam verbos defectivos como regulares. Não se pode entrar nessa discussão, então destacam-se alguns que já foram cobrados em prova.
 
 #### Verbo Precaver e Reaver
 
 No presente do indicativo, só se conjuga com **nós <span class="pdf-hl">(precavemos/reavemos)</span>** e **vós <span class="pdf-hl">(precaveis/reaveis).</span>** Como o presente do indicativo é a base do presente do subjuntivo, esse verbo não é conjugado neste tempo. Sabendo disso, basta conjugar o verbo <em>precaver</em> seguindo a segunda conjugação, como Beber.
 
-No Imperativo, temos: **precavei, reavei.**
+No Imperativo, há: **precavei, reavei.**
 
 Reaver e Precaver não trazem “J” nem “nh” na sua conjugação. Então, estão incorretas formas como **<span class="pdf-hl-red">“precaveja”,</span> <span class="pdf-hl-red">“reaveja”,</span> <span class="pdf-hl-red">“reavenha”.</span>**
 
-Para você não ter que estudar a conjugação dele inteira, siga essa dica: o verbo Reaver **<span class="pdf-hl">só</span> <span class="pdf-hl">se</span> <span class="pdf-hl">conjuga</span> <span class="pdf-hl">naquelas</span> <span class="pdf-hl">pessoas</span> <span class="pdf-hl">em</span> <span class="pdf-hl">que</span> <span class="pdf-hl">o</span> <span class="pdf-hl">verbo</span> <span class="pdf-hl">Haver</span> <span class="pdf-hl">tem</span> <span class="pdf-hl">“v”</span>** na palavra. Segue a primeira pessoa de cada tempo em que isso ocorre, para você saber o padrão: **reou<span class="pdf-hl">v</span>e, rea<span class="pdf-hl">v</span>ia, reou<span class="pdf-hl">v</span>era, rea<span class="pdf-hl">v</span>erei, rea<span class="pdf-hl">v</span>eria.**
+Para não ser necessário estudar a conjugação dele inteira, siga essa dica: o verbo Reaver **<span class="pdf-hl">só</span> <span class="pdf-hl">se</span> <span class="pdf-hl">conjuga</span> <span class="pdf-hl">naquelas</span> <span class="pdf-hl">pessoas</span> <span class="pdf-hl">em</span> <span class="pdf-hl">que</span> <span class="pdf-hl">o</span> <span class="pdf-hl">verbo</span> <span class="pdf-hl">Haver</span> <span class="pdf-hl">tem</span> <span class="pdf-hl">“v”</span>** na palavra. Segue a primeira pessoa de cada tempo em que isso ocorre, para que se saiba o padrão: **reou<span class="pdf-hl">v</span>e, rea<span class="pdf-hl">v</span>ia, reou<span class="pdf-hl">v</span>era, rea<span class="pdf-hl">v</span>erei, rea<span class="pdf-hl">v</span>eria.**
 
 Obs.: Nessa mesma linha estão os verbos “falir” e “adequar”, que também só possuem as pessoas ‘nós’ e ‘vós’ no presente do indicativo.
 
@@ -14915,9 +14913,9 @@ Lembrei/esqueci a letra ou Lembrei-me/Esqueci-**me da** letra.
 
 As bancas gostam de perguntar se o pronome é parte integrante do verbo e/ou, se exerce função sintática, ou se pode ser suprimida. Nos verbos que não são essencialmente pronominais, como **<span class="pdf-hl">lembrar</span> <span class="pdf-hl">e</span> <span class="pdf-hl">esquecer</span>**, a retirada do pronome DEVE ser acompanhada também da retirada da preposição.
 
-Ex.: Eles não se arrependem de nada. (o “se” é parte integrante, não pode ser retirado e nem exerce qualquer função sintática. Não pense que é reflexivo, tampouco recíproco, pois não podemos arrepender a outra pessoa nem a nós mesmos: se arrepender não é arrepender a si mesmo. Claro?)
+Ex.: Eles não se arrependem de nada. (o “se” é parte integrante, não pode ser retirado e nem exerce qualquer função sintática. Não pense que é reflexivo, tampouco recíproco, pois não se pode arrepender a outra pessoa nem a nós mesmos: se arrepender não é arrepender a si mesmo. Claro?)
 
-Um critério importante é sempre verificar se o verbo vai ter sentido passivo, pois a banca vai tentar confundir você afirmando que o “se” representa voz passiva sintética, como em “**Alugam-se casas**” (casas são alugadas).
+Um critério importante é sempre verificar se o verbo vai ter sentido passivo, pois a banca vai tentar confundir o candidato afirmando que o “se” representa voz passiva sintética, como em “**Alugam-se casas**” (casas são alugadas).
 
 (AGU / 2019)
 
@@ -14943,7 +14941,7 @@ Na expressão “fazê-lo” (l.2), a forma pronominal “lo” retoma a ideia d
 
 Comentários:
 
-Sim. Aqui, temos o “pronome demonstrativo neutro usado ao lado de um verbo vicário. “Fazer” retoma a ação anterior (agir...)”:
+Sim. Aqui, há o “pronome demonstrativo neutro usado ao lado de um verbo vicário. “Fazer” retoma a ação anterior (agir...)”:
 
 Fazê-lo = Fazer isso (o que foi mencionado: agir para tentar evitar uma calamidade).
 
@@ -14999,7 +14997,7 @@ e) Se ninguém se dispuser a mudar esse processo, ou vir pelo menos a reavaliá-
 
 Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
 a) À medida que se RECOMPUSEREM as condições iniciais do processo, será maior a possibilidade de se atender a cada um de seus ideais.
 
@@ -15013,7 +15011,7 @@ Se não se CONTIVEREM (caso não sejam contidos) os vícios do processo... ele S
 
 "conter" se conjuga como "ter".
 
-c) Caso não se retenhAm seus pecados de origem, a distribuição de riquezas não alcançará os objetivos da justiça que se deseja fazer. (Temos correlação análoga a: Caso eu possA, farei...)
+c) Caso não se retenhAm seus pecados de origem, a distribuição de riquezas não alcançará os objetivos da justiça que se deseja fazer. (Há correlação análoga a: Caso eu possA, farei...)
 
 d) Como eles não REQUERERAM maior igualdade de oportunidades, viram-se prejudicados pelo processo a que deram um referendo.
 
@@ -15071,7 +15069,7 @@ Comentários:
 
 “existia” e “voava” estão ambos conjugados no pretérito imperfeito do indicativo, tempo/modo que indica ação vista como contínua, habitual, repetitiva no passado.
 
-Vejamos os demais:
+Passa-se a examinar os demais:
 
 a) Navegamos (presente do indicativo) freneticamente no espaço virtual // que façamos (presente do subjuntivo, modo da hipótese, do desejo) uma autocrítica.
 
@@ -15085,15 +15083,15 @@ Gabarito letra C.
 
 **<span class="pdf-hl">5.</span> <span class="pdf-hl">(FCC</span> / <span class="pdf-hl">AFAP</span> / <span class="pdf-hl">2019)</span>**
 
-A agência da ONU para informação e comunicação, a UIT, indicou que, até o final de 2018, 51,2% da população mundial estará usando a internet. “Até o final de 2018, teremos ultrapassado a marca de 50% do uso da internet”, afirmou o diretor da UIT, Houlin Zhou, em um comunicado. “Esse é um passo importante para uma sociedade global da informação mais inclusiva”, disse ele.
+A agência da ONU para informação e comunicação, a UIT, indicou que, até o final de 2018, 51,2% da população mundial estará usando a internet. “Até o final de 2018, haverá ultrapassado a marca de 50% do uso da internet”, afirmou o diretor da UIT, Houlin Zhou, em um comunicado. “Esse é um passo importante para uma sociedade global da informação mais inclusiva”, disse ele.
 
-O futuro do indicativo em estará usando e teremos ultrapassado serve ao propósito discursivo de a) constatar fatos ocorridos. b) retificar propósitos. c) sinalizar prognósticos.
+O futuro do indicativo em estará usando e haverá ultrapassado serve ao propósito discursivo de a) constatar fatos ocorridos. b) retificar propósitos. c) sinalizar prognósticos.
 
 d) apresentar sugestões. e) evocar experiências.
 
 Comentários:
 
-Temos duas locuções de futuro do presente composto, que foram usadas no texto para expressar as previsões do autor: a quantidade de pessoas usando a internet no final de 2018. Assim, o tempo foi usado para “sinalizar prognósticos” (previsões/projeções). Gabarito letra C.
+Há duas locuções de futuro do presente composto, que foram usadas no texto para expressar as previsões do autor: a quantidade de pessoas usando a internet no final de 2018. Assim, o tempo foi usado para “sinalizar prognósticos” (previsões/projeções). Gabarito letra C.
 
 **<span class="pdf-hl">6.</span> <span class="pdf-hl">(FCC</span> / <span class="pdf-hl">PREF.</span> <span class="pdf-hl">RECIFE</span> / <span class="pdf-hl">2019)</span>**
 
@@ -15109,9 +15107,9 @@ d) Se aprouviesse a alguém construir uma sólida amizade, teria de renunciar as
 
 e) Nada poderei fazer em reparo a fragilidade de uma amizade que não advir de uma leal construção.
 
-Estudaremos crase separadamente na aula de regência, mas essa questão é essencialmente sobre conjugação dos verbos que temos estudado. Então, vamos focar na conjugação. A letra A está perfeita, observe a conjugação de “conter”, derivado de “ter”: ter-tivermos>conter-contivermos.
+Estudaremos crase separadamente na aula de regência, mas essa questão é essencialmente sobre conjugação dos verbos que há estudado. Então, vamos focar na conjugação. A letra A está perfeita, observe a conjugação de “conter”, derivado de “ter”: ter-tivermos>conter-contivermos.
 
-Vejamos as demais:
+Passa-se a examinar as demais:
 
 b) Ele acabará se desfazendo dos amigos à medida que eles vierem a contrariar seus ímpetos caprichosos. (a forma de futuro do subjuntivo do verbo “vir” é “vierem”)
 
@@ -15155,7 +15153,7 @@ Comentários:
 
 Coroava e definia estão ambos conjugados no pretérito imperfeito do indicativo.
 
-Vejamos os demais:
+Passa-se a examinar os demais:
 
 b) o novo prêmio atenderia ao mercado (futuro do pretérito)
 
@@ -15179,11 +15177,11 @@ e) Apenas depois que efetuasse o pagamento de todos os impostos e que mantivesse
 
 Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
 a) Tendo em vista ser este um projeto piloto, aqueles que se OPUSEREM ao novo sistema de arrecadação SERÃO convidados a manifestar suas críticas através de diferentes canais, como internet, telefone, além de debates com as lideranças.
 
-Na redação original, há problema de correlação verbal. Aplicando a correlação básica: “Se eu puder, farei”, teremos: OPUSEREM/SERÃO
+Na redação original, há problema de correlação verbal. Aplicando a correlação básica: “Se eu puder, farei”, haverá: OPUSEREM/SERÃO
 
 b) Os crimes de sonegação, que vêm persistindo a despeito do arrefecimento da fiscalização, atentam contra os cofres públicos e promovem a concorrência desleal, prejudicando o trabalhador honesto.
 
@@ -15191,17 +15189,17 @@ CORRETA.
 
 c) SERÁ vedada a autorização para a aquisição de matéria-prima ao contribuinte que não ESTIVER regular com o pagamento dos impostos na forma e no prazo que se estabeleceram (forma e prazo foram estabelecidos) na legislação tributária.
 
-Na redação original, há problema de correlação verbal. Aplicando a correlação básica: “Se eu puder, farei”, teremos: ESTIVER/SERÁ
+Na redação original, há problema de correlação verbal. Aplicando a correlação básica: “Se eu puder, farei”, haverá: ESTIVER/SERÁ
 
 d) Para participar da licitação, a empresa deverá possuir tecnologias gráficas de segurança que correspondA às especificações do edital, além de obter todas as autorizações para operação no
 
 estado.
 
-Na redação original, há problema de correlação verbal. Aplicando a correlação básica: “Caso eu possA, farei”, teremos: CORRESPONDA/DEVERÁ
+Na redação original, há problema de correlação verbal. Aplicando a correlação básica: “Caso eu possA, farei”, haverá: CORRESPONDA/DEVERÁ
 
 e) Apenas depois que efetuaSSEM o pagamento de todos os impostos e que mantivesse regularizada sua situação junto aos órgãos responsáveis é que as lojas ESTARIAM aptas a abrir suas portas ao consumidor.
 
-Na redação original, há problema de concordância e de correlação verbal. Aplicando a correlação básica: “Se eu PUDESSE, FARIA”, teremos: EFETUASSEM/SERIA.
+Na redação original, há problema de concordância e de correlação verbal. Aplicando a correlação básica: “Se eu PUDESSE, FARIA”, haverá: EFETUASSEM/SERIA.
 
 Gabarito letra B.
 
@@ -15231,7 +15229,7 @@ Permita (presente do subjuntivo)
 
 Vire (presente do subjuntivo)
 
-Temos que alterar somente o tempo. A maneira mais simples é buscar uma opção mantenha o tempo ou mude o modo.
+Deve-se alterar somente o tempo. A maneira mais simples é buscar uma opção mantenha o tempo ou mude o modo.
 
 Na letra A “teria permitido” está no indicativo, mudou o modo e invalidou a questão.
 
@@ -15265,7 +15263,7 @@ A banca falou de hipótese, então está pedindo o modo subjuntivo, especificame
 
 SE EU PUDESSE, FARIA
 
-Usando os verbos da questão, teremos:
+Usando os verbos da questão, haverá:
 
 As pessoas se SURPREENDERIAM se os escritores COMESSEM, TROPEÇASSEM no beiço da calçada.
 
@@ -15349,7 +15347,7 @@ e) O sentido mantém-se inalterado caso se substitua o segmento sublinhado em de
 
 Comentários:
 
-Vejamos as correções.
+Passa-se a examinar as correções.
 
 a) A reescrita de embora se reconheça à música o privilégio de exprimir a alma (3º parágrafo) com o verbo na voz passiva analítica deve conter a forma seja reconhecidO, concordando com “privelégio”.
 
@@ -15435,7 +15433,7 @@ Considerando que, em "Indignado com tudo, rejeitava e respondia a qualquer gesto
 
 Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
 Considerando que, em Indignado com tudo, rejeitava e respondia a qualquer gesto que considerasse suspeito, os verbos destacados têm o mesmo complemento, o do primeiro verbo vem elíptico por antecipação; essa construção é inadequada, visto que os verbos têm distintas regências: “rejeitar” é VTD e “responder” é VTI, regendo a preposição “a”. Como regra, não devemos ligar a um mesmo complemento dois verbos com regências diferentes.
 
@@ -15475,7 +15473,7 @@ E) Ele havia salvo da devastação da cidade alguns vestígios que se manteram v
 
 <span class="pdf-hl">Comentário:</span>
 
-Aqui, a banca exige o conhecimento dos verbos irregulares. Vejamos a flexão correta:
+Aqui, a banca exige o conhecimento dos verbos irregulares. Passa-se a examinar a flexão correta:
 
 a) Quem se PROPUSER a recuperar a visão de sua cidade natal, municie-se de muita tolerância.
 
@@ -15483,7 +15481,7 @@ b) Para que se REVEJAM vestígios da nossa antiga cidade, urge alimentar a imagi
 
 c) Conter-se-ia nossa decepção caso déssemos, de súbito, com uma casinha poupada?
 
-Aqui, temos a alternativa correta. O verbo está no futuro do pretérito, então foi utilizada a mesóclise. Além disso, temos a forma de pretérito imperfeito do subjuntivo: déssemos.
+Aqui, há a alternativa correta. O verbo está no futuro do pretérito, então foi utilizada a mesóclise. Além disso, há a forma de pretérito imperfeito do subjuntivo: déssemos.
 
 d) A menos que RETIVÉSSEMOS na memória uma imagem fiel, nada escaparia a tal devastação.
 
@@ -15647,9 +15645,9 @@ E) Uma enxurrada de estímulos dispersa a inteligência // produziram um complex
 
 (FCC / AFAP / 2019)
 
-A agência da ONU para informação e comunicação, a UIT, indicou que, até o final de 2018, 51,2% da população mundial estará usando a internet. “Até o final de 2018, teremos ultrapassado a marca de 50% do uso da internet”, afirmou o diretor da UIT, Houlin Zhou, em um comunicado. “Esse é um passo importante para uma sociedade global da informação mais inclusiva”, disse ele.
+A agência da ONU para informação e comunicação, a UIT, indicou que, até o final de 2018, 51,2% da população mundial estará usando a internet. “Até o final de 2018, haverá ultrapassado a marca de 50% do uso da internet”, afirmou o diretor da UIT, Houlin Zhou, em um comunicado. “Esse é um passo importante para uma sociedade global da informação mais inclusiva”, disse ele.
 
-O futuro do indicativo em estará usando e teremos ultrapassado serve ao propósito discursivo de
+O futuro do indicativo em estará usando e haverá ultrapassado serve ao propósito discursivo de
 
 A) constatar fatos ocorridos.
 
@@ -33632,11 +33630,11 @@ Os termos sublinhados em sobre que decisão tomar em face desta ou daquela conti
 
 ### CONSIDERAÇÕES INICIAIS
 
-Fala, meus jovens! Aqui é o professor Luiz Felipe. Você certamente já percorreu um longo caminho até chegar neste ponto do conteúdo... ENTÃO VAMOS COM TUDO!!! Neste livro, vamos trabalhar questões de coesão e coerência, ou seja, questões que envolvem valor semântico de conectivos, referenciação (anáfora e catáfora) e progressão textual.
+Neste livro, estudam-se questões de coesão e coerência, ou seja, questões que envolvem valor semântico de conectivos, referenciação (anáfora e catáfora) e progressão textual.
 
-Além disso, abordaremos um assunto de extrema relevância para a sua prova: a reescritura de frases. Na prática, a maioria das questões de gramática são de "análise de redação de trechos e reescrita", ou seja, são de transformação e equivalência de estruturas. Quando se pede a troca de uma expressão por outra, inserção ou supressão de um acento, de uma vírgula, de uma palavra, tudo isso é questão de reescritura. O que varia é apenas o objeto da análise: ortografia, vocabulário, verbo, concordância, regência, conjunção, sintaxe, pontuação...
+Além disso, aborda-se um assunto de extrema relevância para a prova: a reescritura de frases. Na prática, a maioria das questões de gramática são de "análise de redação de trechos e reescrita", ou seja, são de transformação e equivalência de estruturas. Quando se pede a troca de uma expressão por outra, inserção ou supressão de um acento, de uma vírgula, de uma palavra, tudo isso é questão de reescritura. O que varia é apenas o objeto da análise: ortografia, vocabulário, verbo, concordância, regência, conjunção, sintaxe, pontuação...
 
-Não é possível abordar em uma única aula toda a teoria de reescritura, pois, em uma questão assim, qualquer conteúdo de Língua Portuguesa pode aparecer. No entanto, precisamos estar atentos a alguns pontos, e são esses pontos que vamos destacar nesta aula.
+Não é possível abordar em uma única aula toda a teoria de reescritura, pois, em uma questão assim, qualquer conteúdo de Língua Portuguesa pode aparecer. No entanto, é necessário estar atento a alguns pontos, e são esses pontos que serão destacados nesta aula.
 
 ### COESÃO TEXTUAL
 
@@ -33676,7 +33674,7 @@ Parafraseando Agostinho Dias Carneiro1, um bom texto se articula fundamentalment
 
 A repetição de ideias é muitas vezes necessária para o desenvolvimento linear de um texto. Porém, a <span class="pdf-hl-red">repetição</span> <span class="pdf-hl-red">excessiva</span> de palavras pode tornar um texto problemático. Nesse sentido, os mecanismos de coesão vão oferecer alternativas para a retomada de ideias sem a repetição viciosa das mesmas palavras.
 
-Veremos aqui algumas estratégias para evitar repetição viciosa.
+Examinam-se aqui algumas estratégias para evitar repetição viciosa.
 
 1 In “Redação em construção: a escritura do texto”. São Paulo: Moderna, 1997.
 
@@ -33745,7 +33743,7 @@ o advento da sociedade industrial no século XIX, tudo isso representa saltos de
 
 #### Coesão com pronomes demonstrativos
 
-Por serem importantíssimos macanismos de coesão, relembramos aqui os aspectos semânticos do uso referencial dos pronomes demonstrativos.
+Por serem importantíssimos macanismos de coesão, relembram-se aqui os aspectos semânticos do uso referencial dos pronomes demonstrativos.
 
 <span class="pdf-hl">Pronomes</span> <span class="pdf-hl">demonstrativos</span> apontam, isto é, demonstram a posição dos elementos a que se referem no tempo, no espaço e no texto.
 
@@ -33789,7 +33787,7 @@ Ex: Aquela pintura lá em cima é um afresco.
 
 Ex: Aquilo não é um pássaro, nem um avião; é só um balão caindo.
 
-Quando apontam para o <span class="pdf-hl">espaço</span>, o referente está fora do texto, então dizemos que o pronome tem uso “dêitico”.
+Quando apontam para o <span class="pdf-hl">espaço</span>, o referente está fora do texto, então diz-se que o pronome tem uso “dêitico”.
 
 Texto:
 
@@ -33815,7 +33813,7 @@ Ex: Aquilo não é um pássaro, nem um avião; é só um balão caindo.
 
 Entre <span class="pdf-hl">três</span> seres mencionados no texto, <span class="pdf-hl">este</span> se refere ao mais próximo, ao <span class="pdf-hl">último</span>; aquele se refere ao mais distante, ao primeiro.
 
-Nesse caso, recomenda-se o uso de numerais: o primeiro, o segundo, o terceiro. Fique atento.
+Nesse caso, recomenda-se o uso de numerais: o primeiro, o segundo, o terceiro. Atenção.
 
 Xuxa, Pelé e <span class="pdf-hl">Senna</span> são famosos. A primeira é a rainha dos baixinhos, o segundo é o rei do futebol e o terceiro foi o maior piloto brasileiro.
 
@@ -33847,7 +33845,7 @@ O autor fala em primeira pessoa, em referência ao próprio escritório em que e
 
 #### Uso de numerais
 
-Vamos relembrar o uso dos numerais como recurso coesivo por meio de exemplos.
+Relembra-se o uso dos numerais como recurso coesivo por meio de exemplos.
 
 Ex: Eu e minha esposa fomos lá. Nós <span class="pdf-hl">dois</span> detestamos a comida.
 
@@ -33863,7 +33861,7 @@ Ambos é considerado numeral e retoma “fogão” e “geladeira”.
 
 #### Uso de advérbios
 
-Da mesma forma que fizemos com os numerais, vamos relembrar o uso dos advérbios como recurso coesivo por meio de exemplos.
+Da mesma forma que se fez com os numerais, relembra-se o uso dos advérbios como recurso coesivo por meio de exemplos.
 
 Ex: Estamos no Brasil; muita gente considera fraude esperteza <span class="pdf-hl">aqui</span>.
 
@@ -33913,7 +33911,7 @@ Gonçalves Dias. Poesia. Coleção “Nossos Clássicos”. São Paulo, Agir, 19
 
 Comentários:
 
-Pela leitura do texto, sabemos que “Cá” se refere ao local onde o poeta está, um lugar longe de sua terra natal (minha terra). O advérbio “Lá”, portanto, indica a terra natal do poeta. Todo texto se constroi nesse parelelo entre seu local atual e sua terra natal, da qual sente saudades.
+Pela leitura do texto, sabe-se que “Cá” se refere ao local onde o poeta está, um lugar longe de sua terra natal (minha terra). O advérbio “Lá”, portanto, indica a terra natal do poeta. Todo texto se constroi nesse parelelo entre seu local atual e sua terra natal, da qual sente saudades.
 
 Em termos técnicos, “Cá” e “Lá” referem-se a elementos espaciais externos ao texto, então temos referência exofórica, dêitica. Questão incorreta.
 
@@ -33931,7 +33929,7 @@ Ex: Tive um carro a diesel e achava barato o <span class="pdf-hl">combustível</
 
 “Combustível” é hiperônimo de “diesel”, pois “diesel” pertence ao conjunto “combustíveis”.
 
-Uma outra técnica muito utilizada é a substituição de um nome próprio por um comum ou vice-versa. Geralmente consiste em aludir uma pessoa por uma característica que a distinga. Esta técnica se chama substituição por antonomásia. Calma, o nome é feio, mas é simples.
+Uma outra técnica muito utilizada é a substituição de um nome próprio por um comum ou vice-versa. Geralmente consiste em aludir uma pessoa por uma característica que a distinga. Esta técnica se chama substituição por antonomásia. O nome é técnico, mas o conceito é simples.
 
 <span class="pdf-hl">Bono</span> <span class="pdf-hl">Vox</span> e Ivete Sangalo estão namorando. <span class="pdf-hl">O</span> <span class="pdf-hl">roqueiro</span> foi visto saindo de um restaurante com a beldade. Indagada, a baiana negou estar em um relacionamento com o Irlandês. No entanto, os artistas foram vistos juntos muitas outras vezes.
 
@@ -34021,7 +34019,7 @@ Ex: A Agência Nacional da Aviação Civil (<span class="pdf-hl">ANAC</span>) di
 
 #### Coesão por justaposição de orações
 
-Como vimos, pode haver “coesão” mesmo sem palavra ou conector “explícito”: quando há uma relação clara entre partes do texto, ainda que não tenham sido “materializadas” por uma palavra.
+Como visto, pode haver “coesão” mesmo sem palavra ou conector “explícito”: quando há uma relação clara entre partes do texto, ainda que não tenham sido “materializadas” por uma palavra.
 
 Essa ligação coesa também opera por simples justaposição (inserção de unidades juntas, uma do lado da outra) de sentenças.
 
@@ -34029,13 +34027,13 @@ Então, no lugar de um conector poderá vir apenas um sinal de pontuação (: ; 
 
 Ex: tenho que sair agora, <span class="pdf-hl">porque</span> estou atrasado
 
-Poderíamos trocar os dois-pontos por uma conjunção que retomasse a relação de <span class="pdf-hl">explicação</span> que existe entre as sentenças.
+Seria possível trocar os dois-pontos por uma conjunção que retomasse a relação de <span class="pdf-hl">explicação</span> que existe entre as sentenças.
 
 Ex: Estudou tanto; não passou.
 
 Ex: Estudou tanto, <span class="pdf-hl">mas</span> não passou.
 
-Novamente, como a relação lógica entre as orações justapostas é de oposição, podemos substituir o ponto e vírgula por um elemento coesivo “adversativo”.
+Novamente, como a relação lógica entre as orações justapostas é de oposição, pode-se substituir o ponto e vírgula por um elemento coesivo “adversativo”.
 
 Nesses casos, cabe ao leitor interpretar a relação de sentido e pensar na conjunção adequada ao contexto.
 
@@ -34075,7 +34073,7 @@ Perceba que os pronomes possessivos “seu” e “sua” indicam posse, retoman
 
 #### Coesão sequencial
 
-Conforme estudamos, a coesão estabelece o fluxo de leitura do texto. Vamos ver nesse momento as estratégias utilizadas para dar “sequência” a um texto, adicionando novas orações, novos trechos, ordenando logicamente a estrutura de suas partes, de modo que haja “continuidade” coesa e coerente, isto é, de modo que haja <span class="pdf-hl">progressão</span> <span class="pdf-hl">textual</span>.
+Conforme examinado, a coesão estabelece o fluxo de leitura do texto. Examinam-se, neste momento, as estratégias utilizadas para dar “sequência” a um texto, adicionando novas orações, novos trechos, ordenando logicamente a estrutura de suas partes, de modo que haja “continuidade” coesa e coerente, isto é, de modo que haja <span class="pdf-hl">progressão</span> <span class="pdf-hl">textual</span>.
 
 O maior instrumento desse tipo de coesão são os “conectivos”, especialmente a <span class="pdf-hl">conjunção</span>.
 
@@ -34085,13 +34083,13 @@ Ex: Eu gosto de esportes, <span class="pdf-hl">mas</span> não pratico nenhum.
 
 Esse, “mas” tanto dá sequência ao texto quanto retoma uma informação anterior para quebrar a expectativa gerada por ela. Esse “movimento” do texto é que dá <span class="pdf-hl">continuidade</span> <span class="pdf-hl">coesa</span> a ele.
 
-Se iniciarmos uma oração por “portanto”, vamos dar continuidade ao texto anunciando que o que será dito decorre das informações anteriores, isto é, é conclusão do que foi apresentado.
+Se uma oração iniciar por “portanto”, dá-se continuidade ao texto anunciando que o que será dito decorre das informações anteriores, isto é, é conclusão do que foi apresentado.
 
-Se um parágrafo se inicia com “por outro lado”, sabemos que há outro com “o primeiro lado”.
+Se um parágrafo se inicia com “por outro lado”, sabe-se que há outro com “o primeiro lado”.
 
-Se a oração se inicia com um pronome anafórico como “esse”, “desse”, “isso”, sabemos que há informação anterior.
+Se a oração se inicia com um pronome anafórico como “esse”, “desse”, “isso”, sabe-se que há informação anterior.
 
-Pessoal, o que eu quero dizer aqui é que certas palavras, especialmente as conjunções, fazem o texto avançar em relação ao que foi dito.
+O que se pretende dizer aqui é que certas palavras, especialmente as conjunções, fazem o texto avançar em relação ao que foi dito.
 
 Esse conhecimento é essencial para a interpretação de texto, pois essas relações de “progressão” e “retomada” não são gratuitas: elas são propositais e servem para que o autor transmita sua mensagem, sua tese, sua informação.
 
@@ -34131,11 +34129,11 @@ Quando se fala em sequência lógica das ideias, refere-se a um tipo específico
 
 O outro tipo de coerência é a coerência externa. A coerência externa consiste na ligação do texto ao contexto, ou seja, as ideias expostas não podem contrariar a realidade que se apresenta, a história, os dados da realidade.
 
-Você não tem que necessariamente concordar com aquele sentido, mas deve ser capaz de ver a relação de lógica que se tenta construir ali.
+Não é necessário concordar com aquele sentido, mas deve-se ser capaz de ver a relação de lógica que se tenta construir ali.
 
 A coerência se constrói pela manutenção da <span class="pdf-hl">expectativa</span> que o uso de certas palavras traz ao leitor. Nesse sentido, a <span class="pdf-hl">contradição</span> <span class="pdf-hl">gera</span> <span class="pdf-hl">incoerência</span>.
 
-Vejamos alguns exemplos:
+Passa-se a examinar alguns exemplos:
 
 Ex: Nós temos que tomar medidas urgentes, imediatas e drásticas para resolver o problema da educação. Portanto, é fundamental que paremos para pensar, sem pressa, e formemos comissões para estudos e estratégias de longo prazo.
 
@@ -34153,21 +34151,21 @@ Ex: Todos me odeiam, mas ninguém gosta de mim.
 
 Novamente, há <span class="pdf-hl-red">incoerência</span>, pois foi usada uma conjunção adversativa (“<span class="pdf-hl">mas</span>”), que indica contraste e oposição, para relacionar partes que tem o mesmo sentido. Se não há oposição, não é lógico usar uma conjunção adversativa.
 
-<span class="pdf-hl">Qualquer</span> tipo de <span class="pdf-hl">contradição</span> gera <span class="pdf-hl-red">incoerência</span>, seja temporal, argumentativa, espacial, de nível de formalidade... Fique atento!
+<span class="pdf-hl">Qualquer</span> tipo de <span class="pdf-hl">contradição</span> gera <span class="pdf-hl-red">incoerência</span>, seja temporal, argumentativa, espacial, de nível de formalidade... Atenção.
 
 ### REESCRITURA
 
 Muitos de vocês têm dificuldade em analisar apenas o que está sendo pedido no comando de questão em que há propostas de reescritura de trechos. Há questões que pedem para que seja analisada a manutenção da <span class="pdf-hl">correção</span> <span class="pdf-hl">gramatical</span>; outras pedem para que se analise a manutenção do <span class="pdf-hl">sentido</span> original do texto; e há ainda aquelas que pedem para analisar a <span class="pdf-hl">coerência</span>.
 
-Na maior parte das questões, o que encontramos é um conjugado de dois desses tópicos: gramática e sentido, sentido e coerência, gramática e coerência. Nessa hora, surgem muitas dúvidas: o que a Banca quer de mim? O que eu preciso analisar em uma questão como essa? Erro gramatical implica incoerência? Mudança de sentido implica erro gramatical? Fiquem calmos! Vamos esclarecer todos esses pontos para vocês.
+Na maior parte das questões, o que se encontra é um conjugado de dois desses tópicos: gramática e sentido, sentido e coerência, gramática e coerência. Nessa hora, surgem muitas dúvidas: o que a Banca quer de mim? O que eu preciso analisar em uma questão como essa? Erro gramatical implica incoerência? Mudança de sentido implica erro gramatical? Todos esses pontos são esclarecidos.
 
 Antes de qualquer coisa, ‘sentido’ e ‘coerência’ <span class="pdf-hl">NÃO</span> são palavras sinônimas! Portanto, cada uma te orientará para um tipo de análise.
 
 Mudança de sentido não resulta necessariamente em um texto incoerente; pode haver mudança de sentido e o texto continuar coerente. Então, o que seria mudança de sentido?
 
-Se no texto original há uma relação lógica de adição (ex.: Os alunos estudaram e não jogaram bola), e na proposta a relação estabelecida é de oposição (ex.: Os alunos estudaram, mas não jogaram bola), podemos dizer que aí houve mudança de sentido. A reescritura está incoerente? Não!
+Se no texto original há uma relação lógica de adição (ex.: Os alunos estudaram e não jogaram bola), e na proposta a relação estabelecida é de oposição (ex.: Os alunos estudaram, mas não jogaram bola), pode-se dizer que aí houve mudança de sentido. A reescritura está incoerente? Não!
 
-Em questões que pedem a análise de sentido, você precisa ficar atento a quatro pontos:
+Em questões que pedem a análise de sentido, deve-se estar atento a quatro pontos:
 
 - uso de palavras sinônimas
 - relação de sentido estabelecida pelos conectivos (preposições e conjunções)
@@ -34235,7 +34233,7 @@ Quanto a banca diz “retoma uma expressão”, está sugerindo que o candidato 
 
 e) mas não o esqueceu de todo. (não esqueceu o pedido)
 
-Vejamos as classes.
+Passa-se a examinar as classes.
 
 a) se os gêmeos tivessem nascido dele talvez não divergissem. (artigo)
 
@@ -34516,7 +34514,7 @@ E) cigarrinho −freguesa
 
 Comentários:
 
-Questão de coesão com pronomes, temos que identificar o antecedente/referente. Vejamos:
+Questão de coesão com pronomes, temos que identificar o antecedente/referente. Passa-se a examinar:
 
 Vez por outra, indaga se a comida está boa, oferece cigarrinho, queixa-se do resfriado crônico e pergunta pelo nosso, se o temos (o resfriado); se não temos,
 
@@ -34724,7 +34722,7 @@ E) privacidade −vigilância −privacidade.
 
 Comentários:
 
-Questão clássica de coesão utilizando pronomes pessoais. Vejamos:
+Questão clássica de coesão utilizando pronomes pessoais. Passa-se a examinar:
 
 Solapar “a privacidade”, trocando o complemento por pronome feminino e singular, teremos “a”, como o verbo “solapar” está no infinitivo, terminado em “r”, corta-se o R e adiciona-se L: solapá-la.
 
@@ -34902,7 +34900,7 @@ E) Estaremos divergindo da nossa possibilidade de interpretar, caso nos deixáss
 
 Comentários:
 
-Essa é uma questão de coerência, mas a falta de clareza ou lógica muitas vezes decorre de problemas gramaticais. Então a banca cobra os dois assuntos misturados nos itens. Vejamos:
+Essa é uma questão de coerência, mas a falta de clareza ou lógica muitas vezes decorre de problemas gramaticais. Então a banca cobra os dois assuntos misturados nos itens. Passa-se a examinar:
 
 O sentido geral da sentença destacada é:
 
@@ -35014,7 +35012,7 @@ E) ... servia para tornar igual aquilo que tinha o direito de ser igual.
 
 Comentários:
 
-Pessoal, não precisamos ler o texto. Veja o verbo “brotar”, que pertence ao vocabulário da botânica. Quem brota literalmente é vegetal! Palavra não brota. Além disso, o direito e a liberdade não são noivos para se “casar”. “Casar” aqui tem sentido de unir. Temos sentido figurado, metafórico. Gabarito letra D.
+Pessoal, não é necessário ler o texto. Veja o verbo “brotar”, que pertence ao vocabulário da botânica. Quem brota literalmente é vegetal! Palavra não brota. Além disso, o direito e a liberdade não são noivos para se “casar”. “Casar” aqui tem sentido de unir. Temos sentido figurado, metafórico. Gabarito letra D.
 
 24.(FCC / SEFAZ-PE / Julgador Tributário / 2015)
 
@@ -35146,7 +35144,7 @@ Erro de concordância.
 
 D) O futuro das alunas do colégio da Tia Gracinha, ONDE imperava valores tradicionais, estariam assim mesmo garantidos para ELAS.
 
-"Aonde" só deve aparecer se algum termo seguinte pedir preposição "a". Não se usa "mesmo(a)(s)" para retomar termos diretamente, no lugar de um pronome pessoal. O único caso em que podemos ter "o mesmo" para retomar o que foi dito antes é quando significa "a mesma coisa, o mesmo fato":
+"Aonde" só deve aparecer se algum termo seguinte pedir preposição "a". Não se usa "mesmo(a)(s)" para retomar termos diretamente, no lugar de um pronome pessoal. O único caso em que pode-se ter "o mesmo" para retomar o que foi dito antes é quando significa "a mesma coisa, o mesmo fato":
 
 Ex: Estudei muito e reprovei várias vezes. O mesmo (a mesma coisa) aconteceu com muitos colegas.
 
@@ -35184,7 +35182,7 @@ Comentários:
 
 Aqui, a banca trabalha a reescritura: o que diferencia X de Y (loitering abusivo de ficar parado inocentemente)> se estabelece a distinção (diferença) entre abuso do loitering e mera falta de movimento.
 
-Vejamos erros nas demais:
+Passa-se a examinar erros nas demais:
 
 (B) o abusivo loitering e a ingênua falta de movimentação seriam indiferentes.
 
@@ -35222,7 +35220,7 @@ Comentários:
 
 A - Note que se o terreno está embaixo das águas do rio, um particípio equivalente para o trecho seria SUBMERSO.
 
-B - Pessoal, o termo "que está" possui sentido de localizado, **situado**. Nesse contexto, podemos considerar que temos o mesmo sentido de construído.
+B - Pessoal, o termo "que está" possui sentido de localizado, **situado**. Nesse contexto, pode-se considerar que temos o mesmo sentido de construído.
 
 Percebam: se o edifício está localizado sobre duas rochas, ele foi construído sobre as duas rochas.
 
@@ -35254,7 +35252,7 @@ D) olhos capazes de ver e constatar (2º parágrafo) = olhos dispostos a analisa
 
 E) chama de uma irrefreável afirmação (2º parágrafo) = ardor de uma incontida positivação.
 
-Vejamos:
+Passa-se a examinar:
 
 A) Incorreto. Glória e Empenho são noções bem diferentes. Além disso, nem toda impressão é uma descrição. A descrição serve normalmente para transmitir as impressões.
 
@@ -35288,7 +35286,7 @@ E) utilizo-me desse cabedal (2º parágrafo) = lanço mão dessa riqueza.
 
 Comentários:
 
-Não tem jeito, pessoal. Algumas questões dependem estritamente de seu vocabulário, algo que só se adquire com leitura regular e conhecimento de mundo. Apliquemos análises semânticas diretas. Vejamos:
+Não tem jeito, pessoal. Algumas questões dependem estritamente de seu vocabulário, algo que só se adquire com leitura regular e conhecimento de mundo. Apliquemos análises semânticas diretas. Passa-se a examinar:
 
 A) Incorreto. Nem todo educador é pedagogo, não são sinônimos.
 
@@ -35378,7 +35376,7 @@ Comentários:
 
 Nesse tipo de questão, embora haja foco na semântica, é sempre extremamente eficiente eliminar as opções por erros gramaticais.
 
-Vejamos o problema das opções:
+Passa-se a examinar o problema das opções:
 
 A) Incorreto. Duvidar é VTI, não admite voz passiva, então a forma correta seria: não se duvide.
 
@@ -35412,7 +35410,7 @@ E) pautar a circulação das riquezas (2º parágrafo) = regular o fluxo dos ben
 
 Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
 A) Incorreto. Ser movido por água significa que a água é que alimenta o artefato; é diferente de ser “apto a refluir” água, que indica uma capacidade do aparelho, não sua fonte de movimento.
 
@@ -35440,7 +35438,7 @@ E) O ritmo que o relógio impôs aos negócios mantém-se até hoje. (subordinou
 
 Comentários:
 
-Vejamos:
+Passa-se a examinar:
 
 A) Incorreto. Aqui temos problema de “cujo solto”: “cujo” o quê? O pronome não está ligando dois substantivos, está “perdido” na oração.
 
@@ -35558,7 +35556,7 @@ E) As salas de recepção estabelecem, portanto, um espaço de transição para 
 
 Comentários:
 
-Em questões desse tipo, busque sempre a palavra que tem sentido evidentemente diferente e avance. A banca sempre deixa uma palavra marcantemente diferente para o candidato perceber. Vejamos:
+Em questões desse tipo, busque sempre a palavra que tem sentido evidentemente diferente e avance. A banca sempre deixa uma palavra marcantemente diferente para o candidato perceber. Passa-se a examinar:
 
 a) Incorreto. “Tomar informações” não tem em si mesmo o sentido de “examinar discretamente”. Além disso, “pretendente” não implica necessariamente a idade da pessoa pretendida.
 
@@ -35602,7 +35600,7 @@ nada será mais forte do que a mobilização emocional (3º parágrafo) = nada s
 
 Gabarito letra E.
 
-Vejamos:
+Passa-se a examinar:
 
 a) Uma obra de exposição permanente é aquela que está exposta sem uma temporada definida, o que não significa que seja vitalícia. Além disso, “temporário” indica um tempo finito de exposição, não tem a ver com hábito.
 
