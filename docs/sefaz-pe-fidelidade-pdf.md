@@ -392,6 +392,19 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
 - Este lote restaurou tabelas; **destaques coloridos/ênfase e gráficos** seguem pendentes.
 
 
+## Lote 16 — Legislação Tributária II (teoria formalizada, 25/12/2026)
+
+- Teoria formalizada nas 14 aulas; a A13 já era curta e formal. Três cargas idempotentes:
+  A00 (PR #84, `ba02ff0f`, backup `antes-164005.dump`), A01/A03/A04/A06/A08/A09/A10/A12
+  (PR #85, `4801c159`, backup `antes-170939.dump`) e A02/A05/A07/A11 (PR #86,
+  `145d5c29`, backup `antes-173536.dump`).
+- A02/A05/A07/A11 saíram do DeepSeek com DeepThink; a A00 veio de Kimi + local.
+  20.021 chaves preservadas, 0 objetos de questão alterados, testes de leitor/impressão/
+  tópicos passando.
+- Faltam na matéria: tabelas/detalhes do PDF, destaques coloridos/ênfase e comentários de
+  questões. A Aula 06 de Direito Civil e o lote de Contabilidade de Custos ficaram sem
+  aplicar porque o DeepThink não retornou.
+
 ## Progresso
 
 | Ordem | Matéria | Estado |
@@ -400,7 +413,7 @@ frente da disciplina, comentários de questões e ênfase/cor dentro de tabelas.
 | — | Português — Aula 01 | 7 tabelas, 176 negritos, 428 cores e 58 itálicos restaurados; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | — | Português — Aula 02 | 106 negritos e 209 cores restaurados; sem tabelas de grade; teoria com voz do autor formalizada; faltam comentários de questões, ênfase/cor dentro de tabelas e formalização das demais aulas |
 | 1 | Legislação Tributária I | 4 aulas com teoria formalizada e 15 tabelas restauradas dos PDFs; faltam destaques coloridos/ênfase/gráficos e comentários de questões |
-| 1 | Legislação Tributária II | aberturas/fechamentos formalizados e carregados; corpo e questões ainda com voz pessoal |
+| 1 | Legislação Tributária II | teoria formalizada nas 14 aulas e carregada; faltam tabelas/detalhes do PDF, destaques coloridos/ênfase e comentários de questões |
 | 2 | Direito Tributário | pendente |
 | 3 | Auditoria Fiscal | pendente |
 | 4 | Contabilidade Pública | pendente |
